@@ -1418,6 +1418,40 @@ html.beta-scuro body .card.mini .msr span,html.beta-scuro body .card.mini .fmeta
 html.beta-scuro body .card.mini:has(.msr)>.msr.mx{color:#aab2be}
 html.beta-scuro body .srow .sn small{color:#c3cad4}
 html.beta-scuro body .srow .act.primary.tkt{background:#3d6b94!important;background-image:none!important;color:#fff!important}
+
+/* ===== 29/11 09:06, Stefano: «controlla tutte le altre schede… le scritte non devono strabordare» — niente testo sotto i 12px, etichette e note più scure e in grassetto ===== */
+html body .card.mini .vob,html body .dsheet .vob{font-size:12px;font-weight:800}
+html body article.card .gtag{font-size:12.5px!important;font-weight:800}
+html body .dlabel .tg{font-size:12px;font-weight:800;letter-spacing:.04em}
+html body .card.mini .pill{font-size:13px!important;font-weight:650}
+html body .card.mini .mst{font-size:12.5px;font-weight:750}
+html body .card.mini .multi{font-size:13.5px;font-weight:650;color:color-mix(in srgb,var(--ink) 80%,var(--mute))}
+html body .card.mini .time{font-size:14.5px;font-weight:800}
+html body .card.mini .mloc .mcom,html body .card.mini .mloc .mlg{font-size:14.5px}
+html body .card.mini .mhit,html body .card.mini .mper{font-size:14.5px}
+html body .card.mini .mper small{font-size:13.5px;font-weight:600;color:color-mix(in srgb,var(--ink) 70%,var(--mute))}
+html body .card.mini .act span{font-size:13.5px}
+html body .dsheet small{font-size:12px;font-weight:800;letter-spacing:.04em}
+html body .dsheet .wl{font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--ink) 62%,var(--mute))}
+html body .dsheet .gtag{font-size:13px;font-weight:800}
+html body .dsheet .mst{font-size:13px;font-weight:750}
+html body .dsheet .card.cine .srow .sn small{font-size:14px!important;font-weight:550;letter-spacing:0}
+html body .dsheet .pill{font-size:13.5px;font-weight:650}
+html body .dsheet .multi{font-size:14.5px;font-weight:650}
+html body .dsheet .pnote{font-size:14.5px;color:color-mix(in srgb,var(--ink) 75%,var(--mute))}
+html body .dsheet .rs{font-size:15px;font-weight:650;color:color-mix(in srgb,var(--ink) 75%,var(--mute))}
+html body .dsheet .time{font-size:15.5px;font-weight:800}
+html body .dsheet .act{font-size:15px;font-weight:700}
+html body .dsheet .prev{font-size:14.5px;color:color-mix(in srgb,var(--ink) 70%,var(--mute))}
+/* nelle schede piccole le etichette neutre («A pagamento», «Da verificare») toglievano spazio al nome del luogo: restano nella scheda aperta */
+html body .card.mini .mfoot .pill:not(.ok):not(.no){display:none}
+html body .card.mini .mloc{min-width:0;flex:1 1 auto}
+/* nella scheda aperta le etichette in alto non passano sotto la X */
+html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
+@media(min-width:760px){
+  html body .card.mini .mloc .mcom,html body .card.mini .mloc .mlg,html body .card.mini .mhit,html body .card.mini .mper{font-size:15px}
+  html body .dsheet .desc{font-size:17px}
+}
 </style>
 </head>
 <body class="nA">
