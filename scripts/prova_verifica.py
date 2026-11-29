@@ -59,6 +59,21 @@ prova("un evento con «fino» dopo l'aggiornamento non conta come passato",
 prova("un evento finito il giorno stesso dell'aggiornamento non conta", V.passati_prima([{"data": "2026-11-26"}], "2026-11-26") == [])
 prova("evento senza data non conta come passato", V.passati_prima([{}], "2026-11-26") == [])
 
+
+# ---------------------------------------------------------------- Events: descrizioni generiche (29/11/2026)
+# Stefano 29/11 sera: circa 250 schede dicevano solo «X dal vivo: luogo» e nessun controllo le contava.
+import descrizioni as DS  # noqa: E402
+for t in ["Checco Curci dal vivo: Bravo Caffè.", "Concerto dal vivo.", "Concerto rock all'Arci Bellezza.", "",
+          "Serata nel club Gate Milano.", "Comicità all'Ostello Bello Milano Duomo.", "Concerto dal vivo al Covo Club."]:
+    prova(f"«{t}» è contata come generica", DS.generica(t))
+for t in ["Il cantautore pugliese porta dal vivo il nuovo album.", "La band veneziana di rock psichedelico.",
+          "Concerto tributo alla K-pop band, con le hit più famose dal vivo: due ore di musica."]:
+    prova(f"«{t[:40]}…» non è generica", not DS.generica(t))
+ev = [{"descrizione": "Concerto dal vivo."}] + [{"descrizione": "La band inglese di post-punk."}] * 99
+prova("1 generica su 100: avviso, non errore", V.giudizio_generiche(ev) == ("avviso", False))
+prova("nessuna generica: verde", V.giudizio_generiche(ev[1:]) == ("ok", False))
+prova("3 generiche su 100 (oltre il 2%): errore grave", V.giudizio_generiche(ev[:1] * 3 + ev[1:98]) == ("errore", True))
+
 # ---------------------------------------------------------------- eccezioni accettate (§8 quater.6)
 def rapporto():
     return [{"nome": "Sicurezza", "cosa": "", "controlli": [

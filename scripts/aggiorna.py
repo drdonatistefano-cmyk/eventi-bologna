@@ -234,6 +234,11 @@ def main():
     unici.sort(key=lambda e: (e["data"], e["ora"], norm(e["artista"])))
     print(f"Eventi validi: {len(unici)} · tolti perché finiti: {passati} · doppioni uniti: {doppi}")
     pz = collections.Counter(COMUNE.get(e["citta"], "?") for e in unici)
+    import descrizioni as _DS   # 29/11/2026: le schede con descrizione generica si vedono a ogni giro
+    _gen = _DS.generiche(unici)
+    print(f"Descrizioni generiche: {len(_gen)} su {len(unici)}" + (" — DA SCRIVERE prima del «pubblica» (python3 scripts/descrizioni.py)" if _gen else ""))
+    for e in _gen[:30]: print(f"  generica: {e.get('id', 'nuovo')} {e.get('data')} {e.get('artista')} | {e.get('luogo')}")
+    if len(_gen) > 30: print(f"  …altre {len(_gen)-30}")
     print("Per zona: " + ", ".join(f"{z} {pz[z]}" for z in ZONE if pz[z]))
     print(f"Comuni con eventi: {len(set(e['citta'] for e in unici))}/{len(COMUNE)}")
     for x in avvisi[:40]: print("  avviso:", x)

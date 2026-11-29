@@ -132,6 +132,19 @@ def passati_prima(ev, aggiornato):
     return [e for e in ev if (e.get("fino") or e.get("data") or "9") < aggiornato]
 
 
+import descrizioni as _DS  # noqa: E402  (29/11/2026: descrizioni generiche)
+
+
+def giudizio_generiche(ev):
+    """(esito, grave): verde se nessuna scheda ha la descrizione generica, avviso se qualcuna, errore oltre il 2%."""
+    n = len(_DS.generiche(ev))
+    if n == 0:
+        return "ok", False
+    if n > len(ev) * _DS.SOGLIA_ERRORE:
+        return "errore", True
+    return "avviso", False
+
+
 def classifica_link(esiti):
     """Divide (indirizzo, codice) in rotti (404, 410), dubbi (altri 4xx/5xx: il sito rifiuta i controlli)
     e senza risposta (0: non siamo riusciti a guardare, non vuol dire che il link è rotto)."""
@@ -302,6 +315,11 @@ def vista_dati():
             eta = (oggi - datetime.date.fromisoformat(d["aggiornato"])).days
             es, gr = eta_aggiornamento(eta)
             v.se(es == "ok", f"Events {citta}: aggiornato di recente", f"ultimo aggiornamento {d['aggiornato']} ({eta} giorni fa)", grave=gr)
+            es, gr = giudizio_generiche(ev)
+            gen = _DS.generiche(ev)
+            v.se(es == "ok", f"Events {citta}: niente descrizioni generiche",
+                 f"{len(gen)} su {len(ev)} dicono solo «dal vivo»/«Concerto…» (es. {', '.join(e.get('id', '?') for e in gen[:5])}); elenco: python3 scripts/descrizioni.py",
+                 grave=gr)
             senza = [e.get("id") for e in ev if not (e.get("luogo") and e.get("data") and e.get("artista"))]
             v.se(len(senza) <= len(ev) * 0.01, f"Events {citta}: eventi con titolo, luogo e data", f"{len(senza)} incompleti", grave=False)
             passati = passati_prima(ev, d["aggiornato"])
