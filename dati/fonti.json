@@ -592,7 +592,7 @@
     "spettacoli"
    ],
    "sorveglia": true,
-   "note": "Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui."
+   "note": "Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione."
   },
   {
    "citta": "fi",
@@ -766,7 +766,7 @@
     "concerti"
    ],
    "sorveglia": true,
-   "note": "Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data."
+   "note": "Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data. Ogni concerto ha la pagina /events/<nome>/ con «Ora»; attenzione: alcune pagine sono di concerti di anni passati (controllare la data, es. Madman 2024)."
   },
   {
    "citta": "fc",
@@ -801,7 +801,52 @@
     "concerti"
    ],
    "sorveglia": false,
-   "note": "Da qui orari e prezzi delle schede che mentelocale prende dal feed HappyTicket senza orario: si apre la pagina del biglietto della scheda, dall'officina. Vale anche per Forlì-Cesena."
+   "note": "Orari di tutte le schede che mentelocale prende dal feed HappyTicket senza orario: nella pagina del biglietto (link «acquista-biglietti» della scheda mentelocale) il dato startDate ha giorno e ora. Lettura diretta dall'officina, anche 40 pagine insieme. Vale per Modena, Forlì-Cesena e Firenze (provato il 29/11/2026: 32 orari su 32)."
+  },
+  {
+   "citta": "fi",
+   "nome": "Fever – concerti Candlelight a Firenze (Sala Vanni, Teatro Niccolini)",
+   "url": "https://feverup.com/it/firenze/candlelight",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Nei dati della pagina (JSON-LD) nome, sala e startDate con l'orario di ogni Candlelight; serve il browser vero (officina --browser sempre). Una data esaurita sparisce: allora koobit.com dà ancora il programma della serata. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fi",
+   "nome": "Fever – The Jury Experience a Firenze (Teatro Reims)",
+   "url": "https://feverup.com/it/firenze/the-jury-experience",
+   "tipo": "aggregatore",
+   "copre": [
+    "spettacoli"
+   ],
+   "sorveglia": false,
+   "note": "Dà il periodo delle repliche (dal… al…), non gli orari: quelli solo nel selettore dei biglietti. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fi",
+   "nome": "Maggio Musicale Fiorentino – calendario del mese",
+   "url": "https://www.maggiofiorentino.com/calendario/{aaaa}/{mm}",
+   "tipo": "teatro",
+   "copre": [
+    "concerti",
+    "spettacoli"
+   ],
+   "sorveglia": false,
+   "note": "Giorno, ora, sala e rassegna di ogni appuntamento del mese (anche i concerti per famiglie «C'è Musica & Musica»). Le pagine /eventi/<titolo> spesso non esistono: partire dal calendario. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "tutte",
+   "nome": "Songkick – concerti per locale (orario di apertura porte)",
+   "url": "https://www.songkick.com/",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": false,
+   "note": "Per i concerti senza orario sul sito del locale (es. Madman al Viper c/o Tenax: «apertura 21:00»). Usarlo solo se il sito del locale e il biglietto non lo dicono. Aggiunta il 29/11/2026."
   }
  ],
  "flussi": [

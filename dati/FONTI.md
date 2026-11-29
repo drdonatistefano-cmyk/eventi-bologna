@@ -107,6 +107,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale – Teatro della Pergola, abbonamenti (date di tutta la stagione)](https://www.mentelocale.it/firenze/) | aggregatore | spettacoli | a mano |
 | [Bit Concerti – elenco eventi (Mandela Forum, Teatro Verdi, Cartiere Carrara)](https://www.bitconcerti.it/elenco-eventi.html) | aggregatore | concerti | domenica e mercoledì |
 | [Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)](https://www.viperclub.eu/prossimi-eventi) | locale | concerti | domenica e mercoledì |
+| [Fever – concerti Candlelight a Firenze (Sala Vanni, Teatro Niccolini)](https://feverup.com/it/firenze/candlelight) | aggregatore | concerti | domenica e mercoledì |
+| [Fever – The Jury Experience a Firenze (Teatro Reims)](https://feverup.com/it/firenze/the-jury-experience) | aggregatore | spettacoli | a mano |
+| [Maggio Musicale Fiorentino – calendario del mese](https://www.maggiofiorentino.com/calendario/{aaaa}/{mm}) | teatro | concerti, spettacoli | a mano |
 
 ## Tutte le città
 
@@ -116,6 +119,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cose di Casa – mostre del mese in provincia](https://www.cosedicasa.com/mostre/provincia/{provincia}/mese/{mese_nome}-{aaaa}) | aggregatore | mostre | a mano |
 | [CineMap – cinema del comune](https://www.cinemap.it/{comune}/cinema) | cinema | cinema | a mano |
 | [movieplayer – cinema della provincia](https://movieplayer.it/cinema/{movieplayer}/) | cinema | cinema | a mano |
+| [Songkick – concerti per locale (orario di apertura porte)](https://www.songkick.com/) | aggregatore | concerti | a mano |
 
 ## Flussi automatici
 
@@ -144,7 +148,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Mentelocale – cosa fare a Modena (aggregatore con schede JSON-LD)**: Schede degli eventi con dati strutturati (data, luogo, link HappyTicket). Le schede senza testo della redazione vengono dal feed HappyTicket: comprendono anche film nei cinema-teatro, da scartare. In pagina i primi 120 appuntamenti per data.
 - **Mentelocale – cosa fare a Firenze**: Come Modena; molte schede di musei e visite da scartare. In pagina i primi 120 appuntamenti per data.
 - **Mentelocale – cosa fare a Forlì-Cesena**: Come Modena: la fonte principale dei teatri della provincia (Bonci, Fabbri, Piccolo, Testori, Dragoni, Cesenatico). In pagina i primi 120 appuntamenti per data.
-- **Teatro Cartiere Carrara – tutti gli eventi**: Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui.
+- **Teatro Cartiere Carrara – tutti gli eventi**: Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione.
 - **Viper Theatre – concerti**: Elenco dei concerti nei dati strutturati della pagina (nome e data).
 - **Mandela Forum – eventi**: Prossimi concerti e date in prima pagina.
 - **arte.it – calendario mostre del mese**: Lo legge già il flusso Eventi automatici (mese corrente e prossimo). A mano: le aperture dei mesi dopo. Nel testo la riga «Dal … al … Comune | Sede» viene prima del titolo.
@@ -159,7 +163,11 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Mentelocale – cosa fare a Ravenna (aggregatore con schede JSON-LD)**: In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana.
 - **Mentelocale – cosa fare a Ferrara (aggregatore con schede JSON-LD)**: In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana.
 - **Bit Concerti – elenco eventi (Mandela Forum, Teatro Verdi, Cartiere Carrara)**: Organizzatore dei grandi concerti fiorentini: ogni evento ha la sua pagina con data, luogo e biglietti (aggiunta il 29/11/2026, trovata dalla chat Events il 28-29/11).
-- **Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)**: Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data.
+- **Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)**: Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data. Ogni concerto ha la pagina /events/<nome>/ con «Ora»; attenzione: alcune pagine sono di concerti di anni passati (controllare la data, es. Madman 2024).
 - **Accademia Perduta – Teatro Diego Fabbri, Forlì**: Cartellone del Fabbri con le pagine dei singoli spettacoli (aggiunta il 29/11/2026).
 - **Teatro Carani (Sassuolo)**: Cartellone del Carani (aggiunta il 29/11/2026).
-- **HappyTicket – biglietti dei teatri di Modena**: Da qui orari e prezzi delle schede che mentelocale prende dal feed HappyTicket senza orario: si apre la pagina del biglietto della scheda, dall'officina. Vale anche per Forlì-Cesena.
+- **HappyTicket – biglietti dei teatri di Modena**: Orari di tutte le schede che mentelocale prende dal feed HappyTicket senza orario: nella pagina del biglietto (link «acquista-biglietti» della scheda mentelocale) il dato startDate ha giorno e ora. Lettura diretta dall'officina, anche 40 pagine insieme. Vale per Modena, Forlì-Cesena e Firenze (provato il 29/11/2026: 32 orari su 32).
+- **Fever – concerti Candlelight a Firenze (Sala Vanni, Teatro Niccolini)**: Nei dati della pagina (JSON-LD) nome, sala e startDate con l'orario di ogni Candlelight; serve il browser vero (officina --browser sempre). Una data esaurita sparisce: allora koobit.com dà ancora il programma della serata. Aggiunta il 29/11/2026.
+- **Fever – The Jury Experience a Firenze (Teatro Reims)**: Dà il periodo delle repliche (dal… al…), non gli orari: quelli solo nel selettore dei biglietti. Aggiunta il 29/11/2026.
+- **Maggio Musicale Fiorentino – calendario del mese**: Giorno, ora, sala e rassegna di ogni appuntamento del mese (anche i concerti per famiglie «C'è Musica & Musica»). Le pagine /eventi/<titolo> spesso non esistono: partire dal calendario. Aggiunta il 29/11/2026.
+- **Songkick – concerti per locale (orario di apertura porte)**: Per i concerti senza orario sul sito del locale (es. Madman al Viper c/o Tenax: «apertura 21:00»). Usarlo solo se il sito del locale e il biglietto non lo dicono. Aggiunta il 29/11/2026.
