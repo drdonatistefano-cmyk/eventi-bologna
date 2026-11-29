@@ -270,7 +270,7 @@ def tocchi_events(pg):
 def tocchi_dishes(pg):
     """23/11/2026: Ach's Dishes, come per le altre guide: una portata, una ricerca, lo scorrimento, una scheda."""
     r = {}
-    bt = pg.locator("button", has_text="Primi")
+    bt = pg.locator("button:visible", has_text="Primi")   # 29/11/2026: il primo «Primi» della pagina è nascosto (pannello chiuso): si tocca quello che si vede
     if bt.count():
         misura(pg, "portata «Primi»", lambda: bt.first.tap(), r)
         misura(pg, "togli «Primi»", lambda: bt.first.tap(), r)
