@@ -90,6 +90,18 @@ def js_dati(testo):
     return json.loads(testo[testo.index("=") + 1:].rstrip().rstrip(";"))
 
 
+def file_indice_dinners(pagina, manifest):
+    """29/11/2026: (file che la pagina di Dinners scarica per primo, indice intero o None).
+    Prima il manifest.json (lo stesso che usa la pagina: «idx» e «full»), poi il nome scritto nella pagina:
+    «ix1.<impronta>.json» dal 24/11, «idx.<impronta>.json» prima. (None, None) se non c'è nessun indice."""
+    nome = re.compile(r"^(?:idx|ix1)\.[0-9a-f]+\.json$")
+    if isinstance(manifest, dict) and nome.match(str(manifest.get("idx", ""))):
+        full = manifest.get("full")
+        return manifest["idx"], (full if full and nome.match(str(full)) else None)
+    m = re.search(r"(?:idx|ix1)\.[0-9a-f]+\.json", pagina or "")
+    return (m.group(0) if m else None), None
+
+
 def copie_diverse(copie):
     """Dato {guida: contenuto o None}, le guide la cui copia è diversa da quella più comune.
     Una copia che non si è potuta scaricare (None) non conta: «non sono riuscito a guardare» non è «diversa»."""
@@ -301,12 +313,20 @@ def vista_dati():
 
     def dinners():
         r, _ = prendi(B["dinners"])
-        m = re.search(r"idx\.[0-9a-f]+\.json", r.text if r is not None else "")
-        if not v.se(bool(m), "Dinners: la pagina indica il file dell'indice"):
+        rm, _ = prendi(B["dinners"] + "manifest.json")
+        try:
+            man = rm.json() if rm is not None and rm.status_code == 200 else None
+        except ValueError:
+            man = None
+        primo, intero = file_indice_dinners(r.text if r is not None else "", man)
+        if not v.se(bool(primo), "Dinners: la pagina indica il file dell'indice", primo or ""):
             return
-        ri, t = prendi(B["dinners"] + m.group(0), timeout=60)
+        ri, t = prendi(B["dinners"] + primo, timeout=60)
         if not v.se(ri is not None and ri.status_code == 200, "Dinners: indice dei locali"):
             return
+        if intero and intero != primo:   # 29/11/2026: l'indice intero resta sul sito per i programmi
+            s = stato(B["dinners"] + intero)
+            v.se(s == 200, "Dinners: indice intero (per i programmi)", f"{intero}: risposta {s}")
         d = ri.json()
         n = len(d["col"]["n"])
         v.se(n >= 40000, "Dinners: numero di locali nell'indice", f"{n:,}".replace(",", "."))

@@ -390,5 +390,21 @@ if os.path.exists(os.path.join(RAD, "index.html")) and os.path.isdir(os.path.joi
     prova("fonti: il controllo prende città accesa senza pagine, città sconosciuta, tipo sbagliato e indirizzo non https",
           any("Forlì-Cesena" in x for x in _e3) and any("sconosciuta" in x for x in _e3) and any("tipo" in x for x in _e3) and any("https" in x for x in _e3))
 
+# ---------------------------------------------------------------- Dinners: quale file dell'indice usa la pagina
+# 29/11/2026: dal 24/11 la pagina di Dinners carica prima «ix1.<impronta>.json» (elenco leggero, scritto anche in
+# manifest.json) e non più «idx.…»: il controllo cercava solo «idx» e dava un rosso finto per cinque giorni.
+_pag_nuova = 'let IDXF="ix1.a21a6d32e3.json";var f="ix1.a21a6d32e3.json"'
+_man = {"idx": "ix1.a21a6d32e3.json", "full": "idx.e8ca98b7cc.json"}
+prova("Dinners: dal manifest si prende il file che la pagina scarica davvero (ix1)",
+      V.file_indice_dinners(_pag_nuova, _man) == ("ix1.a21a6d32e3.json", "idx.e8ca98b7cc.json"))
+prova("Dinners: senza manifest la pagina nuova (ix1) basta",
+      V.file_indice_dinners(_pag_nuova, None) == ("ix1.a21a6d32e3.json", None))
+prova("Dinners: la pagina di prima (idx) continua a valere",
+      V.file_indice_dinners('IDXF="idx.0123456789.json"', None) == ("idx.0123456789.json", None))
+prova("Dinners: una pagina senza nessun indice si vede",
+      V.file_indice_dinners("<html>niente</html>", None) == (None, None))
+prova("Dinners: un manifest rotto non nasconde il file scritto nella pagina",
+      V.file_indice_dinners(_pag_nuova, {"altro": 1}) == ("ix1.a21a6d32e3.json", None))
+
 print(f"\n{len(FALLITE)} prove fallite" if FALLITE else "\nTutte le prove passano")
 sys.exit(1 if FALLITE else 0)
