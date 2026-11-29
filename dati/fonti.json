@@ -592,7 +592,7 @@
     "spettacoli"
    ],
    "sorveglia": true,
-   "note": "Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione."
+   "note": "Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione. La pagina elenca TUTTE le date (circa 70) con un link per evento: confrontare i link con quelli in guida (il 29/11/2026 ne mancavano 24, quasi tutti spettacoli per famiglie, incontri e comicità)."
   },
   {
    "citta": "fi",
@@ -871,6 +871,61 @@
    ],
    "sorveglia": false,
    "note": "In pagina solo i primi 16 eventi; ogni pagina di biglietto ha in fondo «Altri eventi <luogo>» con tutte le date dello stesso locale (così sono usciti Bluvertigo e Rkomi al Vox). Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fi",
+   "nome": "Songkick – concerti a Firenze e dintorni",
+   "url": "https://www.songkick.com/metro-areas/30315-italy-florence",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Circa 150 concerti con data, ora e locale, anche dei teatri che non si leggono (Teatro Verdi e Mandela Forum chiudono la porta ai programmi). Pagine ?page=2…6; scartare Prato, Pistoia ed Empoli fuori provincia se non sono nel perimetro. Aggiunta il 29/11/2026: da qui 51 concerti mancanti."
+  },
+  {
+   "citta": "mo",
+   "nome": "Songkick – concerti a Modena e provincia",
+   "url": "https://www.songkick.com/metro-areas/30339-italy-modena",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Anche club e circoli (Vibra, Arci Ribalta, Ca' Berti) e il Jazz Open Modena d'estate. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fc",
+   "nome": "Songkick – concerti a Forlì e provincia",
+   "url": "https://www.songkick.com/metro-areas/30318-italy-forli",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Auditorium di Forlì, festival d'estate. Cesena sta nell'area di Rimini (riga sotto). Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fc",
+   "nome": "Songkick – area di Rimini (per Cesena e il Rubicone)",
+   "url": "https://www.songkick.com/metro-areas/30365-italy-rimini",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": false,
+   "note": "Songkick mette Cesena, Savignano e Cesenatico nell'area di Rimini: tenere solo i comuni della provincia di Forlì-Cesena. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "fc",
+   "nome": "Songkick – Vidia Rock Club (Cesena)",
+   "url": "https://www.songkick.com/venues/33924-vidia-rock-club",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Il sito del Vidia non risponde: i concerti con data e ora stanno qui. Aggiunta il 29/11/2026."
   }
  ],
  "flussi": [
@@ -996,7 +1051,7 @@
   },
   {
    "citta": "fc",
-   "cosa": "Vidia (Cesena): vidiaclub.it non risponde (nome a dominio)"
+   "cosa": "Vidia (Cesena): vidiaclub.it e vidiaclub.com non rispondono; i concerti si prendono da Songkick (pagina del Vidia)"
   },
   {
    "citta": "fc",
@@ -1013,6 +1068,10 @@
   {
    "citta": "tutte",
    "cosa": "TicketOne: il sito vieta i programmi; si usa solo la sua API pubblica dal flusso Cartelloni"
+  },
+  {
+   "citta": "fi",
+   "cosa": "Teatro Verdi (teatroverdifirenze.it) e Mandela Forum (mandelaforum.it) non si lasciano leggere dai programmi: date da Bit Concerti, HappyTicket e Songkick"
   }
  ]
 }

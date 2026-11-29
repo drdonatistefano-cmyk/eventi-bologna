@@ -83,6 +83,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [HappyTicket – biglietti dei teatri di Modena](https://www.happyticket.com/) | aggregatore | spettacoli, concerti | a mano |
 | [Songkick – VOX Club Nonantola](https://www.songkick.com/venues/44322-vox-club) | aggregatore | concerti | domenica e mercoledì |
 | [HappyTicket – Modena (tutti i biglietti della provincia)](https://www.happyticket.com/modena/) | aggregatore | spettacoli, concerti, sport | a mano |
+| [Songkick – concerti a Modena e provincia](https://www.songkick.com/metro-areas/30339-italy-modena) | aggregatore | concerti | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -92,6 +93,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [ERT a Cesena (Teatro Bonci)](https://www.teatrobonci.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Forlì-Cesena](https://www.mentelocale.it/forli-cesena/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Accademia Perduta – Teatro Diego Fabbri, Forlì](https://www.accademiaperduta.it/teatro-diego-fabbri-forli) | teatro | spettacoli | domenica e mercoledì |
+| [Songkick – concerti a Forlì e provincia](https://www.songkick.com/metro-areas/30318-italy-forli) | aggregatore | concerti | domenica e mercoledì |
+| [Songkick – area di Rimini (per Cesena e il Rubicone)](https://www.songkick.com/metro-areas/30365-italy-rimini) | aggregatore | concerti | a mano |
+| [Songkick – Vidia Rock Club (Cesena)](https://www.songkick.com/venues/33924-vidia-rock-club) | aggregatore | concerti | domenica e mercoledì |
 
 ## Firenze
 
@@ -112,6 +116,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Fever – concerti Candlelight a Firenze (Sala Vanni, Teatro Niccolini)](https://feverup.com/it/firenze/candlelight) | aggregatore | concerti | domenica e mercoledì |
 | [Fever – The Jury Experience a Firenze (Teatro Reims)](https://feverup.com/it/firenze/the-jury-experience) | aggregatore | spettacoli | a mano |
 | [Maggio Musicale Fiorentino – calendario del mese](https://www.maggiofiorentino.com/calendario/{aaaa}/{mm}) | teatro | concerti, spettacoli | a mano |
+| [Songkick – concerti a Firenze e dintorni](https://www.songkick.com/metro-areas/30315-italy-florence) | aggregatore | concerti | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -139,18 +144,19 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 ## Buchi noti
 
 - **Modena**: Vox Club (Nonantola): il sito voxclub.it è fermo al 2024; i concerti si prendono da Songkick e da «Altri eventi Vox Club» nelle pagine HappyTicket (mentelocale ne mostra solo alcuni)
-- **Forlì-Cesena**: Vidia (Cesena): vidiaclub.it non risponde (nome a dominio)
+- **Forlì-Cesena**: Vidia (Cesena): vidiaclub.it e vidiaclub.com non rispondono; i concerti si prendono da Songkick (pagina del Vidia)
 - **Forlì-Cesena**: Sport: il Cesena gioca in Serie B, che le fonti del flusso non leggono
 - **Modena**: Sport: il Sassuolo gioca al Mapei Stadium (provincia di Reggio Emilia), fuori perimetro
 - **tutte le città**: DICE non ha pagine per Ravenna, Ferrara, Modena, Forlì-Cesena, Firenze
 - **tutte le città**: TicketOne: il sito vieta i programmi; si usa solo la sua API pubblica dal flusso Cartelloni
+- **Firenze**: Teatro Verdi (teatroverdifirenze.it) e Mandela Forum (mandelaforum.it) non si lasciano leggere dai programmi: date da Bit Concerti, HappyTicket e Songkick
 
 ## Note sulle fonti
 
 - **Mentelocale – cosa fare a Modena (aggregatore con schede JSON-LD)**: Schede degli eventi con dati strutturati (data, luogo, link HappyTicket). Le schede senza testo della redazione vengono dal feed HappyTicket: comprendono anche film nei cinema-teatro, da scartare. In pagina i primi 120 appuntamenti per data.
 - **Mentelocale – cosa fare a Firenze**: Come Modena; molte schede di musei e visite da scartare. In pagina i primi 120 appuntamenti per data.
 - **Mentelocale – cosa fare a Forlì-Cesena**: Come Modena: la fonte principale dei teatri della provincia (Bonci, Fabbri, Piccolo, Testori, Dragoni, Cesenatico). In pagina i primi 120 appuntamenti per data.
-- **Teatro Cartiere Carrara – tutti gli eventi**: Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione.
+- **Teatro Cartiere Carrara – tutti gli eventi**: Ogni evento ha la sua pagina con «#### giorno data ore»; tuscanyhall.it porta qui. Sotto il titolo c'è il nome del tour: buono per la descrizione. La pagina elenca TUTTE le date (circa 70) con un link per evento: confrontare i link con quelli in guida (il 29/11/2026 ne mancavano 24, quasi tutti spettacoli per famiglie, incontri e comicità).
 - **Viper Theatre – concerti**: Elenco dei concerti nei dati strutturati della pagina (nome e data).
 - **Mandela Forum – eventi**: Prossimi concerti e date in prima pagina.
 - **arte.it – calendario mostre del mese**: Lo legge già il flusso Eventi automatici (mese corrente e prossimo). A mano: le aperture dei mesi dopo. Nel testo la riga «Dal … al … Comune | Sede» viene prima del titolo.
@@ -175,3 +181,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Songkick – concerti per locale (orario di apertura porte)**: Per i concerti senza orario sul sito del locale (es. Madman al Viper c/o Tenax: «apertura 21:00»). Usarlo solo se il sito del locale e il biglietto non lo dicono. Aggiunta il 29/11/2026.
 - **Songkick – VOX Club Nonantola**: Il sito del Vox (voxclub.it) è fermo al 2024: i concerti futuri con data e ora stanno qui, nei dati della pagina. Aggiunta il 29/11/2026.
 - **HappyTicket – Modena (tutti i biglietti della provincia)**: In pagina solo i primi 16 eventi; ogni pagina di biglietto ha in fondo «Altri eventi <luogo>» con tutte le date dello stesso locale (così sono usciti Bluvertigo e Rkomi al Vox). Aggiunta il 29/11/2026.
+- **Songkick – concerti a Firenze e dintorni**: Circa 150 concerti con data, ora e locale, anche dei teatri che non si leggono (Teatro Verdi e Mandela Forum chiudono la porta ai programmi). Pagine ?page=2…6; scartare Prato, Pistoia ed Empoli fuori provincia se non sono nel perimetro. Aggiunta il 29/11/2026: da qui 51 concerti mancanti.
+- **Songkick – concerti a Modena e provincia**: Anche club e circoli (Vibra, Arci Ribalta, Ca' Berti) e il Jazz Open Modena d'estate. Aggiunta il 29/11/2026.
+- **Songkick – concerti a Forlì e provincia**: Auditorium di Forlì, festival d'estate. Cesena sta nell'area di Rimini (riga sotto). Aggiunta il 29/11/2026.
+- **Songkick – area di Rimini (per Cesena e il Rubicone)**: Songkick mette Cesena, Savignano e Cesenatico nell'area di Rimini: tenere solo i comuni della provincia di Forlì-Cesena. Aggiunta il 29/11/2026.
+- **Songkick – Vidia Rock Club (Cesena)**: Il sito del Vidia non risponde: i concerti con data e ora stanno qui. Aggiunta il 29/11/2026.
