@@ -1,0 +1,403 @@
+{
+ "citta": "Bologna",
+ "quando": "2026-11-29 22:46 UTC",
+ "pagine": [
+  {
+   "nome": "Bologna Welcome – eventi",
+   "url": "https://www.bolognawelcome.com/it/eventi",
+   "file": "pagine/bologna-welcome-eventi.txt",
+   "esito": "ok",
+   "caratteri": 3057,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Bologna Teatro",
+   "url": "https://www.bolognateatro.it/home",
+   "file": "pagine/bologna-teatro.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.bolognateatro.it/home",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Duse",
+   "url": "https://teatroduse.it/",
+   "file": "pagine/teatro-duse.txt",
+   "esito": "non letta: errore del sito",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Comunale (TCBO)",
+   "url": "https://www.tcbo.it/",
+   "file": "pagine/teatro-comunale-tcbo.txt",
+   "esito": "ok",
+   "caratteri": 9034,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "ERT – Arena del Sole e Moline",
+   "url": "https://bologna.emiliaromagnateatro.com/",
+   "file": "pagine/ert-arena-del-sole-e-moline.txt",
+   "esito": "ok",
+   "caratteri": 7768,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Celebrazioni",
+   "url": "https://teatrocelebrazioni.it/",
+   "file": "pagine/teatro-celebrazioni.txt",
+   "esito": "non letta: errore del sito",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Dehon",
+   "url": "https://www.teatrodehon.it/index.php",
+   "file": "pagine/teatro-dehon.txt",
+   "esito": "ok",
+   "caratteri": 7238,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Testoni Ragazzi",
+   "url": "https://www.testoniragazzi.it/",
+   "file": "pagine/teatro-testoni-ragazzi.txt",
+   "esito": "non letta: pagina di protezione contro i programmi",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Unipol Arena",
+   "url": "https://www.unipolarena.it/",
+   "file": "pagine/unipol-arena.txt",
+   "esito": "ok",
+   "caratteri": 5716,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Stignani (Imola)",
+   "url": "https://www.teatrostignani.it/",
+   "file": "pagine/teatro-stignani-imola.txt",
+   "esito": "ok",
+   "caratteri": 6341,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Laura Betti (Casalecchio)",
+   "url": "https://www.teatrocasalecchio.it/",
+   "file": "pagine/teatro-laura-betti-casalecchio.txt",
+   "esito": "ok",
+   "caratteri": 6096,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Consorziale (Budrio)",
+   "url": "https://www.teatroconsorzialebudrio.it/",
+   "file": "pagine/teatro-consorziale-budrio.txt",
+   "esito": "ok",
+   "caratteri": 2566,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Stagione Agorà (Reno Galliera)",
+   "url": "https://stagioneagora.it/",
+   "file": "pagine/stagione-agora-reno-galliera.txt",
+   "esito": "non letta: errore del sito",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Cassero (Castel San Pietro)",
+   "url": "https://www.labottegadelbuonumore.it/teatro-comunale-cassero/",
+   "file": "pagine/teatro-cassero-castel-san-pietro.txt",
+   "esito": "ok",
+   "caratteri": 3473,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Spazio Reno (Calderara)",
+   "url": "https://www.culturara.it/",
+   "file": "pagine/teatro-spazio-reno-calderara.txt",
+   "esito": "ok",
+   "caratteri": 3803,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "ITC Teatro (San Lazzaro)",
+   "url": "https://www.teatrodellargine.org/itcteatro",
+   "file": "pagine/itc-teatro-san-lazzaro.txt",
+   "esito": "ok",
+   "caratteri": 21722,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Appennino bolognese – eventi",
+   "url": "https://appenninobolognese.cittametropolitana.bo.it/it/eventi",
+   "file": "pagine/appennino-bolognese-eventi.txt",
+   "esito": "ok",
+   "caratteri": 2732,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cultura Imola",
+   "url": "https://www.culturaimola.it/",
+   "file": "pagine/cultura-imola.txt",
+   "esito": "ok",
+   "caratteri": 4217,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Porretta Cinema",
+   "url": "https://porrettacinema.com/",
+   "file": "pagine/porretta-cinema.txt",
+   "esito": "ok",
+   "caratteri": 3583,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cantina Bentivoglio – programma del mese (PDF)",
+   "url": "https://www.cantinabentivoglio.it/",
+   "file": "pagine/cantina-bentivoglio-programma-del-mese-pdf.txt",
+   "esito": "ok",
+   "caratteri": 2789,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale – cosa fare a Bologna (aggregatore con schede JSON-LD)",
+   "url": "https://www.mentelocale.it/bologna/",
+   "file": "pagine/mentelocale-cosa-fare-a-bologna-aggregatore-con-schede-json-.txt",
+   "esito": "ok",
+   "caratteri": 10716,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Songkick – concerti a Bologna e provincia",
+   "url": "https://www.songkick.com/metro-areas/30285-italy-bologna",
+   "file": "pagine/songkick-concerti-a-bologna-e-provincia.txt",
+   "esito": "ok",
+   "caratteri": 4684,
+   "cambiata": true
+  }
+ ],
+ "ticketone": {
+  "gruppi": 261,
+  "abbinamento": "eventi con TicketOne: 277 su 722\neventi con TicketOne dopo i controlli: 277\nnuovi da TicketOne: 6 Counter({'Pop e altra musica/': 2, 'Teatro/Prosa': 2, 'Teatro/Comicità': 2})",
+  "link_nuovi": 10,
+  "spettacoli_mancanti": 6,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 169,
+  "coperte": 137,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 1,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "in vendita su TicketOne, non in guida e non fra i candidati (spesso pacchetti, prove TV, laboratori)",
+    "titolo": "THE WALL - PERFORMED BY FRIENDS OF FLOYD",
+    "data": "2026-12-22",
+    "luogo": "Teatro Arena del Sole",
+    "categorie": [
+     "Pop & Rock"
+    ],
+    "url": "https://www.ticketone.it/event/the-wall-performed-by-friends-of-floyd-teatro-arena-del-sole-20741878/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 40,
+  "lette": 13
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-03-19",
+   "fino": "2027-03-19",
+   "ora": "21:00",
+   "titolo": "Nico Arezzo - Non c'è live",
+   "luogo": "Estragon",
+   "comune": "Bologna",
+   "url": "https://www.ticketone.it/event/nico-arezzo-non-ce-live-estragon-22466117/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Nico Arezzo torna in concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-19",
+    "fino": "2027-03-19",
+    "ora": "21:00",
+    "artista": "Nico Arezzo - Non c'è live",
+    "luogo": "Estragon",
+    "citta": "Bologna",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Nico Arezzo torna in concerto.",
+    "fonte": "https://www.ticketone.it/artist/nico-arezzo/",
+    "biglietti": "https://www.ticketone.it/event/nico-arezzo-non-ce-live-estragon-22466117/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-11-29",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-22",
+   "fino": "2027-03-22",
+   "ora": "21:00",
+   "titolo": "Barbascura X - IL DIRITTO DI FARE SCHIFO",
+   "luogo": "Teatro EuropAuditorium",
+   "comune": "Bologna",
+   "url": "https://www.ticketone.it/event/barbascura-x-il-diritto-di-fare-schifo-teatro-europauditorium-22428000/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Spettacolo di prosa.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-22",
+    "fino": "2027-03-22",
+    "ora": "21:00",
+    "artista": "Barbascura X - IL DIRITTO DI FARE SCHIFO",
+    "luogo": "Teatro EuropAuditorium",
+    "citta": "Bologna",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Spettacolo di prosa.",
+    "fonte": "https://www.ticketone.it/artist/barbascura-x/",
+    "biglietti": "https://www.ticketone.it/event/barbascura-x-il-diritto-di-fare-schifo-teatro-europauditorium-22428000/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-11-29",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-05-23",
+   "fino": "2027-05-23",
+   "ora": "20:30",
+   "titolo": "Max Angioni - Reunion",
+   "luogo": "Teatro EuropAuditorium",
+   "comune": "Bologna",
+   "url": "https://www.ticketone.it/event/max-angioni-reunion-teatro-europauditorium-22469363/",
+   "genere": "Teatro/Comicità",
+   "descrizione": "Max Angioni torna nei teatri italiani con un nuovo tour.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-05-23",
+    "fino": "2027-05-23",
+    "ora": "20:30",
+    "artista": "Max Angioni - Reunion",
+    "luogo": "Teatro EuropAuditorium",
+    "citta": "Bologna",
+    "genere": "Teatro",
+    "tipo": "Comicità",
+    "rassegna": "",
+    "descrizione": "Max Angioni torna nei teatri italiani con un nuovo tour.",
+    "fonte": "https://www.ticketone.it/artist/max-angioni/max-angioni-reunion-4270187/",
+    "biglietti": "https://www.ticketone.it/event/max-angioni-reunion-teatro-europauditorium-22469363/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-11-29",
+    "sito_luogo": ""
+   },
+   "anche_su": [
+    "TicketOne"
+   ]
+  },
+  {
+   "data": "2027-06-11",
+   "fino": "2027-07-02",
+   "ora": "n.d.",
+   "titolo": "PARCHEGGIO SEQUOIE BONSAI CASERME ROSSE",
+   "luogo": "Sequoie Music Park - Parco Caserme Rosse",
+   "comune": "Bologna",
+   "url": "https://www.ticketone.it/artist/sequoie-bologna-music-park/parcheggio-sequoie-bonsai-caserme-rosse-4275059/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-06-11",
+    "fino": "2027-07-02",
+    "ora": "n.d.",
+    "artista": "PARCHEGGIO SEQUOIE BONSAI CASERME ROSSE",
+    "luogo": "Sequoie Music Park - Parco Caserme Rosse",
+    "citta": "Bologna",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/sequoie-bologna-music-park/parcheggio-sequoie-bonsai-caserme-rosse-4275059/",
+    "biglietti": "https://www.ticketone.it/artist/sequoie-bologna-music-park/parcheggio-sequoie-bonsai-caserme-rosse-4275059/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-11-29",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2028-02-24",
+   "fino": "2028-02-25",
+   "ora": "n.d.",
+   "titolo": "Serena Rossi - Contrappunto femminile",
+   "luogo": "Teatro Duse",
+   "comune": "Bologna",
+   "url": "https://www.ticketone.it/artist/serena-rossi/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Serena Rossi in uno spettacolo di parole e musica che attraversa le infinite sfumature dell'essere donna.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2028-02-24",
+    "fino": "2028-02-25",
+    "ora": "n.d.",
+    "artista": "Serena Rossi - Contrappunto femminile",
+    "luogo": "Teatro Duse",
+    "citta": "Bologna",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Serena Rossi in uno spettacolo di parole e musica che attraversa le infinite sfumature dell'essere donna.",
+    "fonte": "https://www.ticketone.it/artist/serena-rossi/",
+    "biglietti": "https://www.ticketone.it/artist/serena-rossi/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-11-29",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}
