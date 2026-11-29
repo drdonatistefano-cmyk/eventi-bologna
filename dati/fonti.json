@@ -745,6 +745,63 @@
    ],
    "sorveglia": true,
    "note": "In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana."
+  },
+  {
+   "citta": "fi",
+   "nome": "Bit Concerti – elenco eventi (Mandela Forum, Teatro Verdi, Cartiere Carrara)",
+   "url": "https://www.bitconcerti.it/elenco-eventi.html",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Organizzatore dei grandi concerti fiorentini: ogni evento ha la sua pagina con data, luogo e biglietti (aggiunta il 29/11/2026, trovata dalla chat Events il 28-29/11)."
+  },
+  {
+   "citta": "fi",
+   "nome": "Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)",
+   "url": "https://www.viperclub.eu/prossimi-eventi",
+   "tipo": "locale",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data."
+  },
+  {
+   "citta": "fc",
+   "nome": "Accademia Perduta – Teatro Diego Fabbri, Forlì",
+   "url": "https://www.accademiaperduta.it/teatro-diego-fabbri-forli",
+   "tipo": "teatro",
+   "copre": [
+    "spettacoli"
+   ],
+   "sorveglia": true,
+   "note": "Cartellone del Fabbri con le pagine dei singoli spettacoli (aggiunta il 29/11/2026)."
+  },
+  {
+   "citta": "mo",
+   "nome": "Teatro Carani (Sassuolo)",
+   "url": "https://www.teatrocarani.it/",
+   "tipo": "teatro",
+   "copre": [
+    "spettacoli",
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Cartellone del Carani (aggiunta il 29/11/2026)."
+  },
+  {
+   "citta": "mo",
+   "nome": "HappyTicket – biglietti dei teatri di Modena",
+   "url": "https://www.happyticket.com/",
+   "tipo": "aggregatore",
+   "copre": [
+    "spettacoli",
+    "concerti"
+   ],
+   "sorveglia": false,
+   "note": "Da qui orari e prezzi delle schede che mentelocale prende dal feed HappyTicket senza orario: si apre la pagina del biglietto della scheda, dall'officina. Vale anche per Forlì-Cesena."
   }
  ],
  "flussi": [
@@ -784,7 +841,7 @@
   {
    "flusso": "sentinella.yml",
    "script": "scripts/sentinella.py",
-   "quando": "domenica 21:17",
+   "quando": "domenica e mercoledì 21:17",
    "citta": "tutte",
    "copre": [
     "segnale"

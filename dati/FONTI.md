@@ -79,6 +79,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [VisitModena – eventi](https://www.visitmodena.it/it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
 | [Mentelocale – cosa fare a Modena (aggregatore con schede JSON-LD)](https://www.mentelocale.it/modena/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Lega Volley – calendario SuperLega (Modena Volley)](https://www.legavolley.it/calendario/) | sport | sport | a mano |
+| [Teatro Carani (Sassuolo)](https://www.teatrocarani.it/) | teatro | spettacoli, concerti | domenica e mercoledì |
+| [HappyTicket – biglietti dei teatri di Modena](https://www.happyticket.com/) | aggregatore | spettacoli, concerti | a mano |
 
 ## Forlì-cesena
 
@@ -87,6 +89,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Accademia Perduta Romagna Teatri (Teatro Diego Fabbri, Forlì)](https://www.accademiaperduta.it/) | teatro | spettacoli | domenica e mercoledì |
 | [ERT a Cesena (Teatro Bonci)](https://www.teatrobonci.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Forlì-Cesena](https://www.mentelocale.it/forli-cesena/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
+| [Accademia Perduta – Teatro Diego Fabbri, Forlì](https://www.accademiaperduta.it/teatro-diego-fabbri-forli) | teatro | spettacoli | domenica e mercoledì |
 
 ## Firenze
 
@@ -102,6 +105,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mandela Forum – eventi](https://www.mandelaforum.it/) | palazzetto | concerti, spettacoli | domenica e mercoledì |
 | [fixturedownload – Serie A (Fiorentina)](https://fixturedownload.com/feed/json/serie-a-{stagione}) | sport | sport | a mano |
 | [Mentelocale – Teatro della Pergola, abbonamenti (date di tutta la stagione)](https://www.mentelocale.it/firenze/) | aggregatore | spettacoli | a mano |
+| [Bit Concerti – elenco eventi (Mandela Forum, Teatro Verdi, Cartiere Carrara)](https://www.bitconcerti.it/elenco-eventi.html) | aggregatore | concerti | domenica e mercoledì |
+| [Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)](https://www.viperclub.eu/prossimi-eventi) | locale | concerti | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -118,7 +123,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 |---|---|---|---|
 | `eventi_auto.yml` | lunedì e giovedì 6:23 | tutte | DICE (solo Bologna e Milano: le altre città danno 404); arte.it (mostre del mese e del prossimo); portali turistici: ferrarainfo.com (Ferrara), turismo.ra.it (Ravenna); Galleria Wikiarte (Bologna); Ticketmaster solo con la chiave TICKETMASTER_KEY (oggi assente) |
 | `cartelloni.yml` | domenica sera, dopo la sentinella | tutte | le pagine «sorveglia» di questa mappa, aperte con un browser vero; API Eventim/TicketOne (id città o ricerca per nome e provincia); Songkick (Milano) |
-| `sentinella.yml` | domenica 21:17 | tutte | le pagine «sorveglia»: dice quali sono cambiate e quali link sono comparsi |
+| `sentinella.yml` | domenica e mercoledì 21:17 | tutte | le pagine «sorveglia»: dice quali sono cambiate e quali link sono comparsi |
 | `cinema.yml` | ogni giorno | tutte | movieplayer.it (orari di oggi); cinemap.it (prossimi giorni, link d'acquisto); Cineteca di Bologna |
 | `incontri.yml` | lunedì e giovedì | bo mi ra fe (e le nuove quando avranno fonti) | culturabologna.it; ferrarainfo.com; Casa della Cultura, BookCity, Fondazione Feltrinelli (Milano); portale di Ravenna |
 | `sport.yml` | lunedì e giovedì | bo mi mo fi | fixturedownload.com (Serie A); UEFA (coppe); legabasket.it, EuroLeague; legavolley.it, legavolleyfemminile.it; siti di Inter, Bologna FC, Fortitudo, Milano Hockey |
@@ -153,3 +158,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Mentelocale – cosa fare a Milano (aggregatore con schede JSON-LD)**: In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana.
 - **Mentelocale – cosa fare a Ravenna (aggregatore con schede JSON-LD)**: In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana.
 - **Mentelocale – cosa fare a Ferrara (aggregatore con schede JSON-LD)**: In pagina i primi 120 appuntamenti per data (sui tanti in programma): la sentinella vede quelli nuovi della settimana.
+- **Bit Concerti – elenco eventi (Mandela Forum, Teatro Verdi, Cartiere Carrara)**: Organizzatore dei grandi concerti fiorentini: ogni evento ha la sua pagina con data, luogo e biglietti (aggiunta il 29/11/2026, trovata dalla chat Events il 28-29/11).
+- **Viper Theatre – prossimi eventi (anche le serate ospitate al Tenax)**: Pagina dei prossimi concerti; da qui orari e luogo (Viper o Tenax) quando la prima pagina dà solo nome e data.
+- **Accademia Perduta – Teatro Diego Fabbri, Forlì**: Cartellone del Fabbri con le pagine dei singoli spettacoli (aggiunta il 29/11/2026).
+- **Teatro Carani (Sassuolo)**: Cartellone del Carani (aggiunta il 29/11/2026).
+- **HappyTicket – biglietti dei teatri di Modena**: Da qui orari e prezzi delle schede che mentelocale prende dal feed HappyTicket senza orario: si apre la pagina del biglietto della scheda, dall'officina. Vale anche per Forlì-Cesena.
