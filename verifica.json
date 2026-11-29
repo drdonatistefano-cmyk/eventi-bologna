@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-22T19:55:22Z",
+ "quando": "2026-11-29T20:02:59Z",
  "livello": 1,
  "richiesta": "",
- "durata_secondi": 14,
+ "durata_secondi": 18,
  "esito": "rosso",
- "controlli": 80,
- "errori": 70,
+ "controlli": 94,
+ "errori": 83,
  "avvisi": 8,
  "noti": 0,
  "viste": [
@@ -125,6 +125,21 @@
     },
     {
      "esito": "errore",
+     "nome": "Dishes",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achdishes.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to c"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events, bottone Dishes fra le guide",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to c"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Milano, bottone Dishes fra le guide",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /milano/ (Caused by ProxyError('Unab"
+    },
+    {
+     "esito": "errore",
      "nome": "Events, filtri nuovi",
      "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to c"
     },
@@ -239,6 +254,36 @@
      "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /velocita.html (Caused by ProxyError"
     },
     {
+     "esito": "errore",
+     "nome": "Events Modena",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /modena/ (Caused by ProxyError('Unab"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Modena, indirizzo canonico",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /modena/ (Caused by ProxyError('Unab"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Forlì-Cesena",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /forli-cesena/ (Caused by ProxyError"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Forlì-Cesena, indirizzo canonico",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /forli-cesena/ (Caused by ProxyError"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Firenze",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /firenze/ (Caused by ProxyError('Una"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Firenze, indirizzo canonico",
+     "dettaglio": "non raggiungibile: HTTPSConnectionPool(host='achevents.com', port=443): Max retries exceeded with url: /firenze/ (Caused by ProxyError('Una"
+    },
+    {
      "esito": "avviso",
      "nome": "places: l'indirizzo senza https porta al sito",
      "dettaglio": "risposta 0"
@@ -283,6 +328,26 @@
      "esito": "errore",
      "nome": "Events Ferrara: file degli eventi",
      "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Modena: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Forlì-Cesena: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Firenze: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events: protagonisti con il nome nel riquadro (tutte le città)",
+     "dettaglio": "manca dati/nomi_sospetti.txt"
     },
     {
      "esito": "errore",
@@ -333,7 +398,12 @@
     {
      "esito": "ok",
      "nome": "Città collegate dappertutto",
-     "dettaglio": "bo, mi, ra, fe"
+     "dettaglio": "bo, mi, ra, fe, mo, fc, fi"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: descrizioni pulite",
+     "dettaglio": "nessun menu, contatto o intestazione al posto della descrizione"
     },
     {
      "esito": "errore",
@@ -343,7 +413,7 @@
     {
      "esito": "ok",
      "nome": "Nuove province: soglia del business plan",
-     "dettaglio": "1117 visite delle tre guide negli ultimi 30 giorni (18 giorni con dati), soglia 10000"
+     "dettaglio": "2395 visite delle tre guide negli ultimi 30 giorni (25 giorni con dati), soglia 10000"
     }
    ]
   },
