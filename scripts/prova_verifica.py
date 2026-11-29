@@ -424,5 +424,22 @@ prova("Dinners: una pagina senza nessun indice si vede",
 prova("Dinners: un manifest rotto non nasconde il file scritto nella pagina",
       V.file_indice_dinners(_pag_nuova, {"altro": 1}) == ("ix1.a21a6d32e3.json", None))
 
+# ---------------------------------------------------------------- verifica_locale.py: la prova prima del «pubblica»
+# 29/11/2026: una copia generata si prova in locale prima di pubblicarla; una copia rotta deve fermare la pubblicazione.
+import tempfile as _tf  # noqa: E402
+import verifica_locale as _VL  # noqa: E402
+_vuota = _tf.mkdtemp()
+prova("verifica locale: una cartella senza index.html si ferma",
+      any(e[0] == "errore" for e in _VL.controlla("dinners", _vuota)))
+open(os.path.join(_vuota, "index.html"), "w").write("<html>nessun indice</html>")
+_es = _VL.controlla("dinners", _vuota)
+prova("verifica locale: una pagina di Dinners senza indice si ferma (il guasto del 24/11)",
+      any(e[0] == "errore" and "indice" in e[1] for e in _es))
+prova("verifica locale: guarda solo la guida chiesta", all(e[1].startswith("Dinners") for e in _es))
+_din = os.path.join(os.path.dirname(RAD), "achdinners.com")
+if os.path.isfile(os.path.join(_din, "manifest.json")):
+    prova("verifica locale: la copia di achdinners.com qui accanto passa",
+          not [e for e in _VL.controlla("dinners", _din) if e[0] == "errore"])
+
 print(f"\n{len(FALLITE)} prove fallite" if FALLITE else "\nTutte le prove passano")
 sys.exit(1 if FALLITE else 0)

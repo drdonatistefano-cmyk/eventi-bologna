@@ -35,6 +35,9 @@ B = {"places": os.environ.get("VER_PLACES", "https://achplaces.com/"),
      "events": os.environ.get("VER_EVENTS", "https://achevents.com/")}
 SERVIZI = os.environ.get("VER_SERVIZI", "https://servizi.achplaces.com")
 LOCALE = any("localhost" in v for v in B.values())
+# 29/11/2026: VER_SOLO=dinners (o events, places, separati da virgola) fa solo i controlli dei dati di quelle guide:
+# serve a scripts/verifica_locale.py, che prova una copia appena generata prima del «pubblica» (REGOLE 10).
+SOLO = {g.strip() for g in os.environ.get("VER_SOLO", "").split(",") if g.strip()}
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ach-verifica/1.0)"}
 PROPRIETARIO = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
 random.seed(int(time.time()) // 86400)   # stesso campione per tutto il giorno: un errore si può ricontrollare
@@ -391,9 +394,9 @@ def vista_dati():
             rotti = [u for u, s in zip(camp, st) if s != 200]
             v.se(not rotti, "Places: pagine a campione dalla mappa del sito", f"{len(camp)} aperte" + (f", non rispondono: {rotti[:4]}" if rotti else ""))
 
-    protetto(v, "Events", events)
-    protetto(v, "Dinners", dinners)
-    protetto(v, "Places", places)
+    for g, nome, fn in (("events", "Events", events), ("dinners", "Dinners", dinners), ("places", "Places", places)):
+        if not SOLO or g in SOLO:
+            protetto(v, nome, fn)
 
 
 # ---------------------------------------------------------------- 3. servizi e posta
