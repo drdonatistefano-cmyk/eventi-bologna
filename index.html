@@ -2180,6 +2180,8 @@ $("#q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=e.
 $("#qx").onclick=()=>{$("#qsug").hidden=true;$("#q").value="";st.q=st.qn="";render(true);$("#q").focus()};
 /* 14/11/2026: ?cerca=Nome apre la guida già filtrata su un luogo o un artista (link nelle lettere ai locali) */
 (()=>{const c=new URLSearchParams(location.search).get("cerca");if(c){$("#q").value=c;$("#q").dispatchEvent(new Event("input"))}})();
+/* 29/11/2026: ?luogo=Nome (&modo=m mostre, &modo=s spettacoli) apre la guida già sul luogo: è il pulsante «Eventi qui» nelle schede di Ach's Places. Dopo che la pagina ha finito di prepararsi; se il luogo oggi non ha eventi in quella sezione, si cerca il nome */
+setTimeout(()=>{const q=new URLSearchParams(location.search),l=q.get("luogo");if(!l)return;const m=q.get("modo");if(m==="m"||m==="s")setMode(m);if(ALL.some(e=>e.luogo===l))openVenue(l);else{$("#q").value=l;$("#q").dispatchEvent(new Event("input"))}},0);
 $("#more").onclick=()=>{st.n+=PAGE;render()};
 function openDlg(d){try{d.showModal()}catch(_){d.setAttribute("open","")}}
 function closeD(d){try{d.close()}catch(_){d.removeAttribute("open")}}
