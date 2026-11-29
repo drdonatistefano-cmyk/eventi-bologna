@@ -41,6 +41,24 @@ campione = [("u%d" % i, 200) for i in range(5)] + [("x%d" % i, 0) for i in range
 prova("se quasi nessun link risponde il controllo non dice «tutto bene»", V.giudizio_link(V.classifica_link(campione)) == "avviso")
 
 
+
+# ---------------------------------------------------------------- Events: età dell'aggiornamento ed eventi passati
+# 29/11/2026 (proposta, da approvare): i giri sono il lunedì e il giovedì, quindi fra giovedì e lunedì passano 4 giorni.
+# Con la soglia a 2 ogni domenica dava un avviso finto. Ora: verde fino a 4 giorni, giallo a 5-6, rosso oltre 6.
+prova("aggiornato 4 giorni fa (giovedì → lunedì) è ancora verde", V.eta_aggiornamento(4) == ("ok", False))
+prova("la domenica (3 giorni dopo il giovedì) non dà più l'avviso", V.eta_aggiornamento(3)[0] == "ok")
+prova("5 giorni senza aggiornamento è un avviso, non grave", V.eta_aggiornamento(5) == ("avviso", False))
+prova("6 giorni è ancora solo un avviso", V.eta_aggiornamento(6) == ("avviso", False))
+prova("oltre 6 giorni (un giro saltato) è grave", V.eta_aggiornamento(7) == ("avviso", True))
+# «Eventi già passati»: contano solo quelli finiti prima dell'ultimo aggiornamento; quelli finiti dopo li toglie il giro successivo.
+ev = [{"data": "2026-11-20"}, {"data": "2026-11-22", "fino": "2026-11-28"}, {"data": "2026-11-25"}, {"data": "2026-12-01"}]
+prova("passati = solo quelli finiti prima del giorno dell'aggiornamento",
+      [e["data"] for e in V.passati_prima(ev, "2026-11-26")] == ["2026-11-20", "2026-11-25"])
+prova("un evento con «fino» dopo l'aggiornamento non conta come passato",
+      all(e.get("fino") != "2026-11-28" for e in V.passati_prima(ev, "2026-11-26")))
+prova("un evento finito il giorno stesso dell'aggiornamento non conta", V.passati_prima([{"data": "2026-11-26"}], "2026-11-26") == [])
+prova("evento senza data non conta come passato", V.passati_prima([{}], "2026-11-26") == [])
+
 # ---------------------------------------------------------------- eccezioni accettate (§8 quater.6)
 def rapporto():
     return [{"nome": "Sicurezza", "cosa": "", "controlli": [
