@@ -29,6 +29,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Porretta Cinema](https://porrettacinema.com/) | cinema | cinema | domenica e mercoledì |
 | [Cantina Bentivoglio – programma del mese (PDF)](https://www.cantinabentivoglio.it/) | locale | concerti | domenica e mercoledì |
 | [Mentelocale – cosa fare a Bologna (aggregatore con schede JSON-LD)](https://www.mentelocale.it/bologna/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
+| [Songkick – concerti a Bologna e provincia](https://www.songkick.com/metro-areas/30285-italy-bologna) | aggregatore | concerti | domenica e mercoledì |
 
 ## Milano
 
@@ -57,6 +58,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Ravenna Teatro – Teatro Rasi](https://www.ravennateatro.com/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Rossini (Lugo) – spettacoli](https://www.teatrorossini.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Ravenna (aggregatore con schede JSON-LD)](https://www.mentelocale.it/ravenna/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
+| [Songkick – concerti a Ravenna e provincia](https://www.songkick.com/metro-areas/30362-italy-ravenna) | aggregatore | concerti | domenica e mercoledì |
 
 ## Ferrara
 
@@ -69,6 +71,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro De Micheli (Copparo) – stagione teatrale](https://www.teatrodemicheli.it/nqcontent.cfm?a_id=14205) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Borgatti (Cento) – stagione teatrale](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Ferrara (aggregatore con schede JSON-LD)](https://www.mentelocale.it/ferrara/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
+| [Songkick – concerti a Ferrara e provincia](https://www.songkick.com/metro-areas/30313-italy-ferrara) | aggregatore | concerti | domenica e mercoledì |
 
 ## Modena
 
@@ -186,3 +189,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Songkick – concerti a Forlì e provincia**: Auditorium di Forlì, festival d'estate. Cesena sta nell'area di Rimini (riga sotto). Aggiunta il 29/11/2026.
 - **Songkick – area di Rimini (per Cesena e il Rubicone)**: Songkick mette Cesena, Savignano e Cesenatico nell'area di Rimini: tenere solo i comuni della provincia di Forlì-Cesena. Aggiunta il 29/11/2026.
 - **Songkick – Vidia Rock Club (Cesena)**: Il sito del Vidia non risponde: i concerti con data e ora stanno qui. Aggiunta il 29/11/2026.
+- **Songkick – concerti a Bologna e provincia**: Circa 150 concerti in 5 pagine (?page=2…5): club (Covo, Locomotiv, Freakout, Alchemica, Baumhaus), teatri, Unipol Arena, Sequoie. Il 29/11/2026 ne mancavano 45. Aggiunta il 29/11/2026.
+- **Songkick – concerti a Ferrara e provincia**: Jazz Club, Black Star, Teatro Nuovo, Ferrara Summer Festival in Piazza Ariostea. Aggiunta il 29/11/2026.
+- **Songkick – concerti a Ravenna e provincia**: Cisim, Bronson, Socjale, Rock Planet di Pinarella (Cervia), Pala De André. Aggiunta il 29/11/2026.
