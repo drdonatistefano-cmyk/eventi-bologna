@@ -81,6 +81,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Lega Volley – calendario SuperLega (Modena Volley)](https://www.legavolley.it/calendario/) | sport | sport | a mano |
 | [Teatro Carani (Sassuolo)](https://www.teatrocarani.it/) | teatro | spettacoli, concerti | domenica e mercoledì |
 | [HappyTicket – biglietti dei teatri di Modena](https://www.happyticket.com/) | aggregatore | spettacoli, concerti | a mano |
+| [Songkick – VOX Club Nonantola](https://www.songkick.com/venues/44322-vox-club) | aggregatore | concerti | domenica e mercoledì |
+| [HappyTicket – Modena (tutti i biglietti della provincia)](https://www.happyticket.com/modena/) | aggregatore | spettacoli, concerti, sport | a mano |
 
 ## Forlì-cesena
 
@@ -136,7 +138,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 
 ## Buchi noti
 
-- **Modena**: Vox Club (Nonantola): il sito non scrive il nome degli artisti nelle pagine delle serate
+- **Modena**: Vox Club (Nonantola): il sito voxclub.it è fermo al 2024; i concerti si prendono da Songkick e da «Altri eventi Vox Club» nelle pagine HappyTicket (mentelocale ne mostra solo alcuni)
 - **Forlì-Cesena**: Vidia (Cesena): vidiaclub.it non risponde (nome a dominio)
 - **Forlì-Cesena**: Sport: il Cesena gioca in Serie B, che le fonti del flusso non leggono
 - **Modena**: Sport: il Sassuolo gioca al Mapei Stadium (provincia di Reggio Emilia), fuori perimetro
@@ -171,3 +173,5 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Fever – The Jury Experience a Firenze (Teatro Reims)**: Dà il periodo delle repliche (dal… al…), non gli orari: quelli solo nel selettore dei biglietti. Aggiunta il 29/11/2026.
 - **Maggio Musicale Fiorentino – calendario del mese**: Giorno, ora, sala e rassegna di ogni appuntamento del mese (anche i concerti per famiglie «C'è Musica & Musica»). Le pagine /eventi/<titolo> spesso non esistono: partire dal calendario. Aggiunta il 29/11/2026.
 - **Songkick – concerti per locale (orario di apertura porte)**: Per i concerti senza orario sul sito del locale (es. Madman al Viper c/o Tenax: «apertura 21:00»). Usarlo solo se il sito del locale e il biglietto non lo dicono. Aggiunta il 29/11/2026.
+- **Songkick – VOX Club Nonantola**: Il sito del Vox (voxclub.it) è fermo al 2024: i concerti futuri con data e ora stanno qui, nei dati della pagina. Aggiunta il 29/11/2026.
+- **HappyTicket – Modena (tutti i biglietti della provincia)**: In pagina solo i primi 16 eventi; ogni pagina di biglietto ha in fondo «Altri eventi <luogo>» con tutte le date dello stesso locale (così sono usciti Bluvertigo e Rkomi al Vox). Aggiunta il 29/11/2026.

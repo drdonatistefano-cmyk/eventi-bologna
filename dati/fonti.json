@@ -847,6 +847,30 @@
    ],
    "sorveglia": false,
    "note": "Per i concerti senza orario sul sito del locale (es. Madman al Viper c/o Tenax: «apertura 21:00»). Usarlo solo se il sito del locale e il biglietto non lo dicono. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "mo",
+   "nome": "Songkick – VOX Club Nonantola",
+   "url": "https://www.songkick.com/venues/44322-vox-club",
+   "tipo": "aggregatore",
+   "copre": [
+    "concerti"
+   ],
+   "sorveglia": true,
+   "note": "Il sito del Vox (voxclub.it) è fermo al 2024: i concerti futuri con data e ora stanno qui, nei dati della pagina. Aggiunta il 29/11/2026."
+  },
+  {
+   "citta": "mo",
+   "nome": "HappyTicket – Modena (tutti i biglietti della provincia)",
+   "url": "https://www.happyticket.com/modena/",
+   "tipo": "aggregatore",
+   "copre": [
+    "spettacoli",
+    "concerti",
+    "sport"
+   ],
+   "sorveglia": false,
+   "note": "In pagina solo i primi 16 eventi; ogni pagina di biglietto ha in fondo «Altri eventi <luogo>» con tutte le date dello stesso locale (così sono usciti Bluvertigo e Rkomi al Vox). Aggiunta il 29/11/2026."
   }
  ],
  "flussi": [
@@ -968,7 +992,7 @@
  "buchi": [
   {
    "citta": "mo",
-   "cosa": "Vox Club (Nonantola): il sito non scrive il nome degli artisti nelle pagine delle serate"
+   "cosa": "Vox Club (Nonantola): il sito voxclub.it è fermo al 2024; i concerti si prendono da Songkick e da «Altri eventi Vox Club» nelle pagine HappyTicket (mentelocale ne mostra solo alcuni)"
   },
   {
    "citta": "fc",
