@@ -113,6 +113,22 @@ def copie_diverse(copie):
     return [g for g, c in lette.items() if c != comune]
 
 
+# 29/11/2026 (proposta da approvare): i giri di Events sono il lunedì e il giovedì → fino a 4 giorni è normale.
+EV_VERDE, EV_GRAVE = 4, 6
+
+
+def eta_aggiornamento(eta):
+    """(esito, grave) per l'età in giorni dell'ultimo aggiornamento di una città di Events."""
+    if eta <= EV_VERDE:
+        return "ok", False
+    return "avviso", eta > EV_GRAVE
+
+
+def passati_prima(ev, aggiornato):
+    """Eventi finiti prima del giorno dell'ultimo aggiornamento: quelli che il giro avrebbe dovuto togliere."""
+    return [e for e in ev if (e.get("fino") or e.get("data") or "9") < aggiornato]
+
+
 def classifica_link(esiti):
     """Divide (indirizzo, codice) in rotti (404, 410), dubbi (altri 4xx/5xx: il sito rifiuta i controlli)
     e senza risposta (0: non siamo riusciti a guardare, non vuol dire che il link è rotto)."""
@@ -281,11 +297,12 @@ def vista_dati():
             ev = d.get("eventi", [])
             v.se(len(ev) >= minimo, f"Events {citta}: numero di eventi", f"{len(ev)} (attesi almeno {minimo})")
             eta = (oggi - datetime.date.fromisoformat(d["aggiornato"])).days
-            v.se(eta <= 2, f"Events {citta}: aggiornato di recente", f"ultimo aggiornamento {d['aggiornato']} ({eta} giorni fa)", grave=eta > 5)
+            es, gr = eta_aggiornamento(eta)
+            v.se(es == "ok", f"Events {citta}: aggiornato di recente", f"ultimo aggiornamento {d['aggiornato']} ({eta} giorni fa)", grave=gr)
             senza = [e.get("id") for e in ev if not (e.get("luogo") and e.get("data") and e.get("artista"))]
             v.se(len(senza) <= len(ev) * 0.01, f"Events {citta}: eventi con titolo, luogo e data", f"{len(senza)} incompleti", grave=False)
-            passati = [e for e in ev if (e.get("fino") or e.get("data") or "9") < oggi.isoformat()]
-            v.se(len(passati) <= len(ev) * 0.05, f"Events {citta}: niente eventi già passati", f"{len(passati)} con data passata", grave=False)
+            passati = passati_prima(ev, d["aggiornato"])
+            v.se(len(passati) <= len(ev) * 0.05, f"Events {citta}: niente eventi già passati", f"{len(passati)} finiti prima dell'aggiornamento del {d['aggiornato']}", grave=False)
             chiavi = [(e.get("data"), e.get("ora"), (e.get("artista") or "").lower(), e.get("luogo")) for e in ev]
             doppi = len(chiavi) - len(set(chiavi))
             v.se(doppi <= len(ev) * 0.01, f"Events {citta}: niente doppioni", f"{doppi} doppioni", grave=False)
