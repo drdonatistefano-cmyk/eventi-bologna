@@ -1380,6 +1380,44 @@ html.beta-scuro body #nAf .ft .a2{background:linear-gradient(180deg,#4f7aa3,#345
 /* ===== 28/11 20:24, Stefano: «la descrizione non si legge» nel tema scuro — il colore fisso #3b352f restava scuro su fondo scuro; ora segue il tema ===== */
 html body .dbody .desc{color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
 html.beta-scuro body .dbody .desc{color:#d9dee6}
+
+/* ===== 29/11 08:54, Stefano: «schede dei cinema scritte troppo in piccolo, anche dentro si legge male; più grassetti» ===== */
+html body .card.mini:has(.msr){height:auto;min-height:214px;gap:5px}
+html body .card.mini:has(.msr)>.title{font-size:1.22rem;font-weight:750;-webkit-line-clamp:2}
+html body .card.mini .fmeta,html body .card.mini .fcast{font-size:14.5px;color:color-mix(in srgb,var(--ink) 80%,var(--mute))}
+html body .card.mini .fmeta .fg{font-weight:750}
+html body .card.mini .fcast b,html body .card.mini .fmeta b{font-weight:750}
+html body .card.mini .msr{font-size:14.5px}
+html body .card.mini .msr b{font-weight:800;color:var(--ink)}
+html body .card.mini .msr span{color:color-mix(in srgb,var(--ink) 78%,var(--mute));font-weight:650}
+html body .card.mini:has(.msr)>.msr.mx{font-size:13.5px;font-weight:650;color:color-mix(in srgb,var(--ink) 65%,var(--mute))}
+/* dentro la scheda del film */
+html body .card.cine .fmeta,html body .card.cine .fcast{font-size:16px;line-height:1.4}
+html body .card.cine .fmeta .fg{font-weight:750}
+html body .card.cine .fcast b,html body .card.cine .fmeta b{font-weight:750}
+html body .srow{padding:11px 0}
+html body .srow .sn b{font-size:16.5px;font-weight:800}
+html body .srow .sn small{font-size:14px;line-height:1.4;font-weight:550;color:color-mix(in srgb,var(--ink) 72%,var(--mute))}
+html body .srow .act{height:34px;font-size:14px;font-weight:700;padding:0 12px}
+html body .times{gap:6px;margin-top:2px}
+html body .times span{font-size:15.5px;font-weight:800;padding:4px 10px}
+html body .srow .tday b{font-size:13.5px;font-weight:800;color:color-mix(in srgb,var(--ink) 70%,var(--mute))}
+html body .srow .prev{font-size:14px}
+@media(min-width:760px){
+  html body .card.mini:has(.msr)>.title{font-size:1.3rem}
+  html body .card.mini .fmeta,html body .card.mini .fcast,html body .card.mini .msr{font-size:15.5px}
+  html body .card.cine .fmeta,html body .card.cine .fcast{font-size:17px}
+  html body .srow .sn b{font-size:17.5px}
+  html body .srow .sn small{font-size:15px}
+  html body .times span{font-size:16.5px}
+}
+html body .card.cine .srow .sn small{color:color-mix(in srgb,var(--ink) 72%,var(--mute))!important}
+html.beta-scuro body .card.cine .srow .sn small{color:#c3cad4!important}
+@media(max-width:759px){html body .srow{grid-template-columns:minmax(0,1fr)}html body .srow .sacts{justify-content:flex-start}}
+html.beta-scuro body .card.mini .msr span,html.beta-scuro body .card.mini .fmeta,html.beta-scuro body .card.mini .fcast{color:#cdd3dc}
+html.beta-scuro body .card.mini:has(.msr)>.msr.mx{color:#aab2be}
+html.beta-scuro body .srow .sn small{color:#c3cad4}
+html.beta-scuro body .srow .act.primary.tkt{background:#3d6b94!important;background-image:none!important;color:#fff!important}
 </style>
 </head>
 <body class="nA">
