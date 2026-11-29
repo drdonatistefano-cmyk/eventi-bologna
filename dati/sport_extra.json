@@ -1,5 +1,5 @@
 {
- "_nota": "Eventi singoli letti da scripts/sport_auto.py (campo guida: bo|mi). Si aggiungono a mano: tennis (Coppa Davis, Challenger), finali e grandi eventi. Le date passate si ignorano da sole.",
+ "_nota": "Eventi singoli letti da scripts/sport_auto.py (campo guida: bo|mi|fi…). Si aggiungono a mano: tennis (Coppa Davis, Challenger), finali e grandi eventi. Le date passate si ignorano da sole.",
  "eventi": [
   {
    "luogo": "SuperTennis Arena (BolognaFiere)",
@@ -120,6 +120,42 @@
    "ora": "15:00",
    "artista": "Coppa Davis – Finale",
    "descrizione": "Final 8 di Coppa Davis, la finale."
+  },
+  {
+   "luogo": "Teatro Cartiere Carrara",
+   "citta": "Firenze",
+   "genere": "Altri sport",
+   "rassegna": "",
+   "biglietti_tipo": "Info",
+   "disp": "",
+   "sito_luogo": "https://www.teatrocartierecarrara.it/",
+   "guida": "fi",
+   "data": "2026-12-05",
+   "fino": "2026-12-05",
+   "ora": "10:30",
+   "artista": "Olympian's Natural Power Championship NBFI",
+   "tipo": "Culturismo",
+   "descrizione": "Gara di culturismo naturale della federazione NBFI, dalle 10:30.",
+   "fonte": "https://www.teatrocartierecarrara.it/eventi/olympians-natural-power-championship-nbfi/",
+   "biglietti": "https://www.teatrocartierecarrara.it/eventi/olympians-natural-power-championship-nbfi/"
+  },
+  {
+   "luogo": "Teatro Cartiere Carrara",
+   "citta": "Firenze",
+   "genere": "Altri sport",
+   "rassegna": "",
+   "biglietti_tipo": "Info",
+   "disp": "",
+   "sito_luogo": "https://www.teatrocartierecarrara.it/",
+   "guida": "fi",
+   "data": "2027-03-14",
+   "fino": "2027-03-14",
+   "ora": "17:00",
+   "artista": "Wrestling SIW – Giorno del Giudizio 2027",
+   "tipo": "Wrestling",
+   "descrizione": "Serata di wrestling della SIW al Teatro Cartiere Carrara.",
+   "fonte": "https://www.teatrocartierecarrara.it/eventi/wrestling-siw-giorno-del-giudizio-2027/",
+   "biglietti": "https://www.teatrocartierecarrara.it/eventi/wrestling-siw-giorno-del-giudizio-2027/"
   }
  ]
 }
