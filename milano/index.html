@@ -2144,7 +2144,7 @@ function mappaOggi(e){if(!overlaps(e,today,today))return false;if(MODE==="m"||MO
  const lungo=end(e)>e.data;if(!lungo)return true;
  if(/\bdate?:/i.test(e.descrizione||"")){const d=D(today),lab=d.getDate()+" "+["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"][d.getMonth()];return new RegExp("(^|[^0-9])"+lab+"\\b","i").test(e.descrizione)}
  return (D(end(e))-D(e.data))/864e5<=31}
-function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappaCoord||{};let senza=0;if(MAPPA_T==="oggi")ev=ev.filter(mappaOggi);else if(MAPPA_T){const ora=new Date();ev=ev.filter(e=>mappaStato(e,ora)===MAPPA_T)}
+function mappaLuoghi(ev){const solo=false,per=new Map(),coord=_mappaCoord||{};let senza=0;if(MAPPA_T==="oggi")ev=ev.filter(mappaOggi);else if(MAPPA_T){const ora=new Date();ev=ev.filter(e=>mappaStato(e,ora)===MAPPA_T)}
  let ne=0;for(const e of ev){if(solo&&e._c!==CITY.capo)continue;ne++;const p=coord[e.luogo+"|"+e._c];if(!p){senza++;continue}
   const k=p[2]==="comune"?"§"+e._c:e.luogo+"|"+e._c;let v=per.get(k);if(!v){v={k,nome:p[2]==="comune"?e._c:e.luogo,luogo:e.luogo,comune:e._c,lat:p[0],lon:p[1],prec:p[2],ev:[],luoghi:new Set()};per.set(k,v)}
   v.ev.push(e);v.luoghi.add(e.luogo)}
@@ -2161,7 +2161,7 @@ function mappaDisegna(V){const box=$("#mcarta");if(!box||!window.L)return;let nu
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,updateWhenIdle:false,updateWhenZooming:false,updateInterval:120,keepBuffer:3,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mappaCarta);
   _mappaGruppo=L.markerClusterGroup({animate:false,animateAddingMarkers:false,removeOutsideVisibleBounds:true,chunkedLoading:false,maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
   _mappaFit="";_mappaFirma="\u0000";_mappaMk=new Map()}
- _mappaV=V;const fk=CITY.k+"|"+MAPPA_K,inquadra=V.length&&fk!==_mappaFit;
+ _mappaV=V;const fk=CITY.k,inquadra=V.length&&fk!==_mappaFit;
  if(inquadra){_mappaFit=fk;mappaTutti(false)}
  else if(nuova){const c=Object.values(_mappaCoord||{})[0];_mappaCarta.setView(c?[c[0],c[1]]:[44.49,11.34],12,{animate:false})}
  const firma=MAPPA_T+"§"+V.map(v=>v.k+":"+v.ev.length).join("|");
@@ -2181,14 +2181,27 @@ setInterval(()=>{try{if(st.view==="mappa"&&!st.venue&&!document.hidden&&_mappaCo
    basso sulla mappa; al tocco sale un cassetto con Quando, Genere, i filtri scelti (✕), «Tutti i filtri» e «Azzera»;
    un altro tocco lo richiude. La mappa non si sposta mentre si filtra. */
 let _mfAperto=false;
+/* 30/11/2026 15:06 (Stefano: «se filtro in calendario e vado in mappa mi devi conservare la selezione… in bella mostra
+   l'azzeramento filtri, suddividi le zone in centro, metropolitana e provincia con i comuni»). La mappa usa gli stessi filtri
+   del Calendario (comuni compresi): niente più Città/Provincia a parte. Centro = il capoluogo; Metropolitana = i comuni entro
+   12 km dal centro; Provincia = gli altri. Ogni gruppo si accende intero o comune per comune. */
+let _mfG=null,_mfEsp=new Set(),_mfCentri=null;
+function mappaGruppi(){const capo=CITY.capo,coord=_mappaCoord||{};
+ if(!_mfCentri){const s={};for(const k in coord){const c=k.slice(k.lastIndexOf("|")+1),v=coord[k];(s[c]=s[c]||[0,0,0]);s[c][0]+=v[0];s[c][1]+=v[1];s[c][2]++}_mfCentri={};for(const c in s)_mfCentri[c]=[s[c][0]/s[c][2],s[c][1]/s[c][2]]}
+ const cen=_mfCentri[capo],g={centro:[],metro:[],prov:[]},km=(a,b)=>Math.hypot((a[0]-b[0])*111,(a[1]-b[1])*111*Math.cos(a[0]*Math.PI/180));
+ for(const c of [...COMUNI_CON].sort((a,b)=>a.localeCompare(b,"it"))){if(c===capo)g.centro.push(c);else{const p=_mfCentri[c];(cen&&p&&km(cen,p)<=12?g.metro:g.prov).push(c)}}
+ return _mfG=g}
+function mappaDove(){const g=mappaGruppi(),grande=["bo","mi","fi"].includes(CITY.k);
+ return [["centro","Centro · "+CITY.capo],["metro",grande?"Metropolitana":"Dintorni"],["prov","Provincia"]].filter(([k])=>g[k].length).map(([k,l])=>{const cs=g[k],n=cs.filter(c=>st.c.has(c)).length,all=n===cs.length,ex=_mfEsp.has(k);
+  return `<div class="mfg"><div class="mfw"><button class="mfc${all?" on":n?" part":""}" data-mgruppo="${k}" aria-pressed="${all}">${esc(l)}${k==="centro"?"":` <small>${n&&!all?n+" di ":""}${cs.length} comuni</small>`}</button>${k==="centro"?"":`<button class="mfe" data-mfesp="${k}" aria-expanded="${ex}" type="button">${ex?"Nascondi i comuni":"Scegli i comuni"}</button>`}</div>${ex&&k!=="centro"?`<div class="mfw mfcom">${cs.map(c=>`<button class="mfc mfp2${st.c.has(c)?" on":""}" data-k="c" data-v="${esc(c)}" aria-pressed="${st.c.has(c)}">${esc(c)}</button>`).join("")}</div>`:""}</div>`}).join("")}
 function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySelector(".mfp")?f.querySelector(".mfp").scrollTop:0;
  const chip=(k,v,l,on)=>`<button class="mfc${on?" on":""}" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
  const rapidi=Object.entries(QUICK).slice(0,MODE==="c"?4:5).map(([q,l])=>chip("m",q,l,st.m.has(q))).join("");
  const generi=MODE==="c"?"":GOPTS.map(o=>chip("g",o.k,o.l,st.g.has(o.k))).join("");
- const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l)]);
+ const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l),...Object.values(ZLAB),...COMUNI_CON]);
  const altri=PILLS.map((x,i)=>({x,i})).filter(o=>!noti.has(o.x.lab)).map(o=>`<button class="mfc on" data-pill="${o.i}" aria-label="Togli ${esc(o.x.lab)}">${esc(o.x.lab)} <i>✕</i></button>`).join("");
  f.classList.toggle("ap",_mfAperto);
- f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${[["s","Spettacoli"],["i","Incontri"],["m","Mostre"],["c","Cinema"],["p","Sport"]].filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div><div class="mfw">${[["citta",CITY.capo+" città"],["prov",CITY.k==="bo"?"Città metropolitana":"Tutta la provincia"]].map(([k,l])=>`<button class="mfc${MAPPA_K===k?" on":""}" data-mtab="${k}" aria-pressed="${MAPPA_K===k}">${esc(l)}</button>`).join("")}</div><div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button>${PILLS.length?`<button class="mfc mfz" data-reset type="button">✕ Azzera</button>`:""}</div></div>${_mfAperto?`<button class="mfb mfm" data-mfmostra type="button" ${ne?"":"disabled"}>${ne?`Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small>`:"Nessun risultato"}</button>`:`<button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>`}`;
+ f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><span><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}</span>${PILLS.length?`<button class="mfaz" data-reset type="button">✕ Azzera filtri <b>${PILLS.length}</b></button>`:""}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${[["s","Spettacoli"],["i","Incontri"],["m","Mostre"],["c","Cinema"],["p","Sport"]].filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div>${mappaDove()}<div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button></div></div>${_mfAperto?(ne?`<button class="mfb mfm" data-mfmostra type="button">Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small></button>`:PILLS.length?`<button class="mfb mfm mfvuoto" data-reset type="button">Nessun risultato · <u>azzera i filtri</u></button>`:`<button class="mfb mfm mfvuoto" data-mfmostra type="button">Nessun risultato · chiudi</button>`):`<div class="mfriga"><button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>${PILLS.length?"<button class=\"mfb mfaz\" data-reset type=\"button\">✕ Azzera filtri</button>":""}</div>`}`;
  if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
 function mappaTel(){return matchMedia("(max-width:759px)").matches}
 const mappaPad=()=>mappaTel()?{paddingTopLeft:[28,150],paddingBottomRight:[28,170]}:{paddingTopLeft:[30,30],paddingBottomRight:[30,30]};
@@ -2212,9 +2225,9 @@ function mappaGrande(si){const b=$("#mbox");if(!b)return;b.classList.toggle("gra
 document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");if(e.key!=="Escape"||(nf&&nf.classList.contains("op")))return;if(_mfAperto){_mfAperto=false;render();return}if($("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false)});
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
  if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mrel"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Centra la mappa sui luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Centra</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p><div class="mfil" id="mfil"></div></div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
- const conOra=MODE!=="m"&&MODE!=="c";if(!conOra&&MAPPA_T!=="oggi")MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev.filter(e=>MAPPA_K!=="citta"||e._c===capo);let nO=0,nB=0,nG=0;for(const e of _sc){if(mappaOggi(e))nG++;if(conOra){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}}
- const NM={s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=MAPPA_K==="citta"?capo+" città":(CITY.k==="bo"?"Città metropolitana":"Provincia");
- sec.querySelector(".mtabs").innerHTML=`<button class="mtit" data-mfap type="button" aria-label="Cambia scheda, zona e filtri"><b>${NM[MODE]||""}</b> · ${esc(zl)}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`+[["citta",capo+" città",nC],["prov",CITY.k==="bo"?"Città metropolitana":"Provincia",ev.length]].map(([k,l,n])=>`<button class="mtab mtz${MAPPA_K===k?" on":""}" role="tab" aria-selected="${MAPPA_K===k}" data-mtab="${k}">${esc(l)} <small>${n}</small></button>`).join("")+`<span class="msep"></span><div class="mseg" role="group" aria-label="Quando"><button class="mtm tutti${MAPPA_T===""?" on":""}" data-mtempo="" aria-pressed="${MAPPA_T===""}">Tutti <small>${_sc.length}</small></button><button class="mtm oggi${MAPPA_T==="oggi"?" on":""}" data-mtempo="oggi" aria-pressed="${MAPPA_T==="oggi"}">Oggi <small>${nG}</small></button>${conOra?`<button class="mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">In arrivo <small>${nB}</small></button>`:""}</div>`;
+ const conOra=MODE!=="m"&&MODE!=="c";if(!conOra&&MAPPA_T!=="oggi")MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev;let nO=0,nB=0,nG=0;for(const e of _sc){if(mappaOggi(e))nG++;if(conOra){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}}
+ const NM={s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=st.c.size?(cityLabel()||st.c.size+" comuni"):capo+" e provincia";
+ sec.querySelector(".mtabs").innerHTML=`<button class="mtit" data-mfap type="button" aria-label="Cambia scheda, zona e filtri"><b>${NM[MODE]||""}</b> · <span>${esc(zl)}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`+`<span class="msep"></span><div class="mseg" role="group" aria-label="Quando"><button class="mtm tutti${MAPPA_T===""?" on":""}" data-mtempo="" aria-pressed="${MAPPA_T===""}">Tutti <small>${_sc.length}</small></button><button class="mtm oggi${MAPPA_T==="oggi"?" on":""}" data-mtempo="oggi" aria-pressed="${MAPPA_T==="oggi"}">Oggi <small>${nG}</small></button>${conOra?`<button class="mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">In arrivo <small>${nB}</small></button>`:""}</div>`;
  if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
  const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
  $("#mnota").textContent=(senza?`${senza} ${nn(senza)} in luoghi non ancora segnati sulla mappa: li trovi nel Calendario. `:"")+(V.some(v=>v.prec==="comune")?"Il cerchio tratteggiato raccoglie i luoghi di un comune di cui non abbiamo ancora il punto preciso.":"");
@@ -2229,7 +2242,8 @@ document.addEventListener("click",e=>{const t=e.target;
  if(t.closest("[data-mfmostra]")){_mfAperto=false;mappaSolo();if(_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon])))mappaTutti()}mappaAvviso("");return}
  if(t.closest("[data-mfap]")){_mfAperto=!_mfAperto;mappaSolo();return}
  if(t.closest("[data-mfiltri]")){const f=$("#fbtn");if(f)f.click();return}
- const mt=t.closest("[data-mtab]");if(mt){MAPPA_K=mt.dataset.mtab;mappaSolo();return}
+ const mg=t.closest("[data-mgruppo]");if(mg&&_mfG){const cs=_mfG[mg.dataset.mgruppo]||[],all=cs.every(c=>st.c.has(c));cs.forEach(c=>all?st.c.delete(c):st.c.add(c));render(true);return}
+ const me=t.closest("[data-mfesp]");if(me){const k=me.dataset.mfesp;_mfEsp.has(k)?_mfEsp.delete(k):_mfEsp.add(k);mappaSolo();return}
  const mp=t.closest("[data-mpunto]");if(mp&&MAPPA&&_mappaGruppo){const m=MAPPA[mp.dataset.mpunto];if(m){$("#mbox").scrollIntoView({behavior:"smooth",block:"center"});_mappaGruppo.zoomToShowLayer(m,()=>m.openPopup())}}});
 
 /* ---------- modalità: spettacoli / mostre ---------- */
@@ -2736,6 +2750,22 @@ html.vmappa .mappa .leaflet-pane,html.vmappa .mappa .leaflet-tile-container{will
 .mpin span{box-shadow:0 1px 3px rgba(0,0,0,.4)}
 .mappa .mtit,.mappa .mseg,.mappa .mbtn,.mappa .mfb{-webkit-backdrop-filter:none;backdrop-filter:none}
 @media(prefers-reduced-motion:reduce){.mappa .mtm.ora i::after{animation:none}}
+
+/* 30/11/2026 15:06: zone della mappa e «Azzera filtri» in bella mostra */
+.mappa .mfg{margin:0 0 8px}.mappa .mfg .mfw{align-items:center}
+.mappa .mfc small{font-weight:600;font-size:12px;opacity:.75}
+.mappa .mfc.part{border:2px solid var(--md,#2F5578);color:var(--md,#2F5578)}
+.mappa .mfe{min-height:36px;padding:0 4px;border:0;background:none;color:var(--md,#2F5578);font:650 13px/1 inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mappa .mfcom{margin:8px 0 2px;padding:8px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.mappa .mfc.mfp2{min-height:36px;padding:0 11px;font-size:13px}
+.mappa .mft{gap:8px}.mappa .mft>span{min-width:0}
+.mappa .mfb.mfm.mfvuoto{background:#fff;color:#c62828;border:2px solid #c62828}
+.mappa .mfaz{margin-left:auto;min-height:38px;padding:0 13px;border-radius:999px;border:2px solid #c62828;background:#fff;color:#c62828;font:750 13.5px/1 inherit;display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
+.mappa .mfaz b{min-width:20px;height:20px;border-radius:999px;background:#c62828;color:#fff;display:grid;place-items:center;font-size:12px;padding:0 5px}
+.mappa .mft .mfx{margin-left:0}.mappa .mft .mfaz+.mfx{margin-left:0}.mappa .mft>span+.mfx{margin-left:auto}
+.mappa .mfriga{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mappa .mfb.mfaz{min-height:44px;margin:0;background:#fff;color:#c62828;border:2px solid #c62828;font-size:14px;padding:0 14px}
+.mappa .mtit span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 </style>
 <script id="beta-2030-js">
 /* 27/11/2026, Stefano: «esperimento: togliere i filtri tematici; quando spingi ad esempio Spettacoli esce un pop up con i
