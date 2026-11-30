@@ -84,6 +84,17 @@ enoteca:{tipo:"degustazione",titolo:"Degustazione guidata di vini",ora:"19:30",p
 cantina:{tipo:"degustazione",titolo:"Visita in cantina e degustazione",ora:"17:00",prezzo:"Su prenotazione 15 €",testo:"Visita della cantina e assaggio dei vini dell'annata con il produttore.",wd:6},
 pasticceria:{tipo:"degustazione",titolo:"Merenda d'autore: assaggi della pasticceria",ora:"16:30",prezzo:"Assaggi 8 €",testo:"Una merenda con le specialità del laboratorio, spiegate da chi le prepara.",wd:6},
 gelateria:{tipo:"degustazione",titolo:"Degustazione di gusti nuovi",ora:"17:00",prezzo:"Assaggi 6 €",testo:"I gusti nuovi della stagione in assaggio, prima che entrino in vetrina.",wd:6},
+cocktail:{tipo:"happy",titolo:"Happy hour con i cocktail della casa",ora:"18:30–21:00",prezzo:"Cocktail e assaggi 10 €",testo:"I cocktail firmati dal bancone, con assaggi pensati per accompagnarli.",wd:5},
+barpaese:{tipo:"giochi",titolo:"Torneo di briscola a coppie",ora:"21:00",prezzo:"Iscrizione 5 € a coppia",testo:"Torneo a coppie con tabellone, premi per le prime tre e aperitivo per tutti i partecipanti.",wd:5},
+circolo:{tipo:"giochi",titolo:"Tombola e torneo di burraco",ora:"20:30",prezzo:"Cartella 2 € · burraco 10 €",testo:"Tombola per tutti e torneo di burraco a coppie, con premi e un rinfresco a metà serata.",wd:6},
+sportbar:{tipo:"musica",titolo:"La partita sul maxischermo con aperitivo",ora:"20:30",prezzo:"Consumazione 6 €",testo:"La partita in compagnia sul maxischermo, con aperitivo e stuzzichini durante l'intervallo.",wd:0},
+pesce:{tipo:"cena",titolo:"Cena di pesce con il pescato del giorno",ora:"20:30",prezzo:"Menù 40 €",testo:"Quattro portate pensate sul pescato del giorno, dal crudo al fritto.",wd:5},
+giapponese:{tipo:"degustazione",titolo:"Degustazione di sushi al banco",ora:"20:00",prezzo:"Menù 35 €",testo:"Una sequenza di assaggi preparati al momento davanti agli ospiti, raccontati uno per uno.",wd:4},
+etnico:{tipo:"cena",titolo:"Cena alla scoperta della nostra cucina",ora:"20:00",prezzo:"Menù 25 €",testo:"Un menù di più portate per far conoscere la nostra cucina, raccontata piatto per piatto.",wd:5},
+griglia:{tipo:"cena",titolo:"Serata della brace con tagli scelti",ora:"20:00",prezzo:"Menù 40 €",testo:"Tagli scelti cotti alla brace e raccontati dal cuoco, con vini abbinati.",wd:6},
+vegetariano:{tipo:"cena",titolo:"Cena vegetariana di stagione",ora:"20:00",prezzo:"Menù 28 €",testo:"Un menù di stagione tutto vegetariano, con le verdure dei produttori vicini.",wd:4},
+agriturismo:{tipo:"cena",titolo:"Cena di stagione con i prodotti dell'azienda",ora:"20:00",prezzo:"Menù 30 €",testo:"I piatti della stagione preparati con ciò che produce l'azienda, dal campo alla tavola.",wd:6},
+brunch:{tipo:"cena",titolo:"Brunch della domenica",ora:"11:30–14:30",prezzo:"Brunch 20 €",testo:"Dolce e salato a volontà, spremute e caffetteria, per una domenica senza fretta.",wd:0},
 locale:{tipo:"musica",titolo:"Serata con musica dal vivo",ora:"21:30",prezzo:"Ingresso libero con consumazione",testo:"Musica dal vivo in sala: il programma della serata lo scegliete voi.",wd:5}};
 function inizia(q){var VOSTRA=null;
 var nome=(q.get("n")||"").trim().slice(0,80);
@@ -92,7 +103,8 @@ if(nome){
   var p=PROPOSTE[t]||PROPOSTE.locale,lat=parseFloat(q.get("lat")),lon=parseFloat(q.get("lon"));
   var ok=isFinite(lat)&&isFinite(lon)&&lat>35&&lat<48&&lon>6&&lon<19;
   var com=(q.get("c")||"").trim().slice(0,60),ind=(q.get("i")||"").trim().slice(0,120);
-  VOSTRA={tipo:p.tipo,titolo:p.titolo,locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:prossimo(p.wd),ora:p.ora,prezzo:p.prezzo,testo:p.testo,vostra:true,sito:(q.get("s")||"").trim()};
+  var tit=(q.get("titolo")||"").trim().slice(0,90),tes=(q.get("testo")||"").trim().slice(0,220);
+  VOSTRA={tipo:p.tipo,titolo:tit||p.titolo,locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:prossimo(p.wd),ora:p.ora,prezzo:p.prezzo,testo:tes||p.testo,vostra:true,sito:(q.get("s")||"").trim()};
   var box=document.getElementById("vostra"),d=document.createElement("div");d.className="vostra-intro";
   d.textContent="Esempio preparato per "+nome+": ecco come apparirebbe una vostra serata in questa sezione. La serata qui sotto l'abbiamo inventata noi; titolo, giorno, orario e prezzo li scegliete voi.";
   box.appendChild(d);

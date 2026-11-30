@@ -30,7 +30,8 @@ def main():
     if "innerHTML" in t:
         errori.append("innerHTML nella pagina: i dati dell'indirizzo vanno messi solo come testo")
     for tipo in ("bar", "pub", "ristorante", "pizzeria", "trattoria", "enoteca", "cantina", "pasticceria", "gelateria",
-                 "caffe", "birreria", "locale"):
+                 "caffe", "birreria", "locale", "cocktail", "barpaese", "circolo", "sportbar", "pesce", "giapponese",
+                 "etnico", "griglia", "vegetariano", "agriturismo", "brunch"):
         if not re.search(rf"\b{tipo}:\{{tipo:", t):
             errori.append(f"manca la proposta per il tipo «{tipo}»")
     if "PROPOSTE[t]||PROPOSTE.locale" not in t:
