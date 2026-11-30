@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-29",
- "giorno_orari": "2026-11-29",
+ "aggiornato": "2026-11-30",
+ "giorno_orari": "2026-11-30",
  "sale": [
   {
    "id": "c002",
@@ -40,19 +40,37 @@
    "cinemap": "https://www.cinemap.it/ferrara/cinema/notorious-ferrara",
    "film": [
     {
+     "titolo": "Buddy",
+     "orari": [],
+     "giorni": {
+      "2026-12-02": [
+       "21:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:45",
-      "16:30",
-      "17:15",
-      "18:50"
+      "18:15",
+      "19:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "14:45",
-       "16:30",
-       "17:15",
-       "18:50"
+      "2026-11-30": [
+       "18:15",
+       "19:15"
+      ],
+      "2026-12-01": [
+       "18:15",
+       "19:15"
+      ],
+      "2026-12-02": [
+       "18:15",
+       "19:15"
       ]
      },
      "versione": "",
@@ -68,24 +86,34 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "15:15",
-      "17:00",
-      "19:35",
+      "18:15",
       "20:20",
-      "21:35",
-      "22:10"
+      "21:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:15",
-       "17:00",
-       "19:35",
+      "2026-11-30": [
+       "18:15",
        "20:20",
-       "21:35",
-       "22:10"
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-01": [
+       "18:15",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:05"
+      ],
+      "2026-12-02": [
+       "18:15",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:05"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
@@ -98,11 +126,17 @@
     {
      "titolo": "Il gatto col cappello",
      "orari": [
-      "14:30"
+      "18:10"
      ],
      "giorni": {
-      "2026-11-29": [
-       "14:30"
+      "2026-11-30": [
+       "18:10"
+      ],
+      "2026-12-01": [
+       "18:10"
+      ],
+      "2026-12-02": [
+       "18:10"
       ]
      },
      "versione": "",
@@ -116,34 +150,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
     },
     {
-     "titolo": "Il risveglio di Boiúna",
-     "orari": [
-      "22:30"
-     ],
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "22:30"
+      "2026-12-03": [
+       "18:05"
+      ],
+      "2026-12-04": [
+       "18:05"
+      ],
+      "2026-12-05": [
+       "18:05"
+      ],
+      "2026-12-06": [
+       "18:05"
       ]
      },
      "versione": "",
-     "genere": "Horror",
-     "regia": "Mike P. Nelson",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "interpreti": "Logan Marshall-Green, Jessica Rothe, Kiana Madeira e Jackson Bews",
-     "durata": 104,
-     "anno": 2026,
-     "paese": "USA"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
     },
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "16:40",
-      "19:09"
+      "19:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:40",
-       "19:09"
+      "2026-11-30": [
+       "19:15"
+      ],
+      "2026-12-01": [
+       "19:35"
+      ],
+      "2026-12-02": [
+       "19:35"
       ]
      },
      "versione": "",
@@ -157,36 +198,72 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
     },
     {
-     "titolo": "La Bellezza del Gesto",
+     "titolo": "Ken il guerriero - Il film",
      "orari": [
-      "14:20"
+      "20:45"
      ],
      "giorni": {
-      "2026-11-29": [
-       "14:20"
+      "2026-11-30": [
+       "20:45"
+      ],
+      "2026-12-01": [
+       "20:45"
+      ],
+      "2026-12-02": [
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Teresa Nerozzi",
+     "genere": "Animazione, Azione, Drammatico",
+     "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "interpreti": "Isacco Salvi e Jenny Matai",
-     "anno": 2021,
-     "paese": "Italia"
+     "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
+     "paese": "Giappone",
+     "durata": 110,
+     "anno": 1986
+    },
+    {
+     "titolo": "Kiki - Consegne a domicilio",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:30"
+      ],
+      "2026-12-04": [
+       "19:30"
+      ],
+      "2026-12-05": [
+       "19:30"
+      ],
+      "2026-12-06": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:10",
-      "16:15",
       "18:20",
       "20:25",
       "22:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "14:10",
-       "16:15",
+      "2026-11-30": [
+       "18:20",
+       "20:25",
+       "22:30"
+      ],
+      "2026-12-01": [
+       "18:20",
+       "20:25",
+       "22:30"
+      ],
+      "2026-12-02": [
        "18:20",
        "20:25",
        "22:30"
@@ -209,7 +286,15 @@
       "20:30"
      ],
      "giorni": {
-      "2026-11-29": [
+      "2026-11-30": [
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-01": [
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-02": [
        "18:30",
        "20:30"
       ]
@@ -226,13 +311,18 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "17:30",
-      "20:05"
+      "21:40"
      ],
      "giorni": {
-      "2026-11-29": [
-       "17:30",
-       "20:05"
+      "2026-11-30": [
+       "21:40"
+      ],
+      "2026-12-01": [
+       "18:00",
+       "21:40"
+      ],
+      "2026-12-02": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -248,17 +338,21 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "15:05",
-      "17:25",
-      "19:50",
-      "22:15"
+      "18:00",
+      "21:50"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:05",
-       "17:25",
-       "19:50",
-       "22:15"
+      "2026-11-30": [
+       "18:00",
+       "21:50"
+      ],
+      "2026-12-01": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-02": [
+       "18:30",
+       "21:00"
       ]
      },
      "versione": "",
@@ -268,22 +362,76 @@
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+    },
+    {
+     "titolo": "Shrek",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "18:00",
+       "20:10"
+      ],
+      "2026-12-04": [
+       "18:00",
+       "20:10"
+      ],
+      "2026-12-05": [
+       "17:30",
+       "19:40"
+      ],
+      "2026-12-06": [
+       "17:30",
+       "19:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+    },
+    {
+     "titolo": "Spider-Man: (Brand New) Brand New Day",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:50"
+      ],
+      "2026-12-04": [
+       "21:50"
+      ],
+      "2026-12-05": [
+       "21:50"
+      ],
+      "2026-12-06": [
+       "21:50"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
     },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:10",
-      "17:30",
       "20:00",
-      "22:45"
+      "22:20"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:10",
-       "17:30",
+      "2026-11-30": [
        "20:00",
-       "22:45"
+       "22:20"
+      ],
+      "2026-12-01": [
+       "20:00",
+       "22:20"
+      ],
+      "2026-12-02": [
+       "20:00",
+       "22:20"
       ]
      },
      "versione": "",
@@ -299,12 +447,16 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "14:35",
       "22:25"
      ],
      "giorni": {
-      "2026-11-29": [
-       "14:35",
+      "2026-11-30": [
+       "22:25"
+      ],
+      "2026-12-01": [
+       "22:25"
+      ],
+      "2026-12-02": [
        "22:25"
       ]
      },
@@ -319,43 +471,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
     },
     {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "14:00"
-     ],
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "14:00"
+      "2026-12-03": [
+       "22:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "22:30"
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Drammatico",
-     "regia": "Travis Knight",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali",
-     "durata": 139,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "21:10"
-     ],
-     "giorni": {
-      "2026-11-29": [
-       "21:10"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder e Lance Oppenheim",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
     }
    ]
   },
@@ -404,14 +539,16 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "16:30",
-      "18:45",
       "21:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:30",
-       "18:45",
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-01": [
+       "21:00"
+      ],
+      "2026-12-02": [
        "21:00"
       ]
      },
@@ -428,14 +565,16 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "10:30",
-      "15:45",
       "18:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "15:45",
+      "2026-11-30": [
+       "18:30"
+      ],
+      "2026-12-01": [
+       "18:30"
+      ],
+      "2026-12-02": [
        "18:30"
       ]
      },
@@ -450,38 +589,40 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Il fuoco che ti porti dentro",
+     "titolo": "Il canto della foresta",
      "orari": [
-      "10:30",
-      "17:45"
+      "19:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "17:45"
+      "2026-11-30": [
+       "19:00"
+      ],
+      "2026-12-02": [
+       "19:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
+     "genere": "Documentario",
+     "regia": "Vincent Munier",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
+     "interpreti": "Vincent Munier, Simon Munier e Michel Munier",
+     "durata": 95,
+     "anno": 2025,
+     "paese": "Francia"
     },
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "10:30",
-      "16:00",
       "21:20"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "16:00",
+      "2026-11-30": [
+       "21:20"
+      ],
+      "2026-12-01": [
+       "21:20"
+      ],
+      "2026-12-02": [
        "21:20"
       ]
      },
@@ -498,14 +639,16 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:45",
-      "19:00",
       "21:10"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:45",
-       "19:00",
+      "2026-11-30": [
+       "21:10"
+      ],
+      "2026-12-01": [
+       "21:10"
+      ],
+      "2026-12-02": [
        "21:10"
       ]
      },
@@ -520,14 +663,38 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
+     "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
+     "orari": [],
+     "giorni": {
+      "2026-12-01": [
+       "19:15"
+      ],
+      "2026-12-02": [
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Dario Zonta e Carlo Zoratti",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "paese": "Italia",
+     "durata": 84,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
+    },
+    {
      "titolo": "Se domani non torno",
      "orari": [
-      "10:30",
       "19:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
+      "2026-11-30": [
+       "19:30"
+      ],
+      "2026-12-01": [
+       "19:30"
+      ],
+      "2026-12-02": [
        "19:30"
       ]
      },
@@ -538,7 +705,30 @@
      "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
      "anno": 2027,
      "paese": "Italia",
-     "durata": 107
+     "durata": 107,
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+    },
+    {
+     "titolo": "Werner Herzog - Radikaler Träumer",
+     "orari": [
+      "19:00"
+     ],
+     "giorni": {
+      "2026-11-30": [
+       "19:00"
+      ],
+      "2026-12-01": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Thomas von Steinaecker",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "interpreti": "Werner Herzog, Guillermo de Oliveira, Lena Herzog e Nicole Kidman",
+     "paese": "Germania",
+     "durata": 102,
+     "anno": 2022
     },
     {
      "titolo": "Wild Horse Nine",
@@ -546,11 +736,17 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
+      "2026-11-30": [
+       "21:30"
+      ],
+      "2026-12-01": [
+       "21:30"
+      ],
+      "2026-12-02": [
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
@@ -573,37 +769,18 @@
    "fonte": "https://movieplayer.it/cinema/s-spirito_415/",
    "film": [
     {
-     "titolo": "La ballata del re delle api",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Andrew Patterson",
-     "interpreti": "Matthew McConaughey, Angelina LookingGlass e Jake Horowitz",
-     "durata": 130,
-     "anno": 2025,
-     "giorni": {
-      "2026-11-29": [
-       "18:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
-    },
-    {
      "titolo": "La casa delle donne",
      "orari": [
       "21:00"
      ],
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "",
      "regia": "",
      "interpreti": "",
      "durata": null,
      "anno": 2025,
      "giorni": {
-      "2026-11-29": [
+      "2026-11-30": [
        "21:00"
       ]
      }
@@ -628,47 +805,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-dei-fluttuanti_2743/",
-   "film": [
-    {
-     "titolo": "Dio ride",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-11-29": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.teatrodeifluttuanti.com/film-in-prima-visione-e-per-bambini/",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
-    },
-    {
-     "titolo": "Il gatto col cappello",
-     "orari": [
-      "15:30"
-     ],
-     "giorni": {
-      "2026-11-29": [
-       "15:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Alessandro Carloni e Erica Rivinoja",
-     "biglietti": "https://www.teatrodeifluttuanti.com/film-in-prima-visione-e-per-bambini/",
-     "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 107,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
-    }
-   ],
+   "film": [],
    "cinemap": "https://www.cinemap.it/argenta/cinema/fluttuanti-argenta"
   },
   {
@@ -683,13 +820,17 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "16:00",
-      "18:15"
+      "21:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:00",
-       "18:15"
+      "2026-11-30": [
+       "21:15"
+      ],
+      "2026-12-01": [
+       "21:15"
+      ],
+      "2026-12-02": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -705,17 +846,19 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "10:30",
-      "15:45",
-      "17:45",
-      "18:45"
+      "21:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "15:45",
-       "17:45",
-       "18:45"
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-01": [
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-02": [
+       "18:45",
+       "21:00"
       ]
      },
      "versione": "",
@@ -731,14 +874,16 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "10:00",
-      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:00",
-       "18:00",
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-01": [
+       "21:00"
+      ],
+      "2026-12-02": [
        "21:00"
       ]
      },
@@ -753,39 +898,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il gatto col cappello",
-     "orari": [
-      "10:00"
-     ],
+     "titolo": "Ken il guerriero - Il film",
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "10:00"
+      "2026-12-01": [
+       "18:45"
+      ],
+      "2026-12-02": [
+       "18:45"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Alessandro Carloni e Erica Rivinoja",
+     "genere": "Animazione, Azione, Drammatico",
+     "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 107,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+     "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
+     "paese": "Giappone",
+     "durata": 110,
+     "anno": 1986
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "10:30",
-      "16:30",
-      "18:30",
-      "20:30"
+      "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "16:30",
-       "18:30",
-       "20:30"
+      "2026-11-30": [
+       "21:30"
+      ],
+      "2026-12-01": [
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-02": [
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -800,12 +947,13 @@
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [
-      "20:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "20:00"
+      "2026-12-01": [
+       "19:30"
+      ],
+      "2026-12-02": [
+       "19:30"
       ]
      },
      "versione": "",
@@ -820,20 +968,22 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "10:00",
-      "16:30",
-      "20:00",
       "21:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "10:00",
-       "16:30",
-       "20:00",
+      "2026-11-30": [
+       "21:15"
+      ],
+      "2026-12-01": [
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-02": [
+       "18:45",
        "21:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
@@ -845,37 +995,39 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [
-      "10:30",
-      "15:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "10:30",
-       "15:45"
+      "2026-12-01": [
+       "19:15"
+      ],
+      "2026-12-02": [
+       "19:15"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "anno": 2027,
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
-     "durata": 107
+     "durata": 107,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:45",
-      "17:50",
-      "21:35"
+      "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:45",
-       "17:50",
-       "21:35"
+      "2026-11-30": [
+       "21:30"
+      ],
+      "2026-12-01": [
+       "21:30"
+      ],
+      "2026-12-02": [
+       "21:30"
       ]
      },
      "versione": "",
@@ -887,26 +1039,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Un weekend artificiale",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-11-29": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 91,
-     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
     }
    ],
    "cinemap": "https://www.cinemap.it/cento/cinema/cinepark-cento"
@@ -932,18 +1064,54 @@
    "cinemap": "https://www.cinemap.it/cento/cinema/donzucchini-cento",
    "film": [
     {
-     "titolo": "Ragione e sentimento",
-     "orari": [
-      "16:00",
-      "21:00"
-     ],
+     "titolo": "Dio ride",
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
+      "2026-12-04": [
+       "21:00"
+      ],
+      "2026-12-05": [
+       "21:00"
+      ],
+      "2026-12-06": [
        "16:00",
        "21:00"
       ]
      },
      "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.cinemadonzucchini.it/programmazione/",
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
+    },
+    {
+     "titolo": "Freedom Writers",
+     "orari": [],
+     "giorni": {
+      "2026-12-02": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.cinemadonzucchini.it/programmazione/",
+     "scheda": "https://it.wikipedia.org/wiki/Freedom_Writers"
+    },
+    {
+     "titolo": "Ragione e sentimento",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-02": [
+       "14:30"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.cinemadonzucchini.it/programmazione/",
@@ -964,17 +1132,19 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:45",
-      "17:30",
-      "18:00",
-      "20:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:45",
-       "17:30",
-       "18:00",
-       "20:15"
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-01": [
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-02": [
+       "18:45",
+       "21:00"
       ]
      },
      "versione": "",
@@ -990,12 +1160,16 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-11-29": [
-       "18:00",
+      "2026-11-30": [
+       "21:00"
+      ],
+      "2026-12-01": [
+       "21:00"
+      ],
+      "2026-12-02": [
        "21:00"
       ]
      },
@@ -1010,37 +1184,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il gatto col cappello",
-     "orari": [
-      "15:45"
-     ],
+     "titolo": "Ken il guerriero - Il film",
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "15:45"
+      "2026-12-01": [
+       "18:45"
+      ],
+      "2026-12-02": [
+       "18:45"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Alessandro Carloni e Erica Rivinoja",
+     "genere": "Animazione, Azione, Drammatico",
+     "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
-     "durata": 107,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+     "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
+     "paese": "Giappone",
+     "durata": 110,
+     "anno": 1986
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:30",
-      "18:30",
-      "20:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:30",
-       "18:30",
-       "20:30"
+      "2026-11-30": [
+       "21:15"
+      ],
+      "2026-12-01": [
+       "19:15",
+       "21:15"
+      ],
+      "2026-12-02": [
+       "19:15",
+       "21:15"
       ]
      },
      "versione": "",
@@ -1056,11 +1234,17 @@
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
-      "20:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "20:00"
+      "2026-11-30": [
+       "21:30"
+      ],
+      "2026-12-01": [
+       "19:15"
+      ],
+      "2026-12-02": [
+       "21:30"
       ]
      },
      "versione": "",
@@ -1075,18 +1259,22 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "16:15",
-      "18:45",
       "21:15"
      ],
      "giorni": {
-      "2026-11-29": [
-       "16:15",
+      "2026-11-30": [
+       "21:15"
+      ],
+      "2026-12-01": [
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-02": [
        "18:45",
        "21:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
@@ -1098,12 +1286,13 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [
-      "20:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-29": [
-       "20:00"
+      "2026-12-01": [
+       "21:15"
+      ],
+      "2026-12-02": [
+       "19:15"
       ]
      },
      "versione": "",
@@ -1113,19 +1302,24 @@
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:45",
-      "17:50",
       "21:30"
      ],
      "giorni": {
-      "2026-11-29": [
-       "15:45",
-       "17:50",
+      "2026-11-30": [
+       "21:30"
+      ],
+      "2026-12-01": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-02": [
+       "19:15",
        "21:30"
       ]
      },
@@ -1138,26 +1332,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Un weekend artificiale",
-     "orari": [
-      "15:45"
-     ],
-     "giorni": {
-      "2026-11-29": [
-       "15:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
-     "durata": 91,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
     }
    ]
   },
@@ -1169,29 +1343,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/s-benedetto_414/",
-   "film": [
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "17:30",
-      "21:15"
-     ],
-     "versione": "Versione originale (solo ore 21:15)",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-29": [
-       "17:30",
-       "21:15"
-      ]
-     },
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
