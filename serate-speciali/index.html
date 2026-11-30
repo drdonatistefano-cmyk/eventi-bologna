@@ -1,8 +1,8 @@
 <!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Serate speciali nei locali | Ach's Events Guide</title>
+<title>Serate speciali | Ach's Events Guide</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Happy hour, degustazioni, cene a tema e serate nei locali: prototipo della nuova sezione di Ach's Events.">
-<link rel="stylesheet" href="/lib/mappa/leaflet.css">
+<link rel="stylesheet" href="../lib/mappa/leaflet.css">
 <style>
 /* 30/11/2026 (Stefano 21:13): PROTOTIPO della sezione «Serate speciali» (spazio promozionale dei locali). Non è in guida
    né nella mappa del sito; noindex. ?n=Nome&t=tipo&c=Comune&lat=..&lon=..&i=indirizzo mostra l'esempio per quel locale. */
@@ -37,9 +37,9 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0;font-size
 </style></head>
 <body>
 <div class="proto">Prototipo: anteprima della sezione in preparazione, non ancora nella guida</div>
-<header class="top"><div class="w"><a class="marchio" href="/">Ach's Events Guide</a><nav class="guide" aria-label="Le guide di Ach"><a href="https://achplaces.com">Luoghi</a><a href="https://achdinners.com">Ristoranti</a><a href="https://achevents.com">Eventi</a><a href="https://achdishes.com">Ricette</a></nav></div></header>
+<header class="top"><div class="w"><a class="marchio" href="../">Ach's Events Guide</a><nav class="guide" aria-label="Le guide di Ach"><a href="https://achplaces.com">Luoghi</a><a href="https://achdinners.com">Ristoranti</a><a href="https://achevents.com">Eventi</a><a href="https://achdishes.com">Ricette</a></nav></div></header>
 <main class="w">
-<h1>Serate speciali nei locali</h1>
+<h1>Serate speciali</h1>
 <p class="lede">Happy hour, degustazioni, cene a tema, musica e quiz nei bar, nei pub e nei ristoranti, giorno per giorno e sulla mappa. <span class="promo-tag">Spazio promozionale</span></p>
 <div id="vostra"></div>
 <div class="filtri" role="group" aria-label="Filtra le serate">
@@ -54,8 +54,8 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0;font-size
 <li>Costo proposto: <b>15 € all'anno</b> per locale, serate illimitate.</li>
 <li>Lo spazio è segnato come promozionale: non cambia l'ordine né la scelta di spettacoli, ristoranti e luoghi nelle guide.</li></ul></div>
 </main>
-<footer><div class="w">Ach's Events Guide · <a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · Mappa © OpenStreetMap</div></footer>
-<script src="/lib/mappa/leaflet.js"></script>
+<footer><div class="w">Ach's Events Guide · <a href="../chi-siamo/">Chi siamo</a> · <a href="../privacy/">Privacy</a> · Mappa © OpenStreetMap</div></footer>
+<script src="../lib/mappa/leaflet.js"></script>
 <script>
 (function(){
 "use strict";
@@ -98,8 +98,9 @@ if(nome){
   box.appendChild(d);
 }
 var tutte=(VOSTRA?[VOSTRA]:[]).concat(SERATE);
-var mappa=L.map("mappa",{scrollWheelZoom:false}),strato=L.layerGroup().addTo(mappa);
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(mappa);
+var HA_MAPPA=typeof L!=="undefined";if(!HA_MAPPA)document.getElementById("mappa").style.display="none";
+var mappa=HA_MAPPA?L.map("mappa",{scrollWheelZoom:false}):null,strato=HA_MAPPA?L.layerGroup().addTo(mappa):{clearLayers:function(){}};
+if(HA_MAPPA)L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(mappa);
 var filtro="tutte";
 function passa(s){var oggi=giorno(0).getTime(),g=s.d.getDay();
   if(filtro==="tutte")return true;if(filtro==="oggi")return s.d.getTime()===oggi;
@@ -116,11 +117,12 @@ function disegna(){
     var tg=document.createElement("span");tg.className="promo-tag";tg.textContent="Promosso";r.appendChild(tg);
     var a=document.createElement("a");a.className="btn";a.textContent="Prenota";a.href=/^https?:\/\//.test(s.sito||"")?s.sito:"#";a.rel="nofollow noopener";a.addEventListener("click",function(e){if(a.getAttribute("href")==="#")e.preventDefault()});r.appendChild(a);c.appendChild(r);
     var es=document.createElement("div");es.className="esempio";es.textContent=s.vostra?"Esempio personalizzato: serata non reale.":"Locale e serata di esempio.";c.appendChild(es);
-    if(s.lat!=null){var m=L.circleMarker([s.lat,s.lon],{radius:s.vostra?11:8,color:s.vostra?"#a8466e":"#2f4d68",weight:2,fillOpacity:.85}).addTo(strato);
+    if(s.lat!=null&&HA_MAPPA){var m=L.circleMarker([s.lat,s.lon],{radius:s.vostra?11:8,color:s.vostra?"#a8466e":"#2f4d68",weight:2,fillOpacity:.85}).addTo(strato);
       m.bindPopup("<b></b><br><span></span>");m.on("popupopen",function(ev){var el=ev.popup.getElement();el.querySelector("b").textContent=s.titolo;el.querySelector("span").textContent=s.locale+" · "+fmt(s.d)+" "+s.ora});
       punti.push([s.lat,s.lon]);c.addEventListener("click",function(){mappa.setView([s.lat,s.lon],15);m.openPopup()})}
     lista.appendChild(c)});
   if(!lista.children.length){var v=document.createElement("p");v.textContent="Nessuna serata con questo filtro.";lista.appendChild(v)}
+  if(!HA_MAPPA)return;
   if(VOSTRA&&VOSTRA.lat!=null&&filtro==="tutte")mappa.setView([VOSTRA.lat,VOSTRA.lon],14);else if(punti.length)mappa.fitBounds(punti,{padding:[30,30],maxZoom:14});else mappa.setView([44.4949,11.3426],13)}
 document.querySelectorAll(".filtri button").forEach(function(b){b.addEventListener("click",function(){filtro=b.dataset.f;
   document.querySelectorAll(".filtri button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});disegna()})});

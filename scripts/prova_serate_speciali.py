@@ -35,8 +35,12 @@ def main():
             errori.append(f"manca la proposta per il tipo «{tipo}»")
     if "PROPOSTE[t]||PROPOSTE.locale" not in t:
         errori.append("manca il ripiego per i tipi sconosciuti")
-    if '/lib/mappa/leaflet.js' not in t or "tile.openstreetmap.org" not in t:
-        errori.append("la mappa non usa lib/mappa e OpenStreetMap come la guida")
+    if 'src="../lib/mappa/leaflet.js"' not in t or "tile.openstreetmap.org" not in t:
+        errori.append("la mappa non usa ../lib/mappa (percorso relativo: l'anteprima vive in una sottocartella) e OpenStreetMap")
+    if re.search(r'(src|href)="/(lib|chi-siamo|privacy)', t):
+        errori.append("percorsi che cominciano con «/»: nell'anteprima non si trovano (30/11: pagina vuota)")
+    if "HA_MAPPA" not in t:
+        errori.append("se la mappa non si carica le serate devono vedersi lo stesso")
     if "15 €" not in t:
         errori.append("manca il prezzo proposto")
     if errori:
