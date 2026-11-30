@@ -110,6 +110,8 @@ def pezzi(luogo):
     «FAI - Villa Necchi Campiglio» come «Villa Necchi Campiglio». Un pezzo corto o generico («Nobel», «Sala») non si prova:
     troverebbe un bar con lo stesso nome."""
     s = re.sub(r"\(.*?\)", " ", luogo)
+    s = re.sub(r"\s+e altri luoghi\s*$", "", s, flags=re.I)          # «Tomba di Dante e altri luoghi»: il primo luogo
+    s = re.sub(r"\s*/\s*via .*$", "", s, flags=re.I)                   # «Ritmolento / via San Donato 149»
     s = re.sub(r"\s+[-–—]\s+appartenente a.*$", "", s, flags=re.I).strip()
     out = [luogo.strip(), s]
     for x in re.split(r"\s+[-–—|:]\s+|:\s+|,\s+", s):
@@ -182,6 +184,16 @@ def nome_giusto(q, x, comune):
 
 INDIRIZZO = re.compile(r"^(via|viale|piazza|piazzale|corso|largo|vicolo|strada|galleria)\b.*\d", re.I)
 NON_LUOGHI = ("highway", "boundary", "place", "landuse", "railway", "waterway")
+
+
+def piazza(luogo, comune, prov):
+    nome = re.sub(r"\s*\(.*$", "", luogo).strip()
+    nome = re.split(r"\s+(?:sino|fino)\b", nome)[0].strip()
+    for x in nominatim(f"{nome}, {comune}") or []:
+        if x["comune"] and stesso_comune(x["comune"], comune) and x["classe"] in ("highway", "place") \
+                and norma(x.get("nome", "")) == norma(nome) and dentro((x["lat"], x["lon"]), comune, prov):
+            return [x["lat"], x["lon"], "luogo"]
+    return None
 
 
 def nome_esatto(luogo, comune):
@@ -299,6 +311,8 @@ def main():
                      and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), comune, prov)]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "luogo"]
+            if p is None and re.match(r"(?i)(piazza|piazzale|piazzetta|largo|viale|via)\b", luogo) and not re.search(r"\d", luogo):
+                p = piazza(luogo, comune, prov)                # una piazza o un viale: è una strada per OpenStreetMap
             if p is None and nome_esatto(luogo, comune):     # un parco, un'arena, un ippodromo: OSM li segna come aree
                 p = nome_esatto(luogo, comune)
             if p is None:
