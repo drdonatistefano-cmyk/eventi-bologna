@@ -62,6 +62,13 @@ ind = CL.indice_osm([{"nome": "Teatro Duse", "altri_nomi": [], "comune": "Bologn
                      {"nome": "Teatro Duse", "altri_nomi": [], "comune": "Asolo", "lat": 45.8, "lon": 11.9}])
 o = CL.dall_osm("Teatro Duse", "Bologna", ind, "Bologna")
 se(o and o["comune"] == "Bologna", "abbinamento: il teatro con lo stesso nome in un altro comune non viene preso")
+_rete, CL.RETE = CL.RETE, False
+CL._cache = {"S|Corso Umberto I|54|Sestola": [{"lat": 44.229, "lon": 10.772, "classe": "building", "nome": "",
+                                               "comuni": ["Poggioraso", "Sestola"]}]}
+r = CL.nominatim_strutturato("Corso Umberto I", "54", "Sestola") or []
+se(r and any(CL.stesso_comune(n, "Sestola") for n in r[0]["comuni"]),
+   "indirizzo cercato per campi: vale anche quando Nominatim mette la frazione come città")
+CL.RETE, CL._cache = _rete, None
 if errori:
     print("prova della mappa: NON riuscita")
     for e in errori:

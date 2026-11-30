@@ -205,6 +205,35 @@ def nome_esatto(luogo, comune):
     return None
 
 
+def nominatim_strutturato(via, civ, comune):
+    """Ricerca per campi (via e comune separati): trova indirizzi che la ricerca libera sbaglia («Via Mozart 16, Milano»
+    finiva a Trezzano). Per ogni risultato tiene tutti i nomi di luogo dell'indirizzo (frazione, paese, comune), perché
+    Nominatim a volte mette come «città» la frazione (Poggioraso per Sestola)."""
+    global _cache
+    if _cache is None:
+        _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    k = f"S|{via}|{civ}|{comune}"
+    if k in _cache or not RETE:
+        return _cache.get(k)
+    par = {"street": f"{civ} {via}".strip(), "city": comune, "country": "Italia", "format": "jsonv2",
+           "addressdetails": 1, "limit": 3}
+    try:
+        req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(par), headers=UA)
+        r = json.load(urllib.request.urlopen(req, timeout=30))
+        _cache[k] = [{"lat": float(x["lat"]), "lon": float(x["lon"]), "classe": x.get("category") or x.get("class", ""),
+                      "nome": x.get("name") or "",
+                      "comuni": [v for kk, v in (x.get("address") or {}).items()
+                                 if kk in ("city", "town", "village", "municipality", "suburb", "hamlet")]}
+                     for x in r]
+        json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    except Exception as e:  # noqa: BLE001
+        print("Nominatim non letto per", k, e)
+        time.sleep(1.1)
+        return None
+    time.sleep(1.1)
+    return _cache[k]
+
+
 def stesso_comune(a, b):
     return norma(a) == norma(b) or norma(a).startswith(norma(b) + " ") or norma(b).startswith(norma(a) + " ")
 
@@ -284,6 +313,11 @@ def main():
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
                         break
+                if p is None:                               # stessa via cercata per campi
+                    r = [x for x in (nominatim_strutturato(via, civ, com) or [])
+                         if any(stesso_comune(n, com) for n in x["comuni"]) and dentro((x["lat"], x["lon"]), com, prov)]
+                    if r:
+                        p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None and ind_noto.get("lat") and dentro((ind_noto["lat"], ind_noto["lon"]), comune, prov):
                 p = [ind_noto["lat"], ind_noto["lon"], "luogo"]
             var = pezzi(luogo)
