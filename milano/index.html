@@ -1635,6 +1635,7 @@ const GOPTS_M=[{k:"Pittura",l:"Pittura",em:"🎨",c:"--classica"},{k:"Scultura",
 const GOPTS_I=[{k:"Libri",l:"Libri",em:"📖",c:"--libri"},{k:"Incontri e conferenze",l:"Incontri e conferenze",em:"🎙️",c:"--confer"},{k:"Visite guidate",l:"Visite guidate",em:"🧭",c:"--visite"}];
 const GOPTS_P=[{k:"Calcio",l:"Calcio",em:"⚽",c:"--calcio"},{k:"Basket",l:"Basket",em:"🏀",c:"--basket"},{k:"Volley",l:"Volley",em:"🏐",c:"--volley"},{k:"Tennis",l:"Tennis",em:"🎾",c:"--tennis"},{k:"Hockey",l:"Hockey",em:"🏒",c:"--hockey"}];
 const GOPTS_C=[{k:"Multisala",l:"Multisala",em:"🍿",c:"--rock"},{k:"D'essai",l:"D'essai",em:"🎞️",c:"--jazz"},{k:"Cineteca",l:"Cineteca",em:"📽️",c:"--classica"},{k:"Sala di comunità",l:"Sale di comunità",em:"🏘️",c:"--teatro"},{k:"Arena",l:"Arena",em:"🌙",c:"--pop"}];
+const GOPTS_K=[{k:"Serate e club",l:"Serate e dj",em:"🪩",c:"--club"},{k:"Rock",l:"Rock",em:"🎸",c:"--rock"},{k:"Pop e altra musica",l:"Pop e altro",em:"🎤",c:"--pop"},{k:"Jazz",l:"Jazz",em:"🎷",c:"--jazz"}];
 let MODE="s",GOPTS=GOPTS_S,GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
 const NOUN=()=>MODE==="m"?["mostra","mostre"]:MODE==="i"?["incontro","incontri"]:MODE==="p"?["partita","partite"]:MODE==="c"?["proiezione","proiezioni"]:["evento","eventi"];
 const nn=n=>n===1?NOUN()[0]:NOUN()[1];
@@ -1696,8 +1697,11 @@ const ltS=e=>{const v=norm(e.luogo);
  return "Altri luoghi"};
 /* 30/11/2026 (Stefano: «crea una scheda dedicata [ai club] da mettere per prima, togli i club da spettacoli e rendili una categoria»):
    la scheda Club ha tutto ciò che succede nei club e nei locali (serate e concerti); Spettacoli tiene il resto. Regola unica: ltS. */
-const isClub=e=>e._club!==undefined?e._club:(e._club=ltS(e)==="Club e locali");
-const SOLO=m=>m==="k"?ALL_S.filter(isClub):ALL_S.filter(e=>!isClub(e));
+/* 30/11/2026 18:27 (Stefano: «dal menu club devi togliere teatro ecc, devi dare un ordine diverso alle serate»): teatro, comici
+   e classica restano in Spettacoli anche se sono in un club; nella scheda Club in ogni giorno vengono prima le serate. */
+const isClub=e=>e._club!==undefined?e._club:(e._club=ltS(e)==="Club e locali"&&!/^(Teatro|Classica)$/.test(e.genere)&&e.tipo!=="Comicità");
+const SER1=e=>e.genere==="Serate e club"?0:1;
+const SOLO=m=>m==="k"?ALL_S.filter(isClub).sort((a,b)=>a.data.localeCompare(b.data)||SER1(a)-SER1(b)||(a.ora||"").localeCompare(b.ora||"")):ALL_S.filter(e=>!isClub(e));
 const ltM=e=>{const v=norm(e.luogo);
  if(/biblioteca|chiesa|basilica|diocesano/.test(v))return "Biblioteche e chiese";
  if(/palazzo|villa|castello/.test(v))return "Palazzi storici";
@@ -2271,7 +2275,7 @@ function heroStats(){const x=TXT[MODE];
  $$(".modes [data-mode]").forEach(b=>{const on=b.dataset.mode===MODE;b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
  {const nk=ALL_S.filter(isClub).length,pz=(window.EVENTI_DATA||{}).parziale;$("#nS").textContent=pz?"…":ALL_S.length-nk;$("#nK").textContent=pz?"…":nk||""}$("#nI").textContent=ALL_I.length||"";$("#nP").textContent=ALL_P.length||"";$("#nM").textContent=ALL_M.length;$("#nC").textContent=new Set(ALL_C.map(e=>norm(e.artista))).size||"";
  document.body.classList.toggle("mode-m",MODE==="m");document.body.classList.toggle("mode-c",MODE==="c");document.body.classList.toggle("mode-i",MODE==="i");document.body.classList.toggle("mode-p",MODE==="p")}
-function setMode(m){if(m===MODE)return;if(PIGRI[m]&&!INTEGRATI[PIGRI[m]]){const b=document.querySelector(`.modes [data-mode="${m}"]`);if(b)b.setAttribute("aria-busy","true");caricaPigro(PIGRI[m]).then(()=>{if(b)b.removeAttribute("aria-busy");aggiornaPigri();if(!INTEGRATI[PIGRI[m]])INTEGRATI[PIGRI[m]]=1;setMode(m)});return}MODE=m;ALL=m==="m"?ALL_M:m==="c"?ALL_C:m==="i"?ALL_I:m==="p"?ALL_P:SOLO(m);GOPTS=m==="m"?GOPTS_M:m==="c"?GOPTS_C:m==="i"?GOPTS_I:m==="p"?GOPTS_P:GOPTS_S;GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
+function setMode(m){if(m===MODE)return;if(PIGRI[m]&&!INTEGRATI[PIGRI[m]]){const b=document.querySelector(`.modes [data-mode="${m}"]`);if(b)b.setAttribute("aria-busy","true");caricaPigro(PIGRI[m]).then(()=>{if(b)b.removeAttribute("aria-busy");aggiornaPigri();if(!INTEGRATI[PIGRI[m]])INTEGRATI[PIGRI[m]]=1;setMode(m)});return}MODE=m;ALL=m==="m"?ALL_M:m==="c"?ALL_C:m==="i"?ALL_I:m==="p"?ALL_P:SOLO(m);GOPTS=m==="m"?GOPTS_M:m==="c"?GOPTS_C:m==="i"?GOPTS_I:m==="p"?GOPTS_P:m==="k"?GOPTS_K:GOPTS_S;GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
  SECS=m==="m"?SECS_M:m==="c"?SECS_C:m==="i"?SECS_I:m==="p"?SECS_P:SECS_S;QUICK=m==="m"?QUICK_M:m==="c"?QUICK_C:QUICK_S;STITLE=Object.fromEntries(SECS);MONTHS=monthsOf(ALL);COMUNI_CON=new Set(ALL.map(e=>e._c));
  resetAll();st.view=st.view==="mappa"?"mappa":"cal";st.venue="";popK="";openZ.clear();lAll=false;openSec.clear();(m==="m"?["g","m","c","d"]:m==="c"?["g","c","l"]:m==="i"?["g","m","c","d"]:m==="p"?["g","r","m"]:["g","m","c"]).forEach(k=>openSec.add(k));heroStats();render(true);
  const y=$(".modes").getBoundingClientRect().top+scrollY-8;if(scrollY>y)scrollTo({top:y})}
@@ -2539,7 +2543,7 @@ body.nA #qwrap{display:none!important} body.nA{--qh:0px}
   if(!NUOVO){F.classList.remove("op");return}
   const ns=nSel();
   // riga dei chip: Filtri, quando, generi più frequenti
-  const m=opts("m"),mq=m.gr?m.gr[0].it:[];const g=opts("g").it.slice().sort((a,b)=>(b.on-a.on)||(b.n-a.n)).slice(0,8);
+  const m=opts("m"),mq=m.gr?m.gr[0].it:[];const g=opts("g").it.slice().sort((a,b)=>(b.on-a.on)||(MODE==="k"?(a.v==="Serate e club"?-1:b.v==="Serate e club"?1:0):0)||(b.n-a.n)).slice(0,8);/* Club: «Serate e dj» sempre per primo */
   const SHQ=o=>({oggi:"Oggi",weekend:"Weekend","7g":"7 giorni",ultimi:"Ultimi giorni",arrivo:"In arrivo"})[o.v]||o.l.replace(/^(\S{3})\S*\s+(\d+)\s+\S+$/,"$1 $2"); /* 22/11: nomi corti; il nome intero compare passandoci sopra */
   /* 22/11 19:50: generi in riquadri uguali, icona sopra il nome */
   const GT=o=>{const m=o.l.match(/^(\S+)\s(.+)$/),ic=m&&/\p{Extended_Pictographic}/u.test(m[1])?m[1]:"",nm=ic?m[2]:o.l;return '<button type="button" class="ch gq" data-k="g" data-v="'+E(o.v)+'" aria-pressed="'+o.on+'" title="'+E(nm)+' ('+o.n+')" '+(o.n||o.on?"":"disabled")+'>'+(ic?'<span class="gi" aria-hidden="true">'+ic+'</span>':'')+'<span class="gn">'+E(nm)+'</span></button>'};
