@@ -82,13 +82,15 @@ def nominatim(q, **extra):
     global _cache
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
-    if q in _cache or not RETE:
+    # 30/11/2026: le risposte salvate prima non avevano il nome del posto trovato: quelle non vuote si richiedono una volta
+    if (q in _cache and (not _cache[q] or "nome" in _cache[q][0])) or not RETE:
         return _cache.get(q)
     par = {"q": q, "format": "jsonv2", "addressdetails": 1, "limit": 3, "countrycodes": "it", **extra}
     try:
         req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(par), headers=UA)
         r = json.load(urllib.request.urlopen(req, timeout=30))
         _cache[q] = [{"lat": float(x["lat"]), "lon": float(x["lon"]), "tipo": x.get("type", ""),
+                      "nome": x.get("name") or (x.get("display_name") or "").split(",")[0],
                       "classe": x.get("category") or x.get("class", ""),
                       "comune": (x.get("address") or {}).get("city") or (x.get("address") or {}).get("town")
                       or (x.get("address") or {}).get("village") or (x.get("address") or {}).get("municipality") or ""}
@@ -100,6 +102,48 @@ def nominatim(q, **extra):
         return None
     time.sleep(1.1)
     return _cache[q]
+
+
+def pezzi(luogo):
+    """Il nome intero e poi i suoi pezzi: «Castello Sforzesco - Sala Bertarelli» si trova come «Castello Sforzesco»,
+    «FAI - Villa Necchi Campiglio» come «Villa Necchi Campiglio». Un pezzo corto o generico («Nobel», «Sala») non si prova:
+    troverebbe un bar con lo stesso nome."""
+    s = re.sub(r"\(.*?\)", " ", luogo)
+    s = re.sub(r"\s+[-–—]\s+appartenente a.*$", "", s, flags=re.I).strip()
+    out = [luogo.strip(), s]
+    for x in re.split(r"\s+[-–—|:]\s+|:\s+|,\s+", s):
+        x = x.strip()
+        if len(parole(x)) >= 2 and len(x) >= 8:
+            out.append(x)
+    visti, r = set(), []
+    for x in out:
+        if x and norma(x) not in visti:
+            visti.add(norma(x))
+            r.append(x)
+    return r
+
+
+def simile(a, b):
+    return max(somiglianza(a, b), somiglianza(b, a))
+
+
+TIPI_SPETTACOLO = {"theatre", "cinema", "arts_centre", "museum", "gallery", "library", "concert_hall"}
+
+
+def nome_giusto(q, x, comune):
+    """Il posto trovato si chiama come il luogo; oppure è un luogo di spettacolo e ha in comune almeno una parola che lo
+    distingue (non il nome della città): «Triennale Milano» è «Triennale di Milano», «Republic Milano» non è un consolato."""
+    n = x.get("nome", "")
+    if simile(q, n) >= 0.75:
+        return True
+    generiche = parole(comune) | {"cinema", "cine", "cineteatro", "museo", "galleria", "biblioteca", "casa", "bar", "milano"}
+    a, b = parole(q) - generiche, parole(n) - generiche
+    # solo per sale, teatri, musei e biblioteche: tutte le parole che distinguono il luogo ci sono, e al più una in più
+    return x.get("tipo") in TIPI_SPETTACOLO and bool(a) and a <= b and len(b) - len(a) <= 1
+
+
+INDIRIZZO = re.compile(r"^(via|viale|piazza|piazzale|corso|largo|vicolo|strada|galleria)\b.*\d", re.I)
+NON_LUOGHI = ("highway", "boundary", "place", "landuse", "railway", "waterway")
 
 
 def stesso_comune(a, b):
@@ -171,19 +215,33 @@ def main():
                 p = [*manuali[chiave][:2], "luogo"]
             elif indirizzi.get(chiave, {}).get("lat"):
                 p = [indirizzi[chiave]["lat"], indirizzi[chiave]["lon"], "luogo"]
+            var = pezzi(luogo)
             if p is None:
-                o = dall_osm(luogo, comune, ind)
-                if o:
-                    p = [o["lat"], o["lon"], "luogo"]
+                for q in var:
+                    o = dall_osm(q, comune, ind)
+                    if o:
+                        p = [o["lat"], o["lon"], "luogo"]
+                        break
+            if p is None and INDIRIZZO.search(luogo):      # il luogo è scritto come un indirizzo («Via Antonio Raimondi 15»)
+                r = [x for x in (nominatim(f"{luogo}, {comune}") or []) if x["comune"] and stesso_comune(x["comune"], comune)
+                     and x["classe"] != "boundary"]
+                if r:
+                    p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None:
-                for q in [f"{luogo}, {comune}"] + ([info["indirizzo"]] if info["indirizzo"] else []):
-                    r = [x for x in (nominatim(q) or []) if x["comune"] and stesso_comune(x["comune"], comune)
-                         and x["classe"] not in ("highway", "boundary", "place", "landuse")]
+                for q in var:
+                    # il posto trovato deve chiamarsi come il luogo: «Republic Milano» non è un consolato della Repubblica
+                    r = [x for x in (nominatim(f"{q}, {comune}") or []) if x["comune"] and stesso_comune(x["comune"], comune)
+                         and x["classe"] not in NON_LUOGHI and nome_giusto(q, x, comune)]
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
                         break
+            if p is None and info["indirizzo"]:            # l'indirizzo della sala (cinema)
+                r = [x for x in (nominatim(info["indirizzo"]) or []) if x["comune"] and stesso_comune(x["comune"], comune)
+                     and x["classe"] != "boundary"]
+                if r:
+                    p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None:
-                r = [x for x in (nominatim(f"{comune}, provincia di {prov}") or nominatim(f"{comune}, {prov}") or [])
+                r = [x for x in (nominatim(f"{comune}, provincia di {prov}") or nominatim(f"{comune}, {prov}") or nominatim(f"{comune}, Italia") or [])
                      if x["classe"] in ("boundary", "place")]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "comune"]
