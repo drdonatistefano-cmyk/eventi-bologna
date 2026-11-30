@@ -149,8 +149,13 @@ def centro(comune, prov):
     """Il centro del comune (Nominatim, salvato): serve per scartare un punto che cade fuori dal comune."""
     k = f"{comune}|{prov}"
     if k not in _centri:
-        r = [x for x in (nominatim(f"{comune}, provincia di {prov}") or nominatim(f"{comune}, {prov}")
-                         or nominatim(f"{comune}, Italia") or []) if x["classe"] in ("boundary", "place")]
+        # 30/11/2026: Firenze è Città metropolitana, «provincia di Firenze» dà strade a caso: si prova ogni forma finché una
+        # risponde col comune vero (confine o centro abitato), non la prima che risponde
+        r = []
+        for q in (f"{comune}, provincia di {prov}", f"{comune}, città metropolitana di {prov}", f"{comune}, {prov}", f"{comune}, Italia"):
+            r = [x for x in (nominatim(q) or []) if x["classe"] in ("boundary", "place")]
+            if r:
+                break
         _centri[k] = (r[0]["lat"], r[0]["lon"]) if r else None
     return _centri[k]
 
@@ -177,6 +182,15 @@ def nome_giusto(q, x, comune):
 
 INDIRIZZO = re.compile(r"^(via|viale|piazza|piazzale|corso|largo|vicolo|strada|galleria)\b.*\d", re.I)
 NON_LUOGHI = ("highway", "boundary", "place", "landuse", "railway", "waterway")
+
+
+def nome_esatto(luogo, comune):
+    """Un luogo che OpenStreetMap segna come area (prato, parco, arena): vale solo col nome uguale e nel comune giusto."""
+    for x in nominatim(f"{luogo}, {comune}") or []:
+        if (x["comune"] and stesso_comune(x["comune"], comune) and x["classe"] in ("landuse", "leisure", "tourism", "amenity")
+                and simile(luogo, x.get("nome", "")) >= 1):
+            return [x["lat"], x["lon"], "luogo"]
+    return None
 
 
 def stesso_comune(a, b):
@@ -285,11 +299,12 @@ def main():
                      and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), comune, prov)]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "luogo"]
+            if p is None and nome_esatto(luogo, comune):     # un parco, un'arena, un ippodromo: OSM li segna come aree
+                p = nome_esatto(luogo, comune)
             if p is None:
-                r = [x for x in (nominatim(f"{comune}, provincia di {prov}") or nominatim(f"{comune}, {prov}") or nominatim(f"{comune}, Italia") or [])
-                     if x["classe"] in ("boundary", "place")]
-                if r:
-                    p = [r[0]["lat"], r[0]["lon"], "comune"]
+                cc = centro(comune, prov)
+                if cc:
+                    p = [cc[0], cc[1], "comune"]
             if p is None:
                 c["manca"] += 1
                 continue
