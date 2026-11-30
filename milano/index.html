@@ -2106,7 +2106,7 @@ function render(resetPage,soloSeCambia){
  if(resetPage)st.n=PAGE;
  try{
   $("#sw").classList.toggle("has",!!st.q);
-  renderRail();renderPanels();renderFbar();setBarH();
+  if(!(st.view==="mappa"&&!st.venue&&mappaTel())){renderRail();renderPanels();renderFbar();setBarH()}else{$$(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.view===st.view));renderPanels()}
   const ev=visible(),places=st.view==="luoghi"&&!st.venue,mapv=st.view==="mappa"&&!st.venue;
   $("#places").hidden=!places;$("#list").hidden=places||mapv;$("#vhead").hidden=!st.venue;$("#mappa").hidden=!mapv;document.documentElement.classList.toggle("vmappa",mapv);
   if(mapv){const nv=renderMappa(ev),ne=_mappaCoord?_mappaNe:ev.length;renderStatus(ev.length,`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} sulla mappa · ${ne} ${nn(ne)}${MAPPA_T==="ora"?" in corso":MAPPA_T==="breve"?" in arrivo":""}`);mappaFiltri(nv,ne);$("#more").hidden=true;$("#cnote").hidden=true;return}
@@ -2138,6 +2138,7 @@ function mappaStato(e,ora){const hh=String(e.ora||"").match(/\b([01]?\d|2[0-3])[
   for(const h of hh){const [a,b]=h.split(/[:.]/).map(Number),d=D(g);d.setHours(a,b,0,0);const m=(ora-d)/6e4;if(m>=0&&m<MAPPA_DUR){e._mt=h;return"ora"}if(m<0&&m>=-MAPPA_PRIMA){r="breve";e._mt=h}}}
  return r}
 try{const pronta=()=>{try{if(!_mappaLib&&!(navigator.connection&&navigator.connection.saveData))mappaLib().catch(()=>{_mappaLib=null})}catch(e){}};addEventListener("load",()=>("requestIdleCallback" in window?requestIdleCallback(pronta,{timeout:6000}):setTimeout(pronta,3500)))}catch(e){}
+addEventListener("pointerdown",e=>{try{if(e.target.closest&&e.target.closest('[data-view="mappa"]')&&!document.getElementById("mpre")){const l=document.createElement("link");l.id="mpre";l.rel="preconnect";l.href="https://tile.openstreetmap.org";document.head.appendChild(l);mappaLib().catch(()=>{})}}catch(x){}},{passive:true,capture:true});
 function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappaCoord||{};let senza=0;if(MAPPA_T){const ora=new Date();ev=ev.filter(e=>mappaStato(e,ora)===MAPPA_T)}
  let ne=0;for(const e of ev){if(solo&&e._c!==CITY.capo)continue;ne++;const p=coord[e.luogo+"|"+e._c];if(!p){senza++;continue}
   const k=p[2]==="comune"?"§"+e._c:e.luogo+"|"+e._c;let v=per.get(k);if(!v){v={k,nome:p[2]==="comune"?e._c:e.luogo,luogo:e.luogo,comune:e._c,lat:p[0],lon:p[1],prec:p[2],ev:[],luoghi:new Set()};per.set(k,v)}
@@ -2146,19 +2147,27 @@ function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappa
 function mappaPop(v){const prossimi=v.ev.slice().sort((a,b)=>(a.data<today?today:a.data).localeCompare(b.data<today?today:b.data)).slice(0,3);
  const quando=e=>MAPPA_T?(MAPPA_T==="ora"?"dalle ":"alle ")+(e._mt||""):MODE==="m"||MODE==="c"?(e.fino&&e.fino!==e.data?"fino al "+fmt(e.fino,{day:"numeric",month:"short"}):""):fmt(e.data<today?today:e.data,{weekday:"short",day:"numeric",month:"short"});
  return `<div class="mpop"><h4>${esc(v.nome)}</h4><p class="mc">${v.prec==="comune"?`${v.luoghi.size} ${v.luoghi.size===1?"luogo":"luoghi"} nel comune · `:esc(v.comune)+" · "}${v.ev.length} ${nn(v.ev.length)}</p><ul>${prossimi.map(e=>`<li><i>${esc(quando(e))}</i>${esc(e.artista)}</li>`).join("")}</ul><div class="ma">${v.prec==="comune"?[...v.luoghi].slice(0,4).map(l=>`<button data-venue="${esc(l)}">${esc(l)}</button>`).join(""):`<button data-venue="${esc(v.luogo)}">Programma del luogo</button><a href="${esc(maps(v.luogo,v.comune))}" target="_blank" rel="noopener">Indicazioni</a>`}</div></div>`}
-function mappaDisegna(ev){const box=$("#mcarta");if(!box||!window.L)return;
- if(!_mappaCarta||!box.contains(_mappaCarta.getContainer())){box.innerHTML='<div id="mcl" style="width:100%;height:100%"></div>';
-  _mappaCarta=L.map("mcl",{zoomControl:true,scrollWheelZoom:matchMedia("(hover:hover) and (pointer:fine)").matches,tap:true,wheelPxPerZoomLevel:90,zoomAnimationThreshold:2,fadeAnimation:false}).setView([44.49,11.34],10);if(mappaTel())_mappaCarta.zoomControl.setPosition("bottomright");_mappaCarta.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,updateWhenIdle:true,updateWhenZooming:false,keepBuffer:1,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mappaCarta);_mappaFit=""}
- if(_mappaGruppo)_mappaCarta.removeLayer(_mappaGruppo);
- _mappaGruppo=L.markerClusterGroup({animate:false,animateAddingMarkers:false,removeOutsideVisibleBounds:true,maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
- const {L:V}=mappaLuoghi(ev);MAPPA={};
- for(const v of V){const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":"")+(MAPPA_T?" t-"+MAPPA_T:""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome});
-  m.bindPopup(()=>mappaPop(v),{maxWidth:280});_mappaGruppo.addLayer(m);MAPPA[v.k]=m}
- _mappaCarta.addLayer(_mappaGruppo);
- _mappaV=V;const fk=CITY.k+"|"+MAPPA_K;if(V.length&&fk!==_mappaFit){_mappaFit=fk;mappaTutti()}
- else if(V.length){const b=_mappaCarta.getBounds();mappaAvviso(V.some(v=>b.contains([v.lat,v.lon]))?"":"Con questi filtri qui non c'è niente: tocca «Centra» per vedere dove sono.")}else mappaAvviso("")
- setTimeout(()=>_mappaCarta.invalidateSize(),60)}
+/* 30/11/2026 14:00 (Stefano: «velocizza tutto, fallo al meglio»): la carta nasce già inquadrata (una sola scarica di immagini,
+   niente volo da lontano), i pallini si riusano e si ridisegnano solo se cambiano, in blocco. */
+let _mappaFirma="",_mappaMk=new Map();
+function mappaDisegna(V){const box=$("#mcarta");if(!box||!window.L)return;let nuova=false;
+ if(!_mappaCarta||!box.contains(_mappaCarta.getContainer())){box.innerHTML='<div id="mcl" style="width:100%;height:100%"></div>';nuova=true;
+  _mappaCarta=L.map("mcl",{zoomControl:true,scrollWheelZoom:matchMedia("(hover:hover) and (pointer:fine)").matches,wheelPxPerZoomLevel:90,zoomAnimationThreshold:2,fadeAnimation:false,inertiaDeceleration:2400});if(mappaTel())_mappaCarta.zoomControl.setPosition("bottomright");_mappaCarta.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,updateWhenIdle:false,updateWhenZooming:false,updateInterval:120,keepBuffer:3,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mappaCarta);
+  _mappaGruppo=L.markerClusterGroup({animate:false,animateAddingMarkers:false,removeOutsideVisibleBounds:true,chunkedLoading:false,maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
+  _mappaFit="";_mappaFirma="\u0000";_mappaMk=new Map()}
+ _mappaV=V;const fk=CITY.k+"|"+MAPPA_K,inquadra=V.length&&fk!==_mappaFit;
+ if(inquadra){_mappaFit=fk;mappaTutti(false)}
+ else if(nuova){const c=Object.values(_mappaCoord||{})[0];_mappaCarta.setView(c?[c[0],c[1]]:[44.49,11.34],12,{animate:false})}
+ const firma=MAPPA_T+"§"+V.map(v=>v.k+":"+v.ev.length).join("|");
+ if(firma!==_mappaFirma){_mappaFirma=firma;MAPPA={};const L2=[];
+  for(const v of V){const ck=v.k+"|"+v.ev.length+"|"+MAPPA_T;let m=_mappaMk.get(ck);
+   if(!m){m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":"")+(MAPPA_T?" t-"+MAPPA_T:""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome,keyboard:false});const mm=m;m.bindPopup(()=>mappaPop(mm._v),{maxWidth:280,autoPanPadding:[20,130]});if(_mappaMk.size<4000)_mappaMk.set(ck,m)}
+   m._v=v;L2.push(m);MAPPA[v.k]=m}
+  _mappaGruppo.clearLayers();_mappaGruppo.addLayers(L2);if(!_mappaCarta.hasLayer(_mappaGruppo))_mappaCarta.addLayer(_mappaGruppo)}
+ else for(const v of V){const m=MAPPA[v.k];if(m)m._v=v}
+ if(!inquadra){if(V.length){const b=_mappaCarta.getBounds();mappaAvviso(V.some(v=>b.contains([v.lat,v.lon]))?"":"Con questi filtri qui non c'è niente: tocca «Centra» per vedere dove sono.")}else mappaAvviso("")}
+ if(nuova)setTimeout(()=>_mappaCarta&&_mappaCarta.invalidateSize({animate:false,pan:false}),80)}
 let _mappaV=[],_mappaQui=null,_mappaNe=0;
 /* 30/11/2026 11:51 (Stefano: «velocizza»): i tasti della mappa ridisegnano solo la mappa */
 function mappaSolo(){try{const ev=visible(),nv=renderMappa(ev),ne=_mappaCoord?_mappaNe:ev.length;renderStatus(ev.length,`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} sulla mappa · ${ne} ${nn(ne)}${MAPPA_T==="ora"?" in corso":MAPPA_T==="breve"?" in arrivo":""}`);mappaFiltri(nv,ne)}catch(e){console.error(e);render()}}
@@ -2176,13 +2185,13 @@ function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySele
  f.classList.toggle("ap",_mfAperto);
  f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${[["s","Spettacoli"],["i","Incontri"],["m","Mostre"],["c","Cinema"],["p","Sport"]].filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div><div class="mfw">${[["citta",CITY.capo+" città"],["prov",CITY.k==="bo"?"Città metropolitana":"Tutta la provincia"]].map(([k,l])=>`<button class="mfc${MAPPA_K===k?" on":""}" data-mtab="${k}" aria-pressed="${MAPPA_K===k}">${esc(l)}</button>`).join("")}</div><div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button>${PILLS.length?`<button class="mfc mfz" data-reset type="button">✕ Azzera</button>`:""}</div></div>${_mfAperto?`<button class="mfb mfm" data-mfmostra type="button" ${ne?"":"disabled"}>${ne?`Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small>`:"Nessun risultato"}</button>`:`<button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>`}`;
  if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
-const mappaTel=()=>matchMedia("(max-width:759px)").matches;
+function mappaTel(){return matchMedia("(max-width:759px)").matches}
 const mappaPad=()=>mappaTel()?{paddingTopLeft:[28,150],paddingBottomRight:[28,170]}:{paddingTopLeft:[30,30],paddingBottomRight:[30,30]};
 /* inquadra dove sta quasi tutto (dal 4° al 96° centesimo degli eventi): un luogo isolato lontano non rimpicciolisce la città */
-function mappaTutti(){if(!_mappaCarta||!_mappaV.length)return;let P=_mappaV;
+function mappaTutti(anima){if(!_mappaCarta||!_mappaV.length)return;let P=_mappaV;
  if(P.length>8){const tot=P.reduce((s,v)=>s+v.ev.length,0),q=(k,f)=>{const o=P.slice().sort((a,b)=>a[k]-b[k]);let s=0;for(const v of o){s+=v.ev.length;if(s>=tot*f)return v[k]}return o[o.length-1][k]};
   const a=[q("lat",.04),q("lon",.04)],z=[q("lat",.96),q("lon",.96)];P=[{lat:a[0],lon:a[1]},{lat:z[0],lon:z[1]}]}
- _mappaCarta.fitBounds(L.latLngBounds(P.map(v=>[v.lat,v.lon])),{...mappaPad(),maxZoom:15})}
+ _mappaCarta.fitBounds(L.latLngBounds(P.map(v=>[v.lat,v.lon])),{...mappaPad(),maxZoom:15,animate:!!anima,duration:.3})}
 function mappaAvviso(s){const a=$("#mavv");if(!a)return;a.textContent=s;a.hidden=!s;clearTimeout(mappaAvviso.t);if(s)mappaAvviso.t=setTimeout(()=>{a.hidden=true},3500)}
 /* «Vicino a me»: la posizione la chiede il browser solo quando si tocca il tasto, resta sul telefono e non viene spedita né salvata */
 function mappaVicino(btn){if(!_mappaCarta)return;if(!navigator.geolocation){mappaAvviso("Questo dispositivo non dà la posizione.");return}
@@ -2193,7 +2202,7 @@ function mappaVicino(btn){if(!_mappaCarta)return;if(!navigator.geolocation){mapp
   if(!vicini.length||vicini[0].d>60000){_mappaCarta.setView(q,13);mappaAvviso("Sei lontano dai luoghi di questa mappa.");return}
   const b=L.latLngBounds([q]);vicini.slice(0,5).filter(x=>x.d<8000).forEach(x=>b.extend([x.v.lat,x.v.lon]));
   _mappaCarta.fitBounds(b,{...mappaPad(),maxZoom:16,animate:true,duration:.35});mappaAvviso("")},
-  e=>{btn.classList.remove("att");mappaAvviso(e&&e.code===1?"Per vedere i luoghi vicino a te consenti la posizione nelle impostazioni del browser.":"Non sono riuscito a trovare la tua posizione: riprova.")},{enableHighAccuracy:true,timeout:12000,maximumAge:60000})}
+  e=>{btn.classList.remove("att");mappaAvviso(e&&e.code===1?"Per vedere i luoghi vicino a te consenti la posizione nelle impostazioni del browser.":"Non sono riuscito a trovare la tua posizione: riprova.")},{enableHighAccuracy:false,timeout:8000,maximumAge:300000})}
 function mappaGrande(si){const b=$("#mbox");if(!b)return;b.classList.toggle("grande",si);document.documentElement.classList.toggle("mgr",si);const l=b.querySelector(".mgl");if(l)l.textContent=si?"Chiudi":"Ingrandisci";setTimeout(()=>_mappaCarta&&_mappaCarta.invalidateSize(),80)}
 document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");if(e.key!=="Escape"||(nf&&nf.classList.contains("op")))return;if(_mfAperto){_mfAperto=false;render();return}if($("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false)});
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
@@ -2205,10 +2214,10 @@ function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e.
  const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
  $("#mnota").textContent=(senza?`${senza} ${nn(senza)} in luoghi non ancora segnati sulla mappa: li trovi nel Calendario. `:"")+(V.some(v=>v.prec==="comune")?"Il cerchio tratteggiato raccoglie i luoghi di un comune di cui non abbiamo ancora il punto preciso.":"");
  $("#mlista").innerHTML=V.slice(0,40).map(v=>`<li><button data-mpunto="${esc(v.k)}"><span class="mn">${v.ev.length}</span><b>${esc(v.nome)}</b><small>${esc(v.prec==="comune"?"nel comune":v.comune)}</small></button></li>`).join("");
- mappaDisegna(ev);if(MAPPA_T&&!V.length)mappaAvviso(MAPPA_T==="ora"?"In questo momento non c'è niente in corso"+(senza?" sui luoghi segnati in mappa.":"."):"Nelle prossime due ore non c'è niente in arrivo"+(senza?" sui luoghi segnati in mappa.":"."));return V.length}
+ mappaDisegna(V);if(MAPPA_T&&!V.length)mappaAvviso(MAPPA_T==="ora"?"In questo momento non c'è niente in corso"+(senza?" sui luoghi segnati in mappa.":"."):"Nelle prossime due ore non c'è niente in arrivo"+(senza?" sui luoghi segnati in mappa.":"."));return V.length}
 document.addEventListener("click",e=>{const t=e.target;
  const mq=t.closest("[data-mqui]");if(mq){mappaVicino(mq);return}
- if(t.closest("[data-mtutto]")){mappaTutti();return}
+ if(t.closest("[data-mtutto]")){mappaTutti(true);return}
  if(t.closest("[data-mgrande]")){mappaGrande(!$("#mbox").classList.contains("grande"));return}
  if(t.closest(".mpop [data-venue]")&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false);
  const mte=t.closest("[data-mtempo]");if(mte){MAPPA_T=MAPPA_T===mte.dataset.mtempo?"":mte.dataset.mtempo;mappaSolo();if(MAPPA_T&&_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon]))){mappaTutti();mappaAvviso("")}}return}
@@ -2704,6 +2713,21 @@ html.mgr,html.mgr body{overflow:hidden}
  html.vmappa body .cntrow .seg.only-phone{z-index:120}
  html.vmappa body .fab{display:none!important}
 }
+
+/* 30/11/2026 14:00 velocità: tocchi senza attesa (niente pausa del doppio tocco su iPhone) e animazioni che non fanno ridisegnare la carta */
+a,button,[role="button"],label,summary,select,input{touch-action:manipulation}
+.mappa .mtm.ora i{position:relative;animation:none!important;box-shadow:none}
+.mappa .mtm.ora i::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:mpul 1.6s ease-out infinite;will-change:transform,opacity}
+@keyframes mpul{from{transform:scale(1);opacity:.55}to{transform:scale(2.8);opacity:0}}
+.mpin.t-ora span{animation:none!important}
+.mappa .mcarta .leaflet-container{background:#e9e4da}
+.mappa .mfp{animation-duration:.12s}
+/* con la mappa aperta niente sfocature di vetro sopra o sotto la carta: su iPhone si ricalcolano a ogni movimento e la frenano */
+html.vmappa *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html.vmappa .mappa .leaflet-pane,html.vmappa .mappa .leaflet-tile-container{will-change:transform}
+.mpin span{box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.mappa .mtit,.mappa .mseg,.mappa .mbtn,.mappa .mfb{-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(prefers-reduced-motion:reduce){.mappa .mtm.ora i::after{animation:none}}
 </style>
 <script id="beta-2030-js">
 /* 27/11/2026, Stefano: «esperimento: togliere i filtri tematici; quando spingi ad esempio Spettacoli esce un pop up con i
