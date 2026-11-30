@@ -1,0 +1,130 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serate speciali nei locali | Ach's Events Guide</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Happy hour, degustazioni, cene a tema e serate nei locali: prototipo della nuova sezione di Ach's Events.">
+<link rel="stylesheet" href="/lib/mappa/leaflet.css">
+<style>
+/* 30/11/2026 (Stefano 21:13): PROTOTIPO della sezione «Serate speciali» (spazio promozionale dei locali). Non è in guida
+   né nella mappa del sito; noindex. ?n=Nome&t=tipo&c=Comune&lat=..&lon=..&i=indirizzo mostra l'esempio per quel locale. */
+:root{--bg:#f6efe4;--paper:#fffdf9;--ink:#231d18;--mute:#7a6f63;--line:#e8ddcc;--acc:#2f4d68;--acc-soft:#e4ecf3;--promo:#a8466e;--promo-soft:#f6e6ec}
+@media (prefers-color-scheme:dark){:root{--bg:#161311;--paper:#201c19;--ink:#f1e9df;--mute:#ab9f92;--line:#332d28;--acc:#9cc0e0;--acc-soft:#243040;--promo:#e48db0;--promo-soft:#3a2430}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,'Iowan Old Style',serif}
+.w{max-width:980px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);padding:12px 0}header.top .w{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline}
+.marchio{font-weight:700;color:var(--ink);text-decoration:none}nav.guide{margin-left:auto;display:flex;gap:12px;font-size:14px}nav.guide a{color:var(--mute);text-decoration:none}
+.proto{background:var(--promo-soft);color:var(--promo);font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}
+h1{font-size:28px;line-height:1.2;margin:22px 0 6px}.lede{color:var(--mute);margin:0 0 14px}
+.promo-tag{display:inline-block;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--promo);border:1px solid var(--promo);border-radius:20px;padding:4px 8px}
+.filtri{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;font:14px system-ui,sans-serif}
+.filtri button{flex:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:20px;padding:7px 13px;cursor:pointer;font:inherit}
+.filtri button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.griglia{display:grid;gap:14px}@media(min-width:820px){.griglia{grid-template-columns:1fr 400px;align-items:start}#mappa{position:sticky;top:12px;grid-column:2;grid-row:1}.lista{grid-column:1;grid-row:1}}
+#mappa{height:240px;border-radius:12px;border:1px solid var(--line);background:var(--paper);z-index:0}@media(min-width:820px){#mappa{height:520px}}
+.lista{display:grid;gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 15px;cursor:pointer}
+.card.vostra{border:2px solid var(--promo);box-shadow:0 4px 18px rgba(168,70,110,.15)}
+.card .quando{font:600 13px system-ui,sans-serif;color:var(--acc)}.card h3{font-size:19px;margin:3px 0 2px;line-height:1.25}
+.card .dove{font:14px system-ui,sans-serif;color:var(--mute)}.card p{margin:8px 0 0;font-size:15px}
+.card .riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font:13px system-ui,sans-serif}
+.card .prezzo{background:var(--acc-soft);color:var(--acc);border-radius:6px;padding:3px 8px}
+.card a.btn{margin-left:auto;background:var(--acc);color:var(--bg);text-decoration:none;border-radius:8px;padding:7px 12px;font-weight:600}
+.esempio{font:12px system-ui,sans-serif;color:var(--mute);margin-top:8px;font-style:italic}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0}.box h2{font-size:20px;margin:0 0 8px}
+.box ul{margin:6px 0 0;padding-left:20px}.box li{margin:4px 0}
+.vostra-intro{background:var(--promo-soft);border-radius:12px;padding:12px 15px;margin:0 0 12px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0;font-size:14px;color:var(--mute)}footer a{color:var(--mute)}
+.leaflet-container{font:13px system-ui,sans-serif}
+</style></head>
+<body>
+<div class="proto">Prototipo: anteprima della sezione in preparazione, non ancora nella guida</div>
+<header class="top"><div class="w"><a class="marchio" href="/">Ach's Events Guide</a><nav class="guide" aria-label="Le guide di Ach"><a href="https://achplaces.com">Luoghi</a><a href="https://achdinners.com">Ristoranti</a><a href="https://achevents.com">Eventi</a><a href="https://achdishes.com">Ricette</a></nav></div></header>
+<main class="w">
+<h1>Serate speciali nei locali</h1>
+<p class="lede">Happy hour, degustazioni, cene a tema, musica e quiz nei bar, nei pub e nei ristoranti, giorno per giorno e sulla mappa. <span class="promo-tag">Spazio promozionale</span></p>
+<div id="vostra"></div>
+<div class="filtri" role="group" aria-label="Filtra le serate">
+<button data-f="tutte" aria-pressed="true">Tutte</button><button data-f="oggi" aria-pressed="false">Oggi</button><button data-f="weekend" aria-pressed="false">Weekend</button>
+<button data-f="happy" aria-pressed="false">Happy hour</button><button data-f="degustazione" aria-pressed="false">Degustazioni</button><button data-f="cena" aria-pressed="false">Cene a tema</button><button data-f="musica" aria-pressed="false">Musica</button><button data-f="giochi" aria-pressed="false">Quiz e giochi</button>
+</div>
+<div class="griglia"><div id="mappa" aria-label="Mappa delle serate"></div><div class="lista" id="lista"></div></div>
+<div class="box"><h2>Per i locali: come funziona</h2><ul>
+<li>Ci mandate le vostre serate (anche ricorrenti: ogni giovedì, ogni primo venerdì del mese…) con orario, prezzo e come prenotare.</li>
+<li>Le pubblichiamo in questa sezione e sulla mappa, con la posizione del locale, il link al vostro sito e il tasto per chiamare o prenotare.</li>
+<li>Compaiono anche a chi cerca cosa fare stasera nella vostra città su Ach's Events.</li>
+<li>Costo proposto: <b>15 € all'anno</b> per locale, serate illimitate.</li>
+<li>Lo spazio è segnato come promozionale: non cambia l'ordine né la scelta di spettacoli, ristoranti e luoghi nelle guide.</li></ul></div>
+</main>
+<footer><div class="w">Ach's Events Guide · <a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · Mappa © OpenStreetMap</div></footer>
+<script src="/lib/mappa/leaflet.js"></script>
+<script>
+(function(){
+"use strict";
+var MESI=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],GG=["dom","lun","mar","mer","gio","ven","sab"];
+function giorno(d){var x=new Date();x.setHours(0,0,0,0);x.setDate(x.getDate()+d);return x}
+function prossimo(wd){var x=giorno(0);while(x.getDay()!==wd)x.setDate(x.getDate()+1);return x}
+function fmt(x){return GG[x.getDay()]+" "+x.getDate()+" "+MESI[x.getMonth()]}
+/* Serate di esempio: locali inventati, per far vedere come apparirà la sezione. */
+var SERATE=[
+{tipo:"happy",titolo:"Aperitivo lungo con tagliere",locale:"Bar di esempio",cat:"Bar",dove:"Bologna, centro",lat:44.4949,lon:11.3426,d:giorno(0),ora:"18:30–21:00",prezzo:"Calice e tagliere 10 €",testo:"Spritz e calici della casa con tagliere di salumi e formaggi del territorio."},
+{tipo:"degustazione",titolo:"Degustazione: quattro rossi dei colli",locale:"Enoteca di esempio",cat:"Enoteca",dove:"Bologna, Santo Stefano",lat:44.4905,lon:11.3519,d:prossimo(4),ora:"20:00",prezzo:"25 € · su prenotazione",testo:"Quattro vini dei colli bolognesi raccontati dal produttore, con assaggi abbinati."},
+{tipo:"cena",titolo:"Cena a tema: la cucina delle osterie di una volta",locale:"Ristorante di esempio",cat:"Ristorante",dove:"Bologna, Saragozza",lat:44.4918,lon:11.3290,d:prossimo(5),ora:"20:30",prezzo:"Menù 35 €",testo:"Quattro portate della tradizione, dal brodo al dolce, con racconti di storia della cucina."},
+{tipo:"giochi",titolo:"Quiz night a squadre",locale:"Pub di esempio",cat:"Pub",dove:"Bologna, Bolognina",lat:44.5085,lon:11.3449,d:prossimo(3),ora:"21:30",prezzo:"Ingresso libero",testo:"Sei round di domande, squadre fino a sei persone, birra in premio alla squadra vincitrice."},
+{tipo:"musica",titolo:"Jazz in sala con aperitivo",locale:"Caffè di esempio",cat:"Caffè",dove:"Bologna, Università",lat:44.4968,lon:11.3497,d:prossimo(6),ora:"19:00",prezzo:"Consumazione 8 €",testo:"Trio acustico dal vivo durante l'aperitivo, posti a sedere fino a esaurimento."},
+{tipo:"degustazione",titolo:"Birre artigianali di stagione: degustazione guidata",locale:"Birreria di esempio",cat:"Pub",dove:"Bologna, San Donato",lat:44.5022,lon:11.3640,d:prossimo(6),ora:"18:00",prezzo:"Quattro assaggi 12 €",testo:"Quattro birre di birrifici della regione raccontate dal birraio, con pane e formaggi."}];
+/* L'esempio per il locale che riceve la lettera: dati presi dall'indirizzo della pagina. */
+var PROPOSTE={
+bar:{tipo:"happy",titolo:"Happy hour del venerdì",ora:"18:30–21:00",prezzo:"Cocktail e stuzzichini 9 €",testo:"Cocktail della casa e stuzzichini al banco: l'appuntamento fisso del fine settimana.",wd:5},
+caffe:{tipo:"happy",titolo:"Aperitivo con musica",ora:"18:30–20:30",prezzo:"Calice e assaggi 8 €",testo:"Aperitivo con assaggi della casa e una playlist scelta per la serata.",wd:5},
+pub:{tipo:"giochi",titolo:"Quiz night e birre alla spina",ora:"21:30",prezzo:"Ingresso libero",testo:"Quiz a squadre con premi e birre alla spina a prezzo speciale per chi gioca.",wd:4},
+birreria:{tipo:"degustazione",titolo:"Degustazione di birre artigianali",ora:"19:00",prezzo:"Quattro assaggi 12 €",testo:"Quattro birre artigianali raccontate al banco, con abbinamenti salati.",wd:4},
+ristorante:{tipo:"cena",titolo:"Cena a tema con menù degustazione",ora:"20:30",prezzo:"Menù 35 €",testo:"Una sera dedicata a un tema della vostra cucina, con un menù pensato per l'occasione.",wd:5},
+pizzeria:{tipo:"cena",titolo:"Serata pizza gourmet con impasti speciali",ora:"20:00",prezzo:"Menù 20 €",testo:"Tre pizze in degustazione con impasti e farine speciali, bevanda inclusa.",wd:4},
+trattoria:{tipo:"cena",titolo:"Cena della tradizione",ora:"20:00",prezzo:"Menù 30 €",testo:"I piatti di una volta in un menù fisso, come nelle cene delle feste.",wd:5},
+enoteca:{tipo:"degustazione",titolo:"Degustazione guidata di vini",ora:"19:30",prezzo:"Quattro calici 20 €",testo:"Quattro vini raccontati dal sommelier, con assaggi abbinati.",wd:4},
+cantina:{tipo:"degustazione",titolo:"Visita in cantina e degustazione",ora:"17:00",prezzo:"Su prenotazione 15 €",testo:"Visita della cantina e assaggio dei vini dell'annata con il produttore.",wd:6},
+pasticceria:{tipo:"degustazione",titolo:"Merenda d'autore: assaggi della pasticceria",ora:"16:30",prezzo:"Assaggi 8 €",testo:"Una merenda con le specialità del laboratorio, spiegate da chi le prepara.",wd:6},
+gelateria:{tipo:"degustazione",titolo:"Degustazione di gusti nuovi",ora:"17:00",prezzo:"Assaggi 6 €",testo:"I gusti nuovi della stagione in assaggio, prima che entrino in vetrina.",wd:6},
+locale:{tipo:"musica",titolo:"Serata con musica dal vivo",ora:"21:30",prezzo:"Ingresso libero con consumazione",testo:"Musica dal vivo in sala: il programma della serata lo scegliete voi.",wd:5}};
+var q=new URLSearchParams(location.search),VOSTRA=null;
+var nome=(q.get("n")||"").trim().slice(0,80);
+if(nome){
+  var t=(q.get("t")||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z]/g,"");
+  var p=PROPOSTE[t]||PROPOSTE.locale,lat=parseFloat(q.get("lat")),lon=parseFloat(q.get("lon"));
+  var ok=isFinite(lat)&&isFinite(lon)&&lat>35&&lat<48&&lon>6&&lon<19;
+  var com=(q.get("c")||"").trim().slice(0,60),ind=(q.get("i")||"").trim().slice(0,120);
+  VOSTRA={tipo:p.tipo,titolo:p.titolo,locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:prossimo(p.wd),ora:p.ora,prezzo:p.prezzo,testo:p.testo,vostra:true,sito:(q.get("s")||"").trim()};
+  var box=document.getElementById("vostra"),d=document.createElement("div");d.className="vostra-intro";
+  d.textContent="Esempio preparato per "+nome+": ecco come apparirebbe una vostra serata in questa sezione. La serata qui sotto l'abbiamo inventata noi; titolo, giorno, orario e prezzo li scegliete voi.";
+  box.appendChild(d);
+}
+var tutte=(VOSTRA?[VOSTRA]:[]).concat(SERATE);
+var mappa=L.map("mappa",{scrollWheelZoom:false}),strato=L.layerGroup().addTo(mappa);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(mappa);
+var filtro="tutte";
+function passa(s){var oggi=giorno(0).getTime(),g=s.d.getDay();
+  if(filtro==="tutte")return true;if(filtro==="oggi")return s.d.getTime()===oggi;
+  if(filtro==="weekend")return g===5||g===6||g===0;return s.tipo===filtro}
+function disegna(){
+  var lista=document.getElementById("lista");lista.textContent="";strato.clearLayers();var punti=[];
+  tutte.filter(passa).sort(function(a,b){return (b.vostra?1:0)-(a.vostra?1:0)||a.d-b.d}).forEach(function(s){
+    var c=document.createElement("article");c.className="card"+(s.vostra?" vostra":"");
+    var w=document.createElement("div");w.className="quando";w.textContent=fmt(s.d)+" · "+s.ora;c.appendChild(w);
+    var h=document.createElement("h3");h.textContent=s.titolo;c.appendChild(h);
+    var dv=document.createElement("div");dv.className="dove";dv.textContent=s.locale+(s.cat?" · "+s.cat:"")+(s.dove?" · "+s.dove:"");c.appendChild(dv);
+    var p=document.createElement("p");p.textContent=s.testo;c.appendChild(p);
+    var r=document.createElement("div");r.className="riga";var pr=document.createElement("span");pr.className="prezzo";pr.textContent=s.prezzo;r.appendChild(pr);
+    var tg=document.createElement("span");tg.className="promo-tag";tg.textContent="Promosso";r.appendChild(tg);
+    var a=document.createElement("a");a.className="btn";a.textContent="Prenota";a.href=/^https?:\/\//.test(s.sito||"")?s.sito:"#";a.rel="nofollow noopener";a.addEventListener("click",function(e){if(a.getAttribute("href")==="#")e.preventDefault()});r.appendChild(a);c.appendChild(r);
+    var es=document.createElement("div");es.className="esempio";es.textContent=s.vostra?"Esempio personalizzato: serata non reale.":"Locale e serata di esempio.";c.appendChild(es);
+    if(s.lat!=null){var m=L.circleMarker([s.lat,s.lon],{radius:s.vostra?11:8,color:s.vostra?"#a8466e":"#2f4d68",weight:2,fillOpacity:.85}).addTo(strato);
+      m.bindPopup("<b></b><br><span></span>");m.on("popupopen",function(ev){var el=ev.popup.getElement();el.querySelector("b").textContent=s.titolo;el.querySelector("span").textContent=s.locale+" · "+fmt(s.d)+" "+s.ora});
+      punti.push([s.lat,s.lon]);c.addEventListener("click",function(){mappa.setView([s.lat,s.lon],15);m.openPopup()})}
+    lista.appendChild(c)});
+  if(!lista.children.length){var v=document.createElement("p");v.textContent="Nessuna serata con questo filtro.";lista.appendChild(v)}
+  if(VOSTRA&&VOSTRA.lat!=null&&filtro==="tutte")mappa.setView([VOSTRA.lat,VOSTRA.lon],14);else if(punti.length)mappa.fitBounds(punti,{padding:[30,30],maxZoom:14});else mappa.setView([44.4949,11.3426],13)}
+document.querySelectorAll(".filtri button").forEach(function(b){b.addEventListener("click",function(){filtro=b.dataset.f;
+  document.querySelectorAll(".filtri button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});disegna()})});
+disegna();
+})();
+</script>
+</body></html>
