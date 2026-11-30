@@ -1464,21 +1464,25 @@ html body .modes [data-mode="k"]{--md:#9a3f66;--chip:#c2416f;--chip2:#ff7da8;--m
  html body .modes button::before{width:28px!important;height:28px!important}}
 
 /* 30/11/2026: foglio «Le tue schede» (riordino delle schede) e il suo tasto nel foglio dei filtri */
-#betaGen .bg-ord{margin-top:14px;width:100%;height:44px;border-radius:14px;border:1px dashed rgba(16,32,56,.25);background:transparent;color:var(--ink);font:600 14px var(--sans);cursor:pointer}
-#betaOrd{position:fixed;inset:0;z-index:9996;font-family:var(--sans)}
-#betaOrd .bo-fondo{position:absolute;inset:0;background:rgba(16,28,44,.38)}
-#betaOrd .bo-pan{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#f8fafc,#eef2f6);border-radius:24px 24px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -18px 50px -10px rgba(16,32,56,.35)}
+#betaGen .bg-ord{margin-top:14px;width:100%;height:50px;border-radius:14px;border:0;background:#2f557a!important;color:#fff!important;font:700 15px var(--sans);cursor:pointer;box-shadow:0 6px 16px rgba(47,85,122,.3)}
+/* tasto «⇅ Ordina le schede» sopra la riga delle schede (Stefano 19:03: «deve essere molto più visibile») */
+.mordbar{display:flex;justify-content:flex-end;margin-bottom:6px}
+.mordb{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid #2f557a;background:#fff;color:#2f557a;font:700 14px var(--sans);cursor:pointer;box-shadow:0 3px 10px rgba(47,85,122,.15)}
+html.beta-scuro .mordb{background:#1b2633;color:#a9c4e0;border-color:#5d7894}
+#betaOrd{position:fixed;inset:0;z-index:9996;font-family:var(--sans);color:#16202b}
+#betaOrd .bo-fondo{position:absolute;inset:0;background:rgba(16,28,44,.45)}
+#betaOrd .bo-pan{position:absolute;left:0;right:0;bottom:0;background:#f5f7fa;border-radius:24px 24px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -18px 50px -10px rgba(16,32,56,.35)}
 @media(min-width:760px){#betaOrd .bo-pan{left:50%;right:auto;bottom:auto;top:14vh;transform:translateX(-50%);width:min(460px,92vw);border-radius:24px}}
 #betaOrd .bo-testa{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-#betaOrd .bo-testa b{display:block;font-size:20px;color:var(--ink)}#betaOrd .bo-testa small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
-#betaOrd .bo-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:22px;cursor:pointer}
+#betaOrd .bo-testa b{display:block;font-size:21px;color:#16202b}#betaOrd .bo-testa small{display:block;color:#5a6776;font-size:13.5px;margin-top:3px}
+#betaOrd .bo-x{flex:0 0 40px;width:40px;height:40px;border-radius:50%;border:1px solid #d3dbe4;background:#fff;color:#16202b;font-size:22px;cursor:pointer}
 #betaOrd .bo-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-#betaOrd .bo-list li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 6px 6px 12px}
-#betaOrd .bo-list b{flex:1;font-size:15px;color:var(--ink)}#betaOrd .bo-n{width:22px;color:var(--mute);font-size:13px;font-weight:700}
-#betaOrd .bo-list button{width:44px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer}
-#betaOrd .bo-list button:disabled{opacity:.3;cursor:default}
-#betaOrd .bo-piede{display:flex;gap:8px;margin-top:14px}#betaOrd .bo-piede button{flex:1;height:46px;border-radius:14px;font:700 14px var(--sans);cursor:pointer}
-#betaOrd .bo-rip{border:1px solid var(--line);background:var(--paper);color:var(--ink)}#betaOrd .bo-ok{border:0;background:#2f557a;color:#fff}
+#betaOrd .bo-list li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #d3dbe4;border-radius:14px;padding:6px 6px 6px 14px}
+#betaOrd .bo-list b{flex:1;font-size:16px;font-weight:700;color:#16202b}#betaOrd .bo-n{width:20px;color:#7a8794;font-size:14px;font-weight:700}
+#betaOrd .bo-list button{width:46px;height:42px;border-radius:12px;border:1px solid #c9d3de;background:#eef2f6;color:#16202b;font-size:19px;font-weight:700;cursor:pointer}
+#betaOrd .bo-list button:disabled{opacity:.25;cursor:default}
+#betaOrd .bo-piede{display:flex;gap:8px;margin-top:14px}#betaOrd .bo-piede button{flex:1;height:48px;border-radius:14px;font:700 15px var(--sans);cursor:pointer}
+#betaOrd .bo-rip{border:1px solid #c9d3de;background:#fff;color:#16202b}#betaOrd .bo-ok{border:0;background:#2f557a;color:#fff}
 </style>
 </head>
 <body class="nA">
@@ -1501,7 +1505,7 @@ html body .modes [data-mode="k"]{--md:#9a3f66;--chip:#c2416f;--chip2:#ff7da8;--m
  </div>
 </header>
 
-<nav class="modes wrap" role="tablist" aria-label="Sezione"><button data-mode="k" role="tab" aria-selected="false"><span class="mi">🪩</span>Club<small id="nK"></small></button><button data-mode="s" class="on" role="tab" aria-selected="true"><span class="mi">🎭</span>Spettacoli<small id="nS"></small></button><button data-mode="i" role="tab" aria-selected="false"><span class="mi">📚</span>Incontri<small id="nI"></small></button><button data-mode="m" role="tab" aria-selected="false"><span class="mi">🖼️</span>Mostre<small id="nM"></small></button><button data-mode="c" role="tab" aria-selected="false"><span class="mi">🎬</span>Cinema<small id="nC"></small></button><button data-mode="p" role="tab" aria-selected="false"><span class="mi">🏟️</span>Sport<small id="nP"></small></button></nav>
+<div class="mordbar wrap"><button type="button" class="mordb" data-bgord>⇅ Ordina le schede</button></div><nav class="modes wrap" role="tablist" aria-label="Sezione"><button data-mode="k" role="tab" aria-selected="false"><span class="mi">🪩</span>Clubs<small id="nK"></small></button><button data-mode="s" class="on" role="tab" aria-selected="true"><span class="mi">🎭</span>Spettacoli<small id="nS"></small></button><button data-mode="i" role="tab" aria-selected="false"><span class="mi">📚</span>Incontri<small id="nI"></small></button><button data-mode="m" role="tab" aria-selected="false"><span class="mi">🖼️</span>Mostre<small id="nM"></small></button><button data-mode="c" role="tab" aria-selected="false"><span class="mi">🎬</span>Cinema<small id="nC"></small></button><button data-mode="p" role="tab" aria-selected="false"><span class="mi">🏟️</span>Sport<small id="nP"></small></button></nav>
 <div class="bar" id="bar"><div class="bar-in wrap">
  <div class="row1">
   <div class="search" id="sw" role="search">
@@ -2242,7 +2246,7 @@ function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySele
  const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l),...Object.values(ZLAB),...COMUNI_CON]);
  const altri=PILLS.map((x,i)=>({x,i})).filter(o=>!noti.has(o.x.lab)).map(o=>`<button class="mfc on" data-pill="${o.i}" aria-label="Togli ${esc(o.x.lab)}">${esc(o.x.lab)} <i>✕</i></button>`).join("");
  f.classList.toggle("ap",_mfAperto);
- f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><span><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}</span>${PILLS.length?`<button class="mfaz" data-reset type="button">✕ Azzera filtri <b>${PILLS.length}</b></button>`:""}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${(window.ORDINE_SCHEDE?ORDINE_SCHEDE():["k","s","i","m","c","p"]).map(k=>[k,{k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"}[k]]).filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div>${mappaDove()}<div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button></div></div>${_mfAperto?(ne?`<button class="mfb mfm" data-mfmostra type="button">Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small></button>`:PILLS.length?`<button class="mfb mfm mfvuoto" data-reset type="button">Nessun risultato · <u>azzera i filtri</u></button>`:`<button class="mfb mfm mfvuoto" data-mfmostra type="button">Nessun risultato · chiudi</button>`):`<div class="mfriga"><button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>${PILLS.length?"<button class=\"mfb mfaz\" data-reset type=\"button\">✕ Azzera filtri</button>":""}</div>`}`;
+ f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><span><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}</span>${PILLS.length?`<button class="mfaz" data-reset type="button">✕ Azzera filtri <b>${PILLS.length}</b></button>`:""}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${(window.ORDINE_SCHEDE?ORDINE_SCHEDE():["k","s","i","m","c","p"]).map(k=>[k,{k:"Clubs",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"}[k]]).filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div>${mappaDove()}<div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button></div></div>${_mfAperto?(ne?`<button class="mfb mfm" data-mfmostra type="button">Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small></button>`:PILLS.length?`<button class="mfb mfm mfvuoto" data-reset type="button">Nessun risultato · <u>azzera i filtri</u></button>`:`<button class="mfb mfm mfvuoto" data-mfmostra type="button">Nessun risultato · chiudi</button>`):`<div class="mfriga"><button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>${PILLS.length?"<button class=\"mfb mfaz\" data-reset type=\"button\">✕ Azzera filtri</button>":""}</div>`}`;
  if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
 function mappaTel(){return matchMedia("(max-width:759px)").matches}
 const mappaPad=()=>mappaTel()?{paddingTopLeft:[28,150],paddingBottomRight:[28,170]}:{paddingTopLeft:[30,30],paddingBottomRight:[30,30]};
@@ -2267,7 +2271,7 @@ document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{k:"#9a3f66",s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
  if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mrel"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Centra la mappa sui luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Centra</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p><div class="mfil" id="mfil"></div></div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
  const conOra=MODE!=="m"&&MODE!=="c";if(!conOra&&MAPPA_T!=="oggi")MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev;let nO=0,nB=0,nG=0;for(const e of _sc){if(mappaOggi(e))nG++;if(conOra){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}}
- const NM={k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=st.c.size?(cityLabel()||st.c.size+" comuni"):capo+" e provincia";
+ const NM={k:"Clubs",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=st.c.size?(cityLabel()||st.c.size+" comuni"):capo+" e provincia";
  sec.querySelector(".mtabs").innerHTML=`<button class="mtit" data-mfap type="button" aria-label="Cambia scheda, zona e filtri"><svg class="msig" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><b>${NM[MODE]||""}</b> · <span>${esc(zl)}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`+`<span class="msep"></span><div class="mseg" role="group" aria-label="Quando"><button class="mtm tutti${MAPPA_T===""?" on":""}" data-mtempo="" aria-pressed="${MAPPA_T===""}">Tutti <small>${_sc.length}</small></button><button class="mtm oggi${MAPPA_T==="oggi"?" on":""}" data-mtempo="oggi" aria-pressed="${MAPPA_T==="oggi"}">Oggi <small>${nG}</small></button>${conOra?`<button class="mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">In arrivo <small>${nB}</small></button>`:""}</div>`;
  if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
  const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
@@ -2819,7 +2823,7 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
    filtri, tra cui Tutto (di default)». Solo nella beta. La finestra copia i pulsanti dei generi che la pagina disegna
    (nascosti) e li fa usare alla pagina stessa: stessi filtri, stessi conteggi. «Tutto» toglie la scelta del genere. */
 (function(){try{
- var N={k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},box=null,obs=null;
+ var N={k:"Clubs",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},box=null,obs=null;
  function chips(){return Array.prototype.slice.call(document.querySelectorAll("#nA .rowg .ch"))}
  function chiudi(){if(obs){obs.disconnect();obs=null}if(box){box.remove();box=null}}
  function riempi(){if(!box)return;var L=box.querySelector(".bg-list"),cs=chips();L.innerHTML="";
@@ -2851,7 +2855,7 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
  function ord(){var a=[],tutti=[].map.call(document.querySelectorAll(".modes [data-mode]"),function(b){return b.getAttribute("data-mode")});
   try{a=JSON.parse(localStorage.getItem(OK)||"[]")}catch(_){}if(!Array.isArray(a))a=[];
   a=a.filter(function(m){return tutti.indexOf(m)>=0});tutti.forEach(function(m){if(a.indexOf(m)<0)a.push(m)});return a}
- function applica(){var nav=document.querySelector(".modes");if(!nav)return;ord().forEach(function(m){var b=nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)})}
+ function applica(){var nav=document.querySelector(".modes");if(!nav)return;ord().forEach(function(m){var b=nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)});var o=nav.querySelector(".mord");if(o)nav.appendChild(o)}
  function salva(a){try{localStorage.setItem(OK,JSON.stringify(a))}catch(_){}applica();try{if(typeof render==="function")render()}catch(_){}}
  function chiudiOrd(){if(ob){ob.remove();ob=null}}
  function disegnaOrd(){if(!ob)return;var a=ord(),L=ob.querySelector(".bo-list");
@@ -2865,7 +2869,7 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
   var a=ord(),su=t.closest("[data-bosu]"),giu=t.closest("[data-bogiu]");
   if(su){var i=+su.getAttribute("data-bosu");if(i>0){a.splice(i-1,0,a.splice(i,1)[0]);salva(a);disegnaOrd()}return}
   if(giu){var j=+giu.getAttribute("data-bogiu");if(j<a.length-1){a.splice(j+1,0,a.splice(j,1)[0]);salva(a);disegnaOrd()}return}
-  if(t.closest("[data-borip]")){try{localStorage.removeItem(OK)}catch(_){}var nav=document.querySelector(".modes");["k","s","i","m","c","p"].forEach(function(m){var b=nav&&nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)});salva(ord());disegnaOrd();return}
+  if(t.closest("[data-borip]")){try{localStorage.removeItem(OK)}catch(_){}var nav=document.querySelector(".modes");["k","s","i","m","c","p"].forEach(function(m){var b=nav&&nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)});var o=nav&&nav.querySelector(".mord");if(o)nav.appendChild(o);salva(ord());disegnaOrd();return}
   if(t.closest("[data-boclose]"))chiudiOrd()},true);
  document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiOrd()});
  window.ORDINE_SCHEDE=ord;
