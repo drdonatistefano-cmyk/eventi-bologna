@@ -2158,7 +2158,7 @@ function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySele
  const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l)]);
  const altri=PILLS.map((x,i)=>({x,i})).filter(o=>!noti.has(o.x.lab)).map(o=>`<button class="mfc on" data-pill="${o.i}" aria-label="Togli ${esc(o.x.lab)}">${esc(o.x.lab)} <i>✕</i></button>`).join("");
  f.classList.toggle("ap",_mfAperto);
- f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button>${PILLS.length?`<button class="mfc mfz" data-reset type="button">✕ Azzera</button>`:""}</div></div><button class="mfb" data-mfap type="button" aria-expanded="${_mfAperto}" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?` <b>${PILLS.length}</b>`:""}</button>`;
+ f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button>${PILLS.length?`<button class="mfc mfz" data-reset type="button">✕ Azzera</button>`:""}</div><button class="mfm" data-mfmostra type="button" ${ne?"":"disabled"}>${ne?`Mostra ${ne} ${nn(ne)} · ${nv} ${nv===1?"luogo":"luoghi"}`:"Nessun risultato"}</button></div><button class="mfb" data-mfap type="button" aria-expanded="${_mfAperto}" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?` <b>${PILLS.length}</b>`:""}</button>`;
  if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
 function mappaTutti(){if(!_mappaCarta||!_mappaV.length)return;_mappaCarta.fitBounds(L.latLngBounds(_mappaV.map(v=>[v.lat,v.lon])).pad(.08),{maxZoom:15})}
 function mappaAvviso(s){const a=$("#mavv");if(!a)return;a.textContent=s;a.hidden=!s;clearTimeout(mappaAvviso.t);if(s)mappaAvviso.t=setTimeout(()=>{a.hidden=true},6000)}
@@ -2187,6 +2187,7 @@ document.addEventListener("click",e=>{const t=e.target;
  if(t.closest("[data-mtutto]")){mappaTutti();return}
  if(t.closest("[data-mgrande]")){mappaGrande(!$("#mbox").classList.contains("grande"));return}
  if(t.closest(".mpop [data-venue]")&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false);
+ if(t.closest("[data-mfmostra]")){_mfAperto=false;render();if(_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon])))mappaTutti()}mappaAvviso("");return}
  if(t.closest("[data-mfap]")){_mfAperto=!_mfAperto;render();return}
  if(t.closest("[data-mfiltri]")){const f=$("#fbtn");if(f)f.click();return}
  const mt=t.closest("[data-mtab]");if(mt){MAPPA_K=mt.dataset.mtab;render();return}
@@ -2586,6 +2587,8 @@ html body .seg [data-view="mappa"]{padding:0 12px}
 .mappa .mfc.on{background:var(--md,#2F5578);border-color:var(--md,#2F5578);color:#fff}
 .mappa .mfc i{font-style:normal;opacity:.85}
 .mappa .mfc.mfz{border-style:dashed}
+.mappa .mfm{position:sticky;bottom:-10px;width:100%;min-height:48px;margin-top:12px;border:0;border-radius:999px;background:var(--md,#2F5578);color:#fff;font:700 15px/1 inherit;cursor:pointer;box-shadow:0 -8px 12px 2px var(--paper)}
+.mappa .mfm:disabled{opacity:.55;cursor:default}
 .mappa .mbox.grande .mfil{bottom:calc(14px + env(safe-area-inset-bottom))}
 @media(max-width:759px){/* telefono: il bottoncino resta sopra la barra Calendario/Luoghi/Mappa, sempre raggiungibile col pollice */
  .mappa .mfil{position:fixed;left:14px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:700;max-width:calc(100vw - 28px)}
