@@ -43,6 +43,14 @@ def main():
         errori.append("se la mappa non si carica le serate devono vedersi lo stesso")
     if "15 €" not in t:
         errori.append("manca il prezzo proposto")
+    import json
+    es = QUI / "serate-speciali" / "esempi.json"
+    if 'fetch("esempi.json")' not in t or not es.exists():
+        errori.append("manca il link corto ?l=codice con serate-speciali/esempi.json")
+    else:
+        for cod, v in json.loads(es.read_text(encoding="utf-8")).items():
+            if not re.fullmatch(r"[a-z0-9-]{1,60}", cod) or not v.get("n"):
+                errori.append(f"esempi.json: codice o nome non valido ({cod})")
     if errori:
         print("prova serate speciali: " + str(len(errori)) + " errori")
         for e in errori:

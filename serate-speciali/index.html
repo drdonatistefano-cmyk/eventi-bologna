@@ -85,7 +85,7 @@ cantina:{tipo:"degustazione",titolo:"Visita in cantina e degustazione",ora:"17:0
 pasticceria:{tipo:"degustazione",titolo:"Merenda d'autore: assaggi della pasticceria",ora:"16:30",prezzo:"Assaggi 8 €",testo:"Una merenda con le specialità del laboratorio, spiegate da chi le prepara.",wd:6},
 gelateria:{tipo:"degustazione",titolo:"Degustazione di gusti nuovi",ora:"17:00",prezzo:"Assaggi 6 €",testo:"I gusti nuovi della stagione in assaggio, prima che entrino in vetrina.",wd:6},
 locale:{tipo:"musica",titolo:"Serata con musica dal vivo",ora:"21:30",prezzo:"Ingresso libero con consumazione",testo:"Musica dal vivo in sala: il programma della serata lo scegliete voi.",wd:5}};
-var q=new URLSearchParams(location.search),VOSTRA=null;
+function inizia(q){var VOSTRA=null;
 var nome=(q.get("n")||"").trim().slice(0,80);
 if(nome){
   var t=(q.get("t")||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z]/g,"");
@@ -127,6 +127,11 @@ function disegna(){
 document.querySelectorAll(".filtri button").forEach(function(b){b.addEventListener("click",function(){filtro=b.dataset.f;
   document.querySelectorAll(".filtri button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});disegna()})});
 disegna();
+}
+/* 30/11/2026 (Stefano 21:39, avviso di Google sul link lungo): link corto ?l=codice; i dati del locale stanno in esempi.json */
+var Q=new URLSearchParams(location.search),cod=(Q.get("l")||"").toLowerCase().replace(/[^a-z0-9-]/g,"").slice(0,60);
+if(cod){fetch("esempi.json").then(function(r){return r.json()}).then(function(d){inizia(new URLSearchParams(d[cod]||{}))}).catch(function(){inizia(new URLSearchParams())})}
+else inizia(Q);
 })();
 </script>
 </body></html>
