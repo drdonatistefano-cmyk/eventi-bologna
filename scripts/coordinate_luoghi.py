@@ -110,6 +110,8 @@ def pezzi(luogo):
     «FAI - Villa Necchi Campiglio» come «Villa Necchi Campiglio». Un pezzo corto o generico («Nobel», «Sala») non si prova:
     troverebbe un bar con lo stesso nome."""
     s = re.sub(r"\(.*?\)", " ", luogo)
+    s = re.sub(r"\s+e altri luoghi\s*$", "", s, flags=re.I)          # «Tomba di Dante e altri luoghi»: il primo luogo
+    s = re.sub(r"\s*/\s*via .*$", "", s, flags=re.I)                   # «Ritmolento / via San Donato 149»
     s = re.sub(r"\s+[-–—]\s+appartenente a.*$", "", s, flags=re.I).strip()
     out = [luogo.strip(), s]
     for x in re.split(r"\s+[-–—|:]\s+|:\s+|,\s+", s):
@@ -184,6 +186,16 @@ INDIRIZZO = re.compile(r"^(via|viale|piazza|piazzale|corso|largo|vicolo|strada|g
 NON_LUOGHI = ("highway", "boundary", "place", "landuse", "railway", "waterway")
 
 
+def piazza(luogo, comune, prov):
+    nome = re.sub(r"\s*\(.*$", "", luogo).strip()
+    nome = re.split(r"\s+(?:sino|fino)\b", nome)[0].strip()
+    for x in nominatim(f"{nome}, {comune}") or []:
+        if x["comune"] and stesso_comune(x["comune"], comune) and x["classe"] in ("highway", "place") \
+                and norma(x.get("nome", "")) == norma(nome) and dentro((x["lat"], x["lon"]), comune, prov):
+            return [x["lat"], x["lon"], "luogo"]
+    return None
+
+
 def nome_esatto(luogo, comune):
     """Un luogo che OpenStreetMap segna come area (prato, parco, arena): vale solo col nome uguale e nel comune giusto."""
     for x in nominatim(f"{luogo}, {comune}") or []:
@@ -191,6 +203,44 @@ def nome_esatto(luogo, comune):
                 and simile(luogo, x.get("nome", "")) >= 1):
             return [x["lat"], x["lon"], "luogo"]
     return None
+
+
+def nominatim_strutturato(via, civ, comune):
+    """Ricerca per campi (via e comune separati): trova indirizzi che la ricerca libera sbaglia («Via Mozart 16, Milano»
+    finiva a Trezzano). Per ogni risultato tiene tutti i nomi di luogo dell'indirizzo (frazione, paese, comune), perché
+    Nominatim a volte mette come «città» la frazione (Poggioraso per Sestola)."""
+    global _cache
+    if _cache is None:
+        _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    k = f"S2|{via}|{civ}|{comune}"
+    if k in _cache or not RETE:
+        return _cache.get(k)
+    par = {"street": f"{civ} {via}".strip(), "city": comune, "country": "Italia", "format": "jsonv2",
+           "addressdetails": 1, "limit": 3}
+    try:
+        req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(par), headers=UA)
+        r = json.load(urllib.request.urlopen(req, timeout=30))
+        _cache[k] = [{"lat": float(x["lat"]), "lon": float(x["lon"]), "classe": x.get("category") or x.get("class", ""),
+                      "nome": x.get("name") or "",
+                      "comuni": {kk: v for kk, v in (x.get("address") or {}).items()
+                                 if kk in ("city", "town", "village", "municipality", "suburb", "hamlet")}}
+                     for x in r]
+        json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    except Exception as e:  # noqa: BLE001
+        print("Nominatim non letto per", k, e)
+        time.sleep(1.1)
+        return None
+    time.sleep(1.1)
+    return _cache[k]
+
+
+def giusto_comune(nomi, comune):
+    """Il risultato è nel comune cercato: uno dei suoi nomi di luogo è il comune; oppure non ha né città né paese
+    (solo frazione, località o «Unione dei comuni», come per Villa Smeraldi a Bentivoglio). Se ha una città o un paese
+    diverso, è un altro comune (Via Mozart 16 → Trezzano sul Naviglio, non Milano)."""
+    if any(stesso_comune(v, comune) for v in nomi.values()):
+        return True
+    return not (nomi.get("city") or nomi.get("town"))
 
 
 def stesso_comune(a, b):
@@ -272,6 +322,11 @@ def main():
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
                         break
+                if p is None:                               # stessa via cercata per campi
+                    r = [x for x in (nominatim_strutturato(via, civ, com) or [])
+                         if dentro((x["lat"], x["lon"]), com, prov) and giusto_comune(x["comuni"], com)]
+                    if r:
+                        p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None and ind_noto.get("lat") and dentro((ind_noto["lat"], ind_noto["lon"]), comune, prov):
                 p = [ind_noto["lat"], ind_noto["lon"], "luogo"]
             var = pezzi(luogo)
@@ -299,6 +354,8 @@ def main():
                      and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), comune, prov)]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "luogo"]
+            if p is None and re.match(r"(?i)(piazza|piazzale|piazzetta|largo|viale|via)\b", luogo) and not re.search(r"\d", luogo):
+                p = piazza(luogo, comune, prov)                # una piazza o un viale: è una strada per OpenStreetMap
             if p is None and nome_esatto(luogo, comune):     # un parco, un'arena, un ippodromo: OSM li segna come aree
                 p = nome_esatto(luogo, comune)
             if p is None:

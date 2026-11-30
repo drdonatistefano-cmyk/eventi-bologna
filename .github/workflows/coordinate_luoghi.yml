@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '47 8 * * 1'
   workflow_dispatch:
+  push:
+    branches: ['main', 'claude/**']   # indirizzi nuovi → coordinate ricalcolate da sole, anche sui rami di prova
+    paths: ['dati/indirizzi_manuali.json', 'scripts/coordinate_luoghi.py']
 permissions:
   contents: write
 concurrency: { group: coordinate, cancel-in-progress: false }
