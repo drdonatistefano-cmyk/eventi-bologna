@@ -212,7 +212,7 @@ def nominatim_strutturato(via, civ, comune):
     global _cache
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
-    k = f"S|{via}|{civ}|{comune}"
+    k = f"S2|{via}|{civ}|{comune}"
     if k in _cache or not RETE:
         return _cache.get(k)
     par = {"street": f"{civ} {via}".strip(), "city": comune, "country": "Italia", "format": "jsonv2",
@@ -222,8 +222,8 @@ def nominatim_strutturato(via, civ, comune):
         r = json.load(urllib.request.urlopen(req, timeout=30))
         _cache[k] = [{"lat": float(x["lat"]), "lon": float(x["lon"]), "classe": x.get("category") or x.get("class", ""),
                       "nome": x.get("name") or "",
-                      "comuni": [v for kk, v in (x.get("address") or {}).items()
-                                 if kk in ("city", "town", "village", "municipality", "suburb", "hamlet")]}
+                      "comuni": {kk: v for kk, v in (x.get("address") or {}).items()
+                                 if kk in ("city", "town", "village", "municipality", "suburb", "hamlet")}}
                      for x in r]
         json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     except Exception as e:  # noqa: BLE001
@@ -232,6 +232,15 @@ def nominatim_strutturato(via, civ, comune):
         return None
     time.sleep(1.1)
     return _cache[k]
+
+
+def giusto_comune(nomi, comune):
+    """Il risultato è nel comune cercato: uno dei suoi nomi di luogo è il comune; oppure non ha né città né paese
+    (solo frazione, località o «Unione dei comuni», come per Villa Smeraldi a Bentivoglio). Se ha una città o un paese
+    diverso, è un altro comune (Via Mozart 16 → Trezzano sul Naviglio, non Milano)."""
+    if any(stesso_comune(v, comune) for v in nomi.values()):
+        return True
+    return not (nomi.get("city") or nomi.get("town"))
 
 
 def stesso_comune(a, b):
@@ -315,7 +324,7 @@ def main():
                         break
                 if p is None:                               # stessa via cercata per campi
                     r = [x for x in (nominatim_strutturato(via, civ, com) or [])
-                         if any(stesso_comune(n, com) for n in x["comuni"]) and dentro((x["lat"], x["lon"]), com, prov)]
+                         if dentro((x["lat"], x["lon"]), com, prov) and giusto_comune(x["comuni"], com)]
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None and ind_noto.get("lat") and dentro((ind_noto["lat"], ind_noto["lon"]), comune, prov):
