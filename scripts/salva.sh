@@ -6,6 +6,9 @@
 # - esce con errore se dopo 5 tentativi il push non è riuscito (regola 8 bis.3: un flusso verde deve aver salvato).
 set -u
 MSG="$1"; shift
+# 30/11/2026: un giro lanciato su un ramo di prova salva sul suo ramo, MAI su main. Prima salvava su main e portava con sé
+# i commit del ramo: la scheda Club è andata online senza il «pubblica» (Stefano l'ha poi tenuta).
+RAMO="${GITHUB_REF_NAME:-main}"
 git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 python3 scripts/versioni.py
@@ -15,12 +18,12 @@ git add "$@" $(fissi) 2>/dev/null || git add $(fissi)
 if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
 git commit -q -m "$MSG"
 for i in 1 2 3 4 5; do
-  git fetch -q --depth=50 origin main
-  if ! git rebase -q -X theirs origin/main; then git rebase --abort; sleep 10; continue; fi
+  git fetch -q --depth=50 origin "$RAMO"
+  if ! git rebase -q -X theirs "origin/$RAMO"; then git rebase --abort; sleep 10; continue; fi
   python3 scripts/versioni.py
   git add $(fissi)
   git diff --cached --quiet || git commit -q --amend --no-edit
-  if git push -q origin HEAD:main; then echo "salvato al tentativo $i"; exit 0; fi
+  if git push -q origin "HEAD:$RAMO"; then echo "salvato al tentativo $i"; exit 0; fi
   sleep $((5 * i))
 done
 echo "push non riuscito dopo 5 tentativi"; exit 1
