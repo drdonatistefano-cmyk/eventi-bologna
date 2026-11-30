@@ -1,13 +1,10 @@
 name: Coordinate dei luoghi
 # 30/11/2026: punti sulla carta dei luoghi di Events per la scheda «Mappa» (scripts/coordinate_luoghi.py): OpenStreetMap e
-# Nominatim, mai Google. Il 3 del mese (dopo gli indirizzi del 2) e a mano; sul ramo della prova parte da solo al push.
+# Nominatim, mai Google. Ogni lunedì dopo l'aggiornamento (i luoghi nuovi; le risposte già avute non si richiedono) e a mano.
 on:
   schedule:
-    - cron: '37 3 3 * *'
+    - cron: '47 8 * * 1'
   workflow_dispatch:
-  push:
-    branches: ['claude/events-mappa']
-    paths: ['scripts/coordinate_luoghi.py', '.github/workflows/coordinate_luoghi.yml']
 permissions:
   contents: write
 concurrency: { group: coordinate, cancel-in-progress: false }
