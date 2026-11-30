@@ -1456,6 +1456,23 @@ html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
 /* 30/11/2026: scheda Club (prima a sinistra), colore dei club come il genere «Serate e club» */
 html body .modes [data-mode="k"]{--md:#9a3f66;--chip:#c2416f;--chip2:#ff7da8;--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v3.5'/%3E%3Ccircle cx='12' cy='13' r='7'/%3E%3Cpath d='M5 13h14M6.3 9.4h11.4M6.3 16.6h11.4M12 6c-2.7 2-2.7 12 0 14M12 6c2.7 2 2.7 12 0 14'/%3E%3C/svg%3E")}
 @media(max-width:759px){html body .modes button{font-size:11px;letter-spacing:-.1px}}
+
+/* 30/11/2026: foglio «Le tue schede» (riordino delle schede) e il suo tasto nel foglio dei filtri */
+#betaGen .bg-ord{margin-top:14px;width:100%;height:44px;border-radius:14px;border:1px dashed rgba(16,32,56,.25);background:transparent;color:var(--ink);font:600 14px var(--sans);cursor:pointer}
+#betaOrd{position:fixed;inset:0;z-index:9996;font-family:var(--sans)}
+#betaOrd .bo-fondo{position:absolute;inset:0;background:rgba(16,28,44,.38)}
+#betaOrd .bo-pan{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#f8fafc,#eef2f6);border-radius:24px 24px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -18px 50px -10px rgba(16,32,56,.35)}
+@media(min-width:760px){#betaOrd .bo-pan{left:50%;right:auto;bottom:auto;top:14vh;transform:translateX(-50%);width:min(460px,92vw);border-radius:24px}}
+#betaOrd .bo-testa{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+#betaOrd .bo-testa b{display:block;font-size:20px;color:var(--ink)}#betaOrd .bo-testa small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+#betaOrd .bo-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:22px;cursor:pointer}
+#betaOrd .bo-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#betaOrd .bo-list li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 6px 6px 12px}
+#betaOrd .bo-list b{flex:1;font-size:15px;color:var(--ink)}#betaOrd .bo-n{width:22px;color:var(--mute);font-size:13px;font-weight:700}
+#betaOrd .bo-list button{width:44px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer}
+#betaOrd .bo-list button:disabled{opacity:.3;cursor:default}
+#betaOrd .bo-piede{display:flex;gap:8px;margin-top:14px}#betaOrd .bo-piede button{flex:1;height:46px;border-radius:14px;font:700 14px var(--sans);cursor:pointer}
+#betaOrd .bo-rip{border:1px solid var(--line);background:var(--paper);color:var(--ink)}#betaOrd .bo-ok{border:0;background:#2f557a;color:#fff}
 </style>
 </head>
 <body class="nA">
@@ -2219,7 +2236,7 @@ function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySele
  const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l),...Object.values(ZLAB),...COMUNI_CON]);
  const altri=PILLS.map((x,i)=>({x,i})).filter(o=>!noti.has(o.x.lab)).map(o=>`<button class="mfc on" data-pill="${o.i}" aria-label="Togli ${esc(o.x.lab)}">${esc(o.x.lab)} <i>✕</i></button>`).join("");
  f.classList.toggle("ap",_mfAperto);
- f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><span><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}</span>${PILLS.length?`<button class="mfaz" data-reset type="button">✕ Azzera filtri <b>${PILLS.length}</b></button>`:""}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${[["k","Club"],["s","Spettacoli"],["i","Incontri"],["m","Mostre"],["c","Cinema"],["p","Sport"]].filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div>${mappaDove()}<div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button></div></div>${_mfAperto?(ne?`<button class="mfb mfm" data-mfmostra type="button">Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small></button>`:PILLS.length?`<button class="mfb mfm mfvuoto" data-reset type="button">Nessun risultato · <u>azzera i filtri</u></button>`:`<button class="mfb mfm mfvuoto" data-mfmostra type="button">Nessun risultato · chiudi</button>`):`<div class="mfriga"><button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>${PILLS.length?"<button class=\"mfb mfaz\" data-reset type=\"button\">✕ Azzera filtri</button>":""}</div>`}`;
+ f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><span><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}</span>${PILLS.length?`<button class="mfaz" data-reset type="button">✕ Azzera filtri <b>${PILLS.length}</b></button>`:""}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${(window.ORDINE_SCHEDE?ORDINE_SCHEDE():["k","s","i","m","c","p"]).map(k=>[k,{k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"}[k]]).filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div>${mappaDove()}<div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button></div></div>${_mfAperto?(ne?`<button class="mfb mfm" data-mfmostra type="button">Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small></button>`:PILLS.length?`<button class="mfb mfm mfvuoto" data-reset type="button">Nessun risultato · <u>azzera i filtri</u></button>`:`<button class="mfb mfm mfvuoto" data-mfmostra type="button">Nessun risultato · chiudi</button>`):`<div class="mfriga"><button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>${PILLS.length?"<button class=\"mfb mfaz\" data-reset type=\"button\">✕ Azzera filtri</button>":""}</div>`}`;
  if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
 function mappaTel(){return matchMedia("(max-width:759px)").matches}
 const mappaPad=()=>mappaTel()?{paddingTopLeft:[28,150],paddingBottomRight:[28,170]}:{paddingTopLeft:[30,30],paddingBottomRight:[30,30]};
@@ -2805,7 +2822,7 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
   var t=document.createElement("button");t.type="button";t.className="ch bg-tutto";t.setAttribute("data-qclr",k);t.setAttribute("aria-pressed",String(!scelto));t.textContent="Tutto";L.appendChild(t);
   cs.forEach(function(c){var x=c.cloneNode(true);x.removeAttribute("id");L.appendChild(x)})}
  function apri(m){chiudi();box=document.createElement("div");box.id="betaGen";box.setAttribute("role","dialog");box.setAttribute("aria-modal","true");box.setAttribute("aria-label","Filtri: "+(N[m]||""));
-  box.innerHTML='<div class="bg-fondo" data-bgclose></div><div class="bg-pan"><div class="bg-testa"><div><b>'+(N[m]||"")+'</b><small>Scegli che cosa vedere</small></div><button type="button" class="bg-x" data-bgclose aria-label="Chiudi">×</button></div><div class="bg-list"></div></div>';
+  box.innerHTML='<div class="bg-fondo" data-bgclose></div><div class="bg-pan"><div class="bg-testa"><div><b>'+(N[m]||"")+'</b><small>Scegli che cosa vedere</small></div><button type="button" class="bg-x" data-bgclose aria-label="Chiudi">×</button></div><div class="bg-list"></div><button type="button" class="bg-ord" data-bgord>⇅ Riordina le schede</button></div>';
   document.body.appendChild(box);riempi();
   var nA=document.getElementById("nA");if(nA&&window.MutationObserver){obs=new MutationObserver(riempi);obs.observe(nA,{childList:true,subtree:true,attributes:true,attributeFilter:["aria-pressed"]})}
   var x=box.querySelector(".bg-x");if(x)x.focus()}
@@ -2820,6 +2837,33 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
   misura();if(window.ResizeObserver){var a0=document.getElementById("nA");if(a0)new ResizeObserver(misura).observe(a0)}
   if(window.MutationObserver){var a1=document.getElementById("nA");if(a1)new MutationObserver(misuraPoi).observe(a1,{childList:true})}
   addEventListener("resize",misura)}catch(_){}
+ /* 30/11/2026 18:53 (Stefano: «la guida possa essere personalizzata spostando i menu spettacoli cinema ecc a piacimento»):
+    ognuno mette le schede nell'ordine che vuole («⇅ Riordina le schede» nel foglio che si apre toccando una scheda).
+    L'ordine resta nel telefono (events-schede), vale per tutte le città e per «Cosa» nei filtri della mappa; la guida si
+    apre sulla prima scheda dell'ordine. */
+ var OK="events-schede",ob=null;
+ function ord(){var a=[],tutti=[].map.call(document.querySelectorAll(".modes [data-mode]"),function(b){return b.getAttribute("data-mode")});
+  try{a=JSON.parse(localStorage.getItem(OK)||"[]")}catch(_){}if(!Array.isArray(a))a=[];
+  a=a.filter(function(m){return tutti.indexOf(m)>=0});tutti.forEach(function(m){if(a.indexOf(m)<0)a.push(m)});return a}
+ function applica(){var nav=document.querySelector(".modes");if(!nav)return;ord().forEach(function(m){var b=nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)})}
+ function salva(a){try{localStorage.setItem(OK,JSON.stringify(a))}catch(_){}applica();try{if(typeof render==="function")render()}catch(_){}}
+ function chiudiOrd(){if(ob){ob.remove();ob=null}}
+ function disegnaOrd(){if(!ob)return;var a=ord(),L=ob.querySelector(".bo-list");
+  L.innerHTML=a.map(function(m,i){return '<li><span class="bo-n">'+(i+1)+'</span><b>'+(N[m]||m)+'</b><button type="button" data-bosu="'+i+'" aria-label="Sposta '+(N[m]||m)+' su" '+(i?"":"disabled")+'>↑</button><button type="button" data-bogiu="'+i+'" aria-label="Sposta '+(N[m]||m)+' giù" '+(i<a.length-1?"":"disabled")+'>↓</button></li>'}).join("")}
+ function apriOrd(){chiudi();chiudiOrd();ob=document.createElement("div");ob.id="betaOrd";ob.setAttribute("role","dialog");ob.setAttribute("aria-modal","true");ob.setAttribute("aria-label","Riordina le schede");
+  ob.innerHTML='<div class="bo-fondo" data-boclose></div><div class="bo-pan"><div class="bo-testa"><div><b>Le tue schede</b><small>Spostale con le frecce: la prima è quella che si apre</small></div><button type="button" class="bo-x" data-boclose aria-label="Chiudi">×</button></div><ol class="bo-list"></ol><div class="bo-piede"><button type="button" class="bo-rip" data-borip>Ordine iniziale</button><button type="button" class="bo-ok" data-boclose>Fatto</button></div></div>';
+  document.body.appendChild(ob);disegnaOrd();var x=ob.querySelector(".bo-ok");if(x)x.focus()}
+ document.addEventListener("click",function(e){var t=e.target;if(!t||!t.closest)return;
+  if(t.closest("[data-bgord]")){e.stopPropagation();apriOrd();return}
+  if(!ob||!t.closest("#betaOrd"))return;e.stopPropagation();
+  var a=ord(),su=t.closest("[data-bosu]"),giu=t.closest("[data-bogiu]");
+  if(su){var i=+su.getAttribute("data-bosu");if(i>0){a.splice(i-1,0,a.splice(i,1)[0]);salva(a);disegnaOrd()}return}
+  if(giu){var j=+giu.getAttribute("data-bogiu");if(j<a.length-1){a.splice(j+1,0,a.splice(j,1)[0]);salva(a);disegnaOrd()}return}
+  if(t.closest("[data-borip]")){try{localStorage.removeItem(OK)}catch(_){}var nav=document.querySelector(".modes");["k","s","i","m","c","p"].forEach(function(m){var b=nav&&nav.querySelector('[data-mode="'+m+'"]');if(b)nav.appendChild(b)});salva(ord());disegnaOrd();return}
+  if(t.closest("[data-boclose]"))chiudiOrd()},true);
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiOrd()});
+ window.ORDINE_SCHEDE=ord;
+ try{var salvato=localStorage.getItem(OK);if(salvato){applica();var p0=ord()[0];if(p0&&typeof MODE!=="undefined"&&p0!==MODE&&!/[?&]modo=/.test(location.search))setTimeout(function(){try{setMode(p0)}catch(_){}},0)}}catch(_){}
  window.BETA_GEN={apri:apri,chiudi:chiudi};
  /* in cattura: la pagina ridisegna i pulsanti subito dopo il tocco */
  document.addEventListener("click",function(e){var t=e.target;if(!t||!t.closest)return;
