@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '47 8 * * 1'
   workflow_dispatch:
+  push:
+    branches: ['claude/events-indirizzi-5']
+    paths: ['dati/indirizzi_manuali.json']
 permissions:
   contents: write
 concurrency: { group: coordinate, cancel-in-progress: false }
