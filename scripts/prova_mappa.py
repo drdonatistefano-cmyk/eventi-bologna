@@ -10,6 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402
 import coordinate_luoghi as CL  # noqa: E402
+CL.RETE = False
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CENTRI = {"bo": (44.494, 11.343), "mi": (45.464, 9.190), "ra": (44.418, 12.203), "fe": (44.838, 11.620),
@@ -43,13 +44,23 @@ for k, (capo, cart) in _CC.TUTTE.items():
         lontani = [x for x, v in (d or {}).items() if km(v[:2], CENTRI[k]) > 90]
         se(not lontani, f"{capo}: punti a più di 90 km dalla città: {lontani[:5]}")
         se(all(v[2] in ("luogo", "comune") for v in (d or {}).values()), f"{capo}: precisione dei punti dichiarata")
+# 30/11/2026: luoghi di cui si sa dov'è la porta. Un punto a più di 400 metri è un abbinamento sbagliato.
+NOTI = {"Oratorio di San Filippo Neri|Bologna": (44.4972, 11.3405), "Teatro Duse|Bologna": (44.4906, 11.3513),
+        "Teatro alla Scala|Milano": (45.4674, 9.1895), "Teatro Comunale|Ferrara": (44.8372, 11.6190)}
+tutti = json.load(open(os.path.join(R, "dati", "coordinate_luoghi.json"), encoding="utf-8")) if os.path.exists(os.path.join(R, "dati", "coordinate_luoghi.json")) else {}
+for nome, dove in NOTI.items():
+    v = tutti.get(nome)
+    if v and v[2] == "luogo":
+        se(km(v[:2], dove) <= 0.4, f"{nome}: il punto è a {km(v[:2], dove):.1f} km da dove sta davvero")
+se(CL.simile("Auditorium S.Stefano al Ponte", "Amici di Ponte Vecchio Da Stefano") == 0
+   and CL.simile("Arena del Sole", "Teatro Arena del Sole") == 1, "nome: stesso nome nei due sensi, non una parola in comune")
 for f in ("leaflet.js", "leaflet.css", "leaflet.markercluster.js", "MarkerCluster.css"):
     se(os.path.getsize(os.path.join(R, "lib", "mappa", f)) > 500, f"lib/mappa/{f} presente")
 se(CL.stesso_comune("Bologna", "bologna") and not CL.stesso_comune("Castel Maggiore", "Castel San Pietro Terme"),
    "stesso comune: riconosce il comune giusto e scarta quello diverso")
 ind = CL.indice_osm([{"nome": "Teatro Duse", "altri_nomi": [], "comune": "Bologna", "lat": 44.49, "lon": 11.35},
                      {"nome": "Teatro Duse", "altri_nomi": [], "comune": "Asolo", "lat": 45.8, "lon": 11.9}])
-o = CL.dall_osm("Teatro Duse", "Bologna", ind)
+o = CL.dall_osm("Teatro Duse", "Bologna", ind, "Bologna")
 se(o and o["comune"] == "Bologna", "abbinamento: il teatro con lo stesso nome in un altro comune non viene preso")
 if errori:
     print("prova della mappa: NON riuscita")

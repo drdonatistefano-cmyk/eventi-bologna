@@ -19,6 +19,7 @@ Uso:  python3 scripts/coordinate_luoghi.py            con la rete (GitHub, fluss
       python3 scripts/coordinate_luoghi.py --senza-rete   solo i file già salvati (prove, chat)
 """
 import json
+import math
 import os
 import re
 import sys
@@ -124,7 +125,39 @@ def pezzi(luogo):
 
 
 def simile(a, b):
-    return max(somiglianza(a, b), somiglianza(b, a))
+    """30/11/2026 (Stefano: l'Oratorio di San Filippo Neri di Bologna era finito in Appennino, l'Auditorium di Santo Stefano
+    al Ponte su una trattoria): il nome deve essere lo stesso nei due sensi. Tutte le parole che distinguono l'uno ci sono
+    nell'altro, e l'altro ne ha al più una in più. 1 = stesso nome, 0 = no."""
+    pa, pb = parole(a), parole(b)
+    if not pa or not pb:
+        return 0.0
+    corto, lungo = (pa, pb) if len(pa) <= len(pb) else (pb, pa)
+    return 1.0 if corto <= lungo and len(lungo - corto) <= 1 and (len(corto) >= 2 or len(lungo) == 1) else 0.0
+
+
+RAGGIO = {"Ravenna": 24, "Milano": 13, "Firenze": 11, "Bologna": 11, "Ferrara": 20, "Modena": 12, "Forlì": 13, "Cesena": 14}
+
+
+def km(a, b):
+    return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
+
+
+_centri = {}
+
+
+def centro(comune, prov):
+    """Il centro del comune (Nominatim, salvato): serve per scartare un punto che cade fuori dal comune."""
+    k = f"{comune}|{prov}"
+    if k not in _centri:
+        r = [x for x in (nominatim(f"{comune}, provincia di {prov}") or nominatim(f"{comune}, {prov}")
+                         or nominatim(f"{comune}, Italia") or []) if x["classe"] in ("boundary", "place")]
+        _centri[k] = (r[0]["lat"], r[0]["lon"]) if r else None
+    return _centri[k]
+
+
+def dentro(p, comune, prov):
+    c = centro(comune, prov)
+    return c is None or km(p, c) <= RAGGIO.get(comune, 9)
 
 
 TIPI_SPETTACOLO = {"theatre", "cinema", "arts_centre", "museum", "gallery", "library", "concert_hall"}
@@ -134,7 +167,7 @@ def nome_giusto(q, x, comune):
     """Il posto trovato si chiama come il luogo; oppure è un luogo di spettacolo e ha in comune almeno una parola che lo
     distingue (non il nome della città): «Triennale Milano» è «Triennale di Milano», «Republic Milano» non è un consolato."""
     n = x.get("nome", "")
-    if simile(q, n) >= 0.75:
+    if simile(q, n) >= 1:
         return True
     generiche = parole(comune) | {"cinema", "cine", "cineteatro", "museo", "galleria", "biblioteca", "casa", "bar", "milano"}
     a, b = parole(q) - generiche, parole(n) - generiche
@@ -161,30 +194,25 @@ def indice_osm(osm):
     return ind
 
 
-def dall_osm(luogo, comune, ind):
+def dall_osm(luogo, comune, ind, prov):
     migliori, visti = [], set()
-    cand = [o for w in parole(luogo) for o in ind.get(w, [])]
-    for o in cand:
-        if id(o) in visti:
+    for o in [o for w in parole(luogo) for o in ind.get(w, [])]:
+        if id(o) in visti or not o.get("lat"):
             continue
         visti.add(id(o))
-        if not o.get("lat"):
+        if max([simile(luogo, o["nome"])] + [simile(luogo, x) for x in o.get("altri_nomi", [])]) < 1:
             continue
-        s = max([somiglianza(luogo, o["nome"])] + [somiglianza(luogo, x) for x in o.get("altri_nomi", [])])
-        if o.get("comune") and comune:
+        if o.get("comune"):
             if not stesso_comune(o["comune"], comune):
                 continue
-            s += 0.05
-        if s >= SOGLIA:
-            migliori.append((s, o))
-    migliori.sort(key=lambda x: -x[0])
+        elif not dentro((o["lat"], o["lon"]), comune, prov):      # senza comune scritto: deve cadere dentro il comune
+            continue
+        migliori.append(o)
     if not migliori:
         return None
-    if len(migliori) > 1 and migliori[0][0] - migliori[1][0] < 0.05:
-        a, b = migliori[0][1], migliori[1][1]
-        if abs(a["lat"] - b["lat"]) + abs(a["lon"] - b["lon"]) > 0.004:      # due posti diversi con lo stesso nome
-            return None
-    return migliori[0][1]
+    if any(abs(a["lat"] - migliori[0]["lat"]) + abs(a["lon"] - migliori[0]["lon"]) > 0.004 for a in migliori[1:]):
+        return None                                               # due posti diversi con lo stesso nome: non si sceglie
+    return migliori[0]
 
 
 def main():
@@ -211,33 +239,43 @@ def main():
         for (luogo, comune), info in sorted(luoghi.items(), key=lambda x: -x[1]["n"]):
             chiave = f"{luogo}|{comune}"
             p = None
+            ind_noto = indirizzi.get(chiave, {})
             if chiave in manuali:
                 p = [*manuali[chiave][:2], "luogo"]
-            elif indirizzi.get(chiave, {}).get("lat"):
-                p = [indirizzi[chiave]["lat"], indirizzi[chiave]["lon"], "luogo"]
+            if p is None and ind_noto.get("via"):           # l'indirizzo scritto (sito del luogo, pagina dell'evento, Xweb)
+                via, civ = ind_noto["via"], str(ind_noto.get("civico") or "").strip()
+                com = ind_noto.get("comune") or comune
+                for q in ([f"{via} {civ}, {com}"] if civ else []) + [f"{via}, {com}"]:
+                    r = [x for x in (nominatim(q) or []) if x["comune"] and stesso_comune(x["comune"], com)
+                         and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), com, prov)]
+                    if r:
+                        p = [r[0]["lat"], r[0]["lon"], "luogo"]
+                        break
+            if p is None and ind_noto.get("lat") and dentro((ind_noto["lat"], ind_noto["lon"]), comune, prov):
+                p = [ind_noto["lat"], ind_noto["lon"], "luogo"]
             var = pezzi(luogo)
             if p is None:
                 for q in var:
-                    o = dall_osm(q, comune, ind)
+                    o = dall_osm(q, comune, ind, prov)
                     if o:
                         p = [o["lat"], o["lon"], "luogo"]
                         break
             if p is None and INDIRIZZO.search(luogo):      # il luogo è scritto come un indirizzo («Via Antonio Raimondi 15»)
                 r = [x for x in (nominatim(f"{luogo}, {comune}") or []) if x["comune"] and stesso_comune(x["comune"], comune)
-                     and x["classe"] != "boundary"]
+                     and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), comune, prov)]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None:
                 for q in var:
-                    # il posto trovato deve chiamarsi come il luogo: «Republic Milano» non è un consolato della Repubblica
                     r = [x for x in (nominatim(f"{q}, {comune}") or []) if x["comune"] and stesso_comune(x["comune"], comune)
-                         and x["classe"] not in NON_LUOGHI and nome_giusto(q, x, comune)]
+                         and x["classe"] not in NON_LUOGHI and nome_giusto(q, x, comune)
+                         and dentro((x["lat"], x["lon"]), comune, prov)]
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
                         break
             if p is None and info["indirizzo"]:            # l'indirizzo della sala (cinema)
                 r = [x for x in (nominatim(info["indirizzo"]) or []) if x["comune"] and stesso_comune(x["comune"], comune)
-                     and x["classe"] != "boundary"]
+                     and x["classe"] != "boundary" and dentro((x["lat"], x["lon"]), comune, prov)]
                 if r:
                     p = [r[0]["lat"], r[0]["lon"], "luogo"]
             if p is None:
