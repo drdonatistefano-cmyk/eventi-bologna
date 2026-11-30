@@ -1,4 +1,4 @@
-"""Serate nei club (Bologna e Milano) dai calendari mensili di technoairlines.com.
+"""Serate nei club (Bologna, Milano, Firenze, riviera di Ravenna) dai calendari mensili di technoairlines.com.
 
 Uso: python3 scripts/serate.py            (scarica e scrive serate.js e milano/serate.js)
      python3 scripts/serate.py --file X.html bo   (prova su una pagina già scaricata)
@@ -16,7 +16,18 @@ eventi (genere "Serate e club"): la pagina le unisce agli spettacoli e salta que
 import datetime, html, json, re, sys, time, urllib.request
 
 UA = "AchEventsGuide/1.0 (+https://achevents.com)"
-CITTA = {"bo": ("bologna", "Bologna", "serate.js"), "mi": ("milan", "Milano", "milano/serate.js")}
+CITTA = {"bo": ("bologna", "Bologna", "serate.js"), "mi": ("milan", "Milano", "milano/serate.js"),
+         # 30/11/2026 (Stefano: «per Bologna Milano Faenza Firenze cerca quanti più locali modello club possibile»):
+         # anche Firenze e la riviera di Ravenna (pagina «Milano Marittima» del sito: Cervia, Ravenna e lidi)
+         "fi": ("florence", "Firenze", "firenze/serate.js"), "ra": ("milano-marittima", "Cervia", "ravenna/serate.js")}
+# comuni accettati per la pagina di una città (il resto di quella pagina è fuori dalla nostra provincia); vuoto = tutti
+COMUNI_OK = {"ra": {"cervia", "milano marittima", "pinarella", "ravenna", "marina di ravenna", "lido di classe", "lido adriano",
+                    "punta marina", "faenza", "lugo", "russi", "bagnacavallo"}}
+NOMI_CITTA = {"": None, "Bologna": None, "Milan": None, "Milano": None, "Florence": None, "Firenze": None,
+              "Milano Marittima": "Cervia", "Pinarella": "Cervia", "Marina di Ravenna": "Ravenna", "Lido di Classe": "Ravenna",
+              "Lido Adriano": "Ravenna", "Punta Marina": "Ravenna"}
+# città piccole: una pagina senza serate è normale, non un allarme
+PICCOLE = {"fi", "ra"}
 SCARTA_LUOGHI = re.compile(r"^(tba|secret location.*|unnamed.*|location segreta.*)$", re.I)
 # nomi dei locali come li scriviamo già nel sito
 RINOMINA = {"Dumbo": "DumBO", "DURO": "Duro", "Apollo Club": "Apollo Milano", "BIKO": "Biko", "Tunnel": "Tunnel Club",
@@ -67,7 +78,9 @@ def leggi_pagina(t, chiave):
         if "awin1.com/" in bigl or re.match(r"^https?://[^/]+/?$", bigl):   # link affiliato di altri o pagina iniziale: non porta alla serata
             bigl = ""
         loc = ((e.get("location") or {}).get("address") or {}).get("addressLocality", "")
-        citta = COMUNE.get(luogo) or (capo if loc in ("", "Bologna", "Milan", "Milano") else loc)
+        if chiave in COMUNI_OK and loc and loc.lower() not in COMUNI_OK[chiave]:
+            continue
+        citta = COMUNE.get(luogo) or (NOMI_CITTA.get(loc) or capo if loc in NOMI_CITTA else loc)
         desc = "Serata di musica elettronica" + (f" con {', '.join(artisti)}" if artisti else "") + "."
         if ora != "n.d." and ora < "17:00" and ora >= "05:00": desc = desc.replace("Serata", "Evento diurno", 1)
         righe.append({"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": luogo, "citta": citta,
@@ -154,7 +167,7 @@ def main():
         if lette == 0:
             print(f"{capo}: nessuna pagina letta, lascio il file com'è"); continue
         if not righe:
-            print(f"{capo}: zero serate (pagina cambiata?), lascio il file com'è"); errori += 1; continue
+            print(f"{capo}: zero serate (pagina cambiata?), lascio il file com'è"); errori += ch not in PICCOLE; continue
         scrivi(ch, righe + programmi(ch))
     sys.exit(1 if errori else 0)
 

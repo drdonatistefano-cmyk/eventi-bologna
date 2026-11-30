@@ -13,12 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Leggi i calendari delle serate (Bologna e Milano)
+      - name: Leggi i calendari delle serate (Bologna, Milano, Firenze, riviera di Ravenna)
         id: leggi
         run: python3 scripts/serate.py
         continue-on-error: true
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Serate nei club $(date +%F)" serate.js milano/serate.js
+        run: bash scripts/salva.sh "Serate nei club $(date +%F)" serate.js milano/serate.js firenze/serate.js ravenna/serate.js
       - name: Segnala se la lettura non è riuscita
         if: steps.leggi.outcome == 'failure'
         env: { GH_TOKEN: "${{ github.token }}" }

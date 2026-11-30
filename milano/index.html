@@ -1016,14 +1016,14 @@ html body .vtile .vname{font-weight:800}
 html body .vnext b{font-weight:800}
 html body .lede,html body .vnext{color:#4a4038}
 /* ===== 27/11 14:33: sezioni a tessere uguali con icona a linee; finestra dei filtri a griglia; «Azzera» sopra la barra ===== */
-html body .modes{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;overflow:visible}
+html body .modes{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;overflow:visible}
 html body .modes button,html body .modes button.on{width:auto;min-width:0;max-width:none;height:64px;padding:6px 2px;flex-direction:column;justify-content:center;gap:5px;
  border-radius:18px;font:700 12.5px/1 var(--sans);letter-spacing:-.005em;white-space:nowrap;background:var(--paper);border:1px solid var(--line);color:var(--ink)}
 html body .modes button::before{content:"";width:22px;height:22px;border-radius:0;background:currentColor;-webkit-mask:var(--mic) center/contain no-repeat;mask:var(--mic) center/contain no-repeat;opacity:.85}
 html body .modes button.on{background:var(--beta-a);border-color:var(--beta-a);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--beta-a) 30%,transparent)}
 html body .modes button.on::before{background:#fff;opacity:1}
 html body .modes button small{display:none}
-@media(min-width:760px){html body .modes{grid-template-columns:repeat(5,minmax(0,150px))}
+@media(min-width:760px){html body .modes{grid-template-columns:repeat(6,minmax(0,150px))}
  html body .modes button,html body .modes button.on{height:52px;flex-direction:row;gap:9px;font-size:14px;border-radius:999px}
  html body .modes button small{display:inline;font-size:12px;opacity:.7}}
 html body .modes [data-mode="s"]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5V7a1.5 1.5 0 0 1 1.5-1.5h14A1.5 1.5 0 0 1 20.5 7v1.5a2.5 2.5 0 0 0 0 5V17a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 17v-3.5a2.5 2.5 0 0 0 0-5zM14.5 6v2M14.5 11v2M14.5 16v2'/%3E%3C/svg%3E")}html body .modes [data-mode="i"]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4.5h11a2 2 0 0 1 2 2V13a2 2 0 0 1-2 2H9l-4 3.5V15H4a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2zM20 8.5h.5a1.5 1.5 0 0 1 1.5 1.5v6a1.5 1.5 0 0 1-1.5 1.5H20V20l-3-2.5h-4'/%3E%3C/svg%3E")}html body .modes [data-mode="m"]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h18v16H3zM6.5 16.5l3.5-4.5 3 3.5 2-2.5 2.5 3.5M9 9.2a1.3 1.3 0 1 0 0 .1'/%3E%3C/svg%3E")}html body .modes [data-mode="c"]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h18v14H3zM7 5v14M17 5v14M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4'/%3E%3C/svg%3E")}html body .modes [data-mode="p"]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18M3.6 9h16.8M3.6 15h16.8'/%3E%3C/svg%3E")}
@@ -1284,7 +1284,7 @@ html body .modes button.on{background-image:linear-gradient(180deg,#fff,#f3f6fb)
 html body .modes button.on::before{background:#fff}
 html body .modes button.on::after{transform:translateX(-50%) scale(1.06)}
 @media(min-width:760px){
- html body .modes{grid-template-columns:repeat(5,minmax(0,178px))}
+ html body .modes{grid-template-columns:repeat(6,minmax(0,178px))}
  html body .modes button,html body .modes button.on{height:56px;flex-direction:row;justify-content:flex-start;padding:0 14px 0 17px;gap:17px;border-radius:999px}
  html body .modes button::after{left:9px;top:50%;transform:translateY(-50%)}
  html body .modes button.on::after{transform:translateY(-50%) scale(1.06)}}
@@ -1369,7 +1369,7 @@ html.beta-scuro body #nAf .ft .a2{background:linear-gradient(180deg,#4f7aa3,#345
 
 /* ===== 28/11 19:40, Stefano: «numeri e descrizioni dei bottoni non centrati su iPad» — da 760px tessere con icona, nome e numero centrati in colonna ===== */
 @media(min-width:760px){
-  html body .modes{grid-template-columns:repeat(5,minmax(0,190px))}
+  html body .modes{grid-template-columns:repeat(6,minmax(0,190px))}
   html body .modes button,html body .modes button.on{height:98px;flex-direction:column;justify-content:flex-start;align-items:center;padding:17px 6px 8px;gap:3px;border-radius:22px;text-align:center}
   html body .modes button::before{margin-bottom:11px}
   html body .modes button::after{left:50%;top:9px;transform:translateX(-50%)}
@@ -1452,6 +1452,10 @@ html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
   html body .card.mini .mloc .mcom,html body .card.mini .mloc .mlg,html body .card.mini .mhit,html body .card.mini .mper{font-size:15px}
   html body .dsheet .desc{font-size:17px}
 }
+
+/* 30/11/2026: scheda Club (prima a sinistra), colore dei club come il genere «Serate e club» */
+html body .modes [data-mode="k"]{--md:#9a3f66;--chip:#c2416f;--chip2:#ff7da8;--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v3.5'/%3E%3Ccircle cx='12' cy='13' r='7'/%3E%3Cpath d='M5 13h14M6.3 9.4h11.4M6.3 16.6h11.4M12 6c-2.7 2-2.7 12 0 14M12 6c2.7 2 2.7 12 0 14'/%3E%3C/svg%3E")}
+@media(max-width:759px){html body .modes button{font-size:11px;letter-spacing:-.1px}}
 </style>
 </head>
 <body class="nA">
@@ -1474,7 +1478,7 @@ html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
  </div>
 </header>
 
-<nav class="modes wrap" role="tablist" aria-label="Sezione"><button data-mode="s" class="on" role="tab" aria-selected="true"><span class="mi">🎭</span>Spettacoli<small id="nS"></small></button><button data-mode="i" role="tab" aria-selected="false"><span class="mi">📚</span>Incontri<small id="nI"></small></button><button data-mode="m" role="tab" aria-selected="false"><span class="mi">🖼️</span>Mostre<small id="nM"></small></button><button data-mode="c" role="tab" aria-selected="false"><span class="mi">🎬</span>Cinema<small id="nC"></small></button><button data-mode="p" role="tab" aria-selected="false"><span class="mi">🏟️</span>Sport<small id="nP"></small></button></nav>
+<nav class="modes wrap" role="tablist" aria-label="Sezione"><button data-mode="k" role="tab" aria-selected="false"><span class="mi">🪩</span>Club<small id="nK"></small></button><button data-mode="s" class="on" role="tab" aria-selected="true"><span class="mi">🎭</span>Spettacoli<small id="nS"></small></button><button data-mode="i" role="tab" aria-selected="false"><span class="mi">📚</span>Incontri<small id="nI"></small></button><button data-mode="m" role="tab" aria-selected="false"><span class="mi">🖼️</span>Mostre<small id="nM"></small></button><button data-mode="c" role="tab" aria-selected="false"><span class="mi">🎬</span>Cinema<small id="nC"></small></button><button data-mode="p" role="tab" aria-selected="false"><span class="mi">🏟️</span>Sport<small id="nP"></small></button></nav>
 <div class="bar" id="bar"><div class="bar-in wrap">
  <div class="row1">
   <div class="search" id="sw" role="search">
@@ -1684,12 +1688,16 @@ const ltS=e=>{const v=norm(e.luogo);
  if(/stadio|ippodromo/.test(v))return "Stadi";
  if(/unipol (arena|forum|dome)|palasport|paladozza|palazzetto|allianz cloud|virtus arena|palaruggi|supertennis arena|ice arena|fiera milano live|^forum|arena milano|mediolanum/.test(v))return "Palazzetti";
  if(/piazza|parco|carroponte|sequoie|idroscalo|giardin|chapiteau|cortile/.test(v))return "All'aperto";
- if(/\bclub\b|circolo|\barci\b|fabrique|alcatraz|magazzini generali|santeria|biko|\bgate\b|legend|slaughter|\blime\b|locomotiv|estragon|covo|freakout|dumbo|baumhaus|atelier|camera jazz|bravo caff|birreria|brewpub|birrofila|station live|\bduro\b|apollo|detune|department|black hole|gemma|labrutepoque|10 gradi|house of stories|q-hub|base milano|blue note|cava delle arti|germi|alveare|incubazione/.test(v))return "Club e locali";
+ if(/\bclub\b|circolo|\barci\b|fabrique|alcatraz|magazzini generali|santeria|biko|\bgate\b|legend|slaughter|\blime\b|locomotiv|estragon|covo|freakout|dumbo|baumhaus|atelier|camera jazz|bravo caff|birreria|brewpub|birrofila|station live|\bduro\b|apollo|detune|department|black hole|gemma|labrutepoque|10 gradi|house of stories|q-hub|base milano|blue note|cava delle arti|germi|alveare|incubazione|tenax|space club|space electronic|twentyone|deposito pontecorvo|weird studio|viper|\bglue\b|combo social|\bflog\b|the square|next emerson|casa del popolo|bronson|mama.s|cisim|rock planet|clandestino|clan destino|papeete|magnolia|plastic|tunnel|kindergarten|\bvolt\b|gattopardo|amnesia|hollywood|tempio del futuro|masada|bachelite|nodo bar|rock.n.roll|carro social|yellowsquare|salone 14|\bmosso\b|piano zero|twiga|the sanctuary|malaga|main club|lost bar|\blink\b|\btpo\b|kinki|cantina bentivoglio|mana brew|efesto|\bvag ?61\b|\bmatis\b|numa club|discoteca|disco club|nightclub|night club/.test(v))return "Club e locali";
  if(/chiesa|basilica|oratorio|tempio|santuario|duomo|abbazia/.test(v))return "Chiese";
  if(/auditorium|conservatorio|sala verdi|dal verme|accademia filarmonica|filarmonica|sala bibiena|foyer|circolo lirico|^sala (prof|giulietta)|loggione/.test(v))return "Auditorium";
  if(/teatr|zelig|elfo|pimoff|piccolo|arcimboldi|celebrazioni|dehon|duse|scala|lirico|repower|arena del sole|cassero|sala del suffragio|sala argentia|cineteatro|cinema|sistina/.test(v))return "Teatri";
  if(/palazzo|villa|museo|biblioteca|triennale|mast|fabbrica del vapore|superstudio|damslab|salaborsa|bookstore|aula magna/.test(v))return "Palazzi e musei";
  return "Altri luoghi"};
+/* 30/11/2026 (Stefano: «crea una scheda dedicata [ai club] da mettere per prima, togli i club da spettacoli e rendili una categoria»):
+   la scheda Club ha tutto ciò che succede nei club e nei locali (serate e concerti); Spettacoli tiene il resto. Regola unica: ltS. */
+const isClub=e=>e._club!==undefined?e._club:(e._club=ltS(e)==="Club e locali");
+const SOLO=m=>m==="k"?ALL_S.filter(isClub):ALL_S.filter(e=>!isClub(e));
 const ltM=e=>{const v=norm(e.luogo);
  if(/biblioteca|chiesa|basilica|diocesano/.test(v))return "Biblioteche e chiese";
  if(/palazzo|villa|castello/.test(v))return "Palazzi storici";
@@ -1710,7 +1718,7 @@ prepPigri();
 const ALL_M=prep(MOSTRE).sort((a,b)=>{const ra=a.data<=today,rb=b.data<=today;if(ra!==rb)return ra?-1:1;return ra?a.fino.localeCompare(b.fino):a.data.localeCompare(b.data)});
 const lim=addDays(today,365);
 const monthsOf=A=>{const s=new Set();for(const e of A){let m=(e.data<today?today:e.data).slice(0,7);const last=(end(e)>lim?lim:end(e)).slice(0,7);let g=0;while(m<=last&&g++<14){s.add(m);const d=D(m+"-15");d.setMonth(d.getMonth()+1);m=iso(d).slice(0,7)}}return [...s].sort()};
-let ALL=ALL_S,MONTHS=monthsOf(ALL),COMUNI_CON=new Set(ALL.map(e=>e._c));
+let ALL=SOLO("s"),MONTHS=monthsOf(ALL),COMUNI_CON=new Set(ALL.map(e=>e._c));
 
 /* ---------- stato e filtri (tutti a scelta multipla) ---------- */
 const QUICK_S={oggi:"Oggi",weekend:"Weekend "+wkLabel,"7g":"Prossimi 7 giorni"};
@@ -2226,7 +2234,7 @@ document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
  if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mrel"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Centra la mappa sui luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Centra</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p><div class="mfil" id="mfil"></div></div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
  const conOra=MODE!=="m"&&MODE!=="c";if(!conOra&&MAPPA_T!=="oggi")MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev;let nO=0,nB=0,nG=0;for(const e of _sc){if(mappaOggi(e))nG++;if(conOra){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}}
- const NM={s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=st.c.size?(cityLabel()||st.c.size+" comuni"):capo+" e provincia";
+ const NM={k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=st.c.size?(cityLabel()||st.c.size+" comuni"):capo+" e provincia";
  sec.querySelector(".mtabs").innerHTML=`<button class="mtit" data-mfap type="button" aria-label="Cambia scheda, zona e filtri"><svg class="msig" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><b>${NM[MODE]||""}</b> · <span>${esc(zl)}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`+`<span class="msep"></span><div class="mseg" role="group" aria-label="Quando"><button class="mtm tutti${MAPPA_T===""?" on":""}" data-mtempo="" aria-pressed="${MAPPA_T===""}">Tutti <small>${_sc.length}</small></button><button class="mtm oggi${MAPPA_T==="oggi"?" on":""}" data-mtempo="oggi" aria-pressed="${MAPPA_T==="oggi"}">Oggi <small>${nG}</small></button>${conOra?`<button class="mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">In arrivo <small>${nB}</small></button>`:""}</div>`;
  if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
  const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
@@ -2247,7 +2255,8 @@ document.addEventListener("click",e=>{const t=e.target;
  const mp=t.closest("[data-mpunto]");if(mp&&MAPPA&&_mappaGruppo){const m=MAPPA[mp.dataset.mpunto];if(m){$("#mbox").scrollIntoView({behavior:"smooth",block:"center"});_mappaGruppo.zoomToShowLayer(m,()=>m.openPopup())}}});
 
 /* ---------- modalità: spettacoli / mostre ---------- */
-const TXT={s:{lede:"Concerti, teatro, comici, classica e grandi eventi "+CITY.area+", nei prossimi 12 mesi.",ph:"Cerca artista o teatro…",luoghi:"Teatri e luoghi",luoghiS:"Luoghi",tot:"eventi",w:"nei prossimi 7 giorni",upd:UPDATED},
+const TXT={k:{lede:"Club, discoteche e locali "+CITY.area+": serate, dj set e concerti dal vivo.",ph:"Cerca serata, dj o locale…",luoghi:"Club e locali",luoghiS:"Locali",tot:"serate",w:"nei prossimi 7 giorni",upd:UPDATED},
+ s:{lede:"Concerti, teatro, comici, classica e grandi eventi "+CITY.area+", nei prossimi 12 mesi.",ph:"Cerca artista o teatro…",luoghi:"Teatri e luoghi",luoghiS:"Luoghi",tot:"eventi",w:"nei prossimi 7 giorni",upd:UPDATED},
  m:{lede:"Mostre d'arte, fotografia, storia e cinema "+CITY.area+": in corso e in arrivo.",ph:"Cerca mostra, artista, museo…",luoghi:"Musei e sedi",luoghiS:"Sedi",tot:"mostre",w:"aperte oggi",upd:ISO.test(MD.aggiornato||"")?MD.aggiornato:""},
  i:{lede:"Presentazioni di libri, incontri, conferenze e visite guidate "+CITY.area+", nelle prossime settimane.",ph:"Cerca libro, autore, luogo…",luoghi:"Librerie e luoghi",luoghiS:"Luoghi",tot:"incontri",w:"nei prossimi 7 giorni",upd:ISO.test(ID.aggiornato||"")?ID.aggiornato:""},
  p:{lede:"Le partite in casa delle squadre "+CITY.area+": calcio, basket, volley, hockey e tennis, campionato e coppe.",ph:"Cerca squadra, avversario, impianto…",luoghi:"Stadi e palazzetti",luoghiS:"Impianti",tot:"partite",w:"nei prossimi 7 giorni",upd:ISO.test(PD.aggiornato||"")?PD.aggiornato:""},
@@ -2255,14 +2264,14 @@ const TXT={s:{lede:"Concerti, teatro, comici, classica e grandi eventi "+CITY.ar
 function heroStats(){const x=TXT[MODE];
  $("#sTot").textContent=MODE==="c"?new Set(ALL.map(e=>norm(e.artista))).size:ALL.length;$("#lTot").textContent=x.tot;
  $("#sWeek").textContent=MODE==="c"?new Set(ALL.map(e=>e.luogo)).size:MODE==="m"?ALL.filter(e=>overlaps(e,today,today)).length:ALL.filter(e=>overlaps(e,today,in7)).length;$("#lWeek").textContent=x.w;
- $("#sCom").textContent=COMUNI_CON.size;$("#lCom").textContent=COMUNI_CON.size===1?"comune":"comuni";if(MODE==="s"&&(window.EVENTI_DATA||{}).parziale){$("#sTot").textContent="…";$("#sCom").textContent="…"}/* 18/11: totali scritti quando arriva il resto dell'anno */$("#sUpd").textContent=x.upd?fmt(x.upd,{day:"numeric",month:"short"}):"–";$("#fUpd").textContent=x.upd?"Dati aggiornati "+fmt(x.upd,{weekday:"long",day:"numeric",month:"long",year:"numeric"}):"";
+ $("#sCom").textContent=COMUNI_CON.size;$("#lCom").textContent=COMUNI_CON.size===1?"comune":"comuni";if((MODE==="s"||MODE==="k")&&(window.EVENTI_DATA||{}).parziale){$("#sTot").textContent="…";$("#sCom").textContent="…"}/* 18/11: totali scritti quando arriva il resto dell'anno */$("#sUpd").textContent=x.upd?fmt(x.upd,{day:"numeric",month:"short"}):"–";$("#fUpd").textContent=x.upd?"Dati aggiornati "+fmt(x.upd,{weekday:"long",day:"numeric",month:"long",year:"numeric"}):"";
  $(".lede").textContent=x.lede;$("#q").placeholder=x.ph;
  $$('.seg [data-view="cal"]').forEach(b=>{b.textContent=MODE==="m"?"Elenco":MODE==="c"?"Film":"Calendario"});
  $$('.seg [data-view="luoghi"]').forEach(b=>{b.textContent=b.closest(".topctl")?x.luoghiS:x.luoghi});
  $$(".modes [data-mode]").forEach(b=>{const on=b.dataset.mode===MODE;b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
- $("#nS").textContent=(window.EVENTI_DATA||{}).parziale?"…":ALL_S.length;$("#nI").textContent=ALL_I.length||"";$("#nP").textContent=ALL_P.length||"";$("#nM").textContent=ALL_M.length;$("#nC").textContent=new Set(ALL_C.map(e=>norm(e.artista))).size||"";
+ {const nk=ALL_S.filter(isClub).length,pz=(window.EVENTI_DATA||{}).parziale;$("#nS").textContent=pz?"…":ALL_S.length-nk;$("#nK").textContent=pz?"…":nk||""}$("#nI").textContent=ALL_I.length||"";$("#nP").textContent=ALL_P.length||"";$("#nM").textContent=ALL_M.length;$("#nC").textContent=new Set(ALL_C.map(e=>norm(e.artista))).size||"";
  document.body.classList.toggle("mode-m",MODE==="m");document.body.classList.toggle("mode-c",MODE==="c");document.body.classList.toggle("mode-i",MODE==="i");document.body.classList.toggle("mode-p",MODE==="p")}
-function setMode(m){if(m===MODE)return;if(PIGRI[m]&&!INTEGRATI[PIGRI[m]]){const b=document.querySelector(`.modes [data-mode="${m}"]`);if(b)b.setAttribute("aria-busy","true");caricaPigro(PIGRI[m]).then(()=>{if(b)b.removeAttribute("aria-busy");aggiornaPigri();if(!INTEGRATI[PIGRI[m]])INTEGRATI[PIGRI[m]]=1;setMode(m)});return}MODE=m;ALL=m==="m"?ALL_M:m==="c"?ALL_C:m==="i"?ALL_I:m==="p"?ALL_P:ALL_S;GOPTS=m==="m"?GOPTS_M:m==="c"?GOPTS_C:m==="i"?GOPTS_I:m==="p"?GOPTS_P:GOPTS_S;GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
+function setMode(m){if(m===MODE)return;if(PIGRI[m]&&!INTEGRATI[PIGRI[m]]){const b=document.querySelector(`.modes [data-mode="${m}"]`);if(b)b.setAttribute("aria-busy","true");caricaPigro(PIGRI[m]).then(()=>{if(b)b.removeAttribute("aria-busy");aggiornaPigri();if(!INTEGRATI[PIGRI[m]])INTEGRATI[PIGRI[m]]=1;setMode(m)});return}MODE=m;ALL=m==="m"?ALL_M:m==="c"?ALL_C:m==="i"?ALL_I:m==="p"?ALL_P:SOLO(m);GOPTS=m==="m"?GOPTS_M:m==="c"?GOPTS_C:m==="i"?GOPTS_I:m==="p"?GOPTS_P:GOPTS_S;GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
  SECS=m==="m"?SECS_M:m==="c"?SECS_C:m==="i"?SECS_I:m==="p"?SECS_P:SECS_S;QUICK=m==="m"?QUICK_M:m==="c"?QUICK_C:QUICK_S;STITLE=Object.fromEntries(SECS);MONTHS=monthsOf(ALL);COMUNI_CON=new Set(ALL.map(e=>e._c));
  resetAll();st.view=st.view==="mappa"?"mappa":"cal";st.venue="";popK="";openZ.clear();lAll=false;openSec.clear();(m==="m"?["g","m","c","d"]:m==="c"?["g","c","l"]:m==="i"?["g","m","c","d"]:m==="p"?["g","r","m"]:["g","m","c"]).forEach(k=>openSec.add(k));heroStats();render(true);
  const y=$(".modes").getBoundingClientRect().top+scrollY-8;if(scrollY>y)scrollTo({top:y})}
@@ -2311,7 +2320,7 @@ $("#qx").onclick=()=>{$("#qsug").hidden=true;$("#q").value="";st.q=st.qn="";rend
 /* 14/11/2026: ?cerca=Nome apre la guida già filtrata su un luogo o un artista (link nelle lettere ai locali) */
 (()=>{const c=new URLSearchParams(location.search).get("cerca");if(c){$("#q").value=c;$("#q").dispatchEvent(new Event("input"))}})();
 /* 29/11/2026: ?luogo=Nome (&modo=m mostre, &modo=s spettacoli) apre la guida già sul luogo: è il pulsante «Eventi qui» nelle schede di Ach's Places. Dopo che la pagina ha finito di prepararsi; se il luogo oggi non ha eventi in quella sezione, si cerca il nome */
-setTimeout(()=>{const q=new URLSearchParams(location.search),l=q.get("luogo");if(!l)return;const m=q.get("modo");if(m==="m"||m==="s")setMode(m);if(ALL.some(e=>e.luogo===l))openVenue(l);else{$("#q").value=l;$("#q").dispatchEvent(new Event("input"))}},0);
+setTimeout(()=>{const q=new URLSearchParams(location.search),l=q.get("luogo");if(!l)return;const m=q.get("modo");if(m==="m"||m==="s"||m==="k")setMode(m);if(ALL.some(e=>e.luogo===l))openVenue(l);else{$("#q").value=l;$("#q").dispatchEvent(new Event("input"))}},0);
 $("#more").onclick=()=>{st.n+=PAGE;render()};
 function openDlg(d){try{d.showModal()}catch(_){d.setAttribute("open","")}}
 function closeD(d){try{d.close()}catch(_){d.removeAttribute("open")}}
@@ -2403,7 +2412,7 @@ document.addEventListener("click",e=>{if(!GC||!ON_WEB)return;const t=e.target;
  const a=t.closest(".card a.act");if(a){const lab=(a.dataset.lab||a.textContent).trim().replace(/^🎟\s*/,"");if(norm(lab)==="biglietti"){track(`${tm()}/clic-biglietti/${domBigl(a)}/${tTitle(a)}`,"Clic «Biglietti»");return}track(`${tm()}/clic-${norm(lab).replace(/\s+/g,"-")}/${tTitle(a)}`,`Clic «${lab}»`);return}
  const w=t.closest(".card .where");if(w){track(`${tm()}/luogo/${(w.querySelector(".wv")||w).textContent.trim()}`,w.tagName==="A"?"Apertura mappa":"Apertura programma del luogo");return}
  const vt=t.closest(".vtile");if(vt){track(`${tm()}/luogo/${vt.dataset.venue}`,"Apertura programma del luogo");return}
- const mo=t.closest("[data-mode]");if(mo){track(`scheda/${{m:"mostre",c:"cinema",i:"incontri",p:"sport"}[mo.dataset.mode]||"spettacoli"}`,"Cambio scheda");return}
+ const mo=t.closest("[data-mode]");if(mo){track(`scheda/${{k:"club",m:"mostre",c:"cinema",i:"incontri",p:"sport"}[mo.dataset.mode]||"spettacoli"}`,"Cambio scheda");return}
  const vw=t.closest("[data-view]");if(vw){track(`${tm()}/vista/${vw.dataset.view==="luoghi"?"luoghi":vw.dataset.view==="mappa"?"mappa":"elenco"}`,"Cambio vista");return}
  const o=t.closest("[data-k][data-v]");if(o&&!o.disabled){track(`${tm()}/filtro/${STITLE[o.dataset.k]||o.dataset.k}/${o.dataset.v}`,"Filtro");return}
  const z=t.closest("[data-zone]");if(z){track(`${tm()}/filtro/zona/${ZLAB[z.dataset.zone]||z.dataset.zone}`,"Filtro");return}
@@ -2445,7 +2454,7 @@ function integraResto(){if(INTEGRATI._resto)return;let R=window.EVENTI_RESTO;
   ALL_S=ALL_S.filter(e=>!(SER.has(e)&&G2.has(e.data+"|"+vkey(e.luogo)))).concat(prep(N0)).sort(cmpS);QN={};
   const n=document.getElementById("nS");if(n)n.textContent=ALL_S.length;
   /* il ridisegno in un passo a parte: due lavori brevi invece di uno lungo, così un tocco non aspetta */
-  setTimeout(()=>{try{if(MODE==="s"){ALL=ALL_S;MONTHS=monthsOf(ALL);COMUNI_CON=new Set(ALL.map(e=>e._c));heroStats();render(false,true)}notaAff()}catch(err){console.error(err)}},0)}catch(err){console.error(err)}}
+  setTimeout(()=>{try{if(MODE==="s"||MODE==="k"){ALL=SOLO(MODE);MONTHS=monthsOf(ALL);COMUNI_CON=new Set(ALL.map(e=>e._c));heroStats();render(false,true)}notaAff()}catch(err){console.error(err)}},0)}catch(err){console.error(err)}}
 function avviaResto(){(window.__PRESTO_KO?caricaPigro("eventi"):caricaPigro("eventi-resto")).then(integraResto)}
 function avviaPigri(){avviaResto();Object.values(PIGRI).forEach(f=>caricaPigro(f).then(aggiornaPigri))}
 if(document.readyState==="complete")setTimeout(avviaPigri,0);else addEventListener("load",()=>setTimeout(avviaPigri,0));
@@ -2777,7 +2786,7 @@ html.vmappa .mappa .mtit{padding-left:12px;min-height:44px}
    filtri, tra cui Tutto (di default)». Solo nella beta. La finestra copia i pulsanti dei generi che la pagina disegna
    (nascosti) e li fa usare alla pagina stessa: stessi filtri, stessi conteggi. «Tutto» toglie la scelta del genere. */
 (function(){try{
- var N={s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},box=null,obs=null;
+ var N={k:"Club",s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},box=null,obs=null;
  function chips(){return Array.prototype.slice.call(document.querySelectorAll("#nA .rowg .ch"))}
  function chiudi(){if(obs){obs.disconnect();obs=null}if(box){box.remove();box=null}}
  function riempi(){if(!box)return;var L=box.querySelector(".bg-list"),cs=chips();L.innerHTML="";
