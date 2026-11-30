@@ -219,6 +219,13 @@ def main():
     manuali_p = os.path.join(DATI, "coordinate_manuali.json")
     manuali = json.load(open(manuali_p, encoding="utf-8")) if os.path.exists(manuali_p) else {}
     indirizzi = json.load(open(os.path.join(DATI, "indirizzi_luoghi.json"), encoding="utf-8"))
+    # gli indirizzi scritti a mano o trovati con Xweb valgono sopra quelli abbinati da soli (stesso file degli indirizzi delle schede)
+    im_p = os.path.join(DATI, "indirizzi_manuali.json")
+    if os.path.exists(im_p):
+        im = json.load(open(im_p, encoding="utf-8"))
+        for k_, v_ in im.items():
+            if isinstance(v_, dict) and v_.get("via"):
+                indirizzi[k_] = {**v_, "lat": None, "lon": None}
     tutto, conta = {}, {}
     for k, cfg in _CC.TUTTE.items():
         capo, cart = cfg[0], (cfg[1] or ".")
