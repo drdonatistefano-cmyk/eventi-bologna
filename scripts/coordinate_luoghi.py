@@ -127,6 +127,21 @@ def simile(a, b):
     return max(somiglianza(a, b), somiglianza(b, a))
 
 
+TIPI_SPETTACOLO = {"theatre", "cinema", "arts_centre", "museum", "gallery", "library", "concert_hall"}
+
+
+def nome_giusto(q, x, comune):
+    """Il posto trovato si chiama come il luogo; oppure è un luogo di spettacolo e ha in comune almeno una parola che lo
+    distingue (non il nome della città): «Triennale Milano» è «Triennale di Milano», «Republic Milano» non è un consolato."""
+    n = x.get("nome", "")
+    if simile(q, n) >= 0.75:
+        return True
+    generiche = parole(comune) | {"cinema", "cine", "cineteatro", "museo", "galleria", "biblioteca", "casa", "bar", "milano"}
+    a, b = parole(q) - generiche, parole(n) - generiche
+    # solo per sale, teatri, musei e biblioteche: tutte le parole che distinguono il luogo ci sono, e al più una in più
+    return x.get("tipo") in TIPI_SPETTACOLO and bool(a) and a <= b and len(b) - len(a) <= 1
+
+
 INDIRIZZO = re.compile(r"^(via|viale|piazza|piazzale|corso|largo|vicolo|strada|galleria)\b.*\d", re.I)
 NON_LUOGHI = ("highway", "boundary", "place", "landuse", "railway", "waterway")
 
@@ -216,7 +231,7 @@ def main():
                 for q in var:
                     # il posto trovato deve chiamarsi come il luogo: «Republic Milano» non è un consolato della Repubblica
                     r = [x for x in (nominatim(f"{q}, {comune}") or []) if x["comune"] and stesso_comune(x["comune"], comune)
-                         and x["classe"] not in NON_LUOGHI and simile(q, x.get("nome", "")) >= 0.75]
+                         and x["classe"] not in NON_LUOGHI and nome_giusto(q, x, comune)]
                     if r:
                         p = [r[0]["lat"], r[0]["lon"], "luogo"]
                         break
