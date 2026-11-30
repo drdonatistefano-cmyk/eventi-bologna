@@ -1635,7 +1635,13 @@ const GOPTS_M=[{k:"Pittura",l:"Pittura",em:"🎨",c:"--classica"},{k:"Scultura",
 const GOPTS_I=[{k:"Libri",l:"Libri",em:"📖",c:"--libri"},{k:"Incontri e conferenze",l:"Incontri e conferenze",em:"🎙️",c:"--confer"},{k:"Visite guidate",l:"Visite guidate",em:"🧭",c:"--visite"}];
 const GOPTS_P=[{k:"Calcio",l:"Calcio",em:"⚽",c:"--calcio"},{k:"Basket",l:"Basket",em:"🏀",c:"--basket"},{k:"Volley",l:"Volley",em:"🏐",c:"--volley"},{k:"Tennis",l:"Tennis",em:"🎾",c:"--tennis"},{k:"Hockey",l:"Hockey",em:"🏒",c:"--hockey"}];
 const GOPTS_C=[{k:"Multisala",l:"Multisala",em:"🍿",c:"--rock"},{k:"D'essai",l:"D'essai",em:"🎞️",c:"--jazz"},{k:"Cineteca",l:"Cineteca",em:"📽️",c:"--classica"},{k:"Sala di comunità",l:"Sale di comunità",em:"🏘️",c:"--teatro"},{k:"Arena",l:"Arena",em:"🌙",c:"--pop"}];
-const GOPTS_K=[{k:"Serate e club",l:"Serate e dj",em:"🪩",c:"--club"},{k:"Rock",l:"Rock",em:"🎸",c:"--rock"},{k:"Pop e altra musica",l:"Pop e altro",em:"🎤",c:"--pop"},{k:"Jazz",l:"Jazz",em:"🎷",c:"--jazz"}];
+/* 30/11/2026 18:35 (Stefano: «il sottomenu non può essere uguale a quello di spettacoli, dai categorie che abbiano senso»):
+   categorie da club. Le serate si dividono in elettronica (techno, house, dj set), party (reggaeton, hip hop, revival,
+   commerciale) e di giorno (prima delle 20); i concerti nei locali in live rock, live pop e indie, jazz club. */
+const GOPTS_K=[{k:"Elettronica",l:"Techno e house",em:"🪩",c:"--club"},{k:"Party",l:"Party e discoteca",em:"💃",c:"--ochre"},{k:"Di giorno",l:"Dj di giorno",em:"🌅",c:"--classica"},{k:"Live rock",l:"Live rock",em:"🎸",c:"--rock"},{k:"Live pop",l:"Live pop e indie",em:"🎤",c:"--pop"},{k:"Jazz club",l:"Jazz club",em:"🎷",c:"--jazz"}];
+const PARTY=/reggaeton|latin|hip ?hop|\brap\b|\btrap\b|baile|commercial|revival|anni ?(70|80|90|2000)|\b(70|80|90)s\b|disco ?dance|karaoke|italo|\btrash\b|r&b|afro|dancehall|pop night|festa/i;
+const ck=e=>e._ck||(e._ck=e.genere==="Serate e club"?(PARTY.test(e.artista+" "+(e.descrizione||""))?"Party":(e.ora&&e.ora!=="n.d."&&e.ora>="06:00"&&e.ora<"20:00")?"Di giorno":"Elettronica"):e.genere==="Rock"?"Live rock":e.genere==="Jazz"?"Jazz club":"Live pop");
+const GKEY=e=>MODE==="k"?ck(e):e.tipo==="Comicità"?[e.genere,"Comici"]:e.genere;
 let MODE="s",GOPTS=GOPTS_S,GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
 const NOUN=()=>MODE==="m"?["mostra","mostre"]:MODE==="i"?["incontro","incontri"]:MODE==="p"?["partita","partite"]:MODE==="c"?["proiezione","proiezioni"]:["evento","eventi"];
 const nn=n=>n===1?NOUN()[0]:NOUN()[1];
@@ -1753,7 +1759,7 @@ const TESTS={
  q:e=>!st.qn||e._q.includes(st.qn),
  m:mM,
  p:e=>(!st.pf&&!st.pt)||overlaps(e,st.pf||today,st.pt||"9999-12-31"),
- g:e=>!st.g.size||st.g.has(e.genere)||(st.g.has("Comici")&&e.tipo==="Comicità"),
+ g:e=>!st.g.size||(MODE==="k"?st.g.has(ck(e)):st.g.has(e.genere)||(st.g.has("Comici")&&e.tipo==="Comicità")),
  c:e=>!st.c.size||st.c.has(e._c),
  y:e=>!st.y.size||st.y.has(e._lt),
  l:e=>!st.l.size||st.l.has(e.luogo),
@@ -1797,7 +1803,7 @@ const DO=["Ingresso gratuito","A pagamento","Biglietti disponibili","Ultimi post
 function summ(k){if(k==="g")return [...st.g].map(x=>GLAB[x].l).join(", ");if(k==="m")return [...st.m].map(mLabel).concat(hasR()?[rLabel()]:[]).join(", ");if(k==="c")return cityLabel();return [...st[k]].join(", ")}
 /* corpo di ogni gruppo di filtri: stesso contenuto nel foglio (iPhone) e nei menu a tendina (iPad/computer) */
 function body(k,ctx){
- if(k==="g"){const gc=countBy("g",e=>e.tipo==="Comicità"?[e.genere,"Comici"]:e.genere);
+ if(k==="g"){const gc=countBy("g",GKEY);
   return `<div class="gopts">`+GOPTS.map(o=>{const c=gc.get(o.k)||0,on=st.g.has(o.k);
    return `<button class="gopt${on?" on":""}" data-k="g" data-v="${esc(o.k)}" aria-pressed="${on}" style="--g:var(${o.c})" ${c||on?"":"disabled"}><span class="em">${o.em}</span><span><b>${o.l}</b><small>${c}</small></span></button>`}).join("")+`</div>`}
  if(k==="m"&&MODE==="c"){const mc=cntF("m",cQuickKeys),impl=!dayKeys().length||(!st.m.has("sett")&&![...st.m].some(x=>x.startsWith("g:")));
@@ -1859,7 +1865,7 @@ function renderRail(){
  const SH={...Object.fromEntries(CGEN.filter(c=>c.s).map(c=>[c.k,c.s])),["Weekend "+wkLabel]:"Weekend","Prossimi 7 giorni":"7 giorni","Sale di comunità":"Comunità","Lingua orig.":"V.O.","Arte contemporanea e installazioni":"Contemporanea","Disegno, grafica e illustrazione":"Disegno","Esperienze immersive":"Immersive","Sera 18–21":"Sera","Cinema e design":"Cinema e design"};
  const qc=(k,v,l,n,on,g,em)=>{const s=SH[l]||l;return `<button class="qc${on?" on":""}" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}" style="--g:var(${g||"--terra"})" ${n||on?"":"disabled"} title="${esc(l)}"><span class="t">${em?`<span class="em">${em}</span>`:""}${s!==l?`<span class="lg">${esc(l)}</span><span class="sm">${esc(s)}</span>`:esc(l)}</span>${n!=null?`<small>${n}</small>`:""}</button>`};
  const grp=(lab,cols,chips,clr,cls)=>`<section class="qg${cls?" "+cls:""}" style="--cols:${cols}"><div class="qh"><span class="qlab">${lab}</span>${clr?`<button class="qclr" data-qclr="${clr}">Togli</button>`:""}</div><div class="qchips">${chips}</div></section>`;
- const gc=(MODE==="c"?cntF:countBy)("g",e=>e.tipo==="Comicità"?[e.genere,"Comici"]:e.genere);
+ const gc=(MODE==="c"?cntF:countBy)("g",GKEY);
  const gens=GOPTS.filter(o=>MODE!=="c"||gc.get(o.k)||st.g.has(o.k)).map(o=>qc("g",o.k,o.l,gc.get(o.k)||0,st.g.has(o.k),o.c,o.em)).join("");
  let h="";
  if(MODE==="c"){const mc=cntF("m",cQuickKeys),sd=[...st.m].filter(isDay);
@@ -2525,7 +2531,7 @@ body.nA #qwrap{display:none!important} body.nA{--qh:0px}
  const ICO=k=>({g:MODE==="c"?"🏛️":MODE==="m"?"🖼️":MODE==="i"?"📚":MODE==="p"?"🏟️":"🎭",m:"📅",c:"📍",y:"🏷️",l:MODE==="c"?"🎬":MODE==="p"?"🏟️":"🏛️",t:MODE==="p"?"🏆":MODE==="c"?"🗣️":"🔖",r:MODE==="p"?"👥":MODE==="c"?"🎞️":"🎪",d:"🎫"})[k]||"•";
  function opts(k){
   const on=v=>st[k].has(v);
-  if(k==="g"){const gc=(MODE==="c"?cntF:countBy)("g",e=>e.tipo==="Comicità"?[e.genere,"Comici"]:e.genere);return {it:GOPTS.map(o=>({v:o.k,l:(o.em?o.em+" ":"")+o.l,n:gc.get(o.k)||0,on:on(o.k)})).filter(o=>o.n||o.on)}}
+  if(k==="g"){const gc=(MODE==="c"?cntF:countBy)("g",GKEY);return {it:GOPTS.map(o=>({v:o.k,l:(o.em?o.em+" ":"")+o.l,n:gc.get(o.k)||0,on:on(o.k)})).filter(o=>o.n||o.on)}}
   if(k==="m"){
    if(MODE==="c"){const mc=cntF("m",cQuickKeys);return {gr:[{t:"Giorno",it:CDAYS.map(d=>({v:"g:"+d,l:dLab(d,true),n:mc.get("g:"+d)||0,on:on("g:"+d)})).concat([{v:"sett",l:"Tutta la settimana",n:mc.get("sett")||0,on:on("sett")}])},{t:"Orario",it:Object.keys(FAS).map(q=>({v:q,l:FAS[q],n:mc.get(q)||0,on:on(q)}))}]}}
    const mc=countBy("m",e=>{const a=[];for(const m of MONTHS)if(e.data.slice(0,7)<=m&&end(e).slice(0,7)>=m)a.push(m);for(const q of Object.keys(QUICK))if(qTest(q,e))a.push(q);return a});
@@ -2543,7 +2549,7 @@ body.nA #qwrap{display:none!important} body.nA{--qh:0px}
   if(!NUOVO){F.classList.remove("op");return}
   const ns=nSel();
   // riga dei chip: Filtri, quando, generi più frequenti
-  const m=opts("m"),mq=m.gr?m.gr[0].it:[];const g=opts("g").it.slice().sort((a,b)=>(b.on-a.on)||(MODE==="k"?(a.v==="Serate e club"?-1:b.v==="Serate e club"?1:0):0)||(b.n-a.n)).slice(0,8);/* Club: «Serate e dj» sempre per primo */
+  const m=opts("m"),mq=m.gr?m.gr[0].it:[];const g=opts("g").it.slice().sort((a,b)=>(b.on-a.on)||(MODE==="k"?GOPTS.findIndex(o=>o.k===a.v)-GOPTS.findIndex(o=>o.k===b.v):b.n-a.n)).slice(0,8);/* Club: «Serate e dj» sempre per primo */
   const SHQ=o=>({oggi:"Oggi",weekend:"Weekend","7g":"7 giorni",ultimi:"Ultimi giorni",arrivo:"In arrivo"})[o.v]||o.l.replace(/^(\S{3})\S*\s+(\d+)\s+\S+$/,"$1 $2"); /* 22/11: nomi corti; il nome intero compare passandoci sopra */
   /* 22/11 19:50: generi in riquadri uguali, icona sopra il nome */
   const GT=o=>{const m=o.l.match(/^(\S+)\s(.+)$/),ic=m&&/\p{Extended_Pictographic}/u.test(m[1])?m[1]:"",nm=ic?m[2]:o.l;return '<button type="button" class="ch gq" data-k="g" data-v="'+E(o.v)+'" aria-pressed="'+o.on+'" title="'+E(nm)+' ('+o.n+')" '+(o.n||o.on?"":"disabled")+'>'+(ic?'<span class="gi" aria-hidden="true">'+ic+'</span>':'')+'<span class="gn">'+E(nm)+'</span></button>'};
