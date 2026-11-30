@@ -2109,7 +2109,7 @@ function render(resetPage,soloSeCambia){
   renderRail();renderPanels();renderFbar();setBarH();
   const ev=visible(),places=st.view==="luoghi"&&!st.venue,mapv=st.view==="mappa"&&!st.venue;
   $("#places").hidden=!places;$("#list").hidden=places||mapv;$("#vhead").hidden=!st.venue;$("#mappa").hidden=!mapv;document.documentElement.classList.toggle("vmappa",mapv);
-  if(mapv){const nv=renderMappa(ev);renderStatus(ev.length,`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} sulla mappa · ${ev.length} ${nn(ev.length)}`);mappaFiltri(nv,ev.length);$("#more").hidden=true;$("#cnote").hidden=true;return}
+  if(mapv){const nv=renderMappa(ev),ne=_mappaCoord?_mappaNe:ev.length;renderStatus(ev.length,`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} sulla mappa · ${ne} ${nn(ne)}${MAPPA_T==="ora"?" in corso":MAPPA_T==="breve"?" a breve":""}`);mappaFiltri(nv,ne);$("#more").hidden=true;$("#cnote").hidden=true;return}
   if(st.venue)renderVenue(ev.length);
   if(places){const nv=renderPlaces();renderStatus(ev.length,MODE==="c"?`<b>${nv}</b> ${nv===1?"sala":"sale"} · ${new Set(ev.map(e=>norm(e.artista))).size} film`:`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ev.length} ${nn(ev.length)}`);$("#more").hidden=true;$("#cnote").hidden=true}
   else{const k=MODE+"|"+st.n+"|"+ev.slice(0,st.n).map(e=>e.id+(e.biglietti||"")+(e.chi||"")+(e.disp||"")).join(",");
@@ -2125,13 +2125,25 @@ function mappaLib(){if(_mappaLib)return _mappaLib;const base=(typeof BETA_BASE==
  const js=f=>new Promise((r,x)=>{const s=document.createElement("script");s.src=base+f;s.onload=r;s.onerror=x;document.head.appendChild(s)});
  const coord=new Promise(r=>{if(window.MAPPA_LUOGHI)return r();const s=document.createElement("script");s.src="mappa.js?v="+Math.floor(Date.now()/6e5);s.onload=s.onerror=()=>r();document.head.appendChild(s)});
  _mappaLib=Promise.all([css("leaflet.css"),css("MarkerCluster.css"),js("leaflet.js").then(()=>js("leaflet.markercluster.js")),coord]).then(()=>{_mappaCoord=window.MAPPA_LUOGHI||{}});return _mappaLib}
-function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappaCoord||{};let senza=0;
- for(const e of ev){if(solo&&e._c!==CITY.capo)continue;const p=coord[e.luogo+"|"+e._c];if(!p){senza++;continue}
+/* 30/11/2026 11:28 (Stefano: «un bottone ben visibile… in corso… che evidenzi tutti quelli che sono attivi o iniziati in quel
+   momento… anche un bottone a breve»). In corso: iniziato da meno di 2 ore e mezza (i dati hanno l'ora d'inizio, non quella di
+   fine). A breve: comincia entro 2 ore. Solo per le schede con un orario (spettacoli, incontri, sport). */
+let MAPPA_T="";const MAPPA_DUR=150,MAPPA_PRIMA=120;
+function mappaStato(e,ora){const hh=String(e.ora||"").match(/\b([01]?\d|2[0-3])[:.]([0-5]\d)\b/g);if(!hh)return"";let r="";
+ const lungo=end(e)>e.data,elenco=lungo&&/\bdate?:/i.test(e.descrizione||"");
+ /* repliche: se la scheda elenca le date («Date: 8 nov, 10 dic…») vale solo in quei giorni; senza elenco, solo le tenute fino a un mese */
+ if(lungo&&!elenco&&(D(end(e))-D(e.data))/864e5>31)return"";
+ for(const g of [addDays(today,-1),today,addDays(today,1)]){if(!overlaps(e,g,g))continue;
+  if(elenco){const d=D(g),lab=d.getDate()+" "+["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"][d.getMonth()];if(!new RegExp("(^|[^0-9])"+lab+"\\b","i").test(e.descrizione))continue}
+  for(const h of hh){const [a,b]=h.split(/[:.]/).map(Number),d=D(g);d.setHours(a,b,0,0);const m=(ora-d)/6e4;if(m>=0&&m<MAPPA_DUR){e._mt=h;return"ora"}if(m<0&&m>=-MAPPA_PRIMA){r="breve";e._mt=h}}}
+ return r}
+function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappaCoord||{};let senza=0;if(MAPPA_T){const ora=new Date();ev=ev.filter(e=>mappaStato(e,ora)===MAPPA_T)}
+ let ne=0;for(const e of ev){if(solo&&e._c!==CITY.capo)continue;ne++;const p=coord[e.luogo+"|"+e._c];if(!p){senza++;continue}
   const k=p[2]==="comune"?"§"+e._c:e.luogo+"|"+e._c;let v=per.get(k);if(!v){v={k,nome:p[2]==="comune"?e._c:e.luogo,luogo:e.luogo,comune:e._c,lat:p[0],lon:p[1],prec:p[2],ev:[],luoghi:new Set()};per.set(k,v)}
   v.ev.push(e);v.luoghi.add(e.luogo)}
- return {L:[...per.values()].sort((a,b)=>b.ev.length-a.ev.length),senza}}
+ return {L:[...per.values()].sort((a,b)=>b.ev.length-a.ev.length),senza,ne}}
 function mappaPop(v){const prossimi=v.ev.slice().sort((a,b)=>(a.data<today?today:a.data).localeCompare(b.data<today?today:b.data)).slice(0,3);
- const quando=e=>MODE==="m"||MODE==="c"?(e.fino&&e.fino!==e.data?"fino al "+fmt(e.fino,{day:"numeric",month:"short"}):""):fmt(e.data<today?today:e.data,{weekday:"short",day:"numeric",month:"short"});
+ const quando=e=>MAPPA_T?(MAPPA_T==="ora"?"dalle ":"alle ")+(e._mt||""):MODE==="m"||MODE==="c"?(e.fino&&e.fino!==e.data?"fino al "+fmt(e.fino,{day:"numeric",month:"short"}):""):fmt(e.data<today?today:e.data,{weekday:"short",day:"numeric",month:"short"});
  return `<div class="mpop"><h4>${esc(v.nome)}</h4><p class="mc">${v.prec==="comune"?`${v.luoghi.size} ${v.luoghi.size===1?"luogo":"luoghi"} nel comune · `:esc(v.comune)+" · "}${v.ev.length} ${nn(v.ev.length)}</p><ul>${prossimi.map(e=>`<li><i>${esc(quando(e))}</i>${esc(e.artista)}</li>`).join("")}</ul><div class="ma">${v.prec==="comune"?[...v.luoghi].slice(0,4).map(l=>`<button data-venue="${esc(l)}">${esc(l)}</button>`).join(""):`<button data-venue="${esc(v.luogo)}">Programma del luogo</button><a href="${esc(maps(v.luogo,v.comune))}" target="_blank" rel="noopener">Indicazioni</a>`}</div></div>`}
 function mappaDisegna(ev){const box=$("#mcarta");if(!box||!window.L)return;
  if(!_mappaCarta||!box.contains(_mappaCarta.getContainer())){box.innerHTML='<div id="mcl" style="width:100%;height:100%"></div>';
@@ -2140,13 +2152,14 @@ function mappaDisegna(ev){const box=$("#mcarta");if(!box||!window.L)return;
  if(_mappaGruppo)_mappaCarta.removeLayer(_mappaGruppo);
  _mappaGruppo=L.markerClusterGroup({maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
  const {L:V}=mappaLuoghi(ev);MAPPA={};
- for(const v of V){const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome});
+ for(const v of V){const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":"")+(MAPPA_T?" t-"+MAPPA_T:""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome});
   m.bindPopup(()=>mappaPop(v),{maxWidth:280});_mappaGruppo.addLayer(m);MAPPA[v.k]=m}
  _mappaCarta.addLayer(_mappaGruppo);
  _mappaV=V;const fk=CITY.k+"|"+MAPPA_K;if(V.length&&fk!==_mappaFit){_mappaFit=fk;mappaTutti()}
  else if(V.length){const b=_mappaCarta.getBounds();mappaAvviso(V.some(v=>b.contains([v.lat,v.lon]))?"":"Con questi filtri qui non c'è niente: tocca «Tutti» per vedere dove sono.")}else mappaAvviso("")
  setTimeout(()=>_mappaCarta.invalidateSize(),60)}
-let _mappaV=[],_mappaQui=null;
+let _mappaV=[],_mappaQui=null,_mappaNe=0;
+setInterval(()=>{try{if(st.view==="mappa"&&!st.venue&&!document.hidden)render()}catch(e){}},60000);
 /* 30/11/2026 11:18 (Stefano: «un bottoncino con l'attivazione dei filtri in fondo, a scomparsa»): bottoncino «Filtri» in
    basso sulla mappa; al tocco sale un cassetto con Quando, Genere, i filtri scelti (✕), «Tutti i filtri» e «Azzera»;
    un altro tocco lo richiude. La mappa non si sposta mentre si filtra. */
@@ -2176,17 +2189,19 @@ function mappaGrande(si){const b=$("#mbox");if(!b)return;b.classList.toggle("gra
 document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");if(e.key!=="Escape"||(nf&&nf.classList.contains("op")))return;if(_mfAperto){_mfAperto=false;render();return}if($("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false)});
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
  if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mrel"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Tutti i luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Tutti</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p><div class="mfil" id="mfil"></div></div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
- sec.querySelector(".mtabs").innerHTML=[["citta",capo+" città",nC],["prov",CITY.k==="bo"?"Città metropolitana":"Provincia",ev.length]].map(([k,l,n])=>`<button class="mtab${MAPPA_K===k?" on":""}" role="tab" aria-selected="${MAPPA_K===k}" data-mtab="${k}">${esc(l)} <small>${n}</small></button>`).join("");
+ const conOra=MODE!=="m"&&MODE!=="c";if(!conOra)MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev.filter(e=>MAPPA_K!=="citta"||e._c===capo);let nO=0,nB=0;if(conOra)for(const e of _sc){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}
+ sec.querySelector(".mtabs").innerHTML=[["citta",capo+" città",nC],["prov",CITY.k==="bo"?"Città metropolitana":"Provincia",ev.length]].map(([k,l,n])=>`<button class="mtab${MAPPA_K===k?" on":""}" role="tab" aria-selected="${MAPPA_K===k}" data-mtab="${k}">${esc(l)} <small>${n}</small></button>`).join("")+(conOra?`<span class="msep"></span><button class="mtab mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtab mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">A breve <small>${nB}</small></button>`:"");
  if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
- const {L:V,senza}=mappaLuoghi(ev);
+ const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
  $("#mnota").textContent=(senza?`${senza} ${nn(senza)} in luoghi non ancora segnati sulla mappa: li trovi nel Calendario. `:"")+(V.some(v=>v.prec==="comune")?"Il cerchio tratteggiato raccoglie i luoghi di un comune di cui non abbiamo ancora il punto preciso.":"");
  $("#mlista").innerHTML=V.slice(0,40).map(v=>`<li><button data-mpunto="${esc(v.k)}"><span class="mn">${v.ev.length}</span><b>${esc(v.nome)}</b><small>${esc(v.prec==="comune"?"nel comune":v.comune)}</small></button></li>`).join("");
- mappaDisegna(ev);return V.length}
+ mappaDisegna(ev);if(MAPPA_T&&!V.length)mappaAvviso(MAPPA_T==="ora"?"In questo momento non c'è niente in corso"+(senza?" sui luoghi segnati in mappa.":"."):"Nelle prossime due ore non comincia niente"+(senza?" sui luoghi segnati in mappa.":"."));return V.length}
 document.addEventListener("click",e=>{const t=e.target;
  const mq=t.closest("[data-mqui]");if(mq){mappaVicino(mq);return}
  if(t.closest("[data-mtutto]")){mappaTutti();return}
  if(t.closest("[data-mgrande]")){mappaGrande(!$("#mbox").classList.contains("grande"));return}
  if(t.closest(".mpop [data-venue]")&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false);
+ const mte=t.closest("[data-mtempo]");if(mte){MAPPA_T=MAPPA_T===mte.dataset.mtempo?"":mte.dataset.mtempo;render();if(MAPPA_T&&_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon]))){mappaTutti();mappaAvviso("")}}return}
  if(t.closest("[data-mfmostra]")){_mfAperto=false;render();if(_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon])))mappaTutti()}mappaAvviso("");return}
  if(t.closest("[data-mfap]")){_mfAperto=!_mfAperto;render();return}
  if(t.closest("[data-mfiltri]")){const f=$("#fbtn");if(f)f.click();return}
@@ -2561,6 +2576,17 @@ html body .seg [data-view="mappa"]{padding:0 12px}
 .mappa .mtab{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:650 14.5px/1 inherit;cursor:pointer;display:flex;align-items:center;gap:7px;box-shadow:var(--shadow)}
 .mappa .mtab small{font-weight:600;color:var(--mute);font-size:12.5px}
 .mappa .mtab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.mappa .mtab.on small{color:inherit;opacity:.75}
+.mappa .msep{flex-basis:100%;height:0}
+.mappa .mtab.mtm{min-height:44px;font-weight:750;border-width:2px}
+.mappa .mtab.ora{border-color:#d92d3a;color:#b3202c}.mappa .mtab.ora i{width:11px;height:11px;border-radius:50%;background:#d92d3a;box-shadow:0 0 0 0 rgba(217,45,58,.6);animation:mpulsa 1.6s infinite}
+.mappa .mtab.ora.on{background:#d92d3a;border-color:#d92d3a;color:#fff}.mappa .mtab.ora.on i{background:#fff}
+.mappa .mtab.breve{border-color:#c77a12;color:#8f5708}.mappa .mtab.breve.on{background:#c77a12;border-color:#c77a12;color:#fff}
+.mappa .mtab.mtm small{color:inherit;opacity:.8}
+@keyframes mpulsa{70%{box-shadow:0 0 0 9px rgba(217,45,58,0)}100%{box-shadow:0 0 0 0 rgba(217,45,58,0)}}
+.mappa[data-t="ora"] .marker-cluster div{background:#d92d3a!important}.mappa[data-t="ora"] .marker-cluster{background:rgba(217,45,58,.3)!important}.mappa[data-t="breve"] .marker-cluster div{background:#c77a12!important}.mappa[data-t="breve"] .marker-cluster{background:rgba(199,122,18,.3)!important}
+.mpin.t-ora span{background:#d92d3a;animation:mpulsa 1.6s infinite}.mpin.t-breve span{background:#c77a12}
+.mpin.comune.t-ora span{background:#fff;color:#d92d3a;border-color:#d92d3a}.mpin.comune.t-breve span{background:#fff;color:#c77a12;border-color:#c77a12}
+@media(prefers-reduced-motion:reduce){.mappa .mtab.ora i,.mpin.t-ora span{animation:none}}
 .mappa .mcarta{position:relative;height:min(62vh,560px);min-height:340px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#e9e4da;z-index:0}
 .mappa .mcarta .leaflet-container{width:100%;height:100%;font:inherit}
 .mappa .mcarica{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-weight:600}
