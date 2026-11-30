@@ -2135,18 +2135,33 @@ function mappaPop(v){const prossimi=v.ev.slice().sort((a,b)=>(a.data<today?today
  return `<div class="mpop"><h4>${esc(v.nome)}</h4><p class="mc">${v.prec==="comune"?`${v.luoghi.size} ${v.luoghi.size===1?"luogo":"luoghi"} nel comune · `:esc(v.comune)+" · "}${v.ev.length} ${nn(v.ev.length)}</p><ul>${prossimi.map(e=>`<li><i>${esc(quando(e))}</i>${esc(e.artista)}</li>`).join("")}</ul><div class="ma">${v.prec==="comune"?[...v.luoghi].slice(0,4).map(l=>`<button data-venue="${esc(l)}">${esc(l)}</button>`).join(""):`<button data-venue="${esc(v.luogo)}">Programma del luogo</button><a href="${esc(maps(v.luogo,v.comune))}" target="_blank" rel="noopener">Indicazioni</a>`}</div></div>`}
 function mappaDisegna(ev){const box=$("#mcarta");if(!box||!window.L)return;
  if(!_mappaCarta||!box.contains(_mappaCarta.getContainer())){box.innerHTML='<div id="mcl" style="width:100%;height:100%"></div>';
-  _mappaCarta=L.map("mcl",{zoomControl:true,scrollWheelZoom:false,tap:true}).setView([44.49,11.34],10);_mappaCarta.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  _mappaCarta=L.map("mcl",{zoomControl:true,scrollWheelZoom:matchMedia("(hover:hover) and (pointer:fine)").matches,tap:true,zoomSnap:.5,wheelPxPerZoomLevel:90}).setView([44.49,11.34],10);_mappaCarta.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mappaCarta);_mappaFit=""}
  if(_mappaGruppo)_mappaCarta.removeLayer(_mappaGruppo);
- _mappaGruppo=L.markerClusterGroup({maxClusterRadius:44,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
+ _mappaGruppo=L.markerClusterGroup({maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
  const {L:V}=mappaLuoghi(ev);MAPPA={};
  for(const v of V){const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome});
   m.bindPopup(()=>mappaPop(v),{maxWidth:280});_mappaGruppo.addLayer(m);MAPPA[v.k]=m}
  _mappaCarta.addLayer(_mappaGruppo);
- const fk=MODE+"|"+MAPPA_K+"|"+V.length;if(V.length&&fk!==_mappaFit){_mappaFit=fk;const b=L.latLngBounds(V.map(v=>[v.lat,v.lon]));_mappaCarta.fitBounds(b.pad(.08),{maxZoom:15})}
+ _mappaV=V;const fk=MODE+"|"+MAPPA_K+"|"+V.length;if(V.length&&fk!==_mappaFit){_mappaFit=fk;mappaTutti()}
  setTimeout(()=>_mappaCarta.invalidateSize(),60)}
+let _mappaV=[],_mappaQui=null;
+function mappaTutti(){if(!_mappaCarta||!_mappaV.length)return;_mappaCarta.fitBounds(L.latLngBounds(_mappaV.map(v=>[v.lat,v.lon])).pad(.08),{maxZoom:15})}
+function mappaAvviso(s){const a=$("#mavv");if(!a)return;a.textContent=s;a.hidden=!s;clearTimeout(mappaAvviso.t);if(s)mappaAvviso.t=setTimeout(()=>{a.hidden=true},6000)}
+/* «Vicino a me»: la posizione la chiede il browser solo quando si tocca il tasto, resta sul telefono e non viene spedita né salvata */
+function mappaVicino(btn){if(!_mappaCarta)return;if(!navigator.geolocation){mappaAvviso("Questo dispositivo non dà la posizione.");return}
+ btn.classList.add("att");navigator.geolocation.getCurrentPosition(p=>{btn.classList.remove("att");const q=[p.coords.latitude,p.coords.longitude];
+  if(_mappaQui)_mappaCarta.removeLayer(_mappaQui);
+  _mappaQui=L.layerGroup([L.circle(q,{radius:Math.min(p.coords.accuracy||60,400),color:"#2a7de1",weight:1,fillColor:"#2a7de1",fillOpacity:.12,interactive:false}),L.marker(q,{icon:L.divIcon({className:"mqui",html:"<span></span>",iconSize:[0,0]}),interactive:false,keyboard:false})]).addTo(_mappaCarta);
+  const vicini=_mappaV.map(v=>({v,d:_mappaCarta.distance(q,[v.lat,v.lon])})).sort((a,b)=>a.d-b.d);
+  if(!vicini.length||vicini[0].d>60000){_mappaCarta.setView(q,13);mappaAvviso("Sei lontano dai luoghi di questa mappa.");return}
+  const b=L.latLngBounds([q]);vicini.slice(0,5).filter(x=>x.d<8000).forEach(x=>b.extend([x.v.lat,x.v.lon]));
+  _mappaCarta.flyToBounds(b.pad(.25),{maxZoom:16,duration:.6});mappaAvviso("")},
+  e=>{btn.classList.remove("att");mappaAvviso(e&&e.code===1?"Per vedere i luoghi vicino a te consenti la posizione nelle impostazioni del browser.":"Non sono riuscito a trovare la tua posizione: riprova.")},{enableHighAccuracy:true,timeout:12000,maximumAge:60000})}
+function mappaGrande(si){const b=$("#mbox");if(!b)return;b.classList.toggle("grande",si);document.documentElement.classList.toggle("mgr",si);const l=b.querySelector(".mgl");if(l)l.textContent=si?"Chiudi":"Ingrandisci";setTimeout(()=>_mappaCarta&&_mappaCarta.invalidateSize(),80)}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false)});
 function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
- if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
+ if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Tutti i luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Tutti</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
  sec.querySelector(".mtabs").innerHTML=[["citta",capo+" città",nC],["prov",CITY.k==="bo"?"Città metropolitana":"Provincia",ev.length]].map(([k,l,n])=>`<button class="mtab${MAPPA_K===k?" on":""}" role="tab" aria-selected="${MAPPA_K===k}" data-mtab="${k}">${esc(l)} <small>${n}</small></button>`).join("");
  if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
  const {L:V,senza}=mappaLuoghi(ev);
@@ -2154,8 +2169,12 @@ function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e.
  $("#mlista").innerHTML=V.slice(0,40).map(v=>`<li><button data-mpunto="${esc(v.k)}"><span class="mn">${v.ev.length}</span><b>${esc(v.nome)}</b><small>${esc(v.prec==="comune"?"nel comune":v.comune)}</small></button></li>`).join("");
  mappaDisegna(ev);return V.length}
 document.addEventListener("click",e=>{const t=e.target;
+ const mq=t.closest("[data-mqui]");if(mq){mappaVicino(mq);return}
+ if(t.closest("[data-mtutto]")){mappaTutti();return}
+ if(t.closest("[data-mgrande]")){mappaGrande(!$("#mbox").classList.contains("grande"));return}
+ if(t.closest(".mpop [data-venue]")&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false);
  const mt=t.closest("[data-mtab]");if(mt){MAPPA_K=mt.dataset.mtab;_mappaFit="";render();return}
- const mp=t.closest("[data-mpunto]");if(mp&&MAPPA&&_mappaGruppo){const m=MAPPA[mp.dataset.mpunto];if(m){$("#mcarta").scrollIntoView({behavior:"smooth",block:"center"});_mappaGruppo.zoomToShowLayer(m,()=>m.openPopup())}}});
+ const mp=t.closest("[data-mpunto]");if(mp&&MAPPA&&_mappaGruppo){const m=MAPPA[mp.dataset.mpunto];if(m){$("#mbox").scrollIntoView({behavior:"smooth",block:"center"});_mappaGruppo.zoomToShowLayer(m,()=>m.openPopup())}}});
 
 /* ---------- modalità: spettacoli / mostre ---------- */
 const TXT={s:{lede:"Concerti, teatro, comici, classica e grandi eventi "+CITY.area+", nei prossimi 12 mesi.",ph:"Cerca artista o teatro…",luoghi:"Teatri e luoghi",luoghiS:"Luoghi",tot:"eventi",w:"nei prossimi 7 giorni",upd:UPDATED},
@@ -2537,6 +2556,20 @@ html body .seg [data-view="mappa"]{padding:0 12px}
 @media(max-width:759px){html body .cntrow .seg.only-phone:has([data-view="mappa"]){grid-template-columns:auto auto auto;left:14px;transform:none}
  html body .cntrow .seg.only-phone:has([data-view="mappa"]) button{padding:0 14px}}
 .marker-cluster{background-clip:padding-box;border-radius:999px}.marker-cluster div{width:30px;height:30px;margin-left:5px;margin-top:5px;text-align:center;border-radius:999px}
+.mappa .mbox{position:relative}
+.mappa .mcmd{position:absolute;right:10px;top:10px;z-index:500;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.mappa .mbtn{min-height:44px;padding:0 14px 0 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:650 14px/1 inherit;display:flex;align-items:center;gap:7px;cursor:pointer;box-shadow:0 4px 14px -4px rgba(0,0,0,.35)}
+.mappa .mbtn.att svg{animation:mgira 1s linear infinite}@keyframes mgira{to{transform:rotate(360deg)}}
+.mappa .mavv{position:absolute;left:10px;right:10px;bottom:34px;z-index:500;margin:0;padding:10px 14px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:13.5px;font-weight:600;text-align:center}
+.mappa .leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px;font-size:24px}
+.mqui span{display:block;width:18px;height:18px;border-radius:50%;background:#2a7de1;border:3px solid #fff;box-shadow:0 0 0 2px rgba(42,125,225,.35),0 2px 6px rgba(0,0,0,.4);transform:translate(-50%,-50%)}
+.mappa .mbox.grande{position:fixed;inset:0;z-index:1000;background:var(--bg)}
+.mappa .mbox.grande .mcarta{height:100%;min-height:0;border-radius:0;border:0}
+.mappa .mbox.grande .mcmd{top:calc(10px + env(safe-area-inset-top))}
+.mappa .mbox.grande .mavv{bottom:calc(40px + env(safe-area-inset-bottom))}
+html.mgr,html.mgr body{overflow:hidden}
+@media(max-width:759px){.mappa .mcarta{height:min(70vh,640px)}.mappa .mbtn span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.mappa .mbtn.att svg{animation:none}}
 .mpin{background:none;border:0}
 .mpin span{display:grid;place-items:center;min-width:30px;height:30px;padding:0 7px;border-radius:999px;background:var(--md,#2F5578);color:#fff;font:700 13px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 3px 10px -2px rgba(0,0,0,.45);transform:translate(-50%,-50%);width:max-content}
 .mpin.comune span{background:#fff;color:var(--md,#2F5578);border:2px dashed var(--md,#2F5578)}
