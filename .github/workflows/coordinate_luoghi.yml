@@ -1,0 +1,27 @@
+name: Coordinate dei luoghi
+# 30/11/2026: punti sulla carta dei luoghi di Events per la scheda «Mappa» (scripts/coordinate_luoghi.py): OpenStreetMap e
+# Nominatim, mai Google. Ogni lunedì dopo l'aggiornamento (i luoghi nuovi; le risposte già avute non si richiedono) e a mano.
+on:
+  schedule:
+    - cron: '47 8 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: coordinate, cancel-in-progress: false }
+jobs:
+  coordinate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/coordinate_luoghi.py
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dati/coordinate_*.json dati/osm_luoghi_*.json mappa.js */mappa.js 2>/dev/null || true
+          git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
+          git commit -q -m "Coordinate dei luoghi per la mappa: $(date +%d/%m/%Y)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 7; done
+          echo "non salvato"; exit 1

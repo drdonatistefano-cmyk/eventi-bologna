@@ -1483,7 +1483,7 @@ html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
    <button class="x" id="qx" aria-label="Cancella ricerca">✕</button>
    <div class="qsug" id="qsug" role="listbox" aria-label="Persone e titoli" hidden></div>
   </div>
-  <div class="seg only-wide" role="group" aria-label="Vista"><button data-view="cal" class="on">Calendario</button><button data-view="luoghi">Teatri e luoghi</button></div>
+  <div class="seg only-wide" role="group" aria-label="Vista"><button data-view="cal" class="on">Calendario</button><button data-view="luoghi">Teatri e luoghi</button><button data-view="mappa">Mappa</button></div>
   <button class="iconbtn ghost" id="fbtn" aria-label="Filtri"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="lbl">Filtri</span><b class="badge" id="fbadge" hidden>0</b></button>
   <button class="iconbtn" id="share" aria-label="Condividi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg><span class="lbl">Condividi</span></button>
  </div>
@@ -1494,12 +1494,13 @@ html body .dsheet .card>.top{padding-right:52px;flex-wrap:wrap;row-gap:4px}
 <div class="wrap" id="nA"></div><div class="wrap qwrap" id="qwrap"><div class="qbar" id="qbar" role="group" aria-label="Filtri rapidi"></div></div>
 <div class="wrap">
  <main>
-  <div class="cntrow" id="status"><div class="seg only-phone topctl" role="group" aria-label="Vista"><button data-view="cal" class="on">Calendario</button><button data-view="luoghi">Luoghi</button></div><span class="cnt" id="count" aria-live="polite"></span><button class="azzera" id="azzSu" type="button" data-reset hidden>✕ Azzera i filtri <span class="n">0</span></button></div>
+  <div class="cntrow" id="status"><div class="seg only-phone topctl" role="group" aria-label="Vista"><button data-view="cal" class="on">Calendario</button><button data-view="luoghi">Luoghi</button><button data-view="mappa">Mappa</button></div><span class="cnt" id="count" aria-live="polite"></span><button class="azzera" id="azzSu" type="button" data-reset hidden>✕ Azzera i filtri <span class="n">0</span></button></div>
   <div class="status"><span class="pills" id="active"></span></div>
   <div class="cnote" id="cnote" hidden></div>
   <section class="vhead" id="vhead" hidden></section>
   <div id="list"></div>
   <div id="places" hidden></div>
+  <section id="mappa" class="mappa" hidden aria-label="Mappa degli eventi"></section>
   <button class="more" id="more" hidden>Mostra altri eventi</button>
   <footer><span class="fupd" id="fUpd"></span>Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a></span></footer>
  </main>
@@ -2106,8 +2107,9 @@ function render(resetPage,soloSeCambia){
  try{
   $("#sw").classList.toggle("has",!!st.q);
   renderRail();renderPanels();renderFbar();setBarH();
-  const ev=visible(),places=st.view==="luoghi"&&!st.venue;
-  $("#places").hidden=!places;$("#list").hidden=places;$("#vhead").hidden=!st.venue;
+  const ev=visible(),places=st.view==="luoghi"&&!st.venue,mapv=st.view==="mappa"&&!st.venue;
+  $("#places").hidden=!places;$("#list").hidden=places||mapv;$("#vhead").hidden=!st.venue;$("#mappa").hidden=!mapv;document.documentElement.classList.toggle("vmappa",mapv);
+  if(mapv){const nv=renderMappa(ev),ne=_mappaCoord?_mappaNe:ev.length;renderStatus(ev.length,`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} sulla mappa · ${ne} ${nn(ne)}${MAPPA_T==="ora"?" in corso":MAPPA_T==="breve"?" in arrivo":""}`);mappaFiltri(nv,ne);$("#more").hidden=true;$("#cnote").hidden=true;return}
   if(st.venue)renderVenue(ev.length);
   if(places){const nv=renderPlaces();renderStatus(ev.length,MODE==="c"?`<b>${nv}</b> ${nv===1?"sala":"sale"} · ${new Set(ev.map(e=>norm(e.artista))).size} film`:`<b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ev.length} ${nn(ev.length)}`);$("#more").hidden=true;$("#cnote").hidden=true}
   else{const k=MODE+"|"+st.n+"|"+ev.slice(0,st.n).map(e=>e.id+(e.biglietti||"")+(e.chi||"")+(e.disp||"")).join(",");
@@ -2115,6 +2117,103 @@ function render(resetPage,soloSeCambia){
    else renderList(ev);_listaK=k;if(MODE==="c"){const nf=new Set(ev.map(e=>norm(e.artista))).size,ns=new Set(ev.map(e=>e.luogo)).size;renderStatus(ev.length,`<b>${nf}</b> film in <b>${ns}</b> ${ns===1?"sala":"sale"}`)}else renderStatus(ev.length,`<b>${ev.length}</b> ${nn(ev.length)}`)}
   const cn=$("#cnote");cn.hidden=MODE!=="c"||!CINEMA.length;if(!cn.hidden){const dk=dayKeys();cn.innerHTML=dk.length>1?`<span>🗓️</span><span><b>Tutta la settimana.</b> Orari esatti per le sale della Cineteca; per le altre sale gli orari di oggi e, negli altri giorni, i film in cartellone: gli orari sono sul sito della sala (<b>Programma</b>).</span>`:dk[0]===today?`<span>🕒</span><span>Orari di <b>oggi, ${esc(fmt(today,{weekday:"long",day:"numeric",month:"long"}))}</b>. Prima di uscire controlla su <b>Programma</b>, il sito della sala.</span>`:`<span>🗓️</span><span><b>${esc(dLab(dk[0],true))}</b>: orari esatti per le sale della Cineteca; per le altre sale il film è in cartellone questa settimana e gli orari di quel giorno sono su <b>Programma</b>.</span>`}
  }catch(err){console.error(err);$("#list").hidden=false;$("#list").innerHTML=`<div class="empty"><b>Qualcosa non ha funzionato</b>Ricarica la pagina.</div>`}}
+
+/* ---------- 30/11/2026: scheda Mappa (città e provincia), Leaflet + carta OpenStreetMap, caricati alla prima apertura ---------- */
+let MAPPA=null,MAPPA_K="citta",_mappaLib=null,_mappaCoord=null,_mappaCarta=null,_mappaGruppo=null,_mappaFit="";
+function mappaLib(){if(_mappaLib)return _mappaLib;const base=(typeof BETA_BASE==="string"?BETA_BASE:"")+"/lib/mappa/";
+ const css=f=>new Promise(r=>{const l=document.createElement("link");l.rel="stylesheet";l.href=base+f;l.onload=l.onerror=r;document.head.appendChild(l)});
+ const js=f=>new Promise((r,x)=>{const s=document.createElement("script");s.src=base+f;s.onload=r;s.onerror=x;document.head.appendChild(s)});
+ const coord=new Promise(r=>{if(window.MAPPA_LUOGHI)return r();const s=document.createElement("script");s.src="mappa.js?v="+Math.floor(Date.now()/6e5);s.onload=s.onerror=()=>r();document.head.appendChild(s)});
+ _mappaLib=Promise.all([css("leaflet.css"),css("MarkerCluster.css"),js("leaflet.js").then(()=>js("leaflet.markercluster.js")),coord]).then(()=>{_mappaCoord=window.MAPPA_LUOGHI||{}});return _mappaLib}
+/* 30/11/2026 11:28 (Stefano: «un bottone ben visibile… in corso… che evidenzi tutti quelli che sono attivi o iniziati in quel
+   momento… anche un bottone a breve»). In corso: iniziato da meno di 2 ore e mezza (i dati hanno l'ora d'inizio, non quella di
+   fine). A breve: comincia entro 2 ore. Solo per le schede con un orario (spettacoli, incontri, sport). */
+let MAPPA_T="";const MAPPA_DUR=150,MAPPA_PRIMA=120;
+function mappaStato(e,ora){const hh=String(e.ora||"").match(/\b([01]?\d|2[0-3])[:.]([0-5]\d)\b/g);if(!hh)return"";let r="";
+ const lungo=end(e)>e.data,elenco=lungo&&/\bdate?:/i.test(e.descrizione||"");
+ /* repliche: se la scheda elenca le date («Date: 8 nov, 10 dic…») vale solo in quei giorni; senza elenco, solo le tenute fino a un mese */
+ if(lungo&&!elenco&&(D(end(e))-D(e.data))/864e5>31)return"";
+ for(const g of [addDays(today,-1),today,addDays(today,1)]){if(!overlaps(e,g,g))continue;
+  if(elenco){const d=D(g),lab=d.getDate()+" "+["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"][d.getMonth()];if(!new RegExp("(^|[^0-9])"+lab+"\\b","i").test(e.descrizione))continue}
+  for(const h of hh){const [a,b]=h.split(/[:.]/).map(Number),d=D(g);d.setHours(a,b,0,0);const m=(ora-d)/6e4;if(m>=0&&m<MAPPA_DUR){e._mt=h;return"ora"}if(m<0&&m>=-MAPPA_PRIMA){r="breve";e._mt=h}}}
+ return r}
+function mappaLuoghi(ev){const solo=MAPPA_K==="citta",per=new Map(),coord=_mappaCoord||{};let senza=0;if(MAPPA_T){const ora=new Date();ev=ev.filter(e=>mappaStato(e,ora)===MAPPA_T)}
+ let ne=0;for(const e of ev){if(solo&&e._c!==CITY.capo)continue;ne++;const p=coord[e.luogo+"|"+e._c];if(!p){senza++;continue}
+  const k=p[2]==="comune"?"§"+e._c:e.luogo+"|"+e._c;let v=per.get(k);if(!v){v={k,nome:p[2]==="comune"?e._c:e.luogo,luogo:e.luogo,comune:e._c,lat:p[0],lon:p[1],prec:p[2],ev:[],luoghi:new Set()};per.set(k,v)}
+  v.ev.push(e);v.luoghi.add(e.luogo)}
+ return {L:[...per.values()].sort((a,b)=>b.ev.length-a.ev.length),senza,ne}}
+function mappaPop(v){const prossimi=v.ev.slice().sort((a,b)=>(a.data<today?today:a.data).localeCompare(b.data<today?today:b.data)).slice(0,3);
+ const quando=e=>MAPPA_T?(MAPPA_T==="ora"?"dalle ":"alle ")+(e._mt||""):MODE==="m"||MODE==="c"?(e.fino&&e.fino!==e.data?"fino al "+fmt(e.fino,{day:"numeric",month:"short"}):""):fmt(e.data<today?today:e.data,{weekday:"short",day:"numeric",month:"short"});
+ return `<div class="mpop"><h4>${esc(v.nome)}</h4><p class="mc">${v.prec==="comune"?`${v.luoghi.size} ${v.luoghi.size===1?"luogo":"luoghi"} nel comune · `:esc(v.comune)+" · "}${v.ev.length} ${nn(v.ev.length)}</p><ul>${prossimi.map(e=>`<li><i>${esc(quando(e))}</i>${esc(e.artista)}</li>`).join("")}</ul><div class="ma">${v.prec==="comune"?[...v.luoghi].slice(0,4).map(l=>`<button data-venue="${esc(l)}">${esc(l)}</button>`).join(""):`<button data-venue="${esc(v.luogo)}">Programma del luogo</button><a href="${esc(maps(v.luogo,v.comune))}" target="_blank" rel="noopener">Indicazioni</a>`}</div></div>`}
+function mappaDisegna(ev){const box=$("#mcarta");if(!box||!window.L)return;
+ if(!_mappaCarta||!box.contains(_mappaCarta.getContainer())){box.innerHTML='<div id="mcl" style="width:100%;height:100%"></div>';
+  _mappaCarta=L.map("mcl",{zoomControl:true,scrollWheelZoom:matchMedia("(hover:hover) and (pointer:fine)").matches,tap:true,zoomSnap:.5,wheelPxPerZoomLevel:90}).setView([44.49,11.34],10);if(mappaTel())_mappaCarta.zoomControl.setPosition("bottomright");_mappaCarta.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mappaCarta);_mappaFit=""}
+ if(_mappaGruppo)_mappaCarta.removeLayer(_mappaGruppo);
+ _mappaGruppo=L.markerClusterGroup({maxClusterRadius:44,zoomToBoundsOnClick:true,disableClusteringAtZoom:17,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
+ const {L:V}=mappaLuoghi(ev);MAPPA={};
+ for(const v of V){const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:"mpin"+(v.prec==="comune"?" comune":"")+(MAPPA_T?" t-"+MAPPA_T:""),html:`<span>${v.ev.length}</span>`,iconSize:[0,0]}),title:v.nome});
+  m.bindPopup(()=>mappaPop(v),{maxWidth:280});_mappaGruppo.addLayer(m);MAPPA[v.k]=m}
+ _mappaCarta.addLayer(_mappaGruppo);
+ _mappaV=V;const fk=CITY.k+"|"+MAPPA_K;if(V.length&&fk!==_mappaFit){_mappaFit=fk;mappaTutti()}
+ else if(V.length){const b=_mappaCarta.getBounds();mappaAvviso(V.some(v=>b.contains([v.lat,v.lon]))?"":"Con questi filtri qui non c'è niente: tocca «Centra» per vedere dove sono.")}else mappaAvviso("")
+ setTimeout(()=>_mappaCarta.invalidateSize(),60)}
+let _mappaV=[],_mappaQui=null,_mappaNe=0;
+setInterval(()=>{try{if(st.view==="mappa"&&!st.venue&&!document.hidden)render()}catch(e){}},60000);
+/* 30/11/2026 11:18 (Stefano: «un bottoncino con l'attivazione dei filtri in fondo, a scomparsa»): bottoncino «Filtri» in
+   basso sulla mappa; al tocco sale un cassetto con Quando, Genere, i filtri scelti (✕), «Tutti i filtri» e «Azzera»;
+   un altro tocco lo richiude. La mappa non si sposta mentre si filtra. */
+let _mfAperto=false;
+function mappaFiltri(nv,ne){const f=$("#mfil");if(!f)return;const sc=f.querySelector(".mfp")?f.querySelector(".mfp").scrollTop:0;
+ const chip=(k,v,l,on)=>`<button class="mfc${on?" on":""}" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
+ const rapidi=Object.entries(QUICK).slice(0,MODE==="c"?4:5).map(([q,l])=>chip("m",q,l,st.m.has(q))).join("");
+ const generi=MODE==="c"?"":GOPTS.map(o=>chip("g",o.k,o.l,st.g.has(o.k))).join("");
+ const noti=new Set([...Object.values(QUICK),...GOPTS.map(o=>o.l)]);
+ const altri=PILLS.map((x,i)=>({x,i})).filter(o=>!noti.has(o.x.lab)).map(o=>`<button class="mfc on" data-pill="${o.i}" aria-label="Togli ${esc(o.x.lab)}">${esc(o.x.lab)} <i>✕</i></button>`).join("");
+ f.classList.toggle("ap",_mfAperto);
+ f.innerHTML=`<div class="mfp" ${_mfAperto?"":"hidden"}><div class="mft"><b>${nv}</b> ${nv===1?"luogo":"luoghi"} · ${ne} ${nn(ne)}<button class="mfx" data-mfap type="button" aria-label="Chiudi i filtri">✕</button></div><div class="mfh">Cosa</div><div class="mfw">${[["s","Spettacoli"],["i","Incontri"],["m","Mostre"],["c","Cinema"],["p","Sport"]].filter(([k])=>document.querySelector(`.modes [data-mode="${k}"]`)).map(([k,l])=>`<button class="mfc${MODE===k?" on":""}" data-mode="${k}" aria-pressed="${MODE===k}">${l}</button>`).join("")}</div><div class="mfh">Dove</div><div class="mfw">${[["citta",CITY.capo+" città"],["prov",CITY.k==="bo"?"Città metropolitana":"Tutta la provincia"]].map(([k,l])=>`<button class="mfc${MAPPA_K===k?" on":""}" data-mtab="${k}" aria-pressed="${MAPPA_K===k}">${esc(l)}</button>`).join("")}</div><div class="mfh">Quando</div><div class="mfw">${rapidi}</div>${generi?`<div class="mfh">Genere</div><div class="mfw">${generi}</div>`:""}${altri?`<div class="mfh">Altri filtri scelti</div><div class="mfw">${altri}</div>`:""}<div class="mfa"><button class="mfc mfz" data-mfiltri type="button">Tutti i filtri</button>${PILLS.length?`<button class="mfc mfz" data-reset type="button">✕ Azzera</button>`:""}</div></div>${_mfAperto?`<button class="mfb mfm" data-mfmostra type="button" ${ne?"":"disabled"}>${ne?`Mostra ${ne} ${nn(ne)} <small>in ${nv} ${nv===1?"luogo":"luoghi"}</small>`:"Nessun risultato"}</button>`:`<button class="mfb" data-mfap type="button" aria-expanded="false" aria-label="Filtri della mappa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtri${PILLS.length?" <b>"+PILLS.length+"</b>":""}</button>`}`;
+ if(_mfAperto)f.querySelector(".mfp").scrollTop=sc}
+const mappaTel=()=>matchMedia("(max-width:759px)").matches;
+const mappaPad=()=>mappaTel()?{paddingTopLeft:[28,150],paddingBottomRight:[28,170]}:{paddingTopLeft:[30,30],paddingBottomRight:[30,30]};
+/* inquadra dove sta quasi tutto (dal 4° al 96° centesimo degli eventi): un luogo isolato lontano non rimpicciolisce la città */
+function mappaTutti(){if(!_mappaCarta||!_mappaV.length)return;let P=_mappaV;
+ if(P.length>8){const tot=P.reduce((s,v)=>s+v.ev.length,0),q=(k,f)=>{const o=P.slice().sort((a,b)=>a[k]-b[k]);let s=0;for(const v of o){s+=v.ev.length;if(s>=tot*f)return v[k]}return o[o.length-1][k]};
+  const a=[q("lat",.04),q("lon",.04)],z=[q("lat",.96),q("lon",.96)];P=[{lat:a[0],lon:a[1]},{lat:z[0],lon:z[1]}]}
+ _mappaCarta.fitBounds(L.latLngBounds(P.map(v=>[v.lat,v.lon])),{...mappaPad(),maxZoom:15})}
+function mappaAvviso(s){const a=$("#mavv");if(!a)return;a.textContent=s;a.hidden=!s;clearTimeout(mappaAvviso.t);if(s)mappaAvviso.t=setTimeout(()=>{a.hidden=true},6000)}
+/* «Vicino a me»: la posizione la chiede il browser solo quando si tocca il tasto, resta sul telefono e non viene spedita né salvata */
+function mappaVicino(btn){if(!_mappaCarta)return;if(!navigator.geolocation){mappaAvviso("Questo dispositivo non dà la posizione.");return}
+ btn.classList.add("att");navigator.geolocation.getCurrentPosition(p=>{btn.classList.remove("att");const q=[p.coords.latitude,p.coords.longitude];
+  if(_mappaQui)_mappaCarta.removeLayer(_mappaQui);
+  _mappaQui=L.layerGroup([L.circle(q,{radius:Math.min(p.coords.accuracy||60,400),color:"#2a7de1",weight:1,fillColor:"#2a7de1",fillOpacity:.12,interactive:false}),L.marker(q,{icon:L.divIcon({className:"mqui",html:"<span></span>",iconSize:[0,0]}),interactive:false,keyboard:false})]).addTo(_mappaCarta);
+  const vicini=_mappaV.map(v=>({v,d:_mappaCarta.distance(q,[v.lat,v.lon])})).sort((a,b)=>a.d-b.d);
+  if(!vicini.length||vicini[0].d>60000){_mappaCarta.setView(q,13);mappaAvviso("Sei lontano dai luoghi di questa mappa.");return}
+  const b=L.latLngBounds([q]);vicini.slice(0,5).filter(x=>x.d<8000).forEach(x=>b.extend([x.v.lat,x.v.lon]));
+  _mappaCarta.flyToBounds(b,{...mappaPad(),maxZoom:16,duration:.6});mappaAvviso("")},
+  e=>{btn.classList.remove("att");mappaAvviso(e&&e.code===1?"Per vedere i luoghi vicino a te consenti la posizione nelle impostazioni del browser.":"Non sono riuscito a trovare la tua posizione: riprova.")},{enableHighAccuracy:true,timeout:12000,maximumAge:60000})}
+function mappaGrande(si){const b=$("#mbox");if(!b)return;b.classList.toggle("grande",si);document.documentElement.classList.toggle("mgr",si);const l=b.querySelector(".mgl");if(l)l.textContent=si?"Chiudi":"Ingrandisci";setTimeout(()=>_mappaCarta&&_mappaCarta.invalidateSize(),80)}
+document.addEventListener("keydown",e=>{const nf=document.getElementById("nAf");if(e.key!=="Escape"||(nf&&nf.classList.contains("op")))return;if(_mfAperto){_mfAperto=false;render();return}if($("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false)});
+function renderMappa(ev){const sec=$("#mappa"),capo=CITY.capo,nC=ev.filter(e=>e._c===capo).length;sec.style.setProperty("--md",{s:"#2F5578",i:"#3a8fb7",m:"#5b7a99",c:"#4f5fb0",p:"#3f7fa8"}[MODE]||"#2F5578");
+ if(!sec.querySelector(".mtabs")){sec.innerHTML=`<div class="mtabs" role="tablist" aria-label="Zona della mappa"></div><div class="mbox" id="mbox"><div class="mrel"><div class="mcarta" id="mcarta"><div class="mcarica">Carico la mappa…</div></div><div class="mcmd"><button type="button" class="mbtn" data-mqui aria-label="Vicino a me"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Vicino a me</span></button><button type="button" class="mbtn" data-mtutto aria-label="Centra la mappa sui luoghi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Centra</span></button><button type="button" class="mbtn" data-mgrande aria-label="Mappa a tutto schermo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="mgl">Ingrandisci</span></button></div><p class="mavv" id="mavv" hidden></p><div class="mfil" id="mfil"></div></div></div><p class="mnota" id="mnota"></p><ul class="mlista" id="mlista"></ul>`}
+ const conOra=MODE!=="m"&&MODE!=="c";if(!conOra)MAPPA_T="";sec.dataset.t=MAPPA_T;const _ora=new Date(),_sc=ev.filter(e=>MAPPA_K!=="citta"||e._c===capo);let nO=0,nB=0;if(conOra)for(const e of _sc){const s=mappaStato(e,_ora);if(s==="ora")nO++;else if(s==="breve")nB++}
+ const NM={s:"Spettacoli",i:"Incontri",m:"Mostre",c:"Cinema",p:"Sport"},zl=MAPPA_K==="citta"?capo+" città":(CITY.k==="bo"?"Città metropolitana":"Provincia");
+ sec.querySelector(".mtabs").innerHTML=`<button class="mtit" data-mfap type="button" aria-label="Cambia scheda, zona e filtri"><b>${NM[MODE]||""}</b> · ${esc(zl)}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`+[["citta",capo+" città",nC],["prov",CITY.k==="bo"?"Città metropolitana":"Provincia",ev.length]].map(([k,l,n])=>`<button class="mtab mtz${MAPPA_K===k?" on":""}" role="tab" aria-selected="${MAPPA_K===k}" data-mtab="${k}">${esc(l)} <small>${n}</small></button>`).join("")+(conOra?`<span class="msep"></span><div class="mseg" role="group" aria-label="Quando"><button class="mtm tutti${MAPPA_T===""?" on":""}" data-mtempo="" aria-pressed="${MAPPA_T===""}">Tutti <small>${_sc.length}</small></button><button class="mtm ora${MAPPA_T==="ora"?" on":""}" data-mtempo="ora" aria-pressed="${MAPPA_T==="ora"}"><i></i>In corso <small>${nO}</small></button><button class="mtm breve${MAPPA_T==="breve"?" on":""}" data-mtempo="breve" aria-pressed="${MAPPA_T==="breve"}">In arrivo <small>${nB}</small></button></div>`:"");
+ if(!_mappaCoord){mappaLib().then(()=>{if(st.view==="mappa")render()}).catch(()=>{$("#mcarta").innerHTML='<div class="mcarica">La mappa non si è caricata: riprova più tardi.</div>'});return 0}
+ const {L:V,senza,ne}=mappaLuoghi(ev);_mappaNe=ne;
+ $("#mnota").textContent=(senza?`${senza} ${nn(senza)} in luoghi non ancora segnati sulla mappa: li trovi nel Calendario. `:"")+(V.some(v=>v.prec==="comune")?"Il cerchio tratteggiato raccoglie i luoghi di un comune di cui non abbiamo ancora il punto preciso.":"");
+ $("#mlista").innerHTML=V.slice(0,40).map(v=>`<li><button data-mpunto="${esc(v.k)}"><span class="mn">${v.ev.length}</span><b>${esc(v.nome)}</b><small>${esc(v.prec==="comune"?"nel comune":v.comune)}</small></button></li>`).join("");
+ mappaDisegna(ev);if(MAPPA_T&&!V.length)mappaAvviso(MAPPA_T==="ora"?"In questo momento non c'è niente in corso"+(senza?" sui luoghi segnati in mappa.":"."):"Nelle prossime due ore non c'è niente in arrivo"+(senza?" sui luoghi segnati in mappa.":"."));return V.length}
+document.addEventListener("click",e=>{const t=e.target;
+ const mq=t.closest("[data-mqui]");if(mq){mappaVicino(mq);return}
+ if(t.closest("[data-mtutto]")){mappaTutti();return}
+ if(t.closest("[data-mgrande]")){mappaGrande(!$("#mbox").classList.contains("grande"));return}
+ if(t.closest(".mpop [data-venue]")&&$("#mbox")&&$("#mbox").classList.contains("grande"))mappaGrande(false);
+ const mte=t.closest("[data-mtempo]");if(mte){MAPPA_T=MAPPA_T===mte.dataset.mtempo?"":mte.dataset.mtempo;render();if(MAPPA_T&&_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon]))){mappaTutti();mappaAvviso("")}}return}
+ if(t.closest("[data-mfmostra]")){_mfAperto=false;render();if(_mappaCarta&&_mappaV.length){const b=_mappaCarta.getBounds();if(!_mappaV.some(v=>b.contains([v.lat,v.lon])))mappaTutti()}mappaAvviso("");return}
+ if(t.closest("[data-mfap]")){_mfAperto=!_mfAperto;render();return}
+ if(t.closest("[data-mfiltri]")){const f=$("#fbtn");if(f)f.click();return}
+ const mt=t.closest("[data-mtab]");if(mt){MAPPA_K=mt.dataset.mtab;render();return}
+ const mp=t.closest("[data-mpunto]");if(mp&&MAPPA&&_mappaGruppo){const m=MAPPA[mp.dataset.mpunto];if(m){$("#mbox").scrollIntoView({behavior:"smooth",block:"center"});_mappaGruppo.zoomToShowLayer(m,()=>m.openPopup())}}});
 
 /* ---------- modalità: spettacoli / mostre ---------- */
 const TXT={s:{lede:"Concerti, teatro, comici, classica e grandi eventi "+CITY.area+", nei prossimi 12 mesi.",ph:"Cerca artista o teatro…",luoghi:"Teatri e luoghi",luoghiS:"Luoghi",tot:"eventi",w:"nei prossimi 7 giorni",upd:UPDATED},
@@ -2134,7 +2233,7 @@ function heroStats(){const x=TXT[MODE];
  document.body.classList.toggle("mode-m",MODE==="m");document.body.classList.toggle("mode-c",MODE==="c");document.body.classList.toggle("mode-i",MODE==="i");document.body.classList.toggle("mode-p",MODE==="p")}
 function setMode(m){if(m===MODE)return;if(PIGRI[m]&&!INTEGRATI[PIGRI[m]]){const b=document.querySelector(`.modes [data-mode="${m}"]`);if(b)b.setAttribute("aria-busy","true");caricaPigro(PIGRI[m]).then(()=>{if(b)b.removeAttribute("aria-busy");aggiornaPigri();if(!INTEGRATI[PIGRI[m]])INTEGRATI[PIGRI[m]]=1;setMode(m)});return}MODE=m;ALL=m==="m"?ALL_M:m==="c"?ALL_C:m==="i"?ALL_I:m==="p"?ALL_P:ALL_S;GOPTS=m==="m"?GOPTS_M:m==="c"?GOPTS_C:m==="i"?GOPTS_I:m==="p"?GOPTS_P:GOPTS_S;GLAB=Object.fromEntries(GOPTS.map(o=>[o.k,o]));
  SECS=m==="m"?SECS_M:m==="c"?SECS_C:m==="i"?SECS_I:m==="p"?SECS_P:SECS_S;QUICK=m==="m"?QUICK_M:m==="c"?QUICK_C:QUICK_S;STITLE=Object.fromEntries(SECS);MONTHS=monthsOf(ALL);COMUNI_CON=new Set(ALL.map(e=>e._c));
- resetAll();st.view="cal";st.venue="";popK="";openZ.clear();lAll=false;openSec.clear();(m==="m"?["g","m","c","d"]:m==="c"?["g","c","l"]:m==="i"?["g","m","c","d"]:m==="p"?["g","r","m"]:["g","m","c"]).forEach(k=>openSec.add(k));heroStats();render(true);
+ resetAll();st.view=st.view==="mappa"?"mappa":"cal";st.venue="";popK="";openZ.clear();lAll=false;openSec.clear();(m==="m"?["g","m","c","d"]:m==="c"?["g","c","l"]:m==="i"?["g","m","c","d"]:m==="p"?["g","r","m"]:["g","m","c"]).forEach(k=>openSec.add(k));heroStats();render(true);
  const y=$(".modes").getBoundingClientRect().top+scrollY-8;if(scrollY>y)scrollTo({top:y})}
 
 /* ---------- interazioni ---------- */
@@ -2274,7 +2373,7 @@ document.addEventListener("click",e=>{if(!GC||!ON_WEB)return;const t=e.target;
  const w=t.closest(".card .where");if(w){track(`${tm()}/luogo/${(w.querySelector(".wv")||w).textContent.trim()}`,w.tagName==="A"?"Apertura mappa":"Apertura programma del luogo");return}
  const vt=t.closest(".vtile");if(vt){track(`${tm()}/luogo/${vt.dataset.venue}`,"Apertura programma del luogo");return}
  const mo=t.closest("[data-mode]");if(mo){track(`scheda/${{m:"mostre",c:"cinema",i:"incontri",p:"sport"}[mo.dataset.mode]||"spettacoli"}`,"Cambio scheda");return}
- const vw=t.closest("[data-view]");if(vw){track(`${tm()}/vista/${vw.dataset.view==="luoghi"?"luoghi":"elenco"}`,"Cambio vista");return}
+ const vw=t.closest("[data-view]");if(vw){track(`${tm()}/vista/${vw.dataset.view==="luoghi"?"luoghi":vw.dataset.view==="mappa"?"mappa":"elenco"}`,"Cambio vista");return}
  const o=t.closest("[data-k][data-v]");if(o&&!o.disabled){track(`${tm()}/filtro/${STITLE[o.dataset.k]||o.dataset.k}/${o.dataset.v}`,"Filtro");return}
  const z=t.closest("[data-zone]");if(z){track(`${tm()}/filtro/zona/${ZLAB[z.dataset.zone]||z.dataset.zone}`,"Filtro");return}
  const sh=t.closest("#share,#wa,#copy,#send");if(sh){track(`condividi/${{share:"apri",wa:"whatsapp",copy:"copia-link",send:"email"}[sh.id]}`,"Condivisione");return}
@@ -2472,6 +2571,135 @@ body.nA #qwrap{display:none!important} body.nA{--qh:0px}
 #nAf .ft .a1,#nAf .cerca{border-color:var(--ctl)}
 #nA .ch:disabled,#nAf .o:disabled{border-color:#A39C90}
 .ach-guide__btn.ach-guide__coll{border-color:#7a8894!important}
+
+/* 30/11/2026 (Stefano: «aggiungi una scheda con mappa provincia e città in cui si possono vedere dove sono gli eventi,
+   organizzala per schede»): scheda Mappa accanto a Calendario e Luoghi. Segue la scheda in alto (spettacoli, incontri,
+   mostre, cinema, sport) e i filtri; dentro, due schede: la città e tutta la provincia. Leaflet e la carta di
+   OpenStreetMap si caricano solo quando si apre la Mappa. */
+html body .seg:has([data-view="mappa"]){grid-template-columns:repeat(3,auto)}
+html body .seg [data-view="mappa"]{padding:0 12px}
+.mappa{margin:6px 0 18px;min-width:0;overflow-x:clip}.mappa *{box-sizing:border-box}
+.mappa .mtabs{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.mappa .mtab{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:650 14.5px/1 inherit;cursor:pointer;display:flex;align-items:center;gap:7px;box-shadow:var(--shadow)}
+.mappa .mtab small{font-weight:600;color:var(--mute);font-size:12.5px}
+.mappa .mtab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.mappa .mtab.on small{color:inherit;opacity:.75}
+.mappa .msep{flex-basis:100%;height:0}
+.mappa .mtab.mtm{min-height:44px;font-weight:750;border-width:2px}
+.mappa .mtab.ora{border-color:#d92d3a;color:#b3202c}.mappa .mtab.ora i{width:11px;height:11px;border-radius:50%;background:#d92d3a;box-shadow:0 0 0 0 rgba(217,45,58,.6);animation:mpulsa 1.6s infinite}
+.mappa .mtab.ora.on{background:#d92d3a;border-color:#d92d3a;color:#fff}.mappa .mtab.ora.on i{background:#fff}
+.mappa .mtab.breve{border-color:#c77a12;color:#8f5708}.mappa .mtab.breve.on{background:#c77a12;border-color:#c77a12;color:#fff}
+.mappa .mtab.mtm small{color:inherit;opacity:.8}
+@keyframes mpulsa{70%{box-shadow:0 0 0 9px rgba(217,45,58,0)}100%{box-shadow:0 0 0 0 rgba(217,45,58,0)}}
+.mappa[data-t="ora"] .marker-cluster div{background:#d92d3a!important}.mappa[data-t="ora"] .marker-cluster{background:rgba(217,45,58,.3)!important}.mappa[data-t="breve"] .marker-cluster div{background:#c77a12!important}.mappa[data-t="breve"] .marker-cluster{background:rgba(199,122,18,.3)!important}
+.mpin.t-ora span{background:#d92d3a;animation:mpulsa 1.6s infinite}.mpin.t-breve span{background:#c77a12}
+.mpin.comune.t-ora span{background:#fff;color:#d92d3a;border-color:#d92d3a}.mpin.comune.t-breve span{background:#fff;color:#c77a12;border-color:#c77a12}
+@media(prefers-reduced-motion:reduce){.mappa .mtab.ora i,.mpin.t-ora span{animation:none}}
+.mappa .mcarta{position:relative;height:min(62vh,560px);min-height:340px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#e9e4da;z-index:0}
+.mappa .mcarta .leaflet-container{width:100%;height:100%;font:inherit}
+.mappa .mcarica{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-weight:600}
+.mappa .mnota{font-size:13px;color:var(--mute);margin:8px 2px 0}
+.mappa .mlista{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.mappa .mlista button{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;font:inherit}
+.mappa .mlista b{flex:1;min-width:0;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mappa .mlista small{color:var(--mute);font-size:12.5px;white-space:nowrap}
+.mappa .mlista .mn{flex:none;min-width:30px;height:26px;border-radius:999px;background:var(--md,#2F5578);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center;padding:0 8px}
+@media(max-width:759px){html body .cntrow .seg.only-phone:has([data-view="mappa"]){grid-template-columns:auto auto auto;left:14px;transform:none}
+ html body .cntrow .seg.only-phone:has([data-view="mappa"]) button{padding:0 14px}}
+.marker-cluster{background-clip:padding-box;border-radius:999px}.marker-cluster div{width:30px;height:30px;margin-left:5px;margin-top:5px;text-align:center;border-radius:999px}
+.mappa .mrel{position:relative}
+.mappa .mfil{position:absolute;left:10px;bottom:10px;z-index:550;max-width:calc(100% - 20px);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.mappa .mfb{min-height:44px;padding:0 16px 0 13px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font:700 14.5px/1 inherit;display:inline-flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 6px 18px -4px rgba(0,0,0,.5)}
+.mappa .mfb b{min-width:22px;height:22px;border-radius:999px;background:var(--bg);color:var(--ink);display:grid;place-items:center;font-size:12.5px;padding:0 6px}
+.mappa .mfp{width:min(360px,100%);max-height:min(46vh,380px);overflow-y:auto;padding:12px 12px 10px;border-radius:18px;background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 34px -8px rgba(0,0,0,.45);animation:mfsu .18s ease-out}
+@keyframes mfsu{from{opacity:0;transform:translateY(14px)}}
+.mappa .mft{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mute)}.mappa .mft b{color:var(--ink)}
+.mappa .mfx{margin-left:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:15px;cursor:pointer}
+.mappa .mfh{font:700 11.5px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:10px 2px 7px}
+.mappa .mfw,.mappa .mfa{display:flex;flex-wrap:wrap;gap:7px}.mappa .mfa{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.mappa .mfc{min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--ctl,var(--line));background:var(--paper);color:var(--ink);font:650 13.5px/1 inherit;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.mappa .mfc.on{background:var(--md,#2F5578);border-color:var(--md,#2F5578);color:#fff}
+.mappa .mfc i{font-style:normal;opacity:.85}
+.mappa .mfc.mfz{border-style:dashed}
+.mappa .mfb.mfm{width:min(360px,100%);min-height:54px;justify-content:center;background:var(--md,#2F5578);color:#fff;font-size:16.5px;border:2px solid #fff}
+.mappa .mfb.mfm small{font-weight:600;font-size:13.5px;opacity:.9}
+.mappa .mfil.ap{width:min(360px,calc(100% - 20px))}
+.mappa .mfm:disabled{opacity:.55;cursor:default}
+.mappa .mbox.grande .mfil{bottom:calc(14px + env(safe-area-inset-bottom))}
+@media(max-width:759px){/* telefono: il bottoncino resta sopra la barra Calendario/Luoghi/Mappa, sempre raggiungibile col pollice */
+ .mappa .mfil{position:fixed;left:14px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:700;max-width:calc(100vw - 28px)}
+ .mappa .mavv{bottom:auto;top:166px}
+ .mappa .mrel:has(.mfil.ap) .mavv{display:none}
+ .mappa .mbox.grande .mfil{z-index:1001}
+ .mappa .mfp{width:min(360px,calc(100vw - 28px));max-height:min(46vh,400px)}
+ .mappa .mfil.ap{width:min(360px,calc(100vw - 28px))}
+ .mappa .mfb.mfm{width:100%}
+ html.vmappa body .fabf{display:none!important}}
+@media(prefers-reduced-motion:reduce){.mappa .mfp{animation:none}}
+.mappa .mbox.grande{display:flex;flex-direction:column}
+.mappa .mbox.grande .mrel{flex:1;min-height:0}
+.mappa .mbox.grande .mcmd{top:calc(10px + env(safe-area-inset-top))}
+.mappa .mbox{position:relative}
+.mappa .mcmd{position:absolute;right:10px;top:10px;z-index:500;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.mappa .mbtn{min-height:44px;padding:0 14px 0 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:650 14px/1 inherit;display:flex;align-items:center;gap:7px;cursor:pointer;box-shadow:0 4px 14px -4px rgba(0,0,0,.35)}
+.mappa .mbtn.att svg{animation:mgira 1s linear infinite}@keyframes mgira{to{transform:rotate(360deg)}}
+.mappa .mavv{position:absolute;left:10px;right:10px;bottom:64px;z-index:500;margin:0;padding:10px 14px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:13.5px;font-weight:600;text-align:center}
+.mappa .leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px;font-size:24px}
+.mqui span{display:block;width:18px;height:18px;border-radius:50%;background:#2a7de1;border:3px solid #fff;box-shadow:0 0 0 2px rgba(42,125,225,.35),0 2px 6px rgba(0,0,0,.4);transform:translate(-50%,-50%)}
+.mappa .mbox.grande{position:fixed;inset:0;z-index:1000;background:var(--bg)}
+.mappa .mbox.grande .mcarta{height:100%;min-height:0;border-radius:0;border:0}
+.mappa .mbox.grande .mavv{bottom:calc(40px + env(safe-area-inset-bottom))}
+html.mgr,html.mgr body{overflow:hidden}
+@media(max-width:759px){.mappa .mcarta{height:min(70vh,640px)}.mappa .mbtn span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.mappa .mbtn.att svg{animation:none}}
+.mpin{background:none;border:0}
+.mpin span{display:grid;place-items:center;min-width:30px;height:30px;padding:0 7px;border-radius:999px;background:var(--md,#2F5578);color:#fff;font:700 13px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 3px 10px -2px rgba(0,0,0,.45);transform:translate(-50%,-50%);width:max-content}
+.mpin.comune span{background:#fff;color:var(--md,#2F5578);border:2px dashed var(--md,#2F5578)}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:color-mix(in srgb,var(--md,#2F5578) 30%,transparent)!important}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:var(--md,#2F5578)!important;color:#fff!important;font:700 13px/30px system-ui,sans-serif!important}
+.mpop{min-width:210px;max-width:260px;font:14px/1.4 system-ui,sans-serif}
+.mpop h4{margin:0 0 2px;font-size:15.5px;line-height:1.25}
+.mpop .mc{color:#6b6b6b;font-size:12.5px;margin:0 0 8px}
+.mpop ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:5px}
+.mpop li{font-size:13px}.mpop li i{font-style:normal;color:#6b6b6b;margin-right:5px;white-space:nowrap}
+.mpop .ma{display:flex;gap:6px;flex-wrap:wrap}
+.mpop .ma button,.mpop .ma a{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid #d9d4ca;background:#fff;color:#1d1d1f;font:650 13px/1 system-ui,sans-serif;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.mpop .ma button{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
+
+/* 30/11/2026 11:36 (Stefano: «ci vuole anche il bottone tutti… la mappa la devi centrare meglio… non importa che tu faccia vedere
+   la parte iniziale… mappa e filtro a scomparsa con tutte le attivazioni»): sul telefono la Mappa prende tutto lo schermo; in alto
+   il titolo e Tutti / In corso / In arrivo, in basso «Filtri» a scomparsa con scheda, zona, date e generi. */
+.mappa .mtit{display:none}
+.mappa .mseg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}
+.mappa .mtm{min-height:40px;padding:0 14px;border-radius:999px;border:0;background:none;color:var(--ink);font:700 14px/1 inherit;display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
+.mappa .mtm small{font-weight:600;font-size:12px;opacity:.75}
+.mappa .mtm.tutti.on{background:var(--ink);color:var(--bg)}
+.mappa .mtm.ora{color:#b3202c}.mappa .mtm.ora i{width:10px;height:10px;border-radius:50%;background:#d92d3a;animation:mpulsa 1.6s infinite}
+.mappa .mtm.ora.on{background:#d92d3a;color:#fff}.mappa .mtm.ora.on i{background:#fff}
+.mappa .mtm.breve{color:#8f5708}.mappa .mtm.breve.on{background:#c77a12;color:#fff}
+@media(prefers-reduced-motion:reduce){.mappa .mtm.ora i{animation:none}}
+@media(max-width:759px){
+ html.vmappa,html.vmappa body{overflow:hidden}
+ html.vmappa .mappa{margin:0}
+ html.vmappa .mappa .mbox{position:fixed;inset:0;z-index:100;background:var(--bg)}
+ html.vmappa .mappa .mrel{height:100%}
+ html.vmappa .mappa .mcarta{height:100%;min-height:0;border:0;border-radius:0;box-shadow:none}
+ html.vmappa .mappa .mtabs{position:fixed;z-index:110;top:calc(10px + env(safe-area-inset-top));left:10px;right:10px;margin:0;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+ html.vmappa .mappa .mtabs>*{pointer-events:auto}
+ html.vmappa .mappa .mtz,html.vmappa .mappa .msep{display:none}
+ html.vmappa .mappa .mtit{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px/1 inherit;box-shadow:0 6px 18px -6px rgba(0,0,0,.4);cursor:pointer;max-width:100%}
+ html.vmappa .mappa .mtit b{font-weight:800}
+ html.vmappa .mappa .mseg{box-shadow:0 6px 18px -6px rgba(0,0,0,.4)}
+ html.vmappa .mappa .mtm{padding:0 11px;font-size:13.5px}
+ html.vmappa .mappa .mcmd{top:calc(120px + env(safe-area-inset-top));right:10px}
+ html.vmappa .mappa .mbtn{width:46px;height:46px;min-height:0;padding:0;justify-content:center;border-radius:50%}
+ html.vmappa .mappa .mbtn span,html.vmappa .mappa [data-mgrande]{display:none}
+ html.vmappa .mappa .mavv{top:calc(120px + env(safe-area-inset-top));left:10px;right:66px}
+ html.vmappa .mappa .mlista,html.vmappa .mappa .mnota{display:none}
+ html.vmappa .mappa .leaflet-bottom{bottom:calc(84px + env(safe-area-inset-bottom))}
+ html.vmappa .mappa .mfp{max-height:min(54vh,460px)}
+ html.vmappa body .cntrow .seg.only-phone{z-index:120}
+ html.vmappa body .fab{display:none!important}
+}
 </style>
 <script id="beta-2030-js">
 /* 27/11/2026, Stefano: «esperimento: togliere i filtri tematici; quando spingi ad esempio Spettacoli esce un pop up con i

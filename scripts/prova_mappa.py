@@ -1,0 +1,59 @@
+"""Prova della scheda «Mappa» (30/11/2026). Senza rete: guarda che la pagina di ogni città abbia la terza vista, che i
+programmi della carta siano nel sito, che i punti dei luoghi siano letti bene e cadano vicino alla loro città, e che il
+programma delle coordinate non accetti un punto di un altro comune.
+Uso: python3 scripts/prova_mappa.py"""
+import json
+import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citta_cfg as _CC  # noqa: E402
+import coordinate_luoghi as CL  # noqa: E402
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CENTRI = {"bo": (44.494, 11.343), "mi": (45.464, 9.190), "ra": (44.418, 12.203), "fe": (44.838, 11.620),
+          "mo": (44.647, 10.925), "fc": (44.222, 12.041), "fi": (43.770, 11.256)}
+errori = []
+
+
+def se(cond, cosa):
+    if not cond:
+        errori.append(cosa)
+
+
+def km(a, b):
+    return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
+
+
+for k, (capo, cart) in _CC.TUTTE.items():
+    p = os.path.join(R, cart or ".", "index.html")
+    if not os.path.exists(p):
+        continue
+    t = open(p, encoding="utf-8").read()
+    se(t.count('<button data-view="mappa">Mappa</button>') == 2, f"{capo}: il tasto Mappa c'è nelle due barre")
+    se('<section id="mappa"' in t and "function renderMappa(" in t, f"{capo}: la pagina ha la vista Mappa")
+    se("openstreetmap.org/copyright" in t, f"{capo}: la carta cita OpenStreetMap")
+    se("google" not in t[t.find("function mappaLib("):t.find("function renderMappa(")].lower().replace("maps(v.luogo", ""),
+       f"{capo}: nessun dato Google nella mappa")
+    m = os.path.join(R, cart or ".", "mappa.js")
+    if os.path.exists(m):
+        d = CL.leggi_js(m)
+        se(isinstance(d, dict) and d, f"{capo}: mappa.js si legge")
+        lontani = [x for x, v in (d or {}).items() if km(v[:2], CENTRI[k]) > 90]
+        se(not lontani, f"{capo}: punti a più di 90 km dalla città: {lontani[:5]}")
+        se(all(v[2] in ("luogo", "comune") for v in (d or {}).values()), f"{capo}: precisione dei punti dichiarata")
+for f in ("leaflet.js", "leaflet.css", "leaflet.markercluster.js", "MarkerCluster.css"):
+    se(os.path.getsize(os.path.join(R, "lib", "mappa", f)) > 500, f"lib/mappa/{f} presente")
+se(CL.stesso_comune("Bologna", "bologna") and not CL.stesso_comune("Castel Maggiore", "Castel San Pietro Terme"),
+   "stesso comune: riconosce il comune giusto e scarta quello diverso")
+ind = CL.indice_osm([{"nome": "Teatro Duse", "altri_nomi": [], "comune": "Bologna", "lat": 44.49, "lon": 11.35},
+                     {"nome": "Teatro Duse", "altri_nomi": [], "comune": "Asolo", "lat": 45.8, "lon": 11.9}])
+o = CL.dall_osm("Teatro Duse", "Bologna", ind)
+se(o and o["comune"] == "Bologna", "abbinamento: il teatro con lo stesso nome in un altro comune non viene preso")
+if errori:
+    print("prova della mappa: NON riuscita")
+    for e in errori:
+        print("  -", e)
+    sys.exit(1)
+print("prova della mappa: riuscita")
