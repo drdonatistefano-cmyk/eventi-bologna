@@ -24,7 +24,7 @@ def main():
     mappa_sito = QUI / "sitemap.xml"
     if mappa_sito.exists() and "serate-speciali" in mappa_sito.read_text(encoding="utf-8"):
         errori.append("il prototipo è nella mappa del sito")
-    for frase in ("Spazio promozionale", "Promosso", "Prototipo", "serata non reale", "Locale e serata di esempio"):
+    for frase in ("Prototipo", "Locale e serata di esempio"):  # 1/12 18:48 Stefano: niente «Promosso» né «spazio promozionale»
         if frase not in t:
             errori.append(f"manca la scritta «{frase}»")
     if "innerHTML" in t:
