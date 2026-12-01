@@ -142,7 +142,9 @@ disegna();
 }
 /* 30/11/2026 (Stefano 21:39, avviso di Google sul link lungo): link corto ?l=codice; i dati del locale stanno in esempi.json */
 var Q=new URLSearchParams(location.search),cod=(Q.get("l")||"").toLowerCase().replace(/[^a-z0-9-]/g,"").slice(0,60);
-if(cod){fetch("esempi.json").then(function(r){return r.json()}).then(function(d){inizia(new URLSearchParams(d[cod]||{}))}).catch(function(){inizia(new URLSearchParams())})}
+/* 1/12/2026 (Stefano «Pubblica e fai la prova»): un file per locale in e/<codice>.json (dalla lettera P6); esempi.json resta per le prove */
+function vecchio(){fetch("esempi.json").then(function(r){return r.json()}).then(function(d){inizia(new URLSearchParams(d[cod]||{}))}).catch(function(){inizia(new URLSearchParams())})}
+if(cod){fetch("e/"+cod+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){inizia(new URLSearchParams(d))}).catch(vecchio)}
 else inizia(Q);
 })();
 </script>

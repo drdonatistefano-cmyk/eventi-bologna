@@ -52,6 +52,16 @@ def main():
         for cod, v in json.loads(es.read_text(encoding="utf-8")).items():
             if not re.fullmatch(r"[a-z0-9-]{1,60}", cod) or not v.get("n"):
                 errori.append(f"esempi.json: codice o nome non valido ({cod})")
+    # 1/12/2026: un file per locale in serate-speciali/e/<codice>.json, mai l'email (dati pubblici del locale)
+    if 'fetch("e/"+cod+".json")' not in t:
+        errori.append("la pagina non legge serate-speciali/e/<codice>.json")
+    cart = QUI / "serate-speciali" / "e"
+    for f in (sorted(cart.glob("*.json")) if cart.exists() else []):
+        v = json.loads(f.read_text(encoding="utf-8"))
+        if not re.fullmatch(r"[a-z0-9]{7}", f.stem) or not v.get("n"):
+            errori.append(f"e/{f.name}: codice o nome non valido")
+        if "@" in json.dumps(v):
+            errori.append(f"e/{f.name}: contiene un'email")
     if errori:
         print("prova serate speciali: " + str(len(errori)) + " errori")
         for e in errori:
