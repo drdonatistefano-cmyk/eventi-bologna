@@ -106,9 +106,9 @@ if(nome){
   var tit=(q.get("titolo")||"").trim().slice(0,90),tes=(q.get("testo")||"").trim().slice(0,220);
   // 1/12/2026 (Stefano 18:35: «mi fa cagare che gli proponiamo noi di fare una quiz night»): nessuna serata inventata,
   // solo lo spazio del locale sulla mappa; la serata la scrivono loro (titolo e testo da ?titolo=&testo= restano per le prove)
-  VOSTRA={tipo:"tutte",titolo:tit||"Qui la vostra serata",locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:giorno(0),ora:"",prezzo:"Giorno, orario e prezzo li scegliete voi",testo:tes||"Aperitivo, degustazione, cena, musica, serata a tema: quello che organizzate già. Ce lo mandate e lo pubblichiamo noi, con il vostro locale sulla mappa.",vostra:true,neutra:!tit,sito:(q.get("s")||"").trim()};
+  VOSTRA={tipo:"tutte",titolo:tit||"Qui la vostra serata",locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:giorno(0),ora:"",prezzo:"Giorno, orario e prezzo li scegliereste voi",testo:tes||"Aperitivo, degustazione, cena, musica, serata a tema: quello che organizzate già. Se ce lo mandaste, lo potremmo pubblicare noi, con il vostro locale sulla mappa.",vostra:true,neutra:!tit,sito:(q.get("s")||"").trim()};
   var box=document.getElementById("vostra"),d=document.createElement("div");d.className="vostra-intro";
-  d.textContent="Lo spazio di "+nome+" è pronto, con il locale sulla mappa: manca solo la vostra serata. Non è ancora pubblicato: lo vedete solo voi da questo link.";
+  d.textContent="Come potrebbe essere lo spazio di "+nome+" nella sezione che stiamo progettando, con il locale sulla mappa. Non è pubblicato: lo vedete solo voi da questo link. Se foste interessati, potremmo pubblicare qui le vostre serate e rilanciarle sui nostri canali social.";
   box.appendChild(d);
 }
 var tutte=(VOSTRA?[VOSTRA]:[]).concat(SERATE);
