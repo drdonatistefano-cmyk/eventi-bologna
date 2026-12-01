@@ -148,7 +148,7 @@ function vecchio(){fetch("esempi.json").then(function(r){return r.json()}).then(
 /* 1/12/2026 (Stefano 18:55: «non è come apparirebbe realmente con la guida»): con la provincia (&p=MO) l'anteprima si apre
    nella guida vera della sua provincia, con la sua serata in cima a oggi (index.html, ?sv=1); senza, resta questa pagina */
 var PATHS={BO:"/?citta=bo&",MI:"/milano/?",RA:"/ravenna/?",FE:"/ferrara/?",MO:"/modena/?",FC:"/forli-cesena/?",FI:"/firenze/?"},pv=(Q.get("p")||"").toUpperCase();
-function guidaVera(d){var u=new URLSearchParams({sv:"1",n:d.n||"",c:d.c||"",lat:d.lat||"",lon:d.lon||"",s:d.s||""});var r=Q.get("ref");if(r)u.set("ref",r);location.replace(PATHS[pv]+u.toString())}
+function guidaVera(d){var u=new URLSearchParams({sv:"1",n:d.n||"",c:d.c||"",lat:d.lat||"",lon:d.lon||"",s:d.s||""});var r=Q.get("ref");if(r)u.set("ref",r);location.replace((location.pathname.match(/^\/anteprima\/[^/]+\/claude\/[^/]+/)||[""])[0]+PATHS[pv]+u.toString())}
 if(cod){fetch("e/"+cod+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(PATHS[pv]&&d&&d.n)guidaVera(d);else inizia(new URLSearchParams(d))}).catch(vecchio)}
 else inizia(Q);
 })();
