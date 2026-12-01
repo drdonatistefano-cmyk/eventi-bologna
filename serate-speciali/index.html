@@ -14,7 +14,6 @@ header.top{border-bottom:1px solid var(--line);padding:12px 0}header.top .w{disp
 .marchio{font-weight:700;color:var(--ink);text-decoration:none}nav.guide{margin-left:auto;display:flex;gap:12px;font-size:14px}nav.guide a{color:var(--mute);text-decoration:none}
 .proto{background:var(--promo-soft);color:var(--promo);font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}
 h1{font-size:28px;line-height:1.2;margin:22px 0 6px}.lede{color:var(--mute);margin:0 0 14px}
-.promo-euro{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d9a441,#b07a1c 70%);color:#fff;font:700 15px/1 system-ui,sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.35);flex:none}
 .promo-tag{display:inline-block;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--promo);border:1px solid var(--promo);border-radius:20px;padding:4px 8px}
 .filtri{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;font:14px system-ui,sans-serif}
 .filtri button{flex:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:20px;padding:7px 13px;cursor:pointer;font:inherit}
@@ -53,7 +52,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0;font-size
 <li>Le pubblichiamo in questa sezione e sulla mappa, con la posizione del locale, il link al vostro sito e il tasto per chiamare o prenotare.</li>
 <li>Compaiono anche a chi cerca cosa fare stasera o nel week end su Ach's Events, e le rilanciamo sui nostri quattro canali social, in italiano e in inglese.</li>
 <li>Gratis fino al 31 marzo; poi, laddove ritenuto utile, <b>15 € all'anno</b> per locale, serate illimitate.</li>
-<li>Le serate dei locali hanno il simbolo €: non cambiano l'ordine né la scelta di spettacoli, ristoranti e luoghi nelle guide.</li></ul></div>
+<li>Le serate dei locali stanno solo in questa sezione: non cambiano l'ordine né la scelta di spettacoli, ristoranti e luoghi nelle guide.</li></ul></div>
 </main>
 <footer><div class="w">Ach's Events Guide · <a href="../chi-siamo/">Chi siamo</a> · <a href="../privacy/">Privacy</a> · Mappa © OpenStreetMap</div></footer>
 <script src="../lib/mappa/leaflet.js"></script>
@@ -129,7 +128,6 @@ function disegna(){
     var dv=document.createElement("div");dv.className="dove";dv.textContent=s.locale+(s.cat?" · "+s.cat:"")+(s.dove?" · "+s.dove:"");c.appendChild(dv);
     var p=document.createElement("p");p.textContent=s.testo;c.appendChild(p);
     var r=document.createElement("div");r.className="riga";var pr=document.createElement("span");pr.className="prezzo";pr.textContent=s.prezzo;r.appendChild(pr);
-    var tg=document.createElement("span");tg.className="promo-euro";tg.textContent="€";tg.title="Serata di un locale";tg.setAttribute("aria-label","Serata di un locale");r.appendChild(tg);
     var a=document.createElement("a");a.className="btn";a.textContent="Prenota";a.href=/^https?:\/\//.test(s.sito||"")?s.sito:"#";a.rel="nofollow noopener";a.addEventListener("click",function(e){if(a.getAttribute("href")==="#")e.preventDefault()});r.appendChild(a);c.appendChild(r);
     var es=document.createElement("div");es.className="esempio";es.textContent=s.vostra?"Anteprima del vostro spazio, non pubblicata.":"Locale e serata di esempio.";c.appendChild(es);
     if(s.lat!=null&&HA_MAPPA){var m=L.circleMarker([s.lat,s.lon],{radius:s.vostra?11:8,color:s.vostra?"#a8466e":"#2f4d68",weight:2,fillOpacity:.85}).addTo(strato);
