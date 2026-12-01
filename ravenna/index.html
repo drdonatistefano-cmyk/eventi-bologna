@@ -1462,6 +1462,12 @@ html body .modes [data-mode="k"]{--md:#9a3f66;--chip:#c2416f;--chip2:#ff7da8;--m
  html body .modes::-webkit-scrollbar{display:none}
  html body .modes button,html body .modes button.on{flex:0 0 86px!important;width:86px!important;height:86px!important;font-size:13.5px!important;gap:7px!important;border-radius:20px!important;scroll-snap-align:start}
  html body .modes button::before{width:28px!important;height:28px!important}}
+/* 1/12/2026 19:44 (Stefano: «fai attenzione all'estetica dei bottoni, devono essere ben incapsulati. Nel caso falli un po' più
+   grandi e fai a scorrimento»): sul telefono tessere un po' più grandi, scritte sempre dentro (a capo su due righe se lunghe),
+   a scorrimento orizzontale come prima */
+@media(max-width:759px){html body .modes button,html body .modes button.on{flex:0 0 100px!important;width:100px!important;height:100px!important;
+ padding:14px 6px 8px!important;white-space:normal!important;line-height:1.15!important;font-size:13px!important;overflow:hidden}
+ html body .modes button small{white-space:nowrap}}
 
 /* 30/11/2026: foglio «Le tue schede» (riordino delle schede) e il suo tasto nel foglio dei filtri */
 #betaGen .bg-ord{margin-top:14px;width:100%;height:50px;border-radius:14px;border:0;background:#2f557a!important;color:#fff!important;font:700 15px var(--sans);cursor:pointer;box-shadow:0 6px 16px rgba(47,85,122,.3)}
