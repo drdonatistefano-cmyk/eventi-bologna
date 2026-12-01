@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-30",
- "giorno_orari": "2026-11-30",
+ "aggiornato": "2026-12-01",
+ "giorno_orari": "2026-12-01",
  "sale": [
   {
    "id": "c001",
@@ -33,7 +33,9 @@
    "film": [
     {
      "titolo": "Blade Runner",
-     "orari": [],
+     "orari": [
+      "20:45"
+     ],
      "giorni": {
       "2026-12-01": [
        "20:45"
@@ -44,6 +46,61 @@
      "regia": "",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=715220&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemativoli",
      "scheda": "https://it.wikipedia.org/wiki/Blade_Runner"
+    },
+    {
+     "titolo": "Fatherland",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "21:00"
+      ],
+      "2026-12-05": [
+       "21:15"
+      ],
+      "2026-12-06": [
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Pawel Pawlikowski",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718125",
+     "interpreti": "Sandra Hüller, Hanns Zischler, August Diehl e Devid Striesow",
+     "paese": "Italia",
+     "durata": 82,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29"
+    },
+    {
+     "titolo": "Il gatto col cappello",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718130",
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+    },
+    {
+     "titolo": "Un tranquillo funerale di famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "19:00"
+      ],
+      "2026-12-06": [
+       "18:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718127",
+     "scheda": "https://it.wikipedia.org/wiki/Un_tranquillo_funerale_di_famiglia"
     }
    ],
    "cinemap": "https://www.cinemap.it/bologna/cinema/tivoli-bologna"
@@ -59,35 +116,36 @@
    "film": [
     {
      "titolo": "Dark Water",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-01": [
        "21:30"
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
+     "genere": "Horror",
+     "regia": "Hideo Nakata",
      "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133962",
+     "interpreti": "Hitomi Kuroki, Rio Kanno, Mirei Oguchi e Asami Mizukawa",
+     "paese": "Giappone",
+     "durata": 101,
+     "anno": 2002,
      "scheda": "https://it.wikipedia.org/wiki/Dark_Water_%28film_2005%29"
     },
     {
      "titolo": "Ken il guerriero - Il film",
-     "orari": [
-      "19:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "19:15"
-      ],
       "2026-12-02": [
        "19:15"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Animazione, Azione, Drammatico",
      "regia": "Toyoo Ashida",
-     "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133534",
+     "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133533",
      "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
      "paese": "Giappone",
      "durata": 110,
@@ -96,14 +154,10 @@
     {
      "titolo": "La ballata del re delle api",
      "orari": [
-      "16:40",
-      "21:30"
+      "16:20",
+      "18:55"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:40",
-       "21:30"
-      ],
       "2026-12-01": [
        "16:20",
        "18:55"
@@ -113,10 +167,10 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 16:40, 18:55, 21:30)",
+     "versione": "Versione originale (solo ore 18:55, 21:30)",
      "genere": "Drammatico, Thriller",
      "regia": "Andrew Patterson (II)",
-     "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/131125",
+     "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/130962",
      "interpreti": "Matthew McConaughey, Angelina LookingGlass, Jake Horowitz e Owen Teague",
      "paese": "USA",
      "durata": 130,
@@ -126,12 +180,9 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "14:30"
+      "14:10"
      ],
      "giorni": {
-      "2026-11-30": [
-       "14:30"
-      ],
       "2026-12-01": [
        "14:10"
       ],
@@ -164,7 +215,10 @@
    "film": [
     {
      "titolo": "Il Favoloso Mondo di Amélie",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-01": [
        "17:00",
@@ -172,10 +226,60 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
-     "genere": "",
-     "regia": "",
+     "genere": "Commedia",
+     "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://ticket.cinebot.it/bellinzona/evento/2247_il-favoloso-mondo-di",
+     "interpreti": "Audrey Tautou, Mathieu Kassovitz e Rufus",
+     "durata": 122,
+     "anno": 2001,
+     "paese": "Francia",
      "scheda": "https://it.wikipedia.org/wiki/Il_favoloso_mondo_di_Am%C3%A9lie"
+    },
+    {
+     "titolo": "Look Back",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "18:30"
+      ],
+      "2026-12-05": [
+       "16:00"
+      ],
+      "2026-12-06": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kore'eda Hirokazu",
+     "biglietti": "https://ticket.cinebot.it/bellinzona/titolo/302_look-back",
+     "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
+     "paese": "Giappone",
+     "durata": 100,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29"
+    },
+    {
+     "titolo": "Mustang",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-05": [
+       "18:30"
+      ],
+      "2026-12-06": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Kasia Smutniak",
+     "biglietti": "https://ticket.cinebot.it/bellinzona/titolo/301_mustang",
+     "paese": "Italia",
+     "durata": 105,
+     "anno": 2026
     },
     {
      "titolo": "Wild Horse Nine",
@@ -183,12 +287,21 @@
      "giorni": {
       "2026-12-02": [
        "21:00"
+      ],
+      "2026-12-04": [
+       "21:00"
+      ],
+      "2026-12-05": [
+       "21:00"
+      ],
+      "2026-12-06": [
+       "21:00"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://ticket.cinebot.it/bellinzona/evento/2238_wild-horse-nine",
+     "biglietti": "https://ticket.cinebot.it/bellinzona/titolo/285_wild-horse-nine",
      "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
      "paese": "Regno Unito",
      "durata": 118,
@@ -220,7 +333,11 @@
    "film": [
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-01": [
        "17:00",
@@ -237,10 +354,10 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5373",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -270,19 +387,36 @@
      "titolo": "È andata così",
      "orari": [
       "16:00",
-      "18:30"
+      "18:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:00",
-       "18:30"
-      ],
       "2026-12-01": [
        "16:00",
        "18:30",
        "21:00"
       ],
       "2026-12-02": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-03": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-05": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-06": [
        "16:00",
        "18:30",
        "21:00"
@@ -297,21 +431,6 @@
      "paese": "Italia",
      "durata": 120,
      "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
-    },
-    {
-     "titolo": "The Glorious Dead",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://europa.ccb.18tickets.it/film/114627"
     }
    ],
    "biglietti": "https://europa.ccb.18tickets.it/",
@@ -329,12 +448,10 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "16:00"
+      "16:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:00"
-      ],
       "2026-12-01": [
        "16:00",
        "21:00"
@@ -362,11 +479,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-01": [
        "16:15",
        "18:45",
@@ -394,9 +506,6 @@
       "18:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:15"
-      ],
       "2026-12-01": [
        "18:15"
       ],
@@ -467,12 +576,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:00",
-       "17:00",
-       "19:00",
-       "21:00"
-      ],
       "2026-12-01": [
        "15:00",
        "17:00",
@@ -543,10 +646,6 @@
       "17:05"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:00",
-       "17:05"
-      ],
       "2026-12-01": [
        "15:00",
        "17:05"
@@ -572,9 +671,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ],
       "2026-12-01": [
        "21:15"
       ],
@@ -598,9 +694,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:15"
-      ],
       "2026-12-01": [
        "19:15"
       ],
@@ -631,13 +724,33 @@
    "fonte": "https://movieplayer.it/cinema/nuovo-nosadella_203/",
    "film": [
     {
-     "titolo": "Werner Herzog - Radikaler Träumer",
+     "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "19:15"
+      "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:15"
+      "2026-12-01": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://cinema.nosadella.18tickets.it/film/108551",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 116,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    },
+    {
+     "titolo": "Werner Herzog - Radikaler Träumer",
+     "orari": [
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-01": [
+       "17:30"
       ]
      },
      "versione": "Versione originale",
@@ -648,6 +761,26 @@
      "paese": "Germania",
      "durata": 102,
      "anno": 2022
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [
+      "19:10"
+     ],
+     "giorni": {
+      "2026-12-01": [
+       "19:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://cinema.nosadella.18tickets.it/film/97166",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
+     "paese": "Regno Unito",
+     "durata": 118,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "biglietti": "https://nosadella.18tickets.it/",
@@ -671,12 +804,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:15",
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-01": [
        "15:15",
        "17:30",
@@ -687,6 +814,26 @@
        "15:15",
        "17:30",
        "19:30",
+       "21:30"
+      ],
+      "2026-12-03": [
+       "17:40",
+       "19:35",
+       "21:30"
+      ],
+      "2026-12-04": [
+       "17:40",
+       "19:35",
+       "21:30"
+      ],
+      "2026-12-05": [
+       "17:40",
+       "19:35",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "17:40",
+       "19:35",
        "21:30"
       ]
      },
@@ -722,11 +869,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:15",
-       "19:15",
-       "21:30"
-      ],
       "2026-12-01": [
        "15:15",
        "19:15",
@@ -735,6 +877,22 @@
       "2026-12-02": [
        "15:15",
        "21:30"
+      ],
+      "2026-12-03": [
+       "15:45",
+       "20:45"
+      ],
+      "2026-12-04": [
+       "15:45",
+       "20:45"
+      ],
+      "2026-12-05": [
+       "15:45",
+       "20:45"
+      ],
+      "2026-12-06": [
+       "15:45",
+       "20:45"
       ]
      },
      "versione": "",
@@ -754,10 +912,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "17:05",
-       "21:30"
-      ],
       "2026-12-01": [
        "17:05",
        "21:30"
@@ -785,11 +939,6 @@
       "19:25"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:15",
-       "17:25",
-       "19:25"
-      ],
       "2026-12-01": [
        "15:15",
        "17:25",
@@ -799,6 +948,22 @@
        "15:15",
        "17:25",
        "19:25"
+      ],
+      "2026-12-03": [
+       "15:30",
+       "18:30"
+      ],
+      "2026-12-04": [
+       "15:30",
+       "18:30"
+      ],
+      "2026-12-05": [
+       "15:30",
+       "18:30"
+      ],
+      "2026-12-06": [
+       "15:30",
+       "18:30"
       ]
      },
      "versione": "",
@@ -819,11 +984,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:45",
-       "18:30",
-       "21:15"
-      ],
       "2026-12-01": [
        "15:45",
        "18:30",
@@ -833,9 +993,30 @@
        "15:45",
        "18:30",
        "21:15"
+      ],
+      "2026-12-03": [
+       "15:45",
+       "18:00",
+       "20:45"
+      ],
+      "2026-12-04": [
+       "15:45",
+       "18:00",
+       "20:45"
+      ],
+      "2026-12-05": [
+       "15:45",
+       "18:00",
+       "20:45"
+      ],
+      "2026-12-06": [
+       "10:00",
+       "15:45",
+       "18:00",
+       "20:45"
       ]
      },
-     "versione": "Versione originale (solo ore 21:15)",
+     "versione": "Versione originale (solo ore 20:45, 21:15)",
      "genere": "Drammatico, Thriller",
      "regia": "Asghar Farhadi",
      "biglietti": "https://odeon.ccb.18tickets.it/film/125119",
@@ -844,6 +1025,37 @@
      "anno": 2027,
      "paese": "Francia",
      "scheda": "https://it.wikipedia.org/wiki/Storie_parallele"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-05": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-06": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://odeon.ccb.18tickets.it/film/135975",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "biglietti": "https://odeon.ccb.18tickets.it/",
@@ -859,62 +1071,90 @@
    "fonte": "https://movieplayer.it/cinema/orione_207/",
    "film": [
     {
-     "titolo": "Alice nel Paese dei Coloni",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Yanis Mhamdi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669",
-     "interpreti": "Alice Kisiya e Alaa Nasr",
-     "paese": "Francia",
-     "durata": 101,
-     "anno": 2026
-    },
-    {
      "titolo": "Fatherland",
-     "orari": [
-      "16:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
+      "2026-12-04": [
+       "19:15"
+      ],
+      "2026-12-05": [
        "16:30"
+      ],
+      "2026-12-06": [
+       "15:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 19:15)",
      "genere": "Drammatico",
-     "regia": "Paweł Pawlikowski",
+     "regia": "Pawel Pawlikowski",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669",
-     "interpreti": "Sandra Hüller e Hanns Zischler",
-     "anno": 2026,
+     "interpreti": "Sandra Hüller, Hanns Zischler, August Diehl e Devid Striesow",
      "paese": "Italia",
      "durata": 82,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29"
     },
     {
-     "titolo": "Radio Praga",
-     "orari": [
-      "18:30"
-     ],
+     "titolo": "Il corsetto",
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "18:30"
+      "2026-12-06": [
+       "17:00"
       ]
      },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Jirí Mádl",
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669"
+    },
+    {
+     "titolo": "Lei che brilla nella battaglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669"
+    },
+    {
+     "titolo": "Minotaur",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "16:30"
+      ],
+      "2026-12-05": [
+       "21:00"
+      ],
+      "2026-12-06": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:00)",
+     "genere": "",
+     "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669",
-     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
-     "paese": "Repubblica Ceca",
-     "durata": 131,
-     "anno": 2026
+     "scheda": "https://it.wikipedia.org/wiki/Minotaur"
+    },
+    {
+     "titolo": "Radio Praga - Le onde della libertà",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "21:00"
+      ],
+      "2026-12-06": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5669"
     }
    ],
    "cinemap": "https://www.cinemap.it/bologna/cinema/orione-bologna",
@@ -952,6 +1192,55 @@
    "fonte": "https://movieplayer.it/cinema/rialto-studio_209/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-04": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-05": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-06": [
+       "16:00",
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://rialto.ccb.18tickets.it/film/135810"
+    },
+    {
+     "titolo": "Kiki - Consegne a domicilio",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "21:00"
+      ],
+      "2026-12-05": [
+       "21:00"
+      ],
+      "2026-12-06": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://rialto.ccb.18tickets.it/film/135876",
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
+    },
+    {
      "titolo": "Look Back",
      "orari": [
       "15:30",
@@ -959,11 +1248,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:30",
-       "17:30",
-       "21:30"
-      ],
       "2026-12-01": [
        "15:30",
        "17:30",
@@ -991,9 +1275,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:30"
-      ],
       "2026-12-01": [
        "19:30"
       ],
@@ -1017,17 +1298,32 @@
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-01": [
        "16:15",
        "18:45",
        "21:15"
       ],
       "2026-12-02": [
+       "16:15",
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-03": [
+       "16:15",
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-04": [
+       "16:15",
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-05": [
+       "16:15",
+       "18:45",
+       "21:15"
+      ],
+      "2026-12-06": [
        "16:15",
        "18:45",
        "21:15"
@@ -1064,17 +1360,32 @@
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:30",
-       "18:15",
-       "21:00"
-      ],
       "2026-12-01": [
        "15:30",
        "18:15",
        "21:00"
       ],
       "2026-12-02": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-03": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-05": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-06": [
        "15:30",
        "18:15",
        "21:00"
@@ -1153,19 +1464,11 @@
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "14:30",
-      "15:20",
       "17:15",
-      "18:35",
+      "18:30",
       "20:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "14:30",
-       "15:20",
-       "17:15",
-       "18:35",
-       "20:00"
-      ],
       "2026-12-01": [
        "14:30",
        "17:15",
@@ -1183,7 +1486,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/60384",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/60401",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -1193,24 +1496,16 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "14:45",
+      "14:10",
       "15:00",
-      "16:45",
+      "16:30",
+      "17:50",
       "19:00",
       "20:15",
       "21:15",
       "21:45"
      ],
      "giorni": {
-      "2026-11-30": [
-       "14:45",
-       "15:00",
-       "16:45",
-       "19:00",
-       "20:15",
-       "21:15",
-       "21:45"
-      ],
       "2026-12-01": [
        "14:10",
        "15:00",
@@ -1234,7 +1529,7 @@
      "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61101",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61112",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
@@ -1269,9 +1564,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:15"
-      ],
       "2026-12-01": [
        "19:15"
       ],
@@ -1282,7 +1574,7 @@
      "versione": "",
      "genere": "Animazione, Azione, Drammatico",
      "regia": "Toyoo Ashida",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003871/60993",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003871/60997",
      "interpreti": "Akira Kamiya, Yuriko Yamamoto e Kenji Utsumi",
      "durata": 105,
      "anno": 1986,
@@ -1291,12 +1583,9 @@
     {
      "titolo": "La ballata del re delle api",
      "orari": [
-      "15:35"
+      "15:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:35"
-      ],
       "2026-12-01": [
        "15:15"
       ],
@@ -1307,7 +1596,7 @@
      "versione": "",
      "genere": "Drammatico, Thriller",
      "regia": "Andrew Patterson",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003953/60986",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003953/60969",
      "interpreti": "Matthew McConaughey, Angelina LookingGlass e Jake Horowitz",
      "durata": 130,
      "anno": 2025,
@@ -1317,16 +1606,11 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:50",
-      "18:15",
-      "20:45"
+      "16:25",
+      "18:05",
+      "20:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "15:50",
-       "18:15",
-       "20:45"
-      ],
       "2026-12-01": [
        "16:25",
        "18:05",
@@ -1341,7 +1625,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/60967",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/60989",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
@@ -1351,14 +1635,11 @@
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
-      "14:20",
+      "14:05",
+      "17:00",
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "14:20",
-       "21:00"
-      ],
       "2026-12-01": [
        "14:05",
        "17:00",
@@ -1373,7 +1654,7 @@
      "versione": "",
      "genere": "Documentario",
      "regia": "Dario Zonta e Carlo Zoratti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003848/60991",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003848/60988",
      "paese": "Italia",
      "durata": 84,
      "anno": 2026,
@@ -1382,14 +1663,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "18:25",
-      "22:00"
+      "21:55"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:25",
-       "22:00"
-      ],
       "2026-12-01": [
        "21:55"
       ],
@@ -1401,7 +1677,7 @@
      "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003866/61102",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003866/60998",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "paese": "USA",
@@ -1411,14 +1687,10 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "14:05",
-      "18:00"
+      "14:20",
+      "18:50"
      ],
      "giorni": {
-      "2026-11-30": [
-       "14:05",
-       "18:00"
-      ],
       "2026-12-01": [
        "14:20",
        "18:50"
@@ -1431,7 +1703,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003580/60977",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003580/60995",
      "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
      "anno": 2027,
      "paese": "Italia",
@@ -1516,20 +1788,27 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
+     "titolo": "Taddeo l’esploratore e la lampada magica",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003586/61122"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "16:35",
-      "18:50",
+      "15:30",
+      "18:20",
       "21:30",
       "22:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:35",
-       "18:50",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-01": [
        "15:30",
        "18:20",
@@ -1545,7 +1824,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "John Hamburg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/60992",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/60974",
      "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
      "durata": 105,
      "anno": 2026,
@@ -1558,9 +1837,6 @@
       "22:45"
      ],
      "giorni": {
-      "2026-11-30": [
-       "22:45"
-      ],
       "2026-12-01": [
        "22:45"
       ],
@@ -1571,7 +1847,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003902/60999",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003902/61000",
      "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
      "anno": 2026,
      "paese": "Italia",
@@ -1581,12 +1857,9 @@
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "16:10"
+      "16:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "16:10"
-      ],
       "2026-12-01": [
        "16:00"
       ],
@@ -1597,7 +1870,7 @@
      "versione": "",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003652/60982",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003652/60984",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "anno": 2026,
      "paese": "Regno Unito",
@@ -1618,10 +1891,36 @@
    "fonte": "https://europa-cinemas.org/en/portraits/cinema-lumière-Bologna",
    "film": [
     {
+     "titolo": "Storie parallele",
+     "orari": [
+      "15:00",
+      "18:45"
+     ],
+     "versione": "Versione originale in francese con sottotitoli in italiano",
+     "genere": "Drammatico, Thriller",
+     "regia": "Asghar Farhadi",
+     "paese": "Francia-Belgio-Italia",
+     "anno": 2026,
+     "durata": 139,
+     "giorni": {
+      "2026-12-01": [
+       "15:00",
+       "18:45"
+      ],
+      "2026-12-02": [
+       "16:15",
+       "18:45",
+       "21:15"
+      ]
+     },
+     "interpreti": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
+     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele",
+     "biglietti": "https://lumiere.cinetecabologna.18tickets.it/film/112940"
+    },
+    {
      "titolo": "Fjord",
      "orari": [
       "16:00",
-      "18:45",
       "21:30"
      ],
      "versione": "Versione originale in inglese, rumeno, svedese, norvegese e finlandese con sottotitoli in italiano",
@@ -1631,11 +1930,6 @@
      "anno": 2026,
      "durata": 146,
      "giorni": {
-      "2026-11-30": [
-       "16:00",
-       "18:45",
-       "21:30"
-      ],
       "2026-12-01": [
        "16:00",
        "21:30"
@@ -1652,39 +1946,6 @@
      "biglietti": "https://lumiere.cinetecabologna.18tickets.it/film/101656"
     },
     {
-     "titolo": "Storie parallele",
-     "orari": [
-      "16:15",
-      "18:45",
-      "21:15"
-     ],
-     "versione": "Versione originale in francese con sottotitoli in italiano",
-     "genere": "Drammatico, Thriller",
-     "regia": "Asghar Farhadi",
-     "paese": "Francia-Belgio-Italia",
-     "anno": 2026,
-     "durata": 139,
-     "giorni": {
-      "2026-11-30": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ],
-      "2026-12-01": [
-       "15:00",
-       "18:45"
-      ],
-      "2026-12-02": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ]
-     },
-     "interpreti": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
-     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele",
-     "biglietti": "https://lumiere.cinetecabologna.18tickets.it/film/112940"
-    },
-    {
      "titolo": "Wild Horse Nine",
      "orari": [
       "17:45",
@@ -1698,11 +1959,6 @@
      "anno": 2026,
      "durata": 118,
      "giorni": {
-      "2026-11-30": [
-       "17:45",
-       "20:00",
-       "22:15"
-      ],
       "2026-12-01": [
        "17:45",
        "20:00",
@@ -1732,47 +1988,10 @@
    "fonte": "https://www.bolognawelcome.com/it/luoghi/cinema-e-teatri/cinema-modernissimo",
    "film": [
     {
-     "titolo": "Ma l’amor mio non muore!",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "Film muto",
-     "genere": "Documentario",
-     "regia": "Mario Caserini",
-     "paese": "Italia",
-     "anno": 1913,
-     "durata": 80,
-     "giorni": {
-      "2026-11-30": [
-       "18:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Ma_l%27amor_mio_non_muore",
-     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/44169"
-    },
-    {
-     "titolo": "Scarface",
-     "orari": [
-      "20:45"
-     ],
-     "versione": "Versione originale in inglese con sottotitoli in italiano",
-     "genere": "Drammatico",
-     "regia": "Brian De Palma",
-     "paese": "USA",
-     "anno": 1983,
-     "durata": 168,
-     "giorni": {
-      "2026-11-30": [
-       "20:45"
-      ]
-     },
-     "interpreti": "Al Pacino, Steven Bauer, Michelle Pfeiffer e Mary Elizabeth Mastrantonio",
-     "scheda": "https://it.wikipedia.org/wiki/Scarface_%28film_1983%29",
-     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/102248"
-    },
-    {
      "titolo": "Fatherland",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "versione": "Versione originale in tedesco con sottotitoli in italiano",
      "genere": "Drammatico",
      "regia": "Paweł Pawlikowski",
@@ -1793,9 +2012,11 @@
     },
     {
      "titolo": "La cosa",
-     "orari": [],
+     "orari": [
+      "13:00"
+     ],
      "versione": "Film in lingua italiana",
-     "genere": "",
+     "genere": "Fantascienza",
      "regia": "Nanni Moretti",
      "paese": "Italia",
      "anno": 1990,
@@ -1805,14 +2026,17 @@
        "13:00"
       ]
      },
+     "interpreti": "Kurt Russell, Wilford Brimley, T.K. Carter e David Clennon",
      "scheda": "https://it.wikipedia.org/wiki/La_cosa_%28film_1990%29",
      "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/110894"
     },
     {
      "titolo": "Vogliamo anche le rose",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "versione": "Versione originale in italiano",
-     "genere": "",
+     "genere": "Documentario",
      "regia": "Alina Marazzi",
      "paese": "Italia-Svizzera",
      "anno": 2007,
@@ -1822,14 +2046,17 @@
        "16:00"
       ]
      },
+     "interpreti": "Valentina Carnelutti",
      "scheda": "https://it.wikipedia.org/wiki/Vogliamo_anche_le_rose",
      "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6057"
     },
     {
      "titolo": "Il grande Lebowski",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "versione": "Versione originale in inglese con sottotitoli in italiano",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Joel e Ethan Coen",
      "paese": "USA",
      "anno": 1998,
@@ -1839,14 +2066,17 @@
        "18:00"
       ]
      },
+     "interpreti": "Jeff Bridges, John Goodman, Julianne Moore e Steve Buscemi",
      "scheda": "https://it.wikipedia.org/wiki/Il_grande_Lebowski",
      "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15042"
     },
     {
      "titolo": "Hope",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "versione": "Versione originale in coreano con sottotitoli in italiano",
-     "genere": "",
+     "genere": "Azione, Fantascienza, Horror",
      "regia": "Na Hong-jin",
      "paese": "Corea del Sud",
      "anno": 2026,
@@ -1856,6 +2086,7 @@
        "21:00"
       ]
      },
+     "interpreti": "Hwang Jung-min, In-sung Jo, Alicia Vikander e Michael Fassbender",
      "scheda": "https://it.wikipedia.org/wiki/Hope_%28film_2026%29",
      "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/101225"
     },
@@ -2279,6 +2510,89 @@
      },
      "scheda": "https://it.wikipedia.org/wiki/Oci_ciornie",
      "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/111160"
+    },
+    {
+     "titolo": "Solaris",
+     "orari": [],
+     "versione": "Versione originale in russo con sottotitoli in italiano",
+     "genere": "",
+     "regia": "Andrej Tarkovskij",
+     "paese": "Soljaris",
+     "anno": 1972,
+     "durata": 165,
+     "giorni": {
+      "2026-12-08": [
+       "10:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Solaris_%28film_1972%29",
+     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8207"
+    },
+    {
+     "titolo": "Pesciolino & Superverme",
+     "orari": [],
+     "versione": "Versione con doppiaggio italiano",
+     "genere": "",
+     "regia": "",
+     "paese": "GB",
+     "anno": 2026,
+     "durata": null,
+     "giorni": {
+      "2026-12-08": [
+       "16:00"
+      ]
+     }
+    },
+    {
+     "titolo": "Fuksas. Da tutta la vita",
+     "orari": [],
+     "versione": "Film in lingua italiana",
+     "genere": "",
+     "regia": "Elisa Fuksas",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 115,
+     "giorni": {
+      "2026-12-08": [
+       "17:00"
+      ]
+     },
+     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/111191"
+    },
+    {
+     "titolo": "Bianca",
+     "orari": [],
+     "versione": "Film in lingua italiana",
+     "genere": "",
+     "regia": "Nanni Moretti",
+     "paese": "Italia",
+     "anno": 1984,
+     "durata": 95,
+     "giorni": {
+      "2026-12-08": [
+       "19:45"
+      ]
+     },
+     "interpreti": "Nanni Moretti",
+     "scheda": "https://it.wikipedia.org/wiki/Bianca_%28film%29",
+     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6885"
+    },
+    {
+     "titolo": "Velluto blu",
+     "orari": [],
+     "versione": "Versione originale in inglese con sottotitoli in italiano",
+     "genere": "",
+     "regia": "David Lynch",
+     "paese": "USA",
+     "anno": 1986,
+     "durata": 120,
+     "giorni": {
+      "2026-12-08": [
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Velluto_blu",
+     "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/4347"
     }
    ],
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/",
@@ -2294,23 +2608,30 @@
    "fonte": "https://cinetecadibologna.it/programmazione/",
    "film": [
     {
-     "titolo": "La ragazza con la valigia",
+     "titolo": "La Gradiva",
      "orari": [
-      "15:00"
+      "16:15",
+      "21:00"
      ],
-     "versione": "Film in lingua italiana",
+     "versione": "Versione originale in italiano e francese con sottotitoli in italiano",
      "genere": "Drammatico",
-     "regia": "Valerio Zurlini",
-     "paese": "Italia-Francia",
-     "anno": 1961,
-     "durata": 113,
+     "regia": "Marine Atlan",
+     "paese": "Francia-Italia",
+     "anno": 2026,
+     "durata": 145,
      "giorni": {
-      "2026-11-30": [
-       "15:00"
+      "2026-12-01": [
+       "16:15",
+       "21:00"
+      ],
+      "2026-12-02": [
+       "16:15",
+       "21:00"
       ]
      },
-     "interpreti": "Gian Maria Volonté, Claudia Cardinale, Renato Baldini e Corrado Pani",
-     "scheda": "https://it.wikipedia.org/wiki/La_ragazza_con_la_valigia"
+     "interpreti": "Colas Quignard, Suzanne Gerin, Mitia Capellier e Antonia Buresi",
+     "scheda": "https://it.wikipedia.org/wiki/La_Gradiva",
+     "biglietti": "https://cervi.cinetecabologna.18tickets.it/film/96935"
     },
     {
      "titolo": "Look Back",
@@ -2324,9 +2645,6 @@
      "anno": 2026,
      "durata": 100,
      "giorni": {
-      "2026-11-30": [
-       "19:00"
-      ],
       "2026-12-01": [
        "19:00"
       ],
@@ -2337,34 +2655,6 @@
      "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
      "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29",
      "biglietti": "https://cervi.cinetecabologna.18tickets.it/film/105713"
-    },
-    {
-     "titolo": "La Gradiva",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "Versione originale in italiano e francese con sottotitoli in italiano",
-     "genere": "Drammatico",
-     "regia": "Marine Atlan",
-     "paese": "Francia-Italia",
-     "anno": 2026,
-     "durata": 145,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
-      "2026-12-01": [
-       "16:15",
-       "21:00"
-      ],
-      "2026-12-02": [
-       "16:15",
-       "21:00"
-      ]
-     },
-     "interpreti": "Colas Quignard, Suzanne Gerin, Mitia Capellier e Antonia Buresi",
-     "scheda": "https://it.wikipedia.org/wiki/La_Gradiva",
-     "biglietti": "https://cervi.cinetecabologna.18tickets.it/film/96935"
     }
    ],
    "biglietti": "https://cervi.cinetecabologna.18tickets.it/",
@@ -2380,49 +2670,11 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-meridiana_214/",
    "film": [
     {
-     "titolo": "Caro mondo crudele",
-     "orari": [
-      "19:20"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Niccolò Falsetti e Francesco Turbanti",
-     "interpreti": "",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "19:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Caro_mondo_crudele"
-    },
-    {
-     "titolo": "Clayface",
-     "orari": [
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico, Horror, Fantascienza, Thriller",
-     "regia": "James Watkins",
-     "interpreti": "Eddie Marsan, Naomi Ackie e Max Minghella",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Clayface_%28film%29"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "16:00",
       "16:40",
       "17:30",
-      "18:00",
-      "19:10",
+      "19:20",
       "20:00"
      ],
      "versione": "",
@@ -2432,12 +2684,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
-       "16:00",
+      "2026-12-01": [
        "16:40",
        "17:30",
-       "18:00",
-       "19:10",
+       "19:20",
        "20:00"
       ]
      },
@@ -2459,7 +2709,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "16:00",
        "18:20",
        "19:00",
@@ -2481,7 +2731,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "16:30"
       ]
      },
@@ -2499,7 +2749,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "22:50"
       ]
      }
@@ -2516,7 +2766,7 @@
      "durata": 105,
      "anno": 1986,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:10"
       ]
      },
@@ -2536,7 +2786,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "17:00",
        "19:10",
        "21:40"
@@ -2549,7 +2799,8 @@
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "18:30",
-      "22:20"
+      "22:20",
+      "22:30"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -2558,9 +2809,10 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "18:30",
-       "22:20"
+       "22:20",
+       "22:30"
       ]
      },
      "paese": "USA",
@@ -2580,7 +2832,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "16:30",
        "19:05",
        "21:50"
@@ -2588,6 +2840,24 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "Wildwood - I segreti del bosco proibito",
+     "orari": [
+      "21:50"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Ragazzi",
+     "regia": "Travis Knight",
+     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
+     "durata": null,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-01": [
+       "21:50"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
     }
    ],
    "biglietti": "https://www.ucicinemas.it/"
@@ -2600,46 +2870,7 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/astrastar-multisala_2884/",
-   "film": [
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2661,25 +2892,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/jolly_215/",
-   "film": [
-    {
-     "titolo": "La casa delle donne",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "interpreti": "",
-     "durata": null,
-     "anno": 2025,
-     "giorni": {
-      "2026-11-30": [
-       "18:30"
-      ]
-     }
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2690,26 +2903,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/don-bosco_216/",
-   "film": [
-    {
-     "titolo": "Primetime",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "interpreti": "",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Primetime_%28film%29"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2724,7 +2918,7 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "18:15"
+      "20:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -2733,31 +2927,12 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
-       "18:15"
+      "2026-12-01": [
+       "20:15"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
-    },
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "20:30"
-      ]
-     },
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     }
    ],
    "auto": true
@@ -2781,27 +2956,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cristallo_2024/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2834,27 +2989,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/kursaal_225/",
-   "film": [
-    {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "durata": 118,
-     "anno": 2026,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "paese": "Regno Unito",
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2867,23 +3002,23 @@
    "fonte": "https://movieplayer.it/cinema/giada-cinecomfort-bi-space_228/",
    "film": [
     {
-     "titolo": "Il fuoco che ti porti dentro",
+     "titolo": "Dio ride",
      "orari": [
       "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
+     "genere": "Commedia",
+     "regia": "Giovanni Veronesi",
+     "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
+     "durata": 114,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:00"
       ]
      },
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     }
    ],
    "auto": true
@@ -2907,7 +3042,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/italia_229/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "È andata così",
+     "orari": [
+      "14:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Gianni Zanasi",
+     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-01": [
+       "14:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
+    }
+   ],
    "auto": true
   },
   {
@@ -2931,7 +3086,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "19:45"
       ]
      },
@@ -2950,7 +3105,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "20:45"
       ]
      },
@@ -2969,7 +3124,7 @@
      "durata": 105,
      "anno": 1986,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:00"
       ]
      },
@@ -2987,7 +3142,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:15"
       ]
      },
@@ -3006,7 +3161,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:15"
       ]
      },
@@ -3025,7 +3180,7 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:15"
       ]
      },
@@ -3044,7 +3199,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:30"
       ]
      },
@@ -3063,7 +3218,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-11-30": [
+      "2026-12-01": [
        "21:30"
       ]
      },
@@ -3107,7 +3262,6 @@
      "regia": "Yanis Mhamdi",
      "biglietti": "https://www.cinemateatrogalliera.it/programmazione/",
      "interpreti": "Alice Kisiya e Alaa Nasr",
-     "paese": "Francia",
      "durata": 101,
      "anno": 2026
     },
@@ -3125,7 +3279,8 @@
        "21:30"
       ],
       "2026-12-06": [
-       "18:30"
+       "21:00",
+       "21:30"
       ]
      },
      "versione": "",
@@ -3136,13 +3291,8 @@
     },
     {
      "titolo": "Galliera Prenotazioni",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-03": [
        "16:30",
        "21:00"
@@ -3169,6 +3319,9 @@
      "giorni": {
       "2026-12-02": [
        "21:30"
+      ],
+      "2026-12-04": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -3185,6 +3338,9 @@
      "giorni": {
       "2026-12-02": [
        "21:30"
+      ],
+      "2026-12-04": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -3221,14 +3377,18 @@
     },
     {
      "titolo": "L'essere amato",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-02": [
+       "18:30"
+      ],
+      "2026-12-04": [
+       "21:30"
+      ],
+      "2026-12-05": [
+       "18:45"
+      ],
+      "2026-12-06": [
        "18:30"
       ]
      },
@@ -3243,34 +3403,17 @@
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
     },
     {
-     "titolo": "La leggenda di Zagor",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-11-30": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.cinemateatrogalliera.it/programmazione/"
-    },
-    {
      "titolo": "La pantera delle nevi",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "19:00"
-      ],
       "2026-12-02": [
        "16:30"
       ],
       "2026-12-03": [
        "19:00"
+      ],
+      "2026-12-05": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -3278,24 +3421,8 @@
      "regia": "Marie Amiguet e Vincent Munier (II)",
      "biglietti": "https://www.cinemateatrogalliera.it/programmazione/",
      "interpreti": "Paolo Cognetti",
-     "paese": "Francia",
      "durata": 92,
      "anno": 2021
-    },
-    {
-     "titolo": "La realtà è peggio",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.cinemateatrogalliera.it/programmazione/"
     }
    ]
   },

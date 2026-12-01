@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-30",
- "giorno_orari": "2026-11-30",
+ "aggiornato": "2026-12-01",
+ "giorno_orari": "2026-12-01",
  "sale": [
   {
    "id": "c002",
@@ -45,6 +45,12 @@
      "giorni": {
       "2026-12-02": [
        "21:45"
+      ],
+      "2026-12-03": [
+       "22:40"
+      ],
+      "2026-12-04": [
+       "22:40"
       ]
      },
      "versione": "",
@@ -54,16 +60,29 @@
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
+     "titolo": "Club Kid",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "22:15"
+      ],
+      "2026-12-04": [
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "18:15",
       "19:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:15",
-       "19:15"
-      ],
       "2026-12-01": [
        "18:15",
        "19:15"
@@ -71,6 +90,12 @@
       "2026-12-02": [
        "18:15",
        "19:15"
+      ],
+      "2026-12-03": [
+       "18:00"
+      ],
+      "2026-12-04": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -87,17 +112,12 @@
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
       "18:15",
-      "20:20",
+      "20:30",
       "21:00",
-      "21:30"
+      "21:30",
+      "22:05"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:15",
-       "20:20",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-01": [
        "18:15",
        "20:30",
@@ -111,9 +131,23 @@
        "21:00",
        "21:30",
        "22:05"
+      ],
+      "2026-12-03": [
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-04": [
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-05": [
+       "21:45"
+      ],
+      "2026-12-06": [
+       "21:45"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
@@ -129,9 +163,6 @@
       "18:10"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:10"
-      ],
       "2026-12-01": [
        "18:10"
       ],
@@ -160,9 +191,11 @@
        "18:05"
       ],
       "2026-12-05": [
+       "15:30",
        "18:05"
       ],
       "2026-12-06": [
+       "15:30",
        "18:05"
       ]
      },
@@ -174,12 +207,9 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "19:15"
+      "19:35"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:15"
-      ],
       "2026-12-01": [
        "19:35"
       ],
@@ -203,9 +233,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-11-30": [
-       "20:45"
-      ],
       "2026-12-01": [
        "20:45"
       ],
@@ -218,9 +245,9 @@
      "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
      "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
-     "paese": "Giappone",
      "durata": 110,
-     "anno": 1986
+     "anno": 1986,
+     "paese": "Giappone"
     },
     {
      "titolo": "Kiki - Consegne a domicilio",
@@ -253,11 +280,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:20",
-       "20:25",
-       "22:30"
-      ],
       "2026-12-01": [
        "18:20",
        "20:25",
@@ -267,6 +289,20 @@
        "18:20",
        "20:25",
        "22:30"
+      ],
+      "2026-12-03": [
+       "18:00",
+       "20:20"
+      ],
+      "2026-12-04": [
+       "18:00",
+       "20:20"
+      ],
+      "2026-12-05": [
+       "20:20"
+      ],
+      "2026-12-06": [
+       "20:20"
       ]
      },
      "versione": "",
@@ -286,10 +322,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-01": [
        "18:30",
        "20:30"
@@ -309,20 +341,46 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L'Assassinio di J.f.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:40"
+      ],
+      "2026-12-04": [
+       "19:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "18:00",
       "21:40"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:40"
-      ],
       "2026-12-01": [
        "18:00",
        "21:40"
       ],
       "2026-12-02": [
        "18:00"
+      ],
+      "2026-12-03": [
+       "22:25"
+      ],
+      "2026-12-04": [
+       "22:25"
+      ],
+      "2026-12-05": [
+       "22:25"
+      ],
+      "2026-12-06": [
+       "22:25"
       ]
      },
      "versione": "",
@@ -338,14 +396,10 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "18:00",
-      "21:50"
+      "18:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:00",
-       "21:50"
-      ],
       "2026-12-01": [
        "18:30",
        "21:00"
@@ -353,6 +407,14 @@
       "2026-12-02": [
        "18:30",
        "21:00"
+      ],
+      "2026-12-03": [
+       "19:35",
+       "21:55"
+      ],
+      "2026-12-04": [
+       "19:35",
+       "21:55"
       ]
      },
      "versione": "",
@@ -370,18 +432,20 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "18:00",
+       "18:05",
        "20:10"
       ],
       "2026-12-04": [
-       "18:00",
+       "18:05",
        "20:10"
       ],
       "2026-12-05": [
+       "15:20",
        "17:30",
        "19:40"
       ],
       "2026-12-06": [
+       "15:20",
        "17:30",
        "19:40"
       ]
@@ -415,16 +479,31 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "20:00",
       "22:20"
      ],
      "giorni": {
-      "2026-11-30": [
-       "20:00",
-       "22:20"
-      ],
       "2026-12-01": [
        "20:00",
        "22:20"
@@ -432,6 +511,14 @@
       "2026-12-02": [
        "20:00",
        "22:20"
+      ],
+      "2026-12-03": [
+       "20:20",
+       "22:15"
+      ],
+      "2026-12-04": [
+       "20:20",
+       "22:15"
       ]
      },
      "versione": "",
@@ -450,9 +537,6 @@
       "22:25"
      ],
      "giorni": {
-      "2026-11-30": [
-       "22:25"
-      ],
       "2026-12-01": [
        "22:25"
       ],
@@ -475,9 +559,11 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "20:00",
        "22:30"
       ],
       "2026-12-04": [
+       "20:00",
        "22:30"
       ],
       "2026-12-05": [
@@ -542,9 +628,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-01": [
        "21:00"
       ],
@@ -568,9 +651,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "18:30"
-      ],
       "2026-12-01": [
        "18:30"
       ],
@@ -590,25 +670,16 @@
     },
     {
      "titolo": "Il canto della foresta",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "19:00"
-      ],
       "2026-12-02": [
        "19:00"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Vincent Munier",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
-     "interpreti": "Vincent Munier, Simon Munier e Michel Munier",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Francia"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221"
     },
     {
      "titolo": "Il rumore delle cose nuove",
@@ -616,9 +687,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:20"
-      ],
       "2026-12-01": [
        "21:20"
       ],
@@ -642,9 +710,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:10"
-      ],
       "2026-12-01": [
        "21:10"
       ],
@@ -664,7 +729,9 @@
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-01": [
        "19:15"
@@ -685,13 +752,12 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
+      "11:00",
       "19:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:30"
-      ],
       "2026-12-01": [
+       "11:00",
        "19:30"
       ],
       "2026-12-02": [
@@ -714,9 +780,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "19:00"
-      ],
       "2026-12-01": [
        "19:00"
       ]
@@ -736,9 +799,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:30"
-      ],
       "2026-12-01": [
        "21:30"
       ],
@@ -746,7 +806,7 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
@@ -767,25 +827,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/s-spirito_415/",
-   "film": [
-    {
-     "titolo": "La casa delle donne",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "interpreti": "",
-     "durata": null,
-     "anno": 2025,
-     "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ]
-     }
-    }
-   ]
+   "film": []
   },
   {
    "id": "c008",
@@ -805,7 +847,29 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-dei-fluttuanti_2743/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Hunger Games",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "21:00"
+      ],
+      "2026-12-06": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Fantasy",
+     "regia": "Francis Lawrence",
+     "biglietti": "https://www.teatrodeifluttuanti.com/film-in-prima-visione-e-per-bambini/",
+     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
+     "paese": "USA",
+     "durata": 158,
+     "anno": 2026
+    }
+   ],
    "cinemap": "https://www.cinemap.it/argenta/cinema/fluttuanti-argenta"
   },
   {
@@ -818,14 +882,58 @@
    "fonte": "https://movieplayer.it/cinema/cinepark-cento_2901/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:15"
+      ],
+      "2026-12-04": [
+       "20:15"
+      ],
+      "2026-12-05": [
+       "20:15"
+      ],
+      "2026-12-06": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "20:45",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "19:45",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
      "titolo": "È andata così",
      "orari": [
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ],
       "2026-12-01": [
        "21:15"
       ],
@@ -846,12 +954,10 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "18:45",
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-01": [
        "18:45",
        "21:00"
@@ -859,6 +965,17 @@
       "2026-12-02": [
        "18:45",
        "21:00"
+      ],
+      "2026-12-04": [
+       "20:15"
+      ],
+      "2026-12-05": [
+       "16:45",
+       "18:45"
+      ],
+      "2026-12-06": [
+       "15:30",
+       "17:40"
       ]
      },
      "versione": "",
@@ -877,13 +994,22 @@
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-01": [
        "21:00"
       ],
       "2026-12-02": [
+       "21:00"
+      ],
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "17:30"
+      ],
+      "2026-12-06": [
        "21:00"
       ]
      },
@@ -899,7 +1025,9 @@
     },
     {
      "titolo": "Ken il guerriero - Il film",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-01": [
        "18:45"
@@ -912,20 +1040,18 @@
      "genere": "Animazione, Azione, Drammatico",
      "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
-     "paese": "Giappone",
-     "durata": 110,
-     "anno": 1986
+     "interpreti": "Akira Kamiya, Yuriko Yamamoto e Kenji Utsumi",
+     "durata": 105,
+     "anno": 1986,
+     "paese": "Giappone"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:30"
-      ],
       "2026-12-01": [
        "19:30",
        "21:30"
@@ -933,6 +1059,23 @@
       "2026-12-02": [
        "19:30",
        "21:30"
+      ],
+      "2026-12-03": [
+       "21:15"
+      ],
+      "2026-12-04": [
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-05": [
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:15",
+       "18:15",
+       "20:30"
       ]
      },
      "versione": "",
@@ -947,7 +1090,9 @@
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2026-12-01": [
        "19:30"
@@ -966,14 +1111,32 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "18:45",
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ],
       "2026-12-01": [
        "18:45",
        "21:15"
@@ -981,9 +1144,15 @@
       "2026-12-02": [
        "18:45",
        "21:15"
+      ],
+      "2026-12-05": [
+       "18:00"
+      ],
+      "2026-12-06": [
+       "16:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:15)",
+     "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
@@ -995,7 +1164,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-01": [
        "19:15"
@@ -1008,11 +1179,77 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
+     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
+     "anno": 2027,
      "paese": "Italia",
      "durata": 107,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+    },
+    {
+     "titolo": "Shrek",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "20:30"
+      ],
+      "2026-12-05": [
+       "16:45",
+       "18:30"
+      ],
+      "2026-12-06": [
+       "15:30",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+    },
+    {
+     "titolo": "Spider-Man: (Brand New) Brand New Day",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-05": [
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:15",
+       "18:15",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Ti presento i Fotter",
@@ -1020,14 +1257,20 @@
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:30"
-      ],
       "2026-12-01": [
        "21:30"
       ],
       "2026-12-02": [
        "21:30"
+      ],
+      "2026-12-04": [
+       "20:30"
+      ],
+      "2026-12-05": [
+       "20:30"
+      ],
+      "2026-12-06": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -1039,6 +1282,30 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "19:20",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105"
     }
    ],
    "cinemap": "https://www.cinemap.it/cento/cinema/cinepark-cento"
@@ -1100,18 +1367,13 @@
     },
     {
      "titolo": "Ragione e sentimento",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-02": [
        "14:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.cinemadonzucchini.it/programmazione/",
@@ -1132,12 +1394,10 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "18:45",
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-01": [
        "18:45",
        "21:00"
@@ -1163,9 +1423,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:00"
-      ],
       "2026-12-01": [
        "21:00"
       ],
@@ -1185,7 +1442,9 @@
     },
     {
      "titolo": "Ken il guerriero - Il film",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-01": [
        "18:45"
@@ -1199,19 +1458,17 @@
      "regia": "Toyoo Ashida",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
      "interpreti": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi e Chikao Ohtsuka",
-     "paese": "Giappone",
      "durata": 110,
-     "anno": 1986
+     "anno": 1986,
+     "paese": "Giappone"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "19:15",
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ],
       "2026-12-01": [
        "19:15",
        "21:15"
@@ -1234,12 +1491,9 @@
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
-      "21:30"
+      "19:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:30"
-      ],
       "2026-12-01": [
        "19:15"
       ],
@@ -1259,12 +1513,10 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "18:45",
       "21:15"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:15"
-      ],
       "2026-12-01": [
        "18:45",
        "21:15"
@@ -1274,7 +1526,7 @@
        "21:15"
       ]
      },
-     "versione": "Versione originale (solo ore 21:15)",
+     "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
@@ -1286,7 +1538,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-01": [
        "21:15"
@@ -1308,12 +1562,10 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "19:15",
       "21:30"
      ],
      "giorni": {
-      "2026-11-30": [
-       "21:30"
-      ],
       "2026-12-01": [
        "19:15",
        "21:30"
