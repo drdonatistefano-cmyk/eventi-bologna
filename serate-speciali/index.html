@@ -104,9 +104,11 @@ if(nome){
   var ok=isFinite(lat)&&isFinite(lon)&&lat>35&&lat<48&&lon>6&&lon<19;
   var com=(q.get("c")||"").trim().slice(0,60),ind=(q.get("i")||"").trim().slice(0,120);
   var tit=(q.get("titolo")||"").trim().slice(0,90),tes=(q.get("testo")||"").trim().slice(0,220);
-  VOSTRA={tipo:p.tipo,titolo:tit||p.titolo,locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:prossimo(p.wd),ora:p.ora,prezzo:p.prezzo,testo:tes||p.testo,vostra:true,sito:(q.get("s")||"").trim()};
+  // 1/12/2026 (Stefano 18:35: «mi fa cagare che gli proponiamo noi di fare una quiz night»): nessuna serata inventata,
+  // solo lo spazio del locale sulla mappa; la serata la scrivono loro (titolo e testo da ?titolo=&testo= restano per le prove)
+  VOSTRA={tipo:"tutte",titolo:tit||"Qui la vostra serata",locale:nome,cat:"",dove:[ind,com].filter(Boolean).join(", "),lat:ok?lat:null,lon:ok?lon:null,d:giorno(0),ora:"",prezzo:"Giorno, orario e prezzo li scegliete voi",testo:tes||"Aperitivo, degustazione, cena, musica, serata a tema: quello che organizzate già. Ce lo mandate e lo pubblichiamo noi, con il vostro locale sulla mappa.",vostra:true,neutra:!tit,sito:(q.get("s")||"").trim()};
   var box=document.getElementById("vostra"),d=document.createElement("div");d.className="vostra-intro";
-  d.textContent="Esempio preparato per "+nome+": ecco come apparirebbe una vostra serata in questa sezione. La serata qui sotto l'abbiamo inventata noi; titolo, giorno, orario e prezzo li scegliete voi.";
+  d.textContent="Lo spazio di "+nome+" è pronto, con il locale sulla mappa: manca solo la vostra serata. Non è ancora pubblicato: lo vedete solo voi da questo link.";
   box.appendChild(d);
 }
 var tutte=(VOSTRA?[VOSTRA]:[]).concat(SERATE);
@@ -114,23 +116,23 @@ var HA_MAPPA=typeof L!=="undefined";if(!HA_MAPPA)document.getElementById("mappa"
 var mappa=HA_MAPPA?L.map("mappa",{scrollWheelZoom:false}):null,strato=HA_MAPPA?L.layerGroup().addTo(mappa):{clearLayers:function(){}};
 if(HA_MAPPA)L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(mappa);
 var filtro="tutte";
-function passa(s){var oggi=giorno(0).getTime(),g=s.d.getDay();
+function passa(s){if(s.neutra)return true;var oggi=giorno(0).getTime(),g=s.d.getDay();
   if(filtro==="tutte")return true;if(filtro==="oggi")return s.d.getTime()===oggi;
   if(filtro==="weekend")return g===5||g===6||g===0;return s.tipo===filtro}
 function disegna(){
   var lista=document.getElementById("lista");lista.textContent="";strato.clearLayers();var punti=[];
   tutte.filter(passa).sort(function(a,b){return (b.vostra?1:0)-(a.vostra?1:0)||a.d-b.d}).forEach(function(s){
     var c=document.createElement("article");c.className="card"+(s.vostra?" vostra":"");
-    var w=document.createElement("div");w.className="quando";w.textContent=fmt(s.d)+" · "+s.ora;c.appendChild(w);
+    var w=document.createElement("div");w.className="quando";w.textContent=s.neutra?"Il vostro spazio":fmt(s.d)+" · "+s.ora;c.appendChild(w);
     var h=document.createElement("h3");h.textContent=s.titolo;c.appendChild(h);
     var dv=document.createElement("div");dv.className="dove";dv.textContent=s.locale+(s.cat?" · "+s.cat:"")+(s.dove?" · "+s.dove:"");c.appendChild(dv);
     var p=document.createElement("p");p.textContent=s.testo;c.appendChild(p);
     var r=document.createElement("div");r.className="riga";var pr=document.createElement("span");pr.className="prezzo";pr.textContent=s.prezzo;r.appendChild(pr);
     var tg=document.createElement("span");tg.className="promo-tag";tg.textContent="Promosso";r.appendChild(tg);
     var a=document.createElement("a");a.className="btn";a.textContent="Prenota";a.href=/^https?:\/\//.test(s.sito||"")?s.sito:"#";a.rel="nofollow noopener";a.addEventListener("click",function(e){if(a.getAttribute("href")==="#")e.preventDefault()});r.appendChild(a);c.appendChild(r);
-    var es=document.createElement("div");es.className="esempio";es.textContent=s.vostra?"Esempio personalizzato: serata non reale.":"Locale e serata di esempio.";c.appendChild(es);
+    var es=document.createElement("div");es.className="esempio";es.textContent=s.vostra?"Anteprima del vostro spazio, non pubblicata.":"Locale e serata di esempio.";c.appendChild(es);
     if(s.lat!=null&&HA_MAPPA){var m=L.circleMarker([s.lat,s.lon],{radius:s.vostra?11:8,color:s.vostra?"#a8466e":"#2f4d68",weight:2,fillOpacity:.85}).addTo(strato);
-      m.bindPopup("<b></b><br><span></span>");m.on("popupopen",function(ev){var el=ev.popup.getElement();el.querySelector("b").textContent=s.titolo;el.querySelector("span").textContent=s.locale+" · "+fmt(s.d)+" "+s.ora});
+      m.bindPopup("<b></b><br><span></span>");m.on("popupopen",function(ev){var el=ev.popup.getElement();el.querySelector("b").textContent=s.titolo;el.querySelector("span").textContent=s.neutra?s.locale:s.locale+" · "+fmt(s.d)+" "+s.ora});
       punti.push([s.lat,s.lon]);c.addEventListener("click",function(){mappa.setView([s.lat,s.lon],15);m.openPopup()})}
     lista.appendChild(c)});
   if(!lista.children.length){var v=document.createElement("p");v.textContent="Nessuna serata con questo filtro.";lista.appendChild(v)}
