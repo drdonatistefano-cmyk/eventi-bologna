@@ -21,7 +21,7 @@ for sig, cart in {"MI": "milano", "RA": "ravenna", "FE": "ferrara", "MO": "moden
         err.append(f"serate-speciali: provincia {sig} non porta a /{cart}/")
 if paths.get("BO") != "/?citta=bo&":
     err.append("serate-speciali: Bologna deve portare a /?citta=bo")
-if "Qui la vostra serata" in (R / "eventi.js").read_text(encoding="utf-8"):
+if "qui la vostra" in (R / "eventi.js").read_text(encoding="utf-8"):
     err.append("eventi.js: la serata d'anteprima non deve stare nei dati veri")
 print("\n".join(err) or "prova_serate_anteprima: tutto bene")
 sys.exit(1 if err else 0)
