@@ -1645,7 +1645,9 @@ if(SVQ.get("sv")==="1"&&(SVQ.get("n")||"").trim()){const _n=SVQ.get("n").trim().
  /* 1/12/2026 19:17 e 19:34 (Stefano: «creare un bottone al pari di spettacoli sport club ecc. chiamato serate speciali»): nell'anteprima
     il bottone «Serate speciali» accanto a Clubs, aperto sulla serata del locale; senza il link il bottone non c'è */
  {const k=document.querySelector('.modes [data-mode]');if(k)k.insertAdjacentHTML("beforebegin",'<button data-mode="v" role="tab" aria-selected="false" style="--md:#a8466e;--chip:#a8466e;--chip2:#e08fb0;--mic:url(&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27black%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M5 4h14l-7 8z%27/%3E%3Cpath d=%27M12 12v8%27/%3E%3Cpath d=%27M8 20h8%27/%3E%3Cpath d=%27M7.5 6.5h9%27/%3E%3C/svg%3E&quot;)"><span class="mi">🥂</span>Serate speciali<small id="nV">1</small></button>')}
- addEventListener("load",()=>{try{setMode("v")}catch(e){console.error(e)}});
+ /* 19:48 (Stefano: «flash del precedente sito… deve essere molto più veloce e diretto»): la pagina resta nascosta finché non è sulla serata */
+ document.documentElement.style.visibility="hidden";const _sv=()=>{document.documentElement.style.visibility=""};setTimeout(_sv,2500);
+ document.addEventListener("DOMContentLoaded",()=>{try{setMode("v")}catch(e){console.error(e)}_sv()});
  document.addEventListener("DOMContentLoaded",()=>{const d=document.createElement("div");d.setAttribute("role","note");d.style.cssText="position:sticky;top:0;z-index:50;background:#fbf3d9;color:#3d3220;border-bottom:1px solid #e3d3a3;padding:10px 14px;font:14px/1.45 system-ui,sans-serif;text-align:center";d.textContent="Anteprima per "+_n+": così apparirebbe una vostra serata su Ach's Events, la prima dell'elenco di oggi. Non è pubblicata: la vedete solo voi da questo link.";document.body.prepend(d)});
 }
 const MD=(window.MOSTRE_DATA&&typeof window.MOSTRE_DATA==="object")?window.MOSTRE_DATA:{aggiornato:"",mostre:[]};
