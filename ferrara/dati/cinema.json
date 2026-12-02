@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-01",
- "giorno_orari": "2026-12-01",
+ "aggiornato": "2026-12-02",
+ "giorno_orari": "2026-12-02",
  "sale": [
   {
    "id": "c002",
@@ -40,8 +40,34 @@
    "cinemap": "https://www.cinemap.it/ferrara/cinema/notorious-ferrara",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:20"
+      ],
+      "2026-12-04": [
+       "19:20"
+      ],
+      "2026-12-05": [
+       "15:05",
+       "17:40"
+      ],
+      "2026-12-06": [
+       "15:05",
+       "17:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "21:45"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:45"
@@ -51,12 +77,24 @@
       ],
       "2026-12-04": [
        "22:40"
+      ],
+      "2026-12-05": [
+       "17:40",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "17:40",
+       "22:40"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
@@ -67,6 +105,14 @@
        "22:15"
       ],
       "2026-12-04": [
+       "22:15"
+      ],
+      "2026-12-05": [
+       "14:55",
+       "22:15"
+      ],
+      "2026-12-06": [
+       "14:55",
        "22:15"
       ]
      },
@@ -83,10 +129,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:15",
-       "19:15"
-      ],
       "2026-12-02": [
        "18:15",
        "19:15"
@@ -96,6 +138,14 @@
       ],
       "2026-12-04": [
        "18:00"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "17:00"
       ]
      },
      "versione": "",
@@ -118,13 +168,6 @@
       "22:05"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:15",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:05"
-      ],
       "2026-12-02": [
        "18:15",
        "20:30",
@@ -141,9 +184,19 @@
        "21:30"
       ],
       "2026-12-05": [
+       "15:00",
+       "16:20",
+       "18:15",
+       "19:25",
+       "21:30",
        "21:45"
       ],
       "2026-12-06": [
+       "15:00",
+       "16:20",
+       "18:15",
+       "19:25",
+       "21:30",
        "21:45"
       ]
      },
@@ -163,9 +216,6 @@
       "18:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:10"
-      ],
       "2026-12-02": [
        "18:10"
       ]
@@ -210,9 +260,6 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:35"
-      ],
       "2026-12-02": [
        "19:35"
       ]
@@ -233,9 +280,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:45"
-      ],
       "2026-12-02": [
        "20:45"
       ]
@@ -280,11 +324,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:20",
-       "20:25",
-       "22:30"
-      ],
       "2026-12-02": [
        "18:20",
        "20:25",
@@ -299,9 +338,13 @@
        "20:20"
       ],
       "2026-12-05": [
+       "14:20",
+       "17:45",
        "20:20"
       ],
       "2026-12-06": [
+       "14:20",
+       "17:45",
        "20:20"
       ]
      },
@@ -322,13 +365,15 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-02": [
        "18:30",
        "20:30"
+      ],
+      "2026-12-05": [
+       "15:40"
+      ],
+      "2026-12-06": [
+       "15:40"
       ]
      },
      "versione": "",
@@ -341,7 +386,7 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
-     "titolo": "Novembre 1963 - L'Assassinio di J.f.",
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [],
      "giorni": {
       "2026-12-03": [
@@ -349,24 +394,28 @@
       ],
       "2026-12-04": [
        "19:40"
+      ],
+      "2026-12-05": [
+       "19:50",
+       "22:15"
+      ],
+      "2026-12-06": [
+       "19:50",
+       "22:15"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848"
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "18:00",
-      "21:40"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:00",
-       "21:40"
-      ],
       "2026-12-02": [
        "18:00"
       ],
@@ -400,10 +449,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-02": [
        "18:30",
        "21:00"
@@ -415,6 +460,16 @@
       "2026-12-04": [
        "19:35",
        "21:55"
+      ],
+      "2026-12-05": [
+       "14:35",
+       "17:05",
+       "19:55"
+      ],
+      "2026-12-06": [
+       "14:35",
+       "17:05",
+       "19:55"
       ]
      },
      "versione": "",
@@ -440,11 +495,13 @@
        "20:10"
       ],
       "2026-12-05": [
+       "14:15",
        "15:20",
        "17:30",
        "19:40"
       ],
       "2026-12-06": [
+       "14:15",
        "15:20",
        "17:30",
        "19:40"
@@ -489,6 +546,16 @@
       "2026-12-04": [
        "18:30",
        "21:00"
+      ],
+      "2026-12-05": [
+       "16:25",
+       "18:50",
+       "21:10"
+      ],
+      "2026-12-06": [
+       "16:25",
+       "18:50",
+       "21:10"
       ]
      },
      "versione": "",
@@ -504,10 +571,6 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:00",
-       "22:20"
-      ],
       "2026-12-02": [
        "20:00",
        "22:20"
@@ -519,6 +582,14 @@
       "2026-12-04": [
        "20:20",
        "22:15"
+      ],
+      "2026-12-05": [
+       "20:20",
+       "22:45"
+      ],
+      "2026-12-06": [
+       "20:20",
+       "22:45"
       ]
      },
      "versione": "",
@@ -537,9 +608,6 @@
       "22:25"
      ],
      "giorni": {
-      "2026-12-01": [
-       "22:25"
-      ],
       "2026-12-02": [
        "22:25"
       ]
@@ -567,9 +635,11 @@
        "22:30"
       ],
       "2026-12-05": [
+       "20:00",
        "22:30"
       ],
       "2026-12-06": [
+       "20:00",
        "22:30"
       ]
      },
@@ -623,16 +693,49 @@
    "fonte": "https://movieplayer.it/cinema/apollo-multisala_410/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "18:45"
+      ],
+      "2026-12-05": [
+       "18:45"
+      ],
+      "2026-12-06": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221"
+    },
+    {
      "titolo": "È andata così",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "21:00"
+      ],
+      "2026-12-03": [
+       "21:20"
+      ],
+      "2026-12-04": [
+       "21:20"
+      ],
+      "2026-12-05": [
+       "16:30",
+       "21:20"
+      ],
+      "2026-12-06": [
+       "16:30",
+       "21:20"
       ]
      },
      "versione": "",
@@ -651,11 +754,14 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30"
-      ],
       "2026-12-02": [
        "18:30"
+      ],
+      "2026-12-05": [
+       "17:00"
+      ],
+      "2026-12-06": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -670,16 +776,22 @@
     },
     {
      "titolo": "Il canto della foresta",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "19:00"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221"
+     "genere": "Documentario",
+     "regia": "Vincent Munier",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "interpreti": "Vincent Munier, Simon Munier e Michel Munier",
+     "durata": 95,
+     "anno": 2025,
+     "paese": "Francia"
     },
     {
      "titolo": "Il rumore delle cose nuove",
@@ -687,9 +799,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:20"
-      ],
       "2026-12-02": [
        "21:20"
       ]
@@ -710,10 +819,24 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "21:10"
       ],
-      "2026-12-02": [
+      "2026-12-03": [
+       "21:10"
+      ],
+      "2026-12-04": [
+       "19:00",
+       "21:10"
+      ],
+      "2026-12-05": [
+       "16:45",
+       "19:00",
+       "21:10"
+      ],
+      "2026-12-06": [
+       "16:45",
+       "19:00",
        "21:10"
       ]
      },
@@ -728,14 +851,30 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
+     "titolo": "Lei che brilla nella battaglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "19:15"
+      ],
+      "2026-12-05": [
+       "19:15"
+      ],
+      "2026-12-06": [
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221"
+    },
+    {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
       "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15"
-      ],
       "2026-12-02": [
        "19:15"
       ]
@@ -750,17 +889,34 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "21:30"
+      ],
+      "2026-12-05": [
+       "21:30"
+      ],
+      "2026-12-06": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Se domani non torno",
      "orari": [
       "11:00",
       "19:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "11:00",
-       "19:30"
-      ],
       "2026-12-02": [
+       "11:00",
        "19:30"
       ]
      },
@@ -775,23 +931,32 @@
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
-     "titolo": "Werner Herzog - Radikaler Träumer",
-     "orari": [
-      "19:00"
-     ],
+     "titolo": "Succederà questa notte",
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "19:00"
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-05": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-06": [
+       "16:30",
+       "18:45",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Thomas von Steinaecker",
+     "genere": "",
+     "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
-     "interpreti": "Werner Herzog, Guillermo de Oliveira, Lena Herzog e Nicole Kidman",
-     "paese": "Germania",
-     "durata": 102,
-     "anno": 2022
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Wild Horse Nine",
@@ -799,9 +964,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ],
       "2026-12-02": [
        "21:30"
       ]
@@ -923,9 +1085,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
@@ -934,9 +1100,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:15"
-      ],
       "2026-12-02": [
        "21:15"
       ]
@@ -958,10 +1121,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45",
-       "21:00"
-      ],
       "2026-12-02": [
        "18:45",
        "21:00"
@@ -994,9 +1153,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "21:00"
       ],
@@ -1029,9 +1185,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45"
-      ],
       "2026-12-02": [
        "18:45"
       ]
@@ -1052,10 +1205,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:30",
-       "21:30"
-      ],
       "2026-12-02": [
        "19:30",
        "21:30"
@@ -1094,9 +1243,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:30"
-      ],
       "2026-12-02": [
        "19:30"
       ]
@@ -1137,10 +1283,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45",
-       "21:15"
-      ],
       "2026-12-02": [
        "18:45",
        "21:15"
@@ -1168,9 +1310,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15"
-      ],
       "2026-12-02": [
        "19:15"
       ]
@@ -1257,9 +1396,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ],
       "2026-12-02": [
        "21:30"
       ],
@@ -1353,7 +1489,9 @@
     },
     {
      "titolo": "Freedom Writers",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "17:00"
@@ -1367,7 +1505,9 @@
     },
     {
      "titolo": "Ragione e sentimento",
-     "orari": [],
+     "orari": [
+      "14:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "14:30"
@@ -1392,19 +1532,77 @@
    "cinemap": "https://www.cinemap.it/comacchio/cinema/cinepark-comacchio",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:15"
+      ],
+      "2026-12-04": [
+       "20:15"
+      ],
+      "2026-12-05": [
+       "20:15"
+      ],
+      "2026-12-06": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "20:45",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "19:45",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "18:45",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45",
-       "21:00"
-      ],
       "2026-12-02": [
        "18:45",
        "21:00"
+      ],
+      "2026-12-04": [
+       "20:15"
+      ],
+      "2026-12-05": [
+       "16:45",
+       "18:45"
+      ],
+      "2026-12-06": [
+       "15:30",
+       "17:40"
       ]
      },
      "versione": "",
@@ -1423,10 +1621,13 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "21:00"
       ],
-      "2026-12-02": [
+      "2026-12-05": [
+       "17:30"
+      ],
+      "2026-12-06": [
        "21:00"
       ]
      },
@@ -1446,9 +1647,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45"
-      ],
       "2026-12-02": [
        "18:45"
       ]
@@ -1469,13 +1667,26 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15",
-       "21:15"
-      ],
       "2026-12-02": [
        "19:15",
        "21:15"
+      ],
+      "2026-12-03": [
+       "21:15"
+      ],
+      "2026-12-04": [
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-05": [
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:15",
+       "18:15",
+       "20:30"
       ]
      },
      "versione": "",
@@ -1491,12 +1702,9 @@
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
-      "19:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15"
-      ],
       "2026-12-02": [
        "21:30"
       ]
@@ -1511,19 +1719,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "18:45",
       "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45",
-       "21:15"
-      ],
       "2026-12-02": [
        "18:45",
        "21:15"
+      ],
+      "2026-12-05": [
+       "18:00"
+      ],
+      "2026-12-06": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -1539,12 +1769,9 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "21:15"
+      "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:15"
-      ],
       "2026-12-02": [
        "19:15"
       ]
@@ -1560,19 +1787,96 @@
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
+     "titolo": "Shrek",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "20:30"
+      ],
+      "2026-12-05": [
+       "16:45",
+       "18:30"
+      ],
+      "2026-12-06": [
+       "15:30",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+    },
+    {
+     "titolo": "Spider-Man: (Brand New) Brand New Day",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-05": [
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "16:15",
+       "18:15",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "19:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15",
-       "21:30"
-      ],
       "2026-12-02": [
        "19:15",
        "21:30"
+      ],
+      "2026-12-04": [
+       "20:30"
+      ],
+      "2026-12-05": [
+       "20:30"
+      ],
+      "2026-12-06": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -1584,6 +1888,30 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-06": [
+       "19:20",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106"
     }
    ]
   },

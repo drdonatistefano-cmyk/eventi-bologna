@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-01",
- "giorno_orari": "2026-12-01",
+ "aggiornato": "2026-12-02",
+ "giorno_orari": "2026-12-02",
  "sale": [
   {
    "id": "c001",
@@ -46,41 +46,99 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-milanofiori_2401/",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [],
      "giorni": {
-      "2026-12-02": [
-       "21:20",
-       "22:30"
+      "2026-12-05": [
+       "14:05"
+      ],
+      "2026-12-06": [
+       "14:05"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "21:20",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-02": [
+       "21:20",
+       "22:30"
+      ],
+      "2026-12-03": [
+       "17:10",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "17:10",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "00:15",
+       "17:10",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "17:10",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Casper Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
+     "durata": 95,
+     "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:20",
+      "15:10",
+      "16:20",
       "16:40",
       "18:00",
       "20:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:20",
-       "16:40",
-       "18:00",
-       "20:00"
-      ],
       "2026-12-02": [
        "15:10",
        "16:20",
        "16:40",
        "18:00",
        "20:00"
+      ],
+      "2026-12-03": [
+       "15:30",
+       "16:40",
+       "18:00"
+      ],
+      "2026-12-04": [
+       "15:30",
+       "16:40",
+       "18:00"
+      ],
+      "2026-12-05": [
+       "14:10",
+       "15:30",
+       "16:40",
+       "18:00"
+      ],
+      "2026-12-06": [
+       "11:40",
+       "14:10",
+       "15:30",
+       "16:40",
+       "18:00"
       ]
      },
      "versione": "Versione originale (solo ore 16:20)",
@@ -103,19 +161,35 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:30",
-       "17:00",
-       "18:20",
-       "20:20",
-       "21:30"
-      ],
       "2026-12-02": [
        "15:30",
        "17:00",
        "18:20",
        "20:20",
        "21:30"
+      ],
+      "2026-12-03": [
+       "15:00",
+       "18:20",
+       "21:50"
+      ],
+      "2026-12-04": [
+       "15:00",
+       "18:20",
+       "21:50"
+      ],
+      "2026-12-05": [
+       "16:20",
+       "19:50",
+       "21:50",
+       "23:30"
+      ],
+      "2026-12-06": [
+       "10:45",
+       "16:20",
+       "19:50",
+       "21:50",
+       "23:30"
       ]
      },
      "versione": "Versione originale (solo ore 18:20)",
@@ -129,14 +203,28 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
+     "titolo": "Ice Cream Man",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "00:30"
+      ],
+      "2026-12-06": [
+       "00:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "scheda": "https://it.wikipedia.org/wiki/Ice_Cream_Man_%28film%29"
+    },
+    {
      "titolo": "Il gatto col cappello",
      "orari": [
       "17:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:50"
-      ],
       "2026-12-02": [
        "17:50"
       ]
@@ -150,6 +238,32 @@
      "paese": "USA",
      "durata": 107,
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+    },
+    {
+     "titolo": "Il Gruffalò + la Strega Autism Friendly",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
+    },
+    {
+     "titolo": "Il Gruffalò + la Strega Rossella",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "10:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -181,9 +295,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:10"
-      ],
       "2026-12-02": [
        "21:10"
       ]
@@ -198,27 +309,56 @@
      "paese": "Giappone"
     },
     {
+     "titolo": "Kiki - Consegne a domicilio",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:30"
+      ],
+      "2026-12-04": [
+       "19:30"
+      ],
+      "2026-12-05": [
+       "19:30"
+      ],
+      "2026-12-06": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "15:15",
       "17:40",
       "19:10",
-      "21:40",
-      "22:30"
+      "21:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:15",
-       "17:40",
-       "19:10",
-       "21:40",
-       "22:30"
-      ],
       "2026-12-02": [
        "15:15",
        "17:40",
        "19:10",
        "21:40"
+      ],
+      "2026-12-03": [
+       "20:20"
+      ],
+      "2026-12-04": [
+       "20:20"
+      ],
+      "2026-12-05": [
+       "16:40",
+       "20:30"
+      ],
+      "2026-12-06": [
+       "16:40",
+       "20:30"
       ]
      },
      "versione": "",
@@ -237,9 +377,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:30"
-      ],
       "2026-12-02": [
        "20:30"
       ]
@@ -254,6 +391,31 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:20"
+      ],
+      "2026-12-04": [
+       "19:20"
+      ],
+      "2026-12-05": [
+       "14:10",
+       "19:20"
+      ],
+      "2026-12-06": [
+       "10:55",
+       "19:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "15:00",
@@ -262,17 +424,32 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:10",
-       "21:00",
-       "22:20"
-      ],
       "2026-12-02": [
        "15:00",
        "18:10",
        "21:00",
        "22:20"
+      ],
+      "2026-12-03": [
+       "15:40",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "15:40",
+       "21:40",
+       "23:40"
+      ],
+      "2026-12-05": [
+       "17:15",
+       "20:00",
+       "22:45",
+       "23:40"
+      ],
+      "2026-12-06": [
+       "17:15",
+       "20:00",
+       "22:45",
+       "23:50"
       ]
      },
      "versione": "",
@@ -288,17 +465,17 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "15:20",
+      "15:25",
       "18:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:20",
+      "2026-12-02": [
+       "15:25",
        "18:50"
       ],
-      "2026-12-02": [
-       "15:20",
-       "18:50"
+      "2026-12-06": [
+       "11:10",
+       "14:25"
       ]
      },
      "versione": "",
@@ -317,19 +494,36 @@
      "giorni": {
       "2026-12-03": [
        "17:20",
-       "19:40"
+       "18:10",
+       "19:40",
+       "21:30"
       ],
       "2026-12-04": [
        "17:20",
-       "19:40"
+       "18:10",
+       "19:40",
+       "21:30"
       ],
       "2026-12-05": [
+       "14:00",
+       "15:00",
        "17:20",
-       "19:40"
+       "18:50",
+       "19:40",
+       "21:30",
+       "23:10"
       ],
       "2026-12-06": [
+       "10:30",
+       "11:30",
+       "12:40",
+       "14:00",
+       "15:00",
        "17:20",
-       "19:40"
+       "18:50",
+       "19:40",
+       "21:30",
+       "23:10"
       ]
      },
      "versione": "",
@@ -343,9 +537,11 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "17:40",
        "21:20"
       ],
       "2026-12-04": [
+       "17:40",
        "21:20"
       ],
       "2026-12-05": [
@@ -355,13 +551,15 @@
        "21:20"
       ],
       "2026-12-06": [
+       "11:15",
+       "12:15",
        "14:20",
        "17:40",
        "19:10",
        "21:20"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 12:15)",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
@@ -371,7 +569,8 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "19:10"
+       "19:10",
+       "21:40"
       ],
       "2026-12-04": [
        "19:10"
@@ -387,16 +586,26 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "19:00"
+       "16:30",
+       "19:00",
+       "22:10"
       ],
       "2026-12-04": [
-       "19:00"
+       "16:30",
+       "19:00",
+       "22:10"
       ],
       "2026-12-05": [
-       "19:00"
+       "14:00",
+       "16:30",
+       "19:00",
+       "22:10"
       ],
       "2026-12-06": [
-       "19:00"
+       "14:05",
+       "16:30",
+       "19:00",
+       "22:10"
       ]
      },
      "versione": "",
@@ -408,22 +617,29 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:10",
-      "16:20",
+      "15:00",
       "19:00",
       "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:10",
-       "16:20",
-       "19:00",
-       "21:50"
-      ],
       "2026-12-02": [
        "15:00",
        "19:00",
        "21:50"
+      ],
+      "2026-12-03": [
+       "22:20"
+      ],
+      "2026-12-04": [
+       "20:30"
+      ],
+      "2026-12-05": [
+       "14:00",
+       "21:00"
+      ],
+      "2026-12-06": [
+       "14:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -437,24 +653,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     },
     {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "21:20"
-     ],
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "21:20"
+      "2026-12-03": [
+       "22:00"
+      ],
+      "2026-12-04": [
+       "22:00"
+      ],
+      "2026-12-05": [
+       "22:00"
+      ],
+      "2026-12-06": [
+       "22:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Drammatico",
-     "regia": "Travis Knight",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 139,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
     }
    ],
    "cinemap": "https://www.cinemap.it/assago/cinema/uci-milano-fiori"
@@ -477,26 +695,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/splendor_721/",
-   "film": [
-    {
-     "titolo": "Sheep in the Box",
-     "orari": [
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantascienza",
-     "regia": "Hirokazu Koreeda",
-     "interpreti": "Haruka Ayase, Daigo Yamamoto e Rimu Kuwaki",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-01": [
-       "21:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Sheep_in_the_Box"
-    }
-   ]
+   "film": []
   },
   {
    "id": "c005",
@@ -614,12 +813,9 @@
     {
      "titolo": "Il canto della foresta",
      "orari": [
-      "17:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00"
-      ],
       "2026-12-02": [
        "21:00"
       ],
@@ -639,12 +835,9 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "15:00"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-02": [
        "19:00"
       ],
@@ -665,12 +858,9 @@
     {
      "titolo": "L'essere amato",
      "orari": [
-      "18:45"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:45"
-      ],
       "2026-12-02": [
        "15:00"
       ],
@@ -691,12 +881,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:00"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "17:15"
       ],
@@ -790,6 +977,28 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-pioltello_806/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "16:50"
+      ],
+      "2026-12-04": [
+       "16:50"
+      ],
+      "2026-12-05": [
+       "14:20"
+      ],
+      "2026-12-06": [
+       "14:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "16:40",
@@ -797,15 +1006,28 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:40",
-       "17:30",
-       "20:00"
-      ],
       "2026-12-02": [
        "16:40",
        "17:30",
        "20:00"
+      ],
+      "2026-12-03": [
+       "18:10"
+      ],
+      "2026-12-04": [
+       "16:40",
+       "18:10"
+      ],
+      "2026-12-05": [
+       "15:30",
+       "16:40",
+       "18:10"
+      ],
+      "2026-12-06": [
+       "11:20",
+       "15:30",
+       "16:40",
+       "18:10"
       ]
      },
      "versione": "",
@@ -827,17 +1049,34 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00",
-       "18:20",
-       "20:20",
-       "21:20"
-      ],
       "2026-12-02": [
        "17:00",
        "18:20",
        "20:20",
        "21:20"
+      ],
+      "2026-12-03": [
+       "17:50",
+       "21:10",
+       "21:50"
+      ],
+      "2026-12-04": [
+       "17:50",
+       "21:10",
+       "21:50"
+      ],
+      "2026-12-05": [
+       "14:30",
+       "17:50",
+       "21:10",
+       "21:50"
+      ],
+      "2026-12-06": [
+       "11:10",
+       "14:30",
+       "17:50",
+       "21:10",
+       "21:50"
       ]
      },
      "versione": "",
@@ -851,14 +1090,25 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
+     "titolo": "Ice Cream Man",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "00:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
+     "scheda": "https://it.wikipedia.org/wiki/Ice_Cream_Man_%28film%29"
+    },
+    {
      "titolo": "Il gatto col cappello",
      "orari": [
       "16:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:20"
-      ],
       "2026-12-02": [
        "16:20"
       ]
@@ -874,14 +1124,35 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
     },
     {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "17:00"
+      ],
+      "2026-12-04": [
+       "17:00"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
+    },
+    {
      "titolo": "Ken il guerriero - Il film",
      "orari": [
       "19:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:00"
-      ],
       "2026-12-02": [
        "19:00"
       ]
@@ -896,6 +1167,29 @@
      "paese": "Giappone"
     },
     {
+     "titolo": "Kiki - Consegne a domicilio",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:30"
+      ],
+      "2026-12-04": [
+       "19:30"
+      ],
+      "2026-12-05": [
+       "19:30"
+      ],
+      "2026-12-06": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "17:40",
@@ -903,15 +1197,24 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:40",
-       "19:10",
-       "21:40"
-      ],
       "2026-12-02": [
        "17:40",
        "19:10",
        "21:40"
+      ],
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "21:30"
+      ],
+      "2026-12-05": [
+       "17:10",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "17:10",
+       "21:30"
       ]
      },
      "versione": "",
@@ -930,9 +1233,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:30"
-      ],
       "2026-12-02": [
        "20:30"
       ]
@@ -950,16 +1250,26 @@
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "17:50",
-      "20:10"
+      "21:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:50",
-       "20:10"
-      ],
       "2026-12-02": [
        "17:50",
-       "21:00"
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-03": [
+       "22:15"
+      ],
+      "2026-12-04": [
+       "22:15"
+      ],
+      "2026-12-05": [
+       "22:15"
+      ],
+      "2026-12-06": [
+       "22:15"
       ]
      },
      "versione": "",
@@ -979,13 +1289,21 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:00",
-       "18:30"
-      ],
       "2026-12-02": [
        "16:00",
        "18:30"
+      ],
+      "2026-12-03": [
+       "19:50"
+      ],
+      "2026-12-04": [
+       "19:50"
+      ],
+      "2026-12-05": [
+       "19:50"
+      ],
+      "2026-12-06": [
+       "19:50"
       ]
      },
      "versione": "",
@@ -1011,12 +1329,21 @@
        "19:40"
       ],
       "2026-12-05": [
+       "14:00",
+       "15:00",
        "17:20",
-       "19:40"
+       "19:40",
+       "23:45"
       ],
       "2026-12-06": [
+       "10:30",
+       "11:30",
+       "12:40",
+       "14:00",
+       "15:00",
        "17:20",
-       "19:40"
+       "19:40",
+       "23:45"
       ]
      },
      "versione": "",
@@ -1030,19 +1357,28 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "16:00",
+       "17:40",
        "21:20"
       ],
       "2026-12-04": [
+       "17:40",
        "21:20"
       ],
       "2026-12-05": [
+       "14:20",
+       "17:40",
        "21:20"
       ],
       "2026-12-06": [
+       "10:50",
+       "11:40",
+       "14:20",
+       "17:40",
        "21:20"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 11:40, 16:00)",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
@@ -1058,10 +1394,12 @@
        "19:10"
       ],
       "2026-12-05": [
-       "19:10"
+       "19:10",
+       "23:20"
       ],
       "2026-12-06": [
-       "19:10"
+       "19:10",
+       "23:20"
       ]
      },
      "versione": "",
@@ -1070,16 +1408,60 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "16:30",
+       "19:00",
+       "22:10"
+      ],
+      "2026-12-04": [
+       "16:30",
+       "19:00",
+       "22:10"
+      ],
+      "2026-12-05": [
+       "14:10",
+       "16:30",
+       "19:00",
+       "22:10"
+      ],
+      "2026-12-06": [
+       "14:10",
+       "16:30",
+       "19:00",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "19:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
+       "19:50",
        "21:50"
       ],
-      "2026-12-02": [
-       "21:50"
+      "2026-12-03": [
+       "20:45"
+      ],
+      "2026-12-04": [
+       "20:45"
+      ],
+      "2026-12-05": [
+       "20:45"
+      ],
+      "2026-12-06": [
+       "20:45"
       ]
      },
      "versione": "",
@@ -1093,24 +1475,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     },
     {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
+      "2026-12-03": [
+       "22:20"
+      ],
+      "2026-12-04": [
+       "22:20"
+      ],
+      "2026-12-05": [
+       "22:20"
+      ],
+      "2026-12-06": [
+       "22:20"
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Drammatico",
-     "regia": "Travis Knight",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 139,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
     }
    ],
    "cinemap": "https://www.cinemap.it/pioltello/cinema/uci-pioltello"
@@ -1185,14 +1569,9 @@
     {
      "titolo": "Minotaur",
      "orari": [
-      "17:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00",
-       "21:00"
-      ],
       "2026-12-02": [
        "21:00"
       ],
@@ -1201,13 +1580,9 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Andrey Zvyagintsev",
+     "genere": "",
+     "regia": "",
      "biglietti": "https://bandhi.it/bah/film/minotaur-rho/",
-     "interpreti": "Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin e Yuriy Zavalnyouk",
-     "paese": "Francia",
-     "durata": 135,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Minotaur"
     },
     {
@@ -1245,16 +1620,18 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "19:35"
+       "19:40"
       ],
       "2026-12-04": [
-       "19:35"
+       "19:40"
       ],
       "2026-12-05": [
-       "19:35"
+       "16:00",
+       "19:40"
       ],
       "2026-12-06": [
-       "19:35"
+       "15:30",
+       "19:40"
       ]
      },
      "versione": "",
@@ -1264,29 +1641,41 @@
     },
     {
      "titolo": "Buddy",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "16:30",
        "22:00"
       ],
       "2026-12-03": [
+       "15:10",
        "22:30"
       ],
       "2026-12-04": [
+       "15:20",
        "22:30"
       ],
       "2026-12-05": [
+       "14:50",
        "22:30"
       ],
       "2026-12-06": [
+       "00:10",
+       "13:40",
        "22:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Horror",
+     "regia": "Casper Kelly",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004015/92799",
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
+     "durata": 95,
+     "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
@@ -1294,16 +1683,18 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "21:30"
+       "21:40"
       ],
       "2026-12-04": [
-       "21:30"
+       "21:20"
       ],
       "2026-12-05": [
-       "21:30"
+       "15:30",
+       "21:40"
       ],
       "2026-12-06": [
-       "21:30"
+       "15:10",
+       "21:20"
       ]
      },
      "versione": "",
@@ -1313,46 +1704,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
-     "titolo": "Fjord",
-     "orari": [
-      "15:10"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "15:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004009/92756",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "14:40",
-      "15:40",
-      "16:10",
+      "15:20",
+      "16:40",
       "17:20",
       "18:20",
+      "19:20",
       "20:00",
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:40",
-       "15:40",
-       "16:10",
-       "17:20",
-       "18:20",
-       "20:00",
-       "21:10"
-      ],
       "2026-12-02": [
        "14:40",
        "15:20",
@@ -1362,12 +1725,31 @@
        "19:20",
        "20:00",
        "21:10"
+      ],
+      "2026-12-03": [
+       "15:00",
+       "17:10"
+      ],
+      "2026-12-04": [
+       "14:20",
+       "16:20",
+       "18:10"
+      ],
+      "2026-12-05": [
+       "14:10",
+       "15:40",
+       "18:10"
+      ],
+      "2026-12-06": [
+       "12:50",
+       "15:40",
+       "16:30"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003604/91834",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003604/91831",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -1378,21 +1760,14 @@
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
       "14:30",
-      "15:50",
-      "17:50",
-      "19:00",
-      "20:20",
+      "15:10",
+      "17:40",
+      "19:10",
+      "20:10",
+      "20:40",
       "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:30",
-       "15:50",
-       "17:50",
-       "19:00",
-       "20:20",
-       "21:20"
-      ],
       "2026-12-02": [
        "14:30",
        "15:10",
@@ -1401,12 +1776,33 @@
        "20:10",
        "20:40",
        "21:20"
+      ],
+      "2026-12-03": [
+       "15:20",
+       "17:20",
+       "21:20"
+      ],
+      "2026-12-04": [
+       "15:10",
+       "17:20",
+       "21:40"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "17:50",
+       "21:10",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "15:50",
+       "18:00",
+       "21:10"
       ]
      },
-     "versione": "Versione originale (solo ore 19:00, 19:10)",
+     "versione": "Versione originale (solo ore 19:10)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003465/91855",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003465/91852",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
@@ -1416,20 +1812,20 @@
     {
      "titolo": "Il gatto col cappello",
      "orari": [
-      "15:00"
+      "14:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-02": [
        "14:10"
+      ],
+      "2026-12-06": [
+       "11:50"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Alessandro Carloni e Erica Rivinoja",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003165/92737",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003165/92788",
      "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
      "anno": 2026,
      "paese": "USA",
@@ -1441,22 +1837,27 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:20",
        "17:00"
       ],
       "2026-12-04": [
+       "14:30",
        "17:00"
       ],
       "2026-12-05": [
+       "14:30",
        "17:00"
       ],
       "2026-12-06": [
+       "11:20",
+       "15:00",
        "17:00"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003845/92171"
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003845/92955"
     },
     {
      "titolo": "Il risveglio di Boiúna",
@@ -1464,9 +1865,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "22:30"
-      ],
       "2026-12-02": [
        "22:30"
       ]
@@ -1474,7 +1872,7 @@
      "versione": "",
      "genere": "Horror",
      "regia": "Mike P. Nelson",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004014/92745",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004014/92790",
      "anno": 2026,
      "interpreti": "Logan Marshall-Green, Jessica Rothe, Kiana Madeira e Jackson Bews",
      "paese": "USA",
@@ -1483,12 +1881,9 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "14:20"
+      "18:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:20"
-      ],
       "2026-12-02": [
        "18:40"
       ]
@@ -1496,7 +1891,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Paolo Genovese",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003861/92749",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003861/92784",
      "interpreti": "Stefano Accorsi, Emanuela Fanelli e Lino Musella",
      "anno": 2026,
      "paese": "Italia",
@@ -1506,12 +1901,9 @@
     {
      "titolo": "Ken il guerriero - Il film",
      "orari": [
-      "18:50"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:50"
-      ],
       "2026-12-02": [
        "19:00"
       ]
@@ -1519,7 +1911,7 @@
      "versione": "",
      "genere": "Animazione, Azione, Drammatico",
      "regia": "Toyoo Ashida",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003871/91452",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003871/91451",
      "interpreti": "Akira Kamiya, Yuriko Yamamoto e Kenji Utsumi",
      "durata": 105,
      "anno": 1986,
@@ -1539,6 +1931,7 @@
        "19:20"
       ],
       "2026-12-06": [
+       "12:20",
        "19:20"
       ]
      },
@@ -1551,29 +1944,46 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:35",
-      "17:40",
-      "19:40",
+      "14:25",
+      "17:10",
+      "19:10",
       "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:35",
-       "17:40",
-       "19:40",
-       "22:40"
-      ],
       "2026-12-02": [
        "14:25",
        "17:10",
        "19:10",
        "22:40"
+      ],
+      "2026-12-03": [
+       "14:50",
+       "16:50",
+       "19:30",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "15:50",
+       "19:50",
+       "21:10"
+      ],
+      "2026-12-05": [
+       "19:10",
+       "21:05"
+      ],
+      "2026-12-06": [
+       "00:25",
+       "11:40",
+       "13:50",
+       "16:00",
+       "18:20",
+       "21:40"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003833/92766",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003833/92801",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
@@ -1583,82 +1993,112 @@
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
-      "14:10",
-      "16:40",
-      "18:40",
-      "21:00",
-      "22:50"
+      "14:25",
+      "17:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:10",
-       "16:40",
-       "18:40",
-       "21:00",
-       "22:50"
-      ],
       "2026-12-02": [
        "14:25",
        "17:00",
        "21:00"
+      ],
+      "2026-12-03": [
+       "14:10",
+       "17:40",
+       "19:50"
+      ],
+      "2026-12-04": [
+       "14:10",
+       "17:10",
+       "19:10"
+      ],
+      "2026-12-05": [
+       "14:05"
+      ],
+      "2026-12-06": [
+       "14:30",
+       "19:10"
       ]
      },
      "versione": "",
      "genere": "Documentario",
      "regia": "Dario Zonta e Carlo Zoratti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003848/92726",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003848/92798",
      "paese": "Italia",
      "durata": 84,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
-     "titolo": "Ramayana - La nascita di una leggenda",
-     "orari": [
-      "14:05"
-     ],
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "14:05"
+      "2026-12-03": [
+       "15:50"
+      ],
+      "2026-12-04": [
+       "15:40"
+      ],
+      "2026-12-05": [
+       "16:10",
+       "18:40"
+      ],
+      "2026-12-06": [
+       "19:30",
+       "22:20"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
-     "regia": "Nitesh Tiwari",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004018/92721",
-     "interpreti": "Ranbir Kapoor, Yash e Sai Pallavi",
-     "durata": 195,
-     "anno": 2026,
-     "paese": "India",
-     "scheda": "https://it.wikipedia.org/wiki/Ramayana_-_La_nascita_di_una_leggenda"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003943/92957",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "17:10",
+      "15:00",
       "18:10",
-      "20:10",
-      "21:20",
-      "22:10"
+      "21:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:10",
-       "18:10",
-       "20:10",
-       "21:20",
-       "22:10"
-      ],
       "2026-12-02": [
        "15:00",
        "18:10",
        "21:40"
+      ],
+      "2026-12-03": [
+       "14:30",
+       "16:30",
+       "18:40",
+       "21:10",
+       "22:20"
+      ],
+      "2026-12-04": [
+       "14:40",
+       "16:50",
+       "18:55",
+       "20:50",
+       "22:20"
+      ],
+      "2026-12-05": [
+       "15:20",
+       "18:20",
+       "21:20",
+       "23:30"
+      ],
+      "2026-12-06": [
+       "12:30",
+       "14:10",
+       "18:10",
+       "22:10"
       ]
      },
      "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003866/92750",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003866/92805",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "paese": "USA",
@@ -1668,30 +2108,41 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "16:30",
-      "18:30",
-      "21:40",
-      "22:00"
+      "14:00",
+      "15:20",
+      "17:50",
+      "20:50",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:30",
-       "18:30",
-       "21:40",
-       "22:00"
-      ],
       "2026-12-02": [
        "14:00",
        "15:20",
        "17:50",
        "20:50",
        "21:50"
+      ],
+      "2026-12-03": [
+       "14:25",
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "17:40",
+       "20:10"
+      ],
+      "2026-12-05": [
+       "15:10"
+      ],
+      "2026-12-06": [
+       "12:40",
+       "20:20"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003580/92727",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003580/92794",
      "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
      "anno": 2027,
      "paese": "Italia",
@@ -1703,18 +2154,27 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:15",
+       "16:20",
        "19:00",
        "21:30"
       ],
       "2026-12-04": [
+       "14:15",
+       "16:40",
        "19:00",
        "21:30"
       ],
       "2026-12-05": [
+       "14:20",
+       "16:50",
        "19:00",
        "21:30"
       ],
       "2026-12-06": [
+       "11:15",
+       "13:30",
+       "16:50",
        "19:00",
        "21:30"
       ]
@@ -1722,7 +2182,7 @@
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003941/92227",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003941/92974",
      "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
     },
     {
@@ -1730,22 +2190,30 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:00",
        "17:30",
        "18:50",
-       "21:00"
+       "21:00",
+       "21:50"
       ],
       "2026-12-04": [
+       "14:00",
        "17:30",
        "18:50",
-       "21:00"
+       "21:00",
+       "22:10"
       ],
       "2026-12-05": [
+       "14:00",
        "17:30",
        "18:50",
-       "21:00"
+       "21:00",
+       "22:10",
+       "23:20"
       ],
       "2026-12-06": [
        "11:10",
+       "14:00",
        "17:30",
        "18:50",
        "21:00"
@@ -1754,29 +2222,37 @@
      "versione": "Versione originale (solo ore 11:10, 18:50)",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004036/92872"
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00004036/92982"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "15:40",
+       "18:20",
        "20:50"
       ],
       "2026-12-04": [
-       "20:50"
+       "16:00",
+       "18:40",
+       "20:40"
       ],
       "2026-12-05": [
+       "17:10",
+       "18:30",
        "20:50"
       ],
       "2026-12-06": [
+       "16:20",
+       "18:30",
        "20:50"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003495/92825",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003495/92952",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
@@ -1795,22 +2271,14 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:20",
-      "17:00",
-      "19:20",
-      "19:50",
+      "14:50",
+      "17:30",
+      "18:00",
+      "19:30",
       "21:30",
       "22:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:20",
-       "17:00",
-       "19:20",
-       "19:50",
-       "21:30",
-       "22:20"
-      ],
       "2026-12-02": [
        "14:50",
        "17:30",
@@ -1818,12 +2286,33 @@
        "19:30",
        "21:30",
        "22:20"
+      ],
+      "2026-12-03": [
+       "16:00",
+       "20:00",
+       "22:10"
+      ],
+      "2026-12-04": [
+       "14:25",
+       "18:30",
+       "21:50",
+       "22:50"
+      ],
+      "2026-12-05": [
+       "20:00",
+       "21:50",
+       "23:50"
+      ],
+      "2026-12-06": [
+       "15:20",
+       "21:15",
+       "22:40"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "John Hamburg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003596/92732",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003596/92785",
      "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
      "durata": 105,
      "anno": 2026,
@@ -1833,12 +2322,9 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "14:15"
+      "16:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:15"
-      ],
       "2026-12-02": [
        "16:50"
       ]
@@ -1846,7 +2332,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003902/92743",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003902/92780",
      "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
@@ -1856,26 +2342,34 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "17:50",
        "22:00"
       ],
       "2026-12-04": [
+       "16:30",
        "22:00"
       ],
       "2026-12-05": [
+       "16:35",
        "22:00"
       ],
       "2026-12-06": [
+       "00:20",
+       "13:10",
+       "17:40",
        "22:00"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003528/92163"
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003528/92964"
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "14:45"
+     ],
      "giorni": {
       "2026-12-02": [
        "14:45"
@@ -1885,10 +2379,10 @@
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003652/92791",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
      "paese": "Regno Unito",
      "durata": 118,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
@@ -1906,12 +2400,10 @@
     {
      "titolo": "Fjord",
      "orari": [
+      "16:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "16:00",
        "21:00"
@@ -1930,12 +2422,10 @@
     {
      "titolo": "Il fuoco che ti porti dentro",
      "orari": [
+      "16:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "16:00",
        "21:00"
@@ -1964,19 +2454,81 @@
    "fonte": "https://movieplayer.it/cinema/multisala-movie-planet_2784/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "22:10"
+      ],
+      "2026-12-05": [
+       "22:10"
+      ],
+      "2026-12-06": [
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5186"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "22:15"
+      ],
+      "2026-12-05": [
+       "22:15"
+      ],
+      "2026-12-06": [
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5186",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "18:00",
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:00",
-       "20:30"
-      ],
       "2026-12-02": [
        "18:00",
        "20:30"
+      ],
+      "2026-12-03": [
+       "18:30"
+      ],
+      "2026-12-04": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-05": [
+       "14:45",
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-06": [
+       "14:45",
+       "17:10",
+       "19:40"
       ]
      },
      "versione": "",
@@ -1996,13 +2548,26 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:45",
-       "21:00"
-      ],
       "2026-12-02": [
        "17:45",
        "21:00"
+      ],
+      "2026-12-03": [
+       "17:45",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-05": [
+       "14:45",
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-06": [
+       "18:00",
+       "21:15"
       ]
      },
      "versione": "",
@@ -2022,13 +2587,26 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30",
-       "21:20"
-      ],
       "2026-12-02": [
        "18:30",
        "21:20"
+      ],
+      "2026-12-03": [
+       "21:20"
+      ],
+      "2026-12-04": [
+       "17:15",
+       "20:00"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "17:15",
+       "20:00"
+      ],
+      "2026-12-06": [
+       "15:00",
+       "17:15",
+       "20:00"
       ]
      },
      "versione": "",
@@ -2047,11 +2625,20 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:20"
-      ],
       "2026-12-02": [
        "21:20"
+      ],
+      "2026-12-03": [
+       "21:00"
+      ],
+      "2026-12-04": [
+       "17:00"
+      ],
+      "2026-12-05": [
+       "17:00"
+      ],
+      "2026-12-06": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -2070,9 +2657,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:00"
-      ],
       "2026-12-02": [
        "19:00"
       ]
@@ -2088,19 +2672,73 @@
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
+     "titolo": "Shrek",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "18:30"
+      ],
+      "2026-12-04": [
+       "17:20"
+      ],
+      "2026-12-05": [
+       "14:50",
+       "17:20"
+      ],
+      "2026-12-06": [
+       "14:50",
+       "17:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5186",
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+    },
+    {
+     "titolo": "Spider-Man: (Brand New) Brand New Day",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "21:50"
+      ],
+      "2026-12-05": [
+       "21:50"
+      ],
+      "2026-12-06": [
+       "21:50"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5186"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "18:20",
       "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:20",
-       "21:15"
-      ],
       "2026-12-02": [
        "18:20",
        "21:15"
+      ],
+      "2026-12-03": [
+       "18:20"
+      ],
+      "2026-12-04": [
+       "19:30"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "19:30"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "19:30"
       ]
      },
      "versione": "",
@@ -2112,6 +2750,31 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:00"
+      ],
+      "2026-12-04": [
+       "19:35",
+       "22:10"
+      ],
+      "2026-12-05": [
+       "19:35",
+       "22:10"
+      ],
+      "2026-12-06": [
+       "19:35",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5186"
     }
    ],
    "cinemap": "https://www.cinemap.it/san-giuliano-milanese/cinema/movie-planet-san-giuliano"
@@ -2126,14 +2789,95 @@
    "fonte": "https://movieplayer.it/cinema/notorious-cinemas-sesto-san-giovanni_3006/",
    "film": [
     {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:50",
+       "17:45"
+      ],
+      "2026-12-04": [
+       "14:50",
+       "17:45"
+      ],
+      "2026-12-05": [
+       "14:50",
+       "17:45"
+      ],
+      "2026-12-06": [
+       "14:50",
+       "17:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "17:40",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "17:40",
+       "19:15",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "17:40",
+       "19:15"
+      ],
+      "2026-12-06": [
+       "17:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
+     "titolo": "Club Kid",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "15:00",
+       "22:15"
+      ],
+      "2026-12-04": [
+       "15:00",
+       "22:15"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "22:15"
+      ],
+      "2026-12-06": [
+       "15:00",
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
+    },
+    {
      "titolo": "Dio ride",
      "orari": [
       "14:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:10"
-      ],
       "2026-12-02": [
        "14:10"
       ]
@@ -2158,19 +2902,29 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:15",
-       "14:45",
-       "16:40",
-       "17:15",
-       "18:45"
-      ],
       "2026-12-02": [
        "14:15",
        "14:45",
        "16:40",
        "17:15",
        "18:45"
+      ],
+      "2026-12-03": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-04": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-06": [
+       "10:55",
+       "14:40",
+       "17:00"
       ]
      },
      "versione": "",
@@ -2194,14 +2948,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "17:00",
-       "19:35",
-       "20:20",
-       "21:35",
-       "22:15"
-      ],
       "2026-12-02": [
        "15:00",
        "17:00",
@@ -2209,6 +2955,35 @@
        "20:20",
        "21:35",
        "22:15"
+      ],
+      "2026-12-03": [
+       "14:45",
+       "16:50",
+       "19:25",
+       "21:00",
+       "21:45"
+      ],
+      "2026-12-04": [
+       "14:45",
+       "16:50",
+       "19:25",
+       "21:00",
+       "21:45"
+      ],
+      "2026-12-05": [
+       "14:45",
+       "16:50",
+       "19:25",
+       "21:00",
+       "21:45"
+      ],
+      "2026-12-06": [
+       "10:40",
+       "14:45",
+       "16:50",
+       "19:25",
+       "21:00",
+       "21:45"
       ]
      },
      "versione": "",
@@ -2227,9 +3002,6 @@
       "14:55"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:55"
-      ],
       "2026-12-02": [
        "14:55"
       ]
@@ -2249,15 +3021,19 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:35",
        "17:15"
       ],
       "2026-12-04": [
+       "14:35",
        "17:15"
       ],
       "2026-12-05": [
+       "14:35",
        "17:15"
       ],
       "2026-12-06": [
+       "14:35",
        "17:15"
       ]
      },
@@ -2272,11 +3048,20 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "22:30"
-      ],
       "2026-12-02": [
        "22:30"
+      ],
+      "2026-12-03": [
+       "15:15"
+      ],
+      "2026-12-04": [
+       "15:15"
+      ],
+      "2026-12-05": [
+       "15:15"
+      ],
+      "2026-12-06": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -2295,9 +3080,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:10"
-      ],
       "2026-12-02": [
        "21:10"
       ]
@@ -2340,9 +3122,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:40"
-      ],
       "2026-12-02": [
        "19:40"
       ]
@@ -2365,19 +3144,30 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:10",
-       "16:15",
-       "18:20",
-       "20:25",
-       "22:30"
-      ],
       "2026-12-02": [
        "14:10",
        "16:15",
        "18:20",
        "20:25",
        "22:30"
+      ],
+      "2026-12-03": [
+       "14:20",
+       "16:25",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "14:20",
+       "16:25",
+       "20:30"
+      ],
+      "2026-12-05": [
+       "14:20",
+       "16:25"
+      ],
+      "2026-12-06": [
+       "14:20",
+       "16:25"
       ]
      },
      "versione": "",
@@ -2398,15 +3188,22 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:00",
-       "21:10"
-      ],
       "2026-12-02": [
        "15:00",
        "18:00",
        "21:10"
+      ],
+      "2026-12-03": [
+       "18:00"
+      ],
+      "2026-12-04": [
+       "18:00"
+      ],
+      "2026-12-05": [
+       "18:00"
+      ],
+      "2026-12-06": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -2421,10 +3218,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-02": [
        "18:30",
        "20:30"
@@ -2445,9 +3238,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:30"
-      ],
       "2026-12-02": [
        "16:30"
       ]
@@ -2461,6 +3251,33 @@
      "durata": 105
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-04": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-05": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-06": [
+       "19:50",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "14:25",
@@ -2468,15 +3285,27 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:25",
-       "16:55",
-       "19:45"
-      ],
       "2026-12-02": [
        "14:25",
        "16:55",
        "19:45"
+      ],
+      "2026-12-03": [
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-04": [
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-05": [
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-06": [
+       "11:10",
+       "17:15",
+       "22:25"
       ]
      },
      "versione": "",
@@ -2498,17 +3327,31 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:35",
-       "17:20",
-       "19:50",
-       "22:10"
-      ],
       "2026-12-02": [
        "14:35",
        "17:20",
        "19:50",
        "22:10"
+      ],
+      "2026-12-03": [
+       "14:55",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-04": [
+       "14:55",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-05": [
+       "14:55",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-06": [
+       "14:55",
+       "17:20",
+       "19:45"
       ]
      },
      "versione": "",
@@ -2526,18 +3369,24 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:40",
        "17:30",
        "19:40"
       ],
       "2026-12-04": [
+       "14:40",
        "17:30",
        "19:40"
       ],
       "2026-12-05": [
+       "14:40",
        "17:30",
        "19:40"
       ],
       "2026-12-06": [
+       "10:50",
+       "11:15",
+       "14:40",
        "17:30",
        "19:40"
       ]
@@ -2553,11 +3402,9 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "21:00",
        "21:50"
       ],
       "2026-12-04": [
-       "21:00",
        "21:50"
       ],
       "2026-12-05": [
@@ -2573,6 +3420,36 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "15:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "15:00",
+       "21:20"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "21:20"
+      ],
+      "2026-12-06": [
+       "11:00",
+       "15:00",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "15:10",
@@ -2582,18 +3459,27 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:10",
        "17:30",
        "20:00",
        "22:20",
        "22:40"
       ],
-      "2026-12-02": [
-       "15:10",
-       "17:30",
-       "20:00",
-       "22:20",
+      "2026-12-03": [
+       "20:05",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "20:05",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "20:05",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "20:05",
        "22:40"
       ]
      },
@@ -2612,15 +3498,19 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "20:00",
        "22:30"
       ],
       "2026-12-04": [
+       "20:00",
        "22:30"
       ],
       "2026-12-05": [
+       "20:00",
        "22:30"
       ],
       "2026-12-06": [
+       "20:00",
        "22:30"
       ]
      },
@@ -2644,17 +3534,14 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "21:00"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "18:15"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
@@ -2710,34 +3597,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
     },
     {
-     "titolo": "L'essere amato",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Rodrigo Sorogoyen",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
-     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
-     "anno": 2026,
-     "paese": "Spagna",
-     "durata": 135,
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
-    },
-    {
      "titolo": "Look Back",
      "orari": [
-      "15:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:30"
-      ],
       "2026-12-02": [
        "21:15"
       ]
@@ -2754,7 +3618,9 @@
     },
     {
      "titolo": "Se ami qualcuno dillo",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:30"
@@ -2763,7 +3629,8 @@
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503"
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "anno": 2027
     },
     {
      "titolo": "Succederà questa notte",
@@ -2829,7 +3696,7 @@
      "durata": 115,
      "anno": 1951,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00"
       ]
      },
@@ -2849,7 +3716,7 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "16:45",
        "21:40"
       ]
@@ -2869,7 +3736,7 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "14:45"
       ]
      },
@@ -2890,7 +3757,7 @@
      "durata": 105,
      "anno": 1986,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:10",
        "19:30",
        "21:30"
@@ -2911,7 +3778,7 @@
      "durata": 139,
      "anno": 2027,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:00",
        "19:15"
       ]
@@ -2933,7 +3800,7 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00",
        "19:30",
        "21:40"
@@ -2956,26 +3823,28 @@
    "film": [
     {
      "titolo": "Arandora Star",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/126439"
+     "genere": "Documentario",
+     "regia": "Danilo Caracciolo",
+     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/126439",
+     "paese": "Italia",
+     "durata": 75,
+     "anno": 2026
     },
     {
      "titolo": "Bellissima",
      "orari": [
-      "19:15"
+      "14:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15"
-      ],
       "2026-12-02": [
        "14:45"
       ]
@@ -3031,26 +3900,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
     },
     {
-     "titolo": "L'essere amato",
-     "orari": [
-      "16:40"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "16:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Rodrigo Sorogoyen",
-     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/128354",
-     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
-     "anno": 2026,
-     "paese": "Spagna",
-     "durata": 135,
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
-    },
-    {
      "titolo": "Look Back",
      "orari": [],
      "giorni": {
@@ -3079,13 +3928,8 @@
     },
     {
      "titolo": "Minotaur",
-     "orari": [
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ],
       "2026-12-04": [
        "16:50"
       ],
@@ -3097,24 +3941,17 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Andrey Zvyagintsev",
+     "genere": "",
+     "regia": "",
      "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/122973",
-     "anno": 2026,
-     "interpreti": "Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin e Yuriy Zavalnyouk",
-     "paese": "Francia",
-     "durata": 135,
      "scheda": "https://it.wikipedia.org/wiki/Minotaur"
     },
     {
      "titolo": "Mustang",
      "orari": [
-      "14:30"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:30"
-      ],
       "2026-12-02": [
        "17:00"
       ]
@@ -3152,7 +3989,9 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-02": [
        "19:15"
@@ -3162,10 +4001,10 @@
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/125680",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
      "paese": "Regno Unito",
      "durata": 118,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
@@ -3183,37 +4022,23 @@
    "film": [
     {
      "titolo": "2001: Odissea nello Spazio",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "18:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
+     "genere": "Fantascienza",
+     "regia": "Stanley Kubrick",
      "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/11845",
-     "scheda": "https://it.wikipedia.org/wiki/2001%3A_Odissea_nello_spazio"
-    },
-    {
-     "titolo": "A Qualcuno Piace Caldo",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "11:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Commedia",
-     "regia": "Billy Wilder",
-     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133566",
-     "interpreti": "Jack Lemmon, Billy Gray, Joan Shawlee e Marilyn Monroe",
+     "interpreti": "Keir Dullea, Gary Lockwood, William Sylvester e Daniel Richter",
      "paese": "USA",
-     "durata": 120,
-     "anno": 1959,
-     "scheda": "https://it.wikipedia.org/wiki/A_qualcuno_piace_caldo"
+     "durata": 140,
+     "anno": 1968,
+     "scheda": "https://it.wikipedia.org/wiki/2001%3A_Odissea_nello_spazio"
     },
     {
      "titolo": "Baciami stupido",
@@ -3259,12 +4084,9 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "21:00"
+      "15:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "15:45"
       ],
@@ -3291,14 +4113,9 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "13:00",
-      "18:00"
+      "13:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "13:00",
-       "18:00"
-      ],
       "2026-12-02": [
        "13:00"
       ]
@@ -3394,24 +4211,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
     },
     {
-     "titolo": "Mustang",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
-     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/120433",
-     "paese": "Italia",
-     "durata": 105,
-     "anno": 2026
-    },
-    {
      "titolo": "Non Desiderare la Donna D'Altri",
      "orari": [],
      "giorni": {
@@ -3427,16 +4226,22 @@
     },
     {
      "titolo": "Scomode verità",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Mike Leigh",
      "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/29589",
+     "interpreti": "Marianne Jean-Baptiste, Michele Austin, David Webber e Tuwaine Barrett",
+     "paese": "Gran Bretagna",
+     "durata": 97,
+     "anno": 2024,
      "scheda": "https://it.wikipedia.org/wiki/Scomode_verit%C3%A0"
     },
     {
@@ -3461,7 +4266,7 @@
        "11:00"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "",
      "regia": "",
      "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133500",
@@ -3495,9 +4300,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:30"
-      ],
       "2026-12-02": [
        "17:30"
       ]
@@ -3518,11 +4320,23 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "14:30",
        "20:30"
       ],
-      "2026-12-02": [
+      "2026-12-03": [
+       "14:30",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "14:30",
+       "20:30"
+      ],
+      "2026-12-05": [
+       "14:30",
+       "20:30"
+      ],
+      "2026-12-06": [
        "14:30",
        "20:30"
       ]
@@ -3544,10 +4358,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:30",
-       "20:30"
-      ],
       "2026-12-02": [
        "14:30",
        "20:30"
@@ -3564,16 +4374,58 @@
      "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
     },
     {
+     "titolo": "Mustang",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:30",
+       "17:30"
+      ],
+      "2026-12-04": [
+       "14:30",
+       "17:30"
+      ],
+      "2026-12-05": [
+       "14:30",
+       "17:30"
+      ],
+      "2026-12-06": [
+       "14:30",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Kasia Smutniak",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5742",
+     "paese": "Italia",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
      "titolo": "Radio Praga - Le onde della libertà",
      "orari": [
       "17:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:30"
-      ],
       "2026-12-02": [
        "17:30"
+      ],
+      "2026-12-03": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-05": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-06": [
+       "17:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -3624,26 +4476,14 @@
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/136206"
     },
     {
-     "titolo": "Custodi della memoria. La Natura al tempo del Fuoco",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "19:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Francesco Conversano e Nene Grignaffini",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/130332",
-     "paese": "Italia",
-     "durata": 80,
-     "anno": 2026
-    },
-    {
      "titolo": "Digger",
-     "orari": [],
+     "orari": [
+      "12:10",
+      "14:30",
+      "16:50",
+      "19:10",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "12:10",
@@ -3654,14 +4494,20 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Alejandro G. Iñárritu",
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/115129",
+     "interpreti": "Tom Cruise, Riz Ahmed, John Goodman e Sandra Hüller",
+     "paese": "USA",
+     "durata": 129,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Digger_%28film_2026%29"
     },
     {
      "titolo": "Dio ride",
-     "orari": [],
+     "orari": [
+      "10:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "10:30"
@@ -3683,10 +4529,10 @@
      "genere": "Commedia",
      "regia": "Giovanni Veronesi",
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/123931",
+     "anno": 2026,
      "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
      "paese": "Italia",
      "durata": 114,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     },
     {
@@ -3713,18 +4559,11 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "12:45",
       "15:00",
       "17:15",
       "19:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "12:45",
-       "15:00",
-       "17:15",
-       "19:30"
-      ],
       "2026-12-02": [
        "15:00",
        "17:15",
@@ -3752,7 +4591,7 @@
      "versione": "Versione originale (solo ore 12:45)",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/133369",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/133338",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -3767,11 +4606,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-02": [
        "15:00",
        "18:00",
@@ -3814,9 +4648,6 @@
       "13:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "13:10"
-      ],
       "2026-12-02": [
        "13:10"
       ],
@@ -3898,15 +4729,9 @@
      "titolo": "Il rumore delle cose nuove",
      "orari": [
       "17:15",
-      "19:30",
-      "21:45"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
       "2026-12-02": [
        "17:15",
        "19:30"
@@ -3998,23 +4823,19 @@
      "genere": "Drammatico",
      "regia": "Rodrigo Sorogoyen",
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/128354",
-     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
-     "anno": 2026,
+     "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
      "paese": "Spagna",
      "durata": 135,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
     },
     {
      "titolo": "La ballata del re delle api",
      "orari": [
-      "17:00",
-      "21:45"
+      "16:45",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00",
-       "21:45"
-      ],
       "2026-12-02": [
        "16:45",
        "21:30"
@@ -4072,12 +4893,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "17:10",
-       "19:20",
-       "21:30"
-      ],
       "2026-12-02": [
        "15:00",
        "17:10",
@@ -4124,19 +4939,10 @@
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
      "orari": [
       "13:15",
-      "14:30",
-      "18:20",
-      "20:00",
-      "21:45"
+      "20:10",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "13:15",
-       "14:30",
-       "18:20",
-       "20:00",
-       "21:45"
-      ],
       "2026-12-02": [
        "13:15",
        "20:10",
@@ -4154,16 +4960,8 @@
     },
     {
      "titolo": "Mustang",
-     "orari": [
-      "16:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "16:10"
-      ],
-      "2026-12-02": [
-       "10:00"
-      ],
       "2026-12-03": [
        "12:45"
       ],
@@ -4186,36 +4984,12 @@
      "durata": 105
     },
     {
-     "titolo": "Nessun dolore",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Gianni Amelio",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/133401",
-     "anno": 2026,
-     "interpreti": "Alessandro Borghi, Valeria Golino, Valerio Mastandrea e Gabriel Bovino",
-     "paese": "Italia",
-     "durata": 96,
-     "scheda": "https://it.wikipedia.org/wiki/Nessun_dolore_%28film%29"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "15:00",
-      "21:45"
+      "10:30",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "21:45"
-      ],
       "2026-12-02": [
        "10:30",
        "19:15"
@@ -4233,10 +5007,10 @@
        "19:15"
       ]
      },
-     "versione": "Versione originale (solo ore 10:30, 19:15, 21:45)",
+     "versione": "Versione originale",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/128451",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/128485",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "paese": "USA",
@@ -4245,16 +5019,8 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [
-      "12:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "12:45"
-      ],
-      "2026-12-04": [
-       "12:45"
-      ],
       "2026-12-05": [
        "12:45"
       ],
@@ -4266,10 +5032,10 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/125614",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "anno": 2027,
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
      "durata": 107,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
@@ -4363,14 +5129,9 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "17:15",
       "21:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:15",
-       "21:45"
-      ],
       "2026-12-02": [
        "21:45"
       ],
@@ -4403,16 +5164,11 @@
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "12:45",
-      "14:45",
-      "19:30"
+      "10:40",
+      "15:00",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "12:45",
-       "14:45",
-       "19:30"
-      ],
       "2026-12-02": [
        "10:40",
        "15:00",
@@ -4458,14 +5214,28 @@
    "fonte": "https://movieplayer.it/cinema/colosseo_769/",
    "film": [
     {
+     "titolo": "Club Kid",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:45",
+       "17:00",
+       "19:15",
+       "21:30"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:30)",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5062",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
+    },
+    {
      "titolo": "Dio ride",
      "orari": [
-      "19:15"
+      "19:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15"
-      ],
       "2026-12-02": [
        "19:10"
       ]
@@ -4484,17 +5254,14 @@
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "14:50",
-      "17:00",
-      "19:15"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:50",
-       "17:00",
-       "19:15"
-      ],
       "2026-12-02": [
        "14:50",
+       "17:00"
+      ],
+      "2026-12-03": [
        "17:00"
       ]
      },
@@ -4516,14 +5283,17 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00",
        "18:00",
        "21:00"
       ],
-      "2026-12-02": [
+      "2026-12-03": [
        "15:00",
        "18:00",
+       "21:00"
+      ],
+      "2026-12-04": [
        "21:00"
       ]
      },
@@ -4546,17 +5316,15 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:50",
-       "17:00",
-       "19:10",
-       "21:30"
-      ],
       "2026-12-02": [
        "14:50",
        "17:00",
        "19:10",
        "21:30"
+      ],
+      "2026-12-03": [
+       "14:50",
+       "19:20"
       ]
      },
      "versione": "",
@@ -4572,18 +5340,18 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:05",
+      "14:50",
+      "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:05",
-       "21:30"
-      ],
       "2026-12-02": [
        "14:50",
        "19:30",
        "21:30"
+      ],
+      "2026-12-03": [
+       "19:30"
       ]
      },
      "versione": "",
@@ -4599,18 +5367,15 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:50",
-      "19:10",
+      "19:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:50",
-       "19:10",
-       "21:30"
-      ],
       "2026-12-02": [
        "19:15",
+       "21:30"
+      ],
+      "2026-12-03": [
        "21:30"
       ]
      },
@@ -4630,9 +5395,6 @@
       "14:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:50"
-      ],
       "2026-12-02": [
        "14:50"
       ]
@@ -4648,21 +5410,42 @@
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "15:00",
+       "17:00",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-04": [
+       "15:00",
+       "17:00",
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5062",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "15:00",
-      "17:10",
+      "17:05",
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "17:10",
-       "21:30"
-      ],
       "2026-12-02": [
        "15:00",
        "17:05",
+       "21:30"
+      ],
+      "2026-12-03": [
+       "15:00",
        "21:30"
       ]
      },
@@ -4684,12 +5467,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:00",
        "19:15",
        "21:30"
       ],
-      "2026-12-02": [
+      "2026-12-03": [
        "17:00",
        "19:15",
        "21:30"
@@ -4729,7 +5512,7 @@
      "durata": 115,
      "anno": 1951,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00"
       ]
      },
@@ -4749,7 +5532,7 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "19:00",
        "20:45"
       ]
@@ -4770,7 +5553,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "16:45",
        "18:40"
       ]
@@ -4790,7 +5573,7 @@
      "durata": 93,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00"
       ]
      },
@@ -4811,7 +5594,7 @@
      "durata": 105,
      "anno": 1986,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:10",
        "19:30",
        "21:30"
@@ -4832,7 +5615,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00",
        "17:00"
       ]
@@ -4852,7 +5635,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "21:30"
       ]
      },
@@ -4874,7 +5657,7 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "15:00",
        "17:00",
        "19:20",
@@ -4902,22 +5685,22 @@
      "giorni": {
       "2026-12-03": [
        "14:40",
-       "19:10",
+       "19:00",
        "21:30"
       ],
       "2026-12-04": [
        "14:40",
-       "19:10",
+       "19:00",
        "21:30"
       ],
       "2026-12-05": [
        "14:40",
-       "19:10",
+       "19:00",
        "21:30"
       ],
       "2026-12-06": [
        "14:40",
-       "19:10",
+       "19:00",
        "21:30"
       ]
      },
@@ -4935,12 +5718,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:45",
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
       "2026-12-02": [
        "14:45",
        "17:00",
@@ -4986,11 +5763,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-02": [
        "15:00",
        "18:00",
@@ -5035,11 +5807,6 @@
       "19:25"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:15",
-       "17:20",
-       "19:25"
-      ],
       "2026-12-02": [
        "15:15",
        "17:20",
@@ -5062,9 +5829,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ],
       "2026-12-02": [
        "21:30"
       ]
@@ -5082,24 +5846,24 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
-       "14:40",
-       "16:55",
-       "19:15"
+       "14:45",
+       "16:50",
+       "19:20"
       ],
       "2026-12-04": [
-       "14:40",
-       "16:55",
-       "19:15"
+       "14:45",
+       "16:50",
+       "19:20"
       ],
       "2026-12-05": [
-       "14:40",
-       "16:55",
-       "19:15"
+       "14:45",
+       "16:50",
+       "19:20"
       ],
       "2026-12-06": [
-       "14:40",
-       "16:55",
-       "19:15"
+       "14:45",
+       "16:50",
+       "19:20"
       ]
      },
      "versione": "",
@@ -5116,11 +5880,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:15",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-02": [
        "15:15",
        "18:00",
@@ -5193,12 +5952,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:45",
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
       "2026-12-02": [
        "14:45",
        "17:00",
@@ -5246,7 +5999,9 @@
    "film": [
     {
      "titolo": "Fjord",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:30"
@@ -5256,21 +6011,18 @@
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "biglietti": "https://www.progettolumiere.it/mexico/",
-     "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
-     "paese": "Norvegia",
+     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
+     "paese": "Norvegia",
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "Storie parallele",
      "orari": [
-      "15:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:30"
-      ],
       "2026-12-02": [
        "18:15"
       ]
@@ -5288,12 +6040,9 @@
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "21:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:15"
-      ],
       "2026-12-02": [
        "21:00"
       ]
@@ -5331,40 +6080,34 @@
    "fonte": "https://movieplayer.it/cinema/notorious-cinemas-gloria_2952/",
    "film": [
     {
-     "titolo": "Dio ride",
-     "orari": [
-      "14:30"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "14:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5491",
-     "anno": 2026,
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
-     "paese": "Italia",
-     "durata": 114,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
-    },
-    {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "15:00",
-      "18:15",
+      "14:50",
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
+       "14:50",
+       "21:30"
+      ],
+      "2026-12-03": [
        "15:00",
        "18:15",
        "21:30"
       ],
-      "2026-12-02": [
-       "14:50",
+      "2026-12-04": [
+       "15:00",
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "15:00",
+       "18:15",
        "21:30"
       ]
      },
@@ -5381,16 +6124,33 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "16:50",
-      "19:00"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:50",
-       "19:00"
-      ],
       "2026-12-02": [
        "18:15"
+      ],
+      "2026-12-03": [
+       "14:40",
+       "17:10"
+      ],
+      "2026-12-04": [
+       "14:40",
+       "17:10",
+       "19:30",
+       "21:50"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:10",
+       "19:30",
+       "21:50"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "17:10",
+       "19:30",
+       "21:50"
       ]
      },
      "versione": "",
@@ -5405,16 +6165,22 @@
     },
     {
      "titolo": "Sheep in the Box",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Drammatico",
+     "regia": "Hirokazu Koreeda",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5491",
+     "interpreti": "Haruka Ayase, Daigo Yamamoto e Rimu Kuwaki",
+     "anno": 2026,
+     "paese": "Giappone",
+     "durata": 126,
      "scheda": "https://it.wikipedia.org/wiki/Sheep_in_the_Box"
     }
    ],
@@ -5458,10 +6224,6 @@
       "17:05"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:55",
-       "17:05"
-      ],
       "2026-12-02": [
        "14:55",
        "17:05"
@@ -5497,16 +6259,12 @@
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
       "14:30",
-      "21:30"
+      "21:31"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:30",
-       "21:30"
-      ],
       "2026-12-02": [
        "14:30",
-       "21:30"
+       "21:31"
       ],
       "2026-12-03": [
        "21:30"
@@ -5521,7 +6279,7 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "Versione originale (solo ore 21:31)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5351",
@@ -5538,10 +6296,6 @@
       "19:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "19:20"
-      ],
       "2026-12-02": [
        "15:00",
        "19:20"
@@ -5594,9 +6348,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:20"
-      ],
       "2026-12-02": [
        "17:20"
       ],
@@ -5630,10 +6381,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:10",
-       "21:30"
-      ],
       "2026-12-02": [
        "17:10",
        "21:30"
@@ -5671,9 +6418,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:30"
-      ],
       "2026-12-02": [
        "19:30"
       ],
@@ -5707,10 +6451,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:15",
-       "21:30"
-      ],
       "2026-12-02": [
        "19:15",
        "21:30"
@@ -5749,29 +6489,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/osoppo_788/",
-   "film": [
-    {
-     "titolo": "Buen Camino",
-     "orari": [
-      "15:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Gennaro Nunziante",
-     "interpreti": "Checco Zalone, Beatriz Arjona e Letizia Arno",
-     "durata": 90,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Buen_camino"
-    }
-   ]
+   "film": []
   },
   {
    "id": "c031",
@@ -5785,17 +6503,14 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "21:00"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:00"
-      ],
       "2026-12-02": [
        "20:45"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "biglietti": "https://www.progettolumiere.it/palestrina/",
@@ -5808,12 +6523,10 @@
     {
      "titolo": "Il fuoco che ti porti dentro",
      "orari": [
-      "17:00"
+      "15:00",
+      "18:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00"
-      ],
       "2026-12-02": [
        "15:00",
        "18:50"
@@ -5832,19 +6545,14 @@
     {
      "titolo": "Look Back",
      "orari": [
-      "15:00",
-      "18:45"
+      "16:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:45"
-      ],
       "2026-12-02": [
        "16:50"
       ]
      },
-     "versione": "Versione originale (solo ore 15:00, 18:45)",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Kore-eda",
      "biglietti": "https://www.progettolumiere.it/palestrina/",
@@ -5873,10 +6581,6 @@
       "19:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:30",
-       "19:10"
-      ],
       "2026-12-02": [
        "14:30",
        "19:10"
@@ -5911,10 +6615,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:50",
-       "17:00"
-      ],
       "2026-12-02": [
        "14:50",
        "17:00"
@@ -5952,11 +6652,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:15",
-       "21:30"
-      ],
       "2026-12-02": [
        "15:00",
        "18:15",
@@ -5981,7 +6676,7 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5094",
@@ -6025,19 +6720,14 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "19:20",
-      "21:30"
+      "19:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:20",
-       "21:30"
-      ],
       "2026-12-02": [
        "19:20"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5094",
@@ -6077,10 +6767,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:50",
-       "21:30"
-      ],
       "2026-12-02": [
        "16:50",
        "21:30"
@@ -6098,7 +6784,7 @@
        "16:50"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "",
      "genere": "Commedia",
      "regia": "John Hamburg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5094",
@@ -6132,7 +6818,9 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "21:40"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:40"
@@ -6142,10 +6830,10 @@
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5094",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
      "paese": "Regno Unito",
      "durata": 118,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
@@ -6171,8 +6859,34 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-bicocca_773/",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:10"
+      ],
+      "2026-12-04": [
+       "14:10"
+      ],
+      "2026-12-05": [
+       "14:10"
+      ],
+      "2026-12-06": [
+       "14:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "20:50",
+      "21:50",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-02": [
        "20:50",
@@ -6180,22 +6894,32 @@
        "22:40"
       ],
       "2026-12-03": [
+       "19:45",
        "22:40"
       ],
       "2026-12-04": [
+       "19:45",
        "22:40"
       ],
       "2026-12-05": [
+       "00:20",
+       "19:45",
        "22:40"
       ],
       "2026-12-06": [
+       "00:20",
+       "19:45",
        "22:40"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Horror",
+     "regia": "Casper Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
+     "durata": 95,
+     "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
@@ -6203,15 +6927,19 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:20",
        "19:50"
       ],
       "2026-12-04": [
+       "14:20",
        "19:50"
       ],
       "2026-12-05": [
+       "14:20",
        "19:50"
       ],
       "2026-12-06": [
+       "14:20",
        "19:50"
       ]
      },
@@ -6222,34 +6950,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
-     "titolo": "Come rapinare una banca",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Thriller",
-     "regia": "David Leitch",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Nicholas Hoult, Christian Slater e Zoë Kravitz",
-     "durata": 122,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Come_rapinare_una_banca"
-    },
-    {
      "titolo": "È andata così",
      "orari": [
       "14:05"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:05"
-      ],
       "2026-12-02": [
        "14:05"
       ]
@@ -6270,11 +6975,16 @@
       "14:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:00"
-      ],
       "2026-12-02": [
        "14:00"
+      ],
+      "2026-12-03": [
+       "10:30",
+       "12:50"
+      ],
+      "2026-12-04": [
+       "10:30",
+       "12:50"
       ]
      },
      "versione": "",
@@ -6292,11 +7002,11 @@
       "15:05"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:05"
-      ],
       "2026-12-02": [
        "15:05"
+      ],
+      "2026-12-06": [
+       "11:25"
       ]
      },
      "versione": "",
@@ -6320,14 +7030,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:00",
-       "14:50",
-       "15:40",
-       "16:40",
-       "17:20",
-       "20:00"
-      ],
       "2026-12-02": [
        "14:00",
        "14:50",
@@ -6335,6 +7037,36 @@
        "16:40",
        "17:20",
        "20:00"
+      ],
+      "2026-12-03": [
+       "11:15",
+       "14:00",
+       "15:10",
+       "16:40",
+       "17:50",
+       "19:25"
+      ],
+      "2026-12-04": [
+       "11:15",
+       "14:00",
+       "15:10",
+       "16:40",
+       "17:50",
+       "19:25"
+      ],
+      "2026-12-05": [
+       "14:00",
+       "15:10",
+       "16:40",
+       "17:50",
+       "19:25"
+      ],
+      "2026-12-06": [
+       "14:00",
+       "15:10",
+       "16:40",
+       "17:50",
+       "19:25"
       ]
      },
      "versione": "Versione originale (solo ore 15:40)",
@@ -6358,26 +7090,10 @@
       "18:20",
       "19:00",
       "20:20",
-      "20:50",
       "21:30",
-      "21:50",
       "22:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:10",
-       "15:00",
-       "15:30",
-       "17:30",
-       "18:10",
-       "18:20",
-       "19:00",
-       "20:20",
-       "20:50",
-       "21:30",
-       "21:50",
-       "22:20"
-      ],
       "2026-12-02": [
        "14:10",
        "15:00",
@@ -6389,9 +7105,51 @@
        "20:20",
        "21:30",
        "22:20"
+      ],
+      "2026-12-03": [
+       "14:15",
+       "15:00",
+       "17:30",
+       "20:40",
+       "21:00",
+       "22:10"
+      ],
+      "2026-12-04": [
+       "11:05",
+       "14:15",
+       "15:00",
+       "16:00",
+       "17:30",
+       "19:20",
+       "20:40",
+       "21:00",
+       "22:10"
+      ],
+      "2026-12-05": [
+       "10:50",
+       "11:05",
+       "14:15",
+       "15:00",
+       "16:00",
+       "17:30",
+       "19:20",
+       "20:40",
+       "21:00",
+       "22:10"
+      ],
+      "2026-12-06": [
+       "10:50",
+       "14:15",
+       "15:00",
+       "16:00",
+       "17:30",
+       "19:20",
+       "20:40",
+       "21:00",
+       "22:10"
       ]
      },
-     "versione": "Versione originale (solo ore 15:30, 18:10, 20:50, 21:30, 21:50)",
+     "versione": "Versione originale (solo ore 15:00, 15:30, 18:10, 20:40, 21:30)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
@@ -6402,6 +7160,20 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
+     "titolo": "Ice Cream Man",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "00:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/Ice_Cream_Man_%28film%29"
+    },
+    {
      "titolo": "Il gatto col cappello",
      "orari": [
       "14:15",
@@ -6409,15 +7181,20 @@
       "17:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:15",
-       "16:20",
-       "17:50"
-      ],
       "2026-12-02": [
        "14:15",
        "16:20",
        "17:50"
+      ],
+      "2026-12-04": [
+       "13:20"
+      ],
+      "2026-12-05": [
+       "13:20"
+      ],
+      "2026-12-06": [
+       "10:40",
+       "13:20"
       ]
      },
      "versione": "",
@@ -6429,6 +7206,36 @@
      "paese": "USA",
      "durata": 107,
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+    },
+    {
+     "titolo": "Il Gruffalo' e la Sua P+bastoncino Aut.",
+     "orari": [],
+     "giorni": {
+      "2026-12-05": [
+       "10:40",
+       "11:00"
+      ],
+      "2026-12-06": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
+    },
+    {
+     "titolo": "Il Gruffalo' e la Sua Picc + Bastoncino",
+     "orari": [],
+     "giorni": {
+      "2026-12-06": [
+       "10:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -6447,6 +7254,7 @@
        "17:00"
       ],
       "2026-12-06": [
+       "11:30",
        "14:30",
        "17:00"
       ]
@@ -6462,9 +7270,6 @@
       "22:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "22:50"
-      ],
       "2026-12-02": [
        "22:50"
       ]
@@ -6486,11 +7291,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:40",
-       "19:30",
-       "21:10"
-      ],
       "2026-12-02": [
        "18:40",
        "19:30",
@@ -6512,18 +7312,22 @@
      "giorni": {
       "2026-12-03": [
        "11:00",
+       "17:10",
        "19:30"
       ],
       "2026-12-04": [
        "11:00",
+       "17:10",
        "19:30"
       ],
       "2026-12-05": [
        "11:00",
+       "17:10",
        "19:30"
       ],
       "2026-12-06": [
        "11:00",
+       "17:10",
        "19:30"
       ]
      },
@@ -6545,15 +7349,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:20",
-       "16:50",
-       "17:40",
-       "19:10",
-       "20:10",
-       "21:40",
-       "22:30"
-      ],
       "2026-12-02": [
        "15:20",
        "16:50",
@@ -6562,6 +7357,29 @@
        "20:10",
        "21:40",
        "22:30"
+      ],
+      "2026-12-03": [
+       "14:25",
+       "16:45",
+       "19:00",
+       "20:20",
+       "22:00"
+      ],
+      "2026-12-04": [
+       "14:25",
+       "16:45",
+       "20:20",
+       "22:00"
+      ],
+      "2026-12-05": [
+       "14:25",
+       "16:45",
+       "22:00"
+      ],
+      "2026-12-06": [
+       "14:25",
+       "16:45",
+       "22:00"
       ]
      },
      "versione": "",
@@ -6580,9 +7398,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:30"
-      ],
       "2026-12-02": [
        "20:30"
       ]
@@ -6602,9 +7417,6 @@
       "18:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:10"
-      ],
       "2026-12-02": [
        "18:10"
       ]
@@ -6616,6 +7428,33 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 105
+    },
+    {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "16:20",
+       "19:05"
+      ],
+      "2026-12-04": [
+       "16:20",
+       "19:05"
+      ],
+      "2026-12-05": [
+       "16:20",
+       "19:05"
+      ],
+      "2026-12-06": [
+       "16:20",
+       "19:05"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Quadri Sonori",
@@ -6645,9 +7484,6 @@
       "14:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:15"
-      ],
       "2026-12-02": [
        "14:15"
       ]
@@ -6671,17 +7507,31 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:15",
-       "19:05",
-       "21:45",
-       "22:45"
-      ],
       "2026-12-02": [
        "16:15",
        "19:05",
        "21:45",
        "22:45"
+      ],
+      "2026-12-03": [
+       "16:55",
+       "21:50"
+      ],
+      "2026-12-04": [
+       "16:55",
+       "21:50"
+      ],
+      "2026-12-05": [
+       "13:50",
+       "16:55",
+       "21:50",
+       "23:50"
+      ],
+      "2026-12-06": [
+       "11:15",
+       "16:55",
+       "21:50",
+       "23:50"
       ]
      },
      "versione": "",
@@ -6697,18 +7547,28 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "15:20",
+      "15:40",
+      "18:25",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:20",
-       "21:00"
-      ],
       "2026-12-02": [
        "15:40",
        "18:25",
        "21:00"
+      ],
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "21:30"
+      ],
+      "2026-12-05": [
+       "21:30"
+      ],
+      "2026-12-06": [
+       "11:35",
+       "21:30"
       ]
      },
      "versione": "",
@@ -6727,30 +7587,57 @@
      "giorni": {
       "2026-12-03": [
        "10:30",
-       "12:40",
+       "11:30",
+       "12:45",
+       "14:00",
+       "14:20",
+       "15:00",
        "17:20",
-       "19:40"
+       "18:30",
+       "19:40",
+       "21:20",
+       "22:40"
       ],
       "2026-12-04": [
        "10:30",
+       "11:30",
        "12:40",
-       "17:20",
-       "19:40"
+       "14:00",
+       "14:20",
+       "17:25",
+       "18:30",
+       "19:40",
+       "21:20",
+       "22:40"
       ],
       "2026-12-05": [
-       "10:30",
+       "10:31",
        "12:40",
+       "14:00",
+       "15:00",
        "17:20",
-       "19:40"
+       "18:30",
+       "19:40",
+       "21:20",
+       "22:40",
+       "23:40"
       ],
       "2026-12-06": [
        "10:30",
+       "11:40",
        "12:40",
-       "17:20",
-       "19:40"
+       "14:00",
+       "14:20",
+       "15:00",
+       "17:21",
+       "18:30",
+       "19:40",
+       "21:20",
+       "22:40",
+       "23:40"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 14:20)",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
@@ -6764,9 +7651,12 @@
        "10:45",
        "11:30",
        "14:20",
+       "17:15",
        "17:40",
        "19:10",
-       "21:20"
+       "20:40",
+       "21:20",
+       "22:30"
       ],
       "2026-12-04": [
        "10:45",
@@ -6774,26 +7664,54 @@
        "14:20",
        "17:40",
        "19:10",
-       "21:20"
+       "21:20",
+       "22:30"
       ],
       "2026-12-05": [
        "10:30",
        "10:45",
        "14:20",
+       "17:15",
        "17:40",
        "19:10",
-       "21:20"
+       "20:40",
+       "21:20",
+       "22:30"
       ],
       "2026-12-06": [
        "10:45",
        "11:30",
        "14:20",
+       "17:15",
        "17:40",
        "19:10",
-       "21:20"
+       "20:40",
+       "21:20",
+       "22:30"
       ]
      },
-     "versione": "Versione originale (solo ore 10:30, 11:30)",
+     "versione": "Versione originale (solo ore 10:30, 11:30, 17:15, 20:40)",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
+    },
+    {
+     "titolo": "Spider-Man: (Brand New) Brand New Day",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "17:15",
+       "20:40"
+      ],
+      "2026-12-05": [
+       "23:30"
+      ],
+      "2026-12-06": [
+       "11:50",
+       "23:30"
+      ]
+     },
+     "versione": "",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
@@ -6804,19 +7722,31 @@
      "giorni": {
       "2026-12-03": [
        "11:15",
-       "19:00"
+       "14:05",
+       "16:30",
+       "19:00",
+       "21:15"
       ],
       "2026-12-04": [
        "11:15",
-       "19:00"
+       "14:05",
+       "16:30",
+       "19:00",
+       "21:15"
       ],
       "2026-12-05": [
        "11:15",
-       "19:00"
+       "14:05",
+       "16:30",
+       "19:00",
+       "21:15"
       ],
       "2026-12-06": [
        "11:15",
-       "19:00"
+       "14:05",
+       "16:30",
+       "19:00",
+       "21:15"
       ]
      },
      "versione": "",
@@ -6835,22 +7765,38 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:10",
-       "16:50",
-       "18:50",
-       "19:15",
-       "21:50"
-      ],
       "2026-12-02": [
        "15:10",
        "16:50",
        "18:50",
        "19:15",
        "21:50"
+      ],
+      "2026-12-03": [
+       "14:25",
+       "16:30",
+       "21:50"
+      ],
+      "2026-12-04": [
+       "14:25",
+       "16:30",
+       "21:50",
+       "22:50"
+      ],
+      "2026-12-05": [
+       "14:25",
+       "16:30",
+       "21:50",
+       "22:50"
+      ],
+      "2026-12-06": [
+       "14:25",
+       "16:30",
+       "21:50",
+       "22:50"
       ]
      },
-     "versione": "Versione originale (solo ore 18:50)",
+     "versione": "Versione originale (solo ore 14:25, 18:50)",
      "genere": "Commedia",
      "regia": "John Hamburg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
@@ -6865,15 +7811,24 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "17:05",
        "22:00"
       ],
       "2026-12-04": [
+       "17:05",
+       "19:00",
        "22:00"
       ],
       "2026-12-05": [
+       "00:05",
+       "17:05",
+       "19:00",
        "22:00"
       ],
       "2026-12-06": [
+       "00:05",
+       "17:05",
+       "19:00",
        "22:00"
       ]
      },
@@ -6881,26 +7836,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
-    },
-    {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Drammatico",
-     "regia": "Travis Knight",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 139,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/uci-bicocca-milano"
@@ -6915,31 +7850,73 @@
    "fonte": "https://www.cinemap.it/milano/cinema/cinelandia-certosa-milano",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [],
      "giorni": {
-      "2026-12-02": [
-       "20:20",
-       "22:40"
+      "2026-12-03": [
+       "22:30"
+      ],
+      "2026-12-04": [
+       "22:30"
+      ],
+      "2026-12-05": [
+       "22:30"
+      ],
+      "2026-12-06": [
+       "22:30"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "20:20",
+      "22:40"
+     ],
+     "giorni": {
+      "2026-12-02": [
+       "20:20",
+       "22:40"
+      ],
+      "2026-12-03": [
+       "20:24",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "20:20",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "20:20",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "20:20",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
      "titolo": "È andata così",
      "orari": [
       "17:20",
-      "20:00"
+      "20:00",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:20",
-       "20:00"
-      ],
       "2026-12-02": [
        "17:20",
        "20:00",
@@ -6963,13 +7940,27 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00",
-       "22:30"
-      ],
       "2026-12-02": [
        "17:00",
        "22:30"
+      ],
+      "2026-12-03": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-04": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-06": [
+       "15:00",
+       "17:30",
+       "20:00"
       ]
      },
      "versione": "",
@@ -6986,18 +7977,30 @@
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
       "17:10",
-      "20:30",
-      "22:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:10",
-       "20:30",
-       "22:00"
-      ],
       "2026-12-02": [
        "17:10",
        "20:30"
+      ],
+      "2026-12-03": [
+       "17:10",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "17:10",
+       "20:30"
+      ],
+      "2026-12-05": [
+       "15:40",
+       "19:00",
+       "22:15"
+      ],
+      "2026-12-06": [
+       "15:40",
+       "19:00",
+       "22:15"
       ]
      },
      "versione": "",
@@ -7016,9 +8019,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:20"
-      ],
       "2026-12-02": [
        "17:20"
       ]
@@ -7042,6 +8042,12 @@
       ],
       "2026-12-04": [
        "17:30"
+      ],
+      "2026-12-05": [
+       "14:50"
+      ],
+      "2026-12-06": [
+       "14:50"
       ]
      },
      "versione": "",
@@ -7055,9 +8061,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "22:30"
-      ],
       "2026-12-02": [
        "22:30"
       ]
@@ -7078,10 +8081,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:30",
-       "20:00"
-      ],
       "2026-12-02": [
        "17:30",
        "20:00"
@@ -7104,12 +8103,29 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:40",
        "20:30",
        "22:40"
       ],
-      "2026-12-02": [
+      "2026-12-03": [
+       "17:40",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "17:40",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "15:30",
+       "17:40",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "15:30",
        "17:40",
        "20:30",
        "22:40"
@@ -7132,10 +8148,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:00",
-       "20:30"
-      ],
       "2026-12-02": [
        "18:00",
        "20:30"
@@ -7151,6 +8163,29 @@
      "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "22:00"
+      ],
+      "2026-12-04": [
+       "22:00"
+      ],
+      "2026-12-05": [
+       "22:00"
+      ],
+      "2026-12-06": [
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "17:20",
@@ -7158,13 +8193,24 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "17:20",
        "20:00",
        "22:40"
       ],
-      "2026-12-02": [
-       "17:20",
+      "2026-12-03": [
+       "17:30"
+      ],
+      "2026-12-04": [
+       "17:30"
+      ],
+      "2026-12-05": [
+       "17:30",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "17:30",
        "20:00",
        "22:40"
       ]
@@ -7181,14 +8227,13 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [
-      "20:00",
-      "22:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "20:00",
-       "22:30"
+      "2026-12-05": [
+       "17:30"
+      ],
+      "2026-12-06": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -7202,6 +8247,33 @@
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
+     "titolo": "Shrek",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "17:15"
+      ],
+      "2026-12-04": [
+       "17:15",
+       "20:15",
+       "22:45"
+      ],
+      "2026-12-05": [
+       "15:00",
+       "17:15"
+      ],
+      "2026-12-06": [
+       "15:00",
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+    },
+    {
      "titolo": "Spider-Man: (Brand New) Brand Ne",
      "orari": [],
      "giorni": {
@@ -7210,6 +8282,12 @@
       ],
       "2026-12-04": [
        "20:30"
+      ],
+      "2026-12-05": [
+       "14:20"
+      ],
+      "2026-12-06": [
+       "14:20"
       ]
      },
      "versione": "",
@@ -7218,19 +8296,66 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "17:20",
+       "20:10",
+       "22:35"
+      ],
+      "2026-12-04": [
+       "17:20",
+       "20:10",
+       "22:35"
+      ],
+      "2026-12-05": [
+       "14:50",
+       "17:20",
+       "20:10",
+       "22:35"
+      ],
+      "2026-12-06": [
+       "14:50",
+       "17:20",
+       "20:10",
+       "22:35"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "19:30",
+      "20:10",
       "22:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:30",
-       "22:40"
-      ],
       "2026-12-02": [
        "20:10",
        "22:40"
+      ],
+      "2026-12-03": [
+       "17:00",
+       "19:30"
+      ],
+      "2026-12-04": [
+       "17:00",
+       "19:30"
+      ],
+      "2026-12-05": [
+       "14:30",
+       "17:00",
+       "19:30"
+      ],
+      "2026-12-06": [
+       "14:30",
+       "17:00",
+       "19:30"
       ]
      },
      "versione": "",
@@ -7242,6 +8367,28 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "20:15",
+       "22:45"
+      ],
+      "2026-12-05": [
+       "20:15",
+       "22:45"
+      ],
+      "2026-12-06": [
+       "20:15",
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868"
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/cinelandia-certosa-milano"
@@ -7260,12 +8407,9 @@
     {
      "titolo": "Bellissima",
      "orari": [
-      "15:00"
+      "19:15"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-02": [
        "19:15"
       ]
@@ -7281,21 +8425,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Bellissima"
     },
     {
-     "titolo": "Buffet Libre",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "19:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/132312"
-    },
-    {
      "titolo": "Butterfly Jam",
      "orari": [],
      "giorni": {
@@ -7305,6 +8434,16 @@
        "19:25"
       ],
       "2026-12-04": [
+       "12:35",
+       "17:20",
+       "19:25"
+      ],
+      "2026-12-05": [
+       "12:35",
+       "17:20",
+       "19:25"
+      ],
+      "2026-12-06": [
        "12:35",
        "17:20",
        "19:25"
@@ -7348,8 +8487,20 @@
        "20:45",
        "21:45"
       ],
+      "2026-12-05": [
+       "12:10",
+       "15:00",
+       "16:40",
+       "19:20",
+       "21:45"
+      ],
       "2026-12-06": [
-       "20:45"
+       "12:10",
+       "15:00",
+       "16:40",
+       "19:20",
+       "20:45",
+       "21:45"
       ]
      },
      "versione": "Versione originale (solo ore 12:10, 15:00, 19:20)",
@@ -7359,33 +8510,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
-     "titolo": "Dark Vertigo",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "21:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/132213"
-    },
-    {
      "titolo": "Dio ride",
      "orari": [
-      "10:30",
-      "12:45",
-      "19:15"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "10:30",
-       "12:45",
-       "19:15"
-      ],
       "2026-12-02": [
        "15:00"
       ],
@@ -7396,7 +8525,11 @@
        "13:15"
       ],
       "2026-12-05": [
-       "13:00"
+       "13:00",
+       "14:00"
+      ],
+      "2026-12-06": [
+       "14:00"
       ]
      },
      "versione": "",
@@ -7414,16 +8547,11 @@
      "orari": [
       "14:40",
       "17:00",
-      "19:20"
+      "19:20",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:40",
-       "17:00",
-       "19:20"
-      ],
       "2026-12-02": [
-       "10:00",
        "14:40",
        "17:00",
        "19:20",
@@ -7435,6 +8563,18 @@
        "21:30"
       ],
       "2026-12-04": [
+       "14:40",
+       "17:00",
+       "19:20",
+       "21:40"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:00",
+       "19:20",
+       "21:40"
+      ],
+      "2026-12-06": [
        "14:40",
        "17:00",
        "19:20",
@@ -7454,12 +8594,10 @@
     {
      "titolo": "Fatherland",
      "orari": [
-      "15:00"
+      "13:15",
+      "14:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-02": [
        "13:15",
        "14:30"
@@ -7468,7 +8606,7 @@
      "versione": "Versione originale (solo ore 13:15)",
      "genere": "Drammatico",
      "regia": "Pawel Pawlikowski",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/119607",
+     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/119838",
      "interpreti": "Sandra Hüller, Hanns Zischler, August Diehl e Devid Striesow",
      "durata": 82,
      "anno": 2026,
@@ -7478,18 +8616,14 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "11:30",
+      "14:30",
+      "16:10",
+      "19:00",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-02": [
-       "10:00",
        "11:30",
        "14:30",
        "16:10",
@@ -7506,12 +8640,25 @@
        "15:30",
        "19:00",
        "21:45"
+      ],
+      "2026-12-05": [
+       "11:00",
+       "14:40",
+       "16:20",
+       "19:05",
+       "21:50"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "16:20",
+       "19:05",
+       "21:50"
       ]
      },
-     "versione": "Versione originale (solo ore 10:00, 14:30, 15:00, 15:30, 19:00, 20:00, 21:00, 21:45)",
+     "versione": "Versione originale (solo ore 11:00, 14:30, 15:30, 16:20, 19:00, 20:00, 21:45, 21:50)",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/130629",
+     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/126735",
      "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
      "durata": 146,
      "anno": 2026,
@@ -7520,7 +8667,9 @@
     },
     {
      "titolo": "Found Alive",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "19:30"
@@ -7533,20 +8682,27 @@
     },
     {
      "titolo": "Furies",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:30"
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/132279"
+     "genere": "Thriller",
+     "regia": "Rami Kodeih",
+     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/132279",
+     "interpreti": "Rami Kodeih e Nora Mariana Salim",
+     "paese": "Brasile",
+     "anno": 2026
     },
     {
      "titolo": "Il canto della foresta",
-     "orari": [],
+     "orari": [
+      "14:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "14:30"
@@ -7557,6 +8713,12 @@
       ],
       "2026-12-04": [
        "10:30"
+      ],
+      "2026-12-05": [
+       "10:30"
+      ],
+      "2026-12-06": [
+       "12:45"
       ]
      },
      "versione": "",
@@ -7598,20 +8760,11 @@
     {
      "titolo": "Il fuoco che ti porti dentro",
      "orari": [
-      "10:45",
-      "13:00",
-      "15:00",
+      "14:30",
       "17:00",
-      "19:40"
+      "21:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "10:45",
-       "13:00",
-       "15:00",
-       "17:00",
-       "19:40"
-      ],
       "2026-12-02": [
        "14:30",
        "17:00",
@@ -7624,9 +8777,20 @@
        "21:45"
       ],
       "2026-12-04": [
-       "10:00",
        "15:00",
        "17:00",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-05": [
+       "14:40",
+       "17:30",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-06": [
+       "14:40",
+       "17:30",
        "19:30",
        "21:45"
       ]
@@ -7644,14 +8808,19 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "21:40"
+      "15:00",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:40"
-      ],
       "2026-12-02": [
-       "15:00"
+       "15:00",
+       "21:45"
+      ],
+      "2026-12-05": [
+       "12:15"
+      ],
+      "2026-12-06": [
+       "12:15"
       ]
      },
      "versione": "",
@@ -7666,29 +8835,35 @@
     },
     {
      "titolo": "L'assurda storia della Gialappa's Band",
-     "orari": [],
+     "orari": [
+      "10:30"
+     ],
      "giorni": {
       "2026-12-02": [
+       "10:30"
+      ],
+      "2026-12-06": [
        "10:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
+     "genere": "Documentario",
+     "regia": "Walter Veltroni",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/134325",
+     "interpreti": "Giacomo Poretti e Giovanni Storti",
+     "paese": "Italia",
+     "durata": 105,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/L%27assurda_storia_della_Gialappa%27s_Band"
     },
     {
      "titolo": "L'essere amato",
      "orari": [
-      "17:00",
-      "21:30"
+      "16:35",
+      "19:10",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:00",
-       "21:30"
-      ],
       "2026-12-02": [
        "16:35",
        "19:10",
@@ -7699,9 +8874,15 @@
       ],
       "2026-12-04": [
        "10:00"
+      ],
+      "2026-12-05": [
+       "10:00"
+      ],
+      "2026-12-06": [
+       "10:00"
       ]
      },
-     "versione": "Versione originale (solo ore 10:00, 16:35, 17:00, 21:30, 21:45)",
+     "versione": "Versione originale (solo ore 10:00, 16:35, 21:45)",
      "genere": "Drammatico",
      "regia": "Rodrigo Sorogoyen",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/128649",
@@ -7717,6 +8898,12 @@
      "giorni": {
       "2026-12-03": [
        "12:30"
+      ],
+      "2026-12-05": [
+       "12:30"
+      ],
+      "2026-12-06": [
+       "12:30"
       ]
      },
      "versione": "",
@@ -7724,19 +8911,27 @@
      "regia": "Paolo Strippoli",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/117399",
      "interpreti": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini e Valeria Bruni Tedeschi",
-     "paese": "Italia",
      "durata": 115,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29"
     },
     {
      "titolo": "La Gradiva",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:30"
       ],
       "2026-12-03": [
+       "11:50"
+      ],
+      "2026-12-05": [
+       "11:50"
+      ],
+      "2026-12-06": [
        "11:50"
       ]
      },
@@ -7747,6 +8942,7 @@
      "interpreti": "Colas Quignard, Suzanne Gerin, Mitia Capellier e Antonia Buresi",
      "durata": 145,
      "anno": 2026,
+     "paese": "Francia",
      "scheda": "https://it.wikipedia.org/wiki/La_Gradiva"
     },
     {
@@ -7760,9 +8956,19 @@
       "2026-12-04": [
        "15:10",
        "21:30"
+      ],
+      "2026-12-05": [
+       "10:00",
+       "14:40",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "10:00",
+       "14:40",
+       "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 14:45, 15:10)",
+     "versione": "Versione originale (solo ore 14:40, 14:45, 15:10)",
      "genere": "",
      "regia": "",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/136441"
@@ -7770,27 +8976,30 @@
     {
      "titolo": "Look Back",
      "orari": [
-      "12:40",
-      "17:15"
+      "12:30",
+      "17:15",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "12:40",
-       "17:15"
-      ],
       "2026-12-02": [
        "12:30",
        "17:15",
        "21:45"
       ],
       "2026-12-04": [
+       "12:00"
+      ],
+      "2026-12-05": [
+       "10:00"
+      ],
+      "2026-12-06": [
        "10:00"
       ]
      },
-     "versione": "Versione originale (solo ore 12:40, 17:15)",
+     "versione": "Versione originale (solo ore 17:15)",
      "genere": "Drammatico",
      "regia": "Kore'eda Hirokazu",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/128683",
+     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/128353",
      "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
      "durata": 100,
      "anno": 2026,
@@ -7798,42 +9007,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29"
     },
     {
-     "titolo": "Minotaur",
-     "orari": [
-      "15:30",
-      "18:15",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "15:30",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Andrey Zvyagintsev",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/134227",
-     "interpreti": "Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin e Yuriy Zavalnyouk",
-     "durata": 135,
-     "anno": 2026,
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/Minotaur"
-    },
-    {
      "titolo": "Mustang",
      "orari": [
       "12:20",
-      "16:45",
-      "21:40"
+      "17:15",
+      "19:31"
      ],
      "giorni": {
-      "2026-12-01": [
-       "12:20",
-       "16:45",
-       "21:40"
-      ],
       "2026-12-02": [
        "12:20",
        "17:15",
@@ -7844,6 +9024,13 @@
       ],
       "2026-12-04": [
        "10:00",
+       "14:45"
+      ],
+      "2026-12-05": [
+       "10:00",
+       "14:45"
+      ],
+      "2026-12-06": [
        "14:45"
       ]
      },
@@ -7871,9 +9058,22 @@
        "17:00",
        "19:20",
        "21:40"
+      ],
+      "2026-12-05": [
+       "10:00",
+       "12:25",
+       "17:00",
+       "19:20",
+       "21:40"
+      ],
+      "2026-12-06": [
+       "10:00",
+       "17:00",
+       "19:20",
+       "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 10:20, 17:00, 17:10, 21:40, 21:45)",
+     "versione": "Versione originale (solo ore 10:00, 10:20, 17:00, 17:10, 21:40, 21:45)",
      "genere": "",
      "regia": "",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/136438",
@@ -7896,16 +9096,19 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "14:45"
+      "17:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:45"
-      ],
       "2026-12-02": [
        "17:20"
       ],
       "2026-12-03": [
+       "10:00"
+      ],
+      "2026-12-05": [
+       "10:00"
+      ],
+      "2026-12-06": [
        "10:00"
       ]
      },
@@ -7922,20 +9125,12 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "12:45",
-      "14:40",
-      "17:20",
-      "19:00",
-      "21:30"
+      "11:00",
+      "14:30",
+      "16:20",
+      "19:05"
      ],
      "giorni": {
-      "2026-12-01": [
-       "12:45",
-       "14:40",
-       "17:20",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-02": [
        "11:00",
        "14:30",
@@ -7950,9 +9145,21 @@
        "12:10",
        "16:35",
        "21:30"
+      ],
+      "2026-12-05": [
+       "12:00",
+       "16:35",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "12:00",
+       "16:35",
+       "19:00",
+       "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 14:30, 14:40, 16:35, 16:40, 19:00, 19:05, 21:30)",
+     "versione": "Versione originale (solo ore 14:30, 16:35, 16:40, 19:05, 21:30)",
      "genere": "Drammatico, Thriller",
      "regia": "Asghar Farhadi",
      "biglietti": "https://anteo.spaziocinema.18tickets.it/film/133339",
@@ -7985,11 +9192,23 @@
        "21:30"
       ],
       "2026-12-05": [
-       "20:45"
+       "10:30",
+       "12:45",
+       "15:00",
+       "17:10",
+       "19:20",
+       "20:45",
+       "21:30"
       ],
       "2026-12-06": [
+       "10:30",
+       "12:45",
        "13:00",
-       "18:30"
+       "15:00",
+       "17:10",
+       "18:30",
+       "19:20",
+       "21:30"
       ]
      },
      "versione": "",
@@ -8040,22 +9259,13 @@
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "10:35",
       "12:45",
-      "15:00",
-      "17:15",
-      "20:00",
-      "21:45"
+      "14:45",
+      "17:00",
+      "19:15",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "10:35",
-       "12:45",
-       "15:00",
-       "17:15",
-       "20:00",
-       "21:45"
-      ],
       "2026-12-02": [
        "12:45",
        "14:45",
@@ -8075,13 +9285,23 @@
        "19:30"
       ],
       "2026-12-05": [
-       "18:30"
+       "14:45",
+       "17:00",
+       "18:30",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-06": [
+       "14:45",
+       "17:00",
+       "19:15",
+       "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 12:45, 14:45, 15:00, 17:00, 17:15, 19:15, 19:30, 21:30, 21:45)",
+     "versione": "Versione originale (solo ore 12:45, 14:45, 15:00, 17:00, 19:15, 19:30, 21:30)",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/125680",
+     "biglietti": "https://anteo.spaziocinema.18tickets.it/film/125679",
      "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
      "durata": 118,
      "anno": 2026,
@@ -8136,13 +9356,8 @@
     },
     {
      "titolo": "È andata così",
-     "orari": [
-      "13:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "13:10"
-      ],
       "2026-12-04": [
        "14:00"
       ]
@@ -8160,12 +9375,9 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "10:40"
+      "21:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "10:40"
-      ],
       "2026-12-02": [
        "21:20"
       ],
@@ -8200,21 +9412,6 @@
      "biglietti": "https://bandhi.it/bah/beltrade/"
     },
     {
-     "titolo": "Indocili #2 - Waking Hours",
-     "orari": [
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://bandhi.it/bah/beltrade/"
-    },
-    {
      "titolo": "Kiki - Consegne a domicilio",
      "orari": [],
      "giorni": {
@@ -8233,7 +9430,9 @@
     },
     {
      "titolo": "L'essere amato",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:00"
@@ -8251,7 +9450,9 @@
     },
     {
      "titolo": "Look Back",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "19:30"
@@ -8269,7 +9470,9 @@
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "11:00"
@@ -8286,7 +9489,9 @@
     },
     {
      "titolo": "Mustang",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "17:30"
@@ -8313,20 +9518,17 @@
      "regia": "Paola Randi",
      "biglietti": "https://bandhi.it/bah/beltrade/",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "paese": "Italia",
      "durata": 107,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Storie parallele",
      "orari": [
-      "17:20"
+      "12:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:20"
-      ],
       "2026-12-02": [
        "12:30"
       ],
@@ -8377,21 +9579,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
-     "titolo": "Twin Peaks – Stag. 03 Ep 17 e 18",
-     "orari": [
-      "19:50"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "19:50"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://bandhi.it/bah/beltrade/"
-    },
-    {
      "titolo": "Un giorno senza donne",
      "orari": [],
      "giorni": {
@@ -8409,13 +9596,8 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [
-      "15:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "15:20"
-      ],
       "2026-12-05": [
        "13:40"
       ],
@@ -8584,13 +9766,31 @@
    "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/",
    "film": [
     {
+     "titolo": "L'essere amato",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Rodrigo Sorogoyen",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/172949",
+     "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
+     "paese": "Spagna",
+     "durata": 135,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    },
+    {
      "titolo": "L'estranea",
      "orari": [
-      "21:30"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:30"
+      "2026-12-02": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -8604,61 +9804,24 @@
      "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29"
     },
     {
-     "titolo": "La ballata del re delle api",
+     "titolo": "Wild Horse Nine",
      "orari": [
       "14:30"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-02": [
        "14:30"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Drammatico, Thriller",
-     "regia": "Andrew Patterson (II)",
-     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/167476",
-     "interpreti": "Matthew McConaughey, Angelina LookingGlass, Jake Horowitz e Owen Teague",
-     "paese": "USA",
-     "durata": 130,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
-    },
-    {
-     "titolo": "La Gradiva",
-     "orari": [],
-     "giorni": {
-      "2026-12-02": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Marine Atlan",
-     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/167438",
-     "interpreti": "Colas Quignard, Suzanne Gerin, Mitia Capellier e Antonia Buresi",
-     "durata": 145,
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/164270",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_Gradiva"
-    },
-    {
-     "titolo": "Ragione e sentimento",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "17:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Georgia Oakley",
-     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/164237",
-     "interpreti": "Esme Creed-Miles, Bodhi Rae Breathnach, James Carcaterra e Daisy Edgar-Jones",
-     "durata": 132,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ragione_e_sentimento_%28film_1995%29"
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ]
   },
@@ -8674,24 +9837,44 @@
    "biglietti": "https://noise.ilcinemino.18tickets.it/",
    "film": [
     {
-     "titolo": "Wild Horse Nine",
+     "titolo": "L'infernale Quinlan",
      "orari": [
-      "19:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "19:00"
+      "2026-12-02": [
+       "21:30"
       ]
      },
-     "versione": "Versione originale",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://noise.ilcinemino.18tickets.it/film/164270",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
-     "durata": 118,
+     "versione": "",
+     "genere": "Poliziesco",
+     "regia": "Orson Welles",
+     "biglietti": "https://noise.ilcinemino.18tickets.it/film/13527",
+     "interpreti": "Janet Leigh, Charlton Heston, Marlene Dietrich e Orson Welles",
+     "paese": "USA",
+     "durata": 93,
+     "anno": 1958,
+     "scheda": "https://it.wikipedia.org/wiki/L%27infernale_Quinlan"
+    },
+    {
+     "titolo": "Look Back",
+     "orari": [
+      "19:30"
+     ],
+     "giorni": {
+      "2026-12-02": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kore'eda Hirokazu",
+     "biglietti": "https://noise.ilcinemino.18tickets.it/film/170507",
+     "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
+     "paese": "Giappone",
+     "durata": 100,
      "anno": 2026,
-     "paese": "Regno Unito",
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
+     "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29"
     }
    ]
   },
@@ -8706,18 +9889,93 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/notorious-merlata-milano",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:35",
+       "17:45"
+      ],
+      "2026-12-04": [
+       "14:35",
+       "17:45"
+      ],
+      "2026-12-05": [
+       "14:35",
+       "17:45"
+      ],
+      "2026-12-06": [
+       "14:35",
+       "17:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779"
+    },
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "22:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "22:30"
+      ],
+      "2026-12-03": [
+       "20:05",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "19:15",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "19:15",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "20:05",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror",
+     "regia": "Chris 'Casper' Kelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
+     "paese": "USA",
+     "durata": 95,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+    },
+    {
+     "titolo": "Club Kid",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:50",
+       "22:20"
+      ],
+      "2026-12-04": [
+       "14:50",
+       "22:20"
+      ],
+      "2026-12-05": [
+       "14:50",
+       "22:20"
+      ],
+      "2026-12-06": [
+       "14:50",
+       "22:20"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
      "titolo": "Dio ride",
@@ -8725,9 +9983,6 @@
       "14:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:40"
-      ],
       "2026-12-02": [
        "14:40"
       ]
@@ -8749,10 +10004,6 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:30",
-       "22:20"
-      ],
       "2026-12-02": [
        "17:30",
        "22:20"
@@ -8770,7 +10021,9 @@
     },
     {
      "titolo": "Godzilla Minus Zero",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:30"
@@ -8791,23 +10044,33 @@
      "orari": [
       "14:15",
       "14:45",
-      "16:00",
       "17:15",
       "18:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:15",
-       "14:45",
-       "16:00",
-       "17:15",
-       "18:45"
-      ],
       "2026-12-02": [
        "14:15",
        "14:45",
        "17:15",
        "18:45"
+      ],
+      "2026-12-03": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-04": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-05": [
+       "10:40",
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-06": [
+       "10:40",
+       "14:40",
+       "17:00"
       ]
      },
      "versione": "",
@@ -8833,16 +10096,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00",
-       "17:00",
-       "18:15",
-       "19:35",
-       "20:20",
-       "21:30",
-       "22:05",
-       "22:10"
-      ],
       "2026-12-02": [
        "15:00",
        "17:00",
@@ -8852,6 +10105,40 @@
        "21:30",
        "22:05",
        "22:10"
+      ],
+      "2026-12-03": [
+       "14:45",
+       "16:50",
+       "18:00",
+       "19:25",
+       "21:15",
+       "21:45"
+      ],
+      "2026-12-04": [
+       "14:45",
+       "16:05",
+       "18:00",
+       "19:25",
+       "21:15",
+       "21:45"
+      ],
+      "2026-12-05": [
+       "11:20",
+       "14:45",
+       "16:05",
+       "18:00",
+       "19:25",
+       "21:15",
+       "21:45"
+      ],
+      "2026-12-06": [
+       "11:20",
+       "14:45",
+       "16:50",
+       "18:00",
+       "19:25",
+       "21:15",
+       "21:45"
       ]
      },
      "versione": "",
@@ -8870,9 +10157,6 @@
       "15:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:10"
-      ],
       "2026-12-02": [
        "15:10"
       ]
@@ -8892,15 +10176,19 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "14:30",
        "17:15"
       ],
       "2026-12-04": [
+       "14:30",
        "17:15"
       ],
       "2026-12-05": [
+       "14:30",
        "17:15"
       ],
       "2026-12-06": [
+       "14:30",
        "17:15"
       ]
      },
@@ -8916,13 +10204,21 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-01": [
-       "17:10",
-       "19:35"
-      ],
       "2026-12-02": [
        "17:10",
        "19:35"
+      ],
+      "2026-12-03": [
+       "15:15"
+      ],
+      "2026-12-04": [
+       "15:15"
+      ],
+      "2026-12-05": [
+       "15:15"
+      ],
+      "2026-12-06": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -8941,9 +10237,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-01": [
-       "21:10"
-      ],
       "2026-12-02": [
        "21:10"
       ]
@@ -8983,12 +10276,9 @@
     {
      "titolo": "La Bellezza del Gesto",
      "orari": [
-      "14:40"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:40"
-      ],
       "2026-12-02": [
        "17:00"
       ]
@@ -9011,19 +10301,32 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-01": [
-       "14:10",
-       "16:15",
-       "18:20",
-       "20:25",
-       "22:35"
-      ],
       "2026-12-02": [
        "14:10",
        "16:15",
        "18:20",
        "20:25",
        "22:35"
+      ],
+      "2026-12-03": [
+       "14:20",
+       "16:25",
+       "20:30"
+      ],
+      "2026-12-04": [
+       "14:20",
+       "16:25",
+       "20:30"
+      ],
+      "2026-12-05": [
+       "14:20",
+       "16:25",
+       "20:30"
+      ],
+      "2026-12-06": [
+       "14:20",
+       "16:25",
+       "20:30"
       ]
      },
      "versione": "",
@@ -9043,10 +10346,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-02": [
        "18:30",
        "20:30"
@@ -9064,12 +10363,9 @@
     {
      "titolo": "Mustang",
      "orari": [
-      "16:25"
+      "14:40"
      ],
      "giorni": {
-      "2026-12-01": [
-       "16:25"
-      ],
       "2026-12-02": [
        "14:40"
       ]
@@ -9083,19 +10379,60 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-04": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-05": [
+       "19:50",
+       "22:10"
+      ],
+      "2026-12-06": [
+       "19:50",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "20:05",
       "22:30"
      ],
      "giorni": {
-      "2026-12-01": [
-       "20:05",
-       "22:30"
-      ],
       "2026-12-02": [
        "20:05",
        "22:30"
+      ],
+      "2026-12-03": [
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-04": [
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-05": [
+       "11:20",
+       "17:15",
+       "22:25"
+      ],
+      "2026-12-06": [
+       "11:20",
+       "17:15",
+       "22:25"
       ]
      },
      "versione": "",
@@ -9113,20 +10450,35 @@
      "orari": [
       "15:05",
       "17:25",
-      "19:50",
-      "22:35"
+      "19:50"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:05",
-       "17:25",
-       "19:50",
-       "22:35"
-      ],
       "2026-12-02": [
        "15:05",
        "17:25",
        "19:50"
+      ],
+      "2026-12-03": [
+       "15:00",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-04": [
+       "15:00",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-05": [
+       "11:10",
+       "15:00",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-06": [
+       "11:10",
+       "15:00",
+       "17:20",
+       "19:45"
       ]
      },
      "versione": "",
@@ -9144,18 +10496,26 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "15:15",
        "17:30",
        "19:40"
       ],
       "2026-12-04": [
+       "15:15",
        "17:30",
        "19:40"
       ],
       "2026-12-05": [
+       "10:50",
+       "11:00",
+       "15:15",
        "17:30",
        "19:40"
       ],
       "2026-12-06": [
+       "10:50",
+       "11:00",
+       "15:15",
        "17:30",
        "19:40"
       ]
@@ -9189,6 +10549,37 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-03": [
+       "14:25",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-04": [
+       "14:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-05": [
+       "14:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-06": [
+       "14:25",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "Ti presento i Fotter",
      "orari": [
       "15:10",
@@ -9197,17 +10588,27 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:10",
-       "17:30",
-       "20:00",
-       "22:45"
-      ],
       "2026-12-02": [
        "15:10",
        "17:30",
        "20:00",
        "22:45"
+      ],
+      "2026-12-03": [
+       "17:30",
+       "22:40"
+      ],
+      "2026-12-04": [
+       "17:30",
+       "22:40"
+      ],
+      "2026-12-05": [
+       "17:30",
+       "22:40"
+      ],
+      "2026-12-06": [
+       "17:30",
+       "22:40"
       ]
      },
      "versione": "",
@@ -9225,15 +10626,19 @@
      "orari": [],
      "giorni": {
       "2026-12-03": [
+       "20:00",
        "22:30"
       ],
       "2026-12-04": [
+       "20:00",
        "22:30"
       ],
       "2026-12-05": [
+       "20:00",
        "22:30"
       ],
       "2026-12-06": [
+       "20:00",
        "22:30"
       ]
      },
@@ -9256,23 +10661,17 @@
    "film": [
     {
      "titolo": "Il Silenzio degli Altri",
-     "orari": [
-      "15:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-04": [
        "18:30"
       ]
      },
-     "versione": "Versione originale (solo ore 18:30)",
+     "versione": "Versione originale",
      "genere": "Drammatico",
      "regia": "Eva Libertad",
-     "biglietti": "https://www.centroasteria.it/events/il-silenzio-degli-altri-2/",
+     "biglietti": "https://www.centroasteria.it/events/il-silenzio-degli-altri/",
      "interpreti": "Miriam Garlo, Álvaro Cervantes, Elena Irureta e Joaquín Notario",
-     "paese": "Spagna",
      "durata": 99,
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/Il_silenzio_degli_altri"
@@ -9292,12 +10691,9 @@
     {
      "titolo": "Alice nel Paese dei Coloni",
      "orari": [
-      "15:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-01": [
-       "15:00"
-      ],
       "2026-12-02": [
        "17:00"
       ]
@@ -9309,25 +10705,6 @@
      "interpreti": "Alice Kisiya e Alaa Nasr",
      "durata": 101,
      "anno": 2026,
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Il canto della foresta",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Vincent Munier",
-     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/130959",
-     "interpreti": "Vincent Munier, Michel Munier e Simon Munier",
-     "durata": 95,
-     "anno": 2025,
      "paese": "Francia"
     },
     {
@@ -9346,7 +10723,10 @@
     },
     {
      "titolo": "Mustang",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "15:00",
@@ -9402,9 +10782,9 @@
      "regia": "Giovanni Veronesi",
      "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/dio-ride",
      "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
-     "paese": "Italia",
      "durata": 114,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     },
     {
@@ -9423,9 +10803,9 @@
      "regia": "Alessandro Carloni e Erica Rivinoja",
      "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/il-gatto-con-il-cappello",
      "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
-     "paese": "USA",
      "durata": 107,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
     },
     {
@@ -9491,22 +10871,6 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/san-fedele-milano",
    "film": [
     {
-     "titolo": "Balcanica",
-     "orari": [
-      "15:15"
-     ],
-     "giorni": {
-      "2026-12-01": [
-       "15:15"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5213",
-     "scheda": "https://it.wikipedia.org/wiki/Balcanica_%28film%29"
-    },
-    {
      "titolo": "Fatherland",
      "orari": [],
      "giorni": {
@@ -9520,9 +10884,9 @@
      "regia": "Pawel Pawlikowski",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5213",
      "interpreti": "Sandra Hüller, Hanns Zischler, August Diehl e Devid Striesow",
-     "paese": "Italia",
      "durata": 82,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29"
     }
    ]
@@ -9539,7 +10903,9 @@
    "film": [
     {
      "titolo": "Dio ride",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-02": [
        "21:00"
@@ -9583,10 +10949,24 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/wagner-milano",
    "film": [
     {
+     "titolo": "Calle Málaga",
+     "orari": [],
+     "giorni": {
+      "2026-12-04": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.oratoriosanpietroinsala.com/cinemateatrowagner/programmazione",
+     "scheda": "https://it.wikipedia.org/wiki/Calle_M%C3%A1laga"
+    },
+    {
      "titolo": "Prime Time",
      "orari": [],
      "giorni": {
-      "2026-12-03": [
+      "2026-12-05": [
        "21:00"
       ],
       "2026-12-06": [
