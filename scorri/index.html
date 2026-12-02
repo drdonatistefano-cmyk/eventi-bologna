@@ -200,6 +200,29 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 #schermo .testo{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
 #schermo .rotaia{bottom:calc(28px + env(safe-area-inset-bottom))}
 .chiudi{position:absolute;z-index:31;left:12px;top:calc(12px + env(safe-area-inset-top));width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#fff;font-size:18px;font-weight:700}
+
+/* durata delle mostre */
+.durM{margin:6px 0 4px}.durT{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink)}.durT b{font-weight:750}
+.stM{margin:0 auto;white-space:nowrap;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--terra-soft);color:var(--terra-ink)}
+.stM.ultimi{background:#fbe2d3;color:#a2441c}.stM.arriva{background:#e5f0e6;color:#2f6b3f}
+.durB{position:relative;height:6px;border-radius:99px;background:var(--line);margin:5px 0 3px}.durB i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--mostra)}
+.durB em{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;border:3px solid var(--mostra)}
+.durN{font-size:11.5px;color:var(--mute)}
+.durM.gr{background:rgba(0,0,0,.28);backdrop-filter:blur(8px);border-radius:16px;padding:12px 14px;margin:12px 0 8px}
+.durM.gr .durT{color:#fff;font-size:17px}.durM.gr .stM{font-size:14px;padding:4px 11px;background:#fff;color:var(--ink)}.durM.gr .stM.ultimi{background:#ffb48a;color:#5a1d00}.durM.gr .stM.arriva{background:#bfe6c7;color:#16401f}
+.durM.gr .durB{height:8px;background:rgba(255,255,255,.25);margin:9px 0 6px}.durM.gr .durB i{background:#fff}.durM.gr .durB em{border-color:#fff;background:var(--mostra)}
+.durM.gr .durN{color:rgba(255,255,255,.88);font-size:14px}
+/* schede a scorrimento: blocco della data e del luogo */
+.dataS{display:flex;gap:12px;align-items:stretch;margin:12px 0 8px}
+.dataT{flex:none;width:68px;border-radius:14px;background:#fff;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 0;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.dataT span{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--terra)}.dataT b{font-family:var(--serif);font-size:34px;line-height:1}
+.dataD{display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
+.dataQ{font-size:21px;font-weight:800;line-height:1.1}.dataN{font-size:14.5px;opacity:.88}
+.dataS .orariS{margin:0}
+.luogoS{display:flex;align-items:center;gap:10px}.lIc{font-size:22px}.lT{flex:1;min-width:0}
+.lS1{font-size:19px}.lS2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lEntra{flex:none;background:#fff;color:var(--ink);font-weight:800;font-size:14px;padding:7px 12px;border-radius:999px}
+@media (min-width:700px){.dataT{width:82px}.dataT b{font-size:42px}.dataQ{font-size:26px}.lS1{font-size:22px}}
 /* ---------- pagina del luogo ---------- */
 body.inluogo #sezioni,body.inluogo #tempo,body.inluogo #filtri{display:none}
 .luogo-pag{padding:0 10px 96px}
@@ -529,6 +552,21 @@ function quandoTesto(x){
 }
 function orariCinema(x){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();var d=g[0];
   var o=d?(x.giorni[d]||[]):(x.orariOggi||[]);return o.length?'<div class="orari">'+o.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":""}
+/* mostre: da quando a quando, quanto ne è passato, quanto manca (2/12 22:40, Stefano: «fai vedere meglio la durata») */
+function gD(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
+function dataLunga(d,anno){return gD(d).toLocaleDateString("it-IT",anno?{day:"numeric",month:"short",year:"numeric"}:{day:"numeric",month:"short"})}
+function durataMostra(x){
+  var a=gD(x.inizio),b=gD(x.fine),o=gD(oggi),tot=Math.max(1,Math.round((b-a)/864e5)),pas=Math.round((o-a)/864e5),res=Math.round((b-o)/864e5);
+  var anni=x.inizio.slice(0,4)!==x.fine.slice(0,4)||x.fine.slice(0,4)!==oggi.slice(0,4),st,cl;
+  if(pas<0){st=pas===-1?"Apre domani":"Apre tra "+(-pas)+" giorni";cl="arriva"}
+  else if(res===0){st="Ultimo giorno";cl="ultimi"}else if(res<=14){st="Ultimi "+res+" giorni";cl="ultimi"}
+  else if(res<60){st="Ancora "+res+" giorni";cl="aperta"}else{st="Ancora "+Math.round(res/30)+" mesi";cl="aperta"}
+  var dur=tot<60?tot+" giorni":Math.round(tot/30)+" mesi";
+  return {da:dataLunga(x.inizio,anni),a:dataLunga(x.fine,anni),frac:Math.max(0,Math.min(1,pas/tot)),st:st,cl:cl,dur:dur}}
+function barraMostra(x,grande){var m=durataMostra(x);
+  return '<div class="durM'+(grande?" gr":"")+'"><div class="durT"><b>'+esc(m.da)+'</b><span class="stM '+m.cl+'">'+esc(m.st)+'</span><b>'+esc(m.a)+'</b></div>'+
+    '<div class="durB"><i style="width:'+(m.frac*100).toFixed(1)+'%"></i><em style="left:'+(m.frac*100).toFixed(1)+'%"></em></div>'+
+    '<div class="durN">in mostra per '+esc(m.dur)+(x.orariM?" · "+esc(x.orariM.length>60?x.orariM.slice(0,58)+"…":x.orariM):"")+"</div></div>"}
 function quandoGrande(x){
   if(x.sez==="m")return {a:x.inizio<=oggi?"Aperta oggi":"Dal "+giorno(x.inizio),b:"fino al "+giorno(x.fine)};
   if(x.sez==="c"){var d=giornoDi(x);return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:"",orari:(x.giorni&&x.giorni[d])||x.orariOggi||[]}}
@@ -536,6 +574,11 @@ function quandoGrande(x){
   return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:x.fine>d?"repliche fino al "+giorno(x.fine):"",orari:o};
 }
 var TIMBRO='<div class="timbro"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach\'s <i>Events</i></span></div>';
+function dataBlocco(x,q){var d=giornoDi(x),gb=giornoBreve(d);
+  return '<div class="dataS"><div class="dataT"><span>'+esc(gb.g)+'</span><b>'+gb.n+'</b><span>'+esc(gb.m)+'</span></div><div class="dataD">'+
+    '<div class="dataQ">'+esc(q.a)+"</div>"+
+    (q.orari&&q.orari.length?'<div class="orariS">'+q.orari.slice(0,5).map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":'<div class="dataN">orario da confermare</div>')+
+    (q.b?'<div class="dataN">'+esc(q.b)+"</div>":"")+"</div></div>"}
 function carta(x){
   var el=document.createElement("section");el.className="carta";el._x=x;
   var c=(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),sez=SEZ.find(function(s){return s.k===x.sez}),q=quandoGrande(x);
@@ -548,9 +591,8 @@ function carta(x){
      '<span class="genere">'+sez.em+" "+esc(gen)+"</span>"+
      '<h2>'+esc(x.titolo)+"</h2>"+
      (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
-     '<div class="quandoS"><b>'+esc(q.a)+"</b>"+(q.b?" <span>"+esc(q.b)+"</span>":"")+"</div>"+
-     (q.orari&&q.orari.length?'<div class="orariS">'+q.orari.slice(0,5).map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":"")+
-     '<button class="luogoS vaiLuogo"><span class="lS1">📍 '+esc(x.luogo)+'</span><span class="lS2">'+esc(x.citta||"")+' · <u>entra nel luogo ›</u></span></button>'+
+     (x.sez==="m"?barraMostra(x,true):dataBlocco(x,q))+
+     '<button class="luogoS vaiLuogo"><span class="lIc">📍</span><span class="lT"><span class="lS1">'+esc(x.luogo)+'</span><span class="lS2">'+esc([x.indirizzo,x.citta].filter(Boolean).join(" · "))+'</span></span><span class="lEntra">Entra ›</span></button>'+
      (prezzo?'<span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span>":"")+
      (x.descr?'<div class="descrS">'+esc(x.descr)+"</div>":"")+
    "</div>"+
@@ -644,7 +686,7 @@ function voce(x,i){
     '<div class="cop" style="background:'+sfondo(c)+'"><span class="em">'+s.em+'</span><span class="gg">'+esc(gb.g)+'</span><span class="nn">'+gb.n+'</span><span class="mm">'+esc(gb.m)+"</span>"+(o?'<span class="hh">'+esc(o)+"</span>":"")+
       '<span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>'+
     '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4>'+
-      (m?'<div class="vm">'+m+"</div>":"")+
+      (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><button class="va invia" aria-label="Condividi">'+IC.invia+'</button>'+
