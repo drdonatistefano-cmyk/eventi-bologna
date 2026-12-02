@@ -1,0 +1,197 @@
+"""Giro completo del prototipo «Scorri» come lo farebbe una persona: tocca tutto e cerca i difetti.
+uso: python3 scripts/prova_scorri_giro.py        (serve Playwright; apre un server locale sulla porta 8798)
+
+2/12/2026 22:53, Stefano: «controlla tutti i link del sito, i collegamenti, verifica che tutto funzioni, che non vi siano
+bug». Su telefono e su PC, in tutte le 7 città: ogni sezione e ogni periodo, il pannello dei filtri, le viste Luoghi,
+Mappa, Cerca, Salvati, la pagina del luogo, lo scorrimento (avanti, salva, agenda, invia, chiudi). Dopo ogni passo:
+- nessun errore JavaScript;
+- nessuna scritta «undefined», «null», «NaN» o «[object» nella pagina;
+- ogni link: interno → il file esiste; esterno → indirizzo http/https; mai vuoto;
+- le linguette mostrano un numero e l'elenco ha tante schede quante dice la testata.
+Esce con 1 se trova un difetto."""
+import os, re, sys, json, subprocess, time
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PORTA = 8798
+CITTA = ["Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì-Cesena"]
+SEZIONI = ["Clubs", "Spettacoli", "Incontri", "Mostre", "Cinema", "Sport"]
+difetti = []
+
+
+def esiste(href):
+    h = href.split("#")[0].split("?")[0]
+    if h.startswith("http://localhost"):
+        h = re.sub(r"^http://localhost:\d+", "", h)
+    p = os.path.normpath(os.path.join(RADICE, h.lstrip("/")))
+    return os.path.isfile(p) or os.path.isfile(os.path.join(p, "index.html"))
+
+
+def controlla(pg, dove):
+    t = pg.evaluate("document.body.innerText")
+    for brutto in ("undefined", "NaN", "[object", "null"):
+        m = re.search(r"\b" + re.escape(brutto) + r"\b", t) if brutto[0].isalpha() else (re.search(re.escape(brutto), t))
+        if m:
+            i = m.start()
+            difetti.append(f"{dove}: scritta «{brutto}» nella pagina: …{t[max(0, i - 40):i + 20]!r}")
+    for href in pg.evaluate("[...document.querySelectorAll('a')].map(a=>a.href)"):
+        if not href:
+            difetti.append(f"{dove}: link vuoto")
+        elif href.startswith("http://localhost"):
+            if not esiste(href):
+                difetti.append(f"{dove}: link interno che non porta a niente: {href}")
+        elif not re.match(r"(https?:|mailto:|tel:|blob:)", href):
+            difetti.append(f"{dove}: link strano: {href[:80]}")
+
+
+def numero(s):
+    m = re.search(r"(\d+)", s)
+    return int(m.group(1)) if m else None
+
+
+def giro(b, w, h, nome):
+    pg = b.new_page(viewport={"width": w, "height": h}, accept_downloads=True)
+    err = []
+    pg.on("pageerror", lambda e: err.append(str(e)))
+    pg.on("console", lambda m: err.append(m.text) if m.type == "error" and "tile.openstreetmap" not in m.text and "net::" not in m.text else None)
+    pg.set_default_timeout(6000)
+    pg.add_init_script("try{localStorage.clear()}catch(e){}")
+    pg.goto(f"http://localhost:{PORTA}/scorri/index.html")
+    pg.wait_for_timeout(2500)
+    clic = lambda sel, **k: (pg.locator(sel, **k).first.click(), pg.wait_for_timeout(450))
+    for citta in CITTA:
+        clic("#cittab")
+        pg.locator("#elencoCitta button", has_text=citta).first.click()
+        pg.wait_for_timeout(1500)
+        dove = f"{nome} · {citta}"
+        if citta not in pg.inner_text("#cittab"):
+            difetti.append(f"{dove}: la città non cambia")
+        for sez in SEZIONI:
+          try:
+            clic("#sezioni button", has_text=sez)
+            # tutti i periodi
+            n = pg.locator("#tempo button").count()
+            for i in range(n):
+                pg.locator("#tempo button").nth(i).click()
+                pg.wait_for_timeout(250)
+                testa = pg.locator(".testa").first.inner_text() if pg.locator(".testa").count() else ""
+                attese = numero(testa) if testa else 0
+                if sez == "Cinema" and testa:   # «35 film in 24 sale · 151 proiezioni»: le schede sono le proiezioni
+                    attese = numero(next((x for x in testa.split("·") if "proiezion" in x), ""))
+                trovate = pg.locator(".voce").count()
+                if testa and attese != trovate:
+                    difetti.append(f"{dove} · {sez} · {pg.locator('#tempo button').nth(i).inner_text()}: la testata dice {attese}, le schede sono {trovate}")
+            controlla(pg, f"{dove} · {sez}")
+            # filtri: apri, scegli il primo valore, mostra, azzera
+            clic("#filtri button", has_text="Filtri")
+            if pg.locator(".filtrif:not([hidden]) .fapri").count():
+                pg.locator(".filtrif:not([hidden]) .fapri").first.click()
+                pg.wait_for_timeout(200)
+                ch = pg.locator(".filtrif:not([hidden]) .fgr.aperto .fchips .chip")
+                if ch.count():
+                    ch.first.click()
+                    pg.wait_for_timeout(300)
+            if pg.locator(".filtrif:not([hidden]) .fvedi").count():
+                clic(".filtrif:not([hidden]) .fvedi")
+            controlla(pg, f"{dove} · {sez} · filtro")
+            if pg.locator("#filtri button", has_text="Azzera").count():
+                clic("#filtri button", has_text="Azzera")
+            pg.locator("#tempo button", has_text=re.compile("^Tutt")).first.click()
+            pg.wait_for_timeout(400)
+            # scorrimento
+            if pg.locator("#avvia").count():
+                clic("#avvia")
+                pg.wait_for_timeout(600)
+                controlla(pg, f"{dove} · {sez} · scorri")
+                pg.keyboard.press("ArrowDown")
+                pg.wait_for_timeout(700)
+                car = pg.locator("#schermo .carta").nth(1 if pg.locator("#schermo .carta").count() > 1 else 0)
+                car.locator(".salva").click()
+                pg.wait_for_timeout(200)
+                if "salvato" not in (car.locator(".salva").get_attribute("class") or ""):
+                    difetti.append(f"{dove} · {sez}: «Salva» sulla scheda non salva")
+                if car.locator(".calendario").count():
+                    with pg.expect_download(timeout=5000) as d:
+                        car.locator(".calendario").click()
+                    if not d.value.suggested_filename.endswith(".ics"):
+                        difetti.append(f"{dove} · {sez}: l'agenda non dà un file .ics")
+                car.locator(".invia").click()
+                pg.wait_for_timeout(200)
+                pg.keyboard.press("Escape")
+                pg.wait_for_timeout(400)
+                if not pg.locator("#schermo").is_hidden():
+                    difetti.append(f"{dove} · {sez}: lo scorrimento non si chiude")
+            # pagina del luogo dalla prima scheda
+            if pg.locator(".voce .vl").count():
+                clic(".voce .vl")
+                pg.wait_for_timeout(500)
+                if not pg.locator(".luogo-pag").count():
+                    difetti.append(f"{dove} · {sez}: «programma ›» non apre la pagina del luogo")
+                else:
+                    controlla(pg, f"{dove} · {sez} · luogo")
+                    if pg.locator(".luogo-pag .voce").count() == 0:
+                        difetti.append(f"{dove} · {sez}: pagina del luogo vuota")
+                    clic("#lscorri")
+                    pg.keyboard.press("Escape")
+                    pg.wait_for_timeout(300)
+                    clic("#lind")
+          except Exception as ex:
+            difetti.append(f"{dove} · {sez}: passo non riuscito: {str(ex).splitlines()[0][:140]}")
+            pg.keyboard.press("Escape")
+            pg.evaluate("document.querySelectorAll('.foglio').forEach(f=>f.hidden=true)")
+        print(f"  {nome} {citta} fatto", flush=True)
+        # le altre viste
+        for v in ("luoghi", "mappa", "cerca", "salvati", "elenco"):
+            clic(f"nav.basso button[data-v='{v}']")
+            pg.wait_for_timeout(700 if v == "mappa" else 300)
+            if v == "luoghi" and pg.locator("#vista .luogo").count():
+                clic("#vista .luogo")
+                if not pg.locator(".luogo-pag").count():
+                    difetti.append(f"{dove}: in Luoghi il luogo non si apre")
+                clic("#lind")
+            if v == "mappa":
+                for b2 in range(pg.locator("#mseg button").count()):
+                    pg.locator("#mseg button").nth(b2).click()
+                    pg.wait_for_timeout(250)
+                if not pg.locator("#carta").count():
+                    difetti.append(f"{dove}: la mappa non c'è")
+            if v == "cerca":
+                pg.fill("#q", "teatro")
+                pg.wait_for_timeout(400)
+                if pg.locator(".risultato").count() == 0 and citta in ("Bologna", "Milano"):
+                    difetti.append(f"{dove}: la ricerca di «teatro» non trova niente")
+                if pg.locator(".risultato").count():
+                    clic(".risultato")
+            if v == "salvati" and pg.locator(".voce").count() == 0:
+                difetti.append(f"{dove}: Salvati vuoto dopo aver salvato")
+            controlla(pg, f"{dove} · vista {v}")
+    for e in sorted(set(err)):
+        difetti.append(f"{nome}: errore JavaScript: {e[:160]}")
+    pg.close()
+
+
+def main():
+    global SEZIONI
+    if "--sezioni" in sys.argv:   # per rifare solo alcune sezioni: --sezioni Cinema,Mostre
+        SEZIONI = sys.argv[sys.argv.index("--sezioni") + 1].split(",")
+    from playwright.sync_api import sync_playwright
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            for nome, w, h in (("telefono", 390, 844), ("PC", 1440, 900)):
+                t0 = time.time()
+                giro(b, w, h, nome)
+                print(f"giro {nome}: {time.time() - t0:.0f} s", flush=True)
+            b.close()
+    finally:
+        srv.terminate()
+    vis = sorted(set(difetti))
+    for d in vis[:80]:
+        print("  DIFETTO:", d)
+    print("prova_scorri_giro:", "riuscita" if not vis else f"{len(vis)} difetti")
+    return 1 if vis else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

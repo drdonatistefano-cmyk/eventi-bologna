@@ -29,7 +29,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .riga1{display:flex;align-items:center;gap:8px;padding:8px 12px 4px}
 .marchio{display:inline-flex;align-items:center;gap:7px;text-decoration:none;}.marchio .sig{width:34px;height:34px;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))}
-.timbro{position:absolute;top:calc(14px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;color:#fff;font-family:var(--serif);font-weight:700;font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.4);pointer-events:none;z-index:3}.timbro .sig{width:32px;height:32px}.timbro i{font-style:normal;opacity:.85}
+.timbro{position:absolute;top:calc(14px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;color:#fff;font-family:var(--serif);font-weight:700;font-size:24px;gap:9px;text-shadow:0 2px 10px rgba(0,0,0,.45);pointer-events:none;z-index:3}.timbro .sig{width:46px;height:46px}.timbro i{font-style:normal;opacity:.85}
 .marchio{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--terra-ink);white-space:nowrap}
 .marchio i{font-style:normal;color:var(--terra)}
 .cittab{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:5px 11px}
@@ -401,7 +401,7 @@ function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli 
   return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine()])).then(function(){
     var d={};
     var ISO=/^\d{4}-\d{2}-\d{2}$/,ev0=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
-    ev0.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="../evento/"+nome+"/"});
+    ev0.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="https://achevents.com/evento/"+nome+"/"});
     var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
     var tutti=ev0.concat(((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
     var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
@@ -490,10 +490,13 @@ function elenco(sez){
 }
 function nFiltri(){var n=0;for(var c in stato.f)n+=stato.f[c].length;return n}
 /* ---------- testata: sezioni con i numeri, filtri rapidi ---------- */
+/* cinema: come la guida, i film si contano una volta sola anche se sono in più sale («35 film in 24 sale») */
+function nFilm(l){var f={};l.forEach(function(x){f[pianoT(x.titolo)]=1});return Object.keys(f).length}
+function nSale(l){var f={};l.forEach(function(x){f[x.luogo]=1});return Object.keys(f).length}
 function disegnaSezioni(){
   var el=document.getElementById("sezioni");el.innerHTML="";
   SEZ.forEach(function(s){var b=document.createElement("button");b.setAttribute("role","tab");b.className=s.k===stato.sez?"on":"";
-    var n=elenco(s.k).length;b.innerHTML=s.em+" "+s.nome+(n?" <small>"+n+"</small>":"");
+    var l=elenco(s.k),n=s.k==="c"?nFilm(l):l.length;b.innerHTML=s.em+" "+s.nome+(n?" <small>"+n+"</small>":"");
     b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
 function disegnaFiltri(){
@@ -619,7 +622,7 @@ function carta(x){
    '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
    '<button class="tasto invia" aria-label="Condividi"><span class="icona">'+IC.invia+'</span><span>Invia</span></button>'+
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
-   (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
+   (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
    (x.link?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
@@ -663,9 +666,20 @@ function vistaScorri(lista,da){
     else ultimo=ora});
 }
 function condividi(x,b){var t=x.titolo+" · "+x.luogo+" ("+stato.citta+") — su Ach's Events";
-  var url=x.scheda?"https://achevents.com"+x.scheda.replace(/^\.\./,""):"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
+  var url=x.scheda?x.scheda:"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
   if(navigator.share)navigator.share({title:x.titolo,text:t,url:url}).catch(function(){});
-  else{try{navigator.clipboard.writeText(t+" "+url)}catch(e){}var sp=b.querySelector("span:last-child");if(sp)sp.textContent="Copiato";else b.title="Copiato"}}
+  else copia(t+" "+url,b)}
+/* 2/12 23:21 (giro di prova): sui computer senza «condividi» la copia negli appunti può essere rifiutata; prima l'errore restava
+   nascosto e il link non arrivava. Ora: appunti, poi il vecchio metodo, e se nemmeno quello va il link resta a vista da copiare. */
+function copia(testo,b){
+  function fatto(ok){var sp=b&&b.querySelector("span:last-child");if(sp&&ok)sp.textContent="Copiato";if(!ok)mostraLink(testo)}
+  function vecchio(){try{var a=document.createElement("textarea");a.value=testo;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();
+    var ok=document.execCommand("copy");a.remove();fatto(ok)}catch(e){fatto(false)}}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(testo).then(function(){fatto(true)},vecchio);else vecchio()}catch(e){vecchio()}}
+function mostraLink(testo){var f=document.getElementById("foglio"),d=f.firstElementChild,prima=d.innerHTML;
+  d.innerHTML='<h4>Copia il link</h4><textarea readonly style="width:100%;height:90px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px">'+esc(testo)+'</textarea>';
+  f.hidden=false;var a=d.querySelector("textarea");a.focus();a.select();
+  var chiudi=function(e){if(e.target===f){f.hidden=true;d.innerHTML=prima;f.removeEventListener("click",chiudi)}};f.addEventListener("click",chiudi)}
 function calendario(x){   // un file .ics che il telefono apre nel suo calendario
   var d=(x.inizio<oggi?oggi:x.inizio).replace(/-/g,""),m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||""),ini=m?d+"T"+m[1].padStart(2,"0")+m[2]+"00":d;
   var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ach's Events//IT","BEGIN:VEVENT","UID:"+x.id+"@achevents.com","DTSTAMP:"+oggi.replace(/-/g,"")+"T000000Z",
@@ -709,7 +723,7 @@ function voce(x,i){
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><button class="va invia" aria-label="Condividi">'+IC.invia+'</button>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
     "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a></span></footer>';
@@ -719,7 +733,7 @@ function vistaElenco(lista,salvatiPag){
     (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-  if(!salvatiPag)h+='<div class="testa"><b>'+lista.length+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?(lista.length===1?"film in sala":"film in sala"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
+  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(lista)+(nSale(lista)===1?" sala":" sale")+" · "+lista.length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
   var corr="";
   lista.forEach(function(x,i){
     var d=giornoDi(x);
@@ -765,7 +779,8 @@ function vistaLuogo(){
   document.getElementById("lind").onclick=esciLuogo;
   document.getElementById("lscorri").onclick=function(){vistaScorri(ordine,0)};
   document.getElementById("lmappa").onclick=function(){if(x0.luogo)mostraSuMappa(x0)};
-  document.getElementById("linvia").onclick=function(){var t="Il programma di "+nome+" su Ach's Events";if(navigator.share)navigator.share({title:nome,text:t,url:location.href.split("#")[0]}).catch(function(){})};
+  document.getElementById("linvia").onclick=function(){var t="Il programma di "+nome+" su Ach's Events";var u="https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
+    if(navigator.share)navigator.share({title:nome,text:t,url:u}).catch(function(){});else copia(t+" "+u,this)};
   V.querySelector(".pagina").addEventListener("click",function(ev){var a=ev.target.closest(".voce");if(!a)return;var x=ordine[+a.dataset.i];
     if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));return}
     if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
