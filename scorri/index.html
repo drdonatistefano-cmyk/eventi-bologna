@@ -224,6 +224,11 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .lEntra{flex:none;background:#fff;color:var(--ink);font-weight:800;font-size:14px;padding:7px 12px;border-radius:999px}
 @media (min-width:700px){.dataT{width:82px}.dataT b{font-size:42px}.dataQ{font-size:26px}.lS1{font-size:22px}}
 /* ---------- pagina del luogo ---------- */
+.ldintorni{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
+.ldintorni span{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.85;width:100%}
+.ldintorni a{font-size:13.5px;font-weight:750;color:var(--ink);background:#fff;border-radius:999px;padding:8px 13px;text-decoration:none}
+.ldintorni a small{font-size:10.5px;font-weight:800;color:#fff;border-radius:999px;padding:1px 6px;margin-left:3px}
+.ldintorni .dpl small{background:#2f7a5c}.ldintorni .ddi small{background:#8a6d1f}
 body.inluogo #sezioni,body.inluogo #tempo,body.inluogo #filtri{display:none}
 .luogo-pag{padding:0 10px 96px}
 .lbarra{display:flex;align-items:center;gap:10px;padding:10px 2px}
@@ -315,7 +320,7 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
   <div class="riga1">
     <a class="marchio" href="../" aria-label="Ach's Events, torna alla guida"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach's <i>Events</i></span></a>
     <button class="cittab" id="cittab" aria-label="Cambia città">Bologna ▾</button>
-    <nav class="guide" aria-label="Le altre guide di Ach"><a class="tondo" href="https://achdinners.com/" title="Ach's Dinners: dove mangiare" aria-label="Ach's Dinners: dove mangiare" data-goatcounter-click="guide/vai-dinners"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#8a6d1f"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe3" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe3"/><g transform="translate(29 29) scale(.42)" stroke="#8a6d1f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 22v18c0 6 4 9 9 9s9-3 9-9V22M43 22v56"/><path d="M66 78V22c-7 6-10 16-10 28h10"/></g></svg><span>Dinners</span></a><a class="tondo" href="https://achplaces.com/" title="Ach's Places: cosa visitare" aria-label="Ach's Places: cosa visitare" data-goatcounter-click="guide/vai-places"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f7a5c"/><circle cx="50" cy="50" r="41" fill="none" stroke="#f6efe4" stroke-width="4"/><g transform="translate(24 22) scale(.52)" stroke="#f6efe4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M50 86C50 86 24 58 24 40a26 26 0 0 1 52 0C76 58 50 86 50 86Z"/><circle cx="50" cy="40" r="5" fill="#f6efe4"/></g></svg><span>Places</span></a><a class="tondo" href="https://achdishes.com/" title="Ach's Dishes: cosa cucinare" aria-label="Ach's Dishes: cosa cucinare" data-goatcounter-click="guide/vai-dishes"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#a4462b"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 30) scale(.42)" stroke="#a4462b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 62 C14 60 10 40 24 34 C24 20 40 14 50 22 C60 14 76 20 76 34 C90 40 86 60 70 62"/><path d="M30 62 V80 H70 V62"/><path d="M30 71 H70"/></g></svg><span>Dishes</span></a></nav>
+    <nav class="guide" aria-label="Le altre guide di Ach"><a class="tondo" data-g="d" href="https://achdinners.com/" title="Ach's Dinners: dove mangiare" aria-label="Ach's Dinners: dove mangiare" data-goatcounter-click="guide/vai-dinners"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#8a6d1f"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe3" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe3"/><g transform="translate(29 29) scale(.42)" stroke="#8a6d1f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 22v18c0 6 4 9 9 9s9-3 9-9V22M43 22v56"/><path d="M66 78V22c-7 6-10 16-10 28h10"/></g></svg><span>Dinners</span></a><a class="tondo" data-g="p" href="https://achplaces.com/" title="Ach's Places: cosa visitare" aria-label="Ach's Places: cosa visitare" data-goatcounter-click="guide/vai-places"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f7a5c"/><circle cx="50" cy="50" r="41" fill="none" stroke="#f6efe4" stroke-width="4"/><g transform="translate(24 22) scale(.52)" stroke="#f6efe4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M50 86C50 86 24 58 24 40a26 26 0 0 1 52 0C76 58 50 86 50 86Z"/><circle cx="50" cy="40" r="5" fill="#f6efe4"/></g></svg><span>Places</span></a><a class="tondo" href="https://achdishes.com/" title="Ach's Dishes: cosa cucinare" aria-label="Ach's Dishes: cosa cucinare" data-goatcounter-click="guide/vai-dishes"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#a4462b"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 30) scale(.42)" stroke="#a4462b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 62 C14 60 10 40 24 34 C24 20 40 14 50 22 C60 14 76 20 76 34 C90 40 86 60 70 62"/><path d="M30 62 V80 H70 V62"/><path d="M30 71 H70"/></g></svg><span>Dishes</span></a></nav>
   </div>
   <nav class="sezioni" id="sezioni" role="tablist" aria-label="Sezione"></nav>
   <div class="filtri tempo" id="tempo" role="group" aria-label="Quando"></div>
@@ -412,11 +417,20 @@ function isClub(e){
 }
 
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
+/* 3/12 00:16 (Stefano: «tutti i link con Places e Dinners gestiti e corretti»): guide_vicine.json (scripts/guide_vicine.py)
+   dice, comune per comune, se esiste la pagina vera su Places (/comune/…) e su Dinners (/citta/…). Link solo a pagine che esistono;
+   se il comune non ce l'ha, quella del capoluogo; se manca anche quella, la pagina principale della guida. */
+var GV=null,CAPO={"Bologna":"Bologna","Milano":"Milano","Firenze":"Firenze","Ferrara":"Ferrara","Ravenna":"Ravenna","Modena":"Modena","Forlì-Cesena":"Forlì"};
+function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
+function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[CAPO[stato.citta]];
+  if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:CAPO[stato.citta]};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
+function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,CAPO[stato.citta]);a.href=l.u;
+  a.title=(a.dataset.g==="p"?"Ach's Places: cosa vedere":"Ach's Dinners: dove mangiare")+(l.n?" a "+l.n:"")})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
   SEZ.forEach(function(s){window[s.dato]=null});
-  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine()])).then(function(){
+  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine(),guideVicine()])).then(function(){
     var d={};
     var ISO=/^\d{4}-\d{2}-\d{2}$/,ev0=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
     ev0.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="https://achevents.com/evento/"+nome+"/"});
@@ -774,6 +788,9 @@ function vistaElenco(lista,salvatiPag){
 var prima=null;
 function apriLuogo(nome){if(stato.vista!=="luogo")prima={vista:stato.vista,f:JSON.parse(JSON.stringify(stato.f)),quando:stato.quando};stato.luogoAperto=nome;stato.vista="luogo";tutto()}
 function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stato.vista=p.vista;stato.f=p.f;stato.quando=p.quando;prima=null;tutto()}
+function dintorni(comune){var p=linkGuida("p",comune),d=linkGuida("d",comune);
+  return '<div class="ldintorni"><span>Nei dintorni</span><a class="dpl" href="'+esc(p.u)+'" target="_blank" rel="noopener">🧭 Cosa vedere'+(p.n?" a "+esc(p.n):"")+' <small>Places</small></a>'+
+    '<a class="ddi" href="'+esc(d.u)+'" target="_blank" rel="noopener">🍽️ Dove mangiare'+(d.n?" a "+esc(d.n):"")+' <small>Dinners</small></a></div>'}
 function vistaLuogo(){
   var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
   SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.luogo===nome&&x.fine>=oggi&&(x.sez!=="c"||Object.keys(x.giorni||{}).some(function(g){return g>=oggi})||(x.orariOggi||[]).length))tutti.push(x)})});
@@ -788,7 +805,7 @@ function vistaLuogo(){
     '<div class="lcopertina" style="background:'+sfondo(c)+'">'+ARCHI+'<div class="ltipo">'+esc(tipo)+'</div><h2>'+esc(nome)+'</h2>'+
       '<div class="ldove">📍 '+esc(ind||x0.citta||stato.citta)+'</div>'+
       '<div class="lnum">'+SEZ.filter(function(s){return per[s.k]}).map(function(s){return '<span>'+s.em+" <b>"+per[s.k]+"</b> "+s.nome.toLowerCase()+"</span>"}).join("")+'</div>'+
-      '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div></div>'+
+      '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div>'+dintorni(x0.citta||stato.citta)+'</div>'+
     '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+"</h3>";
   if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
   var ordine=mostre.concat(altri),corr="";
@@ -891,7 +908,7 @@ function vistaCerca(){
 /* ---------- tutto insieme ---------- */
 function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista||(stato.vista==="luogo"&&b.dataset.v==="luoghi"))})}
 function tutto(){
-  document.getElementById("cittab").textContent=stato.citta+" ▾";
+  document.getElementById("cittab").textContent=stato.citta+" ▾";tondiniGuide();
   disegnaSezioni();disegnaFiltri();segnaBasso();
   document.body.classList.toggle("inluogo",stato.vista==="luogo");
   if(stato.vista==="luogo")return vistaLuogo();

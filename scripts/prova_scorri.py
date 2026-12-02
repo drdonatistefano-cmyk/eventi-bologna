@@ -70,6 +70,21 @@ def main(pagina=False):
             errori.append(f"manca in fondo il link {u}")
         elif not esiste(u):
             errori.append(f"la pagina {u} non esiste")
+    # 2b. link a Places e Dinners (3/12 00:16, Stefano: «tutti i link con Places e Dinners gestiti e corretti»)
+    gv = os.path.join(RADICE, "scorri", "guide_vicine.json")
+    if not os.path.isfile(gv):
+        errori.append("manca scorri/guide_vicine.json (scripts/guide_vicine.py)")
+    else:
+        com = json.load(open(gv, encoding="utf-8")).get("comuni") or {}
+        for n, v in com.items():
+            if v.get("p") and not re.match(r"https://achplaces\.com/comune/[a-z0-9-]+-[a-z]{2}/$", v["p"]):
+                errori.append(f"Places, link strano per {n}: {v['p']}")
+            if v.get("d") and not re.match(r"https://achdinners\.com/citta/[a-z0-9-]+-[a-z]{2}/$", v["d"]):
+                errori.append(f"Dinners, link strano per {n}: {v['d']}")
+        for capo in ("Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì"):
+            if not (com.get(capo) or {}).get("p"):
+                errori.append(f"manca la pagina Places di {capo}")
+        print(f"Link alle altre guide: {len(com)} comuni (Places {sum('p' in v for v in com.values())}, Dinners {sum('d' in v for v in com.values())})")
     # 3-4. dati e pagine evento/
     pagine = {p["nome"] for p in json.load(open(os.path.join(RADICE, "evento", "elenco.json"), encoding="utf-8"))}
     righe, attese = [], {}
@@ -180,6 +195,13 @@ def prova_pagina(attese):
                     pg.wait_for_timeout(800)
                     n += pg.locator(".voce .scheda").count()
                 proto = conta_schede(pg)
+                gvj = json.load(open(os.path.join(RADICE, "scorri", "guide_vicine.json"), encoding="utf-8"))["comuni"]
+                capo = "Forlì" if nome == "Forlì-Cesena" else nome
+                for g, a2 in (("p", "https://achplaces.com/"), ("d", "https://achdinners.com/")):
+                    h = pg.locator(f".tondo[data-g='{g}']").get_attribute("href")
+                    atteso = (gvj.get(capo) or {}).get(g) or a2
+                    if h != atteso:
+                        errori.append(f"{nome}: tondino {g} porta a {h}, doveva portare a {atteso}")
                 pg.close()
                 vera = conta_guida(b, nome)
                 # 2/12 23:55: Clubs e Spettacoli si dividono per COSA È l'evento (non più per locale): insieme devono
