@@ -376,17 +376,36 @@ function slugE(s,n){s=String(s||"").toLowerCase().normalize("NFD").replace(/[\u0
   return s.slice(0,n||60).replace(/^-+|-+$/g,"")||"evento"}
 function pagine(){if(PAGINE)return Promise.resolve(PAGINE);   // elenco delle pagine evento/ che esistono davvero
   return fetch("../evento/elenco.json").then(function(r){return r.json()}).then(function(l){PAGINE={};l.forEach(function(p){PAGINE[p.nome]=1});return PAGINE}).catch(function(){PAGINE={};return PAGINE})}
+/* 2/12 22:42 (Stefano: «sul sito online i clubs sono 164, sul prototipo 22»): stessa regola della guida (index.html, 30/11):
+   Clubs = tutto ciò che succede nei club e nei locali, serate E concerti (ltS = «Club e locali»), tranne teatro, classica e
+   comicità che restano in Spettacoli; le serate di serate.js si saltano se quel giorno nel locale c'è già uno spettacolo.
+   ltS è copiata tale e quale dalla guida (scripts/prova_scorri.py controlla che sia uguale e che i numeri coincidano). */
+var norm=function(s){return String(s||"").toLowerCase().normalize("NFD").replace(/\p{M}/gu,"")};
+var ltS=function(e){const v=norm(e.luogo);
+ if(e.genere==="Serate e club")return "Club e locali";
+ if(/stadio|ippodromo/.test(v))return "Stadi";
+ if(/unipol (arena|forum|dome)|palasport|paladozza|palazzetto|allianz cloud|virtus arena|palaruggi|supertennis arena|ice arena|fiera milano live|^forum|arena milano|mediolanum/.test(v))return "Palazzetti";
+ if(/piazza|parco|carroponte|sequoie|idroscalo|giardin|chapiteau|cortile/.test(v))return "All'aperto";
+ if(/\bclub\b|circolo|\barci\b|fabrique|alcatraz|magazzini generali|santeria|biko|\bgate\b|legend|slaughter|\blime\b|locomotiv|estragon|covo|freakout|dumbo|baumhaus|atelier|camera jazz|bravo caff|birreria|brewpub|birrofila|station live|\bduro\b|apollo|detune|department|black hole|gemma|labrutepoque|10 gradi|house of stories|q-hub|base milano|blue note|cava delle arti|germi|alveare|incubazione|tenax|space club|space electronic|twentyone|deposito pontecorvo|weird studio|viper|\bglue\b|combo social|\bflog\b|the square|next emerson|casa del popolo|bronson|mama.s|cisim|rock planet|clandestino|clan destino|papeete|magnolia|plastic|tunnel|kindergarten|\bvolt\b|gattopardo|amnesia|hollywood|tempio del futuro|masada|bachelite|nodo bar|rock.n.roll|carro social|yellowsquare|salone 14|\bmosso\b|piano zero|twiga|the sanctuary|malaga|main club|lost bar|\blink\b|\btpo\b|kinki|cantina bentivoglio|mana brew|efesto|\bvag ?61\b|\bmatis\b|numa club|discoteca|disco club|nightclub|night club/.test(v))return "Club e locali";
+ if(/chiesa|basilica|oratorio|tempio|santuario|duomo|abbazia/.test(v))return "Chiese";
+ if(/auditorium|conservatorio|sala verdi|dal verme|accademia filarmonica|filarmonica|sala bibiena|foyer|circolo lirico|^sala (prof|giulietta)|loggione/.test(v))return "Auditorium";
+ if(/teatr|zelig|elfo|pimoff|piccolo|arcimboldi|celebrazioni|dehon|duse|scala|lirico|repower|arena del sole|cassero|sala del suffragio|sala argentia|cineteatro|cinema|sistina/.test(v))return "Teatri";
+ if(/palazzo|villa|museo|biblioteca|triennale|mast|fabbrica del vapore|superstudio|damslab|salaborsa|bookstore|aula magna/.test(v))return "Palazzi e musei";
+ return "Altri luoghi"};
+function isClub(e){return ltS(e)==="Club e locali"&&!/^(Teatro|Classica)$/.test(e.genere)&&e.tipo!=="Comicità"}
+function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
   SEZ.forEach(function(s){window[s.dato]=null});
   return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine()])).then(function(){
     var d={};
-    var spet=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]),club=((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).slice();
-    spet.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="../evento/"+nome+"/"});
-    var visti={};club.forEach(function(e){visti[pianoT(e.artista+"|"+e.data)]=1});
-    spet.forEach(function(e){if(e.genere==="Serate e club"&&!visti[pianoT(e.artista+"|"+e.data)])club.push(e)});
-    SEZ.forEach(function(s){var raw=s.k==="s"?spet.filter(function(e){return e.genere!=="Serate e club"}):s.k==="k"?club:((window[s.dato]&&window[s.dato][s.lista])||[]);d[s.k]=normalizza(s.k,raw,citta)});
+    var ISO=/^\d{4}-\d{2}-\d{2}$/,ev0=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
+    ev0.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="../evento/"+nome+"/"});
+    var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
+    var tutti=ev0.concat(((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
+    var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
+    SEZ.forEach(function(s){var raw=s.k==="s"?spet:s.k==="k"?club:((window[s.dato]&&window[s.dato][s.lista])||[]);d[s.k]=normalizza(s.k,raw,citta)});
     D[citta]=d;
   });
 }
@@ -424,7 +443,7 @@ function normalizza(k,raw,citta){
       genere:"Cinema",regia:f.regia||"",interpreti:f.interpreti||"",durata:f.durata||"",anno:f.anno||"",paese:f.paese||"",generiFilm:gf,versione:f.versione||"",sala:s.tipo||"",indirizzo:s.indirizzo||"",sitoLuogo:s.sito||"",
       descr:"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
       f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
-  else raw.forEach(function(e){var dp=dispDi(e);if(k==="k")e=Object.assign({},e,{genere:genereClub(e)});l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
+  else raw.forEach(function(e){var dp=dispDi(e);if(k==="k")e=Object.assign({},e,{genere:e.genere==="Serate e club"||!e.genere?genereClub(e):e.genere});l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
     genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
     nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})});

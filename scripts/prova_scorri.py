@@ -8,7 +8,9 @@ pubblicazione, ma aspetta… verifica che ci siano tutti i link». Controlla:
 3. per ogni città e sezione: quanti appuntamenti futuri ci sono e quanti non hanno un link (biglietti, sito o fonte);
    i link sono indirizzi web veri (http/https);
 4. ogni spettacolo futuro ha la sua pagina evento/ (stesso nome di scripts/pagine_eventi.py) e la pagina la trova;
-5. con --pagina: la pagina si apre in ogni città senza errori e mostra gli stessi numeri dei dati.
+5. con --pagina: la pagina si apre in ogni città senza errori e mostra gli stessi numeri dei dati;
+   e (2/12 22:42, Stefano: «sul sito online i clubs sono 164, sul prototipo 22») in ogni città e sezione il prototipo,
+   su «Tutto», conta quanto la guida vera (index.html aperta di fianco, stesse regole: SOLO("k"), SOLO("s"), mostre…).
 I link esterni (se si aprono davvero e portano alla data giusta) li controlla già scripts/controlla_biglietti.py
 nell'officina: qui si legge il suo ultimo riepilogo (dati/controllo_biglietti.json).
 Esce con 1 se manca qualcosa che deve esserci."""
@@ -18,6 +20,8 @@ from pagine_eventi import slug, leggi_js  # noqa: E402  (stesso nome delle pagin
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINA = os.path.join(RADICE, "scorri", "index.html")
+PERCORSO = {"Bologna": "", "Milano": "milano/", "Firenze": "firenze/", "Ferrara": "ferrara/", "Ravenna": "ravenna/",
+            "Modena": "modena/", "Forlì-Cesena": "forli-cesena/"}
 CITTA = [("Bologna", "", "bo"), ("Milano", "milano", "mi"), ("Firenze", "firenze", "fi"), ("Ferrara", "ferrara", "fe"),
          ("Ravenna", "ravenna", "ra"), ("Modena", "modena", "mo"), ("Forlì-Cesena", "forli-cesena", "fc")]
 SEZ = [("Spettacoli", "eventi.js", "eventi"), ("Clubs", "serate.js", "serate"), ("Incontri", "incontri.js", "incontri"),
@@ -94,8 +98,8 @@ def main(pagina=False):
             if k == "Spettacoli":
                 nomi = [f"{sig}-{slug(e['id'], 12)}-{slug(e['artista'])}" for e in dati]
                 manca = [n for n in nomi if n not in pagine]
-                # nella pagina i «Serate e club» stanno nei Clubs: fra gli Spettacoli si contano solo gli altri
-                attese[nome] = sum(1 for e, n in zip(dati, nomi) if n in pagine and e.get("genere") != "Serate e club")
+                # nella pagina gli spettacoli stanno fra Spettacoli e Clubs (concerti e serate nei locali): si contano insieme
+                attese[nome] = len(nomi) - len(manca)
                 conti["schede"] = (len(nomi) - len(manca), len(manca))
                 if manca:
                     avvisi.append(f"{nome}: {len(manca)} spettacoli futuri senza pagina evento/ (es. {', '.join(manca[:2])})")
@@ -122,6 +126,33 @@ def main(pagina=False):
     return 1 if errori else 0
 
 
+SIGLE = {"Clubs": "k", "Spettacoli": "s", "Incontri": "i", "Mostre": "m", "Sport": "p"}
+
+
+def conta_schede(pg):
+    """i numeri delle schede del prototipo su «Tutto» (Tutte per le mostre)"""
+    r = {}
+    for nome, k in SIGLE.items():
+        pg.locator("#sezioni button", has_text=nome).first.click()
+        pg.wait_for_timeout(500)
+        pg.locator("#tempo button", has_text=re.compile("^Tutt")).first.click()
+        pg.wait_for_timeout(500)
+        m = re.search(r"(\d+)", pg.locator("#sezioni button", has_text=nome).first.inner_text().replace(nome, ""))
+        r[k] = int(m.group(1)) if m else 0
+    return r
+
+
+def conta_guida(b, nome):
+    """gli stessi numeri dalla guida vera (index.html della città), con le sue regole"""
+    pg = b.new_page(viewport={"width": 390, "height": 844})
+    pg.goto(f"http://localhost:8799/{PERCORSO[nome]}")
+    pg.wait_for_timeout(6000)
+    r = pg.evaluate("""(()=>{const t=new Date().toISOString().slice(0,10),f=l=>(l||[]).filter(e=>(e.fino||e.fine||e.data||'')>=t).length;
+      return {k:f(SOLO('k')),s:f(SOLO('s')),i:f(typeof ALL_I!=='undefined'?ALL_I:[]),m:f(typeof ALL_M!=='undefined'?ALL_M:[]),p:f(typeof ALL_P!=='undefined'?ALL_P:[])}})()""")
+    pg.close()
+    return r
+
+
 def prova_pagina(attese):
     try:
         from playwright.sync_api import sync_playwright
@@ -141,14 +172,26 @@ def prova_pagina(attese):
                 pg.add_init_script(f"localStorage.setItem('ach-scorri',JSON.stringify({{citta:{json.dumps(nome)},sez:'s'}}))")
                 pg.goto("http://localhost:8799/scorri/index.html")
                 pg.wait_for_timeout(2500)
-                pg.locator("#tempo button", has_text="Tutto").first.click()
-                pg.wait_for_timeout(800)
-                n = pg.locator(".voce .scheda").count()
+                n = 0
+                for sez in ("Spettacoli", "Clubs"):
+                    pg.locator("#sezioni button", has_text=sez).first.click()
+                    pg.wait_for_timeout(500)
+                    pg.locator("#tempo button", has_text="Tutto").first.click()
+                    pg.wait_for_timeout(800)
+                    n += pg.locator(".voce .scheda").count()
+                proto = conta_schede(pg)
+                pg.close()
+                vera = conta_guida(b, nome)
+                for k, v in vera.items():
+                    if proto.get(k) != v:
+                        errori.append(f"{nome} · {k}: il prototipo ne conta {proto.get(k)}, la guida {v}")
+                print(f"{nome}: guida {vera} · prototipo {proto}")
+                pg = b.new_page()
                 if err:
                     errori.append(f"{nome}: errori nella pagina: {err[:2]}")
                 if attese.get(nome) and n != attese[nome]:
                     errori.append(f"{nome}: la pagina mostra {n} link alla scheda, i dati ne hanno {attese[nome]}")
-                print(f"pagina {nome}: {n} spettacoli con la scheda evento/")
+                print(f"pagina {nome}: {n} appuntamenti con la scheda evento/ (Spettacoli + Clubs)")
                 pg.close()
             b.close()
     finally:
