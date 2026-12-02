@@ -182,9 +182,15 @@ def prova_pagina(attese):
                 proto = conta_schede(pg)
                 pg.close()
                 vera = conta_guida(b, nome)
+                # 2/12 23:55: Clubs e Spettacoli si dividono per COSA È l'evento (non più per locale): insieme devono
+                # fare quanto la guida; le altre sezioni uguali una per una
                 for k, v in vera.items():
+                    if k in ("k", "s"):
+                        continue
                     if proto.get(k) != v:
                         errori.append(f"{nome} · {k}: il prototipo ne conta {proto.get(k)}, la guida {v}")
+                if proto.get("k", 0) + proto.get("s", 0) != vera["k"] + vera["s"]:
+                    errori.append(f"{nome}: Clubs + Spettacoli = {proto.get('k', 0) + proto.get('s', 0)}, la guida {vera['k'] + vera['s']}")
                 print(f"{nome}: guida {vera} · prototipo {proto}")
                 pg = b.new_page()
                 if err:

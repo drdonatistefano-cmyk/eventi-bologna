@@ -355,7 +355,7 @@ var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista
  {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
  {k:"p",nome:"Sport",em:"🏟️",file:"sport.js",dato:"SPORT_DATA",lista:"eventi"}];
 /* colori di Events per genere (gli stessi della guida) */
-var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Serate":"--club",
+var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Indie":"--pop","Punk e metal":"--rock","Serate":"--club",
  "Rock":"--rock","Jazz":"--jazz","Pop":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
  "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
  "Cinema":"--cinema"};
@@ -392,7 +392,25 @@ var ltS=function(e){const v=norm(e.luogo);
  if(/teatr|zelig|elfo|pimoff|piccolo|arcimboldi|celebrazioni|dehon|duse|scala|lirico|repower|arena del sole|cassero|sala del suffragio|sala argentia|cineteatro|cinema|sistina/.test(v))return "Teatri";
  if(/palazzo|villa|museo|biblioteca|triennale|mast|fabbrica del vapore|superstudio|damslab|salaborsa|bookstore|aula magna/.test(v))return "Palazzi e musei";
  return "Altri luoghi"};
-function isClub(e){return ltS(e)==="Club e locali"&&!/^(Teatro|Classica)$/.test(e.genere)&&e.tipo!=="Comicità"}
+/* 2/12/2026 23:55 (Stefano: «devi ragionare meglio su cosa è categoria club e cosa è spettacolo» → «Club: serate da ballare,
+   concerti indie, techno, rave ecc.; spettacoli il resto»). Non conta più il LOCALE ma COSA È l'evento:
+   - Clubs: le serate (serate.js e «Serate e club»), tutto ciò che è da ballare o elettronico (DJ, techno, house, rave, drum &
+     bass, hip hop, reggaeton, party…) ovunque sia, e i concerti indie, alternative, punk, metal… nei club e nei locali;
+   - Spettacoli: tutto il resto (teatro, comici, classica, musical, danza, jazz, cantautori, pop e rock nei teatri e nelle arene).
+   Teatro, classica, comicità, opera, musical e danza restano sempre in Spettacoli. */
+var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano/i;
+var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco\b|hip ?hop|\btrap\b|\brap\b|\bperreo\b/i;   // solo fuori da teatri e arene
+var INDIE=/\bindie\b|alternative|alt[- ]rock|post[- ]punk|\bpunk\b|\boi!|hardcore|shoegaze|\bnoise\b|garage|psych|\bemo\b|grunge|stoner|\bmetal\b|thrash|crossover|underground|lo-?fi|new wave|darkwave|synth ?pop|industrial|post[- ]rock|math rock|\bska\b/i;
+function isClub(e){
+  if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
+  if(e.genere==="Serate e club")return true;
+  var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||""),lt=ltS(e),grande=/^(Palazzetti|Stadi|Teatri|Auditorium|Palazzi e musei|Chiese)$/.test(lt);
+  if(BALLO.test(s))return true;                         // da ballare: ovunque
+  if(grande)return false;                               // nei teatri, nelle arene e negli auditorium il resto è spettacolo
+  if(BALLO2.test(s)||INDIE.test(s))return true;         // elettronica, hip hop, indie, punk, metal… nei locali
+  return lt==="Club e locali";                          // i concerti nei club e nei locali (Locomotiv, Covo, Magnolia…)
+}
+
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
@@ -417,7 +435,7 @@ function tipoLuogo(n,sez){n=pianoT(n);
 var GCLUB=[[/capodann|new ?year|nye|vigilia|31 dic/i,"Capodanno"],[/techno|tekno|teknolog|hard ?tek|industrial|acid/i,"Techno"],
  [/drum ?(and|&|n) ?bass|d&b|dnb|dubstep|bass music|jungle/i,"Bass"],[/drag|queer|lgbt|pride|kiki|ball\b|vogue/i,"Queer"],[/tango|swing|salsa|bachata|liscio|karaoke|balloke|ballaoke/i,"Balli"],
  [/tech ?house|deep house|\bhouse\b|afro ?house|disco house/i,"House"],[/hip ?hop|reggaeton|baile|trap|latin|rap\b|urban|r&b/i,"Hip hop"],
- [/diurn|day ?party|afternoon|pomerigg|brunch|sunday/i,"Day party"],[/anni ?(60|70|80|90|2000|2010)|\b(19|20)[0-9]0\b|revival|hit\b|commercial|sabato sera|pista|dance|pop|festa/i,"Revival"],
+ [/diurn|day ?party|afternoon|pomerigg|brunch|sunday/i,"Day party"],[/\bmetal\b|thrash|hardcore|\bpunk\b|grunge|stoner/i,"Punk e metal"],[/\bindie\b|alternative|post[- ]punk|shoegaze|new wave|darkwave|synth ?pop|post[- ]rock|garage|psych|lo-?fi/i,"Indie"],[/anni ?(60|70|80|90|2000|2010)|\b(19|20)[0-9]0\b|revival|hit\b|commercial|sabato sera|pista|dance|pop|festa/i,"Revival"],
  [/\blive\b|concerto|band|in concerto/i,"Live"],[/\bdj\b|b2b|elettronic|electronic|showcase|records|pres\.|radio/i,"Elettronica"]];
 var CORTO={"Pop e altra musica":"Pop","Serate e club":"Club","Disegno, grafica e illustrazione":"Grafica","Arte contemporanea e installazioni":"Contemporanea",
  "Cinema e spettacolo":"Cinema","Scienza e tecnica":"Scienza","Storia e archeologia":"Storia","Design e moda":"Design","Esperienze immersive":"Immersive",
@@ -443,7 +461,7 @@ function normalizza(k,raw,citta){
       genere:"Cinema",regia:f.regia||"",interpreti:f.interpreti||"",durata:f.durata||"",anno:f.anno||"",paese:f.paese||"",generiFilm:gf,versione:f.versione||"",sala:s.tipo||"",indirizzo:s.indirizzo||"",sitoLuogo:s.sito||"",
       descr:"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
       f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
-  else raw.forEach(function(e){var dp=dispDi(e);if(k==="k")e=Object.assign({},e,{genere:e.genere==="Serate e club"||!e.genere?genereClub(e):e.genere});l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
+  else raw.forEach(function(e){var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Serate"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
     genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
     nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})});
