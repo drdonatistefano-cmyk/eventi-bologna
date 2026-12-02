@@ -99,6 +99,33 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .leaflet-popup-content{font-family:var(--sans);font-size:13px}
 .leaflet-popup-content b{font-family:var(--serif);font-size:15px}
 .leaflet-popup-content button{margin-top:6px;background:var(--terra);color:#fff;border-radius:999px;padding:5px 10px;font-weight:700;font-size:12px}
+/* ---------- elenco a riquadri, come la griglia di TikTok ---------- */
+.griglia-pag{padding:10px 8px 90px}
+.testa{font-size:13px;color:var(--mute);margin:2px 4px 4px}
+.testa b{color:var(--terra-ink)}
+.giorno{font-family:var(--serif);font-size:19px;color:var(--terra-ink);margin:14px 4px 8px;position:sticky;top:-10px;background:var(--bg);padding:6px 0;z-index:2}
+.griglia{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+@media (min-width:600px){.griglia{grid-template-columns:repeat(3,1fr)}}
+.riq{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;box-shadow:0 1px 2px rgba(60,40,20,.08),0 6px 16px rgba(60,40,20,.1);transition:transform .12s}
+.riq:active{transform:scale(.97)}
+.riq::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 100%)}
+.riq *{position:relative;z-index:1}
+.riq .em{position:absolute;top:8px;left:8px;font-size:18px}
+.riq .ora{position:absolute;top:8px;right:8px;font-size:11.5px;font-weight:800;background:rgba(255,255,255,.92);color:var(--ink);padding:2px 7px;border-radius:6px}
+.riq .sv{position:absolute;top:34px;right:10px;color:#ff5a7a;font-size:15px}
+.riq .nome{font-family:var(--serif);font-weight:700;font-size:15.5px;line-height:1.12;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.riq .dove{font-size:11.5px;font-weight:650;opacity:.88;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avvia{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:6px;background:var(--terra);color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 6px 20px rgba(47,77,104,.45)}
+.avvia svg{width:20px;height:20px;fill:#fff}
+.vuoto.chiaro{color:var(--mute);height:auto;padding:60px 20px}
+/* lo scorrimento a tutto schermo, sopra a tutto */
+#schermo{position:fixed;inset:0;z-index:30;background:#111}
+#schermo[hidden]{display:none}
+#schermo .carta{height:100dvh}
+#schermo .testo{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+#schermo .rotaia{bottom:calc(28px + env(safe-area-inset-bottom))}
+.chiudi{position:absolute;z-index:31;left:12px;top:calc(12px + env(safe-area-inset-top));width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#fff;font-size:18px;font-weight:700}
+@media (min-width:700px){#schermo{left:50%;right:auto;width:460px;transform:translateX(-50%)}}
 /* ---------- barra in basso, come TikTok ---------- */
 nav.basso{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(var(--basso) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--paper);border-top:1px solid var(--line);display:flex}
 nav.basso button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:700;color:var(--mute)}
@@ -126,8 +153,9 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
   <div class="filtri" id="filtri" role="group" aria-label="Filtri rapidi"></div>
 </header>
 <div id="vista"></div>
+<div id="schermo" hidden></div>
 <nav class="basso" aria-label="Viste">
-  <button data-v="scorri" class="on"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M12 8v8M9 13l3 3 3-3"/></svg>Scorri</button>
+  <button data-v="elenco" class="on"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="9" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/><rect x="14" y="15" width="7" height="6" rx="1.5"/></svg>Elenco</button>
   <button data-v="luoghi"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>Luoghi</button>
   <button data-v="mappa"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>Mappa</button>
   <button data-v="cerca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Cerca</button>
@@ -163,7 +191,7 @@ var CSS=getComputedStyle(document.documentElement);
 function col(g,sez){var v=GC[g]||(sez==="m"?"--mostra":sez==="c"?"--cinema":sez==="k"?"--club":"--terra");return CSS.getPropertyValue(v).trim()||"#3d5f7d"}
 function sfondo(c){return "radial-gradient(110% 70% at 15% 10%,"+c+" 0%,transparent 70%),linear-gradient(165deg,"+c+" 0%,#1d1a17 115%)"}
 /* ---------- dati: una città alla volta, dalla sua cartella ---------- */
-var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",generi:[],gratis:false,luogo:"",vista:"scorri",q:""};
+var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",generi:[],gratis:false,luogo:"",vista:"elenco",q:""};
 try{var mem=JSON.parse(localStorage.getItem("ach-scorri")||"{}");if(mem.citta)stato.citta=mem.citta;if(mem.sez)stato.sez=mem.sez}catch(e){}
 function ricorda(){try{localStorage.setItem("ach-scorri",JSON.stringify({citta:stato.citta,sez:stato.sez}))}catch(e){}}
 function carica(src){return new Promise(function(ok){var s=document.createElement("script");s.src=src;s.onload=s.onerror=function(){ok();s.remove()};document.head.appendChild(s)})}
@@ -218,7 +246,7 @@ function disegnaSezioni(){
   var el=document.getElementById("sezioni");el.innerHTML="";
   SEZ.forEach(function(s){var b=document.createElement("button");b.setAttribute("role","tab");b.className=s.k===stato.sez?"on":"";
     var n=elenco(s.k).length;b.innerHTML=s.em+" "+s.nome+(n?" <small>"+n+"</small>":"");
-    b.onclick=function(){stato.sez=s.k;stato.generi=[];stato.luogo="";ricorda();tutto()};el.appendChild(b)});
+    b.onclick=function(){stato.sez=s.k;stato.generi=[];stato.luogo="";ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
 function disegnaFiltri(){
   var el=document.getElementById("filtri");el.innerHTML="";
@@ -276,16 +304,19 @@ function carta(x){
   return el;
 }
 var osserva=new IntersectionObserver(function(v){v.forEach(function(e){e.target.classList.toggle("viva",e.isIntersecting&&e.intersectionRatio>.6)})},{threshold:[.6]});
-function vistaScorri(lista){
-  var V=document.getElementById("vista");V.innerHTML='<div id="flusso"></div>';
-  var F=document.getElementById("flusso");
+function vistaScorri(lista,da){
+  var V=document.getElementById("schermo");V.hidden=false;document.body.classList.add("aperto");
+  V.innerHTML='<div id="flusso"></div><button class="chiudi" id="chiudi" aria-label="Torna all\'elenco">✕</button><div class="sottot" id="sottot"></div>';
+  document.getElementById("chiudi").onclick=chiudiScorri;
+  var F=document.getElementById("flusso");da=da||0;
   if(!lista.length){F.innerHTML='<div class="vuoto">'+(stato.vista==="salvati"?"Niente di salvato.<br>Tocca due volte un evento per salvarlo ❤":"Nessun appuntamento con questi filtri.")+
     (stato.vista!=="salvati"?'<button id="vuotoTutto">Mostra tutto il periodo</button>':"")+"</div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.generi=[];stato.gratis=false;stato.luogo="";tutto()};return}
   var fatti=0;
   function altri(n){var fr=document.createDocumentFragment();for(var k=0;k<n&&fatti<lista.length;k++,fatti++){var c=carta(lista[fatti]);fr.appendChild(c);osserva.observe(c)}
     F.appendChild(fr);if(fatti>=lista.length){var f=document.createElement("div");f.className="vuoto";f.innerHTML="Hai visto tutto 🎉<br>"+lista.length+" appuntamenti";F.appendChild(f)}}
-  altri(8);
+  altri(Math.max(8,da+4));
+  if(da){var cc=F.querySelectorAll(".carta")[da];if(cc)F.scrollTop=cc.offsetTop}
   F.onscroll=function(){if(fatti<lista.length&&F.scrollTop+F.clientHeight*3>F.scrollHeight)altri(8);var s=document.querySelector(".sugg");if(s)s.remove()};
   if(!sessionStorage.getItem("ach-sugg")){var s=document.createElement("div");s.className="sugg";s.textContent="Scorri in su ↑";V.appendChild(s);
     try{sessionStorage.setItem("ach-sugg","1")}catch(e){}setTimeout(function(){s.remove()},3500)}
@@ -295,7 +326,7 @@ function vistaScorri(lista){
     if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
     if(ev.target.closest(".suMappa")){mostraSuMappa(x);return}
     if(ev.target.closest(".calendario")){calendario(x);return}
-    if(ev.target.closest(".vaiLuogo")){stato.luogo=x.luogo;stato.quando="tutto";stato.vista="scorri";tutto();return}
+    if(ev.target.closest(".vaiLuogo")){chiudiScorri();stato.luogo=x.luogo;stato.quando="tutto";stato.vista="elenco";tutto();return}
     if(ev.target.closest(".descr")){ev.target.closest(".descr").classList.toggle("aperta");return}});
   var ultimo=0;
   F.addEventListener("pointerup",function(ev){var c=ev.target.closest(".carta");if(!c||ev.target.closest(".tasto,a,button"))return;
@@ -315,6 +346,36 @@ function calendario(x){   // un file .ics che il telefono apre nel suo calendari
     (m?"DTSTART:":"DTSTART;VALUE=DATE:")+ini,"SUMMARY:"+x.titolo.replace(/[,;]/g," "),"LOCATION:"+(x.luogo+" "+x.citta).replace(/[,;]/g," "),
     "DESCRIPTION:"+(x.link||""),"END:VEVENT","END:VCALENDAR"].join("\r\n");
   var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="evento.ics";a.click()}
+function chiudiScorri(){var V=document.getElementById("schermo");if(V.hidden)return;V.hidden=true;V.innerHTML="";document.body.classList.remove("aperto")}
+/* ---------- Elenco a riquadri (si parte da qui); Scorri si apre col bottone o toccando un riquadro ---------- */
+function giornoDi(x){if(x.sez==="m")return x.inizio<=oggi?oggi:x.inizio;
+  if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();return g[0]||oggi}return x.inizio<oggi?oggi:x.inizio}
+function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
+function oraDi(x){if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
+  var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
+function vistaElenco(lista,salvatiPag){
+  var V=document.getElementById("vista");
+  if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":"Nessun appuntamento con questi filtri.")+
+    (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
+    var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.generi=[];stato.gratis=false;stato.luogo="";tutto()};return}
+  var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina griglia-pag">';
+  if(!salvatiPag)h+='<div class="testa"><b>'+lista.length+"</b> "+(lista.length===1?"appuntamento":"appuntamenti")+" · "+esc(sez.nome)+" · "+esc(QUANDO[stato.quando])+"</div>";
+  var corr="";
+  lista.forEach(function(x,i){
+    var d=salvatiPag?"":giornoDi(x);
+    if(!salvatiPag&&x.sez!=="m"&&d!==corr){if(corr)h+="</div>";corr=d;h+='<h3 class="giorno">'+esc(titoloGiorno(d))+'</h3><div class="griglia">'}
+    else if(i===0&&(salvatiPag||x.sez==="m")){h+='<div class="griglia">';corr="x"}
+    var c=col(x.genere,x.sez),o=oraDi(x),s=SEZ.find(function(z){return z.k===x.sez});
+    h+='<button class="riq" data-i="'+i+'" style="background:'+sfondo(c)+'">'+
+      '<span class="em">'+s.em+'</span>'+(o?'<span class="ora">'+esc(o)+"</span>":x.sez==="m"?'<span class="ora">fino al '+esc(giorno(x.fine).replace(/^\w+ /,""))+"</span>":"")+
+      (eSalvato(x)?'<span class="sv">❤</span>':"")+
+      '<span class="nome">'+esc(x.titolo)+'</span><span class="dove">'+esc(x.luogo)+"</span></button>";
+  });
+  h+="</div></div>";
+  V.innerHTML=h+'<button class="avvia" id="avvia"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Scorri</button>';
+  V.querySelectorAll(".riq").forEach(function(b){b.onclick=function(){vistaScorri(lista,+b.dataset.i)}});
+  document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
+}
 /* ---------- Luoghi ---------- */
 function vistaLuoghi(){
   var V=document.getElementById("vista"),l=elenco(),per={};
@@ -322,7 +383,7 @@ function vistaLuoghi(){
   var nomi=Object.keys(per).sort(function(a,b){return per[b].length-per[a].length||a.localeCompare(b)});
   V.innerHTML='<div class="pagina"><h3>'+SEZ.find(function(s){return s.k===stato.sez}).nome+": "+nomi.length+" luoghi · "+QUANDO[stato.quando]+"</h3>"+
    (nomi.length?nomi.map(function(n){var x=per[n][0];return '<button class="luogo" data-l="'+esc(n)+'"><div><b>'+esc(n)+'</b><span>'+esc(x.citta)+" · "+esc(per[n].map(function(y){return y.genere}).filter(function(g,i,a){return g&&a.indexOf(g)===i}).slice(0,3).join(", "))+'</span></div><em>'+per[n].length+"</em></button>"}).join(""):'<p>Nessun luogo con questi filtri.</p>')+"</div>";
-  V.querySelectorAll(".luogo").forEach(function(b){b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="scorri";tutto()}});
+  V.querySelectorAll(".luogo").forEach(function(b){b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="elenco";tutto()}});
 }
 /* ---------- Mappa, con «Vicino a me» ---------- */
 var COORD=null,carta_=null;
@@ -330,7 +391,7 @@ function coordinate(){if(COORD)return Promise.resolve(COORD);return fetch("../da
 function puntoDi(x){if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
   if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
 var fuoco=null;
-function mostraSuMappa(x){fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
+function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
 function vistaMappa(){
   var V=document.getElementById("vista");V.innerHTML='<div id="carta"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
   if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
@@ -346,7 +407,7 @@ function vistaMappa(){
     if(punti.length)carta_.fitBounds(punti,{padding:[40,40],maxZoom:fuoco?16:14});
     if(fuoco&&punti.length)setTimeout(function(){carta_.eachLayer(function(l){if(l.openPopup&&l.getLatLng)l.openPopup()})},300);
     fuoco=null;
-    carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="scorri";tutto()}});
+    carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="elenco";tutto()}});
     document.getElementById("vicino").onclick=function(){   // la posizione resta sul telefono: non va da nessuna parte
       if(!navigator.geolocation)return avviso("Questo dispositivo non dà la posizione.");
       navigator.geolocation.getCurrentPosition(function(p){var q=[p.coords.latitude,p.coords.longitude];
@@ -364,7 +425,7 @@ function vistaCerca(){
   function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
     var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&pianoT(x.titolo+" "+x.luogo+" "+x.genere).indexOf(t)>=0)r.push(x)})});
     R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b>'+s.em+" "+esc(x.titolo)+'</b><span>'+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
-    R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="scorri";tutto()}})}
+    R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="elenco";tutto()}})}
   I.oninput=cerca;cerca();
 }
 /* ---------- tutto insieme ---------- */
@@ -375,15 +436,16 @@ function tutto(){
   if(stato.vista==="luoghi")return vistaLuoghi();
   if(stato.vista==="mappa")return vistaMappa();
   if(stato.vista==="cerca")return vistaCerca();
-  if(stato.vista==="salvati")return vistaScorri(salvati().map(function(s){return s.x}));
-  vistaScorri(elenco());
+  if(stato.vista==="salvati")return vistaElenco(salvati().map(function(s){return s.x}),true);
+  vistaElenco(elenco());
 }
-document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
+document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){chiudiScorri();stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
 var foglio=document.getElementById("foglio");
 document.getElementById("cittab").onclick=function(){var el=document.getElementById("elencoCitta");el.innerHTML="";
   CITTA.forEach(function(c){var b=document.createElement("button");b.textContent=c[0];if(c[0]===stato.citta)b.className="on";
     b.onclick=function(){foglio.hidden=true;stato.citta=c[0];stato.generi=[];stato.luogo="";ricorda();prepara(c[0]).then(tutto)};el.appendChild(b)});foglio.hidden=false};
 foglio.onclick=function(e){if(e.target===foglio)foglio.hidden=true};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiScorri()});
 document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
 function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px")}
 window.addEventListener("resize",altezzaTestata);
