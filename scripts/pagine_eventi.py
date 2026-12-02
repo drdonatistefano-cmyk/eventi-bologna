@@ -140,8 +140,15 @@ def pagina(k, ev, ind, altri, url):
     if ind and ind.get("lat"):
         corpo.append(f'<p><a href="https://www.openstreetmap.org/?mlat={ind["lat"]}&amp;mlon={ind["lon"]}#map=17/{ind["lat"]}/{ind["lon"]}" rel="noopener" target="_blank">Come arrivare (mappa)</a></p>')
     if altri:
-        corpo.append(f"<h2>Dopo, nello stesso luogo</h2><ul class=\"altri\">" + "".join(
-            f'<li><a href="/evento/{e(a_url)}/">{e(a["artista"])}</a> · {e(data_it(a["data"]))}</li>' for a, a_url in altri[:8]) + "</ul>")
+        # 2/12/2026 (Stefano: «correggi gli errori trovati»): la pagina resta uguale finché i dati non cambiano, quindi
+        # l'elenco mostrava anche spettacoli già passati («martedì 1 dicembre» letto il 2). Ora ogni voce porta la sua data
+        # di fine (data-fino) e, se dura più giorni, «fino al…»; un piccolo script nasconde quelle già finite e ne mostra 8.
+        corpo.append("<h2 id=\"dopo\">Anche in questo luogo</h2><ul class=\"altri\" id=\"altri\">" + "".join(
+            f'<li data-fino="{e(a.get("fino") or a["data"])}"><a href="/evento/{e(a_url)}/">{e(a["artista"])}</a> · {e(data_it(a["data"]))}'
+            + (f' – {e(data_it(a["fino"]))}' if a.get("fino") and a["fino"] != a["data"] else "") + "</li>" for a, a_url in altri[:16]) + "</ul>"
+            + "<script>(function(){var d=new Date(),o=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),n=0;"
+              "document.querySelectorAll('#altri li').forEach(function(l){if(l.getAttribute('data-fino')<o||n>=8)l.hidden=true;else n++});"
+              "if(!n){document.getElementById('dopo').hidden=true;document.getElementById('altri').hidden=true}})()</script>")
     ld = None
     if ind:
         ld = {"@context": "https://schema.org", "@type": "Event", "name": ev["artista"], "startDate": inizio(ev),
