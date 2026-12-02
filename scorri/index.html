@@ -190,7 +190,6 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 #schermo .testo{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
 #schermo .rotaia{bottom:calc(28px + env(safe-area-inset-bottom))}
 .chiudi{position:absolute;z-index:31;left:12px;top:calc(12px + env(safe-area-inset-top));width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#fff;font-size:18px;font-weight:700}
-@media (min-width:700px){#schermo{left:50%;right:auto;width:460px;transform:translateX(-50%)}}
 /* ---------- pagina del luogo ---------- */
 body.inluogo #sezioni,body.inluogo #tempo,body.inluogo #filtri{display:none}
 .luogo-pag{padding:0 10px 96px}
@@ -222,7 +221,60 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 .foglio h4{font-family:var(--serif);font-size:18px;color:var(--terra-ink);margin-bottom:10px}
 #elencoCitta button{display:block;width:100%;text-align:left;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650}
 #elencoCitta button.on{color:var(--terra)}
-@media (min-width:700px){#vista,header,nav.basso{left:50%;right:auto;width:460px;transform:translateX(-50%)}body{background:#e9e0d1}}
+/* ================= iPad (da 700 px): tutta la larghezza, elenco su due colonne ================= */
+@media (min-width:700px){
+ .riga1{padding:12px 20px 6px}.marchio{font-size:22px}.marchio .sig{width:40px;height:40px}
+ .sezioni,.filtri{padding-left:16px;padding-right:16px}.sezioni button{font-size:15.5px;padding:8px 14px}.chip{font-size:13.5px;padding:7px 13px}
+ .elenco-pag{padding:10px 20px 110px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-content:start;grid-auto-rows:max-content}
+ .elenco-pag>.testa,.elenco-pag>.giorno,.elenco-pag>.vuoto{grid-column:1/-1}
+ .voce{padding:12px}.cop{flex-basis:112px}.voce h4{font-size:20px}.vd{font-size:14px}
+ .pagina{padding:16px 20px 110px}.luogo-pag{padding:0 20px 110px}
+ .lcopertina{padding:30px 26px 22px}.lcopertina h2{font-size:40px}
+ .luogo-pag .voce{display:flex}
+ .foglio{align-items:center;justify-content:center}.foglio>div{max-width:560px;border-radius:20px}
+ .filtrif>div{max-height:80dvh}
+ #schermo .testo{max-width:680px;padding:0 120px 40px 40px}
+ #schermo .carta h2{font-size:clamp(40px,5vw,58px)}.descrS{font-size:19px;max-height:32vh}.quandoS{font-size:25px}.lS1{font-size:21px}
+ #schermo .rotaia{right:28px;gap:18px}.tasto .icona{width:56px;height:56px}.tasto svg{width:27px;height:27px}.tasto{font-size:13px}
+ .avvia{right:24px;bottom:22px;font-size:17px;padding:14px 22px 14px 18px}
+ .vicino{bottom:24px}
+}
+/* ================= PC (da 1100 px): barra laterale come TikTok sul computer, scheda verticale al centro ================= */
+@media (min-width:1100px){
+ :root{--lato:228px}
+ html,body{background:var(--bg)}
+ header{left:0;right:0}
+ .riga1{padding:14px 24px 8px}
+ .sezioni,.filtri{padding-left:calc(var(--lato) + 8px);padding-right:24px}
+ nav.basso{top:var(--alto);bottom:0;left:0;right:auto;width:var(--lato);height:auto;flex-direction:column;justify-content:flex-start;gap:4px;padding:16px 12px;border-top:0;border-right:1px solid var(--line);background:var(--bg)}
+ nav.basso button{flex:none;flex-direction:row;justify-content:flex-start;gap:14px;font-size:16px;padding:12px 14px;border-radius:12px}
+ nav.basso button:hover{background:var(--paper)}nav.basso button.on{background:var(--terra-soft);color:var(--terra-ink)}
+ nav.basso svg{width:24px;height:24px}
+ #vista{left:var(--lato);bottom:0}
+ .elenco-pag{padding:12px 28px 100px;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));column-gap:18px}
+ .voce{transition:box-shadow .15s,transform .15s}.voce:hover{box-shadow:0 2px 4px rgba(60,40,20,.08),0 10px 28px rgba(60,40,20,.12);transform:translateY(-1px)}
+ .giorno{top:-12px}
+ .pagina{padding:20px 28px 60px}
+ .luogo-pag{max-width:1200px;padding:0 28px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));column-gap:18px;align-content:start;grid-auto-rows:max-content}
+ .luogo-pag>.lbarra,.luogo-pag>.lcopertina,.luogo-pag>.ltit,.luogo-pag>h3,.luogo-pag>.giorno,.luogo-pag>.vuoto{grid-column:1/-1}
+ .avvia{right:32px;bottom:28px}
+ .vicino{bottom:28px;right:20px}
+ /* lo scorrimento: sfondo scuro, la scheda verticale al centro, frecce su/giù a destra */
+ #schermo{background:#15110e}
+ #flusso{width:min(calc((100dvh - 40px) * .62),640px);height:calc(100dvh - 40px);margin:20px auto;border-radius:18px;background:#111;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+ #schermo .carta{height:calc(100dvh - 40px)}
+ #schermo .testo{max-width:none;padding:0 96px 34px 28px}
+ #schermo .carta h2{font-size:clamp(32px,3.2vw,46px)}
+ #schermo .rotaia{right:18px}
+ .chiudi{left:24px;top:24px;width:48px;height:48px;background:rgba(255,255,255,.12)}
+ .frecce{position:fixed;z-index:32;right:32px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px}
+ .frecce button{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:22px;font-weight:800}
+ .frecce button:hover,.chiudi:hover{background:rgba(255,255,255,.24)}
+ .aiuto{position:fixed;z-index:32;left:24px;bottom:24px;color:rgba(255,255,255,.55);font-size:13px;line-height:1.6}
+ .aiuto kbd{font-family:inherit;border:1px solid rgba(255,255,255,.3);border-radius:5px;padding:0 6px;margin:0 2px}
+ .sugg{display:none}
+}
+@media (min-width:1600px){.elenco-pag{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -499,6 +551,10 @@ function vistaScorri(lista,da){
   var V=document.getElementById("schermo");V.hidden=false;document.body.classList.add("aperto");
   V.innerHTML='<div id="flusso"></div><button class="chiudi" id="chiudi" aria-label="Torna all\'elenco">✕</button><div class="sottot" id="sottot"></div>';
   document.getElementById("chiudi").onclick=chiudiScorri;
+  if(matchMedia("(min-width:1100px)").matches){   // sul computer: frecce e tasti, come TikTok sul web
+    V.insertAdjacentHTML("beforeend",'<div class="frecce"><button id="su" aria-label="Precedente">↑</button><button id="giu" aria-label="Successivo">↓</button></div><div class="aiuto"><kbd>↑</kbd><kbd>↓</kbd> per scorrere · <kbd>Esc</kbd> per tornare</div>');
+    var passo=function(d){var F=document.getElementById("flusso");F.scrollBy({top:d*F.clientHeight,behavior:"smooth"})};
+    document.getElementById("su").onclick=function(){passo(-1)};document.getElementById("giu").onclick=function(){passo(1)}}
   var F=document.getElementById("flusso");da=da||0;
   if(!lista.length){F.innerHTML='<div class="vuoto">'+(stato.vista==="salvati"?"Niente di salvato.<br>Tocca due volte un evento per salvarlo ❤":"Nessun appuntamento con questi filtri.")+
     (stato.vista!=="salvati"?'<button id="vuotoTutto">Mostra tutto il periodo</button>':"")+"</div>";
