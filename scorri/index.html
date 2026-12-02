@@ -28,6 +28,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ---------- testata (colori della guida) ---------- */
 header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .riga1{display:flex;align-items:center;gap:8px;padding:8px 12px 4px}
+.marchio{display:inline-flex;align-items:center;gap:7px;text-decoration:none;}.marchio .sig{width:34px;height:34px;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))}
+.timbro{position:absolute;top:calc(14px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;color:#fff;font-family:var(--serif);font-weight:700;font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.4);pointer-events:none;z-index:3}.timbro .sig{width:32px;height:32px}.timbro i{font-style:normal;opacity:.85}
 .marchio{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--terra-ink);white-space:nowrap}
 .marchio i{font-style:normal;color:var(--terra)}
 .cittab{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:5px 11px}
@@ -220,7 +222,7 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 <body>
 <header>
   <div class="riga1">
-    <span class="marchio">Ach's <i>Events</i></span>
+    <a class="marchio" href="../" aria-label="Ach's Events, torna alla guida"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach's <i>Events</i></span></a>
     <button class="cittab" id="cittab" aria-label="Cambia città">Bologna ▾</button>
     <span class="proto">prototipo</span>
   </div>
@@ -261,9 +263,9 @@ var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista
  {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
  {k:"p",nome:"Sport",em:"🏟️",file:"sport.js",dato:"SPORT_DATA",lista:"eventi"}];
 /* colori di Events per genere (gli stessi della guida) */
-var GC={"Techno":"--club","House e tech house":"--pop","Hip hop e reggaeton":"--basket","Day party":"--visite","Hit, dance e revival":"--libri","Drum & bass e bass":"--rock","Balli e karaoke":"--teatro","Live":"--rock","Queer e drag":"--club","Elettronica e DJ set":"--jazz","Capodanno e feste":"--mostra","Serate":"--club",
- "Rock":"--rock","Jazz":"--jazz","Pop e altra musica":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
- "Libri":"--libri","Incontri e conferenze":"--confer","Visite guidate":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
+var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Serate":"--club",
+ "Rock":"--rock","Jazz":"--jazz","Pop":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
+ "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
  "Cinema":"--cinema"};
 var FGC=[[/commedia|comic/i,"#c99a2e"],[/dramm|biograf|storic|guerra/i,"#7a5a8c"],[/thriller|giallo|polizi|noir|crime/i,"#4c5a6b"],[/horror/i,"#9a3b3b"],
  [/animazione|cartoni/i,"#d9783a"],[/azione|avventura|western/i,"#3d6fa8"],[/fantascienza|fantasy|fantastic/i,"#2a8a8f"],[/sentiment|romantic/i,"#c4527c"],
@@ -295,11 +297,19 @@ function tipoLuogo(n,sez){n=pianoT(n);
   if(/museo|musei|pinacotec|galleri|palazzo|fondazione|mambo|mast/.test(n))return "Musei e gallerie";if(/bibliotec|librer|archiginn/.test(n))return "Biblioteche e librerie";
   if(/chiesa|basilica|oratorio|santuari|cattedral|duomo/.test(n))return "Chiese";if(/parco|giardin|piazza|piazzale/.test(n))return "All'aperto";
   if(/stadio|palazzett|paladozza|arena|palasport|unipol/.test(n))return "Impianti sportivi";return "Altri luoghi"}
-var GCLUB=[[/capodann|new ?year|nye|vigilia|31 dic/i,"Capodanno e feste"],[/techno|tekno|teknolog|hard ?tek|industrial|acid/i,"Techno"],
- [/drum ?(and|&|n) ?bass|d&b|dnb|dubstep|bass music|jungle/i,"Drum & bass e bass"],[/drag|queer|lgbt|pride|kiki|ball\b|vogue/i,"Queer e drag"],[/tango|swing|salsa|bachata|liscio|karaoke|balloke|ballaoke/i,"Balli e karaoke"],
- [/tech ?house|deep house|\bhouse\b|afro ?house|disco house/i,"House e tech house"],[/hip ?hop|reggaeton|baile|trap|latin|rap\b|urban|r&b/i,"Hip hop e reggaeton"],
- [/diurn|day ?party|afternoon|pomerigg|brunch|sunday/i,"Day party"],[/anni ?(60|70|80|90|2000|2010)|\b(19|20)[0-9]0\b|revival|hit\b|commercial|sabato sera|pista|dance|pop|festa/i,"Hit, dance e revival"],
- [/\blive\b|concerto|band|in concerto/i,"Live"],[/\bdj\b|b2b|elettronic|electronic|showcase|records|pres\.|radio/i,"Elettronica e DJ set"]];
+var GCLUB=[[/capodann|new ?year|nye|vigilia|31 dic/i,"Capodanno"],[/techno|tekno|teknolog|hard ?tek|industrial|acid/i,"Techno"],
+ [/drum ?(and|&|n) ?bass|d&b|dnb|dubstep|bass music|jungle/i,"Bass"],[/drag|queer|lgbt|pride|kiki|ball\b|vogue/i,"Queer"],[/tango|swing|salsa|bachata|liscio|karaoke|balloke|ballaoke/i,"Balli"],
+ [/tech ?house|deep house|\bhouse\b|afro ?house|disco house/i,"House"],[/hip ?hop|reggaeton|baile|trap|latin|rap\b|urban|r&b/i,"Hip hop"],
+ [/diurn|day ?party|afternoon|pomerigg|brunch|sunday/i,"Day party"],[/anni ?(60|70|80|90|2000|2010)|\b(19|20)[0-9]0\b|revival|hit\b|commercial|sabato sera|pista|dance|pop|festa/i,"Revival"],
+ [/\blive\b|concerto|band|in concerto/i,"Live"],[/\bdj\b|b2b|elettronic|electronic|showcase|records|pres\.|radio/i,"Elettronica"]];
+var CORTO={"Pop e altra musica":"Pop","Serate e club":"Club","Disegno, grafica e illustrazione":"Grafica","Arte contemporanea e installazioni":"Contemporanea",
+ "Cinema e spettacolo":"Cinema","Scienza e tecnica":"Scienza","Storia e archeologia":"Storia","Design e moda":"Design","Esperienze immersive":"Immersive",
+ "Incontri e conferenze":"Conferenze","Visite guidate":"Visite","Altri sport":"Altri","Concerto di musica classica":"Concerto","Concerto jazz":"Concerto",
+ "Concerto rock":"Concerto","Comico":"Comicità","Fantastico":"Fantasy","Giallo":"Poliziesco","Altri film":"Altri","Ingresso gratuito":"Gratis","Lingua originale":"Originale"};
+function ULT(v){return /^(Altri|Altro|Serate)$/.test(v)?1:0}   // «Altri» sempre in fondo
+function corto(v){return Array.isArray(v)?v.map(corto):(typeof v==="string"&&CORTO[v])||v}
+function accorcia(l){l.forEach(function(x){x.genere=corto(x.genere);x.tipo=corto(x.tipo);if(x.generiFilm)x.generiFilm=corto(x.generiFilm);
+  for(var k in x.f)x.f[k]=corto(x.f[k])});return l}
 function genereClub(e){var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||"");for(var i=0;i<GCLUB.length;i++)if(GCLUB[i][0].test(s))return GCLUB[i][1];return "Serate"}
 function dispDi(e){var s=pianoT((e.disp||"")+" "+(e.disp_nota||""));
   if(/esaur|sold/.test(s))return "Esaurito";if(/ultimi/.test(s))return "Ultimi posti";if(/gratu|libero/.test(s))return "Ingresso gratuito";
@@ -320,7 +330,7 @@ function normalizza(k,raw,citta){
     genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
     nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})});
-  return l;
+  return accorcia(l);
 }
 /* ---------- filtri ---------- */
 var MESI=(function(){var o={},d=new Date(OGGI.getFullYear(),OGGI.getMonth(),1);for(var i=0;i<5;i++){var k="mese:"+d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");
@@ -380,7 +390,7 @@ function disegnaFiltri(){
   (D[stato.citta]&&D[stato.citta][stato.sez]||[]).forEach(function(x){if(passa(x,campo))valori(x,campo).forEach(function(v){conta[v]=(conta[v]||0)+1})});
   var sel=stato.f[campo]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
   chip(el,"Tutti",!sel.length,function(){stato.f[campo]=[];tutto()});
-  Object.keys(conta).sort(function(a,b){return conta[b]-conta[a]}).forEach(function(g){
+  Object.keys(conta).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]}).forEach(function(g){
     chip(el,esc(g)+" <small>"+conta[g]+"</small>",sel.indexOf(g)>=0,function(){alternaFiltro(campo,g);tutto()})});
   if(n||stato.q)chip(el,"✕ Azzera",false,function(){stato.f={};stato.q="";tutto()});
 }
@@ -398,7 +408,7 @@ function apriFiltri(){
     GRUPPI[stato.sez].forEach(function(g,gi){var c=g[0],conta={};
       l.forEach(function(x){if(passa(x,c))valori(x,c).forEach(function(v){conta[v]=(conta[v]||0)+1})});
       var sel=stato.f[c]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
-      var ks=Object.keys(conta).filter(Boolean).sort(function(a,b){return conta[b]-conta[a]||a.localeCompare(b)});
+      var ks=Object.keys(conta).filter(Boolean).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]||a.localeCompare(b)});
       if(!ks.length)return;
       var aperto=gi<2||sel.length||apertiF[c];
       h+='<section class="fgr'+(aperto?" aperto":"")+'" data-g="'+c+'"><h5 class="fapri" data-g="'+c+'">'+esc(g[1])+'<span class="fsel">'+(sel.length?esc(sel.join(", ")):ks.length+" scelte")+'</span><span class="fcaret">▾</span></h5>'+
@@ -450,6 +460,7 @@ function quandoGrande(x){
   var d=giornoDi(x),o=x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?x.ora.split(/\s*\/\s*/):[];
   return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:x.fine>d?"repliche fino al "+giorno(x.fine):"",orari:o};
 }
+var TIMBRO='<div class="timbro"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach\'s <i>Events</i></span></div>';
 function carta(x){
   var el=document.createElement("section");el.className="carta";el._x=x;
   var c=(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),sez=SEZ.find(function(s){return s.k===x.sez}),q=quandoGrande(x);
@@ -457,7 +468,7 @@ function carta(x){
   var chi=x.sez==="c"?(x.regia?"Regia di "+x.regia:""):x.sez==="p"?x.tipo:(x.rassegna||(x.tipo&&x.tipo!==x.genere?x.tipo:""));
   var con=x.sez==="c"&&x.interpreti?"Con "+x.interpreti.split(/\s*,\s*/).slice(0,3).join(", "):"";
   var prezzo=x.gratis?"Gratis":x.disp==="Esaurito"?"Esaurito":x.disp==="Ultimi posti"?"Ultimi posti":(x.nota&&x.nota.length<28?x.nota:"");
-  el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+
+  el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+TIMBRO+
    '<div class="testo">'+
      '<span class="genere">'+sez.em+" "+esc(gen)+"</span>"+
      '<h2>'+esc(x.titolo)+"</h2>"+
