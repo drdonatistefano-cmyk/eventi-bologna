@@ -33,6 +33,16 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .marchio{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--terra-ink);white-space:nowrap}
 .marchio i{font-style:normal;color:var(--terra)}
 .cittab{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:5px 11px}
+.guide{margin-left:auto;display:flex;gap:6px;align-items:center}
+.tondo{display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;color:var(--mute);font-size:9.5px;font-weight:700}
+.tondo svg{width:30px;height:30px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.15));transition:transform .15s}.tondo:hover svg{transform:scale(1.08)}
+@media (max-width:379px){.tondo span{display:none}.tondo svg{width:28px;height:28px}.marchio span{font-size:17px}}
+@media (min-width:700px){.guide{gap:12px}.tondo{font-size:11px}.tondo svg{width:36px;height:36px}}
+.piede{grid-column:1/-1;margin:26px 4px 0;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.5;color:var(--mute)}
+.piede a{color:var(--terra-ink);font-weight:650}.piede .legale{display:block;margin-top:6px}
+.va.scheda{font-family:var(--serif);font-weight:800;font-size:17px;color:var(--terra);text-decoration:none}.icona.ii{font-family:var(--serif);font-weight:800;font-size:24px}
+.lato-piede{display:none}
+@media (min-width:1100px){.lato-piede{display:block;margin-top:auto;padding:14px 6px 4px;font-size:12px;line-height:1.7;color:var(--mute)}.lato-piede a{color:var(--terra-ink);font-weight:650;text-decoration:none}}
 .proto{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-ink);border:1px solid var(--terra);border-radius:4px;padding:2px 5px}
 .sezioni{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:2px 8px 6px}
 .sezioni::-webkit-scrollbar{display:none}
@@ -153,7 +163,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .va{width:34px;height:34px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
 .va svg{width:17px;height:17px;fill:var(--terra)}
 .va.salvato svg{fill:#e0405f}
-.va.link{width:auto;margin-left:auto;padding:0 13px;border-radius:999px;background:var(--terra);border-color:var(--terra);color:#fff;font-weight:750;font-size:13px;text-decoration:none}
+.va.link{width:auto;margin-left:auto;padding:0 12px;white-space:nowrap;border-radius:999px;background:var(--terra);border-color:var(--terra);color:#fff;font-weight:750;font-size:13px;text-decoration:none}
 .chip small{font-size:11px;color:var(--mute);font-weight:700}
 .chip.on small{color:var(--terra-ink)}
 .filtrib{background:var(--terra)!important;color:#fff!important;border-color:var(--terra)!important}
@@ -282,7 +292,7 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
   <div class="riga1">
     <a class="marchio" href="../" aria-label="Ach's Events, torna alla guida"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach's <i>Events</i></span></a>
     <button class="cittab" id="cittab" aria-label="Cambia città">Bologna ▾</button>
-    <span class="proto">prototipo</span>
+    <nav class="guide" aria-label="Le altre guide di Ach"><a class="tondo" href="https://achdinners.com/" title="Ach's Dinners: dove mangiare" aria-label="Ach's Dinners: dove mangiare" data-goatcounter-click="guide/vai-dinners"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#8a6d1f"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe3" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe3"/><g transform="translate(29 29) scale(.42)" stroke="#8a6d1f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 22v18c0 6 4 9 9 9s9-3 9-9V22M43 22v56"/><path d="M66 78V22c-7 6-10 16-10 28h10"/></g></svg><span>Dinners</span></a><a class="tondo" href="https://achplaces.com/" title="Ach's Places: cosa visitare" aria-label="Ach's Places: cosa visitare" data-goatcounter-click="guide/vai-places"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f7a5c"/><circle cx="50" cy="50" r="41" fill="none" stroke="#f6efe4" stroke-width="4"/><g transform="translate(24 22) scale(.52)" stroke="#f6efe4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M50 86C50 86 24 58 24 40a26 26 0 0 1 52 0C76 58 50 86 50 86Z"/><circle cx="50" cy="40" r="5" fill="#f6efe4"/></g></svg><span>Places</span></a><a class="tondo" href="https://achdishes.com/" title="Ach's Dishes: cosa cucinare" aria-label="Ach's Dishes: cosa cucinare" data-goatcounter-click="guide/vai-dishes"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#a4462b"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 30) scale(.42)" stroke="#a4462b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 62 C14 60 10 40 24 34 C24 20 40 14 50 22 C60 14 76 20 76 34 C90 40 86 60 70 62"/><path d="M30 62 V80 H70 V62"/><path d="M30 71 H70"/></g></svg><span>Dishes</span></a></nav>
   </div>
   <nav class="sezioni" id="sezioni" role="tablist" aria-label="Sezione"></nav>
   <div class="filtri tempo" id="tempo" role="group" aria-label="Quando"></div>
@@ -296,6 +306,7 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
   <button data-v="mappa"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>Mappa</button>
   <button data-v="cerca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Cerca</button>
   <button data-v="salvati"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.3-8.8C1.2 8 3 4.5 6.4 4.5c2 0 3.3 1.1 4.1 2.2h3c.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5.2 3.5 3.7 6.7C19 15.6 12 20 12 20z"/></svg><span>Salvati<small id="nSalvati" hidden></small></span></button>
+  <div class="lato-piede"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a><br><a href="/collaborano/">Collaborano con noi</a></div>
 </nav>
 <div class="foglio filtrif" id="filtrifoglio" hidden><div></div></div>
 <div class="foglio" id="foglio" hidden><div><h4>Scegli la città</h4><div id="elencoCitta"></div></div></div>
@@ -337,13 +348,19 @@ var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",f:{},vista:"elenco",q:"",m
 try{var mem=JSON.parse(localStorage.getItem("ach-scorri")||"{}");if(mem.citta)stato.citta=mem.citta;if(mem.sez)stato.sez=mem.sez}catch(e){}
 function ricorda(){try{localStorage.setItem("ach-scorri",JSON.stringify({citta:stato.citta,sez:stato.sez}))}catch(e){}}
 function carica(src){return new Promise(function(ok){var s=document.createElement("script");s.src=src;s.onload=s.onerror=function(){ok();s.remove()};document.head.appendChild(s)})}
+var SIGLA={"Bologna":"bo","Milano":"mi","Firenze":"fi","Ferrara":"fe","Ravenna":"ra","Modena":"mo","Forlì-Cesena":"fc"},PAGINE=null;
+function slugE(s,n){s=String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+  return s.slice(0,n||60).replace(/^-+|-+$/g,"")||"evento"}
+function pagine(){if(PAGINE)return Promise.resolve(PAGINE);   // elenco delle pagine evento/ che esistono davvero
+  return fetch("../evento/elenco.json").then(function(r){return r.json()}).then(function(l){PAGINE={};l.forEach(function(p){PAGINE[p.nome]=1});return PAGINE}).catch(function(){PAGINE={};return PAGINE})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
   SEZ.forEach(function(s){window[s.dato]=null});
-  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)})).then(function(){
+  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine()])).then(function(){
     var d={};
     var spet=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]),club=((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).slice();
+    spet.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="../evento/"+nome+"/"});
     var visti={};club.forEach(function(e){visti[pianoT(e.artista+"|"+e.data)]=1});
     spet.forEach(function(e){if(e.genere==="Serate e club"&&!visti[pianoT(e.artista+"|"+e.data)])club.push(e)});
     SEZ.forEach(function(s){var raw=s.k==="s"?spet.filter(function(e){return e.genere!=="Serate e club"}):s.k==="k"?club:((window[s.dato]&&window[s.dato][s.lista])||[]);d[s.k]=normalizza(s.k,raw,citta)});
@@ -385,7 +402,7 @@ function normalizza(k,raw,citta){
       descr:"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
       f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
   else raw.forEach(function(e){var dp=dispDi(e);if(k==="k")e=Object.assign({},e,{genere:genereClub(e)});l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
-    genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
+    genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
     nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})});
   return accorcia(l);
@@ -541,6 +558,7 @@ function carta(x){
    '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
    '<button class="tasto invia" aria-label="Condividi"><span class="icona">'+IC.invia+'</span><span>Invia</span></button>'+
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
+   (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
    (x.link?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
@@ -584,7 +602,7 @@ function vistaScorri(lista,da){
     else ultimo=ora});
 }
 function condividi(x,b){var t=x.titolo+" · "+x.luogo+" ("+stato.citta+") — su Ach's Events";
-  var url=location.href.split("#")[0].replace(/scorri\/(index\.html)?$/,"");
+  var url=x.scheda?"https://achevents.com"+x.scheda.replace(/^\.\./,""):"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
   if(navigator.share)navigator.share({title:x.titolo,text:t,url:url}).catch(function(){});
   else{try{navigator.clipboard.writeText(t+" "+url)}catch(e){}var sp=b.querySelector("span:last-child");if(sp)sp.textContent="Copiato";else b.title="Copiato"}}
 function calendario(x){   // un file .ics che il telefono apre nel suo calendario
@@ -630,9 +648,10 @@ function voce(x,i){
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><button class="va invia" aria-label="Condividi">'+IC.invia+'</button>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
     "</div></article>";
 }
+var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a></span></footer>';
 function vistaElenco(lista,salvatiPag){
   var V=document.getElementById("vista");
   if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":"Nessun appuntamento con questi filtri.")+
@@ -646,7 +665,7 @@ function vistaElenco(lista,salvatiPag){
     if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;h+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}
     h+=voce(x,i);
   });
-  h+="</div>";
+  h+=PIEDE+"</div>";
   V.innerHTML=h+'<button class="avvia" id="avvia"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Scorri</button>';
   V.querySelector(".pagina").addEventListener("click",function(ev){var a=ev.target.closest(".voce");if(!a)return;var x=lista[+a.dataset.i];
     if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));contaSalvati();return}
@@ -681,7 +700,7 @@ function vistaLuogo(){
   if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
   var ordine=mostre.concat(altri),corr="";
   ordine.forEach(function(x,i){var g=x.sez==="m"?"In mostra ora":titoloGiorno(giornoDi(x));if(g!==corr){corr=g;h+='<h3 class="giorno">'+esc(g)+"</h3>"}h+=voce(x,i)});
-  V.innerHTML=h+"</div>";
+  V.innerHTML=h+PIEDE+"</div>";
   document.getElementById("lind").onclick=esciLuogo;
   document.getElementById("lscorri").onclick=function(){vistaScorri(ordine,0)};
   document.getElementById("lmappa").onclick=function(){if(x0.luogo)mostraSuMappa(x0)};
@@ -699,7 +718,7 @@ function vistaLuoghi(){
   l.forEach(function(x){(per[x.luogo]=per[x.luogo]||[]).push(x)});
   var nomi=Object.keys(per).sort(function(a,b){return per[b].length-per[a].length||a.localeCompare(b)});
   V.innerHTML='<div class="pagina"><h3>'+SEZ.find(function(s){return s.k===stato.sez}).nome+": "+nomi.length+" luoghi · "+quandoDi()[stato.quando]+"</h3>"+
-   (nomi.length?nomi.map(function(n){var x=per[n][0];return '<button class="luogo" data-l="'+esc(n)+'"><div><b>'+esc(n)+'</b><span>'+esc(x.citta)+" · "+esc(per[n].map(function(y){return y.genere}).filter(function(g,i,a){return g&&a.indexOf(g)===i}).slice(0,3).join(", "))+'</span></div><em>'+per[n].length+"</em></button>"}).join(""):'<p>Nessun luogo con questi filtri.</p>')+"</div>";
+   (nomi.length?nomi.map(function(n){var x=per[n][0];return '<button class="luogo" data-l="'+esc(n)+'"><div><b>'+esc(n)+'</b><span>'+esc(x.citta)+" · "+esc(per[n].map(function(y){return y.genere}).filter(function(g,i,a){return g&&a.indexOf(g)===i}).slice(0,3).join(", "))+'</span></div><em>'+per[n].length+"</em></button>"}).join(""):'<p>Nessun luogo con questi filtri.</p>')+PIEDE+"</div>";
   V.querySelectorAll(".luogo").forEach(function(b){b.onclick=function(){apriLuogo(b.dataset.l)}});
 }
 /* ---------- Mappa, con «Vicino a me» ---------- */

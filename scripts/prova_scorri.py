@@ -1,0 +1,159 @@
+"""Prova del prototipo «Scorri» (scorri/index.html, ramo claude/events-scorri): controlla che ci siano tutti i link.
+uso: python3 scripts/prova_scorri.py [--pagina]   (--pagina: apre anche la pagina con Playwright, se c'è)
+
+2/12/2026 22:32, Stefano: «metti i tondini degli altri siti in alto, ricrea l'intero sito con tutti gli eventi per la
+pubblicazione, ma aspetta… verifica che ci siano tutti i link». Controlla:
+1. i link interni della pagina (file e cartelle del sito) esistono;
+2. in alto i tondini delle altre guide (Dinners, Places, Dishes); in fondo Chi siamo, Privacy, Collaborano con noi;
+3. per ogni città e sezione: quanti appuntamenti futuri ci sono e quanti non hanno un link (biglietti, sito o fonte);
+   i link sono indirizzi web veri (http/https);
+4. ogni spettacolo futuro ha la sua pagina evento/ (stesso nome di scripts/pagine_eventi.py) e la pagina la trova;
+5. con --pagina: la pagina si apre in ogni città senza errori e mostra gli stessi numeri dei dati.
+I link esterni (se si aprono davvero e portano alla data giusta) li controlla già scripts/controlla_biglietti.py
+nell'officina: qui si legge il suo ultimo riepilogo (dati/controllo_biglietti.json).
+Esce con 1 se manca qualcosa che deve esserci."""
+import json, os, re, sys, datetime, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pagine_eventi import slug, leggi_js  # noqa: E402  (stesso nome delle pagine evento/)
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGINA = os.path.join(RADICE, "scorri", "index.html")
+CITTA = [("Bologna", "", "bo"), ("Milano", "milano", "mi"), ("Firenze", "firenze", "fi"), ("Ferrara", "ferrara", "fe"),
+         ("Ravenna", "ravenna", "ra"), ("Modena", "modena", "mo"), ("Forlì-Cesena", "forli-cesena", "fc")]
+SEZ = [("Spettacoli", "eventi.js", "eventi"), ("Clubs", "serate.js", "serate"), ("Incontri", "incontri.js", "incontri"),
+       ("Mostre", "mostre.js", "mostre"), ("Sport", "sport.js", "eventi"), ("Cinema", "cinema.js", "sale")]
+GUIDE = ["https://achdinners.com/", "https://achplaces.com/", "https://achdishes.com/"]
+PIEDE = ["/chi-siamo/", "/privacy/", "/collaborano/"]
+OGGI = datetime.date.today().isoformat()
+errori, avvisi = [], []
+
+
+def esiste(href):
+    """Un link interno porta a un file del sito? (/x/ → x/index.html; ../x relativo a scorri/)"""
+    h = href.split("#")[0].split("?")[0]
+    p = os.path.normpath(os.path.join(RADICE, h.lstrip("/")) if h.startswith("/") else os.path.join(RADICE, "scorri", h))
+    return os.path.isfile(p) or os.path.isfile(os.path.join(p, "index.html"))
+
+
+def link_interni(t):
+    l = set(re.findall(r'(?:href|src)="([^"]+)"', t))
+    l |= set(re.findall(r'carica\("(\.\./[^"]+)"', t)) | set(re.findall(r'fetch\("(\.\./[^"]+)"', t))
+    return sorted(x for x in l if not re.match(r"(https?:|data:|mailto:|tel:|#|javascript:)", x) and "'+" not in x and '"+' not in x)
+
+
+def futuri(lista, k):
+    if k == "Cinema":
+        return [(s, f) for s in lista for f in s.get("film") or []
+                if any(g >= OGGI for g in (f.get("giorni") or {})) or f.get("orari")]
+    if k == "Mostre":
+        return [e for e in lista if (e.get("fine") or e.get("inizio") or "") >= OGGI]
+    return [e for e in lista if (e.get("fino") or e.get("data") or "") >= OGGI]
+
+
+def main(pagina=False):
+    t = open(PAGINA, encoding="utf-8").read()
+    # 1. link interni
+    for h in link_interni(t):
+        if not esiste(h):
+            errori.append(f"link interno che non porta a niente: {h}")
+    # 2. tondini e piede
+    testa = t[t.index("<header"):t.index("</header>")]
+    for u in GUIDE:
+        if f'href="{u}"' not in testa:
+            errori.append(f"manca in alto il tondino di {u}")
+    for u in PIEDE:
+        if u not in t:
+            errori.append(f"manca in fondo il link {u}")
+        elif not esiste(u):
+            errori.append(f"la pagina {u} non esiste")
+    # 3-4. dati e pagine evento/
+    pagine = {p["nome"] for p in json.load(open(os.path.join(RADICE, "evento", "elenco.json"), encoding="utf-8"))}
+    righe, attese = [], {}
+    for nome, cart, sig in CITTA:
+        conti = {}
+        for k, f, lista in SEZ:
+            p = os.path.join(RADICE, cart, f)
+            if not os.path.isfile(p):
+                avvisi.append(f"{nome}: manca {cart or '.'}/{f}")
+                continue
+            dati = futuri(leggi_js(p).get(lista) or [], k)
+            if k == "Cinema":
+                senza = [f["titolo"] for s, f in dati if not (f.get("biglietti") or f.get("scheda") or s.get("sito") or s.get("fonte"))]
+                brutti = [x for s, f in dati for x in [f.get("biglietti") or f.get("scheda") or s.get("sito") or s.get("fonte")] if x and not x.startswith("http")]
+            elif k == "Mostre":
+                senza = [e["titolo"] for e in dati if not (e.get("biglietti") or e.get("sito") or e.get("fonte"))]
+                brutti = [x for e in dati for x in [e.get("biglietti") or e.get("sito") or e.get("fonte")] if x and not x.startswith("http")]
+            else:
+                senza = [e["artista"] for e in dati if not (e.get("biglietti") or e.get("fonte"))]
+                brutti = [x for e in dati for x in [e.get("biglietti") or e.get("fonte")] if x and not x.startswith("http")]
+            conti[k] = (len(dati), len(senza))
+            if senza:
+                avvisi.append(f"{nome} · {k}: {len(senza)} senza link (es. {', '.join(senza[:3])})")
+            for x in brutti[:5]:
+                errori.append(f"{nome} · {k}: link che non è un indirizzo web: {x[:80]}")
+            if k == "Spettacoli":
+                nomi = [f"{sig}-{slug(e['id'], 12)}-{slug(e['artista'])}" for e in dati]
+                manca = [n for n in nomi if n not in pagine]
+                # nella pagina i «Serate e club» stanno nei Clubs: fra gli Spettacoli si contano solo gli altri
+                attese[nome] = sum(1 for e, n in zip(dati, nomi) if n in pagine and e.get("genere") != "Serate e club")
+                conti["schede"] = (len(nomi) - len(manca), len(manca))
+                if manca:
+                    avvisi.append(f"{nome}: {len(manca)} spettacoli futuri senza pagina evento/ (es. {', '.join(manca[:2])})")
+        righe.append((nome, conti))
+    print("Città          " + "  ".join(f"{k[:10]:>12}" for k, _, _ in SEZ) + "   schede evento/")
+    for nome, c in righe:
+        print(f"{nome:14} " + "  ".join(f"{c.get(k, (0, 0))[0]:>5} (-{c.get(k, (0, 0))[1]:<3})" for k, _, _ in SEZ)
+              + f"   {c.get('schede', (0, 0))[0]:>5} (-{c.get('schede', (0, 0))[1]})")
+    print("(fra parentesi: senza link; per le schede: spettacoli senza pagina evento/)")
+    # ultimo controllo dei link esterni fatto dall'officina
+    cb = os.path.join(RADICE, "dati", "controllo_biglietti.json")
+    if os.path.isfile(cb):
+        d = json.load(open(cb, encoding="utf-8"))
+        r = d.get("riepilogo") or d
+        print(f"Link dei biglietti controllati dall'officina il {r.get('giorno')}: {r.get('link')} — {r.get('esiti')}")
+    # 5. la pagina vera
+    if pagina:
+        prova_pagina(attese)
+    for a in avvisi:
+        print("  avviso:", a)
+    for e in errori:
+        print("  ERRORE:", e)
+    print("prova_scorri:", "riuscita" if not errori else f"{len(errori)} errori")
+    return 1 if errori else 0
+
+
+def prova_pagina(attese):
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        avvisi.append("Playwright non c'è: pagina non aperta")
+        return
+    import subprocess, time
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", "8799"], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            for nome, _, _ in CITTA:
+                pg = b.new_page(viewport={"width": 390, "height": 844})
+                err = []
+                pg.on("pageerror", lambda e: err.append(str(e)))
+                pg.add_init_script(f"localStorage.setItem('ach-scorri',JSON.stringify({{citta:{json.dumps(nome)},sez:'s'}}))")
+                pg.goto("http://localhost:8799/scorri/index.html")
+                pg.wait_for_timeout(2500)
+                pg.locator("#tempo button", has_text="Tutto").first.click()
+                pg.wait_for_timeout(800)
+                n = pg.locator(".voce .scheda").count()
+                if err:
+                    errori.append(f"{nome}: errori nella pagina: {err[:2]}")
+                if attese.get(nome) and n != attese[nome]:
+                    errori.append(f"{nome}: la pagina mostra {n} link alla scheda, i dati ne hanno {attese[nome]}")
+                print(f"pagina {nome}: {n} spettacoli con la scheda evento/")
+                pg.close()
+            b.close()
+    finally:
+        srv.terminate()
+
+
+if __name__ == "__main__":
+    sys.exit(main("--pagina" in sys.argv))
