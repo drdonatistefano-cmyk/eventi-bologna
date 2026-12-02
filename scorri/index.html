@@ -4,202 +4,395 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#f6efe4">
 <title>Ach's Events · Scorri (prototipo)</title>
-<!-- 2/12/2026 (Stefano 21:32: «sarebbe possibile riscrivere il sito con le tecnologie di TikTok o comunque fornendo la
-     medesima esperienza utente? nel caso prototipo»). Prototipo: un evento per schermata, si scorre in verticale come su
-     TikTok, tocchi a destra per salvare, condividere, mappa e biglietti. Stessi dati della guida (../eventi.js,
-     ../mostre.js, ../serate.js), nessun programma esterno, nessun dato dell'utente esce dal telefono. -->
+<link rel="stylesheet" href="../lib/mappa/leaflet.css">
+<!-- 2/12/2026. Stefano 21:32: «riscrivere il sito con le tecnologie di TikTok o comunque fornendo la medesima esperienza
+     utente? nel caso prototipo». 21:38: «così perdiamo funzionalità, possiamo inserire anche le varie funzionalità e
+     schede? usa i colori events». Prototipo v2: lo scorrimento a tutto schermo di TikTok, con dentro tutto quello che fa la
+     guida: le sei sezioni (Clubs, Spettacoli, Incontri, Mostre, Cinema, Sport) con i loro numeri, i filtri rapidi (Quando,
+     Genere, Gratis), la ricerca, le viste Luoghi e Mappa con «Vicino a me», i Salvati, la condivisione, le sette città.
+     Colori e caratteri di Events. Stessi dati della guida; la posizione e i salvati restano sul telefono. -->
 <style>
-:root{--rosso:#ff2d55;--fondo:#000;--testo:#fff;--tenue:rgba(255,255,255,.72)}
+:root{
+ --bg:#f6efe4;--paper:#fffdf9;--ink:#231d18;--mute:#7a6f63;--faint:#a99d8f;--line:#e8ddcc;
+ --terra:#3d5f7d;--terra-soft:#e4ecf3;--terra-ink:#2f4d68;--ochre:#3a8fb7;
+ --rock:#4f5fb0;--jazz:#2a7f7a;--pop:#7d4f9a;--teatro:#3f7a4c;--classica:#8a7356;--club:#a8466e;--libri:#b0602a;
+ --calcio:#2f7d4a;--basket:#c8602a;--volley:#3a6fb0;--confer:#4a6f96;--visite:#3d8a6e;--mostra:#9a6a2e;--cinema:#4c5a6b;
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+ --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+ --alto:118px;--basso:64px}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;background:var(--fondo);color:var(--testo);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
-#flusso{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+html,body{height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+/* ---------- testata (colori della guida) ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.riga1{display:flex;align-items:center;gap:8px;padding:8px 12px 4px}
+.marchio{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--terra-ink);white-space:nowrap}
+.marchio i{font-style:normal;color:var(--terra)}
+.cittab{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:5px 11px}
+.proto{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-ink);border:1px solid var(--terra);border-radius:4px;padding:2px 5px}
+.sezioni{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:2px 8px 6px}
+.sezioni::-webkit-scrollbar{display:none}
+.sezioni button{flex:0 0 auto;display:flex;align-items:center;gap:4px;font-size:14px;font-weight:700;color:var(--mute);padding:6px 10px;border-radius:999px}
+.sezioni button small{font-size:11px;font-weight:700;color:var(--faint)}
+.sezioni button.on{background:var(--terra);color:#fff}
+.sezioni button.on small{color:rgba(255,255,255,.8)}
+.filtri{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 10px 8px}
+.filtri::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:12.5px;font-weight:650;padding:6px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink)}
+.chip.on{background:var(--terra-soft);border-color:var(--terra);color:var(--terra-ink)}
+.chip.sep{border:0;background:none;padding:6px 2px;color:var(--faint)}
+/* ---------- il flusso a tutto schermo ---------- */
+#vista{position:fixed;left:0;right:0;top:var(--alto);bottom:calc(var(--basso) + env(safe-area-inset-bottom))}
+#flusso{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;background:#111}
 #flusso::-webkit-scrollbar{display:none}
-.carta{position:relative;height:100dvh;width:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:flex-end}
-.sfondo{position:absolute;inset:0;transform:scale(1.15);transition:transform 6s ease-out}
+.carta{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:flex-end;color:#fff}
+.sfondo{position:absolute;inset:0;transform:scale(1.12);transition:transform 6s ease-out}
 .carta.viva .sfondo{transform:scale(1)}
-.sfondo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)}
-.grande{position:absolute;left:6%;right:18%;top:24%;max-height:36%;overflow:hidden;font-weight:900;line-height:.92;letter-spacing:-.03em;text-transform:uppercase;opacity:.14;font-size:min(17vw,120px);word-break:break-word;pointer-events:none}
-.testo{position:relative;z-index:2;padding:0 88px calc(26px + env(safe-area-inset-bottom)) 18px;width:100%}
-.genere{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:5px 10px;border-radius:999px;margin-bottom:10px}
-.quando{font-size:15px;font-weight:700;color:#fff;margin-bottom:6px}
-.quando b{background:#fff;color:#000;padding:1px 7px;border-radius:5px;margin-right:2px}
-h2{font-size:clamp(24px,7vw,38px);line-height:1.05;font-weight:900;margin-bottom:8px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
-.dove{font-size:15px;font-weight:600;margin-bottom:8px}
-.descr{font-size:14px;line-height:1.35;color:var(--tenue);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sfondo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.82) 100%)}
+.archi{position:absolute;right:-12%;top:6%;width:70%;opacity:.13;pointer-events:none}
+.grande{position:absolute;left:6%;right:18%;top:12%;max-height:40%;overflow:hidden;font-family:var(--serif);font-weight:700;line-height:.95;opacity:.2;font-size:min(16vw,104px);pointer-events:none}
+.testo{position:relative;z-index:2;padding:0 84px 20px 16px;width:100%}
+.genere{display:inline-flex;gap:5px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.03em;background:rgba(255,255,255,.2);backdrop-filter:blur(6px);padding:5px 10px;border-radius:999px;margin-bottom:9px}
+.quando{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.quando b{background:#fff;color:var(--terra-ink);padding:1px 7px;border-radius:6px;margin-right:2px}
+.carta h2{font-family:var(--serif);font-size:clamp(23px,6.6vw,36px);line-height:1.06;font-weight:700;margin-bottom:7px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.dove{font-size:14.5px;font-weight:650;margin-bottom:7px;display:flex;gap:6px;align-items:center}
+.dove button{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:650;text-align:left}
+.descr{font-size:13.5px;line-height:1.38;color:rgba(255,255,255,.82);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .descr.aperta{-webkit-line-clamp:unset}
-.prezzo{font-size:13px;color:var(--tenue);margin-top:8px}
-.rotaia{position:absolute;right:10px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:3;display:flex;flex-direction:column;gap:18px;align-items:center}
-.tasto{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:#fff;font-size:12px;font-weight:600;cursor:pointer;text-decoration:none}
-.tasto .icona{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;transition:transform .15s}
-.tasto:active .icona{transform:scale(.88)}
-.tasto svg{width:26px;height:26px;fill:#fff}
-.tasto.salvato svg{fill:var(--rosso)}
-.cuore{position:absolute;z-index:5;width:110px;height:110px;fill:var(--rosso);pointer-events:none;animation:cuore .8s ease-out forwards}
+.nota{display:inline-block;font-size:12px;font-weight:700;margin-top:8px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:6px}
+.orari{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.orari span{font-size:13px;font-weight:700;background:#fff;color:var(--ink);padding:3px 8px;border-radius:6px}
+.rotaia{position:absolute;right:8px;bottom:24px;z-index:3;display:flex;flex-direction:column;gap:14px;align-items:center}
+.tasto{display:flex;flex-direction:column;align-items:center;gap:3px;color:#fff;font-size:11.5px;font-weight:650;text-decoration:none}
+.tasto .icona{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.tasto:active .icona{transform:scale(.86)}
+.tasto svg{width:24px;height:24px;fill:#fff}
+.tasto.salvato svg{fill:#ff5a7a}
+.cuore{position:absolute;z-index:5;width:110px;height:110px;fill:#ff5a7a;pointer-events:none;animation:cuore .8s ease-out forwards}
 @keyframes cuore{0%{transform:translate(-50%,-50%) scale(.2);opacity:0}25%{transform:translate(-50%,-50%) scale(1.15);opacity:1}100%{transform:translate(-50%,-120%) scale(1);opacity:0}}
-header{position:fixed;top:0;left:0;right:0;z-index:10;padding:calc(10px + env(safe-area-inset-top)) 12px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0));pointer-events:none}
-header *{pointer-events:auto}
-.schede{display:flex;gap:16px;font-size:15px;font-weight:700}
-.schede button{background:none;border:0;color:var(--tenue);font:inherit;padding:2px 0;cursor:pointer}
-.schede button.attiva{color:#fff;border-bottom:2px solid #fff}
-.citta{display:flex;gap:6px;overflow-x:auto;max-width:100%;scrollbar-width:none;padding:0 4px}
-.citta::-webkit-scrollbar{display:none}
-.citta button{flex:0 0 auto;font-size:12px;font-weight:700;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:0;color:#fff;border-radius:999px;padding:6px 11px;cursor:pointer}
-.citta button.attiva{background:#fff;color:#000}
-.riga{display:flex;width:100%;justify-content:space-between;align-items:center}.marchio{font-weight:900;font-size:14px;letter-spacing:.02em}
 .barra{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.18);z-index:4}
 .barra i{display:block;height:100%;width:0;background:#fff}
 .carta.viva .barra i{animation:avanza 9s linear forwards}
 @keyframes avanza{to{width:100%}}
-.suggerimento{position:fixed;left:50%;top:45%;transform:translateX(-50%);z-index:12;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;animation:su 1.6s ease-in-out infinite;pointer-events:none}
-@keyframes su{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-10px)}}
-.vuoto{height:100dvh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:var(--tenue);scroll-snap-align:start}
-.prototipo{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--rosso);padding:3px 7px;border-radius:4px}
-@media (min-width:700px){body{display:flex;justify-content:center;background:#111}#flusso{width:min(460px,100%);box-shadow:0 0 60px rgba(0,0,0,.6)}header{left:50%;right:auto;width:min(460px,100%);transform:translateX(-50%)}}
+.vuoto{height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;text-align:center;padding:30px;color:#e9e2d6;scroll-snap-align:start;font-size:15px}
+.vuoto button{background:var(--terra);color:#fff;border-radius:999px;padding:9px 16px;font-weight:700}
+.sugg{position:absolute;left:50%;top:42%;transform:translateX(-50%);z-index:12;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(8px);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;animation:su 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes su{0%,100%{margin-top:0}50%{margin-top:-10px}}
+/* ---------- viste Luoghi, Mappa, Cerca (fondo crema, come la guida) ---------- */
+.pagina{position:absolute;inset:0;overflow-y:auto;background:var(--bg);padding:12px 12px 24px}
+.pagina h3{font-family:var(--serif);font-size:20px;color:var(--terra-ink);margin:4px 2px 10px}
+.luogo{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;box-shadow:0 1px 2px rgba(60,40,20,.06)}
+.luogo b{font-family:var(--serif);font-size:16px;display:block}
+.luogo span{font-size:12.5px;color:var(--mute)}
+.luogo em{margin-left:auto;font-style:normal;font-weight:800;color:#fff;background:var(--terra);border-radius:999px;min-width:28px;text-align:center;padding:3px 8px;font-size:13px}
+#carta{position:absolute;inset:0}
+.vicino{position:absolute;z-index:500;right:12px;top:12px;background:var(--terra);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:9px 14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.avviso{position:absolute;z-index:500;left:12px;right:70px;top:14px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12.5px}
+.cerca{display:flex;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 14px;margin-bottom:12px}
+.cerca input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;color:var(--ink)}
+.risultato{display:block;width:100%;text-align:left;padding:10px 2px;border-bottom:1px solid var(--line)}
+.risultato b{font-family:var(--serif);font-size:15.5px;display:block}
+.risultato span{font-size:12.5px;color:var(--mute)}
+.leaflet-popup-content{font-family:var(--sans);font-size:13px}
+.leaflet-popup-content b{font-family:var(--serif);font-size:15px}
+.leaflet-popup-content button{margin-top:6px;background:var(--terra);color:#fff;border-radius:999px;padding:5px 10px;font-weight:700;font-size:12px}
+/* ---------- barra in basso, come TikTok ---------- */
+nav.basso{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(var(--basso) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--paper);border-top:1px solid var(--line);display:flex}
+nav.basso button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:700;color:var(--mute)}
+nav.basso svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.basso button.on{color:var(--terra)}
+nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:999px;padding:0 5px;margin-left:2px}
+/* menu delle città */
+.foglio{position:fixed;inset:0;z-index:40;background:rgba(35,29,24,.35);display:flex;align-items:flex-end}
+.foglio[hidden]{display:none}
+.foglio div{width:100%;background:var(--paper);border-radius:20px 20px 0 0;padding:16px 14px calc(18px + env(safe-area-inset-bottom))}
+.foglio h4{font-family:var(--serif);font-size:18px;color:var(--terra-ink);margin-bottom:10px}
+.foglio button{display:block;width:100%;text-align:left;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650}
+.foglio button.on{color:var(--terra)}
+@media (min-width:700px){#vista,header,nav.basso{left:50%;right:auto;width:460px;transform:translateX(-50%)}body{background:#e9e0d1}}
 </style>
 </head>
 <body>
 <header>
-  <div class="riga"><span class="marchio">Ach's Events</span><span class="prototipo">prototipo</span></div>
-  <nav class="schede" aria-label="Quando">
-    <button data-quando="stasera" class="attiva">Stasera</button>
-    <button data-quando="settimana">Settimana</button>
-    <button data-quando="mostre">Mostre</button>
-    <button data-quando="salvati">Salvati</button>
-  </nav>
-  <div class="citta" aria-label="Città"></div>
+  <div class="riga1">
+    <span class="marchio">Ach's <i>Events</i></span>
+    <button class="cittab" id="cittab" aria-label="Cambia città">Bologna ▾</button>
+    <span class="proto">prototipo</span>
+  </div>
+  <nav class="sezioni" id="sezioni" role="tablist" aria-label="Sezione"></nav>
+  <div class="filtri" id="filtri" role="group" aria-label="Filtri rapidi"></div>
 </header>
-<main id="flusso" aria-live="polite"></main>
-<div class="suggerimento" id="sugg">Scorri in su ↑</div>
+<div id="vista"></div>
+<nav class="basso" aria-label="Viste">
+  <button data-v="scorri" class="on"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M12 8v8M9 13l3 3 3-3"/></svg>Scorri</button>
+  <button data-v="luoghi"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>Luoghi</button>
+  <button data-v="mappa"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>Mappa</button>
+  <button data-v="cerca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Cerca</button>
+  <button data-v="salvati"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.3-8.8C1.2 8 3 4.5 6.4 4.5c2 0 3.3 1.1 4.1 2.2h3c.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5.2 3.5 3.7 6.7C19 15.6 12 20 12 20z"/></svg><span>Salvati<small id="nSalvati" hidden></small></span></button>
+</nav>
+<div class="foglio" id="foglio" hidden><div><h4>Scegli la città</h4><div id="elencoCitta"></div></div></div>
+<script src="../lib/mappa/leaflet.js"></script>
 <script>
 (function(){
 "use strict";
+/* ---------- date ---------- */
 var OGGI=new Date();OGGI.setHours(0,0,0,0);
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
-var oggi=iso(OGGI),fraSette=iso(new Date(OGGI.getTime()+7*864e5));
-var CITTA=["Bologna","Milano","Firenze","Ferrara","Ravenna","Modena","Forlì-Cesena"];
-var PROV={"Forlì":"Forlì-Cesena","Cesena":"Forlì-Cesena"};
-var COLORI={"Teatro":["#7b2ff7","#f107a3"],"Jazz":["#0f9b8e","#1b2f5c"],"Classica":["#c79a3b","#3b1f0f"],"Rock":["#e52d27","#1a1a1a"],
- "Pop e altra musica":["#ff6a00","#ee0979"],"Serate e club":["#00c6ff","#7a00ff"],"Mostra":["#f5af19","#f12711"],
- "Cinema":["#232526","#414345"],"Incontri":["#11998e","#38ef7d"],"Sport":["#56ab2f","#a8e063"]};
-function colore(g){var c=COLORI[g]||["#373b44","#4286f4"];return "radial-gradient(120% 80% at 20% 15%,"+c[0]+" 0%,transparent 60%),linear-gradient(160deg,"+c[0]+" 0%,"+c[1]+" 100%)"}
-function salvati(){try{return JSON.parse(localStorage.getItem("ach-salvati")||"[]")}catch(e){return []}}
-function salva(l){try{localStorage.setItem("ach-salvati",JSON.stringify(l))}catch(e){}}
-function cittaDi(c){c=c||"";for(var i=0;i<CITTA.length;i++)if(c===CITTA[i])return c;return PROV[c]||c}
-// ogni città ha i suoi file (Bologna nella cartella principale): si caricano quando si sceglie la città
-var CARTELLA={"Bologna":"..","Milano":"../milano","Firenze":"../firenze","Ferrara":"../ferrara","Ravenna":"../ravenna",
- "Modena":"../modena","Forlì-Cesena":"../forli-cesena"};
-var tutti=[],cache={};
+function piu(n){return iso(new Date(OGGI.getTime()+n*864e5))}
+var oggi=iso(OGGI),domani=piu(1),fra7=piu(7);
+var dow=OGGI.getDay(),venerdi=piu(dow===0?-2:(5-dow+7)%7),domenica=piu(dow===0?0:7-dow);   // il weekend in corso o il prossimo
+function giorno(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"})}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function pianoT(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
+/* ---------- città e sezioni, come nella guida ---------- */
+var CITTA=[["Bologna",".."],["Milano","../milano"],["Firenze","../firenze"],["Ferrara","../ferrara"],["Ravenna","../ravenna"],["Modena","../modena"],["Forlì-Cesena","../forli-cesena"]];
+var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista:"serate"},
+ {k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
+ {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"},
+ {k:"m",nome:"Mostre",em:"🖼️",file:"mostre.js",dato:"MOSTRE_DATA",lista:"mostre"},
+ {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
+ {k:"p",nome:"Sport",em:"🏟️",file:"sport.js",dato:"SPORT_DATA",lista:"eventi"}];
+/* colori di Events per genere (gli stessi della guida) */
+var GC={"Rock":"--rock","Jazz":"--jazz","Pop e altra musica":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
+ "Libri":"--libri","Incontri e conferenze":"--confer","Visite guidate":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
+ "Cinema":"--cinema"};
+var CSS=getComputedStyle(document.documentElement);
+function col(g,sez){var v=GC[g]||(sez==="m"?"--mostra":sez==="c"?"--cinema":sez==="k"?"--club":"--terra");return CSS.getPropertyValue(v).trim()||"#3d5f7d"}
+function sfondo(c){return "radial-gradient(110% 70% at 15% 10%,"+c+" 0%,transparent 70%),linear-gradient(165deg,"+c+" 0%,#1d1a17 115%)"}
+/* ---------- dati: una città alla volta, dalla sua cartella ---------- */
+var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",generi:[],gratis:false,luogo:"",vista:"scorri",q:""};
+try{var mem=JSON.parse(localStorage.getItem("ach-scorri")||"{}");if(mem.citta)stato.citta=mem.citta;if(mem.sez)stato.sez=mem.sez}catch(e){}
+function ricorda(){try{localStorage.setItem("ach-scorri",JSON.stringify({citta:stato.citta,sez:stato.sez}))}catch(e){}}
 function carica(src){return new Promise(function(ok){var s=document.createElement("script");s.src=src;s.onload=s.onerror=function(){ok();s.remove()};document.head.appendChild(s)})}
 function prepara(citta){
-  if(cache[citta]){tutti=cache[citta];return Promise.resolve()}
-  window.EVENTI_DATA=window.MOSTRE_DATA=window.SERATE_DATA=null;
-  var c=CARTELLA[citta];
-  return Promise.all([carica(c+"/eventi.js"),carica(c+"/mostre.js"),carica(c+"/serate.js")]).then(function(){
-    var l=[];
-    ((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]).forEach(function(e){l.push({id:e.id,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta,
-      genere:e.genere||e.tipo||"Evento",descr:e.descrizione||"",biglietti:e.biglietti||e.fonte||"",prezzo:e.disp_nota||"",tipo:"evento"})});
-    ((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).forEach(function(e){if(!l.some(function(x){return x.id===e.id}))l.push({id:e.id,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",
-      titolo:e.artista,luogo:e.luogo,citta:e.citta,genere:"Serate e club",descr:e.descrizione||"",biglietti:e.biglietti||e.fonte||"",prezzo:"",tipo:"evento"})});
-    ((window.MOSTRE_DATA&&window.MOSTRE_DATA.mostre)||[]).forEach(function(m){l.push({id:m.id,inizio:m.inizio,fine:m.fine||m.inizio,ora:"",titolo:m.titolo,luogo:m.sede,citta:m.citta,
-      genere:"Mostra",descr:m.descrizione||"",biglietti:m.fonte||m.sito||"",prezzo:"",tipo:"mostra"})});
-    l.forEach(function(x){x.guida=citta});
-    cache[citta]=l;tutti=l;
+  if(D[citta])return Promise.resolve();
+  var cart=CITTA.find(function(c){return c[0]===citta})[1];
+  SEZ.forEach(function(s){window[s.dato]=null});
+  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)})).then(function(){
+    var d={};
+    SEZ.forEach(function(s){var raw=(window[s.dato]&&window[s.dato][s.lista])||[];d[s.k]=normalizza(s.k,raw,citta)});
+    D[citta]=d;
   });
 }
-var tuttiSalvati=function(){var a=[];Object.keys(cache).forEach(function(k){a=a.concat(cache[k])});return a};
-var stato={quando:"stasera",citta:"Bologna"};
-try{var c0=localStorage.getItem("ach-citta");if(c0)stato.citta=c0}catch(e){}
-var flusso=document.getElementById("flusso");
-function quandoTesto(x){
-  var oggiDentro=x.inizio<=oggi&&x.fine>=oggi;
-  if(x.tipo==="mostra")return (oggiDentro?"<b>Aperta oggi</b> · ":"")+"fino al "+giorno(x.fine);
-  var d=x.inizio<oggi&&x.fine>=oggi?oggi:x.inizio;
-  var s=d===oggi?"<b>Stasera</b>":d===iso(new Date(OGGI.getTime()+864e5))?"<b>Domani</b>":giorno(d);
-  return s+(x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?" · "+esc(x.ora):"");
+function normalizza(k,raw,citta){
+  var l=[];
+  if(k==="m")raw.forEach(function(m){l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,
+    genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",nota:m.ingresso||"",gratis:/gratu|libero/i.test(m.ingresso||"")})});
+  else if(k==="c")raw.forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
+    if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
+    l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:f.orari||[],ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
+      genere:"Cinema",descr:[f.regia&&("Regia di "+f.regia),f.versione,s.tipo].filter(Boolean).join(" · "),link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:"",gratis:false})})});
+  else raw.forEach(function(e){l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
+    genere:e.genere||e.tipo||"",tipo:e.tipo||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",nota:e.disp_nota||(e.disp==="gratuito"?"Ingresso gratuito":""),
+    gratis:/gratu/i.test((e.disp||"")+" "+(e.disp_nota||""))})});
+  return l;
 }
-function giorno(d){var p=d.split("-");var dt=new Date(+p[0],+p[1]-1,+p[2]);
-  return dt.toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"})}
-function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function scelti(){
-  var sv=salvati();
-  return (stato.quando==="salvati"?tuttiSalvati():tutti).filter(function(x){
-    if(stato.quando==="salvati")return sv.indexOf(x.id)>=0;
-    if(stato.quando==="mostre")return x.tipo==="mostra"&&x.fine>=oggi;
-    if(x.tipo==="mostra")return false;
-    if(stato.quando==="stasera")return x.inizio<=oggi&&x.fine>=oggi;
-    return x.fine>=oggi&&x.inizio<=fraSette;
-  }).sort(function(a,b){return (a.inizio<oggi?oggi:a.inizio).localeCompare(b.inizio<oggi?oggi:b.inizio)});
+/* ---------- filtri ---------- */
+var QUANDO={oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni",tutto:"Tutto"};
+function nelPeriodo(x,q){
+  var a=x.inizio,b=x.fine;
+  if(x.sez==="c"){var g=Object.keys(x.giorni||{});if(q==="oggi")return g.indexOf(oggi)>=0||(x.orariOggi||[]).length>0;
+    if(q==="domani")return g.indexOf(domani)>=0;if(q==="weekend")return g.some(function(d){return d>=venerdi&&d<=domenica});
+    if(q==="sette")return g.some(function(d){return d>=oggi&&d<=fra7});return b>=oggi}
+  if(b<oggi)return false;
+  if(q==="oggi")return a<=oggi;if(q==="domani")return a<=domani&&b>=domani;
+  if(q==="weekend")return a<=domenica&&b>=venerdi;if(q==="sette")return a<=fra7;return true;
 }
-var ICONE={
- cuore:'<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>',
- condividi:'<svg viewBox="0 0 24 24"><path d="M14 4l8 7-8 7v-4.5c-5.5 0-9 1.6-12 6 1-6 4-11 12-12z"/></svg>',
+function elenco(sez){
+  var d=D[stato.citta];if(!d)return [];
+  var l=d[sez||stato.sez]||[],q=pianoT(stato.q);
+  return l.filter(function(x){
+    if(!nelPeriodo(x,stato.quando))return false;
+    if(stato.generi.length&&stato.generi.indexOf(x.genere)<0)return false;
+    if(stato.gratis&&!x.gratis)return false;
+    if(stato.luogo&&x.luogo!==stato.luogo)return false;
+    if(q&&pianoT(x.titolo+" "+x.luogo+" "+x.descr+" "+x.genere).indexOf(q)<0)return false;
+    return true;
+  }).sort(function(a,b){var da=a.inizio<oggi?oggi:a.inizio,db=b.inizio<oggi?oggi:b.inizio;return da===db?(a.ora||"").localeCompare(b.ora||""):da.localeCompare(db)});
+}
+/* ---------- testata: sezioni con i numeri, filtri rapidi ---------- */
+function disegnaSezioni(){
+  var el=document.getElementById("sezioni");el.innerHTML="";
+  SEZ.forEach(function(s){var b=document.createElement("button");b.setAttribute("role","tab");b.className=s.k===stato.sez?"on":"";
+    var n=elenco(s.k).length;b.innerHTML=s.em+" "+s.nome+(n?" <small>"+n+"</small>":"");
+    b.onclick=function(){stato.sez=s.k;stato.generi=[];stato.luogo="";ricorda();tutto()};el.appendChild(b)});
+}
+function disegnaFiltri(){
+  var el=document.getElementById("filtri");el.innerHTML="";
+  function chip(t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.textContent=t;b.onclick=fn;el.appendChild(b)}
+  Object.keys(QUANDO).forEach(function(k){chip(QUANDO[k],stato.quando===k,function(){stato.quando=k;tutto()})});
+  chip("·",false,null,"sep");
+  var generi={};(D[stato.citta]&&D[stato.citta][stato.sez]||[]).forEach(function(x){if(x.genere&&x.genere!=="Cinema")generi[x.genere]=(generi[x.genere]||0)+1});
+  Object.keys(generi).sort(function(a,b){return generi[b]-generi[a]}).slice(0,10).forEach(function(g){
+    chip(g,stato.generi.indexOf(g)>=0,function(){var i=stato.generi.indexOf(g);if(i>=0)stato.generi.splice(i,1);else stato.generi.push(g);tutto()})});
+  chip("Gratis",stato.gratis,function(){stato.gratis=!stato.gratis;tutto()});
+  if(stato.luogo)chip("✕ "+stato.luogo,true,function(){stato.luogo="";tutto()});
+  if(stato.generi.length||stato.gratis||stato.luogo||stato.q)chip("✕ Azzera",false,function(){stato.generi=[];stato.gratis=false;stato.luogo="";stato.q="";stato.quando="oggi";tutto()});
+}
+/* ---------- salvati ---------- */
+function salvati(){try{return JSON.parse(localStorage.getItem("ach-salvati")||"[]")}catch(e){return []}}
+function scriviSalvati(l){try{localStorage.setItem("ach-salvati",JSON.stringify(l))}catch(e){}contaSalvati()}
+function chiave(x){return stato.citta+"|"+x.sez+"|"+x.id}
+function alterna(x,solo){var sv=salvati(),k=chiave(x),i=sv.findIndex(function(s){return s.k===k});if(solo&&i>=0)return true;
+  if(i>=0)sv.splice(i,1);else sv.push({k:k,x:x,citta:stato.citta});scriviSalvati(sv);return i<0}
+function eSalvato(x){var k=chiave(x);return salvati().some(function(s){return s.k===k})}
+function contaSalvati(){var n=salvati().length,el=document.getElementById("nSalvati");el.hidden=!n;el.textContent=n}
+/* ---------- le carte ---------- */
+var IC={cuore:'<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>',
+ invia:'<svg viewBox="0 0 24 24"><path d="M14 4l8 7-8 7v-4.5c-5.5 0-9 1.6-12 6 1-6 4-11 12-12z"/></svg>',
  mappa:'<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',
- biglietti:'<svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4V7zm6 0v2h2V7H9zm0 4v2h2v-2H9zm0 4v2h2v-2H9z"/></svg>'};
-function carta(x,sv){
-  var el=document.createElement("section");el.className="carta";el.dataset.id=x.id;
-  var mappa="https://www.openstreetmap.org/search?query="+encodeURIComponent((x.luogo||"")+" "+(x.citta||""));
-  el.innerHTML='<div class="sfondo" style="background:'+colore(x.genere)+'"></div>'+
-   '<div class="grande">'+esc((x.titolo||"").split(/[–:.,-]/)[0].split(/\s+/).slice(0,2).join(" "))+'</div>'+
-   '<div class="testo"><span class="genere">'+esc(x.genere)+'</span><div class="quando">'+quandoTesto(x)+'</div>'+
-   '<h2>'+esc(x.titolo)+'</h2><div class="dove">📍 '+esc(x.luogo)+(x.citta?" · "+esc(x.citta):"")+'</div>'+
-   (x.descr?'<p class="descr">'+esc(x.descr)+'</p>':"")+(x.prezzo?'<div class="prezzo">'+esc(x.prezzo)+'</div>':"")+'</div>'+
+ biglietti:'<svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4V7zm6 0v2h2V7H9zm0 4v2h2v-2H9zm0 4v2h2v-2H9z"/></svg>',
+ cal:'<svg viewBox="0 0 24 24"><path d="M7 2v3M17 2v3M3 8h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="2"/></svg>'};
+var ARCHI='<svg class="archi" viewBox="0 0 100 60"><path d="M5 60V30a15 15 0 0 1 30 0v30M35 60V30a15 15 0 0 1 30 0v30M65 60V30a15 15 0 0 1 30 0v30" fill="none" stroke="#fff" stroke-width="3"/></svg>';
+function quandoTesto(x){
+  if(x.sez==="m")return (x.inizio<=oggi?"<b>Aperta oggi</b> · ":"dal "+giorno(x.inizio)+" · ")+"fino al "+giorno(x.fine);
+  if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();var d=g[0]||oggi;
+    return (d===oggi?"<b>Oggi</b>":d===domani?"<b>Domani</b>":giorno(d))}
+  var d=x.inizio<oggi?oggi:x.inizio;
+  var s=d===oggi?"<b>Oggi</b>":d===domani?"<b>Domani</b>":giorno(d);
+  return s+(x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?" · "+esc(x.ora):"")+(x.fine>d&&x.sez!=="k"?" · fino al "+giorno(x.fine):"");
+}
+function orariCinema(x){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();var d=g[0];
+  var o=d?(x.giorni[d]||[]):(x.orariOggi||[]);return o.length?'<div class="orari">'+o.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":""}
+function carta(x){
+  var el=document.createElement("section");el.className="carta";el._x=x;
+  var c=col(x.genere,x.sez),sez=SEZ.find(function(s){return s.k===x.sez});
+  el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+
+   '<div class="grande">'+esc((x.titolo||"").split(/[–:.,(]/)[0].split(/\s+/).slice(0,3).join(" "))+'</div>'+
+   '<div class="testo"><span class="genere">'+sez.em+" "+esc(x.genere||sez.nome)+'</span><div class="quando">'+quandoTesto(x)+'</div>'+
+   '<h2>'+esc(x.titolo)+'</h2><div class="dove">📍 <button class="vaiLuogo">'+esc(x.luogo)+'</button>'+(x.citta&&x.citta!==stato.citta?" · "+esc(x.citta):"")+'</div>'+
+   (x.sez==="c"?orariCinema(x):"")+
+   (x.descr?'<p class="descr">'+esc(x.descr)+'</p>':"")+(x.nota?'<span class="nota">'+esc(x.nota)+'</span>':"")+'</div>'+
    '<div class="rotaia">'+
-   '<button class="tasto salva'+(sv.indexOf(x.id)>=0?" salvato":"")+'" aria-label="Salva"><span class="icona">'+ICONE.cuore+'</span><span>Salva</span></button>'+
-   '<button class="tasto condividi" aria-label="Condividi"><span class="icona">'+ICONE.condividi+'</span><span>Invia</span></button>'+
-   '<a class="tasto" href="'+mappa+'" target="_blank" rel="noopener" aria-label="Mappa"><span class="icona">'+ICONE.mappa+'</span><span>Mappa</span></a>'+
-   (x.biglietti?'<a class="tasto" href="'+esc(x.biglietti)+'" target="_blank" rel="noopener" aria-label="Biglietti e info"><span class="icona">'+ICONE.biglietti+'</span><span>'+(x.tipo==="mostra"?"Info":"Biglietti")+'</span></a>':"")+
+   '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
+   '<button class="tasto invia" aria-label="Condividi"><span class="icona">'+IC.invia+'</span><span>Invia</span></button>'+
+   '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
+   '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Calendario</span></button>'+
+   (x.link?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
-function vuoto(t){var v=document.createElement("div");v.className="vuoto";v.innerHTML=t;return v}
-var osserva=new IntersectionObserver(function(voci){voci.forEach(function(v){v.target.classList.toggle("viva",v.isIntersecting&&v.intersectionRatio>.6)})},{threshold:[.6]});
-function disegna(){
-  flusso.innerHTML="";var lista=scelti(),sv=salvati();
-  if(!lista.length){flusso.appendChild(vuoto(stato.quando==="salvati"?"Ancora niente di salvato.<br>Tocca due volte un evento per salvarlo ❤":"Per ora niente qui.<br>Prova «Settimana» o un'altra città."));return}
-  // si disegnano a pezzi, come un flusso infinito: 8 subito, gli altri quando ci si avvicina alla fine
+var osserva=new IntersectionObserver(function(v){v.forEach(function(e){e.target.classList.toggle("viva",e.isIntersecting&&e.intersectionRatio>.6)})},{threshold:[.6]});
+function vistaScorri(lista){
+  var V=document.getElementById("vista");V.innerHTML='<div id="flusso"></div>';
+  var F=document.getElementById("flusso");
+  if(!lista.length){F.innerHTML='<div class="vuoto">'+(stato.vista==="salvati"?"Niente di salvato.<br>Tocca due volte un evento per salvarlo ❤":"Nessun appuntamento con questi filtri.")+
+    (stato.vista!=="salvati"?'<button id="vuotoTutto">Mostra tutto il periodo</button>':"")+"</div>";
+    var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.generi=[];stato.gratis=false;stato.luogo="";tutto()};return}
   var fatti=0;
-  function altri(n){var f=document.createDocumentFragment();for(var k=0;k<n&&fatti<lista.length;k++,fatti++){var c=carta(lista[fatti],sv);f.appendChild(c);osserva.observe(c)}
-    flusso.appendChild(f);if(fatti>=lista.length)flusso.appendChild(vuoto("Hai visto tutto 🎉<br>Torna su o cambia città."))}
+  function altri(n){var fr=document.createDocumentFragment();for(var k=0;k<n&&fatti<lista.length;k++,fatti++){var c=carta(lista[fatti]);fr.appendChild(c);osserva.observe(c)}
+    F.appendChild(fr);if(fatti>=lista.length){var f=document.createElement("div");f.className="vuoto";f.innerHTML="Hai visto tutto 🎉<br>"+lista.length+" appuntamenti";F.appendChild(f)}}
   altri(8);
-  flusso.onscroll=function(){if(fatti<lista.length&&flusso.scrollTop+flusso.clientHeight*3>flusso.scrollHeight)altri(8);
-    document.getElementById("sugg").style.display="none"};
-  flusso.scrollTop=0;
+  F.onscroll=function(){if(fatti<lista.length&&F.scrollTop+F.clientHeight*3>F.scrollHeight)altri(8);var s=document.querySelector(".sugg");if(s)s.remove()};
+  if(!sessionStorage.getItem("ach-sugg")){var s=document.createElement("div");s.className="sugg";s.textContent="Scorri in su ↑";V.appendChild(s);
+    try{sessionStorage.setItem("ach-sugg","1")}catch(e){}setTimeout(function(){s.remove()},3500)}
+  // tocchi sulle carte
+  F.addEventListener("click",function(ev){var c=ev.target.closest(".carta");if(!c)return;var x=c._x;
+    if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));return}
+    if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
+    if(ev.target.closest(".suMappa")){mostraSuMappa(x);return}
+    if(ev.target.closest(".calendario")){calendario(x);return}
+    if(ev.target.closest(".vaiLuogo")){stato.luogo=x.luogo;stato.quando="tutto";stato.vista="scorri";tutto();return}
+    if(ev.target.closest(".descr")){ev.target.closest(".descr").classList.toggle("aperta");return}});
+  var ultimo=0;
+  F.addEventListener("pointerup",function(ev){var c=ev.target.closest(".carta");if(!c||ev.target.closest(".tasto,a,button"))return;
+    var ora=Date.now();if(ora-ultimo<300){alterna(c._x,true);c.querySelector(".salva").classList.add("salvato");
+      var h=document.createElementNS("http://www.w3.org/2000/svg","svg");h.setAttribute("viewBox","0 0 24 24");h.setAttribute("class","cuore");
+      h.innerHTML='<path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/>';
+      var r=c.getBoundingClientRect();h.style.left=(ev.clientX-r.left)+"px";h.style.top=(ev.clientY-r.top)+"px";c.appendChild(h);setTimeout(function(){h.remove()},800);ultimo=0}
+    else ultimo=ora});
 }
-// schede e città
-document.querySelectorAll(".schede button").forEach(function(b){b.onclick=function(){
-  document.querySelectorAll(".schede button").forEach(function(x){x.classList.remove("attiva")});b.classList.add("attiva");
-  stato.quando=b.dataset.quando;disegna()}});
-var bc=document.querySelector(".citta");
-CITTA.forEach(function(c){var b=document.createElement("button");b.textContent=c;if(c===stato.citta)b.className="attiva";
-  b.onclick=function(){bc.querySelectorAll("button").forEach(function(x){x.classList.remove("attiva")});b.classList.add("attiva");
-  stato.citta=c;try{localStorage.setItem("ach-citta",c)}catch(e){}prepara(c).then(disegna)};bc.appendChild(b)});
-// salvare: tasto o doppio tocco (come il cuore di TikTok)
-function alterna(id,acceso){var sv=salvati(),i=sv.indexOf(id);if(acceso===true&&i>=0)return true;
-  if(i>=0)sv.splice(i,1);else sv.push(id);salva(sv);return i<0}
-flusso.addEventListener("click",function(ev){
-  var t=ev.target.closest(".tasto.salva"),c=ev.target.closest(".carta");if(!c)return;
-  if(t){t.classList.toggle("salvato",alterna(c.dataset.id));return}
-  var s=ev.target.closest(".tasto.condividi");
-  if(s){var x=tuttiSalvati().find(function(y){return y.id===c.dataset.id});var testo=x.titolo+" · "+x.luogo+" — su Ach's Events";
-    var url=location.origin+location.pathname.replace(/scorri\/(index\.html)?$/,"")+"#"+x.id;
-    if(navigator.share)navigator.share({title:x.titolo,text:testo,url:url}).catch(function(){});
-    else{try{navigator.clipboard.writeText(testo+" "+url)}catch(e){}s.querySelector("span:last-child").textContent="Copiato"}return}
-  if(ev.target.closest(".descr")){ev.target.closest(".descr").classList.toggle("aperta");return}
+function condividi(x,b){var t=x.titolo+" · "+x.luogo+" ("+stato.citta+") — su Ach's Events";
+  var url=location.href.split("#")[0].replace(/scorri\/(index\.html)?$/,"");
+  if(navigator.share)navigator.share({title:x.titolo,text:t,url:url}).catch(function(){});
+  else{try{navigator.clipboard.writeText(t+" "+url)}catch(e){}b.querySelector("span:last-child").textContent="Copiato"}}
+function calendario(x){   // un file .ics che il telefono apre nel suo calendario
+  var d=(x.inizio<oggi?oggi:x.inizio).replace(/-/g,""),m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||""),ini=m?d+"T"+m[1].padStart(2,"0")+m[2]+"00":d;
+  var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ach's Events//IT","BEGIN:VEVENT","UID:"+x.id+"@achevents.com","DTSTAMP:"+oggi.replace(/-/g,"")+"T000000Z",
+    (m?"DTSTART:":"DTSTART;VALUE=DATE:")+ini,"SUMMARY:"+x.titolo.replace(/[,;]/g," "),"LOCATION:"+(x.luogo+" "+x.citta).replace(/[,;]/g," "),
+    "DESCRIPTION:"+(x.link||""),"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="evento.ics";a.click()}
+/* ---------- Luoghi ---------- */
+function vistaLuoghi(){
+  var V=document.getElementById("vista"),l=elenco(),per={};
+  l.forEach(function(x){(per[x.luogo]=per[x.luogo]||[]).push(x)});
+  var nomi=Object.keys(per).sort(function(a,b){return per[b].length-per[a].length||a.localeCompare(b)});
+  V.innerHTML='<div class="pagina"><h3>'+SEZ.find(function(s){return s.k===stato.sez}).nome+": "+nomi.length+" luoghi · "+QUANDO[stato.quando]+"</h3>"+
+   (nomi.length?nomi.map(function(n){var x=per[n][0];return '<button class="luogo" data-l="'+esc(n)+'"><div><b>'+esc(n)+'</b><span>'+esc(x.citta)+" · "+esc(per[n].map(function(y){return y.genere}).filter(function(g,i,a){return g&&a.indexOf(g)===i}).slice(0,3).join(", "))+'</span></div><em>'+per[n].length+"</em></button>"}).join(""):'<p>Nessun luogo con questi filtri.</p>')+"</div>";
+  V.querySelectorAll(".luogo").forEach(function(b){b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="scorri";tutto()}});
+}
+/* ---------- Mappa, con «Vicino a me» ---------- */
+var COORD=null,carta_=null;
+function coordinate(){if(COORD)return Promise.resolve(COORD);return fetch("../dati/coordinate_luoghi.json").then(function(r){return r.json()}).then(function(d){COORD=d;return d}).catch(function(){COORD={};return COORD})}
+function puntoDi(x){if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
+  if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
+var fuoco=null;
+function mostraSuMappa(x){fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
+function vistaMappa(){
+  var V=document.getElementById("vista");V.innerHTML='<div id="carta"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
+  if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
+  coordinate().then(function(){
+    carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
+    var per={},punti=[];
+    (fuoco?[fuoco]:elenco()).forEach(function(x){var p=puntoDi(x);if(!p)return;var k=p.join(",");(per[k]=per[k]||{p:p,l:[]}).l.push(x)});
+    Object.keys(per).forEach(function(k){var g=per[k],x=g.l[0];
+      var m=L.circleMarker(g.p,{radius:9,weight:2,color:"#fff",fillColor:col(x.genere,x.sez),fillOpacity:.95}).addTo(carta_);
+      m.bindPopup("<b>"+esc(x.luogo)+"</b><br>"+g.l.length+(g.l.length===1?" appuntamento":" appuntamenti")+"<br>"+esc(g.l.slice(0,3).map(function(y){return y.titolo}).join(" · "))+
+        '<br><button data-l="'+esc(x.luogo)+'">Scorri questi</button>');punti.push(g.p)});
+    if(punti.length)carta_.fitBounds(punti,{padding:[40,40],maxZoom:fuoco?16:14});
+    if(fuoco&&punti.length)setTimeout(function(){carta_.eachLayer(function(l){if(l.openPopup&&l.getLatLng)l.openPopup()})},300);
+    fuoco=null;
+    carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){stato.luogo=b.dataset.l;stato.vista="scorri";tutto()}});
+    document.getElementById("vicino").onclick=function(){   // la posizione resta sul telefono: non va da nessuna parte
+      if(!navigator.geolocation)return avviso("Questo dispositivo non dà la posizione.");
+      navigator.geolocation.getCurrentPosition(function(p){var q=[p.coords.latitude,p.coords.longitude];
+        L.circleMarker(q,{radius:8,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).addTo(carta_);carta_.setView(q,15)},
+        function(){avviso("Posizione non disponibile.")},{enableHighAccuracy:true,timeout:8000})};
+    if(!punti.length)avviso("Nessun luogo sulla mappa con questi filtri.");
+  });
+  function avviso(t){var a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
+}
+/* ---------- Cerca ---------- */
+function vistaCerca(){
+  var V=document.getElementById("vista");
+  V.innerHTML='<div class="pagina"><label class="cerca">🔎<input id="q" type="search" placeholder="Artista, spettacolo, luogo…" value="'+esc(stato.q)+'" autocomplete="off"></label><div id="ris"></div></div>';
+  var I=document.getElementById("q");I.focus();
+  function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
+    var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&pianoT(x.titolo+" "+x.luogo+" "+x.genere).indexOf(t)>=0)r.push(x)})});
+    R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b>'+s.em+" "+esc(x.titolo)+'</b><span>'+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
+    R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="scorri";tutto()}})}
+  I.oninput=cerca;cerca();
+}
+/* ---------- tutto insieme ---------- */
+function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista)})}
+function tutto(){
+  document.getElementById("cittab").textContent=stato.citta+" ▾";
+  disegnaSezioni();disegnaFiltri();segnaBasso();
+  if(stato.vista==="luoghi")return vistaLuoghi();
+  if(stato.vista==="mappa")return vistaMappa();
+  if(stato.vista==="cerca")return vistaCerca();
+  if(stato.vista==="salvati")return vistaScorri(salvati().map(function(s){return s.x}));
+  vistaScorri(elenco());
+}
+document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
+var foglio=document.getElementById("foglio");
+document.getElementById("cittab").onclick=function(){var el=document.getElementById("elencoCitta");el.innerHTML="";
+  CITTA.forEach(function(c){var b=document.createElement("button");b.textContent=c[0];if(c[0]===stato.citta)b.className="on";
+    b.onclick=function(){foglio.hidden=true;stato.citta=c[0];stato.generi=[];stato.luogo="";ricorda();prepara(c[0]).then(tutto)};el.appendChild(b)});foglio.hidden=false};
+foglio.onclick=function(e){if(e.target===foglio)foglio.hidden=true};
+document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
+function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px")}
+window.addEventListener("resize",altezzaTestata);
+contaSalvati();
+prepara(stato.citta).then(function(){
+  if(!elenco().length&&stato.quando==="oggi")stato.quando="sette";
+  tutto();altezzaTestata();
 });
-var ultimo=0;
-flusso.addEventListener("pointerup",function(ev){var c=ev.target.closest(".carta");if(!c||ev.target.closest(".tasto,a"))return;
-  var ora=Date.now();if(ora-ultimo<300){alterna(c.dataset.id,true);c.querySelector(".tasto.salva").classList.add("salvato");
-    var h=document.createElementNS("http://www.w3.org/2000/svg","svg");h.setAttribute("viewBox","0 0 24 24");h.setAttribute("class","cuore");
-    h.innerHTML='<path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/>';
-    var r=c.getBoundingClientRect();h.style.left=(ev.clientX-r.left)+"px";h.style.top=(ev.clientY-r.top)+"px";c.appendChild(h);setTimeout(function(){h.remove()},800);ultimo=0}
-  else ultimo=ora});
-// tastiera (computer): frecce su e giù
-document.addEventListener("keydown",function(e){if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();
-  flusso.scrollBy({top:(e.key==="ArrowDown"?1:-1)*flusso.clientHeight,behavior:"smooth"})}});
-prepara(stato.citta).then(disegna);
-setTimeout(function(){var s=document.getElementById("sugg");if(s)s.style.display="none"},4000);
+new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
 })();
 </script>
 </body>
