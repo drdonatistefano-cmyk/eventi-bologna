@@ -102,7 +102,13 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .luogo span{font-size:12.5px;color:var(--mute)}
 .luogo em{margin-left:auto;font-style:normal;font-weight:800;color:#fff;background:var(--terra);border-radius:999px;min-width:28px;text-align:center;padding:3px 8px;font-size:13px}
 #carta{position:absolute;inset:0}
-.vicino{position:absolute;z-index:500;right:12px;top:12px;background:var(--terra);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:9px 14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.mseg{position:absolute;z-index:500;left:10px;right:10px;top:10px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.mtm{flex:none;background:#fff;color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:8px 13px;box-shadow:0 3px 12px rgba(0,0,0,.18);display:inline-flex;align-items:center;gap:6px}
+.mtm small{color:var(--mute);font-weight:600}.mtm.on{background:var(--terra);color:#fff}.mtm.on small{color:rgba(255,255,255,.8)}
+.mtm.ora i{width:9px;height:9px;border-radius:50%;background:#e0245e;box-shadow:0 0 0 0 rgba(224,36,94,.6);animation:pulsa 1.6s infinite}
+@keyframes pulsa{70%{box-shadow:0 0 0 8px rgba(224,36,94,0)}100%{box-shadow:0 0 0 0 rgba(224,36,94,0)}}
+.mst{font-size:12px;font-weight:800;padding:1px 6px;border-radius:6px;background:#eee}.mst.ora{background:#e0245e;color:#fff}.mst.breve{background:#f3e2b5}
+.vicino{position:absolute;z-index:500;right:12px;bottom:84px;background:var(--terra);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:9px 14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .avviso{position:absolute;z-index:500;left:12px;right:70px;top:14px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12.5px}
 .cerca{display:flex;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 14px;margin-bottom:12px}
 .cerca input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;color:var(--ink)}
@@ -275,7 +281,7 @@ var CSS=getComputedStyle(document.documentElement);
 function col(g,sez){var v=GC[g]||(sez==="m"?"--mostra":sez==="c"?"--cinema":sez==="k"?"--club":"--terra");return CSS.getPropertyValue(v).trim()||"#3d5f7d"}
 function sfondo(c){return "radial-gradient(110% 70% at 15% 10%,"+c+" 0%,transparent 70%),linear-gradient(165deg,"+c+" 0%,#1d1a17 115%)"}
 /* ---------- dati: una città alla volta, dalla sua cartella ---------- */
-var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",f:{},vista:"elenco",q:""};
+var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",f:{},vista:"elenco",q:"",mt:""};
 try{var mem=JSON.parse(localStorage.getItem("ach-scorri")||"{}");if(mem.citta)stato.citta=mem.citta;if(mem.sez)stato.sez=mem.sez}catch(e){}
 function ricorda(){try{localStorage.setItem("ach-scorri",JSON.stringify({citta:stato.citta,sez:stato.sez}))}catch(e){}}
 function carica(src){return new Promise(function(ok){var s=document.createElement("script");s.src=src;s.onload=s.onerror=function(){ok();s.remove()};document.head.appendChild(s)})}
@@ -647,31 +653,61 @@ function puntoDi(x){if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||
   if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
 var fuoco=null;
 function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
+/* Mappa come sul sito: Tutti / Oggi / In corso / In arrivo. In corso = cominciato da meno di 2 ore e mezza (i dati hanno
+   l'ora d'inizio, non quella di fine); In arrivo = comincia entro 2 ore. Cambiando filtro o sezione la mappa resta ferma:
+   si ridisegnano solo i punti; si ricentra solo cambiando città o quando si apre da una scheda. */
+var MT_DUR=150,MT_PRIMA=120,mappaCitta=null,strato=null;
+function orariDi(x,g){if(x.sez==="c")return (x.giorni&&x.giorni[g])||(g===oggi?x.orariOggi:[])||[];if(x.sez==="m")return[];
+  if(!(x.inizio<=g&&x.fine>=g))return[];if(x.fine>x.inizio&&(new Date(x.fine)-new Date(x.inizio))/864e5>31)return[];
+  return String(x.ora||"").match(/\b([01]?\d|2[0-3])[:.][0-5]\d\b/g)||[]}
+function statoOra(x,ora){var r="";[-1,0,1].forEach(function(dd){var d=new Date(ora);d.setDate(d.getDate()+dd);var g=d.toISOString().slice(0,10);
+  orariDi(x,g).forEach(function(h){if(r==="ora")return;var a=h.split(/[:.]/).map(Number),t=new Date(g+"T00:00:00");t.setHours(a[0],a[1],0,0);
+    var m=(ora-t)/6e4;if(m>=0&&m<MT_DUR){r="ora";x._h=h}else if(m<0&&m>=-MT_PRIMA&&!r){r="breve";x._h=h}})});return r}
+function oggiC(x){return x.sez==="c"?!!((x.giorni&&x.giorni[oggi])||(x.inizio<=oggi&&x.fine>=oggi)):x.inizio<=oggi&&x.fine>=oggi}
+function perMappa(){
+  var tutti=fuoco?[fuoco]:elenco(),ora=new Date(),n={"":tutti.length,oggi:0,ora:0,breve:0},st={};
+  tutti.forEach(function(x){if(oggiC(x))n.oggi++;var s=statoOra(x,ora);if(s){n[s]++;st[x.id]=s}});
+  var l=tutti.filter(function(x){return !stato.mt||(stato.mt==="oggi"?oggiC(x):st[x.id]===stato.mt)});
+  return {l:l,n:n,st:st};
+}
 function vistaMappa(){
-  var V=document.getElementById("vista");V.innerHTML='<div id="carta"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
+  var V=document.getElementById("vista");
+  if(carta_&&document.getElementById("carta")&&mappaCitta===stato.citta&&!fuoco)return disegnaPunti(false);   // resta ferma
+  if(carta_){try{carta_.remove()}catch(e){}carta_=null}
+  V.innerHTML='<div id="carta"></div><div class="mseg" id="mseg"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
   if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
   coordinate().then(function(){
-    carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);
+    carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);mappaCitta=stato.citta;
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
-    var per={},punti=[];
-    (fuoco?[fuoco]:elenco()).forEach(function(x){var p=puntoDi(x);if(!p)return;var k=p.join(",");(per[k]=per[k]||{p:p,l:[]}).l.push(x)});
-    Object.keys(per).forEach(function(k){var g=per[k],x=g.l[0];
-      var m=L.circleMarker(g.p,{radius:9,weight:2,color:"#fff",fillColor:col(x.genere,x.sez),fillOpacity:.95}).addTo(carta_);
-      m.bindPopup("<b>"+esc(x.luogo)+"</b><br>"+g.l.length+(g.l.length===1?" appuntamento":" appuntamenti")+"<br>"+esc(g.l.slice(0,3).map(function(y){return y.titolo}).join(" · "))+
-        '<br><button data-l="'+esc(x.luogo)+'">Entra nel luogo ›</button>');punti.push(g.p)});
-    if(punti.length)carta_.fitBounds(punti,{padding:[40,40],maxZoom:fuoco?16:14});
-    if(fuoco&&punti.length)setTimeout(function(){carta_.eachLayer(function(l){if(l.openPopup&&l.getLatLng)l.openPopup()})},300);
-    fuoco=null;
+    strato=L.layerGroup().addTo(carta_);
     carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){apriLuogo(b.dataset.l)}});
     document.getElementById("vicino").onclick=function(){   // la posizione resta sul telefono: non va da nessuna parte
-      if(!navigator.geolocation)return avviso("Questo dispositivo non dà la posizione.");
+      if(!navigator.geolocation)return avvisoM("Questo dispositivo non dà la posizione.");
       navigator.geolocation.getCurrentPosition(function(p){var q=[p.coords.latitude,p.coords.longitude];
         L.circleMarker(q,{radius:8,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).addTo(carta_);carta_.setView(q,15)},
-        function(){avviso("Posizione non disponibile.")},{enableHighAccuracy:true,timeout:8000})};
-    if(!punti.length)avviso("Nessun luogo sulla mappa con questi filtri.");
+        function(){avvisoM("Posizione non disponibile.")},{enableHighAccuracy:true,timeout:8000})};
+    disegnaPunti(true);
   });
-  function avviso(t){var a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
 }
+function disegnaPunti(centra){
+  if(!carta_||!strato)return;var P=perMappa(),per={},punti=[],f=fuoco;fuoco=null;
+  var conOra=stato.sez!=="m",S=document.getElementById("mseg");
+  if(S){S.innerHTML=[["","Tutti"],["oggi","Oggi"]].concat(conOra?[["ora","<i></i>In corso"],["breve","In arrivo"]]:[]).map(function(b){
+      return '<button class="mtm'+(b[0]==="ora"?" ora":"")+(stato.mt===b[0]?" on":"")+'" data-mt="'+b[0]+'">'+b[1]+" <small>"+P.n[b[0]]+"</small></button>"}).join("");
+    S.querySelectorAll("button").forEach(function(b){b.onclick=function(){stato.mt=b.dataset.mt;disegnaPunti(false)}})}
+  if(!conOra&&(stato.mt==="ora"||stato.mt==="breve")){stato.mt="";return disegnaPunti(centra)}
+  strato.clearLayers();
+  P.l.forEach(function(x){var p=puntoDi(x);if(!p)return;var k=p.join(",");(per[k]=per[k]||{p:p,l:[]}).l.push(x)});
+  Object.keys(per).forEach(function(k){var g=per[k],x=g.l[0],viva=g.l.some(function(y){return P.st[y.id]==="ora"});
+    var m=L.circleMarker(g.p,{radius:viva?11:9,weight:viva?3:2,color:viva?"#e0245e":"#fff",fillColor:(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),fillOpacity:.95,className:viva?"vivo":""}).addTo(strato);
+    m.bindPopup("<b>"+esc(x.luogo)+"</b><br>"+g.l.length+(g.l.length===1?" appuntamento":" appuntamenti")+"<br>"+
+      g.l.slice(0,3).map(function(y){var s=P.st[y.id];return (s?'<span class="mst '+s+'">'+(s==="ora"?"In corso":"Alle")+" "+esc(y._h||"")+"</span> ":"")+esc(y.titolo)}).join("<br>")+
+      '<br><button data-l="'+esc(x.luogo)+'">Entra nel luogo ›</button>');punti.push(g.p)});
+  if((centra||f)&&punti.length)carta_.fitBounds(punti,{padding:[40,40],maxZoom:f?16:14});
+  if(f&&punti.length)setTimeout(function(){strato.eachLayer(function(l){if(l.openPopup)l.openPopup()})},300);
+  if(!punti.length)avvisoM(stato.mt==="ora"?"In questo momento non c'è niente in corso.":stato.mt==="breve"?"Nelle prossime due ore non c'è niente in arrivo.":stato.mt==="oggi"?"Oggi non c'è niente con questi filtri.":"Nessun luogo sulla mappa con questi filtri.");
+}
+function avvisoM(t){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
 /* ---------- Cerca ---------- */
 function vistaCerca(){
   var V=document.getElementById("vista");
