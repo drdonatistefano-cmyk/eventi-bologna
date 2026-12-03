@@ -38,6 +38,12 @@ _ult = [0.0]
 
 
 
+try:   # 3/12/2026: sedi scelte a mano per gli incontri «Luoghi vari» senza sede nel «Dove» (dati/sedi_incontri_manuali.json)
+    SEDI_MANUALI = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                    "dati", "sedi_incontri_manuali.json"), encoding="utf-8")).items() if not k.startswith("_")}
+except (OSError, ValueError):
+    SEDI_MANUALI = {}
+
 _VIA = r"(?:Via|Viale|Piazza|Piazzale|Piazzetta|Corso|Largo|Strada|Vicolo|Galleria|Borgo|Porta|Lungo\w*)\b"
 
 
@@ -194,7 +200,7 @@ def bologna():
                         if t2:
                             sc["sede"] = prima_sede(t2.split("\nDove\n", 1)[1][:600] if "\nDove\n" in t2 else "")
                             schede[c["href"]] = sc
-                    luogo = sc.get("sede") or prima_sede(c["sotto"] + " " + sc.get("testo", "")[:300]) or luogo
+                    luogo = SEDI_MANUALI.get(url) or sc.get("sede") or prima_sede(c["sotto"] + " " + sc.get("testo", "")[:300]) or luogo
                 if re.search(r"(?i)^punto di ritrovo:\s*", luogo): luogo = re.sub(r"(?i)^punto di ritrovo:\s*", "", luogo)
                 st_ = sc.get("testo", "")
                 if not st_ or len(c["sotto"]) >= 30: descr = c["sotto"] or st_
