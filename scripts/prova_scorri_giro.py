@@ -183,16 +183,22 @@ def giro(b, w, h, nome):
 
 
 def main():
-    global SEZIONI
+    global SEZIONI, CITTA
+    if "--citta" in sys.argv:   # 3/12/2026: per far girare le città in parallelo: --citta Bologna,Milano
+        CITTA = sys.argv[sys.argv.index("--citta") + 1].split(",")
     if "--sezioni" in sys.argv:   # per rifare solo alcune sezioni: --sezioni Cinema,Mostre
         SEZIONI = sys.argv[sys.argv.index("--sezioni") + 1].split(",")
     from playwright.sync_api import sync_playwright
+    global PORTA
+    if "--porta" in sys.argv:
+        PORTA = int(sys.argv[sys.argv.index("--porta") + 1])
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1)
     try:
         with sync_playwright() as p:
             b = p.chromium.launch()
-            for nome, w, h in (("telefono", 390, 844), ("PC", 1440, 900)):
+            formati = [f for f in (("telefono", 390, 844), ("PC", 1440, 900)) if "--solo" not in sys.argv or sys.argv[sys.argv.index("--solo") + 1] == f[0]]
+            for nome, w, h in formati:
                 t0 = time.time()
                 giro(b, w, h, nome)
                 print(f"giro {nome}: {time.time() - t0:.0f} s", flush=True)
