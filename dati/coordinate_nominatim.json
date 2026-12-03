@@ -16829,7 +16829,8 @@
 "P|Cinema Don Bosco, Borgo San Lorenzo": "2026-12-03",
 "P|Cinema D.O.P. — Sala Don Otello Puccetti, Firenzuola": "2026-12-03",
 "P|Sala Don Otello Puccetti, Firenzuola": "2026-12-03",
-"Via Privata Benadir 14, Milano": "2026-12-03"
+"Via Privata Benadir 14, Milano": "2026-12-03",
+"Casa Circondariale di Bologna Rocco D’Amato, Bologna": "2026-12-03"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -19897,6 +19898,56 @@
 "nome": "Piazza delle Murate",
 "classe": "highway",
 "comune": "Firenze"
+}
+],
+"Casa Circondariale di Bologna Rocco D’Amato, Bologna": [],
+"P|Casa Circondariale di Bologna Rocco D’Amato, Bologna": [
+{
+"lat": 44.5361061,
+"lon": 11.371276,
+"tipo": "prison",
+"nome": "Casa circondariale \"Rocco D'Amato\"",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.495566,
+"lon": 11.3284865,
+"tipo": "place_of_worship",
+"nome": "Oratorio di San Rocco",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.4377328,
+"lon": 11.0313465,
+"tipo": "yes",
+"nome": "Casa del Capitano",
+"classe": "building",
+"comune": "Valsamoggia",
+"fonte": "photon"
+}
+],
+"Aula Magna di Santa Lucia, Bologna": [
+{
+"lat": 44.4895742,
+"lon": 11.3477234,
+"tipo": "university",
+"nome": "Aula Magna di Santa Lucia",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"Plesso Belmeloro, Bologna": [
+{
+"lat": 44.495279,
+"lon": 11.3561186,
+"tipo": "yes",
+"nome": "Plesso Belmeloro",
+"classe": "building",
+"comune": "Bologna"
 }
 ]
 }
