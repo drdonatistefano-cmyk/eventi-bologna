@@ -14,7 +14,7 @@ pubblicazione, ma aspetta… verifica che ci siano tutti i link». Controlla:
 I link esterni (se si aprono davvero e portano alla data giusta) li controlla già scripts/controlla_biglietti.py
 nell'officina: qui si legge il suo ultimo riepilogo (dati/controllo_biglietti.json).
 Esce con 1 se manca qualcosa che deve esserci."""
-import json, os, re, sys, datetime, collections
+import json, os, re, sys, datetime, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagine_eventi import slug, leggi_js  # noqa: E402  (stesso nome delle pagine evento/)
 
@@ -157,15 +157,27 @@ def conta_schede(pg):
     return r
 
 
-def conta_guida(b, nome):
-    """gli stessi numeri dalla guida vera (index.html della città), con le sue regole"""
-    pg = b.new_page(viewport={"width": 390, "height": 844})
-    pg.goto(f"http://localhost:8799/{PERCORSO[nome]}guida.html")   # 3/12/2026: la guida di prima
-    pg.wait_for_timeout(6000)
-    r = pg.evaluate("""(()=>{const t=new Date().toISOString().slice(0,10),f=l=>(l||[]).filter(e=>(e.fino||e.fine||e.data||'')>=t).length;
-      return {k:f(SOLO('k')),s:f(SOLO('s')),i:f(typeof ALL_I!=='undefined'?ALL_I:[]),m:f(typeof ALL_M!=='undefined'?ALL_M:[]),p:f(typeof ALL_P!=='undefined'?ALL_P:[])}})()""")
-    pg.close()
-    return r
+def vkey(s):
+    s = unicodedata.normalize("NFD", str(s or "").lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    s = re.sub(r"\b(club|circolo|teatro|milano|bologna)\b", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def conta_dati(nome):
+    """3/12/2026 (la guida di prima non c'è più): quanti appuntamenti futuri ci sono nei dati, con le stesse regole della guida
+    di prima e della pagina nuova (spettacoli e serate insieme, serate saltate se quel giorno nel locale c'è uno spettacolo)"""
+    cart = os.path.join(RADICE, PERCORSO[nome])
+    L = lambda f, k: (leggi_js(os.path.join(cart, f)).get(k) or []) if os.path.isfile(os.path.join(cart, f)) else []  # noqa: E731
+    ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    fut = lambda e: (e.get("fino") or e.get("data") or "") >= OGGI  # noqa: E731
+    ev = [e for e in L("eventi.js", "eventi") if e and ISO.match(e.get("data") or "") and e.get("artista")]
+    gia = {e["data"] + "|" + vkey(e.get("luogo")) for e in ev}
+    se = [e for e in L("serate.js", "serate") if e and ISO.match(e.get("data") or "") and e.get("artista") and e.get("luogo")
+          and e["data"] + "|" + vkey(e["luogo"]) not in gia]
+    mo = [m for m in L("mostre.js", "mostre") if m and ISO.match(m.get("inizio") or "") and ISO.match(m.get("fine") or "") and m.get("titolo") and m.get("sede")]
+    return {"ks": sum(map(fut, ev + se)), "i": sum(1 for e in L("incontri.js", "incontri") if e and ISO.match(e.get("data") or "") and fut(e)),
+            "m": sum(1 for m in mo if m["fine"] >= OGGI), "p": sum(1 for e in L("sport.js", "eventi") if e and ISO.match(e.get("data") or "") and fut(e))}
 
 
 def prova_pagina(attese):
@@ -203,17 +215,15 @@ def prova_pagina(attese):
                     if h != atteso:
                         errori.append(f"{nome}: tondino {g} porta a {h}, doveva portare a {atteso}")
                 pg.close()
-                vera = conta_guida(b, nome)
-                # 2/12 23:55: Clubs e Spettacoli si dividono per COSA È l'evento (non più per locale): insieme devono
-                # fare quanto la guida; le altre sezioni uguali una per una
-                for k, v in vera.items():
-                    if k in ("k", "s"):
-                        continue
-                    if proto.get(k) != v:
-                        errori.append(f"{nome} · {k}: il prototipo ne conta {proto.get(k)}, la guida {v}")
-                if proto.get("k", 0) + proto.get("s", 0) != vera["k"] + vera["s"]:
-                    errori.append(f"{nome}: Clubs + Spettacoli = {proto.get('k', 0) + proto.get('s', 0)}, la guida {vera['k'] + vera['s']}")
-                print(f"{nome}: guida {vera} · prototipo {proto}")
+                # 3/12/2026: la guida di prima non c'è più; i numeri si confrontano con i dati (conta_dati, stesse regole,
+                # verificata uguale alla guida di prima in tutte le città il 3/12 prima di toglierla)
+                vera = conta_dati(nome)
+                for k in ("i", "m", "p"):
+                    if proto.get(k) != vera[k]:
+                        errori.append(f"{nome} · {k}: la pagina ne conta {proto.get(k)}, i dati {vera[k]}")
+                if proto.get("k", 0) + proto.get("s", 0) != vera["ks"]:
+                    errori.append(f"{nome}: Clubs + Spettacoli = {proto.get('k', 0) + proto.get('s', 0)}, i dati {vera['ks']}")
+                print(f"{nome}: dati {vera} · pagina {proto}")
                 pg = b.new_page()
                 if err:
                     errori.append(f"{nome}: errori nella pagina: {err[:2]}")

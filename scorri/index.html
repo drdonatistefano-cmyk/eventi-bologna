@@ -354,7 +354,7 @@ function giorno(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLoc
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pianoT(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
 /* ---------- città e sezioni, come nella guida ---------- */
-var CITTA=[["Bologna",".."],["Milano","../milano"],["Firenze","../firenze"],["Ferrara","../ferrara"],["Ravenna","../ravenna"],["Modena","../modena"],["Forlì-Cesena","../forli-cesena"]];
+var CITTA=window.ACH_CITTA||[["Bologna",".."],["Milano","../milano"],["Firenze","../firenze"],["Ferrara","../ferrara"],["Ravenna","../ravenna"],["Modena","../modena"],["Forlì-Cesena","../forli-cesena"]];
 var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista:"serate"},
  {k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
  {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"},

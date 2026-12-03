@@ -144,19 +144,23 @@ prova("una copia che non si è potuta scaricare non conta come diversa", V.copie
 # Una città accesa a metà compare nel selettore e resta vuota o ferma. Si prende una copia dei file veri
 # e ci si mette un guasto alla volta: il controllo deve accorgersene (lezione 5 del §8 bis).
 import re as _re
+import json as _json
 import shutil as _sh
 import tempfile as _tf
 import controlla_citta as CC  # noqa: E402
 
 RAD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if os.path.exists(os.path.join(RAD, "guida.html")) and os.path.isdir(os.path.join(RAD, ".github")):
+if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.isdir(os.path.join(RAD, ".github")):
+    # 3/12/2026: la guida di prima è stata eliminata; le città accese stanno in dati/citta_attive.json e le pagine del sito
+    # (index.html di Bologna e delle città) le fa scripts/pagine_scorri.py dal modello scorri/index.html
     def copia():
         d = _tf.mkdtemp()
-        _sh.copy(os.path.join(RAD, "guida.html"), d)
-        for sub in ("scripts", os.path.join(".github", "workflows")):
+        _sh.copy(os.path.join(RAD, "index.html"), d)
+        for sub in ("scripts", os.path.join(".github", "workflows"), "scorri"):
             _sh.copytree(os.path.join(RAD, sub), os.path.join(d, sub))
         os.makedirs(os.path.join(d, "dati"))
-        _sh.copy(os.path.join(RAD, "dati", "sentinella.json"), os.path.join(d, "dati"))
+        for f in ("sentinella.json", "citta_attive.json"):
+            _sh.copy(os.path.join(RAD, "dati", f), os.path.join(d, "dati"))
         for c in ("milano", "ravenna", "ferrara", "modena", "forli-cesena", "firenze"):
             os.makedirs(os.path.join(d, c))
             for f in CC.DATI_PAGINA:
@@ -168,6 +172,9 @@ if os.path.exists(os.path.join(RAD, "guida.html")) and os.path.isdir(os.path.joi
         p = os.path.join(d, f)
         s = open(p, encoding="utf-8").read()
         open(p, "w", encoding="utf-8").write(s.replace(a, b, 1))
+
+    def accendi(d, sigle):
+        open(os.path.join(d, "dati", "citta_attive.json"), "w", encoding="utf-8").write(_json.dumps({"attive": sigle}))
 
     def errori(d):
         return [cosa for liv, _, cosa in CC.controlla(d) if liv == "errore"]
@@ -183,39 +190,51 @@ if os.path.exists(os.path.join(RAD, "guida.html")) and os.path.isdir(os.path.joi
     os.remove(os.path.join(d, "ferrara", "mostre.js"))
     prova("città: un file dei dati che manca si vede", any("ferrara/mostre.js" in e for e in errori(d)))
     d = copia()
-    s = open(os.path.join(d, "guida.html"), encoding="utf-8").read()
-    s = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe","rn"]', s)
-    s = s.replace("const CITTA_CFG={", 'const CITTA_CFG={\n rn:{k:"rn",sigla:"RN",nome:"Rimini",path:"/rimini/"},', 1)
-    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(s)
-    e = errori(d)
-    prova("città: Rimini accesa solo in index.html dà molti errori (citta.py, versioni, flussi, file, verifica)",
-          len([x for x in e if "citta.py" in x or "versioni" in x or "eventi_auto" in x or "rimini/index.html" in x or "verifica.py" in x]) >= 5)
+    accendi(d, ["bo", "mi", "ra", "fe", "mo", "fc", "fi", "rn"])
+    prova("città: Rimini accesa solo in dati/citta_attive.json è un errore (non c'è in citta_cfg.py)",
+          any("citta_cfg.py" in x for x in errori(d)))
     d = copia()
     cambia(d, ".github/workflows/eventi_auto.yml", "ravenna/", "x/")
     cambia(d, ".github/workflows/eventi_auto.yml", "ravenna/", "x/")
     prova("città: un flusso che non salva più la città si vede", any("eventi_auto.yml" in x for x in errori(d)))
+    d = copia()
+    os.remove(os.path.join(d, "modena", "index.html"))
+    prova("città: una città accesa senza la sua pagina è un errore", any("modena/index.html" in x for x in errori(d)))
+    d = copia()
+    cambia(d, "index.html", '["Firenze", "/firenze"]', '')
+    prova("città: una città che manca nel pulsante delle città si vede", any("pulsante delle città" in x for x in errori(d)))
     # 28/11/2026: Modena, Forlì-Cesena e Firenze preparate ma spente
     d = copia()
-    _t = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe"]', open(os.path.join(d, "guida.html"), encoding="utf-8").read())
-    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(_t)   # 28/11: dalla pubblicazione sono accese; la prova le spegne nella copia
+    accendi(d, ["bo", "mi", "ra", "fe"])
     avv = [(n, cosa) for liv, n, cosa in CC.controlla(d) if liv == "avviso" and "non accesa" in cosa]
     prova("città: le tre province preparate e spente sono solo avvisi, col nome giusto",
           errori(d) == [] and {n for n, _ in avv} >= {"Modena", "Forlì-Cesena", "Firenze"})
-    d = copia()
-    s = open(os.path.join(d, "guida.html"), encoding="utf-8").read()
-    s = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe","mo","fc","fi"]', s)
-    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(s)
-    e = errori(d)
-    prova("città: accese, le tre province sono collegate dappertutto (manca solo il minimo di eventi)",
-          all("eventi" in x and "eventi.js" in x for x in e))   # con i dati del 28/11: nessun errore
     import subprocess as _sp
-    d = copia()
-    _spegni_mo = open(os.path.join(d, "guida.html"), encoding="utf-8").read().replace('"fe","mo","fc","fi"]', '"fe","fc","fi"]')
-    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(_spegni_mo)
-    _sp.run([sys.executable, os.path.join(d, "scripts", "citta.py")], cwd=d, capture_output=True)
-    leggi = lambda c: open(os.path.join(d, c, "guida.html"), encoding="utf-8").read()[:2600]  # noqa: E731
+    _sp.run([sys.executable, os.path.join(d, "scripts", "pagine_scorri.py")], cwd=d, capture_output=True)
+    leggi = lambda c: open(os.path.join(d, c, "index.html"), encoding="utf-8").read()[:6000]  # noqa: E731
     prova("città: una città preparata e spenta ha noindex, una accesa no",
-          leggi("modena").count('content="noindex"') == 2 and leggi("ferrara").count('content="noindex"') == 1)   # 3/12/2026: guida.html ha sempre il suo noindex (non si vede più sul sito)
+          'name="robots" content="noindex"' in leggi("modena") and "noindex" not in leggi("ferrara"))
+    # 3/12/2026 (Stefano: «garantire … l'aggiornamento e l'ampliamento per province»): accendere una provincia preparata
+    # (Firenze spenta e poi riaccesa) cambia da solo pagina, pulsante, mappa del sito e pagine dei singoli spettacoli
+    _sh.copy(os.path.join(RAD, "scripts", "mappa_sito.py"), os.path.join(d, "scripts"))
+    for _f in ("eventi.js",):
+        _sh.copy(os.path.join(RAD, _f), d)
+    os.makedirs(os.path.join(d, "evento"), exist_ok=True)
+    _sp.run([sys.executable, os.path.join(d, "scripts", "mappa_sito.py")], cwd=d, capture_output=True)
+    _sm = open(os.path.join(d, "sitemap.xml"), encoding="utf-8").read()
+    prova("città: una provincia spenta non è nella mappa del sito, una accesa sì",
+          "achevents.com/firenze/" not in _sm and "achevents.com/ferrara/" in _sm)
+    accendi(d, ["bo", "mi", "ra", "fe", "fi"])
+    _sp.run([sys.executable, os.path.join(d, "scripts", "pagine_scorri.py")], cwd=d, capture_output=True)
+    _sp.run([sys.executable, os.path.join(d, "scripts", "mappa_sito.py")], cwd=d, capture_output=True)
+    _fi = open(os.path.join(d, "firenze", "index.html"), encoding="utf-8").read()
+    prova("città: accesa la provincia, la sua pagina perde il noindex, entra nel pulsante e nella mappa del sito",
+          "noindex" not in _fi[:6000] and '["Firenze", "/firenze"]' in open(os.path.join(d, "index.html"), encoding="utf-8").read()
+          and "achevents.com/firenze/" in open(os.path.join(d, "sitemap.xml"), encoding="utf-8").read()
+          and "cinema a Firenze e Città metropolitana" in _fi)
+    prova("città: il pulsante delle città mostra solo quelle accese",
+          '["Ferrara", "/ferrara"]' in leggi("ferrara") + open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read()
+          and '["Modena", "/modena"]' not in open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read())
 else:
     print("(prove delle città saltate: file del repository non presenti)")
 

@@ -1,16 +1,12 @@
-"""Genera le pagine delle altre città dall'unico guida.html (Bologna).
-
-3/12/2026: la guida di prima si chiama guida.html (in ogni cartella): non si vede più sul sito (rimanda alla pagina nuova,
-scripts/pagine_scorri.py) ma resta il motore delle regole e dei controlli.
+"""Le città di Events: i testi di ogni città (per Google e WhatsApp) e i file dei dati vuoti delle città preparate.
 
 Uso: python3 scripts/citta.py
-Copia index.html in milano/index.html cambiando solo i testi statici (titolo, anteprima
-per WhatsApp e motori di ricerca, titolo e sottotitolo). Tutto il resto (grafica, filtri,
-funzioni) è identico: la città la sceglie la pagina stessa leggendo l'indirizzo.
-I dati di ogni città stanno nella sua cartella: milano/eventi.js, milano/mostre.js, milano/cinema.js, milano/incontri.js.
+3/12/2026 (Stefano: «la vecchia non si può eliminare? Ok procedi»): la guida di prima non c'è più. Le pagine del sito
+(index.html di Bologna e di ogni città) le fa scripts/pagine_scorri.py dal modello scorri/index.html, con i testi di CITTA
+qui sotto; le città accese stanno in dati/citta_attive.json. Questo programma crea solo i file dei dati vuoti di una città
+preparata (milano/eventi.js, …), così la sua pagina si apre anche prima che arrivino i dati.
 """
 import os
-import re
 
 CITTA = {
     "milano": {
@@ -31,7 +27,7 @@ CITTA = {
         "meta": "Ferrara e provincia",
         "url": "https://achevents.com/ferrara/",
     },
-    # 28/11/2026: preparate (Stefano: «Preparati per inserire Modena Forlì e Firenze»); finché non sono in CITTA_ATTIVE
+    # 28/11/2026: preparate (Stefano: «Preparati per inserire Modena Forlì e Firenze»); finché non sono in dati/citta_attive.json
     # la pagina c'è ma non compare nel selettore né nella mappa del sito e dice ai motori di ricerca di non indicizzarla
     "modena": {
         "nome": "Modena",
@@ -63,33 +59,13 @@ VUOTI = {
 
 
 def main():
-    base = open("guida.html", encoding="utf-8").read()
-    m = re.search(r"const CITTA_ATTIVE=\[([^\]]*)\]", base)
-    attive_path = set(re.findall(r'"([a-z]{2})"', m.group(1))) if m else set()
-    cartelle_attive = {p for k, p in re.findall(r'\b([a-z]{2}):\{k:"[a-z]{2}"[^}]*?path:"/([a-z-]+)/"', base) if k in attive_path}
-    for cartella, c in CITTA.items():
-        s = base
-        for a, b in [
-            ("concerti, teatro, mostre e cinema a Bologna", f"concerti, teatro, mostre e cinema a {c['nome']}"),
-            ("a Bologna e nella Città metropolitana", f"a {c['meta']}"),
-            ('<meta property="og:url" content="https://achevents.com/">', f'<meta property="og:url" content="{c["url"]}">'),
-            # 18/11/2026: ogni città dice a Google qual è il suo indirizzo (i link delle lettere aggiungono ?ref=...)
-            ('<link rel="canonical" href="https://achevents.com/">', f'<link rel="canonical" href="{c["url"]}">'),
-            ("<h1>Eventi Bologna,", f"<h1>Eventi {c['nome']},"),
-            ("a Bologna e nei comuni della Città metropolitana, nei prossimi 12 mesi.</p>", f"{c['area']}, nei prossimi 12 mesi.</p>"),
-        ]:
-            if a not in s:
-                raise SystemExit(f"ERRORE: testo non trovato in guida.html: {a}")
-            s = s.replace(a, b)
-        if cartella not in cartelle_attive:   # città preparata ma spenta: niente motori di ricerca
-            s = s.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
+    for cartella in CITTA:
         os.makedirs(cartella, exist_ok=True)
-        open(os.path.join(cartella, "guida.html"), "w", encoding="utf-8").write(s)
         for f, v in VUOTI.items():  # dati vuoti finché la città non è caricata
             p = os.path.join(cartella, f)
             if not os.path.exists(p):
                 open(p, "w", encoding="utf-8").write(v)
-        print(f"Scritta {cartella}/guida.html")
+                print(f"Scritto {p} (vuoto)")
 
 
 if __name__ == "__main__":

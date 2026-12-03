@@ -48,7 +48,7 @@ GUIDE = {
     "places": {
         "nome": "Places", "base": "https://achplaces.com/",
         "pagine": {
-            "guida": {"url": "guida.html", "contenuto": "document.querySelectorAll('#grid > *').length>5",
+            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('#grid > *').length>5",
                       "foto": FOTO3.format(sel="#grid img.cph"), "dati": r"/dati\.[0-9a-f]+\.json"},
             "mappa": {"url": "filtri.html", "contenuto": "!!(window.__mappa&&document.querySelector('canvas'))",
                       "foto": None, "visibile": "(()=>{const c=document.getElementById('cv');if(!c||!c.width)return false;const d=c.getContext('2d').getImageData(c.width/2|0,c.height/2|0,1,1).data;return d[3]>0})()", "dati": r"/mappan?\.[0-9a-f]+\.json"},
@@ -64,8 +64,9 @@ GUIDE = {
     "events": {
         "nome": "Events", "base": "https://achevents.com/",
         "pagine": {
-            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('#list article.card').length>3",
-                      "foto": None, "dati": r"/eventi(-presto)?\.js"},
+            # 3/12/2026: la pagina è quella nuova (schede .voce), i dati arrivano da eventi.js e dagli altri file della città
+            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('.voce').length>3",
+                      "foto": None, "dati": r"/eventi\.js"},
         },
     },    # 23/11/2026 (Stefano: «velocizza tutti i siti»): anche Ach's Dishes, i dati leggeri sono dentro la pagina
     "dishes": {
@@ -231,39 +232,38 @@ def tocchi_dinners(pg):
     return r
 
 
-def chiudi_pannello_events(pg):
-    """28/11/2026: con la grafica «Events 2030» (27/11) il tocco su una scheda apre il pannello «Scegli che cosa vedere»
-    (#betaGen), che copre la pagina: la misura del 28/11 non riusciva più a toccare nient'altro e segnava giallo.
-    Come farebbe una persona, lo si chiude con «Chiudi» (la scelta resta «Tutto»)."""
-    x = pg.locator('#betaGen button[data-bgclose]')
-    if x.count() and x.first.is_visible():
-        x.first.tap()
-        pg.wait_for_timeout(400)
-
-
 def tocchi_events(pg):
+    """3/12/2026: la pagina nuova di Events (la guida di prima è stata eliminata): due sezioni, «Oggi» e «Tutto», il foglio
+    dei filtri, la ricerca, lo scorrimento dell'elenco, una pagina del luogo, lo scorrimento a tutto schermo."""
     r = {}
     for nome in ("Mostre", "Spettacoli"):
-        bt = pg.locator("button", has_text=nome)
+        bt = pg.locator("#sezioni button", has_text=nome)
         if bt.count():
             misura(pg, f"scheda «{nome}»", lambda bt=bt: bt.first.tap(), r)
-            chiudi_pannello_events(pg)
-    # 18/11/2026: con i filtri nuovi (16/11) «Oggi» visibile è la chip in alto (button.ch); button.qc sta nel foglio chiuso
-    oggi = pg.locator('button.ch[data-v="oggi"]').first
-    if not oggi.count() or not oggi.is_visible():
-        oggi = pg.locator("button.qc").first
-    if oggi.count():
+    oggi = pg.locator("#tempo button", has_text="Oggi").first
+    tutto = pg.locator("#tempo button", has_text="Tutto").first
+    if oggi.count() and tutto.count():
         misura(pg, "filtro «Oggi»", lambda: oggi.tap(), r)
-        misura(pg, "togli «Oggi»", lambda: oggi.tap(), r)
-    q = pg.locator("#q")
-    if q.is_visible():
-        misura(pg, "cerca «jazz»", lambda: (q.tap(), pg.keyboard.type("jazz", delay=80)), r)
-        q.fill("")
-        pg.wait_for_timeout(600)
+        misura(pg, "togli «Oggi»", lambda: tutto.tap(), r)
+    f = pg.locator("#filtri button", has_text="Filtri").first
+    if f.count():
+        misura(pg, "apri i filtri", lambda: f.tap(), r)
+        pg.mouse.click(5, 5)
+        pg.wait_for_timeout(300)
     misura(pg, "scorri", lambda: [(pg.mouse.wheel(0, 1500), pg.wait_for_timeout(200)) for _ in range(8)], r)
     pg.mouse.wheel(0, -20000)
     pg.wait_for_timeout(500)
-    misura(pg, "apri evento", lambda: pg.locator("#list article.card").nth(1).tap(), r)
+    misura(pg, "apri luogo", lambda: pg.locator(".voce .vl").nth(1).tap(), r)
+    if pg.locator("#lind").count():
+        pg.locator("#lind").tap()
+        pg.wait_for_timeout(400)
+    cerca = pg.locator("nav.basso button[data-v='cerca']")
+    if cerca.count():
+        misura(pg, "cerca «jazz»", lambda: (cerca.tap(), pg.wait_for_timeout(200), pg.keyboard.type("jazz", delay=80)), r)
+        pg.locator("nav.basso button[data-v='elenco']").tap()
+        pg.wait_for_timeout(400)
+    if pg.locator("#avvia").count():
+        misura(pg, "apri lo scorrimento", lambda: pg.locator("#avvia").tap(), r)
     return r
 
 

@@ -2,7 +2,8 @@
 3/12/2026 07:28, Stefano: «lascia la versione nuova di Events online e togli la vecchia». Controlla:
 1. per Bologna e per ogni città la pagina è quella nuova, con la sua città già scelta, la testata per Google (titolo,
    canonical giusto, niente noindex), gli indirizzi dalla radice, l'app (installa.js);
-2. la guida di prima (guida.html) sul sito rimanda alla pagina nuova e dice ai motori di ricerca di non indicizzarla;
+2. la guida di prima non c'è più (eliminata il 3/12 con l'OK di Stefano): nessun guida.html, nessun file che la cerca;
+   il pulsante delle città elenca le città accese di dati/citta_attive.json;
 3. aperta nel browser: nessun errore, la città giusta, i link che arrivavano alla guida di prima funzionano:
    ?cerca= (pagine dei singoli spettacoli), ?luogo=&modo= («Eventi qui» di Places), ?sv=1 (anteprima Serate speciali);
    il pulsante della città porta alla pagina della città."""
@@ -14,9 +15,13 @@ err = []
 
 
 def statiche():
-    g = open(os.path.join(RADICE, "guida.html"), encoding="utf-8").read()
-    if "location.replace(location.pathname.replace(/guida\\.html$/" not in g[:2000] or '<meta name="robots" content="noindex">' not in g[:2500]:
-        err.append("guida.html: manca il rimando alla pagina nuova o il noindex in testa")
+    import glob
+    if glob.glob(os.path.join(RADICE, "guida.html")) + glob.glob(os.path.join(RADICE, "*", "guida.html")):
+        err.append("c'è ancora una guida.html (la guida di prima è stata eliminata)")
+    attive = json.load(open(os.path.join(RADICE, "dati", "citta_attive.json"), encoding="utf-8"))["attive"]
+    sys.path.insert(0, os.path.join(RADICE, "scripts"))
+    import citta_cfg as CC
+    attese = [CC.TUTTE[k][0] for k in attive]
     for nome, c in CITTA:
         p = os.path.join(RADICE, c, "index.html")
         t = open(p, encoding="utf-8").read()
@@ -32,8 +37,11 @@ def statiche():
             err.append(f"{dove}: restano indirizzi relativi ../")
         if "/installa.js" not in t or "<title>" not in t:
             err.append(f"{dove}: mancano titolo o installa.js")
-        if c and not os.path.isfile(os.path.join(RADICE, c, "guida.html")):
-            err.append(f"{dove}: manca la guida di prima (guida.html), serve ai programmi")
+        m = re.search(r"window\.ACH_CITTA=(\[.*?\]);</script>", t)
+        if not m or [x[0] for x in json.loads(m.group(1))] != attese:
+            err.append(f"{dove}: il pulsante delle città non elenca le città accese ({attese})")
+        if "Ach&#39;s Events Guide: concerti, club, teatro, mostre e cinema a " not in t or "nella Città metropolitana" in t and nome not in ("Bologna",):
+            err.append(f"{dove}: descrizione per Google sbagliata")
 
 
 def browser():
@@ -83,10 +91,6 @@ def browser():
                 err.append("?sv=1: l'anteprima Serate speciali non compare")
             elif "qui la vostra" not in pg.locator(".voce h4").first.inner_text():
                 err.append("?sv=1: la serata d'anteprima non è la prima dell'elenco")
-            pg.goto(B + "guida.html")
-            pg.wait_for_timeout(1500)
-            if "guida.html" not in pg.url:
-                err.append("guida.html: in locale non deve rimandare (le prove la usano)")
             if e:
                 err.append(f"link in arrivo: errori {e[:2]}")
             b.close()

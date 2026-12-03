@@ -88,7 +88,7 @@ def controlla(rad=RADICE):
         if p.get("sorveglia") and chiave in visti:
             err.append(f"pagina doppia: {p.get('url')}")
         visti.add(chiave)
-    for k in CC.attive(os.path.join(rad, "guida.html")):
+    for k in CC.attive(rad):
         if not any(p["citta"] == k and p.get("sorveglia") for p in m.get("pagine", [])):
             err.append(f"{nome_citta(k)}: città accesa senza nessuna pagina sorvegliata")
     for f in m.get("flussi", []):

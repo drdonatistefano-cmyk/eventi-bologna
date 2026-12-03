@@ -5,7 +5,7 @@ page») con nome, data d'inizio e luogo con indirizzo. La guida è una pagina so
 sostituiscono, e portano alla guida.
 
 Uso: python3 scripts/pagine_eventi.py [--prova DIR]   (--prova scrive in un'altra cartella, per le anteprime)
-Legge eventi.js delle città accese (CITTA_ATTIVE in index.html) e dati/indirizzi_luoghi.json (OpenStreetMap).
+Legge eventi.js delle città accese (dati/citta_attive.json; fino al 3/12/2026 CITTA_ATTIVE nella guida di prima) e dati/indirizzi_luoghi.json (OpenStreetMap).
 Scrive evento/<città>-<id>-<nome>/index.html e evento/elenco.json (l'elenco che usa la mappa del sito).
 Riscrive una pagina solo se cambia; toglie le pagine degli eventi finiti da più di 3 giorni o spariti dai dati.
 Regole: mai dati Google; i link partner si dichiarano (REGOLE 8 ter); testi presi dai dati della guida, nient'altro.
@@ -46,8 +46,7 @@ def leggi_js(p):
 
 
 def citta_attive():
-    m = re.search(r"CITTA_ATTIVE=\[([^\]]*)\]", open(os.path.join(RADICE, "guida.html"), encoding="utf-8").read())
-    return re.findall(r'"([a-z]+)"', m.group(1)) if m else ["bo"]
+    return _CC.attive(RADICE)   # 3/12/2026: dati/citta_attive.json
 
 
 def aff(u):

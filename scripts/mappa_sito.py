@@ -1,7 +1,7 @@
 """robots.txt e sitemap.xml di achevents.com (18/11/2026, lavoro SEO approvato da Stefano).
 
 Uso: python3 scripts/mappa_sito.py   (lo lancia il flusso «Pagine delle città» dopo scripts/citta.py)
-La mappa elenca la pagina di Bologna, le pagine delle città accese (CITTA_ATTIVE in index.html) e le pagine fisse.
+La mappa elenca la pagina di Bologna, le pagine delle città accese (dati/citta_attive.json; fino al 3/12/2026 CITTA_ATTIVE nella guida di prima) e le pagine fisse.
 Non ci vanno le pagine di servizio (statistiche, velocità: hanno noindex) né la pagina per l'app.
 Riscrive i file solo se il contenuto cambia, così una pubblicazione normale non li tocca.
 """
@@ -25,9 +25,7 @@ def scrivi(nome, testo):
 
 
 def main():
-    pagina = open("guida.html", encoding="utf-8").read()
-    m = re.search(r"CITTA_ATTIVE=\[([^\]]*)\]", pagina)
-    attive = re.findall(r'"([a-z]+)"', m.group(1)) if m else ["bo"]
+    attive = _CC.attive(".")   # 3/12/2026: dati/citta_attive.json (prima CITTA_ATTIVE nella guida di prima)
     indirizzi = [SITO + CARTELLE[k] for k in attive if k in CARTELLE and os.path.exists(os.path.join(CARTELLE[k] or ".", "index.html"))]
     indirizzi += [SITO + p for p in FISSE if os.path.exists(os.path.join(p, "index.html"))]
     # 18/11/2026: le pagine dei singoli spettacoli (scripts/pagine_eventi.py), dall'elenco che il generatore lascia

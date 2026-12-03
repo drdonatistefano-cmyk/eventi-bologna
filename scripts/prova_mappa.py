@@ -28,15 +28,15 @@ def km(a, b):
 
 
 for k, (capo, cart) in _CC.TUTTE.items():
-    p = os.path.join(R, cart or ".", "guida.html")
+    p = os.path.join(R, cart or ".", "index.html")   # 3/12/2026: la pagina nuova (la guida di prima è stata eliminata)
     if not os.path.exists(p):
         continue
     t = open(p, encoding="utf-8").read()
-    se(t.count('<button data-view="mappa">Mappa</button>') == 2, f"{capo}: il tasto Mappa c'è nelle due barre")
-    se('<section id="mappa"' in t and "function renderMappa(" in t, f"{capo}: la pagina ha la vista Mappa")
-    se("openstreetmap.org/copyright" in t, f"{capo}: la carta cita OpenStreetMap")
-    se("google" not in t[t.find("function mappaLib("):t.find("function renderMappa(")].lower().replace("maps(v.luogo", ""),
-       f"{capo}: nessun dato Google nella mappa")
+    se('data-v="mappa"' in t, f"{capo}: il tasto Mappa c'è nella barra")
+    se("function vistaMappa(" in t and "function disegnaPunti(" in t, f"{capo}: la pagina ha la vista Mappa")
+    se("© OpenStreetMap" in t, f"{capo}: la carta cita OpenStreetMap")
+    se("google" not in t[t.find("function vistaMappa("):t.find("function avvisoM(")].lower(), f"{capo}: nessun dato Google nella mappa")
+    se("/dati/coordinate_luoghi.json" in t, f"{capo}: i punti dei luoghi vengono da dati/coordinate_luoghi.json")
     m = os.path.join(R, cart or ".", "mappa.js")
     if os.path.exists(m):
         d = CL.leggi_js(m)

@@ -1,13 +1,18 @@
-"""Prova (29/11/2026): ogni pagina città legge ?luogo= (pulsante «Eventi qui» di Ach's Places) dopo la preparazione
-della pagina (setTimeout) e cade sulla ricerca se il luogo non ha eventi. Uso: python3 scripts/prova_luogo_url.py"""
-import glob, sys
+"""Prova (29/11/2026, rifatta il 3/12 per la pagina nuova): ogni pagina città legge ?luogo= (pulsante «Eventi qui» di Ach's
+Places, con &modo=m mostre, s spettacoli, k club) e cade sulla ricerca se il luogo non ha eventi; legge anche ?cerca= (pagine
+dei singoli spettacoli, lettere ai locali). Il funzionamento vero nel browser lo prova scripts/prova_pagine_scorri.py.
+Uso: python3 scripts/prova_luogo_url.py"""
+import glob, os, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 male = []
-for p in ["guida.html"] + sorted(glob.glob("*/guida.html")):
+pagine = [p for p in [os.path.join(R, "index.html")] + sorted(glob.glob(os.path.join(R, "*", "index.html"))) if "window.ACH_PAGINA" in open(p, encoding="utf-8").read()]
+if len(pagine) < 7:
+    male.append(f"pagine del sito trovate: {len(pagine)} (attese 7)")
+for p in pagine:
     t = open(p, encoding="utf-8").read()
-    if 'get("cerca")' not in t:
-        continue  # pagine non guida (chi-siamo, privacy...)
-    for pezzo in ('l=q.get("luogo")', 'setMode(m);if(ALL.some(e=>e.luogo===l))openVenue(l)', "setTimeout(()=>{const q=new URLSearchParams"):
+    for pezzo in ('lq=(Q.get("luogo")||"").trim()', 'if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq', "apriLuogo(lq)", 'cq=(Q.get("cerca")||"").trim()',
+                  'stato.vista="cerca";stato.q=cq'):
         if t.count(pezzo) != 1:
-            male.append(f"{p}: «{pezzo}» c'è {t.count(pezzo)} volte")
+            male.append(f"{os.path.relpath(p, R)}: «{pezzo}» c'è {t.count(pezzo)} volte")
 print("prova luogo url:", "ok" if not male else "\n".join(male))
 sys.exit(1 if male else 0)

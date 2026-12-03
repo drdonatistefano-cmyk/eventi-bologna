@@ -5,36 +5,54 @@ uso: python3 scripts/pagine_scorri.py
 (lo stesso che si prova su /scorri/). Per Bologna (index.html) e per ogni città accesa (milano/index.html, …) scrive una
 copia con:
 - la città già scelta (window.ACH_PAGINA) e gli indirizzi dei file dalla radice del sito (/milano/eventi.js, /lib/…);
-- la testata per Google e per WhatsApp della guida di prima di quella città (titolo, descrizione, canonical, anteprima,
-  icone, app), presa dalla sua guida.html; niente «noindex» per le città accese;
+- la testata per Google e per WhatsApp della città (titolo, descrizione, canonical, anteprima, icone, app), con i testi di
+  scripts/citta.py; niente «noindex» per le città accese (dati/citta_attive.json), «noindex» per quelle preparate e spente;
+- l'elenco delle città del pulsante in alto preso dalle città accese (window.ACH_CITTA): una città nuova si accende in
+  dati/citta_attive.json e compare da sola;
 - il pulsante «Installa» dell'app (installa.js), come prima.
-La guida di prima resta in guida.html (motore delle regole e dei controlli) e sul sito rimanda qui.
+3/12/2026 08:12 (Stefano: «ok procedi»): la guida di prima è stata eliminata; i suoi testi per Google sono qui sotto.
 Esce con 1 se il modello non ha i pezzi attesi: meglio nessuna pagina nuova che una pagina rotta."""
-import os, re, sys
+import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as CC  # noqa: E402
+import citta as CI  # noqa: E402
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODELLO = os.path.join(RADICE, "scorri", "index.html")
-TESTA = re.compile(r'<(?:title>[^<]*</title|meta (?:name="description"|property="og:[^"]+"|name="twitter:[^"]+"|name="apple-mobile[^"]*"|'
-                   r'name="mobile-web-app-capable")[^>]*|link rel="(?:canonical|icon|manifest|apple-touch-icon)"[^>]*)>')
+BOLOGNA = {"nome": "Bologna", "meta": "Bologna e nella Città metropolitana", "url": "https://achevents.com/"}
+ICONA = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' "
+         "fill='%233d5f7d'/%3E%3Cpath d='M14 50V26a18 18 0 0 1 36 0v24' fill='none' stroke='%23f6efe4' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E")
 
 
-def testa_di(guida):
-    """i tag per Google, WhatsApp e app della guida di prima di quella città"""
-    h = guida[:guida.index("</head>")]
-    return "\n".join(m.group(0) for m in TESTA.finditer(h))
+def esc(s):
+    return str(s).replace("&", "&amp;").replace('"', "&quot;").replace("'", "&#39;").replace("<", "&lt;")
 
 
-def pagina(modello, nome, cartella, guida, accesa):
+def testa(c):
+    """i tag per Google, WhatsApp e app della città (come la guida di prima, testi più giusti per le province)"""
+    tit = f"Ach's Events Guide – concerti, club, teatro, mostre e cinema a {c['nome']}"
+    des = f"Ach's Events Guide: concerti, club, teatro, mostre e cinema a {c['meta']}, con date, orari, luoghi e link ai biglietti."
+    ogd = f"Concerti, club, teatro e grandi eventi a {c['meta']} nei prossimi 12 mesi."
+    return "\n".join([
+        f"<title>{tit.replace('<', '&lt;')}</title>", f'<meta name="description" content="{esc(des)}">',
+        '<meta property="og:type" content="website">', f'<meta property="og:url" content="{c["url"]}">',
+        f'<link rel="canonical" href="{c["url"]}">', f'<meta property="og:title" content="{esc(tit)}">',
+        f'<meta property="og:description" content="{esc(ogd)}">', '<meta property="og:locale" content="it_IT">',
+        '<meta property="og:image" content="https://achevents.com/anteprima.png">', '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">', '<meta name="twitter:card" content="summary_large_image">',
+        f'<link rel="icon" href="{ICONA}">', '<link rel="manifest" href="/app.webmanifest">', '<link rel="apple-touch-icon" href="/icona-180.png">',
+        '<meta name="apple-mobile-web-app-capable" content="yes">', '<meta name="mobile-web-app-capable" content="yes">',
+        '<meta name="apple-mobile-web-app-title" content="Events">'])
+
+
+def pagina(modello, c, cartella, accesa, elenco):
+    nome = c["nome"]
     s = modello
     for a in ('<meta name="robots" content="noindex, nofollow">\n', "<title>Ach's Events · Scorri (prototipo)</title>\n"):
         if a not in s:
             raise SystemExit(f"pagine_scorri: nel modello manca {a.strip()}")
         s = s.replace(a, "", 1)
-    t = testa_di(guida)
-    if "<title>" not in t or 'rel="canonical"' not in t:
-        raise SystemExit(f"pagine_scorri: nella guida di {nome} mancano titolo o canonical")
+    t = testa(c)
     s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n' + t
                   + ("" if accesa else '\n<meta name="robots" content="noindex">'), 1)
     # indirizzi dalla radice del sito (il modello sta in /scorri/ e usa ../)
@@ -43,7 +61,7 @@ def pagina(modello, nome, cartella, guida, accesa):
     if '"../' in s or "guide_vicine.json\")" in s.replace("/scorri/guide_vicine.json", ""):
         raise SystemExit("pagine_scorri: restano indirizzi relativi nel modello")
     i = s.index("<script>\n(function(){")
-    s = s[:i] + f'<script>window.ACH_PAGINA={{"citta":"{nome}"}};</script>\n' + s[i:]
+    s = s[:i] + f'<script>window.ACH_PAGINA={{"citta":"{nome}"}};window.ACH_CITTA={json.dumps(elenco, ensure_ascii=False)};</script>\n' + s[i:]
     s = s.replace("</body>", '<script src="/installa.js" data-colore="#3d5f7d" data-icona="/icona-192.png" data-sw="/sw.js" defer></script>\n</body>', 1)
     s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Pagina generata da scripts/pagine_scorri.py dal modello scorri/index.html: si corregge il modello, non questa pagina. -->", 1)
     dest = os.path.join(RADICE, cartella, "index.html")
@@ -53,15 +71,20 @@ def pagina(modello, nome, cartella, guida, accesa):
 
 def main():
     modello = open(MODELLO, encoding="utf-8").read()
-    if "<script>\n(function(){" not in modello or "window.ACH_PAGINA" not in modello:
+    if "<script>\n(function(){" not in modello or "window.ACH_PAGINA" not in modello or "window.ACH_CITTA" not in modello:
         raise SystemExit("pagine_scorri: il modello non ha l'avvio atteso")
-    accese = set(CC.attive("guida.html"))
+    accese = CC.attive(RADICE)
+    testi = {"": BOLOGNA, **{k: v for k, v in CI.CITTA.items()}}
+    # l'elenco del pulsante della città: le accese, nell'ordine di citta_attive.json, come nel modello ([nome, "/cartella"])
+    elenco = [[CC.TUTTE[k][0], "/" + CC.TUTTE[k][1] if CC.TUTTE[k][1] else ".."] for k in accese if k in CC.TUTTE]
     scritte = []
     for k, (nome, cartella) in CC.TUTTE.items():
-        g = os.path.join(RADICE, cartella, "guida.html")
-        if not os.path.isfile(g):
+        c = testi.get(cartella)
+        if not c:
             continue
-        scritte.append(pagina(modello, nome, cartella, open(g, encoding="utf-8").read(), k in accese))
+        if cartella and not os.path.isdir(os.path.join(RADICE, cartella)):
+            continue
+        scritte.append(pagina(modello, dict(c, nome=nome), cartella, k in accese, elenco))
     print(f"pagine_scorri: {len(scritte)} pagine: " + ", ".join(os.path.relpath(p, RADICE) for p in scritte))
     return 0
 

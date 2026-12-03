@@ -21,7 +21,7 @@ import sys
 import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
-# città accese (CITTA_ATTIVE in index.html) con (cartella con la barra, nome): ogni città nuova entra da sola nei controlli
+# città accese (dati/citta_attive.json; fino al 3/12/2026 CITTA_ATTIVE nella guida di prima) con (cartella con la barra, nome): ogni città nuova entra da sola nei controlli
 EV_CITTA = [((_CC.TUTTE[k][1] + "/") if _CC.TUTTE[k][1] else "", _CC.TUTTE[k][0]) for k in _CC.attive() if k in _CC.TUTTE]
 import urllib.parse
 
@@ -443,14 +443,14 @@ def vista_citta():
 
     def collegamenti():
         import controlla_citta as CC
-        if not os.path.exists(os.path.join(RADICE, "guida.html")):
+        if not os.path.exists(os.path.join(RADICE, "dati", "citta_attive.json")):
             v.avviso("Città collegate dappertutto", "file del repository non presenti: controllo saltato")
             return
         r = CC.controlla(RADICE)
         for liv, c, cosa in r:
             (v.errore if liv == "errore" else v.avviso)(f"Città {c}", cosa)
         if not any(liv == "errore" for liv, _, _ in r):
-            v.ok("Città collegate dappertutto", ", ".join(CC.citta_attive(open(os.path.join(RADICE, "guida.html"), encoding="utf-8").read())))
+            v.ok("Città collegate dappertutto", ", ".join(CC.citta_attive(RADICE)))
 
     def soglia():
         r, t = prendi(STAT_VISITE)

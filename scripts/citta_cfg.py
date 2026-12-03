@@ -37,7 +37,7 @@ CITTA = {
                   "massa fiscaglia": "Fiscaglia", "migliaro": "Fiscaglia", "formignana": "Tresignana", "tresigallo": "Tresignana",
                   "ferrara (fe)": "Ferrara"},
     },
-    # 28/11/2026 (Stefano: «Preparati per inserire Modena Forlì e Firenze»): preparate, si accendono in CITTA_ATTIVE (index.html)
+    # 28/11/2026 (Stefano: «Preparati per inserire Modena Forlì e Firenze»): preparate, si accendono in dati/citta_attive.json (fino al 3/12/2026 CITTA_ATTIVE nella guida di prima)
     "mo": {
         "cartella": "modena", "nome": "Modena", "minimo": 5,
         "dice": "modena", "arte": "modena", "tm": "Modena", "movieplayer": "modena", "mymovies": "modena",
@@ -110,21 +110,22 @@ def comuni(k):
 
 
 # 28/11/2026: tutte le città in un posto solo, così una città nuova si aggiunge qui e gli script la trovano da soli.
-# sigla -> (nome, cartella; "" per Bologna). Le città preparate ma spente stanno qui; quelle visibili sono CITTA_ATTIVE in index.html.
+# sigla -> (nome, cartella; "" per Bologna). Le città preparate ma spente stanno qui; quelle visibili sono in dati/citta_attive.json.
 TUTTE = {"bo": ("Bologna", ""), "mi": ("Milano", "milano"),
          **{k: (v["nome"], v["cartella"]) for k, v in CITTA.items()}}
 
 
-def attive(index="guida.html"):
-    """Le città accese (CITTA_ATTIVE in index.html); se il file non si legge, Bologna e Milano."""
+def attive(rad=None):
+    """Le città accese: dati/citta_attive.json (3/12/2026; prima CITTA_ATTIVE nella guida di prima, che non c'è più).
+    rad: la cartella del repository (predefinita: questa). Se il file non si legge, Bologna e Milano."""
+    import json
     import os
-    import re
+    if rad and rad.endswith((".html", ".json")):   # vecchie chiamate con il percorso di un file: si usa la sua cartella
+        rad = os.path.dirname(rad) or "."
+    rad = rad or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
     try:
-        t = open(index if os.path.isabs(index) else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", index),
-                 encoding="utf-8").read()
-        m = re.search(r"const CITTA_ATTIVE=\[([^\]]*)\]", t)
-        return re.findall(r'"([a-z]{2})"', m.group(1)) if m else ["bo", "mi"]
-    except OSError:
+        return list(json.load(open(os.path.join(rad, "dati", "citta_attive.json"), encoding="utf-8"))["attive"])
+    except (OSError, ValueError, KeyError):
         return ["bo", "mi"]
 
 
