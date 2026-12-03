@@ -1,0 +1,27 @@
+"""Prova di scripts/sveglia.py (3/12/2026): sveglia solo i flussi fermi oltre la soglia e non già in corso."""
+import datetime as dt, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sveglia import da_svegliare, SORVEGLIATI
+
+ok = True
+def guarda(cond, cosa):
+    global ok
+    print(("ok  " if cond else "NO  ") + cosa); ok = ok and cond
+
+ora = dt.datetime(2026, 12, 3, 9, 0, tzinfo=dt.timezone.utc)
+m = lambda n: ora - dt.timedelta(minutes=n)
+guarda(da_svegliare(ora, {"statistiche.yml": (m(20), "completed"), "versioni.yml": (m(60), "completed")}) == [],
+       "girati da poco: nessuna sveglia")
+guarda(da_svegliare(ora, {"statistiche.yml": (m(18*60), "completed"), "versioni.yml": (m(60), "completed")}) == ["statistiche.yml"],
+       "Statistiche ferma da 18 ore: svegliata, Versioni no")
+guarda(da_svegliare(ora, {"statistiche.yml": (m(50), "in_progress"), "versioni.yml": (m(200), "queued")}) == [],
+       "già in corso o in coda: non si lancia un doppione")
+guarda(da_svegliare(ora, {"statistiche.yml": (None, ""), "versioni.yml": (m(121), "completed")}) == ["statistiche.yml", "versioni.yml"],
+       "mai girato o oltre soglia: svegliati tutti e due")
+guarda(SORVEGLIATI == {"statistiche.yml": 45, "versioni.yml": 120}, "soglie: Statistiche 45 minuti, Versioni 2 ore")
+here = os.path.dirname(os.path.abspath(__file__))
+for f in SORVEGLIATI:
+    guarda(os.path.exists(os.path.join(here, "..", ".github", "workflows", f)), f"il flusso {f} esiste")
+wf = open(os.path.join(here, "..", ".github", "workflows", "verifica.yml"), encoding="utf-8").read()
+guarda("scripts/sveglia.py" in wf and "actions: write" in wf, "la Verifica lancia la sveglia con il permesso giusto")
+print("prova_sveglia:", "TUTTO OK" if ok else "FALLITA"); sys.exit(0 if ok else 1)

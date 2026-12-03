@@ -20,6 +20,22 @@ permissions:
   actions: read
   issues: write   # 18/11/2026: la domanda «aprire nuove province?» arriva a Stefano come segnalazione (email)
 jobs:
+  # 3/12/2026: sveglia dei flussi che GitHub salta (Statistiche, Versioni dei dati): questo flusso gira davvero ogni
+  # 10 minuti, quelli a mezz'ora/ora no. Lancia solo ciò che è fermo oltre soglia (scripts/sveglia.py, prova_sveglia.py).
+  sveglia:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - run: python3 scripts/prova_sveglia.py >/dev/null && python3 scripts/sveglia.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
   decide:
     runs-on: ubuntu-latest
     timeout-minutes: 3
