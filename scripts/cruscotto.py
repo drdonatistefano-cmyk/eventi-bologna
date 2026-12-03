@@ -82,6 +82,15 @@ else:
             for k in per:
                 n = sum(v for d, v in daily.items() if d >= start[k].isoformat()) if daily else (h.get("count", 0) if k == "30g" else 0)
                 if n: per[k].append({"path": h.get("path", ""), "titolo": h.get("title", ""), "n": n, "evento": bool(h.get("event"))})
+        # 3/12/2026: visite finte (robot che contano direttamente su GoatCounter da paesi che Cloudflare non fa entrare)
+        try:
+            import robot_visite
+            tolti = robot_visite.robot_per_giorno(GC, [d.isoformat() for d in days], hour,
+                        lambda i, f: gc("/stats/locations", start=iso(i), end=iso(f), limit=100).get("stats", []))
+            robot_visite.togli(visite_g, tolti)
+            if tolti: out["robot_tolti"] = tolti
+        except Exception as e:
+            out["robot_tolti"] = {"errore": str(e)[:120]}
         out["giorni"] = [{"giorno": d.isoformat(), "visite": visite_g.get(d.isoformat(), 0)} for d in days]
         out["totali"] = {k: {"visite": sum(v for d, v in visite_g.items() if d >= s.isoformat()),
                              "eventi": sum(v for d, v in eventi_g.items() if d >= s.isoformat())} for k, s in start.items()}

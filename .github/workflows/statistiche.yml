@@ -22,6 +22,7 @@ on:
       - "scripts/visite_md.py"
       - "scripts/visite_dettagli.py"
       - "scripts/cruscotto.py"
+      - "scripts/robot_visite.py"
       - ".github/workflows/statistiche.yml"
 permissions:
   contents: write
