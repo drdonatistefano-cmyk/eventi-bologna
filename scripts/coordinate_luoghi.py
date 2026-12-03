@@ -111,9 +111,9 @@ def nominatim(q, **extra):
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     # 30/11/2026: le risposte salvate prima non avevano il nome del posto trovato: quelle non vuote si richiedono una volta
     if not RETE:
-        return _cache.get(q)
+        return _cache.get(q) or photon(q) or _cache.get(q)
     if q in _cache and ((_cache[q] and "nome" in _cache[q][0]) or (not _cache[q] and _vuota_valida(q))):
-        return _cache[q]
+        return _cache[q] or photon(q)
     par = {"q": q, "format": "jsonv2", "addressdetails": 1, "limit": 3, "countrycodes": "it", **extra}
     try:
         req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(par), headers=UA)
@@ -129,9 +129,47 @@ def nominatim(q, **extra):
     except Exception as e:  # noqa: BLE001  «non letto» non è «non c'è»: si riprova al giro dopo
         print("Nominatim non letto per", q, e)
         time.sleep(1.1)
-        return None
+        return photon(q) or None
     time.sleep(1.1)
-    return _cache[q]
+    return _cache[q] or photon(q)
+
+
+def photon(q):
+    """3/12/2026 (Stefano: «urgentissimo trovare gli indirizzi»): seconda strada, gratuita e con gli stessi dati aperti di
+    OpenStreetMap (Photon di Komoot, photon.komoot.io), quando Nominatim risponde vuoto. Dal 30/11 Nominatim risponde
+    vuoto da GitHub anche a indirizzi e musei che conosce (Piazza di Santo Stefano 5 Firenze, MAMbo). Stessa forma delle
+    risposte di Nominatim, così valgono gli stessi controlli (stesso comune, dentro la provincia, nome giusto). Risposte
+    in memoria con «P|» davanti; le vuote scadono come quelle di Nominatim."""
+    global _cache
+    if _cache is None:
+        _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    k = "P|" + q
+    if not RETE:
+        return _cache.get(k) or []
+    if k in _cache and (_cache[k] or _vuota_valida(k)):
+        return _cache[k]
+    try:
+        url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 3, "lang": "it"})
+        r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
+        out = []
+        for f in r.get("features") or []:
+            pr, co = f.get("properties") or {}, (f.get("geometry") or {}).get("coordinates") or []
+            if pr.get("countrycode", "IT").upper() != "IT" or len(co) != 2:
+                continue
+            via = " ".join(x for x in (pr.get("street"), pr.get("housenumber")) if x)
+            out.append({"lat": float(co[1]), "lon": float(co[0]), "tipo": pr.get("osm_value", ""),
+                        "nome": pr.get("name") or via, "classe": pr.get("osm_key", ""),
+                        "comune": pr.get("city") or pr.get("town") or pr.get("village") or pr.get("municipality") or "",
+                        "fonte": "photon"})
+        _cache[k] = out
+        _segna(k)
+        json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    except Exception as e:  # noqa: BLE001
+        print("Photon non letto per", q, e)
+        time.sleep(1.1)
+        return []
+    time.sleep(1.1)
+    return _cache[k]
 
 
 def pezzi(luogo):
