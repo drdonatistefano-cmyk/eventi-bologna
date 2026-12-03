@@ -406,6 +406,82 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 .pagina,#flusso{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .voce{box-shadow:0 2px 10px rgba(60,40,20,.07);contain:layout paint style}
 header,nav.basso{will-change:transform}
+
+/* ---------- copertine-manifesto e scheda riorganizzata (prototipo 3/12/2026) ---------- */
+.cop2{flex-basis:100px;justify-content:flex-end;align-items:flex-start;padding:8px 9px 9px;gap:0;box-shadow:0 6px 16px rgba(30,20,10,.18)}
+.cop2::after{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 1px,transparent 1px 7px)}
+.cop2 .cfil{position:absolute;right:-14px;top:22px;width:78px;height:78px;fill:none;stroke:#fff;stroke-width:1.3;opacity:.22;z-index:0;transform:rotate(-12deg)}
+.cop2 .ct{position:absolute;top:8px;left:9px;right:7px;display:flex;justify-content:space-between;align-items:center}
+.cop2 .cg{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
+.cop2 .cb{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.95);color:#1d1a17;border-radius:999px;padding:2px 6px}
+.cop2 .cb.oggi{background:#ff3b5c;color:#fff}
+.cop2 .cn{font-family:var(--sans);font-size:50px;font-weight:900;letter-spacing:-.06em;line-height:.86;text-shadow:0 4px 18px rgba(0,0,0,.25)}
+.cop2 .cm{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin:3px 0 7px 2px;opacity:.95}
+.cop2 .ch{font-size:12px;font-weight:800;background:rgba(0,0,0,.38);color:#fff;border:1px solid rgba(255,255,255,.25);padding:3px 8px;border-radius:999px}
+.cop2 .ch.vuota{padding:3px 6px;display:inline-flex}.cop2 .ch svg{width:11px;height:11px;fill:#fff}
+#schermo .testo.t2,.testo.t2{position:absolute;inset:0;display:flex;flex-direction:column;padding:calc(76px + env(safe-area-inset-top)) 78px calc(22px + env(safe-area-inset-bottom)) 18px;max-width:none;max-height:none;overflow:hidden}
+.carta .archi{top:30%;opacity:.09}
+.s2top{display:flex;gap:12px;align-items:center}
+.s2data{flex:none;width:74px;height:84px;border-radius:18px;background:rgba(255,255,255,.96);color:#1d1a17;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.s2data span{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.s2data b{font-family:var(--sans);font-size:40px;font-weight:900;letter-spacing:-.05em;line-height:.95}
+.s2cosa{min-width:0}.s2cosa .genere{margin-bottom:6px}
+.s2q{font-size:18px;font-weight:700}.s2q b{font-weight:900}.s2n{font-size:14px;opacity:.85;margin-top:2px}
+.s2mezzo{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.t2 h2{font-size:clamp(32px,9vw,52px);line-height:1.02;margin-bottom:10px;letter-spacing:-.01em}
+.s2foglio{background:rgba(15,12,10,.5);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:6px 14px 12px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.s2riga{display:flex;align-items:center;gap:12px;width:100%;text-align:left;color:#fff;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.s2riga:last-child{border-bottom:0}
+.s2ic{flex:none;width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center}.s2ic svg{width:18px;height:18px;fill:#fff}
+.s2t{flex:1;min-width:0;display:flex;flex-direction:column}.s2t b{font-size:16.5px;font-weight:750;line-height:1.2}.s2t small{font-size:13px;opacity:.8;margin-top:2px}
+.s2va{flex:none;font-size:13px;font-weight:800;background:#fff;color:#1d1a17;border-radius:999px;padding:6px 11px}
+.s2orari{display:flex;flex-wrap:wrap;gap:6px}.s2orari span{font-size:15px;font-weight:800;background:#fff;color:#1d1a17;padding:3px 9px;border-radius:8px}
+.s2riga .prezzoS{margin:0}
+.s2descr{font-size:15px;line-height:1.45;max-height:16vh;margin-top:10px;text-shadow:none;color:rgba(255,255,255,.9)}
+@media (min-width:1100px){#schermo .testo.t2{padding:92px 104px 30px 28px}.t2 h2{font-size:46px}}
+
+/* ---------- prototipo 3/12 12:00 (Stefano: «l'interno della scheda non va ancora bene; fai più chiari i rettangoli e vedi
+   come possono venire tondi»). Copertine chiare (pastello del colore del genere, numero nel colore pieno); con ?tondi
+   tonde. Scheda chiara: fondo pastello, titolo scuro, riquadri bianchi, bottoni bianchi; con ?scura torna la scura. ---------- */
+.cop2{background:linear-gradient(155deg,color-mix(in srgb,var(--c) 26%,#fff) 0%,color-mix(in srgb,var(--c) 12%,#fffdf9) 100%)!important;color:color-mix(in srgb,var(--c) 78%,#000);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 18%,transparent),0 4px 12px rgba(60,40,20,.08)}
+.cop2::after{background:radial-gradient(70% 50% at 85% 10%,rgba(255,255,255,.7),transparent 70%)}
+.cop2 .cfil{stroke:var(--c);opacity:.16}
+.cop2 .cn{text-shadow:none;color:var(--c)}
+.cop2 .cg,.cop2 .cm{opacity:1}
+.cop2 .cb{background:#fff;color:color-mix(in srgb,var(--c) 80%,#000);box-shadow:0 1px 3px rgba(0,0,0,.08)}.cop2 .cb.oggi{background:#ff3b5c;color:#fff}
+.cop2 .ch{background:var(--c);border:0;color:#fff}
+/* scheda chiara */
+.scheda-chiara #flusso{background:#f6efe4}
+@media (min-width:1100px){.scheda-chiara #schermo,.scheda-chiara #schermo #flusso{background:#e9e1d5}.scheda-chiara .aiuto,.scheda-chiara #schermo .aiuto{color:var(--mute)}}
+.scheda-chiara .carta{color:var(--ink)}
+.scheda-chiara .sfondo{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 34%,#fff) 0%,color-mix(in srgb,var(--c) 14%,#fbf6ee) 55%,#f8f2e9 100%)!important}
+.scheda-chiara .sfondo::after{background:radial-gradient(60% 40% at 90% 8%,rgba(255,255,255,.65),transparent 70%)}
+.scheda-chiara .carta .archi{display:none}
+.scheda-chiara .timbro span{color:var(--ink);text-shadow:none}
+.scheda-chiara .chiudi{background:#fff;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.scheda-chiara .t2 .genere{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.scheda-chiara .s2data{box-shadow:0 8px 24px color-mix(in srgb,var(--c) 30%,transparent)}.scheda-chiara .s2data span{color:var(--c)}
+.scheda-chiara .s2q b{color:color-mix(in srgb,var(--c) 75%,#000)}.scheda-chiara .s2n{color:var(--mute);opacity:1}
+.scheda-chiara .t2 h2{color:#1d1a17;text-shadow:none}
+.scheda-chiara .chiS{color:#5a5047}
+.scheda-chiara .s2foglio{background:#fff;border:1px solid rgba(60,40,20,.08);box-shadow:0 12px 36px rgba(60,40,20,.12)}
+.scheda-chiara .s2riga{color:var(--ink);border-bottom-color:rgba(60,40,20,.08)}
+.scheda-chiara .s2t small{color:var(--mute);opacity:1}
+.scheda-chiara .s2ic{background:color-mix(in srgb,var(--c) 14%,#fff)}.scheda-chiara .s2ic svg{fill:var(--c)}
+.scheda-chiara .s2va{background:var(--c);color:#fff}
+.scheda-chiara .s2orari span{background:color-mix(in srgb,var(--c) 12%,#fff);color:color-mix(in srgb,var(--c) 80%,#000)}
+.scheda-chiara .s2riga .prezzoS{background:#f3ede4;color:var(--ink)}.scheda-chiara .s2riga .prezzoS.verde{background:#3f9a5c;color:#fff}
+.scheda-chiara .s2descr{color:#4a4038}
+.scheda-chiara .tasto{color:var(--ink)}
+.scheda-chiara .tasto .icona{background:#fff;box-shadow:0 3px 12px rgba(60,40,20,.12)}
+.scheda-chiara .tasto svg{fill:var(--ink)}.scheda-chiara .tasto .ii{color:var(--ink)}.scheda-chiara .tasto.salvato svg{fill:#ff3b5c}
+.scheda-chiara .barra{background:rgba(60,40,20,.1)}.scheda-chiara .barra i{background:var(--c)}
+.scheda-chiara .durM.gr{background:#fff;box-shadow:0 6px 20px rgba(60,40,20,.08)}.scheda-chiara .durM.gr .durT{color:var(--ink)}
+.scheda-chiara .durM.gr .stM{background:color-mix(in srgb,var(--c) 14%,#fff)}.scheda-chiara .durM.gr .durB{background:rgba(60,40,20,.1)}.scheda-chiara .durM.gr .durB i{background:var(--c)}.scheda-chiara .durM.gr .durN{color:var(--mute)}
+.scheda-chiara .sugg{background:rgba(29,26,23,.75)}
+.scheda-chiara .frecce button{background:#fff;color:var(--ink);box-shadow:0 3px 12px rgba(60,40,20,.12)}.scheda-chiara .frecce button:hover,.scheda-chiara .chiudi:hover{background:#fff}
+.scheda-chiara .tasto svg path[stroke]{stroke:var(--ink)}.scheda-chiara .s2ic svg path[stroke]{stroke:var(--c)}
+.s2mezzo .s2descr{margin-top:14px;max-height:none;-webkit-line-clamp:4;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;font-size:16px}
 </style>
 </head>
 <body>
@@ -776,15 +852,22 @@ function carta(x){
   var chi=x.sez==="c"?(x.regia?"Regia di "+x.regia:""):x.sez==="p"?x.tipo:(x.rassegna||(x.tipo&&x.tipo!==x.genere?x.tipo:""));
   var con=x.sez==="c"&&x.interpreti?"Con "+x.interpreti.split(/\s*,\s*/).slice(0,3).join(", "):"";
   var prezzo=x.gratis?"Gratis":x.disp==="Esaurito"?"Esaurito":x.disp==="Ultimi posti"?"Ultimi posti":(x.nota&&x.nota.length<28?x.nota:"");
+  var d0=giornoDi(x),gb=giornoBreve(x.sez==="m"?x.fine:d0);if(x.sez==="m")gb.g="fino al";
+  var orari=(q.orari||[]).slice(0,5);
+  el.style.setProperty("--c",c);
   el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+TIMBRO+
-   '<div class="testo">'+
-     '<span class="genere">'+sez.em+" "+esc(gen)+"</span>"+
-     '<h2>'+esc(x.titolo)+"</h2>"+
-     (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
-     (x.sez==="m"?barraMostra(x,true):dataBlocco(x,q))+
-     '<button class="luogoS vaiLuogo"><span class="lIc">📍</span><span class="lT"><span class="lS1">'+esc(x.luogo)+'</span><span class="lS2">'+esc([x.indirizzo,x.citta].filter(Boolean).join(" · "))+'</span></span><span class="lEntra">Entra ›</span></button>'+
-     (prezzo?'<span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span>":"")+
-     (x.descr?'<div class="descrS">'+esc(x.descr)+"</div>":"")+
+   '<div class="testo t2">'+
+     '<div class="s2top"><div class="s2data"><span>'+esc(gb.g)+'</span><b>'+gb.n+'</b><span>'+esc(gb.m)+'</span></div>'+
+       '<div class="s2cosa"><span class="genere">'+sez.em+" "+esc(gen)+'</span><div class="s2q">'+esc(q.a)+(orari.length?" · <b>"+esc(orari[0])+"</b>":"")+'</div>'+
+       (q.b?'<div class="s2n">'+esc(q.b)+"</div>":"")+"</div></div>"+
+     '<div class="s2mezzo"><h2>'+esc(x.titolo)+"</h2>"+
+       (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
+       (x.sez==="m"?barraMostra(x,true):"")+(x.descr?'<div class="descrS s2descr">'+esc(x.descr)+"</div>":"")+"</div>"+
+     '<div class="s2foglio">'+
+       '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc([x.indirizzo,x.citta].filter(Boolean).join(" · "))+'</small></span><span class="s2va">Entra ›</span></button>'+
+       (orari.length>1||(x.sez!=="m"&&!orari.length)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
+       (prezzo?'<div class="s2riga"><span class="s2ic">'+IC.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
+     "</div>"+
    "</div>"+
    '<div class="rotaia">'+
    '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
@@ -877,6 +960,17 @@ function vocePill(x){var p=[];
   if(x.sez==="c"&&x.sala)p.push('<span class="pill">'+esc(x.sala)+"</span>");
   return p.length?'<div class="pills">'+p.join("")+"</div>":"";
 }
+/* 3/12/2026 11:51 (Stefano: «al posto del riquadro blu col numero della data, immagini modello TikTok molto più moderne,
+   stilizzate col numero di data»). La copertina è un piccolo manifesto: colore del genere con due luci sfumate e una trama
+   fine, il disegno della sezione in filigrana, il giorno della settimana in alto, il numero grande, il mese, l'ora in basso. */
+document.documentElement.classList.add("scheda-chiara");   // 3/12 12:04 Stefano: rettangoli chiari, non i tondi; scheda chiara
+function copertina(x,c,gb,o,d){var dx=(x.id||x.titolo||"").length%3,ic=ICS[x.sez]||ICS.s;
+  var bg="radial-gradient(80% 55% at "+(dx===0?"20% 12%":dx===1?"85% 18%":"50% 0%")+",rgba(255,255,255,.38),transparent 70%),radial-gradient(90% 60% at 100% 100%,rgba(0,0,0,.55),transparent 70%),linear-gradient(160deg,"+c+" 0%,"+c+" 45%,#16130f 140%)";
+  var badge=x.sez==="m"?"":d===oggi?'<span class="cb oggi">Oggi</span>':d===domani?'<span class="cb">Domani</span>':"";
+  return '<div class="cop cop2" style="--c:'+c+';background:'+bg+'"><svg class="cfil" viewBox="0 0 24 24">'+ic+'</svg>'+
+    '<span class="ct"><span class="cg">'+esc(gb.g)+"</span>"+badge+"</span>"+
+    '<span class="cn">'+gb.n+'</span><span class="cm">'+esc(gb.m)+"</span>"+
+    (o?'<span class="ch">'+esc(o)+"</span>":'<span class="ch vuota"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>')+"</div>"}
 function voce(x,i){
   var c=(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),s=SEZ.find(function(z){return z.k===x.sez}),d=giornoDi(x),gb=giornoBreve(x.sez==="m"?x.fine:d),o=x.sez==="m"?"":oraDi(x);
   if(x.sez==="m")gb.g="fino al";
@@ -884,8 +978,7 @@ function voce(x,i){
     (d===oggi?"Oggi":d===domani?"Domani":giorno(d))+(x.sez!=="c"&&x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?" · "+esc(x.ora):"")+(x.sez!=="c"&&x.fine>d?" · fino al "+giorno(x.fine):"");
   var m=metaDi(x);
   return '<article class="voce" data-i="'+i+'">'+
-    '<div class="cop" style="background:'+sfondo(c)+'"><span class="em">'+s.em+'</span><span class="gg">'+esc(gb.g)+'</span><span class="nn">'+gb.n+'</span><span class="mm">'+esc(gb.m)+"</span>"+(o?'<span class="hh">'+esc(o)+"</span>":"")+
-      '<span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>'+
+    copertina(x,c,gb,o,d)+
     '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4>'+
       (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
