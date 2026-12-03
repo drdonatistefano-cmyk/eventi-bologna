@@ -149,7 +149,7 @@ def photon(q):
     if k in _cache and (_cache[k] or _vuota_valida(k)):
         return _cache[k]
     try:
-        url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 3, "lang": "it"})
+        url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 3})   # «lang=it» dà errore 400
         r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
         out = []
         for f in r.get("features") or []:
