@@ -205,7 +205,14 @@ def prova_pagina(attese):
                     pg.wait_for_timeout(500)
                     pg.locator("#tempo button", has_text="Tutto").first.click()
                     pg.wait_for_timeout(800)
+                    for _ in range(200):   # 3/12/2026: l'elenco si disegna a pezzi mentre si scorre
+                        if not pg.locator("#ancora").count():
+                            break
+                        pg.evaluate("(()=>{const a=document.getElementById('ancora');if(a)a.scrollIntoView()})()")
+                        pg.wait_for_timeout(60)
                     n += pg.locator(".voce .scheda").count()
+                    pg.evaluate("(()=>{const p=document.querySelector('#vista .elenco-pag');if(p)p.scrollTop=0})()")
+                    pg.wait_for_timeout(350)
                 proto = conta_schede(pg)
                 gvj = json.load(open(os.path.join(RADICE, "scorri", "guide_vicine.json"), encoding="utf-8"))["comuni"]
                 capo = "Forlì" if nome == "Forlì-Cesena" else nome

@@ -13,7 +13,7 @@ for f in ["index.html", "milano/index.html", "modena/index.html", "firenze/index
     # 3/12/2026: le pagine del sito sono quelle nuove (scripts/pagine_scorri.py); l'anteprima ?sv=1 c'è anche lì
     if 'Q.get("sv")==="1"' not in t:
         err.append(f"{f}: manca l'anteprima ?sv=1")
-    if t.count("D[stato.citta].k.unshift(SV)") != 1:
+    if t.count("d.k.unshift(SV)") != 1:   # 3/12/2026: la mette costruisci() (anche dopo il resto dei dati)
         err.append(f"{f}: la scheda dell'anteprima deve entrare una volta sola")
 s = (R / "serate-speciali/index.html").read_text(encoding="utf-8")
 paths = dict(re.findall(r'(BO|MI|RA|FE|MO|FC|FI):"([^"]+)"', s))

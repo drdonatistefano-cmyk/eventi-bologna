@@ -250,6 +250,7 @@ nav.basso{transition:transform .25s ease}
 .lS1{font-size:19px}.lS2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lEntra{flex:none;background:#fff;color:var(--ink);font-weight:800;font-size:14px;padding:7px 12px;border-radius:999px}
 @media (min-width:700px){.dataT{width:82px}.dataT b{font-size:42px}.dataQ{font-size:26px}.lS1{font-size:22px}}
+.voce{content-visibility:auto;contain-intrinsic-size:auto 190px}
 /* ---------- pagina del luogo ---------- */
 .ldintorni{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
 .ldintorni span{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.85;width:100%}
@@ -409,8 +410,6 @@ function carica(src){return new Promise(function(ok){var s=document.createElemen
 var SIGLA={"Bologna":"bo","Milano":"mi","Firenze":"fi","Ferrara":"fe","Ravenna":"ra","Modena":"mo","Forlì-Cesena":"fc"},PAGINE=null;
 function slugE(s,n){s=String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
   return s.slice(0,n||60).replace(/^-+|-+$/g,"")||"evento"}
-function pagine(){if(PAGINE)return Promise.resolve(PAGINE);   // elenco delle pagine evento/ che esistono davvero
-  return fetch("/evento/elenco.json").then(function(r){return r.json()}).then(function(l){PAGINE={};l.forEach(function(p){PAGINE[p.nome]=1});return PAGINE}).catch(function(){PAGINE={};return PAGINE})}
 /* 2/12 22:42 (Stefano: «sul sito online i clubs sono 164, sul prototipo 22»): stessa regola della guida (index.html, 30/11):
    Clubs = tutto ciò che succede nei club e nei locali, serate E concerti (ltS = «Club e locali»), tranne teatro, classica e
    comicità che restano in Spettacoli; le serate di serate.js si saltano se quel giorno nel locale c'è già uno spettacolo.
@@ -456,21 +455,56 @@ function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[CAPO[stato.citta]
   if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:CAPO[stato.citta]};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
 function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,CAPO[stato.citta]);a.href=l.u;
   a.title=(a.dataset.g==="p"?"Ach's Places: cosa vedere":"Ach's Dinners: dove mangiare")+(l.n?" a "+l.n:"")})}
+/* 3/12/2026 09:08 (Stefano: «velocizza l'applicazione»):
+   - i file dei dati si chiedono con la loro impronta (versioni.js: ?h=…): il telefono li tiene in memoria (sw.js) e alla
+     seconda apertura non li riscarica finché non cambiano;
+   - prima arrivano gli spettacoli dei prossimi 14 giorni (eventi-presto.js, 5 volte più piccolo), la pagina si disegna
+     subito; il resto (eventi-resto.js) arriva dopo e i numeri si completano senza spostare quello che si sta guardando;
+   - niente più elenco delle pagine dei singoli spettacoli (evento/elenco.json, 300 KB): la pagina c'è per ogni spettacolo
+     non finito da più di 3 giorni (scripts/pagine_eventi.py, MARGINE_GIORNI), il nome si calcola come lo calcola lui. */
+var RAW={},VERS={},COMPLETO={};
+function versioni(cart){if(VERS[cart])return Promise.resolve(VERS[cart]);window.ACH_VERSIONI=null;
+  return carica(cart+"/versioni.js?t="+Math.floor(Date.now()/6e4)).then(function(){VERS[cart]=window.ACH_VERSIONI||{};return VERS[cart]})}
+function conImpronta(cart,file,v){var n=file.replace(/\.js$/,"");return cart+"/"+file+(v[n]?"?h="+v[n]:"")}
+var MARGINE=new Date(Date.now()-3*864e5).toISOString().slice(0,10);
+function costruisci(citta){
+  var R=RAW[citta],d={},ISO=/^\d{4}-\d{2}-\d{2}$/;
+  var ev0=(R.eventi||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
+  ev0.forEach(function(e){if((e.fino||e.data)>=MARGINE)e._scheda="https://achevents.com/evento/"+SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista)+"/"});
+  var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
+  var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
+  var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
+  SEZ.forEach(function(s){var raw=s.k==="s"?spet:s.k==="k"?club:(R[s.k]||[]);d[s.k]=normalizza(s.k,raw,citta)});
+  if(SV&&citta===stato.citta)d.k.unshift(SV);
+  D[citta]=d;
+}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
-  SEZ.forEach(function(s){window[s.dato]=null});
-  return Promise.all(SEZ.map(function(s){return carica(cart+"/"+s.file)}).concat([pagine(),guideVicine()])).then(function(){
-    var d={};
-    var ISO=/^\d{4}-\d{2}-\d{2}$/,ev0=((window.EVENTI_DATA&&window.EVENTI_DATA.eventi)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
-    ev0.forEach(function(e){var nome=SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista);if(PAGINE[nome])e._scheda="https://achevents.com/evento/"+nome+"/"});
-    var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
-    var tutti=ev0.concat(((window.SERATE_DATA&&window.SERATE_DATA.serate)||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
-    var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
-    SEZ.forEach(function(s){var raw=s.k==="s"?spet:s.k==="k"?club:((window[s.dato]&&window[s.dato][s.lista])||[]);d[s.k]=normalizza(s.k,raw,citta)});
-    D[citta]=d;
+  return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0];
+    var file=SEZ.map(function(s){return s.k==="s"?"eventi-presto.js":s.file});
+    return Promise.all(file.map(function(f){return carica(conImpronta(cart,f,v))})).then(function(){
+      var R={};SEZ.forEach(function(s){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null});
+      R.eventi=R.s;R.serate=R.k;R.parziale=!!(window.ACH_VERSIONI&&v["eventi-presto"]);RAW[citta]=R;
+      if(!v["eventi-presto"]){COMPLETO[citta]=true}
+      costruisci(citta);
+      if(!COMPLETO[citta])ATTESA[citta]=new Promise(function(ok){setTimeout(function(){resto(citta,cart,v).then(ok,ok)},0)});
+    });
   });
 }
+var ATTESA={};
+function resto(citta,cart,v){
+  window.EVENTI_RESTO=null;
+  return ATTESA[citta]=carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){
+    var r=(window.EVENTI_RESTO&&window.EVENTI_RESTO.eventi)||[];window.EVENTI_RESTO=null;
+    RAW[citta].eventi=RAW[citta].eventi.concat(r);COMPLETO[citta]=true;costruisci(citta);
+    if(citta!==stato.citta)return;
+    var P=document.querySelector("#vista .elenco-pag"),sc=P?P.scrollTop:0,comp=document.body.classList.contains("compatto");
+    if(stato.vista==="luogo"||document.getElementById("schermo")&&!document.getElementById("schermo").hidden){disegnaSezioni();return}
+    tutto();var P2=document.querySelector("#vista .elenco-pag");if(P2)P2.scrollTop=sc;compatta(comp);
+  });
+}
+function completo(citta){return COMPLETO[citta]?Promise.resolve():(ATTESA[citta]||Promise.resolve())}
 function tipoLuogo(n,sez){n=pianoT(n);
   if(sez==="c")return "";if(/teatr|auditor|arena|anfiteatr|sala /.test(n))return "Teatri";if(/club|locomotiv|covo|estragon|bar |pub|circolo|arci|cantina|osteria|discotec/.test(n))return "Club e locali";
   if(/museo|musei|pinacotec|galleri|palazzo|fondazione|mambo|mast/.test(n))return "Musei e gallerie";if(/bibliotec|librer|archiginn/.test(n))return "Biblioteche e librerie";
@@ -796,13 +830,10 @@ function vistaElenco(lista,salvatiPag){
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
   if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(lista)+(nSale(lista)===1?" sala":" sale")+" · "+lista.length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
-  var corr="";
-  lista.forEach(function(x,i){
-    var d=giornoDi(x);
-    if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;h+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}
-    h+=voce(x,i);
-  });
-  h+=PIEDE+"</div>";
+  var corr="",PEZZO=40;
+  function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
+    if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
+  h+=pezzo(0,PEZZO)+(lista.length>PEZZO?'<div class="ancora" id="ancora" aria-hidden="true"></div>':"")+PIEDE+"</div>";
   V.innerHTML=h+'<button class="avvia" id="avvia"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Scorri</button>';
   V.querySelector(".pagina").addEventListener("click",function(ev){var a=ev.target.closest(".voce");if(!a)return;var x=lista[+a.dataset.i];
     if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));contaSalvati();return}
@@ -813,6 +844,11 @@ function vistaElenco(lista,salvatiPag){
     if(ev.target.closest(".vd")&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
     vistaScorri(lista,+a.dataset.i)});
   document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
+  var fatte=PEZZO,an=document.getElementById("ancora");
+  if(an&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;
+      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2;if(fatte>=lista.length){io.disconnect();an.remove()}
+      else{io.unobserve(an);io.observe(an)}},{root:V.querySelector(".pagina"),rootMargin:"1200px"});io.observe(an)}
+  else if(an){an.insertAdjacentHTML("beforebegin",pezzo(fatte,lista.length));an.remove()}
 }
 /* ---------- La pagina di un luogo: si «entra» e si vede tutto il suo programma, come il profilo su TikTok ---------- */
 var prima=null;
@@ -1009,10 +1045,13 @@ if(Q.get("sv")==="1"&&(Q.get("n")||"").trim()){
 }
 contaSalvati();
 prepara(stato.citta).then(function(){
-  if(SV){D[stato.citta].k.unshift(SV);stato.sez="k";stato.quando="oggi";stato.f={}}
+  if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
   var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");
-  if(lq){if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq;var c=D[stato.citta],ce=SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})});
-    if(ce){tutto();altezzaTestata();apriLuogo(lq);return}cq=cq||lq}
+  function ceLuogo(){var c=D[stato.citta];return SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})})}
+  if(lq){if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq;
+    if(ceLuogo()){tutto();altezzaTestata();apriLuogo(lq);return}
+    if(!COMPLETO[stato.citta]){completo(stato.citta).then(function(){if(ceLuogo()){apriLuogo(lq)}else{stato.vista="cerca";stato.q=lq;tutto()}});tutto();altezzaTestata();return}
+    cq=cq||lq}
   if(cq){stato.vista="cerca";stato.q=cq;tutto();altezzaTestata();return}
   if(!SV&&!elenco().length&&stato.quando==="oggi")stato.quando="sette";
   tutto();altezzaTestata();

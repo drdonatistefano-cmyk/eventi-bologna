@@ -10,8 +10,8 @@ if len(pagine) < 7:
     male.append(f"pagine del sito trovate: {len(pagine)} (attese 7)")
 for p in pagine:
     t = open(p, encoding="utf-8").read()
-    for pezzo in ('lq=(Q.get("luogo")||"").trim()', 'if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq', "apriLuogo(lq)", 'cq=(Q.get("cerca")||"").trim()',
-                  'stato.vista="cerca";stato.q=cq'):
+    for pezzo in ('lq=(Q.get("luogo")||"").trim()', 'if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq', 'cq=(Q.get("cerca")||"").trim()',
+                  'stato.vista="cerca";stato.q=cq', "completo(stato.citta).then"):   # 3/12: se il luogo ha eventi solo più avanti, aspetta il resto dei dati
         if t.count(pezzo) != 1:
             male.append(f"{os.path.relpath(p, R)}: «{pezzo}» c'è {t.count(pezzo)} volte")
 print("prova luogo url:", "ok" if not male else "\n".join(male))

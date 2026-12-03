@@ -43,6 +43,18 @@ def controlla(pg, dove):
             difetti.append(f"{dove}: link strano: {href[:80]}")
 
 
+def tutte(pg):
+    """3/12/2026: l'elenco si disegna a pezzi mentre si scorre; per contare le schede si scorre fino in fondo"""
+    for _ in range(200):
+        if not pg.locator("#ancora").count():
+            break
+        pg.evaluate("(()=>{const a=document.getElementById('ancora');if(a)a.scrollIntoView()})()")
+        pg.wait_for_timeout(60)
+    # e si torna in cima: scorrendo in giù le sezioni si nascondono (3/12/2026 09:03)
+    pg.evaluate("(()=>{const p=document.querySelector('#vista .elenco-pag');if(p)p.scrollTop=0})()")
+    pg.wait_for_timeout(350)
+
+
 def numero(s):
     m = re.search(r"(\d+)", s)
     return int(m.group(1)) if m else None
@@ -77,6 +89,7 @@ def giro(b, w, h, nome):
                 attese = numero(testa) if testa else 0
                 if sez == "Cinema" and testa:   # «35 film in 24 sale · 151 proiezioni»: le schede sono le proiezioni
                     attese = numero(next((x for x in testa.split("·") if "proiezion" in x), ""))
+                tutte(pg)
                 trovate = pg.locator(".voce").count()
                 if testa and attese != trovate:
                     difetti.append(f"{dove} · {sez} · {pg.locator('#tempo button').nth(i).inner_text()}: la testata dice {attese}, le schede sono {trovate}")
