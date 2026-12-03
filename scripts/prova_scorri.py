@@ -160,7 +160,7 @@ def conta_schede(pg):
 def conta_guida(b, nome):
     """gli stessi numeri dalla guida vera (index.html della città), con le sue regole"""
     pg = b.new_page(viewport={"width": 390, "height": 844})
-    pg.goto(f"http://localhost:8799/{PERCORSO[nome]}")
+    pg.goto(f"http://localhost:8799/{PERCORSO[nome]}guida.html")   # 3/12/2026: la guida di prima
     pg.wait_for_timeout(6000)
     r = pg.evaluate("""(()=>{const t=new Date().toISOString().slice(0,10),f=l=>(l||[]).filter(e=>(e.fino||e.fine||e.data||'')>=t).length;
       return {k:f(SOLO('k')),s:f(SOLO('s')),i:f(typeof ALL_I!=='undefined'?ALL_I:[]),m:f(typeof ALL_M!=='undefined'?ALL_M:[]),p:f(typeof ALL_P!=='undefined'?ALL_P:[])}})()""")

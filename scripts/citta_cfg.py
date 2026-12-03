@@ -115,7 +115,7 @@ TUTTE = {"bo": ("Bologna", ""), "mi": ("Milano", "milano"),
          **{k: (v["nome"], v["cartella"]) for k, v in CITTA.items()}}
 
 
-def attive(index="index.html"):
+def attive(index="guida.html"):
     """Le città accese (CITTA_ATTIVE in index.html); se il file non si legge, Bologna e Milano."""
     import os
     import re

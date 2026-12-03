@@ -2,7 +2,7 @@
 della pagina (setTimeout) e cade sulla ricerca se il luogo non ha eventi. Uso: python3 scripts/prova_luogo_url.py"""
 import glob, sys
 male = []
-for p in ["index.html"] + sorted(glob.glob("*/index.html")):
+for p in ["guida.html"] + sorted(glob.glob("*/guida.html")):
     t = open(p, encoding="utf-8").read()
     if 'get("cerca")' not in t:
         continue  # pagine non guida (chi-siamo, privacy...)

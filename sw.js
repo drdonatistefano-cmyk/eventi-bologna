@@ -6,7 +6,7 @@
      senza chiedere niente alla rete (prima il sito li teneva solo 10 minuti); di ogni file resta l'ultima impronta;
    - la carta (lib/mappa): dalla memoria, è sempre la stessa.
    Foto, statistiche e altri siti passano com'è. */
-const V = "app-2", DATI = "dati-1";
+const V = "app-3", DATI = "dati-1";   // 3/12/2026: app-3, la pagina nuova prende il posto della vecchia: si buttano le copie salvate
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if ((k.startsWith("app-") && k !== V) || (k.startsWith("dati-") && k !== DATI)) await caches.delete(k);

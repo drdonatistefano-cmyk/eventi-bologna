@@ -21,7 +21,7 @@ async def prova():
         pg = await (await b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)).new_page()
         errori = []
         pg.on("pageerror", lambda e: errori.append(str(e)))
-        await pg.goto("file://" + os.path.join(RADICE, "index.html"))
+        await pg.goto("file://" + os.path.join(RADICE, "guida.html"))
         await pg.wait_for_timeout(2500)
         cv = await pg.evaluate("getComputedStyle(document.querySelector('#list article.card')).contentVisibility")
         assert cv == "auto", f"le schede devono avere content-visibility:auto, trovato {cv!r}"

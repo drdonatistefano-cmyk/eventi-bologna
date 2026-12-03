@@ -18,7 +18,7 @@ import re
 import sys
 
 # file di dati che la pagina di ogni città carica: se mancano la pagina resta bianca
-DATI_PAGINA = ["index.html", "eventi.js", "eventi-presto.js", "eventi-resto.js", "mostre.js", "cinema.js", "incontri.js", "sport.js", "serate.js", "versioni.js"]
+DATI_PAGINA = ["index.html", "guida.html", "eventi.js", "eventi-presto.js", "eventi-resto.js", "mostre.js", "cinema.js", "incontri.js", "sport.js", "serate.js", "versioni.js"]
 # flussi che salvano i dati della città: se la città non c'è, i suoi dati non si aggiornano più
 FLUSSI_DATI = {"eventi_auto.yml": "eventi e mostre automatici", "incontri.yml": "incontri", "cinema.yml": "cinema",
                "protagonisti.yml": "protagonisti"}
@@ -43,10 +43,10 @@ def cartella_di(index, k):
 def controlla(rad="."):
     """Restituisce [(livello, città, che cosa)]; livello «errore» o «avviso». Lista vuota = tutto a posto."""
     out = []
-    index = _leggi(rad, "index.html")
+    index = _leggi(rad, "guida.html")   # 3/12/2026: la guida di prima, motore delle regole (la pagina del sito è index.html nuova)
     att = citta_attive(index)
     if not att:
-        return [("errore", "-", "index.html: CITTA_ATTIVE non trovato")]
+        return [("errore", "-", "guida.html: CITTA_ATTIVE non trovato")]
     if "bo" not in att:
         out.append(("errore", "bo", "Bologna non è fra le città attive"))
     citta_py = _leggi(rad, "scripts", "citta.py")
@@ -69,7 +69,7 @@ def controlla(rad="."):
             continue
         c = cartella_di(index, k)
         if not c:
-            out.append(("errore", k, "index.html: manca la città in CITTA_CFG (con path)"))
+            out.append(("errore", k, "guida.html: manca la città in CITTA_CFG (con path)"))
             continue
         mn = re.search(r'"' + c + r'": \{\s*"nome": "([^"]+)"', citta_py)
         nome = mn.group(1) if mn else c.capitalize()   # 28/11/2026: «Forlì-Cesena», non «Forli-cesena»
@@ -78,14 +78,14 @@ def controlla(rad="."):
         def avv(cosa): out.append(("avviso", nome, cosa))
 
         if k not in cookie:
-            err("index.html: manca nel ritorno all'ultima città scelta (var P in testa alla pagina)")
+            err("guida.html: manca nel ritorno all'ultima città scelta (var P in testa alla pagina)")
         if f'"{c}"' not in citta_py:
             err("scripts/citta.py: manca in CITTA (la pagina della città non viene rigenerata)")
         if k != "mi" and f'"{k}"' not in cfg:
             err("scripts/citta_cfg.py: manca il perimetro (zone e comuni)")
         if f'"{c}"' not in versioni and not ("_CC.TUTTE" in versioni and (k == "mi" or f'"{k}"' in cfg)):
             err("scripts/versioni.py: manca in CARTELLE (i dati nuovi non arrivano a chi ha già aperto la pagina)")
-        if f"{c}/index.html" not in salva:
+        if f"{c}/guida.html" not in salva or f"{c}/index.html" not in salva:
             err("scripts/salva.sh: manca fra i file fissi")
         if f"git add" not in wf["citta.yml"] or not re.search(r"git add[^\n]*\b" + c + r"\b", wf["citta.yml"]):
             err("citta.yml: la pagina della città non viene salvata")
@@ -127,7 +127,7 @@ def controlla(rad="."):
 def main():
     rad = sys.argv[1] if len(sys.argv) > 1 else "."
     r = controlla(rad)
-    att = citta_attive(_leggi(rad, "index.html"))
+    att = citta_attive(_leggi(rad, "guida.html"))
     print("Città attive:", ", ".join(att))
     for liv, c, cosa in r:
         print(f"{liv.upper():7} {c}: {cosa}")

@@ -83,7 +83,7 @@ def main():
             print("aggiornato", os.path.relpath(dest, base), v)
         else:
             print("invariato", os.path.relpath(dest, base))
-        pag = os.path.join(d, "index.html")
+        pag = os.path.join(d, "guida.html")
         if os.path.exists(pag):
             h = open(pag, encoding="utf-8").read()
             v0 = json.dumps({f: v[f] for f in PRIMA if f in v}, separators=(",", ":"))

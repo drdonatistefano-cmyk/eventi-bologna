@@ -10,9 +10,10 @@ err = []
 for f in ["index.html", "milano/index.html", "modena/index.html", "firenze/index.html", "ravenna/index.html",
           "ferrara/index.html", "forli-cesena/index.html"]:
     t = (R / f).read_text(encoding="utf-8")
-    if 'SVQ.get("sv")==="1"' not in t:
+    # 3/12/2026: le pagine del sito sono quelle nuove (scripts/pagine_scorri.py); l'anteprima ?sv=1 c'è anche lì
+    if 'Q.get("sv")==="1"' not in t:
         err.append(f"{f}: manca l'anteprima ?sv=1")
-    if t.count("EVENTS=[SV].concat(EVENTS)") != 1:
+    if t.count("D[stato.citta].k.unshift(SV)") != 1:
         err.append(f"{f}: la scheda dell'anteprima deve entrare una volta sola")
 s = (R / "serate-speciali/index.html").read_text(encoding="utf-8")
 paths = dict(re.findall(r'(BO|MI|RA|FE|MO|FC|FI):"([^"]+)"', s))

@@ -258,7 +258,9 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 .foglio>div{width:100%;background:var(--paper);border-radius:20px 20px 0 0;padding:16px 14px calc(18px + env(safe-area-inset-bottom))}
 .foglio h4{font-family:var(--serif);font-size:18px;color:var(--terra-ink);margin-bottom:10px}
 #elencoCitta button{display:block;width:100%;text-align:left;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650}
-#elencoCitta button.on{color:var(--terra)}
+#elencoCitta button.on,#elencoCitta a.on{color:var(--terra)}
+#elencoCitta a{display:block;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650;color:var(--ink);text-decoration:none}
+.avvisoSV{position:fixed;z-index:60;left:0;right:0;bottom:0;background:#fbf3d9;color:#3d3220;border-top:1px solid #e3d3a3;padding:10px 14px;font:14px/1.45 system-ui,sans-serif;text-align:center}
 /* ================= iPad (da 700 px): tutta la larghezza, elenco su due colonne ================= */
 @media (min-width:700px){
  .riga1{padding:12px 20px 6px}.marchio{font-size:22px}.marchio .sig{width:40px;height:40px}
@@ -835,7 +837,7 @@ function vistaLuoghi(){
 /* ---------- Mappa, con «Vicino a me» ---------- */
 var COORD=null,carta_=null;
 function coordinate(){if(COORD)return Promise.resolve(COORD);return fetch("../dati/coordinate_luoghi.json").then(function(r){return r.json()}).then(function(d){COORD=d;return d}).catch(function(){COORD={};return COORD})}
-function puntoDi(x){if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
+function puntoDi(x){if(x._lat&&x._lon)return [x._lat,x._lon];if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
   if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
 var fuoco=null;
 function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
@@ -928,9 +930,55 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiScorri
 document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
 function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px")}
 window.addEventListener("resize",altezzaTestata);
+/* 3/12/2026 07:28 (Stefano: «lascia la versione nuova di Events online e togli la vecchia»). Sul sito questa pagina è la
+   pagina principale e quella di ogni città (scripts/pagine_scorri.py la copia con ACH_PAGINA = la città). Capisce i link che
+   arrivavano alla guida di prima: ?cerca= (pagine dei singoli spettacoli, lettere ai locali), ?luogo=&modo= («Eventi qui» di
+   Places), ?sv=1 (anteprima «Serate speciali» della lettera P6), ?citta=bo; e come prima riporta chi apre la pagina di Bologna
+   all'ultima città scelta, se non arriva da un link. Statistiche GoatCounter e affiliazioni come nella guida di prima. */
+var PAG=window.ACH_PAGINA||null,Q=new URLSearchParams(location.search),SU_WEB=/(^|\.)achevents\.com$/.test(location.hostname);
+function urlCitta(n){var c=CITTA.find(function(x){return x[0]===n});return c?c[1].replace(/^\.\.?/,"")+"/":"/"}
+if(PAG){
+  var memC=stato.citta;stato.citta=PAG.citta;
+  if(PAG.citta==="Bologna"&&memC&&memC!=="Bologna"&&!location.search&&!location.hash&&SU_WEB&&!(document.referrer&&new URL(document.referrer).host===location.host)){location.replace(urlCitta(memC));return}
+  ricorda();
+  document.getElementById("cittab").onclick=function(){var el=document.getElementById("elencoCitta");el.innerHTML="";
+    CITTA.forEach(function(c){var b=document.createElement("a");b.textContent=c[0];b.href=urlCitta(c[0]);b.className="cittaLink"+(c[0]===stato.citta?" on":"");
+      b.onclick=function(){stato.citta=c[0];ricorda()};el.appendChild(b)});foglio.hidden=false};
+}
+var GC="eventibologna";
+if(SU_WEB){try{var gs=document.createElement("script");gs.async=true;gs.dataset.goatcounter="https://"+GC+".goatcounter.com/count";gs.src="https://gc.zgo.at/count.js";document.body.appendChild(gs)}catch(e){}}
+var AFF={awin:"3146807",mid:{"ticketone.it":9567,"vivaticket.com":0,"vivaticket.it":0,"tiqets.com":12427}};   // come la guida di prima (index.html, AFF)
+function affUrl(u){try{var h=new URL(u).hostname.replace(/^www\./,"");for(var d in AFF.mid){if(AFF.awin&&AFF.mid[d]&&(h===d||h.slice(-d.length-1)==="."+d))return "https://www.awin1.com/cread.php?awinmid="+AFF.mid[d]+"&awinaffid="+AFF.awin+"&ued="+encodeURIComponent(u)}}catch(e){}return u}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='https://']");if(a&&!a.dataset.aff){var v=affUrl(a.href);if(v!==a.href){a.dataset.aff=a.href;a.href=v}}},true);
+/* statistiche come la guida di prima (statistiche.py legge «<città>/<sezione>/clic-biglietti/<sito>/<titolo>»): i clic su
+   Biglietti e Info, col sito di arrivo (senza www; per i link Awin quello dentro ued) */
+var SEZST={m:"mostre",c:"cinema"};   // come tm() della guida di prima: tutto il resto è «spettacoli»
+function track(path,title){var cart=urlCitta(stato.citta).replace(/\//g,"");if(cart)path=cart+"/"+path;
+  try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:String(path).slice(0,180),title:title||path,event:true})}catch(e){}}
+function domBigl(a){try{var u=new URL(a.dataset.aff||a.href);if(/(^|\.)awin1\.com$/.test(u.hostname)&&u.searchParams.get("ued"))u=new URL(u.searchParams.get("ued"));return u.hostname.replace(/^www\./,"")}catch(e){return "sconosciuto"}}
+document.addEventListener("click",function(e){if(!SU_WEB)return;var a=e.target.closest&&e.target.closest("a.va.link, #schermo a.tasto[href^='http']");if(!a||a.classList.contains("scheda"))return;
+  var c=a.closest(".voce,.carta"),x=c&&(c._x||(c.dataset.i!=null&&window.__lista?window.__lista[+c.dataset.i]:null)),tit=(c&&c.querySelector("h4,h2")||{}).textContent||"";
+  var lab=/info/i.test(a.textContent)?"info":"biglietti",sz=SEZST[stato.sez]||"spettacoli";
+  if(lab==="biglietti")track(sz+"/clic-biglietti/"+domBigl(a)+"/"+tit.trim().slice(0,80),"Clic «Biglietti»");else track(sz+"/clic-info/"+tit.trim().slice(0,80),"Clic «Info»")},true);
+var SV=null;
+if(Q.get("sv")==="1"&&(Q.get("n")||"").trim()){
+  var la=parseFloat(Q.get("lat")),lo=parseFloat(Q.get("lon")),si=(Q.get("s")||"").trim();
+  SV={id:"sv",sez:"k",inizio:oggi,fine:oggi,ora:"",titolo:"Happy hour o serata: qui la vostra",luogo:Q.get("n").trim().slice(0,80),citta:(Q.get("c")||"").trim().slice(0,60)||stato.citta,
+    genere:"Serate speciali",tipo:"",rassegna:"",descr:"Aperitivo, degustazione, cena, musica, serata a tema: quella che organizzate già, con giorno, orario e prezzo scelti da voi.",
+    link:/^https:/.test(si)?si:"",sitoLuogo:/^https?:/.test(si)?si:"",nota:"",disp:"",gratis:false,scheda:"",f:{genere:"Serate speciali"},
+    _lat:isFinite(la)&&la>35&&la<48?la:null,_lon:isFinite(lo)&&lo>6&&lo<19?lo:null};
+  var avv=document.createElement("div");avv.className="avvisoSV";avv.setAttribute("role","note");
+  avv.textContent="Anteprima per "+SV.luogo+": così apparirebbe una vostra serata su Ach's Events, la prima dell'elenco di oggi. Non è pubblicata: la vedete solo voi da questo link.";
+  document.body.prepend(avv);
+}
 contaSalvati();
 prepara(stato.citta).then(function(){
-  if(!elenco().length&&stato.quando==="oggi")stato.quando="sette";
+  if(SV){D[stato.citta].k.unshift(SV);stato.sez="k";stato.quando="oggi";stato.f={}}
+  var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");
+  if(lq){if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq;var c=D[stato.citta],ce=SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})});
+    if(ce){tutto();altezzaTestata();apriLuogo(lq);return}cq=cq||lq}
+  if(cq){stato.vista="cerca";stato.q=cq;tutto();altezzaTestata();return}
+  if(!SV&&!elenco().length&&stato.quando==="oggi")stato.quando="sette";
   tutto();altezzaTestata();
 });
 new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));

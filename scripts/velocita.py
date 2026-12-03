@@ -48,7 +48,7 @@ GUIDE = {
     "places": {
         "nome": "Places", "base": "https://achplaces.com/",
         "pagine": {
-            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('#grid > *').length>5",
+            "guida": {"url": "guida.html", "contenuto": "document.querySelectorAll('#grid > *').length>5",
                       "foto": FOTO3.format(sel="#grid img.cph"), "dati": r"/dati\.[0-9a-f]+\.json"},
             "mappa": {"url": "filtri.html", "contenuto": "!!(window.__mappa&&document.querySelector('canvas'))",
                       "foto": None, "visibile": "(()=>{const c=document.getElementById('cv');if(!c||!c.width)return false;const d=c.getContext('2d').getImageData(c.width/2|0,c.height/2|0,1,1).data;return d[3]>0})()", "dati": r"/mappan?\.[0-9a-f]+\.json"},

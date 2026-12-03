@@ -149,10 +149,10 @@ import tempfile as _tf
 import controlla_citta as CC  # noqa: E402
 
 RAD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if os.path.exists(os.path.join(RAD, "index.html")) and os.path.isdir(os.path.join(RAD, ".github")):
+if os.path.exists(os.path.join(RAD, "guida.html")) and os.path.isdir(os.path.join(RAD, ".github")):
     def copia():
         d = _tf.mkdtemp()
-        _sh.copy(os.path.join(RAD, "index.html"), d)
+        _sh.copy(os.path.join(RAD, "guida.html"), d)
         for sub in ("scripts", os.path.join(".github", "workflows")):
             _sh.copytree(os.path.join(RAD, sub), os.path.join(d, sub))
         os.makedirs(os.path.join(d, "dati"))
@@ -183,10 +183,10 @@ if os.path.exists(os.path.join(RAD, "index.html")) and os.path.isdir(os.path.joi
     os.remove(os.path.join(d, "ferrara", "mostre.js"))
     prova("città: un file dei dati che manca si vede", any("ferrara/mostre.js" in e for e in errori(d)))
     d = copia()
-    s = open(os.path.join(d, "index.html"), encoding="utf-8").read()
+    s = open(os.path.join(d, "guida.html"), encoding="utf-8").read()
     s = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe","rn"]', s)
     s = s.replace("const CITTA_CFG={", 'const CITTA_CFG={\n rn:{k:"rn",sigla:"RN",nome:"Rimini",path:"/rimini/"},', 1)
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(s)
+    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(s)
     e = errori(d)
     prova("città: Rimini accesa solo in index.html dà molti errori (citta.py, versioni, flussi, file, verifica)",
           len([x for x in e if "citta.py" in x or "versioni" in x or "eventi_auto" in x or "rimini/index.html" in x or "verifica.py" in x]) >= 5)
@@ -196,26 +196,26 @@ if os.path.exists(os.path.join(RAD, "index.html")) and os.path.isdir(os.path.joi
     prova("città: un flusso che non salva più la città si vede", any("eventi_auto.yml" in x for x in errori(d)))
     # 28/11/2026: Modena, Forlì-Cesena e Firenze preparate ma spente
     d = copia()
-    _t = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe"]', open(os.path.join(d, "index.html"), encoding="utf-8").read())
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(_t)   # 28/11: dalla pubblicazione sono accese; la prova le spegne nella copia
+    _t = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe"]', open(os.path.join(d, "guida.html"), encoding="utf-8").read())
+    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(_t)   # 28/11: dalla pubblicazione sono accese; la prova le spegne nella copia
     avv = [(n, cosa) for liv, n, cosa in CC.controlla(d) if liv == "avviso" and "non accesa" in cosa]
     prova("città: le tre province preparate e spente sono solo avvisi, col nome giusto",
           errori(d) == [] and {n for n, _ in avv} >= {"Modena", "Forlì-Cesena", "Firenze"})
     d = copia()
-    s = open(os.path.join(d, "index.html"), encoding="utf-8").read()
+    s = open(os.path.join(d, "guida.html"), encoding="utf-8").read()
     s = _re.sub(r"const CITTA_ATTIVE=\[[^\]]*\]", 'const CITTA_ATTIVE=["bo","mi","ra","fe","mo","fc","fi"]', s)
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(s)
+    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(s)
     e = errori(d)
     prova("città: accese, le tre province sono collegate dappertutto (manca solo il minimo di eventi)",
           all("eventi" in x and "eventi.js" in x for x in e))   # con i dati del 28/11: nessun errore
     import subprocess as _sp
     d = copia()
-    _spegni_mo = open(os.path.join(d, "index.html"), encoding="utf-8").read().replace('"fe","mo","fc","fi"]', '"fe","fc","fi"]')
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(_spegni_mo)
+    _spegni_mo = open(os.path.join(d, "guida.html"), encoding="utf-8").read().replace('"fe","mo","fc","fi"]', '"fe","fc","fi"]')
+    open(os.path.join(d, "guida.html"), "w", encoding="utf-8").write(_spegni_mo)
     _sp.run([sys.executable, os.path.join(d, "scripts", "citta.py")], cwd=d, capture_output=True)
-    leggi = lambda c: open(os.path.join(d, c, "index.html"), encoding="utf-8").read()[:400]  # noqa: E731
+    leggi = lambda c: open(os.path.join(d, c, "guida.html"), encoding="utf-8").read()[:2600]  # noqa: E731
     prova("città: una città preparata e spenta ha noindex, una accesa no",
-          'name="robots" content="noindex"' in leggi("modena") and 'noindex' not in leggi("ferrara"))
+          leggi("modena").count('content="noindex"') == 2 and leggi("ferrara").count('content="noindex"') == 1)   # 3/12/2026: guida.html ha sempre il suo noindex (non si vede più sul sito)
 else:
     print("(prove delle città saltate: file del repository non presenti)")
 
@@ -302,7 +302,8 @@ prova("clic Info resta clic info", ST.tipo_evento("spettacoli/clic-info/Carmen")
 _ix = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "index.html")
 if os.path.exists(_ix):
     _t = open(_ix, encoding="utf-8").read()
-    prova("index.html registra il sito di arrivo nei clic Biglietti", "clic-biglietti/${domBigl(a)}" in _t and "function domBigl" in _t)
+    # 3/12/2026: la pagina del sito è quella nuova (pagine_scorri.py), stesso conteggio
+    prova("index.html registra il sito di arrivo nei clic Biglietti", '"/clic-biglietti/"+domBigl(a)' in _t and "function domBigl" in _t)
 
 # ---------------------------------------------------------------- giro automatico: arte.it e siti con più sale (23/11/2026)
 # Stefano: «sistema tutto e fai in modo che non accada più». Riquadro vero di arte.it (23/11/2026): l'occhiello ha

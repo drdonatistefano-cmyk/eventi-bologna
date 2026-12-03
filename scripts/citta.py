@@ -1,4 +1,7 @@
-"""Genera le pagine delle altre città dall'unico index.html (Bologna).
+"""Genera le pagine delle altre città dall'unico guida.html (Bologna).
+
+3/12/2026: la guida di prima si chiama guida.html (in ogni cartella): non si vede più sul sito (rimanda alla pagina nuova,
+scripts/pagine_scorri.py) ma resta il motore delle regole e dei controlli.
 
 Uso: python3 scripts/citta.py
 Copia index.html in milano/index.html cambiando solo i testi statici (titolo, anteprima
@@ -60,7 +63,7 @@ VUOTI = {
 
 
 def main():
-    base = open("index.html", encoding="utf-8").read()
+    base = open("guida.html", encoding="utf-8").read()
     m = re.search(r"const CITTA_ATTIVE=\[([^\]]*)\]", base)
     attive_path = set(re.findall(r'"([a-z]{2})"', m.group(1))) if m else set()
     cartelle_attive = {p for k, p in re.findall(r'\b([a-z]{2}):\{k:"[a-z]{2}"[^}]*?path:"/([a-z-]+)/"', base) if k in attive_path}
@@ -76,17 +79,17 @@ def main():
             ("a Bologna e nei comuni della Città metropolitana, nei prossimi 12 mesi.</p>", f"{c['area']}, nei prossimi 12 mesi.</p>"),
         ]:
             if a not in s:
-                raise SystemExit(f"ERRORE: testo non trovato in index.html: {a}")
+                raise SystemExit(f"ERRORE: testo non trovato in guida.html: {a}")
             s = s.replace(a, b)
         if cartella not in cartelle_attive:   # città preparata ma spenta: niente motori di ricerca
             s = s.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
         os.makedirs(cartella, exist_ok=True)
-        open(os.path.join(cartella, "index.html"), "w", encoding="utf-8").write(s)
+        open(os.path.join(cartella, "guida.html"), "w", encoding="utf-8").write(s)
         for f, v in VUOTI.items():  # dati vuoti finché la città non è caricata
             p = os.path.join(cartella, f)
             if not os.path.exists(p):
                 open(p, "w", encoding="utf-8").write(v)
-        print(f"Scritta {cartella}/index.html")
+        print(f"Scritta {cartella}/guida.html")
 
 
 if __name__ == "__main__":

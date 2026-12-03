@@ -25,7 +25,7 @@ def scrivi(nome, testo):
 
 
 def main():
-    pagina = open("index.html", encoding="utf-8").read()
+    pagina = open("guida.html", encoding="utf-8").read()
     m = re.search(r"CITTA_ATTIVE=\[([^\]]*)\]", pagina)
     attive = re.findall(r'"([a-z]+)"', m.group(1)) if m else ["bo"]
     indirizzi = [SITO + CARTELLE[k] for k in attive if k in CARTELLE and os.path.exists(os.path.join(CARTELLE[k] or ".", "index.html"))]

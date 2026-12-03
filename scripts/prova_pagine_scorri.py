@@ -1,0 +1,104 @@
+"""Prova delle pagine del sito nuove (scripts/pagine_scorri.py): python3 scripts/prova_pagine_scorri.py
+3/12/2026 07:28, Stefano: «lascia la versione nuova di Events online e togli la vecchia». Controlla:
+1. per Bologna e per ogni città la pagina è quella nuova, con la sua città già scelta, la testata per Google (titolo,
+   canonical giusto, niente noindex), gli indirizzi dalla radice, l'app (installa.js);
+2. la guida di prima (guida.html) sul sito rimanda alla pagina nuova e dice ai motori di ricerca di non indicizzarla;
+3. aperta nel browser: nessun errore, la città giusta, i link che arrivavano alla guida di prima funzionano:
+   ?cerca= (pagine dei singoli spettacoli), ?luogo=&modo= («Eventi qui» di Places), ?sv=1 (anteprima Serate speciali);
+   il pulsante della città porta alla pagina della città."""
+import json, os, re, subprocess, sys, time
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CITTA = [("Bologna", ""), ("Milano", "milano"), ("Ravenna", "ravenna"), ("Ferrara", "ferrara"), ("Modena", "modena"),
+         ("Forlì-Cesena", "forli-cesena"), ("Firenze", "firenze")]
+err = []
+
+
+def statiche():
+    g = open(os.path.join(RADICE, "guida.html"), encoding="utf-8").read()
+    if "location.replace(location.pathname.replace(/guida\\.html$/" not in g[:2000] or '<meta name="robots" content="noindex">' not in g[:2500]:
+        err.append("guida.html: manca il rimando alla pagina nuova o il noindex in testa")
+    for nome, c in CITTA:
+        p = os.path.join(RADICE, c, "index.html")
+        t = open(p, encoding="utf-8").read()
+        dove = c or "Bologna"
+        if f'window.ACH_PAGINA={{"citta":"{nome}"}}' not in t:
+            err.append(f"{dove}: la pagina non è quella nuova con la sua città")
+        url = f"https://achevents.com/{c + '/' if c else ''}"
+        if f'<link rel="canonical" href="{url}">' not in t:
+            err.append(f"{dove}: canonical diverso da {url}")
+        if 'name="robots"' in t:
+            err.append(f"{dove}: la pagina nuova non deve avere noindex")
+        if '"../' in t:
+            err.append(f"{dove}: restano indirizzi relativi ../")
+        if "/installa.js" not in t or "<title>" not in t:
+            err.append(f"{dove}: mancano titolo o installa.js")
+        if c and not os.path.isfile(os.path.join(RADICE, c, "guida.html")):
+            err.append(f"{dove}: manca la guida di prima (guida.html), serve ai programmi")
+
+
+def browser():
+    from playwright.sync_api import sync_playwright
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", "8797"], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    B = "http://localhost:8797/"
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            for nome, c in CITTA:
+                pg = b.new_page(viewport={"width": 390, "height": 844})
+                e = []
+                pg.on("pageerror", lambda x: e.append(str(x)))
+                pg.goto(B + (c + "/" if c else ""))
+                pg.wait_for_timeout(2500)
+                if nome not in pg.inner_text("#cittab"):
+                    err.append(f"{nome}: la pagina mostra la città {pg.inner_text('#cittab')!r}")
+                if pg.locator(".voce").count() == 0 and pg.locator(".vuoto").count() == 0:
+                    err.append(f"{nome}: elenco vuoto senza spiegazione")
+                pg.click("#cittab")
+                hr = pg.evaluate("[...document.querySelectorAll('#elencoCitta a')].map(a=>a.getAttribute('href'))")
+                if "/milano/" not in hr or "/" not in hr or len(hr) != 7:
+                    err.append(f"{nome}: il pulsante della città non porta alle pagine delle città ({hr})")
+                if e:
+                    err.append(f"{nome}: errori nella pagina: {e[:2]}")
+                pg.close()
+            # link in arrivo
+            pg = b.new_page(viewport={"width": 390, "height": 844})
+            e = []
+            pg.on("pageerror", lambda x: e.append(str(x)))
+            pg.goto(B + "milano/?cerca=Sofonisba")
+            pg.wait_for_timeout(2500)
+            if pg.locator("#q").count() == 0 or pg.input_value("#q") != "Sofonisba" or pg.locator(".risultato").count() == 0:
+                err.append("?cerca=Sofonisba: la ricerca non si apre con il risultato")
+            pg.goto(B + "milano/?luogo=Teatro%20Elfo%20Puccini&modo=s")
+            pg.wait_for_timeout(2500)
+            if "Teatro Elfo Puccini" not in (pg.inner_text(".luogo-pag") if pg.locator(".luogo-pag").count() else ""):
+                err.append("?luogo=…&modo=s: non apre la pagina del luogo")
+            pg.goto(B + "milano/?luogo=Luogo%20Che%20Non%20Esiste")
+            pg.wait_for_timeout(2500)
+            if pg.locator("#q").count() == 0:
+                err.append("?luogo= di un luogo senza eventi: non cade sulla ricerca")
+            pg.goto(B + "modena/?sv=1&n=Bar%20Prova&c=Modena&lat=44.64&lon=10.92")
+            pg.wait_for_timeout(2500)
+            if "Bar Prova" not in pg.inner_text("body") or pg.locator(".avvisoSV").count() != 1:
+                err.append("?sv=1: l'anteprima Serate speciali non compare")
+            elif "qui la vostra" not in pg.locator(".voce h4").first.inner_text():
+                err.append("?sv=1: la serata d'anteprima non è la prima dell'elenco")
+            pg.goto(B + "guida.html")
+            pg.wait_for_timeout(1500)
+            if "guida.html" not in pg.url:
+                err.append("guida.html: in locale non deve rimandare (le prove la usano)")
+            if e:
+                err.append(f"link in arrivo: errori {e[:2]}")
+            b.close()
+    finally:
+        srv.terminate()
+
+
+if __name__ == "__main__":
+    statiche()
+    if "--senza-browser" not in sys.argv:
+        browser()
+    for x in err:
+        print("ERRORE:", x)
+    print("prova_pagine_scorri:", "riuscita" if not err else f"{len(err)} errori")
+    sys.exit(1 if err else 0)

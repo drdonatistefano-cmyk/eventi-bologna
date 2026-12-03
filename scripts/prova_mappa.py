@@ -28,7 +28,7 @@ def km(a, b):
 
 
 for k, (capo, cart) in _CC.TUTTE.items():
-    p = os.path.join(R, cart or ".", "index.html")
+    p = os.path.join(R, cart or ".", "guida.html")
     if not os.path.exists(p):
         continue
     t = open(p, encoding="utf-8").read()

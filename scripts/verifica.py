@@ -443,14 +443,14 @@ def vista_citta():
 
     def collegamenti():
         import controlla_citta as CC
-        if not os.path.exists(os.path.join(RADICE, "index.html")):
+        if not os.path.exists(os.path.join(RADICE, "guida.html")):
             v.avviso("Città collegate dappertutto", "file del repository non presenti: controllo saltato")
             return
         r = CC.controlla(RADICE)
         for liv, c, cosa in r:
             (v.errore if liv == "errore" else v.avviso)(f"Città {c}", cosa)
         if not any(liv == "errore" for liv, _, _ in r):
-            v.ok("Città collegate dappertutto", ", ".join(CC.citta_attive(open(os.path.join(RADICE, "index.html"), encoding="utf-8").read())))
+            v.ok("Città collegate dappertutto", ", ".join(CC.citta_attive(open(os.path.join(RADICE, "guida.html"), encoding="utf-8").read())))
 
     def soglia():
         r, t = prendi(STAT_VISITE)

@@ -12,7 +12,7 @@ async def prova():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path=chrome, args=["--no-sandbox", "--allow-file-access-from-files"])
         pg = await (await b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)).new_page()
-        await pg.goto("file://" + os.path.join(RADICE, "index.html"))
+        await pg.goto("file://" + os.path.join(RADICE, "guida.html"))
         await pg.wait_for_timeout(2500)
         assert not await pg.is_visible("#nA .rowg"), "i filtri tematici devono essere nascosti nella pagina"
         prima = await pg.text_content("#count")
