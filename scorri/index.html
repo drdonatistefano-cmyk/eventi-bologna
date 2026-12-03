@@ -703,7 +703,7 @@ function elenco(sez){
   var d=D[stato.citta];if(!d)return [];
   var s=sez||stato.sez,l=d[s]||[];
   if(s!==stato.sez)return l.filter(function(x){return nelPeriodo(x,s==="m"&&!QUANDO_M[stato.quando]?"oggi":stato.quando)});
-  return l.filter(function(x){return passa(x)}).sort(function(a,b){var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
+  return l.filter(function(x){return passa(x)}).sort(function(a,b){if(a.id==="sv"||b.id==="sv")return a.id==="sv"?(b.id==="sv"?0:-1):1;/* 3/12/2026: la serata d'anteprima della lettera P6 resta la prima, come dice l'avviso */var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
 }
 function nFiltri(){var n=0;for(var c in stato.f)n+=stato.f[c].length;return n}
 /* ---------- testata: sezioni con i numeri, filtri rapidi ---------- */
@@ -969,7 +969,7 @@ function voce(x,i){
       '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
     "</div></article>";
 }
-var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a></span></footer>';
+var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
 function vistaElenco(lista,salvatiPag){
   var V=document.getElementById("vista");
   if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":"Nessun appuntamento con questi filtri.")+
