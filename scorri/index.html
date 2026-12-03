@@ -353,6 +353,42 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
  .sugg{display:none}
 }
 @media (min-width:1600px){.elenco-pag{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ---------- Luoghi moderni (3/12/2026) ---------- */
+.luoghi-pag{padding:10px 12px 96px}
+.lt{display:flex;align-items:baseline;gap:10px;margin:2px 2px 10px}.lt h3{margin:0;font-size:24px}.lt span{font-size:13px;color:var(--mute)}
+.lcerca{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.lcerca svg{width:18px;height:18px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round}
+.lcerca input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;color:var(--ink)}
+.ltipi{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px -12px 4px;padding:0 12px}.ltipi::-webkit-scrollbar{display:none}
+.ltipi button{flex:none;font-size:13.5px;font-weight:700;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+.ltipi button small{color:var(--mute);font-weight:600;margin-left:2px}.ltipi button.on{background:var(--ink);border-color:var(--ink);color:#fff}.ltipi button.on small{color:rgba(255,255,255,.7)}
+.lconta{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:12px 2px 4px}
+.lriga{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 2px;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 92px}
+.lriga:active{background:rgba(0,0,0,.03)}
+.lav{position:relative;flex:0 0 54px;height:54px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;letter-spacing:.02em}
+.lav i{position:absolute;right:0;bottom:1px;width:13px;height:13px;border-radius:50%;background:#e0245e;border:2px solid var(--bg)}
+.lcorpo{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.lcorpo b{font-family:var(--serif);font-size:16.5px;line-height:1.2;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lsub{font-size:12.5px;color:var(--mute)}
+.lprox{font-size:13px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lprox em{font-style:normal;color:var(--terra-ink);font-weight:700}.lprox em b{font-weight:800}
+.lgen{display:flex;gap:10px;font-size:11.5px;color:var(--mute);overflow:hidden;white-space:nowrap}.lgen i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:1px}
+.lnum{flex:none;display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);min-width:44px}.lnum b{font-size:18px;color:var(--ink);line-height:1.1}
+.lvuoto{color:var(--mute);margin:20px 4px}
+@media (min-width:700px){#lelenco{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.lcerca{max-width:560px}.lconta,.lvuoto{grid-column:1/-1}}
+@media (min-width:1300px){#lelenco{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ---------- scorrevolezza (3/12/2026, Stefano: «lavora sulla scorrevolezza e velocità») ----------
+   Sui telefoni il vetro sfocato (backdrop-filter) sopra un elenco che scorre è la prima causa di scatti: si tiene solo
+   sui computer; sul telefono le barre sono quasi piene. Ogni pagina scorre nel suo riquadro senza trascinare il resto. */
+@media (hover:none),(max-width:1099px){
+  header{background:rgba(246,239,228,.985);backdrop-filter:none;-webkit-backdrop-filter:none}
+  nav.basso{background:rgba(255,253,249,.985);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .genere,.luogoS,.tasto .icona,.chiudi,.durM.gr{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .genere{background:rgba(0,0,0,.22)}.luogoS{background:rgba(0,0,0,.24)}.tasto .icona{background:rgba(0,0,0,.28)}.chiudi{background:rgba(0,0,0,.45)}.durM.gr{background:rgba(0,0,0,.34)}
+}
+.pagina,#flusso{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.voce{box-shadow:0 2px 10px rgba(60,40,20,.07);contain:layout paint style}
+header,nav.basso{will-change:transform}
 </style>
 </head>
 <body>
@@ -909,13 +945,41 @@ function vistaLuogo(){
     vistaScorri(ordine,+a.dataset.i)});
 }
 /* ---------- Luoghi ---------- */
+/* 3/12/2026 10:51 (Stefano: «fammi una videata con il nuovo elenco dei luoghi in chiave moderna, TikTok, sobria»).
+   Ogni luogo è una riga come un profilo: tondo con le iniziali nel colore del suo genere principale, nome, tipo di luogo,
+   il prossimo appuntamento in evidenza, il numero di eventi. In cima: cerca tra i luoghi e le pillole dei tipi di luogo. */
+var luoghiF={tipo:"",q:""};
+function iniziali(n){var w=String(n).replace(/[^\wÀ-ÿ' ]/g," ").split(/\s+/).filter(function(s){return s&&!/^(il|lo|la|i|gli|le|di|del|della|dei|de|e|ed|al|alla|the|of)$/i.test(s)});
+  return ((w[0]||"?")[0]+((w[1]||"")[0]||"")).toUpperCase()}
+function prossimo(lista){var o=lista.slice().sort(function(a,b){var ga=giornoDi(a),gb=giornoDi(b);return ga<gb?-1:ga>gb?1:String(oraDi(a)).localeCompare(String(oraDi(b)))});return o[0]}
 function vistaLuoghi(){
-  var V=document.getElementById("vista"),l=elenco(),per={};
+  var V=document.getElementById("vista"),l=elenco(),per={},ora=new Date();
   l.forEach(function(x){(per[x.luogo]=per[x.luogo]||[]).push(x)});
-  var nomi=Object.keys(per).sort(function(a,b){return per[b].length-per[a].length||a.localeCompare(b)});
-  V.innerHTML='<div class="pagina"><h3>'+SEZ.find(function(s){return s.k===stato.sez}).nome+": "+nomi.length+" luoghi · "+quandoDi()[stato.quando]+"</h3>"+
-   (nomi.length?nomi.map(function(n){var x=per[n][0];return '<button class="luogo" data-l="'+esc(n)+'"><div><b>'+esc(n)+'</b><span>'+esc(x.citta)+" · "+esc(per[n].map(function(y){return y.genere}).filter(function(g,i,a){return g&&a.indexOf(g)===i}).slice(0,3).join(", "))+'</span></div><em>'+per[n].length+"</em></button>"}).join(""):'<p>Nessun luogo con questi filtri.</p>')+PIEDE+"</div>";
-  V.querySelectorAll(".luogo").forEach(function(b){b.onclick=function(){apriLuogo(b.dataset.l)}});
+  var tutti=Object.keys(per).map(function(n){var ev=per[n],gen={};ev.forEach(function(y){if(y.genere)gen[y.genere]=(gen[y.genere]||0)+1});
+    var g=Object.keys(gen).sort(function(a,b){return gen[b]-gen[a]});
+    return {n:n,ev:ev,g:g,tipo:tipoLuogo(n,stato.sez)||"",pr:prossimo(ev),vivo:ev.some(function(y){return statoOra(y,ora)==="ora"})}});
+  var tipi={};tutti.forEach(function(o){if(o.tipo)tipi[o.tipo]=(tipi[o.tipo]||0)+1});
+  if(luoghiF.tipo&&!tipi[luoghiF.tipo])luoghiF.tipo="";
+  var sez=SEZ.find(function(s){return s.k===stato.sez}).nome;
+  V.innerHTML='<div class="pagina luoghi-pag"><div class="lt"><h3>Luoghi</h3><span>'+esc(sez)+" · "+esc(quandoDi()[stato.quando])+'</span></div>'+
+   '<label class="lcerca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="lq" type="search" placeholder="Cerca un luogo" value="'+esc(luoghiF.q)+'" autocomplete="off"></label>'+
+   (Object.keys(tipi).length>1?'<div class="ltipi"><button data-t="" class="'+(luoghiF.tipo?"":"on")+'">Tutti <small>'+tutti.length+'</small></button>'+
+     Object.keys(tipi).sort(function(a,b){return tipi[b]-tipi[a]}).map(function(k){return '<button data-t="'+esc(k)+'" class="'+(luoghiF.tipo===k?"on":"")+'">'+esc(k)+" <small>"+tipi[k]+"</small></button>"}).join("")+"</div>":"")+
+   '<div id="lelenco"></div>'+PIEDE+"</div>";
+  function disegna(){var q=pianoT(luoghiF.q||"");
+    var vis=tutti.filter(function(o){return (!luoghiF.tipo||o.tipo===luoghiF.tipo)&&(!q||pianoT(o.n).indexOf(q)>=0)})
+      .sort(function(a,b){return (b.vivo-a.vivo)||b.ev.length-a.ev.length||a.n.localeCompare(b.n)});
+    document.getElementById("lelenco").innerHTML=vis.length?'<p class="lconta">'+vis.length+(vis.length===1?" luogo":" luoghi")+"</p>"+vis.map(function(o){
+      var c=col(o.g[0],stato.sez),c2=col(o.g[1]||o.g[0],stato.sez),x=o.pr;
+      return '<button class="lriga" data-l="'+esc(o.n)+'"><span class="lav" style="background:linear-gradient(135deg,'+c+","+c2+')">'+esc(iniziali(o.n))+(o.vivo?'<i title="In corso ora"></i>':"")+'</span>'+
+        '<span class="lcorpo"><b>'+esc(o.n)+'</b><span class="lsub">'+esc([o.tipo,x.citta].filter(Boolean).join(" · "))+'</span>'+
+        '<span class="lprox"><em>'+quandoTesto(x).replace(/ · fino al .*/,"")+"</em> "+esc(x.titolo||"")+"</span>"+
+        (o.g.length?'<span class="lgen">'+o.g.slice(0,3).map(function(g){return '<span><i style="background:'+col(g,stato.sez)+'"></i>'+esc(g)+"</span>"}).join("")+"</span>":"")+
+        '</span><span class="lnum"><b>'+o.ev.length+"</b>"+(o.ev.length===1?"evento":"eventi")+"</span></button>"}).join(""):'<p class="lvuoto">Nessun luogo con questi filtri.</p>';
+    document.querySelectorAll(".lriga").forEach(function(b){b.onclick=function(){apriLuogo(b.dataset.l)}})}
+  disegna();
+  V.querySelectorAll(".ltipi button").forEach(function(b){b.onclick=function(){luoghiF.tipo=b.dataset.t;V.querySelectorAll(".ltipi button").forEach(function(c){c.classList.toggle("on",c===b)});disegna()}});
+  var I=document.getElementById("lq"),tm;I.oninput=function(){clearTimeout(tm);tm=setTimeout(function(){luoghiF.q=I.value;disegna()},120)};
 }
 /* ---------- Mappa, con «Vicino a me» ---------- */
 var COORD=null,carta_=null;
@@ -1015,11 +1079,11 @@ document.addEventListener("keydown",function(e){var F=document.getElementById("f
 function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px");
   document.documentElement.style.setProperty("--su",(document.querySelector(".riga1").offsetHeight+document.getElementById("sezioni").offsetHeight)+"px")}
 var ultimoSc=0,scEl=null;
-function compatta(si){document.body.classList.toggle("compatto",!!si)}
+function compatta(si){si=!!si;if(document.body.classList.contains("compatto")!==si)document.body.classList.toggle("compatto",si)}
 document.addEventListener("scroll",function(e){var el=e.target;if(!el||!el.closest||!el.closest("#vista")||document.body.classList.contains("inluogo")||stato.vista==="mappa")return;
   if(el!==scEl){scEl=el;ultimoSc=el.scrollTop}var st=el.scrollTop,dy=st-ultimoSc;
   if(st<40)compatta(false);else if(dy>8)compatta(true);else if(dy<-8)compatta(false);
-  if(Math.abs(dy)>8||st<40)ultimoSc=st},true);
+  if(Math.abs(dy)>8||st<40)ultimoSc=st},{capture:true,passive:true});
 window.addEventListener("resize",altezzaTestata);
 /* 3/12/2026 07:28 (Stefano: «lascia la versione nuova di Events online e togli la vecchia»). Sul sito questa pagina è la
    pagina principale e quella di ogni città (scripts/pagine_scorri.py la copia con ACH_PAGINA = la città). Capisce i link che
