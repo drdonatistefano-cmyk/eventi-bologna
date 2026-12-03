@@ -476,5 +476,12 @@ if os.path.isfile(os.path.join(_din, "manifest.json")):
     prova("verifica locale: la copia di achdinners.com qui accanto passa",
           not [e for e in _VL.controlla("dinners", _din) if e[0] == "errore"])
 
+# ---------------------------------------------------------------- Dinners: Scorri alla radice, guida di prima in /classica/
+# 3/12/2026 (Stefano, chat Dinners): i controlli che riguardano la guida classica (tasto WhatsApp, schede nel browser) guardano /classica/
+_src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "verifica.py"), encoding="utf-8").read()
+prova("Dinners: il tasto WhatsApp si cerca nella guida classica", '("Dinners, tasto WhatsApp", B["dinners"] + "classica/", "function waDin(")' in _src)
+prova("Dinners: le schede nel browser si provano nella guida classica", '"dinners": {"url": B["dinners"] + "classica/"' in _src)
+prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADICE-SCORRI"' in _src)
+
 print(f"\n{len(FALLITE)} prove fallite" if FALLITE else "\nTutte le prove passano")
 sys.exit(1 if FALLITE else 0)

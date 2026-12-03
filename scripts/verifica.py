@@ -273,7 +273,10 @@ def vista_pagine():
               ("Dinners, app: manifesto", B["dinners"] + "app.webmanifest", "standalone"), ("Dinners, app: pagina per gli ospiti", B["dinners"] + "app/", "achInstalla"),
               ("Events, app: manifesto", B["events"] + "app.webmanifest", "standalone"), ("Events, app: pagina per gli ospiti", B["events"] + "app/", "achInstalla"),
               # 16/11/2026: tasto WhatsApp nella scheda (REGOLE 8 sexies); Places quando la chat Places lo pubblica
-              ("Dinners, tasto WhatsApp", B["dinners"], "function waDin("), ("Events, tasto WhatsApp", B["events"], "function waEv("),
+              ("Dinners, tasto WhatsApp", B["dinners"] + "classica/", "function waDin("),
+              # 3/12/2026 (Stefano, chat Dinners): Scorri è la pagina principale di achdinners.com, la guida di prima in /classica/
+              # (achdinners.com/scripts/radice.py, pubblicato da .github/workflows/pubblica.yml come Places)
+              ("Dinners, Scorri pagina principale", B["dinners"], "ACH-RADICE-SCORRI"), ("Dinners, guida classica archiviata", B["dinners"] + "classica/", "noindex"), ("Events, tasto WhatsApp", B["events"], "function waEv("),
               ("Events Milano, tasto WhatsApp", B["events"] + "milano/", "function waEv("),
               ("Events, pagina Collaborano con noi", B["events"] + "collaborano/", "Teatro Dal Verme"),
               ("Events, pulsante Collaborano con noi", B["events"], "ach-guide__coll"),
@@ -733,7 +736,7 @@ def vista_automazioni():
 # ---------------------------------------------------------------- 6. funzioni (browser)
 PROVE = {
     "places": {"url": B["places"], "pronto": "document.querySelectorAll('#grid > *').length>5", "schede": "#grid > *", "cerca": "duomo"},
-    "dinners": {"url": B["dinners"], "pronto": "document.querySelectorAll('button.card').length>5", "schede": "button.card", "cerca": "osteria"},
+    "dinners": {"url": B["dinners"] + "classica/", "pronto": "document.querySelectorAll('button.card').length>5", "schede": "button.card", "cerca": "osteria"},   # 3/12: la guida di prima è in /classica/
     "events": {"url": B["events"], "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
     "events-milano": {"url": B["events"] + "milano/", "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
 }
