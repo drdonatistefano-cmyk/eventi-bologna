@@ -39,10 +39,10 @@
   "cat": "guided_tours"
  },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/esperienze-inferrara": {
-  "modified": "2026-10-25T15:19:14+00:00",
+  "modified": "2026-12-01T16:19:58+00:00",
   "titolo": "Esperienze...InFerrara",
   "start": "2026-08-22T09:00:00+00:00",
-  "end": "2027-01-06T16:00:00+00:00",
+  "end": "2027-01-10T16:00:00+00:00",
   "rec": "DTSTART:20260822T090000Z\nRRULE:UNTIL=20270106T160000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=SA,SU\nRDATE:20260501T000000Z",
   "intero": false,
   "citta": "Ferrara",
@@ -90,19 +90,6 @@
   "prezzi": "  Tariffe (costo del biglietto escluso) Adulti: € 10,00 a persona Ragazzi dai 7 ai 13 anni compiuti: € 7,00 Bambini fino ai 6 anni compiuti: gratuito  ",
   "cat": "guided_tours"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/villa-della-mensa-visite-guidate": {
-  "modified": "2026-08-10T08:13:17+00:00",
-  "titolo": "Villa della Mensa - Visite guidate",
-  "start": "2026-09-20T08:00:00+00:00",
-  "end": "2026-11-28T10:00:00+00:00",
-  "rec": "DTSTART:20260920T080000Z\nRRULE:UNTIL=20261128T100000Z;FREQ=MONTHLY;INTERVAL=1;WKST=MO;BYMONTHDAY=20\nRDATE:20260926T000000Z,20260927T000000Z,20261018T000000Z,20261128T000000Z\nEXDATE:20261020T080000Z,20261120T080000Z",
-  "intero": false,
-  "citta": "Copparo",
-  "via": "Via Magnanina, 3 Sabbioncello San Vittore",
-  "descr": "Aperture straordinarie della villa sul Po di Volano",
-  "prezzi": "  Quota di partecipazione per le visite guidate € 6,00  Prenotazione obbligatoria  ",
-  "cat": "guided_tours"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/ciclo-di-incontri-sullarte-contemporanea": {
   "modified": "2026-10-21T11:15:29+00:00",
   "titolo": "Ciclo di incontri sull’arte contemporanea",
@@ -113,32 +100,6 @@
   "citta": "Ferrara",
   "via": "Palazzo dei Diamanti - Corso Ercole I d'Este, 21",
   "descr": "Conferenze nella Sala Rossetti di Palazzo dei Diamanti",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/ferrara-delle-scienze-2026": {
-  "modified": "2026-11-20T13:10:48+00:00",
-  "titolo": "Ferrara delle Scienze 2026",
-  "start": "2026-10-27T16:30:00+00:00",
-  "end": "2026-12-01T18:00:00+00:00",
-  "rec": "DTSTART:20261027T163000Z\nRRULE:UNTIL=20261201T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=TU\nEXDATE:20261103T163000Z,20261117T163000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Sala Estense Piazza del Municipio, 14",
-  "descr": "Le conferenze affrontano il tema del Cielo da molteplici prospettive. Sarà un percorso attraverso discipline e linguaggi diversi, nel quale arte e letteratura dialogheranno con la fisica, l’architettura e le tecnologie più innovative",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/promozione-alla-lettura": {
-  "modified": "2026-11-02T11:56:23+00:00",
-  "titolo": "Promozione alla lettura",
-  "start": "2026-10-30T16:00:00+00:00",
-  "end": "2026-11-27T18:00:00+00:00",
-  "rec": "DTSTART:20261030T160000Z\nRRULE:UNTIL=20261127T180000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=TU,WE,TH,FR\nEXDATE:20261105T160000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Biblioteca Comunale Ariostea- Sala Agnelli - Via Scienze 17",
-  "descr": "Incontri culturali e presentazioni librarie alla Biblioteca Ariostea",
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
@@ -155,19 +116,6 @@
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/appuntamenti-alla-biblioteca-bassani": {
-  "modified": "2026-11-02T14:22:05+00:00",
-  "titolo": "Appuntamenti alla Biblioteca Bassani",
-  "start": "2026-11-03T16:00:00+00:00",
-  "end": "2026-11-28T22:00:00+00:00",
-  "rec": "DTSTART:20261103T160000Z\nRRULE:UNTIL=20261128T220000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=TU,TH,SA\nRDATE:20261118T000000Z\nEXDATE:20261119T160000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Biblioteca Comunale Giorgio Bassani -Via Grosoli 42 - Barco",
-  "descr": "Presentazioni librarie, mostre, conferenze, convegni e incontri con l'autore nella biblioteca dedicata allo scrittore Giorgio Bassani.",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/a-cavallo-nel-cuore-del-parco-del-delta-del-po": {
   "modified": "2026-11-04T16:35:01+00:00",
   "titolo": "A cavallo nel cuore del Parco del Delta del Po",
@@ -181,32 +129,6 @@
   "prezzi": " 25,00 € ",
   "cat": "guided_tours"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/appuntamenti-alla-biblioteca-di-ostellato": {
-  "modified": "2026-11-03T11:41:15+00:00",
-  "titolo": "Appuntamenti alla Biblioteca di Ostellato",
-  "start": "2026-11-07T15:00:00+00:00",
-  "end": "2026-11-30T18:00:00+00:00",
-  "rec": "DTSTART:20261107T150000Z\nRRULE:UNTIL=20261130T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=SA\nRDATE:20261113T000000Z,20261130T000000Z\nEXDATE:20261114T150000Z,20261121T150000Z,20261128T150000Z",
-  "intero": false,
-  "citta": "Ostellato",
-  "via": "Biblioteca comunale -  Via Marcavallo 35/C",
-  "descr": "Incontri e presentazioni librarie",
-  "prezzi": " Ingresso libero ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/biblioteca-popolare-giardino": {
-  "modified": "2026-11-16T10:28:52+00:00",
-  "titolo": "Biblioteca Popolare Giardino",
-  "start": "2026-11-07T16:30:00+00:00",
-  "end": "2026-11-30T18:00:00+00:00",
-  "rec": "DTSTART:20261107T163000Z\nRRULE:UNTIL=20261130T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=SA\nRDATE:20261116T000000Z,20261119T000000Z,20261130T000000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Biblioteca Popolare Giardino Viale Cavour 183. Ai piedi del Garattacielo",
-  "descr": "Appuntamenti organizzati dalla Biblioteca Popolare Giardino",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/i-te-letterari-di-san-benedetto": {
   "modified": "2026-11-06T11:54:01+00:00",
   "titolo": "I Tè Letterari di San Benedetto",
@@ -217,19 +139,6 @@
   "citta": "Ferrara",
   "via": "Cinema Teatro San Benedetto - Via Don Enrico Tazzoli, 11",
   "descr": "Incontri e presentazioni con introduzione musicale e al termine tè con dolci casalinghi",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/incontri-alla-libreria-libraccio": {
-  "modified": "2026-11-17T11:19:39+00:00",
-  "titolo": "Incontri alla Libreria Libraccio",
-  "start": "2026-11-18T16:30:00+00:00",
-  "end": "2026-11-28T18:00:00+00:00",
-  "rec": "DTSTART:20261118T163000Z\nRRULE:UNTIL=20261128T180000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=WE,TH,FR,SA\nRDATE:20261124T000000Z\nEXDATE:20261119T163000Z,20261120T163000Z,20261127T163000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Palazzo San Crispino - Piazza Trento Trieste",
-  "descr": "Al 3° piano del Palazzo di San Crispino il pubblico ha la possibilità di assistere alla presentazione delle ultime uscite in libreria. Esponenti della cultura locale e non, dialogano con gli autori.",
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
@@ -259,19 +168,6 @@
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/marginalita-e-prospettive-di-equita-dalla-preistoria-ai-nostri-giorni": {
-  "modified": "2026-11-23T14:17:59+00:00",
-  "titolo": "Marginalità e prospettive di equità: dalla preistoria ai nostri giorni",
-  "start": "2026-11-24T14:00:00+00:00",
-  "end": "2026-11-28T17:00:00+00:00",
-  "rec": "DTSTART:20261124T130000Z\nRRULE:UNTIL=20261128T140000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=TU,TH,SA",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Palazzo Turchi di Bagno - Corso Ercole I d'Este, 32 e altri luoghi",
-  "descr": "conferenze, dibattiti, performance artistiche e rappresentazioni teatrali che affrontano il tema delle diverse forme di marginalità e prospettive di inclusione ed equità attraverso prospettive storiche, filosofiche, giuridiche, sociali e pedagogiche",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/iniziative-al-centro-studi-bassaniani": {
   "modified": "2026-11-23T12:11:51+00:00",
   "titolo": "Iniziative al Centro Studi Bassaniani",
@@ -285,19 +181,6 @@
   "prezzi": " Ingresso gratuito su prenotazione ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/giornata-internazionale-contro-la-violenza-sulle-donne": {
-  "modified": "2026-11-23T14:41:26+00:00",
-  "titolo": "Giornata Internazionale contro la violenza sulle donne",
-  "start": "2026-11-25T12:00:00+00:00",
-  "end": "2026-11-28T13:00:00+00:00",
-  "rec": "DTSTART:20261125T120000Z\nRRULE:UNTIL=20261128T130000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=WE,SA\nRDATE:20261126T000000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Centro Storico- Luoghi diversi",
-  "descr": "",
-  "prezzi": "",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/autori-al-km3": {
   "modified": "2026-11-23T15:26:43+00:00",
   "titolo": "Autori al km3",
@@ -308,58 +191,6 @@
   "citta": "Ferrara",
   "via": "Città del Ragazzo Via Don Calabria 13",
   "descr": "Rassegna letteraria al Km3 Bar Bistrò alla Città del Ragazzo",
-  "prezzi": "",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/man-ray-il-maestro-del-surrealismo": {
-  "modified": "2026-11-24T15:34:40+00:00",
-  "titolo": "Nicola Samorì. Supremalia",
-  "start": "2026-11-26T16:00:00+00:00",
-  "end": "2026-11-26T18:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Palazzo dei Diamanti - Corso Ercole I d'Este, 21",
-  "descr": "A Palazzo dei Diamanti presentazione della mostra allestita a Ravenna",
-  "prezzi": " Sala Rossetti Ingresso gratuito fino ad esaurimento posti ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/inventare-una-laguna-immaginari-umani-e-non-umani-nella-crisi-climatica": {
-  "modified": "2026-11-11T08:40:20+00:00",
-  "titolo": "Inventare una laguna - Immaginari umani e non-umani nella crisi climatica",
-  "start": "2026-11-26T16:30:00+00:00",
-  "end": "2026-11-26T18:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Comacchio",
-  "via": "Via Mazzini, 200 - c\\o Manifattura dei Marinati",
-  "descr": "Appuntamento dedicato al territorio, alla cultura e alle trasformazioni ambientali del Delta del Po.",
-  "prezzi": "",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/italia-ebraica-nel-mondo": {
-  "modified": "2026-11-17T08:57:08+00:00",
-  "titolo": "Italia ebraica nel mondo - Max Ascoli",
-  "start": "2026-11-26T17:30:00+00:00",
-  "end": "2026-11-26T19:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Museo Nazionale dell'Ebraismo Italiano e della Shoah - MEIS  Via Piangipane, 79/83",
-  "descr": "L'appuntamento online del MEIS vede come protagonista Max Ascoli, un intellettuale in esilio",
-  "prezzi": " Evento online ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/intelligenza-artificiale-ma-che-roba-e": {
-  "modified": "2026-11-16T14:33:38+00:00",
-  "titolo": "Intelligenza artificiale. Ma che roba è?",
-  "start": "2026-11-27T16:00:00+00:00",
-  "end": "2026-11-27T18:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Centro di Promozione Sociale Il Barco, Via dell'Indipendenza 40",
-  "descr": "Un incontro semplice e gratuito senza tecnicismi",
   "prezzi": "",
   "cat": "meetings_conferences"
  },
@@ -376,17 +207,95 @@
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/psyche-archeologia-dellinconscio": {
-  "modified": "2026-11-16T08:33:13+00:00",
-  "titolo": "Psyché - Archeologia dell'inconscio",
-  "start": "2026-11-28T20:00:00+00:00",
-  "end": "2026-11-28T21:30:00+00:00",
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/promozione-alla-lettura": {
+  "modified": "2026-12-01T11:04:02+00:00",
+  "titolo": "Promozione alla lettura",
+  "start": "2026-12-01T16:00:00+00:00",
+  "end": "2026-12-17T18:00:00+00:00",
+  "rec": "DTSTART:20261201T160000Z\nRRULE:UNTIL=20261217T180000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=MO,TU,WE,TH,FR\nEXDATE:20261207T160000Z,20261208T160000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Biblioteca Comunale Ariostea- Sala Agnelli - Via Scienze 17",
+  "descr": "Incontri culturali e presentazioni librarie alla Biblioteca Ariostea",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/appuntamenti-alla-biblioteca-bassani": {
+  "modified": "2026-12-01T11:45:34+00:00",
+  "titolo": "Appuntamenti alla Biblioteca Bassani",
+  "start": "2026-12-01T16:00:00+00:00",
+  "end": "2026-12-22T22:00:00+00:00",
+  "rec": "DTSTART:20261201T160000Z\nRRULE:UNTIL=20261212T220000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=TU,WE,TH,FR,SA\nEXDATE:20261204T160000Z,20261208T160000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Biblioteca Comunale Giorgio Bassani -Via Grosoli 42 - Barco",
+  "descr": "Presentazioni librarie, mostre, conferenze, convegni e incontri con l'autore nella biblioteca dedicata allo scrittore Giorgio Bassani.",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/incontri-alla-libreria-libraccio": {
+  "modified": "2026-12-02T09:01:40+00:00",
+  "titolo": "Incontri alla Libreria Libraccio",
+  "start": "2026-12-02T16:30:00+00:00",
+  "end": "2026-12-12T18:00:00+00:00",
+  "rec": "DTSTART:20261202T163000Z\nRRULE:UNTIL=20261212T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=WE,TH,FR,SA\nEXDATE:20261209T163000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Palazzo San Crispino - Piazza Trento Trieste",
+  "descr": "Al 3° piano del Palazzo di San Crispino il pubblico ha la possibilità di assistere alla presentazione delle ultime uscite in libreria. Esponenti della cultura locale e non, dialogano con gli autori.",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/atelier-heloise": {
+  "modified": "2026-11-30T09:20:20+00:00",
+  "titolo": "Atelier Héloïse - Remembering and Representing: Universities and Their Historical Sources",
+  "start": "2026-12-03T08:00:00+00:00",
+  "end": "2026-12-04T18:00:00+00:00",
+  "rec": "DTSTART:20261203T080000Z\nRRULE:UNTIL=20261204T180000Z;FREQ=DAILY;INTERVAL=1",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Museo Schifanoia - Via Scandiana, 27",
+  "descr": "XVI Congresso annuale degli aderenti all’Atelier Héloïse a Palazzo Schifanoia",
+  "prezzi": " Ingresso libero ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/leuropa-fra-trump-e-la-cina": {
+  "modified": "2026-11-28T10:25:33+00:00",
+  "titolo": "L'Europa fra Trump e la Cina",
+  "start": "2026-12-03T16:00:00+00:00",
+  "end": "2026-12-03T19:00:00+00:00",
   "rec": "",
   "intero": false,
-  "citta": "Comacchio",
-  "via": "Via Agatopisto, 2 c\\o Museo Delta Antico",
-  "descr": "Lettura teatralizzata a cura di Shamira Benetti che indaga la storia e i misteri dell'Anima. ",
-  "prezzi": " Ingresso gratuito, prenotazione obbligatoria ",
+  "citta": "Ferrara",
+  "via": "Libreria la Feltrinelli, (Via Garibaldi 20/30)",
+  "descr": "Presentazione del libro di Patrizio Bianchi",
+  "prezzi": " Ingresso libero ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/il-primo-incursore-lufficiale-di-marina-mario-pellegrini": {
+  "modified": "2026-11-30T14:27:10+00:00",
+  "titolo": "Il primo incursore. L'ufficiale di Marina Mario Pellegrini",
+  "start": "2026-12-03T16:30:00+00:00",
+  "end": "2026-12-03T18:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Sala dell'Arengo del Palazzo Municipale - Piazza del Municipio 2",
+  "descr": "Presentazione libraria",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/festival-delle-parole-young-adult": {
+  "modified": "2026-11-30T09:11:14+00:00",
+  "titolo": "Festival delle parole - Young Adult",
+  "start": "2026-12-04T12:00:00+00:00",
+  "end": "2026-12-06T13:00:00+00:00",
+  "rec": "DTSTART:20261204T120000Z\nRRULE:UNTIL=20261206T130000Z;FREQ=DAILY;INTERVAL=1",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Factory Grisù - Via Ortigara",
+  "descr": "Tre giornate dedicate ai ragazzi delle scuole di Ferrara",
+  "prezzi": "",
   "cat": "meetings_conferences"
  },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/artalk-vanitas-tra-inquietudini-romantiche-e-suggestioni-simboliste": {
@@ -415,6 +324,19 @@
   "prezzi": "  Tariffe:  €10,00 intero  €5,00 bambini da 6-10 anni  Gratuito bambini 0-5 anni  ",
   "cat": "guided_tours"
  },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/visita-guidata-a-voghenza-e-belriguardo-dai-romani-agli-este": {
+  "modified": "2026-11-28T16:10:41+00:00",
+  "titolo": "Visita guidata a Voghenza e Belriguardo: dai Romani agli Este",
+  "start": "2026-12-06T14:00:00+00:00",
+  "end": "2026-12-06T17:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Voghiera",
+  "via": "Delizia di Belriguardo - Via Provinciale, 274",
+  "descr": "Voghenza, una domenica tra Roma antica, Rinascimento estense e scuola di Raffaello\n",
+  "prezzi": " A pagamento ",
+  "cat": "guided_tours"
+ },
  "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/comacchio-tra-storia-e-presepi-il-natale-si-specchia-sullacqua": {
   "modified": "2026-11-08T11:15:15+00:00",
   "titolo": "Comacchio tra storia e presepi: il Natale si specchia sull'acqua",
@@ -441,8 +363,60 @@
   "prezzi": "  Tariffe: intero €15,00 - ridotto da 11 a 18 anni €10,00     Per i partecipanti all’attività sarà previsto il biglietto ridotto per l’ingresso al Museo.   ",
   "cat": "guided_tours"
  },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/incontri-allaccademia-delle-scienze": {
+  "modified": "2026-12-01T09:30:14+00:00",
+  "titolo": "Incontri all'Accademia delle Scienze",
+  "start": "2026-12-10T16:00:00+00:00",
+  "end": "2026-12-10T17:30:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Biblioteca \"Lionello Poletti\" - Via del Gregorio 13 (Piazza Ariostea)",
+  "descr": "Incontri organizzati dall'Accademia delle Scienze\n",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/italia-ebraica-nel-mondo": {
+  "modified": "2026-12-01T15:56:33+00:00",
+  "titolo": "Italia ebraica nel mondo - Guido Tedeschi",
+  "start": "2026-12-10T17:30:00+00:00",
+  "end": "2026-12-10T19:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Museo Nazionale dell'Ebraismo Italiano e della Shoah - MEIS  Via Piangipane, 79/83",
+  "descr": "L'appuntamento online del MEIS vede come protagonista Guido (Gad) Tedeschi",
+  "prezzi": " Evento online ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/dietro-le-quinte-dellopera": {
+  "modified": "2026-12-03T08:07:38+00:00",
+  "titolo": "Dietro le quinte dell'opera",
+  "start": "2026-12-12T09:00:00+00:00",
+  "end": "2026-12-12T12:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Teatro Comunale \"Claudio Abbado\" - Corso Martiri della Libertà, 5",
+  "descr": "",
+  "prezzi": " 8 euro, 5 euro per gli abbonati. ",
+  "cat": "guided_tours"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/biblioteca-popolare-giardino": {
+  "modified": "2026-12-03T14:54:52+00:00",
+  "titolo": "Biblioteca Popolare Giardino",
+  "start": "2026-12-12T16:30:00+00:00",
+  "end": "2026-12-12T18:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Biblioteca Popolare Giardino Viale Cavour 183. Ai piedi del Garattacielo",
+  "descr": "Appuntamenti organizzati dalla Biblioteca Popolare Giardino",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/amf-showcase": {
-  "modified": "2026-11-16T14:40:45+00:00",
+  "modified": "2026-11-30T15:37:19+00:00",
   "titolo": "AMF Showcase",
   "start": "2026-12-13T14:30:00+00:00",
   "end": "2027-04-18T15:00:00+00:00",
@@ -453,5 +427,44 @@
   "descr": "Momenti di divulgazione dedicati alle produzioni indipendenti, sia discografiche che letterarie.\nIncontri informali in cui gli artisti presenteranno le loro opere, facendo ascoltare e commentare i brani, con qualche intervento live per entrare davvero nel cuore del CD o del libro",
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/ebrei-italiani-tra-fascismo-e-antifascismo": {
+  "modified": "2026-12-02T16:10:15+00:00",
+  "titolo": "Ebrei italiani tra fascismo e antifascismo",
+  "start": "2026-12-16T16:30:00+00:00",
+  "end": "2027-04-15T17:00:00+00:00",
+  "rec": "DTSTART:20261216T163000Z\nRRULE:UNTIL=20270415T170000Z;FREQ=MONTHLY;INTERVAL=1;BYMONTHDAY=16\nRDATE:20270119T000000Z,20270223T000000Z,20270415T000000Z\nEXDATE:20270116T163000Z,20270216T163000Z,20270316T163000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "MEIS  - Via Piangipane, 81 e altri luoghi",
+  "descr": "Al MEIS, Da dicembre a maggio 2027, sei appuntamenti durante i quali si affronterà il rapporto complesso che intrecciarono gli ebrei italiani con la classe politica durante il Ventennio fascista",
+  "prezzi": " Gli incontri sono gratuiti, si consiglia di prenotare: cell. 342 5476621 (attivo da martedì a domenica dalle 10.00 alle 18.00);  eventi.meis@orologionetwork.it ",
+  "cat": "meetings_conferences"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/teatro-open-mattina-a-porte-aperte": {
+  "modified": "2026-12-03T08:00:13+00:00",
+  "titolo": "Teatro Open – Mattina a porte aperte",
+  "start": "2026-12-19T09:00:00+00:00",
+  "end": "2026-12-19T11:30:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Teatro Comunale C. Abbado - Corso Martiri della Libertà 5",
+  "descr": "Visite guidate a ciclo continuo al Teatro Comunale Claudio Abbado di Ferrara",
+  "prezzi": " adulti: 7 euro; 13-18 anni: 5 euro;  7-12 anni: 3 euro; gratuito fino ai 6 anni Pagamento in biglietteria il giorno stesso ",
+  "cat": "guided_tours"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/visite-guidate-in-pinacoteca": {
+  "modified": "2026-11-30T12:49:37+00:00",
+  "titolo": "Visite guidate in Pinacoteca",
+  "start": "2026-12-26T13:30:00+00:00",
+  "end": "2026-12-27T16:30:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Palazzo dei Diamanti - Ercole I d'Este, 21",
+  "descr": "Il quarto sabato e domenica di ogni mese, visite guidate gratuite comprese nel biglietto d'ingresso",
+  "prezzi": "  La visita è gratuita. E’ comunque necessario acquistare il biglietto di ingresso alla Pinacoteca Nazionale: - 8 euro; 2 euro (ridotto 18-25 anni). Ingresso gratuito per i minori di 18 anni.  ",
+  "cat": "guided_tours"
  }
 }
