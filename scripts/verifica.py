@@ -62,21 +62,57 @@ class Vista:
         return cond
 
 
+# 3/12/2026 (Stefano: limite di velocità «Rastrellamenti» su Cloudflare, 50 richieste in 10 secondi per indirizzo; poi
+# anche su Events, Dinners e Dishes): sui nostri siti la Verifica va a passo, al massimo una richiesta ogni PASSO secondi
+# per sito anche con più fili (30 in 10 secondi), e un 429 si riprova dopo 11 secondi invece di contare come pagina rotta.
+import threading  # noqa: E402
+NOSTRI = ("achplaces.com", "achevents.com", "achdinners.com", "achdishes.com")
+PASSO = 0.34
+_RITMO, _CHIAVE = {}, threading.Lock()
+
+
+def a_passo(url):
+    """Aspetta il proprio turno se l'indirizzo è di uno dei nostri siti; restituisce True se lo è."""
+    h = (urllib.parse.urlparse(url).hostname or "").lower()
+    h = h[4:] if h.startswith("www.") else h
+    if h not in NOSTRI:
+        return False
+    with _CHIAVE:
+        t = max(time.time(), _RITMO.get(h, 0.0))
+        _RITMO[h] = t + PASSO
+    d = t - time.time()
+    if d > 0:
+        time.sleep(d)
+    return True
+
+
 def prendi(url, **k):
     t = time.time()
+    nostro = a_passo(url)
+    to = k.pop("timeout", 25)
     try:
-        r = requests.get(url, headers=UA, timeout=k.pop("timeout", 25), **k)
+        r = requests.get(url, headers=UA, timeout=to, **k)
+        if r.status_code == 429 and nostro:
+            time.sleep(11)
+            a_passo(url)
+            r = requests.get(url, headers=UA, timeout=to, **k)
         return r, time.time() - t
     except Exception as e:
         return None, str(e)[:120]
 
 
 def stato(url, metodo="GET", **k):
+    nostro = a_passo(url)
     try:
-        r = requests.request(metodo, url, headers=UA, timeout=20, allow_redirects=True, stream=True, **k)
-        s = r.status_code
-        r.close()
-        return s
+        for volta in (1, 2):
+            r = requests.request(metodo, url, headers=UA, timeout=20, allow_redirects=True, stream=True, **k)
+            s = r.status_code
+            r.close()
+            if s == 429 and nostro and volta == 1:
+                time.sleep(11)
+                a_passo(url)
+                continue
+            return s
     except Exception:
         return 0
 
