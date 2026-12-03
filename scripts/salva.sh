@@ -14,12 +14,16 @@ git config user.email "github-actions[bot]@users.noreply.github.com"
 python3 scripts/versioni.py
 # file delle impronte di tutte le città: solo quelli che esistono (git add si ferma su un file mancante)
 fissi() { for f in versioni.js index.html eventi-presto.js eventi-resto.js milano/versioni.js milano/index.html milano/eventi-presto.js milano/eventi-resto.js ravenna/versioni.js ravenna/index.html ravenna/eventi-presto.js ravenna/eventi-resto.js ferrara/versioni.js ferrara/index.html ferrara/eventi-presto.js ferrara/eventi-resto.js modena/versioni.js modena/index.html modena/eventi-presto.js modena/eventi-resto.js forli-cesena/versioni.js forli-cesena/index.html forli-cesena/eventi-presto.js forli-cesena/eventi-resto.js firenze/versioni.js firenze/index.html firenze/eventi-presto.js firenze/eventi-resto.js; do [ -e "$f" ] && echo "$f"; done; }
-git add "$@" $(fissi) 2>/dev/null || git add $(fissi)
+# 3/12/2026: solo i file chiesti che esistono. Prima, se uno mancava (dati/incontri_mo.json, _fc, _fi: città senza
+# incontri), «git add» falliva per intero, si aggiungevano solo le impronte e gli incontri restavano fuori: il rebase
+# si rifiutava («unstaged changes») e «Incontri automatici» non salvava più dal 30/11.
+chiesti() { for f in "$@"; do [ -e "$f" ] && echo "$f" || echo "salva.sh: $f non esiste, saltato" >&2; done; }
+git add $(chiesti "$@") $(fissi)
 if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
 git commit -q -m "$MSG"
 for i in 1 2 3 4 5; do
   git fetch -q --depth=50 origin "$RAMO"
-  if ! git rebase -q -X theirs "origin/$RAMO"; then git rebase --abort; sleep 10; continue; fi
+  if ! git rebase -q --autostash -X theirs "origin/$RAMO"; then git rebase --abort; sleep 10; continue; fi
   python3 scripts/versioni.py
   git add $(fissi)
   git diff --cached --quiet || git commit -q --amend --no-edit
