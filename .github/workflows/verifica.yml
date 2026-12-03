@@ -68,6 +68,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           # 18/11/2026: anche .github, dati e i file in cima (index.html, città) per il controllo delle città
+          # 3/12/2026: anche scorri/ (modello della pagina nuova): prova_verifica.py lo copia, senza la Verifica cadeva dalle 7:49
           sparse-checkout: |
             scripts
             .github
@@ -78,6 +79,7 @@ jobs:
             modena
             forli-cesena
             firenze
+            scorri
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
