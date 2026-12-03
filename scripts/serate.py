@@ -133,9 +133,10 @@ def programmi(ch):
             if not x and str(g.weekday()) in L.get("settimana", {}):
                 t, dsc = L["settimana"][str(g.weekday())]
                 x = {"artista": t, "descrizione": dsc, "ora": L.get("ora", "n.d.")}
+            # 3/12/2026: una data speciale può dire il suo genere (es. un concerto jazz da un comunicato stampa)
             if x:
                 out.append({"id": "", "data": ds, "fino": ds, "ora": x.get("ora") or L.get("ora", "n.d."), "artista": x["artista"],
-                            "luogo": L["luogo"], "citta": L["citta"], "genere": "Serate e club", "tipo": "", "rassegna": "",
+                            "luogo": L["luogo"], "citta": L["citta"], "genere": x.get("genere") or "Serate e club", "tipo": x.get("tipo", ""), "rassegna": "",
                             "descrizione": x["descrizione"], "fonte": L["sito"] + "#" + ds, "biglietti": L["sito"],
                             "biglietti_tipo": "Info", "disp": "da verificare", "disp_nota": "Programma inviato dal locale",
                             "disp_verificata": "", "sito_luogo": L["sito"], "inviato": True})
