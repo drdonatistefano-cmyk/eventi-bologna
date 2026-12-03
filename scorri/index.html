@@ -97,6 +97,16 @@ body.compatto .riga1,body.compatto .sezioni{opacity:0;pointer-events:none}
 body.compatto #vista{top:calc(var(--alto) - var(--su,0px))}
 nav.basso{transition:transform .25s ease}
 @media (max-width:1099px){body.compatto nav.basso{transform:translateY(100%)}body.compatto #vista{bottom:env(safe-area-inset-bottom)}}
+/* 3/12/2026 21:50 (Stefano: «il sito va a scatti»): sul telefono, negli elenchi, le barre che spariscono scorrendo
+   non cambiano più la misura della zona che scorre (prima la allungavano e accorciavano per 0,25 s: il telefono doveva
+   ridisegnare tutto l'elenco a ogni fotogramma e il contenuto saltava sotto il dito). Ora la zona è sempre grande e le barre
+   ci scivolano sopra; due spazi vuoti in cima e in fondo tengono libero il primo e l'ultimo evento. */
+@media (max-width:1099px){
+ #vista:has(>.pagina:not(.luogo-pag)){top:calc(var(--alto) - var(--su,0px));bottom:env(safe-area-inset-bottom);transition:none}
+ #vista>.pagina:not(.luogo-pag)::before{content:"";display:block;height:var(--su,0px);grid-column:1/-1}
+ #vista>.pagina:not(.luogo-pag)::after{content:"";display:block;height:var(--basso);grid-column:1/-1}
+ body:not(.compatto) #vista>.pagina:not(.luogo-pag) .giorno{top:calc(var(--su,0px) - 8px)}
+}
 #flusso{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;background:#111}
 #flusso::-webkit-scrollbar{display:none}
 .carta{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:flex-end;color:#fff}
