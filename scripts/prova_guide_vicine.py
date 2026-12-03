@@ -44,6 +44,14 @@ def main():
     t2 = open(dest).read()
     r = run()
     ok.append(("mappa troppo corta: esce con 1 e non scrive", r.returncode == 1 and open(dest).read() == t2))
+    open(D, "w").write(sitemap("https://achdinners.com", "citta", di + ["firenze-fi"]))
+    r = subprocess.run(cmd + ["--se-serve"], capture_output=True, text=True)
+    ok.append(("--se-serve senza comuni nuovi: si ferma senza rete", r.returncode == 0 and "niente da fare" in r.stdout))
+    j = json.load(open(dest))
+    j["visti"] = [v for v in j["visti"] if v != "Bologna"]
+    json.dump(j, open(dest, "w"))
+    r = subprocess.run(cmd + ["--se-serve"], capture_output=True, text=True)
+    ok.append(("--se-serve con un comune nuovo: rilegge le mappe", "comuni nuovi" in r.stdout and "Bologna" in json.load(open(dest))["visti"]))
     sys.path.insert(0, os.path.join(RADICE, "scripts"))
     import guide_vicine as G
     ok.append(("stesso nome in due province: vince quella di Events", G.scegli({"ct": "a", "fc": "b"}) == "b"))

@@ -54,11 +54,14 @@ jobs:
         run: python3 scripts/pagine_eventi.py && python3 scripts/mappa_sito.py
       - name: Le città accese sono collegate dappertutto?
         run: python3 scripts/controlla_citta.py
+      - name: Link verso Places e Dinners, solo se nei dati c'è un comune nuovo (3/12/2026)
+        # senza rete se non c'è niente di nuovo (pochi decimi di secondo); un errore qui non ferma il salvataggio dei dati
+        run: python3 scripts/guide_vicine.py --se-serve || echo "link verso Places e Dinners non aggiornati: riprova al prossimo giro"
       - name: Salva
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in eventi.js incontri.js versioni.js index.html eventi-presto.js eventi-resto.js milano/versioni.js milano/index.html milano/eventi-presto.js milano/eventi-resto.js ravenna/versioni.js ravenna/index.html ravenna/eventi-presto.js ravenna/eventi-resto.js ferrara/versioni.js ferrara/index.html ferrara/eventi-presto.js ferrara/eventi-resto.js modena/versioni.js modena/index.html modena/eventi-presto.js modena/eventi-resto.js forli-cesena/versioni.js forli-cesena/index.html forli-cesena/eventi-presto.js forli-cesena/eventi-resto.js firenze/versioni.js firenze/index.html firenze/eventi-presto.js firenze/eventi-resto.js; do [ -e "$f" ] && git add "$f"; done; git add -A evento sitemap.xml milano ravenna ferrara robots.txt dati/nomi_sospetti.txt   # 18/11: anche i due pezzi di eventi.js e le pagine dei singoli spettacoli
+          for f in eventi.js incontri.js versioni.js index.html eventi-presto.js eventi-resto.js milano/versioni.js milano/index.html milano/eventi-presto.js milano/eventi-resto.js ravenna/versioni.js ravenna/index.html ravenna/eventi-presto.js ravenna/eventi-resto.js ferrara/versioni.js ferrara/index.html ferrara/eventi-presto.js ferrara/eventi-resto.js modena/versioni.js modena/index.html modena/eventi-presto.js modena/eventi-resto.js forli-cesena/versioni.js forli-cesena/index.html forli-cesena/eventi-presto.js forli-cesena/eventi-resto.js firenze/versioni.js firenze/index.html firenze/eventi-presto.js firenze/eventi-resto.js; do [ -e "$f" ] && git add "$f"; done; git add -A evento sitemap.xml milano ravenna ferrara robots.txt dati/nomi_sospetti.txt scorri/guide_vicine.json   # 18/11: anche i due pezzi di eventi.js e le pagine dei singoli spettacoli
           git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
           git commit -m "Versioni dei dati"
           # 23/11/2026: il giro delle 7:49 è fallito qui (altro salvataggio nello stesso momento): più tentativi, distanziati

@@ -1,11 +1,12 @@
 name: Link verso Places e Dinners
-# 3/12/2026 06:52, Stefano: «rendi automatico questo passaggio». Ogni giorno rilegge le mappe del sito di Places
-# (/comune/…) e Dinners (/citta/…) e i comuni nei dati di Events, e aggiorna scorri/guide_vicine.json: una città nuova
-# su Dinners o Places ha il suo link il giorno dopo. Se non cambia niente non fa commit. Se le mappe del sito non si
-# leggono il file resta com'è e il flusso diventa rosso (GitHub manda l'email).
+# 3/12/2026 07:00, Stefano: «automatico ma solo se necessario, non tutti i giorni». Niente giro a orario fisso. Parte:
+# - quando Places o Dinners pubblicano una mappa del sito in cui i comuni o le città sono cambiati: il loro flusso
+#   «Pagine per Google» manda a questo repository l'avviso «guide-cambiate» (repository_dispatch);
+# - quando cambia guide_vicine.py, o a mano.
+# I comuni nuovi nei dati di Events li guarda «Versioni dei dati» (guide_vicine.py --se-serve, senza rete se non c'è niente).
 on:
-  schedule:
-    - cron: "37 4 * * *"   # ogni giorno alle 5:37 ora italiana (4:37 UTC d'inverno)
+  repository_dispatch:
+    types: [guide-cambiate]
   push:
     branches: [main]
     paths: [scripts/guide_vicine.py]
@@ -14,17 +15,20 @@ permissions:
   contents: write
 concurrency:
   group: guide-vicine
-  cancel-in-progress: false
+  cancel-in-progress: true   # più avvisi di fila: vale l'ultimo
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Prova dello strumento
+      - name: Prova dello strumento (solo se è cambiato lo strumento)
+        if: github.event_name == 'push'
         run: python3 scripts/prova_guide_vicine.py
       - name: Link di oggi
-        run: python3 scripts/guide_vicine.py
+        run: |
+          echo "avviso da: ${{ github.event.client_payload.da || github.event_name }}"
+          python3 scripts/guide_vicine.py
       - name: Salva se è cambiato qualcosa
         run: |
           git config user.name "github-actions"

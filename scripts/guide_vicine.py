@@ -1,7 +1,10 @@
 """Collegamenti da Events alle altre guide, comune per comune: scrive scorri/guide_vicine.json.
 uso: python3 scripts/guide_vicine.py [--places FILE_O_URL] [--dinners FILE_O_URL]
-     Gira da solo ogni giorno (.github/workflows/guide_vicine.yml, 3/12/2026): una città nuova su Places o Dinners, o un
-     comune nuovo nei dati di Events, ha il suo link il giorno dopo.
+     python3 scripts/guide_vicine.py --se-serve   → rilegge Places e Dinners solo se nei dati di Events c'è un comune mai visto
+     Gira da solo SOLO quando serve (3/12/2026 07:00, Stefano: «automatico ma solo se necessario, non tutti i giorni»):
+     - quando Places o Dinners pubblicano una mappa del sito con comuni/città cambiati: il loro flusso «Pagine per Google»
+       manda l'avviso «guide-cambiate» a eventi-bologna (.github/workflows/guide_vicine.yml);
+     - quando cambiano i dati di Events: con --se-serve, senza rete, guarda se c'è un comune nuovo; se no, si ferma subito.
      (predefiniti: https://achplaces.com/sitemap-1.xml e https://achdinners.com/sitemap-pagine.xml)
 
 3/12/2026 00:16, Stefano: «pubblica, ma fai attenzione che tutti i link con Places e Dinners siano gestiti e corretti».
@@ -68,36 +71,46 @@ def comuni_events():
 
 
 def main(argv):
+    dest = os.path.join(RADICE, "scorri", "guide_vicine.json")
+    if "--se-serve" in argv:
+        try:
+            visti = set(json.load(open(dest, encoding="utf-8")).get("visti") or [])
+        except (OSError, ValueError):
+            visti = set()
+        nuovi = [n for n in comuni_events() if n not in visti]
+        if not nuovi:
+            print("guide_vicine: nessun comune nuovo nei dati di Events, niente da fare")
+            return 0
+        print(f"guide_vicine: comuni nuovi nei dati di Events: {nuovi[:12]}")
     pl = argv[argv.index("--places") + 1] if "--places" in argv else "https://achplaces.com/sitemap-1.xml"
     di = argv[argv.index("--dinners") + 1] if "--dinners" in argv else "https://achdinners.com/sitemap-pagine.xml"
     P, D = pagine(leggi(pl), "comune"), pagine(leggi(di), "citta")
     if len(P) < 1000 or len(D) < 100:
         print(f"guide_vicine: mappe del sito troppo corte (Places {len(P)}, Dinners {len(D)}): non scrivo niente")
         return 1
-    out, senza = {}, []
-    for n in comuni_events():
+    out, senza, tutti = {}, [], comuni_events()
+    for n in tutti:
         s = slug(n)
         p, d = scegli(P.get(s, {})), scegli(D.get(s, {}))
         if p or d:
             out[n] = {k: v for k, v in (("p", p), ("d", d)) if v}
         else:
             senza.append(n)
-    dest = os.path.join(RADICE, "scorri", "guide_vicine.json")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    # 3/12 06:52 (Stefano: «rendi automatico questo passaggio»): gira ogni giorno da solo (.github/workflows/guide_vicine.yml);
-    # se i collegamenti sono gli stessi il file non si tocca, così non nasce un commit al giorno per la sola data
+    # se collegamenti e comuni visti sono gli stessi il file non si tocca (niente commit per la sola data)
     try:
-        prima = json.load(open(dest, encoding="utf-8")).get("comuni")
+        vecchio = json.load(open(dest, encoding="utf-8"))
+        prima, visti_prima = vecchio.get("comuni"), vecchio.get("visti")
     except (OSError, ValueError):
-        prima = None
-    if prima == out:
+        prima, visti_prima = None, None
+    if prima == out and visti_prima == tutti:
         print(f"guide_vicine: niente di nuovo ({len(out)} comuni con un link)")
         return 0
     if prima:
         nuovi = sorted(n for n in out if out[n] != prima.get(n))
         tolti = sorted(n for n in prima if n not in out)
         print(f"guide_vicine: cambiati o nuovi {nuovi[:12]}; tolti {tolti[:12]}")
-    json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": di}, "comuni": out},
+    json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": di}, "comuni": out, "visti": tutti},
               open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"guide_vicine: {len(out)} comuni con un link (Places {sum('p' in v for v in out.values())}, "
           f"Dinners {sum('d' in v for v in out.values())}); senza pagina: {len(senza)} {senza[:8]}")
