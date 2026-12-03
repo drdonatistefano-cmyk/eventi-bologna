@@ -15,6 +15,8 @@ chiamate = []
 
 
 def finta(req, timeout=30):
+    if "photon" in req.full_url:          # 3/12/2026: la seconda strada (Photon) qui risponde vuoto e non si conta
+        return io.BytesIO(b'{"features": []}')
     chiamate.append(req.full_url)
     return io.BytesIO(json.dumps([{"lat": "43.768", "lon": "11.253", "type": "square", "name": "Piazza di Santo Stefano",
                                    "category": "highway", "address": {"city": "Firenze"}}]).encode())
