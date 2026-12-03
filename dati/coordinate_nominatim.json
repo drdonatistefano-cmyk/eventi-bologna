@@ -16828,7 +16828,8 @@
 "P|Cinema Teatro Walter Mac Mazzieri, Pavullo nel Frignano": "2026-12-03",
 "P|Cinema Don Bosco, Borgo San Lorenzo": "2026-12-03",
 "P|Cinema D.O.P. — Sala Don Otello Puccetti, Firenzuola": "2026-12-03",
-"P|Sala Don Otello Puccetti, Firenzuola": "2026-12-03"
+"P|Sala Don Otello Puccetti, Firenzuola": "2026-12-03",
+"Via Privata Benadir 14, Milano": "2026-12-03"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -19405,6 +19406,152 @@
 "tipo": "house",
 "nome": "2",
 "classe": "place",
+"comune": "Firenze"
+}
+],
+"Via Santo Stefano 43, Bologna": [
+{
+"lat": 44.4897801,
+"lon": 11.3503402,
+"tipo": "house",
+"nome": "43",
+"classe": "place",
+"comune": "Bologna"
+},
+{
+"lat": 44.5970742,
+"lon": 11.361194,
+"tipo": "house",
+"nome": "43",
+"classe": "place",
+"comune": "Funo di Argelato"
+}
+],
+"Via Plinio 42, Milano": [
+{
+"lat": 45.4770634,
+"lon": 9.2163799,
+"tipo": "house",
+"nome": "42",
+"classe": "place",
+"comune": "Milano"
+}
+],
+"Via Monte di Pietà 23, Milano": [
+{
+"lat": 45.4701912,
+"lon": 9.1916034,
+"tipo": "gallery",
+"nome": "Building Gallery",
+"classe": "tourism",
+"comune": "Milano"
+},
+{
+"lat": 45.4701986,
+"lon": 9.1916812,
+"tipo": "house",
+"nome": "23",
+"classe": "place",
+"comune": "Milano"
+}
+],
+"Via Privata Benadir 14, Milano": [],
+"P|Via Privata Benadir 14, Milano": [
+{
+"lat": 45.4990437,
+"lon": 9.2358929,
+"tipo": "bus_stop",
+"nome": "Via Derna - Via Benadir",
+"classe": "highway",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4992398,
+"lon": 9.2367424,
+"tipo": "house",
+"nome": "Via Benadir 14",
+"classe": "place",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.5090412,
+"lon": 9.2280881,
+"tipo": "house",
+"nome": "Via privata Val Camonica 14",
+"classe": "place",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"Via Carlo Boncompagni 51/10, Milano": [
+{
+"lat": 45.4390989,
+"lon": 9.2292962,
+"tipo": "tertiary",
+"nome": "Via Carlo Boncompagni",
+"classe": "highway",
+"comune": "Milano"
+},
+{
+"lat": 45.4409213,
+"lon": 9.2258554,
+"tipo": "tertiary",
+"nome": "Via Carlo Boncompagni",
+"classe": "highway",
+"comune": "Milano"
+},
+{
+"lat": 45.4363034,
+"lon": 9.2353883,
+"tipo": "residential",
+"nome": "Via Carlo Boncompagni",
+"classe": "highway",
+"comune": "Milano"
+}
+],
+"Via Pag, Ravenna": [
+{
+"lat": 44.4241019,
+"lon": 12.223632,
+"tipo": "residential",
+"nome": "Via Pag",
+"classe": "highway",
+"comune": "Ravenna"
+},
+{
+"lat": 44.4260359,
+"lon": 12.2232094,
+"tipo": "service",
+"nome": "Via Pag",
+"classe": "highway",
+"comune": "Ravenna"
+}
+],
+"Via dei Cimatori 13, Firenze": [
+{
+"lat": 43.7705145,
+"lon": 11.2562289,
+"tipo": "house",
+"nome": "13 R",
+"classe": "place",
+"comune": "Firenze"
+},
+{
+"lat": 43.7706175,
+"lon": 11.256088,
+"tipo": "nightclub",
+"nome": "Club 21",
+"classe": "amenity",
+"comune": "Firenze"
+},
+{
+"lat": 43.7705383,
+"lon": 11.2560689,
+"tipo": "pedestrian",
+"nome": "Via dei Cimatori",
+"classe": "highway",
 "comune": "Firenze"
 }
 ]
