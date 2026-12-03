@@ -56,7 +56,7 @@ jobs:
         run: python3 scripts/controlla_citta.py
       - name: Link verso Places e Dinners, solo se nei dati c'è un comune nuovo (3/12/2026)
         # senza rete se non c'è niente di nuovo (pochi decimi di secondo); un errore qui non ferma il salvataggio dei dati
-        run: python3 scripts/guide_vicine.py --se-serve || echo "link verso Places e Dinners non aggiornati: riprova al prossimo giro"
+        run: python3 scripts/guide_vicine.py --se-serve || echo "link verso Places e Dinners non aggiornati, si riprova al prossimo giro"
       - name: Salva
         run: |
           git config user.name "github-actions[bot]"
