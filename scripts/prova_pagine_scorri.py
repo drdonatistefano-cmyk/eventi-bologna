@@ -6,7 +6,9 @@
    il pulsante delle città elenca le città accese di dati/citta_attive.json;
 3. aperta nel browser: nessun errore, la città giusta, i link che arrivavano alla guida di prima funzionano:
    ?cerca= (pagine dei singoli spettacoli), ?luogo=&modo= («Eventi qui» di Places), ?sv=1 (anteprima Serate speciali);
-   il pulsante della città porta alla pagina della città."""
+   il pulsante della città porta alla pagina della città;
+4. scorrendo l'elenco in giù spariscono la barra in basso, la riga del logo e le sezioni (restano Quando e Generi, che si
+   toccano), scorrendo in su ricompaiono (Stefano 3/12/2026 09:03)."""
 import json, os, re, subprocess, sys, time
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITTA = [("Bologna", ""), ("Milano", "milano"), ("Ravenna", "ravenna"), ("Ferrara", "ferrara"), ("Modena", "modena"),
@@ -69,6 +71,36 @@ def browser():
                 if e:
                     err.append(f"{nome}: errori nella pagina: {e[:2]}")
                 pg.close()
+            # 3/12/2026 09:03: scorrendo in giù spariscono la barra in basso e le prime due righe, restano Quando e Generi
+            pg = b.new_page(viewport={"width": 390, "height": 844})
+            pg.goto(B + "milano/")
+            pg.wait_for_timeout(2500)
+            pg.locator("#tempo button", has_text="Tutto").first.click()
+            pg.wait_for_timeout(500)
+            pg.mouse.move(200, 500)
+            for _ in range(6):
+                pg.mouse.wheel(0, 400)
+                pg.wait_for_timeout(120)
+            pg.wait_for_timeout(500)
+            giu = pg.evaluate("[document.body.classList.contains('compatto'), document.querySelector('nav.basso').getBoundingClientRect().top >= innerHeight-1, document.getElementById('tempo').getBoundingClientRect().top >= -1, getComputedStyle(document.querySelector('.riga1')).opacity]")
+            if giu[:3] != [True, True, True] or giu[3] != "0":
+                err.append(f"scorrendo in giù: barre non nascoste come previsto {giu}")
+            pg.locator("#filtri button", has_text="Filtri").first.click()
+            pg.wait_for_timeout(400)
+            if not pg.locator(".filtrif:not([hidden])").count():
+                err.append("scorrendo in giù: la striscia dei generi non si può più toccare")
+            pg.locator(".filtrif:not([hidden]) .fvedi").click()
+            pg.wait_for_timeout(400)
+            pg.mouse.move(200, 500)
+            for _ in range(4):
+                pg.mouse.wheel(0, 400)
+                pg.wait_for_timeout(120)
+            pg.wait_for_timeout(300)
+            pg.mouse.wheel(0, -300)
+            pg.wait_for_timeout(500)
+            if pg.evaluate("document.body.classList.contains('compatto')"):
+                err.append("scorrendo in su: le barre non ricompaiono")
+            pg.close()
             # link in arrivo
             pg = b.new_page(viewport={"width": 390, "height": 844})
             e = []

@@ -76,7 +76,17 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 .chip.on{background:var(--terra-soft);border-color:var(--terra);color:var(--terra-ink)}
 .chip.sep{border:0;background:none;padding:6px 2px;color:var(--faint)}
 /* ---------- il flusso a tutto schermo ---------- */
-#vista{position:fixed;left:0;right:0;top:var(--alto);bottom:calc(var(--basso) + env(safe-area-inset-bottom))}
+#vista{position:fixed;left:0;right:0;top:var(--alto);bottom:calc(var(--basso) + env(safe-area-inset-bottom));transition:top .25s ease,bottom .25s ease}
+/* 3/12/2026 09:03 (Stefano: «quando scorri il menu sotto va fatto scomparire, e anche sopra: che rimangano ferme solo le 2
+   strisce del menu, per vedere meglio tutti gli eventi»). Scorrendo in giù spariscono la barra in basso, la riga del logo e
+   quella delle sezioni; restano Quando e i Generi. Scorrendo in su (o tornando in cima) ricompare tutto. */
+header{transition:transform .25s ease}
+.riga1,.sezioni{transition:opacity .2s ease}
+body.compatto header{transform:translateY(calc(-1 * var(--su,0px)))}
+body.compatto .riga1,body.compatto .sezioni{opacity:0;pointer-events:none}
+body.compatto #vista{top:calc(var(--alto) - var(--su,0px))}
+nav.basso{transition:transform .25s ease}
+@media (max-width:1099px){body.compatto nav.basso{transform:translateY(100%)}body.compatto #vista{bottom:env(safe-area-inset-bottom)}}
 #flusso{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;background:#111}
 #flusso::-webkit-scrollbar{display:none}
 .carta{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:flex-end;color:#fff}
@@ -928,6 +938,7 @@ function vistaCerca(){
 /* ---------- tutto insieme ---------- */
 function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista||(stato.vista==="luogo"&&b.dataset.v==="luoghi"))})}
 function tutto(){
+  compatta(false);scEl=null;
   document.getElementById("cittab").textContent=stato.citta+" ▾";tondiniGuide();
   disegnaSezioni();disegnaFiltri();segnaBasso();
   document.body.classList.toggle("inluogo",stato.vista==="luogo");
@@ -946,7 +957,14 @@ document.getElementById("cittab").onclick=function(){var el=document.getElementB
 foglio.onclick=function(e){if(e.target===foglio)foglio.hidden=true};
 document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiScorri()});
 document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
-function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px")}
+function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px");
+  document.documentElement.style.setProperty("--su",(document.querySelector(".riga1").offsetHeight+document.getElementById("sezioni").offsetHeight)+"px")}
+var ultimoSc=0,scEl=null;
+function compatta(si){document.body.classList.toggle("compatto",!!si)}
+document.addEventListener("scroll",function(e){var el=e.target;if(!el||!el.closest||!el.closest("#vista")||document.body.classList.contains("inluogo")||stato.vista==="mappa")return;
+  if(el!==scEl){scEl=el;ultimoSc=el.scrollTop}var st=el.scrollTop,dy=st-ultimoSc;
+  if(st<40)compatta(false);else if(dy>8)compatta(true);else if(dy<-8)compatta(false);
+  if(Math.abs(dy)>8||st<40)ultimoSc=st},true);
 window.addEventListener("resize",altezzaTestata);
 /* 3/12/2026 07:28 (Stefano: «lascia la versione nuova di Events online e togli la vecchia»). Sul sito questa pagina è la
    pagina principale e quella di ogni città (scripts/pagine_scorri.py la copia con ACH_PAGINA = la città). Capisce i link che
