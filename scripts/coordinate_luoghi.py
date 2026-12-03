@@ -77,6 +77,32 @@ def luoghi_della_citta(cart, capo):
 
 
 _cache = None
+GIORNI_VUOTE = 14   # 3/12/2026: una risposta vuota di Nominatim vale 14 giorni, poi si richiede
+
+
+def _vuota_valida(q):
+    """3/12/2026: prima una risposta vuota restava per sempre e l'indirizzo non si richiedeva più. Il 30/11 Nominatim ha
+    risposto vuoto anche a indirizzi che conosce («Piazza di Santo Stefano, Firenze», «Via Serraglio 20, Cesena»): 45
+    luoghi sono rimasti al centro del comune pur avendo l'indirizzo scritto a mano. Ora la data della risposta vuota sta
+    in _cache["_vuote"]; senza data (quelle di prima) o più vecchia di GIORNI_VUOTE si richiede."""
+    import datetime
+    d = (_cache.get("_vuote") or {}).get(q)
+    if not d:
+        return False
+    try:
+        return (datetime.date.today() - datetime.date.fromisoformat(d)).days < GIORNI_VUOTE
+    except ValueError:
+        return False
+
+
+def _segna(q):
+    """Annota la data di una risposta vuota, toglie la data se la risposta ora c'è."""
+    import datetime
+    v = _cache.setdefault("_vuote", {})
+    if _cache.get(q):
+        v.pop(q, None)
+    else:
+        v[q] = datetime.date.today().isoformat()
 
 
 def nominatim(q, **extra):
@@ -84,8 +110,10 @@ def nominatim(q, **extra):
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     # 30/11/2026: le risposte salvate prima non avevano il nome del posto trovato: quelle non vuote si richiedono una volta
-    if (q in _cache and (not _cache[q] or "nome" in _cache[q][0])) or not RETE:
+    if not RETE:
         return _cache.get(q)
+    if q in _cache and ((_cache[q] and "nome" in _cache[q][0]) or (not _cache[q] and _vuota_valida(q))):
+        return _cache[q]
     par = {"q": q, "format": "jsonv2", "addressdetails": 1, "limit": 3, "countrycodes": "it", **extra}
     try:
         req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(par), headers=UA)
@@ -96,6 +124,7 @@ def nominatim(q, **extra):
                       "comune": (x.get("address") or {}).get("city") or (x.get("address") or {}).get("town")
                       or (x.get("address") or {}).get("village") or (x.get("address") or {}).get("municipality") or ""}
                      for x in r]
+        _segna(q)
         json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     except Exception as e:  # noqa: BLE001  «non letto» non è «non c'è»: si riprova al giro dopo
         print("Nominatim non letto per", q, e)
@@ -213,8 +242,10 @@ def nominatim_strutturato(via, civ, comune):
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     k = f"S2|{via}|{civ}|{comune}"
-    if k in _cache or not RETE:
+    if not RETE:
         return _cache.get(k)
+    if k in _cache and (_cache[k] or _vuota_valida(k)):
+        return _cache[k]
     par = {"street": f"{civ} {via}".strip(), "city": comune, "country": "Italia", "format": "jsonv2",
            "addressdetails": 1, "limit": 3}
     try:
@@ -225,6 +256,7 @@ def nominatim_strutturato(via, civ, comune):
                       "comuni": {kk: v for kk, v in (x.get("address") or {}).items()
                                  if kk in ("city", "town", "village", "municipality", "suburb", "hamlet")}}
                      for x in r]
+        _segna(k)
         json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     except Exception as e:  # noqa: BLE001
         print("Nominatim non letto per", k, e)
