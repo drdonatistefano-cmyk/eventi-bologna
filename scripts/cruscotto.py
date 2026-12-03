@@ -87,8 +87,8 @@ else:
             import robot_visite
             tolti = robot_visite.robot_per_giorno(GC, [d.isoformat() for d in days], hour,
                         lambda i, f: gc("/stats/locations", start=iso(i), end=iso(f), limit=100).get("stats", []))
-            robot_visite.togli(visite_g, tolti)
-            if tolti: out["robot_tolti"] = tolti
+            tolte = robot_visite.togli(visite_g, tolti)
+            if tolte: out["robot_tolti"] = tolte
         except Exception as e:
             out["robot_tolti"] = {"errore": str(e)[:120]}
         out["giorni"] = [{"giorno": d.isoformat(), "visite": visite_g.get(d.isoformat(), 0)} for d in days]

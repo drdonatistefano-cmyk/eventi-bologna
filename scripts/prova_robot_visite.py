@@ -19,12 +19,15 @@ chiamate = []
 def leggi(i, f):
     chiamate.append((i, f)); return paesi
 t = rv.robot_per_giorno("achplaces", ["2026-12-01", "2026-12-02", "2026-12-03"], adesso, leggi)
-guarda(t == {"2026-12-02": 6, "2026-12-03": 6}, "Places: tolte dal 2/12 in poi, non il 1/12")
+guarda(abs(rv.quota_fuori(paesi) - 6/28) < 1e-9, "quota estera: 6 su 28 conteggi")
+guarda(rv.quota_fuori([]) == 0, "nessun conteggio, quota zero")
+guarda(t == {"2026-12-02": round(6/28, 4), "2026-12-03": round(6/28, 4)}, "Places: quota dal 2/12 in poi, non il 1/12")
 guarda(chiamate[-1][1] == adesso, "oggi si legge fino all'ora attuale, non nel futuro")
 guarda(rv.robot_per_giorno("achdinners", ["2026-12-02"], adesso, leggi) == {}, "Dinners: nessuna pulizia (non ha la regola)")
 mezzanotte = datetime.datetime(2026, 12, 3, 0, 0, tzinfo=datetime.timezone.utc)
 guarda("2026-12-03" not in rv.robot_per_giorno("achplaces", ["2026-12-03"], mezzanotte, leggi), "a mezzanotte il giorno nuovo vuoto si salta")
-v = {"2026-12-02": 623, "2026-12-03": 4}
-rv.togli(v, {"2026-12-02": 500, "2026-12-03": 6})
-guarda(v == {"2026-12-02": 123, "2026-12-03": 0}, "si toglie dal giorno, mai sotto zero")
+v = {"2026-12-02": 623, "2026-12-03": 4, "2026-12-01": 50}
+tolte = rv.togli(v, {"2026-12-02": 0.8, "2026-12-03": 1.2})
+guarda(v == {"2026-12-02": 125, "2026-12-03": 0, "2026-12-01": 50}, "si toglie la quota del giorno, mai sotto zero, gli altri giorni restano")
+guarda(tolte == {"2026-12-02": 498, "2026-12-03": 4}, "le visite tolte si contano a parte")
 print("prova_robot_visite:", "TUTTO OK" if ok else "FALLITA"); sys.exit(0 if ok else 1)

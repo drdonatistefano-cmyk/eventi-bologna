@@ -74,9 +74,9 @@ def visite_per_giorno(contatore, token, dal):
         tolti = robot_visite.robot_per_giorno(contatore, list(giorni), adesso,
                     lambda i, f: chiedi(contatore, token, "/stats/locations", start=i.strftime("%Y-%m-%dT%H:%M:%SZ"),
                                         end=f.strftime("%Y-%m-%dT%H:%M:%SZ"), limit=100).get("stats", []))
-        robot_visite.togli(giorni, tolti)
-        if tolti:
-            print(f"{contatore}: tolte {sum(tolti.values())} visite finte ({tolti})")
+        tolte = robot_visite.togli(giorni, tolti)
+        if tolte:
+            print(f"{contatore}: tolte {sum(tolte.values())} visite finte ({tolte})")
     except Exception as e:
         print(f"{contatore}: visite finte non tolte ({e})")
     oggi = adesso.date()

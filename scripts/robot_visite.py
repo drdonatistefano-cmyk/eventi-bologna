@@ -8,7 +8,9 @@ achplaces.goatcounter.com/count, senza passare dal sito. Quelle visite si tolgon
 
 Vale solo per i contatori protetti da quella regola (CONTATORI, con il giorno da cui vale). Le visite con
 paese sconosciuto restano (non si sa da dove vengono). La pulizia è una stima: GoatCounter dà i paesi per
-giorno, non per singola pagina, quindi si toglie dal totale del giorno.
+giorno, non per singola pagina, e conta i paesi in modo un po' diverso dalle pagine (il 2/12: 662 visite estere
+contro 623 pagine viste). Per questo si toglie la QUOTA estera del giorno (estere / tutte, dalla stessa lista dei
+paesi), non il numero.
 Prova: scripts/prova_robot_visite.py.
 """
 import datetime
@@ -35,8 +37,14 @@ def fuori_porta(stats):
     return n
 
 
+def quota_fuori(stats):
+    """Quota (0-1) dei conteggi del giorno che vengono da fuori porta."""
+    tot = sum(int(x.get("count", 0) or 0) for x in stats or [])
+    return fuori_porta(stats) / tot if tot else 0.0
+
+
 def robot_per_giorno(contatore, giorni, adesso, leggi_paesi):
-    """{giorno: visite finte} per i giorni in `giorni` (date ISO) dal giorno della regola in poi.
+    """{giorno: quota di visite finte (0-1)} per i giorni in `giorni` (date ISO) dal giorno della regola in poi.
     leggi_paesi(inizio, fine) -> lista di {"id": paese, "count": n} (GoatCounter /stats/locations).
     adesso: datetime UTC arrotondato all'ora (GoatCounter non vuole orari nel futuro)."""
     dal = CONTATORI.get(contatore)
@@ -50,15 +58,20 @@ def robot_per_giorno(contatore, giorni, adesso, leggi_paesi):
         fine = min(inizio + datetime.timedelta(days=1), adesso)
         if fine <= inizio:
             continue
-        n = fuori_porta(leggi_paesi(inizio, fine))
-        if n:
-            tolti[g] = n
+        q = quota_fuori(leggi_paesi(inizio, fine))
+        if q:
+            tolti[g] = round(q, 4)
     return tolti
 
 
-def togli(visite, tolti):
-    """Toglie le visite finte dai conteggi del giorno, mai sotto zero. Cambia `visite` ({giorno: n})."""
-    for g, n in tolti.items():
-        if g in visite:
-            visite[g] = max(0, visite[g] - n)
-    return visite
+def togli(visite, quote):
+    """Toglie da ogni giorno la sua quota di visite finte. Cambia `visite` ({giorno: n}) e restituisce
+    {giorno: visite tolte}, per mostrarle a parte."""
+    tolte = {}
+    for g, q in quote.items():
+        if g in visite and visite[g]:
+            n = min(visite[g], round(visite[g] * q))
+            visite[g] -= n
+            if n:
+                tolte[g] = n
+    return tolte
