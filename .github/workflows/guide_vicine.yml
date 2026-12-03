@@ -1,0 +1,36 @@
+name: Link verso Places e Dinners
+# 3/12/2026 06:52, Stefano: «rendi automatico questo passaggio». Ogni giorno rilegge le mappe del sito di Places
+# (/comune/…) e Dinners (/citta/…) e i comuni nei dati di Events, e aggiorna scorri/guide_vicine.json: una città nuova
+# su Dinners o Places ha il suo link il giorno dopo. Se non cambia niente non fa commit. Se le mappe del sito non si
+# leggono il file resta com'è e il flusso diventa rosso (GitHub manda l'email).
+on:
+  schedule:
+    - cron: "37 4 * * *"   # ogni giorno alle 5:37 ora italiana (4:37 UTC d'inverno)
+  push:
+    branches: [main]
+    paths: [scripts/guide_vicine.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: guide-vicine
+  cancel-in-progress: false
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prova dello strumento
+        run: python3 scripts/prova_guide_vicine.py
+      - name: Link di oggi
+        run: python3 scripts/guide_vicine.py
+      - name: Salva se è cambiato qualcosa
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add scorri/guide_vicine.json
+          if git diff --cached --quiet; then echo "niente di nuovo"; exit 0; fi
+          git commit -m "Link verso Places e Dinners aggiornati (guide_vicine.py)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1

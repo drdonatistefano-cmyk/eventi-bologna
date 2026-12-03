@@ -1,5 +1,7 @@
 """Collegamenti da Events alle altre guide, comune per comune: scrive scorri/guide_vicine.json.
 uso: python3 scripts/guide_vicine.py [--places FILE_O_URL] [--dinners FILE_O_URL]
+     Gira da solo ogni giorno (.github/workflows/guide_vicine.yml, 3/12/2026): una città nuova su Places o Dinners, o un
+     comune nuovo nei dati di Events, ha il suo link il giorno dopo.
      (predefiniti: https://achplaces.com/sitemap-1.xml e https://achdinners.com/sitemap-pagine.xml)
 
 3/12/2026 00:16, Stefano: «pubblica, ma fai attenzione che tutti i link con Places e Dinners siano gestiti e corretti».
@@ -82,6 +84,19 @@ def main(argv):
             senza.append(n)
     dest = os.path.join(RADICE, "scorri", "guide_vicine.json")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
+    # 3/12 06:52 (Stefano: «rendi automatico questo passaggio»): gira ogni giorno da solo (.github/workflows/guide_vicine.yml);
+    # se i collegamenti sono gli stessi il file non si tocca, così non nasce un commit al giorno per la sola data
+    try:
+        prima = json.load(open(dest, encoding="utf-8")).get("comuni")
+    except (OSError, ValueError):
+        prima = None
+    if prima == out:
+        print(f"guide_vicine: niente di nuovo ({len(out)} comuni con un link)")
+        return 0
+    if prima:
+        nuovi = sorted(n for n in out if out[n] != prima.get(n))
+        tolti = sorted(n for n in prima if n not in out)
+        print(f"guide_vicine: cambiati o nuovi {nuovi[:12]}; tolti {tolti[:12]}")
     json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": di}, "comuni": out},
               open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"guide_vicine: {len(out)} comuni con un link (Places {sum('p' in v for v in out.values())}, "
