@@ -101,6 +101,17 @@ def browser():
             if pg.evaluate("document.body.classList.contains('compatto')"):
                 err.append("scorrendo in su: le barre non ricompaiono")
             pg.close()
+            # 3/12/2026: i generi hanno i loro colori (un nome uguale nel codice li aveva fatti tutti blu)
+            pg = b.new_page(viewport={"width": 390, "height": 844})
+            pg.goto(B + "milano/")
+            pg.wait_for_timeout(2500)
+            pg.locator("#sezioni button", has_text="Spettacoli").first.click()
+            pg.locator("#tempo button", has_text="Tutto").first.click()
+            pg.wait_for_timeout(600)
+            colori = set(pg.evaluate("[...document.querySelectorAll('.voce .cop')].slice(0,40).map(e=>e.getAttribute('style')||'')"))
+            if len(colori) < 3:
+                err.append(f"le copertine degli spettacoli hanno {len(colori)} colori: i colori dei generi non funzionano")
+            pg.close()
             # link in arrivo
             pg = b.new_page(viewport={"width": 390, "height": 844})
             e = []

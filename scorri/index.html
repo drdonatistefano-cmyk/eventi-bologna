@@ -826,11 +826,12 @@ function vistaElenco(lista,salvatiPag){
     if(ev.target.closest(".vd")&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
     vistaScorri(lista,+a.dataset.i)});
   document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
-  var fatte=PEZZO,an=document.getElementById("ancora");
-  if(an&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;
-      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2;if(fatte>=lista.length){io.disconnect();an.remove()}
-      else{io.unobserve(an);io.observe(an)}},{root:V.querySelector(".pagina"),rootMargin:"1200px"});io.observe(an)}
-  else if(an){an.insertAdjacentHTML("beforebegin",pezzo(fatte,lista.length));an.remove()}
+  var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
+  // si aggiungono schede finché il segnaposto è vicino a quello che si vede (anche se resta in vista dopo un pezzo)
+  function riempi(){var n=0;while(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500&&n++<20){
+      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2}
+    if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",riempi)}}
+  if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
 /* ---------- La pagina di un luogo: si «entra» e si vede tutto il suo programma, come il profilo su TikTok ---------- */
 var prima=null;
@@ -999,8 +1000,8 @@ if(PAG){
     CITTA.forEach(function(c){var b=document.createElement("a");b.textContent=c[0];b.href=urlCitta(c[0]);b.className="cittaLink"+(c[0]===stato.citta?" on":"");
       b.onclick=function(){stato.citta=c[0];ricorda()};el.appendChild(b)});foglio.hidden=false};
 }
-var GC="eventibologna";
-if(SU_WEB){try{var gs=document.createElement("script");gs.async=true;gs.dataset.goatcounter="https://"+GC+".goatcounter.com/count";gs.src="https://gc.zgo.at/count.js";document.body.appendChild(gs)}catch(e){}}
+var GCONTO="eventibologna";   // 3/12/2026: si chiamava GC e copriva i colori dei generi (var GC più su): tutto usciva blu
+if(SU_WEB){try{var gs=document.createElement("script");gs.async=true;gs.dataset.goatcounter="https://"+GCONTO+".goatcounter.com/count";gs.src="https://gc.zgo.at/count.js";document.body.appendChild(gs)}catch(e){}}
 var AFF={awin:"3146807",mid:{"ticketone.it":9567,"vivaticket.com":0,"vivaticket.it":0,"tiqets.com":12427}};   // come la guida di prima (index.html, AFF)
 function affUrl(u){try{var h=new URL(u).hostname.replace(/^www\./,"");for(var d in AFF.mid){if(AFF.awin&&AFF.mid[d]&&(h===d||h.slice(-d.length-1)==="."+d))return "https://www.awin1.com/cread.php?awinmid="+AFF.mid[d]+"&awinaffid="+AFF.awin+"&ued="+encodeURIComponent(u)}}catch(e){}return u}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='https://']");if(a&&!a.dataset.aff){var v=affUrl(a.href);if(v!==a.href){a.dataset.aff=a.href;a.href=v}}},true);
