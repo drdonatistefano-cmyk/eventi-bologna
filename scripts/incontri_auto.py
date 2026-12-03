@@ -37,6 +37,23 @@ R = {"fonti": {}, "errori": [], "per_genere": {}}
 _ult = [0.0]
 
 
+
+_VIA = r"(?:Via|Viale|Piazza|Piazzale|Piazzetta|Corso|Largo|Strada|Vicolo|Galleria|Borgo|Porta|Lungo\w*)\b"
+
+
+def prima_sede(dove):
+    """3/12/2026: da «@ Libreria Coop Ambasciatori Via degli Orefici, 19, 40100 Bologna @ Libreria Coop Zanichelli …» il nome
+    della prima sede vera («Libreria Coop Ambasciatori»): senza l'indirizzo, senza «luoghi vari», senza ciò che viene dopo «|».
+    Serve agli incontri che culturabologna segna «Luoghi vari», perché sulla mappa abbiano un punto vero."""
+    for pezzo in re.split(r"@\s*", dove or "")[1:]:
+        p = pezzo.split("\n")[0].split("|")[0].strip(" ,.;")
+        if not p or re.search(r"(?i)luoghi vari|sedi varie|da definire", p):
+            continue
+        nome = re.split(r"(?i)[\s,]+(?=" + _VIA + ")", p)[0].strip(" ,.;")
+        if len(nome) >= 3 and not re.match(r"(?i)^bologna$", nome):
+            return nome[:90]
+    return ""
+
 def get(u, tent=3):
     for i in range(tent):
         try:
@@ -171,6 +188,13 @@ def bologna():
                     if t: schede[c["href"]] = sc
                 luogo = re.split(r"\s+\|\s+", c["luogo"])[0]
                 if re.search(r"(?i)^(bologna[,\s-]*)?luoghi vari$", luogo): luogo = "Luoghi vari"
+                if luogo == "Luoghi vari":     # 3/12/2026: la prima sede scritta nel «Dove» della pagina (Stefano: «tutto geolocalizzato»)
+                    if "sede" not in sc:
+                        t2 = testo(get(url) or "")
+                        if t2:
+                            sc["sede"] = prima_sede(t2.split("\nDove\n", 1)[1][:600] if "\nDove\n" in t2 else "")
+                            schede[c["href"]] = sc
+                    luogo = sc.get("sede") or prima_sede(c["sotto"] + " " + sc.get("testo", "")[:300]) or luogo
                 if re.search(r"(?i)^punto di ritrovo:\s*", luogo): luogo = re.sub(r"(?i)^punto di ritrovo:\s*", "", luogo)
                 st_ = sc.get("testo", "")
                 if not st_ or len(c["sotto"]) >= 30: descr = c["sotto"] or st_
