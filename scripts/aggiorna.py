@@ -13,6 +13,7 @@ Se trova errori NON scrive nulla e termina con codice 1: correggi e rilancia.
 import json, os, re, sys, datetime, unicodedata, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import protagonisti as _P
+import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «date»)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
 DISP = {"disponibile", "pochi posti", "sold out", "non disponibile", "non ancora in vendita", "da verificare"}
@@ -54,7 +55,7 @@ STESSO_LUOGO = {
     "Teatro Nazionale": "Teatro Nazionale Italiana Assicurazioni",
 }
 CAMPI = ["id","data","fino","ora","artista","chi","luogo","citta","genere","tipo","rassegna","descrizione","fonte","biglietti",
-         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo"]
+         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date"]
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 def norm(s):
@@ -171,6 +172,7 @@ def main():
         e["fino"] = e.get("fino") or e["data"]
         if not valida_data(e["fino"]): errori.append(f"{rif}: data fine non valida '{e['fino']}'"); continue
         if e["fino"] < e["data"]: errori.append(f"{rif}: la data fine precede l'inizio")
+        errori += [f"{rif}: {x}" for x in _DSP.sistema(e)]   # 4/12/2026: date sparse → «date», data/fino = prima e ultima
         if e["fino"] < oggi: passati += 1; continue
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
@@ -201,7 +203,7 @@ def main():
         if not e.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
-        puliti.append({k: e[k] for k in CAMPI if k != "chi" or e[k]})   # «chi» (protagonisti, 17/11/2026): solo se c'è
+        puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
     # doppioni: stesso inizio + stesso titolo + stesso luogo
     visti, unici, doppi = {}, [], 0
     stessi = {}   # (data, luogo) → schede già tenute, per i titoli scritti in modo diverso
