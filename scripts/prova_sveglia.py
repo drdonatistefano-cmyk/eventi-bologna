@@ -24,4 +24,9 @@ for f in SORVEGLIATI:
     guarda(os.path.exists(os.path.join(here, "..", ".github", "workflows", f)), f"il flusso {f} esiste")
 wf = open(os.path.join(here, "..", ".github", "workflows", "verifica.yml"), encoding="utf-8").read()
 guarda("scripts/sveglia.py" in wf and "actions: write" in wf, "la Verifica lancia la sveglia con il permesso giusto")
+# 4/12/2026 (Cobra): questa prova gira dentro il lavoro «sveglia», che scarica solo alcune cartelle: se manca
+# .github/workflows la prova stessa cade (dal 4/12 08:55 ogni 10 minuti: «Verifica delle guide» sempre fallita)
+_sv = wf.split("  sveglia:", 1)[1].split("\n  decide:", 1)[0] if "  sveglia:" in wf else ""
+guarda("sparse-checkout" not in _sv or (".github/workflows" in _sv and "scripts" in _sv),
+      "la sveglia scarica anche .github/workflows (questa prova lo legge)")
 print("prova_sveglia:", "TUTTO OK" if ok else "FALLITA"); sys.exit(0 if ok else 1)

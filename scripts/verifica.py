@@ -265,6 +265,9 @@ def applica_eccezioni(viste, voci, oggi):
 # ---------------------------------------------------------------- 1. pagine
 def vista_pagine():
     v = Vista("Pagine e disponibilità", "Le pagine principali rispondono, in fretta e con il contenuto giusto")
+    # 4/12/2026 (Cobra): dal 3/12 08:00 achevents.com è lo Scorri (Stefano 3/12 07:28 «togli la vecchia»): i segni della
+    # guida di prima (ach-guide__coll, mopen, mcom, F.id="nAf") davano 5 avvisi falsi; ora i segni dello Scorri. Il tasto
+    # WhatsApp (function waEv) resta: nello Scorri manca davvero.
     pagine = [("Places", B["places"], "Ach"), ("Places, mappa", B["places"] + "filtri.html", "canvas"),
               ("Places, Chi siamo", B["places"] + "chi-siamo/", "Chi siamo"), ("Places, Privacy", B["places"] + "privacy/", "privacy"),
               ("Places, mappa del sito", B["places"] + "sitemap.xml", "<sitemap"), ("Places, robots", B["places"] + "robots.txt", "Sitemap"),
@@ -279,15 +282,15 @@ def vista_pagine():
               ("Dinners, Scorri pagina principale", B["dinners"], "ACH-RADICE-SCORRI"), ("Dinners, guida classica archiviata", B["dinners"] + "classica/", "noindex"), ("Events, tasto WhatsApp", B["events"], "function waEv("),
               ("Events Milano, tasto WhatsApp", B["events"] + "milano/", "function waEv("),
               ("Events, pagina Collaborano con noi", B["events"] + "collaborano/", "Teatro Dal Verme"),
-              ("Events, pulsante Collaborano con noi", B["events"], "ach-guide__coll"),
+              ("Events, pulsante Collaborano con noi", B["events"], 'href="/collaborano/"'),
               # 16/11/2026: filtri nuovi (chip in alto e foglio a gruppi)
               # 18/11/2026: la scheda piccola non è un pulsante con dentro altri link (WebAbility); Ravenna e Ferrara
-              ("Events, schede piccole accessibili", B["events"], 'class="mopen"'), ("Events, comune nelle schede", B["events"], 'class="mcom"'), ("Events, clic Biglietti con il sito di arrivo", B["events"], "clic-biglietti/"), ("Events Ravenna", B["events"] + "ravenna/", "Events"),
+              ("Events, schede piccole accessibili", B["events"], 'aria-label="Scheda dell'), ("Events, comune nelle schede", B["events"], "x.citta"), ("Events, clic Biglietti con il sito di arrivo", B["events"], "clic-biglietti/"), ("Events Ravenna", B["events"] + "ravenna/", "Events"),
               ("Events Ferrara", B["events"] + "ferrara/", "Events"),
               # 24/11/2026: quarta guida Ach's Dishes (ex AchRecipes) e il suo bottone fra le guide di Events
               ("Dishes", "https://achdishes.com/", "Ach's Dishes"), ("Events, bottone Dishes fra le guide", B["events"], "guide/vai-dishes"),
               ("Events Milano, bottone Dishes fra le guide", B["events"] + "milano/", "guide/vai-dishes"),
-              ("Events, filtri nuovi", B["events"], 'F.id="nAf"'), ("Places, riquadro dei filtri che segue", B["places"], 'getElementById("nAm")'), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'F.id="nAf"'),
+              ("Events, filtri nuovi", B["events"], 'id="filtri"'), ("Places, riquadro dei filtri che segue", B["places"], 'getElementById("nAm")'), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'id="filtri"'),
               ("Dinners", B["dinners"], "Dinners"), ("Dinners, Chi siamo", B["dinners"] + "chi-siamo/", "Chi siamo"),
               ("Dinners, Privacy", B["dinners"] + "privacy/", "privacy"),
               ("Events Bologna", B["events"], "Events"), ("Events Milano", B["events"] + "milano/", "Events"),

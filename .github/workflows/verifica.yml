@@ -30,8 +30,12 @@ jobs:
       actions: write
       contents: read
     steps:
+      # 4/12/2026 (Cobra): la prova legge anche questo file; con «sparse-checkout: scripts» cadeva ogni 10 minuti dal 4/12 08:55
       - uses: actions/checkout@v4
-        with: { sparse-checkout: scripts }
+        with:
+          sparse-checkout: |
+            scripts
+            .github/workflows
       - run: python3 scripts/prova_sveglia.py >/dev/null && python3 scripts/sveglia.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
