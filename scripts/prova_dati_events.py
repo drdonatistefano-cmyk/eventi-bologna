@@ -35,7 +35,7 @@ def leggi_js(f):
 # ---------------------------------------------------------------- aggiorna.py
 vero = leggi_js(os.path.join(RAD, "eventi.js"))["eventi"]
 futuri = [e for e in vero if (e.get("fino") or e["data"]) >= OGGI]
-base = dict(futuri[0])
+base = dict(futuri[0]); base.pop("date", None)   # 4/12/2026: i casi di prova hanno date proprie, non le date sparse del primo evento vero
 casi = [
     dict(base, id="", data="2026-11-01", fino="2026-11-02", artista="Concerto già finito ZZ"),        # finito: va tolto
     dict(base, id="e999999"),                                                                          # doppione di base

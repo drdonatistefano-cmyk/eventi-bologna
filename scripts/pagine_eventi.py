@@ -171,6 +171,11 @@ def via_civico(ind):
 
 
 def pagina(k, ev, ind, altri, url):
+    # 4/12/2026: evento con poche date sparse (campo «date», scripts/date_sparse.py): la pagina mostra la prossima data con la
+    # sua ora e sotto le altre date, non un periodo «dal… al…» che faceva credere a una replica ogni giorno
+    if isinstance(ev.get("date"), dict) and ev["date"]:
+        gg = sorted(ev["date"]); pross = [g for g in gg if g >= datetime.date.today().isoformat()] or gg[-1:]
+        ev = dict(ev, data=pross[0], fino=pross[0], ora=ev["date"][pross[0]] or ev.get("ora", ""), _altre=pross[1:])
     citta = ev.get("citta") or NOMI[k]
     titolo = f"{ev['artista']} a {citta}, {data_it(ev['data'])}"
     if len(titolo) > 62:
@@ -202,6 +207,7 @@ def pagina(k, ev, ind, altri, url):
              f'<p class="q">{e(data_it(ev["data"]))}</p>'
              + ('<p class="ore">' + "".join(f"<span>{int(h)}:{m}</span>" for h, m in ore[:5]) + "</p>" if ore else '<p class="n">orario da confermare</p>')
              + (f'<p class="n">repliche fino a {e(data_it(ev["fino"]))}</p>' if ev.get("fino") and ev["fino"] != ev["data"] else "")
+             + (f'<p class="n">altre date: {e(", ".join(data_it(g) for g in ev["_altre"]))}</p>' if ev.get("_altre") else "")
              + "</div></div>"
              f'<div class="luogo"><div class="lt"><span class="pin" aria-hidden="true">{ICONE["pin"]}</span><div><b>{e(ev.get("luogo"))}</b>'
              f'<span>{e(indirizzo or citta)}</span></div></div>']
