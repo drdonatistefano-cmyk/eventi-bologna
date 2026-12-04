@@ -299,8 +299,19 @@ for desc, atteso in [
 # dati/nomi_non_protagonisti.txt. Se questa prova fallisce: correggere la regola in protagonisti.py, oppure aggiungere
 # il nome a dati/protagonisti_a_mano.txt (è in scena) o a dati/nomi_non_protagonisti.txt (non lo è). Mai saltarla.
 _sosp = PR.tutti_i_sospetti(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-prova(f"REGOLA dei nomi: nessuna persona in scena senza nome nel riquadro ({len(_sosp)} da sistemare: "
-      + ", ".join(f"{x[0]} {x[1]} {x[3]}" for x in _sosp[:5]) + ")", not _sosp)
+_testo_nomi = (f"REGOLA dei nomi: nessuna persona in scena senza nome nel riquadro ({len(_sosp)} da sistemare: "
+               + ", ".join(f"{x[0]} {x[1]} {x[3]}" for x in _sosp[:5]) + ")")
+# 4/12/2026 19:33 (Stefano, chat Cobra: «È quello che è necessario»): nel flusso della Verifica (VER_GUARDIANO=1) questa
+# regola sui DATI non ferma più tutto il guardiano: dal 3/12 sera un solo nome («Otello di Giuseppe Verdi», milano i005)
+# bloccava la Verifica e i «Da guardare» restavano quelli del giorno prima. Il caso resta segnalato in rosso nella riga
+# «Events: protagonisti con il nome nel riquadro» (verifica.py, vista Dati). Nelle chat resta bloccante: mai saltarla.
+if os.environ.get("VER_GUARDIANO") == "1" and _sosp:
+    print("AVVISO " + _testo_nomi + " — non ferma la Verifica: esce in rosso nella vista Dati")
+else:
+    prova(_testo_nomi, not _sosp)
+_vtxt = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "verifica.py"), encoding="utf-8").read()
+prova("REGOLA dei nomi: nella Verifica non ferma il giro SOLO perché ha la sua riga rossa nella vista Dati",
+      "protagonisti con il nome nel riquadro" in _vtxt and "nomi_sospetti.txt" in _vtxt)
 prova("protagonisti: elenco a mano usato quando le regole non trovano nessuno",
       PR.chi({"artista": "Faust", "descrizione": "Il Faust visionario di Romeo Castellucci."}) == "regia di Romeo Castellucci")
 prova("protagonisti: in un incontro «diretti da» è «a cura di», non «regia di»",
