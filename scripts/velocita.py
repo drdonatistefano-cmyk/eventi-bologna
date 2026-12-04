@@ -161,6 +161,16 @@ def apertura(b, g, nome_p, p, rete, cpu, telefono=True, ritorno=False, giri=GIRI
             prove.append(apri(pg, s, url, p))
         except Exception as e:
             print(f"  {g['nome']} {nome_p}: apertura non riuscita ({str(e)[:80]})")
+            # 4/12/2026 (Cobra): i giri del 4/12 sono stati annullati a 40 minuti (6 tentativi da 90 s per pagina, su
+            # tutte le guide) senza dire che cosa arrivava. Ora: che cosa ha ricevuto il browser (es. una pagina di
+            # controllo di Cloudflare) e niente altri tentativi su questa pagina.
+            try:
+                print(f"    ricevuto: titolo «{pg.title()[:80]}» · testo «"
+                      + pg.evaluate("(document.body&&document.body.innerText||'').replace(/\\s+/g,' ').slice(0,160)") + "»")
+            except Exception:
+                pass
+            c.close()
+            break
         c.close()
     return mediana(prove) if prove else {"errore": "la pagina non si e' aperta"}
 
@@ -346,13 +356,16 @@ def main():
             out = {"nome": g["nome"], "sito": g["base"], "pagine": {}}
             for nome_p, p in g["pagine"].items():
                 print(f"{g['nome']} · {nome_p}")
-                v = {
-                    "prima visita 4G": apertura(b, g, nome_p, p, "4G", 4),
-                    "prima visita 3G": apertura(b, g, nome_p, p, "3G", 4, giri=1),
-                    "ritorno": apertura(b, g, nome_p, p, "4G", 4, ritorno=True, giri=1),
-                    "pc": apertura(b, g, nome_p, p, "fibra", 1, telefono=False, giri=1),
-                    "uso": uso(b, chiave, g, nome_p, p),
-                }
+                v = {"prima visita 4G": apertura(b, g, nome_p, p, "4G", 4)}
+                if "errore" in v["prima visita 4G"]:   # 4/12/2026: se non si apre, le altre prove della pagina si saltano
+                    print("  le altre prove di questa pagina si saltano: la pagina non si apre")
+                else:
+                    v.update({
+                        "prima visita 3G": apertura(b, g, nome_p, p, "3G", 4, giri=1),
+                        "ritorno": apertura(b, g, nome_p, p, "4G", 4, ritorno=True, giri=1),
+                        "pc": apertura(b, g, nome_p, p, "fibra", 1, telefono=False, giri=1),
+                        "uso": uso(b, chiave, g, nome_p, p),
+                    })
                 v["giudizio"] = giudizio(v)
                 out["pagine"][nome_p] = v
                 print("  ", json.dumps(v["prima visita 4G"]), v["giudizio"])
@@ -371,10 +384,11 @@ def main():
     oggi = time.strftime("%Y-%m-%d", time.gmtime())
     for chiave in scelte:
         for nome_p, v in R["guide"][chiave]["pagine"].items():
-            a, t = v["prima visita 4G"], [x.get("risposta", 0) for x in v["uso"].values() if isinstance(x, dict)]
+            # 4/12/2026: una pagina che non si apre ha solo «prima visita 4G» (le altre prove si saltano)
+            a, t = v["prima visita 4G"], [x.get("risposta", 0) for x in v.get("uso", {}).values() if isinstance(x, dict)]
             righe = [r for r in righe if not r.startswith(f"{oggi},{chiave},{nome_p},")]
-            val = [a.get("contenuto"), a.get("foto"), a.get("tbt"), a.get("kb"), v["prima visita 3G"].get("contenuto"),
-                   v["ritorno"].get("contenuto"), v["pc"].get("contenuto"), max(t, default=None), v["giudizio"].get("insieme")]
+            val = [a.get("contenuto"), a.get("foto"), a.get("tbt"), a.get("kb"), v.get("prima visita 3G", {}).get("contenuto"),
+                   v.get("ritorno", {}).get("contenuto"), v.get("pc", {}).get("contenuto"), max(t, default=None), v["giudizio"].get("insieme")]
             righe.append(",".join([oggi, chiave, nome_p] + ["" if x is None else str(x) for x in val]))
     limite = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 366 * 86400))
     testa, corpo = righe[0], sorted(r for r in righe[1:] if r[:10] >= limite)
