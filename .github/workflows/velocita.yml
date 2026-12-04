@@ -39,6 +39,7 @@ jobs:
       - name: Misura
         env:
           VEL_GIRI: "3"
+          PYTHONUNBUFFERED: "1"   # 4/12/2026 (Cobra): righe subito nel registro; i giri del 4/12 annullati a 40 minuti non dicevano dove si fermavano
         run: python3 scripts/velocita.py /tmp/vel/velocita.json "${{ github.event.inputs.guide || 'places,dinners,events,dishes' }}"
       - uses: actions/upload-artifact@v4
         with: { name: velocita, path: /tmp/vel/, retention-days: 3 }
