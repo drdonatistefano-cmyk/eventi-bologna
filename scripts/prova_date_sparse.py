@@ -17,6 +17,23 @@ atteso("un giorno solo", S.date_da_descrizione(dict(E, fino="2026-11-21")), None
 atteso("senza «Date:»", S.date_da_descrizione(dict(E, descrizione="Un concerto.")), None)
 atteso("mese sbagliato", S.date_da_descrizione(dict(E, descrizione="Date: 21 nov, 4 xyz, 20 feb.")), None)
 
+# date scritte nel testo in qualunque forma (4/12/2026, «fai in modo che non avvenga più»)
+T = lambda d, f, s: S.date_dal_testo({"data": d, "fino": f, "descrizione": s})
+atteso("testo: Cremonini", sorted(T("2026-11-27", "2026-12-06", "Sette serate, il 27, 28 e 30 novembre e il 2, 4, 5 e 6 dicembre.") or []),
+       ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"])
+atteso("testo: intervalli corti", sorted(T("2026-12-01", "2026-12-05", "La stanza (1-2 dic) e Alla meta (4-5 dic).") or []),
+       ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05"])
+atteso("testo: prima non ripetuta, anno nuovo", sorted(T("2026-12-07", "2027-01-05", "Repliche 10, 13 dicembre, 2 e 5 gennaio; la Prima del 7 è esaurita.") or []),
+       ["2026-12-07", "2026-12-10", "2026-12-13", "2027-01-02", "2027-01-05"])
+atteso("testo: «dal… al…» è un periodo", T("2026-11-25", "2026-12-22", "Ciclo di concerti dal 25 novembre al 22 dicembre."), None)
+atteso("testo: «fino al» è un periodo", T("2027-02-21", "2027-03-05", "Anche il 22 febbraio; otto serate fino al 5 marzo."), None)
+atteso("testo: una data sola", T("2027-01-15", "2027-01-17", "Il 17 gennaio alle 15:30."), None)
+atteso("testo: giorni tutti di fila", T("2027-07-05", "2027-07-06", "Due sere, il 5 e il 6 luglio."), None)
+atteso("testo: ultima diversa da «fino»", T("2026-12-01", "2026-12-20", "Il 3 e il 5 dicembre."), None)
+atteso("da controllare: Fever lungo senza date", S.da_controllare({"data": "2026-12-01", "fino": "2027-01-10", "artista": "Concerto", "fonte": "https://feverup.com/m/1"}), True)
+atteso("da controllare: con date no", S.da_controllare({"data": "2026-12-01", "fino": "2027-01-10", "artista": "Candlelight X", "date": {"2026-12-01": ""}}), False)
+atteso("da controllare: un giorno no", S.da_controllare({"data": "2026-12-01", "fino": "2026-12-01", "artista": "Candlelight X"}), False)
+
 e = dict(E); atteso("sistema senza errori", S.sistema(e), [])
 atteso("sistema mette «date»", sorted(e.get("date", {})), ["2026-11-21", "2026-12-04", "2027-02-20"])
 e = {"data": "2026-12-01", "fino": "2026-12-31", "descrizione": "", "date": {"2026-12-10": "19:00", "2026-12-04": "21:30"}}
@@ -43,6 +60,7 @@ with tempfile.TemporaryDirectory() as d:
         t = open(out, encoding="utf-8").read(); ev = {x["artista"]: x for x in json.loads(t[t.find("{"):t.rfind("}") + 1])["eventi"]}
         atteso("aggiorna: «date» conservate", sorted(ev["Candlelight A"].get("date", {})), ["2026-11-21", "2026-12-04", "2027-02-20"])
         atteso("aggiorna: niente «date» negli altri", "date" in ev["Concerto B"], False)
+        if "date da controllare" in r.stdout: DIFETTI.append("aggiorna: segnala da controllare un evento che ha già le date")
 
 # la pagina: un evento con «date» compare solo nei suoi giorni, con la sua ora
 t = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
