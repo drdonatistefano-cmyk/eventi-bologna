@@ -267,7 +267,7 @@ def vista_pagine():
     v = Vista("Pagine e disponibilità", "Le pagine principali rispondono, in fretta e con il contenuto giusto")
     # 4/12/2026 (Cobra): dal 3/12 08:00 achevents.com è lo Scorri (Stefano 3/12 07:28 «togli la vecchia»): i segni della
     # guida di prima (ach-guide__coll, mopen, mcom, F.id="nAf") davano 5 avvisi falsi; ora i segni dello Scorri. Il tasto
-    # WhatsApp (function waEv) resta: nello Scorri manca davvero.
+    # WhatsApp (function waEv) resta: nello Scorri manca davvero. Places: 'nAm' ora tra apostrofi (m.id="nAm" c'è sempre).
     pagine = [("Places", B["places"], "Ach"), ("Places, mappa", B["places"] + "filtri.html", "canvas"),
               ("Places, Chi siamo", B["places"] + "chi-siamo/", "Chi siamo"), ("Places, Privacy", B["places"] + "privacy/", "privacy"),
               ("Places, mappa del sito", B["places"] + "sitemap.xml", "<sitemap"), ("Places, robots", B["places"] + "robots.txt", "Sitemap"),
@@ -290,7 +290,7 @@ def vista_pagine():
               # 24/11/2026: quarta guida Ach's Dishes (ex AchRecipes) e il suo bottone fra le guide di Events
               ("Dishes", "https://achdishes.com/", "Ach's Dishes"), ("Events, bottone Dishes fra le guide", B["events"], "guide/vai-dishes"),
               ("Events Milano, bottone Dishes fra le guide", B["events"] + "milano/", "guide/vai-dishes"),
-              ("Events, filtri nuovi", B["events"], 'id="filtri"'), ("Places, riquadro dei filtri che segue", B["places"], 'getElementById("nAm")'), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'id="filtri"'),
+              ("Events, filtri nuovi", B["events"], 'id="filtri"'), ("Places, riquadro dei filtri che segue", B["places"], 'id="nAm"'), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'id="filtri"'),
               ("Dinners", B["dinners"], "Dinners"), ("Dinners, Chi siamo", B["dinners"] + "chi-siamo/", "Chi siamo"),
               ("Dinners, Privacy", B["dinners"] + "privacy/", "privacy"),
               ("Events Bologna", B["events"], "Events"), ("Events Milano", B["events"] + "milano/", "Events"),
