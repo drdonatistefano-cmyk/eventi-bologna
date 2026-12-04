@@ -1,0 +1,48 @@
+"""Prova del genere nelle schede a tutto schermo (4/12/2026, Stefano: «lascia il genere ma in stile moderno TikTok»):
+in ogni sezione, aprendo la prima voce, l'etichetta del genere c'è, ha il testo del genere, nessuna faccina (emoji)
+e lo sfondo pieno nel colore della scheda; nessun errore."""
+import asyncio, os, re, subprocess, sys, time
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PORTA = 8896
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
+DIFETTI, VISTE = [], [0]
+
+async def main():
+    from playwright.async_api import async_playwright
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    try:
+        async with async_playwright() as p:
+            b = await p.chromium.launch()
+            pg = await b.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+            err = []; pg.on("pageerror", lambda e: err.append(str(e)))
+            await pg.goto(f"http://localhost:{PORTA}/", wait_until="load"); await pg.wait_for_timeout(2000)
+            n = await pg.eval_on_selector_all("#sezioni button", "e=>e.length")
+            for i in range(n):
+                await pg.click(f"#sezioni button >> nth={i}"); await pg.wait_for_timeout(400)
+                if not await pg.query_selector(".voce h4"): continue
+                await pg.click(".voce h4"); await pg.wait_for_timeout(900)
+                g = await pg.evaluate("""()=>{const c=[...document.querySelectorAll('#flusso .carta')].find(x=>Math.abs(x.getBoundingClientRect().top)<60)||document.querySelector('#flusso .carta');
+                    const e=c&&c.querySelector('.t2 .genere');if(!e)return null;const s=getComputedStyle(e);return {t:e.textContent.trim(),bg:s.backgroundColor,col:s.color}}""")
+                if g is None: DIFETTI.append(f"sezione {i}: scheda senza etichetta del genere")
+                else:
+                    VISTE[0] += 1
+                    if not g["t"]: DIFETTI.append(f"sezione {i}: etichetta del genere vuota")
+                    if EMOJI.search(g["t"]): DIFETTI.append(f"sezione {i}: faccina nel genere «{g['t']}»")
+                    if g["col"] != "rgb(255, 255, 255)" or g["bg"] in ("rgb(255, 255, 255)", "rgba(0, 0, 0, 0)"): DIFETTI.append(f"sezione {i}: genere non pieno {g}")
+                await pg.keyboard.press("Escape"); await pg.wait_for_timeout(300)
+            if err: DIFETTI.append(f"errori {err[:3]}")
+            await b.close()
+    finally:
+        srv.terminate()
+
+if __name__ == "__main__":
+    try:
+        import playwright  # noqa: F401
+        asyncio.run(main())
+    except ImportError:
+        t = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
+        if 'class="genere g2"' not in t: DIFETTI.append("scorri/index.html: manca l'etichetta del genere nuova")
+    if DIFETTI:
+        print("prova_genere_schede: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
+    print(f"prova_genere_schede: riuscita ({VISTE[0]} schede controllate)")
