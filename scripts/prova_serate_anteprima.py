@@ -13,6 +13,10 @@ for f in ["index.html", "milano/index.html", "modena/index.html", "firenze/index
     # 3/12/2026: le pagine del sito sono quelle nuove (scripts/pagine_scorri.py); l'anteprima ?sv=1 c'è anche lì
     if 'Q.get("sv")==="1"' not in t:
         err.append(f"{f}: manca l'anteprima ?sv=1")
+    if 'if(a.id==="sv"||b.id==="sv")return' not in t:   # 3/12/2026: l'avviso dice «la prima dell'elenco»: l'ordine per ora non la sposta
+        err.append(f"{f}: la serata d'anteprima deve restare la prima dell'elenco")
+    if "seguici su TikTok" not in t:   # 2/12/2026 «pubblica» di Stefano; perso il 3/12 col passaggio alla pagina nuova
+        err.append(f"{f}: manca il link TikTok nel piede")
     if t.count("d.k.unshift(SV)") != 1:   # 3/12/2026: la mette costruisci() (anche dopo il resto dei dati)
         err.append(f"{f}: la scheda dell'anteprima deve entrare una volta sola")
 s = (R / "serate-speciali/index.html").read_text(encoding="utf-8")
