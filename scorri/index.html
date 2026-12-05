@@ -106,6 +106,10 @@ nav.basso{transition:transform .25s ease}
  #vista>.pagina:not(.luogo-pag)::before{content:"";display:block;height:var(--su,0px);grid-column:1/-1}
  #vista>.pagina:not(.luogo-pag)::after{content:"";display:block;height:var(--basso);grid-column:1/-1}
  body:not(.compatto) #vista>.pagina:not(.luogo-pag) .giorno{top:calc(var(--su,0px) - 8px)}
+ /* 5/12/2026: con la zona sempre grande il bottone «Scorri» (in basso a destra) finiva sotto la barra in basso e non si
+    poteva toccare: sta sopra la barra e scende quando la barra sparisce */
+ #vista:has(>.pagina:not(.luogo-pag))>.avvia{transform:translateY(calc(-1 * var(--basso)));transition:transform .25s ease}
+ body.compatto #vista:has(>.pagina:not(.luogo-pag))>.avvia{transform:none}
 }
 #flusso{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;background:#111}
 #flusso::-webkit-scrollbar{display:none}
@@ -172,6 +176,9 @@ nav.basso{transition:transform .25s ease}
 .risultato{display:block;width:100%;text-align:left;padding:10px 2px;border-bottom:1px solid var(--line)}
 .risultato b{font-family:var(--serif);font-size:15.5px;display:block}
 .risultato span{font-size:12.5px;color:var(--mute)}
+/* 5/12/2026 (Stefano: «fai tutto quello che serve», dopo le schede del 4/12): niente faccine neanche nel titolo dei Filtri,
+   nei conteggi della pagina luogo e nei risultati di Cerca; in Cerca un pallino nel colore del genere e il nome della sezione */
+.risultato .rpal{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 8px 2px 0;vertical-align:middle}
 .leaflet-popup-content{font-family:var(--sans);font-size:13px}
 .leaflet-popup-content b{font-family:var(--serif);font-size:15px}
 .leaflet-popup-content button{margin-top:6px;background:var(--terra);color:#fff;border-radius:999px;padding:5px 10px;font-weight:700;font-size:12px}
@@ -309,6 +316,7 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 #elencoCitta button.on,#elencoCitta a.on{color:var(--terra)}
 #elencoCitta a{display:block;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650;color:var(--ink);text-decoration:none}
 .avvisoSV{position:fixed;z-index:60;left:0;right:0;bottom:0;background:#fbf3d9;color:#3d3220;border-top:1px solid #e3d3a3;padding:10px 14px;font:14px/1.45 system-ui,sans-serif;text-align:center}
+.avvisoNV{position:fixed;z-index:70;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 10px);background:var(--terra);color:#fff;font:700 14px/1.3 system-ui,sans-serif;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);white-space:nowrap}
 /* ================= iPad (da 700 px): tutta la larghezza, elenco su due colonne ================= */
 @media (min-width:700px){
  .riga1{padding:12px 20px 6px}.marchio{font-size:22px}.marchio .sig{width:40px;height:40px}
@@ -383,7 +391,9 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 .lsub{font-size:12.5px;color:var(--mute)}
 .lprox{font-size:13px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lprox em{font-style:normal;color:var(--terra-ink);font-weight:700}.lprox em b{font-weight:800}
 .lgen{display:flex;gap:10px;font-size:11.5px;color:var(--mute);overflow:hidden;white-space:nowrap}.lgen i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:1px}
-.lnum{flex:none;display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);min-width:44px}.lnum b{font-size:18px;color:var(--ink);line-height:1.1}
+/* 5/12/2026: regola del numero nelle righe di «Luoghi», ristretta alle righe: senza .lriga rovinava i conteggi in testa alla pagina
+   del luogo (pillole in colonna, testo scuro su fondo scuro) */
+.lriga .lnum{flex:none;display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);min-width:44px}.lriga .lnum b{font-size:18px;color:var(--ink);line-height:1.1}
 .lvuoto{color:var(--mute);margin:20px 4px}
 @media (min-width:700px){#lelenco{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.lcerca{max-width:560px}.lconta,.lvuoto{grid-column:1/-1}}
 @media (min-width:1300px){#lelenco{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -769,7 +779,7 @@ function apriFiltri(){
   var F=document.getElementById("filtrifoglio");F.hidden=false;
   function disegna(){
     var l=(D[stato.citta]&&D[stato.citta][stato.sez])||[],sez=SEZ.find(function(s){return s.k===stato.sez});
-    var h='<div class="ftesta"><h4>'+sez.em+" Filtri · "+esc(sez.nome)+'</h4><button class="fx" data-chiudi>✕</button></div><div class="fcorpo">';
+    var h='<div class="ftesta"><h4>Filtri · '+esc(sez.nome)+'</h4><button class="fx" data-chiudi>✕</button></div><div class="fcorpo">';
     var Q=quandoDi(),giorni=Object.keys(Q).filter(function(k){return k.indexOf("mese:")<0}),mesi=Object.keys(Q).filter(function(k){return k.indexOf("mese:")===0});
     function qchip(k){var n=l.filter(function(x){return passa(x,null,k)}).length;return '<button class="chip'+(stato.quando===k?" on":"")+'" data-q="'+k+'">'+Q[k]+' <small>'+n+"</small></button>"}
     h+='<section class="fgr aperto"><h5>🗓 Quando</h5><div class="fsotto">Giorni</div><div class="fchips">'+giorni.map(qchip).join("")+'</div><div class="fsotto">Mesi</div><div class="fchips">'+mesi.map(qchip).join("")+"</div></section>";
@@ -1040,7 +1050,7 @@ function vistaLuogo(){
     '<div class="lbarra"><button class="lindietro" id="lind">‹ Indietro</button><span>Sei dentro a</span></div>'+
     '<div class="lcopertina" style="background:'+sfondo(c)+'">'+ARCHI+'<div class="ltipo">'+esc(tipo)+'</div><h2>'+esc(nome)+'</h2>'+
       '<div class="ldove">📍 '+esc(ind||x0.citta||stato.citta)+'</div>'+
-      '<div class="lnum">'+SEZ.filter(function(s){return per[s.k]}).map(function(s){return '<span>'+s.em+" <b>"+per[s.k]+"</b> "+s.nome.toLowerCase()+"</span>"}).join("")+'</div>'+
+      '<div class="lnum">'+SEZ.filter(function(s){return per[s.k]}).map(function(s){return '<span><b>'+per[s.k]+"</b> "+s.nome.toLowerCase()+"</span>"}).join("")+'</div>'+
       '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div>'+dintorni(x0.citta||stato.citta)+'</div>'+
     '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+"</h3>";
   if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
@@ -1165,7 +1175,7 @@ function vistaCerca(){
   var I=document.getElementById("q");I.focus();
   function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
     var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&pianoT(x.titolo+" "+x.luogo+" "+x.genere).indexOf(t)>=0)r.push(x)})});
-    R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b>'+s.em+" "+esc(x.titolo)+'</b><span>'+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
+    R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b><i class="rpal" style="background:'+col(x.genere,x.sez)+'"></i>'+esc(x.titolo)+'</b><span>'+esc(s.nome)+" · "+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
     R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="elenco";tutto()}})}
   I.oninput=cerca;cerca();
 }
@@ -1255,6 +1265,16 @@ prepara(stato.citta).then(function(){
   tutto();altezzaTestata();
 });
 new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
+/* 5/12/2026 (proposta del 4/12; Stefano: «fai tutto quello che serve»): dopo una pubblicazione il telefono poteva aprire una
+   volta la copia vecchia (sw.js la usa se la rete tarda 1,5 s). Ora sw.js, quando la rete arriva e la pagina è cambiata,
+   lo dice alla pagina: se non l'hai ancora toccata si ricarica da sola; se la stai usando compare un avviso «Aggiorna». */
+(function(){if(!("serviceWorker" in navigator))return;var toccata=false,ti=0;
+ ["pointerdown","keydown","wheel","touchstart"].forEach(function(t){addEventListener(t,function(){toccata=true},{once:true,passive:true})});
+ navigator.serviceWorker.addEventListener("message",function(ev){if(!ev.data||ev.data.tipo!=="nuova-versione"||ti++)return;
+  if(!toccata&&!SV){location.reload();return}
+  var a=document.createElement("button");a.className="avvisoNV";a.type="button";a.textContent="C'è una versione nuova della guida · Aggiorna";
+  a.onclick=function(){location.reload()};document.body.appendChild(a)});
+ try{navigator.serviceWorker.startMessages()}catch(x){}})();
 })();
 </script>
 </body>

@@ -12,15 +12,35 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if ((k.startsWith("app-") && k !== V) || (k.startsWith("dati-") && k !== DATI)) await caches.delete(k);
   await self.clients.claim();
 })()));
-async function pagina(r, u) {
+/* 5/12/2026: se si apre la copia salvata e poi dalla rete arriva una pagina diversa (sito appena pubblicato), si avvisa la
+   pagina aperta («nuova-versione»): si ricarica da sola se non è ancora stata toccata, altrimenti mostra «Aggiorna». */
+async function pagina(e, r, u) {
   const c = await caches.open(V);
-  const rete = fetch(r).then(n => { if (n.ok) c.put(u.pathname, n.clone()); return n; });
+  const rete = fetch(r).then(async n => { if (n.ok) await c.put(u.pathname, n.clone()); return n; });
   const salvata = await c.match(u.pathname);
   if (!salvata) {
     try { return await rete; } catch (x) { const h = await c.match("/"); if (h) return h; throw x; }
   }
   const tempo = new Promise(ok => setTimeout(() => ok(null), 1500));
-  try { return (await Promise.race([rete, tempo])) || salvata; } catch (x) { return salvata; }
+  let vinta = null;
+  try { vinta = await Promise.race([rete, tempo]); } catch (x) { return salvata; }
+  if (vinta) return vinta;
+  const vecchia = salvata.clone();
+  e.waitUntil(avvisa(e, c, u, vecchia, rete));
+  return salvata;
+}
+async function avvisa(e, c, u, vecchia, rete) {
+  try {
+    const n = await rete; if (!n.ok) return;
+    const nuova = await c.match(u.pathname); if (!nuova) return;
+    if ((await vecchia.text()) === (await nuova.text())) return;
+    const id = e.resultingClientId || e.clientId;
+    for (let i = 0; i < 20; i++) {   // la pagina appena aperta può non esserci ancora: si riprova per 10 secondi
+      const cl = id && await self.clients.get(id);
+      if (cl) { cl.postMessage({ tipo: "nuova-versione" }); return; }
+      await new Promise(ok => setTimeout(ok, 500));
+    }
+  } catch (x) { /* niente: la volta dopo si apre comunque la pagina nuova */ }
 }
 async function fisso(r, u, conImpronta) {
   const c = await caches.open(DATI);
@@ -38,7 +58,7 @@ self.addEventListener("fetch", e => {
   if (r.method !== "GET") return;
   const u = new URL(r.url);
   if (u.origin !== location.origin) return;
-  if (r.mode === "navigate") { e.respondWith(pagina(r, u)); return; }
+  if (r.mode === "navigate") { e.respondWith(pagina(e, r, u)); return; }
   if (/\.js$/.test(u.pathname) && u.searchParams.has("h")) { e.respondWith(fisso(r, u, true)); return; }
   if (u.pathname.startsWith("/lib/mappa/")) { e.respondWith(fisso(r, u, false)); return; }
 });
