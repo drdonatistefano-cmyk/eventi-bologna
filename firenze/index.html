@@ -694,7 +694,7 @@ function normalizza(k,raw,citta){
     var gf=(f.genere||"").split(/\s*,\s*/).filter(Boolean),vo=/orig|v\.?o|sottotit|lingua/i.test(f.versione||"");
     l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:f.orari||[],ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
       genere:"Cinema",regia:f.regia||"",interpreti:f.interpreti||"",durata:f.durata||"",anno:f.anno||"",paese:f.paese||"",generiFilm:gf,versione:f.versione||"",sala:s.tipo||"",indirizzo:s.indirizzo||"",sitoLuogo:s.sito||"",
-      descr:"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
+      descr:f.descrizione||"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
       f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
   /* 4/12/2026 (Stefano: «oggi a San Filippo Neri alle 17:30 3 spettacoli alla stessa ora?»): un evento con «date»
      (poche date sparse, come i Candlelight) compare solo in quei giorni, ognuno con la sua ora, non tutti i giorni del periodo. */

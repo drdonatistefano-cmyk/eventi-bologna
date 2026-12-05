@@ -46,6 +46,12 @@ for f in ("verifica.py", "aggiorna.py"):
     if "schede_vuote" not in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding="utf-8").read():
         D.append(f"{f} non usa schede_vuote")
 
+import re as _re
+_pr = _re.compile(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", _re.I)
+if not _pr.match("Serata Privata") or _pr.match("Serata privé con DJ X"): D.append("filtro delle serate private sbagliato")
+if "privati += 1" not in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py"), encoding="utf-8").read():
+    D.append("aggiorna.py non toglie le serate private")
+
 if D:
     print("prova_schede_vuote: FALLITA"); [print("  -", x) for x in D]; sys.exit(1)
 print("prova_schede_vuote: riuscita")

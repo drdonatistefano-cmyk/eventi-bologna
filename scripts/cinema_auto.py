@@ -208,6 +208,16 @@ def ripara(t):
     return t
 
 
+def rassegna_di(t):
+    """Nome della rassegna o della serata speciale nel titolo (5/12/2026), o "":
+    «26° River to River - 52 Blue» → «26° River to River»; «Starlet - Rassegna Sean Baker» → «Rassegna Sean Baker»."""
+    t = ripara(t or "").strip()
+    m = re.match(r"^(\d+\s*[°ªº]\s*[^-–]{2,40}?)\s+[-–]\s+", t) or re.match(r"^((?:rassegna|festival|cineforum)[^-–]{0,40}?)\s[-–]\s", t, re.I)
+    if m: return m.group(1).strip()
+    m = re.search(r"\s[-–]\s((?:rassegna|festival|cineforum)\b.*)$", t, re.I)
+    return m.group(1).strip() if m else ""
+
+
 def titolo_pulito(t):
     """Titolo del film senza rassegna, avvisi e serate speciali, per cercarlo su Wikipedia (5/12/2026):
     «26° River to River - 52 Blue» → «52 Blue»; «Starlet - Rassegna Sean Baker» → «Starlet»;
@@ -560,6 +570,12 @@ def main():
         film_wikidata.arricchisci(d, log, scarica)
     except Exception as e:
         log.append(f"wikidata non letta: {e}")
+    # 5/12/2026: un film di rassegna che resta senza genere e regia dice almeno di quale rassegna fa parte
+    for s in d["sale"]:
+        for f in s["film"]:
+            r = rassegna_di(f["titolo"])
+            if r and not (f.get("genere") or f.get("regia")) and not f.get("descrizione"):
+                f["descrizione"] = f"Proiezione della rassegna «{r}» al {s['nome']}."
     # link d'acquisto dei singoli film dalle biglietterie 18tickets (una pagina per biglietteria)
     pagine = {}
     for s in d["sale"]:

@@ -65,6 +65,8 @@ import re as _re
 if _re.sub(r"\(([^()]{2,40})\)\s*(?=\1)", "", "Spider-Man: (Brand New) Brand New Day").strip() != "Spider-Man: Brand New Day": DIFETTI.append("parentesi ripetuta non tolta")
 if "re.sub(r\"\\(([^()]{2,40})\\)\\s*(?=\\1)\"" not in open(CA.__file__, encoding="utf-8").read(): DIFETTI.append("cinema_auto non toglie la parentesi ripetuta")
 if not CA.NON_FILM.search("Galliera Prenotazioni") or CA.NON_FILM.search("È andata così"): DIFETTI.append("NON_FILM sbagliato")
+if CA.rassegna_di("26° River to River - Calorie") != "26° River to River" or CA.rassegna_di("È andata così"): DIFETTI.append("rassegna_di sbagliata")
+if 'f["descrizione"] = f"Proiezione della rassegna' not in open(CA.__file__, encoding="utf-8").read(): DIFETTI.append("film di rassegna senza descrizione")
 if CA.ripara("26Â° River to River") != "26° River to River": DIFETTI.append("ripara non ripara «Â°»")
 if W.genere_guida("film d'animazione") != "Animazione" or W.genere_guida("film di fantascienza") != "Fantascienza":
     DIFETTI.append("generi di Wikidata non tradotti nelle parole della guida")
