@@ -195,6 +195,9 @@ def leggi_mymovies(h):
 WFILE = os.path.join(RADICE, "dati", "film_wiki.json")
 
 
+NON_FILM = re.compile(r"\b(prenotazion[ie]|biglietteria|acquista (i )?biglietti|programmazione settimanale)\b", re.I)
+
+
 def ripara(t):
     """Testo letto con la codifica sbagliata («26Â° River to River», «Ã¨»): lo rimette in UTF-8 (5/12/2026)."""
     if t and re.search(r"[ÃÂ][\x80-\xbf°±²³´µ¶·¸¹º»¼½¾¿]", t):
@@ -524,6 +527,10 @@ def main():
     for s in d["sale"]:   # 5/12/2026: titoli letti con la codifica sbagliata («26Â° River to River») rimessi a posto
         for f in s["film"]:
             f["titolo"] = ripara(f["titolo"])
+            # «Spider-Man: (Brand New) Brand New Day» (The Space, UCI): la parte fra parentesi ripetuta subito dopo
+            f["titolo"] = re.sub(r"\(([^()]{2,40})\)\s*(?=\1)", "", f["titolo"]).strip()
+        # voci del sito della sala che non sono film («Galliera Prenotazioni», «Biglietteria»)
+        s["film"] = [f for f in s["film"] if not NON_FILM.search(f["titolo"])]
     # schede dei film da mymovies (una sola pagina): genere uniforme, regia e interpreti mancanti
     try:
         mm = leggi_mymovies(scarica(f"https://www.mymovies.it/cinema/{MM_CITTA}/"))
