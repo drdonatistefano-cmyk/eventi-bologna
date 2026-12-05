@@ -195,6 +195,31 @@ def leggi_mymovies(h):
 WFILE = os.path.join(RADICE, "dati", "film_wiki.json")
 
 
+def ripara(t):
+    """Testo letto con la codifica sbagliata («26Â° River to River», «Ã¨»): lo rimette in UTF-8 (5/12/2026)."""
+    if t and re.search(r"[ÃÂ][\x80-\xbf°±²³´µ¶·¸¹º»¼½¾¿]", t):
+        try:
+            return t.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            return t.replace("Â°", "°").replace("Â", "")
+    return t
+
+
+def titolo_pulito(t):
+    """Titolo del film senza rassegna, avvisi e serate speciali, per cercarlo su Wikipedia (5/12/2026):
+    «26° River to River - 52 Blue» → «52 Blue»; «Starlet - Rassegna Sean Baker» → «Starlet»;
+    «Gli Uccelli del Monte Qaf - Domenica 6/12 alla Presenza dei Registi» → «Gli Uccelli del Monte Qaf»;
+    «Il Gruffalò + la Strega Autism Friendly» → «Il Gruffalò»."""
+    t = ripara(t or "").strip()
+    t = re.sub(r"^\d+\s*[°ªº]?\s*[^-–]{2,40}?\s+[-–]\s+", "", t) if re.match(r"^\d+\s*[°ªº]", t) else t
+    t = re.sub(r"^(rassegna|festival|cineforum|cinema ragazzi)[^-–]{0,40}\s[-–]\s", "", t, flags=re.I)
+    t = re.sub(r"\s[-–]\s(rassegna|festival|cineforum|evento|anteprima|ingresso|domenica|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|alla presenza|incontro|proiezione|v\.?o\.?|versione|in lingua)\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*\((v\.?o\.?|vos|versione originale|in lingua originale|sottotitolato|4k|restaurato)[^)]*\)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+(autism friendly|in lingua originale|v\.?o\.?s?\.?)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*\+\s.*$", "", t)
+    return t.strip(" -–") or (t or "")
+
+
 def wiki_cerca(titolo, anno):
     """URL della voce di it.wikipedia sul film, o "" se non c'è (API di ricerca, una richiesta)."""
     q = urllib.parse.urlencode({"action": "query", "list": "search", "format": "json", "srlimit": 5,
@@ -222,13 +247,13 @@ def wiki_schede(d, log):
     nuovi = trovati = 0
     for s in d["sale"]:
         for f in s["film"]:
-            k = chiave(f["titolo"])
+            k = chiave(titolo_pulito(f["titolo"]))
             c = cache.get(k)
             # chi non ha ancora la pagina si ricerca dopo 7 giorni (le voci dei film nuovi arrivano dopo l'uscita)
             if c is None or (not c.get("url") and (datetime.date.fromisoformat(c["visto"]) + datetime.timedelta(days=7)).isoformat() <= oggi):
                 if nuovi >= 80: continue
                 nuovi += 1
-                try: c = {"url": wiki_cerca(f["titolo"], f.get("anno")), "visto": oggi}
+                try: c = {"url": wiki_cerca(titolo_pulito(f["titolo"]), f.get("anno")), "visto": oggi}
                 except Exception: continue
                 cache[k] = c
                 time.sleep(1)
@@ -496,6 +521,9 @@ def main():
             if s["nome"] in CT_SALE.values():
                 s["film"] = []
         fallite.append(f"Cineteca: {e}")
+    for s in d["sale"]:   # 5/12/2026: titoli letti con la codifica sbagliata («26Â° River to River») rimessi a posto
+        for f in s["film"]:
+            f["titolo"] = ripara(f["titolo"])
     # schede dei film da mymovies (una sola pagina): genere uniforme, regia e interpreti mancanti
     try:
         mm = leggi_mymovies(scarica(f"https://www.mymovies.it/cinema/{MM_CITTA}/"))
@@ -519,6 +547,12 @@ def main():
         wiki_schede(d, log)
     except Exception as e:
         log.append(f"wikipedia non letta: {e}")
+    # 5/12/2026: i film senza genere o regia che hanno la voce di Wikipedia si completano da Wikidata (film_wikidata.py)
+    try:
+        import film_wikidata
+        film_wikidata.arricchisci(d, log, scarica)
+    except Exception as e:
+        log.append(f"wikidata non letta: {e}")
     # link d'acquisto dei singoli film dalle biglietterie 18tickets (una pagina per biglietteria)
     pagine = {}
     for s in d["sale"]:
