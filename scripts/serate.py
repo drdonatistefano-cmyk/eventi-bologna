@@ -56,6 +56,34 @@ def dati_strutturati(t):
     return out
 
 
+def nomi_dal_titolo(titolo):
+    """5/12/2026: chi suona, preso dal titolo quando le schede di technoairlines non lo dicono a parte (nel titolo c'è quasi
+    sempre: «Maze pres. Grem, Hugo, Nico», «ORGIA TAPES with EROB, Fera», «Eclettica Xmas: DJ Rou, Ugo Leone»,
+    «Prieste5s - Gilles Barberis - Araukana»). Senza nomi la scheda diceva solo «Serata di musica elettronica.»."""
+    t = re.sub(r"\s+", " ", titolo or "").strip()
+    m = re.search(r"\b(?:pres\.?|presents|with|w/|feat\.?|ft\.?|b2b)\s+(.+)$", t, re.I) or re.search(r"^[^:]{2,40}:\s*(.+)$", t)
+    if m:
+        coda = m.group(1)
+    elif t.count(" - ") >= 2 or re.search(r",\s", t):
+        coda = t
+    else:
+        return []
+    pezzi = [x.strip(" .") for x in re.split(r",|\s[-–]\s|\s+&\s+|\s+b2b\s+|\s+x\s+|\s+\+\s+|\s+e\s+", coda) if x.strip(" .")]
+    vieta = re.compile(r"^(tba|tbc|special guests?|guests?|more|and more|altri|xmas|nye|party|night|club|day|warm ?up|closing)$", re.I)
+    return [x for x in pezzi if 1 < len(x) <= 40 and not vieta.match(x)][:5]
+
+
+def descrizione_serata(titolo, luogo, artisti, ora):
+    """Descrizione della serata: chi suona (dai dati della pagina o dal titolo) e dove; mai solo «Serata di musica elettronica.»."""
+    nomi = artisti or nomi_dal_titolo(titolo)
+    diurno = ora != "n.d." and "05:00" <= ora < "17:00"
+    testa = "Evento diurno di musica elettronica" if diurno else "Serata di musica elettronica"
+    if nomi:
+        return f"{testa} con {', '.join(nomi[:-1]) + ' e ' + nomi[-1] if len(nomi) > 1 else nomi[0]}."
+    prep = "all'" if re.match(r"^[AEIOUaeiouÈÉ]", luogo or "") else "al "
+    return f"{testa} {prep}{luogo}."   # senza nomi: schede_vuote.py la conta come vuota, da completare a mano
+
+
 def leggi_pagina(t, chiave):
     _, capo, _ = CITTA[chiave]
     ld = dati_strutturati(t)
@@ -72,8 +100,8 @@ def leggi_pagina(t, chiave):
         if not titolo or SCARTA_LUOGHI.match(titolo): continue  # titolo ancora "TBA"
         luogo = RINOMINA.get(luogo, luogo)
         e = ld.get(url, {})
-        artisti = [p.get("name", "").strip() for p in (e.get("performer") or []) if isinstance(p, dict) and p.get("name")]
-        artisti = [a for a in artisti if a.lower() not in titolo.lower()][:4]
+        tutti = [p.get("name", "").strip() for p in (e.get("performer") or []) if isinstance(p, dict) and p.get("name")]
+        artisti = [a for a in tutti if a.lower() not in titolo.lower()][:4]
         bigl = (e.get("offers") or {}).get("url", "") if isinstance(e.get("offers"), dict) else ""
         if "awin1.com/" in bigl or re.match(r"^https?://[^/]+/?$", bigl):   # link affiliato di altri o pagina iniziale: non porta alla serata
             bigl = ""
@@ -81,8 +109,7 @@ def leggi_pagina(t, chiave):
         if chiave in COMUNI_OK and loc and loc.lower() not in COMUNI_OK[chiave]:
             continue
         citta = COMUNE.get(luogo) or (NOMI_CITTA.get(loc) or capo if loc in NOMI_CITTA else loc)
-        desc = "Serata di musica elettronica" + (f" con {', '.join(artisti)}" if artisti else "") + "."
-        if ora != "n.d." and ora < "17:00" and ora >= "05:00": desc = desc.replace("Serata", "Evento diurno", 1)
+        desc = descrizione_serata(titolo, luogo, tutti[:5], ora)   # 5/12: tutti i nomi, anche quelli già nel titolo
         righe.append({"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": luogo, "citta": citta,
                       "genere": "Serate e club", "tipo": "", "rassegna": "", "descrizione": desc,
                       "fonte": url, "biglietti": bigl or url, "biglietti_tipo": "Acquista" if bigl else "Info",

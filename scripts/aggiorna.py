@@ -244,6 +244,9 @@ def main():
     print(f"Descrizioni generiche: {len(_gen)} su {len(unici)}" + (" — DA SCRIVERE prima del «pubblica» (python3 scripts/descrizioni.py)" if _gen else ""))
     for e in _gen[:30]: print(f"  generica: {e.get('id', 'nuovo')} {e.get('data')} {e.get('artista')} | {e.get('luogo')}")
     if len(_gen) > 30: print(f"  …altre {len(_gen)-30}")
+    import schede_vuote as _SV   # 5/12/2026: tutte le sezioni e tutte le città, film compresi
+    _c = _SV.conta()
+    print(f"Schede senza descrizione (tutte le sezioni): {_SV.totale(_c)}" + (" — DA COMPLETARE prima del «pubblica» (python3 scripts/schede_vuote.py)" if _SV.totale(_c) else ""))
     print("Per zona: " + ", ".join(f"{z} {pz[z]}" for z in ZONE if pz[z]))
     print(f"Comuni con eventi: {len(set(e['citta'] for e in unici))}/{len(COMUNE)}")
     for x in avvisi[:40]: print("  avviso:", x)

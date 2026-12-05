@@ -585,7 +585,22 @@ def vista_citta():
             v.ok("Events: descrizioni pulite", "nessun menu, contatto o intestazione al posto della descrizione")
 
     protetto(v, "Città collegate dappertutto", collegamenti)
+    def schede_vuote():
+        """5/12/2026 (Stefano: «"È andata così" a Ravenna non ha nessun tipo di descrizione… fai una verifica complessiva su
+        tutto e scrivi le regole affinché non avvenga più»): in ogni città e in ogni sezione, film compresi, nessuna scheda
+        che dice solo titolo e luogo. Avviso se ce n'è una; errore se una sezione ne ha più del 10% (e almeno 5).
+        Elenco: python3 scripts/schede_vuote.py"""
+        import schede_vuote as SV
+        c = SV.conta()
+        for citta, sez in c.items():
+            for nome, r in sez.items():
+                es, grave = SV.giudizio(r)
+                es_ = ", ".join(f"{t}" for t, _l, _m, _i in r["vuote"][:4])
+                v.se(es == "ok", f"Events {citta}: {nome} con descrizione",
+                     f"{len(r['vuote'])} su {r['tot']} senza descrizione (es. {es_}); elenco: python3 scripts/schede_vuote.py", grave=grave)
+
     protetto(v, "Events: descrizioni pulite", descrizioni)
+    protetto(v, "Events: schede con descrizione (tutte le sezioni)", schede_vuote)
     protetto(v, "Spettacoli in due parti", due_parti)
     protetto(v, "Pagine dei singoli spettacoli", pagine_evento)
     protetto(v, "Nuove province: soglia del business plan", soglia)
