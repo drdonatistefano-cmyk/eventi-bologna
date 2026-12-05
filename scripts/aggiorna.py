@@ -161,7 +161,7 @@ def main():
     out = a[a.index("--out") + 1] if "--out" in a else "eventi.js"
     ev = leggi(src)
     errori, avvisi = [], []
-    puliti, passati = [], 0
+    puliti, passati, privati = [], 0, 0
     for i, e in enumerate(ev):
         if not isinstance(e, dict): errori.append(f"riga {i}: non è un oggetto"); continue
         e = {k: (v.strip() if isinstance(v, str) else v) for k, v in e.items() if k in CAMPI or k == "giorno"}
@@ -174,6 +174,8 @@ def main():
         if e["fino"] < e["data"]: errori.append(f"{rif}: la data fine precede l'inizio")
         errori += [f"{rif}: {x}" for x in _DSP.sistema(e)]   # 4/12/2026: date sparse → «date», data/fino = prima e ultima
         if e["fino"] < oggi: passati += 1; continue
+        # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
+        if re.match(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", e.get("artista") or "", re.I): privati += 1; continue
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)
@@ -234,7 +236,7 @@ def main():
             mx += 1; e["id"] = f"e{mx:03d}"
         usati.add(e["id"])
     unici.sort(key=lambda e: (e["data"], e["ora"], norm(e["artista"])))
-    print(f"Eventi validi: {len(unici)} · tolti perché finiti: {passati} · doppioni uniti: {doppi}")
+    print(f"Eventi validi: {len(unici)} · tolti perché finiti: {passati} · privati: {privati} · doppioni uniti: {doppi}")
     pz = collections.Counter(COMUNE.get(e["citta"], "?") for e in unici)
     _dc = [e for e in unici if _DSP.da_controllare(e)]   # 4/12/2026: Fever/Candlelight lunghi senza «date» (date sparse?)
     print(f"Eventi Fever/Candlelight lunghi senza elenco di date: {len(_dc)}" + (" — DA CONTROLLARE prima del «pubblica»: se le serate non sono tutti i giorni, scrivi «date» (PROCEDURA)" if _dc else ""))
