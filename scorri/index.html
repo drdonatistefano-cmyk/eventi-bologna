@@ -213,12 +213,19 @@ nav.basso{transition:transform .25s ease}
 .pill{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--terra-soft);color:var(--terra-ink)}
 .pill.ora{background:var(--ink);color:#fff}
 .pill.verde{background:#e3f1e6;color:#2f6b3f}.pill.arancio{background:#fbe8d6;color:#a2531c}.pill.grigio{background:#ece7df;color:var(--mute)}
-.vazioni{display:flex;align-items:center;gap:6px;margin-top:9px}
-.va{width:34px;height:34px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
-.va svg{width:17px;height:17px;fill:var(--terra)}
+/* 5/12/2026 (Stefano: «il tasto condividi toglilo dalla facciata, mettilo solo dentro nella scheda, e sistema gli altri in modo
+   che siano più tondi e più gradevoli, puntando sul guadagno di spazio»): nell'elenco niente «Condividi» (resta nella scheda
+   aperta); i tasti erano schiacciati in ovali (25×34 sul telefono), ora sono cerchi veri che non si stringono, più grandi,
+   con un'ombra leggera; anche il tasto dei biglietti è un cerchio, pieno color terra (la pillola «Biglietti ›» non ci stava) */
+.vazioni{display:flex;align-items:center;gap:8px;margin-top:11px}
+.va{flex:none;width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.08);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.va:active{transform:scale(.9)}
+.va svg{width:19px;height:19px;fill:var(--terra)}
 .va.wa{background:#25d366;border-color:#25d366}.va.wa svg{fill:#fff}.tasto.wa .icona,.scheda-chiara .tasto.wa .icona{background:#25d366}.tasto.wa svg{fill:#fff}
 .va.salvato svg{fill:#e0405f}
-.va.link{width:auto;margin-left:auto;padding:0 12px;white-space:nowrap;border-radius:999px;background:var(--terra);border-color:var(--terra);color:#fff;font-weight:750;font-size:13px;text-decoration:none}
+.va.link{margin-left:auto;background:var(--terra);border-color:var(--terra);box-shadow:0 3px 10px rgba(60,40,20,.2)}
+.va.link svg{fill:#fff}.va.link svg path[stroke]{stroke:#fff}
+@media (max-width:370px){.vazioni{gap:6px}.va{width:34px;height:34px}.va svg{width:17px;height:17px}}
 .chip small{font-size:11px;color:var(--mute);font-weight:700}
 .chip.on small{color:var(--terra-ink)}
 .filtrib{background:var(--terra)!important;color:#fff!important;border-color:var(--terra)!important}
@@ -1008,8 +1015,8 @@ function voce(x,i){
       (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
-      '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><button class="va invia" aria-label="Condividi">'+IC.invia+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.sez==="m"||x.sez==="i"?"Info":x.sez==="c"?"Biglietti":"Biglietti")+" ›</a>":"")+"</div>"+
+      '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
     "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
