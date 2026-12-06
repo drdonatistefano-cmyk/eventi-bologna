@@ -24,7 +24,7 @@ concurrency: { group: censimento-luoghi, cancel-in-progress: false }
 jobs:
   censimento:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 330   # 6/12/2026: censimento di province grandi (Torino) e calendari di tutte le città superano i 90 minuti
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
