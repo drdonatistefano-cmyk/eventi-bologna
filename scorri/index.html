@@ -991,11 +991,18 @@ function contaSalvati(){var n=salvati().length,el=document.getElementById("nSalv
 /* ---------- le carte ---------- */
 /* 4/12/2026 Stefano «se manca metti»: tasto WhatsApp come nella guida di prima (function waEv), verde, nella scheda e nell'elenco */
 var WAI='<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+/* 6/12/2026 14:15 (Stefano: «il link che mandiamo non è quello di achevents ma quello diretto della mostra»): quando si
+   condivide (WhatsApp, Invia) il link porta sempre ad Achevents: la pagina dello spettacolo se c'è, altrimenti la guida della
+   città che si apre direttamente su quella mostra, quel film o quell'incontro (?apri=…). Il sito della mostra o del cinema
+   non si manda più; resta solo il link dei biglietti degli spettacoli. Prova: prova_whatsapp.py. */
+function sigApri(x){x=x.sale?x.sale[0]:x;return x.sez==="c"?"c-"+slugE(x.titolo):x.sez+"-"+x.id}
+function linkAch(x){if(x.scheda)return x.scheda;var c=CITTA.find(function(q){return q[0]===stato.citta});
+  return "https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":c[1].replace("../","")+"/")+"?apri="+encodeURIComponent(sigApri(x))}
 function waEv(x){var d=giornoDi(x),o=oraDi(x);
   var quando=x.sez==="m"?(x.inizio<=oggi?"aperta fino al ":"dal "+giorno(x.inizio)+" al ")+giorno(x.fine):giorno(d)+(o&&!/^n\.?d\.?$/i.test(String(o).trim())?" · ore "+o:"");
-  var url=x.scheda?x.scheda:"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
+  var url=linkAch(x);
   var L=["*"+x.titolo+"*","📅 "+quando.replace(/<[^>]+>/g,""),"📍 "+(x.sale?"in "+x.sale.length+" cinema: "+x.sale.slice(0,4).map(function(s){return s.luogo}).join(", ")+(x.sale.length>4?"…":""):x.luogo)+(stato.citta?", "+stato.citta:"")];
-  if(/^https:/.test(x.link||""))L.push("🎟 "+x.link);
+  if(/^https:/.test(x.link||"")&&(x.sez==="s"||x.sez==="k"))L.push("🎟 "+x.link);
   L.push("","Da Ach's Events – "+url);
   return "https://wa.me/?text="+encodeURIComponent(L.join("\n"))}
 var IC={cuore:'<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>',
@@ -1118,7 +1125,7 @@ function vistaScorri(lista,da){
     else ultimo=ora});
 }
 function condividi(x,b){var t=x.titolo+" · "+(x.sale?"in "+x.sale.length+" cinema":x.luogo)+" ("+stato.citta+") — su Ach's Events";
-  var url=x.scheda?x.scheda:"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
+  var url=linkAch(x);
   if(navigator.share)navigator.share({title:x.titolo,text:t,url:url}).catch(function(){});
   else copia(t+" "+url,b)}
 /* 2/12 23:21 (giro di prova): sui computer senza «condividi» la copia negli appunti può essere rifiutata; prima l'errore restava
@@ -1449,6 +1456,12 @@ prepara(stato.citta).then(function(){
     if(!COMPLETO[stato.citta]){completo(stato.citta).then(function(){if(ceLuogo()){apriLuogo(lq)}else{stato.vista="cerca";stato.q=lq;tutto()}});tutto();altezzaTestata();return}
     cq=cq||lq}
   if(cq){stato.vista="cerca";stato.q=cq;tutto();altezzaTestata();return}
+  var aq=(Q.get("apri")||"").trim();
+  if(aq&&/^[skimcp]-/.test(aq)){var sz=aq[0];stato.sez=sz;stato.quando="tutto";stato.f={};
+    var apri=function(){var l=sz==="c"?perFilm(elenco()):elenco(),i=l.findIndex(function(x){return sigApri(x)===aq||(x.sale&&x.sale.some(function(y){return sigApri(y)===aq}))});
+      if(i<0)return false;tutto();altezzaTestata();vistaScorri(l,i);return true};
+    if(apri())return;
+    if(!COMPLETO[stato.citta]){tutto();altezzaTestata();completo(stato.citta).then(function(){apri()});return}}
   if(!SV&&!elenco().length&&stato.quando==="oggi")stato.quando="sette";
   tutto();altezzaTestata();
 });
