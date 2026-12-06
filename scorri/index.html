@@ -501,6 +501,48 @@ header,nav.basso{will-change:transform}
 .scheda-chiara .frecce button{background:#fff;color:var(--ink);box-shadow:0 3px 12px rgba(60,40,20,.12)}.scheda-chiara .frecce button:hover,.scheda-chiara .chiudi:hover{background:#fff}
 .scheda-chiara .tasto svg path[stroke]{stroke:var(--ink)}.scheda-chiara .s2ic svg path[stroke]{stroke:var(--c)}
 .s2mezzo .s2descr{margin-top:14px;max-height:none;-webkit-line-clamp:4;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;font-size:16px}
+/* cinema: «Dove lo danno», tutte le sale del film in un foglio solo (6/12/2026). Sul telefono l'elenco scorre dentro il foglio
+   senza trascinare la scheda (overscroll-behavior, anche su iPhone) e sfuma in fondo quando ci sono altre sale. */
+.carta.film .s2mezzo{flex:0 1 auto;justify-content:flex-start;padding-top:min(5vh,34px)}
+.carta.film .t2 h2{font-size:clamp(30px,8.4vw,48px)}
+.carta.film .s2mezzo .s2descr{-webkit-line-clamp:3;font-size:15px;margin-top:10px}
+.carta.film .s2mezzo{flex:0 0 auto;margin-bottom:18px}
+.carta.film .sale{margin-top:auto;max-height:none;flex:0 1 auto;min-height:190px}
+.sale{display:flex;flex-direction:column;min-height:0;max-height:min(52%,460px);flex:0 1 auto;background:rgba(15,12,10,.55);border:1px solid rgba(255,255,255,.12);border-radius:24px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.saleT{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,.1)}
+.saleT b{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.005em}
+.saleT small{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.75;white-space:nowrap}
+.saleL{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;padding:2px 0 4px}
+.sale.lunga .saleL{-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent);padding-bottom:22px}
+.sala{display:grid;grid-template-columns:38px minmax(0,1fr) 36px;column-gap:11px;row-gap:7px;align-items:center;padding:12px 14px 12px 14px;border-bottom:1px solid rgba(255,255,255,.08)}
+.sala:last-child{border-bottom:0}
+.salaI{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:20px;font-weight:700;background:rgba(255,255,255,.14);color:#fff}
+.salaN{min-width:0;text-align:left;color:inherit;display:flex;flex-direction:column;gap:1px;padding:0;background:none;border:0;font:inherit;cursor:pointer}
+.salaN b{font-size:15.5px;font-weight:750;line-height:1.22;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.salaN small{font-size:12.5px;opacity:.72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.salaBigl{width:36px;height:36px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.salaBigl:active{transform:scale(.92)}
+.salaBigl svg{width:18px;height:18px;fill:#1d1a17}
+.salaO{grid-column:2/4;display:flex;flex-wrap:wrap;gap:6px}
+.salaO span{font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;padding:4px 9px;border-radius:9px;background:rgba(255,255,255,.14)}
+.salaO span.passato{opacity:.4;text-decoration:line-through;text-decoration-thickness:1.5px}
+.salaO span.prossimo{background:#fff;color:#1d1a17}
+.salaO em{font-size:12.5px;font-style:normal;opacity:.7}
+.scheda-chiara .sale{background:#fff;border-color:rgba(60,40,20,.08);box-shadow:0 14px 40px rgba(60,40,20,.13);color:var(--ink)}
+.scheda-chiara .saleT{border-bottom-color:rgba(60,40,20,.08)}
+.scheda-chiara .saleT b{color:#1d1a17}
+.scheda-chiara .saleT small{color:color-mix(in srgb,var(--c) 78%,#000);opacity:1}
+.scheda-chiara .sala{border-bottom-color:rgba(60,40,20,.07)}
+.scheda-chiara .salaI{background:color-mix(in srgb,var(--c) 14%,#fff);color:color-mix(in srgb,var(--c) 82%,#000)}
+.scheda-chiara .salaN small{color:var(--mute);opacity:1}
+.scheda-chiara .salaBigl{background:var(--c);box-shadow:0 4px 12px color-mix(in srgb,var(--c) 30%,transparent)}
+.scheda-chiara .salaBigl svg{fill:#fff}
+.scheda-chiara .salaO span{background:color-mix(in srgb,var(--c) 11%,#fff);color:color-mix(in srgb,var(--c) 80%,#000)}
+.scheda-chiara .salaO span.prossimo{background:var(--c);color:#fff;box-shadow:0 3px 10px color-mix(in srgb,var(--c) 30%,transparent)}
+.scheda-chiara .salaO em{color:var(--mute);opacity:1}
+@media (hover:hover){.salaN:hover b{text-decoration:underline;text-underline-offset:3px}}
+@media (min-width:1100px){.sale{max-height:min(62%,560px)}.carta.film .sale{max-height:none}.saleL{scrollbar-color:rgba(60,40,20,.25) transparent}}
+.vsale{cursor:pointer}.pill.ora.piu{opacity:.75}
 </style>
 </head>
 <body>
@@ -706,6 +748,37 @@ function normalizza(k,raw,citta){
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})})});
   return accorcia(l);
 }
+/* ---------- cinema: una scheda per film con tutte le sale (6/12/2026 08:37, Stefano: «fai in modo che le sale stiano tutte
+   nella scheda. Design elegante, estetica top», «anche per iPhone»). Prima ogni film aveva una scheda per ogni cinema (La notte
+   delle fragole: 10 schede sparse, ognuna con una sala sola). I dati restano per sala (filtri, Luoghi, Mappa, pagina del cinema);
+   solo Elenco e Scorri uniscono le sale dello stesso film nello stesso giorno, dopo i filtri. Prova: scripts/prova_film_sale.py */
+function orariSala(s,d){return (s.giorni&&s.giorni[d])||(d===oggi?s.orariOggi:[])||[]}
+function oraAdesso(){var n=new Date();return String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")}
+function prossimaOra(s,d){var o=orariSala(s,d);if(d!==oggi)return o[0]||"";var a=oraAdesso();for(var i=0;i<o.length;i++)if(o[i]>=a)return o[i];return ""}
+function perFilm(l){var gr={},ord=[];
+  l.forEach(function(x){if(x.sez!=="c"){ord.push({x:x});return}var k=pianoT(x.titolo).replace(/[^a-z0-9]+/g," ").trim()+"|"+giornoDi(x);
+    if(!gr[k]){gr[k]={k:k,l:[]};ord.push(gr[k])}gr[k].l.push(x)});
+  return ord.map(function(o){if(o.x)return o.x;if(o.l.length===1)return o.l[0];
+    var d=giornoDi(o.l[0]),s=o.l.slice().sort(function(a,b){var pa=prossimaOra(a,d)||"99",pb=prossimaOra(b,d)||"99";return pa===pb?a.luogo.localeCompare(b.luogo,"it"):pa.localeCompare(pb)});
+    var m=o.l.slice().sort(function(a,b){return (b.descr||"").length-(a.descr||"").length})[0],g=Object.assign({},m);
+    ["regia","interpreti","durata","anno","paese","versione"].forEach(function(c){if(!g[c])o.l.some(function(y){return y[c]&&(g[c]=y[c])})});
+    if(!(g.generiFilm||[]).length)o.l.some(function(y){return (y.generiFilm||[]).length&&(g.generiFilm=y.generiFilm)});
+    g._prossima=s.map(function(y){return prossimaOra(y,d)}).filter(Boolean).sort()[0]||"";g.id="f"+s[0].id;g.sale=s;g.luogo=s[0].luogo;g.citta=s[0].citta;g.indirizzo=s[0].indirizzo;g.link="";g.sala="";g.nota="";
+    var tutti={};s.forEach(function(y){orariSala(y,d).forEach(function(h){tutti[h]=1})});g.orariTutti=Object.keys(tutti).sort();
+    g.giorni={};g.giorni[d]=g.orariTutti;g.orariOggi=d===oggi?g.orariTutti:[];return g})}
+function piatta(l){var r=[];l.forEach(function(x){if(x.sale)r.push.apply(r,x.sale);else r.push(x)});return r}
+function uno(x){return x&&x.sale?x.sale[0]:x}
+function sigla(n){   // la lettera del nome vero della sala: The Space → S, Pop Up Cinema Bristol → B, UCI Cinemas Meridiana → M
+  var w=String(n).replace(/[^\wÀ-ÿ' ]/g," ").split(/\s+/).filter(function(s){return s&&!/^(il|lo|la|i|gli|le|l'|di|del|della|dei|de|e|ed|al|alla|the|of|ex|cinema|cinemas|cine|cineteatro|cinecomfort|multisala|multiplex|sala|pop|up|uci|teatro|nuovo)$/i.test(s)});
+  return ((w[0]||String(n).trim()||"?")[0]).toUpperCase()}
+function elencoSale(x){var d=giornoDi(x),n=x.sale.length,a=d===oggi?oraAdesso():"";
+  var righe=x.sale.map(function(s,i){var o=orariSala(s,d),pr=prossimaOra(s,d),sotto=[s.citta&&s.citta!==s.luogo?s.citta:"",s.sala].filter(Boolean).join(" · ");
+    return '<div class="sala"><span class="salaI" aria-hidden="true">'+esc(sigla(s.luogo))+'</span>'+
+      '<button class="salaN" data-s="'+i+'"><b>'+esc(s.luogo)+'</b>'+(sotto?"<small>"+esc(sotto)+"</small>":"")+"</button>"+
+      (s.link?'<a class="salaBigl" href="'+esc(s.link)+'" target="_blank" rel="noopener" aria-label="Biglietti per '+esc(s.luogo)+'">'+IC.biglietti+"</a>":'<span></span>')+
+      '<div class="salaO">'+(o.length?o.map(function(h){var c=a&&h<a?"passato":h===pr?"prossimo":"";return "<span"+(c?' class="'+c+'"':"")+">"+esc(h)+"</span>"}).join(""):'<em>orari sul sito del cinema</em>')+"</div></div>"}).join("");
+  return '<div class="sale'+(n>3?" lunga":"")+'"><div class="saleT"><b>Dove lo danno</b><small>'+n+" "+(n===1?"sala":"sale")+(d===oggi?" · oggi":d===domani?" · domani":" · "+esc(giorno(d)))+"</small></div>"+
+    '<div class="saleL">'+righe+"</div></div>"}
 /* ---------- filtri ---------- */
 var MESI=(function(){var o={},d=new Date(OGGI.getFullYear(),OGGI.getMonth(),1);for(var i=0;i<5;i++){var k="mese:"+d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");
   var n=d.toLocaleDateString("it-IT",{month:"long"});o[k]=n.charAt(0).toUpperCase()+n.slice(1)+(d.getFullYear()!==OGGI.getFullYear()?" "+d.getFullYear():"");d=new Date(d.getFullYear(),d.getMonth()+1,1)}return o})();
@@ -821,7 +894,7 @@ function scriviSalvati(l){try{localStorage.setItem("ach-salvati",JSON.stringify(
 function chiave(x){return stato.citta+"|"+x.sez+"|"+x.id}
 function alterna(x,solo){var sv=salvati(),k=chiave(x),i=sv.findIndex(function(s){return s.k===k});if(solo&&i>=0)return true;
   if(i>=0)sv.splice(i,1);else sv.push({k:k,x:x,citta:stato.citta});scriviSalvati(sv);return i<0}
-function eSalvato(x){var k=chiave(x);return salvati().some(function(s){return s.k===k})}
+function eSalvato(x){x=uno(x);var k=chiave(x);return salvati().some(function(s){return s.k===k})}
 function contaSalvati(){var n=salvati().length,el=document.getElementById("nSalvati");el.hidden=!n;el.textContent=n}
 /* ---------- le carte ---------- */
 /* 4/12/2026 Stefano «se manca metti»: tasto WhatsApp come nella guida di prima (function waEv), verde, nella scheda e nell'elenco */
@@ -829,7 +902,7 @@ var WAI='<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3
 function waEv(x){var d=giornoDi(x),o=oraDi(x);
   var quando=x.sez==="m"?(x.inizio<=oggi?"aperta fino al ":"dal "+giorno(x.inizio)+" al ")+giorno(x.fine):giorno(d)+(o&&!/^n\.?d\.?$/i.test(String(o).trim())?" · ore "+o:"");
   var url=x.scheda?x.scheda:"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
-  var L=["*"+x.titolo+"*","📅 "+quando.replace(/<[^>]+>/g,""),"📍 "+x.luogo+(stato.citta?", "+stato.citta:"")];
+  var L=["*"+x.titolo+"*","📅 "+quando.replace(/<[^>]+>/g,""),"📍 "+(x.sale?"in "+x.sale.length+" cinema: "+x.sale.slice(0,4).map(function(s){return s.luogo}).join(", ")+(x.sale.length>4?"…":""):x.luogo)+(stato.citta?", "+stato.citta:"")];
   if(/^https:/.test(x.link||""))L.push("🎟 "+x.link);
   L.push("","Da Ach's Events – "+url);
   return "https://wa.me/?text="+encodeURIComponent(L.join("\n"))}
@@ -884,21 +957,23 @@ function carta(x){
   var con=x.sez==="c"&&x.interpreti?"Con "+x.interpreti.split(/\s*,\s*/).slice(0,3).join(", "):"";
   var prezzo=x.gratis?"Gratis":x.disp==="Esaurito"?"Esaurito":x.disp==="Ultimi posti"?"Ultimi posti":(x.nota&&x.nota.length<28?x.nota:"");
   var d0=giornoDi(x),gb=giornoBreve(x.sez==="m"?x.fine:d0);if(x.sez==="m")gb.g="fino al";
-  var orari=(q.orari||[]).slice(0,5);
+  var orari=(q.orari||[]).slice(0,5),gruppo=!!x.sale;
+  if(gruppo){var pr0=x._prossima;orari=[]}
+  if(gruppo)el.classList.add("film");
   el.style.setProperty("--c",c);
   el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+TIMBRO+
    '<div class="testo t2">'+
      '<div class="s2top"><div class="s2data"><span>'+esc(gb.g)+'</span><b>'+gb.n+'</b><span>'+esc(gb.m)+'</span></div>'+
-       '<div class="s2cosa"><span class="genere g2"><i aria-hidden="true"></i>'+esc(gen)+'</span><div class="s2q">'+esc(q.a)+(orari.length?" · <b>"+esc(orari[0])+"</b>":"")+'</div>'+
-       (q.b?'<div class="s2n">'+esc(q.b)+"</div>":"")+"</div></div>"+
+       '<div class="s2cosa"><span class="genere g2"><i aria-hidden="true"></i>'+esc(gen)+'</span><div class="s2q">'+esc(q.a)+(gruppo?" · in <b>"+x.sale.length+" sale</b>":orari.length?" · <b>"+esc(orari[0])+"</b>":"")+'</div>'+
+       (gruppo?(pr0?'<div class="s2n">prossimo spettacolo alle '+esc(pr0)+"</div>":""):q.b?'<div class="s2n">'+esc(q.b)+"</div>":"")+"</div></div>"+
      '<div class="s2mezzo"><h2>'+esc(x.titolo)+"</h2>"+
        (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
        (x.sez==="m"?barraMostra(x,true):"")+(x.descr?'<div class="descrS s2descr">'+esc(x.descr)+"</div>":"")+"</div>"+
-     '<div class="s2foglio">'+
+     (gruppo?elencoSale(x):'<div class="s2foglio">'+
        '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc([x.indirizzo,x.citta].filter(Boolean).join(" · "))+'</small></span><span class="s2va">Entra ›</span></button>'+
        (orari.length>1||(x.sez!=="m"&&!orari.length)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
        (prezzo?'<div class="s2riga"><span class="s2ic">'+IC.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
-     "</div>"+
+     "</div>")+
    "</div>"+
    '<div class="rotaia">'+
    '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
@@ -907,7 +982,7 @@ function carta(x){
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
    (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
+   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
@@ -934,21 +1009,22 @@ function vistaScorri(lista,da){
     try{sessionStorage.setItem("ach-sugg","1")}catch(e){}setTimeout(function(){s.remove()},3500)}
   // tocchi sulle carte
   F.addEventListener("click",function(ev){var c=ev.target.closest(".carta");if(!c)return;var x=c._x;
-    if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));return}
+    if(ev.target.closest(".salaN")){chiudiScorri();apriLuogo(x.sale[+ev.target.closest(".salaN").dataset.s].luogo);return}
+    if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(uno(x)));return}
     if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
-    if(ev.target.closest(".suMappa")){mostraSuMappa(x);return}
-    if(ev.target.closest(".calendario")){calendario(x);return}
+    if(ev.target.closest(".suMappa")){mostraSuMappa(uno(x));return}
+    if(ev.target.closest(".calendario")){calendario(uno(x));return}
     if(ev.target.closest(".vaiLuogo")){chiudiScorri();apriLuogo(x.luogo);return}
     if(ev.target.closest(".descr")){ev.target.closest(".descr").classList.toggle("aperta");return}});
   var ultimo=0;
   F.addEventListener("pointerup",function(ev){var c=ev.target.closest(".carta");if(!c||ev.target.closest(".tasto,a,button"))return;
-    var ora=Date.now();if(ora-ultimo<300){alterna(c._x,true);c.querySelector(".salva").classList.add("salvato");
+    var ora=Date.now();if(ora-ultimo<300){alterna(uno(c._x),true);c.querySelector(".salva").classList.add("salvato");
       var h=document.createElementNS("http://www.w3.org/2000/svg","svg");h.setAttribute("viewBox","0 0 24 24");h.setAttribute("class","cuore");
       h.innerHTML='<path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.2 0 3.6 1.2 4.4 2.4h3.2C14.4 5.7 15.8 4.5 18 4.5c3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/>';
       var r=c.getBoundingClientRect();h.style.left=(ev.clientX-r.left)+"px";h.style.top=(ev.clientY-r.top)+"px";c.appendChild(h);setTimeout(function(){h.remove()},800);ultimo=0}
     else ultimo=ora});
 }
-function condividi(x,b){var t=x.titolo+" · "+x.luogo+" ("+stato.citta+") — su Ach's Events";
+function condividi(x,b){var t=x.titolo+" · "+(x.sale?"in "+x.sale.length+" cinema":x.luogo)+" ("+stato.citta+") — su Ach's Events";
   var url=x.scheda?x.scheda:"https://achevents.com/"+(SIGLA[stato.citta]==="bo"?"":CITTA.find(function(c){return c[0]===stato.citta})[1].replace("../","")+"/");
   if(navigator.share)navigator.share({title:x.titolo,text:t,url:url}).catch(function(){});
   else copia(t+" "+url,b)}
@@ -974,7 +1050,7 @@ function chiudiScorri(){var V=document.getElementById("schermo");if(V.hidden)ret
 function giornoDi(x){if(x.sez==="m")return x.inizio<=oggi?oggi:x.inizio;
   if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();return g[0]||oggi}return x.inizio<oggi?oggi:x.inizio}
 function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
-function oraDi(x){if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
+function oraDi(x){if(x.sale&&x._prossima)return x._prossima;if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
   var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
 function giornoBreve(d){var p=d.split("-"),x=new Date(+p[0],+p[1]-1,+p[2]);return {g:x.toLocaleDateString("it-IT",{weekday:"short"}).replace(".",""),n:x.getDate(),m:x.toLocaleDateString("it-IT",{month:"short"}).replace(".","")}}
 function metaDi(x){   // la riga «chi e cosa»: attori, regia, rassegna, tipo, squadra
@@ -984,7 +1060,7 @@ function metaDi(x){   // la riga «chi e cosa»: attori, regia, rassegna, tipo, 
   return [x.genere,x.tipo&&x.tipo!==x.genere?x.tipo:"",x.rassegna&&("Rassegna <b>"+esc(x.rassegna)+"</b>")].filter(Boolean).map(function(s){return s.indexOf("<b>")>=0?s:esc(s)}).join(" · ");
 }
 function vocePill(x){var p=[];
-  if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];o.slice(0,6).forEach(function(h){p.push('<span class="pill ora">'+esc(h)+"</span>")})}
+  if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];if(x.sale&&d===oggi){var a=oraAdesso(),fut=o.filter(function(h){return h>=a});if(fut.length)o=fut}o.slice(0,6).forEach(function(h){p.push('<span class="pill ora">'+esc(h)+"</span>")});if(o.length>6)p.push('<span class="pill ora piu">+'+(o.length-6)+"</span>")}
   if(x.disp==="Ingresso gratuito"||x.gratis)p.push('<span class="pill verde">Gratis</span>');
   else if(x.disp==="Ultimi posti")p.push('<span class="pill arancio">Ultimi posti</span>');
   else if(x.disp==="Esaurito")p.push('<span class="pill grigio">Esaurito</span>');
@@ -1013,7 +1089,8 @@ function voce(x,i){
     copertina(x,c,gb,o,d)+
     '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4>'+
       (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
-      '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>'+
+      (x.sale?'<div class="vl vsale">📍 In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
+      '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
       '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
@@ -1026,18 +1103,18 @@ function vistaElenco(lista,salvatiPag){
     (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(lista)+(nSale(lista)===1?" sala":" sale")+" · "+lista.length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
+  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
   var corr="",PEZZO=40;
   function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
     if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
   h+=pezzo(0,PEZZO)+(lista.length>PEZZO?'<div class="ancora" id="ancora" aria-hidden="true"></div>':"")+PIEDE+"</div>";
   V.innerHTML=h+'<button class="avvia" id="avvia"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Scorri</button>';
   V.querySelector(".pagina").addEventListener("click",function(ev){var a=ev.target.closest(".voce");if(!a)return;var x=lista[+a.dataset.i];
-    if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(x));contaSalvati();return}
+    if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(uno(x)));contaSalvati();return}
     if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
-    if(ev.target.closest(".suMappa")){mostraSuMappa(x);return}
+    if(ev.target.closest(".suMappa")){mostraSuMappa(uno(x));return}
     if(ev.target.closest("a"))return;
-    if(ev.target.closest(".vl")){apriLuogo(x.luogo);return}
+    if(ev.target.closest(".vl")&&!x.sale){apriLuogo(x.luogo);return}
     if(ev.target.closest(".vd")&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
     vistaScorri(lista,+a.dataset.i)});
   document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
@@ -1209,7 +1286,7 @@ function tutto(){
   if(stato.vista==="mappa")return vistaMappa();
   if(stato.vista==="cerca")return vistaCerca();
   if(stato.vista==="salvati")return vistaElenco(salvati().map(function(s){return s.x}),true);
-  vistaElenco(elenco());
+  vistaElenco(stato.sez==="c"?perFilm(elenco()):elenco());
 }
 document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){chiudiScorri();stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
 var foglio=document.getElementById("foglio");
@@ -1254,7 +1331,7 @@ var SEZST={m:"mostre",c:"cinema"};   // come tm() della guida di prima: tutto il
 function track(path,title){var cart=urlCitta(stato.citta).replace(/\//g,"");if(cart)path=cart+"/"+path;
   try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:String(path).slice(0,180),title:title||path,event:true})}catch(e){}}
 function domBigl(a){try{var u=new URL(a.dataset.aff||a.href);if(/(^|\.)awin1\.com$/.test(u.hostname)&&u.searchParams.get("ued"))u=new URL(u.searchParams.get("ued"));return u.hostname.replace(/^www\./,"")}catch(e){return "sconosciuto"}}
-document.addEventListener("click",function(e){if(!SU_WEB)return;var a=e.target.closest&&e.target.closest("a.va.link, #schermo a.tasto[href^='http']");if(!a||a.classList.contains("scheda"))return;
+document.addEventListener("click",function(e){if(!SU_WEB)return;var a=e.target.closest&&e.target.closest("a.va.link, #schermo a.tasto[href^='http'], #schermo a.salaBigl");if(!a||a.classList.contains("scheda"))return;
   var c=a.closest(".voce,.carta"),x=c&&(c._x||(c.dataset.i!=null&&window.__lista?window.__lista[+c.dataset.i]:null)),tit=(c&&c.querySelector("h4,h2")||{}).textContent||"";
   var lab=/info/i.test(a.textContent)?"info":"biglietti",sz=SEZST[stato.sez]||"spettacoli";
   if(lab==="biglietti")track(sz+"/clic-biglietti/"+domBigl(a)+"/"+tit.trim().slice(0,80),"Clic «Biglietti»");else track(sz+"/clic-info/"+tit.trim().slice(0,80),"Clic «Info»")},true);

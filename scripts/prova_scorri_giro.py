@@ -91,6 +91,8 @@ def giro(b, w, h, nome):
                     attese = numero(next((x for x in testa.split("·") if "proiezion" in x), ""))
                 tutte(pg)
                 trovate = pg.locator(".voce").count()
+                if sez == "Cinema":   # 6/12/2026: un film in più sale è un riquadro solo, «In N cinema»: N proiezioni
+                    trovate = pg.evaluate("()=>[...document.querySelectorAll('.voce')].reduce((s,v)=>{const g=v.querySelector('.vsale b');return s+(g?+g.textContent.replace(/\\D/g,''):1)},0)")
                 if testa and attese != trovate:
                     difetti.append(f"{dove} · {sez} · {pg.locator('#tempo button').nth(i).inner_text()}: la testata dice {attese}, le schede sono {trovate}")
             controlla(pg, f"{dove} · {sez}")
@@ -134,8 +136,8 @@ def giro(b, w, h, nome):
                 if not pg.locator("#schermo").is_hidden():
                     difetti.append(f"{dove} · {sez}: lo scorrimento non si chiude")
             # pagina del luogo dalla prima scheda
-            if pg.locator(".voce .vl").count():
-                clic(".voce .vl")
+            if pg.locator(".voce .vl:not(.vsale)").count():   # «In N cinema» apre la scheda del film, non un luogo
+                clic(".voce .vl:not(.vsale)")
                 pg.wait_for_timeout(500)
                 if not pg.locator(".luogo-pag").count():
                     difetti.append(f"{dove} · {sez}: «programma ›» non apre la pagina del luogo")

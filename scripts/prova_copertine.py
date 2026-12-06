@@ -23,13 +23,13 @@ async def giro(b, nome, w, h, m, pagina):
         await pg.click(".voce h4"); await pg.wait_for_timeout(900)
         s = await pg.evaluate("""()=>{const c=[...document.querySelectorAll('#flusso .carta')].find(x=>x.getBoundingClientRect().top>=-5&&x.getBoundingClientRect().top<50)||document.querySelector('#flusso .carta');
             if(!c)return null;const r=c.querySelector('.rotaia .tasto svg');return {data:!!c.querySelector('.s2data b'),tit:(c.querySelector('h2')||{}).textContent||'',
-            luogo:!!c.querySelector('.s2foglio .vaiLuogo'),chiara:document.documentElement.classList.contains('scheda-chiara'),
-            icona:r?getComputedStyle(r).fill:'',bianca:getComputedStyle(c.querySelector('.s2foglio')).backgroundColor}}""")
+            luogo:!!c.querySelector('.s2foglio .vaiLuogo, .sale .salaN'),chiara:document.documentElement.classList.contains('scheda-chiara'),
+            icona:r?getComputedStyle(r).fill:'',bianca:getComputedStyle(c.querySelector('.s2foglio, .sale')).backgroundColor}}""")
         CONTATE[1] += 1
         if not s or not s["data"] or not s["tit"].strip() or not s["luogo"]: DIFETTI.append(f"{nome} {pagina} sez {i}: scheda incompleta {s}")
         elif not s["chiara"] or s["bianca"] != "rgb(255, 255, 255)" or s["icona"] in ("rgb(255, 255, 255)", "#fff"): DIFETTI.append(f"{nome} {pagina} sez {i}: scheda non chiara {s}")
         else:
-            await pg.click("#flusso .carta .s2foglio .vaiLuogo >> nth=0"); await pg.wait_for_timeout(700)
+            await pg.click("#flusso .carta :is(.s2foglio .vaiLuogo, .sale .salaN) >> nth=0")  # 6/12: un film in più sale ha il foglio «Dove lo danno»; await pg.wait_for_timeout(700)
             if not await pg.evaluate("document.body.classList.contains('inluogo')||(document.getElementById('schermo')||{}).hidden!==false"):
                 DIFETTI.append(f"{nome} {pagina} sez {i}: «Entra» non apre il luogo")
         await pg.keyboard.press("Escape"); await pg.wait_for_timeout(300)
