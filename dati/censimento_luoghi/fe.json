@@ -1,0 +1,1702 @@
+{
+ "sigla": "fe",
+ "nome": "Ferrara",
+ "iso": "IT-FE",
+ "data": "2026-12-06",
+ "fonti": {
+  "osm": 88,
+  "wikidata": 435,
+  "mymovies": 8
+ },
+ "errori": [],
+ "comuni": [
+  "Argenta",
+  "Bondeno",
+  "Cento",
+  "Codigoro",
+  "Comacchio",
+  "Copparo",
+  "Ferrara",
+  "Fiscaglia",
+  "Goro",
+  "Jolanda di Savoia",
+  "Lagosanto",
+  "Masi Torello",
+  "Mesola",
+  "Ostellato",
+  "Poggio Renatico",
+  "Portomaggiore",
+  "Riva del Po",
+  "Terre del Reno",
+  "Tresignana",
+  "Vigarano Mainarda",
+  "Voghiera"
+ ],
+ "luoghi": [
+  {
+   "nome": "Teatro Arena",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Codigoro",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/codigoro/5823/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Matteotti, 58/59 - Codigoro (Ferrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinemino",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14196078754",
+   "comune": "Cento",
+   "lat": 44.7262298,
+   "lon": 11.2833307,
+   "sito": "https://www.cinemino.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Delizia di Benvignante",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3705096",
+   "lat": 44.683338,
+   "lon": 11.737055,
+   "comune": "Argenta",
+   "sito": "https://castelliemiliaromagna.it/it/s/argenta/7042-delizia-estense-di-benvignante",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo delle Valli di Argenta",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4418823188",
+   "comune": "Argenta",
+   "lat": 44.5825705,
+   "lon": 11.7991938,
+   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-delle-valli/",
+   "wikidata": "Q55377449",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della bonifica",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2737797981",
+   "comune": "Argenta",
+   "lat": 44.6197308,
+   "lon": 11.8150191,
+   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-della-bonifica/",
+   "wikidata": "Q55377485",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "ex chiesa di San Domenico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q60790953",
+   "lat": 44.617522,
+   "lon": 11.830467,
+   "comune": "Argenta",
+   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-civico/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa del pittore - archivio Carlo Tassi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q130376600",
+   "lat": null,
+   "lon": null,
+   "comune": "Bondeno",
+   "sito": "https://www.carlotassi.it/casa-museo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria d'arte moderna Aroldo Bonzagni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4234099890",
+   "comune": "Cento",
+   "lat": 44.7271156,
+   "lon": 11.2904452,
+   "sito": "http://bonzagni.comune.cento.fe.it/",
+   "wikidata": "Q17631153",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Abbazia di Pomposa",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/672094083",
+   "comune": "Codigoro",
+   "lat": 44.8317324,
+   "lon": 12.1759994,
+   "sito": "https://polomusealeemiliaromagna.beniculturali.it/musei/abbazia-di-pomposa-e-museo-pomposiano",
+   "altri_nomi": [
+    "Museo Pomposiano",
+    "Palazzo della Ragione"
+   ],
+   "wikidata": "Q131323035",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo Remo Brindisi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4759601108",
+   "comune": "Comacchio",
+   "lat": 44.652655,
+   "lon": 12.248902,
+   "sito": "https://www.casamuseoremobrindisi.it/",
+   "wikidata": "Q35990177",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "manifattura dei marinati",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7948698224",
+   "comune": "Comacchio",
+   "lat": 44.6988078,
+   "lon": 12.1750422,
+   "sito": "http://www.parcodeltapo.it",
+   "wikidata": "Q35990980",
+   "altri_nomi": [
+    "Museo dell'anguilla"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle tradizioni e della cultura materiale del copparese \"La Tratta\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187461322",
+   "comune": "Copparo",
+   "lat": 44.9002588,
+   "lon": 11.8327832,
+   "sito": "http://www.comune.copparo.fe.it",
+   "wikidata": "Q55360754",
+   "altri_nomi": [
+    "Museo delle tradizioni e della cultura materiale 'La Tratta'"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "centro studi Dante Bighi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187453521",
+   "comune": "Copparo",
+   "lat": 44.8976449,
+   "lon": 11.8224273,
+   "sito": "http://www.centri-contemporaneo-er.it",
+   "wikidata": "Q55675814",
+   "altri_nomi": [
+    "Museo Villa Bighi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro di documentazione del mondo agricolo ferrarese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3664829",
+   "lat": 44.720383,
+   "lon": 11.591553,
+   "comune": "Ferrara",
+   "sito": "http://www.latorrettagriturismo.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei civici di arte antica",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13064707377",
+   "comune": "Ferrara",
+   "lat": 44.8443342,
+   "lon": 11.6168441,
+   "sito": "http://www.artecultura.fe.it",
+   "wikidata": "Q55360758",
+   "altri_nomi": [
+    "Casa di Ludovico Ariosto"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico di Storia Naturale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1455237213",
+   "comune": "Ferrara",
+   "lat": 44.8380583,
+   "lon": 11.6224675,
+   "sito": "https://storianaturale.comune.ferrara.it/",
+   "wikidata": "Q3868241",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo anatomico \"G. Tumiati\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360764",
+   "lat": 44.837063,
+   "lon": 11.632114,
+   "comune": "Ferrara",
+   "sito": "http://www.unife.it/sma/it/i-musei/scatola/tumiati",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte moderna e contemporanea Filippo de Pisis",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1255619056",
+   "comune": "Ferrara",
+   "lat": 44.8426089,
+   "lon": 11.6240547,
+   "sito": "https://www.museiferrara.it/palazzo-massari/museo-ottocento/",
+   "altri_nomi": [
+    "Padiglione d'Arte Contemporanea"
+   ],
+   "wikidata": "Q3868005",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Casa Romei",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/965900783",
+   "comune": "Ferrara",
+   "lat": 44.8331735,
+   "lon": 11.6260891,
+   "sito": "https://casaromei.cultura.gov.it",
+   "wikidata": "Q58430067",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Paleontologia e Preistoria \"Piero Leonardi\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/297889580",
+   "comune": "Ferrara",
+   "lat": 44.8423338,
+   "lon": 11.6209528,
+   "sito": "http://www.museoferrara.unife.it",
+   "altri_nomi": [
+    "Galleria d'Arte Moderna e Contemporanea",
+    "Pinacoteca Nazionale"
+   ],
+   "wikidata": "Q3868221",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo ebraico di Ferrara",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1255619055",
+   "comune": "Ferrara",
+   "lat": 44.8338445,
+   "lon": 11.6221939,
+   "sito": "",
+   "wikidata": "Q118607624",
+   "altri_nomi": [
+    "Museo Ebraico"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzina di Marfisa D'Este",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/167002421",
+   "comune": "Ferrara",
+   "lat": 44.8331379,
+   "lon": 11.6298467,
+   "sito": "https://www.ferraraterraeacqua.it/it/ferrara/scopri-il-territorio/arte-e-cultura/ville-dimore-teatri-storici/palazzina-marfisa-deste",
+   "wikidata": "Q3889485",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Bonacossi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3889681",
+   "lat": 44.831974,
+   "lon": 11.628898,
+   "comune": "Ferrara",
+   "sito": "https://www.museiferrara.it/palazzo-bonacossi/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "chiesa di San Cristoforo alla Certosa",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4449869622",
+   "comune": "Ferrara",
+   "lat": 44.8348703,
+   "lon": 11.6200099,
+   "sito": "http://www.ferraratua.it/",
+   "wikidata": "Q54845450",
+   "altri_nomi": [
+    "Museo della cattedrale",
+    "ex chiesa di San Pietro di Ferrara",
+    "ex chiesa di San Romano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo parrocchiale di Massa Fiscaglia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13629732110",
+   "comune": "Fiscaglia",
+   "lat": 44.8093624,
+   "lon": 12.0151447,
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/http//www.ferraraterraeacqua.it/",
+   "wikidata": "Q55360779",
+   "altri_nomi": [
+    "Museo Parrocchiale"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del bosco e del cervo della Mesola",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24940223",
+   "lat": 44.923103,
+   "lon": 12.230526,
+   "comune": "Mesola",
+   "sito": "https://castellodimesola.it/museo-del-cervo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico del territorio di Ostellato",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187364317",
+   "comune": "Ostellato",
+   "lat": 44.7427185,
+   "lon": 11.9426054,
+   "sito": "http://www.comune.ostellato.fe.it/2/139/vivere-ostellato/museo-del-territorio",
+   "wikidata": "Q55386513",
+   "altri_nomi": [
+    "Museo del Territorio di Ostellato"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Trotto",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2956958242",
+   "comune": "Ostellato",
+   "lat": 44.7714402,
+   "lon": 11.9311534,
+   "sito": "http://www.ferraraterraeacqua.it/it/fiscaglia/scopri-il-territorio/arte-e-cultura/musei-gallerie/centro-del-trotto",
+   "wikidata": "Q55360790",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della civiltà contadina \"Rodolfo e Luigi Sessa\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q89502849",
+   "lat": 44.820922222,
+   "lon": 11.460705555,
+   "comune": "Terre del Reno",
+   "sito": "https://ilmuseodimirabello.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del modellismo storico",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4475949722",
+   "comune": "Voghiera",
+   "lat": 44.7665245,
+   "lon": 11.7506849,
+   "sito": "http://www.museomodellismostorico.it",
+   "wikidata": "Q3867962",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Laboratorio Aperto di Ferrara (ex Teatro Verdi)",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1251037182",
+   "comune": "Ferrara",
+   "lat": 44.8313166,
+   "lon": 11.6194018,
+   "sito": "https://laboratorioapertoferrara.it",
+   "wikidata": "Q45749823",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "teatro Giuseppe Verdi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q45749823",
+   "lat": 44.850815,
+   "lon": 11.548951111,
+   "comune": "Ferrara",
+   "sito": "http://www.asdpmstudio.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Barattoni",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125566892",
+   "lat": 44.74508,
+   "lon": 11.942815,
+   "comune": "Ostellato",
+   "sito": "https://www.comune.ostellato.fe.it/11/11/teatro-barattoni",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Orestino Tumiati",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187411610",
+   "comune": "Riva del Po",
+   "lat": 44.9803086,
+   "lon": 11.9774668,
+   "sito": "",
+   "wikidata": "Q55974087",
+   "altri_nomi": [
+    "Teatro Orestino Tumiati"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale '900",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2072549536",
+   "comune": "Tresignana",
+   "lat": 44.8180347,
+   "lon": 11.8944749,
+   "sito": "https://www.teatro900tresigallo.com/",
+   "wikidata": "Q125566897",
+   "altri_nomi": [
+    "Teatro del '900"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "teatrino di Villa Massari Ricasoli",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46498744",
+   "lat": 44.765986111,
+   "lon": 11.746321111,
+   "comune": "Voghiera",
+   "sito": "https://www.villamassari.eu/it/villa",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Orfeo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56476765",
+   "lat": 44.88537,
+   "lon": 11.41808,
+   "comune": "Bondeno",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Astra",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q109714432",
+   "lat": 44.839487943,
+   "lon": 11.616428,
+   "comune": "Ferrara",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Nuovo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56477062",
+   "lat": 44.81026,
+   "lon": 12.01318,
+   "comune": "Fiscaglia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala Polivalente \"G. Alberghini\"",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9059579042",
+   "comune": "Cento",
+   "lat": 44.8084695,
+   "lon": 11.3436139,
+   "sito": "",
+   "altri_nomi": [
+    "Sala Polivalente Buonacompra"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "pinacoteca civica G. Cattabriga",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386510",
+   "lat": 44.885414,
+   "lon": 11.416849,
+   "comune": "Bondeno",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Gipsoteca Vitali",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7622310899",
+   "comune": "Cento",
+   "lat": 44.7230636,
+   "lon": 11.2836952,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Sandro Parmeggiani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360742",
+   "lat": 44.763588,
+   "lon": 11.287193,
+   "comune": "Cento",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Piccolo Museo del Meteorite di Renazzo",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12675820674",
+   "comune": "Cento",
+   "lat": 44.7623581,
+   "lon": 11.2860405,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Motoera",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13111062808",
+   "comune": "Comacchio",
+   "lat": 44.7069359,
+   "lon": 12.2379646,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo delle Valli: Valli di Comacchio e antichi casoni per la pesca di valle",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q27992778",
+   "lat": 44.67486,
+   "lon": 12.178344,
+   "comune": "Comacchio",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo mariano d’arte sacra contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385449",
+   "lat": 44.69988,
+   "lon": 12.172606,
+   "comune": "Comacchio",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Galleria civica d'arte contemporanea ex carceri \"Alda Costa\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360752",
+   "lat": 44.89523,
+   "lon": 11.828178,
+   "comune": "Copparo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Radio",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4761872052",
+   "comune": "Ferrara",
+   "lat": 44.8463577,
+   "lon": 11.6149714,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "monastero di Sant'Antonio in Polesine",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3860525",
+   "lat": 44.82666667,
+   "lon": 11.62444444,
+   "comune": "Ferrara",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ecomuseo della Bonifica di Lagosanto - Casa della Memoria",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112342900",
+   "lat": null,
+   "lon": null,
+   "comune": "Lagosanto",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico di storia naturale del Delta del Po",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672878",
+   "lat": 44.745644,
+   "lon": 11.940562,
+   "comune": "Ostellato",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa Cavallini-Sgarbi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q67201588",
+   "lat": 44.947418,
+   "lon": 11.760479,
+   "comune": "Riva del Po",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Lamborghini a Sant'Agostino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131937064",
+   "lat": null,
+   "lon": null,
+   "comune": "Terre del Reno",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Armony",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1382964515",
+   "comune": "Bondeno",
+   "lat": 44.8697648,
+   "lon": 11.3566387,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Barracuda",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1429349523",
+   "comune": "Comacchio",
+   "lat": 44.6544443,
+   "lon": 12.2414067,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Piccolo Bar Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13802533244",
+   "comune": "Comacchio",
+   "lat": 44.6784548,
+   "lon": 12.2418029,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Adelayde",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1229931880",
+   "comune": "Copparo",
+   "lat": 44.8800156,
+   "lon": 11.7744602,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sinatra",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1229931882",
+   "comune": "Copparo",
+   "lat": 44.8801873,
+   "lon": 11.7508232,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "College",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2297619247",
+   "comune": "Ferrara",
+   "lat": 44.8455246,
+   "lon": 11.6159444,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Discoteca \"Giardini Sonori\"",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2125620914",
+   "comune": "Ferrara",
+   "lat": 44.885447,
+   "lon": 11.6191044,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "La Rotonda",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4210350542",
+   "comune": "Lagosanto",
+   "lat": 44.7418041,
+   "lon": 12.2439089,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Discoteca Madame Butterfly",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4551187144",
+   "comune": "Vigarano Mainarda",
+   "lat": 44.87426,
+   "lon": 11.6017532,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale Paolo Ferrari",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56476680",
+   "lat": null,
+   "lon": null,
+   "comune": "Bondeno",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Alle Arti",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4619381655",
+   "comune": "Cento",
+   "lat": 44.7223494,
+   "lon": 11.2816675,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro Sociale Ricreativo Culturale \"Il Parco\"",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1258755024",
+   "comune": "Ferrara",
+   "lat": 44.8510415,
+   "lon": 11.6157224,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Filarmonico",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q106086938",
+   "lat": 44.837791,
+   "lon": 11.615484,
+   "comune": "Ferrara",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale Severi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125566913",
+   "lat": 44.803956944,
+   "lon": 11.977178888,
+   "comune": "Fiscaglia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Vittoria",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13629732109",
+   "comune": "Fiscaglia",
+   "lat": 44.8094105,
+   "lon": 12.013534,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale Rolando Ricci",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46498152",
+   "lat": 44.853856944,
+   "lon": 12.301005,
+   "comune": "Goro",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro sociale della concordia",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46496708",
+   "lat": 44.696676944,
+   "lon": 11.806808888,
+   "comune": "Portomaggiore",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Nucleo",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167006894",
+   "comune": "Vigarano Mainarda",
+   "lat": 44.8853667,
+   "lon": 11.6107929,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinepark Cinema Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2199578727",
+   "comune": "Cento",
+   "lat": 44.7482109,
+   "lon": 11.3034407,
+   "sito": "https://www.cinepark.it/5105/",
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/cento/20875/",
+   "film_oggi": 12,
+   "indirizzo": "Via Matteo Loves, 17 - Cento (Ferrara)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Cinepark Cento",
+   "priorita": 0
+  },
+  {
+   "nome": "Don Zucchini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2450671594",
+   "comune": "Cento",
+   "lat": 44.7260677,
+   "lon": 11.2888018,
+   "sito": "https://www.cinemadonzucchini.it/",
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/cento/21256/",
+   "film_oggi": 1,
+   "indirizzo": "Via Guercino, 19 - Cento (Ferrara)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Don Zucchini",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinepark Comacchio",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4879356158",
+   "comune": "Comacchio",
+   "lat": 44.6930831,
+   "lon": 12.2203876,
+   "sito": "https://www.cinepark.it/comacchio",
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/comacchio/6795/",
+   "film_oggi": 12,
+   "indirizzo": "via Valle Isola, 1 - S.S. 309 Romea - Uscita Porto Garibaldi - Comacchio (Ferrara)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinepark Comacchio",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Multisala Apollo Cinepark",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1251039469",
+   "comune": "Ferrara",
+   "lat": 44.8326787,
+   "lon": 11.6195356,
+   "sito": "https://www.apollocinepark.it",
+   "wikidata": "Q3670241",
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/5175/",
+   "film_oggi": 7,
+   "indirizzo": "Via Carbone, 35 - Ferrara",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Apollo Cinepark",
+   "priorita": 0
+  },
+  {
+   "nome": "Notorious Cinemas",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1255267630",
+   "comune": "Ferrara",
+   "lat": 44.8366596,
+   "lon": 11.6019878,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/7312/",
+   "film_oggi": 17,
+   "indirizzo": "Centro Commerciale Darsena City - Ferrara. Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Notorious Cinemas Ferrara",
+   "priorita": 0
+  },
+  {
+   "nome": "Santo Spirito",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ferrara",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/6322/",
+   "film_oggi": 1,
+   "indirizzo": "Via della Resistenza, 7 - Ferrara",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema S. Spirito",
+   "priorita": 0
+  },
+  {
+   "nome": "Museo Giovanni Boldini",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1249700590",
+   "comune": "Ferrara",
+   "lat": 44.8383779,
+   "lon": 11.6218262,
+   "sito": "http://artemoderna.comune.fe.it/",
+   "wikidata": "Q3685177",
+   "altri_nomi": [
+    "Cinema Boldini",
+    "Complesso Boldini"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Boldini",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala ex Refettorio",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14214397492",
+   "comune": "Ferrara",
+   "lat": 44.8343375,
+   "lon": 11.6170927,
+   "sito": "https://www.comune.ferrara.it/it/b/36850/utilizzo-sala-estense-e-sala-della-musica",
+   "altri_nomi": [
+    "Sala della Musica"
+   ],
+   "coperto": true,
+   "coperto_da": "incontri: Scuola di Musica Moderna",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico Monsignor Guerrino Ferraresi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2261278618",
+   "comune": "Bondeno",
+   "lat": 44.9481593,
+   "lon": 11.4222759,
+   "sito": "http://comunebondenofe.it/index.php?option=com_content&view=article&layout=edit&id=122",
+   "wikidata": "Q55360740",
+   "altri_nomi": [
+    "Museo Archeologico \"Monsignor Guerrino Ferraresi\""
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo Civico Archeologico",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Civica \"Il Guercino\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4619155203",
+   "comune": "Cento",
+   "lat": 44.7281572,
+   "lon": 11.29183,
+   "sito": "https://civicapinacotecailguercino.it",
+   "altri_nomi": [
+    "Pinacoteca San Lorenzo"
+   ],
+   "wikidata": "Q18796164",
+   "coperto": true,
+   "coperto_da": "mostre: Pinacoteca Civica",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Delta Antico sezione Open Air",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5643749666",
+   "comune": "Comacchio",
+   "lat": 44.6929952,
+   "lon": 12.1815097,
+   "sito": "https://www.museodeltaantico.com/",
+   "altri_nomi": [
+    "Museo Delta Antico"
+   ],
+   "wikidata": "Q29640281",
+   "coperto": true,
+   "coperto_da": "incontri: Via Agatopisto, 2 c\\o Museo Delta Antico",
+   "priorita": 1
+  },
+  {
+   "nome": "Lacerba - Galleria d'arte",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2329777426",
+   "comune": "Ferrara",
+   "lat": 44.8286215,
+   "lon": 11.6133199,
+   "sito": "http://www.lacerba.com/",
+   "coperto": true,
+   "coperto_da": "mostre: Galleria Lacerba",
+   "priorita": 1
+  },
+  {
+   "nome": "MEIS - Museo nazionale dell’Ebraismo Italiano e della Shoah",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6397347747",
+   "comune": "Ferrara",
+   "lat": 44.8354649,
+   "lon": 11.6134038,
+   "sito": "https://www.meisweb.it/",
+   "wikidata": "Q20744415",
+   "coperto": true,
+   "coperto_da": "mostre: MEIS – Museo Nazionale dell'Ebraismo Italiano e della Shoah",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Costabili detto di Ludovico il Moro",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6574227787",
+   "comune": "Ferrara",
+   "lat": 44.8273673,
+   "lon": 11.6272195,
+   "sito": "https://www.musei.emiliaromagna.beniculturali.it/musei/museo-archeologico-nazionale-di-ferrara",
+   "altri_nomi": [
+    "Museo Archeologico Nazionale di Ferrara"
+   ],
+   "wikidata": "Q637189",
+   "coperto": true,
+   "coperto_da": "mostre: Museo Archeologico Nazionale",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Schifanoia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/503189193",
+   "comune": "Ferrara",
+   "lat": 44.8304727,
+   "lon": 11.6291689,
+   "sito": "http://www.artecultura.fe.it/159/museo-schifanoia",
+   "wikidata": "Q1276962",
+   "coperto": true,
+   "coperto_da": "eventi: Palazzo Schifanoia",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico della Delizia Estense del Verginese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1358378629",
+   "comune": "Portomaggiore",
+   "lat": 44.7414399,
+   "lon": 11.8162278,
+   "sito": "https://www.deliziaestensedelverginese.com/",
+   "wikidata": "Q3705094",
+   "coperto": true,
+   "coperto_da": "mostre: Delizia Estense del Verginese",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico di Belriguardo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1358340235",
+   "comune": "Voghiera",
+   "lat": 44.7534492,
+   "lon": 11.7571859,
+   "sito": "https://bellobelriguardo.wordpress.com/",
+   "wikidata": "Q48813110",
+   "coperto": true,
+   "coperto_da": "incontri: Delizia di Belriguardo",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro dei Fluttuanti",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187370173",
+   "comune": "Argenta",
+   "lat": 44.6160643,
+   "lon": 11.8352038,
+   "sito": "http://www.teatrodeifluttuanti.com/",
+   "wikidata": "Q75751222",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro dei Fluttuanti",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Giuseppe Borgatti",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/75076229",
+   "comune": "Cento",
+   "lat": 44.7265599,
+   "lon": 11.2897564,
+   "sito": "http://www.fondazioneteatroborgatti.it/",
+   "wikidata": "Q23074309",
+   "altri_nomi": [
+    "Teatro Giuseppe Borgatti"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Borgatti (Cento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale De Micheli",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11917831212",
+   "comune": "Copparo",
+   "lat": 44.893283,
+   "lon": 11.8270666,
+   "sito": "http://www.teatrodemicheli.it/",
+   "wikidata": "Q46500233",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro De Micheli",
+   "priorita": 1
+  },
+  {
+   "nome": "Castello Estense",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12177521883",
+   "comune": "Ferrara",
+   "lat": 44.8362562,
+   "lon": 11.6189913,
+   "sito": "https://www.comune.ferrara.it/it/b/36850/utilizzo-sala-estense-e-sala-della-musica",
+   "wikidata": "Q3945228",
+   "altri_nomi": [
+    "Sala Estense"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Sala Estense",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema parrocchiale di San Benedetto",
+   "cat": "teatro",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1235745265",
+   "comune": "Ferrara",
+   "lat": 44.8428166,
+   "lon": 11.614771,
+   "sito": "",
+   "altri_nomi": [
+    "Oratorio di San Benedetto"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/ferrara/6395/",
+   "film_oggi": 2,
+   "indirizzo": "Via Tazzoli, 11 - Ferrara",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema San Benedetto",
+   "priorita": 1
+  },
+  {
+   "nome": "Consorzio Wunderkammer",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/166877121",
+   "comune": "Ferrara",
+   "lat": 44.8347116,
+   "lon": 11.6066949,
+   "sito": "https://www.consorziowunderkammer.org/",
+   "coperto": true,
+   "coperto_da": "incontri: Scuola di Musica Moderna",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale di Ferrara",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/19897518",
+   "comune": "Ferrara",
+   "lat": 44.8374441,
+   "lon": 11.6206741,
+   "sito": "https://www.teatrocomunaleferrara.it/",
+   "wikidata": "Q321950",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Comunale Claudio Abbado",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2315023091",
+   "comune": "Ferrara",
+   "lat": 44.8345655,
+   "lon": 11.6204713,
+   "sito": "http://www.teatronuovoferrara.com",
+   "wikidata": "Q3982078",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Nuovo",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Polifunzionale Pandurera",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/72311793",
+   "comune": "Cento",
+   "lat": 44.724834,
+   "lon": 11.2846328,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Auditorium Pandurera",
+   "priorita": 2
+  },
+  {
+   "nome": "Jazz Club Ferrara",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13276452965",
+   "comune": "Ferrara",
+   "lat": 44.8409052,
+   "lon": 11.63451,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Jazz Club Ferrara",
+   "priorita": 2
+  }
+ ]
+}

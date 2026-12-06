@@ -1,0 +1,2544 @@
+{
+ "sigla": "ra",
+ "nome": "Ravenna",
+ "iso": "IT-RA",
+ "data": "2026-12-06",
+ "fonti": {
+  "osm": 122,
+  "wikidata": 523,
+  "mymovies": 14
+ },
+ "errori": [],
+ "comuni": [
+  "Alfonsine",
+  "Bagnacavallo",
+  "Bagnara di Romagna",
+  "Brisighella",
+  "Casola Valsenio",
+  "Castel Bolognese",
+  "Cervia",
+  "Conselice",
+  "Cotignola",
+  "Faenza",
+  "Fusignano",
+  "Lugo",
+  "Massa Lombarda",
+  "Ravenna",
+  "Riolo Terme",
+  "Russi",
+  "Sant'Agata sul Santerno",
+  "Solarolo"
+ ],
+ "luoghi": [
+  {
+   "nome": "Palazzo Vecchio",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bagnacavallo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza della Libertà, 5 - Bagnacavallo (Ravenna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Senio",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/109794165",
+   "comune": "Casola Valsenio",
+   "lat": 44.2238739,
+   "lon": 11.6235776,
+   "sito": "http://cinemasenio.blogspot.it/",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/casolavalsenio/20366/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma 46/a - Casola Valsenio (Ravenna)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Castel Bolognese",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/castelbolognese/6601/",
+   "film_oggi": 1,
+   "indirizzo": "Via Morini, 24 - Castel Bolognese (Ravenna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Comunale",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Riolo Terme",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/rioloterme/6339/",
+   "film_oggi": 2,
+   "indirizzo": "Corso Giacomo Matteotti, 26 - Riolo Terme (Ravenna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46013469",
+   "lat": 44.2753711,
+   "lon": 11.7239168,
+   "comune": "Riolo Terme",
+   "sito": "http://www.comune.rioloterme.ra.it/Citta/Sport-e-tempo-libero/Cinema",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Borgo Fregnano",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8595946030",
+   "comune": "Brisighella",
+   "lat": 44.1864928,
+   "lon": 11.7810278,
+   "sito": "https://www.borgofregnano.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casale Il Pino",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5109227389",
+   "comune": "Castel Bolognese",
+   "lat": 44.3034474,
+   "lon": 11.749063,
+   "sito": "https://casaleilpino.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Agriturismo Massari",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1203292746",
+   "comune": "Conselice",
+   "lat": 44.5316299,
+   "lon": 11.8190987,
+   "sito": "http://www.agriturismomassari.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa natale di Vincenzo Monti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3661339",
+   "lat": 44.515129,
+   "lon": 12.032844,
+   "comune": "Alfonsine",
+   "sito": "http://www.comune.alfonsine.ra.it/Citta-e-territorio/Cultura-e-Tempo-Libero/Musei/Casa-Monti",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo della civiltà palustre",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/181522689",
+   "comune": "Bagnacavallo",
+   "lat": 44.4495091,
+   "lon": 12.0493471,
+   "sito": "https://www.erbepalustri.it/",
+   "wikidata": "Q55368543",
+   "altri_nomi": [
+    "Ecomuseo delle Erbe Palustri"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo parrocchiale Monsignor Alberto Mongardi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13381252512",
+   "comune": "Bagnara di Romagna",
+   "lat": 44.3883356,
+   "lon": 11.8262911,
+   "sito": "http://www.bagnaraturismoalcastello.it/",
+   "altri_nomi": [
+    "Museo Pietro Mascagni",
+    "Museo storico parrocchiale"
+   ],
+   "wikidata": "Q55368569",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Documentazione della Resistenza - Cà di Malanca",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368598",
+   "lat": 44.149864,
+   "lon": 11.670817,
+   "comune": "Brisighella",
+   "sito": "http://www.camalanca.it",
+   "altri_nomi": [
+    "Museo della Resistenza \"Cà Malanca\""
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Giuseppe Ugonia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12944687616",
+   "comune": "Brisighella",
+   "lat": 44.223626,
+   "lon": 11.773766,
+   "sito": "https://www.brisighella.org/scopri-brisighella/il-borgo/museo-civico-ugonia/",
+   "wikidata": "Q34598966",
+   "altri_nomi": [
+    "Museo Ugonia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del lavoro contadino nelle vallate del Lamone, Marzeno e Senio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385740",
+   "lat": 44.22376,
+   "lon": 11.770316,
+   "comune": "Brisighella",
+   "sito": "http://www.comune.brisighella.ra.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Il Cardello Casa Oriani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368605",
+   "lat": 44.233695,
+   "lon": 11.635099,
+   "comune": "Casola Valsenio",
+   "sito": "http://www.fondazionecasadioriani.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Resistenza \"Cà Malanca\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/529644339",
+   "comune": "Casola Valsenio",
+   "lat": 44.1603239,
+   "lon": 11.646587,
+   "sito": "https://www.camalanca.it/",
+   "wikidata": "Q55368598",
+   "altri_nomi": [
+    "Museo Storico della Resistenza"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Castel Bolognese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4749143053",
+   "comune": "Castel Bolognese",
+   "lat": 44.3204749,
+   "lon": 11.7979517,
+   "sito": "https://old.comune.castelbolognese.ra.it/Turismo/Arte-e-Cultura/Museo-Civico",
+   "wikidata": "Q55368622",
+   "altri_nomi": [
+    "Museo Civico"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro visite Salina di Cervia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112343003",
+   "lat": 44.25197,
+   "lon": 12.33527,
+   "comune": "Cervia",
+   "sito": "https://ecomuseocervia.it/it/le-antenne/salina-camillone.html",
+   "altri_nomi": [
+    "Salina Camillone"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo del sale e del mare di Cervia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12809430118",
+   "comune": "Cervia",
+   "lat": 44.2628628,
+   "lon": 12.3500721,
+   "sito": "https://musa.comunecervia.it/it/",
+   "wikidata": "Q24938111",
+   "altri_nomi": [
+    "MUSA - Museo del sale"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente Maceo Casadei",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368634",
+   "lat": 44.26114,
+   "lon": 12.349534,
+   "comune": "Cervia",
+   "sito": "https://www.turismo.comunecervia.it/it/scopri-il-territorio/arte-e-cultura/musei-gallerie/galleria-maceo-casadei",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'aquilone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q138643957",
+   "lat": null,
+   "lon": null,
+   "comune": "Cervia",
+   "sito": "https://www.museodellaquilone.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo \"Francesco Baracca\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3880034341",
+   "comune": "Cotignola",
+   "lat": 44.4172701,
+   "lon": 11.9092454,
+   "sito": "https://www.museobaracca.it/",
+   "wikidata": "Q55673189",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Luigi Varoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q35991089",
+   "lat": 44.3838701,
+   "lon": 11.9389334,
+   "comune": "Cotignola",
+   "sito": "https://www.museovaroli.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Bottega Gatti di Faenza",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751654944",
+   "comune": "Faenza",
+   "lat": 44.2818094,
+   "lon": 11.8925187,
+   "sito": "http://www.ceramicagatti.it/bottega/museo/",
+   "wikidata": "Q3643075",
+   "altri_nomi": [
+    "Museo Bottega Gatti"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo \"Raffaele Bendandi\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/508660524",
+   "comune": "Faenza",
+   "lat": 44.288424,
+   "lon": 11.8840264,
+   "sito": "https://www.osservatoriobendandi.it/",
+   "wikidata": "Q55368647",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei Rionali del Palio del Niballo - Rione Bianco",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112418082",
+   "lat": null,
+   "lon": null,
+   "comune": "Faenza",
+   "sito": "http://www.rionebianco.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Guerrino Tramonti",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751654351",
+   "comune": "Faenza",
+   "lat": 44.2845447,
+   "lon": 11.8940129,
+   "sito": "https://www.tramontiguerrino.it/",
+   "wikidata": "Q55685673",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Internazionale delle Ceramiche in Faenza",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/549092723",
+   "comune": "Faenza",
+   "lat": 44.2894707,
+   "lon": 11.8810593,
+   "sito": "https://www.micfaenza.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Leandro Lega",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q123009747",
+   "lat": null,
+   "lon": null,
+   "comune": "Faenza",
+   "sito": "https://www.ceramichelega.it/museo-lega/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Torricelliano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125636599",
+   "lat": null,
+   "lon": null,
+   "comune": "Faenza",
+   "sito": "http://www.torricellianafaenza.it/w/museo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo all'Aperto di Arte Contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751584395",
+   "comune": "Faenza",
+   "lat": 44.285451,
+   "lon": 11.8825689,
+   "sito": "https://www.comune.faenza.ra.it/vivere-il-comune/luoghi/museo-allaperto-di-arte-contemporanea",
+   "wikidata": "Q112045574",
+   "altri_nomi": [
+    "Galleria Comunale d'Arte"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Scienze Naturali Malmerendi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/151919851",
+   "comune": "Faenza",
+   "lat": 44.2955661,
+   "lon": 11.8758922,
+   "sito": "https://www.museoscienzefaenza.it",
+   "wikidata": "Q55673188",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Risorgimento e dell'Età Contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751582227",
+   "comune": "Faenza",
+   "lat": 44.2871381,
+   "lon": 11.8842983,
+   "sito": "https://www.torricellianafaenza.it/",
+   "altri_nomi": [
+    "Mabilab"
+   ],
+   "wikidata": "Q139250078",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di San Francesco",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751658346",
+   "comune": "Faenza",
+   "lat": 44.2874531,
+   "lon": 11.8868676,
+   "sito": "http://www.museozauli.it/",
+   "wikidata": "Q122851999",
+   "altri_nomi": [
+    "Museo Carlo Zauli"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano d'arte sacra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868310",
+   "lat": 44.28562,
+   "lon": 11.88566,
+   "comune": "Faenza",
+   "sito": "https://museodiocesanofaenza.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Milzetti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3890484",
+   "lat": 44.285104,
+   "lon": 11.878469,
+   "comune": "Faenza",
+   "sito": "https://palazzomilzetti.cultura.gov.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Comunale di Faenza",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751587009",
+   "comune": "Faenza",
+   "lat": 44.2860064,
+   "lon": 11.8798065,
+   "sito": "https://www.pinacotecafaenza.it/",
+   "wikidata": "Q3905086",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico San Rocco e Centro Culturale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1715961797",
+   "comune": "Fusignano",
+   "lat": 44.4684124,
+   "lon": 11.9580813,
+   "sito": "http://www.comune.fusignano.ra.it",
+   "wikidata": "Q55368685",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Romagna Air Finders",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112275082",
+   "lat": null,
+   "lon": null,
+   "comune": "Fusignano",
+   "sito": "http://www.romagnaairfinders.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Battaglia del Senio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/181624782",
+   "comune": "Fusignano",
+   "lat": 44.5075682,
+   "lon": 12.038729,
+   "sito": "http://www.comune.alfonsine.ra.it/Citta-e-territorio/Cultura-e-Tempo-Libero/Musei/Museo-della-battaglia-del-Senio",
+   "wikidata": "Q55673187",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Auto e Moto Storiche 'Mauricette e Primo Contoli'",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q123009748",
+   "lat": null,
+   "lon": null,
+   "comune": "Fusignano",
+   "sito": "http://www.comune.fusignano.ra.it/citta-e-territorio/cultura/musei/museo-di-auto-e-moto-storiche-mauricette-e-primo-contoli",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro culturale Carlo Venturini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112275251",
+   "lat": 44.445203,
+   "lon": 11.830837,
+   "comune": "Massa Lombarda",
+   "sito": "http://centroculturaleventurini.provincia.ra.it",
+   "altri_nomi": [
+    "Museo Carlo Venturini"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della frutticoltura \"Adolfo Bonvicini\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/151286785",
+   "comune": "Massa Lombarda",
+   "lat": 44.4419111,
+   "lon": 11.8329356,
+   "sito": "",
+   "wikidata": "Q27992932",
+   "altri_nomi": [
+    "Museo della Frutticultura"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Bonobolabo",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5412056676",
+   "comune": "Ravenna",
+   "lat": 44.4183495,
+   "lon": 12.2111685,
+   "sito": "https://www.bonobolabo.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro dantesco dei Frati minori conventuali",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385970",
+   "lat": 44.41633,
+   "lon": 12.20115,
+   "comune": "Ravenna",
+   "sito": "https://vivadante.it/museo-dante/",
+   "altri_nomi": [
+    "Museo dantesco"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Classis Ravenna - Museo della Città e del Territorio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6113376241",
+   "comune": "Ravenna",
+   "lat": 44.3799353,
+   "lon": 12.2378768,
+   "sito": "https://classisravenna.it/",
+   "wikidata": "Q55136866",
+   "altri_nomi": [
+    "Classis Ravenna"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "La Casa delle Marionette",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11032215380",
+   "comune": "Ravenna",
+   "lat": 44.41938,
+   "lon": 12.2008498,
+   "sito": "https://casadellemarionette.com/",
+   "wikidata": "Q55368726",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Nazionale delle Attività Subacquee",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368751",
+   "lat": 44.48426,
+   "lon": 12.278826,
+   "comune": "Ravenna",
+   "sito": "https://www.hdsitalia.it/museo-mas/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo TAMO",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4000755",
+   "lat": 44.4137816,
+   "lon": 12.1977894,
+   "comune": "Ravenna",
+   "sito": "http://www.tamoravenna.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Vecchia Pesa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1186885497",
+   "comune": "Ravenna",
+   "lat": 44.3813465,
+   "lon": 12.2360648,
+   "sito": "http://www.classearcheologiaecultura.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo arcivescovile di Ravenna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/601465510",
+   "comune": "Ravenna",
+   "lat": 44.4150724,
+   "lon": 12.197763,
+   "sito": "http://www.ravennamosaici.it",
+   "wikidata": "Q1294402",
+   "altri_nomi": [
+    "Museo Arcivescovile"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo etnografico \"Sguri\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55676007",
+   "lat": 44.514248,
+   "lon": 12.107894,
+   "comune": "Ravenna",
+   "sito": "http://www.sistemamusei.ra.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Natura - Museo ravennate di scienze naturali Alfredo Brandolini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368714",
+   "lat": 44.544846,
+   "lon": 12.149515,
+   "comune": "Ravenna",
+   "sito": "http://www.natura.ra.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Parco Archeologico di Classe",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1398802",
+   "lat": 44.395656164,
+   "lon": 12.217385119,
+   "comune": "Ravenna",
+   "sito": "http://www.anticoportoravenna.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Piccolo museo di bambole e altri balocchi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673040",
+   "lat": 44.416496,
+   "lon": 12.198654,
+   "comune": "Ravenna",
+   "sito": "http://www.museodellebambole.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro visite e museo sul carsismo e la speleologia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/161429093",
+   "comune": "Riolo Terme",
+   "lat": 44.2587945,
+   "lon": 11.6643259,
+   "sito": "https://www.venadelgesso.it/stanza1.html",
+   "wikidata": "Q117426050",
+   "altri_nomi": [
+    "Centro Visite sul Carsismo e la Speleologia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo del paesaggio dell'Appennino faentino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368760",
+   "lat": 44.275337,
+   "lon": 11.722319,
+   "comune": "Riolo Terme",
+   "sito": "http://www.atlantide.net/roccadiriolo",
+   "altri_nomi": [
+    "Museo del paesaggio dell'Appennino faentino"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Aquae Mundi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21236358",
+   "lat": null,
+   "lon": null,
+   "comune": "Russi",
+   "sito": "https://www.aquaemundi.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Vita Contadina in Romagna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/181596650",
+   "comune": "Russi",
+   "lat": 44.3608467,
+   "lon": 12.0806233,
+   "sito": "http://www.racine.ra.it/russi/vitacontadina",
+   "wikidata": "Q55368772",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Alfredo Baccarini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11854143126",
+   "comune": "Russi",
+   "lat": 44.3726643,
+   "lon": 12.0320873,
+   "sito": "https://www.comune.russi.ra.it/vivere-russi/luoghi/luoghi-culturali/museo-civico",
+   "altri_nomi": [
+    "Museo civico"
+   ],
+   "wikidata": "Q55368766",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa romana di Russi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4012810",
+   "lat": 44.38198,
+   "lon": 12.031644,
+   "comune": "Russi",
+   "sito": "http://www.archeobologna.beniculturali.it/russi/index.htm",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Santuario",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q123009750",
+   "lat": null,
+   "lon": null,
+   "comune": "Solarolo",
+   "sito": "http://www.romagnafaentina.it/scopri-il-territorio/da-vedere/solarolo/santuario-della-beata-vergine-della-salute-e-museo",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Woodpecker",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12441476663",
+   "comune": "Cervia",
+   "lat": 44.2952127,
+   "lon": 12.3272248,
+   "sito": "https://www.woodpeckerdiscoteca.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Giradischi Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10814832982",
+   "comune": "Faenza",
+   "lat": 44.2914383,
+   "lon": 11.8822324,
+   "sito": "https://www.giradischiclub.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Carlo Goldoni (Bagnacavallo)",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/303604381",
+   "comune": "Bagnacavallo",
+   "lat": 44.4165471,
+   "lon": 11.9780011,
+   "sito": "http://www.accademiaperduta.it/",
+   "wikidata": "Q46477356",
+   "altri_nomi": [
+    "Teatro Carlo Goldoni"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Italia",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/158929350",
+   "comune": "Bagnacavallo",
+   "lat": 44.4687486,
+   "lon": 12.0824962,
+   "sito": "",
+   "wikidata": "Q106075041",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Auditorium parrocchiale",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1166535624",
+   "comune": "Bagnara di Romagna",
+   "lat": 44.3886698,
+   "lon": 11.8263388,
+   "sito": "https://www.comune.bagnaradiromagna.ra.it/Vivere-il-comune/Luoghi/Chiesa-della-Nativita-di-Maria-Vergine-auditorium-parrocchiale",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Circolo Val di Noce",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9666898442",
+   "comune": "Brisighella",
+   "lat": 44.1854259,
+   "lon": 11.6873314,
+   "sito": "https://www.circolovaldinoce.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Maria Pedrini",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/8974705562",
+   "comune": "Brisighella",
+   "lat": 44.2240379,
+   "lon": 11.7727066,
+   "sito": "",
+   "wikidata": "Q46496702",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro comunale Walter Chiari",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/840676734",
+   "comune": "Cervia",
+   "lat": 44.2596023,
+   "lon": 12.3494326,
+   "sito": "https://www.accademiaperduta.it/teatro_comunale_cervia-87.html",
+   "wikidata": "Q46496706",
+   "altri_nomi": [
+    "Teatro Comunale di Cervia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/698893337",
+   "comune": "Conselice",
+   "lat": 44.5122524,
+   "lon": 11.8299688,
+   "sito": "http://www.comune.conselice.ra.it/Citta-e-territorio/Cultura/Teatro-Comunale",
+   "wikidata": "Q46498040",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Binario",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12791703401",
+   "comune": "Cotignola",
+   "lat": 44.3877412,
+   "lon": 11.9389107,
+   "sito": "https://www.cambiobinario.it/",
+   "wikidata": "Q65938622",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala Fellini Faenza",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3275259808",
+   "comune": "Faenza",
+   "lat": 44.2847235,
+   "lon": 11.8765681,
+   "sito": "https://compagniadellefeste.it/?page_id=1476",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro dei Filodrammatici \"Luigi Antonio Mazzoni\"",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10297229823",
+   "comune": "Faenza",
+   "lat": 44.2869781,
+   "lon": 11.874457,
+   "sito": "https://www.filodrammaticaberton.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Luigi Rasi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/158423499",
+   "comune": "Ravenna",
+   "lat": 44.4155976,
+   "lon": 12.2057313,
+   "sito": "https://www.ravennateatro.com/spazi/teatro-rasi/",
+   "wikidata": "Q28001179",
+   "altri_nomi": [
+    "Teatro Rasi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12097757054",
+   "comune": "Riolo Terme",
+   "lat": 44.2753452,
+   "lon": 11.7239946,
+   "sito": "http://www.comune.rioloterme.ra.it/Citta/Sport-e-tempo-libero/Cinema",
+   "wikidata": "Q46013469",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale di Russi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13519086983",
+   "comune": "Russi",
+   "lat": 44.3712551,
+   "lon": 12.0330013,
+   "sito": "https://www.ater.emr.it/it/gestiti/teatro-comunale-di-russi",
+   "wikidata": "Q46496698",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema parrocchiale",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1172710312",
+   "comune": "Conselice",
+   "lat": 44.5136607,
+   "lon": 11.828927,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Teatro Jolly",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13519519401",
+   "comune": "Russi",
+   "lat": 44.3718494,
+   "lon": 12.0333646,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Club 91",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1289384602",
+   "comune": "Massa Lombarda",
+   "lat": 44.4459739,
+   "lon": 11.824435,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cá Segurini",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13725318201",
+   "comune": "Alfonsine",
+   "lat": 44.5166115,
+   "lon": 12.1083643,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "NatuRa - Museo Ravennate di Scienze Naturali",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/159394622",
+   "comune": "Alfonsine",
+   "lat": 44.5441579,
+   "lon": 12.1516864,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Presepe meccanico",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5311887448",
+   "comune": "Bagnacavallo",
+   "lat": 44.4482613,
+   "lon": 12.0108006,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro visite Cà Carnè",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4973618058",
+   "comune": "Brisighella",
+   "lat": 44.2268307,
+   "lon": 11.7375924,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Parco museo geologico ex cava del Monticino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q34599065",
+   "lat": 44.22526,
+   "lon": 11.766274,
+   "comune": "Brisighella",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo della Pieve del Tho",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672922",
+   "lat": 44.214085,
+   "lon": 11.752856,
+   "comune": "Brisighella",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Camera delle meraviglie",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1137741756",
+   "comune": "Casola Valsenio",
+   "lat": 44.2307675,
+   "lon": 11.6239622,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cristina D'Alberto",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4751588056",
+   "comune": "Faenza",
+   "lat": 44.282453,
+   "lon": 11.8774879,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Der Kunst Garten - Il Giardino dell'Arte",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4751589982",
+   "comune": "Faenza",
+   "lat": 44.2639074,
+   "lon": 11.8730163,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Esposizione archeologica di Palazzo Mazzolani",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12082428230",
+   "comune": "Faenza",
+   "lat": 44.2884249,
+   "lon": 11.8779141,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Ferniani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55140038",
+   "lat": 44.266265,
+   "lon": 11.831074,
+   "comune": "Faenza",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Officina Matteucci",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4751587014",
+   "comune": "Faenza",
+   "lat": 44.2871485,
+   "lon": 11.8797905,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Studio d'arte Goffredo Gaeta",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11023281471",
+   "comune": "Faenza",
+   "lat": 44.2685182,
+   "lon": 11.844869,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sub",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/896123097",
+   "comune": "Ravenna",
+   "lat": 44.4827345,
+   "lon": 12.2749171,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Parco delle 127 giornate di Riolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q108940324",
+   "lat": null,
+   "lon": null,
+   "comune": "Riolo Terme",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Laura Pausini Museum",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13130787401",
+   "comune": "Solarolo",
+   "lat": 44.3595232,
+   "lon": 11.8504527,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico della santissima Annunziata",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673043",
+   "lat": 44.359962,
+   "lon": 11.843986,
+   "comune": "Solarolo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Beata Vergine della Salute",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368786",
+   "lat": 44.369366,
+   "lon": 11.859574,
+   "comune": "Solarolo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Discoteca Le Cupole",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/151274545",
+   "comune": "Castel Bolognese",
+   "lat": 44.3173605,
+   "lon": 11.8070646,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Club 99",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/157745005",
+   "comune": "Cervia",
+   "lat": 44.2498177,
+   "lon": 12.3591706,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Indie Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10982215957",
+   "comune": "Cervia",
+   "lat": 44.2266255,
+   "lon": 12.3702528,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "La Villa",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/222907440",
+   "comune": "Cervia",
+   "lat": 44.3004769,
+   "lon": 12.3157373,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Pineta",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/636864818",
+   "comune": "Cervia",
+   "lat": 44.2760491,
+   "lon": 12.3487401,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Timida",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12752320217",
+   "comune": "Cervia",
+   "lat": 44.3329188,
+   "lon": 12.271929,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Dancing \"IL Gabbiano\"",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/152044319",
+   "comune": "Conselice",
+   "lat": 44.5142689,
+   "lon": 11.8328723,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Gate Showclub",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/151401013",
+   "comune": "Faenza",
+   "lat": 44.3124548,
+   "lon": 11.8945789,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Rione rosso",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2181396162",
+   "comune": "Faenza",
+   "lat": 44.2885689,
+   "lon": 11.8831435,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Baccara Disco",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4752489980",
+   "comune": "Lugo",
+   "lat": 44.4014214,
+   "lon": 11.8949083,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Tucson - DiscoPub",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3394432823",
+   "comune": "Lugo",
+   "lat": 44.480051,
+   "lon": 11.9457683,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Planet Kart Romagna",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7195072728",
+   "comune": "Massa Lombarda",
+   "lat": 44.4958218,
+   "lon": 11.8188193,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ca' del Liscio",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/151429624",
+   "comune": "Ravenna",
+   "lat": 44.3450393,
+   "lon": 12.2117436,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Onyx Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/20111262",
+   "comune": "Russi",
+   "lat": 44.3953758,
+   "lon": 12.0691789,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Piteco Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/181605523",
+   "comune": "Russi",
+   "lat": 44.3898379,
+   "lon": 12.0593401,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Casa della cultura G. Pittano",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/109793042",
+   "comune": "Casola Valsenio",
+   "lat": 44.2231939,
+   "lon": 11.6240264,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Nickelodeon Theater",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14096868928",
+   "comune": "Cervia",
+   "lat": 44.3363298,
+   "lon": 12.2625528,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro comunale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55138920",
+   "lat": null,
+   "lon": null,
+   "comune": "Cotignola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Torretta",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q106077246",
+   "lat": 44.290222,
+   "lon": 11.880269,
+   "comune": "Faenza",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium \"Arcangelo Corelli\"",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3343999485",
+   "comune": "Fusignano",
+   "lat": 44.4678022,
+   "lon": 11.9594772,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Palazzo Mauro De André",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4914648521",
+   "comune": "Ravenna",
+   "lat": 44.4217112,
+   "lon": 12.2277254,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "THEATRO",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14125587396",
+   "comune": "Ravenna",
+   "lat": 44.4326337,
+   "lon": 12.2926418,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Giuseppe Mazzini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46013542",
+   "lat": 44.260427,
+   "lon": 12.255647,
+   "comune": "Ravenna",
+   "sito": "",
+   "altri_nomi": [
+    "Teatro Mazzini"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala del Carmine",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/151286082",
+   "comune": "Sant'Agata sul Santerno",
+   "lat": 44.4461073,
+   "lon": 11.8294164,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Gulliver",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Alfonsine",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/alfonsine/6287/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza della Resistenza, 2 - Alfonsine (Ravenna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Gulliver",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Sarti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/667881374",
+   "comune": "Cervia",
+   "lat": 44.2613494,
+   "lon": 12.3483523,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/cervia/6405/",
+   "film_oggi": 1,
+   "indirizzo": "Via XX Settembre 98/a - Cervia (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Ulrico Sarti",
+   "priorita": 0
+  },
+  {
+   "nome": "Arena Cinema Europa",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/224120864",
+   "comune": "Faenza",
+   "lat": 44.2821514,
+   "lon": 11.8914219,
+   "sito": "https://www.cinemaeuropa.it/",
+   "altri_nomi": [
+    "Cinema Europa"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5612/",
+   "film_oggi": 1,
+   "indirizzo": "Via Sant'Antonino, 4 - Faenza (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Europa",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinedream",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/151399895",
+   "comune": "Faenza",
+   "lat": 44.311976,
+   "lon": 11.8973762,
+   "sito": "http://www.cinedream.it",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5775/",
+   "film_oggi": 15,
+   "indirizzo": "Via Granarolo, 155 - Faenza (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinedream Multiplex",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Italia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2313747032",
+   "comune": "Faenza",
+   "lat": 44.2841469,
+   "lon": 11.8821405,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5177/",
+   "film_oggi": 1,
+   "indirizzo": "Via Cavina, 3 - Faenza (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Italia",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Cinema Giuseppe Sarti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2313747051",
+   "comune": "Faenza",
+   "lat": 44.2846844,
+   "lon": 11.8804212,
+   "sito": "https://www.cinemaincentro.com/",
+   "wikidata": "Q46501481",
+   "altri_nomi": [
+    "Sarti"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5176/",
+   "film_oggi": 2,
+   "indirizzo": "Via Scaletta, 10 - Faenza (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Sarti",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinemacity",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ravenna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/6077/",
+   "film_oggi": 18,
+   "indirizzo": "Via Secondo Bini, 7 - Ravenna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: CinemaCity Multiplex",
+   "priorita": 0
+  },
+  {
+   "nome": "Jolly",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ravenna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/5613/",
+   "film_oggi": 2,
+   "indirizzo": "Via Renato Serra, 33 - Ravenna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Jolly",
+   "priorita": 0
+  },
+  {
+   "nome": "Mariani",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2585089489",
+   "comune": "Ravenna",
+   "lat": 44.4194575,
+   "lon": 12.1991387,
+   "sito": "https://www.cinemaincentro.com/Cinema-Mariani-Ravenna",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/5774/",
+   "film_oggi": 2,
+   "indirizzo": "Via Ponte Marino, 19 - Ravenna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Mariani",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Cinema Giardino",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4748571676",
+   "comune": "Brisighella",
+   "lat": 44.2230982,
+   "lon": 11.7729077,
+   "sito": "https://www.cinemagiardino.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Nuovo Cinema Giardino",
+   "priorita": 1
+  },
+  {
+   "nome": "Arena Borghesi",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/215552691",
+   "comune": "Faenza",
+   "lat": 44.2831156,
+   "lon": 11.8760566,
+   "sito": "https://www.cineclubilraggioverde.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Arena Borghesi",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema City",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/657853385",
+   "comune": "Ravenna",
+   "lat": 44.4181358,
+   "lon": 12.1713082,
+   "sito": "https://www.cinemacity.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: CinemaCity Multiplex",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico delle Cappuccine",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/300270781",
+   "comune": "Bagnacavallo",
+   "lat": 44.4186756,
+   "lon": 11.9751954,
+   "sito": "http://www.centrolecappuccine.it",
+   "wikidata": "Q55368550",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Arena Cappuccine",
+   "priorita": 1
+  },
+  {
+   "nome": "Basilica di San Vitale e Mausoleo di Galla Placidia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q832278",
+   "lat": 44.416738,
+   "lon": 12.2046,
+   "comune": "Ravenna",
+   "sito": "https://www.ravennamosaici.it/basilica-di-santapollinare-nuovo/",
+   "altri_nomi": [
+    "basilica di Sant'Apollinare Nuovo"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Basilica di San Francesco",
+   "priorita": 1
+  },
+  {
+   "nome": "Domus dei tappeti di pietra",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4031165344",
+   "comune": "Ravenna",
+   "lat": 44.4188108,
+   "lon": 12.1949075,
+   "sito": "http://www.domusdeitappetidipietra.it/",
+   "wikidata": "Q1238780",
+   "coperto": true,
+   "coperto_da": "incontri: Domus dei Tappeti di Pietra e altri luoghi",
+   "priorita": 1
+  },
+  {
+   "nome": "MAR - Museo d'Arte della città di Ravenna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/296084002",
+   "comune": "Ravenna",
+   "lat": 44.4138594,
+   "lon": 12.2067818,
+   "sito": "http://www.mar.ra.it/",
+   "wikidata": "Q18810142",
+   "altri_nomi": [
+    "MAR Museo d'Arte della città di Ravenna"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: MAR - Museo d'Arte della città di Ravenna",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Byron e del Risorgimento",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12410064472",
+   "comune": "Ravenna",
+   "lat": 44.4189468,
+   "lon": 12.1970064,
+   "sito": "https://www.palazzoguiccioli.it/museobyron/",
+   "wikidata": "Q135103595",
+   "coperto": true,
+   "coperto_da": "mostre: Musei Byron e del Risorgimento",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Nazionale di Ravenna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/2109453",
+   "comune": "Ravenna",
+   "lat": 44.420265,
+   "lon": 12.1960015,
+   "sito": "https://www.polomusealeemiliaromagna.beniculturali.it/musei/museo-nazionale-di-ravenna",
+   "wikidata": "Q3868429",
+   "coperto": true,
+   "coperto_da": "incontri: Museo Nazionale di Ravenna",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Risorgimento di Ravenna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4149594447",
+   "comune": "Ravenna",
+   "lat": 44.4137223,
+   "lon": 12.1999407,
+   "sito": "http://www.tamoravenna.it",
+   "wikidata": "Q4000755",
+   "altri_nomi": [
+    "Biblioteca comunale Classense",
+    "Museo del TAMO"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Biblioteca Classense",
+   "priorita": 1
+  },
+  {
+   "nome": "Bronson Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4752831462",
+   "comune": "Ravenna",
+   "lat": 44.3820132,
+   "lon": 12.2008178,
+   "sito": "https://www.bronsonproduzioni.com/club-beach-cafe/bronson-club/",
+   "coperto": true,
+   "coperto_da": "eventi: Bronson",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Socjale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12574122722",
+   "comune": "Bagnacavallo",
+   "lat": 44.423206,
+   "lon": 12.0928548,
+   "sito": "http://www.teatrosocjale.it/",
+   "wikidata": "Q106084018",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Socjale",
+   "priorita": 1
+  },
+  {
+   "nome": "ridotto del teatro comunale \"Angelo Masini\"",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/674948467",
+   "comune": "Faenza",
+   "lat": 44.285545,
+   "lon": 11.882089,
+   "sito": "https://www.accademiaperduta.it/",
+   "wikidata": "Q16268820",
+   "altri_nomi": [
+    "Teatri Comunale Angelo Masini"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Masini",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Moderno",
+   "cat": "teatro",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1715967301",
+   "comune": "Fusignano",
+   "lat": 44.4671873,
+   "lon": 11.9621919,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/fusignano/21353/",
+   "film_oggi": 1,
+   "indirizzo": "Corso Renato Emaildi, 32 - Fusignano (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Moderno",
+   "priorita": 1
+  },
+  {
+   "nome": "CISIM",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12778223962",
+   "comune": "Ravenna",
+   "lat": 44.4181157,
+   "lon": 12.3047807,
+   "sito": "https://www.ccisim.it/",
+   "coperto": true,
+   "coperto_da": "eventi: Cisim",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro comunale Dante Alighieri",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/158269489",
+   "comune": "Ravenna",
+   "lat": 44.4174821,
+   "lon": 12.2010439,
+   "sito": "https://www.teatroalighieri.org",
+   "wikidata": "Q3981961",
+   "altri_nomi": [
+    "Teatro Dante Alighieri"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Alighieri",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa-Museo Rossini",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/696566266",
+   "comune": "Sant'Agata sul Santerno",
+   "lat": 44.4204685,
+   "lon": 11.9093923,
+   "sito": "http://www.teatrorossini.it",
+   "altri_nomi": [
+    "Teatro Rossini"
+   ],
+   "wikidata": "Q7691950",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Rossini",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinearena Pinarella",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5777592654",
+   "comune": "Cervia",
+   "lat": 44.2420898,
+   "lon": 12.3626472,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Arena Pinarella",
+   "priorita": 2
+  },
+  {
+   "nome": "Gulliver",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1292894429",
+   "comune": "Fusignano",
+   "lat": 44.5074537,
+   "lon": 12.0392361,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Gulliver",
+   "priorita": 2
+  },
+  {
+   "nome": "Astoria multisala",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/105396820",
+   "comune": "Ravenna",
+   "lat": 44.4253603,
+   "lon": 12.2300026,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Astoria Multisala",
+   "priorita": 2
+  },
+  {
+   "nome": "Planetario",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/665486891",
+   "comune": "Ravenna",
+   "lat": 44.4137585,
+   "lon": 12.2083251,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "incontri: Planetario di Ravenna e altri luoghi",
+   "priorita": 2
+  }
+ ]
+}

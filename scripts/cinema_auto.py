@@ -192,6 +192,44 @@ def leggi_mymovies(h):
     return out
 
 
+def leggi_mymovies_sala(h):
+    """Film e orari di oggi dalla pagina di una sala su mymovies (robots.txt di mymovies.it permette tutto).
+    6/12/2026 (censimento dei luoghi): è la fonte che copre tutte le province, anche le sale che movieplayer e CineMap non
+    hanno (Palazzo Vecchio di Bagnacavallo). Ogni film: blocco «schedine-titolo», orari fra «OGGI AL CINEMA» e «In provincia»."""
+    if "<h1>" not in h:
+        raise ValueError("struttura della pagina mymovies cambiata (manca h1)")
+    b = h[h.find("<h1>"):]
+    if re.search(r"Non sono presenti film in programmazione", b, re.I):
+        return []
+    out = []
+    for p in b.split('class="schedine-titolo"')[1:]:
+        tt = re.search(r'<a href="(https://www\.mymovies\.it/film/\d{4}/[^"]+)" title="([^"]+)"', p[:3000])
+        if not tt:
+            continue
+        piano = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", " ", p[:60000], flags=re.S)))
+        i = piano.find("OGGI AL CINEMA")
+        if i < 0:
+            continue
+        fine = min([j for j in (piano.find("In provincia", i), piano.find("oppure cerca", i), piano.find("Recensione |", i)) if j > 0] or [i + 600])
+        orari = sorted({o for o in (ora(x) for x in re.findall(r"\b\d{1,2}[:.]\d{2}\b", piano[i:fine])) if o})
+        if not orari:
+            continue
+        lancio = re.search(r'schedine-lancio">(.*?)</div>', p, re.S)
+        lancio = lancio.group(1) if lancio else ""
+        gen = [html.unescape(g) for g in re.findall(r'title="Film [^"]+" href="https://www\.mymovies\.it/film/[a-z-]+/">([^<]+)</a>', lancio)]
+        du = re.search(r"Durata (\d+) Minuti", lancio)
+        an = re.search(r'/film/(\d{4})/">\d{4}</a>', lancio)
+        reg = re.search(r"Un film di (.*?)\.\s*(?:<span|<strong|</div>|Con )", p, re.S)
+        con = re.search(r"Con (.*?)(?:Uscita|</span>)", p[max(0, p.find("Un film di")):], re.S) if "Un film di" in p else None
+        nomi = lambda s: [html.unescape(x).strip() for x in re.findall(r">([^<]+)</a>", s)]
+        r_ = nomi(reg.group(1)) if reg else []
+        c_ = nomi(con.group(1))[:4] if con else []
+        out.append({"titolo": html.unescape(tt.group(2)), "orari": orari, "versione": "", "genere": ", ".join(gen),
+                    "regia": " e ".join(r_), "interpreti": (", ".join(c_[:-1]) + " e " + c_[-1]) if len(c_) > 1 else "".join(c_),
+                    "durata": int(du.group(1)) if du else None, "anno": int(an.group(1)) if an else None, "scheda": tt.group(1)})
+    return out
+
+
 WFILE = os.path.join(RADICE, "dati", "film_wiki.json")
 
 
@@ -488,6 +526,20 @@ def main():
                 lette.append(s["nome"])
         except Exception as e:
             fallite.append(f"{s['nome']} (cinemap): {e}")
+    # mymovies (6/12/2026): per le sale che hanno il campo `mymovies` e che movieplayer e CineMap non hanno letto
+    for s in d["sale"]:
+        u = s.get("mymovies", "") or (s.get("fonte", "") if "mymovies.it/cinema/" in s.get("fonte", "") else "")
+        if not u.startswith("https://www.mymovies.it/cinema/") or s.get("film") or s["nome"] in CT_SALE.values():
+            continue
+        try:
+            s["film"] = leggi_mymovies_sala(scarica(u))
+            for f in s["film"]:
+                f["giorni"] = {oggi.isoformat(): f["orari"]}
+            if s["nome"] not in lette:
+                lette.append(s["nome"])
+        except Exception as e:
+            s["film"] = []
+            fallite.append(f"{s['nome']} (mymovies): {e}")
     # Cineteca
     ct_ok = True
     try:

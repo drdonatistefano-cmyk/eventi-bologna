@@ -1,0 +1,2838 @@
+{
+ "sigla": "mo",
+ "nome": "Modena",
+ "iso": "IT-MO",
+ "data": "2026-12-06",
+ "fonti": {
+  "osm": 126,
+  "wikidata": 604,
+  "mymovies": 12
+ },
+ "errori": [],
+ "comuni": [
+  "Bastiglia",
+  "Bomporto",
+  "Campogalliano",
+  "Camposanto",
+  "Carpi",
+  "Castelfranco Emilia",
+  "Castelnuovo Rangone",
+  "Castelvetro di Modena",
+  "Cavezzo",
+  "Concordia sulla Secchia",
+  "Fanano",
+  "Finale Emilia",
+  "Fiorano Modenese",
+  "Fiumalbo",
+  "Formigine",
+  "Frassinoro",
+  "Guiglia",
+  "Lama Mocogno",
+  "Maranello",
+  "Marano sul Panaro",
+  "Medolla",
+  "Mirandola",
+  "Modena",
+  "Montecreto",
+  "Montefiorino",
+  "Montese",
+  "Nonantola",
+  "Novi di Modena",
+  "Palagano",
+  "Pavullo nel Frignano",
+  "Pievepelago",
+  "Polinago",
+  "Prignano sulla Secchia",
+  "Ravarino",
+  "Riolunato",
+  "San Cesario sul Panaro",
+  "San Felice sul Panaro",
+  "San Possidonio",
+  "San Prospero",
+  "Sassuolo",
+  "Savignano sul Panaro",
+  "Serramazzoni",
+  "Sestola",
+  "Soliera",
+  "Spilamberto",
+  "Vignola",
+  "Zocca"
+ ],
+ "luoghi": [
+  {
+   "nome": "Nuovo Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Castelfranco Emilia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/modena/castelfrancoemilia/5898/",
+   "film_oggi": 5,
+   "indirizzo": "Via Don Luigi Roncagli, 13 - Castelfranco Emilia (Modena)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Teatro Primavera",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/186645391",
+   "comune": "Fiorano Modenese",
+   "lat": 44.5386755,
+   "lon": 10.8110583,
+   "sito": "",
+   "wikidata": "Q109690337",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Cortese",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167389030",
+   "comune": "Campogalliano",
+   "lat": 44.6888884,
+   "lon": 10.867861,
+   "sito": "https://villacortesecampogalliano.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Marchetti",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167115368",
+   "comune": "Formigine",
+   "lat": 44.6053402,
+   "lon": 10.8637736,
+   "sito": "https://www.villamarchetti.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Baluardo della Cittadella",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167119162",
+   "comune": "Modena",
+   "lat": 44.6532171,
+   "lon": 10.9204748,
+   "sito": "https://www.baluardodellacittadella.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Cesi",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167378401",
+   "comune": "Nonantola",
+   "lat": 44.6669666,
+   "lon": 11.0106548,
+   "sito": "https://www.marionericatering.it/villa-cesi/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Emma",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167378229",
+   "comune": "Nonantola",
+   "lat": 44.6751635,
+   "lon": 11.0347627,
+   "sito": "https://www.villaemma.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Teresa",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/165416838",
+   "comune": "Soliera",
+   "lat": 44.7453718,
+   "lon": 10.8790727,
+   "sito": "https://www.villateresacarpi.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della civiltà contadina di Bastiglia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360799",
+   "lat": 44.726383,
+   "lon": 11.000482,
+   "comune": "Bastiglia",
+   "sito": "http://www.museimodenesi.it/page.asp?IDCategoria=280&IDSezione=5433",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Bilancia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/167387224",
+   "comune": "Campogalliano",
+   "lat": 44.6910813,
+   "lon": 10.8402328,
+   "sito": "http://www.museodellabilancia.it",
+   "wikidata": "Q55673191",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Campo di Fossoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q321506",
+   "lat": 44.827922,
+   "lon": 10.901442,
+   "comune": "Carpi",
+   "sito": "https://www.fondazionefossoli.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano di arta sacra \"Cardinale Rodolfo Pio\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11902094645",
+   "comune": "Carpi",
+   "lat": 44.785373,
+   "lon": 10.8828922,
+   "sito": "http://www.palazzodeipio.it/imusei",
+   "wikidata": "Q113512588",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Foresti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q106092168",
+   "lat": 44.779611,
+   "lon": 10.881912,
+   "comune": "Carpi",
+   "sito": "http://www.palazzoforesti.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo-monumento al deportato politico e razziale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q938955",
+   "lat": 44.783361111,
+   "lon": 10.886222222,
+   "comune": "Carpi",
+   "sito": "http://www.palazzodeipio.it/imusei/Sezione.jsp?idSezione=33",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico Anton Celeste Simonini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4770998267",
+   "comune": "Castelfranco Emilia",
+   "lat": 44.594813,
+   "lon": 11.0535887,
+   "sito": "https://www.comune.castelfranco-emilia.mo.it/amministrazione/uffici/museo-civico-archeologico",
+   "wikidata": "Q3867796",
+   "altri_nomi": [
+    "Museo Civico \"Antonin Celeste Simonini\""
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musa - Museo della Salumeria",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12364445061",
+   "comune": "Castelnuovo Rangone",
+   "lat": 44.5519543,
+   "lon": 10.9382586,
+   "sito": "http://www.museodellasalumeria.it",
+   "wikidata": "Q112275069",
+   "altri_nomi": [
+    "Museo della Salumeria"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Parco archeologico e museo all'aperto della Terramara di Montale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385727",
+   "lat": 44.568356,
+   "lon": 10.905603,
+   "comune": "Castelnuovo Rangone",
+   "sito": "http://www.parcomontale.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "MUS.A - Museo dell’assurdo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11897282952",
+   "comune": "Castelvetro di Modena",
+   "lat": 44.5023466,
+   "lon": 10.9430556,
+   "sito": "https://www.provincia.modena.it/luogo/musa-museo-dellassurdo-castelvetro/",
+   "wikidata": "Q55672843",
+   "altri_nomi": [
+    "Museo Dell'Assurdo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del vino e della società rurale \"Rosso Graspa\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11833047523",
+   "comune": "Castelvetro di Modena",
+   "lat": 44.4878301,
+   "lon": 10.9079476,
+   "sito": "https://www.castellolevizzano.it/museo-rosso-graspa/",
+   "wikidata": "Q125358695",
+   "altri_nomi": [
+    "Museo Rosso Graspa"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dei Monti della Riva",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4769172443",
+   "comune": "Fanano",
+   "lat": 44.2114952,
+   "lon": 10.8425476,
+   "sito": "https://montidellariva.jimdofree.com/",
+   "wikidata": "Q127111745",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei Civici - Sez. di Archeologica e Storia Naturale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113512589",
+   "lat": null,
+   "lon": null,
+   "comune": "Finale Emilia",
+   "sito": "http://www.comunefinale.net",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo di Ca' Rossa",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/149175114",
+   "comune": "Fiorano Modenese",
+   "lat": 44.5143447,
+   "lon": 10.8266673,
+   "sito": "http://www.fiorano.it/Turismo/salse%20nirano/ri/ecomuseo.htm",
+   "wikidata": "Q112275000",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della ceramica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360808",
+   "lat": 44.520267,
+   "lon": 10.859372,
+   "comune": "Fiorano Modenese",
+   "sito": "https://www.fioranoturismo.it/it/ceramica/museo-della-ceramica",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di arte sacra di Fiumalbo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13598064205",
+   "comune": "Fiumalbo",
+   "lat": 44.1798077,
+   "lon": 10.6475446,
+   "sito": "http://www.comune.fiumalbo.mo.it",
+   "wikidata": "Q55360811",
+   "altri_nomi": [
+    "Museo d'Arte Sacra"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro visite Borgo dei Sassi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q133257604",
+   "lat": 44.387581,
+   "lon": 10.948842,
+   "comune": "Guiglia",
+   "sito": "http://www.sassidiroccamalatina.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del borlengo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q138754967",
+   "lat": null,
+   "lon": null,
+   "comune": "Guiglia",
+   "sito": "https://www.castellodiguiglia.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo giardino delle rose antiche",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/761240731",
+   "comune": "Maranello",
+   "lat": 44.4803736,
+   "lon": 10.8397654,
+   "sito": "https://www.museoroseantiche.it",
+   "wikidata": "Q55386527",
+   "altri_nomi": [
+    "Museo Giardino della Rosa Antica"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4459681898",
+   "comune": "Modena",
+   "lat": 44.6499197,
+   "lon": 10.928078,
+   "sito": "http://www.lagalleriabper.it",
+   "wikidata": "Q123009740",
+   "altri_nomi": [
+    "Archivio di Stato",
+    "La Galleria. Collezione e Archivio Storico",
+    "collezione Caffè Cagliari - Le macchine da caffè"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675858",
+   "lat": 44.63541,
+   "lon": 10.95551,
+   "comune": "Modena",
+   "sito": "http://www.caffecagliari.it",
+   "altri_nomi": [
+    "collezione Caffè Cagliari - Le macchine da caffè"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Gipsoteca Giuseppe Graziosi",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9686505517",
+   "comune": "Modena",
+   "lat": 44.6906061,
+   "lon": 10.9005209,
+   "sito": "https://www.museocivicomodena.it/it/raccolte/read-more-arte/gipsoteca-giuseppe-graziosi",
+   "altri_nomi": [
+    "Museo Giuseppe Giusti"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "MaTa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3791817591",
+   "comune": "Modena",
+   "lat": 44.6526038,
+   "lon": 10.9289776,
+   "sito": "http://www.mata.modena.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei del duomo di Modena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/116867733",
+   "comune": "Modena",
+   "lat": 44.6465647,
+   "lon": 10.9256859,
+   "sito": "https://museidelduomodimodena.it",
+   "wikidata": "Q55360826",
+   "altri_nomi": [
+    "Musei del Duomo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Enzo Ferrari",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1176584570",
+   "comune": "Modena",
+   "lat": 44.6521108,
+   "lon": 10.9365263,
+   "sito": "https://www.ferrari.com/museums/enzo-ferrari-modena",
+   "wikidata": "Q3329137",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Muratoriano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4712471635",
+   "comune": "Modena",
+   "lat": 44.6491424,
+   "lon": 10.9247084,
+   "sito": "http://www.centrostudimuratoriani.it",
+   "wikidata": "Q55360835",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Parrocchiale d'Arte Sacra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112338395",
+   "lat": null,
+   "lon": null,
+   "comune": "Modena",
+   "sito": "https://www.castelbolognese.org/edifici-e-monumenti/chiese/chiesa-di-san-petronio/chiesa-di-san-petronio-itinerario-artistico/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Universitario Gemma",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11178693226",
+   "comune": "Modena",
+   "lat": 44.6467957,
+   "lon": 10.9240598,
+   "sito": "https://www.museogemma.unimore.it",
+   "wikidata": "Q55360817",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo astronomico geofisico di Modena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385731",
+   "lat": 44.64814,
+   "lon": 10.929337,
+   "comune": "Modena",
+   "sito": "http://www.museoastrogeo.unimo.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo auto storica \"Stanguellini\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/2228080",
+   "comune": "Modena",
+   "lat": 44.6356644,
+   "lon": 10.950361,
+   "sito": "https://www.stanguellini.it/en/",
+   "wikidata": "Q55360818",
+   "altri_nomi": [
+    "Museo Stanguellini"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico etnologico di Modena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/995223577",
+   "comune": "Modena",
+   "lat": 44.6479004,
+   "lon": 10.9204752,
+   "sito": "https://gallerie-estensi.beniculturali.it/",
+   "wikidata": "Q774128",
+   "altri_nomi": [
+    "Lapidario Romano dei Musei Civici"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del combattente di Modena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11264851225",
+   "comune": "Modena",
+   "lat": 44.6410759,
+   "lon": 10.91848,
+   "sito": "",
+   "wikidata": "Q55360831",
+   "altri_nomi": [
+    "IKOS"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Raccolta d'Arte della Provincia di Modena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112338390",
+   "lat": null,
+   "lon": null,
+   "comune": "Modena",
+   "sito": "http://www.museimodenesi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Caprile",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q141154229",
+   "lat": null,
+   "lon": null,
+   "comune": "Montecreto",
+   "sito": "https://www.comune.montecreto.mo.it/home/vivere/cultura/museo-del-caprile-di-magrignana.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della comunità di Montecreto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q107394985",
+   "lat": 44.248933333,
+   "lon": 10.720783333,
+   "comune": "Montecreto",
+   "sito": "https://www.comune.montecreto.mo.it/home/vivere/cultura/museo-della-comunit--di-montecreto.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Repubblica di Montefiorino e della Resistenza italiana",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9125582311",
+   "comune": "Montefiorino",
+   "lat": 44.3594689,
+   "lon": 10.6255023,
+   "sito": "https://resistenzamontefiorino.it/",
+   "wikidata": "Q26986940",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Iola di Montese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1806981127",
+   "comune": "Montese",
+   "lat": 44.2458005,
+   "lon": 10.9524839,
+   "sito": "http://www.sulleormedeinostripadri.it",
+   "wikidata": "Q55360861",
+   "altri_nomi": [
+    "Museo di Iola Montese"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diffuso della Linea Gotica di Montese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q127714937",
+   "lat": null,
+   "lon": null,
+   "comune": "Montese",
+   "sito": "https://www.lineagoticamontese.eu/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico di Montese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12068313887",
+   "comune": "Montese",
+   "lat": 44.2681227,
+   "lon": 10.9383357,
+   "sito": "http://www.comune.montese.mo.it",
+   "wikidata": "Q55360859",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "raccolta Augusto Righi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360854",
+   "lat": 44.267155,
+   "lon": 10.940254,
+   "comune": "Montese",
+   "sito": "https://bbcc.regione.emilia-romagna.it/pater/loadcard.do?id_card=26575&force=1",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Nonantola",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125636799",
+   "lat": 44.676844,
+   "lon": 11.044119,
+   "comune": "Nonantola",
+   "sito": "https://museodinonantola.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo diocesano d'arte sacra e benedettino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868322",
+   "lat": 44.677992,
+   "lon": 11.043202,
+   "comune": "Nonantola",
+   "sito": "http://www.abbazianonantola.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo Covili",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/135775195",
+   "comune": "Pavullo nel Frignano",
+   "lat": 44.3440684,
+   "lon": 10.8383885,
+   "sito": "https://www.coviliarte.com/",
+   "wikidata": "Q124830822",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Gallerie Civiche di Palazzo Ducale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/14306045487",
+   "comune": "Pavullo nel Frignano",
+   "lat": 44.3412666,
+   "lon": 10.8348614,
+   "sito": "",
+   "wikidata": "Q141802834",
+   "altri_nomi": [
+    "Gallerie Civiche"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo naturalistico del Frignano Ferruccio Minghelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672848",
+   "lat": 44.32153,
+   "lon": 10.821904,
+   "comune": "Pavullo nel Frignano",
+   "sito": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/",
+   "altri_nomi": [
+    "Centro museale Montecuccolo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle mummie di Roccapelago",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/358620798",
+   "comune": "Pievepelago",
+   "lat": 44.2041911,
+   "lon": 10.5922957,
+   "sito": "http://www.museomummieroccapelago.com",
+   "wikidata": "Q123009742",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Horacio Pagani",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5455004214",
+   "comune": "San Cesario sul Panaro",
+   "lat": 44.5887509,
+   "lon": 11.0236551,
+   "sito": "https://www.pagani.com/pagani-museo-e-atelier/",
+   "wikidata": "Q130372974",
+   "altri_nomi": [
+    "Pagani Museo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra archeologica \"Giuseppe Venturini\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360867",
+   "lat": 44.83936,
+   "lon": 11.140601,
+   "comune": "San Felice sul Panaro",
+   "sito": "http://www.comunesanfelice.net",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro di documentazione industria italiana delle piastrelle di ceramica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360874",
+   "lat": 44.559715,
+   "lon": 10.798548,
+   "comune": "Sassuolo",
+   "sito": "http://www.confindustriaceramica.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria Marca Corona",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672955",
+   "lat": 44.562767,
+   "lon": 10.800306,
+   "comune": "Sassuolo",
+   "sito": "http://www.marcacorona.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Bertozzi & Casoni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4769492903",
+   "comune": "Sassuolo",
+   "lat": 44.5413254,
+   "lon": 10.7798848,
+   "sito": "https://www.museobertozziecasoni.com/",
+   "wikidata": "Q112275071",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "palazzo Ducale di Sassuolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3890054",
+   "lat": 44.54259,
+   "lon": 10.780139,
+   "comune": "Sassuolo",
+   "sito": "http://www.gallerie-estensi.beniculturali.it/palazzo-ducale/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei della Venere e dell'Elefante",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4769617503",
+   "comune": "Savignano sul Panaro",
+   "lat": 44.4799048,
+   "lon": 11.0329768,
+   "sito": "http://www.savignano.it",
+   "wikidata": "Q55360880",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico \"Augusta Redorici Roffi\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13684198730",
+   "comune": "Savignano sul Panaro",
+   "lat": 44.4770891,
+   "lon": 11.0079639,
+   "sito": "",
+   "wikidata": "Q68660340",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo giardino delle rose antiche",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386527",
+   "lat": 44.480167,
+   "lon": 10.831722,
+   "comune": "Serramazzoni",
+   "sito": "https://www.museoroseantiche.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Aceto Balsamico Tradizionale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2628346891",
+   "comune": "Spilamberto",
+   "lat": 44.533363,
+   "lon": 11.0238254,
+   "sito": "https://museodelbalsamicotradizionale.org",
+   "altri_nomi": [
+    "Antiquarium Museo Archeologico"
+   ],
+   "wikidata": "Q55360886",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Vignola",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360890",
+   "lat": 44.477768,
+   "lon": 11.010694,
+   "comune": "Vignola",
+   "sito": "https://www.visitvignola.it/luoghi/museo-civico-vignola/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di ecologia e storia naturale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/14166836617",
+   "comune": "Vignola",
+   "lat": 44.4559045,
+   "lon": 10.9667126,
+   "sito": "https://www.comune.marano.mo.it/marano_cultura_e_territorio/cultura/museo_delle_energie.htm",
+   "wikidata": "Q118366443",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Cinema Antonio Marmi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q123009743",
+   "lat": null,
+   "lon": null,
+   "comune": "Vignola",
+   "sito": "http://museocinemamarmi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Castagno e del Borlengo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/169397318",
+   "comune": "Zocca",
+   "lat": 44.3415706,
+   "lon": 11.0180537,
+   "sito": "https://www.museodelcastagnoedelborlengo.it/",
+   "wikidata": "Q55360900",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della tigella",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/696034970",
+   "comune": "Zocca",
+   "lat": 44.3651178,
+   "lon": 10.9516434,
+   "sito": "",
+   "wikidata": "Q67386055",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro del Popolo di Vallalta",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/165647226",
+   "comune": "Concordia sulla Secchia",
+   "lat": 44.9154652,
+   "lon": 10.9815587,
+   "sito": "",
+   "altri_nomi": [
+    "Teatro del Popolo"
+   ],
+   "wikidata": "Q61771402",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46503040",
+   "lat": 44.833477,
+   "lon": 11.29662,
+   "comune": "Finale Emilia",
+   "sito": "https://www.comunefinale.net/it-it/vivere-il-comune/cosa-vedere/teatro-sociale-45774-1-4552042e060f732e0bbbbb0e6b7c385b",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13169467516",
+   "comune": "Fiumalbo",
+   "lat": 44.1796409,
+   "lon": 10.6474657,
+   "sito": "",
+   "wikidata": "Q125566909",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Auditorium Spira Mirabilis",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/392281246",
+   "comune": "Formigine",
+   "lat": 44.5763975,
+   "lon": 10.83903,
+   "sito": "https://www.comune.formigine.mo.it/aree-tematiche/cultura-sport-e-tempo-libero/auditorium-spira-mirabilis#null",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Astoria",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/165774092",
+   "comune": "Medolla",
+   "lat": 44.8847498,
+   "lon": 11.0668385,
+   "sito": "",
+   "wikidata": "Q106086923",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Banda Cittadina Andrea Ferri",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167113905",
+   "comune": "Modena",
+   "lat": 44.6531786,
+   "lon": 10.9064844,
+   "sito": "https://www.bandadimodena.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Drama Teatro",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1151442342",
+   "comune": "Modena",
+   "lat": 44.6387117,
+   "lon": 10.9225686,
+   "sito": "https://dramateatro.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Società dell'Ottavo Reparto 1919",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7997534397",
+   "comune": "Modena",
+   "lat": 44.6486843,
+   "lon": 10.9274178,
+   "sito": "https://www.sandrone.net/",
+   "wikidata": "Q124830807",
+   "altri_nomi": [
+    "Società del Sandrone"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzina dei Giardini",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12150317854",
+   "comune": "Modena",
+   "lat": 44.6496945,
+   "lon": 10.9334797,
+   "sito": "https://www.fmav.org/location/fmav-palazzina-dei-giardini/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Del Tempio",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6920542748",
+   "comune": "Modena",
+   "lat": 44.6510808,
+   "lon": 10.9340101,
+   "sito": "https://www.tempiomodena.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro del Collegio di San Carlo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46496999",
+   "lat": 44.645454,
+   "lon": 10.927218,
+   "comune": "Modena",
+   "sito": "https://www.fondazionesancarlo.it/fondazione/uso-strutture/sale-disponibili/teatro/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/165773999",
+   "comune": "San Possidonio",
+   "lat": 44.8881949,
+   "lon": 11.0652511,
+   "sito": "",
+   "wikidata": "Q27903059",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Jacopo Cantelli",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2935272891",
+   "comune": "Vignola",
+   "lat": 44.4772057,
+   "lon": 11.0080765,
+   "sito": "https://www.teatrocantelli.it/",
+   "altri_nomi": [
+    "Dislocata"
+   ],
+   "wikidata": "Q106054002",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Spinelli",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q65954192",
+   "lat": 44.830461,
+   "lon": 11.293913,
+   "comune": "Finale Emilia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinemalux",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/290278246",
+   "comune": "Frassinoro",
+   "lat": 44.26613,
+   "lon": 10.5094672,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Cavour",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159456",
+   "lat": 44.6499501,
+   "lon": 10.9285026,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Metropol",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159480",
+   "lat": 44.6462327,
+   "lon": 10.9282045,
+   "comune": "Modena",
+   "sito": "",
+   "altri_nomi": [
+    "Cinema Embassy"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Olympia",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159558",
+   "lat": 44.6414223,
+   "lon": 10.9332406,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Principe",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159578",
+   "lat": 44.6515901,
+   "lon": 10.9329412,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Scala",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159604",
+   "lat": 44.652857,
+   "lon": 10.91433,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa Ascari",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14319365260",
+   "comune": "Carpi",
+   "lat": 44.7885421,
+   "lon": 10.8666997,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1348526148",
+   "comune": "Concordia sulla Secchia",
+   "lat": 44.9194926,
+   "lon": 10.9891639,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa Agazzotti–Testi",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167119904",
+   "comune": "Modena",
+   "lat": 44.6482505,
+   "lon": 10.804315,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa Casino Riva",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167392522",
+   "comune": "Nonantola",
+   "lat": 44.6626677,
+   "lon": 11.0098383,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa CastelCresecente",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10003987680",
+   "comune": "Ravarino",
+   "lat": 44.7484057,
+   "lon": 11.1021669,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala Biasin",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2287309604",
+   "comune": "Sassuolo",
+   "lat": 44.5421812,
+   "lon": 10.7808496,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55115463",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "ex sinagoga di Carpi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3961362",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Collezione Righini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131576731",
+   "lat": null,
+   "lon": null,
+   "comune": "Castelfranco Emilia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Area di scavo",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/149463850",
+   "comune": "Castelnuovo Rangone",
+   "lat": 44.5760458,
+   "lon": 10.9091636,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo all'aperto di scultura su pietra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q65581088",
+   "lat": 44.207621,
+   "lon": 10.7943498,
+   "comune": "Fanano",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro Visite Ca' Tassi",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/186645729",
+   "comune": "Fiorano Modenese",
+   "lat": 44.5117473,
+   "lon": 10.8221727,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo e Centro di documentazione del Castello",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672917",
+   "lat": 44.57513,
+   "lon": 10.846724,
+   "comune": "Formigine",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Mostra Naturalistica Gli ambienti del Parco;gli ambienti del parco",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4412874231",
+   "comune": "Guiglia",
+   "lat": 44.3980673,
+   "lon": 10.9524276,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Collezione di moto d'epoca di Oreste e Renato Tonozzi",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/157418381",
+   "comune": "Lama Mocogno",
+   "lat": 44.2982286,
+   "lon": 10.7460477,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del borlengo",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13668394374",
+   "comune": "Marano sul Panaro",
+   "lat": 44.428384,
+   "lon": 10.9568801,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del biomedicale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56640630",
+   "lat": 44.885836,
+   "lon": 11.064169,
+   "comune": "Mirandola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ares Design",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11328959935",
+   "comune": "Modena",
+   "lat": 44.6452124,
+   "lon": 10.9288395,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo d'Arte Medievale e Moderna (Modena)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q124445924",
+   "lat": null,
+   "lon": null,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo dei presepi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386524",
+   "lat": 44.688072,
+   "lon": 10.915508,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Predelli Gianni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112338388",
+   "lat": null,
+   "lon": null,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "SognArte",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4712450841",
+   "comune": "Modena",
+   "lat": 44.6482349,
+   "lon": 10.9265094,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Mostra Sulle orme di Obizzo da Montegarullo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360864",
+   "lat": 44.208046,
+   "lon": 10.618729,
+   "comune": "Pievepelago",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Mostra storico didattica permanente di Ravarino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385734",
+   "lat": 44.724163,
+   "lon": 11.098375,
+   "comune": "Ravarino",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1775959533",
+   "comune": "San Possidonio",
+   "lat": 44.8888329,
+   "lon": 11.0648372,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Musei del castello di Sestola",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360882",
+   "lat": 44.23219,
+   "lon": 10.772351,
+   "comune": "Sestola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "New Angolo di Paradiso",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13226722434",
+   "comune": "Formigine",
+   "lat": 44.6209569,
+   "lon": 10.858406,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Crepapelle",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167119869",
+   "comune": "Modena",
+   "lat": 44.6710711,
+   "lon": 10.865667,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Frozen",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167118266",
+   "comune": "Modena",
+   "lat": 44.6057359,
+   "lon": 10.9161416,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "OFF Modena",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11802544363",
+   "comune": "Modena",
+   "lat": 44.6485248,
+   "lon": 10.9458697,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Snoopy",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5920681921",
+   "comune": "Modena",
+   "lat": 44.6542568,
+   "lon": 10.9189095,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Tube Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167120999",
+   "comune": "Modena",
+   "lat": 44.6538936,
+   "lon": 10.9358861,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Circolo Musicale Lato B",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/165837810",
+   "comune": "Finale Emilia",
+   "lat": 44.8382364,
+   "lon": 11.2503386,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Incontro",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3992348608",
+   "comune": "Formigine",
+   "lat": 44.5830853,
+   "lon": 10.8230213,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Aula Magna Rita Levi Montalcini",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/509005025",
+   "comune": "Medolla",
+   "lat": 44.8781612,
+   "lon": 11.0786758,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro comunale Webben Facchini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46500711",
+   "lat": 44.848741,
+   "lon": 11.070744,
+   "comune": "Medolla",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Greco Corbelli",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56449274",
+   "lat": null,
+   "lon": null,
+   "comune": "Mirandola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Politeama",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56449162",
+   "lat": 44.93508,
+   "lon": 11.23569,
+   "comune": "Mirandola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Associazione Corale Gioacchino Rossini",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1185687259",
+   "comune": "Modena",
+   "lat": 44.6392312,
+   "lon": 10.9488341,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "FIATLUX",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11653393319",
+   "comune": "Modena",
+   "lat": 44.6402141,
+   "lon": 10.9318815,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sacro Cuore",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q59240668",
+   "lat": 44.6523,
+   "lon": 10.91632,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro dei Venti",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5927457342",
+   "comune": "Modena",
+   "lat": 44.6457543,
+   "lon": 10.9407504,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro “Massimo Troisi”",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167378259",
+   "comune": "Nonantola",
+   "lat": 44.6770681,
+   "lon": 11.040404,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q28001160",
+   "lat": 44.8922698,
+   "lon": 10.9001663,
+   "comune": "Novi di Modena",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Rosso Tiepido Associazione Culturale",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13338963801",
+   "comune": "San Cesario sul Panaro",
+   "lat": 44.6216367,
+   "lon": 10.9778419,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Pala Round Table",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/401915477",
+   "comune": "San Felice sul Panaro",
+   "lat": 44.8415714,
+   "lon": 11.1467522,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro comunale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q28001178",
+   "lat": 44.838784057,
+   "lon": 11.141824106,
+   "comune": "San Felice sul Panaro",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di KIA",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/169512581",
+   "comune": "Vignola",
+   "lat": 44.4564794,
+   "lon": 10.9689829,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Circolo Sociale Ricreativo Anziani",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4551294721",
+   "comune": "Zocca",
+   "lat": 44.345163,
+   "lon": 10.9940534,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Del Corso",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1618024194",
+   "comune": "Carpi",
+   "lat": 44.7854692,
+   "lon": 10.8835687,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5520/",
+   "film_oggi": 3,
+   "indirizzo": "Corso Manfredo Fanti, 91 - Carpi (Modena)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Corso",
+   "priorita": 0
+  },
+  {
+   "nome": "Eden",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/11190763606",
+   "comune": "Carpi",
+   "lat": 44.7864127,
+   "lon": 10.8844642,
+   "sito": "https://www.cinemaedencarpi.it/",
+   "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5519/",
+   "film_oggi": 2,
+   "indirizzo": "Via Santa Chiara, 22 - Carpi (Modena)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Eden",
+   "priorita": 0
+  },
+  {
+   "nome": "Space City",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/166772935",
+   "comune": "Carpi",
+   "lat": 44.7855565,
+   "lon": 10.8635309,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5523/",
+   "film_oggi": 8,
+   "indirizzo": "Via dell'Industria, 9 - Carpi (Modena)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Space City Multisala",
+   "priorita": 0
+  },
+  {
+   "nome": "Auditorium Enzo Ferrari",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/73904819",
+   "comune": "Maranello",
+   "lat": 44.5256548,
+   "lon": 10.8659556,
+   "sito": "https://museo.ferrari.com",
+   "wikidata": "Q2706867",
+   "mymovies": "https://www.mymovies.it/cinema/modena/maranello/6365/",
+   "film_oggi": 2,
+   "indirizzo": "Via Nazionale, 78 - Maranello (Modena)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Auditorium Enzo Ferrari",
+   "priorita": 0
+  },
+  {
+   "nome": "Astra Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4712467185",
+   "comune": "Modena",
+   "lat": 44.6474534,
+   "lon": 10.9258724,
+   "sito": "",
+   "wikidata": "Q37159432",
+   "altri_nomi": [
+    "Astra"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/5593/",
+   "film_oggi": 3,
+   "indirizzo": "Via Francesco Rismondo, 21 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Astra",
+   "priorita": 0
+  },
+  {
+   "nome": "Filmstudio 7B",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4515927860",
+   "comune": "Modena",
+   "lat": 44.6537259,
+   "lon": 10.9329595,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/modena/5587/",
+   "film_oggi": 1,
+   "indirizzo": "Via Nicolò dell'Abate, 50 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Filmstudio 7B",
+   "priorita": 0
+  },
+  {
+   "nome": "Raffaello Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/383647731",
+   "comune": "Modena",
+   "lat": 44.6355456,
+   "lon": 10.8929149,
+   "sito": "http://www.cinemaraffaello.it",
+   "wikidata": "Q37159678",
+   "altri_nomi": [
+    "Cinema Raffaello"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/5592/",
+   "film_oggi": 9,
+   "indirizzo": "Via Formigina, 380 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Raffaello",
+   "priorita": 0
+  },
+  {
+   "nome": "Sala Truffaut",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4516047425",
+   "comune": "Modena",
+   "lat": 44.6456653,
+   "lon": 10.9215313,
+   "sito": "https://www.circuitocinema.mo.it/sala-truffaut",
+   "mymovies": "https://www.mymovies.it/cinema/modena/20057/",
+   "film_oggi": 3,
+   "indirizzo": "Palazzo Santa Chiara - Via degli Adelardi, 4 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Sala Truffaut",
+   "priorita": 0
+  },
+  {
+   "nome": "Victoria Multiplex",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/167305592",
+   "comune": "Modena",
+   "lat": 44.6589932,
+   "lon": 10.920536,
+   "sito": "http://www.victoriacinema.it",
+   "wikidata": "Q37159730",
+   "altri_nomi": [
+    "Cinema Victoria"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/20769/",
+   "film_oggi": 19,
+   "indirizzo": "Via Sergio Ramelli, 101 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Victoria Cinema",
+   "priorita": 0
+  },
+  {
+   "nome": "Walter Mac Mazzieri",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Pavullo nel Frignano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/modena/pavullonelfrignano/6177/",
+   "film_oggi": 3,
+   "indirizzo": "Via Giardini, 190 - Pavullo Nel Frignano (Modena)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Walter Mac Mazzieri",
+   "priorita": 0
+  },
+  {
+   "nome": "Bristol",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Savignano sul Panaro",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/modena/savignanosulpanaro/5463/",
+   "film_oggi": 7,
+   "indirizzo": "Via G. Tavoni, 952 - Savignano Sul Panaro (Modena)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Bristol Multisala",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Carani",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672600",
+   "lat": 44.54083,
+   "lon": 10.78398,
+   "comune": "Sassuolo",
+   "sito": "https://www.teatrocarani.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Teatro Carani",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico d'arte di Modena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6201930315",
+   "comune": "Modena",
+   "lat": 44.6475354,
+   "lon": 10.9307058,
+   "sito": "https://www.comune.modena.it/museofigurina",
+   "wikidata": "Q20008271",
+   "altri_nomi": [
+    "Galleria civica di Modena",
+    "Museo della Figurina"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo della Figurina – Palazzo Santa Margherita",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'auto e moto d'epoca \"Umberto Panini\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4773360745",
+   "comune": "Modena",
+   "lat": 44.630671,
+   "lon": 10.806542,
+   "sito": "https://www.paninimotormuseum.it/",
+   "wikidata": "Q5147125",
+   "altri_nomi": [
+    "Collezione Maserati Umberto Panini"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Palasport G.Panini",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro comunale Pavarotti-Freni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/167114434",
+   "comune": "Modena",
+   "lat": 44.5978884,
+   "lon": 10.9096354,
+   "sito": "https://www.casamuseolucianopavarotti.it/",
+   "altri_nomi": [
+    "Casa Museo Luciano Pavarotti"
+   ],
+   "wikidata": "Q3982235",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Pavarotti-Freni",
+   "priorita": 1
+  },
+  {
+   "nome": "Vibra",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167165889",
+   "comune": "Modena",
+   "lat": 44.6553088,
+   "lon": 10.9171458,
+   "sito": "https://www.vibra.tv/",
+   "coperto": true,
+   "coperto_da": "eventi: Vibra",
+   "priorita": 1
+  },
+  {
+   "nome": "teatro comunale di Carpi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/166771295",
+   "comune": "Carpi",
+   "lat": 44.7824411,
+   "lon": 10.8853935,
+   "sito": "http://teatrocomunale.carpidiem.it",
+   "wikidata": "Q22263633",
+   "altri_nomi": [
+    "Teatro Comunale"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Comunale",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Palazzo Astoria",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2108489270",
+   "comune": "Fiorano Modenese",
+   "lat": 44.5391313,
+   "lon": 10.8123428,
+   "sito": "",
+   "wikidata": "Q109690406",
+   "altri_nomi": [
+    "Cinema Teatro Astoria"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Astoria",
+   "priorita": 1
+  },
+  {
+   "nome": "Forum Guido Monzani",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/1604935",
+   "comune": "Modena",
+   "lat": 44.6420729,
+   "lon": 10.888822,
+   "sito": "http://www.forumguidomonzani.it/",
+   "coperto": true,
+   "coperto_da": "eventi: Forum Monzani",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Storchi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/117222384",
+   "comune": "Modena",
+   "lat": 44.6435787,
+   "lon": 10.931174,
+   "sito": "https://www.emiliaromagnateatro.com/teatri/teatro-storchi/",
+   "wikidata": "Q28001159",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Storchi",
+   "priorita": 1
+  },
+  {
+   "nome": "Politeama sociale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1660832403",
+   "comune": "Sassuolo",
+   "lat": 44.5407401,
+   "lon": 10.784008,
+   "sito": "https://www.teatrocarani.it/",
+   "wikidata": "Q46498728",
+   "altri_nomi": [
+    "Teatro Carani"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Teatro Carani",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Ermanno Fabbri",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1417677418",
+   "comune": "Savignano sul Panaro",
+   "lat": 44.4794695,
+   "lon": 11.0081998,
+   "sito": "http://vignola.emiliaromagnateatro.com/",
+   "wikidata": "Q55831397",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Ermanno Fabbri",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Nuovo",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4771020778",
+   "comune": "Castelfranco Emilia",
+   "lat": 44.5953934,
+   "lon": 11.050568,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Nuovo Multisala Castelfranco Emilia",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Estivo",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1151442341",
+   "comune": "Modena",
+   "lat": 44.6388783,
+   "lon": 10.9249166,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Supercinema estivo",
+   "priorita": 2
+  },
+  {
+   "nome": "Michelangelo",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1320140157",
+   "comune": "Modena",
+   "lat": 44.6404637,
+   "lon": 10.9111142,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Michelangelo",
+   "priorita": 2
+  },
+  {
+   "nome": "Multisala Nuovo Odeon",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159653",
+   "lat": 44.647414,
+   "lon": 10.9190924,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Arena",
+   "priorita": 2
+  },
+  {
+   "nome": "Supercinema Cristallo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159702",
+   "lat": 44.6508635,
+   "lon": 10.9314089,
+   "comune": "Modena",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Supercinema estivo",
+   "priorita": 2
+  },
+  {
+   "nome": "Italia",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/785920840",
+   "comune": "Soliera",
+   "lat": 44.7383812,
+   "lon": 10.9237457,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Nuovo Cinema Teatro Italia",
+   "priorita": 2
+  },
+  {
+   "nome": "Vox Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/167391649",
+   "comune": "Nonantola",
+   "lat": 44.67866,
+   "lon": 11.0398847,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Vox Club",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/166009187",
+   "comune": "Bomporto",
+   "lat": 44.7287817,
+   "lon": 11.0384141,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Franca Valeri",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Dadà",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/166739573",
+   "comune": "Castelfranco Emilia",
+   "lat": 44.5936754,
+   "lon": 11.0553293,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Dadà",
+   "priorita": 2
+  }
+ ]
+}
