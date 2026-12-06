@@ -48,6 +48,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento) – mostre](https://www.magi900.com/mostre-ed-eventi/archivio/) | museo | mostre | domenica e mercoledì |
 | [Museo del Cielo e della Terra (San Giovanni in Persiceto) – mostre](https://museocieloeterra.org/eventi/) | museo | mostre | domenica e mercoledì |
 | [MUV - Museo della civiltà Villanoviana (Castenaso) – mostre](https://muvcastenaso.it) | museo | mostre | domenica e mercoledì |
+| [Cinema Teatro Antoniano (Bologna) – eventi dal vivo](https://antonianobologna.it/categoria-prodotto/eventi-cat/teatro-cat/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Cinema Galliera (Bologna) – eventi dal vivo](https://www.cinemateatrogalliera.it/category/concerti/) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Milano
 
@@ -98,6 +100,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Civico Angelo Comolli (Morimondo) – mostre](https://www.abbaziamorimondo.it/calendario-incontri-2026) | museo | mostre | domenica e mercoledì |
 | [Casa Testori (Novate Milanese) – mostre](https://casatestori.it/mostre/) | museo | mostre | domenica e mercoledì |
 | [Laboratorio Nuova Arte di Chiara Crepaldi (Bresso) – programma](https://www.chiaracrepaldi.it/workshop-ed-eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Noise il cinemino (Milano) – eventi dal vivo](https://www.noisecinemino.it/live/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Regio Ducale (Milano) – eventi dal vivo](https://cinenauta.it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Ravenna
 
@@ -124,6 +128,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Centro visite e museo sul carsismo e la speleologia (Brisighella) – mostre](https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208) | museo | mostre | domenica e mercoledì |
 | [casa-museo Raffaele Bendandi (Faenza) – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
 | [CinemaCity Multiplex (Ravenna) – eventi dal vivo](https://www.cinemacityravenna.it/content/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Arena Cinema Europa (Faenza) – eventi dal vivo](https://www.cinemaeuropa.it/archivio-eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Cinema Giardino (Brisighella) – eventi dal vivo](https://www.cinemagiardino.it/teatro/) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Ferrara
 
@@ -232,6 +238,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Biblioteca Comunale Di Impruneta (Impruneta) – incontri](https://comune.impruneta.fi.it/it) | biblioteca | incontri | domenica e mercoledì |
 | [Biblioteca del Museo della Ceramica (Montelupo Fiorentino) – incontri](https://www.comune.montelupo-fiorentino.fi.it/home/vivere-il-comune/eventi/) | biblioteca | incontri | domenica e mercoledì |
 | [Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci (Scandicci) – incontri](https://www.comune.scandicci.fi.it/vivere-il-comune/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Cinema Teatro La Compagnia (Firenze) – eventi dal vivo](https://www.cinemalacompagnia.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Cinema Teatro Odeon (Firenze) – eventi dal vivo](https://www.giuntiodeon.com/it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Cinema Italia (Pontassieve) – eventi dal vivo](https://www.teatrocinemaitalia.it) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Cinema Auditorium Stensen (Firenze) – eventi dal vivo](https://stensen.org/) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Rimini
 
@@ -658,3 +668,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **castello di San Pietro in Cerro (San Pietro in Cerro) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
 - **Teatro Municipale di Piacenza (Piacenza) – programma**: dal censimento dei luoghi del 2026-12-06 (20 date nei prossimi sei mesi)
 - **CinemaCity Multiplex (Ravenna) – eventi dal vivo**: 6/12/2026 (Stefano: il CinemaCity ha concerti e spettacoli con artisti dal vivo, es. Imaginaction 10-12/12 con Sabrina Salerno e Luca Barbarossa): la pagina «Eventi & Vos» del cinema
+- **Cinema Teatro Antoniano (Bologna) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Cinema Galliera (Bologna) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Cinema Teatro La Compagnia (Firenze) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Cinema Teatro Odeon (Firenze) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatro Cinema Italia (Pontassieve) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (23 date nei prossimi sei mesi)
+- **Cinema Auditorium Stensen (Firenze) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (13 date nei prossimi sei mesi)
+- **Noise il cinemino (Milano) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Teatro Regio Ducale (Milano) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Arena Cinema Europa (Faenza) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatro Cinema Giardino (Brisighella) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)

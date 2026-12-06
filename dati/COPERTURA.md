@@ -6,7 +6,7 @@ Scritto da `scripts/copertura.py` il 2026-12-06 (voci dei prossimi 30 giorni; ci
 |---|---|---|---|---|---|
 | Bologna | 🟢 168 | 🟢 28 | 🟢 85 | 🟢 17 | 🟢 43 |
 | Milano | 🟢 252 | 🟢 71 | 🟠 9 | 🟢 96 | 🟢 47 |
-| Ravenna | 🟠 28 | 🟢 18 | 🟢 21 | 🔴 0 | 🟢 15 |
+| Ravenna | 🟠 32 | 🟢 18 | 🟢 21 | 🔴 0 | 🟢 15 |
 | Ferrara | 🟠 37 | 🟢 17 | 🟢 30 | 🔴 0 | 🟢 12 |
 | Modena | 🟢 40 | 🟠 4 | 🔴 0 | 🔴 0 | 🟢 28 |
 | Forlì-Cesena | 🟠 23 | 🟠 2 | 🔴 0 | 🔴 0 | 🟢 20 |
@@ -20,7 +20,7 @@ Scritto da `scripts/copertura.py` il 2026-12-06 (voci dei prossimi 30 giorni; ci
 ## Caselle da riempire
 
 - 🟠 **Milano · incontri** (9 voci): famiglie accese (sentinella, calendari, milano_incontri) ma con poca resa
-- 🟠 **Ravenna · spettacoli** (28 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 12 luoghi del censimento fuori dalla guida
+- 🟠 **Ravenna · spettacoli** (32 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 12 luoghi del censimento fuori dalla guida
 - 🔴 **Ravenna · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 2 luoghi del censimento fuori dalla guida
 - 🟠 **Ferrara · spettacoli** (37 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 5 luoghi del censimento fuori dalla guida
 - 🔴 **Ferrara · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa

@@ -3,265 +3,85 @@
  "data": "2026-12-06",
  "luoghi": [
   {
-   "nome": "Aquae Mundi",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.aquaemundi.it/",
-   "pagina": "https://www.aquaemundi.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Casa natale di Vincenzo Monti",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.comune.alfonsine.ra.it/Citta-e-territorio/Cultura-e-Tempo-Libero/Musei/Casa-Monti",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
-   "nome": "Centro Documentazione della Resistenza - Cà di Malanca",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.camalanca.it/",
-   "pagina": "https://cb01one.food/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Centro culturale Carlo Venturini",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://centroculturaleventurini.provincia.ra.it",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (TimeoutError)"
-  },
-  {
-   "nome": "Centro dantesco dei Frati minori conventuali",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://vivadante.it/museo-dante/",
-   "pagina": "https://www.vivadante.it/museo-dante/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Centro visite e museo sul carsismo e la speleologia",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208",
-   "pagina": "https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
-   "nome": "La casa delle marionette",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://casadellemarionette.com",
-   "pagina": "https://casadellemarionette.com",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Musei Rionali del Palio del Niballo - Rione Bianco",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.rionebianco.it",
-   "pagina": "https://borgodurbecco.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo Leandro Lega",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.ceramichelega.it/museo-lega/",
-   "pagina": "https://www.ceramichelega.it/museo-lega/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo Nazionale delle Attività Subacquee",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.hdsitalia.it/museo-mas/",
-   "pagina": "https://www.hdsitalia.it/museo-mas/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo TAMO",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.tamoravenna.it",
-   "pagina": "http://www.tamoravenna.it",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo all'Aperto di Arte Contemporanea",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.comune.faenza.ra.it/vivere-il-comune/luoghi/museo-allaperto-di-arte-contemporanea",
-   "pagina": "https://www.comune.faenza.ra.it/vivere-il-comune/luoghi/museo-allaperto-di-arte-contemporanea",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo civico San Rocco",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.comune.fusignano.ra.it",
-   "pagina": "https://www.comune.fusignano.ra.it/Vivere-il-comune/Eventi/Al-museo-San-Rocco-le-mostre-personali-di-Nicola-Montalbini-e-Lorenzo-Quadalti",
-   "date_future": 1,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo civico di Castel Bolognese",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://old.comune.castelbolognese.ra.it/Turismo/Arte-e-Cultura/Museo-Civico",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Museo del Santuario",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.romagnafaentina.it/scopri-il-territorio/da-vedere/solarolo/santuario-della-beata-vergine-della-salute-e-museo",
-   "pagina": "https://www.romagnafaentina.it/scopri-il-territorio/da-vedere/solarolo/santuario-della-beata-vergine-della-salute-e-museo",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo del paesaggio dell'Appennino faentino",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.atlantide.net/roccadiriolo",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
-   "nome": "Museo dell'aquilone",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://www.museodellaquilone.it/",
-   "pagina": "https://www.museodellaquilone.it/",
-   "date_future": 1,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo di Auto e Moto Storiche 'Mauricette e Primo Contoli'",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.comune.fusignano.ra.it/citta-e-territorio/cultura/musei/museo-di-auto-e-moto-storiche-mauricette-e-primo-contoli",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
-   "nome": "Museo diocesano d'arte sacra",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://museodiocesanofaenza.it/",
-   "pagina": "https://museodiocesanofaenza.it/",
-   "date_future": 1,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo etnografico \"Sguri\"",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.sistemamusei.ra.it",
-   "pagina": "http://www.sistemamusei.ra.it",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Natura - Museo ravennate di scienze naturali Alfredo Brandolini",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.natura.ra.it/",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
-   "nome": "Parco Archeologico di Classe",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.anticoportoravenna.it",
-   "pagina": "https://www.anticoportoravenna.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Piccolo museo di bambole e altri balocchi",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.museodellebambole.it",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Salina Camillone",
-   "comune": "",
-   "cat": "museo",
-   "sito": "https://ecomuseocervia.it/it/le-antenne/salina-camillone.html",
-   "pagina": "https://ecomuseocervia.it/it/le-antenne/salina-camillone.html",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "casa-museo Raffaele Bendandi",
-   "comune": "",
-   "cat": "museo",
-   "sito": "http://www.casedellamemoria.it/it/le-case-associate/raffaele-bendandi.html",
-   "pagina": "https://www.casedellamemoria.it/it/gli-eventi.html",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
-   "nome": "Teatro Binario",
-   "comune": "",
-   "cat": "teatro",
-   "sito": "http://www.cambiobinario.it/",
-   "pagina": "https://www.cambiobinario.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
    "nome": "Teatro Comunale",
-   "comune": "",
-   "cat": "teatro",
+   "comune": "Riolo Terme",
+   "cat": "cinema",
    "sito": "http://www.comune.rioloterme.ra.it/Citta/Sport-e-tempo-libero/Cinema",
    "pagina": "https://www.comune.rioloterme.ra.it/Citta/Sport-e-tempo-libero/Cinema",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Teatro Luigi Rasi",
-   "comune": "",
-   "cat": "teatro",
-   "sito": "https://www.ravennateatro.com/spazi/teatro-rasi/",
-   "pagina": "https://ravennateatro.com/stagioni/la-stagione-dei-teatri/",
-   "date_future": 5,
+   "nome": "Cinema Senio",
+   "comune": "Casola Valsenio",
+   "cat": "cinema",
+   "sito": "http://cinemasenio.blogspot.it/",
+   "pagina": "http://cinemasenio.blogspot.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Arena Cinema Europa",
+   "comune": "Faenza",
+   "cat": "cinema",
+   "sito": "https://www.cinemaeuropa.it/",
+   "pagina": "https://www.cinemaeuropa.it/archivio-eventi/",
+   "date_future": 3,
    "esito": "ok"
   },
   {
-   "nome": "Teatro comunale Walter Chiari",
-   "comune": "",
-   "cat": "teatro",
-   "sito": "https://www.accademiaperduta.it/teatro_comunale_cervia-87.html",
-   "pagina": "",
+   "nome": "Cinedream",
+   "comune": "Faenza",
+   "cat": "cinema",
+   "sito": "http://www.cinedream.it",
+   "pagina": "http://www.cinedream.it",
    "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Cinema Giuseppe Sarti",
+   "comune": "Faenza",
+   "cat": "cinema",
+   "sito": "https://www.cinemaincentro.com/",
+   "pagina": "https://www.cinemaincentro.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Mariani",
+   "comune": "Ravenna",
+   "cat": "cinema",
+   "sito": "https://www.cinemaincentro.com/Cinema-Mariani-Ravenna",
+   "pagina": "https://www.cinemaincentro.com/Cinema-Mariani-Ravenna",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Cinema Giardino",
+   "comune": "Brisighella",
+   "cat": "cinema",
+   "sito": "https://www.cinemagiardino.it/",
+   "pagina": "https://www.cinemagiardino.it/teatro/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Arena Borghesi",
+   "comune": "Faenza",
+   "cat": "cinema",
+   "sito": "https://www.cineclubilraggioverde.it/",
+   "pagina": "https://www.cineclubilraggioverde.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema City",
+   "comune": "Ravenna",
+   "cat": "cinema",
+   "sito": "https://www.cinemacity.it/",
+   "pagina": "https://cinemacityravenna.it/",
+   "date_future": 16,
+   "esito": "ok"
   }
  ]
 }
