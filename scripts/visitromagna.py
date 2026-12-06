@@ -56,12 +56,14 @@ def scheda(h, url):
             "slug": url.rstrip("/").rsplit("/", 1)[-1].replace("-", " "), "sito": uff.group(1) if uff else ""}
 
 
-def leggi(get, cache_file, oggi=None, pausa=1.0):
-    """Tutte le schede attuali (dalla cache e le nuove). get(url) -> testo o None."""
+def leggi(get, cache_file, oggi=None, pausa=1.0, filtro=None):
+    """Le schede attuali (dalla cache e le nuove). get(url) -> testo o None. filtro(url) -> True per le schede da leggere:
+    il nome del comune è all'inizio dell'indirizzo («…/eventi/40017/bagnacavallo-mostra-…»), così ogni città legge solo le sue
+    (6/12: senza filtro il primo giro leggeva 750 schede e il flusso degli eventi rischiava di scadere)."""
     oggi = oggi or datetime.date.today().isoformat()
     cache = json.load(open(cache_file, encoding="utf-8")) if os.path.exists(cache_file) else {}
     sm = get(SITEMAP) or ""
-    urls = [u for u in re.findall(r"<loc>(https://www\.visitromagna\.it/eventi/\d+/[^<]+)</loc>", sm)]
+    urls = [u for u in re.findall(r"<loc>(https://www\.visitromagna\.it/eventi/\d+/[^<]+)</loc>", sm) if not filtro or filtro(u)]
     nuove = 0
     limite = (datetime.date.fromisoformat(oggi) - datetime.timedelta(days=7)).isoformat()
     for u in urls:
@@ -82,6 +84,6 @@ def leggi(get, cache_file, oggi=None, pausa=1.0):
         s["letto"] = oggi
         cache[u] = s
     vive = {u: c for u, c in cache.items() if c.get("fine", "") >= oggi and u in set(urls)}
-    json.dump({u: c for u, c in cache.items() if c.get("fine", "") >= oggi}, open(cache_file, "w", encoding="utf-8"),
+    json.dump({u: c for u, c in cache.items() if c.get("fine", "9") >= oggi}, open(cache_file, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     return list(vive.values()), nuove

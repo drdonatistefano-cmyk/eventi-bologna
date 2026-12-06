@@ -561,7 +561,9 @@ def visitromagna():
     """Mostre da visitromagna.it (6/12/2026: la Bassa Romagna non era coperta da nessuna fonte; mancava «In ponta d'pì» a
     Bagnacavallo). Vale per tutte le città: entrano solo le mostre dei comuni del perimetro (Ravenna, Forlì-Cesena, Ferrara)."""
     import visitromagna as V
-    voci, nuove = V.leggi(lambda u: get(u), os.path.join(RADICE, "dati", "visitromagna.json"), OGGI)
+    nomi = sorted({re.sub(r"[^a-z0-9]+", "-", A.norm(c)).strip("-") for c in list(COMUNI) + list(ALIAS_C)}, key=len, reverse=True)
+    filtro = lambda u: any(re.search(r"/eventi/\d+/" + re.escape(n) + r"(-|$)", u) for n in nomi if len(n) >= 3)
+    voci, nuove = V.leggi(lambda u: get(u), os.path.join(RADICE, "dati", "visitromagna.json"), OGGI, filtro=filtro)
     letti = n = 0
     for v in voci:
         if not re.search(r"(?i)mostr", v.get("categoria", "")):
