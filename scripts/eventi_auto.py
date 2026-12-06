@@ -459,7 +459,9 @@ def siti_locali():
 
 # ---------- portali turistici ufficiali (Plone, API pubblica; robots.txt permette tutto) ----------
 # Ferrara: ferrarainfo.com (Ferrara Terra e Acqua). Di ogni mostra si legge la scheda una volta e la si ricorda.
-PORTALI = {"fe": "https://www.ferrarainfo.com"}
+PORTALI = {"fe": "https://www.ferrarainfo.com",
+           # 6/12/2026 (ricerca delle fonti per provincia: Modena aveva 4 mostre): stesso tipo di portale (Plone, API pubblica)
+           "mo": "https://www.visitmodena.it"}
 SFILE = os.path.join(RADICE, "dati", f"portale_{CITTA}.json")
 
 
@@ -521,18 +523,23 @@ def portale():
     letti, n, nuove = 0, 0, {}
     for it in d.get("items", []):
         u = it["@id"]
-        if "/it/" not in u or it.get("event_category") != "exhibitions": continue
+        cat_p = str(it.get("event_category") or "").lower()
+        if "/it/" not in u or not (cat_p == "exhibitions" or cat_p.startswith("mostre") or "/eventi/mostre/" in u): continue
         letti += 1
         sc = cache.get(u)
         if not sc or sc.get("modified") != it.get("modified"):
             o = get(base + "/++api++" + urllib.parse.urlparse(u).path, "json")
             time.sleep(1)
             if not o: continue
-            pr = re.sub(r"<[^>]+>", " ", (o.get("prices") or {}).get("data") or "")
+            prz = o.get("prices") or {}
+            pr = re.sub(r"<[^>]+>", " ", prz.get("data") or "" if isinstance(prz, dict) else " ".join(map(str, prz)))
+            geo = (o.get("geolocation") or {}).get("description", "") if isinstance(o.get("geolocation"), dict) else ""
             sc = {"modified": it.get("modified"), "titolo": o.get("title", "").strip(), "inizio": (o.get("start") or "")[:10],
-                  "fine": (o.get("end") or "")[:10], "citta": o.get("city") or it.get("city") or "", "via": o.get("street") or "",
+                  "fine": (o.get("end") or "")[:10], "citta": o.get("city") or o.get("municipality") or o.get("location_text") or it.get("city") or "",
+                  "via": o.get("street") or o.get("address") or geo or "",
                   "descr": o.get("description") or "", "prezzi": pr,
-                  "sito": next((c["value"] for c in o.get("link_contacts") or [] if str(c.get("value", "")).startswith("http")), "")}
+                  "sito": next((c["value"] for c in o.get("link_contacts") or [] if str(c.get("value", "")).startswith("http")), "")
+                          or (o.get("ticket_url") or "")}
             m = re.search(r"UNTIL=(\d{8})", o.get("recurrence") or "")
             if m: sc["fine"] = max(sc["fine"], f"{m.group(1)[:4]}-{m.group(1)[4:6]}-{m.group(1)[6:]}")
         nuove[u] = sc

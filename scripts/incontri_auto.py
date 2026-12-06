@@ -14,7 +14,7 @@ se una fonte non risponde, restano quelli della volta prima per quella fonte.
 Scrive incontri.js (Bologna) o milano/incontri.js e il riepilogo dati/incontri_<città>.json.
 Generi: «Libri» (presentazioni, letture, gruppi di lettura), «Incontri e conferenze», «Visite guidate».
 Ingresso nel campo disp: «gratuito», «a pagamento» oppure vuoto (da verificare)."""
-import json, re, sys, os, time, datetime, html, urllib.request
+import json, re, sys, os, time, datetime, html, urllib.request, urllib.parse
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 RADICE = os.path.dirname(QUI)
@@ -330,7 +330,8 @@ def bookcity():
 
 
 # ---------------- Ferrara: portale turistico ufficiale (ferrarainfo.com, Plone; robots.txt permette tutto) ----------------
-PORTALE = {"fe": "https://www.ferrarainfo.com"}
+PORTALE = {"fe": "https://www.ferrarainfo.com",
+           "mo": "https://www.visitmodena.it"}   # 6/12/2026: stesso portale (Plone); a Modena gli incontri erano zero
 PSCHEDE = os.path.join(RADICE, "dati", f"incontri_portale_{CITTA}.json")
 
 
@@ -370,17 +371,23 @@ def portale():
     nuove, letti = {}, 0
     for it in d.get("items", []):
         u = it["@id"]
-        if "/it/" not in u or it.get("event_category") not in ("meetings_conferences", "guided_tours"): continue
+        cat_p = it.get("event_category") or ""
+        if "/eventi/visite-guidate/" in u or str(cat_p).upper().startswith("VISITE"): cat_p = "guided_tours"
+        elif "/eventi/festival-convegni-seminari/" in u or str(cat_p).upper().startswith(("CONVEGNI", "INCONTRI", "FESTIVAL-CONVEGNI")): cat_p = "meetings_conferences"
+        if "/it/" not in u or cat_p not in ("meetings_conferences", "guided_tours"): continue
         letti += 1
         sc = cache.get(u)
         if not sc or sc.get("modified") != it.get("modified"):
             try: o = json.loads(get(base + "/++api++" + u.split(base, 1)[1]) or "{}")
             except Exception: o = {}
             if not o: continue
-            pr = re.sub(r"<[^>]+>", " ", (o.get("prices") or {}).get("data") or "")
+            prz = o.get("prices") or {}
+            pr = re.sub(r"<[^>]+>", " ", prz.get("data") or "" if isinstance(prz, dict) else " ".join(map(str, prz)))
+            geo = (o.get("geolocation") or {}).get("description", "") if isinstance(o.get("geolocation"), dict) else ""
             sc = {"modified": it.get("modified"), "titolo": o.get("title", ""), "start": o.get("start") or "", "end": o.get("end") or "",
-                  "rec": o.get("recurrence") or "", "intero": bool(o.get("whole_day")), "citta": o.get("city") or "", "via": o.get("street") or "",
-                  "descr": o.get("description") or "", "prezzi": pr, "cat": it.get("event_category")}
+                  "rec": o.get("recurrence") or "", "intero": bool(o.get("whole_day")),
+                  "citta": o.get("city") or o.get("municipality") or o.get("location_text") or "", "via": o.get("street") or o.get("address") or geo or "",
+                  "descr": o.get("description") or "", "prezzi": pr, "cat": cat_p}
         nuove[u] = sc
         ini, fin = iso(sc["start"]), iso(sc["end"])
         if not ini: continue
@@ -406,9 +413,9 @@ def portale():
             if isinstance(dt, tuple): a, b = max(dt[1], OGGI), dt[2]
             else: a = b = dt
             if b < OGGI or a > FINE: continue
-            out.append(voce("ferrarainfo", a, b, ora, sc["titolo"], luogo, c, gen, sc["descr"], u, disp))
+            out.append(voce("ferrarainfo" if CITTA == "fe" else urllib.parse.urlparse(base).netloc.replace("www.", "").split(".")[0], a, b, ora, sc["titolo"], luogo, c, gen, sc["descr"], u, disp))
     if not PROVA: json.dump(nuove, open(PSCHEDE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    R["fonti"]["ferrarainfo"] = {"letti": letti, "voci": len(out)}
+    R["fonti"]["ferrarainfo" if CITTA == "fe" else "portale turistico"] = {"letti": letti, "voci": len(out)}
     return out
 
 
