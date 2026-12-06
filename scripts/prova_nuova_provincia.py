@@ -19,6 +19,11 @@ def gira(rad, *a):
 
 
 def main():
+    sys.path.insert(0, os.path.join(RADICE, "scripts"))
+    import nuova_provincia as N
+    r = N.duplica_token("for f in a firenze/x.js firenze/y.js; do", "firenze", "rimini", "fi", "rn")
+    if r != "for f in a firenze/x.js rimini/x.js firenze/y.js rimini/y.js; do":
+        DIFETTI.append(f"duplica_token con il punto e virgola: {r}")
     tmp = tempfile.mkdtemp()
     rad = os.path.join(tmp, "r")
     shutil.copytree(RADICE, rad, ignore=shutil.ignore_patterns(".git", "evento", "__pycache__", "lib", "app"))
@@ -49,6 +54,9 @@ def main():
         r3 = gira(rad, "-c", "import sys;sys.path.insert(0,'scripts');import citta;print(sorted(citta.CITTA))")
         if r2.returncode or "zeta" not in r3.stdout or "quarta-prova" not in r3.stdout:
             DIFETTI.append("seconda provincia di fila: " + (r2.stderr or r3.stderr or r3.stdout)[-300:])
+        sx = gira(rad, "scripts/prova_sintassi_flussi.py")
+        if sx.returncode:
+            DIFETTI.append("dopo due province nuove i flussi o salva.sh non sono più bash valido: " + sx.stdout[-400:])
         prima = {f: open(os.path.join(rad, f)).read() for f in ("scripts/citta_cfg.py", ".github/workflows/cinema.yml", "scripts/salva.sh")}
         gira(rad, "scripts/nuova_provincia.py", "qq", "Quarta Prova", "--cartella", "quarta-prova", "--capoluogo", "Reggio nell'Emilia")
         for f, t in prima.items():

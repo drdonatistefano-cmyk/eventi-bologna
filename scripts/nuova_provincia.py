@@ -62,6 +62,12 @@ def duplica_token(riga, mc, c, ms, s):
         elif re.search(r"_" + ms + r"\.json\b", p):
             nuovo = re.sub(r"_" + ms + r"\.json\b", f"_{s}.json", p)
         if nuovo and nuovo not in pezzi:
+            # 6/12/2026: «firenze/x;» (fine di un elenco della shell) diventava «firenze/x; rimini/x;» e salva.sh non
+            # partiva più: il segno di chiusura resta solo in fondo, dopo l'ultimo nome
+            coda = re.search(r"[;,)]+$", p)
+            if coda:
+                out[-1] = p[:coda.start()]
+                nuovo = nuovo[:len(nuovo) - len(coda.group(0))] + coda.group(0) if nuovo.endswith(coda.group(0)) else nuovo
             out.append(nuovo)
     return " ".join(out)
 
