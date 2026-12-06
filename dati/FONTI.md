@@ -30,6 +30,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cantina Bentivoglio – programma del mese (PDF)](https://www.cantinabentivoglio.it/) | locale | concerti | domenica e mercoledì |
 | [Mentelocale – cosa fare a Bologna (aggregatore con schede JSON-LD)](https://www.mentelocale.it/bologna/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Songkick – concerti a Bologna e provincia](https://www.songkick.com/metro-areas/30285-italy-bologna) | aggregatore | concerti | domenica e mercoledì |
+| [Circolo Red (Castenaso) – programma](https://www.redbologna.it/programma/archivio-eventi/) | locale | concerti | domenica e mercoledì |
+| [Teatrino di villa Aldrovandi Mazzacorati (Bologna) – programma](https://www.teatromazzacorati1763.it/storico-eventi/eventi-2026/) | teatro | spettacoli | domenica e mercoledì |
+| [TAG - teatro granarolo (Granarolo dell'Emilia) – programma](https://teatroagranarolo.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Teatro Palazzo Minerva (Minerbio) – programma](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema-Teatro di Molinella (Molinella) – programma](https://massarenti.18tickets.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale Ferdinando Bibiena (Sant'Agata Bolognese) – programma](https://teatrobibiena.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro delle Ariette (Valsamoggia) – programma](https://www.teatrodelleariette.it/index.asp) | teatro | spettacoli | domenica e mercoledì |
 
 ## Milano
 
@@ -46,6 +53,25 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Blue Note Milano](https://www.bluenotemilano.com/) | locale | concerti | domenica e mercoledì |
 | [arte.it – mostre a Milano](https://www.arte.it/calendario-arte/milano) | aggregatore | mostre | domenica e mercoledì |
 | [Mentelocale – cosa fare a Milano (aggregatore con schede JSON-LD)](https://www.mentelocale.it/milano/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
+| [Casa Occupata Gorizia (Milano) – programma](https://puntello.org/place/Casa%20Occupata%20Gorizia) | locale | spettacoli, concerti | domenica e mercoledì |
+| [The Club (Milano) – programma](https://www.theclubmilano.com/events) | locale | concerti | domenica e mercoledì |
+| [La Balera dell'Ortica (Segrate) – programma](https://www.labaleradellortica.com/eventi/) | locale | concerti | domenica e mercoledì |
+| [Live Club (Trezzo sull'Adda) – programma](https://www.liveclub.it) | locale | concerti | domenica e mercoledì |
+| [Cinema Teatro S.Luigi (Binasco) – programma](https://www.binasco2000.com/#cinema) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro La Bolla (Bollate) – programma](https://labollateatro.it/stagione-teatrale/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Bruno Munari (Bresso) – programma](https://www.teatrodelburatto.com/insieme-a-teatro-26-27) | teatro | spettacoli | domenica e mercoledì |
+| [il MOSAIKO (Corbetta) – programma](https://ilmosaiko.it/eventi-3/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Teatro San Giovanni Bosco (Cusano Milanino) – programma](https://www.cinemasgbosco.com/App/index.php) | teatro | spettacoli | domenica e mercoledì |
+| [Atelier Carlo Colla & Figli (Milano) – programma](https://marionettecolla.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Casa degli artisti (Milano) – programma](https://www.casadegliartisti.org/programma-news/) | teatro | spettacoli | domenica e mercoledì |
+| [Institut Français Milano (Milano) – programma](https://www.institutfrancais.it/milano/il-programma-culturale-0) | teatro | spettacoli | domenica e mercoledì |
+| [Rosetum (Milano) – programma](https://rosetum.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Caboto (Milano) – programma](https://www.teatrocaboto.com/teatrokolbe.html) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Degli Olivetani (Milano) – programma](https://www.teatrocolla.org/stagione) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Ringhiera (Milano) – programma](https://www.atirteatroringhiera.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro del Vigentino (Milano) – programma](https://www.teatrodelvigentino.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro della Contraddizione (Milano) – programma](https://teatrodellacontraddizione.it/programma/lettera-dagli-abissi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Civico Roberto De Silva (Rho) – programma](https://www.teatrocivicorho.com/fuoristagione) | teatro | spettacoli | domenica e mercoledì |
 
 ## Ravenna
 
@@ -62,6 +88,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Bassa Romagna Mia – eventi e mostre dei nove comuni della Bassa Romagna (Lugo, Bagnacavallo, Massa Lombarda…)](https://www.bassaromagnamia.it/eventi/) | portale | spettacoli, mostre, incontri, cinema | domenica e mercoledì |
 | [Visit Romagna – eventi di tutta la Romagna (mostre e spettacoli dei comuni che turismo.ra.it e arte.it non coprono)](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
 | [Museo Civico delle Cappuccine (Bagnacavallo) – mostre](https://www.museocivicobagnacavallo.it/) | museo | mostre | domenica e mercoledì |
+| [Teatro Comunale di Russi (Russi) – programma](https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-russi) | teatro | spettacoli | domenica e mercoledì |
 
 ## Ferrara
 
@@ -75,6 +102,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Borgatti (Cento) – stagione teatrale](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Ferrara (aggregatore con schede JSON-LD)](https://www.mentelocale.it/ferrara/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Songkick – concerti a Ferrara e provincia](https://www.songkick.com/metro-areas/30313-italy-ferrara) | aggregatore | concerti | domenica e mercoledì |
+| [Laboratorio Aperto di Ferrara (ex Teatro Verdi) (Ferrara) – programma](https://laboratorioapertoferrara.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Modena
 
@@ -103,6 +131,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Songkick – area di Rimini (per Cesena e il Rubicone)](https://www.songkick.com/metro-areas/30365-italy-rimini) | aggregatore | concerti | a mano |
 | [Songkick – Vidia Rock Club (Cesena)](https://www.songkick.com/venues/33924-vidia-rock-club) | aggregatore | concerti | domenica e mercoledì |
 | [Visit Romagna – eventi di tutta la Romagna](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
+| [Teatro comunale (Gambettola) – programma](https://www.comune.gambettola.fc.it/it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Errico Petrella (Longiano) – programma](https://ilteatropetrella.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Firenze
 
@@ -124,6 +154,12 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Fever – The Jury Experience a Firenze (Teatro Reims)](https://feverup.com/it/firenze/the-jury-experience) | aggregatore | spettacoli | a mano |
 | [Maggio Musicale Fiorentino – calendario del mese](https://www.maggiofiorentino.com/calendario/{aaaa}/{mm}) | teatro | concerti, spettacoli | a mano |
 | [Songkick – concerti a Firenze e dintorni](https://www.songkick.com/metro-areas/30315-italy-florence) | aggregatore | concerti | domenica e mercoledì |
+| [Teatro Regina Margherita (Barberino Tavarnelle) – programma](https://www.teatromargherita.org/stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Institut Français Firenze (Firenze) – programma](https://www.institutfrancais.it/firenze/contatti-0) | teatro | spettacoli | domenica e mercoledì |
+| [Sala della Musica (Firenze) – programma](https://www.fondazionefrancozeffirelli.com/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro 13 (Firenze) – programma](https://www.comune.firenze.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro dell'Affratellamento (Firenze) – programma](https://www.affratellamento.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro di Cestello (Firenze) – programma](https://www.teatrocestello.it/stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -197,3 +233,39 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Songkick – concerti a Bologna e provincia**: Circa 150 concerti in 5 pagine (?page=2…5): club (Covo, Locomotiv, Freakout, Alchemica, Baumhaus), teatri, Unipol Arena, Sequoie. Il 29/11/2026 ne mancavano 45. Aggiunta il 29/11/2026.
 - **Songkick – concerti a Ferrara e provincia**: Jazz Club, Black Star, Teatro Nuovo, Ferrara Summer Festival in Piazza Ariostea. Aggiunta il 29/11/2026.
 - **Songkick – concerti a Ravenna e provincia**: Cisim, Bronson, Socjale, Rock Planet di Pinarella (Cervia), Pala De André. Aggiunta il 29/11/2026.
+- **Circolo Red (Castenaso) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatrino di villa Aldrovandi Mazzacorati (Bologna) – programma**: dal censimento dei luoghi del 2026-12-06 (101 date nei prossimi sei mesi)
+- **TAG - teatro granarolo (Granarolo dell'Emilia) – programma**: dal censimento dei luoghi del 2026-12-06 (27 date nei prossimi sei mesi)
+- **Cinema Teatro Palazzo Minerva (Minerbio) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Cinema-Teatro di Molinella (Molinella) – programma**: dal censimento dei luoghi del 2026-12-06 (17 date nei prossimi sei mesi)
+- **Teatro Comunale Ferdinando Bibiena (Sant'Agata Bolognese) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Teatro delle Ariette (Valsamoggia) – programma**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Teatro comunale (Gambettola) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Teatro Errico Petrella (Longiano) – programma**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
+- **Laboratorio Aperto di Ferrara (ex Teatro Verdi) (Ferrara) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Teatro Regina Margherita (Barberino Tavarnelle) – programma**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Institut Français Firenze (Firenze) – programma**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Sala della Musica (Firenze) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Teatro 13 (Firenze) – programma**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Teatro dell'Affratellamento (Firenze) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Teatro di Cestello (Firenze) – programma**: dal censimento dei luoghi del 2026-12-06 (83 date nei prossimi sei mesi)
+- **Casa Occupata Gorizia (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **The Club (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (63 date nei prossimi sei mesi)
+- **La Balera dell'Ortica (Segrate) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Live Club (Trezzo sull'Adda) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Cinema Teatro S.Luigi (Binasco) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Teatro La Bolla (Bollate) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Teatro Bruno Munari (Bresso) – programma**: dal censimento dei luoghi del 2026-12-06 (35 date nei prossimi sei mesi)
+- **il MOSAIKO (Corbetta) – programma**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Cinema Teatro San Giovanni Bosco (Cusano Milanino) – programma**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Atelier Carlo Colla & Figli (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Casa degli artisti (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (26 date nei prossimi sei mesi)
+- **Institut Français Milano (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (57 date nei prossimi sei mesi)
+- **Rosetum (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Teatro Caboto (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (21 date nei prossimi sei mesi)
+- **Teatro Degli Olivetani (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (52 date nei prossimi sei mesi)
+- **Teatro Ringhiera (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Teatro del Vigentino (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Teatro della Contraddizione (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatro Civico Roberto De Silva (Rho) – programma**: dal censimento dei luoghi del 2026-12-06 (36 date nei prossimi sei mesi)
+- **Teatro Comunale di Russi (Russi) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
