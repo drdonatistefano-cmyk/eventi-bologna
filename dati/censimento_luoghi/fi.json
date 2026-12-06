@@ -6,7 +6,7 @@
  "fonti": {
   "osm": 380,
   "wikidata": 1928,
-  "mymovies": 19
+  "mymovies": 38
  },
  "errori": [],
  "comuni": [
@@ -54,7 +54,7 @@
  ],
  "luoghi": [
   {
-   "nome": "Teatro Buondelmonti ",
+   "nome": "Cinema Teatro Buondelmonti",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -63,8 +63,59 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Buondelmonti, 27 - Impruneta (Firenze)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Everest",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "San Casciano Val di Pesa",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/sancascianovaldipesa/6168/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Cavour, 20 - San Casciano Val di Pesa (Firenze)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Garibaldi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Scarperia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
+   "film_oggi": 1,
+   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Olimpia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Tavarnelle Val di Pesa",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma, 77 - Tavarnelle Val di Pesa (Firenze)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -798,7 +849,7 @@
     "Museo Archeologico Nazionale di Firenze",
     "Museo Storico della Cartografia Italiana"
    ],
-   "wikidata": "Q55373643",
+   "wikidata": "Q637237",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -931,7 +982,7 @@
    "lat": 43.7589766,
    "lon": 11.245436,
    "sito": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
-   "wikidata": "Q888825",
+   "wikidata": "Q16164453",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -948,7 +999,7 @@
    "lat": 43.7796663,
    "lon": 11.259449,
    "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/183/chiostro-dello-scalzo-firenze",
-   "wikidata": "Q131578303",
+   "wikidata": "Q2979780",
    "altri_nomi": [
     "Chiostro dello Scalzo"
    ],
@@ -1536,7 +1587,7 @@
    "altri_nomi": [
     "Museo Storico Etnografico di Bruscoli"
    ],
-   "wikidata": "Q55378033",
+   "wikidata": "Q93895607",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1845,7 +1896,7 @@
    "altri_nomi": [
     "Museo delle Genti di Montagna"
    ],
-   "wikidata": "Q3868145",
+   "wikidata": "Q3867674",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2041,7 +2092,7 @@
    "priorita": 1
   },
   {
-   "nome": "Musei di Sant'Agata: Arte Sacra e Archeologia",
+   "nome": "Centro di Documentazione Archeologica di S. Agata",
    "cat": "museo",
    "fonti": [
     "osm",
@@ -2053,6 +2104,9 @@
    "lon": 11.3344298,
    "sito": "http://www.museisantagata.it",
    "wikidata": "Q55374009",
+   "altri_nomi": [
+    "Musei di Sant'Agata: Arte Sacra e Archeologia"
+   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2211,8 +2265,8 @@
    "sito": "http://www.teatrogiotto.it",
    "wikidata": "Q55374014",
    "mymovies": "https://www.mymovies.it/cinema/firenze/vicchio/6255/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazza dei Buoni, 1 - Vicchio (Firenze)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2253,7 +2307,7 @@
     "Museo Ideale Leonardo da Vinci",
     "Museo Leonardiano"
    ],
-   "wikidata": "Q3868400",
+   "wikidata": "Q3868384",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2476,6 +2530,7 @@
    "nome": "Cinema Teatro Everest",
    "cat": "teatro",
    "fonti": [
+    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -2485,6 +2540,9 @@
    "lon": 11.2227506,
    "sito": "",
    "wikidata": "Q3981976",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/23228/",
+   "film_oggi": 2,
+   "indirizzo": "Via Volterrana, 4/b - Firenze",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2793,6 +2851,21 @@
    "priorita": 2
   },
   {
+   "nome": "Cinema Apollo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3677166",
+   "lat": 43.77675556,
+   "lon": 11.25089444,
+   "comune": "Firenze",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Cinema Capitol",
    "cat": "cinema",
    "fonti": [
@@ -2831,21 +2904,6 @@
    "wikidata": "Q37102415",
    "lat": 43.7721097,
    "lon": 11.2535698,
-   "comune": "Firenze",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Italia",
-   "cat": "cinema",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q37102437",
-   "lat": 43.7761109,
-   "lon": 11.2501656,
    "comune": "Firenze",
    "sito": "",
    "coperto": false,
@@ -3990,21 +4048,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema Apollo",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3677166",
-   "lat": 43.77675556,
-   "lon": 11.25089444,
-   "comune": "Firenze",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Circolo Teatro del Sale",
    "cat": "teatro",
    "fonti": [
@@ -4398,7 +4441,7 @@
    "priorita": 2
   },
   {
-   "nome": "CINEMA C.R.C. Antella ",
+   "nome": "C.R.C. Antella",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4407,15 +4450,15 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/bagnoaripoli/20014/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via di Pullicciano, 53 - Bagno a Ripoli (Firenze)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Antella",
    "priorita": 0
   },
   {
-   "nome": "Teatro Comunale Corsini ",
+   "nome": "Teatro Comunale Corsini",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4424,8 +4467,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/barberinodimugello/6326/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via della Repubblica, 3 - Barberino di Mugello (Firenze)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Teatro Comunale Corsini",
@@ -4446,8 +4489,8 @@
    "sito": "http://www.cinemateatrogiotto.it",
    "wikidata": "Q3982005",
    "mymovies": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/6104/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Corso Matteotti, 151 - Borgo San Lorenzo (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Giotto",
    "priorita": 0
@@ -4470,8 +4513,8 @@
     "UCI Luxe"
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/campibisenzio/5748/",
-   "film_oggi": 99,
-   "indirizzo": "",
+   "film_oggi": 18,
+   "indirizzo": "Via Fratelli Cervi, 9 - Campi Bisenzio (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: UCI Cinemas Campi Bisenzio",
    "priorita": 0
@@ -4491,8 +4534,8 @@
    "sito": "http://www.casaboccaccio.it",
    "wikidata": "Q46501307",
    "mymovies": "https://www.mymovies.it/cinema/firenze/certaldo/21849/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 5,
+   "indirizzo": "Via Del Castello, 2 - Certaldo (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Multisala Boccaccio",
    "priorita": 0
@@ -4515,14 +4558,14 @@
     "Cinema Excelsior"
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/empoli/6575/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 6,
+   "indirizzo": "Via Cosimo Ridolfi, 75 - Empoli (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Teatro Excelsior",
    "priorita": 0
   },
   {
-   "nome": "Unione-Il Girone ",
+   "nome": "Unione-Il Girone",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4531,11 +4574,282 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/fiesole/6574/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Aretina, 24 - Loc. Il Girone - Fiesole (Firenze)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Nuovo Cinema l'Unione",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Adriano",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/388280851",
+   "comune": "Firenze",
+   "lat": 43.7928237,
+   "lon": 11.2467744,
+   "sito": "https://www.cinemaadriano.it/",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5036/",
+   "film_oggi": 3,
+   "indirizzo": "Via Romagnosi, 46 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Adriano",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Astra 2",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2364507502",
+   "comune": "Firenze",
+   "lat": 43.7705544,
+   "lon": 11.2700763,
+   "sito": "",
+   "wikidata": "Q37102304",
+   "altri_nomi": [
+    "Astra"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5042/",
+   "film_oggi": 4,
+   "indirizzo": "Piazza Beccaria, 1 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Astra",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Fiamma",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/3914932159",
+   "comune": "Firenze",
+   "lat": 43.7835537,
+   "lon": 11.2721374,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5048/",
+   "film_oggi": 5,
+   "indirizzo": "Via Pacinotti, 13/r - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Fiamma",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Fiorella Atelier",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1260432731",
+   "comune": "Firenze",
+   "lat": 43.7952698,
+   "lon": 11.2406079,
+   "sito": "http://ottoatelier.com",
+   "altri_nomi": [
+    "Cinema Flora Atelier"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/firenze/4976/",
+   "film_oggi": 3,
+   "indirizzo": "Via Gabriele D'Annunzio, 15 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Fiorella (Atelier)",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Il Portico",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3914951757",
+   "comune": "Firenze",
+   "lat": 43.7746183,
+   "lon": 11.2781622,
+   "sito": "https://www.cinemailportico.it",
+   "wikidata": "Q37102485",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5049/",
+   "film_oggi": 4,
+   "indirizzo": "Via Capo di Mondo 66/68 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Il Portico",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/10812589221",
+   "comune": "Firenze",
+   "lat": 43.7581791,
+   "lon": 11.2870354,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5053/",
+   "film_oggi": 7,
+   "indirizzo": "Viale Giannotti, 45/r - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Marconi",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Principe",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/3914951455",
+   "comune": "Firenze",
+   "lat": 43.7826862,
+   "lon": 11.262702,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5050/",
+   "film_oggi": 3,
+   "indirizzo": "Viale Matteotti, 13/r - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Principe",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Spazio Alfieri",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3914951685",
+   "comune": "Firenze",
+   "lat": 43.770905,
+   "lon": 11.2638011,
+   "sito": "http://www.spazioalfieri.it/",
+   "wikidata": "Q37102530",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5045/",
+   "film_oggi": 4,
+   "indirizzo": "Via dell'Ulivo, 8 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Spazio Alfieri",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Teatro La Compagnia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4460556722",
+   "comune": "Firenze",
+   "lat": 43.7758278,
+   "lon": 11.2568716,
+   "sito": "https://www.cinemalacompagnia.it/",
+   "wikidata": "Q3982296",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/22449/",
+   "film_oggi": 3,
+   "indirizzo": "Via Cavour, 50r - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema La Compagnia",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Teatro Odeon",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2953868598",
+   "comune": "Firenze",
+   "lat": 43.7709968,
+   "lon": 11.2525624,
+   "sito": "https://www.giuntiodeon.com",
+   "wikidata": "Q37102232",
+   "altri_nomi": [
+    "Giunti Odeon"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5039/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza degli Strozzi, 2 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Giunti Odeon",
+   "priorita": 0
+  },
+  {
+   "nome": "Glue Alternative Concept Space",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2091252665",
+   "comune": "Firenze",
+   "lat": 43.7911718,
+   "lon": 11.2289463,
+   "sito": "",
+   "altri_nomi": [
+    "The Space Cinema"
+   ],
+   "wikidata": "Q37102506",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/21354/",
+   "film_oggi": 15,
+   "indirizzo": "Via di Novoli, 2 - Firenze. Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: The Space Cinema Firenze",
+   "priorita": 0
+  },
+  {
+   "nome": "Sala Esse",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/5603996627",
+   "comune": "Firenze",
+   "lat": 43.7682032,
+   "lon": 11.2762339,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/6381/",
+   "film_oggi": 3,
+   "indirizzo": "Via del Ghirlandaio, 38 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Sala Esse",
+   "priorita": 0
+  },
+  {
+   "nome": "UCI cinemas",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/533613242",
+   "comune": "Firenze",
+   "lat": 43.7722578,
+   "lon": 11.1890815,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/5892/",
+   "film_oggi": 16,
+   "indirizzo": "Via Del Cavallaccio, s/n - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: UCI Cinemas Firenze",
    "priorita": 0
   },
   {
@@ -4553,14 +4867,14 @@
    "sito": "",
    "wikidata": "Q3981920",
    "mymovies": "https://www.mymovies.it/cinema/firenze/greveinchianti/6167/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Viale Rosa Libri, 2 - Greve in Chianti (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Boito d'Essai",
    "priorita": 0
   },
   {
-   "nome": "Teatro delle Arti ",
+   "nome": "Teatro Cinema delle Arti",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4569,8 +4883,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/lastraasigna/5013/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Viale Matteotti, 8 - Lastra a Signa (Firenze)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Teatro Delle Arti",
@@ -4591,14 +4905,14 @@
    "sito": "https://www.teatrocinemaitalia.it",
    "wikidata": "Q3677164",
    "mymovies": "https://www.mymovies.it/cinema/firenze/pontassieve/24448/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 3,
+   "indirizzo": "Via Tanzini, 44 - Pontassieve (Firenze).",
    "coperto": true,
    "coperto_da": "sala del cinema: Teatro Cinema Italia",
    "priorita": 0
   },
   {
-   "nome": "Cinema Teatro Excelsior ",
+   "nome": "Cinema Teatro Excelsior",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4607,8 +4921,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/reggello/20024/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Dante Alighieri, 7 - Reggello (Firenze)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Teatro Excelsior",
@@ -4627,8 +4941,8 @@
    "lon": 11.1890503,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/firenze/scandicci/4855/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 4,
+   "indirizzo": "Piazza Piave, 2 - Scandicci (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Multisala Cabiria",
    "priorita": 0
@@ -4646,46 +4960,11 @@
    "lon": 11.2009782,
    "sito": "http://www.grotta.it/",
    "mymovies": "https://www.mymovies.it/cinema/firenze/sestofiorentino/4853/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 10,
+   "indirizzo": "Via Antonio Gramsci, 387 - Sesto Fiorentino (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Multisala Grotta",
    "priorita": 0
-  },
-  {
-   "nome": "Cinema Adriano",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/388280851",
-   "comune": "Firenze",
-   "lat": 43.7928237,
-   "lon": 11.2467744,
-   "sito": "https://www.cinemaadriano.it/",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Multisala Adriano",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Astra 2",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2364507502",
-   "comune": "Firenze",
-   "lat": 43.7705544,
-   "lon": 11.2700763,
-   "sito": "",
-   "wikidata": "Q37102304",
-   "altri_nomi": [
-    "Astra"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Astra",
-   "priorita": 1
   },
   {
    "nome": "Cinema Auditorium Stensen",
@@ -4705,115 +4984,6 @@
    ],
    "coperto": true,
    "coperto_da": "sala del cinema: Fondazione Stensen",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Fiorella Atelier",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1260432731",
-   "comune": "Firenze",
-   "lat": 43.7952698,
-   "lon": 11.2406079,
-   "sito": "http://ottoatelier.com",
-   "altri_nomi": [
-    "Cinema Flora Atelier"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Fiorella (Atelier)",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Il Portico",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3914951757",
-   "comune": "Firenze",
-   "lat": 43.7746183,
-   "lon": 11.2781622,
-   "sito": "https://www.cinemailportico.it",
-   "wikidata": "Q37102485",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Il Portico",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Spazio Alfieri",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3914951685",
-   "comune": "Firenze",
-   "lat": 43.770905,
-   "lon": 11.2638011,
-   "sito": "http://www.spazioalfieri.it/",
-   "wikidata": "Q37102530",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Spazio Alfieri",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro La Compagnia",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4460556722",
-   "comune": "Firenze",
-   "lat": 43.7758278,
-   "lon": 11.2568716,
-   "sito": "https://www.cinemalacompagnia.it/",
-   "wikidata": "Q3982296",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema La Compagnia",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro Odeon",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2953868598",
-   "comune": "Firenze",
-   "lat": 43.7709968,
-   "lon": 11.2525624,
-   "sito": "https://www.giuntiodeon.com",
-   "wikidata": "Q37102232",
-   "altri_nomi": [
-    "Giunti Odeon"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Giunti Odeon",
-   "priorita": 1
-  },
-  {
-   "nome": "Glue Alternative Concept Space",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2091252665",
-   "comune": "Firenze",
-   "lat": 43.7911718,
-   "lon": 11.2289463,
-   "sito": "",
-   "altri_nomi": [
-    "The Space Cinema"
-   ],
-   "wikidata": "Q37102506",
-   "coperto": true,
-   "coperto_da": "sala del cinema: The Space Cinema Firenze",
    "priorita": 1
   },
   {
@@ -4886,27 +5056,6 @@
    "wikidata": "Q93317340",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Fondazione Teatro della Toscana (Pergola, Niccolini, Era)",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Medicea Laurenziana - Settore monumentale",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4277830370",
-   "comune": "Firenze",
-   "lat": 43.7740729,
-   "lon": 11.2533908,
-   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
-   "wikidata": "Q3890431",
-   "altri_nomi": [
-    "Museo di Casa Martelli",
-    "basilica di San Lorenzo"
-   ],
-   "coperto": true,
-   "coperto_da": "eventi: Basilica di Santa Croce",
    "priorita": 1
   },
   {
@@ -5077,12 +5226,33 @@
    "lat": 43.7754044,
    "lon": 11.260123,
    "sito": "http://museodemedici.org/",
-   "wikidata": "Q55373729",
+   "wikidata": "Q116030518",
    "altri_nomi": [
     "Museo de' Medici"
    ],
    "coperto": true,
    "coperto_da": "mostre: Palazzo Medici Riccardi",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Tesoro dell'Insigne Basilica di San Lorenzo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4277830370",
+   "comune": "Firenze",
+   "lat": 43.7740729,
+   "lon": 11.2533908,
+   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
+   "wikidata": "Q3890431",
+   "altri_nomi": [
+    "Museo di Casa Martelli",
+    "basilica di San Lorenzo"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Basilica di Santa Croce",
    "priorita": 1
   },
   {
@@ -5111,11 +5281,11 @@
    "comune": "Firenze",
    "lat": 43.7743112,
    "lon": 11.2490545,
-   "sito": "https://cultura.comune.fi.it/mundi",
+   "sito": "https://www.smn.it",
    "altri_nomi": [
     "Museo di Santa Maria Novella"
    ],
-   "wikidata": "Q118581544",
+   "wikidata": "Q51175",
    "coperto": true,
    "coperto_da": "mostre: Complesso di Santa Maria Novella",
    "priorita": 1
@@ -5259,6 +5429,7 @@
    "nome": "villa Corsini a Castello",
    "cat": "museo",
    "fonti": [
+    "mymovies",
     "wikidata"
    ],
    "wikidata": "Q4011917",
@@ -5266,6 +5437,9 @@
    "lon": 11.232464,
    "comune": "Firenze",
    "sito": "http://www.polomusealetoscana.beniculturali.it/index.php?it/189/villa-corsini-a-castello-firenze",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/6208/",
+   "film_oggi": 1,
+   "indirizzo": "Via Reginaldo Giuliani, 374 - Firenze",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Castello",
    "priorita": 1
@@ -5448,8 +5622,8 @@
    "comune": "Borgo San Lorenzo",
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Corso Matteotti, 184 - Borgo San Lorenzo (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Don Bosco",
    "priorita": 1
@@ -5489,8 +5663,8 @@
    ],
    "wikidata": "Q28001199",
    "mymovies": "https://www.mymovies.it/cinema/firenze/castelfiorentino/20113/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Gramsci, 80 c/o Ridotto del Teatro del Popolo - Castelfiorentino (Firenze)",
    "coperto": true,
    "coperto_da": "mostre: OPEN CAMBIO Centro Culturale",
    "priorita": 1
@@ -5740,8 +5914,8 @@
    "comune": "Firenzuola",
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/firenze/firenzuola/6498/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Giovanni Villani, 42 - Firenzuola (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema D.O.P. — Sala Don Otello Puccetti",
    "priorita": 1
@@ -5759,8 +5933,8 @@
    "lon": 10.8084231,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/firenze/fucecchio/21830/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Piazza Giuseppe Montanelli - Fucecchio (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: Nuovo Teatro Pacini",
    "priorita": 1
@@ -5861,66 +6035,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema Fiamma",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3914932159",
-   "comune": "Firenze",
-   "lat": 43.7835537,
-   "lon": 11.2721374,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Fiamma",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Marconi",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10812589221",
-   "comune": "Firenze",
-   "lat": 43.7581791,
-   "lon": 11.2870354,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Marconi",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Principe",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3914951455",
-   "comune": "Firenze",
-   "lat": 43.7826862,
-   "lon": 11.262702,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Principe",
-   "priorita": 2
-  },
-  {
-   "nome": "Sala Esse",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5603996627",
-   "comune": "Firenze",
-   "lat": 43.7682032,
-   "lon": 11.2762339,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Sala Esse",
-   "priorita": 2
-  },
-  {
    "nome": "Sala Teatro Cinema ACLI Ponte a Ema",
    "cat": "cinema",
    "fonti": [
@@ -5948,21 +6062,6 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "serate: Club Twentyone",
-   "priorita": 2
-  },
-  {
-   "nome": "UCI cinemas",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/533613242",
-   "comune": "Firenze",
-   "lat": 43.7722578,
-   "lon": 11.1890815,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: UCI Cinemas Firenze",
    "priorita": 2
   },
   {

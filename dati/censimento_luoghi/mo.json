@@ -5,8 +5,8 @@
  "data": "2026-12-06",
  "fonti": {
   "osm": 126,
-  "wikidata": 604,
-  "mymovies": 7
+  "wikidata": 606,
+  "mymovies": 12
  },
  "errori": [],
  "comuni": [
@@ -60,7 +60,7 @@
  ],
  "luoghi": [
   {
-   "nome": "Nuovo Multisala ",
+   "nome": "Nuovo Multisala",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -69,8 +69,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/modena/castelfrancoemilia/5898/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 5,
+   "indirizzo": "Via Don Luigi Roncagli, 13 - Castelfranco Emilia (Modena)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -529,11 +529,28 @@
    "priorita": 1
   },
   {
+   "nome": "Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675858",
+   "lat": 44.63541,
+   "lon": 10.95551,
+   "comune": "Modena",
+   "sito": "http://www.caffecagliari.it",
+   "altri_nomi": [
+    "collezione Caffè Cagliari - Le macchine da caffè"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Gipsoteca Giuseppe Graziosi",
    "cat": "museo",
    "fonti": [
-    "osm",
-    "wikidata"
+    "osm"
    ],
    "osm": "node/9686505517",
    "comune": "Modena",
@@ -543,7 +560,6 @@
    "altri_nomi": [
     "Museo Giuseppe Giusti"
    ],
-   "wikidata": "Q55377508",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -681,7 +697,7 @@
    "lat": 44.6479004,
    "lon": 10.9204752,
    "sito": "https://gallerie-estensi.beniculturali.it/",
-   "wikidata": "Q774128",
+   "wikidata": "Q55168686",
    "altri_nomi": [
     "Lapidario Romano dei Musei Civici"
    ],
@@ -735,21 +751,6 @@
    "lon": null,
    "comune": "Modena",
    "sito": "http://www.museimodenesi.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "laboratorio delle macchine matematiche",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55377498",
-   "lat": 44.632286,
-   "lon": 10.943444,
-   "comune": "Modena",
-   "sito": "http://www.mmlab.unimore.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -941,14 +942,11 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q55672848",
+   "wikidata": "Q55673022",
    "lat": 44.32153,
-   "lon": 10.821904,
+   "lon": 10.821903,
    "comune": "Pavullo nel Frignano",
-   "sito": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/",
-   "altri_nomi": [
-    "Centro museale Montecuccolo"
-   ],
+   "sito": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/collezione-museo-naturalistico-del-frignano-f-minghelli/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1131,7 +1129,7 @@
    "altri_nomi": [
     "Antiquarium Museo Archeologico"
    ],
-   "wikidata": "Q55360886",
+   "wikidata": "Q54087633",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1162,8 +1160,8 @@
    "comune": "Vignola",
    "lat": 44.4559045,
    "lon": 10.9667126,
-   "sito": "https://www.comune.marano.mo.it/marano_cultura_e_territorio/cultura/museo_delle_energie.htm",
-   "wikidata": "Q118366443",
+   "sito": "http://www.cisniar.it",
+   "wikidata": "Q55360814",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2289,8 +2287,8 @@
    "lon": 10.8835687,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5520/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 3,
+   "indirizzo": "Corso Manfredo Fanti, 91 - Carpi (Modena)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Corso",
    "priorita": 0
@@ -2308,8 +2306,8 @@
    "lon": 10.8844642,
    "sito": "https://www.cinemaedencarpi.it/",
    "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5519/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Santa Chiara, 22 - Carpi (Modena)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Eden",
    "priorita": 0
@@ -2327,8 +2325,8 @@
    "lon": 10.8635309,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/modena/carpi/5523/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 8,
+   "indirizzo": "Via dell'Industria, 9 - Carpi (Modena)",
    "coperto": true,
    "coperto_da": "sala del cinema: Space City Multisala",
    "priorita": 0
@@ -2346,52 +2344,19 @@
    "lat": 44.5256548,
    "lon": 10.8659556,
    "sito": "https://museo.ferrari.com",
-   "wikidata": "Q87347467",
+   "wikidata": "Q2706867",
    "mymovies": "https://www.mymovies.it/cinema/modena/maranello/6365/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Nazionale, 78 - Maranello (Modena)",
    "coperto": true,
    "coperto_da": "sala del cinema: Auditorium Enzo Ferrari",
-   "priorita": 0
-  },
-  {
-   "nome": "Walter Mac Mazzieri ",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Pavullo nel Frignano",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/modena/pavullonelfrignano/6177/",
-   "film_oggi": 98,
-   "indirizzo": "",
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Teatro Walter Mac Mazzieri",
-   "priorita": 0
-  },
-  {
-   "nome": "CINEMA Bristol ",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Savignano sul Panaro",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/modena/savignanosulpanaro/5463/",
-   "film_oggi": 96,
-   "indirizzo": "",
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Bristol Multisala",
    "priorita": 0
   },
   {
    "nome": "Astra Multisala",
    "cat": "cinema",
    "fonti": [
+    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -2404,14 +2369,37 @@
    "altri_nomi": [
     "Astra"
    ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/5593/",
+   "film_oggi": 3,
+   "indirizzo": "Via Francesco Rismondo, 21 - Modena",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Astra",
-   "priorita": 1
+   "priorita": 0
+  },
+  {
+   "nome": "Filmstudio 7B",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4515927860",
+   "comune": "Modena",
+   "lat": 44.6537259,
+   "lon": 10.9329595,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/modena/5587/",
+   "film_oggi": 1,
+   "indirizzo": "Via Nicolò dell'Abate, 50 - Modena",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Filmstudio 7B",
+   "priorita": 0
   },
   {
    "nome": "Raffaello Multisala",
    "cat": "cinema",
    "fonti": [
+    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -2424,14 +2412,18 @@
    "altri_nomi": [
     "Cinema Raffaello"
    ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/5592/",
+   "film_oggi": 9,
+   "indirizzo": "Via Formigina, 380 - Modena",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Raffaello",
-   "priorita": 1
+   "priorita": 0
   },
   {
    "nome": "Sala Truffaut",
    "cat": "cinema",
    "fonti": [
+    "mymovies",
     "osm"
    ],
    "osm": "node/4516047425",
@@ -2439,14 +2431,18 @@
    "lat": 44.6456653,
    "lon": 10.9215313,
    "sito": "https://www.circuitocinema.mo.it/sala-truffaut",
+   "mymovies": "https://www.mymovies.it/cinema/modena/20057/",
+   "film_oggi": 3,
+   "indirizzo": "Palazzo Santa Chiara - Via degli Adelardi, 4 - Modena",
    "coperto": true,
    "coperto_da": "sala del cinema: Sala Truffaut",
-   "priorita": 1
+   "priorita": 0
   },
   {
    "nome": "Victoria Multiplex",
    "cat": "cinema",
    "fonti": [
+    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -2459,9 +2455,46 @@
    "altri_nomi": [
     "Cinema Victoria"
    ],
+   "mymovies": "https://www.mymovies.it/cinema/modena/20769/",
+   "film_oggi": 19,
+   "indirizzo": "Via Sergio Ramelli, 101 - Modena",
    "coperto": true,
    "coperto_da": "sala del cinema: Victoria Cinema",
-   "priorita": 1
+   "priorita": 0
+  },
+  {
+   "nome": "Walter Mac Mazzieri",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Pavullo nel Frignano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/modena/pavullonelfrignano/6177/",
+   "film_oggi": 3,
+   "indirizzo": "Via Giardini, 190 - Pavullo Nel Frignano (Modena)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Walter Mac Mazzieri",
+   "priorita": 0
+  },
+  {
+   "nome": "Bristol",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Savignano sul Panaro",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/modena/savignanosulpanaro/5463/",
+   "film_oggi": 7,
+   "indirizzo": "Via G. Tavoni, 952 - Savignano Sul Panaro (Modena)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Bristol Multisala",
+   "priorita": 0
   },
   {
    "nome": "Teatro Carani",
@@ -2490,7 +2523,7 @@
    "lat": 44.6475354,
    "lon": 10.9307058,
    "sito": "https://www.comune.modena.it/museofigurina",
-   "wikidata": "Q20008271",
+   "wikidata": "Q3868091",
    "altri_nomi": [
     "Museo della Figurina"
    ],
@@ -2502,13 +2535,18 @@
    "nome": "Museo d'auto e moto d'epoca \"Umberto Panini\"",
    "cat": "museo",
    "fonti": [
+    "osm",
     "wikidata"
    ],
-   "wikidata": "Q55386519",
-   "lat": 44.61948,
-   "lon": 10.839703,
+   "osm": "node/4773360745",
    "comune": "Modena",
-   "sito": "http://www.paninimotormuseum.it",
+   "lat": 44.630671,
+   "lon": 10.806542,
+   "sito": "https://www.paninimotormuseum.it/",
+   "wikidata": "Q55386519",
+   "altri_nomi": [
+    "Collezione Maserati Umberto Panini"
+   ],
    "coperto": true,
    "coperto_da": "eventi: Palasport G.Panini",
    "priorita": 1
@@ -2531,26 +2569,6 @@
    "wikidata": "Q3982235",
    "coperto": true,
    "coperto_da": "eventi: Teatro Pavarotti-Freni",
-   "priorita": 1
-  },
-  {
-   "nome": "collezione Caffè Cagliari - Le macchine da caffè",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4773360745",
-   "comune": "Modena",
-   "lat": 44.630671,
-   "lon": 10.806542,
-   "sito": "https://www.paninimotormuseum.it/",
-   "wikidata": "Q3329296",
-   "altri_nomi": [
-    "Collezione Maserati Umberto Panini"
-   ],
-   "coperto": true,
-   "coperto_da": "eventi: Palasport G.Panini",
    "priorita": 1
   },
   {
@@ -2705,21 +2723,6 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Supercinema estivo",
-   "priorita": 2
-  },
-  {
-   "nome": "Filmstudio 7B",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4515927860",
-   "comune": "Modena",
-   "lat": 44.6537259,
-   "lon": 10.9329595,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Filmstudio 7B",
    "priorita": 2
   },
   {

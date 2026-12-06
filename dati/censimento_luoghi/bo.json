@@ -5,8 +5,8 @@
  "data": "2026-12-06",
  "fonti": {
   "osm": 328,
-  "wikidata": 995,
-  "mymovies": 13
+  "wikidata": 1008,
+  "mymovies": 41
  },
  "errori": [],
  "comuni": [
@@ -68,7 +68,58 @@
  ],
  "luoghi": [
   {
-   "nome": "CINEMA Verdi ",
+   "nome": "Cinemax",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bazzano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5582/",
+   "film_oggi": 2,
+   "indirizzo": "Viale Carducci, 17 - Bazzano (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multicinema Astra Star",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bazzano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5583/",
+   "film_oggi": 3,
+   "indirizzo": "Via Mazzini, 14 - Bazzano (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Mattei",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Castiglione dei Pepoli",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/castiglionedeipepoli/5768/",
+   "film_oggi": 1,
+   "indirizzo": "Via Del Corso, 58 - lagaro (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Verdi",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -77,8 +128,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/crevalcore/5456/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazzale di Porta Bologna, 13 - Crevalcore (Bologna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -97,14 +148,50 @@
    "lon": 11.6824308,
    "sito": "https://www.cinemapedagna.it/",
    "mymovies": "https://www.mymovies.it/cinema/bologna/imola/22941/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Vivaldi, 70 - Imola (Bologna)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Massarenti ",
+   "nome": "Cinema La Pergola",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "wikidata"
+   ],
+   "wikidata": "Q62587690",
+   "lat": 44.170286,
+   "lon": 10.873982,
+   "comune": "Lizzano in Belvedere",
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/lizzanoinbelvedere/5287/",
+   "film_oggi": 1,
+   "indirizzo": "Via Marconi, 27 - Vidiciatico - Vidiciatico (Bologna). Sito ufficiale ❯ Facebook ❯",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Nuovo Cine Mandrioli",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Minerbio",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/minerbio/5968/",
+   "film_oggi": 2,
+   "indirizzo": "Via Barche, 6 - Ca de Fabbri (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Massarenti",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -113,8 +200,42 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/molinella/23751/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 3,
+   "indirizzo": "Via Mazzini, 85 - Molinella (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Kursaal",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Porretta Terme",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/porrettaterme/5459/",
+   "film_oggi": 2,
+   "indirizzo": "Via Mazzini, 42 - Porretta Terme (Bologna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Sasso Marconi",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/sassomarconi/6390/",
+   "film_oggi": 1,
+   "indirizzo": "Piazzale dei Martiri, 6 - Sasso Marconi (Bologna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -454,8 +575,8 @@
    "comune": "Bologna",
    "lat": 44.4892498,
    "lon": 11.3551263,
-   "sito": "http://www.mambo-bologna.org/museomorandi/",
-   "wikidata": "Q3867621",
+   "sito": "http://www.mambo-bologna.org/museomorandi/aperturaeorari/",
+   "wikidata": "Q55685723",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -956,8 +1077,9 @@
    "lat": 44.3283278,
    "lon": 11.0572038,
    "sito": "https://www.lineagoticatole.com/",
-   "wikidata": "Q140384705",
+   "wikidata": "Q117448265",
    "altri_nomi": [
+    "Linea Gotica Tolè",
     "Museo all'aperto"
    ],
    "coperto": false,
@@ -976,7 +1098,7 @@
    "lat": 44.2131244,
    "lon": 11.5043713,
    "sito": "http://www.museodellaguerradicasteldelrio.it/",
-   "wikidata": "Q55360607",
+   "wikidata": "Q55360609",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1688,10 +1810,11 @@
    "comune": "Pieve di Cento",
    "lat": 44.7116385,
    "lon": 11.3055818,
-   "sito": "https://www.lescuoledipieve.it/",
-   "wikidata": "Q55360653",
+   "sito": "http://www.museodellestoriedipieve.it/www.comune.pievedicento.bo.it",
+   "wikidata": "Q55360651",
    "altri_nomi": [
-    "Museo della Rocca"
+    "Museo della Rocca",
+    "museo delle Storie di Pieve"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2606,21 +2729,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema La Pergola",
-   "cat": "cinema",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q62587690",
-   "lat": 44.170286,
-   "lon": 10.873982,
-   "comune": "Lizzano in Belvedere",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Astoria",
    "cat": "cinema",
    "fonti": [
@@ -2645,6 +2753,21 @@
    "comune": "Malalbergo",
    "lat": 44.6455323,
    "lon": 11.5335535,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema-Teatro di Molinella",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56478247",
+   "lat": 44.61978,
+   "lon": 11.66846,
+   "comune": "Molinella",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4007,6 +4130,388 @@
    "priorita": 2
   },
   {
+   "nome": "Chaplin",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3181507492",
+   "comune": "Bologna",
+   "lat": 44.4907846,
+   "lon": 11.3311906,
+   "sito": "https://www.capitolmultisala.com/le-sale/chaplin/",
+   "wikidata": "Q36839194",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/20007/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza di Porta Saragozza, 5 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Chaplin (Ex Tiffany)",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Bellinzona d'Essai",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3181504341",
+   "comune": "Bologna",
+   "lat": 44.489365,
+   "lon": 11.3254947,
+   "sito": "https://www.cinemateatrobellinzona.it/",
+   "wikidata": "Q36839252",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5454/",
+   "film_oggi": 3,
+   "indirizzo": "Via Bellinzona, 6 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Bellinzona d'Essai",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Galliera",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4434149062",
+   "comune": "Bologna",
+   "lat": 44.5077541,
+   "lon": 11.3467798,
+   "sito": "https://www.cinemateatrogalliera.it/",
+   "wikidata": "Q36839395",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/6372/",
+   "film_oggi": 3,
+   "indirizzo": "Via Matteotti, 27 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Galliera",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Modernissimo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11295402984",
+   "comune": "Bologna",
+   "lat": 44.4945212,
+   "lon": 11.3439516,
+   "sito": "https://cinetecadibologna.it/luogo/cinema-modernissimo/",
+   "wikidata": "Q36839223",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/24446/",
+   "film_oggi": 5,
+   "indirizzo": "Piazza Re Enzo - Bologna. Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Arcobaleno",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Nuovo Nosadella",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/150252120",
+   "comune": "Bologna",
+   "lat": 44.5025076,
+   "lon": 11.3294289,
+   "sito": "https://www.nosadella.it/",
+   "wikidata": "Q36839742",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/20869/",
+   "film_oggi": 5,
+   "indirizzo": "Via Lodovico Berti, 2/7 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Nuovo Nosadella",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Odeon",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/2005846",
+   "comune": "Bologna",
+   "lat": 44.4980713,
+   "lon": 11.3493674,
+   "sito": "https://www.circuitocinemabologna.it/sale/",
+   "wikidata": "Q36839472",
+   "altri_nomi": [
+    "Odeon"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5576/",
+   "film_oggi": 6,
+   "indirizzo": "Via Mascarella, 3 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Odeon",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Orione",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/964932949",
+   "comune": "Bologna",
+   "lat": 44.5015083,
+   "lon": 11.3132902,
+   "sito": "https://www.orionecineteatro.it/",
+   "wikidata": "Q36839651",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/6242/",
+   "film_oggi": 4,
+   "indirizzo": "Via Giovanni Cimabue, 14 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Orione",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Perla",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3182766145",
+   "comune": "Bologna",
+   "lat": 44.4997077,
+   "lon": 11.3582776,
+   "sito": "https://www.cinemaperlabologna.org/",
+   "wikidata": "Q36839497",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/6258/",
+   "film_oggi": 1,
+   "indirizzo": "Via San Donato 38, angolo Via Ranzani - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Perla",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Roma d'Essai",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5266543336",
+   "comune": "Bologna",
+   "lat": 44.4901842,
+   "lon": 11.3557984,
+   "sito": "https://www.circuitocinemabologna.it/sale/",
+   "wikidata": "Q36839785",
+   "altri_nomi": [
+    "Roma"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5579/",
+   "film_oggi": 1,
+   "indirizzo": "Via Fondazza, 4 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Roma d'Essai",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Teatro Tivoli",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11908118907",
+   "comune": "Bologna",
+   "lat": 44.4938047,
+   "lon": 11.3838647,
+   "sito": "https://www.cinemativoli.it/",
+   "wikidata": "Q36839675",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5455/",
+   "film_oggi": 3,
+   "indirizzo": "Via Massarenti, 418 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Arena Tivoli",
+   "priorita": 0
+  },
+  {
+   "nome": "Lumiere",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bologna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5581/",
+   "film_oggi": 4,
+   "indirizzo": "Via Azzo Gardino, 65 - Bologna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Lumière",
+   "priorita": 0
+  },
+  {
+   "nome": "Pop Up Cinema Arlecchino",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1685235409",
+   "comune": "Bologna",
+   "lat": 44.4992572,
+   "lon": 11.3353131,
+   "sito": "https://arlecchino.popupcinema.18tickets.it/",
+   "wikidata": "Q36839164",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5558/",
+   "film_oggi": 6,
+   "indirizzo": "Via Lame, 59/A - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Pop Up Cinema Arlecchino",
+   "priorita": 0
+  },
+  {
+   "nome": "Pop Up Cinema Bristol",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/680748282",
+   "comune": "Bologna",
+   "lat": 44.4570874,
+   "lon": 11.3704644,
+   "sito": "https://bristol.popupcinema.18tickets.it/",
+   "wikidata": "Q36839573",
+   "altri_nomi": [
+    "Cinema Bristol"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/bologna/20855/",
+   "film_oggi": 3,
+   "indirizzo": "Via Toscana, 146 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Bristol",
+   "priorita": 0
+  },
+  {
+   "nome": "Pop Up Cinema Jolly 4K",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3181441641",
+   "comune": "Bologna",
+   "lat": 44.4970588,
+   "lon": 11.3370501,
+   "sito": "https://jolly.popupcinema.18tickets.it/",
+   "wikidata": "Q36839420",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5565/",
+   "film_oggi": 2,
+   "indirizzo": "Via Guglielmo Marconi,14 - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Pop Up Cinema Jolly",
+   "priorita": 0
+  },
+  {
+   "nome": "Pop Up Cinema Medica 4K",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1312716242",
+   "comune": "Bologna",
+   "lat": 44.4958632,
+   "lon": 11.3406775,
+   "sito": "https://medica.popupcinema.18tickets.it/",
+   "wikidata": "Q3982057",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5567/",
+   "film_oggi": 3,
+   "indirizzo": "Via Montegrappa, 9/B - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Pop Up Cinema Medica",
+   "priorita": 0
+  },
+  {
+   "nome": "Rialto",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bologna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5578/",
+   "film_oggi": 3,
+   "indirizzo": "Via Rialto, 19 - Bologna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Rialto Studio",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Europa Auditorium (TEA)",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/148745336",
+   "comune": "Bologna",
+   "lat": 44.4961301,
+   "lon": 11.330991,
+   "sito": "https://www.circuitocinemabologna.it/sale/",
+   "altri_nomi": [
+    "Cinema Europa"
+   ],
+   "wikidata": "Q36839309",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/6968/",
+   "film_oggi": 1,
+   "indirizzo": "Via Pietralata, 55/a - Bologna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Europa Cinema",
+   "priorita": 0
+  },
+  {
+   "nome": "The Space Cinema",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1621390104",
+   "comune": "Bologna",
+   "lat": 44.511329,
+   "lon": 11.3728853,
+   "sito": "https://www.thespacecinema.it/al-cinema/bologna",
+   "wikidata": "Q36839807",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5568/",
+   "film_oggi": 17,
+   "indirizzo": "Viale Europa, 5 - Bologna. Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: The Space Cinema Bologna",
+   "priorita": 0
+  },
+  {
    "nome": "Uci Cinemas",
    "cat": "cinema",
    "fonti": [
@@ -4019,8 +4524,8 @@
    "lon": 11.269124,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/bologna/casalecchiodireno/5816/",
-   "film_oggi": 99,
-   "indirizzo": "",
+   "film_oggi": 17,
+   "indirizzo": "Via Aldo Moro, 14 - Casalecchio di Reno (Bologna)",
    "coperto": true,
    "coperto_da": "sala del cinema: UCI Cinemas Meridiana",
    "priorita": 0
@@ -4038,14 +4543,33 @@
    "lon": 11.5891526,
    "sito": "https://cineteatrojolly.com/",
    "mymovies": "https://www.mymovies.it/cinema/bologna/castelsanpietroterme/6497/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Matteotti, 107 - Castel San Pietro Terme (Bologna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Jolly",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Italia ",
+   "nome": "Don Bosco",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4762745116",
+   "comune": "Castello d'Argile",
+   "lat": 44.6819024,
+   "lon": 11.2957272,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/castellodargile/6174/",
+   "film_oggi": 2,
+   "indirizzo": "Via Marconi, 5 - Castello d'Argile (Bologna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Don Bosco",
+   "priorita": 0
+  },
+  {
+   "nome": "Italia",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4054,15 +4578,15 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/castenaso/6219/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Nasica, 30/a - Castenaso (Bologna). Sito ufficiale ❯ Facebook ❯",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Italia",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Centrale ",
+   "nome": "Centrale",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4071,32 +4595,15 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/imola/5457/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Emilia, 212 (c/o sala BCC \"Città & Cultura\") - Imola (Bologna)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Centrale",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Cristallo ",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Imola",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/imola/5458/",
-   "film_oggi": 96,
-   "indirizzo": "",
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Cristallo",
-   "priorita": 0
-  },
-  {
-   "nome": "Teatro Don Fiorentini ",
+   "nome": "Cinema Teatro Don Fiorentini",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4105,15 +4612,32 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/imola/6252/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Viale Marconi, 31 - Imola (Bologna)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Don Fiorentini Cinema Teatro",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Aurora ",
+   "nome": "Cristallo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Imola",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/imola/5458/",
+   "film_oggi": 2,
+   "indirizzo": "Via Appia, 30 - Imola (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Cristallo",
+   "priorita": 0
+  },
+  {
+   "nome": "Aurora",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -4122,8 +4646,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/monghidoro/20080/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 3,
+   "indirizzo": "Via Vittorio Emanuele II, 37/39 - Monghidoro (Bologna)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Aurora",
@@ -4142,8 +4666,8 @@
    "lon": 11.1862078,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/bologna/sangiovanniinpersiceto/5461/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Circonvallazione Dante, 54 - San Giovanni in Persiceto (Bologna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Giada Cinecomfort Bi-Space",
    "priorita": 0
@@ -4161,27 +4685,29 @@
    "lon": 11.4044077,
    "sito": "http://cinemateatroitalia.altervista.org/",
    "mymovies": "https://www.mymovies.it/cinema/bologna/sanpietroincasale/5462/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via XX settembre - San Pietro in Casale (Bologna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Italia",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Marconi ",
+   "nome": "CineCì",
    "cat": "cinema",
    "fonti": [
-    "mymovies"
+    "mymovies",
+    "osm"
    ],
-   "comune": "Sasso Marconi",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/sassomarconi/6390/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "osm": "node/531294965",
+   "comune": "Sant'Agata Bolognese",
+   "lat": 44.6570912,
+   "lon": 11.1380196,
    "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/santagatabolognese/20156/",
+   "film_oggi": 13,
+   "indirizzo": "Via Alcide De Gasperi, 2 - Sant'Agata Bolognese (Bologna)",
    "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Marconi",
+   "coperto_da": "sala del cinema: Cinema Century CineCi",
    "priorita": 0
   },
   {
@@ -4222,23 +4748,6 @@
    "priorita": 1
   },
   {
-   "nome": "Chaplin",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3181507492",
-   "comune": "Bologna",
-   "lat": 44.4907846,
-   "lon": 11.3311906,
-   "sito": "https://www.capitolmultisala.com/le-sale/chaplin/",
-   "wikidata": "Q36839194",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Chaplin (Ex Tiffany)",
-   "priorita": 1
-  },
-  {
    "nome": "Checkpoint Charly Art Studio",
    "cat": "cinema",
    "fonti": [
@@ -4259,165 +4768,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cinema Bellinzona d'Essai",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3181504341",
-   "comune": "Bologna",
-   "lat": 44.489365,
-   "lon": 11.3254947,
-   "sito": "https://www.cinemateatrobellinzona.it/",
-   "wikidata": "Q36839252",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Bellinzona d'Essai",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Galliera",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4434149062",
-   "comune": "Bologna",
-   "lat": 44.5077541,
-   "lon": 11.3467798,
-   "sito": "https://www.cinemateatrogalliera.it/",
-   "wikidata": "Q36839395",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Teatro Galliera",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Modernissimo",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11295402984",
-   "comune": "Bologna",
-   "lat": 44.4945212,
-   "lon": 11.3439516,
-   "sito": "https://cinetecadibologna.it/luogo/cinema-modernissimo/",
-   "wikidata": "Q46497693",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Arcobaleno",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Nuovo Nosadella",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/150252120",
-   "comune": "Bologna",
-   "lat": 44.5025076,
-   "lon": 11.3294289,
-   "sito": "https://www.nosadella.it/",
-   "wikidata": "Q36839742",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Nuovo Nosadella",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Odeon",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "relation/2005846",
-   "comune": "Bologna",
-   "lat": 44.4980713,
-   "lon": 11.3493674,
-   "sito": "https://www.circuitocinemabologna.it/sale/",
-   "wikidata": "Q36839472",
-   "altri_nomi": [
-    "Odeon"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Odeon",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Orione",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/964932949",
-   "comune": "Bologna",
-   "lat": 44.5015083,
-   "lon": 11.3132902,
-   "sito": "https://www.orionecineteatro.it/",
-   "wikidata": "Q36839651",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Orione",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Perla",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3182766145",
-   "comune": "Bologna",
-   "lat": 44.4997077,
-   "lon": 11.3582776,
-   "sito": "https://www.cinemaperlabologna.org/",
-   "wikidata": "Q36839497",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Perla",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Roma d'Essai",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5266543336",
-   "comune": "Bologna",
-   "lat": 44.4901842,
-   "lon": 11.3557984,
-   "sito": "https://www.circuitocinemabologna.it/sale/",
-   "wikidata": "Q36839785",
-   "altri_nomi": [
-    "Roma"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Roma d'Essai",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro Tivoli",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11908118907",
-   "comune": "Bologna",
-   "lat": 44.4938047,
-   "lon": 11.3838647,
-   "sito": "https://www.cinemativoli.it/",
-   "wikidata": "Q36839675",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Arena Tivoli",
-   "priorita": 1
-  },
-  {
    "nome": "Cineteca di Bologna",
    "cat": "cinema",
    "fonti": [
@@ -4435,114 +4785,6 @@
    "wikidata": "Q1092493",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Lumière",
-   "priorita": 1
-  },
-  {
-   "nome": "Pop Up Cinema Arlecchino",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1685235409",
-   "comune": "Bologna",
-   "lat": 44.4992572,
-   "lon": 11.3353131,
-   "sito": "https://arlecchino.popupcinema.18tickets.it/",
-   "wikidata": "Q36839164",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Pop Up Cinema Arlecchino",
-   "priorita": 1
-  },
-  {
-   "nome": "Pop Up Cinema Bristol",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/680748282",
-   "comune": "Bologna",
-   "lat": 44.4570874,
-   "lon": 11.3704644,
-   "sito": "https://bristol.popupcinema.18tickets.it/",
-   "wikidata": "Q36839573",
-   "altri_nomi": [
-    "Cinema Bristol"
-   ],
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Bristol",
-   "priorita": 1
-  },
-  {
-   "nome": "Pop Up Cinema Jolly 4K",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3181441641",
-   "comune": "Bologna",
-   "lat": 44.4970588,
-   "lon": 11.3370501,
-   "sito": "https://jolly.popupcinema.18tickets.it/",
-   "wikidata": "Q36839420",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Pop Up Cinema Jolly",
-   "priorita": 1
-  },
-  {
-   "nome": "Pop Up Cinema Medica 4K",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1312716242",
-   "comune": "Bologna",
-   "lat": 44.4958632,
-   "lon": 11.3406775,
-   "sito": "https://medica.popupcinema.18tickets.it/",
-   "wikidata": "Q3982057",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Pop Up Cinema Medica",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Europa Auditorium (TEA)",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/148745336",
-   "comune": "Bologna",
-   "lat": 44.4961301,
-   "lon": 11.330991,
-   "sito": "https://www.circuitocinemabologna.it/sale/",
-   "altri_nomi": [
-    "Cinema Europa"
-   ],
-   "wikidata": "Q36839309",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Europa Cinema",
-   "priorita": 1
-  },
-  {
-   "nome": "The Space Cinema",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1621390104",
-   "comune": "Bologna",
-   "lat": 44.511329,
-   "lon": 11.3728853,
-   "sito": "https://www.thespacecinema.it/al-cinema/bologna",
-   "wikidata": "Q36839807",
-   "coperto": true,
-   "coperto_da": "sala del cinema: The Space Cinema Bologna",
    "priorita": 1
   },
   {
@@ -4587,7 +4829,7 @@
    "lat": 44.4928659,
    "lon": 11.3502549,
    "sito": "http://www.museibologna.it/musica",
-   "wikidata": "Q122199599",
+   "wikidata": "Q28003666",
    "altri_nomi": [
     "Museo internazionale e biblioteca della musica"
    ],
@@ -4606,14 +4848,14 @@
    "comune": "Bologna",
    "lat": 44.4966137,
    "lon": 11.3525987,
-   "sito": "https://genusbononiae.it/palazzi/san-colombano/",
+   "sito": "https://sma.unibo.it/it/il-sistema-museale/museo-di-palazzo-poggi",
    "altri_nomi": [
     "Collezione di Chimica \"Giacomo Ciamician\"",
     "Collezione di Fisica dell’Università di Bologna",
     "Museo Europeo degli Studenti",
     "Museo di Palazzo Poggi"
    ],
-   "wikidata": "Q55675737",
+   "wikidata": "Q3868219",
    "coperto": true,
    "coperto_da": "mostre: Museo di Palazzo Poggi",
    "priorita": 1
@@ -4689,7 +4931,7 @@
     "Museo Civico Archeologico",
     "Museo di San Petronio"
    ],
-   "wikidata": "Q2358398",
+   "wikidata": "Q3683063",
    "coperto": true,
    "coperto_da": "mostre: Museo Civico Archeologico",
    "priorita": 1
@@ -4705,11 +4947,11 @@
    "comune": "Bologna",
    "lat": 44.521713,
    "lon": 11.3345856,
-   "sito": "https://www.museibologna.it/daviabargellini/",
+   "sito": "http://www.comune.bologna.it/patrimonioindustriale/",
    "altri_nomi": [
     "Museo del Patrimonio Industriale"
    ],
-   "wikidata": "Q3867807",
+   "wikidata": "Q1114366",
    "coperto": true,
    "coperto_da": "incontri: Museo Davia Bargellini",
    "priorita": 1
@@ -4775,15 +5017,13 @@
    "nome": "Museo della Storia di Bologna",
    "cat": "museo",
    "fonti": [
-    "osm",
-    "wikidata"
+    "osm"
    ],
    "osm": "node/2084530114",
    "comune": "Bologna",
    "lat": 44.4925888,
    "lon": 11.346619,
    "sito": "https://palazzopepoli.it/",
-   "wikidata": "Q55107400",
    "coperto": true,
    "coperto_da": "mostre: Palazzo Pepoli – Museo della Storia di Bologna",
    "priorita": 1
@@ -4867,8 +5107,9 @@
    "lat": 44.4987097,
    "lon": 11.3375785,
    "sito": "https://www.fondazionelercaro.it/raccolta-lercaro/",
-   "wikidata": "Q3757726",
+   "wikidata": "Q3713812",
    "altri_nomi": [
+    "Donazione Putti e raccolta Rizzoli Codivilla",
     "Raccolta Lercaro"
    ],
    "coperto": true,
@@ -5007,6 +5248,7 @@
    "nome": "Circolo il Fossolo",
    "cat": "teatro",
    "fonti": [
+    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -5016,6 +5258,9 @@
    "lon": 11.3880937,
    "sito": "https://www.fossolo.it/",
    "wikidata": "Q36839338",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/5561/",
+   "film_oggi": 3,
+   "indirizzo": "Viale Abramo Lincoln, 3 - Bologna",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Fossolo",
    "priorita": 1
@@ -5388,21 +5633,6 @@
    "priorita": 2
   },
   {
-   "nome": "Don Bosco",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4762745116",
-   "comune": "Castello d'Argile",
-   "lat": 44.6819024,
-   "lon": 11.2957272,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Don Bosco",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Cristallo",
    "cat": "cinema",
    "fonti": [
@@ -5430,21 +5660,6 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Don Fiorentini Cinema Teatro",
-   "priorita": 2
-  },
-  {
-   "nome": "CineCì",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/531294965",
-   "comune": "Sant'Agata Bolognese",
-   "lat": 44.6570912,
-   "lon": 11.1380196,
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Century CineCi",
    "priorita": 2
   },
   {

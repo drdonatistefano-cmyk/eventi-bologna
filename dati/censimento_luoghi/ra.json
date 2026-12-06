@@ -6,7 +6,7 @@
  "fonti": {
   "osm": 122,
   "wikidata": 505,
-  "mymovies": 11
+  "mymovies": 14
  },
  "errori": [],
  "comuni": [
@@ -31,7 +31,7 @@
  ],
  "luoghi": [
   {
-   "nome": "Palazzo Vecchio ",
+   "nome": "Palazzo Vecchio",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -40,8 +40,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazza della Libertà, 5 - Bagnacavallo (Ravenna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -60,14 +60,14 @@
    "lon": 11.6235776,
    "sito": "http://cinemasenio.blogspot.it/",
    "mymovies": "https://www.mymovies.it/cinema/ravenna/casolavalsenio/20366/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma 46/a - Casola Valsenio (Ravenna)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Moderno ",
+   "nome": "Moderno",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -76,15 +76,15 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/ravenna/castelbolognese/6601/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Morini, 24 - Castel Bolognese (Ravenna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
   },
   {
-   "nome": "CINEMA Comunale ",
+   "nome": "Comunale",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -93,8 +93,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/ravenna/rioloterme/6339/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Corso Giacomo Matteotti, 26 - Riolo Terme (Ravenna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -223,14 +223,11 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q55368598",
+   "wikidata": "Q113512592",
    "lat": 44.149864,
    "lon": 11.670817,
    "comune": "Brisighella",
-   "sito": "http://www.camalanca.it",
-   "altri_nomi": [
-    "Museo della Resistenza \"Cà Malanca\""
-   ],
+   "sito": "https://www.camalanca.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -261,11 +258,14 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q55385740",
-   "lat": 44.22376,
-   "lon": 11.770316,
+   "wikidata": "Q112275081",
+   "lat": 44.224649,
+   "lon": 11.770671,
    "comune": "Brisighella",
-   "sito": "http://www.comune.brisighella.ra.it",
+   "sito": "https://www.miurf.it/brisighella/rocca-museo/",
+   "altri_nomi": [
+    "Museo l'Uomo e il gesso"
+   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -605,7 +605,7 @@
    "lat": 44.2874531,
    "lon": 11.8868676,
    "sito": "http://www.museozauli.it/",
-   "wikidata": "Q122851999",
+   "wikidata": "Q3867588",
    "altri_nomi": [
     "Museo Carlo Zauli"
    ],
@@ -730,14 +730,11 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q112275251",
+   "wikidata": "Q55368694",
    "lat": 44.445203,
    "lon": 11.830837,
    "comune": "Massa Lombarda",
    "sito": "http://centroculturaleventurini.provincia.ra.it",
-   "altri_nomi": [
-    "Museo Carlo Venturini"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -807,9 +804,10 @@
    "lat": 44.3799353,
    "lon": 12.2378768,
    "sito": "https://classisravenna.it/",
-   "wikidata": "Q55136866",
+   "wikidata": "Q59633221",
    "altri_nomi": [
-    "Classis Ravenna"
+    "Classis Ravenna",
+    "Classis Ravenna Museo della Città e del Territorio"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -893,6 +891,21 @@
    "altri_nomi": [
     "Museo Arcivescovile"
    ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo didattico del territorio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368737",
+   "lat": 44.289764,
+   "lon": 12.174969,
+   "comune": "Ravenna",
+   "sito": "http://www.ravennantica.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2008,7 +2021,7 @@
    "priorita": 2
   },
   {
-   "nome": "CINEMA Gulliver ",
+   "nome": "Gulliver",
    "cat": "cinema",
    "fonti": [
     "mymovies"
@@ -2017,8 +2030,8 @@
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/ravenna/alfonsine/6287/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Piazza della Resistenza, 2 - Alfonsine (Ravenna)",
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Gulliver",
@@ -2037,8 +2050,8 @@
    "lon": 12.3483523,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/ravenna/cervia/6405/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via XX Settembre 98/a - Cervia (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Ulrico Sarti",
    "priorita": 0
@@ -2059,8 +2072,8 @@
     "Cinema Europa"
    ],
    "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5612/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Sant'Antonino, 4 - Faenza (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Europa",
    "priorita": 0
@@ -2078,8 +2091,8 @@
    "lon": 11.8973762,
    "sito": "http://www.cinedream.it",
    "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5775/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 15,
+   "indirizzo": "Via Granarolo, 155 - Faenza (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinedream Multiplex",
    "priorita": 0
@@ -2097,8 +2110,8 @@
    "lon": 11.8821405,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5177/",
-   "film_oggi": 96,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Via Cavina, 3 - Faenza (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Italia",
    "priorita": 0
@@ -2121,10 +2134,63 @@
     "Sarti"
    ],
    "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5176/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 2,
+   "indirizzo": "Via Scaletta, 10 - Faenza (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Sarti",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinemacity",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ravenna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/6077/",
+   "film_oggi": 18,
+   "indirizzo": "Via Secondo Bini, 7 - Ravenna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: CinemaCity Multiplex",
+   "priorita": 0
+  },
+  {
+   "nome": "Jolly",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ravenna",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/5613/",
+   "film_oggi": 2,
+   "indirizzo": "Via Renato Serra, 33 - Ravenna",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Jolly",
+   "priorita": 0
+  },
+  {
+   "nome": "Mariani",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2585089489",
+   "comune": "Ravenna",
+   "lat": 44.4194575,
+   "lon": 12.1991387,
+   "sito": "https://www.cinemaincentro.com/Cinema-Mariani-Ravenna",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/5774/",
+   "film_oggi": 2,
+   "indirizzo": "Via Ponte Marino, 19 - Ravenna",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Mariani",
    "priorita": 0
   },
   {
@@ -2170,21 +2236,6 @@
    "sito": "https://www.cinemacity.it/",
    "coperto": true,
    "coperto_da": "sala del cinema: CinemaCity Multiplex",
-   "priorita": 1
-  },
-  {
-   "nome": "Mariani",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2585089489",
-   "comune": "Ravenna",
-   "lat": 44.4194575,
-   "lon": 12.1991387,
-   "sito": "https://www.cinemaincentro.com/Cinema-Mariani-Ravenna",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Mariani",
    "priorita": 1
   },
   {
@@ -2358,7 +2409,7 @@
    "lat": 44.285545,
    "lon": 11.882089,
    "sito": "https://www.accademiaperduta.it/",
-   "wikidata": "Q16268820",
+   "wikidata": "Q35991201",
    "altri_nomi": [
     "Teatri Comunale Angelo Masini"
    ],
@@ -2379,8 +2430,8 @@
    "lon": 11.9621919,
    "sito": "",
    "mymovies": "https://www.mymovies.it/cinema/ravenna/fusignano/21353/",
-   "film_oggi": 97,
-   "indirizzo": "",
+   "film_oggi": 1,
+   "indirizzo": "Corso Renato Emaildi, 32 - Fusignano (Ravenna)",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Teatro Moderno",
    "priorita": 1
