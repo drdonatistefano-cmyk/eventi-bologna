@@ -20,6 +20,19 @@ if not lm or lm[0] != "https://www.museo.it/mostre-in-corso/":
     D.append(f"museo: la pagina delle mostre va prima degli eventi: {lm}")
 if any("altro.it" in x or x.endswith(".pdf") for x in l):
     D.append("link di altri siti o PDF non vanno presi")
+# 6/12/2026: i cinema (CinemaCity Ravenna, concerti di Imaginaction): la pagina degli eventi dal vivo prima delle altre,
+# e la sala già nella guida per i film viene guardata lo stesso
+lc = K.link_programma("https://www.cinemacity.it/", '<a href="/film/">Film</a><a href="/content/eventi">Eventi &amp; Vos</a>', oggi, K.PAROLE_LIVE)
+if not lc or lc[0] != "https://www.cinemacity.it/content/eventi":
+    D.append(f"cinema: la pagina degli eventi va prima dei film: {lc}")
+if "cinema" not in K.CAT_FONTE or "spettacoli" not in K.CAT_FONTE["cinema"][1]:
+    D.append("cinema: manca nei calendari (copre spettacoli)")
+src = open(K.__file__, encoding="utf-8").read()
+if '(l["coperto"] and l["cat"] != "cinema")' not in src:
+    D.append("cinema: una sala già nella guida per i film va guardata lo stesso per gli eventi dal vivo")
+import re as _re  # noqa: E402
+if not _re.search(K.SPECIALI["cinema"][1], "Nel nome delle donne | ESIBIZIONI LIVE con Sabrina Salerno") or _re.search(K.SPECIALI["cinema"][1], "Spider-Man: Brand New Day ore 21"):
+    D.append("cinema: il tema «dal vivo» non riconosce le esibizioni o prende i film")
 tmp = tempfile.mkdtemp()
 try:
     K.CEN, K.FONTI = tmp, os.path.join(tmp, "fonti.json")

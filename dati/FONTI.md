@@ -123,6 +123,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Pinacoteca Comunale di Faenza (Faenza) – mostre](https://www.pinacotecafaenza.it/eventi/) | museo | mostre | domenica e mercoledì |
 | [Centro visite e museo sul carsismo e la speleologia (Brisighella) – mostre](https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208) | museo | mostre | domenica e mercoledì |
 | [casa-museo Raffaele Bendandi (Faenza) – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
+| [CinemaCity Multiplex (Ravenna) – eventi dal vivo](https://www.cinemacityravenna.it/content/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Ferrara
 
@@ -656,3 +657,4 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo civico di Piacenza (Piacenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
 - **castello di San Pietro in Cerro (San Pietro in Cerro) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
 - **Teatro Municipale di Piacenza (Piacenza) – programma**: dal censimento dei luoghi del 2026-12-06 (20 date nei prossimi sei mesi)
+- **CinemaCity Multiplex (Ravenna) – eventi dal vivo**: 6/12/2026 (Stefano: il CinemaCity ha concerti e spettacoli con artisti dal vivo, es. Imaginaction 10-12/12 con Sabrina Salerno e Luca Barbarossa): la pagina «Eventi & Vos» del cinema
