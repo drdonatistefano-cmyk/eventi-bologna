@@ -785,7 +785,7 @@ function dispDi(e){var s=pianoT((e.disp||"")+" "+(e.disp_nota||""));
    («Cinema Eliseo Multisala» e «Cinema Eliseo Multisala», «Multisala Aladdin» e «Cinema Multisala Aladdin» a Cesena): nella
    scheda del film comparivano due righe uguali e «In N cinema» contava doppio. Qui le sale con lo stesso nome (senza
    «Cinema», «Multisala», «Cineteatro»…) nello stesso comune diventano una sola, coi film di tutte e due. Prova: prova_film_sale. */
-function chiaveSala(s){return pianoT(s.nome).replace(/\b(cinema|cine|multisala|multiplex|cineteatro|teatro|sala|d ?essai|arena)\b/g," ").replace(/[^a-z0-9]+/g," ").trim()+"|"+pianoT(s.citta||"")}
+function chiaveSala(s){return pianoT(s.nome).replace(/\b(pop up|cinema|cine|multisala|multiplex|cineteatro|teatro|sala|d ?essai|arena)\b/g," ").replace(/[^a-z0-9]+/g," ").trim()+"|"+pianoT(s.citta||"")}
 function unisciSale(raw){var m={},out=[];(raw||[]).forEach(function(s){var k=chiaveSala(s);
     if(!m[k]){m[k]=Object.assign({},s,{film:(s.film||[]).slice()});out.push(m[k]);return}
     var a=m[k],tit={},kt=function(x){return pianoT(x).replace(/[^a-z0-9]+/g," ").trim()};a.film.forEach(function(f,i){tit[kt(f.titolo)]=i});
