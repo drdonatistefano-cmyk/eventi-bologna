@@ -255,6 +255,20 @@ def comune_di(lat, lon, comuni_pt, citta=""):
     return min(comuni_pt, key=lambda n: distanza((lat, lon), comuni_pt[n]))
 
 
+def aggiunti(sigla):
+    """dati/luoghi_aggiunti.json: {"<sigla>": [{"nome", "comune", "cat", "sito"}]} → luoghi grezzi con fonte «a mano»."""
+    try:
+        d = json.load(open(os.path.join(RADICE, "dati", "luoghi_aggiunti.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    out = []
+    for x in d.get(sigla, []):
+        if x.get("nome") and x.get("cat") in set(CATEGORIE.values()) | {"cinema"}:
+            out.append({"nome": x["nome"], "cat": x["cat"], "fonti": ["a mano"], "comune": x.get("comune", ""),
+                        "lat": None, "lon": None, "sito": x.get("sito", ""), "nota": x.get("nota", "")})
+    return out
+
+
 def unisci(grezzi):
     """luoghi da più fonti -> uno solo se stesso comune e stesso nome, o a meno di 120 metri con un nome in comune."""
     out = []
@@ -361,6 +375,12 @@ def censisci(sigla, nome=None, prov_mm=None):
         rap["fonti"]["mymovies"] = len(mm)
     except Exception as e:
         rap["errori"].append(f"MyMovies: {e}")
+    # 6/12/2026: luoghi che le fonti aperte non hanno (club e circoli spesso mancano su OpenStreetMap), scritti a mano in
+    # dati/luoghi_aggiunti.json; entrano come gli altri e i calendari ne provano il sito ogni mese.
+    agg = aggiunti(sigla)
+    grezzi += agg
+    if agg:
+        rap["fonti"]["a mano"] = len(agg)
     if sigla not in CC.TUTTE:      # provincia nuova: i codici delle fonti per nuova_provincia.py
         rap["sonde"] = sonde(nome, prov_mm)
     rap["luoghi"] = confronta(unisci(grezzi), noti(sigla))
