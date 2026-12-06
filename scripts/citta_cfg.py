@@ -4,10 +4,12 @@ Bologna e Milano restano configurate anche nei singoli script come prima; Ravenn
 prendono tutto da qui. Perimetro: il comune capoluogo e tutta la sua provincia.
 """
 
+# "dice": codice della pagina dice.fm/browse/<codice>; vuoto dove DICE non ha la città (6/12/2026: 404 per Ravenna, Ferrara,
+# Modena, Forlì e Firenze; la sonda del censimento lo riprova per le province nuove)
 CITTA = {
     "ra": {
         "cartella": "ravenna", "nome": "Ravenna", "minimo": 5,
-        "dice": "ravenna", "arte": "ravenna", "tm": "Ravenna", "movieplayer": "ravenna", "mymovies": "ravenna",
+        "dice": "", "arte": "ravenna", "tm": "Ravenna", "movieplayer": "ravenna", "mymovies": "ravenna",
         "zone": {
             "Ravenna": ["Ravenna"],
             "Costa e Russi": ["Cervia", "Russi"],
@@ -22,7 +24,7 @@ CITTA = {
     },
     "fe": {
         "cartella": "ferrara", "nome": "Ferrara", "minimo": 5,
-        "dice": "ferrara", "arte": "ferrara", "tm": "Ferrara", "movieplayer": "ferrara", "mymovies": "ferrara",
+        "dice": "", "arte": "ferrara", "tm": "Ferrara", "movieplayer": "ferrara", "mymovies": "ferrara",
         "zone": {
             "Ferrara": ["Ferrara"],
             "Alto Ferrarese": ["Cento", "Bondeno", "Terre del Reno", "Poggio Renatico", "Vigarano Mainarda"],
@@ -40,7 +42,7 @@ CITTA = {
     # 28/11/2026 (Stefano: «Preparati per inserire Modena Forlì e Firenze»): preparate, si accendono in dati/citta_attive.json (fino al 3/12/2026 CITTA_ATTIVE nella guida di prima)
     "mo": {
         "cartella": "modena", "nome": "Modena", "minimo": 5,
-        "dice": "modena", "arte": "modena", "tm": "Modena", "movieplayer": "modena", "mymovies": "modena",
+        "dice": "", "arte": "modena", "tm": "Modena", "movieplayer": "modena", "mymovies": "modena",
         "zone": {
             "Modena": ["Modena"],
             "Carpi e Bassa": ["Carpi", "Campogalliano", "Novi di Modena", "Soliera", "Mirandola", "Camposanto", "Cavezzo",
@@ -62,7 +64,7 @@ CITTA = {
     },
     "fc": {
         "cartella": "forli-cesena", "nome": "Forlì-Cesena", "capo": "Forlì", "minimo": 5,
-        "dice": "forli", "arte": "forli-cesena", "tm": "Forlì", "movieplayer": "forli", "mymovies": "forlicesena",
+        "dice": "", "arte": "forli-cesena", "tm": "Forlì", "movieplayer": "forli", "mymovies": "forlicesena",
         "zone": {
             "Forlì": ["Forlì"],
             "Cesena": ["Cesena"],
@@ -82,7 +84,7 @@ CITTA = {
     },
     "fi": {
         "cartella": "firenze", "nome": "Firenze", "minimo": 5,
-        "dice": "florence", "arte": "firenze", "tm": "Firenze", "movieplayer": "firenze", "mymovies": "firenze",
+        "dice": "", "arte": "firenze", "tm": "Firenze", "movieplayer": "firenze", "mymovies": "firenze",
         "zone": {
             "Firenze": ["Firenze"],
             "Piana e Colline": ["Sesto Fiorentino", "Calenzano", "Campi Bisenzio", "Signa", "Lastra a Signa", "Scandicci", "Fiesole",

@@ -152,7 +152,7 @@ def prepara(s, nome, cartella=None, capoluogo=None, modello="fi", rad=RADICE, pr
     if capoluogo not in comuni:
         comuni = [capoluogo] + comuni
     son = cen.get("sonde", {})
-    codici = {"dice": son.get("dice", slug(nome)), "arte": son.get("arte", slug(nome)), "tm": nome,
+    codici = {"dice": son.get("dice", ""), "arte": son.get("arte", slug(nome)), "tm": nome,
               "movieplayer": son.get("movieplayer", slug(nome)), "mymovies": son.get("mymovies", re.sub(r"-", "", slug(nome))), "techno": son.get("techno", ""),
               "nota": f"preparata con scripts/nuova_provincia.py il {cen.get('data', 'giorno del censimento')}: perimetro dal censimento (OpenStreetMap)"}
 

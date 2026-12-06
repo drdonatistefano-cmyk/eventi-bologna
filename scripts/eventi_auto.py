@@ -182,6 +182,7 @@ def aggiungi(x, fonte_nome):
 
 # ---------- DICE ----------
 def dice():
+    if not CFG["dice"]: return   # 6/12/2026: DICE ha la pagina solo per le città grandi (le altre davano 404 a ogni giro)
     base = "https://dice.fm/browse/" + CFG["dice"]
     pag = get(base)
     if not pag: return
