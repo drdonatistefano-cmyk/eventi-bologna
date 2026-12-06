@@ -45,6 +45,9 @@ def giro(pg, base, nome):
     pg.wait_for_timeout(900)
     r = pg.evaluate(ELENCO)
     for d in r["doppi"][:5]: DIFETTI.append(f"{nome}: film ripetuto nello stesso giorno nell'elenco: {d}")
+    for v in pg.evaluate("()=>[...document.querySelectorAll('.voce .vsale')].map(v=>v.closest('.voce').querySelector('h4').textContent+'|'+v.textContent)"):
+        nomi_v = v.split(":", 1)[1].split(" e altri")[0].split(" e un altro")[0].split(" tutte")[0].split(", ")
+        if len(set(nomi_v)) < len(nomi_v): DIFETTI.append(f"{nome}: la stessa sala due volte nel riquadro: {v[:120]}")
     if "proiezioni" not in r["testa"]: DIFETTI.append(f"{nome}: testata senza proiezioni: {r['testa'][:80]}")
     if not r["gruppi"]: return
     VISTI.append(nome)
@@ -95,7 +98,7 @@ def main():
                              ("PC", dict(viewport={"width": 1440, "height": 900}))]:
                 pg = b.new_page(**kw); err = []
                 pg.on("pageerror", lambda e: err.append(str(e)))
-                for c in ["", "milano/"]:
+                for c in ["", "milano/", "forli-cesena/"]:   # 6/12: a Forlì-Cesena la stessa sala c'era due volte (due fonti)
                     giro(pg, f"http://localhost:{PORTA}/{c}", f"{disp} /{c}")
                 for e in err[:3]: DIFETTI.append(f"{disp}: errore nella pagina: {e[:120]}")
                 pg.close()

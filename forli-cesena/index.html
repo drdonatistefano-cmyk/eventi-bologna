@@ -781,12 +781,23 @@ function genereClub(e){var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo
 function dispDi(e){var s=pianoT((e.disp||"")+" "+(e.disp_nota||""));
   if(/esaur|sold/.test(s))return "Esaurito";if(/ultimi/.test(s))return "Ultimi posti";if(/gratu|libero/.test(s))return "Ingresso gratuito";
   if(/disponib/.test(s))return "Biglietti disponibili";if(/€|eur/.test(s))return "A pagamento";return ""}
+/* 6/12/2026 (censimento dei luoghi): nei dati di alcune province la stessa sala c'è due volte, letta da due fonti
+   («Cinema Eliseo Multisala» e «Cinema Eliseo Multisala», «Multisala Aladdin» e «Cinema Multisala Aladdin» a Cesena): nella
+   scheda del film comparivano due righe uguali e «In N cinema» contava doppio. Qui le sale con lo stesso nome (senza
+   «Cinema», «Multisala», «Cineteatro»…) nello stesso comune diventano una sola, coi film di tutte e due. Prova: prova_film_sale. */
+function chiaveSala(s){return pianoT(s.nome).replace(/\b(cinema|cine|multisala|multiplex|cineteatro|teatro|sala|d ?essai|arena)\b/g," ").replace(/[^a-z0-9]+/g," ").trim()+"|"+pianoT(s.citta||"")}
+function unisciSale(raw){var m={},out=[];(raw||[]).forEach(function(s){var k=chiaveSala(s);
+    if(!m[k]){m[k]=Object.assign({},s,{film:(s.film||[]).slice()});out.push(m[k]);return}
+    var a=m[k],tit={},kt=function(x){return pianoT(x).replace(/[^a-z0-9]+/g," ").trim()};a.film.forEach(function(f,i){tit[kt(f.titolo)]=i});
+    (s.film||[]).forEach(function(f){var i=tit[kt(f.titolo)];if(i==null){a.film.push(f);return}
+      var g=a.film[i],ng=Object.keys(g.giorni||{}).length+(g.orari||[]).length,nf=Object.keys(f.giorni||{}).length+(f.orari||[]).length;if(nf>ng)a.film[i]=f});
+    ["indirizzo","sito","biglietti"].forEach(function(c){if(!a[c]&&s[c])a[c]=s[c]})});return out}
 function normalizza(k,raw,citta){
   var l=[];
   if(k==="m")raw.forEach(function(m){var gr=/gratu|libero/i.test(m.ingresso||"");l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,
     genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
     f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k),luogo:m.sede,ingresso:gr?"Ingresso gratuito":(m.ingresso?"A pagamento":"")}})});
-  else if(k==="c")raw.forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
+  else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
     if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
     var gf=(f.genere||"").split(/\s*,\s*/).filter(Boolean),vo=/orig|v\.?o|sottotit|lingua/i.test(f.versione||"");
     l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:f.orari||[],ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
@@ -813,7 +824,10 @@ function prossimaOra(s,d){var o=orariSala(s,d);if(d!==oggi)return o[0]||"";var a
 function perFilm(l){var gr={},ord=[];
   l.forEach(function(x){if(x.sez!=="c"){ord.push({x:x});return}var k=pianoT(x.titolo).replace(/[^a-z0-9]+/g," ").trim()+"|"+giornoDi(x);
     if(!gr[k]){gr[k]={k:k,l:[]};ord.push(gr[k])}gr[k].l.push(x)});
-  return ord.map(function(o){if(o.x)return o.x;if(o.l.length===1)return o.l[0];
+  return ord.map(function(o){if(o.x)return o.x;
+    var vl={};o.l=o.l.filter(function(y){var k=y.luogo+"|"+y.citta,d=giornoDi(y),n=orariSala(y,d).length;if(vl[k]&&orariSala(vl[k],d).length>=n)return false;vl[k]=y;return true});
+    o.l=o.l.filter(function(y){return vl[y.luogo+"|"+y.citta]===y});
+    if(o.l.length===1)return o.l[0];
     var d=giornoDi(o.l[0]),s=o.l.slice().sort(function(a,b){var pa=prossimaOra(a,d)||"99",pb=prossimaOra(b,d)||"99";return pa===pb?a.luogo.localeCompare(b.luogo,"it"):pa.localeCompare(pb)});
     var m=o.l.slice().sort(function(a,b){return (b.descr||"").length-(a.descr||"").length})[0],g=Object.assign({},m);
     ["regia","interpreti","durata","anno","paese","versione"].forEach(function(c){if(!g[c])o.l.some(function(y){return y[c]&&(g[c]=y[c])})});
