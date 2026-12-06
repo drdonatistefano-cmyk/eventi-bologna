@@ -135,3 +135,34 @@ def file_di(k, nome):
     """Percorso di un file di dati della città k (es. file_di("fe", "eventi.js") -> "ferrara/eventi.js")."""
     c = TUTTE[k][1]
     return f"{c}/{nome}" if c else nome
+
+
+# 6/12/2026: la regione di ogni provincia italiana (sigla), per il foglio delle città raggruppato per regione: una provincia
+# nuova la trova qui senza scriverla a mano.
+REGIONE_SIGLA = {
+    **dict.fromkeys("bo fe fc mo pr pc ra re rn".split(), "Emilia-Romagna"),
+    **dict.fromkeys("mi bg bs co cr lc lo mn mb pv so va".split(), "Lombardia"),
+    **dict.fromkeys("fi ar gr li lu ms pi pt po si".split(), "Toscana"),
+    **dict.fromkeys("to al at bi cn no vb vc".split(), "Piemonte"),
+    **dict.fromkeys("ve bl pd ro tv vr vi".split(), "Veneto"),
+    **dict.fromkeys("go pn ts ud".split(), "Friuli-Venezia Giulia"),
+    **dict.fromkeys("bz tn".split(), "Trentino-Alto Adige"),
+    "ao": "Valle d'Aosta",
+    **dict.fromkeys("ge im sp sv".split(), "Liguria"),
+    **dict.fromkeys("an ap fm mc pu".split(), "Marche"),
+    **dict.fromkeys("pg tr".split(), "Umbria"),
+    **dict.fromkeys("rm fr lt ri vt".split(), "Lazio"),
+    **dict.fromkeys("aq ch pe te".split(), "Abruzzo"),
+    **dict.fromkeys("cb is".split(), "Molise"),
+    **dict.fromkeys("na av bn ce sa".split(), "Campania"),
+    **dict.fromkeys("ba bt br fg le ta".split(), "Puglia"),
+    **dict.fromkeys("pz mt".split(), "Basilicata"),
+    **dict.fromkeys("cz cs kr rc vv".split(), "Calabria"),
+    **dict.fromkeys("pa ag cl ct en me rg sr tp".split(), "Sicilia"),
+    **dict.fromkeys("ca nu or ss su".split(), "Sardegna"),
+}
+
+
+def regione(k):
+    """La regione della provincia k (sigla), o "" se sconosciuta."""
+    return REGIONE_SIGLA.get(k, "")
