@@ -136,6 +136,10 @@ def applica(sigla, data=None):
     for l in c["luoghi"]:
         if l["esito"] != "ok" or (sigla, dom(l["pagina"])) in noti or (sigla, l["pagina"].rstrip("/")) in noti:
             continue
+        if not l["pagina"].startswith("https://"):   # la mappa delle fonti vuole indirizzi https (fonti.py --controlla)
+            continue
+        if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
+            continue
         tipo, copre = CAT_FONTE[l["cat"]]
         f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – programma", "url": l["pagina"], "tipo": tipo,
                             "copre": copre, "sorveglia": True,

@@ -25,6 +25,8 @@ try:
     json.dump({"sigla": "ra", "data": "2026-12-06", "luoghi": [
         {"nome": "Teatro Goldoni", "comune": "Bagnacavallo", "cat": "teatro", "sito": "x", "pagina": "https://www.goldoni.it/stagione/", "date_future": 12, "esito": "ok"},
         {"nome": "Teatro Già", "comune": "Lugo", "cat": "teatro", "sito": "x", "pagina": "https://gia.it/programma", "date_future": 9, "esito": "ok"},
+        {"nome": "Teatro Http", "comune": "Lugo", "cat": "teatro", "sito": "x", "pagina": "http://http.it/stagione", "date_future": 9, "esito": "ok"},
+        {"nome": "Scuola di teatro X", "comune": "Lugo", "cat": "teatro", "sito": "x", "pagina": "https://scuola.it/corsi", "date_future": 9, "esito": "ok"},
         {"nome": "Club Vuoto", "comune": "Lugo", "cat": "musica", "sito": "x", "pagina": "https://vuoto.it/", "date_future": 1, "esito": "poche date future"}]},
         open(os.path.join(tmp, "calendari_ra.json"), "w"))
     n1, n2 = K.applica("ra"), K.applica("ra")
