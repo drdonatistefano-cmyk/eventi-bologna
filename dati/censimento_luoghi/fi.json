@@ -54,6 +54,23 @@
  ],
  "luoghi": [
   {
+   "nome": "Olimpia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma, 77 - Tavarnelle Val di Pesa (Firenze)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
    "nome": "Cinema Teatro Buondelmonti",
    "cat": "cinema",
    "fonti": [
@@ -65,57 +82,6 @@
    "mymovies": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
    "film_oggi": 1,
    "indirizzo": "Piazza Buondelmonti, 27 - Impruneta (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Everest",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "San Casciano Val di Pesa",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/sancascianovaldipesa/6168/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza Cavour, 20 - San Casciano Val di Pesa (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Garibaldi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Scarperia",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
-   "film_oggi": 1,
-   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Olimpia",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Tavarnelle Val di Pesa",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
-   "film_oggi": 1,
-   "indirizzo": "Via Roma, 77 - Tavarnelle Val di Pesa (Firenze)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -849,7 +815,7 @@
     "Museo Archeologico Nazionale di Firenze",
     "Museo Storico della Cartografia Italiana"
    ],
-   "wikidata": "Q637237",
+   "wikidata": "Q55373643",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -982,7 +948,7 @@
    "lat": 43.7589766,
    "lon": 11.245436,
    "sito": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
-   "wikidata": "Q16164453",
+   "wikidata": "Q888825",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -999,7 +965,7 @@
    "lat": 43.7796663,
    "lon": 11.259449,
    "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/183/chiostro-dello-scalzo-firenze",
-   "wikidata": "Q2979780",
+   "wikidata": "Q131578303",
    "altri_nomi": [
     "Chiostro dello Scalzo"
    ],
@@ -1341,7 +1307,7 @@
    "altri_nomi": [
     "Museo di San Marco"
    ],
-   "wikidata": "Q13453137",
+   "wikidata": "Q3868246",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1587,7 +1553,7 @@
    "altri_nomi": [
     "Museo Storico Etnografico di Bruscoli"
    ],
-   "wikidata": "Q93895607",
+   "wikidata": "Q55378033",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1653,7 +1619,7 @@
    "lat": 43.53881,
    "lon": 10.9536278,
    "sito": "http://www.comune.gambassi-terme.fi.it",
-   "wikidata": "Q55373929",
+   "wikidata": "Q93895609",
    "altri_nomi": [
     "Mostra Permanente - La Produzione Vetraria a Gambassi"
    ],
@@ -2092,7 +2058,7 @@
    "priorita": 1
   },
   {
-   "nome": "Centro di Documentazione Archeologica di S. Agata",
+   "nome": "Musei di Sant'Agata: Arte Sacra e Archeologia",
    "cat": "museo",
    "fonti": [
     "osm",
@@ -2104,9 +2070,6 @@
    "lon": 11.3344298,
    "sito": "http://www.museisantagata.it",
    "wikidata": "Q55374009",
-   "altri_nomi": [
-    "Musei di Sant'Agata: Arte Sacra e Archeologia"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2307,7 +2270,7 @@
     "Museo Ideale Leonardo da Vinci",
     "Museo Leonardiano"
    ],
-   "wikidata": "Q3868384",
+   "wikidata": "Q3868400",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2851,21 +2814,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema Apollo",
-   "cat": "cinema",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3677166",
-   "lat": 43.77675556,
-   "lon": 11.25089444,
-   "comune": "Firenze",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Capitol",
    "cat": "cinema",
    "fonti": [
@@ -2904,6 +2852,21 @@
    "wikidata": "Q37102415",
    "lat": 43.7721097,
    "lon": 11.2535698,
+   "comune": "Firenze",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Italia",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37102437",
+   "lat": 43.7761109,
+   "lon": 11.2501656,
    "comune": "Firenze",
    "sito": "",
    "coperto": false,
@@ -4048,6 +4011,21 @@
    "priorita": 2
   },
   {
+   "nome": "Cinema Apollo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3677166",
+   "lat": 43.77675556,
+   "lon": 11.25089444,
+   "comune": "Firenze",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Circolo Teatro del Sale",
    "cat": "teatro",
    "fonti": [
@@ -4441,6 +4419,40 @@
    "priorita": 2
   },
   {
+   "nome": "Everest",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/sancascianovaldipesa/6168/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Cavour, 20 - San Casciano Val di Pesa (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Everest",
+   "priorita": 0
+  },
+  {
+   "nome": "Garibaldi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
+   "film_oggi": 1,
+   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Garibaldi",
+   "priorita": 0
+  },
+  {
    "nome": "C.R.C. Antella",
    "cat": "cinema",
    "fonti": [
@@ -4513,7 +4525,7 @@
     "UCI Luxe"
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/campibisenzio/5748/",
-   "film_oggi": 18,
+   "film_oggi": 20,
    "indirizzo": "Via Fratelli Cervi, 9 - Campi Bisenzio (Firenze)",
    "coperto": true,
    "coperto_da": "sala del cinema: UCI Cinemas Campi Bisenzio",
@@ -5059,6 +5071,27 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca Medicea Laurenziana - Settore monumentale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4277830370",
+   "comune": "Firenze",
+   "lat": 43.7740729,
+   "lon": 11.2533908,
+   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
+   "wikidata": "Q3890431",
+   "altri_nomi": [
+    "Museo di Casa Martelli",
+    "basilica di San Lorenzo"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Basilica di Santa Croce",
+   "priorita": 1
+  },
+  {
    "nome": "Casa Studio di Piero Bargellini",
    "cat": "museo",
    "fonti": [
@@ -5226,33 +5259,12 @@
    "lat": 43.7754044,
    "lon": 11.260123,
    "sito": "http://museodemedici.org/",
-   "wikidata": "Q116030518",
+   "wikidata": "Q55373729",
    "altri_nomi": [
     "Museo de' Medici"
    ],
    "coperto": true,
    "coperto_da": "mostre: Palazzo Medici Riccardi",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Tesoro dell'Insigne Basilica di San Lorenzo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4277830370",
-   "comune": "Firenze",
-   "lat": 43.7740729,
-   "lon": 11.2533908,
-   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
-   "wikidata": "Q3890431",
-   "altri_nomi": [
-    "Museo di Casa Martelli",
-    "basilica di San Lorenzo"
-   ],
-   "coperto": true,
-   "coperto_da": "eventi: Basilica di Santa Croce",
    "priorita": 1
   },
   {
@@ -5281,11 +5293,11 @@
    "comune": "Firenze",
    "lat": 43.7743112,
    "lon": 11.2490545,
-   "sito": "https://www.smn.it",
+   "sito": "https://cultura.comune.fi.it/mundi",
    "altri_nomi": [
     "Museo di Santa Maria Novella"
    ],
-   "wikidata": "Q51175",
+   "wikidata": "Q118581544",
    "coperto": true,
    "coperto_da": "mostre: Complesso di Santa Maria Novella",
    "priorita": 1

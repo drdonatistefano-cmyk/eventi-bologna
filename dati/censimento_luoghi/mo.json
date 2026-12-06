@@ -5,7 +5,7 @@
  "data": "2026-12-06",
  "fonti": {
   "osm": 126,
-  "wikidata": 606,
+  "wikidata": 604,
   "mymovies": 12
  },
  "errori": [],
@@ -580,6 +580,26 @@
    "priorita": 1
   },
   {
+   "nome": "Musei del duomo di Modena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/116867733",
+   "comune": "Modena",
+   "lat": 44.6465647,
+   "lon": 10.9256859,
+   "sito": "https://museidelduomodimodena.it",
+   "wikidata": "Q55360826",
+   "altri_nomi": [
+    "Musei del Duomo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Museo Enzo Ferrari",
    "cat": "museo",
    "fonti": [
@@ -592,26 +612,6 @@
    "lon": 10.9365263,
    "sito": "https://www.ferrari.com/museums/enzo-ferrari-modena",
    "wikidata": "Q3329137",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Lapidario del Duomo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/116867733",
-   "comune": "Modena",
-   "lat": 44.6465647,
-   "lon": 10.9256859,
-   "sito": "http://www.museidelduomodimodena.it/",
-   "wikidata": "Q55179010",
-   "altri_nomi": [
-    "Musei del Duomo"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -666,6 +666,21 @@
    "priorita": 1
   },
   {
+   "nome": "Museo astronomico geofisico di Modena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385731",
+   "lat": 44.64814,
+   "lon": 10.929337,
+   "comune": "Modena",
+   "sito": "http://www.museoastrogeo.unimo.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Museo auto storica \"Stanguellini\"",
    "cat": "museo",
    "fonti": [
@@ -697,7 +712,7 @@
    "lat": 44.6479004,
    "lon": 10.9204752,
    "sito": "https://gallerie-estensi.beniculturali.it/",
-   "wikidata": "Q55168686",
+   "wikidata": "Q774128",
    "altri_nomi": [
     "Lapidario Romano dei Musei Civici"
    ],
@@ -721,21 +736,6 @@
    "altri_nomi": [
     "IKOS"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo storico dell’accademia militare",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55386149",
-   "lat": 44.648247,
-   "lon": 10.929079,
-   "comune": "Modena",
-   "sito": "http://www.museoastrogeo.unimo.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -942,11 +942,14 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q55673022",
+   "wikidata": "Q55672848",
    "lat": 44.32153,
-   "lon": 10.821903,
+   "lon": 10.821904,
    "comune": "Pavullo nel Frignano",
-   "sito": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/collezione-museo-naturalistico-del-frignano-f-minghelli/",
+   "sito": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/",
+   "altri_nomi": [
+    "Centro museale Montecuccolo"
+   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1129,7 +1132,7 @@
    "altri_nomi": [
     "Antiquarium Museo Archeologico"
    ],
-   "wikidata": "Q54087633",
+   "wikidata": "Q55360886",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1160,8 +1163,8 @@
    "comune": "Vignola",
    "lat": 44.4559045,
    "lon": 10.9667126,
-   "sito": "http://www.cisniar.it",
-   "wikidata": "Q55360814",
+   "sito": "https://www.comune.marano.mo.it/marano_cultura_e_territorio/cultura/museo_delle_energie.htm",
+   "wikidata": "Q118366443",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2512,7 +2515,7 @@
    "priorita": 1
   },
   {
-   "nome": "Galleria civica di Modena",
+   "nome": "Museo civico d'arte di Modena",
    "cat": "museo",
    "fonti": [
     "osm",
@@ -2523,8 +2526,9 @@
    "lat": 44.6475354,
    "lon": 10.9307058,
    "sito": "https://www.comune.modena.it/museofigurina",
-   "wikidata": "Q3868091",
+   "wikidata": "Q20008271",
    "altri_nomi": [
+    "Galleria civica di Modena",
     "Museo della Figurina"
    ],
    "coperto": true,
@@ -2543,7 +2547,7 @@
    "lat": 44.630671,
    "lon": 10.806542,
    "sito": "https://www.paninimotormuseum.it/",
-   "wikidata": "Q55386519",
+   "wikidata": "Q5147125",
    "altri_nomi": [
     "Collezione Maserati Umberto Panini"
    ],

@@ -1416,6 +1416,26 @@
    "priorita": 1
   },
   {
+   "nome": "Musa - museo universitario delle scienze antropologiche, mediche e forensi per i diritti umani",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10771325911",
+   "comune": "Milano",
+   "lat": 45.4748849,
+   "lon": 9.2295573,
+   "sito": "https://musa.unimi.it/",
+   "wikidata": "Q124830930",
+   "altri_nomi": [
+    "MUSA"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Museo Collezione Branca",
    "cat": "museo",
    "fonti": [
@@ -1646,27 +1666,6 @@
    "lon": 9.1872624,
    "sito": "https://www.museodellamacchinadascrivere.org/",
    "wikidata": "Q72177603",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo delle collezioni mineralogiche, gemmologiche, petrografiche e giacimentologiche del Dipartimento di Scienze della Terra \"Ardito Desio\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/10771325911",
-   "comune": "Milano",
-   "lat": 45.4748849,
-   "lon": 9.2295573,
-   "sito": "https://musa.unimi.it/",
-   "wikidata": "Q124830930",
-   "altri_nomi": [
-    "MUSA",
-    "Musa - museo universitario delle scienze antropologiche, mediche e forensi per i diritti umani"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4631,6 +4630,21 @@
    "priorita": 2
   },
   {
+   "nome": "Museo delle collezioni mineralogiche, gemmologiche, petrografiche e giacimentologiche del Dipartimento di Scienze della Terra \"Ardito Desio\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q64563488",
+   "lat": 45.47372,
+   "lon": 9.22863,
+   "comune": "Milano",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Museo nazionale dell'arte digitale",
    "cat": "museo",
    "fonti": [
@@ -6977,13 +6991,15 @@
    "nome": "Cinema Godard",
    "cat": "cinema",
    "fonti": [
-    "osm"
+    "osm",
+    "wikidata"
    ],
    "osm": "way/338798115",
    "comune": "Milano",
    "lat": 45.4439574,
    "lon": 9.2042969,
    "sito": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+   "wikidata": "Q134568734",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Godard – Fondazione Prada",
    "priorita": 1
@@ -7150,7 +7166,6 @@
     "Comune di Milano. Civiche raccolte storiche",
     "Museo Astronomico di Brera",
     "Pinacoteca di Brera",
-    "Raccolte extraeuropee del Castello Sforzesco",
     "osservatorio astronomico di Brera"
    ],
    "wikidata": "Q150066",
@@ -7212,6 +7227,7 @@
    "sito": "https://www.adidesignmuseum.org/",
    "altri_nomi": [
     "ADI Design Museum",
+    "Deposito di Fondazione Prada",
     "Fondazione Museo del Design",
     "Triennale Design Museum"
    ],
@@ -7219,6 +7235,28 @@
    "mymovies": "https://www.mymovies.it/cinema/milano/21931/",
    "film_oggi": 3,
    "indirizzo": "largo Isarco, 2 - Milano",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Godard – Fondazione Prada",
+   "priorita": 1
+  },
+  {
+   "nome": "Fondazione Luigi Rovati - Museo d'arte",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10674999105",
+   "comune": "Milano",
+   "lat": 45.4794009,
+   "lon": 9.2081083,
+   "sito": "https://www.mudima.net/",
+   "altri_nomi": [
+    "Fondazione Arnaldo Pomodoro",
+    "Fondazione Mudima",
+    "Osservatorio Fondazione Prada"
+   ],
+   "wikidata": "Q3747208",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Godard – Fondazione Prada",
    "priorita": 1
@@ -7452,27 +7490,6 @@
    "priorita": 1
   },
   {
-   "nome": "Osservatorio Fondazione Prada",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/10674999105",
-   "comune": "Milano",
-   "lat": 45.4794009,
-   "lon": 9.2081083,
-   "sito": "https://www.mudima.net/",
-   "altri_nomi": [
-    "Fondazione Arnaldo Pomodoro",
-    "Fondazione Mudima"
-   ],
-   "wikidata": "Q3747208",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Godard – Fondazione Prada",
-   "priorita": 1
-  },
-  {
    "nome": "Padiglione d'Arte Contemporanea di Milano",
    "cat": "museo",
    "fonti": [
@@ -7491,7 +7508,7 @@
    ],
    "wikidata": "Q3757721",
    "coperto": true,
-   "coperto_da": "mostre: PAC – Padiglione d'Arte Contemporanea",
+   "coperto_da": "eventi: Auditorium di Milano",
    "priorita": 1
   },
   {

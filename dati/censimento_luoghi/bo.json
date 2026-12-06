@@ -73,29 +73,12 @@
    "fonti": [
     "mymovies"
    ],
-   "comune": "Bazzano",
+   "comune": "",
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5582/",
    "film_oggi": 2,
    "indirizzo": "Viale Carducci, 17 - Bazzano (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multicinema Astra Star",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Bazzano",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5583/",
-   "film_oggi": 3,
-   "indirizzo": "Via Mazzini, 14 - Bazzano (Bologna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -202,40 +185,6 @@
    "mymovies": "https://www.mymovies.it/cinema/bologna/molinella/23751/",
    "film_oggi": 3,
    "indirizzo": "Via Mazzini, 85 - Molinella (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Kursaal",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Porretta Terme",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/porrettaterme/5459/",
-   "film_oggi": 2,
-   "indirizzo": "Via Mazzini, 42 - Porretta Terme (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Marconi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Sasso Marconi",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/sassomarconi/6390/",
-   "film_oggi": 1,
-   "indirizzo": "Piazzale dei Martiri, 6 - Sasso Marconi (Bologna)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -1077,9 +1026,8 @@
    "lat": 44.3283278,
    "lon": 11.0572038,
    "sito": "https://www.lineagoticatole.com/",
-   "wikidata": "Q117448265",
+   "wikidata": "Q140384705",
    "altri_nomi": [
-    "Linea Gotica Tolè",
     "Museo all'aperto"
    ],
    "coperto": false,
@@ -1098,7 +1046,7 @@
    "lat": 44.2131244,
    "lon": 11.5043713,
    "sito": "http://www.museodellaguerradicasteldelrio.it/",
-   "wikidata": "Q55360609",
+   "wikidata": "Q55360607",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4130,6 +4078,40 @@
    "priorita": 2
   },
   {
+   "nome": "Kursaal",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/porrettaterme/5459/",
+   "film_oggi": 2,
+   "indirizzo": "Via Mazzini, 42 - Porretta Terme (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Kursaal",
+   "priorita": 0
+  },
+  {
+   "nome": "Multicinema Astra Star",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5583/",
+   "film_oggi": 3,
+   "indirizzo": "Via Mazzini, 14 - Bazzano (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Astra/Star Multisala",
+   "priorita": 0
+  },
+  {
    "nome": "Chaplin",
    "cat": "cinema",
    "fonti": [
@@ -4711,6 +4693,23 @@
    "priorita": 0
   },
   {
+   "nome": "Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Sasso Marconi",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/sassomarconi/6390/",
+   "film_oggi": 1,
+   "indirizzo": "Piazzale dei Martiri, 6 - Sasso Marconi (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Marconi",
+   "priorita": 0
+  },
+  {
    "nome": "Arena Puccini",
    "cat": "cinema",
    "fonti": [
@@ -4931,7 +4930,7 @@
     "Museo Civico Archeologico",
     "Museo di San Petronio"
    ],
-   "wikidata": "Q3683063",
+   "wikidata": "Q2358398",
    "coperto": true,
    "coperto_da": "mostre: Museo Civico Archeologico",
    "priorita": 1
@@ -5301,6 +5300,27 @@
    "priorita": 1
   },
   {
+   "nome": "Museo d'arte moderna di Bologna",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/148753535",
+   "comune": "Bologna",
+   "lat": 44.4964832,
+   "lon": 11.350518,
+   "sito": "https://www.tcbo.it/",
+   "wikidata": "Q2306368",
+   "altri_nomi": [
+    "Teatro Comunale",
+    "teatro comunale di Bologna"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Comunale – Sala Bibiena",
+   "priorita": 1
+  },
+  {
    "nome": "Teatri di Vita",
    "cat": "teatro",
    "fonti": [
@@ -5469,26 +5489,6 @@
    "wikidata": "Q3982177",
    "coperto": true,
    "coperto_da": "eventi: Teatro Testoni Ragazzi",
-   "priorita": 1
-  },
-  {
-   "nome": "teatro comunale di Bologna",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/148753535",
-   "comune": "Bologna",
-   "lat": 44.4964832,
-   "lon": 11.350518,
-   "sito": "https://www.tcbo.it/",
-   "wikidata": "Q2306368",
-   "altri_nomi": [
-    "Teatro Comunale"
-   ],
-   "coperto": true,
-   "coperto_da": "eventi: Teatro Comunale – Sala Bibiena",
    "priorita": 1
   },
   {
