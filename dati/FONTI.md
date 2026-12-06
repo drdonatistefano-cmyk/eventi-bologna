@@ -37,6 +37,16 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cinema-Teatro di Molinella (Molinella) – programma](https://massarenti.18tickets.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Comunale Ferdinando Bibiena (Sant'Agata Bolognese) – programma](https://teatrobibiena.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro delle Ariette (Valsamoggia) – programma](https://www.teatrodelleariette.it/index.asp) | teatro | spettacoli | domenica e mercoledì |
+| [Gelato Museum Carpigiani (Anzola dell'Emilia) – mostre](https://www.gelatomuseum.com/it) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia) – mostre](https://museoarcheologicoambientale.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della civiltà contadina e della canapa "G. Romagnoli" (Bentivoglio) – mostre](https://www.museociviltacontadina.bo.it/visita_le_mostre) | museo | mostre | domenica e mercoledì |
+| [Museo di Mineralogia "Luigi Bombicci" (Bologna) – mostre](https://sma.unibo.it/it/agenda/il-segreto-dei-fossili-mostra) | museo | mostre | domenica e mercoledì |
+| [Opificio delle Acque (Bologna) – mostre](https://www.fondazionegolinelli.it/) | museo | mostre | domenica e mercoledì |
+| [Museo parrocchiale d’arte sacra "Don G. Polo" (Dozza) – mostre](https://www.fondazionedozza.it/entra-in-rocca/mostre-temporanee.html) | museo | mostre | domenica e mercoledì |
+| [Palazzo Tozzoni (Dozza) – mostre](https://imolamusei.it/palazzo-tozzoni/) | museo | mostre | domenica e mercoledì |
+| [Museo Checco Costa (Imola) – mostre](https://www.motorvalley.it/news/inaugurata-al-museo-checco-costa-la-mostra-imola-e-la-formula-1-nella-motor-valley/) | museo | mostre | domenica e mercoledì |
+| [MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento) – mostre](https://www.magi900.com/mostre-ed-eventi/archivio/) | museo | mostre | domenica e mercoledì |
+| [Museo del Cielo e della Terra (San Giovanni in Persiceto) – mostre](https://museocieloeterra.org/eventi/) | museo | mostre | domenica e mercoledì |
 
 ## Milano
 
@@ -72,6 +82,20 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro del Vigentino (Milano) – programma](https://www.teatrodelvigentino.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro della Contraddizione (Milano) – programma](https://teatrodellacontraddizione.it/programma/lettera-dagli-abissi/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Civico Roberto De Silva (Rho) – programma](https://www.teatrocivicorho.com/fuoristagione) | teatro | spettacoli | domenica e mercoledì |
+| [Museo Storico Alfa Romeo (Arese) – mostre](https://www.museoalfaromeo.com/it-it/news/Pages/Eventi-2026/calendario-eventi-2026.aspx) | museo | mostre | domenica e mercoledì |
+| [Mostra permanente della vita contadina e delle fornaci (Garbagnate Milanese) – mostre](https://comune.garbagnate-milanese.mi.it:443/) | museo | mostre | domenica e mercoledì |
+| [Villa Visconti Borromeo Arese Litta (Lainate) – mostre](https://villalittalainate.it/eventi.php) | museo | mostre | domenica e mercoledì |
+| [Abc-Arte One Of (Milano) – mostre](https://www.abc-arte.com/) | museo | mostre | domenica e mercoledì |
+| [Galleria Gaburro (Milano) – mostre](https://www.galleriagaburro.com/eventi/) | museo | mostre | domenica e mercoledì |
+| [Galleria Massimo De Carlo (Milano) – mostre](https://massimodecarlo.com) | museo | mostre | domenica e mercoledì |
+| [Memoriale della Shoah (Milano) – mostre](https://memorialeshoah.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Somaini (Milano) – mostre](https://www.francescosomaini.org/mostre-in-corso/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte e scienza (Milano) – mostre](https://www.museoartescienza.com/) | museo | mostre | domenica e mercoledì |
+| [Museum Of The Senses (Milano) – mostre](https://museumofsenses.it/it/) | museo | mostre | domenica e mercoledì |
+| [Primo Marella Gallery Milan (Milano) – mostre](https://www.primomarellagallery.com/) | museo | mostre | domenica e mercoledì |
+| [Spazio papel (Milano) – mostre](https://spaziopapel.net/it/eventi-e-mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Angelo Comolli (Morimondo) – mostre](https://www.abbaziamorimondo.it/calendario-incontri-2026) | museo | mostre | domenica e mercoledì |
+| [Casa Testori (Novate Milanese) – mostre](https://casatestori.it/mostre/) | museo | mostre | domenica e mercoledì |
 
 ## Ravenna
 
@@ -89,6 +113,12 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Visit Romagna – eventi di tutta la Romagna (mostre e spettacoli dei comuni che turismo.ra.it e arte.it non coprono)](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
 | [Museo Civico delle Cappuccine (Bagnacavallo) – mostre](https://www.museocivicobagnacavallo.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Comunale di Russi (Russi) – programma](https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-russi) | teatro | spettacoli | domenica e mercoledì |
+| [Museo civico Giuseppe Ugonia (Brisighella) – mostre](https://www.brisighella.org/eventi-2/) | museo | mostre | domenica e mercoledì |
+| [Mostra permanente Maceo Casadei (Cervia) – mostre](https://www.turismo.comunecervia.it/it/eventi/manifestazioni-e-iniziative/mostre/visioni-oniriche-al-femminile) | museo | mostre | domenica e mercoledì |
+| [Museo civico Luigi Varoli (Cotignola) – mostre](https://www.museovaroli.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Guerrino Tramonti (Faenza) – mostre](https://www.tramontiguerrino.it/mostre.html) | museo | mostre | domenica e mercoledì |
+| [Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre](https://www.micfaenza.org/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca Comunale di Faenza (Faenza) – mostre](https://www.pinacotecafaenza.it/eventi/) | museo | mostre | domenica e mercoledì |
 
 ## Ferrara
 
@@ -103,6 +133,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale – cosa fare a Ferrara (aggregatore con schede JSON-LD)](https://www.mentelocale.it/ferrara/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Songkick – concerti a Ferrara e provincia](https://www.songkick.com/metro-areas/30313-italy-ferrara) | aggregatore | concerti | domenica e mercoledì |
 | [Laboratorio Aperto di Ferrara (ex Teatro Verdi) (Ferrara) – programma](https://laboratorioapertoferrara.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Ecomuseo delle Valli di Argenta (Argenta) – mostre](https://www.vallidiargenta.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [Casa del pittore - archivio Carlo Tassi (Bondeno) – mostre](https://www.carlotassi.it/carlo-tassi/esposizioni/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre](https://www.museiferrara.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Palazzina di Marfisa D'Este (Ferrara) – mostre](https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky) | museo | mostre | domenica e mercoledì |
 
 ## Modena
 
@@ -118,6 +152,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Songkick – VOX Club Nonantola](https://www.songkick.com/venues/44322-vox-club) | aggregatore | concerti | domenica e mercoledì |
 | [HappyTicket – Modena (tutti i biglietti della provincia)](https://www.happyticket.com/modena/) | aggregatore | spettacoli, concerti, sport | a mano |
 | [Songkick – concerti a Modena e provincia](https://www.songkick.com/metro-areas/30339-italy-modena) | aggregatore | concerti | domenica e mercoledì |
+| [Campo di Fossoli (Carpi) – mostre](https://www.fondazionefossoli.org/) | museo | mostre | domenica e mercoledì |
+| [Centro visite Borgo dei Sassi (Guiglia) – mostre](https://www.sassidiroccamalatina.it/) | museo | mostre | domenica e mercoledì |
+| [Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore (Modena) – mostre](https://www.lagalleriabper.it/mostre-ed-eventi) | museo | mostre | domenica e mercoledì |
+| [Museo Muratoriano (Modena) – mostre](https://www.centrostudimuratoriani.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo Universitario Gemma (Modena) – mostre](https://www.museogemma.unimore.it/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo civico archeologico etnologico di Modena (Modena) – mostre](https://gallerie-estensi.beniculturali.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Castagno e del Borlengo (Zocca) – mostre](https://www.museodelcastagnoedelborlengo.it/) | museo | mostre | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -133,6 +174,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Visit Romagna – eventi di tutta la Romagna](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
 | [Teatro comunale (Gambettola) – programma](https://www.comune.gambettola.fc.it/it) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Errico Petrella (Longiano) – programma](https://ilteatropetrella.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo e biblioteca F. Renzi (Borghi) – mostre](https://cultura.gov.it/evento/un-pomeriggio-per-le-famiglie-allarchivio-di-stato-di-milano-apertura-straordinaria-tra-mostre-giochi-e-anteprima-degli-ausili-didattici-del-progetto-archimparo) | museo | mostre | domenica e mercoledì |
+| [Museo della Marineria di Cesenatico (Cesenatico) – mostre](https://casamoretti.it/eventi-e-news/) | museo | mostre | domenica e mercoledì |
+| [Museo Archeologico Civico "Tobia Aldini" (Forlimpopoli) – mostre](https://www.maforlimpopoli.it/news-eventi/) | museo | mostre | domenica e mercoledì |
 
 ## Firenze
 
@@ -160,6 +204,23 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro 13 (Firenze) – programma](https://www.comune.firenze.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro dell'Affratellamento (Firenze) – programma](https://www.affratellamento.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro di Cestello (Firenze) – programma](https://www.teatrocestello.it/stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Fonte della Fata Morgana (Bagno a Ripoli) – mostre](https://www.comune.bagno-a-ripoli.fi.it/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico di Gonfienti (Campi Bisenzio) – mostre](https://www.museogonfienti.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/173) | museo | mostre | domenica e mercoledì |
+| [Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze) – mostre](https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze) | museo | mostre | domenica e mercoledì |
+| [Cortile dei Fiorentini (Firenze) – mostre](https://museoarcheologiconazionaledifirenze.wordpress.com/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Galleria delle pitture e delle statue degli Uffizi (Firenze) – mostre](https://www.uffizi.it/mostre-virtuali) | museo | mostre | domenica e mercoledì |
+| [Giardino delle Scuderie Reali e Edificio delle Pagliere (Firenze) – mostre](https://www.sma.unifi.it/vp-244-orto-botanico.html) | museo | mostre | domenica e mercoledì |
+| [Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze) – mostre](https://www.museogalileo.it/it/) | museo | mostre | domenica e mercoledì |
+| [Museo Horne (Firenze) – mostre](https://www.museohorne.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Nazionale Alinari della Fotografia (Firenze) – mostre](https://www.museonovecento.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Calcio (Firenze) – mostre](https://www.figc.it/category/Mostre) | museo | mostre | domenica e mercoledì |
+| [Museo nazionale di antropologia ed etnologia (Firenze) – mostre](https://www.museodelgiocattolo.it/2026/03/02/calendario-openday-2024-2/) | museo | mostre | domenica e mercoledì |
+| [Palazzo del Bargello (Firenze) – mostre](https://bargellomusei.it/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico di Montelupo (Montelupo Fiorentino) – mostre](https://museomontelupo.it/) | museo | mostre | domenica e mercoledì |
+| [L'Albergaccio di Niccolò Machiavelli (San Casciano in Val di Pesa) – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
+| [Museo Geopaleontologico di Scandicci (Scandicci) – mostre](https://www.gamps.org/eventi-e-news) | museo | mostre | domenica e mercoledì |
+| [Museo dei Ferri Taglienti - Bottega del Coltellinaio (Scarperia e San Piero) – mostre](https://museoferritaglientiscarperia.it/esposizioni/) | museo | mostre | domenica e mercoledì |
+| [Castello dei Conti Guidi - Museo leonardiano (Vinci) – mostre](https://museoleonardiano.it/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -269,3 +330,64 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro della Contraddizione (Milano) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
 - **Teatro Civico Roberto De Silva (Rho) – programma**: dal censimento dei luoghi del 2026-12-06 (36 date nei prossimi sei mesi)
 - **Teatro Comunale di Russi (Russi) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Gelato Museum Carpigiani (Anzola dell'Emilia) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo della civiltà contadina e della canapa "G. Romagnoli" (Bentivoglio) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo di Mineralogia "Luigi Bombicci" (Bologna) – mostre**: dal censimento dei luoghi del 2026-12-06 (13 date nei prossimi sei mesi)
+- **Opificio delle Acque (Bologna) – mostre**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Museo parrocchiale d’arte sacra "Don G. Polo" (Dozza) – mostre**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Palazzo Tozzoni (Dozza) – mostre**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Museo Checco Costa (Imola) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento) – mostre**: dal censimento dei luoghi del 2026-12-06 (17 date nei prossimi sei mesi)
+- **Museo del Cielo e della Terra (San Giovanni in Persiceto) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Museo e biblioteca F. Renzi (Borghi) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo della Marineria di Cesenatico (Cesenatico) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Museo Archeologico Civico "Tobia Aldini" (Forlimpopoli) – mostre**: dal censimento dei luoghi del 2026-12-06 (20 date nei prossimi sei mesi)
+- **Ecomuseo delle Valli di Argenta (Argenta) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Casa del pittore - archivio Carlo Tassi (Bondeno) – mostre**: dal censimento dei luoghi del 2026-12-06 (42 date nei prossimi sei mesi)
+- **Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Palazzina di Marfisa D'Este (Ferrara) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Fonte della Fata Morgana (Bagno a Ripoli) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo archeologico di Gonfienti (Campi Bisenzio) – mostre**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Cortile dei Fiorentini (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Galleria delle pitture e delle statue degli Uffizi (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Giardino delle Scuderie Reali e Edificio delle Pagliere (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Museo Horne (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Nazionale Alinari della Fotografia (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo del Calcio (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Museo nazionale di antropologia ed etnologia (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Palazzo del Bargello (Firenze) – mostre**: dal censimento dei luoghi del 2026-12-06 (23 date nei prossimi sei mesi)
+- **Museo archeologico di Montelupo (Montelupo Fiorentino) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **L'Albergaccio di Niccolò Machiavelli (San Casciano in Val di Pesa) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Geopaleontologico di Scandicci (Scandicci) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo dei Ferri Taglienti - Bottega del Coltellinaio (Scarperia e San Piero) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Castello dei Conti Guidi - Museo leonardiano (Vinci) – mostre**: dal censimento dei luoghi del 2026-12-06 (26 date nei prossimi sei mesi)
+- **Museo Storico Alfa Romeo (Arese) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Mostra permanente della vita contadina e delle fornaci (Garbagnate Milanese) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Villa Visconti Borromeo Arese Litta (Lainate) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Abc-Arte One Of (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Galleria Gaburro (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Galleria Massimo De Carlo (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Memoriale della Shoah (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (24 date nei prossimi sei mesi)
+- **Museo Somaini (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo d'arte e scienza (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museum Of The Senses (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Primo Marella Gallery Milan (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Spazio papel (Milano) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Civico Angelo Comolli (Morimondo) – mostre**: dal censimento dei luoghi del 2026-12-06 (16 date nei prossimi sei mesi)
+- **Casa Testori (Novate Milanese) – mostre**: dal censimento dei luoghi del 2026-12-06 (28 date nei prossimi sei mesi)
+- **Campo di Fossoli (Carpi) – mostre**: dal censimento dei luoghi del 2026-12-06 (29 date nei prossimi sei mesi)
+- **Centro visite Borgo dei Sassi (Guiglia) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
+- **Museo Muratoriano (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Universitario Gemma (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Museo civico archeologico etnologico di Modena (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo del Castagno e del Borlengo (Zocca) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo civico Giuseppe Ugonia (Brisighella) – mostre**: dal censimento dei luoghi del 2026-12-06 (34 date nei prossimi sei mesi)
+- **Mostra permanente Maceo Casadei (Cervia) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo civico Luigi Varoli (Cotignola) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Guerrino Tramonti (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (21 date nei prossimi sei mesi)
+- **Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Pinacoteca Comunale di Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
