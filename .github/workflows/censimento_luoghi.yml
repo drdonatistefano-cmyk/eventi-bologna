@@ -33,10 +33,7 @@ jobs:
           if [[ "$CITTA" == nuova:* ]]; then IFS=: read -r _ S N <<< "$CITTA"; python3 scripts/censimento_luoghi.py --sigla "$S" --nome "$N"
           elif [ -n "$CITTA" ]; then python3 scripts/censimento_luoghi.py --citta "$CITTA"
           else python3 scripts/censimento_luoghi.py --tutte; fi
+      - name: Sale del cinema nuove (con film oggi su MyMovies e assenti dalla guida)
+        run: python3 scripts/censimento_luoghi.py --applica
       - name: Salva
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dati/censimento_luoghi
-          git commit -m "Censimento dei luoghi $(date +%F)" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+        run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null)

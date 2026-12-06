@@ -63,9 +63,30 @@ try:
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 
+# le sale del cinema con film oggi entrano in cinema.json (una volta sola), quelle senza film no
+import json  # noqa: E402
+tmp = tempfile.mkdtemp()
+try:
+    os.makedirs(os.path.join(tmp, "ravenna", "dati")); os.makedirs(os.path.join(tmp, "cen"))
+    json.dump({"aggiornato": "", "sale": [{"id": "c016", "nome": "Cinema Arena Cappuccine", "citta": "Bagnacavallo", "film": []}]},
+              open(os.path.join(tmp, "ravenna", "dati", "cinema.json"), "w"))
+    C.USCITA = os.path.join(tmp, "cen")
+    json.dump({"sigla": "ra", "data": "2026-12-06", "luoghi": [dict(l, priorita=C.priorita(l)) for l in u]},
+              open(os.path.join(tmp, "cen", "ra.json"), "w"))
+    n1 = C.applica_cinema("ra", tmp)
+    n2 = C.applica_cinema("ra", tmp)
+    sale = json.load(open(os.path.join(tmp, "ravenna", "dati", "cinema.json")))["sale"]
+    atteso(f"Palazzo Vecchio aggiunto una volta sola ({n1}, poi {n2})", len(n1) == 1 and "Palazzo Vecchio" in n1[0] and not n2)
+    atteso("San Rocco (nessun film) non aggiunto", not any("Rocco" in s["nome"] for s in sale))
+    nuova = [s for s in sale if "Vecchio" in s["nome"]]
+    atteso("la sala nuova ha il campo mymovies e un id nuovo", nuova and nuova[0].get("mymovies") and nuova[0]["id"] == "c017")
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+
 wf = open(os.path.join(RADICE, ".github", "workflows", "censimento_luoghi.yml"), encoding="utf-8").read()
+atteso("flusso: aggiunge le sale del cinema", "--applica" in wf)
 atteso("flusso: il 1° del mese", '"17 4 1 * *"' in wf)
-atteso("flusso: salva dati/censimento_luoghi", "git add dati/censimento_luoghi" in wf)
+atteso("flusso: salva dati/censimento_luoghi", "dati/censimento_luoghi" in wf and "salva.sh" in wf)
 
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)

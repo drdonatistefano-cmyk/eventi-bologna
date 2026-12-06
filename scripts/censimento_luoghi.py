@@ -403,6 +403,53 @@ def scrivi(rapporti):
     open(os.path.join(USCITA, "LEGGIMI.md"), "w", encoding="utf-8").write("\n".join(testa + [riassunto(r) for r in tutti]) + "\n")
 
 
+def applica_cinema(sigla, rad=RADICE):
+    """Le sale del cinema trovate dal censimento con film oggi su mymovies e che la guida non ha: entrano in
+    <cartella>/dati/cinema.json col campo «mymovies»; cinema_auto.py le legge dal giorno dopo (come le sale nuove che la
+    scoperta del lunedì aggiunge da movieplayer e CineMap, con «auto»: true). Restituisce i nomi aggiunti."""
+    import citta_cfg as cc
+    cart = cc.TUTTE.get(sigla, (None, None))[1]
+    if cart is None:
+        return []
+    pr = os.path.join(USCITA, f"{sigla}.json")
+    pc = os.path.join(rad, cart, "dati", "cinema.json") if cart else os.path.join(rad, "dati", "cinema.json")
+    if not os.path.exists(pr) or not os.path.exists(pc):
+        return []
+    rap, d = json.load(open(pr, encoding="utf-8")), json.load(open(pc, encoding="utf-8"))
+    note = {s.get("mymovies") for s in d["sale"]}
+    # perimetro della guida: i comuni di citta_cfg; per Milano (guida della città e dei comuni vicini, non di tutta la
+    # Città metropolitana) quelli dove la guida ha già sale o eventi; Bologna tutta la Città metropolitana
+    perim = None
+    if sigla in cc.CITTA:
+        perim = {chiave(c) for c in cc.comuni(sigla)}
+    elif sigla == "mi":
+        ev = leggi_js(os.path.join(rad, cart, "eventi.js")).get("eventi", [])
+        perim = {chiave(s.get("citta", "")) for s in d["sale"]} | {chiave(e.get("citta", "")) for e in ev} | {"milano"}
+    nuove = []
+    for l in rap["luoghi"]:
+        if l["cat"] != "cinema" or l["coperto"] or not l.get("mymovies") or not (l.get("film_oggi") or 0) or l["mymovies"] in note:
+            continue
+        alias = cc.CITTA.get(sigla, {}).get("alias", {})
+        l = dict(l, comune=alias.get(l["comune"].lower(), l["comune"]))   # frazioni e località → comune
+        if perim is not None and chiave(l["comune"]) not in perim:
+            continue
+        if any(chiave(s.get("citta", "")) == chiave(l["comune"]) and stesso_nome(s["nome"], l["nome"], l["comune"]) for s in d["sale"]):
+            continue
+        nid = "c%03d" % (1 + max([int(s["id"][1:]) for s in d["sale"] if re.match(r"c\d+$", s["id"])] or [0]))
+        nome = re.sub(r"^(CINEMA|Cinema)\s+", "Cinema ", l["nome"].strip()).replace("CINEMA ", "Cinema ")
+        if not nome.lower().startswith(("cinema", "cine", "multisala", "uci", "the space", "arena", "teatro", "sala", "pop up")):
+            nome = "Cinema " + nome
+        d["sale"].append({"id": nid, "nome": nome, "citta": l["comune"], "indirizzo": l.get("indirizzo", ""),
+                          "tipo": "Multisala" if re.search(r"multi|plex|uci|space", nome, re.I) else "Arena" if re.search(r"arena", nome, re.I)
+                          else "D'essai", "sito": l.get("sito", "") if str(l.get("sito", "")).startswith("https://") else "",
+                          "fonte": l["mymovies"], "mymovies": l["mymovies"], "film": [], "auto": True, "censimento": rap["data"]})
+        nuove.append(f"{nome} ({l['comune']})")
+    if nuove:
+        json.dump(d, open(pc, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        open(pc, "a", encoding="utf-8").write("\n")
+    return nuove
+
+
 def main(a):
     if "--confronta" in a:   # senza rete: rifà solo il confronto coi dati di oggi
         rap = []
@@ -426,6 +473,11 @@ def main(a):
     if "--sigla" in a:
         nuova = (a[a.index("--sigla") + 1], a[a.index("--nome") + 1] if "--nome" in a else None,
                  a[a.index("--mymovies") + 1] if "--mymovies" in a else None)
+    if "--applica" in a:   # solo le sale del cinema (gli altri luoghi si guardano a mano: dati/censimento_luoghi/LEGGIMI.md)
+        for s in (sigle or [f[:-5] for f in os.listdir(USCITA) if f.endswith(".json")]):
+            n = applica_cinema(s)
+            print(f"{s}: sale del cinema aggiunte {len(n)}" + (": " + ", ".join(n) if n else ""))
+        return
     rap = [censisci(s) for s in dict.fromkeys(sigle)]
     if nuova:
         rap.append(censisci(*nuova))
