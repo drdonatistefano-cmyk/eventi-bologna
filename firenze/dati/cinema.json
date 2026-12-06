@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-05",
- "giorno_orari": "2026-12-05",
+ "aggiornato": "2026-12-06",
+ "giorno_orari": "2026-12-06",
  "sale": [
   {
    "id": "c001",
@@ -15,12 +15,9 @@
     {
      "titolo": "Buddy",
      "orari": [
-      "16:30"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:30"
-      ],
       "2026-12-06": [
        "18:30"
       ]
@@ -38,12 +35,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:45"
+      "16:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:45"
-      ],
       "2026-12-06": [
        "16:15"
       ]
@@ -61,12 +55,9 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "22:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "22:00"
-      ],
       "2026-12-06": [
        "16:00"
       ]
@@ -84,16 +75,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:00",
-      "19:30",
-      "22:00"
+      "16:30",
+      "19:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "19:30",
-       "22:00"
-      ],
       "2026-12-06": [
        "16:30",
        "19:00",
@@ -113,14 +99,10 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "19:15",
-      "22:00"
+      "18:45",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:15",
-       "22:00"
-      ],
       "2026-12-06": [
        "18:45",
        "21:30"
@@ -139,12 +121,9 @@
     {
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
-      "19:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:15"
-      ],
       "2026-12-06": [
        "21:30"
       ]
@@ -179,11 +158,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-06": [
        "16:30",
        "19:00",
@@ -207,10 +181,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "21:30"
-      ],
       "2026-12-06": [
        "16:00",
        "21:30"
@@ -228,10 +198,6 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00",
-       "19:45"
-      ],
       "2026-12-06": [
        "18:00",
        "19:45"
@@ -262,7 +228,9 @@
    "film": [
     {
      "titolo": "Fjord",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "18:00"
@@ -281,14 +249,9 @@
     {
      "titolo": "Fjord - - Sabato 5/12 Ore 16.00 Cineforum a Cura di Don Andrea Bigalli",
      "orari": [
-      "16:03",
-      "21:30"
+      "15:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:03",
-       "21:30"
-      ],
       "2026-12-06": [
        "15:15"
       ]
@@ -296,7 +259,7 @@
      "versione": "Versione originale",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719013",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718019",
      "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
      "durata": 146,
      "anno": 2026,
@@ -305,26 +268,28 @@
     },
     {
      "titolo": "Gli Uccelli del Monte Qaf - Domenica 6/12 alla Presenza dei Registi",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "11:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718016"
+     "genere": "Documentario",
+     "regia": "Morteza Ahmadvand e Firouzeh Khosrovani",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718016",
+     "paese": "Iran",
+     "durata": 80,
+     "anno": 2025
     },
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "19:15"
+      "13:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:15"
-      ],
       "2026-12-06": [
        "13:15"
       ]
@@ -332,7 +297,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=717990",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718018",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
@@ -341,7 +306,9 @@
     },
     {
      "titolo": "Starlet - Rassegna Sean Baker",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "21:00"
@@ -353,6 +320,8 @@
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=713671",
      "interpreti": "Dree Hemingway, Besedka Johnson e Stella Maeve",
      "anno": 2012,
+     "paese": "USA",
+     "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Starlet"
     }
    ],
@@ -371,12 +340,10 @@
     {
      "titolo": "L'essere amato",
      "orari": [
+      "18:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:15"
-      ],
       "2026-12-06": [
        "18:00",
        "21:15"
@@ -391,26 +358,6 @@
      "anno": 2026,
      "paese": "Spagna",
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
-    },
-    {
-     "titolo": "Quando la Moglie È in Vacanza",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "18:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Commedia",
-     "regia": "Billy Wilder",
-     "biglietti": "https://www.cinemacastello.it/quando-la-moglie-e-in-vacanza-sabato-5-dicembre-ore-18-lingua-originale-con-sottotitoli/",
-     "interpreti": "Marilyn Monroe, Tom Ewell, Evelyn Keyes e Sonny Tufts",
-     "durata": 105,
-     "anno": 1955,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Quando_la_moglie_%C3%A8_in_vacanza"
     }
    ]
   },
@@ -427,12 +374,9 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
-      "15:30"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30"
-      ],
       "2026-12-06": [
        "20:00"
       ]
@@ -449,14 +393,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:30",
-      "17:40"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "17:40"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -474,14 +413,10 @@
     {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [
-      "19:50",
-      "22:00"
+      "17:40",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:50",
-       "22:00"
-      ],
       "2026-12-06": [
        "17:40",
        "20:00"
@@ -500,14 +435,9 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "20:00",
-      "22:00"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "20:00",
-       "22:00"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -525,12 +455,9 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "18:00"
+      "17:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00"
-      ],
       "2026-12-06": [
        "17:45"
       ]
@@ -566,11 +493,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:45",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-06": [
        "15:45",
        "18:30",
@@ -596,12 +518,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-06": [
        "15:30",
        "17:30",
@@ -627,11 +543,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:30",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-06": [
        "16:30",
        "18:45",
@@ -667,9 +578,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "20:30"
-      ],
       "2026-12-06": [
        "20:30"
       ]
@@ -686,10 +594,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "18:00"
-      ],
       "2026-12-06": [
        "16:00",
        "18:00"
@@ -712,11 +616,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "18:30",
-       "20:30"
-      ],
       "2026-12-06": [
        "16:00",
        "18:30",
@@ -741,11 +640,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "18:40",
-       "21:15"
-      ],
       "2026-12-06": [
        "16:00",
        "18:40",
@@ -770,11 +664,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2026-12-06": [
        "16:30",
        "18:45",
@@ -804,56 +693,10 @@
    "cinemap": "https://www.cinemap.it/firenze/cinema/la-compagnia-firenze",
    "film": [
     {
-     "titolo": "26° River to River - Calorie",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12036",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
-     "titolo": "26° River to River - Corti 1 - Coppie & Amori",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12035",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
-     "titolo": "26° River to River - Ecovisioni 1",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12037",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
      "titolo": "26° River to River - In the Chaos of Diwali",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-06": [
        "20:30"
@@ -867,7 +710,9 @@
     },
     {
      "titolo": "26° River to River - India - Matri Bhumi",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2026-12-06": [
        "16:30"
@@ -882,24 +727,10 @@
      "scheda": "https://it.wikipedia.org/wiki/India_-_Matri_Bhumi"
     },
     {
-     "titolo": "26° River to River - Sandokan, Episodio 1",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12038",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
      "titolo": "26° River to River - Sandokan, Episodio 2",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "15:00"
@@ -909,54 +740,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12040",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
-     "titolo": "26° River to River - The Rossellinis",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12034",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
-     "titolo": "26° River to River - Usa Vs Raj",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12056",
-     "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
-    },
-    {
-     "titolo": "26° River to River - Corti 1 - Coppie & Amori",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12035",
      "descrizione": "Proiezione della rassegna «26° River to River» al Cinema La Compagnia."
     }
    ],
@@ -975,14 +758,9 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "17:45",
-      "22:15"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:45",
-       "22:15"
-      ],
       "2026-12-06": [
        "16:30"
       ]
@@ -1000,14 +778,10 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "15:30",
-      "20:00"
+      "18:45",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "20:00"
-      ],
       "2026-12-06": [
        "18:45",
        "21:00"
@@ -1026,18 +800,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:30",
-      "17:35",
-      "19:40",
-      "21:45"
+      "16:00",
+      "18:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "17:35",
-       "19:40",
-       "21:45"
-      ],
       "2026-12-06": [
        "16:00",
        "18:30",
@@ -1074,10 +841,6 @@
       "17:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "17:40"
-      ],
       "2026-12-06": [
        "15:30",
        "17:40"
@@ -1096,12 +859,9 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "21:45"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:45"
-      ],
       "2026-12-06": [
        "20:00"
       ]
@@ -1122,9 +882,6 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -1142,14 +899,9 @@
     {
      "titolo": "Kiki - Consegne a domicilio",
      "orari": [
-      "17:45",
-      "19:45"
+      "17:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:45",
-       "19:45"
-      ],
       "2026-12-06": [
        "17:40"
       ]
@@ -1167,14 +919,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:45",
-      "21:45"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:45",
-       "21:45"
-      ],
       "2026-12-06": [
        "20:00"
       ]
@@ -1196,10 +943,6 @@
       "17:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:45",
-       "17:45"
-      ],
       "2026-12-06": [
        "15:45",
        "17:45"
@@ -1218,14 +961,9 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "19:50",
-      "21:45"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:50",
-       "21:45"
-      ],
       "2026-12-06": [
        "20:00"
       ]
@@ -1261,11 +999,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "18:20",
-       "20:45"
-      ],
       "2026-12-06": [
        "16:00",
        "18:20",
@@ -1288,9 +1021,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "20:30"
-      ],
       "2026-12-06": [
        "20:30"
       ]
@@ -1311,9 +1041,6 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:15"
-      ],
       "2026-12-06": [
        "16:15"
       ]
@@ -1332,9 +1059,6 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:15"
-      ],
       "2026-12-06": [
        "18:15"
       ]
@@ -1365,12 +1089,9 @@
     {
      "titolo": "L'essere amato",
      "orari": [
-      "21:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:00"
-      ],
       "2026-12-06": [
        "18:00"
       ]
@@ -1388,12 +1109,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "16:00"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -1411,12 +1129,9 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "18:30"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:30"
-      ],
       "2026-12-06": [
        "20:30"
       ]
@@ -1447,20 +1162,16 @@
     {
      "titolo": "Club Kid",
      "orari": [
-      "17:00",
-      "21:30"
+      "19:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "21:30"
-      ],
       "2026-12-06": [
        "19:00",
        "21:15"
       ]
      },
-     "versione": "Versione originale (solo ore 21:15, 21:30)",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/214544",
@@ -1472,7 +1183,9 @@
     },
     {
      "titolo": "Iron Boy",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "11:00"
@@ -1485,7 +1198,9 @@
     },
     {
      "titolo": "La Gabbianella e il Gatto",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "15:00"
@@ -1504,14 +1219,9 @@
     {
      "titolo": "Radio Praga - Le onde della libertà",
      "orari": [
-      "14:45",
-      "19:15"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:45",
-       "19:15"
-      ],
       "2026-12-06": [
        "16:30"
       ]
@@ -1544,9 +1254,6 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:35"
-      ],
       "2026-12-06": [
        "19:35"
       ]
@@ -1554,7 +1261,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Tony Gilroy",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003942/50816",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003942/50815",
      "interpreti": "Pedro Pascal, Olivia Wilde, Eva Victor e Will Arnett",
      "durata": 124,
      "anno": 2026,
@@ -1563,14 +1270,11 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "12:10",
       "14:50",
-      "16:40"
+      "16:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:50",
-       "16:40"
-      ],
       "2026-12-06": [
        "12:10",
        "14:50",
@@ -1580,7 +1284,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003604/50940",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003604/50957",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
@@ -1590,16 +1294,11 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "14:30",
-      "18:15",
+      "17:15",
+      "18:20",
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:30",
-       "18:15",
-       "21:30"
-      ],
       "2026-12-06": [
        "17:15",
        "18:20",
@@ -1609,7 +1308,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003465/50932",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003465/50951",
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
@@ -1619,14 +1318,9 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "14:00",
       "17:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:00",
-       "17:00"
-      ],
       "2026-12-06": [
        "17:00"
       ]
@@ -1634,7 +1328,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Seongho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003845/50925",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003845/50472",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "durata": 103,
      "anno": 2025,
@@ -1643,12 +1337,10 @@
     {
      "titolo": "Kiki - Consegne a domicilio",
      "orari": [
+      "11:10",
       "19:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:20"
-      ],
       "2026-12-06": [
        "11:10",
        "19:20"
@@ -1657,7 +1349,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Hayao Miyazaki",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003914/50927",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003914/50959",
      "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
      "durata": 102,
      "anno": 1989,
@@ -1667,12 +1359,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "22:00"
+      "15:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "22:00"
-      ],
       "2026-12-06": [
        "15:45"
       ]
@@ -1680,7 +1369,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003833/50928",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003833/50946",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
@@ -1690,18 +1379,13 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "11:40",
+      "14:10",
       "15:15",
-      "17:15",
-      "20:05",
-      "23:25"
+      "18:10",
+      "21:10"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:15",
-       "17:15",
-       "20:05",
-       "23:25"
-      ],
       "2026-12-06": [
        "11:40",
        "14:10",
@@ -1713,7 +1397,7 @@
      "versione": "",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003866/50929",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003866/50949",
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
@@ -1723,14 +1407,10 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "14:20",
-      "21:45"
+      "14:30",
+      "16:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:20",
-       "21:45"
-      ],
       "2026-12-06": [
        "14:30",
        "16:40"
@@ -1739,7 +1419,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003580/50938",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003580/50950",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
@@ -1749,16 +1429,10 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "14:00",
-      "16:25",
+      "11:45",
       "19:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:00",
-       "16:25",
-       "19:00"
-      ],
       "2026-12-06": [
        "11:45",
        "19:00"
@@ -1767,7 +1441,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Vicky Jenson e Andrew Adamson",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003941/50935",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003941/50954",
      "interpreti": "Mike Myers, Eddie Murphy, Cameron Diaz e John Lithgow",
      "durata": 90,
      "anno": 2001,
@@ -1777,16 +1451,12 @@
     {
      "titolo": "Spider-Man: Brand New Day",
      "orari": [
+      "11:10",
       "17:30",
       "18:50",
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:30",
-       "18:50",
-       "21:00"
-      ],
       "2026-12-06": [
        "11:10",
        "17:30",
@@ -1797,7 +1467,7 @@
      "versione": "Versione originale (solo ore 11:10, 18:50)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Destin Daniel Cretton",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00004036/50827",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00004036/50791",
      "interpreti": "Tom Holland, Zendaya, Sadie Sink e Jacob Batalon",
      "paese": "USA",
      "durata": 145,
@@ -1807,20 +1477,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:00",
-      "16:00",
-      "18:00",
+      "16:10",
       "20:50",
-      "22:55"
+      "22:25"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:00",
-       "16:00",
-       "18:00",
-       "20:50",
-       "22:55"
-      ],
       "2026-12-06": [
        "16:10",
        "20:50",
@@ -1830,7 +1491,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003495/51065",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003495/50952",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1839,26 +1500,29 @@
     },
     {
      "titolo": "Taddeo l’esploratore e la lampada magica",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "11:00"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003586/50893"
+     "genere": "Animazione",
+     "regia": "Enrique Gato",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003586/50893",
+     "interpreti": "Óscar Barberán, Luis Posada, Michelle Jenner e Ana Esther Alborg",
+     "paese": "Spagna",
+     "durata": 94,
+     "anno": 2026
     },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "22:15"
+      "21:50"
      ],
      "giorni": {
-      "2026-12-05": [
-       "22:15"
-      ],
       "2026-12-06": [
        "21:50"
       ]
@@ -1866,7 +1530,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "John Hamburg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003596/50937",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003596/50948",
      "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
      "durata": 105,
      "anno": 2026,
@@ -1875,7 +1539,10 @@
     },
     {
      "titolo": "Un weekend artificiale",
-     "orari": [],
+     "orari": [
+      "13:50",
+      "22:35"
+     ],
      "giorni": {
       "2026-12-06": [
        "13:50",
@@ -1895,12 +1562,9 @@
     {
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
-      "22:35"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "22:35"
-      ],
       "2026-12-06": [
        "22:00"
       ]
@@ -1908,7 +1572,7 @@
      "versione": "",
      "genere": "Azione, Commedia",
      "regia": "Tommy Wirkola",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003528/50939",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003528/50945",
      "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
      "durata": 110,
      "anno": 2026,
@@ -1930,12 +1594,9 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
-      "14:15"
+      "13:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:15"
-      ],
       "2026-12-06": [
        "13:45"
       ]
@@ -1956,12 +1617,7 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "20:15",
-       "22:40"
-      ],
       "2026-12-06": [
-       "00:01",
        "20:15",
        "22:40"
       ]
@@ -1979,16 +1635,13 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "11:20",
+      "11:40",
       "15:10",
       "16:30",
       "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:10",
-       "16:30",
-       "17:30"
-      ],
       "2026-12-06": [
        "11:20",
        "11:40",
@@ -2010,14 +1663,13 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
+      "10:50",
+      "11:00",
+      "14:00",
       "17:10",
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:10",
-       "21:00"
-      ],
       "2026-12-06": [
        "10:50",
        "11:00",
@@ -2038,7 +1690,9 @@
     },
     {
      "titolo": "Il Gruffalò + la Strega Autism Friendly",
-     "orari": [],
+     "orari": [
+      "10:40"
+     ],
      "giorni": {
       "2026-12-06": [
        "10:40"
@@ -2051,7 +1705,9 @@
     },
     {
      "titolo": "Il Gruffalò + la Strega Rossella",
-     "orari": [],
+     "orari": [
+      "10:45"
+     ],
      "giorni": {
       "2026-12-06": [
        "10:45"
@@ -2069,10 +1725,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:30",
-       "17:00"
-      ],
       "2026-12-06": [
        "14:30",
        "17:00"
@@ -2093,9 +1745,6 @@
       "19:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:20"
-      ],
       "2026-12-06": [
        "19:20"
       ]
@@ -2113,12 +1762,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "14:40",
       "19:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:30"
-      ],
       "2026-12-06": [
        "14:40",
        "19:30"
@@ -2137,14 +1784,11 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "11:15",
       "16:50",
       "22:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:50",
-       "22:30"
-      ],
       "2026-12-06": [
        "11:15",
        "16:50",
@@ -2163,7 +1807,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "14:05"
+     ],
      "giorni": {
       "2026-12-06": [
        "14:05"
@@ -2182,18 +1828,13 @@
     {
      "titolo": "Shrek",
      "orari": [
+      "11:30",
       "15:00",
       "17:20",
       "19:40",
       "21:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:00",
-       "17:20",
-       "19:40",
-       "21:45"
-      ],
       "2026-12-06": [
        "11:30",
        "15:00",
@@ -2220,11 +1861,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:20",
-       "17:40",
-       "21:20"
-      ],
       "2026-12-06": [
        "14:20",
        "17:40",
@@ -2238,7 +1874,9 @@
     },
     {
      "titolo": "Spider-Man: Brand New Day",
-     "orari": [],
+     "orari": [
+      "11:10"
+     ],
      "giorni": {
       "2026-12-06": [
        "11:10"
@@ -2262,11 +1900,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:40",
-       "19:00",
-       "21:40"
-      ],
       "2026-12-06": [
        "16:40",
        "19:00",
@@ -2286,12 +1919,10 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "14:10",
       "22:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "22:00"
-      ],
       "2026-12-06": [
        "14:10",
        "22:00"
@@ -2314,10 +1945,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:50",
-       "21:30"
-      ],
       "2026-12-06": [
        "19:50",
        "21:30"
@@ -2341,11 +1968,6 @@
       "23:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:50",
-       "22:10",
-       "23:45"
-      ],
       "2026-12-06": [
        "17:50",
        "22:10",
@@ -2377,14 +1999,9 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "16:45",
-      "21:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:45",
-       "21:30"
-      ],
       "2026-12-06": [
        "18:15"
       ]
@@ -2402,12 +2019,9 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "19:00"
+      "15:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:00"
-      ],
       "2026-12-06": [
        "15:40"
       ]
@@ -2425,16 +2039,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:00",
-      "19:15",
-      "21:15"
+      "16:00",
+      "18:00",
+      "20:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "19:15",
-       "21:15"
-      ],
       "2026-12-06": [
        "16:00",
        "18:00",
@@ -2453,7 +2062,9 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-06": [
        "20:30"
@@ -2485,14 +2096,9 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
-      "20:15",
-      "22:30"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "20:15",
-       "22:30"
-      ],
       "2026-12-06": [
        "18:00"
       ]
@@ -2509,12 +2115,9 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "18:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00"
-      ],
       "2026-12-06": [
        "20:30"
       ]
@@ -2535,9 +2138,6 @@
       "15:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:45"
-      ],
       "2026-12-06": [
        "15:45"
       ]
@@ -2555,17 +2155,14 @@
     {
      "titolo": "Kiki - Consegne a domicilio",
      "orari": [
-      "17:20"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:20"
-      ],
       "2026-12-06": [
        "20:30"
       ]
      },
-     "versione": "Versione originale (solo ore 20:30)",
+     "versione": "Versione originale",
      "genere": "Animazione",
      "regia": "Hayao Miyazaki",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5555",
@@ -2578,14 +2175,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:30",
-      "19:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "19:30"
-      ],
       "2026-12-06": [
        "21:15"
       ]
@@ -2606,9 +2198,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:20"
-      ],
       "2026-12-06": [
        "17:20"
       ]
@@ -2626,12 +2215,9 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "15:15"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:15"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -2649,14 +2235,9 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "19:00",
-      "21:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:00",
-       "21:30"
-      ],
       "2026-12-06": [
        "17:30"
       ]
@@ -2680,12 +2261,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:15",
-       "17:15",
-       "19:15",
-       "21:15"
-      ],
       "2026-12-06": [
        "15:15",
        "17:15",
@@ -2706,12 +2281,10 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "21:15"
+      "15:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:15"
-      ],
       "2026-12-06": [
        "15:30",
        "19:30"
@@ -2751,7 +2324,27 @@
    "sito": "https://odeon.cdr.18tickets.it/",
    "fonte": "https://www.cinemap.it/firenze/cinema/giunti-odeon-firenze",
    "cinemap": "https://www.cinemap.it/firenze/cinema/giunti-odeon-firenze",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Hunger Games - L'alba sulla mietitura",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantasy",
+     "regia": "Francis Lawrence",
+     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
+     "durata": 158,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "giorni": {
+      "2026-12-06": [
+       "21:00"
+      ]
+     },
+     "paese": "USA"
+    }
+   ],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/firenze/5039/"
   },
@@ -2779,7 +2372,9 @@
    "film": [
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
-     "orari": [],
+     "orari": [
+      "13:50"
+     ],
      "giorni": {
       "2026-12-06": [
        "13:50"
@@ -2799,14 +2394,9 @@
      "orari": [
       "19:45",
       "22:40",
-      "23:45"
+      "23:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:45",
-       "22:40",
-       "23:45"
-      ],
       "2026-12-06": [
        "19:45",
        "22:40",
@@ -2830,10 +2420,6 @@
       "19:50"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "19:50"
-      ],
       "2026-12-06": [
        "15:30",
        "19:50"
@@ -2852,16 +2438,13 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "11:20",
+      "14:05",
       "15:00",
       "16:40",
       "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:00",
-       "16:40",
-       "17:30"
-      ],
       "2026-12-06": [
        "11:20",
        "14:05",
@@ -2883,24 +2466,17 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
+      "10:30",
+      "11:00",
+      "13:40",
       "14:40",
       "17:00",
       "20:20",
       "21:10",
-      "22:10",
-      "23:40"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:40",
-       "17:00",
-       "20:20",
-       "21:10",
-       "22:10",
-       "23:40"
-      ],
       "2026-12-06": [
-       "00:30",
        "10:30",
        "11:00",
        "13:40",
@@ -2923,10 +2499,12 @@
     },
     {
      "titolo": "Ice Cream Man",
-     "orari": [],
+     "orari": [
+      "23:55"
+     ],
      "giorni": {
       "2026-12-06": [
-       "00:30"
+       "23:55"
       ]
      },
      "versione": "",
@@ -2940,7 +2518,9 @@
     },
     {
      "titolo": "Il gatto col cappello",
-     "orari": [],
+     "orari": [
+      "11:25"
+     ],
      "giorni": {
       "2026-12-06": [
        "11:25"
@@ -2958,7 +2538,9 @@
     },
     {
      "titolo": "Il Gruffalò + la Strega Autism Friendly",
-     "orari": [],
+     "orari": [
+      "10:40"
+     ],
      "giorni": {
       "2026-12-06": [
        "10:40"
@@ -2971,7 +2553,9 @@
     },
     {
      "titolo": "Il Gruffalò + la Strega Rossella",
-     "orari": [],
+     "orari": [
+      "10:45"
+     ],
      "giorni": {
       "2026-12-06": [
        "10:45"
@@ -2989,10 +2573,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:30",
-       "17:15"
-      ],
       "2026-12-06": [
        "14:30",
        "17:15"
@@ -3013,9 +2593,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:30"
-      ],
       "2026-12-06": [
        "19:30"
       ]
@@ -3033,16 +2610,12 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "11:05",
       "17:05",
       "19:20",
       "21:40"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:05",
-       "19:20",
-       "21:40"
-      ],
       "2026-12-06": [
        "11:05",
        "17:05",
@@ -3066,9 +2639,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00"
-      ],
       "2026-12-06": [
        "18:00"
       ]
@@ -3081,12 +2651,10 @@
     {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [
+      "13:30",
       "19:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:15"
-      ],
       "2026-12-06": [
        "13:30",
        "19:15"
@@ -3105,20 +2673,17 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "11:50",
+      "16:30",
       "16:50",
       "20:00",
       "22:30",
       "23:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:50",
-       "20:00",
-       "22:30",
-       "23:15"
-      ],
       "2026-12-06": [
        "11:50",
+       "16:30",
        "16:50",
        "20:00",
        "22:30",
@@ -3138,25 +2703,21 @@
     {
      "titolo": "Shrek",
      "orari": [
+      "11:10",
       "15:10",
       "17:20",
       "19:40",
-      "21:00"
+      "21:00",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:10",
-       "17:20",
-       "19:40",
-       "21:00"
-      ],
       "2026-12-06": [
-       "00:20",
        "11:10",
        "15:10",
        "17:20",
        "19:40",
-       "21:00"
+       "21:00",
+       "21:45"
       ]
      },
      "versione": "",
@@ -3177,11 +2738,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:20",
-       "17:40",
-       "21:20"
-      ],
       "2026-12-06": [
        "14:20",
        "17:40",
@@ -3196,14 +2752,10 @@
     {
      "titolo": "Spider-Man: Brand New Day",
      "orari": [
-      "19:10",
-      "22:20"
+      "11:30",
+      "19:10"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:10",
-       "22:20"
-      ],
       "2026-12-06": [
        "11:30",
        "19:10"
@@ -3222,17 +2774,13 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:30",
-      "19:00"
+      "14:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:30",
-       "19:00"
-      ],
       "2026-12-06": [
        "14:00",
-       "16:30",
        "19:00",
        "22:00"
       ]
@@ -3250,23 +2798,19 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "11:15",
       "14:15",
       "18:20",
       "21:50",
-      "22:15"
+      "22:20"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:15",
-       "18:20",
-       "21:50",
-       "22:15"
-      ],
       "2026-12-06": [
        "11:15",
        "14:15",
        "18:20",
-       "21:50"
+       "21:50",
+       "22:20"
       ]
      },
      "versione": "",
@@ -3282,18 +2826,12 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
+      "11:40",
       "14:50",
       "17:10",
-      "21:30",
-      "22:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "14:50",
-       "17:10",
-       "21:30",
-       "22:00"
-      ],
       "2026-12-06": [
        "11:40",
        "14:50",
@@ -3315,16 +2853,11 @@
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
       "16:45",
-      "23:55"
+      "23:45"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:45",
-       "23:55"
-      ],
       "2026-12-06": [
        "16:45",
-       "22:45",
        "23:45"
       ]
      },
@@ -3352,24 +2885,26 @@
    "cinemap": "https://www.cinemap.it/fiesole/cinema/unione-girone-fiesole",
    "film": [
     {
-     "titolo": "Un weekend artificiale",
+     "titolo": "Wild Horse Nine",
      "orari": [
+      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-01": [
+      "2026-12-06": [
+       "17:30",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=716048&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fnuovocinemalunione",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
-     "durata": 91,
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719723",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true,
@@ -3388,12 +2923,10 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
+      "17:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:30"
-      ],
       "2026-12-06": [
        "17:00",
        "21:30"
@@ -3424,34 +2957,11 @@
    "cinemap": "https://www.cinemap.it/san-casciano-in-val-di-pesa/cinema/everest-san-casciano",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
+     "titolo": "Il rumore delle cose nuove",
      "orari": [
       "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.cinemateatroeverest.it/2026/12/03/hexe-il-regno-delle-streghe-sabato-05-e-martedi-08/",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il rumore delle cose nuove",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "21:15"
-      ],
       "2026-12-06": [
        "17:30"
       ]
@@ -3483,12 +2993,10 @@
     {
      "titolo": "È andata così",
      "orari": [
+      "17:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:15"
-      ],
       "2026-12-06": [
        "17:30",
        "21:15"
@@ -3497,7 +3005,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Gianni Zanasi",
-     "biglietti": "https://teatroexcelsior.it/class/e-andata-cosi/?wcs_timestamp=1796505300",
+     "biglietti": "https://teatroexcelsior.it/class/e-andata-cosi-2/?wcs_timestamp=1796578200",
      "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
      "durata": 120,
      "anno": 2026,
@@ -3506,7 +3014,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-06": [
        "15:30"
@@ -3539,14 +3049,10 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "18:15",
-      "20:30"
+      "16:00",
+      "18:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:15",
-       "20:30"
-      ],
       "2026-12-06": [
        "16:00",
        "18:00"
@@ -3555,7 +3061,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718362",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718363",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
@@ -3563,36 +3069,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "La Gabbianella e il Gatto",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Enzo d'Alò",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=714148&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemaitaliapontassieve",
-     "interpreti": "Carlo Verdone, Antonio Albanese, Paola Tedesco e Luca Biagini",
-     "durata": 85,
-     "anno": 1998,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:00",
-      "21:00"
+      "15:45",
+      "18:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-06": [
        "15:45",
        "18:30",
@@ -3602,7 +3085,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718356",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718357",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -3612,12 +3095,9 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "16:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ],
       "2026-12-06": [
        "21:00"
       ]
@@ -3625,7 +3105,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718346&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemaitaliapontassieve",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718344&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemaitaliapontassieve",
      "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
      "durata": 91,
      "anno": 2026,
@@ -3648,7 +3128,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-06": [
        "17:30"
@@ -3670,9 +3152,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:30"
-      ],
       "2026-12-06": [
        "21:30"
       ]
@@ -3706,9 +3185,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:00"
-      ],
       "2026-12-06": [
        "17:00"
       ]
@@ -3728,9 +3204,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:00"
-      ],
       "2026-12-06": [
        "21:00"
       ]
@@ -3761,7 +3234,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-06": [
        "17:00"
@@ -3783,9 +3258,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:15"
-      ],
       "2026-12-06": [
        "21:15"
       ]
@@ -3793,7 +3265,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=713780&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemadopfirenzuola",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=713784&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemadopfirenzuola",
      "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
      "durata": 91,
      "anno": 2026,
@@ -3816,12 +3288,9 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "21:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:30"
-      ],
       "2026-12-06": [
        "17:30"
       ]
@@ -3852,12 +3321,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:45"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "15:45"
-      ],
       "2026-12-06": [
        "15:30"
       ]
@@ -3875,12 +3341,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:30"
+      "19:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "19:30"
-      ],
       "2026-12-06": [
        "19:15"
       ]
@@ -3898,12 +3361,9 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "17:45"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-05": [
-       "17:45"
-      ],
       "2026-12-06": [
        "17:30"
       ]
@@ -3921,18 +3381,12 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
-      "17:45",
-      "19:30",
-      "21:30"
+      "15:45",
+      "17:30",
+      "19:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "17:45",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-06": [
        "15:45",
        "17:30",
@@ -3953,12 +3407,9 @@
     {
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
-      "21:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "21:30"
-      ],
       "2026-12-06": [
        "21:00"
       ]
@@ -3992,9 +3443,6 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "16:00"
-      ],
       "2026-12-06": [
        "16:00"
       ]
@@ -4016,10 +3464,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-05": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-06": [
        "18:00",
        "21:00"
@@ -4061,7 +3505,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:30",
        "19:00",
        "21:30"
@@ -4076,14 +3520,14 @@
       "16:00",
       "21:30"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Animazione",
      "regia": "Hayao Miyazaki",
      "interpreti": "Minami Takayama, Mieko Nobusawa e Rei Sakuma",
      "durata": 102,
      "anno": 1989,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00",
        "21:30"
       ]
@@ -4104,7 +3548,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "18:00",
        "19:45"
       ]
@@ -4182,28 +3626,46 @@
     {
      "titolo": "Club Kid",
      "orari": [
-      "17:00",
-      "21:30"
+      "19:00",
+      "21:15"
      ],
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
      "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "21:30"
+      "2026-12-06": [
+       "19:00",
+       "21:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
-     "titolo": "La gabbianella e il gatto",
+     "titolo": "Il corsetto",
      "orari": [
       "11:00"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Louis Clichy",
+     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-06": [
+       "11:00"
+      ]
+     },
+     "paese": "Francia"
+    },
+    {
+     "titolo": "La gabbianella e il gatto",
+     "orari": [
+      "15:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -4212,8 +3674,8 @@
      "durata": 85,
      "anno": 1998,
      "giorni": {
-      "2026-12-05": [
-       "11:00"
+      "2026-12-06": [
+       "15:00"
       ]
      },
      "paese": "Italia",
@@ -4256,7 +3718,7 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:45",
        "18:30",
        "21:00"
@@ -4280,7 +3742,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:30",
        "17:30",
        "19:30",
@@ -4304,7 +3766,7 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:30",
        "18:45",
        "21:15"
@@ -4339,7 +3801,7 @@
      "durata": 124,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00",
        "18:00",
        "20:30"
@@ -4361,7 +3823,7 @@
      "durata": 93,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00",
        "18:30",
        "20:30"
@@ -4384,7 +3846,7 @@
      "durata": 139,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00",
        "18:40",
        "21:15"
@@ -4407,7 +3869,7 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:30",
        "18:45",
        "21:00"
@@ -4441,7 +3903,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:30",
        "17:40"
       ]
@@ -4461,7 +3923,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "21:45"
       ]
      },
@@ -4480,7 +3942,7 @@
      "durata": 107,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:30"
       ]
      },
@@ -4500,7 +3962,7 @@
      "durata": 102,
      "anno": 1989,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "17:45",
        "19:45"
       ]
@@ -4521,7 +3983,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "19:45",
        "21:45"
       ]
@@ -4542,7 +4004,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:45",
        "17:45"
       ]
@@ -4563,7 +4025,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "19:50",
        "21:45"
       ]
@@ -4597,7 +4059,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00",
        "18:20",
        "20:45"
@@ -4618,7 +4080,7 @@
      "durata": 130,
      "anno": 2025,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "20:30"
       ]
      },
@@ -4637,7 +4099,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:15"
       ]
      },
@@ -4655,7 +4117,7 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "18:15"
       ]
      },
@@ -4677,8 +4139,7 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "17:45",
-      "22:15"
+      "16:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -4687,9 +4148,8 @@
      "durata": 114,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "17:45",
-       "22:15"
+      "2026-12-06": [
+       "16:30"
       ]
      },
      "paese": "Italia",
@@ -4698,8 +4158,8 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "15:30",
-      "20:00"
+      "18:45",
+      "21:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -4708,9 +4168,9 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "20:00"
+      "2026-12-06": [
+       "18:45",
+       "21:00"
       ]
      },
      "paese": "Italia",
@@ -4719,10 +4179,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:30",
-      "17:35",
-      "19:40",
-      "21:45"
+      "16:00",
+      "18:30",
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -4731,11 +4190,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "17:35",
-       "19:40",
-       "21:45"
+      "2026-12-06": [
+       "16:00",
+       "18:30",
+       "21:00"
       ]
      },
      "paese": "Italia",
@@ -4756,7 +4214,7 @@
     {
      "titolo": "L'essere amato",
      "orari": [
-      "21:00"
+      "18:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -4765,8 +4223,8 @@
      "durata": 135,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "21:00"
+      "2026-12-06": [
+       "18:00"
       ]
      },
      "paese": "Spagna",
@@ -4775,7 +4233,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "16:00"
+      "15:30"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -4784,8 +4242,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "16:00"
+      "2026-12-06": [
+       "15:30"
       ]
      },
      "paese": "USA",
@@ -4794,7 +4252,7 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "18:30"
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -4803,8 +4261,8 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
-       "18:30"
+      "2026-12-06": [
+       "20:30"
       ]
      },
      "paese": "Italia",
@@ -4836,8 +4294,8 @@
     {
      "titolo": "Behemoth! Una Vita. Da Ricomporre.",
      "orari": [
-      "14:15",
-      "15:30"
+      "13:45",
+      "20:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -4846,9 +4304,9 @@
      "durata": 124,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "14:15",
-       "15:30"
+      "2026-12-06": [
+       "13:45",
+       "20:00"
       ]
      },
      "paese": "USA"
@@ -4867,7 +4325,7 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "00:01",
        "20:15",
        "22:40"
@@ -4879,32 +4337,51 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "16:00",
-      "21:30"
+      "15:15",
+      "18:00"
      ],
-     "versione": "Versione originale",
+     "versione": "Versione originale (solo ore 15:15)",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "16:00",
-       "21:30"
+      "2026-12-06": [
+       "15:15",
+       "18:00"
       ]
      },
      "paese": "Norvegia",
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
+     "titolo": "Gli uccelli del monte Qaf",
+     "orari": [
+      "11:00"
+     ],
+     "versione": "Versione originale",
+     "genere": "Documentario",
+     "regia": "Morteza Ahmadvand e Firouzeh Khosrovani",
+     "interpreti": "",
+     "durata": 80,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-06": [
+       "11:00"
+      ]
+     },
+     "paese": "Iran"
+    },
+    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "11:20",
+      "11:40",
       "15:10",
       "15:30",
       "16:30",
-      "17:30",
-      "17:40"
+      "17:30"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -4913,12 +4390,13 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:20",
+       "11:40",
        "15:10",
        "15:30",
        "16:30",
-       "17:30",
-       "17:40"
+       "17:30"
       ]
      },
      "paese": "USA",
@@ -4927,18 +4405,22 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
+      "10:50",
+      "11:00",
       "14:00",
       "17:10",
       "21:00"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 10:50)",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "10:50",
+       "11:00",
        "14:00",
        "17:10",
        "21:00"
@@ -4960,7 +4442,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "14:30",
        "17:00"
       ]
@@ -4979,7 +4461,7 @@
      "durata": 102,
      "anno": 1989,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "19:20"
       ]
      },
@@ -4989,6 +4471,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "14:40",
       "19:30"
      ],
      "versione": "",
@@ -4998,7 +4481,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "14:40",
        "19:30"
       ]
      },
@@ -5008,8 +4492,8 @@
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
      "orari": [
-      "19:50",
-      "22:00"
+      "17:40",
+      "20:00"
      ],
      "versione": "",
      "genere": "Biografico, Storico",
@@ -5018,9 +4502,9 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "19:50",
-       "22:00"
+      "2026-12-06": [
+       "17:40",
+       "20:00"
       ]
      },
      "paese": "USA",
@@ -5029,6 +4513,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "11:15",
       "16:50",
       "22:30"
      ],
@@ -5039,7 +4524,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:15",
        "16:50",
        "22:30"
       ]
@@ -5050,9 +4536,8 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "19:15",
-      "20:00",
-      "22:00"
+      "13:15",
+      "15:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -5061,10 +4546,9 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
-       "19:15",
-       "20:00",
-       "22:00"
+      "2026-12-06": [
+       "13:15",
+       "15:30"
       ]
      },
      "paese": "Italia",
@@ -5073,6 +4557,7 @@
     {
      "titolo": "Shrek",
      "orari": [
+      "11:30",
       "15:00",
       "17:20",
       "19:40",
@@ -5085,7 +4570,8 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:30",
        "15:00",
        "17:20",
        "19:40",
@@ -5098,6 +4584,7 @@
     {
      "titolo": "Spider-Man: Brand New Day",
      "orari": [
+      "11:10",
       "14:20",
       "17:40",
       "21:20"
@@ -5109,7 +4596,8 @@
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:10",
        "14:20",
        "17:40",
        "21:20"
@@ -5117,6 +4605,25 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
+    },
+    {
+     "titolo": "Starlet",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Sean Baker",
+     "interpreti": "Dree Hemingway, Besedka Johnson e James Ransone",
+     "durata": 103,
+     "anno": 2012,
+     "giorni": {
+      "2026-12-06": [
+       "21:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Starlet"
     },
     {
      "titolo": "Succederà questa notte",
@@ -5130,7 +4637,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "21:40"
       ]
      },
@@ -5140,7 +4647,7 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "18:00",
+      "17:45",
       "22:00"
      ],
      "versione": "",
@@ -5150,8 +4657,8 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "18:00",
+      "2026-12-06": [
+       "17:45",
        "22:00"
       ]
      },
@@ -5170,7 +4677,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "19:50"
       ]
      },
@@ -5190,7 +4697,7 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "17:50",
        "22:10"
       ]
@@ -5223,6 +4730,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "17:30",
       "21:30"
      ],
      "versione": "",
@@ -5232,7 +4740,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "17:30",
        "21:30"
       ]
      },
@@ -5253,12 +4762,29 @@
    "fonte": "https://movieplayer.it/cinema/multisala-uci-cinemas-campi-bisenzio_427/",
    "film": [
     {
+     "titolo": "Behemoth! Una Vita. Da Ricomporre.",
+     "orari": [
+      "13:50"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Tony Gilroy",
+     "interpreti": "Olivia Wilde, Pedro Pascal e Matthew Lillard",
+     "durata": 124,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-06": [
+       "13:50"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
      "titolo": "Buddy",
      "orari": [
-      "00:40",
       "19:45",
       "22:40",
-      "23:45"
+      "23:40"
      ],
      "versione": "",
      "genere": "Horror",
@@ -5267,11 +4793,10 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "00:40",
+      "2026-12-06": [
        "19:45",
        "22:40",
-       "23:45"
+       "23:40"
       ]
      },
      "paese": "USA",
@@ -5290,7 +4815,7 @@
      "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:30",
        "19:50"
       ]
@@ -5301,6 +4826,7 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "11:20",
       "14:05",
       "15:00",
       "16:40",
@@ -5313,7 +4839,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:20",
        "14:05",
        "15:00",
        "16:40",
@@ -5326,12 +4853,14 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
+      "10:30",
+      "11:00",
+      "13:40",
       "14:40",
       "17:00",
       "20:20",
       "21:10",
-      "22:10",
-      "23:40"
+      "22:10"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -5340,13 +4869,15 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "10:30",
+       "11:00",
+       "13:40",
        "14:40",
        "17:00",
        "20:20",
        "21:10",
-       "22:10",
-       "23:40"
+       "22:10"
       ]
      },
      "paese": "USA",
@@ -5355,8 +4886,7 @@
     {
      "titolo": "Ice Cream Man",
      "orari": [
-      "00:01",
-      "00:30"
+      "00:01"
      ],
      "versione": "",
      "genere": "Commedia, Horror, Thriller",
@@ -5365,12 +4895,30 @@
      "durata": 86,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "00:01",
-       "00:30"
+      "2026-12-06": [
+       "00:01"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Ice_Cream_Man_%28film%29"
+    },
+    {
+     "titolo": "Il gatto col cappello",
+     "orari": [
+      "11:25"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Alessandro Carloni e Erica Rivinoja",
+     "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
+     "durata": 107,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-06": [
+       "11:25"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
     },
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
@@ -5385,7 +4933,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "14:30",
        "17:15"
       ]
@@ -5404,7 +4952,7 @@
      "durata": 102,
      "anno": 1989,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "19:30"
       ]
      },
@@ -5414,6 +4962,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "11:05",
       "17:05",
       "19:20",
       "21:40"
@@ -5425,7 +4974,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:05",
        "17:05",
        "19:20",
        "21:40"
@@ -5446,7 +4996,7 @@
      "durata": 140,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "18:00"
       ]
      },
@@ -5455,6 +5005,7 @@
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
      "orari": [
+      "13:30",
       "19:15"
      ],
      "versione": "",
@@ -5464,7 +5015,8 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "13:30",
        "19:15"
       ]
      },
@@ -5474,6 +5026,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "11:50",
       "20:00",
       "22:30",
       "23:15"
@@ -5485,7 +5038,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:50",
        "20:00",
        "22:30",
        "23:15"
@@ -5497,6 +5051,7 @@
     {
      "titolo": "Shrek",
      "orari": [
+      "11:10",
       "15:10",
       "17:20",
       "19:40",
@@ -5509,7 +5064,8 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:10",
        "15:10",
        "17:20",
        "19:40",
@@ -5522,6 +5078,7 @@
     {
      "titolo": "Spider-Man: Brand New Day",
      "orari": [
+      "11:30",
       "14:20",
       "17:40",
       "19:10",
@@ -5535,7 +5092,8 @@
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:30",
        "14:20",
        "17:40",
        "19:10",
@@ -5552,7 +5110,7 @@
       "14:00",
       "16:30",
       "19:00",
-      "22:10"
+      "22:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -5561,11 +5119,11 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "14:00",
        "16:30",
        "19:00",
-       "22:10"
+       "22:00"
       ]
      },
      "paese": "Italia",
@@ -5574,6 +5132,7 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "11:15",
       "14:15",
       "18:20",
       "21:50"
@@ -5585,7 +5144,8 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:15",
        "14:15",
        "18:20",
        "21:50"
@@ -5597,6 +5157,7 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
+      "11:40",
       "14:50",
       "17:10",
       "21:30"
@@ -5608,7 +5169,8 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "11:40",
        "14:50",
        "17:10",
        "21:30"
@@ -5621,7 +5183,8 @@
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
       "16:45",
-      "22:45"
+      "22:45",
+      "23:45"
      ],
      "versione": "",
      "genere": "Azione, Commedia",
@@ -5630,9 +5193,10 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:45",
-       "22:45"
+       "22:45",
+       "23:45"
       ]
      },
      "paese": "USA"
@@ -5663,7 +5227,7 @@
     {
      "titolo": "Buddy",
      "orari": [
-      "16:30"
+      "18:30"
      ],
      "versione": "",
      "genere": "Horror",
@@ -5672,8 +5236,8 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "16:30"
+      "2026-12-06": [
+       "18:30"
       ]
      },
      "paese": "USA",
@@ -5682,7 +5246,7 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "16:45"
+      "16:15"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -5691,8 +5255,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "16:45"
+      "2026-12-06": [
+       "16:15"
       ]
      },
      "paese": "USA",
@@ -5701,7 +5265,7 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "22:00"
+      "16:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -5710,8 +5274,8 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-05": [
-       "22:00"
+      "2026-12-06": [
+       "16:00"
       ]
      },
      "paese": "USA",
@@ -5720,9 +5284,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:00",
-      "19:30",
-      "22:00"
+      "16:30",
+      "19:00",
+      "21:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -5731,10 +5295,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "19:30",
-       "22:00"
+      "2026-12-06": [
+       "16:30",
+       "19:00",
+       "21:30"
       ]
      },
      "paese": "Italia",
@@ -5743,8 +5307,8 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "19:15",
-      "22:00"
+      "18:45",
+      "21:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -5753,9 +5317,9 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "19:15",
-       "22:00"
+      "2026-12-06": [
+       "18:45",
+       "21:30"
       ]
      },
      "paese": "Italia",
@@ -5764,7 +5328,7 @@
     {
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
-      "19:15"
+      "21:30"
      ],
      "versione": "",
      "genere": "Azione, Commedia",
@@ -5773,8 +5337,8 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "19:15"
+      "2026-12-06": [
+       "21:30"
       ]
      },
      "paese": "USA"
@@ -5814,7 +5378,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "16:00"
       ]
      },
@@ -5833,7 +5397,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "21:30"
       ]
      },
@@ -5856,7 +5420,7 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "21:15"
+      "17:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -5865,8 +5429,8 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
-       "21:15"
+      "2026-12-06": [
+       "17:00"
       ]
      },
      "paese": "Italia",
@@ -5899,6 +5463,7 @@
     {
      "titolo": "È andata così",
      "orari": [
+      "17:30",
       "21:15"
      ],
      "versione": "",
@@ -5908,12 +5473,32 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
+       "17:30",
        "21:15"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "15:30"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-06": [
+       "15:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true
@@ -5928,28 +5513,9 @@
    "fonte": "https://movieplayer.it/cinema/everest_467/",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-05": [
-       "17:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "21:15"
+      "17:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -5958,12 +5524,31 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "21:15"
+      "2026-12-06": [
+       "17:30"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
+    },
+    {
+     "titolo": "Se domani non torno",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Paola Randi",
+     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
+     "durata": 107,
+     "anno": 2027,
+     "giorni": {
+      "2026-12-06": [
+       "21:15"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
    ],
    "auto": true
@@ -5980,8 +5565,7 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "16:45",
-      "21:30"
+      "18:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -5990,9 +5574,8 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "16:45",
-       "21:30"
+      "2026-12-06": [
+       "18:15"
       ]
      },
      "paese": "Italia",
@@ -6001,7 +5584,7 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "19:00"
+      "15:40"
      ],
      "versione": "",
      "genere": "Drammatico, Thriller",
@@ -6010,8 +5593,8 @@
      "durata": 139,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
-       "19:00"
+      "2026-12-06": [
+       "15:40"
       ]
      },
      "paese": "Francia",
@@ -6020,9 +5603,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:00",
-      "19:15",
-      "21:15"
+      "16:00",
+      "18:00",
+      "20:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -6031,14 +5614,33 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "17:00",
-       "19:15",
-       "21:15"
+      "2026-12-06": [
+       "16:00",
+       "18:00",
+       "20:15"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "durata": 118,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-06": [
+       "20:30"
+      ]
+     },
+     "paese": "Regno Unito",
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true
@@ -6066,8 +5668,7 @@
     {
      "titolo": "Behemoth! Una Vita. Da Ricomporre.",
      "orari": [
-      "20:15",
-      "22:30"
+      "18:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -6076,9 +5677,8 @@
      "durata": 124,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "20:15",
-       "22:30"
+      "2026-12-06": [
+       "18:00"
       ]
      },
      "paese": "USA"
@@ -6086,7 +5686,7 @@
     {
      "titolo": "È andata così",
      "orari": [
-      "18:00"
+      "20:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -6095,8 +5695,8 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "18:00"
+      "2026-12-06": [
+       "20:30"
       ]
      },
      "paese": "Italia",
@@ -6114,7 +5714,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:45"
       ]
      },
@@ -6124,17 +5724,17 @@
     {
      "titolo": "Kiki consegne a domicilio",
      "orari": [
-      "17:20"
+      "20:30"
      ],
-     "versione": "",
+     "versione": "Versione originale",
      "genere": "Animazione",
      "regia": "Hayao Miyazaki",
      "interpreti": "Minami Takayama, Mieko Nobusawa e Rei Sakuma",
      "durata": 102,
      "anno": 1989,
      "giorni": {
-      "2026-12-05": [
-       "17:20"
+      "2026-12-06": [
+       "20:30"
       ]
      },
      "paese": "Giappone",
@@ -6143,8 +5743,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:30",
-      "19:30"
+      "21:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -6153,9 +5752,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "15:30",
-       "19:30"
+      "2026-12-06": [
+       "21:15"
       ]
      },
      "paese": "Italia",
@@ -6173,7 +5771,7 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "17:20"
       ]
      },
@@ -6192,7 +5790,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:30"
       ]
      },
@@ -6202,8 +5800,7 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "19:00",
-      "21:30"
+      "17:30"
      ],
      "versione": "",
      "genere": "Drammatico, Thriller",
@@ -6212,9 +5809,8 @@
      "durata": 139,
      "anno": 2027,
      "giorni": {
-      "2026-12-05": [
-       "19:00",
-       "21:30"
+      "2026-12-06": [
+       "17:30"
       ]
      },
      "paese": "Francia",
@@ -6235,7 +5831,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
+      "2026-12-06": [
        "15:15",
        "17:15",
        "19:15",
@@ -6248,7 +5844,8 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "21:15"
+      "15:30",
+      "19:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -6257,8 +5854,9 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-05": [
-       "21:15"
+      "2026-12-06": [
+       "15:30",
+       "19:30"
       ]
      },
      "paese": "Italia",
@@ -6276,7 +5874,29 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
    "mymovies": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "16:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "giorni": {
+      "2026-12-06": [
+       "16:30",
+       "21:30"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "censimento": "2026-12-06"
   }
