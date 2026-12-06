@@ -59,6 +59,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Rossini (Lugo) – spettacoli](https://www.teatrorossini.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale – cosa fare a Ravenna (aggregatore con schede JSON-LD)](https://www.mentelocale.it/ravenna/) | aggregatore | spettacoli, concerti, mostre | domenica e mercoledì |
 | [Songkick – concerti a Ravenna e provincia](https://www.songkick.com/metro-areas/30362-italy-ravenna) | aggregatore | concerti | domenica e mercoledì |
+| [Bassa Romagna Mia – eventi e mostre dei nove comuni della Bassa Romagna (Lugo, Bagnacavallo, Massa Lombarda…)](https://www.bassaromagnamia.it/eventi/) | portale | spettacoli, mostre, incontri, cinema | domenica e mercoledì |
+| [Visit Romagna – eventi di tutta la Romagna (mostre e spettacoli dei comuni che turismo.ra.it e arte.it non coprono)](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
+| [Museo Civico delle Cappuccine (Bagnacavallo) – mostre](https://www.museocivicobagnacavallo.it/) | museo | mostre | domenica e mercoledì |
 
 ## Ferrara
 
@@ -99,6 +102,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Songkick – concerti a Forlì e provincia](https://www.songkick.com/metro-areas/30318-italy-forli) | aggregatore | concerti | domenica e mercoledì |
 | [Songkick – area di Rimini (per Cesena e il Rubicone)](https://www.songkick.com/metro-areas/30365-italy-rimini) | aggregatore | concerti | a mano |
 | [Songkick – Vidia Rock Club (Cesena)](https://www.songkick.com/venues/33924-vidia-rock-club) | aggregatore | concerti | domenica e mercoledì |
+| [Visit Romagna – eventi di tutta la Romagna](https://visitromagna.it/eventi) | portale | spettacoli, mostre, incontri | domenica e mercoledì |
 
 ## Firenze
 
@@ -153,6 +157,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **tutte le città**: DICE non ha pagine per Ravenna, Ferrara, Modena, Forlì-Cesena, Firenze
 - **tutte le città**: TicketOne: il sito vieta i programmi; si usa solo la sua API pubblica dal flusso Cartelloni
 - **Firenze**: Teatro Verdi (teatroverdifirenze.it) e Mandela Forum (mandelaforum.it) non si lasciano leggere dai programmi: date da Bit Concerti, HappyTicket e Songkick
+- **Ravenna**: Bassa Romagna (Lugo, Bagnacavallo, Massa Lombarda, Cotignola, Fusignano, Alfonsine, Conselice, Bagnara, Sant'Agata): turismo.ra.it e arte.it non la coprono (6/12/2026: mancava «In ponta d'pì» a Bagnacavallo). Ora in sorveglianza bassaromagnamia.it e visitromagna.it; cinema estivo all'Arena del Carmine di Lugo (giugno-settembre, Cinemaincentro) e Sala del Carmine di Massa Lombarda (un giorno al mese) da cercare lì.
 
 ## Note sulle fonti
 
