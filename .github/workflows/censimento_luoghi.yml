@@ -1,0 +1,42 @@
+name: Censimento dei luoghi
+# 6/12/2026 (Stefano: «imposta la ricerca in prospettiva per le altre province … plug and play»): ogni mese, per ogni
+# provincia, cinema, teatri, locali e musei da OpenStreetMap, Wikidata e MyMovies confrontati con quello che la guida legge.
+# Risultato: dati/censimento_luoghi/ (LEGGIMI.md coi buchi). Repository pubblico: minuti gratuiti.
+on:
+  schedule:
+    - cron: "17 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      citta:
+        description: "sigle separate da spazi (vuoto = tutte), oppure «nuova:xx:Nome»"
+        required: false
+        default: ""
+  push:
+    branches: ["claude/events-censimento-luoghi"]
+    paths: ["scripts/censimento_luoghi.py", ".github/workflows/censimento_luoghi.yml"]
+permissions:
+  contents: write
+concurrency: { group: censimento-luoghi, cancel-in-progress: false }
+jobs:
+  censimento:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Censimento
+        env:
+          CITTA: ${{ github.event.inputs.citta }}
+          ESEMPI: ${{ github.event_name == 'push' && '1' || '' }}
+        run: |
+          if [[ "$CITTA" == nuova:* ]]; then IFS=: read -r _ S N <<< "$CITTA"; python3 scripts/censimento_luoghi.py --sigla "$S" --nome "$N"
+          elif [ -n "$CITTA" ]; then python3 scripts/censimento_luoghi.py --citta "$CITTA"
+          else python3 scripts/censimento_luoghi.py --tutte; fi
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dati/censimento_luoghi
+          git commit -m "Censimento dei luoghi $(date +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

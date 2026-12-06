@@ -1,0 +1,403 @@
+#!/usr/bin/env python3
+"""Censimento dei luoghi di una provincia: che cosa c'è e che cosa la guida non legge ancora.
+
+6/12/2026, Stefano: «imposta la ricerca in prospettiva per le altre province in modo che non scappino più eventi del
+genere [Palazzo Vecchio di Bagnacavallo, l'Arena del Carmine di Lugo] e rifai un giro reimpostando tutti i principi di
+ricerca, le fonti eccetera … deve essere una roba plug and play».
+
+Per ogni provincia mette insieme, da fonti aperte e gratuite, i luoghi dove succedono le cose che la guida mostra:
+  - OpenStreetMap (Overpass): cinema, teatri, sale da concerto, centri d'arte, locali con musica, musei e gallerie,
+    e i comuni della provincia (per sapere dove sta ogni luogo);
+  - Wikidata: cinema, teatri, sale da concerto e musei della provincia (con sito ufficiale), esclusi quelli chiusi;
+  - MyMovies: le sale di ogni comune (robots.txt di mymovies.it permette tutto), con i film di oggi se ci sono.
+Poi confronta con quello che la guida già legge: le sale di <cartella>/dati/cinema.json, i luoghi degli eventi, delle
+mostre, degli incontri e delle serate, le pagine della mappa delle fonti (dati/fonti.json) e le coordinate note.
+Scrive dati/censimento_luoghi/<sigla>.json (tutto) e dati/censimento_luoghi/LEGGIMI.md (i buchi, per provincia).
+
+Uso (gira nel flusso «Censimento dei luoghi», GitHub, minuti gratuiti; da qui la rete non arriva):
+    python3 scripts/censimento_luoghi.py --citta ra [--citta fe ...] | --tutte | --sigla xx --nome "Nome" (provincia nuova)
+    python3 scripts/censimento_luoghi.py --confronta     # solo il confronto, senza rete, sui file già scaricati
+Prova: scripts/prova_censimento_luoghi.py.
+"""
+import html, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citta_cfg as CC  # noqa: E402
+
+USCITA = os.path.join(RADICE, "dati", "censimento_luoghi")
+UA = "AchEventsCensimento/1.0 (+https://achevents.com; guida degli eventi, censimento mensile dei luoghi)"
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+WIKIDATA = "https://query.wikidata.org/sparql"
+# sigla -> pagina provincia su mymovies (quando non è in citta_cfg)
+MYMOVIES = {"bo": "bologna", "mi": "milano"}
+CATEGORIE = {"cinema": "cinema", "theatre": "teatro", "concert_hall": "teatro", "arts_centre": "teatro",
+             "nightclub": "musica", "music_venue": "musica", "events_venue": "evento", "museum": "museo", "gallery": "museo"}
+STOP = {"cinema", "cine", "cinemas", "multisala", "multiplex", "teatro", "teatri", "museo", "musei", "civico", "civica",
+        "comunale", "sala", "club", "arena", "auditorium", "galleria", "gallery", "centro", "spazio", "della", "delle",
+        "dello", "degli", "dei", "del", "di", "da", "la", "il", "lo", "le", "gli", "the", "and", "e", "ed", "al", "alla",
+        "alle", "nazionale", "museum", "theatre", "theater", "palazzo", "parrocchiale", "san", "santa", "santo", "nuovo",
+        "casa", "circolo", "arci", "associazione", "aps", "live", "music", "art", "arte", "moderna", "contemporanea"}
+
+
+def chiave(s):
+    s = unicodedata.normalize("NFD", html.unescape(str(s or "")).lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def parole(s, comune=""):
+    via = set(chiave(comune).split())
+    return {w for w in chiave(s).split() if len(w) >= 3 and w not in STOP and w not in via}
+
+
+def stesso_nome(a, b, comune=""):
+    """«Cinema Teatro San Rocco» = «San Rocco»; «UCI Cinemas Meridiana» = «Uci Meridiana»; nomi diversi = no."""
+    pa, pb = parole(a, comune), parole(b, comune)
+    if not pa or not pb:
+        return chiave(a) == chiave(b)
+    if pa <= pb or pb <= pa:
+        return True
+    comuni = pa & pb
+    return len(comuni) >= 2 or any(len(w) >= 6 for w in comuni)
+
+
+def distanza(a, b):
+    """metri fra due punti (lat, lon)."""
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 6371000 * 2 * math.asin(math.sqrt(h))
+
+
+def slug_mm(c):   # mymovies: «Casola Valsenio» -> casolavalsenio, «Sant'Agata sul Santerno» -> santagatasulsanterno
+    return re.sub(r"[^a-z0-9]", "", chiave(c))
+
+
+def scarica(url, dati=None, pausa=1.0, prove=2):
+    for i in range(prove):
+        try:
+            time.sleep(pausa)
+            req = urllib.request.Request(url, data=dati, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9",
+                                                                  "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=200) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception:
+            if i == prove - 1:
+                raise
+            time.sleep(10)
+
+
+# ---------------------------------------------------------------- fonti
+def osm(iso):
+    q = f"""[out:json][timeout:240];
+area["ISO3166-2"="{iso}"]->.p;
+(nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall)$"];
+ nwr(area.p)["tourism"~"^(museum|gallery)$"];);
+out center tags;
+rel(area.p)["boundary"="administrative"]["admin_level"="8"];
+out center tags;"""
+    ultimo = None
+    for u in OVERPASS:
+        try:
+            return json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2))["elements"]
+        except Exception as e:
+            ultimo = e
+    raise RuntimeError(f"Overpass non risponde: {ultimo}")
+
+
+def wikidata(iso):
+    q = f"""SELECT ?item ?itemLabel ?comuneLabel ?coord ?sito ?tipo WHERE {{
+  ?prov wdt:P300 "{iso}" .
+  VALUES (?classe ?tipo) {{ (wd:Q41253 "cinema") (wd:Q24354 "teatro") (wd:Q1060829 "teatro") (wd:Q33506 "museo") (wd:Q207694 "museo") }}
+  ?item wdt:P31/wdt:P279? ?classe ; wdt:P131+ ?prov .
+  FILTER NOT EXISTS {{ ?item wdt:P576 [] }}
+  FILTER NOT EXISTS {{ ?item wdt:P3999 [] }}
+  OPTIONAL {{ ?item wdt:P131 ?comune . }}
+  OPTIONAL {{ ?item wdt:P625 ?coord . }}
+  OPTIONAL {{ ?item wdt:P856 ?sito . }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "it,en". }}
+}}"""
+    t = scarica(WIKIDATA + "?" + urllib.parse.urlencode({"query": q, "format": "json"}), pausa=2)
+    return json.loads(t)["results"]["bindings"]
+
+
+def mymovies(prov, comuni):
+    """Le sale di ogni comune su mymovies, con quanti film hanno oggi (0 = nessun film in programmazione)."""
+    sale, visti = [], set()
+    for c in comuni:
+        try:
+            h = scarica(f"https://www.mymovies.it/cinema/{prov}/{slug_mm(c)}/")
+        except Exception:
+            continue      # comune senza pagina: nessuna sala
+        if os.environ.get("ESEMPI") and not os.path.exists(os.path.join(USCITA, "esempi", f"{prov}-comune.html")):
+            os.makedirs(os.path.join(USCITA, "esempi"), exist_ok=True)
+            open(os.path.join(USCITA, "esempi", f"{prov}-comune.html"), "w", encoding="utf-8").write(h)
+        for m in re.finditer(rf'href="(?:https://www\.mymovies\.it)?(/cinema/{prov}/([a-z0-9]+)/(\d+)/)"[^>]*>(.*?)</a>', h, re.S):
+            url, idc = "https://www.mymovies.it" + m.group(1), m.group(3)
+            nome = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(4)))).strip()
+            if idc in visti or not nome or len(nome) > 80:
+                continue
+            visti.add(idc)
+            sale.append({"nome": nome, "comune_mm": m.group(2), "comune": c if m.group(2) == slug_mm(c) else "", "url": url})
+    for s in sale:   # i film di oggi: la pagina della sala
+        try:
+            h = scarica(s["url"])
+            if os.environ.get("ESEMPI") and not os.path.exists(os.path.join(USCITA, "esempi", f"{prov}-sala.html")):
+                open(os.path.join(USCITA, "esempi", f"{prov}-sala.html"), "w", encoding="utf-8").write(h)
+            s["film_oggi"] = 0 if re.search(r"Non sono presenti film in programmazione", h, re.I) else \
+                len(set(re.findall(r'href="https://www\.mymovies\.it/film/\d{4}/[a-z0-9-]+/"', h)))
+            ind = re.search(r'"streetAddress"\s*:\s*"([^"]+)"', h)
+            if ind:
+                s["indirizzo"] = html.unescape(ind.group(1))
+        except Exception:
+            s["film_oggi"] = None
+    return sale
+
+
+# ---------------------------------------------------------------- quello che la guida già legge
+def leggi_js(p):
+    try:
+        t = open(p, encoding="utf-8").read()
+        return json.loads(t[t.index("{"):t.rindex("}") + 1])
+    except (OSError, ValueError):
+        return {}
+
+
+def noti(sigla):
+    """luoghi già coperti: [{nome, comune, cosa, lat, lon}]"""
+    out = []
+    cart = CC.TUTTE.get(sigla, ("", sigla))[1] if sigla in CC.TUTTE else None
+    base = os.path.join(RADICE, cart) if cart else RADICE
+    if cart is None:
+        return out
+    try:
+        for s in json.load(open(os.path.join(base, "dati", "cinema.json"), encoding="utf-8"))["sale"]:
+            out.append({"nome": s["nome"], "comune": s.get("citta", ""), "cosa": "sala del cinema"})
+    except (OSError, ValueError, KeyError):
+        pass
+    for f, lista, campo in (("eventi.js", "eventi", "luogo"), ("mostre.js", "mostre", "sede"), ("incontri.js", "incontri", "luogo"),
+                            ("serate.js", "serate", "luogo"), ("sport.js", "partite", "luogo")):
+        d = leggi_js(os.path.join(base, f))
+        for e in d.get(lista, []) or []:
+            if e.get(campo):
+                out.append({"nome": e[campo], "comune": e.get("citta", ""), "cosa": f.replace(".js", "")})
+    try:
+        for p in json.load(open(os.path.join(RADICE, "dati", "fonti.json"), encoding="utf-8"))["pagine"]:
+            if p.get("citta") == sigla:
+                out.append({"nome": p["nome"].split("–")[0].strip(), "comune": "", "cosa": "mappa delle fonti"})
+    except (OSError, ValueError, KeyError):
+        pass
+    try:
+        nomec = CC.TUTTE[sigla][0]
+        for k, v in json.load(open(os.path.join(RADICE, "dati", "coordinate_luoghi.json"), encoding="utf-8")).items():
+            nome, _, comune = k.rpartition("|")
+            for o in out:
+                if o["nome"] == nome and not o.get("lat"):
+                    o["lat"], o["lon"] = v[0], v[1]
+            if comune == nomec and not any(o["nome"] == nome for o in out):
+                out.append({"nome": nome, "comune": comune, "cosa": "coordinate note", "lat": v[0], "lon": v[1]})
+    except (OSError, ValueError):
+        pass
+    return out
+
+
+# ---------------------------------------------------------------- unione e confronto
+def comune_di(lat, lon, comuni_pt, citta=""):
+    if citta:
+        for n in comuni_pt:
+            if chiave(n) == chiave(citta):
+                return n
+    if lat is None or not comuni_pt:
+        return citta
+    return min(comuni_pt, key=lambda n: distanza((lat, lon), comuni_pt[n]))
+
+
+def unisci(grezzi):
+    """luoghi da più fonti -> uno solo se stesso comune e stesso nome, o a meno di 120 metri con un nome in comune."""
+    out = []
+    for g in grezzi:
+        for o in out:
+            vicino = g.get("lat") and o.get("lat") and distanza((g["lat"], g["lon"]), (o["lat"], o["lon"])) < 120
+            if (chiave(g["comune"]) == chiave(o["comune"]) and stesso_nome(g["nome"], o["nome"], g["comune"])) or \
+               (vicino and (o["cat"] == g["cat"] or stesso_nome(g["nome"], o["nome"], g["comune"]))):
+                o["fonti"] = sorted(set(o["fonti"]) | set(g["fonti"]))
+                for k in ("sito", "lat", "lon", "mymovies", "film_oggi", "indirizzo", "wikidata", "osm"):
+                    if g.get(k) is not None and o.get(k) in (None, ""):
+                        o[k] = g[k]
+                if len(g["nome"]) > len(o["nome"]) and g["fonti"][0] != "mymovies":
+                    o["altri_nomi"] = sorted(set(o.get("altri_nomi", [])) | {o["nome"]})
+                    o["nome"] = g["nome"]
+                break
+        else:
+            out.append(dict(g))
+    return out
+
+
+def confronta(luoghi, gia):
+    for l in luoghi:
+        l["coperto"], l["coperto_da"] = False, ""
+        for n in gia:
+            ok = (not n["comune"] or not l["comune"] or chiave(n["comune"]) == chiave(l["comune"])) and \
+                 any(stesso_nome(nome, n["nome"], l["comune"]) for nome in [l["nome"], *l.get("altri_nomi", [])])
+            if not ok and n.get("lat") and l.get("lat"):
+                ok = distanza((n["lat"], n["lon"]), (l["lat"], l["lon"])) < 60 and bool(parole(n["nome"]) & parole(l["nome"]) or l["cat"] != "museo")
+            if ok:
+                l["coperto"], l["coperto_da"] = True, f'{n["cosa"]}: {n["nome"]}'
+                break
+    return luoghi
+
+
+def priorita(l):
+    """0 = da sistemare subito (cinema con film oggi), 1 = probabile (con sito o in due fonti), 2 = da guardare."""
+    if l["cat"] == "cinema" and (l.get("film_oggi") or 0) > 0:
+        return 0
+    if l.get("sito") or len(l["fonti"]) >= 2:
+        return 1
+    return 2
+
+
+def censisci(sigla, nome=None, prov_mm=None):
+    iso = "IT-" + sigla.upper()
+    nome = nome or CC.TUTTE.get(sigla, (sigla,))[0]
+    prov_mm = prov_mm or (CC.CITTA.get(sigla, {}).get("mymovies") or MYMOVIES.get(sigla) or slug_mm(nome))
+    rap = {"sigla": sigla, "nome": nome, "iso": iso, "data": time.strftime("%Y-%m-%d"), "fonti": {}, "errori": []}
+    grezzi, comuni_pt = [], {}
+    try:
+        el = osm(iso)
+        for e in el:
+            t = e.get("tags", {})
+            c = e.get("center") or ({"lat": e["lat"], "lon": e["lon"]} if "lat" in e else None)
+            if t.get("admin_level") == "8" and t.get("name") and c:
+                comuni_pt[t["name"]] = (c["lat"], c["lon"])
+        for e in el:
+            t = e.get("tags", {})
+            tipo = t.get("amenity") if t.get("amenity") in CATEGORIE else t.get("tourism")
+            if tipo not in CATEGORIE or not t.get("name"):
+                continue
+            c = e.get("center") or {"lat": e.get("lat"), "lon": e.get("lon")}
+            grezzi.append({"nome": t["name"], "cat": CATEGORIE[tipo], "fonti": ["osm"], "osm": f'{e["type"]}/{e["id"]}',
+                           "comune": comune_di(c.get("lat"), c.get("lon"), comuni_pt, t.get("addr:city", "")),
+                           "lat": c.get("lat"), "lon": c.get("lon"),
+                           "sito": t.get("website") or t.get("contact:website") or ""})
+        rap["fonti"]["osm"] = len(grezzi)
+    except Exception as e:
+        rap["errori"].append(f"OpenStreetMap: {e}")
+    rap["comuni"] = sorted(comuni_pt) or (CC.comuni(sigla) if sigla in CC.CITTA else [nome])
+    try:
+        n0 = len(grezzi)
+        for b in wikidata(iso):
+            lat = lon = None
+            m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", b.get("coord", {}).get("value", ""))
+            if m:
+                lon, lat = float(m.group(1)), float(m.group(2))
+            com = b.get("comuneLabel", {}).get("value", "")
+            grezzi.append({"nome": b["itemLabel"]["value"], "cat": b["tipo"]["value"], "fonti": ["wikidata"],
+                           "wikidata": b["item"]["value"].rsplit("/", 1)[-1], "lat": lat, "lon": lon,
+                           "comune": comune_di(lat, lon, comuni_pt, com if com in comuni_pt else ""),
+                           "sito": b.get("sito", {}).get("value", "")})
+        rap["fonti"]["wikidata"] = len(grezzi) - n0
+    except Exception as e:
+        rap["errori"].append(f"Wikidata: {e}")
+    try:
+        mm = mymovies(prov_mm, rap["comuni"])
+        for s in mm:
+            com = s["comune"] or next((c for c in rap["comuni"] if slug_mm(c) == s["comune_mm"]), s["comune_mm"])
+            grezzi.append({"nome": s["nome"], "cat": "cinema", "fonti": ["mymovies"], "comune": com, "lat": None, "lon": None,
+                           "mymovies": s["url"], "film_oggi": s.get("film_oggi"), "indirizzo": s.get("indirizzo", ""), "sito": ""})
+        rap["fonti"]["mymovies"] = len(mm)
+    except Exception as e:
+        rap["errori"].append(f"MyMovies: {e}")
+    rap["luoghi"] = confronta(unisci(grezzi), noti(sigla))
+    for l in rap["luoghi"]:
+        l["priorita"] = priorita(l)
+    rap["luoghi"].sort(key=lambda l: (l["coperto"], l["priorita"], l["cat"], l["comune"], l["nome"]))
+    return rap
+
+
+# ---------------------------------------------------------------- scrittura
+NOMI_CAT = {"cinema": "Cinema", "teatro": "Teatri e sale da concerto", "musica": "Locali con musica", "evento": "Spazi per eventi",
+            "museo": "Musei e gallerie (mostre)"}
+
+
+def riassunto(rap):
+    r = [f"## {rap['nome']} ({rap['sigla']}) — {rap['data']}", ""]
+    tot = len(rap["luoghi"])
+    cop = sum(l["coperto"] for l in rap["luoghi"])
+    r.append(f"Fonti: " + ", ".join(f"{k} {v}" for k, v in rap["fonti"].items()) + f" · comuni {len(rap.get('comuni', []))}"
+             + f" · luoghi {tot}, già nella guida {cop}" + (f" · **errori: {'; '.join(rap['errori'])}**" if rap["errori"] else ""))
+    r.append("")
+    for cat, titolo in NOMI_CAT.items():
+        manca = [l for l in rap["luoghi"] if l["cat"] == cat and not l["coperto"]]
+        if not manca:
+            continue
+        r.append(f"### {titolo}: {len(manca)} da guardare")
+        for l in manca[:60 if cat != "museo" else 40]:
+            seg = {0: "🔴", 1: "🟠", 2: "⚪"}[l["priorita"]]
+            extra = [", ".join(l["fonti"])]
+            if l.get("film_oggi") is not None:
+                extra.append(f"film oggi {l['film_oggi']}")
+            if l.get("sito"):
+                extra.append(l["sito"])
+            if l.get("mymovies"):
+                extra.append(l["mymovies"])
+            r.append(f"- {seg} **{l['nome']}** ({l['comune'] or '?'}) — " + " · ".join(extra))
+        if len(manca) > 60:
+            r.append(f"- … e altri {len(manca) - 60} (nel file {rap['sigla']}.json)")
+        r.append("")
+    return "\n".join(r)
+
+
+def scrivi(rapporti):
+    os.makedirs(USCITA, exist_ok=True)
+    for rap in rapporti:
+        json.dump(rap, open(os.path.join(USCITA, f"{rap['sigla']}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tutti = []
+    for f in sorted(os.listdir(USCITA)):
+        if f.endswith(".json"):
+            try:
+                tutti.append(json.load(open(os.path.join(USCITA, f), encoding="utf-8")))
+            except ValueError:
+                pass
+    testa = ["# Censimento dei luoghi (cinema, teatri, locali, musei) per provincia", "",
+             "Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 1° del mese e a mano). "
+             "Fonti aperte: OpenStreetMap, Wikidata, MyMovies. «Da guardare» = c'è nelle fonti ma non nella guida "
+             "(né sale del cinema, né luoghi di eventi/mostre/incontri/serate, né mappa delle fonti).",
+             "🔴 cinema con film oggi (da aggiungere subito) · 🟠 con sito ufficiale o in due fonti · ⚪ da verificare (può essere chiuso).", ""]
+    open(os.path.join(USCITA, "LEGGIMI.md"), "w", encoding="utf-8").write("\n".join(testa + [riassunto(r) for r in tutti]) + "\n")
+
+
+def main(a):
+    if "--confronta" in a:   # senza rete: rifà solo il confronto coi dati di oggi
+        rap = []
+        for f in sorted(os.listdir(USCITA)):
+            if f.endswith(".json"):
+                r = json.load(open(os.path.join(USCITA, f), encoding="utf-8"))
+                r["luoghi"] = confronta(r["luoghi"], noti(r["sigla"]))
+                for l in r["luoghi"]:
+                    l["priorita"] = priorita(l)
+                r["luoghi"].sort(key=lambda l: (l["coperto"], l["priorita"], l["cat"], l["comune"], l["nome"]))
+                rap.append(r)
+        scrivi(rap)
+        return
+    sigle = []
+    if "--tutte" in a:
+        sigle = list(CC.TUTTE)
+    for i, x in enumerate(a):
+        if x == "--citta":
+            sigle += [s for s in a[i + 1].replace(",", " ").split() if s]
+    nuova = None
+    if "--sigla" in a:
+        nuova = (a[a.index("--sigla") + 1], a[a.index("--nome") + 1] if "--nome" in a else None,
+                 a[a.index("--mymovies") + 1] if "--mymovies" in a else None)
+    rap = [censisci(s) for s in dict.fromkeys(sigle)]
+    if nuova:
+        rap.append(censisci(*nuova))
+    scrivi(rap)
+    for r in rap:
+        print(f"{r['sigla']}: " + ", ".join(f"{k} {v}" for k, v in r["fonti"].items())
+              + f"; luoghi {len(r['luoghi'])}, da guardare {sum(not l['coperto'] for l in r['luoghi'])}"
+              + (f"; ERRORI {r['errori']}" if r["errori"] else ""))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
