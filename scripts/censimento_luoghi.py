@@ -174,20 +174,28 @@ def mymovies(prov, comuni):
     return sale
 
 
+INGLESE = {"milano": "milan", "firenze": "florence", "torino": "turin", "roma": "rome", "napoli": "naples", "venezia": "venice",
+           "genova": "genoa", "padova": "padua", "mantova": "mantua", "siracusa": "syracuse"}
+
+
 def sonde(nome, prov_mm):
     """per una provincia nuova: quali indirizzi delle fonti automatiche esistono (codici per citta_cfg.py)."""
     s, out = re.sub(r"[^a-z0-9]+", "-", chiave(nome)).strip("-"), {}
+    en = INGLESE.get(s, s)   # 6/12/2026: DICE e technoairlines usano il nome inglese (milan, florence, turin)
+    nomi = list(dict.fromkeys([en, s]))
     prove = {"mymovies": [(prov_mm, f"https://www.mymovies.it/cinema/{prov_mm}/")],
              "movieplayer": [(s, f"https://movieplayer.it/cinema/{s}/")],
              "arte": [(s, f"https://www.arte.it/calendario-arte/{s}/")],
-             "dice": [(s, f"https://dice.fm/browse/{s}")],
+             "dice": [(x, f"https://dice.fm/browse/{x}") for x in nomi],
              # 6/12/2026: serate nei club (serate.py legge il codice «techno» di citta_cfg); la pagina deve avere le serate
-             "techno": [(s, f"https://www.technoairlines.com/events/{s}")]}
+             "techno": [(x, f"https://www.technoairlines.com/events/{x}") for x in nomi]}
     for k, lista in prove.items():
         for cod, url in lista:
             try:
                 h = scarica(url)
                 if k == "techno" and "Techno events in" not in h:   # il sito risponde anche per città che non ha
+                    continue
+                if k == "dice" and "__NEXT_DATA__" not in h:
                     continue
                 if len(h) > 2000 and not re.search(r"pagina non trovata|page not found|404", h[:3000], re.I):
                     out[k] = cod
@@ -522,6 +530,7 @@ def main(a):
     for i, x in enumerate(a):
         if x == "--citta":
             sigle += [s for s in a[i + 1].replace(",", " ").split() if s]
+    nuove = [x.split(":", 1) for i, x in enumerate(a[1:]) if a[i] == "--nuova"]   # 6/12/2026: più province nuove in un giro
     nuova = None
     if "--sigla" in a:
         nuova = (a[a.index("--sigla") + 1], a[a.index("--nome") + 1] if "--nome" in a else None,
@@ -534,6 +543,8 @@ def main(a):
     rap = [censisci(s) for s in dict.fromkeys(sigle)]
     if nuova:
         rap.append(censisci(*nuova))
+    for s, n in nuove:
+        rap.append(censisci(s, n.replace("_", " ")))   # «nuova:re:Reggio_Emilia»
     scrivi(rap)
     for r in rap:
         print(f"{r['sigla']}: " + ", ".join(f"{k} {v}" for k, v in r["fonti"].items())

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       citta:
-        description: "sigle separate da spazi (vuoto = tutte), oppure «nuova:xx:Nome»"
+        description: "sigle separate da spazi (vuoto = tutte), oppure «nuova:xx:Nome» (anche più d una, insieme alle sigle; spazi nel nome come _: nuova:re:Reggio_Emilia)"
         required: false
         default: ""
       lavoro:
@@ -35,8 +35,12 @@ jobs:
           CITTA: ${{ github.event.inputs.citta }}
           ESEMPI: ${{ github.event_name == 'push' && '1' || '' }}
         run: |
-          if [[ "$CITTA" == nuova:* ]]; then IFS=: read -r _ S N <<< "$CITTA"; python3 scripts/censimento_luoghi.py --sigla "$S" --nome "$N"
-          elif [ -n "$CITTA" ]; then python3 scripts/censimento_luoghi.py --citta "$CITTA"
+          # «ra fe nuova:rn:Rimini nuova:to:Torino»: province già nella guida e province nuove nello stesso giro (6/12/2026)
+          if [ -n "$CITTA" ]; then
+            ARGS=(); VECCHIE=""
+            for x in $CITTA; do if [[ "$x" == nuova:* ]]; then ARGS+=(--nuova "${x#nuova:}"); else VECCHIE="$VECCHIE $x"; fi; done
+            [ -n "${VECCHIE// /}" ] && ARGS+=(--citta "$VECCHIE")
+            python3 scripts/censimento_luoghi.py "${ARGS[@]}"
           else python3 scripts/censimento_luoghi.py --tutte; fi
       - name: Sale del cinema nuove (con film oggi su MyMovies e assenti dalla guida)
         if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}

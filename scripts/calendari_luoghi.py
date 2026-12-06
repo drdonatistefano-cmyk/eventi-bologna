@@ -19,6 +19,8 @@ Prova: scripts/prova_calendari_luoghi.py.
 import datetime, html, json, os, re, sys, time, urllib.parse, urllib.request
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citta_cfg as CC  # noqa: E402
 CEN = os.path.join(RADICE, "dati", "censimento_luoghi")
 FONTI = os.path.join(RADICE, "dati", "fonti.json")
 UA = "AchEventsCensimento/1.0 (+https://achevents.com; ricerca dei calendari dei luoghi)"
@@ -179,7 +181,11 @@ def main(a):
         if "--solo-applica" not in a:
             out = cerca(s)
             print(f"{s}: {len(out)} siti guardati, calendario trovato {sum(x['esito'] == 'ok' for x in out)}")
-        if "--applica" in a or "--solo-applica" in a:
+        if ("--applica" in a or "--solo-applica" in a) and s not in CC.TUTTE:
+            # 6/12/2026: provincia censita ma non ancora preparata (nuova_provincia.py): i calendari restano in
+            # calendari_<sigla>.json e entrano nella mappa delle fonti dopo, con --solo-applica
+            print(f"{s}: provincia non ancora nella guida, pagine tenute in calendari_{s}.json")
+        elif "--applica" in a or "--solo-applica" in a:
             n = applica(s)
             print(f"{s}: pagine nuove nella mappa delle fonti {len(n)}" + (": " + ", ".join(n) if n else ""))
 

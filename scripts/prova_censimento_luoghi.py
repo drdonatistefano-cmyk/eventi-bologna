@@ -91,6 +91,21 @@ atteso("flusso: aggiunge le sale del cinema", "--applica" in wf)
 atteso("flusso: il 1° del mese", '"17 4 1 * *"' in wf)
 atteso("flusso: salva dati/censimento_luoghi", "dati/censimento_luoghi" in wf and "salva.sh" in wf)
 
+# 6/12/2026: più province nuove nello stesso giro (--nuova rn:Rimini --nuova re:Reggio_Emilia) e nome inglese nelle sonde
+chiamate = []
+_cen, _scr = C.censisci, C.scrivi
+C.censisci = lambda s, n=None, p=None: chiamate.append((s, n)) or {"sigla": s, "fonti": {}, "luoghi": [], "errori": []}
+C.scrivi = lambda r: None
+try:
+    C.main(["--citta", "ra", "--nuova", "rn:Rimini", "--nuova", "re:Reggio_Emilia"])
+finally:
+    C.censisci, C.scrivi = _cen, _scr
+atteso("--nuova: tre province nello stesso giro", chiamate == [("ra", None), ("rn", "Rimini"), ("re", "Reggio Emilia")])
+atteso("nome inglese per Torino", C.INGLESE.get("torino") == "turin")
+import calendari_luoghi as CL  # noqa: E402
+atteso("calendari: provincia non ancora preparata tenuta da parte", "non ancora nella guida" in open(CL.__file__, encoding="utf-8").read())
+
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")
+
