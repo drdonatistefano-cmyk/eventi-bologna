@@ -46,7 +46,7 @@ jobs:
         env:
           CITTA: ${{ github.event.inputs.citta }}
         run: |
-          for u in $CITTA; do echo "=== $u"; curl -sL -m 30 -A "AchEventsCensimento/1.0 (+https://achevents.com)" -w "\n[HTTP %{http_code}, %{size_download} byte, %{content_type}]\n" "$u" | head -c 1500; echo; done
+          for u in $CITTA; do echo "=== $u"; c=$(curl -sL -m 30 -A "AchEventsCensimento/1.0 (+https://achevents.com)" -o /tmp/p -w "%{http_code} %{size_download} %{content_type}" "$u"); echo "[HTTP $c]"; grep -oE "<title>[^<]{0,120}" /tmp/p | head -1; python3 -c "import re,sys;t=open('/tmp/p',errors='ignore').read();t=re.sub(r'(?s)<(script|style)[^>]*>.*?</\\1>',' ',t) if '<html' in t[:3000].lower() else t;print(re.sub(r'\\s+',' ',re.sub(r'<[^>]+>',' ',t))[:1200])"; done
       - name: Visit Romagna, quali schede sono mostre (controllo, non salva)
         if: ${{ github.event.inputs.lavoro == 'visitromagna' }}
         run: python3 scripts/visitromagna.py --elenco ra fc fe
