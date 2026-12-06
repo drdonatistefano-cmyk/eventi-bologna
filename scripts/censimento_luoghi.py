@@ -19,7 +19,7 @@ Uso (gira nel flusso «Censimento dei luoghi», GitHub, minuti gratuiti; da qui 
     python3 scripts/censimento_luoghi.py --confronta     # solo il confronto, senza rete, sui file già scaricati
 Prova: scripts/prova_censimento_luoghi.py.
 """
-import html, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import html, json, math, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -83,6 +83,12 @@ def scarica(url, dati=None, pausa=1.0, prove=2):
                                                                   "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=200) as r:
                 return r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            # 6/12/2026: una pagina che non c'è (404, 410) non si riprova: con i 312 comuni di Torino le pagine
+            # inesistenti di MyMovies, riprovate dopo 10 secondi, facevano durare il censimento più di un'ora
+            if e.code in (404, 410) or i == prove - 1:
+                raise
+            time.sleep(10)
         except Exception:
             if i == prove - 1:
                 raise
@@ -394,6 +400,9 @@ def censisci(sigla, nome=None, prov_mm=None):
     prov_mm = prov_mm or (CC.CITTA.get(sigla, {}).get("mymovies") or MYMOVIES.get(sigla) or slug_mm(nome))
     rap = {"sigla": sigla, "nome": nome, "iso": iso, "data": time.strftime("%Y-%m-%d"), "fonti": {}, "errori": []}
     grezzi, comuni_pt = [], {}
+    t0 = time.time()
+    passo = lambda cosa: print(f"  {sigla}: {cosa} ({int(time.time() - t0)} s)", flush=True)  # noqa: E731
+    passo("inizio")
     try:
         el = osm(iso)
         for e in el:
@@ -416,6 +425,7 @@ def censisci(sigla, nome=None, prov_mm=None):
                            "lat": c.get("lat"), "lon": c.get("lon"),
                            "sito": t.get("website") or t.get("contact:website") or ""})
         rap["fonti"]["osm"] = len(grezzi)
+        passo("OpenStreetMap letto")
     except Exception as e:
         rap["errori"].append(f"OpenStreetMap: {e}")
     rap["comuni"] = sorted(comuni_pt) or (CC.comuni(sigla) if sigla in CC.CITTA else [nome])
@@ -440,6 +450,7 @@ def censisci(sigla, nome=None, prov_mm=None):
                            "comune": comune_di(lat, lon, comuni_pt, com if com in comuni_pt else ""),
                            "sito": b.get("sito", {}).get("value", "")})
         rap["fonti"]["wikidata"] = len(grezzi) - n0
+        passo("Wikidata letto")
     except Exception as e:
         rap["errori"].append(f"Wikidata: {e}")
     try:
@@ -456,6 +467,7 @@ def censisci(sigla, nome=None, prov_mm=None):
             grezzi.append({"nome": s["nome"], "cat": "cinema", "fonti": ["mymovies"], "comune": com, "lat": None, "lon": None,
                            "mymovies": s["url"], "film_oggi": s.get("film_oggi"), "indirizzo": s.get("indirizzo", ""), "sito": ""})
         rap["fonti"]["mymovies"] = len(mm)
+        passo("MyMovies letto")
     except Exception as e:
         rap["errori"].append(f"MyMovies: {e}")
     # 6/12/2026: luoghi che le fonti aperte non hanno (club e circoli spesso mancano su OpenStreetMap), scritti a mano in

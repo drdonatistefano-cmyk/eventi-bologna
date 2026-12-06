@@ -40,7 +40,7 @@ jobs:
             ARGS=(); VECCHIE=""
             for x in $CITTA; do if [[ "$x" == nuova:* ]]; then ARGS+=(--nuova "${x#nuova:}"); else VECCHIE="$VECCHIE $x"; fi; done
             [ -n "${VECCHIE// /}" ] && ARGS+=(--citta "$VECCHIE")
-            python3 scripts/censimento_luoghi.py "${ARGS[@]}"
+            python3 -u scripts/censimento_luoghi.py "${ARGS[@]}"
           else python3 scripts/censimento_luoghi.py --tutte; fi
       - name: Sale del cinema nuove (con film oggi su MyMovies e assenti dalla guida)
         if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
