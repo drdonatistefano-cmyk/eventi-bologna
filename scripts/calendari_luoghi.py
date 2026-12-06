@@ -28,7 +28,11 @@ NO_DOMINI = re.compile(r"facebook\.|instagram\.|wikipedia\.|youtube\.|twitter\.|
 MESI = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8,
         "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12, "gen": 1, "feb": 2, "mar": 3, "apr": 4, "mag": 5,
         "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10, "nov": 11, "dic": 12}
-CAT_FONTE = {"teatro": ("teatro", ["spettacoli"]), "musica": ("locale", ["concerti"]), "evento": ("locale", ["spettacoli", "concerti"])}
+CAT_FONTE = {"teatro": ("teatro", ["spettacoli"]), "musica": ("locale", ["concerti"]), "evento": ("locale", ["spettacoli", "concerti"]),
+             # 6/12/2026 (mostre deboli a Modena e Forlì-Cesena): anche i musei, con la pagina delle mostre temporanee
+             "museo": ("museo", ["mostre"])}
+PAROLE_MOSTRE = [("mostre", 5), ("mostra", 5), ("esposizion", 5), ("exhibition", 4), ("in corso", 4), ("temporane", 4),
+                 ("eventi", 2), ("calendario", 2), ("agenda", 2), ("news", 0)]
 
 
 def scarica(url, pausa=0.7):
@@ -63,8 +67,9 @@ def date_future(t, oggi):
     return len({d for d in trovate if oggi <= d <= fine})
 
 
-def link_programma(base, h, oggi):
-    """link dello stesso sito che sembrano il programma, dal più promettente"""
+def link_programma(base, h, oggi, parole=None):
+    """link dello stesso sito che sembrano il programma (o le mostre), dal più promettente"""
+    parole = parole or PAROLE
     dom = urllib.parse.urlparse(base).netloc.replace("www.", "")
     out = {}
     for href, txt in re.findall(r'<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S | re.I):
@@ -73,7 +78,7 @@ def link_programma(base, h, oggi):
         if p.scheme not in ("http", "https") or p.netloc.replace("www.", "") != dom or re.search(r"\.(pdf|jpe?g|png|zip)$", p.path, re.I):
             continue
         chi = (p.path + " " + testo(txt)).lower()
-        s = sum(v for k, v in PAROLE if k in chi)
+        s = sum(v for k, v in parole if k in chi)
         if not s:
             continue
         anno = str(oggi.year)
@@ -83,8 +88,8 @@ def link_programma(base, h, oggi):
     return sorted(out, key=lambda u: (-out[u], len(u)))
 
 
-def calendario(sito, oggi):
-    """(pagina, date future, esito) per un sito"""
+def calendario(sito, oggi, museo=False):
+    """(pagina, date future, esito) per un sito; per un museo la pagina delle mostre, che deve parlare di mostre"""
     if not sito.startswith("http"):
         sito = "https://" + sito
     if NO_DOMINI.search(sito):
@@ -94,20 +99,23 @@ def calendario(sito, oggi):
     except Exception as e:
         return "", 0, f"sito non raggiungibile ({type(e).__name__})"
     migliore, n_m = base, date_future(testo(h), oggi)
-    for u in link_programma(base, h, oggi)[:2]:
+    if museo and not re.search(r"(?i)mostr|esposizion|exhibition", testo(h)):
+        n_m = 0
+    for u in link_programma(base, h, oggi, PAROLE_MOSTRE if museo else None)[:2]:
         try:
             uu, hh = scarica(u)
         except Exception:
             continue
-        n = date_future(testo(hh), oggi)
+        tt = testo(hh)
+        n = date_future(tt, oggi) if (not museo or re.search(r"(?i)mostr|esposizion|exhibition", tt)) else 0
         if n > n_m or (n == n_m and n and migliore == base):
             migliore, n_m = uu, n
-    if n_m >= 3:
+    if n_m >= (2 if museo else 3):
         return migliore, n_m, "ok"
     return migliore, n_m, "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
 
 
-def cerca(sigla, oggi=None, limite=200):
+def cerca(sigla, oggi=None, limite=400):
     oggi = oggi or datetime.date.today()
     r = json.load(open(os.path.join(CEN, f"{sigla}.json"), encoding="utf-8"))
     out = []
@@ -116,7 +124,7 @@ def cerca(sigla, oggi=None, limite=200):
             continue
         if len(out) >= limite:
             break
-        pag, n, esito = calendario(l["sito"], oggi)
+        pag, n, esito = calendario(l["sito"], oggi, museo=l["cat"] == "museo")
         out.append({"nome": l["nome"], "comune": l["comune"], "cat": l["cat"], "sito": l["sito"], "pagina": pag, "date_future": n, "esito": esito})
     json.dump({"sigla": sigla, "data": oggi.isoformat(), "luoghi": out}, open(os.path.join(CEN, f"calendari_{sigla}.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
@@ -141,7 +149,7 @@ def applica(sigla, data=None):
         if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
             continue
         tipo, copre = CAT_FONTE[l["cat"]]
-        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – programma", "url": l["pagina"], "tipo": tipo,
+        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + ("mostre" if l["cat"] == "museo" else "programma"), "url": l["pagina"], "tipo": tipo,
                             "copre": copre, "sorveglia": True,
                             "note": f"dal censimento dei luoghi del {c['data']} ({l['date_future']} date nei prossimi sei mesi)"})
         noti.add((sigla, dom(l["pagina"])))

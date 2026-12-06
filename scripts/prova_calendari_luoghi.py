@@ -15,6 +15,9 @@ h = ('<a href="/chi-siamo">Chi siamo</a><a href="/stagione-2026-2027/">Stagione 
 l = K.link_programma("https://www.teatro.it/", h, oggi)
 if not l or l[0] != "https://www.teatro.it/stagione-2026-2027/":
     D.append(f"primo link del programma sbagliato: {l[:3]}")
+lm = K.link_programma("https://www.museo.it/", '<a href="/eventi/">Eventi</a><a href="/mostre-in-corso/">Mostre in corso</a>', oggi, K.PAROLE_MOSTRE)
+if not lm or lm[0] != "https://www.museo.it/mostre-in-corso/":
+    D.append(f"museo: la pagina delle mostre va prima degli eventi: {lm}")
 if any("altro.it" in x or x.endswith(".pdf") for x in l):
     D.append("link di altri siti o PDF non vanno presi")
 tmp = tempfile.mkdtemp()
