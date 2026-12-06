@@ -1,17 +1,4 @@
 {
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/dentro-e-fuori-larcheologia": {
-  "modified": "2026-11-04T16:21:00+00:00",
-  "titolo": "Dentro e fuori l'archeologia",
-  "start": "2026-01-02T23:00:00+00:00",
-  "end": "2026-12-06T23:00:00+00:00",
-  "rec": "DTSTART:20260102T230000Z\nRRULE:UNTIL=20261206T230000Z;FREQ=MONTHLY;INTERVAL=1;BYMONTHDAY=3\nRDATE:20260502T000000Z,20260503T000000Z,20260606T000000Z,20260607T000000Z,20260705T000000Z,20260801T000000Z,20260802T000000Z,20260905T000000Z,20260906T000000Z,20261003T000000Z,20261101T000000Z,20261107T000000Z,20261205T000000Z,20261206T000000Z\nEXDATE:20260203T230000Z,20260303T230000Z,20260403T230000Z,20260503T230000Z,20260603T230000Z,20260703T230000Z,20260803T230000Z,20260903T230000Z,20261003T230000Z,20261103T230000Z,20261203T230000Z",
-  "intero": false,
-  "citta": "Comacchio",
-  "via": "Via Agatopisto, 2 Comacchio - Ristorante Stazione Foce Bettolino di Foce",
-  "descr": "",
-  "prezzi": "  Visita guidata presso la Sezione Open Air € 5,00  Visita guidata c\\o Museo Delta Antico € 3,00 + extra ticket da tariffario  ",
-  "cat": "guided_tours"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/tour-proposti-dalle-guide-turistiche-1": {
   "modified": "2026-10-05T13:54:19+00:00",
   "titolo": "Tour proposti dalle Guide Turistiche",
@@ -89,19 +76,6 @@
   "descr": "Visite guidate alla mostra del Palazzo dei Diamanti, \"Da Monet a Van Gogh a Kandinsky\"",
   "prezzi": "  Tariffe (costo del biglietto escluso) Adulti: € 10,00 a persona Ragazzi dai 7 ai 13 anni compiuti: € 7,00 Bambini fino ai 6 anni compiuti: gratuito  ",
   "cat": "guided_tours"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/ciclo-di-incontri-sullarte-contemporanea": {
-  "modified": "2026-10-21T11:15:29+00:00",
-  "titolo": "Ciclo di incontri sull’arte contemporanea",
-  "start": "2026-10-22T15:00:00+00:00",
-  "end": "2026-12-03T18:00:00+00:00",
-  "rec": "DTSTART:20261022T150000Z\nRRULE:UNTIL=20261203T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=TH\nEXDATE:20261029T150000Z,20261105T150000Z,20261112T150000Z,20261126T150000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Palazzo dei Diamanti - Corso Ercole I d'Este, 21",
-  "descr": "Conferenze nella Sala Rossetti di Palazzo dei Diamanti",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
  },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/la-crisi-climatica": {
   "modified": "2026-10-22T10:44:55+00:00",
@@ -246,45 +220,6 @@
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/atelier-heloise": {
-  "modified": "2026-11-30T09:20:20+00:00",
-  "titolo": "Atelier Héloïse - Remembering and Representing: Universities and Their Historical Sources",
-  "start": "2026-12-03T08:00:00+00:00",
-  "end": "2026-12-04T18:00:00+00:00",
-  "rec": "DTSTART:20261203T080000Z\nRRULE:UNTIL=20261204T180000Z;FREQ=DAILY;INTERVAL=1",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Museo Schifanoia - Via Scandiana, 27",
-  "descr": "XVI Congresso annuale degli aderenti all’Atelier Héloïse a Palazzo Schifanoia",
-  "prezzi": " Ingresso libero ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/leuropa-fra-trump-e-la-cina": {
-  "modified": "2026-11-28T10:25:33+00:00",
-  "titolo": "L'Europa fra Trump e la Cina",
-  "start": "2026-12-03T16:00:00+00:00",
-  "end": "2026-12-03T19:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Libreria la Feltrinelli, (Via Garibaldi 20/30)",
-  "descr": "Presentazione del libro di Patrizio Bianchi",
-  "prezzi": " Ingresso libero ",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/il-primo-incursore-lufficiale-di-marina-mario-pellegrini": {
-  "modified": "2026-11-30T14:27:10+00:00",
-  "titolo": "Il primo incursore. L'ufficiale di Marina Mario Pellegrini",
-  "start": "2026-12-03T16:30:00+00:00",
-  "end": "2026-12-03T18:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Sala dell'Arengo del Palazzo Municipale - Piazza del Municipio 2",
-  "descr": "Presentazione libraria",
-  "prezzi": " Ingresso gratuito ",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/festival-delle-parole-young-adult": {
   "modified": "2026-11-30T09:11:14+00:00",
   "titolo": "Festival delle parole - Young Adult",
@@ -296,19 +231,6 @@
   "via": "Factory Grisù - Via Ortigara",
   "descr": "Tre giornate dedicate ai ragazzi delle scuole di Ferrara",
   "prezzi": "",
-  "cat": "meetings_conferences"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/artalk-vanitas-tra-inquietudini-romantiche-e-suggestioni-simboliste": {
-  "modified": "2026-11-24T10:54:00+00:00",
-  "titolo": "ARTalk VANITAS | Tra inquietudini romantiche e suggestioni simboliste",
-  "start": "2026-12-04T17:30:00+00:00",
-  "end": "2026-12-04T19:30:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Palazzo Barbantini-Koch - Corso della Giovecca 108",
-  "descr": "Venerdì 4 dicembre, alle ore 18.30, il nuovo Polo Culturale di Ferrara di Palazzo Barbantini-Koch ospita un nuovo appuntamento di ARTalk dedicato a uno dei temi più affascinanti della storia dell'arte: la Vanitas",
-  "prezzi": " L’ingresso è gratuito, ma i posti sono limitati: è necessario registrare la propria presenza in anticipo al seguente  link&gt;&gt;  ",
   "cat": "meetings_conferences"
  },
  "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/tra-natura-e-presepi-il-fascino-delle-valli-dinverno": {
