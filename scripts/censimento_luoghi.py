@@ -98,7 +98,7 @@ out center tags;
 rel(area.p)["boundary"="administrative"]["admin_level"="8"];
 out center tags;
 node(area.p)["place"~"^(town|village|hamlet|suburb|quarter|neighbourhood)$"];
-out tags;"""
+out;"""
     ultimo = None
     for giro in range(3):        # 6/12: Ferrara e Forlì-Cesena senza risposta (troppe richieste di fila): si riprova dopo una pausa
         for u in OVERPASS:
@@ -445,8 +445,8 @@ def applica_cinema(sigla, rad=RADICE):
             continue
         alias = cc.CITTA.get(sigla, {}).get("alias", {})
         l = dict(l, comune=alias.get(l["comune"].lower(), l["comune"]))   # frazioni e località → comune
-        if perim is not None and chiave(l["comune"]) not in perim:
-            continue
+        if not l["comune"] or (perim is not None and chiave(l["comune"]) not in perim):
+            continue      # comune sconosciuto: resta nel LEGGIMI.md da guardare a mano
         if any(chiave(s.get("citta", "")) == chiave(l["comune"]) and stesso_nome(s["nome"], l["nome"], l["comune"]) for s in d["sale"]):
             continue
         nid = "c%03d" % (1 + max([int(s["id"][1:]) for s in d["sale"] if re.match(r"c\d+$", s["id"])] or [0]))
