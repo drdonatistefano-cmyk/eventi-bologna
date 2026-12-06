@@ -3,6 +3,105 @@
  "data": "2026-12-06",
  "luoghi": [
   {
+   "nome": "Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani”",
+   "comune": "Cento",
+   "cat": "biblioteca",
+   "sito": "http://biblioteca.comune.cento.fe.it/",
+   "pagina": "https://www.comune.cento.fe.it/it/events",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale Giorgio Bassani",
+   "comune": "Codigoro",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.codigoro.fe.it/biblioteca-comunale-e-archivio-storico",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale Ludovico Antonio Muratori",
+   "comune": "Comacchio",
+   "cat": "biblioteca",
+   "sito": "http://195.62.166.245/comacchio/common/AmvSezione.do?MVPD=0&",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale \"Bruno Pasini\"",
+   "comune": "Fiscaglia",
+   "cat": "biblioteca",
+   "sito": "http://195.62.166.245/fiscaglia/common/AmvSezione.do?MVPD=0&MVSZ=46",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Goro",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.goro.fe.it/c038025/zf/index.php/uffici/index/detail/categoria/80/id/12",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Jolanda di Savoia",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.jolandadisavoia.fe.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Lagosanto",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.lagosanto.fe.it/lagosanto/common/AmvSezione.do?MVPD=0&",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Masi Torello",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.masitorello.fe.it/c038012/zf/index.php/uffici/index/detail/id/9",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Mesola",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.mesola.fe.it/mesola/common/AmvSezione.do?MVPD=0&MVSZ=6",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Portomaggiore",
+   "cat": "biblioteca",
+   "sito": "http://www.facebook.com/bibliotecaportomaggiore/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Riva del Po",
+   "cat": "biblioteca",
+   "sito": "http://www.comuneberra.gov.it/canali-tematici/centro-di-documentazione-culturale-biblioteca/scheda-illustrativa-del-centro-di-documentazione-culturale-biblioteca-comunale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
    "nome": "Delizia di Benvignante",
    "comune": "Argenta",
    "cat": "museo",
@@ -10,15 +109,6 @@
    "pagina": "https://www.visitemiliaromagna.com/it/cosa-fare/castelli/delizia-estense-di-benvignante",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Ecomuseo delle Valli di Argenta",
-   "comune": "Argenta",
-   "cat": "museo",
-   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-delle-valli/",
-   "pagina": "https://www.vallidiargenta.org/eventi/",
-   "date_future": 8,
-   "esito": "ok"
   },
   {
    "nome": "Museo della bonifica",
@@ -36,15 +126,6 @@
    "sito": "https://www.vallidiargenta.org/lecomuseo/museo-civico/",
    "pagina": "https://www.vallidiargenta.org/eventi/",
    "date_future": 8,
-   "esito": "ok"
-  },
-  {
-   "nome": "Casa del pittore - archivio Carlo Tassi",
-   "comune": "Bondeno",
-   "cat": "museo",
-   "sito": "https://www.carlotassi.it/casa-museo/",
-   "pagina": "https://www.carlotassi.it/carlo-tassi/esposizioni/",
-   "date_future": 42,
    "esito": "ok"
   },
   {
@@ -106,7 +187,7 @@
    "comune": "Ferrara",
    "cat": "museo",
    "sito": "http://www.latorrettagriturismo.com",
-   "pagina": "http://www.latorrettagriturismo.com",
+   "pagina": "https://latorrettagriturismo.com/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
@@ -138,15 +219,6 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Museo d'arte moderna e contemporanea Filippo de Pisis",
-   "comune": "Ferrara",
-   "cat": "museo",
-   "sito": "https://www.museiferrara.it/palazzo-massari/museo-ottocento/",
-   "pagina": "https://www.museiferrara.it/mostre/",
-   "date_future": 3,
-   "esito": "ok"
-  },
-  {
    "nome": "Museo di Casa Romei",
    "comune": "Ferrara",
    "cat": "museo",
@@ -159,18 +231,9 @@
    "nome": "Museo di Paleontologia e Preistoria \"Piero Leonardi\"",
    "comune": "Ferrara",
    "cat": "museo",
-   "sito": "http://www.museoferrara.unife.it",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Palazzina di Marfisa D'Este",
-   "comune": "Ferrara",
-   "cat": "museo",
-   "sito": "https://www.ferraraterraeacqua.it/it/ferrara/scopri-il-territorio/arte-e-cultura/ville-dimore-teatri-storici/palazzina-marfisa-deste",
-   "pagina": "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky",
-   "date_future": 3,
+   "sito": "https://museorisorgimentoresistenzaferrara.wordpress.com/",
+   "pagina": "https://museorisorgimentoresistenzaferrara.wordpress.com/",
+   "date_future": 12,
    "esito": "ok"
   },
   {
@@ -198,7 +261,7 @@
    "sito": "http://dati.beniculturali.it/mibact/luoghi/http//www.ferraraterraeacqua.it/",
    "pagina": "",
    "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
+   "esito": "sito non raggiungibile (URLError)"
   },
   {
    "nome": "Museo del bosco e del cervo della Mesola",
@@ -244,15 +307,6 @@
    "pagina": "http://www.museomodellismostorico.it",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Laboratorio Aperto di Ferrara (ex Teatro Verdi)",
-   "comune": "Ferrara",
-   "cat": "teatro",
-   "sito": "https://laboratorioapertoferrara.it",
-   "pagina": "https://laboratorioapertoferrara.it/eventi/",
-   "date_future": 8,
-   "esito": "ok"
   },
   {
    "nome": "teatro Giuseppe Verdi",

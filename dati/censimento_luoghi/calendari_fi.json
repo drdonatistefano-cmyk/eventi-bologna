@@ -3,13 +3,76 @@
  "data": "2026-12-06",
  "luoghi": [
   {
-   "nome": "Castello di Barberino",
-   "comune": "Barberino di Mugello",
-   "cat": "evento",
-   "sito": "https://www.castellobarberino.com/",
-   "pagina": "https://www.castellobarberino.com/",
+   "nome": "Biblioteca comunale Pablo Neruda",
+   "comune": "Capraia e Limite",
+   "cat": "biblioteca",
+   "sito": "http://www.comune.capraia-e-limite.fi.it/la-biblioteca-comunale/",
+   "pagina": "http://www.comune.capraia-e-limite.fi.it/la-biblioteca-comunale/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Archivio di Stato di Firenze",
+   "comune": "Firenze",
+   "cat": "biblioteca",
+   "sito": "https://archiviodistatofirenze.cultura.gov.it/asfi/home",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale Di Impruneta",
+   "comune": "Impruneta",
+   "cat": "biblioteca",
+   "sito": "http://comune.impruneta.fi.it",
+   "pagina": "https://comune.impruneta.fi.it/it",
+   "date_future": 14,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca del Centro Studi Campaniani Enrico Consolini",
+   "comune": "Marradi",
+   "cat": "biblioteca",
+   "sito": "http://www.marradibiblioteca.191.it/#",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca del Museo della Ceramica",
+   "comune": "Montelupo Fiorentino",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
+   "pagina": "https://www.comune.montelupo-fiorentino.fi.it/home/vivere-il-comune/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo d'arte sacra Abbazia di Vallombrosa",
+   "comune": "Reggello",
+   "cat": "biblioteca",
+   "sito": "http://www.vallombrosa.it",
+   "pagina": "http://www.vallombrosa.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci",
+   "comune": "Scandicci",
+   "cat": "biblioteca",
+   "sito": "https://servizi-scandicci.055055.it/biblioteca-e-servizi-culturali",
+   "pagina": "https://www.comune.scandicci.fi.it/vivere-il-comune/eventi",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale di Signa",
+   "comune": "Signa",
+   "cat": "biblioteca",
+   "sito": "https://opac.comune.fi.it/openweb/RT10AY/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
   },
   {
    "nome": "Villa di Loro",
@@ -25,18 +88,9 @@
    "comune": "Firenze",
    "cat": "evento",
    "sito": "https://www.uoll.it/",
-   "pagina": "https://www.uoll.it/",
+   "pagina": "https://uoll.it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Fonte della Fata Morgana",
-   "comune": "Bagno a Ripoli",
-   "cat": "museo",
-   "sito": "https://www.comune.bagno-a-ripoli.fi.it/",
-   "pagina": "https://www.comune.bagno-a-ripoli.fi.it/",
-   "date_future": 3,
-   "esito": "ok"
   },
   {
    "nome": "Antiquarium di Sant'Appiano",
@@ -48,21 +102,12 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Museo Emilio Ferrari di Cultura Contadina",
+   "nome": "Biblioteca comunale Casa della Cultura Alda Merini",
    "comune": "Barberino Tavarnelle",
    "cat": "museo",
    "sito": "http://www.sandonatoinpoggio.it",
    "pagina": "https://www.sandonatoinpoggio.it/",
    "date_future": 1,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo d'Arte sacra di Tavarnelle in Val di Pesa",
-   "comune": "Barberino Tavarnelle",
-   "cat": "museo",
-   "sito": "https://www.tavarnelle.com/museo.htm",
-   "pagina": "https://www.tavarnelle.com/museo.htm",
-   "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
@@ -102,15 +147,6 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo Comunale del Figurino Storico",
-   "comune": "Calenzano",
-   "cat": "museo",
-   "sito": "https://www.museofigurinostorico.it",
-   "pagina": "https://www.museofigurinostorico.it",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
    "nome": "Museo Antonio Manzi",
    "comune": "Campi Bisenzio",
    "cat": "museo",
@@ -118,15 +154,6 @@
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Museo archeologico di Gonfienti",
-   "comune": "Campi Bisenzio",
-   "cat": "museo",
-   "sito": "https://www.museogonfienti.it/IT/home",
-   "pagina": "https://www.museogonfienti.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/173",
-   "date_future": 14,
-   "esito": "ok"
   },
   {
    "nome": "Museo delle Officine Galileo",
@@ -183,15 +210,6 @@
    "esito": "sito non raggiungibile (HTTPError)"
   },
   {
-   "nome": "Museo storico della caccia e del territorio",
-   "comune": "Cerreto Guidi",
-   "cat": "museo",
-   "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/186/villa-medicea-di-cerreto-guidi-e-museo-storico-della-caccia-e-del-territorio-firenze",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
    "nome": "Museo Civico del Palazzo Pretorio di Certaldo",
    "comune": "Certaldo",
    "cat": "museo",
@@ -228,15 +246,6 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Collezione Berenson",
-   "comune": "Fiesole",
-   "cat": "museo",
-   "sito": "https://itatti.harvard.edu/visiting",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
    "nome": "Museo della Cappella di San Jacopo Nel Seminario",
    "comune": "Fiesole",
    "cat": "museo",
@@ -261,7 +270,7 @@
    "sito": "http://www.museogaville.it/",
    "pagina": "",
    "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
+   "esito": "sito non raggiungibile (HTTPError)"
   },
   {
    "nome": "museo dell'antica spezieria spedale Serristori",
@@ -271,15 +280,6 @@
    "pagina": "https://www.fondazionesantamarianuova.it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze",
-   "pagina": "https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze",
-   "date_future": 6,
-   "esito": "ok"
   },
   {
    "nome": "Campucc10",
@@ -309,15 +309,6 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Cortile dei Fiorentini",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://museoarcheologiconazionaledifirenze.wordpress.com/2015/09/01/nel-cuore-del-museo-archeologico-di-firenze-il-cortile-dei-fiorentini/",
-   "pagina": "https://museoarcheologiconazionaledifirenze.wordpress.com/category/mostre/",
-   "date_future": 3,
-   "esito": "ok"
-  },
-  {
    "nome": "Forte Belvedere",
    "comune": "Firenze",
    "cat": "museo",
@@ -336,24 +327,6 @@
    "esito": "sito non raggiungibile (HTTPError)"
   },
   {
-   "nome": "Galleria delle pitture e delle statue degli Uffizi",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.uffizi.it/gli-uffizi/disegni-e-stampe",
-   "pagina": "https://www.uffizi.it/mostre-virtuali",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
-   "nome": "Giardino delle Scuderie Reali e Edificio delle Pagliere",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
-   "pagina": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
-   "date_future": 3,
-   "esito": "ok"
-  },
-  {
    "nome": "Lapidario nel Chiostro Grande",
    "comune": "Firenze",
    "cat": "museo",
@@ -370,15 +343,6 @@
    "pagina": "https://memorialedelledeportazioni.it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.museogalileo.it//",
-   "pagina": "https://www.museogalileo.it/it/",
-   "date_future": 4,
-   "esito": "ok"
   },
   {
    "nome": "Museo Annigoni",
@@ -408,15 +372,6 @@
    "esito": "sito non raggiungibile (HTTPError)"
   },
   {
-   "nome": "Museo Horne",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "http://www.museohorne.it",
-   "pagina": "https://www.museohorne.it/",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
    "nome": "Museo Le Macchine di Leonardo da Vinci",
    "comune": "Firenze",
    "cat": "museo",
@@ -424,15 +379,6 @@
    "pagina": "https://www.museoleonardodavincifirenze.com/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo Nazionale Alinari della Fotografia",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.museonovecento.it/",
-   "pagina": "https://www.museonovecento.it/",
-   "date_future": 3,
-   "esito": "ok"
   },
   {
    "nome": "Museo Provinciale dei Cappuccini di Firenze \"Atanasio Andreini\"",
@@ -451,24 +397,6 @@
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Museo Stibbert",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "http://www.museostibbert.it",
-   "pagina": "https://www.museostibbert.it/frontend/index.php",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo del Calcio",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.figc.it/it/museo-del-calcio/",
-   "pagina": "https://www.figc.it/category/Mostre",
-   "date_future": 9,
-   "esito": "ok"
   },
   {
    "nome": "Museo del Ciclismo Gino Bartali",
@@ -525,24 +453,6 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo nazionale di antropologia ed etnologia",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.museodelgiocattolo.it/",
-   "pagina": "https://www.museodelgiocattolo.it/2026/03/02/calendario-openday-2024-2/",
-   "date_future": 3,
-   "esito": "ok"
-  },
-  {
-   "nome": "Oratorio di San Sebastiano de' Bini",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://www.sma.unifi.it/p245.html",
-   "pagina": "https://www.sma.unifi.it/p245.html",
-   "date_future": 3,
-   "esito": "ok"
-  },
-  {
    "nome": "Palazzo Davanzati",
    "comune": "Firenze",
    "cat": "museo",
@@ -550,15 +460,6 @@
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Palazzo del Bargello",
-   "comune": "Firenze",
-   "cat": "museo",
-   "sito": "https://bargellomusei.it/",
-   "pagina": "https://bargellomusei.it/",
-   "date_future": 23,
-   "esito": "ok"
   },
   {
    "nome": "Palazzo dell'Arte della Lana",
@@ -633,22 +534,13 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo del Paesaggio Storico dell'Appennino",
-   "comune": "Firenzuola",
-   "cat": "museo",
-   "sito": "http://www.cm-mugello.fi.it",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
    "nome": "Museo Civico e Diocesano di Fucecchio",
    "comune": "Fucecchio",
    "cat": "museo",
    "sito": "https://museofucecchio.it/",
-   "pagina": "https://museofucecchio.it/",
+   "pagina": "",
    "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+   "esito": "sito non raggiungibile (URLError)"
   },
   {
    "nome": "Museo Trattori Porsche",
@@ -682,15 +574,15 @@
    "comune": "Impruneta",
    "cat": "museo",
    "sito": "http://www.chiantimusei.it",
-   "pagina": "",
+   "pagina": "http://www.chiantimusei.it",
    "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
    "nome": "Museo di Villa Caruso di Bellosguardo",
    "comune": "Lastra a Signa",
    "cat": "museo",
-   "sito": "http://www.museoenricocaruso.it//",
+   "sito": "http://www.villacaruso.it",
    "pagina": "https://villacaruso.it/it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
@@ -703,24 +595,6 @@
    "pagina": "https://www.dinocampana.it/news-eventi/",
    "date_future": 1,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Biblioteca del Museo della Ceramica",
-   "comune": "Montelupo Fiorentino",
-   "cat": "museo",
-   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
-   "pagina": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo archeologico di Montelupo",
-   "comune": "Montelupo Fiorentino",
-   "cat": "museo",
-   "sito": "https://www.museomontelupo.it/",
-   "pagina": "https://museomontelupo.it/",
-   "date_future": 3,
-   "esito": "ok"
   },
   {
    "nome": "MuTer - Museo del Territorio di Montespertoli",
@@ -750,15 +624,6 @@
    "esito": "sito non raggiungibile (HTTPError)"
   },
   {
-   "nome": "Museo Archeologico dell'Alto Mugello",
-   "comune": "Palazzuolo sul Senio",
-   "cat": "museo",
-   "sito": "https://www.museogentidimontagna.it/",
-   "pagina": "https://www.museogentidimontagna.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
    "nome": "Museo Masaccio d'Arte Sacra",
    "comune": "Reggello",
    "cat": "museo",
@@ -766,24 +631,6 @@
    "pagina": "https://www.museomasaccio.it/exhibition-category/mostra-temporanea/",
    "date_future": 1,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo d'Arte Sacra Abbazia di Vallombrosa",
-   "comune": "Reggello",
-   "cat": "museo",
-   "sito": "http://www.vallombrosa.it",
-   "pagina": "http://www.vallombrosa.it",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "L'Albergaccio di Niccolò Machiavelli",
-   "comune": "San Casciano in Val di Pesa",
-   "cat": "museo",
-   "sito": "https://www.casedellamemoria.it/it/le-case-associate/niccolo-machiavelli.html#43.682770164241546/11.197480297110179/19",
-   "pagina": "https://www.casedellamemoria.it/it/gli-eventi.html",
-   "date_future": 2,
-   "esito": "ok"
   },
   {
    "nome": "Museo \"Giuliano Ghelli\" di San Casciano",
@@ -795,15 +642,6 @@
    "esito": "sito non raggiungibile (HTTPError)"
   },
   {
-   "nome": "Museo Geopaleontologico di Scandicci",
-   "comune": "Scandicci",
-   "cat": "museo",
-   "sito": "https://www.gamps.org",
-   "pagina": "https://www.gamps.org/eventi-e-news",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
    "nome": "Musei di Sant'Agata: Arte Sacra e Archeologia",
    "comune": "Scarperia e San Piero",
    "cat": "museo",
@@ -811,15 +649,6 @@
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
-   "nome": "Museo dei Ferri Taglienti - Bottega del Coltellinaio",
-   "comune": "Scarperia e San Piero",
-   "cat": "museo",
-   "sito": "https://museoferritaglientiscarperia.it/",
-   "pagina": "https://museoferritaglientiscarperia.it/esposizioni/",
-   "date_future": 8,
-   "esito": "ok"
   },
   {
    "nome": "Raccolta d'Arte Sacra Convento del Bosco ai Frati",
@@ -831,19 +660,19 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Collezione Etnografica Bruno Carmagnini",
+   "nome": "Biblioteca del Museo Richard-Ginori della Manifattura di Doccia",
    "comune": "Sesto Fiorentino",
    "cat": "museo",
-   "sito": "http://comune.sesto-fiorentino.it",
+   "sito": "http://www.museodidoccia.it/",
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo Richard-Ginori della Manifattura di Doccia",
+   "nome": "Collezione Etnografica Bruno Carmagnini",
    "comune": "Sesto Fiorentino",
    "cat": "museo",
-   "sito": "http://www.museodidoccia.it/",
+   "sito": "http://comune.sesto-fiorentino.it",
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
@@ -858,22 +687,13 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Museo Casa di Giotto",
+   "nome": "Biblioteca comunale Giotto di Vicchio",
    "comune": "Vicchio",
    "cat": "museo",
    "sito": "http://www.teatrogiotto.it",
    "pagina": "https://www.teatrogiotto.it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Castello dei Conti Guidi - Museo leonardiano",
-   "comune": "Vinci",
-   "cat": "museo",
-   "sito": "https://www.museoleonardiano.it/",
-   "pagina": "https://museoleonardiano.it/mostre-ed-eventi/",
-   "date_future": 26,
-   "esito": "ok"
   },
   {
    "nome": "Cycle Club",
@@ -892,15 +712,6 @@
    "pagina": "",
    "date_future": 0,
    "esito": "sito non raggiungibile (URLError)"
-  },
-  {
-   "nome": "Teatro Regina Margherita",
-   "comune": "Barberino Tavarnelle",
-   "cat": "teatro",
-   "sito": "https://www.teatromargherita.org/",
-   "pagina": "https://www.teatromargherita.org/stagione/",
-   "date_future": 14,
-   "esito": "ok"
   },
   {
    "nome": "Teatrodante Carlo Monni",
@@ -943,34 +754,16 @@
    "comune": "Firenze",
    "cat": "teatro",
    "sito": "https://www.chille.it",
-   "pagina": "https://www.chille.it",
-   "date_future": 0,
+   "pagina": "https://chille.it/",
+   "date_future": 2,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Institut Français Firenze",
-   "comune": "Firenze",
-   "cat": "teatro",
-   "sito": "https://www.institutfrancais.it/firenze",
-   "pagina": "https://www.institutfrancais.it/firenze/contatti-0",
-   "date_future": 4,
-   "esito": "ok"
-  },
-  {
-   "nome": "Sala della Musica",
-   "comune": "Firenze",
-   "cat": "teatro",
-   "sito": "https://www.fondazionefrancozeffirelli.com/fondazione/la-sede/",
-   "pagina": "https://www.fondazionefrancozeffirelli.com/eventi/",
-   "date_future": 6,
-   "esito": "ok"
   },
   {
    "nome": "Teatro 13",
    "comune": "Firenze",
    "cat": "teatro",
    "sito": "http://www.comune.fi.it",
-   "pagina": "https://www.comune.firenze.it/",
+   "pagina": "https://www.comune.firenze.it/istruzione/",
    "date_future": 10,
    "esito": "ok"
   },
@@ -979,27 +772,9 @@
    "comune": "Firenze",
    "cat": "teatro",
    "sito": "http://www.chille.it",
-   "pagina": "http://www.chille.it",
-   "date_future": 0,
+   "pagina": "https://chille.it/",
+   "date_future": 2,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Teatro dell'Affratellamento",
-   "comune": "Firenze",
-   "cat": "teatro",
-   "sito": "https://www.affratellamento.it/",
-   "pagina": "https://www.affratellamento.it/",
-   "date_future": 9,
-   "esito": "ok"
-  },
-  {
-   "nome": "Teatro di Cestello",
-   "comune": "Firenze",
-   "cat": "teatro",
-   "sito": "http://www.teatrocestello.it",
-   "pagina": "https://www.teatrocestello.it/stagione-2026-2027/",
-   "date_future": 83,
-   "esito": "ok"
   },
   {
    "nome": "Teatro degli Animosi",

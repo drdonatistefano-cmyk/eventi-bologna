@@ -15,16 +15,16 @@ Scritto da `scripts/copertura.py` il 2026-12-06 (voci dei prossimi 30 giorni; ci
 ## Caselle da riempire
 
 - 🟠 **Milano · incontri** (9 voci): famiglie accese (sentinella, calendari, milano_incontri) ma con poca resa
-- 🟠 **Ravenna · spettacoli** (28 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 13 luoghi del censimento fuori dalla guida
-- 🔴 **Ravenna · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 2 luoghi del censimento fuori dalla guida
-- 🟠 **Ferrara · spettacoli** (37 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 6 luoghi del censimento fuori dalla guida
+- 🟠 **Ravenna · spettacoli** (28 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 4 luoghi del censimento fuori dalla guida
+- 🔴 **Ravenna · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
+- 🟠 **Ferrara · spettacoli** (37 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 5 luoghi del censimento fuori dalla guida
 - 🔴 **Ferrara · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🟠 **Modena · mostre** (4 voci): famiglie accese (sentinella, calendari, arte, portale_plone, visitromagna) ma con poca resa; 61 luoghi del censimento fuori dalla guida
-- 🔴 **Modena · incontri** (0 voci): famiglie accese (sentinella, calendari, portale_plone) ma con poca resa
-- 🔴 **Modena · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🟠 **Forlì-Cesena · spettacoli** (23 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 11 luoghi del censimento fuori dalla guida
-- 🟠 **Forlì-Cesena · mostre** (2 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 43 luoghi del censimento fuori dalla guida
+- 🟠 **Modena · mostre** (4 voci): famiglie accese (sentinella, calendari, arte, portale_plone, visitromagna) ma con poca resa; 49 luoghi del censimento fuori dalla guida
+- 🔴 **Modena · incontri** (0 voci): famiglie accese (sentinella, calendari, portale_plone) ma con poca resa; 13 luoghi del censimento fuori dalla guida
+- 🔴 **Modena · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida
+- 🟠 **Forlì-Cesena · spettacoli** (23 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari) ma con poca resa; 10 luoghi del censimento fuori dalla guida
+- 🟠 **Forlì-Cesena · mostre** (2 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 38 luoghi del censimento fuori dalla guida
 - 🔴 **Forlì-Cesena · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
 - 🔴 **Forlì-Cesena · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida
-- 🔴 **Firenze · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
+- 🔴 **Firenze · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 8 luoghi del censimento fuori dalla guida
 - 🟠 **Firenze · club** (3 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida

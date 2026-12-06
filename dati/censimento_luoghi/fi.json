@@ -4,12 +4,1095 @@
  "iso": "IT-FI",
  "data": "2026-12-06",
  "fonti": {
-  "osm": 380,
+  "osm": 760,
+  "istat": 41,
   "wikidata": 1928,
-  "mymovies": 38
+  "mymovies": 39
  },
  "errori": [],
+ "localita": {
+  "misileo": "Palazzuolo sul Senio",
+  "badia di susinana": "Palazzuolo sul Senio",
+  "coniale": "Palazzuolo sul Senio",
+  "tavarnelle val di pesa": "Barberino Tavarnelle",
+  "san piero a sieve": "Scarperia e San Piero",
+  "barberino val d elsa": "Barberino Tavarnelle",
+  "figline valdarno": "Figline e Incisa Valdarno",
+  "scarperia": "Scarperia e San Piero",
+  "galleno": "Fucecchio",
+  "morrocco": "Barberino Tavarnelle",
+  "stabbia": "Cerreto Guidi",
+  "marcignana": "Capraia e Limite",
+  "palagio": "Gambassi Terme",
+  "le sieci": "Pontassieve",
+  "tresanti": "Montespertoli",
+  "villanuova": "Montelupo Fiorentino",
+  "pozzale": "Empoli",
+  "brusciana": "Empoli",
+  "serravalle": "Empoli",
+  "terrafino": "Empoli",
+  "casenuove": "Capraia e Limite",
+  "pagnana": "Cerreto Guidi",
+  "vitiana": "Cerreto Guidi",
+  "avane": "Empoli",
+  "voltiggiano": "Montespertoli",
+  "badia a passignano": "Barberino Tavarnelle",
+  "bargino": "San Casciano in Val di Pesa",
+  "calcinaia": "Lastra a Signa",
+  "calzaiolo": "San Casciano in Val di Pesa",
+  "chiocchio": "Greve in Chianti",
+  "fabbrica": "San Casciano in Val di Pesa",
+  "falciani": "Impruneta",
+  "fornacelle": "San Casciano in Val di Pesa",
+  "greti": "Greve in Chianti",
+  "il ferrone": "Impruneta",
+  "mercatale in val di pesa": "San Casciano in Val di Pesa",
+  "montecapri": "San Casciano in Val di Pesa",
+  "montefioralle": "Greve in Chianti",
+  "noce": "Barberino Tavarnelle",
+  "montefiridolfi": "San Casciano in Val di Pesa",
+  "la romita": "Barberino Tavarnelle",
+  "passo dei pecorai": "Greve in Chianti",
+  "san fabiano": "San Casciano in Val di Pesa",
+  "strada in chianti": "Impruneta",
+  "spedaletto": "San Casciano in Val di Pesa",
+  "valigondoli": "Greve in Chianti",
+  "toiano": "Vinci",
+  "camaioni": "Capraia e Limite",
+  "capannuccia": "Bagno a Ripoli",
+  "case buffini": "Campi Bisenzio",
+  "case papucci": "Signa",
+  "casone": "Signa",
+  "centola": "Campi Bisenzio",
+  "confini": "Campi Bisenzio",
+  "crocicchio dell oro": "Campi Bisenzio",
+  "fornello": "Firenzuola",
+  "i bassi": "Signa",
+  "la beccheria": "Signa",
+  "la fornace": "Figline e Incisa Valdarno",
+  "la madonnina": "Campi Bisenzio",
+  "la lisca": "Signa",
+  "lecore": "Signa",
+  "la nave di camaioni": "Capraia e Limite",
+  "le torri": "Campi Bisenzio",
+  "le miccine": "Campi Bisenzio",
+  "maccione": "Campi Bisenzio",
+  "limite": "Campi Bisenzio",
+  "mantignano": "Firenze",
+  "ponte all asse": "Signa",
+  "ponte a giogoli": "Sesto Fiorentino",
+  "ponte di macinaia": "Signa",
+  "prataccio": "Campi Bisenzio",
+  "ponte torto": "Lastra a Signa",
+  "pontignale": "Scandicci",
+  "san mauro": "Signa",
+  "san rocco": "Signa",
+  "san donnino": "Barberino Tavarnelle",
+  "sant ilario": "Scandicci",
+  "stagno": "Signa",
+  "sant angelo a lecore": "Signa",
+  "valico": "Signa",
+  "tre ville": "Campi Bisenzio",
+  "villa flori": "Signa",
+  "bobolino": "Montelupo Fiorentino",
+  "bricoli": "Scandicci",
+  "capraia fiorentina": "Montelupo Fiorentino",
+  "castra": "Capraia e Limite",
+  "ginestra fiorentina": "Lastra a Signa",
+  "inno": "Lastra a Signa",
+  "la luna": "Scarperia e San Piero",
+  "la palazzina": "Scandicci",
+  "la porta": "Scandicci",
+  "limite sull arno": "Capraia e Limite",
+  "malmantile": "Lastra a Signa",
+  "maremmana": "Montelupo Fiorentino",
+  "marliano": "Lastra a Signa",
+  "pian de cerri": "Scandicci",
+  "mosciano": "Scandicci",
+  "ponterotto": "Montelupo Fiorentino",
+  "sammontana": "Montelupo Fiorentino",
+  "quattro strade": "Vaglia",
+  "san martino alla palma": "Scandicci",
+  "san martino a carcheri": "Lastra a Signa",
+  "santa maria a marciola": "Scandicci",
+  "turbone": "Montelupo Fiorentino",
+  "vigliano": "Scandicci",
+  "santa lucia": "Figline e Incisa Valdarno",
+  "aiaccia": "Figline e Incisa Valdarno",
+  "borgo di dudda": "Greve in Chianti",
+  "brollo": "Figline e Incisa Valdarno",
+  "case di dudda": "Greve in Chianti",
+  "casole": "Vicchio",
+  "castellinuzza": "Greve in Chianti",
+  "castello di cintoia": "Greve in Chianti",
+  "cintoia": "Firenze",
+  "dimezzano": "Greve in Chianti",
+  "dudda": "Greve in Chianti",
+  "gagliana": "Figline e Incisa Valdarno",
+  "gaville": "Figline e Incisa Valdarno",
+  "giobbole": "Greve in Chianti",
+  "i cappuccini": "Figline e Incisa Valdarno",
+  "lagaccioni": "Figline e Incisa Valdarno",
+  "la pieve": "Figline e Incisa Valdarno",
+  "la panca": "Greve in Chianti",
+  "lucolena in chianti": "Greve in Chianti",
+  "la poggerina": "Figline e Incisa Valdarno",
+  "madonna del cesto": "Figline e Incisa Valdarno",
+  "pescina": "Greve in Chianti",
+  "poggio alla croce": "Figline e Incisa Valdarno",
+  "pian delle macchie": "Figline e Incisa Valdarno",
+  "ponte agli stolli": "Figline e Incisa Valdarno",
+  "poggiolino": "Figline e Incisa Valdarno",
+  "ruffoli": "Greve in Chianti",
+  "prulli di sotto": "Figline e Incisa Valdarno",
+  "torsoli": "Greve in Chianti",
+  "spedaluzzo": "Greve in Chianti",
+  "il castagno": "Bagno a Ripoli",
+  "antella": "Bagno a Ripoli",
+  "croce al balatro": "Bagno a Ripoli",
+  "balatro rosso": "Bagno a Ripoli",
+  "bombone": "Rignano sull'Arno",
+  "bottega nuova": "Rignano sull'Arno",
+  "callai": "Bagno a Ripoli",
+  "candeli": "Bagno a Ripoli",
+  "carbonile": "Dicomano",
+  "casa nuova": "Bagno a Ripoli",
+  "casa vecchia": "Bagno a Ripoli",
+  "citerno": "Fiesole",
+  "compiobbi": "Fiesole",
+  "ellera": "Fiesole",
+  "gualchiere di remole": "Fiesole",
+  "il bigallo": "Bagno a Ripoli",
+  "l apparita monte pilli": "Bagno a Ripoli",
+  "i renai": "Pontassieve",
+  "la torre": "Montespertoli",
+  "lappeggi": "Bagno a Ripoli",
+  "le corti": "Rignano sull'Arno",
+  "le case": "Certaldo",
+  "le palaie": "Pelago",
+  "maiano": "Fiesole",
+  "massolina": "Pelago",
+  "molino laura": "Pontassieve",
+  "molino del piano": "Pontassieve",
+  "montecucco": "Rignano sull'Arno",
+  "montebeni": "Fiesole",
+  "ontignano": "Fiesole",
+  "osteria nuova": "Bagno a Ripoli",
+  "montefiesole": "Pontassieve",
+  "nipozzano": "Pelago",
+  "podere la nave la torre": "Bagno a Ripoli",
+  "poggio gherardo": "Fiesole",
+  "paterno": "Vicchio",
+  "pievecchia": "Pontassieve",
+  "rimaggio": "Rufina",
+  "riscaggio": "Rignano sull'Arno",
+  "quattro vie": "Bagno a Ripoli",
+  "rimaggino": "Bagno a Ripoli",
+  "san donato a torri": "Fiesole",
+  "san donato in collina": "Rignano sull'Arno",
+  "rosano": "Rignano sull'Arno",
+  "san clemente": "Rignano sull'Arno",
+  "san piero": "Rignano sull'Arno",
+  "san martino a quona": "Pontassieve",
+  "san jacopo al girone": "Bagno a Ripoli",
+  "san francesco": "Pontassieve",
+  "santa teresa": "Bagno a Ripoli",
+  "santa monica": "Bagno a Ripoli",
+  "santa maria": "Campi Bisenzio",
+  "santa chiara": "Bagno a Ripoli",
+  "stentatoio": "Pontassieve",
+  "sarnese": "Rignano sull'Arno",
+  "sant ellero": "Rignano sull'Arno",
+  "troghi": "Rignano sull'Arno",
+  "torri": "Calenzano",
+  "torre giulia": "Rignano sull'Arno",
+  "taiano": "Bagno a Ripoli",
+  "volognano": "Rignano sull'Arno",
+  "vallina": "Bagno a Ripoli",
+  "vicchio di rimaggio": "Bagno a Ripoli",
+  "villamagna": "Rignano sull'Arno",
+  "vincigliata": "Fiesole",
+  "arliano": "Borgo San Lorenzo",
+  "asilo poggiolo": "Vaglia",
+  "battiloro": "Borgo San Lorenzo",
+  "le canicce": "Borgo San Lorenzo",
+  "castellina di sotto": "Borgo San Lorenzo",
+  "cistio": "Borgo San Lorenzo",
+  "faltona": "Borgo San Lorenzo",
+  "gricignano": "Borgo San Lorenzo",
+  "la ginestra": "Vicchio",
+  "la gracchia": "Borgo San Lorenzo",
+  "larciano": "Borgo San Lorenzo",
+  "le balze": "Borgo San Lorenzo",
+  "lo spinoso": "Borgo San Lorenzo",
+  "mattagnano": "Borgo San Lorenzo",
+  "madonna della febbre": "Borgo San Lorenzo",
+  "montepulico": "Vaglia",
+  "mirandola": "Vicchio",
+  "ochi": "Borgo San Lorenzo",
+  "mulinaccio": "Vaglia",
+  "pesciola": "Castelfiorentino",
+  "olmi": "Borgo San Lorenzo",
+  "pilarciano": "Borgo San Lorenzo",
+  "piazzano": "Empoli",
+  "polcanto": "Vaglia",
+  "poggiolo salaiole": "Vaglia",
+  "rabatta": "Borgo San Lorenzo",
+  "ponte a vicchio": "Vicchio",
+  "rupecanina": "Vicchio",
+  "ricavo": "Figline e Incisa Valdarno",
+  "santo stefano": "Castelfiorentino",
+  "senni": "Borgo San Lorenzo",
+  "sagginale": "Borgo San Lorenzo",
+  "san giovanni maggiore": "Borgo San Lorenzo",
+  "viterete": "Borgo San Lorenzo",
+  "sughera": "Montaione",
+  "case poggio": "Greve in Chianti",
+  "castello di lamole": "Greve in Chianti",
+  "il piano": "Greve in Chianti",
+  "lamole": "Greve in Chianti",
+  "la villa": "Campi Bisenzio",
+  "le masse": "Greve in Chianti",
+  "panzano in chianti": "Greve in Chianti",
+  "bagnolo cantagallo": "Impruneta",
+  "borgo di sopra": "Impruneta",
+  "casignano": "Scandicci",
+  "cerbaia in val di pesa": "Scandicci",
+  "chiesanuova": "Scandicci",
+  "montagnana": "Montespertoli",
+  "mulino di sugana": "Scandicci",
+  "la romola": "Scandicci",
+  "san michele a torri": "Scandicci",
+  "sant andrea in percussina": "San Casciano in Val di Pesa",
+  "san vincenzo a torri": "Lastra a Signa",
+  "tavarnuzze": "Bagno a Ripoli",
+  "borgaccio": "Impruneta",
+  "burchio": "Figline e Incisa Valdarno",
+  "cellai": "Rignano sull'Arno",
+  "fornaci incisa": "Figline e Incisa Valdarno",
+  "grassina": "Pelago",
+  "la chiocciola": "Rignano sull'Arno",
+  "la felce": "Rignano sull'Arno",
+  "la fonte": "Bagno a Ripoli",
+  "la presura": "Impruneta",
+  "le valli": "Firenzuola",
+  "l ugolino": "Impruneta",
+  "palazzolo": "Rignano sull'Arno",
+  "rinforzati": "Figline e Incisa Valdarno",
+  "picille": "Bagno a Ripoli",
+  "san bartolomeo a quarate": "Bagno a Ripoli",
+  "san polo in chianti": "Bagno a Ripoli",
+  "san michele": "Vaglia",
+  "santa maria maddalena": "Rignano sull'Arno",
+  "santa cristina": "Impruneta",
+  "vacciano": "Bagno a Ripoli",
+  "cerreta": "Firenzuola",
+  "scheggianico": "Firenzuola",
+  "borselli": "Pelago",
+  "campiglioni": "Pelago",
+  "colle": "Pelago",
+  "diacceto": "Pelago",
+  "eremo di campiglioni": "Pelago",
+  "ferrano": "Pelago",
+  "gavignano": "Pelago",
+  "magnale": "Pelago",
+  "pagiano": "Pelago",
+  "podere lucignano": "Pelago",
+  "pogginano": "Pelago",
+  "poggio sano": "Pelago",
+  "raggioli": "Pelago",
+  "ristonchi": "Pelago",
+  "tosi": "Pelago",
+  "san quirico in collina": "Montespertoli",
+  "bassetti": "Certaldo",
+  "santa maria a sciano": "Certaldo",
+  "molinaccio": "Palazzuolo sul Senio",
+  "buttoli": "Barberino di Mugello",
+  "casino": "Castelfiorentino",
+  "cirignano": "Barberino di Mugello",
+  "le maschere": "Scarperia e San Piero",
+  "mangona": "Barberino di Mugello",
+  "ruzza": "Barberino di Mugello",
+  "montecarelli": "Barberino di Mugello",
+  "barco": "Scarperia e San Piero",
+  "bruscoli": "Firenzuola",
+  "casanuova": "Castelfiorentino",
+  "caselle": "Firenzuola",
+  "castro san martino": "Firenzuola",
+  "cornacchiaia": "Firenzuola",
+  "corniolo": "Firenzuola",
+  "covigliaio": "Firenzuola",
+  "fratte": "Firenzuola",
+  "istia sigliola greta": "Firenzuola",
+  "la castellana": "Barberino di Mugello",
+  "monte di fo": "Barberino di Mugello",
+  "pagliana": "Firenzuola",
+  "peglio": "Firenzuola",
+  "panna": "Barberino di Mugello",
+  "rifredo": "Firenzuola",
+  "selva": "Firenzuola",
+  "violla": "Firenzuola",
+  "traversa": "Firenzuola",
+  "bovecchio": "Barberino di Mugello",
+  "campomigliaio": "Vaglia",
+  "casa loli": "Scarperia e San Piero",
+  "cavallina": "Barberino di Mugello",
+  "colle barucci": "Scarperia e San Piero",
+  "collinuzza": "Calenzano",
+  "croci di calenzano": "Calenzano",
+  "galliano": "Scarperia e San Piero",
+  "latera": "Barberino di Mugello",
+  "londolatico": "Calenzano",
+  "muriccia": "Calenzano",
+  "novoli": "Firenze",
+  "san giusto a fortuna": "Scarperia e San Piero",
+  "sant agata": "Scarperia e San Piero",
+  "san pietro a casaglia": "Calenzano",
+  "scaffaia": "Scarperia e San Piero",
+  "tagliaferro": "Vaglia",
+  "caburraccia": "Firenzuola",
+  "san pellegrino": "Firenzuola",
+  "pieve camaggiore": "Palazzuolo sul Senio",
+  "castelvecchio": "Firenzuola",
+  "il poggio": "Firenzuola",
+  "piancaldoli": "Firenzuola",
+  "visignano": "Firenzuola",
+  "casa carloni": "Marradi",
+  "lutirano": "Marradi",
+  "popolano": "Marradi",
+  "sant adriano": "Marradi",
+  "mura": "Montaione",
+  "acone": "Pontassieve",
+  "case lori": "Pontassieve",
+  "casi": "Rufina",
+  "doccia": "Sesto Fiorentino",
+  "galardo": "Rufina",
+  "lastro": "Pontassieve",
+  "montebonello": "Rufina",
+  "san martino": "Campi Bisenzio",
+  "santa maria acone": "Pontassieve",
+  "scopeti": "Impruneta",
+  "bonazza": "Barberino Tavarnelle",
+  "chiostrini": "Barberino Tavarnelle",
+  "magliano": "Barberino Tavarnelle",
+  "palazzuolo": "Barberino Tavarnelle",
+  "linari": "Barberino Tavarnelle",
+  "monsanto": "Barberino Tavarnelle",
+  "pastine": "Barberino Tavarnelle",
+  "ponzano": "Barberino Tavarnelle",
+  "prumiano": "Barberino Tavarnelle",
+  "san filippo a ponzano": "Barberino Tavarnelle",
+  "sant appiano": "Barberino Tavarnelle",
+  "cortine": "Palazzuolo sul Senio",
+  "ferruzzi": "Greve in Chianti",
+  "isole": "Barberino Tavarnelle",
+  "madonna di pietracupa": "Barberino Tavarnelle",
+  "pieve di panzano": "Greve in Chianti",
+  "san donato in poggio": "Empoli",
+  "iano": "Montaione",
+  "il porcello": "Gambassi Terme",
+  "marrado": "Gambassi Terme",
+  "san vivaldo": "Gambassi Terme",
+  "alberi": "Montaione",
+  "casastrada": "Castelfiorentino",
+  "castelfalfi": "Montaione",
+  "zona industriale comiti": "Montaione",
+  "borgoforte": "Gambassi Terme",
+  "cambiano": "Castelfiorentino",
+  "case nuove": "Palazzuolo sul Senio",
+  "castelnuovo d elsa": "Castelfiorentino",
+  "chianni": "Gambassi Terme",
+  "colombaie": "Castelfiorentino",
+  "madonna della tosse": "Castelfiorentino",
+  "molino di granaiolo": "Castelfiorentino",
+  "pillo": "Gambassi Terme",
+  "san carlo": "Borgo San Lorenzo",
+  "sant agostino": "Gambassi Terme",
+  "sant antonio": "Gambassi Terme",
+  "sant andrea fontanella": "Castelfiorentino",
+  "quercione": "Montespertoli",
+  "polvereto": "San Casciano in Val di Pesa",
+  "marcialla": "Barberino Tavarnelle",
+  "lucardo": "Certaldo",
+  "fiano": "Certaldo",
+  "santa cristina in salivolpe": "San Casciano in Val di Pesa",
+  "san donato a lucardo": "Certaldo",
+  "monte albino": "Montespertoli",
+  "lucignano": "Montespertoli",
+  "ghisone": "Montespertoli",
+  "fornacette": "San Casciano in Val di Pesa",
+  "trecento": "Montespertoli",
+  "san pancrazio": "San Casciano in Val di Pesa",
+  "ponte rotto": "San Casciano in Val di Pesa",
+  "osmannoro": "Sesto Fiorentino",
+  "uzzana": "Vicchio",
+  "mucciano": "Borgo San Lorenzo",
+  "santa maria a vezzano": "Borgo San Lorenzo",
+  "molezzano": "Borgo San Lorenzo",
+  "luco mugello": "Borgo San Lorenzo",
+  "grezzano": "Borgo San Lorenzo",
+  "gattaia": "Borgo San Lorenzo",
+  "villore": "Vicchio",
+  "san giorgio": "Borgo San Lorenzo",
+  "ronta": "Borgo San Lorenzo",
+  "panicaglia": "Borgo San Lorenzo",
+  "vetta le croci": "Vaglia",
+  "olmo": "Fiesole",
+  "torre di buiano": "Fiesole",
+  "monteloro": "Fiesole",
+  "le molina": "Fiesole",
+  "fontanelle": "Vaglia",
+  "caselline": "Vaglia",
+  "santa margherita a saletta": "Fiesole",
+  "santa brigida": "Pontassieve",
+  "querciola": "Calenzano",
+  "galiga": "Pontassieve",
+  "pozzolatico": "Impruneta",
+  "mulino": "Impruneta",
+  "cascine del riccio": "Impruneta",
+  "cinque vie": "Bagno a Ripoli",
+  "la gora": "Impruneta",
+  "galluzzo": "Impruneta",
+  "broncigliano": "Scandicci",
+  "torregalli": "Firenze",
+  "rinaldi": "Scandicci",
+  "le bagnese": "Scandicci",
+  "san giusto": "Firenze",
+  "casellina": "Scandicci",
+  "san colombano": "Signa",
+  "badia a settimo": "Signa",
+  "ugnano": "Scandicci",
+  "soffiano": "Firenze",
+  "san paolo a mosciano": "Scandicci",
+  "giogoli": "Scandicci",
+  "ponte a greve": "Firenze",
+  "isolotto": "Firenze",
+  "mezzomonte": "Impruneta",
+  "monte oriolo": "Impruneta",
+  "indicatore": "Campi Bisenzio",
+  "saltino": "Reggello",
+  "vallombrosa": "Reggello",
+  "pomino": "Rufina",
+  "la topaia": "Sesto Fiorentino",
+  "secciano": "Calenzano",
+  "carraia": "Firenze",
+  "roncopiano": "Firenzuola",
+  "segalari": "Firenzuola",
+  "collina": "Sesto Fiorentino",
+  "borgo di morello": "Sesto Fiorentino",
+  "cornocchio di fondo": "Calenzano",
+  "citorniano": "Calenzano",
+  "pimonte": "Calenzano",
+  "quaranta": "Barberino di Mugello",
+  "querceto": "Sesto Fiorentino",
+  "settimello": "Sesto Fiorentino",
+  "colonnata": "Sesto Fiorentino",
+  "padule": "Sesto Fiorentino",
+  "quinto alto": "Sesto Fiorentino",
+  "tignanello di sotto": "San Casciano in Val di Pesa",
+  "santa maria a macerata": "San Casciano in Val di Pesa",
+  "san cresci": "Greve in Chianti",
+  "uzzano": "Greve in Chianti",
+  "sillano": "Greve in Chianti",
+  "montauto": "Castelfiorentino",
+  "malacoda zona industriale": "Castelfiorentino",
+  "petrazzi": "Certaldo",
+  "coiano": "Castelfiorentino",
+  "il vallone": "Castelfiorentino",
+  "vallone ponte": "Castelfiorentino",
+  "praticelli": "Castelfiorentino",
+  "rimorti suppa": "Castelfiorentino",
+  "fornace praticelli": "Castelfiorentino",
+  "profeti": "Castelfiorentino",
+  "svolta rimorti": "Castelfiorentino",
+  "san martino alle fonti": "Castelfiorentino",
+  "sampiero vecchio": "Castelfiorentino",
+  "dogana": "Barberino di Mugello",
+  "san donato": "Castelfiorentino",
+  "renai": "Castelfiorentino",
+  "due strade": "Firenze",
+  "pruneta": "Dicomano",
+  "risolaia": "Borgo San Lorenzo",
+  "anselmo il mela": "Montespertoli",
+  "poggio capponi": "Montelupo Fiorentino",
+  "il rosi": "Campi Bisenzio",
+  "castiglioncello": "Palazzuolo sul Senio",
+  "ronco": "Palazzuolo sul Senio",
+  "osteto": "Firenzuola",
+  "fognano": "Firenzuola",
+  "cancelli": "Reggello",
+  "san giovenale": "Reggello",
+  "montanino": "Figline e Incisa Valdarno",
+  "borgo a cascia": "Reggello",
+  "poggio ai giubbiani": "Reggello",
+  "ferraia": "Reggello",
+  "leccio": "Reggello",
+  "piani della rugginosa": "Figline e Incisa Valdarno",
+  "pietrapiana": "Reggello",
+  "fano": "Reggello",
+  "tallini": "Reggello",
+  "ostina": "Reggello",
+  "badia della valle": "Marradi",
+  "le botteghe": "Cerreto Guidi",
+  "montecampolesi": "San Casciano in Val di Pesa",
+  "castellare": "Scandicci",
+  "contea": "Rufina",
+  "casini": "Rufina",
+  "castello di castiglioni": "Rufina",
+  "sandetole": "Rufina",
+  "turicchi": "Rufina",
+  "caiano": "Londa",
+  "rata": "Rufina",
+  "casovana": "Palazzuolo sul Senio",
+  "tirli": "Palazzuolo sul Senio",
+  "cerreto": "Vaglia",
+  "la rimessa": "Palazzuolo sul Senio",
+  "valcelle": "Palazzuolo sul Senio",
+  "piagneta": "Palazzuolo sul Senio",
+  "ceretola": "Palazzuolo sul Senio",
+  "petrognano semifonte": "Barberino Tavarnelle",
+  "monti": "Scarperia e San Piero",
+  "virli": "Palazzuolo sul Senio",
+  "bottai": "Impruneta",
+  "ponte di gabbiano": "Greve in Chianti",
+  "bignola": "San Casciano in Val di Pesa",
+  "vico d elsa": "Certaldo",
+  "spoiano": "Barberino Tavarnelle",
+  "olena": "Barberino Tavarnelle",
+  "cortina e mandorli": "Montespertoli",
+  "coeli aula": "Montespertoli",
+  "brozzi": "Campi Bisenzio",
+  "ortimino": "Montespertoli",
+  "san gersole": "Impruneta",
+  "martignana": "Empoli",
+  "ponte a ema": "Bagno a Ripoli",
+  "cafaggiolo": "Scarperia e San Piero",
+  "ponte a niccheri": "Bagno a Ripoli",
+  "pulica": "Barberino di Mugello",
+  "san donato a livizzano": "Montelupo Fiorentino",
+  "la ripa": "Montespertoli",
+  "vaggio": "Figline e Incisa Valdarno",
+  "scandicci alto": "Scandicci",
+  "montemagnoli": "Empoli",
+  "case bosco": "Empoli",
+  "vacchereccia": "Empoli",
+  "pozzale case nuove": "Empoli",
+  "case gerini": "Empoli",
+  "san frediano": "Firenze",
+  "monterappoli": "Empoli",
+  "pianezzoli": "Empoli",
+  "cerbaiola": "Empoli",
+  "tartagliana": "Empoli",
+  "la casetta": "Empoli",
+  "bastia": "Empoli",
+  "botinaccio": "Montelupo Fiorentino",
+  "molin nuovo": "Empoli",
+  "aliano": "Montespertoli",
+  "tonda": "Montaione",
+  "case poggio al vento": "Barberino Tavarnelle",
+  "ponzalla": "Scarperia e San Piero",
+  "marcoiano": "Scarperia e San Piero",
+  "bagnatoio": "Scarperia e San Piero",
+  "crespino del lamone": "Marradi",
+  "razzuolo": "Borgo San Lorenzo",
+  "castagneto": "San Godenzo",
+  "petrognano": "Rufina",
+  "casaglia": "Palazzuolo sul Senio",
+  "serignana": "San Godenzo",
+  "fornace": "Londa",
+  "lo specchio": "San Godenzo",
+  "rincine": "Londa",
+  "chiesa di celle": "Rufina",
+  "piandrati": "Dicomano",
+  "campigno": "Marradi",
+  "casale": "San Godenzo",
+  "il castagno d andrea": "San Godenzo",
+  "passerini": "Dicomano",
+  "san bavello": "Dicomano",
+  "travalle": "Calenzano",
+  "bordignano": "Firenzuola",
+  "filicaja": "Gambassi Terme",
+  "pratolino": "Vaglia",
+  "giogarello": "Palazzuolo sul Senio",
+  "baruffi": "Impruneta",
+  "cascia": "Reggello",
+  "lazzeretto": "Cerreto Guidi",
+  "la stella": "Cerreto Guidi",
+  "san miniato in alpe": "Pelago",
+  "torre": "Fucecchio",
+  "fibbiana": "Montelupo Fiorentino",
+  "ponte a cappiano": "Fucecchio",
+  "massarella": "Fucecchio",
+  "maccanti palagina": "Cerreto Guidi",
+  "le vedute": "Fucecchio",
+  "pinete": "Fucecchio",
+  "querce": "Fucecchio",
+  "montecuccoli": "Barberino di Mugello",
+  "gamberaia": "Bagno a Ripoli",
+  "il faro": "Bagno a Ripoli",
+  "san martino a cozzi": "Barberino Tavarnelle",
+  "sant andrea a morgiano": "Bagno a Ripoli",
+  "mugnana": "Greve in Chianti",
+  "poggio tempesti": "Cerreto Guidi",
+  "pontorme": "Empoli",
+  "sant ansano": "Vaglia",
+  "faltognano": "Vinci",
+  "bassa": "Cerreto Guidi",
+  "pieve a ripoli": "Cerreto Guidi",
+  "fermignano": "Barberino Tavarnelle",
+  "monteripaldi": "Firenze",
+  "san cerbone": "Figline e Incisa Valdarno",
+  "isola": "Palazzuolo sul Senio",
+  "mantigno": "Palazzuolo sul Senio",
+  "scheta": "Palazzuolo sul Senio",
+  "pian dei giullari": "Firenze",
+  "castelluccio": "Gambassi Terme",
+  "catignano": "Gambassi Terme",
+  "varna": "Gambassi Terme",
+  "mondeggi": "Bagno a Ripoli",
+  "fattoria torre a cona": "Rignano sull'Arno",
+  "appalto": "Cerreto Guidi",
+  "capanne di sopra": "Empoli",
+  "colle alberti": "Cerreto Guidi",
+  "giannini": "Cerreto Guidi",
+  "lucchese est": "Empoli",
+  "lucchese ovest": "Empoli",
+  "mori": "Cerreto Guidi",
+  "osteriaccia": "Cerreto Guidi",
+  "soldaini buche": "Cerreto Guidi",
+  "spicchio sovigliana": "Empoli",
+  "zona industriale di bassa": "Cerreto Guidi",
+  "monte masso": "Bagno a Ripoli",
+  "gazzarrini": "Fucecchio",
+  "lucchesi": "Fucecchio",
+  "macone": "Fucecchio",
+  "porto dei pescatori": "Fucecchio",
+  "ripoli": "Cerreto Guidi",
+  "san bartolomeo": "Fucecchio",
+  "san pierino": "Cerreto Guidi",
+  "ventignano": "Fucecchio",
+  "farfareta": "Marradi",
+  "la lastra": "Firenze",
+  "montorsoli": "Fiesole",
+  "pian di san bartolo": "Fiesole",
+  "serpiolle": "Sesto Fiorentino",
+  "trespiano": "Fiesole",
+  "collegalli": "Montaione",
+  "la fabbrica": "Fiesole",
+  "pian di mugnone": "Fiesole",
+  "poggio al sole": "Greve in Chianti",
+  "la chiusa": "Calenzano",
+  "settignano": "Fiesole",
+  "donnini": "Reggello",
+  "san donato in fronzano": "Reggello",
+  "capalle": "Campi Bisenzio",
+  "ponte a signa": "Signa",
+  "monsecco": "Pelago",
+  "caldine": "Fiesole",
+  "falgano": "Rufina",
+  "canonica di cercina": "Sesto Fiorentino",
+  "il pozzo": "Borgo San Lorenzo",
+  "san pantaleo": "Vinci",
+  "sant amato": "Vinci",
+  "apparita": "Vinci",
+  "valinardi": "Vinci",
+  "anchiano": "Vinci",
+  "il bargellino": "Fiesole",
+  "montereggi": "Fiesole",
+  "bivigliano": "Vaglia",
+  "terenzano": "Fiesole",
+  "i pianacci di sotto": "Lastra a Signa",
+  "i pianacci di sopra": "Lastra a Signa",
+  "i pianacci": "Lastra a Signa",
+  "san lorenzo ai monti": "Lastra a Signa",
+  "case fanecchio": "Lastra a Signa",
+  "il monte": "Lastra a Signa",
+  "le sorti": "Lastra a Signa",
+  "sommavilla di sotto": "Vaglia",
+  "causelle": "Vaglia",
+  "ferraglia": "Vaglia",
+  "torre dei nocenti": "Vaglia",
+  "pergolato": "San Casciano in Val di Pesa",
+  "cinelli": "Fucecchio",
+  "cavallaia": "Fucecchio",
+  "casetta di tiara": "Palazzuolo sul Senio",
+  "lastra": "Palazzuolo sul Senio",
+  "acquadalto": "Palazzuolo sul Senio",
+  "cercina": "Vaglia",
+  "fontisterni": "Pelago",
+  "castello di celle": "Figline e Incisa Valdarno",
+  "sant apollinare": "Firenzuola",
+  "la torta": "Firenzuola",
+  "cagliabati": "Firenzuola",
+  "pulicciano": "Borgo San Lorenzo",
+  "poggio": "Borgo San Lorenzo",
+  "legri": "Calenzano",
+  "santa lucia a barbiano": "Greve in Chianti",
+  "sodello": "Borgo San Lorenzo",
+  "fondaccio": "Borgo San Lorenzo",
+  "la piazza": "Borgo San Lorenzo",
+  "terzano": "Borgo San Lorenzo",
+  "il salto": "Borgo San Lorenzo",
+  "cascina vecchia": "Reggello",
+  "sambuca": "Barberino Tavarnelle",
+  "cantone": "Borgo San Lorenzo",
+  "cavrenno": "Firenzuola",
+  "la casellina": "Figline e Incisa Valdarno",
+  "lottizzazione cesto pollaio": "Figline e Incisa Valdarno",
+  "acqua rossa": "Reggello",
+  "ponte a enna": "Reggello",
+  "castiglioni": "Figline e Incisa Valdarno",
+  "magliabecco": "Marradi",
+  "albero": "Marradi",
+  "riparotta": "Gambassi Terme",
+  "san michelino": "Montaione",
+  "la meliana": "Montaione",
+  "santa adele": "Gambassi Terme",
+  "ca nove": "Firenzuola",
+  "montalbano": "Firenzuola",
+  "la posta": "Firenzuola",
+  "filigare": "Firenzuola",
+  "federigo": "Dicomano",
+  "lanciano": "Dicomano",
+  "corella": "Dicomano",
+  "vingone": "Scandicci",
+  "gorgognano": "Certaldo",
+  "massa": "Figline e Incisa Valdarno",
+  "la botte": "San Casciano in Val di Pesa",
+  "case capanni": "Reggello",
+  "forli": "Reggello",
+  "v riseccoli": "Greve in Chianti",
+  "ciarlico": "Calenzano",
+  "vezzano": "Calenzano",
+  "gamberaldi": "Marradi",
+  "tarabaralla": "Castelfiorentino",
+  "cantagallo": "Bagno a Ripoli",
+  "i loti": "Bagno a Ripoli",
+  "brumarchi": "Bagno a Ripoli",
+  "castelnuovo": "Rufina",
+  "montecchio": "Firenzuola",
+  "case mattiano": "Calenzano",
+  "samminiatello": "Montelupo Fiorentino",
+  "sommaia": "Calenzano",
+  "rignalla": "Bagno a Ripoli",
+  "basciano": "Fiesole",
+  "le rose": "Impruneta",
+  "quintole": "Impruneta",
+  "bavecchia": "Rufina",
+  "meo": "Rufina",
+  "tignano": "Barberino Tavarnelle",
+  "altomena": "Pelago",
+  "camperiti": "Pelago",
+  "cigliano": "Rufina",
+  "bucigna nuova": "Londa",
+  "agna": "Rufina",
+  "contra": "Rufina",
+  "pianettole": "Rufina",
+  "scopeto": "Rufina",
+  "pinzano": "Rufina",
+  "cavata": "Firenzuola",
+  "faggiotto": "Firenzuola",
+  "montefiori": "Firenzuola",
+  "biforco": "Marradi",
+  "poggio tignoso": "Firenzuola",
+  "san leo": "Figline e Incisa Valdarno",
+  "spazzavento": "Scarperia e San Piero",
+  "corbignano": "Fiesole",
+  "ceppeto": "Vaglia",
+  "sorbetole": "Calenzano",
+  "volmiano": "Calenzano",
+  "cerreto maggio": "Vaglia",
+  "petriolo": "Firenze",
+  "sorgane": "Bagno a Ripoli",
+  "varlungo": "Firenze",
+  "montepoli": "Scarperia e San Piero",
+  "patrignone": "Barberino Tavarnelle",
+  "perseto": "San Casciano in Val di Pesa",
+  "capanna": "Vinci",
+  "mignana": "Capraia e Limite",
+  "poggio michele": "Capraia e Limite",
+  "santini": "Capraia e Limite",
+  "brucianesi": "Lastra a Signa",
+  "lubaco": "Fiesole",
+  "valiversi": "Sesto Fiorentino",
+  "case sitriano": "Vaglia",
+  "fulignano di qua": "Vaglia",
+  "faltignano": "San Casciano in Val di Pesa",
+  "faeto": "Firenzuola",
+  "latere": "Firenzuola",
+  "davanzello": "Calenzano",
+  "corliano": "Cerreto Guidi",
+  "pontifogno": "Reggello",
+  "pulignano": "Capraia e Limite",
+  "le cerbaie": "Barberino Tavarnelle",
+  "corte": "Barberino di Mugello",
+  "ortaglia": "Barberino di Mugello",
+  "vallecchio": "Castelfiorentino",
+  "sala": "Castelfiorentino",
+  "restone": "Figline e Incisa Valdarno",
+  "scampata": "Figline e Incisa Valdarno",
+  "abeto": "Marradi",
+  "badia del borgo": "Marradi",
+  "vespignano": "Borgo San Lorenzo",
+  "san quirico a uliveta": "Borgo San Lorenzo",
+  "tassaia": "Vaglia",
+  "figliano": "Borgo San Lorenzo",
+  "cardetole": "Scarperia e San Piero",
+  "san cresci in valcava": "Borgo San Lorenzo",
+  "ferracciano": "Borgo San Lorenzo",
+  "montefloscoli": "Borgo San Lorenzo",
+  "san piero a ponti": "Campi Bisenzio",
+  "san romolo a settimo": "Lastra a Signa",
+  "fonte alle case": "Londa",
+  "caspriano di sopra": "Londa",
+  "camurano": "Marradi",
+  "poggiol di termine": "Marradi",
+  "ponte di camurano": "Marradi",
+  "ficacciolo": "Marradi",
+  "trebbo": "Marradi",
+  "prato": "San Godenzo",
+  "muraglione": "San Godenzo",
+  "petroio": "Vinci",
+  "mulin de lotti": "Firenzuola",
+  "pietramala": "Firenzuola",
+  "sigliola": "Firenzuola",
+  "istia": "Firenzuola",
+  "greta": "Firenzuola",
+  "ca maggianica": "Firenzuola",
+  "razzaiole": "Firenzuola",
+  "pereta": "Firenzuola",
+  "piano": "Firenzuola",
+  "favale": "Firenzuola",
+  "migliarino": "Firenzuola",
+  "turignano": "Montespertoli",
+  "colle amerini": "Vinci",
+  "pesciolica": "Vinci",
+  "piagge": "Capraia e Limite",
+  "colleramole": "Impruneta",
+  "malafrasca": "Sesto Fiorentino",
+  "quinto basso": "Sesto Fiorentino",
+  "zambra": "Sesto Fiorentino",
+  "bandino": "Firenze",
+  "san lorenzo a vigliano": "Barberino Tavarnelle",
+  "quarto": "Sesto Fiorentino",
+  "gavena": "Cerreto Guidi",
+  "bibbiana": "Palazzuolo sul Senio",
+  "san martino a gangalandi": "Signa",
+  "corniola": "Empoli",
+  "cortenuova": "Capraia e Limite",
+  "badia agnano": "Dicomano",
+  "barbiana": "Vicchio",
+  "cortecchio": "Palazzuolo sul Senio",
+  "valdonica": "Palazzuolo sul Senio",
+  "gambuccio": "Palazzuolo sul Senio",
+  "leano": "Vinci",
+  "l apparita": "Rufina",
+  "fezzana": "Montespertoli",
+  "peretola": "Firenze",
+  "quaracchi": "Firenze",
+  "incisa in val d arno": "Figline e Incisa Valdarno",
+  "montegufoni": "Montespertoli",
+  "poppiano": "Montespertoli",
+  "barano": "Vinci",
+  "barberinuzzo": "Certaldo",
+  "la querce": "Montespertoli",
+  "la noce": "Montespertoli",
+  "rovezzano": "Bagno a Ripoli",
+  "valicatoio": "Vinci",
+  "fagna": "Scarperia e San Piero",
+  "colognole": "Rufina",
+  "vicoferaldi": "Rufina",
+  "porto di mezzo": "Signa",
+  "monte": "Dicomano",
+  "ponte a mensola": "Fiesole",
+  "san domenico": "Fiesole",
+  "san lorenzo": "Campi Bisenzio",
+  "canonica": "Greve in Chianti",
+  "le convertoie": "Greve in Chianti",
+  "cascina nuova": "Reggello",
+  "gigliola": "Montespertoli",
+  "san piero di sopra": "San Casciano in Val di Pesa",
+  "san piero di sotto": "San Casciano in Val di Pesa",
+  "paganello": "Barberino Tavarnelle",
+  "il pino": "Barberino Tavarnelle",
+  "lungagnana": "Montespertoli",
+  "nebbiano": "Montespertoli",
+  "ciliegi": "Figline e Incisa Valdarno",
+  "prulli": "Figline e Incisa Valdarno",
+  "capitignano": "Borgo San Lorenzo",
+  "rio del alpe": "Palazzuolo sul Senio",
+  "petrona": "Scarperia e San Piero",
+  "vitolini": "Vinci",
+  "rifredi": "Firenze",
+  "firenze nova": "Firenze",
+  "san iacopino": "Firenze",
+  "poggio nuovo": "Signa",
+  "statuto": "Firenze",
+  "romito": "Firenze",
+  "poggetto": "Firenze",
+  "san marcellino": "Bagno a Ripoli",
+  "gavinana": "Firenze",
+  "badia a ripoli": "Bagno a Ripoli",
+  "bellariva": "Firenze",
+  "coverciano": "Firenze",
+  "san salvi": "Firenze",
+  "campo di marte": "Firenze",
+  "le cure": "Firenze",
+  "legnaia": "Firenze",
+  "monticelli": "Firenze",
+  "pignone": "Firenze",
+  "san niccolo": "Firenze",
+  "oltrarno": "Firenze",
+  "san quirico": "Montelupo Fiorentino",
+  "erta": "Montelupo Fiorentino",
+  "san pietro in bossolo": "Barberino Tavarnelle",
+  "poneta": "Barberino Tavarnelle",
+  "ricorboli": "Firenze",
+  "mezzana": "Pontassieve",
+  "il fossato": "Pontassieve",
+  "la ca": "Firenzuola",
+  "tabina": "Firenzuola",
+  "nave a rovezzano": "Bagno a Ripoli",
+  "il sodo": "Sesto Fiorentino",
+  "castello": "Sesto Fiorentino",
+  "ripafratta": "Borgo San Lorenzo",
+  "sant andrea a rovezzano": "Bagno a Ripoli",
+  "covigliaio di sotto": "Firenzuola",
+  "celle": "Dicomano",
+  "l intento": "Londa",
+  "naiana": "Empoli",
+  "geppetto": "Lastra a Signa",
+  "case cantini": "Firenzuola",
+  "case cortevecchia": "Scarperia e San Piero",
+  "valdastra": "Scarperia e San Piero",
+  "molino della badia": "Firenzuola",
+  "la badia": "Firenzuola",
+  "il mulinuccio": "Firenzuola",
+  "roncaticcio": "Scarperia e San Piero",
+  "mulinuccio": "Scarperia e San Piero",
+  "meoste": "Bagno a Ripoli",
+  "croce a varliano": "Bagno a Ripoli",
+  "fontebuona": "Vaglia",
+  "le falle": "Fiesole",
+  "le sorgenti": "Fiesole",
+  "le stelli": "Fiesole",
+  "il roseto": "Fiesole",
+  "macia di sotto": "Calenzano",
+  "pratello": "Calenzano",
+  "camoggiano": "Barberino di Mugello",
+  "cantalupo": "Barberino di Mugello",
+  "visano": "Palazzuolo sul Senio",
+  "taborra": "Pelago",
+  "pian di melosa": "Pelago",
+  "case poggiolo": "Vaglia",
+  "fatimondo": "Vaglia",
+  "i fabbri": "Borgo San Lorenzo",
+  "i roppi": "Borgo San Lorenzo",
+  "madonna dei tre fiumi": "Borgo San Lorenzo",
+  "le ville": "Empoli",
+  "il gello": "Fiesole",
+  "colle di sotto": "Calenzano",
+  "poggio di petto": "Scarperia e San Piero",
+  "sassolo": "Scarperia e San Piero",
+  "villaggio la brocchi": "Borgo San Lorenzo",
+  "stanica": "Pontassieve",
+  "monte di sotto": "Pontassieve",
+  "borgo tantola": "Sesto Fiorentino",
+  "val di rose": "Sesto Fiorentino",
+  "baronta": "Firenze",
+  "san biagio": "Rufina",
+  "viliani": "Vaglia",
+  "il molino": "Calenzano",
+  "il barco": "Firenze",
+  "palaie vecchie": "Pelago",
+  "ca dei sabbatini": "Firenzuola",
+  "isolavacchio": "Pelago",
+  "lutiano": "Borgo San Lorenzo",
+  "montazzi": "Borgo San Lorenzo",
+  "baccaiano": "Montespertoli",
+  "belfiore": "Lastra a Signa",
+  "semovilla": "Firenzuola",
+  "rezzano": "Barberino di Mugello",
+  "sollicciano e rucciano": "Bagno a Ripoli",
+  "pino alto": "Certaldo",
+  "la ginepraia": "Borgo San Lorenzo",
+  "castel vico": "Londa",
+  "frascole": "Dicomano",
+  "villa del poggio": "Londa",
+  "podere ovosodo": "Borgo San Lorenzo",
+  "stradina": "Gambassi Terme",
+  "metamorli": "Rufina",
+  "molino di mentone": "Rufina",
+  "borgo delle lame": "Bagno a Ripoli",
+  "saltalavacca": "Vaglia",
+  "carlone": "Vaglia",
+  "bottinrosso": "Vaglia",
+  "il torrino": "Vaglia",
+  "poggio conca": "Vaglia",
+  "badia a cerreto": "Certaldo",
+  "urbano": "Fucecchio",
+  "calcinare": "Firenzuola",
+  "bilancino": "Scarperia e San Piero",
+  "brugnano": "Montespertoli",
+  "arcetri": "Firenze",
+  "il chiuso": "Lastra a Signa",
+  "chelli": "Rignano sull'Arno",
+  "il bersaglio": "Fiesole",
+  "poggiobianco": "Barberino di Mugello"
+ },
  "comuni": [
+  "Bagno a Ripoli",
+  "Barberino Tavarnelle",
+  "Barberino di Mugello",
+  "Borgo San Lorenzo",
+  "Calenzano",
+  "Campi Bisenzio",
+  "Capraia e Limite",
+  "Castelfiorentino",
+  "Cerreto Guidi",
+  "Certaldo",
+  "Dicomano",
+  "Empoli",
+  "Fiesole",
+  "Figline e Incisa Valdarno",
+  "Firenze",
+  "Firenzuola",
+  "Fucecchio",
+  "Gambassi Terme",
+  "Greve in Chianti",
+  "Impruneta",
+  "Lastra a Signa",
+  "Londa",
+  "Marradi",
+  "Montaione",
+  "Montelupo Fiorentino",
+  "Montespertoli",
+  "Palazzuolo sul Senio",
+  "Pelago",
+  "Pontassieve",
+  "Reggello",
+  "Rignano sull'Arno",
+  "Rufina",
+  "San Casciano in Val di Pesa",
+  "San Godenzo",
+  "Scandicci",
+  "Scarperia e San Piero",
+  "Sesto Fiorentino",
+  "Signa",
+  "Vaglia",
+  "Vicchio",
+  "Vinci"
+ ],
+ "controllo_comuni": {
+  "istat": 41,
+  "osm": 41,
+  "mancano_in_osm": [],
+  "in_osm_non_istat": [],
+  "perimetro": 41,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
+ },
+ "comuni_osm": [
   "Bagno a Ripoli",
   "Barberino Tavarnelle",
   "Barberino di Mugello",
@@ -59,7 +1142,7 @@
    "fonti": [
     "mymovies"
    ],
-   "comune": "",
+   "comune": "Barberino Tavarnelle",
    "lat": null,
    "lon": null,
    "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
@@ -71,21 +1154,172 @@
    "priorita": 0
   },
   {
-   "nome": "Cinema Teatro Buondelmonti",
+   "nome": "ROMA AB",
    "cat": "cinema",
    "fonti": [
     "mymovies"
    ],
-   "comune": "Impruneta",
+   "comune": "Figline e Incisa Valdarno",
    "lat": null,
    "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza Buondelmonti, 27 - Impruneta (Firenze)",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/figlinevaldarno/6426/",
+   "film_oggi": 2,
+   "indirizzo": "Via Roma, 18 - Figline Valdarno (Firenze)",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
+  },
+  {
+   "nome": "Garibaldi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Scarperia e San Piero",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
+   "film_oggi": 1,
+   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Biblioteca comunale Pablo Neruda",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506035",
+   "comune": "Capraia e Limite",
+   "lat": 43.7425947,
+   "lon": 10.975851,
+   "sito": "http://www.comune.capraia-e-limite.fi.it/la-biblioteca-comunale/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Archivio di Stato di Firenze",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/73028002",
+   "comune": "Firenze",
+   "lat": 43.7690816,
+   "lon": 11.2705098,
+   "sito": "https://archiviodistatofirenze.cultura.gov.it/asfi/home",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale Di Impruneta",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555679",
+   "comune": "Impruneta",
+   "lat": 43.6851385,
+   "lon": 11.2540461,
+   "sito": "http://comune.impruneta.fi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Centro Studi Campaniani Enrico Consolini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4297988779",
+   "comune": "Marradi",
+   "lat": 44.0769065,
+   "lon": 11.6130646,
+   "sito": "http://www.marradibiblioteca.191.it/#",
+   "altri_nomi": [
+    "Biblioteca Comunale di Marradi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Museo della Ceramica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7326555675",
+   "comune": "Montelupo Fiorentino",
+   "lat": 43.734741,
+   "lon": 11.0228245,
+   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
+   "wikidata": "Q3868072",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte sacra Abbazia di Vallombrosa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1286696751",
+   "comune": "Reggello",
+   "lat": 43.6757124,
+   "lon": 11.5281528,
+   "sito": "http://www.vallombrosa.it",
+   "altri_nomi": [
+    "Biblioteca Comunale",
+    "Biblioteca dell'Abbazia di Vallombrosa"
+   ],
+   "wikidata": "Q55373985",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555662",
+   "comune": "Scandicci",
+   "lat": 43.7720407,
+   "lon": 11.1492335,
+   "sito": "https://servizi-scandicci.055055.it/biblioteca-e-servizi-culturali",
+   "altri_nomi": [
+    "Centro di documentazione dell'associazione Mani Tese"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale di Signa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3972113444",
+   "comune": "Signa",
+   "lat": 43.7815479,
+   "lon": 11.0950366,
+   "sito": "https://opac.comune.fi.it/openweb/RT10AY/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
   },
   {
    "nome": "Arena Cinecittà Teatro San Quirico",
@@ -125,21 +1359,6 @@
    "priorita": 1
   },
   {
-   "nome": "Castello di Barberino",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "relation/12431380",
-   "comune": "Barberino di Mugello",
-   "lat": 44.0058119,
-   "lon": 11.2415301,
-   "sito": "https://www.castellobarberino.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Villa di Loro",
    "cat": "evento",
    "fonti": [
@@ -170,21 +1389,6 @@
    "priorita": 1
   },
   {
-   "nome": "Fonte della Fata Morgana",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q672935",
-   "lat": 43.7317616,
-   "lon": 11.2787306,
-   "comune": "Bagno a Ripoli",
-   "sito": "https://www.comune.bagno-a-ripoli.fi.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Antiquarium di Sant'Appiano",
    "cat": "museo",
    "fonti": [
@@ -202,7 +1406,7 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Emilio Ferrari di Cultura Contadina",
+   "nome": "Biblioteca comunale Casa della Cultura Alda Merini",
    "cat": "museo",
    "fonti": [
     "osm",
@@ -213,24 +1417,10 @@
    "lat": 43.5354296,
    "lon": 11.2344795,
    "sito": "http://www.sandonatoinpoggio.it",
-   "wikidata": "Q55378041",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo d'Arte sacra di Tavarnelle in Val di Pesa",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
+   "altri_nomi": [
+    "Museo Emilio Ferrari di Cultura Contadina"
    ],
-   "osm": "node/601362111",
-   "comune": "Barberino Tavarnelle",
-   "lat": 43.5678114,
-   "lon": 11.1847081,
-   "sito": "https://www.tavarnelle.com/museo.htm",
-   "wikidata": "Q3868203",
+   "wikidata": "Q55378041",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -320,23 +1510,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Comunale del Figurino Storico",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319709151",
-   "comune": "Calenzano",
-   "lat": 43.8641053,
-   "lon": 11.1633863,
-   "sito": "https://www.museofigurinostorico.it",
-   "wikidata": "Q55373489",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Antonio Manzi",
    "cat": "museo",
    "fonti": [
@@ -349,23 +1522,6 @@
    "lon": 11.1378594,
    "sito": "http://www.museoantoniomanzi.it",
    "wikidata": "Q55674084",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico di Gonfienti",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/9984737748",
-   "comune": "Campi Bisenzio",
-   "lat": 43.8228458,
-   "lon": 11.1340268,
-   "sito": "https://www.museogonfienti.it/IT/home",
-   "wikidata": "Q124830958",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -494,23 +1650,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo storico della caccia e del territorio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3321860763",
-   "comune": "Cerreto Guidi",
-   "lat": 43.7587473,
-   "lon": 10.8791922,
-   "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/186/villa-medicea-di-cerreto-guidi-e-museo-storico-della-caccia-e-del-territorio-firenze",
-   "wikidata": "Q1585931",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Civico del Palazzo Pretorio di Certaldo",
    "cat": "museo",
    "fonti": [
@@ -531,26 +1670,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo archeologico comprensoriale del Mugello e della Val di Sieve",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319709145",
-   "comune": "Dicomano",
-   "lat": 43.8913918,
-   "lon": 11.5236302,
-   "sito": "",
-   "wikidata": "Q55674179",
-   "altri_nomi": [
-    "Museo Archeologico Comprensoriale di Dicomano"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Casa di Ferruccio Busoni",
    "cat": "museo",
    "fonti": [
@@ -565,7 +1684,7 @@
    "altri_nomi": [
     "MuVe - Museo del Vetro"
    ],
-   "wikidata": "Q3661074",
+   "wikidata": "Q27992773",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -621,21 +1740,6 @@
    "lon": 11.2857726,
    "sito": "http://www.sandomenicodifiesole.it",
    "wikidata": "Q474122",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Collezione Berenson",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7319709139",
-   "comune": "Fiesole",
-   "lat": 43.7865339,
-   "lon": 11.3098558,
-   "sito": "https://itatti.harvard.edu/visiting",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -800,27 +1904,6 @@
    "priorita": 1
   },
   {
-   "nome": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1701709642",
-   "comune": "Firenze",
-   "lat": 43.776588,
-   "lon": 11.2613093,
-   "sito": "https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze",
-   "altri_nomi": [
-    "Museo Archeologico Nazionale di Firenze",
-    "Museo Storico della Cartografia Italiana"
-   ],
-   "wikidata": "Q55373643",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Campucc10",
    "cat": "museo",
    "fonti": [
@@ -870,21 +1953,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cortile dei Fiorentini",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1329121874",
-   "comune": "Firenze",
-   "lat": 43.775861,
-   "lon": 11.2632586,
-   "sito": "https://museoarcheologiconazionaledifirenze.wordpress.com/2015/09/01/nel-cuore-del-museo-archeologico-di-firenze-il-cortile-dei-fiorentini/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Forte Belvedere",
    "cat": "museo",
    "fonti": [
@@ -912,43 +1980,6 @@
    "lon": 11.2665,
    "sito": "http://museicivicifiorentini.comune.fi.it/en/carnielo/",
    "wikidata": "Q3757693",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Galleria delle pitture e delle statue degli Uffizi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1536508344",
-   "comune": "Firenze",
-   "lat": 43.7687716,
-   "lon": 11.2561725,
-   "sito": "https://www.uffizi.it/gli-uffizi/disegni-e-stampe",
-   "wikidata": "Q51252",
-   "altri_nomi": [
-    "Gabinetto dei Disegni e delle Stampe degli Uffizi"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Giardino delle Scuderie Reali e Edificio delle Pagliere",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319882299",
-   "comune": "Firenze",
-   "lat": 43.7589766,
-   "lon": 11.245436,
-   "sito": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
-   "wikidata": "Q888825",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -984,26 +2015,6 @@
    "lat": 43.7574074,
    "lon": 11.2881493,
    "sito": "https://memorialedelledeportazioni.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3518187675",
-   "comune": "Firenze",
-   "lat": 43.7676642,
-   "lon": 11.2559063,
-   "sito": "https://www.museogalileo.it//",
-   "altri_nomi": [
-    "Museo Galileo - Istituto e Museo di Storia della Scienza"
-   ],
-   "wikidata": "Q1668196",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1077,23 +2088,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Horne",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/307106623",
-   "comune": "Firenze",
-   "lat": 43.7675254,
-   "lon": 11.259511,
-   "sito": "http://www.museohorne.it",
-   "wikidata": "Q531218",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Le Macchine di Leonardo da Vinci",
    "cat": "museo",
    "fonti": [
@@ -1104,23 +2098,6 @@
    "lat": 43.7745413,
    "lon": 11.2585107,
    "sito": "https://www.museoleonardodavincifirenze.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Nazionale Alinari della Fotografia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5313778547",
-   "comune": "Firenze",
-   "lat": 43.7730369,
-   "lon": 11.248841,
-   "sito": "https://www.museonovecento.it/",
-   "wikidata": "Q38901928",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1156,40 +2133,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Stibbert",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/938223111",
-   "comune": "Firenze",
-   "lat": 43.792721,
-   "lon": 11.2551385,
-   "sito": "http://www.museostibbert.it",
-   "wikidata": "Q3329363",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Calcio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/733653905",
-   "comune": "Firenze",
-   "lat": 43.7780212,
-   "lon": 11.3029259,
-   "sito": "https://www.figc.it/it/museo-del-calcio/",
-   "wikidata": "Q3867937",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del Ciclismo Gino Bartali",
    "cat": "museo",
    "fonti": [
@@ -1217,23 +2160,6 @@
    "lon": null,
    "comune": "Firenze",
    "sito": "http://www.opificiodellepietredure.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Didattica in Agricoltura",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319882293",
-   "comune": "Firenze",
-   "lat": 43.7837123,
-   "lon": 11.2220479,
-   "sito": "",
-   "wikidata": "Q55674162",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1307,48 +2233,7 @@
    "altri_nomi": [
     "Museo di San Marco"
    ],
-   "wikidata": "Q3868246",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo nazionale di antropologia ed etnologia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2361872384",
-   "comune": "Firenze",
-   "lat": 43.7724874,
-   "lon": 11.2583544,
-   "sito": "https://www.museodelgiocattolo.it/",
-   "altri_nomi": [
-    "Museo del Giocattolo e di Pinocchio"
-   ],
-   "wikidata": "Q3361314",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Oratorio di San Sebastiano de' Bini",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3112668431",
-   "comune": "Firenze",
-   "lat": 43.7652452,
-   "lon": 11.2479708,
-   "sito": "https://www.sma.unifi.it/p245.html",
-   "altri_nomi": [
-    "Casa Guidi",
-    "Casa S. Felize"
-   ],
-   "wikidata": "Q3757738",
+   "wikidata": "Q13453137",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1366,21 +2251,6 @@
    "lon": 11.2528976,
    "sito": "http://www.bargellomusei.beniculturali.it/musei/4/davanzati/",
    "wikidata": "Q657629",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo del Bargello",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/43837065",
-   "comune": "Firenze",
-   "lat": 43.7703909,
-   "lon": 11.2582473,
-   "sito": "https://bargellomusei.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1539,26 +2409,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo del Paesaggio Storico dell'Appennino",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319828303",
-   "comune": "Firenzuola",
-   "lat": 44.142464,
-   "lon": 11.2435779,
-   "sito": "http://www.cm-mugello.fi.it",
-   "altri_nomi": [
-    "Museo Storico Etnografico di Bruscoli"
-   ],
-   "wikidata": "Q55378033",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Pietra Serena di Firenzuola",
    "cat": "museo",
    "fonti": [
@@ -1619,7 +2469,7 @@
    "lat": 43.53881,
    "lon": 10.9536278,
    "sito": "http://www.comune.gambassi-terme.fi.it",
-   "wikidata": "Q93895609",
+   "wikidata": "Q55373929",
    "altri_nomi": [
     "Mostra Permanente - La Produzione Vetraria a Gambassi"
    ],
@@ -1712,12 +2562,12 @@
    "comune": "Lastra a Signa",
    "lat": 43.7676865,
    "lon": 11.0811237,
-   "sito": "http://www.museoenricocaruso.it//",
+   "sito": "http://www.villacaruso.it",
    "altri_nomi": [
     "Museo Enrico Caruso",
     "Villa Caruso di Bellosguardo"
    ],
-   "wikidata": "Q3867597",
+   "wikidata": "Q55378037",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1755,43 +2605,6 @@
    "lon": 10.91288,
    "sito": "",
    "wikidata": "Q55373952",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca del Museo della Ceramica",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7326555675",
-   "comune": "Montelupo Fiorentino",
-   "lat": 43.734741,
-   "lon": 11.0228245,
-   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
-   "wikidata": "Q3868072",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico di Montelupo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/473891116",
-   "comune": "Montelupo Fiorentino",
-   "lat": 43.7314498,
-   "lon": 11.0116296,
-   "sito": "https://www.museomontelupo.it/",
-   "wikidata": "Q3867689",
-   "altri_nomi": [
-    "Museo Archeologico"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1848,26 +2661,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Archeologico dell'Alto Mugello",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5811796176",
-   "comune": "Palazzuolo sul Senio",
-   "lat": 44.1123737,
-   "lon": 11.547872,
-   "sito": "https://www.museogentidimontagna.it/",
-   "altri_nomi": [
-    "Museo delle Genti di Montagna"
-   ],
-   "wikidata": "Q3867674",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Civiltà Contadina e dell'Artigianato della Montagna",
    "cat": "museo",
    "fonti": [
@@ -1919,23 +2712,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo d'Arte Sacra Abbazia di Vallombrosa",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319828295",
-   "comune": "Reggello",
-   "lat": 43.7317951,
-   "lon": 11.557685,
-   "sito": "http://www.vallombrosa.it",
-   "wikidata": "Q55373985",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Vite e del Vino della Rufina",
    "cat": "museo",
    "fonti": [
@@ -1951,23 +2727,6 @@
     "Museo Mario Romoli di Rufina"
    ],
    "wikidata": "Q55373988",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "L'Albergaccio di Niccolò Machiavelli",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/602271572",
-   "comune": "San Casciano in Val di Pesa",
-   "lat": 43.682779,
-   "lon": 11.1973054,
-   "sito": "https://www.casedellamemoria.it/it/le-case-associate/niccolo-machiavelli.html#43.682770164241546/11.197480297110179/19",
-   "wikidata": "Q984263",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2024,23 +2783,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Geopaleontologico di Scandicci",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1721005804",
-   "comune": "Scandicci",
-   "lat": 43.7681726,
-   "lon": 11.1353645,
-   "sito": "https://www.gamps.org",
-   "wikidata": "Q3868381",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Parco Museo di Poggio Valicaia",
    "cat": "museo",
    "fonti": [
@@ -2070,23 +2812,6 @@
    "lon": 11.3344298,
    "sito": "http://www.museisantagata.it",
    "wikidata": "Q55374009",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo dei Ferri Taglienti - Bottega del Coltellinaio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319828287",
-   "comune": "Scarperia e San Piero",
-   "lat": 43.996484,
-   "lon": 11.354629,
-   "sito": "https://museoferritaglientiscarperia.it/",
-   "wikidata": "Q3867900",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2126,6 +2851,26 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca del Museo Richard-Ginori della Manifattura di Doccia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2209858755",
+   "comune": "Sesto Fiorentino",
+   "lat": 43.8388434,
+   "lon": 11.1914363,
+   "sito": "http://www.museodidoccia.it/",
+   "altri_nomi": [
+    "Museo Richard-Ginori della Manifattura di Doccia"
+   ],
+   "wikidata": "Q3867637",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Collezione Etnografica Bruno Carmagnini",
    "cat": "museo",
    "fonti": [
@@ -2138,23 +2883,6 @@
    "lon": 11.2075562,
    "sito": "http://comune.sesto-fiorentino.it",
    "wikidata": "Q55374010",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Richard-Ginori della Manifattura di Doccia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2209858755",
-   "comune": "Sesto Fiorentino",
-   "lat": 43.8388434,
-   "lon": 11.1914363,
-   "sito": "http://www.museodidoccia.it/",
-   "wikidata": "Q3867637",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2197,6 +2925,31 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca comunale Giotto di Vicchio",
+   "cat": "museo",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319798977",
+   "comune": "Vicchio",
+   "lat": 43.9486141,
+   "lon": 11.4323822,
+   "sito": "http://www.teatrogiotto.it",
+   "altri_nomi": [
+    "Biblioteca del Museo Casa di Giotto",
+    "Museo Casa di Giotto"
+   ],
+   "wikidata": "Q55374014",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/vicchio/6255/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza dei Buoni, 1 - Vicchio (Firenze)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Casa Museo di Benvenuto Cellini",
    "cat": "museo",
    "fonti": [
@@ -2209,27 +2962,6 @@
    "lon": 11.4655686,
    "sito": "",
    "wikidata": "Q93124441",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Casa di Giotto",
-   "cat": "museo",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319798977",
-   "comune": "Vicchio",
-   "lat": 43.9486141,
-   "lon": 11.4323822,
-   "sito": "http://www.teatrogiotto.it",
-   "wikidata": "Q55374014",
-   "mymovies": "https://www.mymovies.it/cinema/firenze/vicchio/6255/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza dei Buoni, 1 - Vicchio (Firenze)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2250,27 +2982,6 @@
    "altri_nomi": [
     "Museo d'Arte Sacra e Religiosità Popolare Beato Angelico"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Castello dei Conti Guidi - Museo leonardiano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2441122948",
-   "comune": "Vinci",
-   "lat": 43.7867547,
-   "lon": 10.9271154,
-   "sito": "https://www.museoleonardiano.it/",
-   "altri_nomi": [
-    "Museo Ideale Leonardo da Vinci",
-    "Museo Leonardiano"
-   ],
-   "wikidata": "Q3868400",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2301,23 +3012,6 @@
    "lon": 11.313588,
    "comune": "Bagno a Ripoli",
    "sito": "http://www.susybellucci.com",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Regina Margherita",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1085564299",
-   "comune": "Barberino Tavarnelle",
-   "lat": 43.5738768,
-   "lon": 11.1409309,
-   "sito": "https://www.teatromargherita.org/",
-   "wikidata": "Q3982113",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2511,38 +3205,6 @@
    "priorita": 1
   },
   {
-   "nome": "Institut Français Firenze",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2361716600",
-   "comune": "Firenze",
-   "lat": 43.7724066,
-   "lon": 11.2454004,
-   "sito": "https://www.institutfrancais.it/firenze",
-   "wikidata": "Q3890335",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Sala della Musica",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/307129115",
-   "comune": "Firenze",
-   "lat": 43.7694499,
-   "lon": 11.2578912,
-   "sito": "https://www.fondazionefrancozeffirelli.com/fondazione/la-sede/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro 13",
    "cat": "teatro",
    "fonti": [
@@ -2604,43 +3266,6 @@
    "lon": 11.2298761,
    "sito": "",
    "wikidata": "Q3982079",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro dell'Affratellamento",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/465381475",
-   "comune": "Firenze",
-   "lat": 43.763177,
-   "lon": 11.2756578,
-   "sito": "https://www.affratellamento.it/",
-   "wikidata": "Q3982288",
-   "altri_nomi": [
-    "L'Affratellamento"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro di Cestello",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3112688340",
-   "comune": "Firenze",
-   "lat": 43.7701727,
-   "lon": 11.2437251,
-   "sito": "http://www.teatrocestello.it",
-   "wikidata": "Q3982320",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2799,6 +3424,595 @@
    "priorita": 1
   },
   {
+   "nome": "Bibilioteca comunale di Bagno a Ripoli",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9336613095",
+   "comune": "Bagno a Ripoli",
+   "lat": 43.7321634,
+   "lon": 11.3014907,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca del Gruppo ricerche scientifiche e tecniche subacquee",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325281900",
+   "comune": "Bagno a Ripoli",
+   "lat": 43.7577815,
+   "lon": 11.3042873,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Badia di Passignano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506043",
+   "comune": "Barberino Tavarnelle",
+   "lat": 43.5772652,
+   "lon": 11.2472462,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Barberino di Mugello - Padre Ernesto Balducci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506042",
+   "comune": "Barberino di Mugello",
+   "lat": 43.9990399,
+   "lon": 11.2385787,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Borgo San Lorenzo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506041",
+   "comune": "Borgo San Lorenzo",
+   "lat": 43.9542011,
+   "lon": 11.3870526,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale CIVICA;CiviCa Biblioteca di Calenzano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3662888078",
+   "comune": "Calenzano",
+   "lat": 43.8613816,
+   "lon": 11.1647377,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Tiziano Terzani Villa Montalvo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506036",
+   "comune": "Campi Bisenzio",
+   "lat": 43.8413307,
+   "lon": 11.150916,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca del Teatro regionale toscano",
+    "Biblioteca delle Officine Galileo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro Lettura Insieme per Brozzi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7288818297",
+   "comune": "Campi Bisenzio",
+   "lat": 43.7940856,
+   "lon": 11.1705879,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "BiblioteC'art",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506034",
+   "comune": "Castelfiorentino",
+   "lat": 43.592818,
+   "lon": 10.9862557,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Società storica della Valdelsa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/344030351",
+   "comune": "Castelfiorentino",
+   "lat": 43.6066222,
+   "lon": 10.970469,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca comunale Vallesiana"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Emma Perodi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506032",
+   "comune": "Cerreto Guidi",
+   "lat": 43.7594099,
+   "lon": 10.8778331,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Pieve di Santa Maria a Dicomano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506027",
+   "comune": "Dicomano",
+   "lat": 43.8936411,
+   "lon": 11.52268,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Associazione fiorentina battaglie in scala",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325281962",
+   "comune": "Firenze",
+   "lat": 43.781269,
+   "lon": 11.2001121,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Bibliopax - Movimento Cattolico Internazionale Pax Christi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325281961",
+   "comune": "Firenze",
+   "lat": 43.7114256,
+   "lon": 11.2294509,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteche della Banca CR Firenze",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325280136",
+   "comune": "Firenze",
+   "lat": 43.7737679,
+   "lon": 11.2588106,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Bibliothek des Kunsthistorischen Instituts in Florenz",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6331789308",
+   "comune": "Firenze",
+   "lat": 43.7772787,
+   "lon": 11.2640281,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Children's Lending Library",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325280109",
+   "comune": "Firenze",
+   "lat": 43.7755055,
+   "lon": 11.2514729,
+   "sito": "",
+   "altri_nomi": [
+    "SACI Worthington Library"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Il Menabò",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7917873516",
+   "comune": "Firenze",
+   "lat": 43.7813436,
+   "lon": 11.2913737,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Mediatheca Fioretta Mazzei",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325280112",
+   "comune": "Firenze",
+   "lat": 43.7771688,
+   "lon": 11.2685404,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Multiteca statistica Ugo Giusti",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325280111",
+   "comune": "Firenze",
+   "lat": 43.7679826,
+   "lon": 11.2234113,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Firenzuola",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555683",
+   "comune": "Firenzuola",
+   "lat": 44.1193823,
+   "lon": 11.3794324,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Gambassi Terme",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555680",
+   "comune": "Gambassi Terme",
+   "lat": 43.5386745,
+   "lon": 10.9534261,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Carlo e Massimo Baldini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2411309872",
+   "comune": "Greve in Chianti",
+   "lat": 43.5845473,
+   "lon": 11.3161627,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Lastra a Signa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326570329",
+   "comune": "Lastra a Signa",
+   "lat": 43.7688845,
+   "lon": 11.1157106,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Londa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555678",
+   "comune": "Londa",
+   "lat": 43.8628008,
+   "lon": 11.5641186,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Ernesto Balducci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555674",
+   "comune": "Montespertoli",
+   "lat": 43.6440959,
+   "lon": 11.0772364,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Palazzuolo sul Senio",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555673",
+   "comune": "Palazzuolo sul Senio",
+   "lat": 44.1121974,
+   "lon": 11.5486183,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555672",
+   "comune": "Pelago",
+   "lat": 43.7705824,
+   "lon": 11.5055559,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Chiesa di San Giovanni Battista a Remole",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555669",
+   "comune": "Pontassieve",
+   "lat": 43.7896199,
+   "lon": 11.3929166,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1868646158",
+   "comune": "Rignano sull'Arno",
+   "lat": 43.7209779,
+   "lon": 11.4495243,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Rufina - Giancarlo Montagni",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555667",
+   "comune": "Rufina",
+   "lat": 43.826975,
+   "lon": 11.4893261,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca del Convento dei Cappuccini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/600319764",
+   "comune": "San Casciano in Val di Pesa",
+   "lat": 43.657648,
+   "lon": 11.1845383,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca Comunale"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di San Godenzo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555664",
+   "comune": "San Godenzo",
+   "lat": 43.9261553,
+   "lon": 11.6196668,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di San Piero a Sieve",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555657",
+   "comune": "Scarperia e San Piero",
+   "lat": 43.9654062,
+   "lon": 11.3622251,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca del Terz'ordine francescano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Distro",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1510334151",
+   "comune": "Sesto Fiorentino",
+   "lat": 43.821289,
+   "lon": 11.2222895,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Vaglia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555646",
+   "comune": "Vaglia",
+   "lat": 43.8622644,
+   "lon": 11.301628,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Leonardiana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555640",
+   "comune": "Vinci",
+   "lat": 43.786914,
+   "lon": 10.9265738,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca dei ragazzi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa Reghini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555639",
+   "comune": "Vinci",
+   "lat": 43.7289792,
+   "lon": 10.9350498,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Cinema Teatro Salesiani",
    "cat": "cinema",
    "fonti": [
@@ -2914,24 +4128,6 @@
    "lon": 11.2503412,
    "comune": "Firenze",
    "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Sotto Le Stelle",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/251323316",
-   "comune": "Impruneta",
-   "lat": 43.6847994,
-   "lon": 11.2548655,
-   "sito": "",
-   "altri_nomi": [
-    "Cinema Buondelmonti"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -3132,6 +4328,24 @@
    "priorita": 2
   },
   {
+   "nome": "BiblioteCaNova Isolotto",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6436983477",
+   "comune": "Firenze",
+   "lat": 43.7751884,
+   "lon": 11.2215084,
+   "sito": "",
+   "altri_nomi": [
+    "Galleria Isolotto"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Casa Abitata",
    "cat": "museo",
    "fonti": [
@@ -3186,21 +4400,6 @@
    "comune": "Firenze",
    "lat": 43.7860079,
    "lon": 11.2232593,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Galleria Isolotto",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6436983477",
-   "comune": "Firenze",
-   "lat": 43.7751884,
-   "lon": 11.2215084,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3504,6 +4703,21 @@
    "lat": null,
    "lon": null,
    "comune": "Montelupo Fiorentino",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo d'Arte Sacra Abbazia di Vallombrosa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7319828295",
+   "comune": "Reggello",
+   "lat": 43.7317951,
+   "lon": 11.557685,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3861,6 +5075,21 @@
    "priorita": 2
   },
   {
+   "nome": "Instabile",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1340583180",
+   "comune": "Bagno a Ripoli",
+   "lat": 43.7644149,
+   "lon": 11.3035127,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Lumen",
    "cat": "teatro",
    "fonti": [
@@ -3930,21 +5159,6 @@
    "comune": "Calenzano",
    "lat": 43.8631217,
    "lon": 11.1584588,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro 334 Brozzi",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7288818306",
-   "comune": "Campi Bisenzio",
-   "lat": 43.7940875,
-   "lon": 11.1706335,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4050,21 +5264,6 @@
    "comune": "Firenze",
    "lat": 43.8060122,
    "lon": 11.2386549,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "InStabile - Culture in Movimento",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10121227747",
-   "comune": "Firenze",
-   "lat": 43.7644533,
-   "lon": 11.3034877,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4433,23 +5632,6 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Teatro Everest",
-   "priorita": 0
-  },
-  {
-   "nome": "Garibaldi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
-   "film_oggi": 1,
-   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "eventi: Teatro Garibaldi",
    "priorita": 0
   },
   {
@@ -4886,6 +6068,23 @@
    "priorita": 0
   },
   {
+   "nome": "Cinema Teatro Buondelmonti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Impruneta",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/impruneta/4856/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Buondelmonti, 27 - Impruneta (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Buondelmonti",
+   "priorita": 0
+  },
+  {
    "nome": "Teatro Cinema delle Arti",
    "cat": "cinema",
    "fonti": [
@@ -4979,6 +6178,111 @@
    "priorita": 0
   },
   {
+   "nome": "Biblioteca del Centro studi musicali Ferruccio Busoni",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1698427944",
+   "comune": "Empoli",
+   "lat": 43.7183514,
+   "lon": 10.9464647,
+   "sito": "http://www.biblioteca.comune.empoli.fi.it/",
+   "altri_nomi": [
+    "Biblioteca Comunale Renato Fucini",
+    "Biblioteca del Museo della Collegiata di Sant'Andrea",
+    "Biblioteca dell'Istituto Calasanzio"
+   ],
+   "wikidata": "Q3661074",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro di documentazione della Commissione regionale per le pari opportunità uomo-donna",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1283618248",
+   "comune": "Firenze",
+   "lat": 43.7723468,
+   "lon": 11.2596986,
+   "sito": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine/biblioteca-delle-oblate",
+   "altri_nomi": [
+    "Biblioteca Pietro Thouar",
+    "Biblioteca comunale Mario Luzi",
+    "Biblioteca della Toscana \"Pietro Leopoldo\"",
+    "Biblioteca delle Oblate",
+    "Centro di documentazione per la storia dell'assistenza e della sanità fiorentina",
+    "Informalcol - Centro di documentazione del Centro Alcologico Regionale Toscano",
+    "Mediateca Regionale di Fondazione Sistema Toscana"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Fondazione Stensen",
+   "priorita": 1
+  },
+  {
+   "nome": "Ludoteca Il castello dei balocchi",
+   "cat": "biblioteca",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7325280114",
+   "comune": "Firenze",
+   "lat": 43.8166102,
+   "lon": 11.2286975,
+   "sito": "http://www.polomusealetoscana.beniculturali.it/index.php?it/189/villa-corsini-a-castello-firenze",
+   "wikidata": "Q4011917",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/6208/",
+   "film_oggi": 1,
+   "indirizzo": "Via Reginaldo Giuliani, 374 - Firenze",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Castello",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca dell'Istituto sulla propagazione delle specie legnose (IPSL) del CNR",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555648",
+   "comune": "Sesto Fiorentino",
+   "lat": 43.836652,
+   "lon": 11.1923419,
+   "sito": "https://www.comune.sesto-fiorentino.fi.it/it/biblioteca",
+   "altri_nomi": [
+    "Biblioteca della Scuola secondaria di I grado Guido Cavalcanti"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Storia Naturale dell'Università di Firenze - Sezione di Chimica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/528515996",
+   "comune": "Sesto Fiorentino",
+   "lat": 43.818776,
+   "lon": 11.1922298,
+   "sito": "https://accademiadellacrusca.it/it/contenuti/la-biblioteca-della-crusca/6948",
+   "altri_nomi": [
+    "Biblioteca del Polo scientifico dell'Università di Firenze"
+   ],
+   "wikidata": "Q93895603",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Verdi Firenze",
+   "priorita": 1
+  },
+  {
    "nome": "Cinema Auditorium Stensen",
    "cat": "cinema",
    "fonti": [
@@ -5017,6 +6321,179 @@
    "priorita": 1
   },
   {
+   "nome": "Castello di Barberino",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/12431380",
+   "comune": "Barberino di Mugello",
+   "lat": 44.0058119,
+   "lon": 11.2415301,
+   "sito": "https://www.castellobarberino.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castello dei Conti Guidi - Museo leonardiano (Vinci)",
+   "priorita": 1
+  },
+  {
+   "nome": "Fonte della Fata Morgana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q672935",
+   "lat": 43.7317616,
+   "lon": 11.2787306,
+   "comune": "Bagno a Ripoli",
+   "sito": "https://www.comune.bagno-a-ripoli.fi.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Fonte della Fata Morgana (Bagno a Ripoli)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'Arte sacra di Tavarnelle in Val di Pesa",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/601362111",
+   "comune": "Barberino Tavarnelle",
+   "lat": 43.5678114,
+   "lon": 11.1847081,
+   "sito": "https://www.tavarnelle.com/museo.htm",
+   "wikidata": "Q3868203",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: L'Albergaccio di Niccolò Machiavelli (San Casciano in Val di Pesa)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Comunale del Figurino Storico",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319709151",
+   "comune": "Calenzano",
+   "lat": 43.8641053,
+   "lon": 11.1633863,
+   "sito": "https://www.museofigurinostorico.it",
+   "wikidata": "Q55373489",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico di Gonfienti",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9984737748",
+   "comune": "Campi Bisenzio",
+   "lat": 43.8228458,
+   "lon": 11.1340268,
+   "sito": "https://www.museogonfienti.it/IT/home",
+   "wikidata": "Q124830958",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico di Gonfienti (Campi Bisenzio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico della caccia e del territorio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3321860763",
+   "comune": "Cerreto Guidi",
+   "lat": 43.7587473,
+   "lon": 10.8791922,
+   "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/186/villa-medicea-di-cerreto-guidi-e-museo-storico-della-caccia-e-del-territorio-firenze",
+   "wikidata": "Q1585931",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico comprensoriale del Mugello e della Val di Sieve",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319709145",
+   "comune": "Dicomano",
+   "lat": 43.8913918,
+   "lon": 11.5236302,
+   "sito": "",
+   "wikidata": "Q55674179",
+   "altri_nomi": [
+    "Museo Archeologico Comprensoriale di Dicomano"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico di Gonfienti (Campi Bisenzio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Berenson - The Harvard University Center for Italian Renaissance Studies",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7319709139",
+   "comune": "Fiesole",
+   "lat": 43.7865339,
+   "lon": 11.3098558,
+   "sito": "https://itatti.harvard.edu/visiting",
+   "altri_nomi": [
+    "Collezione Berenson"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale Fiesole - Sezione distaccata di Compiobbi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319709135",
+   "comune": "Fiesole",
+   "lat": 43.8121785,
+   "lon": 11.292717,
+   "sito": "https://www.comune.fiesole.fi.it/biblioteca",
+   "altri_nomi": [
+    "Biblioteca della Fondazione Giovanni Michelucci",
+    "Biblioteca della Fondazione Primo Conti",
+    "Museo della Fondazione Primo Conti"
+   ],
+   "wikidata": "Q55373607",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Fondazione Teatro della Toscana (Pergola, Niccolini, Era)",
+   "priorita": 1
+  },
+  {
+   "nome": "Fondazione Giovanni Michelucci",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/409043909",
+   "comune": "Fiesole",
+   "lat": 43.8040085,
+   "lon": 11.2945521,
+   "sito": "http://www.michelucci.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Fondazione Teatro della Toscana (Pergola, Niccolini, Era)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo civico archeologico di Fiesole",
    "cat": "museo",
    "fonti": [
@@ -5037,23 +6514,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Fondazione Primo Conti",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319709135",
-   "comune": "Fiesole",
-   "lat": 43.8121785,
-   "lon": 11.292717,
-   "sito": "http://www.michelucci.it",
-   "wikidata": "Q55373607",
-   "coperto": true,
-   "coperto_da": "mappa delle fonti: Fondazione Teatro della Toscana (Pergola, Niccolini, Era)",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Fondazione Giovanni Pratesi",
    "cat": "museo",
    "fonti": [
@@ -5071,24 +6531,114 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca Medicea Laurenziana - Settore monumentale",
+   "nome": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/4277830370",
+   "osm": "node/1701709642",
    "comune": "Firenze",
-   "lat": 43.7740729,
-   "lon": 11.2533908,
-   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
-   "wikidata": "Q3890431",
+   "lat": 43.776588,
+   "lon": 11.2613093,
+   "sito": "https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze",
    "altri_nomi": [
-    "Museo di Casa Martelli",
-    "basilica di San Lorenzo"
+    "Museo Archeologico Nazionale di Firenze",
+    "Museo Storico della Cartografia Italiana"
    ],
+   "wikidata": "Q637237",
    "coperto": true,
-   "coperto_da": "eventi: Basilica di Santa Croce",
+   "coperto_da": "mappa delle fonti: Museo archeologico di Gonfienti (Campi Bisenzio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Umanistica dell'Università degli studi di Firenze - Sede di Storia e letteratura nordamericana",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/938223111",
+   "comune": "Firenze",
+   "lat": 43.792721,
+   "lon": 11.2551385,
+   "sito": "https://www.sba.unifi.it/p59.html#bib5",
+   "altri_nomi": [
+    "Biblioteca del Gabinetto dei disegni e delle stampe della Galleria degli Uffizi",
+    "Biblioteca del Monastero olivetano dei Santi Giuseppe e Benedetto",
+    "Biblioteca del Movimento Federalista Europeo",
+    "Biblioteca del Museo Nazionale del Bargello",
+    "Biblioteca del Museo Stibbert",
+    "Museo Stibbert"
+   ],
+   "wikidata": "Q1634770",
+   "coperto": true,
+   "coperto_da": "mostre: Biblioteca Medicea Laurenziana",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca dell'Istituto per il miglioramento genetico delle piante forestali del Consiglio Nazionale delle Ricerche",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/949722969",
+   "comune": "Firenze",
+   "lat": 43.7649708,
+   "lon": 11.2583954,
+   "sito": "https://www.villabardini.it",
+   "altri_nomi": [
+    "Biblioteca della Scuola di guerra aerea e Scuola di applicazione aeronautica militare",
+    "Biblioteca della Scuola marescialli e brigadieri dell'arma dei carabinieri",
+    "Museo Gioielli - Scuola - Alessandro Dari",
+    "Museo Stefano Bardini"
+   ],
+   "wikidata": "Q3867573",
+   "coperto": true,
+   "coperto_da": "eventi: Auditorium S.Stefano al Ponte",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca di lettere e filosofia dell'Università degli studi di Firenze - Dipartimento di storia dell'arte",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2292273545",
+   "comune": "Firenze",
+   "lat": 43.7670047,
+   "lon": 11.2475985,
+   "sito": "https://www.ferragamo.com/museo",
+   "altri_nomi": [
+    "Fondazione Salvatore Romano",
+    "Fondazione Scienza e tecnica",
+    "Fondazione di Studi di Storia dell'Arte Roberto Longhi"
+   ],
+   "wikidata": "Q21335628",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Fondazione Stensen",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca per l'agrometeorologia e l'analisi ambientale applicata all'agricoltura - IATA del CNR",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319882293",
+   "comune": "Firenze",
+   "lat": 43.7837123,
+   "lon": 11.2220479,
+   "sito": "",
+   "altri_nomi": [
+    "Museo della Didattica in Agricoltura"
+   ],
+   "wikidata": "Q55674162",
+   "coperto": true,
+   "coperto_da": "mostre: Biblioteca Medicea Laurenziana",
    "priorita": 1
   },
   {
@@ -5166,6 +6716,47 @@
    "priorita": 1
   },
   {
+   "nome": "Centro Nazionale del Libro Parlato - Nastroteca Stefano Bruni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3519960102",
+   "comune": "Firenze",
+   "lat": 43.7686415,
+   "lon": 11.2540451,
+   "sito": "https://www.piccoligrandimusei.it/blog/portfolio_page/museo-diocesano-di-santo-stefano-al-pontemuseo-diocesano-di-santo-stefano-al-ponte/",
+   "altri_nomi": [
+    "Museo diocesano di Santo Stefano al Ponte"
+   ],
+   "wikidata": "Q3330318",
+   "coperto": true,
+   "coperto_da": "eventi: Auditorium S.Stefano al Ponte",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro lettura dell'Associazione Insieme per Brozzi Ex Gruppo 334 G334",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3518187675",
+   "comune": "Firenze",
+   "lat": 43.7676642,
+   "lon": 11.2559063,
+   "sito": "https://www.museogalileo.it//",
+   "altri_nomi": [
+    "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare",
+    "Museo Galileo - Istituto e Museo di Storia della Scienza"
+   ],
+   "wikidata": "Q1668196",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 1
+  },
+  {
    "nome": "Complesso Monumentale di Santa Croce",
    "cat": "museo",
    "fonti": [
@@ -5183,6 +6774,21 @@
    ],
    "coperto": true,
    "coperto_da": "mostre: Complesso di Santa Maria Novella",
+   "priorita": 1
+  },
+  {
+   "nome": "Cortile dei Fiorentini",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1329121874",
+   "comune": "Firenze",
+   "lat": 43.775861,
+   "lon": 11.2632586,
+   "sito": "https://museoarcheologiconazionaledifirenze.wordpress.com/2015/09/01/nel-cuore-del-museo-archeologico-di-firenze-il-cortile-dei-fiorentini/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cortile dei Fiorentini (Firenze)",
    "priorita": 1
   },
   {
@@ -5228,23 +6834,74 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Gioielli - Scuola - Alessandro Dari",
+   "nome": "Galleria delle pitture e delle statue degli Uffizi",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/949722969",
+   "osm": "node/1536508344",
    "comune": "Firenze",
-   "lat": 43.7649708,
-   "lon": 11.2583954,
-   "sito": "https://www.villabardini.it",
+   "lat": 43.7687716,
+   "lon": 11.2561725,
+   "sito": "https://www.uffizi.it/gli-uffizi/disegni-e-stampe",
+   "wikidata": "Q51252",
    "altri_nomi": [
-    "Museo Stefano Bardini"
+    "Gabinetto dei Disegni e delle Stampe degli Uffizi"
    ],
-   "wikidata": "Q3867573",
    "coperto": true,
-   "coperto_da": "eventi: Auditorium S.Stefano al Ponte",
+   "coperto_da": "mappa delle fonti: Galleria delle pitture e delle statue degli Uffizi (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Giardino delle Scuderie Reali e Edificio delle Pagliere",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319882299",
+   "comune": "Firenze",
+   "lat": 43.7589766,
+   "lon": 11.245436,
+   "sito": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
+   "wikidata": "Q55685875",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Giardino delle Scuderie Reali e Edificio delle Pagliere (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Horne",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/307106623",
+   "comune": "Firenze",
+   "lat": 43.7675254,
+   "lon": 11.259511,
+   "sito": "http://www.museohorne.it",
+   "wikidata": "Q531218",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Horne (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Nazionale Alinari della Fotografia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5313778547",
+   "comune": "Firenze",
+   "lat": 43.7730369,
+   "lon": 11.248841,
+   "sito": "https://www.museonovecento.it/",
+   "wikidata": "Q38901928",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Nazionale Alinari della Fotografia (Firenze)",
    "priorita": 1
   },
   {
@@ -5265,6 +6922,44 @@
    ],
    "coperto": true,
    "coperto_da": "mostre: Palazzo Medici Riccardi",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Calcio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/733653905",
+   "comune": "Firenze",
+   "lat": 43.7780212,
+   "lon": 11.3029259,
+   "sito": "https://www.figc.it/it/museo-del-calcio/",
+   "wikidata": "Q3867937",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del Calcio (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Tesoro dell'Insigne Basilica di San Lorenzo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4277830370",
+   "comune": "Firenze",
+   "lat": 43.7740729,
+   "lon": 11.2533908,
+   "sito": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
+   "wikidata": "Q3890431",
+   "altri_nomi": [
+    "Museo di Casa Martelli",
+    "basilica di San Lorenzo"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Basilica di Santa Croce",
    "priorita": 1
   },
   {
@@ -5297,7 +6992,7 @@
    "altri_nomi": [
     "Museo di Santa Maria Novella"
    ],
-   "wikidata": "Q118581544",
+   "wikidata": "Q93317325",
    "coperto": true,
    "coperto_da": "mostre: Complesso di Santa Maria Novella",
    "priorita": 1
@@ -5308,55 +7003,13 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q3747222",
-   "lat": 43.7454,
-   "lon": 11.2595,
+   "wikidata": "Q48807484",
+   "lat": 43.776779,
+   "lon": 11.264537,
    "comune": "Firenze",
-   "sito": "http://nuovaantologia.it/",
-   "altri_nomi": [
-    "Fondazione Spadolini Nuova Antologia"
-   ],
+   "sito": "http://www.fstfirenze.it/",
    "coperto": true,
    "coperto_da": "sala del cinema: Fondazione Stensen",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo di storia naturale di Firenze, sezione di botanica",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2292273545",
-   "comune": "Firenze",
-   "lat": 43.7670047,
-   "lon": 11.2475985,
-   "sito": "https://www.ferragamo.com/museo",
-   "altri_nomi": [
-    "Fondazione Salvatore Romano",
-    "Fondazione Scienza e tecnica",
-    "Fondazione di Studi di Storia dell'Arte Roberto Longhi"
-   ],
-   "wikidata": "Q1634770",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Fondazione Stensen",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo diocesano di Santo Stefano al Ponte",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3519960102",
-   "comune": "Firenze",
-   "lat": 43.7686415,
-   "lon": 11.2540451,
-   "sito": "https://www.piccoligrandimusei.it/blog/portfolio_page/museo-diocesano-di-santo-stefano-al-pontemuseo-diocesano-di-santo-stefano-al-ponte/",
-   "wikidata": "Q3330318",
-   "coperto": true,
-   "coperto_da": "eventi: Auditorium S.Stefano al Ponte",
    "priorita": 1
   },
   {
@@ -5370,8 +7023,8 @@
    "comune": "Firenze",
    "lat": 43.7726239,
    "lon": 11.2601736,
-   "sito": "http://www.asf.toscana.it",
-   "wikidata": "Q913148",
+   "sito": "https://www.maggiofiorentino.com/",
+   "wikidata": "Q18224215",
    "coperto": true,
    "coperto_da": "eventi: Teatro del Maggio Musicale Fiorentino",
    "priorita": 1
@@ -5394,6 +7047,62 @@
    ],
    "coperto": true,
    "coperto_da": "mostre: Società Dante Alighieri",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale di antropologia ed etnologia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2361872384",
+   "comune": "Firenze",
+   "lat": 43.7724874,
+   "lon": 11.2583544,
+   "sito": "https://www.museodelgiocattolo.it/",
+   "altri_nomi": [
+    "Museo del Giocattolo e di Pinocchio"
+   ],
+   "wikidata": "Q3361314",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo nazionale di antropologia ed etnologia (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Oratorio di San Sebastiano de' Bini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3112668431",
+   "comune": "Firenze",
+   "lat": 43.7652452,
+   "lon": 11.2479708,
+   "sito": "https://www.sma.unifi.it/p245.html",
+   "altri_nomi": [
+    "Casa Guidi",
+    "Casa S. Felize"
+   ],
+   "wikidata": "Q3757738",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castello dei Conti Guidi - Museo leonardiano (Vinci)",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo del Bargello",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/43837065",
+   "comune": "Firenze",
+   "lat": 43.7703909,
+   "lon": 11.2582473,
+   "sito": "https://bargellomusei.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Palazzo del Bargello (Firenze)",
    "priorita": 1
   },
   {
@@ -5438,26 +7147,27 @@
    "priorita": 1
   },
   {
-   "nome": "villa Corsini a Castello",
+   "nome": "Museo del Paesaggio Storico dell'Appennino",
    "cat": "museo",
    "fonti": [
-    "mymovies",
+    "osm",
     "wikidata"
    ],
-   "wikidata": "Q4011917",
-   "lat": 43.816117,
-   "lon": 11.232464,
-   "comune": "Firenze",
-   "sito": "http://www.polomusealetoscana.beniculturali.it/index.php?it/189/villa-corsini-a-castello-firenze",
-   "mymovies": "https://www.mymovies.it/cinema/firenze/6208/",
-   "film_oggi": 1,
-   "indirizzo": "Via Reginaldo Giuliani, 374 - Firenze",
+   "osm": "node/7319828303",
+   "comune": "Firenzuola",
+   "lat": 44.142464,
+   "lon": 11.2435779,
+   "sito": "http://www.cm-mugello.fi.it",
+   "altri_nomi": [
+    "Museo Storico Etnografico di Bruscoli"
+   ],
+   "wikidata": "Q55378033",
    "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Castello",
+   "coperto_da": "mappa delle fonti: Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani (Firenze)",
    "priorita": 1
   },
   {
-   "nome": "Fondazione Montanelli - Bassi",
+   "nome": "Biblioteca della Fondazione Bassi Montanelli",
    "cat": "museo",
    "fonti": [
     "osm",
@@ -5468,12 +7178,86 @@
    "lat": 43.7298342,
    "lon": 10.8073827,
    "sito": "https://fondazionemontanelli.it/",
-   "wikidata": "Q24941673",
    "altri_nomi": [
     "Fondazione Montanelli Bassi"
    ],
+   "wikidata": "Q24941673",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Fondazione Teatro della Toscana (Pergola, Niccolini, Era)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico di Montelupo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/473891116",
+   "comune": "Montelupo Fiorentino",
+   "lat": 43.7314498,
+   "lon": 11.0116296,
+   "sito": "https://www.museomontelupo.it/",
+   "wikidata": "Q3867689",
+   "altri_nomi": [
+    "Museo Archeologico"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico di Gonfienti (Campi Bisenzio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico dell'Alto Mugello",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5811796176",
+   "comune": "Palazzuolo sul Senio",
+   "lat": 44.1123737,
+   "lon": 11.547872,
+   "sito": "https://www.museogentidimontagna.it/",
+   "altri_nomi": [
+    "Museo delle Genti di Montagna"
+   ],
+   "wikidata": "Q3867674",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico di Gonfienti (Campi Bisenzio)",
+   "priorita": 1
+  },
+  {
+   "nome": "L'Albergaccio di Niccolò Machiavelli",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/602271572",
+   "comune": "San Casciano in Val di Pesa",
+   "lat": 43.682779,
+   "lon": 11.1973054,
+   "sito": "https://www.casedellamemoria.it/it/le-case-associate/niccolo-machiavelli.html#43.682770164241546/11.197480297110179/19",
+   "wikidata": "Q984263",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: L'Albergaccio di Niccolò Machiavelli (San Casciano in Val di Pesa)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Geopaleontologico di Scandicci",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1721005804",
+   "comune": "Scandicci",
+   "lat": 43.7681726,
+   "lon": 11.1353645,
+   "sito": "https://www.gamps.org",
+   "wikidata": "Q3868381",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Geopaleontologico di Scandicci (Scandicci)",
    "priorita": 1
   },
   {
@@ -5498,20 +7282,20 @@
    "priorita": 1
   },
   {
-   "nome": "Museo di Storia Naturale dell'Università di Firenze - Sezione di Chimica",
+   "nome": "Museo dei Ferri Taglienti - Bottega del Coltellinaio",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/7319798981",
-   "comune": "Sesto Fiorentino",
-   "lat": 43.8203223,
-   "lon": 11.1948316,
-   "sito": "https://www.msn.unifi.it/vp-178-chimica.html",
-   "wikidata": "Q93895603",
+   "osm": "node/7319828287",
+   "comune": "Scarperia e San Piero",
+   "lat": 43.996484,
+   "lon": 11.354629,
+   "sito": "https://museoferritaglientiscarperia.it/",
+   "wikidata": "Q3867900",
    "coperto": true,
-   "coperto_da": "mappa delle fonti: Teatro Verdi Firenze",
+   "coperto_da": "mappa delle fonti: Museo dei Ferri Taglienti - Bottega del Coltellinaio (Scarperia e San Piero)",
    "priorita": 1
   },
   {
@@ -5532,6 +7316,27 @@
    ],
    "coperto": true,
    "coperto_da": "eventi: Signa",
+   "priorita": 1
+  },
+  {
+   "nome": "Castello dei Conti Guidi - Museo leonardiano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2441122948",
+   "comune": "Vinci",
+   "lat": 43.7867547,
+   "lon": 10.9271154,
+   "sito": "https://www.museoleonardiano.it/",
+   "altri_nomi": [
+    "Museo Ideale Leonardo da Vinci",
+    "Museo Leonardiano"
+   ],
+   "wikidata": "Q3868400",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castello dei Conti Guidi - Museo leonardiano (Vinci)",
    "priorita": 1
   },
   {
@@ -5622,6 +7427,23 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Regina Margherita",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1085564299",
+   "comune": "Barberino Tavarnelle",
+   "lat": 43.5738768,
+   "lon": 11.1409309,
+   "sito": "https://www.teatromargherita.org/",
+   "wikidata": "Q3982113",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Regina Margherita (Barberino Tavarnelle)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro Don Bosco",
    "cat": "teatro",
    "fonti": [
@@ -5696,6 +7518,38 @@
    "wikidata": "Q3981996",
    "coperto": true,
    "coperto_da": "eventi: Teatro Garibaldi",
+   "priorita": 1
+  },
+  {
+   "nome": "Institut Français Firenze",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2361716600",
+   "comune": "Firenze",
+   "lat": 43.7724066,
+   "lon": 11.2454004,
+   "sito": "https://www.institutfrancais.it/firenze",
+   "wikidata": "Q3890335",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Institut Français Firenze (Firenze)",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala della Musica",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/307129115",
+   "comune": "Firenze",
+   "lat": 43.7694499,
+   "lon": 11.2578912,
+   "sito": "https://www.fondazionefrancozeffirelli.com/fondazione/la-sede/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Sala della Musica (Firenze)",
    "priorita": 1
   },
   {
@@ -5850,6 +7704,26 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro dell'Affratellamento",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/465381475",
+   "comune": "Firenze",
+   "lat": 43.763177,
+   "lon": 11.2756578,
+   "sito": "https://www.affratellamento.it/",
+   "wikidata": "Q3982288",
+   "altri_nomi": [
+    "L'Affratellamento"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro dell'Affratellamento (Firenze)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro della Pergola",
    "cat": "teatro",
    "fonti": [
@@ -5864,6 +7738,23 @@
    "wikidata": "Q1261970",
    "coperto": true,
    "coperto_da": "eventi: Teatro della Pergola",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro di Cestello",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3112688340",
+   "comune": "Firenze",
+   "lat": 43.7701727,
+   "lon": 11.2437251,
+   "sito": "http://www.teatrocestello.it",
+   "wikidata": "Q3982320",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro di Cestello (Firenze)",
    "priorita": 1
   },
   {
@@ -5972,6 +7863,66 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca del Centro studi sull'Ars nova musicale italiana del Trecento",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506029",
+   "comune": "Certaldo",
+   "lat": 43.5470918,
+   "lon": 11.042876,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Maggio Musicale Fiorentino",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca dell'Istituto Universitario Sophia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326505999",
+   "comune": "Figline e Incisa Valdarno",
+   "lat": 43.6583651,
+   "lon": 11.4348774,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 2
+  },
+  {
+   "nome": "CISL Centro Studi Nazionale CISL Firenze - Biblioteca Mario Romani",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325280135",
+   "comune": "Firenze",
+   "lat": 43.7959405,
+   "lon": 11.2816774,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mostre: Biblioteca Medicea Laurenziana",
+   "priorita": 2
+  },
+  {
+   "nome": "Istituto della memoria in scena",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555661",
+   "comune": "Scandicci",
+   "lat": 43.7514163,
+   "lon": 11.176949,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 2
+  },
+  {
    "nome": "Cinema Unione Girone",
    "cat": "cinema",
    "fonti": [
@@ -6074,6 +8025,24 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "serate: Club Twentyone",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Sotto Le Stelle",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/251323316",
+   "comune": "Impruneta",
+   "lat": 43.6847994,
+   "lon": 11.2548655,
+   "sito": "",
+   "altri_nomi": [
+    "Cinema Buondelmonti"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Buondelmonti",
    "priorita": 2
   },
   {

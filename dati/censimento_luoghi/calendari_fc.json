@@ -30,15 +30,6 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Museo e biblioteca F. Renzi",
-   "comune": "Borghi",
-   "cat": "museo",
-   "sito": "https://cultura.gov.it/luogo/museo-e-biblioteca-f-renzi",
-   "pagina": "https://cultura.gov.it/evento/un-pomeriggio-per-le-famiglie-allarchivio-di-stato-di-milano-apertura-straordinaria-tra-mostre-giochi-e-anteprima-degli-ausili-didattici-del-progetto-archimparo",
-   "date_future": 2,
-   "esito": "ok"
-  },
-  {
    "nome": "Museo dell'uomo e dell'ambiente",
    "comune": "Castrocaro Terme e Terra del Sole",
    "cat": "museo",
@@ -102,15 +93,6 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
-   "nome": "Museo archeologico di Cesena",
-   "comune": "Cesena",
-   "cat": "museo",
-   "sito": "http://www.comune.cesena.fc.it/malatestiana",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
-  },
-  {
    "nome": "Museo degli Strumenti Musicali Meccanici",
    "comune": "Cesena",
    "cat": "museo",
@@ -138,15 +120,6 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo della Marineria di Cesenatico",
-   "comune": "Cesenatico",
-   "cat": "museo",
-   "sito": "https://www.casamoretti.it/",
-   "pagina": "https://casamoretti.it/eventi-e-news/",
-   "date_future": 8,
-   "esito": "ok"
-  },
-  {
    "nome": "Spazio Pantani - Museo Marco Pantani",
    "comune": "Cesenatico",
    "cat": "museo",
@@ -163,15 +136,6 @@
    "pagina": "https://www.forlimpopolicittartusiana.it/arte-e-storia/acquedotto-spinadello/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo Archeologico Civico \"Tobia Aldini\"",
-   "comune": "Forlimpopoli",
-   "cat": "museo",
-   "sito": "https://www.maforlimpopoli.it",
-   "pagina": "https://www.maforlimpopoli.it/news-eventi/",
-   "date_future": 20,
-   "esito": "ok"
   },
   {
    "nome": "Bottega d'arte Morigi",
@@ -210,11 +174,20 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
+   "nome": "Museo romagnolo del teatro",
+   "comune": "Forlì",
+   "cat": "museo",
+   "sito": "http://www.turismoforlivese.it/servizi/menu/dinamica.aspx?ID=4466",
+   "pagina": "https://turismoforlivese.it/it/turismo-forlivese/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
    "nome": "collezione d’arte della Cassa dei Risparmio di Forlì",
    "comune": "Forlì",
    "cat": "museo",
-   "sito": "https://www.fondazionecariforli.it/it/sede_contatti/",
-   "pagina": "https://www.fondazionecariforli.it/contatti/",
+   "sito": "https://www.collezioneverzocchi.com/",
+   "pagina": "https://www.collezioneverzocchi.com/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
@@ -318,30 +291,12 @@
    "esito": "sito non raggiungibile (URLError)"
   },
   {
-   "nome": "Museo Archeologico Nazionale di Sarsina",
-   "comune": "Sarsina",
-   "cat": "museo",
-   "sito": "https://www.polomusealeemiliaromagna.beniculturali.it/musei/museo-archeologico-nazionale-di-sarsina",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
-  },
-  {
    "nome": "Museo Casa Pascoli",
    "comune": "Savignano sul Rubicone",
    "cat": "museo",
    "sito": "http://www.casapascoli.it",
    "pagina": "http://www.casapascoli.it",
    "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
-  },
-  {
-   "nome": "Museo archeologico del Compito \"Don Giorgio Franchini\"",
-   "comune": "Savignano sul Rubicone",
-   "cat": "museo",
-   "sito": "http://www.museodelcompito.com",
-   "pagina": "https://www.museodelcompito.it/",
-   "date_future": 1,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
@@ -399,22 +354,13 @@
    "esito": "ok"
   },
   {
-   "nome": "Teatro Errico Petrella",
-   "comune": "Longiano",
-   "cat": "teatro",
-   "sito": "http://ilteatropetrella.it",
-   "pagina": "https://ilteatropetrella.it/programmazione/",
-   "date_future": 7,
-   "esito": "ok"
-  },
-  {
    "nome": "teatro comunale di Predappio",
    "comune": "Predappio",
    "cat": "teatro",
    "sito": "https://www.teatrodelleforchette.it/teatro_comunale_di_predappio-8.html",
-   "pagina": "https://www.teatrodelleforchette.it/teatro_comunale_di_predappio-8.html",
+   "pagina": "",
    "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+   "esito": "sito non raggiungibile (HTTPError)"
   },
   {
    "nome": "Arena Plautina",

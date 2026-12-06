@@ -214,9 +214,9 @@
    "comune": "Garbagnate Milanese",
    "cat": "museo",
    "sito": "http://www.comune.garbagnate-milanese.mi.it",
-   "pagina": "https://comune.garbagnate-milanese.mi.it:443/",
-   "date_future": 5,
-   "esito": "ok"
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
   },
   {
    "nome": "Museo del Siolo",
@@ -270,7 +270,7 @@
    "sito": "https://comune.magenta.mi.it/museo-della-battaglia/",
    "pagina": "",
    "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
+   "esito": "sito non raggiungibile (URLError)"
   },
   {
    "nome": "civica raccolta museale Don Cesare Amelli",
@@ -484,7 +484,7 @@
    "comune": "Milano",
    "cat": "museo",
    "sito": "https://milan.museodelleillusioni.it",
-   "pagina": "https://milan.museodelleillusioni.it",
+   "pagina": "https://moimilano.it/",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
@@ -574,9 +574,9 @@
    "comune": "Milano",
    "cat": "museo",
    "sito": "http://museodelviaggiorom.blogspot.com",
-   "pagina": "",
+   "pagina": "http://museodelviaggiorom.blogspot.com",
    "date_future": 0,
-   "esito": "sito non raggiungibile (HTTPError)"
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
    "nome": "Museo della Brigata ebraica",
@@ -1087,9 +1087,9 @@
    "comune": "Segrate",
    "cat": "musica",
    "sito": "https://www.labaleradellortica.com/",
-   "pagina": "https://www.labaleradellortica.com/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+   "pagina": "https://www.labaleradellortica.com/eventi/",
+   "date_future": 3,
+   "esito": "ok"
   },
   {
    "nome": "Live Club",
@@ -1132,9 +1132,9 @@
    "comune": "Bresso",
    "cat": "teatro",
    "sito": "http://chiaracrepaldi.it",
-   "pagina": "",
-   "date_future": 0,
-   "esito": "sito non raggiungibile (URLError)"
+   "pagina": "https://www.chiaracrepaldi.it/workshop-ed-eventi/",
+   "date_future": 26,
+   "esito": "ok"
   },
   {
    "nome": "Teatro Bruno Munari",
@@ -1159,9 +1159,9 @@
    "comune": "Corbetta",
    "cat": "teatro",
    "sito": "https://ilmosaiko.it/",
-   "pagina": "https://ilmosaiko.it/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+   "pagina": "https://ilmosaiko.it/eventi-3/",
+   "date_future": 11,
+   "esito": "ok"
   },
   {
    "nome": "Teatro del Buratto",
@@ -1258,9 +1258,9 @@
    "comune": "Milano",
    "cat": "teatro",
    "sito": "https://www.casadegliartisti.net/",
-   "pagina": "https://www.casadegliartisti.net/",
-   "date_future": 0,
-   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+   "pagina": "https://www.casadegliartisti.org/programma-news/",
+   "date_future": 26,
+   "esito": "ok"
   },
   {
    "nome": "Centro Ceco",

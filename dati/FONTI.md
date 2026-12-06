@@ -47,6 +47,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Checco Costa (Imola) – mostre](https://www.motorvalley.it/news/inaugurata-al-museo-checco-costa-la-mostra-imola-e-la-formula-1-nella-motor-valley/) | museo | mostre | domenica e mercoledì |
 | [MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento) – mostre](https://www.magi900.com/mostre-ed-eventi/archivio/) | museo | mostre | domenica e mercoledì |
 | [Museo del Cielo e della Terra (San Giovanni in Persiceto) – mostre](https://museocieloeterra.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [MUV - Museo della civiltà Villanoviana (Castenaso) – mostre](https://muvcastenaso.it) | museo | mostre | domenica e mercoledì |
 
 ## Milano
 
@@ -96,6 +97,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Spazio papel (Milano) – mostre](https://spaziopapel.net/it/eventi-e-mostre/) | museo | mostre | domenica e mercoledì |
 | [Museo Civico Angelo Comolli (Morimondo) – mostre](https://www.abbaziamorimondo.it/calendario-incontri-2026) | museo | mostre | domenica e mercoledì |
 | [Casa Testori (Novate Milanese) – mostre](https://casatestori.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Laboratorio Nuova Arte di Chiara Crepaldi (Bresso) – programma](https://www.chiaracrepaldi.it/workshop-ed-eventi/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Ravenna
 
@@ -119,6 +121,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Guerrino Tramonti (Faenza) – mostre](https://www.tramontiguerrino.it/mostre.html) | museo | mostre | domenica e mercoledì |
 | [Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre](https://www.micfaenza.org/) | museo | mostre | domenica e mercoledì |
 | [Pinacoteca Comunale di Faenza (Faenza) – mostre](https://www.pinacotecafaenza.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Centro visite e museo sul carsismo e la speleologia () – mostre](https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208) | museo | mostre | domenica e mercoledì |
+| [casa-museo Raffaele Bendandi () – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
 
 ## Ferrara
 
@@ -137,6 +141,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Casa del pittore - archivio Carlo Tassi (Bondeno) – mostre](https://www.carlotassi.it/carlo-tassi/esposizioni/) | museo | mostre | domenica e mercoledì |
 | [Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre](https://www.museiferrara.it/mostre/) | museo | mostre | domenica e mercoledì |
 | [Palazzina di Marfisa D'Este (Ferrara) – mostre](https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky) | museo | mostre | domenica e mercoledì |
+| [Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani” (Cento) – incontri](https://www.comune.cento.fe.it/it/events) | biblioteca | incontri | domenica e mercoledì |
+| [Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre](https://museorisorgimentoresistenzaferrara.wordpress.com/) | museo | mostre | domenica e mercoledì |
 
 ## Modena
 
@@ -159,6 +165,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Universitario Gemma (Modena) – mostre](https://www.museogemma.unimore.it/category/mostre/) | museo | mostre | domenica e mercoledì |
 | [Museo civico archeologico etnologico di Modena (Modena) – mostre](https://gallerie-estensi.beniculturali.it/) | museo | mostre | domenica e mercoledì |
 | [Museo del Castagno e del Borlengo (Zocca) – mostre](https://www.museodelcastagnoedelborlengo.it/) | museo | mostre | domenica e mercoledì |
+| [Biblioteca comunale Campi - Costa Giani (San Felice sul Panaro) – incontri](https://biblioteca.comunesanfelice.net/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo Lapidario del Duomo (Modena) – mostre](https://www.museidelduomodimodena.it/it/category/eventi/) | museo | mostre | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -221,6 +229,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Geopaleontologico di Scandicci (Scandicci) – mostre](https://www.gamps.org/eventi-e-news) | museo | mostre | domenica e mercoledì |
 | [Museo dei Ferri Taglienti - Bottega del Coltellinaio (Scarperia e San Piero) – mostre](https://museoferritaglientiscarperia.it/esposizioni/) | museo | mostre | domenica e mercoledì |
 | [Castello dei Conti Guidi - Museo leonardiano (Vinci) – mostre](https://museoleonardiano.it/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Biblioteca Comunale Di Impruneta (Impruneta) – incontri](https://comune.impruneta.fi.it/it) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca del Museo della Ceramica (Montelupo Fiorentino) – incontri](https://www.comune.montelupo-fiorentino.fi.it/home/vivere-il-comune/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci (Scandicci) – incontri](https://www.comune.scandicci.fi.it/vivere-il-comune/eventi) | biblioteca | incontri | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -391,3 +402,14 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Guerrino Tramonti (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (21 date nei prossimi sei mesi)
 - **Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
 - **Pinacoteca Comunale di Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **MUV - Museo della civiltà Villanoviana (Castenaso) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani” (Cento) – incontri**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
+- **Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
+- **Biblioteca Comunale Di Impruneta (Impruneta) – incontri**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Biblioteca del Museo della Ceramica (Montelupo Fiorentino) – incontri**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci (Scandicci) – incontri**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Laboratorio Nuova Arte di Chiara Crepaldi (Bresso) – programma**: dal censimento dei luoghi del 2026-12-06 (26 date nei prossimi sei mesi)
+- **Biblioteca comunale Campi - Costa Giani (San Felice sul Panaro) – incontri**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Museo Lapidario del Duomo (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Centro visite e museo sul carsismo e la speleologia () – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **casa-museo Raffaele Bendandi () – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
