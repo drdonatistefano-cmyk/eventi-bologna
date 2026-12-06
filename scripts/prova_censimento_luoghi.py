@@ -105,6 +105,16 @@ atteso("nome inglese per Torino", C.INGLESE.get("torino") == "turin")
 import calendari_luoghi as CL  # noqa: E402
 atteso("calendari: provincia non ancora preparata tenuta da parte", "non ancora nella guida" in open(CL.__file__, encoding="utf-8").read())
 
+# 6/12/2026: comuni ufficiali ISTAT (CSV con ; e intestazioni lunghe) e confronto con OpenStreetMap e perimetro
+csv_finto = ("Codice Regione;Denominazione in italiano;Denominazione altra lingua;Sigla automobilistica;Altro\n"
+             "08;Rimini;;RN;x\n08;Riccione;;RN;x\n08;Poggio Torriana;;RN;x\n08;Bologna;;BO;x\n")
+uff = C.comuni_istat("rn", csv_finto)
+atteso("ISTAT: i comuni della provincia RN", uff == ["Poggio Torriana", "Riccione", "Rimini"])
+r = C.confronta_comuni("rn", uff, ["Rimini", "Riccione", "Torriana"], ["Rimini", "Riccione", "Poggio Torriana", "Gabicce"])
+atteso("confronto: Poggio Torriana manca in OSM, Torriana (vecchio comune) non è ISTAT",
+       r["mancano_in_osm"] == ["Poggio Torriana"] and r["in_osm_non_istat"] == ["Torriana"])
+atteso("confronto: Gabicce nel perimetro ma fuori provincia", r["nel_perimetro_non_istat"] == ["Gabicce"] and r["mancano_nel_perimetro"] == [])
+
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")

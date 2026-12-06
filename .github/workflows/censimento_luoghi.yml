@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
       lavoro:
-        description: "tutto (censimento, cinema, calendari) | calendari (solo i calendari dal censimento già fatto) | visitromagna (solo l'elenco delle schede, non salva) | sonda (prova gli indirizzi in «citta», separati da spazi, non salva)"
+        description: "tutto (censimento, cinema, calendari) | calendari (solo i calendari dal censimento già fatto) | visitromagna (solo l'elenco delle schede, non salva) | sonda (prova gli indirizzi in «citta», separati da spazi, non salva) | comuni (comuni ISTAT contro censimento e perimetro per le sigle in «citta», non salva)"
         required: false
         default: "tutto"
   push:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Censimento
-        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
+        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
         env:
           CITTA: ${{ github.event.inputs.citta }}
           ESEMPI: ${{ github.event_name == 'push' && '1' || '' }}
@@ -43,8 +43,13 @@ jobs:
             python3 scripts/censimento_luoghi.py "${ARGS[@]}"
           else python3 scripts/censimento_luoghi.py --tutte; fi
       - name: Sale del cinema nuove (con film oggi su MyMovies e assenti dalla guida)
-        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
+        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
         run: python3 scripts/censimento_luoghi.py --applica
+      - name: Comuni ISTAT contro censimento e perimetro (controllo, non salva)
+        if: ${{ github.event.inputs.lavoro == 'comuni' }}
+        env:
+          CITTA: ${{ github.event.inputs.citta }}
+        run: python3 scripts/censimento_luoghi.py --controlla-comuni "$CITTA"
       - name: Sonda degli indirizzi (controllo di una fonte nuova, non salva)
         if: ${{ github.event.inputs.lavoro == 'sonda' }}
         env:
@@ -55,11 +60,11 @@ jobs:
         if: ${{ github.event.inputs.lavoro == 'visitromagna' }}
         run: python3 scripts/visitromagna.py --elenco ra fc fe
       - name: Pagine del programma di teatri e locali nella mappa delle fonti
-        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
+        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
         run: |
           python3 scripts/calendari_luoghi.py --tutte --applica
           python3 scripts/fonti.py --controlla && python3 scripts/fonti.py --scrivi && python3 scripts/fonti.py --md
           python3 scripts/copertura.py >/dev/null   # tabella provincia × sezione (dati/COPERTURA.md)
       - name: Salva
-        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
+        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
         run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md dati/COPERTURA.md

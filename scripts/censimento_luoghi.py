@@ -205,6 +205,73 @@ def sonde(nome, prov_mm):
     return out
 
 
+# ---------------------------------------------------------------- controllo dei comuni (6/12/2026)
+# Stefano 6/12 19:07: «guarda bene anche la provincia, i comuni». L'elenco ufficiale dei comuni è quello dell'ISTAT
+# (aggiornato a ogni fusione); il censimento li confronta con i comuni di OpenStreetMap e con il perimetro di citta_cfg.
+ISTAT = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv"
+
+
+def comuni_istat(sigla, testo=None):
+    """I comuni della provincia (sigla automobilistica) secondo l'ISTAT. testo: il CSV già letto (per le prove)."""
+    import csv
+    import io
+    if testo is None:
+        req = urllib.request.Request(ISTAT, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            grezzo = r.read()
+        for cod in ("utf-8-sig", "cp1252", "latin-1"):
+            try:
+                testo = grezzo.decode(cod)
+                break
+            except UnicodeDecodeError:
+                continue
+    righe = list(csv.reader(io.StringIO(testo), delimiter=";"))
+    testa = [chiave(x) for x in righe[0]]
+    i_nome = next(i for i, x in enumerate(testa) if x.startswith("denominazione in italiano"))
+    i_sigla = next(i for i, x in enumerate(testa) if x.startswith("sigla automobilistica"))
+    return sorted({r[i_nome].strip() for r in righe[1:] if len(r) > max(i_nome, i_sigla) and r[i_sigla].strip().lower() == sigla.lower()})
+
+
+def confronta_comuni(sigla, ufficiali, osm_comuni, perimetro=None):
+    """Differenze fra l'elenco ISTAT e quelli di OpenStreetMap e di citta_cfg (per nome normalizzato)."""
+    k = lambda l: {chiave(x): x for x in l}  # noqa: E731
+    u, o = k(ufficiali), k(osm_comuni)
+    out = {"istat": len(ufficiali), "osm": len(osm_comuni),
+           "mancano_in_osm": sorted(u[x] for x in u.keys() - o.keys()),
+           "in_osm_non_istat": sorted(o[x] for x in o.keys() - u.keys())}
+    if perimetro is not None:
+        pz = k(perimetro)
+        out["perimetro"] = len(perimetro)
+        out["mancano_nel_perimetro"] = sorted(u[x] for x in u.keys() - pz.keys())
+        out["nel_perimetro_non_istat"] = sorted(pz[x] for x in pz.keys() - u.keys())
+    return out
+
+
+def controlla_comuni(sigle):
+    """Stampa e restituisce il confronto per ogni sigla (dal censimento salvato e da citta_cfg)."""
+    tutto = {}
+    for s in sigle:
+        try:
+            uff = comuni_istat(s)
+        except Exception as e:
+            print(f"{s}: elenco ISTAT non letto ({e})")
+            continue
+        try:
+            cen = json.load(open(os.path.join(USCITA, f"{s}.json"), encoding="utf-8")).get("comuni", [])
+        except (OSError, ValueError):
+            cen = []
+        per = CC.comuni(s) if s in CC.CITTA else None
+        r = confronta_comuni(s, uff, cen, per)
+        tutto[s] = r
+        ok = not r["mancano_in_osm"] and not r["in_osm_non_istat"] and not r.get("mancano_nel_perimetro") and not r.get("nel_perimetro_non_istat")
+        print(f"{s}: ISTAT {r['istat']}, censimento {r['osm']}" + (f", perimetro {r['perimetro']}" if per is not None else "")
+              + (" — tutto combacia" if ok else ""))
+        for c in ("mancano_in_osm", "in_osm_non_istat", "mancano_nel_perimetro", "nel_perimetro_non_istat"):
+            if r.get(c):
+                print(f"   {c}: {', '.join(r[c])}")
+    return tutto
+
+
 # ---------------------------------------------------------------- quello che la guida già legge
 def leggi_js(p):
     try:
@@ -512,6 +579,11 @@ def applica_cinema(sigla, rad=RADICE):
 
 
 def main(a):
+    if "--controlla-comuni" in a:   # 6/12/2026: comuni ISTAT contro censimento e perimetro (stampa, non salva)
+        i = a.index("--controlla-comuni")
+        sig = a[i + 1].replace(",", " ").split() if len(a) > i + 1 and not a[i + 1].startswith("--") else list(CC.TUTTE)
+        controlla_comuni(sig)
+        return
     if "--confronta" in a:   # senza rete: rifà solo il confronto coi dati di oggi
         rap = []
         for f in sorted(os.listdir(USCITA)):
