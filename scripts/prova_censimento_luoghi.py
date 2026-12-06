@@ -1,0 +1,72 @@
+"""Prova (6/12/2026): il censimento dei luoghi (scripts/censimento_luoghi.py), senza rete.
+
+Controlla che:
+- nomi diversi dello stesso luogo si riconoscano («Cinema Teatro San Rocco» = «San Rocco») e luoghi diversi no
+  («UCI Cinemas Meridiana» ≠ «UCI Cinemas Bicocca», «Palazzo Vecchio» ≠ «Arena Cappuccine»);
+- lo stesso luogo trovato da OpenStreetMap, Wikidata e MyMovies diventi uno solo, con tutte le fonti;
+- il confronto con la guida segni «già nella guida» quello che c'è (anche con nome diverso ma stesso posto) e lasci
+  «da guardare» il resto: il caso vero del 6/12 è Palazzo Vecchio di Bagnacavallo (film oggi su MyMovies, assente);
+- un cinema con film oggi abbia la priorità più alta, uno senza film la più bassa;
+- LEGGIMI.md si scriva con i buchi;
+- il flusso «Censimento dei luoghi» esista, giri il 1° del mese e salvi dati/censimento_luoghi."""
+import os, re, shutil, sys, tempfile
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RADICE, "scripts"))
+import censimento_luoghi as C  # noqa: E402
+DIFETTI = []
+
+
+def atteso(cosa, ok):
+    if not ok:
+        DIFETTI.append(cosa)
+
+
+atteso("San Rocco", C.stesso_nome("Cinema Teatro San Rocco", "San Rocco", "Lugo"))
+atteso("UCI Meridiana ≠ Bicocca", not C.stesso_nome("UCI Cinemas Meridiana", "Uci Cinemas Bicocca"))
+atteso("Palazzo Vecchio ≠ Arena Cappuccine", not C.stesso_nome("Palazzo Vecchio", "Cinema Arena Cappuccine", "Bagnacavallo"))
+atteso("Lumière = Cinema Lumière", C.stesso_nome("Lumière", "Cinema Lumière"))
+atteso("slug di mymovies", C.slug_mm("Sant'Agata sul Santerno") == "santagatasulsanterno")
+
+grezzi = [
+    {"nome": "Cinema Palazzo Vecchio", "cat": "cinema", "fonti": ["osm"], "comune": "Bagnacavallo", "lat": 44.4169, "lon": 11.9772, "sito": ""},
+    {"nome": "Palazzo Vecchio", "cat": "cinema", "fonti": ["mymovies"], "comune": "Bagnacavallo", "lat": None, "lon": None,
+     "mymovies": "https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/", "film_oggi": 1, "sito": ""},
+    {"nome": "Arena Cappuccine", "cat": "cinema", "fonti": ["osm"], "comune": "Bagnacavallo", "lat": 44.4150, "lon": 11.9800, "sito": ""},
+    {"nome": "Teatro Goldoni", "cat": "teatro", "fonti": ["osm"], "comune": "Bagnacavallo", "lat": 44.4170, "lon": 11.9760, "sito": "https://x.it"},
+    {"nome": "Teatro Carlo Goldoni", "cat": "teatro", "fonti": ["wikidata"], "comune": "Bagnacavallo", "lat": 44.41702, "lon": 11.97601, "sito": ""},
+    {"nome": "Cinema Teatro San Rocco", "cat": "cinema", "fonti": ["mymovies"], "comune": "Lugo", "lat": None, "lon": None,
+     "mymovies": "https://www.mymovies.it/cinema/ravenna/lugo/5611/", "film_oggi": 0, "sito": ""},
+]
+u = C.unisci(grezzi)
+pv = [l for l in u if "Vecchio" in l["nome"]]
+atteso(f"Palazzo Vecchio da due fonti = un luogo (trovati {len(pv)})", len(pv) == 1 and pv[0]["fonti"] == ["mymovies", "osm"])
+atteso("Teatro Goldoni da OSM e Wikidata = un luogo", len([l for l in u if "Goldoni" in l["nome"]]) == 1)
+atteso("l'arena resta a parte", len([l for l in u if "Cappuccine" in l["nome"]]) == 1)
+noti = [{"nome": "Cinema Arena Cappuccine", "comune": "Bagnacavallo", "cosa": "sala del cinema"},
+        {"nome": "Teatro Comunale Goldoni", "comune": "Bagnacavallo", "cosa": "eventi", "lat": 44.41701, "lon": 11.97602}]
+c = {l["nome"]: l for l in C.confronta(u, noti)}
+atteso("Arena Cappuccine già nella guida", c["Arena Cappuccine"]["coperto"])
+atteso("Goldoni già nella guida (stesso posto)", any(v["coperto"] for k, v in c.items() if "Goldoni" in k))
+atteso("Palazzo Vecchio da guardare", not pv[0]["coperto"])
+atteso("priorità: cinema con film oggi = 0", C.priorita(pv[0]) == 0)
+atteso("priorità: San Rocco senza film = 2", C.priorita(c["Cinema Teatro San Rocco"]) == 2)
+
+tmp = tempfile.mkdtemp()
+try:
+    C.USCITA = tmp
+    rap = {"sigla": "ra", "nome": "Ravenna", "iso": "IT-RA", "data": "2026-12-06", "fonti": {"osm": 4, "wikidata": 1, "mymovies": 2},
+           "errori": [], "comuni": ["Bagnacavallo", "Lugo"], "luoghi": [dict(l, priorita=C.priorita(l)) for l in u]}
+    C.scrivi([rap])
+    t = open(os.path.join(tmp, "LEGGIMI.md"), encoding="utf-8").read()
+    atteso("LEGGIMI.md con Palazzo Vecchio in rosso", re.search(r"🔴 \*\*[^*]*Palazzo Vecchio\*\* \(Bagnacavallo\)", t) is not None)
+    atteso("LEGGIMI.md senza l'arena già coperta", "Arena Cappuccine" not in t)
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+
+wf = open(os.path.join(RADICE, ".github", "workflows", "censimento_luoghi.yml"), encoding="utf-8").read()
+atteso("flusso: il 1° del mese", '"17 4 1 * *"' in wf)
+atteso("flusso: salva dati/censimento_luoghi", "git add dati/censimento_luoghi" in wf)
+
+if DIFETTI:
+    print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
+print("prova_censimento_luoghi: riuscita")

@@ -122,36 +122,70 @@ def wikidata(iso):
 
 
 def mymovies(prov, comuni):
-    """Le sale di ogni comune su mymovies, con quanti film hanno oggi (0 = nessun film in programmazione)."""
-    sale, visti = [], set()
-    for c in comuni:
+    """Le sale della provincia su mymovies (robots.txt di mymovies.it permette tutto), con quanti film hanno oggi.
+    mymovies divide per località, non per comune (Porretta Terme, Bazzano, Lagaro…): le località si prendono dai link
+    delle sue pagine, più i nomi dei comuni. Link di una sala: //www.mymovies.it/cinema/<prov>/<località>/<id>/ con
+    title="Programmazione del cinema NOME di LOCALITÀ"."""
+    sale, visti, fatte = [], set(), set()
+    coda = [prov] + [slug_mm(c) for c in comuni]
+    while coda:
+        loc = coda.pop(0)
+        if loc in fatte:
+            continue
+        fatte.add(loc)
+        url = f"https://www.mymovies.it/cinema/{prov}/" + ("" if loc == prov else f"{loc}/")
         try:
-            h = scarica(f"https://www.mymovies.it/cinema/{prov}/{slug_mm(c)}/")
+            h = scarica(url)
         except Exception:
-            continue      # comune senza pagina: nessuna sala
+            continue      # località senza pagina
         if os.environ.get("ESEMPI") and not os.path.exists(os.path.join(USCITA, "esempi", f"{prov}-comune.html")):
             os.makedirs(os.path.join(USCITA, "esempi"), exist_ok=True)
             open(os.path.join(USCITA, "esempi", f"{prov}-comune.html"), "w", encoding="utf-8").write(h)
-        for m in re.finditer(rf'href="(?:https://www\.mymovies\.it)?(/cinema/{prov}/([a-z0-9]+)/(\d+)/)"[^>]*>(.*?)</a>', h, re.S):
-            url, idc = "https://www.mymovies.it" + m.group(1), m.group(3)
-            nome = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(4)))).strip()
-            if idc in visti or not nome or len(nome) > 80:
+        for l in re.findall(rf'href="(?:https?:)?//www\.mymovies\.it/cinema/{prov}/([a-z0-9]+)/"', h):
+            if l not in fatte and l not in coda and l != "provincia":
+                coda.append(l)
+        for m in re.finditer(rf'href="(?:https?:)?//www\.mymovies\.it/cinema/{prov}/(?:([a-z0-9]+)/)?(\d+)/"\s+title="Programmazione del cinema (.*?) di ([^"]+)"', h):
+            l, idc, nome, dove = m.groups()
+            l = l or slug_mm(html.unescape(dove))
+            if idc in visti:
                 continue
             visti.add(idc)
-            sale.append({"nome": nome, "comune_mm": m.group(2), "comune": c if m.group(2) == slug_mm(c) else "", "url": url})
+            com = next((c for c in comuni if slug_mm(c) == l), "")
+            sale.append({"nome": html.unescape(nome).strip(), "comune_mm": l, "localita": html.unescape(dove).strip(), "comune": com,
+                         "url": m.group(0).split('"')[1].replace("//www", "https://www", 1) if m.group(0).split('"')[1].startswith("//")
+                         else m.group(0).split('"')[1]})
     for s in sale:   # i film di oggi: la pagina della sala
         try:
             h = scarica(s["url"])
             if os.environ.get("ESEMPI") and not os.path.exists(os.path.join(USCITA, "esempi", f"{prov}-sala.html")):
                 open(os.path.join(USCITA, "esempi", f"{prov}-sala.html"), "w", encoding="utf-8").write(h)
-            s["film_oggi"] = 0 if re.search(r"Non sono presenti film in programmazione", h, re.I) else \
-                len(set(re.findall(r'href="https://www\.mymovies\.it/film/\d{4}/[a-z0-9-]+/"', h)))
-            ind = re.search(r'"streetAddress"\s*:\s*"([^"]+)"', h)
+            corpo = h[h.find("<h1>"):] if "<h1>" in h else h
+            s["film_oggi"] = 0 if re.search(r"Non sono presenti film in programmazione", corpo, re.I) else corpo.count("OGGI AL CINEMA")
+            ind = re.search(r'<p class="sottotitolo">\s*(.*?)(?:\.\s*Telefono|<br|</p>)', corpo, re.S)
             if ind:
-                s["indirizzo"] = html.unescape(ind.group(1))
+                s["indirizzo"] = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", ind.group(1)))).strip()
         except Exception:
             s["film_oggi"] = None
     return sale
+
+
+def sonde(nome, prov_mm):
+    """per una provincia nuova: quali indirizzi delle fonti automatiche esistono (codici per citta_cfg.py)."""
+    s, out = re.sub(r"[^a-z0-9]+", "-", chiave(nome)).strip("-"), {}
+    prove = {"mymovies": [(prov_mm, f"https://www.mymovies.it/cinema/{prov_mm}/")],
+             "movieplayer": [(s, f"https://movieplayer.it/cinema/{s}/")],
+             "arte": [(s, f"https://www.arte.it/calendario-arte/{s}/")],
+             "dice": [(s, f"https://dice.fm/browse/{s}")]}
+    for k, lista in prove.items():
+        for cod, url in lista:
+            try:
+                h = scarica(url)
+                if len(h) > 2000 and not re.search(r"pagina non trovata|page not found|404", h[:3000], re.I):
+                    out[k] = cod
+                    break
+            except Exception:
+                pass
+    return out
 
 
 # ---------------------------------------------------------------- quello che la guida già legge
@@ -301,12 +335,15 @@ def censisci(sigla, nome=None, prov_mm=None):
     try:
         mm = mymovies(prov_mm, rap["comuni"])
         for s in mm:
-            com = s["comune"] or next((c for c in rap["comuni"] if slug_mm(c) == s["comune_mm"]), s["comune_mm"])
+            com = s["comune"] or next((c for c in rap["comuni"] if slug_mm(c) == slug_mm(s.get("localita", ""))), "") \
+                or s.get("localita", s["comune_mm"])
             grezzi.append({"nome": s["nome"], "cat": "cinema", "fonti": ["mymovies"], "comune": com, "lat": None, "lon": None,
                            "mymovies": s["url"], "film_oggi": s.get("film_oggi"), "indirizzo": s.get("indirizzo", ""), "sito": ""})
         rap["fonti"]["mymovies"] = len(mm)
     except Exception as e:
         rap["errori"].append(f"MyMovies: {e}")
+    if sigla not in CC.TUTTE:      # provincia nuova: i codici delle fonti per nuova_provincia.py
+        rap["sonde"] = sonde(nome, prov_mm)
     rap["luoghi"] = confronta(unisci(grezzi), noti(sigla))
     for l in rap["luoghi"]:
         l["priorita"] = priorita(l)
