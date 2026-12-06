@@ -132,12 +132,14 @@ def calendario(sito, oggi, museo=False, cat=None):
     return migliore, n_m, "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
 
 
-def cerca(sigla, oggi=None, limite=400):
+def cerca(sigla, oggi=None, limite=400, solo=None):
     oggi = oggi or datetime.date.today()
     r = json.load(open(os.path.join(CEN, f"{sigla}.json"), encoding="utf-8"))
     out = []
     for l in r["luoghi"]:
         # la sala del cinema è già nella guida per i film, ma i suoi eventi dal vivo no: si guarda lo stesso
+        if solo and l["cat"] not in solo:
+            continue
         if (l["coperto"] and l["cat"] != "cinema") or l["cat"] not in CAT_FONTE or not l.get("sito") or l.get("priorita", 2) > 1:
             continue
         if len(out) >= limite:
@@ -185,7 +187,8 @@ def main(a):
             sigle += a[i + 1].replace(",", " ").split()
     for s in dict.fromkeys(sigle):
         if "--solo-applica" not in a:
-            out = cerca(s)
+            solo = set(a[a.index("--cat") + 1].replace(",", " ").split()) if "--cat" in a else None   # es. --cat cinema
+            out = cerca(s, solo=solo)
             print(f"{s}: {len(out)} siti guardati, calendario trovato {sum(x['esito'] == 'ok' for x in out)}")
         if ("--applica" in a or "--solo-applica" in a) and s not in CC.TUTTE:
             # 6/12/2026: provincia censita ma non ancora preparata (nuova_provincia.py): i calendari restano in
