@@ -48,7 +48,8 @@ def chiave(s):
 
 def parole(s, comune=""):
     via = set(chiave(comune).split())
-    return {w for w in chiave(s).split() if len(w) >= 3 and w not in STOP and w not in via}
+    p = {w for w in chiave(s).split() if len(w) >= 3 and w not in STOP and w not in via}
+    return p or {w for w in chiave(s).split() if len(w) >= 3 and w not in STOP}   # «Cinema Marconi» a Sasso Marconi
 
 
 def stesso_nome(a, b, comune=""):
@@ -95,13 +96,16 @@ area["ISO3166-2"="{iso}"]->.p;
  nwr(area.p)["tourism"~"^(museum|gallery)$"];);
 out center tags;
 rel(area.p)["boundary"="administrative"]["admin_level"="8"];
-out center tags;"""
+out center tags;
+node(area.p)["place"~"^(town|village|hamlet|suburb|quarter|neighbourhood)$"];
+out tags;"""
     ultimo = None
-    for u in OVERPASS:
-        try:
-            return json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2))["elements"]
-        except Exception as e:
-            ultimo = e
+    for giro in range(3):        # 6/12: Ferrara e Forlì-Cesena senza risposta (troppe richieste di fila): si riprova dopo una pausa
+        for u in OVERPASS:
+            try:
+                return json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2 + 40 * giro))["elements"]
+            except Exception as e:
+                ultimo = e
     raise RuntimeError(f"Overpass non risponde: {ultimo}")
 
 
@@ -303,6 +307,10 @@ def censisci(sigla, nome=None, prov_mm=None):
             c = e.get("center") or ({"lat": e["lat"], "lon": e["lon"]} if "lat" in e else None)
             if t.get("admin_level") == "8" and t.get("name") and c:
                 comuni_pt[t["name"]] = (c["lat"], c["lon"])
+        for e in el:   # frazioni e località → comune più vicino (Bazzano → Valsamoggia, Porretta Terme → Alto Reno Terme)
+            t = e.get("tags", {})
+            if t.get("place") and t.get("name") and "lat" in e and comuni_pt and t["name"] not in comuni_pt:
+                rap.setdefault("localita", {})[chiave(t["name"])] = comune_di(e["lat"], e["lon"], comuni_pt)
         for e in el:
             t = e.get("tags", {})
             tipo = t.get("amenity") if t.get("amenity") in CATEGORIE else t.get("tourism")
@@ -335,8 +343,14 @@ def censisci(sigla, nome=None, prov_mm=None):
     try:
         mm = mymovies(prov_mm, rap["comuni"])
         for s in mm:
-            com = s["comune"] or next((c for c in rap["comuni"] if slug_mm(c) == slug_mm(s.get("localita", ""))), "") \
-                or s.get("localita", s["comune_mm"])
+            dove = re.search(r"- ([^-()]+?) \([^)]*\)\s*\.?\s*$", re.sub(r"\s*Sito\b.*$", "", s.get("indirizzo", "")))
+            dove = dove.group(1).strip() if dove else ""
+            com = s["comune"] or ""
+            for cand in (dove, s.get("localita", ""), s["comune_mm"]):
+                if com or not cand:
+                    continue
+                com = next((c for c in rap["comuni"] if slug_mm(c) == slug_mm(cand)), "") or rap.get("localita", {}).get(chiave(cand), "")
+            com = com or ""      # sconosciuto: il confronto guarda solo il nome
             grezzi.append({"nome": s["nome"], "cat": "cinema", "fonti": ["mymovies"], "comune": com, "lat": None, "lon": None,
                            "mymovies": s["url"], "film_oggi": s.get("film_oggi"), "indirizzo": s.get("indirizzo", ""), "sito": ""})
         rap["fonti"]["mymovies"] = len(mm)
@@ -444,7 +458,19 @@ def applica_cinema(sigla, rad=RADICE):
                           else "D'essai", "sito": l.get("sito", "") if str(l.get("sito", "")).startswith("https://") else "",
                           "fonte": l["mymovies"], "mymovies": l["mymovies"], "film": [], "auto": True, "censimento": rap["data"]})
         nuove.append(f"{nome} ({l['comune']})")
-    if nuove:
+    # sale che la guida ha già ma che movieplayer e CineMap non leggono (Kursaal di Porretta, 0 film): il campo «mymovies»
+    # fa leggere a cinema_auto la pagina di mymovies quando le altre fonti non danno film
+    aggiornate = 0
+    for l in rap["luoghi"]:
+        if l["cat"] == "cinema" and l["coperto"] and l.get("mymovies") and l["mymovies"] not in note:
+            nome = l["coperto_da"].split(": ", 1)[-1]
+            for s in d["sale"]:
+                if s["nome"] == nome and not s.get("mymovies"):
+                    s["mymovies"] = l["mymovies"]
+                    note.add(l["mymovies"])
+                    aggiornate += 1
+                    break
+    if nuove or aggiornate:
         json.dump(d, open(pc, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         open(pc, "a", encoding="utf-8").write("\n")
     return nuove
