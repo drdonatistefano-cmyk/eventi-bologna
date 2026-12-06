@@ -419,6 +419,14 @@ def censisci(sigla, nome=None, prov_mm=None):
     except Exception as e:
         rap["errori"].append(f"OpenStreetMap: {e}")
     rap["comuni"] = sorted(comuni_pt) or (CC.comuni(sigla) if sigla in CC.CITTA else [nome])
+    try:   # 6/12/2026: l'elenco ufficiale ISTAT vale più di OpenStreetMap (fusioni recenti, nomi esatti)
+        uff = comuni_istat(sigla)
+        if uff:
+            rap["controllo_comuni"] = confronta_comuni(sigla, uff, rap["comuni"], CC.comuni(sigla) if sigla in CC.CITTA else None)
+            rap["comuni_osm"], rap["comuni"] = rap["comuni"], uff
+            rap["fonti"]["istat"] = len(uff)
+    except Exception as e:
+        rap["errori"].append(f"ISTAT: {e}")
     try:
         n0 = len(grezzi)
         for b in wikidata(iso):
@@ -476,6 +484,11 @@ def riassunto(rap):
     cop = sum(l["coperto"] for l in rap["luoghi"])
     r.append(f"Fonti: " + ", ".join(f"{k} {v}" for k, v in rap["fonti"].items()) + f" · comuni {len(rap.get('comuni', []))}"
              + f" · luoghi {tot}, già nella guida {cop}" + (f" · **errori: {'; '.join(rap['errori'])}**" if rap["errori"] else ""))
+    cc = rap.get("controllo_comuni")
+    if cc:   # 6/12/2026: comuni ufficiali ISTAT contro OpenStreetMap e perimetro della guida
+        dif = [f"{n}: {', '.join(cc[c])}" for c, n in (("mancano_in_osm", "non su OpenStreetMap"), ("in_osm_non_istat", "su OpenStreetMap ma non ISTAT"),
+               ("mancano_nel_perimetro", "**mancano nel perimetro della guida**"), ("nel_perimetro_non_istat", "**nel perimetro ma non ISTAT**")) if cc.get(c)]
+        r.append(f"Comuni ISTAT {cc['istat']}" + (" — combaciano con OpenStreetMap" + (" e col perimetro" if "perimetro" in cc else "") if not dif else " · " + " · ".join(dif)))
     r.append("")
     for cat, titolo in NOMI_CAT.items():
         manca = [l for l in rap["luoghi"] if l["cat"] == cat and not l["coperto"]]
