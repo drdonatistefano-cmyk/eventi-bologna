@@ -47,6 +47,13 @@ except (OSError, ValueError):
 _VIA = r"(?:Via|Viale|Piazza|Piazzale|Piazzetta|Corso|Largo|Strada|Vicolo|Galleria|Borgo|Porta|Lungo\w*)\b"
 
 
+
+def testo_campo(v):
+    """Un campo dei portali Plone può essere testo, {"token", "title"} o una lista: ne dà sempre il testo."""
+    if isinstance(v, list): v = v[0] if v else ""
+    if isinstance(v, dict): v = v.get("title") or v.get("token") or ""
+    return str(v or "")
+
 def prima_sede(dove):
     """3/12/2026: da «@ Libreria Coop Ambasciatori Via degli Orefici, 19, 40100 Bologna @ Libreria Coop Zanichelli …» il nome
     della prima sede vera («Libreria Coop Ambasciatori»): senza l'indirizzo, senza «luoghi vari», senza ciò che viene dopo «|».
@@ -386,7 +393,7 @@ def portale():
             geo = (o.get("geolocation") or {}).get("description", "") if isinstance(o.get("geolocation"), dict) else ""
             sc = {"modified": it.get("modified"), "titolo": o.get("title", ""), "start": o.get("start") or "", "end": o.get("end") or "",
                   "rec": o.get("recurrence") or "", "intero": bool(o.get("whole_day")),
-                  "citta": o.get("city") or o.get("municipality") or o.get("location_text") or "", "via": o.get("street") or o.get("address") or geo or "",
+                  "citta": testo_campo(o.get("city") or o.get("municipality") or o.get("location_text") or ""), "via": testo_campo(o.get("street") or o.get("address") or geo or ""),
                   "descr": o.get("description") or "", "prezzi": pr, "cat": cat_p}
         nuove[u] = sc
         ini, fin = iso(sc["start"]), iso(sc["end"])

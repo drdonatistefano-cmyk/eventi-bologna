@@ -34,6 +34,13 @@ STOP = set("e and the di il la lo i gli le de del della dei in a al alla live to
 R = {"aggiunti": [], "link_biglietti": 0, "fonti": {}, "errori": []}
 
 
+
+def testo_campo(v):
+    """Un campo dei portali Plone può essere testo, {"token", "title"} o una lista: ne dà sempre il testo."""
+    if isinstance(v, list): v = v[0] if v else ""
+    if isinstance(v, dict): v = v.get("title") or v.get("token") or ""
+    return str(v or "")
+
 def get(u, tipo="text", tent=3):
     for i in range(tent):
         try:
@@ -535,8 +542,8 @@ def portale():
             pr = re.sub(r"<[^>]+>", " ", prz.get("data") or "" if isinstance(prz, dict) else " ".join(map(str, prz)))
             geo = (o.get("geolocation") or {}).get("description", "") if isinstance(o.get("geolocation"), dict) else ""
             sc = {"modified": it.get("modified"), "titolo": o.get("title", "").strip(), "inizio": (o.get("start") or "")[:10],
-                  "fine": (o.get("end") or "")[:10], "citta": o.get("city") or o.get("municipality") or o.get("location_text") or it.get("city") or "",
-                  "via": o.get("street") or o.get("address") or geo or "",
+                  "fine": (o.get("end") or "")[:10], "citta": testo_campo(o.get("city") or o.get("municipality") or o.get("location_text") or it.get("city") or ""),
+                  "via": testo_campo(o.get("street") or o.get("address") or geo or ""),
                   "descr": o.get("description") or "", "prezzi": pr,
                   "sito": next((c["value"] for c in o.get("link_contacts") or [] if str(c.get("value", "")).startswith("http")), "")
                           or (o.get("ticket_url") or "")}
