@@ -103,7 +103,8 @@ def blocco_citta_cfg(s, cartella, nome, capoluogo, comuni, codici):
             f'    "{s}": {{\n'
             f'        "cartella": "{cartella}", "nome": "{nome}", "minimo": 5,\n'
             f'        "dice": "{codici["dice"]}", "arte": "{codici["arte"]}", "tm": "{codici["tm"]}", '
-            f'"movieplayer": "{codici["movieplayer"]}", "mymovies": "{codici["mymovies"]}",\n'
+            f'"movieplayer": "{codici["movieplayer"]}", "mymovies": "{codici["mymovies"]}"'
+            + (f', "techno": "{codici["techno"]}"' if codici.get("techno") else "") + ',\n'
             f'        "zone": {{\n{z}        }},\n'
             f'        "alias": {{"{slug(nome).replace("-", " ")} ({s})": "{capoluogo}"}},\n'
             f'    }},\n')
@@ -152,7 +153,7 @@ def prepara(s, nome, cartella=None, capoluogo=None, modello="fi", rad=RADICE, pr
         comuni = [capoluogo] + comuni
     son = cen.get("sonde", {})
     codici = {"dice": son.get("dice", slug(nome)), "arte": son.get("arte", slug(nome)), "tm": nome,
-              "movieplayer": son.get("movieplayer", slug(nome)), "mymovies": son.get("mymovies", re.sub(r"-", "", slug(nome))),
+              "movieplayer": son.get("movieplayer", slug(nome)), "mymovies": son.get("mymovies", re.sub(r"-", "", slug(nome))), "techno": son.get("techno", ""),
               "nota": f"preparata con scripts/nuova_provincia.py il {cen.get('data', 'giorno del censimento')}: perimetro dal censimento (OpenStreetMap)"}
 
     # 1. perimetro

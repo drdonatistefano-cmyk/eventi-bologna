@@ -375,13 +375,17 @@ def portale():
          "&metadata_fields=event_category&metadata_fields=modified&metadata_fields=recurrence&metadata_fields=whole_day")
     try: d = json.loads(get(q) or "{}")
     except Exception: d = {}
-    nuove, letti = {}, 0
+    nuove, letti, scartate = {}, 0, {}
     for it in d.get("items", []):
         u = it["@id"]
         cat_p = it.get("event_category") or ""
         if "/eventi/visite-guidate/" in u or str(cat_p).upper().startswith("VISITE"): cat_p = "guided_tours"
         elif "/eventi/festival-convegni-seminari/" in u or str(cat_p).upper().startswith(("CONVEGNI", "INCONTRI", "FESTIVAL-CONVEGNI")): cat_p = "meetings_conferences"
-        if "/it/" not in u or cat_p not in ("meetings_conferences", "guided_tours"): continue
+        if "/it/" not in u or cat_p not in ("meetings_conferences", "guided_tours"):
+            # 6/12/2026: le categorie scartate si contano, così si vede subito se un portale nuovo le chiama diversamente
+            seg = (u.split("/eventi/", 1)[1].split("/")[0] if "/eventi/" in u else "") or str(cat_p) or "?"
+            scartate[seg] = scartate.get(seg, 0) + 1
+            continue
         letti += 1
         sc = cache.get(u)
         if not sc or sc.get("modified") != it.get("modified"):
@@ -422,7 +426,9 @@ def portale():
             if b < OGGI or a > FINE: continue
             out.append(voce("ferrarainfo" if CITTA == "fe" else urllib.parse.urlparse(base).netloc.replace("www.", "").split(".")[0], a, b, ora, sc["titolo"], luogo, c, gen, sc["descr"], u, disp))
     if not PROVA: json.dump(nuove, open(PSCHEDE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    R["fonti"]["ferrarainfo" if CITTA == "fe" else "portale turistico"] = {"letti": letti, "voci": len(out)}
+    R["fonti"]["ferrarainfo" if CITTA == "fe" else "portale turistico"] = {
+        "letti": letti, "voci": len(out), "schede_del_portale": len(d.get("items", [])),
+        "categorie_scartate": dict(sorted(scartate.items(), key=lambda x: -x[1])[:12])}
     return out
 
 

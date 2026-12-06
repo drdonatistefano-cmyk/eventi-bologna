@@ -20,14 +20,31 @@ CITTA = {"bo": ("bologna", "Bologna", "serate.js"), "mi": ("milan", "Milano", "m
          # 30/11/2026 (Stefano: «per Bologna Milano Faenza Firenze cerca quanti più locali modello club possibile»):
          # anche Firenze e la riviera di Ravenna (pagina «Milano Marittima» del sito: Cervia, Ravenna e lidi)
          "fi": ("florence", "Firenze", "firenze/serate.js"), "ra": ("milano-marittima", "Cervia", "ravenna/serate.js")}
+# 6/12/2026: le altre città prendono la pagina dal codice «techno» in citta_cfg.py (la sonda di nuova_provincia lo prova),
+# così una provincia nuova ha le serate senza toccare questo file. Le città piccole: pagina vuota = normale.
+try:
+    import os as _os
+    sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    import citta_cfg as _CC
+    for _k, _v in _CC.CITTA.items():
+        if _v.get("techno") and _k not in CITTA:
+            CITTA[_k] = (_v["techno"], _v["nome"], f"{_v['cartella']}/serate.js")
+except ImportError:
+    _CC = None
 # comuni accettati per la pagina di una città (il resto di quella pagina è fuori dalla nostra provincia); vuoto = tutti
 COMUNI_OK = {"ra": {"cervia", "milano marittima", "pinarella", "ravenna", "marina di ravenna", "lido di classe", "lido adriano",
                     "punta marina", "faenza", "lugo", "russi", "bagnacavallo"}}
+if _CC:
+    for _k in _CC.CITTA:
+        if _k in CITTA and _k not in COMUNI_OK and _CC.CITTA[_k].get("techno"):
+            COMUNI_OK[_k] = {c.lower() for c in _CC.comuni(_k)} | set(_CC.CITTA[_k].get("alias", {}))
 NOMI_CITTA = {"": None, "Bologna": None, "Milan": None, "Milano": None, "Florence": None, "Firenze": None,
               "Milano Marittima": "Cervia", "Pinarella": "Cervia", "Marina di Ravenna": "Ravenna", "Lido di Classe": "Ravenna",
               "Lido Adriano": "Ravenna", "Punta Marina": "Ravenna"}
+# frazioni e località delle province di citta_cfg → comune (es. «Lido degli Estensi» → Comacchio)
+ALIAS = {a: c for v in (_CC.CITTA.values() if _CC else []) for a, c in v.get("alias", {}).items()}
 # città piccole: una pagina senza serate è normale, non un allarme
-PICCOLE = {"fi", "ra"}
+PICCOLE = {"fi", "ra"} | ({k for k in (_CC.CITTA if _CC else {}) if k not in ("fi", "ra")})
 SCARTA_LUOGHI = re.compile(r"^(tba|secret location.*|unnamed.*|location segreta.*)$", re.I)
 # nomi dei locali come li scriviamo già nel sito
 RINOMINA = {"Dumbo": "DumBO", "DURO": "Duro", "Apollo Club": "Apollo Milano", "BIKO": "Biko", "Tunnel": "Tunnel Club",
@@ -108,7 +125,7 @@ def leggi_pagina(t, chiave):
         loc = ((e.get("location") or {}).get("address") or {}).get("addressLocality", "")
         if chiave in COMUNI_OK and loc and loc.lower() not in COMUNI_OK[chiave]:
             continue
-        citta = COMUNE.get(luogo) or (NOMI_CITTA.get(loc) or capo if loc in NOMI_CITTA else loc)
+        citta = COMUNE.get(luogo) or (NOMI_CITTA.get(loc) or capo if loc in NOMI_CITTA else ALIAS.get(loc.lower(), loc))
         desc = descrizione_serata(titolo, luogo, tutti[:5], ora)   # 5/12: tutti i nomi, anche quelli già nel titolo
         righe.append({"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": luogo, "citta": citta,
                       "genere": "Serate e club", "tipo": "", "rassegna": "", "descrizione": desc,

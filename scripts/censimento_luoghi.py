@@ -179,11 +179,15 @@ def sonde(nome, prov_mm):
     prove = {"mymovies": [(prov_mm, f"https://www.mymovies.it/cinema/{prov_mm}/")],
              "movieplayer": [(s, f"https://movieplayer.it/cinema/{s}/")],
              "arte": [(s, f"https://www.arte.it/calendario-arte/{s}/")],
-             "dice": [(s, f"https://dice.fm/browse/{s}")]}
+             "dice": [(s, f"https://dice.fm/browse/{s}")],
+             # 6/12/2026: serate nei club (serate.py legge il codice «techno» di citta_cfg); la pagina deve avere le serate
+             "techno": [(s, f"https://www.technoairlines.com/events/{s}")]}
     for k, lista in prove.items():
         for cod, url in lista:
             try:
                 h = scarica(url)
+                if k == "techno" and "Techno events in" not in h:   # il sito risponde anche per città che non ha
+                    continue
                 if len(h) > 2000 and not re.search(r"pagina non trovata|page not found|404", h[:3000], re.I):
                     out[k] = cod
                     break
