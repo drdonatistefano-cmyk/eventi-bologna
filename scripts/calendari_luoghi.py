@@ -30,9 +30,16 @@ MESI = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giug
         "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10, "nov": 11, "dic": 12}
 CAT_FONTE = {"teatro": ("teatro", ["spettacoli"]), "musica": ("locale", ["concerti"]), "evento": ("locale", ["spettacoli", "concerti"]),
              # 6/12/2026 (mostre deboli a Modena e Forlì-Cesena): anche i musei, con la pagina delle mostre temporanee
-             "museo": ("museo", ["mostre"])}
+             "museo": ("museo", ["mostre"]),
+             # 6/12/2026 (incontri vuoti a Modena, Forlì-Cesena e Firenze): le biblioteche, con la pagina di incontri e presentazioni
+             "biblioteca": ("biblioteca", ["incontri"])}
 PAROLE_MOSTRE = [("mostre", 5), ("mostra", 5), ("esposizion", 5), ("exhibition", 4), ("in corso", 4), ("temporane", 4),
                  ("eventi", 2), ("calendario", 2), ("agenda", 2), ("news", 0)]
+PAROLE_INCONTRI = [("incontri", 5), ("presentazion", 5), ("autori", 4), ("eventi", 4), ("iniziative", 4), ("appuntamenti", 4),
+                   ("conferenz", 3), ("calendario", 2), ("agenda", 2), ("news", 0)]
+# categorie con una pagina speciale: (parole per scegliere il link, di che cosa deve parlare la pagina, date future minime)
+SPECIALI = {"museo": (PAROLE_MOSTRE, r"(?i)mostr|esposizion|exhibition", 2),
+            "biblioteca": (PAROLE_INCONTRI, r"(?i)incontr|presentazion|autor|conferenz|lettur", 2)}
 
 
 def scarica(url, pausa=0.7):
@@ -88,8 +95,11 @@ def link_programma(base, h, oggi, parole=None):
     return sorted(out, key=lambda u: (-out[u], len(u)))
 
 
-def calendario(sito, oggi, museo=False):
-    """(pagina, date future, esito) per un sito; per un museo la pagina delle mostre, che deve parlare di mostre"""
+def calendario(sito, oggi, museo=False, cat=None):
+    """(pagina, date future, esito) per un sito; per un museo la pagina delle mostre (deve parlare di mostre), per una
+    biblioteca quella di incontri e presentazioni (6/12/2026). museo=True vale come cat="museo"."""
+    cat = cat or ("museo" if museo else None)
+    parole, tema, minimo = SPECIALI.get(cat, (None, None, 3))
     if not sito.startswith("http"):
         sito = "https://" + sito
     if NO_DOMINI.search(sito):
@@ -99,18 +109,18 @@ def calendario(sito, oggi, museo=False):
     except Exception as e:
         return "", 0, f"sito non raggiungibile ({type(e).__name__})"
     migliore, n_m = base, date_future(testo(h), oggi)
-    if museo and not re.search(r"(?i)mostr|esposizion|exhibition", testo(h)):
+    if tema and not re.search(tema, testo(h)):
         n_m = 0
-    for u in link_programma(base, h, oggi, PAROLE_MOSTRE if museo else None)[:2]:
+    for u in link_programma(base, h, oggi, parole)[:2]:
         try:
             uu, hh = scarica(u)
         except Exception:
             continue
         tt = testo(hh)
-        n = date_future(tt, oggi) if (not museo or re.search(r"(?i)mostr|esposizion|exhibition", tt)) else 0
+        n = date_future(tt, oggi) if (not tema or re.search(tema, tt)) else 0
         if n > n_m or (n == n_m and n and migliore == base):
             migliore, n_m = uu, n
-    if n_m >= (2 if museo else 3):
+    if n_m >= minimo:
         return migliore, n_m, "ok"
     return migliore, n_m, "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
 
@@ -124,7 +134,7 @@ def cerca(sigla, oggi=None, limite=400):
             continue
         if len(out) >= limite:
             break
-        pag, n, esito = calendario(l["sito"], oggi, museo=l["cat"] == "museo")
+        pag, n, esito = calendario(l["sito"], oggi, cat=l["cat"])
         out.append({"nome": l["nome"], "comune": l["comune"], "cat": l["cat"], "sito": l["sito"], "pagina": pag, "date_future": n, "esito": esito})
     json.dump({"sigla": sigla, "data": oggi.isoformat(), "luoghi": out}, open(os.path.join(CEN, f"calendari_{sigla}.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
@@ -149,7 +159,7 @@ def applica(sigla, data=None):
         if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
             continue
         tipo, copre = CAT_FONTE[l["cat"]]
-        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + ("mostre" if l["cat"] == "museo" else "programma"), "url": l["pagina"], "tipo": tipo,
+        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + {"museo": "mostre", "biblioteca": "incontri"}.get(l["cat"], "programma"), "url": l["pagina"], "tipo": tipo,
                             "copre": copre, "sorveglia": True,
                             "note": f"dal censimento dei luoghi del {c['data']} ({l['date_future']} date nei prossimi sei mesi)"})
         noti.add((sigla, dom(l["pagina"])))

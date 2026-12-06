@@ -51,11 +51,12 @@
   },
   {
    "id": "calendari",
-   "nome": "Pagine del programma di teatri, locali e musei trovate dal censimento",
+   "nome": "Pagine del programma di teatri, locali, musei e biblioteche trovate dal censimento",
    "sezioni": [
     "spettacoli",
     "club",
-    "mostre"
+    "mostre",
+    "incontri"
    ],
    "ambito": "luogo",
    "province": "tutte",
@@ -81,9 +82,9 @@
     "club"
    ],
    "ambito": "città",
-   "province": "bo mi fi ra",
+   "province": "tutte (dove il sito ha la pagina della città)",
    "programma": "serate.py",
-   "accensione": "a mano: voce in CITTA di serate.py se il sito ha la pagina della città"
+   "accensione": "automatico: codice «techno» in citta_cfg (la sonda del censimento lo prova; serate.py lo legge)"
   },
   {
    "id": "arte",

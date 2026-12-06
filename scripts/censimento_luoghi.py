@@ -32,7 +32,8 @@ WIKIDATA = "https://query.wikidata.org/sparql"
 # sigla -> pagina provincia su mymovies (quando non è in citta_cfg)
 MYMOVIES = {"bo": "bologna", "mi": "milano"}
 CATEGORIE = {"cinema": "cinema", "theatre": "teatro", "concert_hall": "teatro", "arts_centre": "teatro",
-             "nightclub": "musica", "music_venue": "musica", "events_venue": "evento", "museum": "museo", "gallery": "museo"}
+             "nightclub": "musica", "music_venue": "musica", "events_venue": "evento", "museum": "museo", "gallery": "museo",
+             "library": "biblioteca"}   # 6/12/2026: biblioteche, i luoghi degli incontri e delle presentazioni
 STOP = {"cinema", "cine", "cinemas", "multisala", "multiplex", "teatro", "teatri", "museo", "musei", "civico", "civica",
         "comunale", "sala", "club", "arena", "auditorium", "galleria", "gallery", "centro", "spazio", "della", "delle",
         "dello", "degli", "dei", "del", "di", "da", "la", "il", "lo", "le", "gli", "the", "and", "e", "ed", "al", "alla",
@@ -92,7 +93,7 @@ def scarica(url, dati=None, pausa=1.0, prove=2):
 def osm(iso):
     q = f"""[out:json][timeout:240];
 area["ISO3166-2"="{iso}"]->.p;
-(nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall)$"];
+(nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall|library)$"];
  nwr(area.p)["tourism"~"^(museum|gallery)$"];);
 out center tags;
 rel(area.p)["boundary"="administrative"]["admin_level"="8"];
@@ -282,7 +283,7 @@ def confronta(luoghi, gia):
             ok = (not n["comune"] or not l["comune"] or chiave(n["comune"]) == chiave(l["comune"])) and \
                  any(stesso_nome(nome, n["nome"], l["comune"]) for nome in [l["nome"], *l.get("altri_nomi", [])])
             if not ok and n.get("lat") and l.get("lat"):
-                ok = distanza((n["lat"], n["lon"]), (l["lat"], l["lon"])) < 60 and bool(parole(n["nome"]) & parole(l["nome"]) or l["cat"] != "museo")
+                ok = distanza((n["lat"], n["lon"]), (l["lat"], l["lon"])) < 60 and bool(parole(n["nome"]) & parole(l["nome"]) or l["cat"] not in ("museo", "biblioteca"))
             if ok:
                 l["coperto"], l["coperto_da"] = True, f'{n["cosa"]}: {n["nome"]}'
                 break
@@ -371,7 +372,7 @@ def censisci(sigla, nome=None, prov_mm=None):
 
 # ---------------------------------------------------------------- scrittura
 NOMI_CAT = {"cinema": "Cinema", "teatro": "Teatri e sale da concerto", "musica": "Locali con musica", "evento": "Spazi per eventi",
-            "museo": "Musei e gallerie (mostre)"}
+            "museo": "Musei e gallerie (mostre)", "biblioteca": "Biblioteche (incontri e presentazioni)"}
 
 
 def riassunto(rap):
@@ -386,7 +387,7 @@ def riassunto(rap):
         if not manca:
             continue
         r.append(f"### {titolo}: {len(manca)} da guardare")
-        for l in manca[:60 if cat != "museo" else 40]:
+        for l in manca[:40 if cat in ("museo", "biblioteca") else 60]:
             seg = {0: "🔴", 1: "🟠", 2: "⚪"}[l["priorita"]]
             extra = [", ".join(l["fonti"])]
             if l.get("film_oggi") is not None:

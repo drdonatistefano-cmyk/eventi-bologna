@@ -87,7 +87,7 @@ def tabella(oggi=None):
             fam = famiglie(cat, sigla, sez if sez != "club" else "club")
             stato = "vuota" if n == 0 else "debole" if n < SOGLIA[sez] else "ok"
             luoghi_fuori = {"spettacoli": cen.get("teatro", 0), "club": cen.get("musica", 0), "mostre": cen.get("museo", 0),
-                            "cinema": cen.get("cinema", 0), "incontri": 0}[sez]
+                            "cinema": cen.get("cinema", 0), "incontri": cen.get("biblioteca", 0)}[sez]
             r["celle"][sez] = {"voci": n, "famiglie": fam, "stato": stato, "luoghi_fuori": luoghi_fuori}
         righe.append(r)
     return righe

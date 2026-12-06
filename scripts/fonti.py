@@ -32,7 +32,7 @@ import citta_cfg as CC  # noqa: E402
 MAPPA = os.path.join(RADICE, "dati", "fonti.json")
 SENTINELLA = os.path.join(RADICE, "dati", "sentinella.json")
 STATO = os.path.join(RADICE, "dati", "sentinella_stato.json")
-TIPI = {"aggregatore", "portale", "teatro", "locale", "palazzetto", "cinema", "sport", "biglietteria", "museo"}   # museo: 6/12/2026, mostre dei musei civici fuori dai portali
+TIPI = {"aggregatore", "portale", "teatro", "locale", "palazzetto", "cinema", "sport", "biglietteria", "museo", "biblioteca"}   # museo: 6/12/2026, mostre dei musei civici fuori dai portali; biblioteca: 6/12/2026, incontri e presentazioni
 MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 
 
