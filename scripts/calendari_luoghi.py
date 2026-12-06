@@ -158,7 +158,7 @@ def applica(sigla, data=None):
             continue
         if not l["pagina"].startswith("https://"):   # la mappa delle fonti vuole indirizzi https (fonti.py --controlla)
             continue
-        if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
+        if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b|scolastic|\bliceo\b|istituto (comprensivo|tecnico|superiore)|universit", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
             continue
         tipo, copre = CAT_FONTE[l["cat"]]
         f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + {"museo": "mostre", "biblioteca": "incontri"}.get(l["cat"], "programma"), "url": l["pagina"], "tipo": tipo,

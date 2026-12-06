@@ -254,23 +254,6 @@
    "priorita": 0
   },
   {
-   "nome": "San Luigi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Corsico",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/milano/corsico/6398/",
-   "film_oggi": 1,
-   "indirizzo": "Via Dante, 3 - Corsico (Milano)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
    "nome": "Cinema Teatro Italia",
    "cat": "cinema",
    "fonti": [
@@ -285,23 +268,6 @@
    "mymovies": "https://www.mymovies.it/cinema/milano/garbagnatemilanese/5715/",
    "film_oggi": 2,
    "indirizzo": "Via Varese, 25/A - Via Vismara, 2 - Garbagnate Milanese (Milano)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cine-Teatro San Giovanni Bosco",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Gessate",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/milano/gessate/7271/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza Roma, 4 - Gessate (Milano)",
-   "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
@@ -362,59 +328,6 @@
    "priorita": 0
   },
   {
-   "nome": "Gregorianum",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Milano",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/milano/6483/",
-   "film_oggi": 1,
-   "indirizzo": "Via Settala, 27 - Milano",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Wanted Clan",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Milano",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/milano/22892/",
-   "film_oggi": 3,
-   "indirizzo": "Via Tertulliano, 68 - Milano.",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Multisala Le Giraffe",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/2525339105",
-   "comune": "Paderno Dugnano",
-   "lat": 45.5557442,
-   "lon": 9.1634313,
-   "sito": "https://www.legiraffe.it/il-multisala.html",
-   "mymovies": "https://www.mymovies.it/cinema/milano/padernodugnano/6759/",
-   "film_oggi": 18,
-   "indirizzo": "Via Brasile, 4-6 Villaggio Ambrosiano - Paderno Dugnano (Milano)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
    "nome": "Cinema Agorà",
    "cat": "cinema",
    "fonti": [
@@ -429,23 +342,6 @@
    "mymovies": "https://www.mymovies.it/cinema/milano/robeccosulnaviglio/5598/",
    "film_oggi": 1,
    "indirizzo": "Piazza XXI Luglio, 29 - Robecco sul Naviglio (Milano)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Fellini",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Rozzano",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/milano/rozzano/6139/",
-   "film_oggi": 4,
-   "indirizzo": "Viale Lombardia, 53 - Rozzano (Milano)",
-   "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
@@ -480,21 +376,6 @@
    "lon": 8.9010193,
    "sito": "",
    "wikidata": "Q114267067",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Auditorium San Luigi",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/136735514",
-   "comune": "Garbagnate Milanese",
-   "lat": 45.5745266,
-   "lon": 9.0777952,
-   "sito": "https://www.cineteatrogarbagnate.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -575,24 +456,6 @@
    "lat": 45.48444,
    "lon": 9.2121124,
    "sito": "https://www.areapergolesi.events/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa Occupata Gorizia",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13357877501",
-   "comune": "Milano",
-   "lat": 45.4818977,
-   "lon": 9.182108,
-   "sito": "https://puntello.org/place/Casa%20Occupata%20Gorizia",
-   "altri_nomi": [
-    "CKC Dogana Occupata"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -718,40 +581,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Agricolo \"Angelo Masperi\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3689213981",
-   "comune": "Albairate",
-   "lat": 45.418674,
-   "lon": 8.93434,
-   "sito": "",
-   "wikidata": "Q3867657",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Storico Alfa Romeo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1999714492",
-   "comune": "Arese",
-   "lat": 45.5579656,
-   "lon": 9.047162,
-   "sito": "https://www.museoalfaromeo.com/",
-   "wikidata": "Q1851610",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Kartell Museum",
    "cat": "museo",
    "fonti": [
@@ -797,21 +626,6 @@
    "altri_nomi": [
     "MUMAC"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Falsi D'autore -quadri, mostra d'arte",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13094517086",
-   "comune": "Bresso",
-   "lat": 45.5016482,
-   "lon": 9.1948501,
-   "sito": "https://www.mariasidoli.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -950,38 +764,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo storico civico cuggionese",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13943353616",
-   "comune": "Cuggiono",
-   "lat": 45.5043522,
-   "lon": 8.8167859,
-   "sito": "http://www.museocuggiono.it",
-   "wikidata": "Q55376350",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Mostra permanente della vita contadina e delle fornaci",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55376394",
-   "lat": 45.57659,
-   "lon": 9.074163,
-   "comune": "Garbagnate Milanese",
-   "sito": "http://www.comune.garbagnate-milanese.mi.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del Siolo",
    "cat": "museo",
    "fonti": [
@@ -992,26 +774,6 @@
    "lat": 45.5621038,
    "lon": 9.0761986,
    "sito": "https://comune.garbagnate-milanese.mi.it/servizio/museo-di-siolo/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Villa Visconti Borromeo Arese Litta",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3810549825",
-   "comune": "Lainate",
-   "lat": 45.571432,
-   "lon": 9.0265841,
-   "sito": "https://www.villalittalainate.it",
-   "wikidata": "Q4012634",
-   "altri_nomi": [
-    "Villa Litta"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1128,21 +890,6 @@
    "lon": 9.1590329,
    "sito": "https://fondazioneaem.it/aemuseum/",
    "wikidata": "Q131277854",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Abc-Arte One Of",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5297415107",
-   "comune": "Milano",
-   "lat": 45.4535288,
-   "lon": 9.1814587,
-   "sito": "https://www.abc-arte.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1292,38 +1039,6 @@
    "priorita": 1
   },
   {
-   "nome": "Galleria Gaburro",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13278193172",
-   "comune": "Milano",
-   "lat": 45.4649392,
-   "lon": 9.1992038,
-   "sito": "https://www.galleriagaburro.com/home/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Galleria Massimo De Carlo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6811509255",
-   "comune": "Milano",
-   "lat": 45.482649,
-   "lon": 9.2233211,
-   "sito": "https://massimodecarlo.com",
-   "wikidata": "Q37158454",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Galleria Patricia Armocida",
    "cat": "museo",
    "fonti": [
@@ -1381,21 +1096,6 @@
    "lon": 9.220560165,
    "comune": "Milano",
    "sito": "http://www.isisuf.org/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Memoriale della Shoah",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2531342458",
-   "comune": "Milano",
-   "lat": 45.4882174,
-   "lon": 9.2082011,
-   "sito": "https://www.memorialeshoah.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1533,36 +1233,6 @@
    "lon": 9.22845,
    "comune": "Milano",
    "sito": "https://museopropatria.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Somaini",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q118743867",
-   "lat": 45.452959896,
-   "lon": 9.196417982,
-   "comune": "Milano",
-   "sito": "https://www.francescosomaini.org",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo d'arte e scienza",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9560235279",
-   "comune": "Milano",
-   "lat": 45.4702658,
-   "lon": 9.1824555,
-   "sito": "https://museoartescienza.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1707,38 +1377,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo storico dei vigili del fuoco di Milano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/9571051169",
-   "comune": "Milano",
-   "lat": 45.4842265,
-   "lon": 9.1745284,
-   "sito": "https://www.museovvfmilano.it/",
-   "wikidata": "Q16337855",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museum Of The Senses",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13142354751",
-   "comune": "Milano",
-   "lat": 45.4809278,
-   "lon": 9.1904539,
-   "sito": "https://museumofsenses.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "My Vintage - Vespe Piaggio",
    "cat": "museo",
    "fonti": [
@@ -1764,21 +1402,6 @@
    "lon": null,
    "comune": "Milano",
    "sito": "http://www.civicheraccoltestoriche.mi.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Primo Marella Gallery Milan",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/8868217599",
-   "comune": "Milano",
-   "lat": 45.495431,
-   "lon": 9.1830877,
-   "sito": "https://www.primomarellagallery.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1844,21 +1467,6 @@
    "lon": 9.20396,
    "comune": "Milano",
    "sito": "http://www.provincia.milano.it/cultura/spazi/spaziooberdan/index.html",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Spazio papel",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13428351844",
-   "comune": "Milano",
-   "lat": 45.4554532,
-   "lon": 9.1682141,
-   "sito": "https://spaziopapel.net/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1956,21 +1564,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Civico Angelo Comolli",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112944234",
-   "lat": null,
-   "lon": null,
-   "comune": "Morimondo",
-   "sito": "http://www.abbaziamorimondo.it/musei/museo-comolli",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo dei Presepi e di Arte Sacra",
    "cat": "museo",
    "fonti": [
@@ -1998,21 +1591,6 @@
    "lon": 8.9545419,
    "sito": "https://www.abbaziamorimondo.it/musei/museo-dellabbazia",
    "wikidata": "Q55379149",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa Testori",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/61727748",
-   "comune": "Novate Milanese",
-   "lat": 45.5292829,
-   "lon": 9.1367994,
-   "sito": "https://www.casatestori.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2064,26 +1642,6 @@
    "wikidata": "Q27992733",
    "altri_nomi": [
     "Museo Crespi Bonsai"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo storico culturale Carla Musazzi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4907188588",
-   "comune": "Parabiago",
-   "lat": 45.55569,
-   "lon": 8.9476132,
-   "sito": "",
-   "wikidata": "Q27992729",
-   "altri_nomi": [
-    "Museo Carla Musazzi"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2185,21 +1743,6 @@
    "lon": 9.4893851,
    "sito": "",
    "wikidata": "Q55376649",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Villa San Carlo Borromeo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55387006",
-   "lat": 45.5779,
-   "lon": 9.119067,
-   "comune": "Senago",
-   "sito": "http://www.villasancarloborromeo.com",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2624,21 +2167,6 @@
    "priorita": 1
   },
   {
-   "nome": "La Balera dell'Ortica",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5639947806",
-   "comune": "Segrate",
-   "lat": 45.4700413,
-   "lon": 9.2403004,
-   "sito": "https://www.labaleradellortica.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Live Club",
    "cat": "musica",
    "fonti": [
@@ -2669,40 +2197,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cinema Teatro S.Luigi",
-   "cat": "teatro",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/4585642653",
-   "comune": "Binasco",
-   "lat": 45.3332177,
-   "lon": 9.1002474,
-   "sito": "https://www.binasco2000.com/#cinema",
-   "mymovies": "https://www.mymovies.it/cinema/milano/binasco/6522/",
-   "film_oggi": 1,
-   "indirizzo": "Largo Andrea Loriga, 1 - Binasco (Milano)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro La Bolla",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/684864706",
-   "comune": "Bollate",
-   "lat": 45.5452321,
-   "lon": 9.1132834,
-   "sito": "https://www.labollateatro.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cinema Teatro San Giuseppe",
    "cat": "teatro",
    "fonti": [
@@ -2722,21 +2216,6 @@
    "priorita": 1
   },
   {
-   "nome": "Laboratorio Nuova Arte di Chiara Crepaldi",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/14216225401",
-   "comune": "Bresso",
-   "lat": 45.5245397,
-   "lon": 9.173088,
-   "sito": "http://chiaracrepaldi.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatrino Breda",
    "cat": "teatro",
    "fonti": [
@@ -2749,21 +2228,6 @@
    "lon": 9.2108583,
    "sito": "",
    "wikidata": "Q30092587",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Bruno Munari",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/170004953",
-   "comune": "Bresso",
-   "lat": 45.5024959,
-   "lon": 9.1833912,
-   "sito": "https://www.teatrodelburatto.com/il-teatro-bruno-munari",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2789,21 +2253,6 @@
    "priorita": 1
   },
   {
-   "nome": "Auditorium Angelo Paccagnini",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1695921914",
-   "comune": "Castano Primo",
-   "lat": 45.5483167,
-   "lon": 8.7779999,
-   "sito": "http://www.auditoriumapaccagnini.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Spazio Teatro 89",
    "cat": "teatro",
    "fonti": [
@@ -2816,21 +2265,6 @@
    "lon": 9.1093713,
    "sito": "",
    "wikidata": "Q120038757",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "il MOSAIKO",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13929505429",
-   "comune": "Corbetta",
-   "lat": 45.4668098,
-   "lon": 8.9096712,
-   "sito": "https://ilmosaiko.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2891,21 +2325,6 @@
    "lat": 45.5545205,
    "lon": 9.1931103,
    "sito": "www.torredellacquedotto.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro San Giovanni Bosco",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11166775398",
-   "comune": "Cusano Milanino",
-   "lat": 45.5561466,
-   "lon": 9.1929137,
-   "sito": "https://www.cinemasgbosco.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2975,53 +2394,6 @@
    "lon": 9.1716978,
    "sito": "https://www.catcrepaxpaperart.com/",
    "wikidata": "Q21551956",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Atelier Carlo Colla & Figli",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13296917816",
-   "comune": "Milano",
-   "lat": 45.4326023,
-   "lon": 9.178101,
-   "sito": "https://marionettecolla.org/",
-   "wikidata": "Q120070619",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Auditorium Giovanni Testori",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3147227479",
-   "comune": "Milano",
-   "lat": 45.4860424,
-   "lon": 9.1959558,
-   "sito": "https://www.galleriagiovannibonelli.com/contatti/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa degli artisti",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/42130418",
-   "comune": "Milano",
-   "lat": 45.4767357,
-   "lon": 9.1833517,
-   "sito": "https://www.casadegliartisti.net/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3107,21 +2479,6 @@
    "priorita": 1
   },
   {
-   "nome": "Institut Français Milano",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5763639451",
-   "comune": "Milano",
-   "lat": 45.4655317,
-   "lon": 9.171617,
-   "sito": "https://www.institutfrancais.it/milano",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "L'Artè",
    "cat": "teatro",
    "fonti": [
@@ -3149,21 +2506,6 @@
    "lon": 9.1779104,
    "sito": "",
    "wikidata": "Q46496742",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Rosetum",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/995613962",
-   "comune": "Milano",
-   "lat": 45.4670071,
-   "lon": 9.1403155,
-   "sito": "https://rosetum.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3221,38 +2563,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Caboto",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/316458760",
-   "comune": "Milano",
-   "lat": 45.4621956,
-   "lon": 9.1562253,
-   "sito": "https://www.teatrocaboto.com/",
-   "wikidata": "Q120038136",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Degli Olivetani",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q28670370",
-   "lat": 45.462384,
-   "lon": 9.169323,
-   "comune": "Milano",
-   "sito": "https://www.teatrocolla.org/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro La Cucina",
    "cat": "teatro",
    "fonti": [
@@ -3283,23 +2593,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Ringhiera",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7643286220",
-   "comune": "Milano",
-   "lat": 45.4272007,
-   "lon": 9.1747759,
-   "sito": "https://www.atirteatroringhiera.it/",
-   "wikidata": "Q120038131",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro San Domingo",
    "cat": "teatro",
    "fonti": [
@@ -3325,38 +2618,6 @@
    "lon": 9.187773,
    "comune": "Milano",
    "sito": "http://www.teatrosmeraldo.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro del Vigentino",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/449766495",
-   "comune": "Milano",
-   "lat": 45.4379632,
-   "lon": 9.2026888,
-   "sito": "https://www.teatrodelvigentino.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro della Contraddizione",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3652841909",
-   "comune": "Milano",
-   "lat": 45.4546573,
-   "lon": 9.2021405,
-   "sito": "https://teatrodellacontraddizione.it/",
-   "wikidata": "Q120038123",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3438,21 +2699,6 @@
    "lat": 45.4276895,
    "lon": 9.3048696,
    "sito": "https://www.oltheatre.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Civico Roberto De Silva",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/554637420",
-   "comune": "Rho",
-   "lat": 45.5274534,
-   "lon": 9.0459246,
-   "sito": "https://www.teatrocivicorho.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4195,21 +3441,6 @@
    "priorita": 2
   },
   {
-   "nome": "L.U.Me. – Laboratorio Universitario Metropolitano",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13660788801",
-   "comune": "Milano",
-   "lat": 45.4770988,
-   "lon": 9.1992139,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Centro Polifunzionale \"Ex Centrale Termica\"",
    "cat": "evento",
    "fonti": [
@@ -4819,21 +4050,6 @@
    "lat": null,
    "lon": null,
    "comune": "Rozzano",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo storico del Risorgimento",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4332152619",
-   "comune": "Santo Stefano Ticino",
-   "lat": 45.4849863,
-   "lon": 8.9227401,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6396,6 +5612,40 @@
    "priorita": 0
   },
   {
+   "nome": "San Luigi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Corsico",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/milano/corsico/6398/",
+   "film_oggi": 1,
+   "indirizzo": "Via Dante, 3 - Corsico (Milano)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro S.Luigi (Binasco)",
+   "priorita": 0
+  },
+  {
+   "nome": "Cine-Teatro San Giovanni Bosco",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Gessate",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/milano/gessate/7271/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Roma, 4 - Gessate (Milano)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro San Giovanni Bosco (Cusano Milanino)",
+   "priorita": 0
+  },
+  {
    "nome": "Cinema Sala Argentia",
    "cat": "cinema",
    "fonti": [
@@ -6646,6 +5896,23 @@
    "priorita": 0
   },
   {
+   "nome": "Gregorianum",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Milano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/milano/6483/",
+   "film_oggi": 1,
+   "indirizzo": "Via Settala, 27 - Milano",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Gregorianum",
+   "priorita": 0
+  },
+  {
    "nome": "Noise il cinemino",
    "cat": "cinema",
    "fonti": [
@@ -6827,6 +6094,23 @@
    "priorita": 0
   },
   {
+   "nome": "Wanted Clan",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Milano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/milano/22892/",
+   "film_oggi": 3,
+   "indirizzo": "Via Tertulliano, 68 - Milano.",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Wanted Clan",
+   "priorita": 0
+  },
+  {
    "nome": "iL Martinitt",
    "cat": "cinema",
    "fonti": [
@@ -6841,6 +6125,25 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Martinitt",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Multisala Le Giraffe",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2525339105",
+   "comune": "Paderno Dugnano",
+   "lat": 45.5557442,
+   "lon": 9.1634313,
+   "sito": "https://www.legiraffe.it/il-multisala.html",
+   "mymovies": "https://www.mymovies.it/cinema/milano/padernodugnano/6759/",
+   "film_oggi": 18,
+   "indirizzo": "Via Brasile, 4-6 Villaggio Ambrosiano - Paderno Dugnano (Milano)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Multisala Le Giraffe",
    "priorita": 0
   },
   {
@@ -6860,6 +6163,23 @@
    "indirizzo": "Viale San Francesco, 33 - Pioltello (Milano)",
    "coperto": true,
    "coperto_da": "sala del cinema: UCI Cinemas Pioltello",
+   "priorita": 0
+  },
+  {
+   "nome": "Fellini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Rozzano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/milano/rozzano/6139/",
+   "film_oggi": 4,
+   "indirizzo": "Viale Lombardia, 53 - Rozzano (Milano)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Fellini",
    "priorita": 0
   },
   {
@@ -6971,6 +6291,21 @@
    "priorita": 0
   },
   {
+   "nome": "Auditorium San Luigi",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/136735514",
+   "comune": "Garbagnate Milanese",
+   "lat": 45.5745266,
+   "lon": 9.0777952,
+   "sito": "https://www.cineteatrogarbagnate.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro S.Luigi (Binasco)",
+   "priorita": 1
+  },
+  {
    "nome": "Cinema Teatro Galleria",
    "cat": "cinema",
    "fonti": [
@@ -7042,6 +6377,24 @@
    "priorita": 1
   },
   {
+   "nome": "Casa Occupata Gorizia",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13357877501",
+   "comune": "Milano",
+   "lat": 45.4818977,
+   "lon": 9.182108,
+   "sito": "https://puntello.org/place/Casa%20Occupata%20Gorizia",
+   "altri_nomi": [
+    "CKC Dogana Occupata"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Casa Occupata Gorizia (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Dream Factory - Location Eventi",
    "cat": "evento",
    "fonti": [
@@ -7054,6 +6407,55 @@
    "sito": "https://www.dreamfactory.it",
    "coperto": true,
    "coperto_da": "serate: Bar Studios Factory",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Agricolo \"Angelo Masperi\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3689213981",
+   "comune": "Albairate",
+   "lat": 45.418674,
+   "lon": 8.93434,
+   "sito": "",
+   "wikidata": "Q3867657",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Civico Angelo Comolli (Morimondo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Storico Alfa Romeo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1999714492",
+   "comune": "Arese",
+   "lat": 45.5579656,
+   "lon": 9.047162,
+   "sito": "https://www.museoalfaromeo.com/",
+   "wikidata": "Q1851610",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Storico Alfa Romeo (Arese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Falsi D'autore -quadri, mostra d'arte",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13094517086",
+   "comune": "Bresso",
+   "lat": 45.5016482,
+   "lon": 9.1948501,
+   "sito": "https://www.mariasidoli.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Mostra permanente della vita contadina e delle fornaci (Garbagnate Milanese)",
    "priorita": 1
   },
   {
@@ -7071,6 +6473,73 @@
    "wikidata": "Q3868213",
    "coperto": true,
    "coperto_da": "mostre: Museo Nazionale di Fotografia",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico civico cuggionese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13943353616",
+   "comune": "Cuggiono",
+   "lat": 45.5043522,
+   "lon": 8.8167859,
+   "sito": "http://www.museocuggiono.it",
+   "wikidata": "Q55376350",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Storico Alfa Romeo (Arese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente della vita contadina e delle fornaci",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55376394",
+   "lat": 45.57659,
+   "lon": 9.074163,
+   "comune": "Garbagnate Milanese",
+   "sito": "http://www.comune.garbagnate-milanese.mi.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Mostra permanente della vita contadina e delle fornaci (Garbagnate Milanese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Visconti Borromeo Arese Litta",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3810549825",
+   "comune": "Lainate",
+   "lat": 45.571432,
+   "lon": 9.0265841,
+   "sito": "https://www.villalittalainate.it",
+   "wikidata": "Q4012634",
+   "altri_nomi": [
+    "Villa Litta"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Villa Visconti Borromeo Arese Litta (Lainate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Abc-Arte One Of",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5297415107",
+   "comune": "Milano",
+   "lat": 45.4535288,
+   "lon": 9.1814587,
+   "sito": "https://www.abc-arte.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Abc-Arte One Of (Milano)",
    "priorita": 1
   },
   {
@@ -7282,6 +6751,38 @@
    "priorita": 1
   },
   {
+   "nome": "Galleria Gaburro",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13278193172",
+   "comune": "Milano",
+   "lat": 45.4649392,
+   "lon": 9.1992038,
+   "sito": "https://www.galleriagaburro.com/home/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Galleria Gaburro (Milano)",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria Massimo De Carlo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6811509255",
+   "comune": "Milano",
+   "lat": 45.482649,
+   "lon": 9.2233211,
+   "sito": "https://massimodecarlo.com",
+   "wikidata": "Q37158454",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Galleria Massimo De Carlo (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Gallerie d'Italia – Milano",
    "cat": "museo",
    "fonti": [
@@ -7319,6 +6820,21 @@
    "wikidata": "Q51105",
    "coperto": true,
    "coperto_da": "mostre: Museo del Duomo di Milano",
+   "priorita": 1
+  },
+  {
+   "nome": "Memoriale della Shoah",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2531342458",
+   "comune": "Milano",
+   "lat": 45.4882174,
+   "lon": 9.2082011,
+   "sito": "https://www.memorialeshoah.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Memoriale della Shoah (Milano)",
    "priorita": 1
   },
   {
@@ -7394,6 +6910,21 @@
    "priorita": 1
   },
   {
+   "nome": "Museo Somaini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q118743867",
+   "lat": 45.452959896,
+   "lon": 9.196417982,
+   "comune": "Milano",
+   "sito": "https://www.francescosomaini.org",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Somaini (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo aziendale Mario Buccellati",
    "cat": "museo",
    "fonti": [
@@ -7411,6 +6942,21 @@
    ],
    "coperto": true,
    "coperto_da": "mostre: Museo Bagatti Valsecchi",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte e scienza",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9560235279",
+   "comune": "Milano",
+   "lat": 45.4702658,
+   "lon": 9.1824555,
+   "sito": "https://museoartescienza.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo d'arte e scienza (Milano)",
    "priorita": 1
   },
   {
@@ -7490,6 +7036,38 @@
    "priorita": 1
   },
   {
+   "nome": "Museo storico dei vigili del fuoco di Milano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9571051169",
+   "comune": "Milano",
+   "lat": 45.4842265,
+   "lon": 9.1745284,
+   "sito": "https://www.museovvfmilano.it/",
+   "wikidata": "Q16337855",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Storico Alfa Romeo (Arese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museum Of The Senses",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13142354751",
+   "comune": "Milano",
+   "lat": 45.4809278,
+   "lon": 9.1904539,
+   "sito": "https://museumofsenses.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museum Of The Senses (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Padiglione d'Arte Contemporanea di Milano",
    "cat": "museo",
    "fonti": [
@@ -7544,6 +7122,21 @@
    "priorita": 1
   },
   {
+   "nome": "Primo Marella Gallery Milan",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8868217599",
+   "comune": "Milano",
+   "lat": 45.495431,
+   "lon": 9.1830877,
+   "sito": "https://www.primomarellagallery.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Primo Marella Gallery Milan (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "San Siro Museum",
    "cat": "museo",
    "fonti": [
@@ -7564,6 +7157,21 @@
    "priorita": 1
   },
   {
+   "nome": "Spazio papel",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13428351844",
+   "comune": "Milano",
+   "lat": 45.4554532,
+   "lon": 9.1682141,
+   "sito": "https://spaziopapel.net/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Spazio papel (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "acquario civico di Milano",
    "cat": "museo",
    "fonti": [
@@ -7576,6 +7184,71 @@
    "sito": "https://www.acquariodimilano.it/",
    "coperto": true,
    "coperto_da": "mostre: Acquario Civico I Museo di Storia Naturale",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico Angelo Comolli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112944234",
+   "lat": null,
+   "lon": null,
+   "comune": "Morimondo",
+   "sito": "http://www.abbaziamorimondo.it/musei/museo-comolli",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Civico Angelo Comolli (Morimondo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Testori",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/61727748",
+   "comune": "Novate Milanese",
+   "lat": 45.5292829,
+   "lon": 9.1367994,
+   "sito": "https://www.casatestori.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Casa Testori (Novate Milanese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico culturale Carla Musazzi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4907188588",
+   "comune": "Parabiago",
+   "lat": 45.55569,
+   "lon": 8.9476132,
+   "sito": "",
+   "wikidata": "Q27992729",
+   "altri_nomi": [
+    "Museo Carla Musazzi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Storico Alfa Romeo (Arese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Villa San Carlo Borromeo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55387006",
+   "lat": 45.5779,
+   "lon": 9.119067,
+   "comune": "Senago",
+   "sito": "http://www.villasancarloborromeo.com",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Villa Visconti Borromeo Arese Litta (Lainate)",
    "priorita": 1
   },
   {
@@ -7812,6 +7485,21 @@
    "priorita": 1
   },
   {
+   "nome": "La Balera dell'Ortica",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5639947806",
+   "comune": "Segrate",
+   "lat": 45.4700413,
+   "lon": 9.2403004,
+   "sito": "https://www.labaleradellortica.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Balera dell'Ortica (Segrate)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro Repower",
    "cat": "teatro",
    "fonti": [
@@ -7824,6 +7512,55 @@
    "sito": "https://www.teatrorepower.com",
    "coperto": true,
    "coperto_da": "eventi: Teatro Repower",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro S.Luigi",
+   "cat": "teatro",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4585642653",
+   "comune": "Binasco",
+   "lat": 45.3332177,
+   "lon": 9.1002474,
+   "sito": "https://www.binasco2000.com/#cinema",
+   "mymovies": "https://www.mymovies.it/cinema/milano/binasco/6522/",
+   "film_oggi": 1,
+   "indirizzo": "Largo Andrea Loriga, 1 - Binasco (Milano)",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro S.Luigi (Binasco)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro La Bolla",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/684864706",
+   "comune": "Bollate",
+   "lat": 45.5452321,
+   "lon": 9.1132834,
+   "sito": "https://www.labollateatro.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro La Bolla (Bollate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Laboratorio Nuova Arte di Chiara Crepaldi",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14216225401",
+   "comune": "Bresso",
+   "lat": 45.5245397,
+   "lon": 9.173088,
+   "sito": "http://chiaracrepaldi.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Laboratorio Nuova Arte di Chiara Crepaldi (Bresso)",
    "priorita": 1
   },
   {
@@ -7847,6 +7584,21 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Bruno Munari",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/170004953",
+   "comune": "Bresso",
+   "lat": 45.5024959,
+   "lon": 9.1833912,
+   "sito": "https://www.teatrodelburatto.com/il-teatro-bruno-munari",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Bruno Munari (Bresso)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro della Cooperativa",
    "cat": "teatro",
    "fonti": [
@@ -7864,6 +7616,21 @@
    "priorita": 1
   },
   {
+   "nome": "Auditorium Angelo Paccagnini",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1695921914",
+   "comune": "Castano Primo",
+   "lat": 45.5483167,
+   "lon": 8.7779999,
+   "sito": "http://www.auditoriumapaccagnini.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Civico Angelo Comolli (Morimondo)",
+   "priorita": 1
+  },
+  {
    "nome": "Cineteatro all'aperto",
    "cat": "teatro",
    "fonti": [
@@ -7876,6 +7643,68 @@
    "sito": "https://www.cineteatropax.it/",
    "coperto": true,
    "coperto_da": "sala del cinema: CineTeatro Pax",
+   "priorita": 1
+  },
+  {
+   "nome": "il MOSAIKO",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13929505429",
+   "comune": "Corbetta",
+   "lat": 45.4668098,
+   "lon": 8.9096712,
+   "sito": "https://ilmosaiko.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: il MOSAIKO (Corbetta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro San Giovanni Bosco",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11166775398",
+   "comune": "Cusano Milanino",
+   "lat": 45.5561466,
+   "lon": 9.1929137,
+   "sito": "https://www.cinemasgbosco.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro San Giovanni Bosco (Cusano Milanino)",
+   "priorita": 1
+  },
+  {
+   "nome": "Atelier Carlo Colla & Figli",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13296917816",
+   "comune": "Milano",
+   "lat": 45.4326023,
+   "lon": 9.178101,
+   "sito": "https://marionettecolla.org/",
+   "wikidata": "Q120070619",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Atelier Carlo Colla & Figli (Milano)",
+   "priorita": 1
+  },
+  {
+   "nome": "Auditorium Giovanni Testori",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3147227479",
+   "comune": "Milano",
+   "lat": 45.4860424,
+   "lon": 9.1959558,
+   "sito": "https://www.galleriagiovannibonelli.com/contatti/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro San Giovanni Bosco (Cusano Milanino)",
    "priorita": 1
   },
   {
@@ -7942,6 +7771,21 @@
    "sito": "https://base.milano.it/",
    "coperto": true,
    "coperto_da": "eventi: BASE Milano",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa degli artisti",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/42130418",
+   "comune": "Milano",
+   "lat": 45.4767357,
+   "lon": 9.1833517,
+   "sito": "https://www.casadegliartisti.net/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Casa degli artisti (Milano)",
    "priorita": 1
   },
   {
@@ -8014,6 +7858,21 @@
    "wikidata": "Q112143579",
    "coperto": true,
    "coperto_da": "eventi: Fabbrica del Vapore",
+   "priorita": 1
+  },
+  {
+   "nome": "Institut Français Milano",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5763639451",
+   "comune": "Milano",
+   "lat": 45.4655317,
+   "lon": 9.171617,
+   "sito": "https://www.institutfrancais.it/milano",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Institut Français Milano (Milano)",
    "priorita": 1
   },
   {
@@ -8111,6 +7970,21 @@
    "priorita": 1
   },
   {
+   "nome": "Rosetum",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/995613962",
+   "comune": "Milano",
+   "lat": 45.4670071,
+   "lon": 9.1403155,
+   "sito": "https://rosetum.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Rosetum (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Salone Margherita",
    "cat": "teatro",
    "fonti": [
@@ -8200,6 +8074,23 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Caboto",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/316458760",
+   "comune": "Milano",
+   "lat": 45.4621956,
+   "lon": 9.1562253,
+   "sito": "https://www.teatrocaboto.com/",
+   "wikidata": "Q120038136",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Caboto (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro Carcano",
    "cat": "teatro",
    "fonti": [
@@ -8231,6 +8122,21 @@
    "wikidata": "Q1049376",
    "coperto": true,
    "coperto_da": "eventi: Teatro Dal Verme",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Degli Olivetani",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q28670370",
+   "lat": 45.462384,
+   "lon": 9.169323,
+   "comune": "Milano",
+   "sito": "https://www.teatrocolla.org/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Degli Olivetani (Milano)",
    "priorita": 1
   },
   {
@@ -8372,6 +8278,23 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Ringhiera",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7643286220",
+   "comune": "Milano",
+   "lat": 45.4272007,
+   "lon": 9.1747759,
+   "sito": "https://www.atirteatroringhiera.it/",
+   "wikidata": "Q120038131",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Ringhiera (Milano)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro San Babila",
    "cat": "teatro",
    "fonti": [
@@ -8420,6 +8343,38 @@
    "wikidata": "Q120038137",
    "coperto": true,
    "coperto_da": "eventi: Teatro del Borgo",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro del Vigentino",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/449766495",
+   "comune": "Milano",
+   "lat": 45.4379632,
+   "lon": 9.2026888,
+   "sito": "https://www.teatrodelvigentino.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro del Vigentino (Milano)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro della Contraddizione",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3652841909",
+   "comune": "Milano",
+   "lat": 45.4546573,
+   "lon": 9.2021405,
+   "sito": "https://teatrodellacontraddizione.it/",
+   "wikidata": "Q120038123",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro della Contraddizione (Milano)",
    "priorita": 1
   },
   {
@@ -8477,6 +8432,21 @@
    "wikidata": "Q16337874",
    "coperto": true,
    "coperto_da": "eventi: Piccolo Teatro Studio Melato",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Civico Roberto De Silva",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/554637420",
+   "comune": "Rho",
+   "lat": 45.5274534,
+   "lon": 9.0459246,
+   "sito": "https://www.teatrocivicorho.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Civico Roberto De Silva (Rho)",
    "priorita": 1
   },
   {
@@ -8610,6 +8580,21 @@
    "priorita": 2
   },
   {
+   "nome": "L.U.Me. – Laboratorio Universitario Metropolitano",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13660788801",
+   "comune": "Milano",
+   "lat": 45.4770988,
+   "lon": 9.1992139,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Laboratorio Nuova Arte di Chiara Crepaldi (Bresso)",
+   "priorita": 2
+  },
+  {
    "nome": "Piccolo Museo dei Combattenti e dei Reduci",
    "cat": "museo",
    "fonti": [
@@ -8652,6 +8637,21 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mostre: Museo Nazionale di Fotografia",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo storico del Risorgimento",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4332152619",
+   "comune": "Santo Stefano Ticino",
+   "lat": 45.4849863,
+   "lon": 8.9227401,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Storico Alfa Romeo (Arese)",
    "priorita": 2
   },
   {

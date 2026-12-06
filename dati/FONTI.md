@@ -121,8 +121,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Guerrino Tramonti (Faenza) – mostre](https://www.tramontiguerrino.it/mostre.html) | museo | mostre | domenica e mercoledì |
 | [Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre](https://www.micfaenza.org/) | museo | mostre | domenica e mercoledì |
 | [Pinacoteca Comunale di Faenza (Faenza) – mostre](https://www.pinacotecafaenza.it/eventi/) | museo | mostre | domenica e mercoledì |
-| [Centro visite e museo sul carsismo e la speleologia () – mostre](https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208) | museo | mostre | domenica e mercoledì |
-| [casa-museo Raffaele Bendandi () – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
+| [Centro visite e museo sul carsismo e la speleologia (Brisighella) – mostre](https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208) | museo | mostre | domenica e mercoledì |
+| [casa-museo Raffaele Bendandi (Faenza) – mostre](https://www.casedellamemoria.it/it/gli-eventi.html) | museo | mostre | domenica e mercoledì |
 
 ## Ferrara
 
@@ -141,7 +141,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Casa del pittore - archivio Carlo Tassi (Bondeno) – mostre](https://www.carlotassi.it/carlo-tassi/esposizioni/) | museo | mostre | domenica e mercoledì |
 | [Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre](https://www.museiferrara.it/mostre/) | museo | mostre | domenica e mercoledì |
 | [Palazzina di Marfisa D'Este (Ferrara) – mostre](https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky) | museo | mostre | domenica e mercoledì |
-| [Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani” (Cento) – incontri](https://www.comune.cento.fe.it/it/events) | biblioteca | incontri | domenica e mercoledì |
 | [Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre](https://museorisorgimentoresistenzaferrara.wordpress.com/) | museo | mostre | domenica e mercoledì |
 
 ## Modena
@@ -403,7 +402,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
 - **Pinacoteca Comunale di Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
 - **MUV - Museo della civiltà Villanoviana (Castenaso) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
-- **Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani” (Cento) – incontri**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
 - **Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
 - **Biblioteca Comunale Di Impruneta (Impruneta) – incontri**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
 - **Biblioteca del Museo della Ceramica (Montelupo Fiorentino) – incontri**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
@@ -411,5 +409,5 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Laboratorio Nuova Arte di Chiara Crepaldi (Bresso) – programma**: dal censimento dei luoghi del 2026-12-06 (26 date nei prossimi sei mesi)
 - **Biblioteca comunale Campi - Costa Giani (San Felice sul Panaro) – incontri**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
 - **Museo Lapidario del Duomo (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
-- **Centro visite e museo sul carsismo e la speleologia () – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
-- **casa-museo Raffaele Bendandi () – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Centro visite e museo sul carsismo e la speleologia (Brisighella) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **casa-museo Raffaele Bendandi (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)

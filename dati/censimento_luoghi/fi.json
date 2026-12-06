@@ -1137,72 +1137,6 @@
  ],
  "luoghi": [
   {
-   "nome": "Olimpia",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Barberino Tavarnelle",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
-   "film_oggi": 1,
-   "indirizzo": "Via Roma, 77 - Tavarnelle Val di Pesa (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "ROMA AB",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Figline e Incisa Valdarno",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/figlinevaldarno/6426/",
-   "film_oggi": 2,
-   "indirizzo": "Via Roma, 18 - Figline Valdarno (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Garibaldi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Scarperia e San Piero",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
-   "film_oggi": 1,
-   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Biblioteca comunale Pablo Neruda",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506035",
-   "comune": "Capraia e Limite",
-   "lat": 43.7425947,
-   "lon": 10.975851,
-   "sito": "http://www.comune.capraia-e-limite.fi.it/la-biblioteca-comunale/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Archivio di Stato di Firenze",
    "cat": "biblioteca",
    "fonti": [
@@ -1213,110 +1147,6 @@
    "lat": 43.7690816,
    "lon": 11.2705098,
    "sito": "https://archiviodistatofirenze.cultura.gov.it/asfi/home",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale Di Impruneta",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555679",
-   "comune": "Impruneta",
-   "lat": 43.6851385,
-   "lon": 11.2540461,
-   "sito": "http://comune.impruneta.fi.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca del Centro Studi Campaniani Enrico Consolini",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4297988779",
-   "comune": "Marradi",
-   "lat": 44.0769065,
-   "lon": 11.6130646,
-   "sito": "http://www.marradibiblioteca.191.it/#",
-   "altri_nomi": [
-    "Biblioteca Comunale di Marradi"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca del Museo della Ceramica",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7326555675",
-   "comune": "Montelupo Fiorentino",
-   "lat": 43.734741,
-   "lon": 11.0228245,
-   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
-   "wikidata": "Q3868072",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo d'arte sacra Abbazia di Vallombrosa",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1286696751",
-   "comune": "Reggello",
-   "lat": 43.6757124,
-   "lon": 11.5281528,
-   "sito": "http://www.vallombrosa.it",
-   "altri_nomi": [
-    "Biblioteca Comunale",
-    "Biblioteca dell'Abbazia di Vallombrosa"
-   ],
-   "wikidata": "Q55373985",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555662",
-   "comune": "Scandicci",
-   "lat": 43.7720407,
-   "lon": 11.1492335,
-   "sito": "https://servizi-scandicci.055055.it/biblioteca-e-servizi-culturali",
-   "altri_nomi": [
-    "Centro di documentazione dell'associazione Mani Tese"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale di Signa",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3972113444",
-   "comune": "Signa",
-   "lat": 43.7815479,
-   "lon": 11.0950366,
-   "sito": "https://opac.comune.fi.it/openweb/RT10AY/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1401,26 +1231,6 @@
    "lon": 11.146672,
    "sito": "https://summofonte.org/antiquarium-sant-appiano/",
    "wikidata": "Q55373461",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale Casa della Cultura Alda Merini",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319709155",
-   "comune": "Barberino Tavarnelle",
-   "lat": 43.5354296,
-   "lon": 11.2344795,
-   "sito": "http://www.sandonatoinpoggio.it",
-   "altri_nomi": [
-    "Museo Emilio Ferrari di Cultura Contadina"
-   ],
-   "wikidata": "Q55378041",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2458,26 +2268,6 @@
    "priorita": 1
   },
   {
-   "nome": "La Produzione Vetraria a Gambassi (Secoli XIII-XVI) Mostra Permanente",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4468471842",
-   "comune": "Gambassi Terme",
-   "lat": 43.53881,
-   "lon": 10.9536278,
-   "sito": "http://www.comune.gambassi-terme.fi.it",
-   "wikidata": "Q55373929",
-   "altri_nomi": [
-    "Mostra Permanente - La Produzione Vetraria a Gambassi"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "mostra permanente Una Gerusalemme in Val d'Elsa e cappelle del Sacro monte di San Vivaldo",
    "cat": "museo",
    "fonti": [
@@ -2851,26 +2641,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca del Museo Richard-Ginori della Manifattura di Doccia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2209858755",
-   "comune": "Sesto Fiorentino",
-   "lat": 43.8388434,
-   "lon": 11.1914363,
-   "sito": "http://www.museodidoccia.it/",
-   "altri_nomi": [
-    "Museo Richard-Ginori della Manifattura di Doccia"
-   ],
-   "wikidata": "Q3867637",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Collezione Etnografica Bruno Carmagnini",
    "cat": "museo",
    "fonti": [
@@ -2920,31 +2690,6 @@
    "lon": 11.0961192,
    "sito": "",
    "wikidata": "Q55674300",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale Giotto di Vicchio",
-   "cat": "museo",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7319798977",
-   "comune": "Vicchio",
-   "lat": 43.9486141,
-   "lon": 11.4323822,
-   "sito": "http://www.teatrogiotto.it",
-   "altri_nomi": [
-    "Biblioteca del Museo Casa di Giotto",
-    "Museo Casa di Giotto"
-   ],
-   "wikidata": "Q55374014",
-   "mymovies": "https://www.mymovies.it/cinema/firenze/vicchio/6255/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza dei Buoni, 1 - Vicchio (Firenze)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3439,100 +3184,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca del Gruppo ricerche scientifiche e tecniche subacquee",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7325281900",
-   "comune": "Bagno a Ripoli",
-   "lat": 43.7577815,
-   "lon": 11.3042873,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca della Badia di Passignano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506043",
-   "comune": "Barberino Tavarnelle",
-   "lat": 43.5772652,
-   "lon": 11.2472462,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Barberino di Mugello - Padre Ernesto Balducci",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506042",
-   "comune": "Barberino di Mugello",
-   "lat": 43.9990399,
-   "lon": 11.2385787,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Borgo San Lorenzo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506041",
-   "comune": "Borgo San Lorenzo",
-   "lat": 43.9542011,
-   "lon": 11.3870526,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale CIVICA;CiviCa Biblioteca di Calenzano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3662888078",
-   "comune": "Calenzano",
-   "lat": 43.8613816,
-   "lon": 11.1647377,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Tiziano Terzani Villa Montalvo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506036",
-   "comune": "Campi Bisenzio",
-   "lat": 43.8413307,
-   "lon": 11.150916,
-   "sito": "",
-   "altri_nomi": [
-    "Biblioteca del Teatro regionale toscano",
-    "Biblioteca delle Officine Galileo"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Centro Lettura Insieme per Brozzi",
    "cat": "biblioteca",
    "fonti": [
@@ -3557,54 +3208,6 @@
    "comune": "Castelfiorentino",
    "lat": 43.592818,
    "lon": 10.9862557,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca della Società storica della Valdelsa",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/344030351",
-   "comune": "Castelfiorentino",
-   "lat": 43.6066222,
-   "lon": 10.970469,
-   "sito": "",
-   "altri_nomi": [
-    "Biblioteca comunale Vallesiana"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale Emma Perodi",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506032",
-   "comune": "Cerreto Guidi",
-   "lat": 43.7594099,
-   "lon": 10.8778331,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca della Pieve di Santa Maria a Dicomano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326506027",
-   "comune": "Dicomano",
-   "lat": 43.8936411,
-   "lon": 11.52268,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3734,222 +3337,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca comunale di Firenzuola",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555683",
-   "comune": "Firenzuola",
-   "lat": 44.1193823,
-   "lon": 11.3794324,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Gambassi Terme",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555680",
-   "comune": "Gambassi Terme",
-   "lat": 43.5386745,
-   "lon": 10.9534261,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Carlo e Massimo Baldini",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2411309872",
-   "comune": "Greve in Chianti",
-   "lat": 43.5845473,
-   "lon": 11.3161627,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Lastra a Signa",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326570329",
-   "comune": "Lastra a Signa",
-   "lat": 43.7688845,
-   "lon": 11.1157106,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Londa",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555678",
-   "comune": "Londa",
-   "lat": 43.8628008,
-   "lon": 11.5641186,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale Ernesto Balducci",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555674",
-   "comune": "Montespertoli",
-   "lat": 43.6440959,
-   "lon": 11.0772364,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Palazzuolo sul Senio",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555673",
-   "comune": "Palazzuolo sul Senio",
-   "lat": 44.1121974,
-   "lon": 11.5486183,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555672",
-   "comune": "Pelago",
-   "lat": 43.7705824,
-   "lon": 11.5055559,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca della Chiesa di San Giovanni Battista a Remole",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555669",
-   "comune": "Pontassieve",
-   "lat": 43.7896199,
-   "lon": 11.3929166,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1868646158",
-   "comune": "Rignano sull'Arno",
-   "lat": 43.7209779,
-   "lon": 11.4495243,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Rufina - Giancarlo Montagni",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555667",
-   "comune": "Rufina",
-   "lat": 43.826975,
-   "lon": 11.4893261,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca del Convento dei Cappuccini",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/600319764",
-   "comune": "San Casciano in Val di Pesa",
-   "lat": 43.657648,
-   "lon": 11.1845383,
-   "sito": "",
-   "altri_nomi": [
-    "Biblioteca Comunale"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di San Godenzo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555664",
-   "comune": "San Godenzo",
-   "lat": 43.9261553,
-   "lon": 11.6196668,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di San Piero a Sieve",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555657",
-   "comune": "Scarperia e San Piero",
-   "lat": 43.9654062,
-   "lon": 11.3622251,
-   "sito": "",
-   "altri_nomi": [
-    "Biblioteca del Terz'ordine francescano"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Distro",
    "cat": "biblioteca",
    "fonti": [
@@ -3960,39 +3347,6 @@
    "lat": 43.821289,
    "lon": 11.2222895,
    "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Vaglia",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555646",
-   "comune": "Vaglia",
-   "lat": 43.8622644,
-   "lon": 11.301628,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale Leonardiana",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7326555640",
-   "comune": "Vinci",
-   "lat": 43.786914,
-   "lon": 10.9265738,
-   "sito": "",
-   "altri_nomi": [
-    "Biblioteca dei ragazzi"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -4793,21 +4147,6 @@
    "lat": 43.78040429,
    "lon": 11.144938089,
    "comune": "Scandicci",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Archivio della Ceramica Sestese",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q62520424",
-   "lat": 43.831083333,
-   "lon": 11.196666666,
-   "comune": "Sesto Fiorentino",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5652,6 +4991,23 @@
    "priorita": 0
   },
   {
+   "nome": "Olimpia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Barberino Tavarnelle",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma, 77 - Tavarnelle Val di Pesa (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Olimpia",
+   "priorita": 0
+  },
+  {
    "nome": "Teatro Comunale Corsini",
    "cat": "cinema",
    "fonti": [
@@ -5773,6 +5129,23 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Nuovo Cinema l'Unione",
+   "priorita": 0
+  },
+  {
+   "nome": "ROMA AB",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Figline e Incisa Valdarno",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/figlinevaldarno/6426/",
+   "film_oggi": 2,
+   "indirizzo": "Via Roma, 18 - Figline Valdarno (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema ROMA AB",
    "priorita": 0
   },
   {
@@ -6159,6 +5532,23 @@
    "priorita": 0
   },
   {
+   "nome": "Garibaldi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Scarperia e San Piero",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/firenze/scarperia/6166/",
+   "film_oggi": 1,
+   "indirizzo": "Largo De Andrè - Via Filippo Lippi - Scarperia (Firenze)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Garibaldi",
+   "priorita": 0
+  },
+  {
    "nome": "Multisala Grotta",
    "cat": "cinema",
    "fonti": [
@@ -6176,6 +5566,21 @@
    "coperto": true,
    "coperto_da": "sala del cinema: Multisala Grotta",
    "priorita": 0
+  },
+  {
+   "nome": "Biblioteca comunale Pablo Neruda",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506035",
+   "comune": "Capraia e Limite",
+   "lat": 43.7425947,
+   "lon": 10.975851,
+   "sito": "http://www.comune.capraia-e-limite.fi.it/la-biblioteca-comunale/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
   },
   {
    "nome": "Biblioteca del Centro studi musicali Ferruccio Busoni",
@@ -6245,6 +5650,95 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca Comunale Di Impruneta",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555679",
+   "comune": "Impruneta",
+   "lat": 43.6851385,
+   "lon": 11.2540461,
+   "sito": "http://comune.impruneta.fi.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Centro Studi Campaniani Enrico Consolini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4297988779",
+   "comune": "Marradi",
+   "lat": 44.0769065,
+   "lon": 11.6130646,
+   "sito": "http://www.marradibiblioteca.191.it/#",
+   "altri_nomi": [
+    "Biblioteca Comunale di Marradi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Museo della Ceramica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7326555675",
+   "comune": "Montelupo Fiorentino",
+   "lat": 43.734741,
+   "lon": 11.0228245,
+   "sito": "https://www.comune.montelupo-fiorentino.fi.it/vivere-il-comune/luoghi/biblioteca",
+   "wikidata": "Q3868072",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte sacra Abbazia di Vallombrosa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1286696751",
+   "comune": "Reggello",
+   "lat": 43.6757124,
+   "lon": 11.5281528,
+   "sito": "http://www.vallombrosa.it",
+   "altri_nomi": [
+    "Biblioteca Comunale",
+    "Biblioteca dell'Abbazia di Vallombrosa"
+   ],
+   "wikidata": "Q55373985",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555662",
+   "comune": "Scandicci",
+   "lat": 43.7720407,
+   "lon": 11.1492335,
+   "sito": "https://servizi-scandicci.055055.it/biblioteca-e-servizi-culturali",
+   "altri_nomi": [
+    "Centro di documentazione dell'associazione Mani Tese"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
    "nome": "Biblioteca dell'Istituto sulla propagazione delle specie legnose (IPSL) del CNR",
    "cat": "biblioteca",
    "fonti": [
@@ -6280,6 +5774,21 @@
    "wikidata": "Q93895603",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Teatro Verdi Firenze",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale di Signa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3972113444",
+   "comune": "Signa",
+   "lat": 43.7815479,
+   "lon": 11.0950366,
+   "sito": "https://opac.comune.fi.it/openweb/RT10AY/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
    "priorita": 1
   },
   {
@@ -6348,6 +5857,26 @@
    "sito": "https://www.comune.bagno-a-ripoli.fi.it/",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Fonte della Fata Morgana (Bagno a Ripoli)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale Casa della Cultura Alda Merini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319709155",
+   "comune": "Barberino Tavarnelle",
+   "lat": 43.5354296,
+   "lon": 11.2344795,
+   "sito": "http://www.sandonatoinpoggio.it",
+   "altri_nomi": [
+    "Museo Emilio Ferrari di Cultura Contadina"
+   ],
+   "wikidata": "Q55378041",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
    "priorita": 1
   },
   {
@@ -7187,6 +6716,26 @@
    "priorita": 1
   },
   {
+   "nome": "La Produzione Vetraria a Gambassi (Secoli XIII-XVI) Mostra Permanente",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4468471842",
+   "comune": "Gambassi Terme",
+   "lat": 43.53881,
+   "lon": 10.9536278,
+   "sito": "http://www.comune.gambassi-terme.fi.it",
+   "wikidata": "Q55373929",
+   "altri_nomi": [
+    "Mostra Permanente - La Produzione Vetraria a Gambassi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci (Scandicci)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo archeologico di Montelupo",
    "cat": "museo",
    "fonti": [
@@ -7299,6 +6848,26 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca del Museo Richard-Ginori della Manifattura di Doccia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2209858755",
+   "comune": "Sesto Fiorentino",
+   "lat": 43.8388434,
+   "lon": 11.1914363,
+   "sito": "http://www.museodidoccia.it/",
+   "altri_nomi": [
+    "Museo Richard-Ginori della Manifattura di Doccia"
+   ],
+   "wikidata": "Q3867637",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo di oggettistica ferroviaria \"Galileo Nesti\" di Signa",
    "cat": "museo",
    "fonti": [
@@ -7316,6 +6885,31 @@
    ],
    "coperto": true,
    "coperto_da": "eventi: Signa",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale Giotto di Vicchio",
+   "cat": "museo",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7319798977",
+   "comune": "Vicchio",
+   "lat": 43.9486141,
+   "lon": 11.4323822,
+   "sito": "http://www.teatrogiotto.it",
+   "altri_nomi": [
+    "Biblioteca del Museo Casa di Giotto",
+    "Museo Casa di Giotto"
+   ],
+   "wikidata": "Q55374014",
+   "mymovies": "https://www.mymovies.it/cinema/firenze/vicchio/6255/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza dei Buoni, 1 - Vicchio (Firenze)",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
    "priorita": 1
   },
   {
@@ -7863,6 +7457,133 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca del Gruppo ricerche scientifiche e tecniche subacquee",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7325281900",
+   "comune": "Bagno a Ripoli",
+   "lat": 43.7577815,
+   "lon": 11.3042873,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Badia di Passignano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506043",
+   "comune": "Barberino Tavarnelle",
+   "lat": 43.5772652,
+   "lon": 11.2472462,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Barberino di Mugello - Padre Ernesto Balducci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506042",
+   "comune": "Barberino di Mugello",
+   "lat": 43.9990399,
+   "lon": 11.2385787,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Borgo San Lorenzo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506041",
+   "comune": "Borgo San Lorenzo",
+   "lat": 43.9542011,
+   "lon": 11.3870526,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale CIVICA;CiviCa Biblioteca di Calenzano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3662888078",
+   "comune": "Calenzano",
+   "lat": 43.8613816,
+   "lon": 11.1647377,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Tiziano Terzani Villa Montalvo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506036",
+   "comune": "Campi Bisenzio",
+   "lat": 43.8413307,
+   "lon": 11.150916,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca del Teatro regionale toscano",
+    "Biblioteca delle Officine Galileo"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Società storica della Valdelsa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/344030351",
+   "comune": "Castelfiorentino",
+   "lat": 43.6066222,
+   "lon": 10.970469,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca comunale Vallesiana"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Emma Perodi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506032",
+   "comune": "Cerreto Guidi",
+   "lat": 43.7594099,
+   "lon": 10.8778331,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
    "nome": "Biblioteca del Centro studi sull'Ars nova musicale italiana del Trecento",
    "cat": "biblioteca",
    "fonti": [
@@ -7875,6 +7596,21 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Maggio Musicale Fiorentino",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Pieve di Santa Maria a Dicomano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326506027",
+   "comune": "Dicomano",
+   "lat": 43.8936411,
+   "lon": 11.52268,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
    "priorita": 2
   },
   {
@@ -7908,6 +7644,204 @@
    "priorita": 2
   },
   {
+   "nome": "Biblioteca comunale di Firenzuola",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555683",
+   "comune": "Firenzuola",
+   "lat": 44.1193823,
+   "lon": 11.3794324,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Gambassi Terme",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555680",
+   "comune": "Gambassi Terme",
+   "lat": 43.5386745,
+   "lon": 10.9534261,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Carlo e Massimo Baldini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2411309872",
+   "comune": "Greve in Chianti",
+   "lat": 43.5845473,
+   "lon": 11.3161627,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Lastra a Signa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326570329",
+   "comune": "Lastra a Signa",
+   "lat": 43.7688845,
+   "lon": 11.1157106,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Londa",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555678",
+   "comune": "Londa",
+   "lat": 43.8628008,
+   "lon": 11.5641186,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Ernesto Balducci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555674",
+   "comune": "Montespertoli",
+   "lat": 43.6440959,
+   "lon": 11.0772364,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Palazzuolo sul Senio",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555673",
+   "comune": "Palazzuolo sul Senio",
+   "lat": 44.1121974,
+   "lon": 11.5486183,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555672",
+   "comune": "Pelago",
+   "lat": 43.7705824,
+   "lon": 11.5055559,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca della Chiesa di San Giovanni Battista a Remole",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555669",
+   "comune": "Pontassieve",
+   "lat": 43.7896199,
+   "lon": 11.3929166,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1868646158",
+   "comune": "Rignano sull'Arno",
+   "lat": 43.7209779,
+   "lon": 11.4495243,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Rufina - Giancarlo Montagni",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555667",
+   "comune": "Rufina",
+   "lat": 43.826975,
+   "lon": 11.4893261,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca del Convento dei Cappuccini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/600319764",
+   "comune": "San Casciano in Val di Pesa",
+   "lat": 43.657648,
+   "lon": 11.1845383,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca Comunale"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di San Godenzo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555664",
+   "comune": "San Godenzo",
+   "lat": 43.9261553,
+   "lon": 11.6196668,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
    "nome": "Istituto della memoria in scena",
    "cat": "biblioteca",
    "fonti": [
@@ -7920,6 +7854,57 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare (Firenze)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di San Piero a Sieve",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555657",
+   "comune": "Scarperia e San Piero",
+   "lat": 43.9654062,
+   "lon": 11.3622251,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca del Terz'ordine francescano"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Vaglia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555646",
+   "comune": "Vaglia",
+   "lat": 43.8622644,
+   "lon": 11.301628,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Leonardiana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7326555640",
+   "comune": "Vinci",
+   "lat": 43.786914,
+   "lon": 10.9265738,
+   "sito": "",
+   "altri_nomi": [
+    "Biblioteca dei ragazzi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale Di Impruneta (Impruneta)",
    "priorita": 2
   },
   {
@@ -8088,6 +8073,21 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mostre: Biblioteca Medicea Laurenziana",
+   "priorita": 2
+  },
+  {
+   "nome": "Archivio della Ceramica Sestese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q62520424",
+   "lat": 43.831083333,
+   "lon": 11.196666666,
+   "comune": "Sesto Fiorentino",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca del Museo della Ceramica (Montelupo Fiorentino)",
    "priorita": 2
   },
   {

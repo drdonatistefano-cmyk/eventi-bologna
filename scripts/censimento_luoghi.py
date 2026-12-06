@@ -253,6 +253,17 @@ def confronta_comuni(sigla, ufficiali, osm_comuni, perimetro=None):
     return out
 
 
+def abbina_nomi(osm_nomi, istat_nomi):
+    """{nome OSM: nome ISTAT} per le coppie che si riconoscono (tutte le parole significative di uno nell'altro, una sola scelta)."""
+    out = {}
+    par = lambda s: {w for w in chiave(s).split() if len(w) > 2 and w not in ("nell", "nella", "del", "della", "di", "sul", "sulla")}  # noqa: E731
+    for o in osm_nomi:
+        cand = [u for u in istat_nomi if par(o) and (par(o) <= par(u) or par(u) <= par(o))]
+        if len(cand) == 1:
+            out[o] = cand[0]
+    return out
+
+
 def controlla_comuni(sigle):
     """Stampa e restituisce il confronto per ogni sigla (dal censimento salvato e da citta_cfg)."""
     tutto = {}
@@ -435,6 +446,14 @@ def censisci(sigla, nome=None, prov_mm=None):
             rap["controllo_comuni"] = confronta_comuni(sigla, uff, rap["comuni"], CC.comuni(sigla) if sigla in CC.CITTA else None)
             rap["comuni_osm"], rap["comuni"] = rap["comuni"], uff
             rap["fonti"]["istat"] = len(uff)
+            # nomi di OpenStreetMap diversi da quelli ISTAT («Reggio Emilia» → «Reggio nell'Emilia»): i luoghi prendono il nome ufficiale
+            cc = rap["controllo_comuni"]
+            rin = abbina_nomi(cc["in_osm_non_istat"], cc["mancano_in_osm"])
+            if rin:
+                rap["comuni_rinominati"] = rin
+                for g in grezzi:
+                    if g.get("comune") in rin:
+                        g["comune"] = rin[g["comune"]]
     except Exception as e:
         rap["errori"].append(f"ISTAT: {e}")
     try:
@@ -526,7 +545,12 @@ def riassunto(rap):
 def scrivi(rapporti):
     os.makedirs(USCITA, exist_ok=True)
     for rap in rapporti:
-        json.dump(rap, open(os.path.join(USCITA, f"{rap['sigla']}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        vecchio = os.path.join(USCITA, f"{rap['sigla']}.json")
+        # 6/12/2026: se OpenStreetMap non ha risposto (Ravenna, Overpass vuoto) il censimento è a metà: si tiene quello di prima
+        if any(e.startswith("OpenStreetMap") for e in rap.get("errori", [])) and os.path.exists(vecchio):
+            print(f"{rap['sigla']}: OpenStreetMap non ha risposto, tengo il censimento di prima", flush=True)
+            continue
+        json.dump(rap, open(vecchio, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     tutti = []
     for f in sorted(os.listdir(USCITA)):
         if f.endswith(".json"):

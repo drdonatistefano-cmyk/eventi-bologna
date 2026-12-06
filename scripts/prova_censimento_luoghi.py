@@ -115,6 +115,17 @@ atteso("confronto: Poggio Torriana manca in OSM, Torriana (vecchio comune) non Ã
        r["mancano_in_osm"] == ["Poggio Torriana"] and r["in_osm_non_istat"] == ["Torriana"])
 atteso("confronto: Gabicce nel perimetro ma fuori provincia", r["nel_perimetro_non_istat"] == ["Gabicce"] and r["mancano_nel_perimetro"] == [])
 
+atteso("nomi OSM â†’ ISTAT: Reggio Emilia e Torriana", C.abbina_nomi(["Reggio Emilia", "Torriana", "Rimini"], ["Reggio nell'Emilia", "Poggio Torriana"])
+       == {"Reggio Emilia": "Reggio nell'Emilia", "Torriana": "Poggio Torriana"})
+tmp2 = tempfile.mkdtemp()
+try:   # un censimento senza OpenStreetMap non sostituisce quello di prima
+    C.USCITA = tmp2
+    json.dump({"sigla": "ra", "nome": "Ravenna", "fonti": {"osm": 9}, "luoghi": [], "errori": [], "data": "x"}, open(os.path.join(tmp2, "ra.json"), "w"))
+    C.scrivi([{"sigla": "ra", "nome": "Ravenna", "fonti": {}, "luoghi": [], "errori": ["OpenStreetMap: Overpass non risponde"], "data": "y"}])
+    atteso("OpenStreetMap muto: resta il censimento di prima", json.load(open(os.path.join(tmp2, "ra.json")))["fonti"] == {"osm": 9})
+finally:
+    shutil.rmtree(tmp2, ignore_errors=True)
+
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")
