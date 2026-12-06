@@ -14,6 +14,41 @@ for f in ["scorri/index.html", "index.html", "milano/index.html", "modena/index.
         err.append(f"{f}: manca il tasto WhatsApp nell'elenco")
     if "https://wa.me/?text=" not in t:
         err.append(f"{f}: il tasto non porta a wa.me")
+# 6/12/2026 (Stefano: «il link che mandiamo non è quello di achevents ma quello diretto della mostra»): il messaggio porta
+# ad Achevents (?apri=…) e quel link apre la guida proprio su quella mostra o su quel film; niente siti esterni per le mostre
+try:
+    import subprocess, time, urllib.parse
+    from playwright.sync_api import sync_playwright
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", "8893"], cwd=R, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch(); pg = b.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+            for cart, sez in (("ravenna/", "Mostre"), ("milano/", "Cinema")):
+                pg.goto(f"http://localhost:8893/{cart}"); pg.wait_for_timeout(2500)
+                pg.evaluate("(s)=>{const b=[...document.querySelectorAll('#sezioni button')].find(b=>b.textContent.includes(s));b.click()}", sez)
+                pg.wait_for_timeout(600)
+                pg.evaluate("()=>{const t=[...document.querySelectorAll('#tempo button')].find(b=>/^(Tutte|Tutto)$/.test(b.textContent.trim()));t&&t.click()}")
+                pg.wait_for_timeout(500)
+                v = pg.evaluate("()=>{const a=document.querySelector('.voce');return a?[a.querySelector('h4').textContent,a.querySelector('a.va.wa').href]:null}")
+                if not v:
+                    err.append(f"{cart} {sez}: nessuna scheda"); continue
+                testo = urllib.parse.unquote(v[1].split("text=", 1)[1])
+                link = [w for w in testo.split() if "achevents.com" in w]
+                if not link or "?apri=" not in link[-1] and "/evento/" not in link[-1]:
+                    err.append(f"{cart} {sez}: il messaggio non porta alla scheda su Achevents: {testo[-160:]!r}"); continue
+                if sez == "Mostre" and "🎟" in testo:
+                    err.append(f"{cart} {sez}: il messaggio di una mostra porta ancora un sito esterno")
+                q = link[-1].split("?", 1)[1]
+                pg.goto(f"http://localhost:8893/{cart}?{q}"); pg.wait_for_timeout(3500)
+                h2 = pg.evaluate("()=>{const F=document.getElementById('flusso');if(!F)return '';const t=F.getBoundingClientRect().top;const c=[...F.querySelectorAll('.carta')].find(c=>Math.abs(c.getBoundingClientRect().top-t)<50);return c?c.querySelector('h2').textContent:''}")
+                if h2.strip() != v[0].strip():
+                    err.append(f"{cart} {sez}: il link ?{q} apre «{h2}» invece di «{v[0]}»")
+            b.close()
+    finally:
+        srv.terminate()
+except ImportError:
+    pass
 if err:
     print("\n".join(err)); print(f"prova_whatsapp: {len(err)} errori"); sys.exit(1)
 print("prova_whatsapp: tutto bene")
