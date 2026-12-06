@@ -4,10 +4,10 @@ dentro tutte le sale che lo danno.
 
 Controlla, sul telefono (390x844, tocco) e sul PC (1440x900), a Bologna e Milano:
 - nell'elenco nessun film è ripetuto nello stesso giorno;
-- un film in più sale ha il riquadro «In N cinema» e la scheda grande con il foglio «Dove lo danno» con N righe, ognuna con
-  nome, orari e (se c'è) il tasto dei biglietti;
+- un film in più sale ha il riquadro «In N cinema» e la scheda grande con «Dove lo danno»: fino a 6 sale tutte nella scheda,
+  oltre le prime 5 e «Vedi tutte le N sale», che apre il foglio dal basso con N righe (modello Airbnb scelto da Stefano il 6/12);
 - le sale sono tutte: confronto con i dati per sala;
-- l'elenco delle sale scorre dentro il foglio senza trascinare la scheda (overscroll-behavior: contain, che vale anche su iPhone);
+- l'elenco del foglio dal basso scorre senza trascinare la scheda (overscroll-behavior: contain, che vale anche su iPhone) e si chiude col ✕;
 - il nome della sala apre il programma di quel cinema;
 - la testata conta ancora sale e proiezioni vere."""
 import os, subprocess, sys, time
@@ -30,11 +30,11 @@ def sale_dai_dati(cartella, titolo):
     d = json.loads(s[s.index("{"):s.rindex("}") + 1])
     return [c["nome"] for c in d["sale"] if any(n(f["titolo"]) == n(titolo) for f in c.get("film") or [])]
 SCHEDA = """()=>{const F=document.getElementById('flusso').getBoundingClientRect().top;const c=[...document.querySelectorAll('#flusso .carta')].find(c=>{const r=c.getBoundingClientRect();return r.top>F-5&&r.top<F+45});
-  if(!c)return null;const L=c.querySelector('.saleL');const st=L?getComputedStyle(L):null;
+  if(!c)return null;const L=c.querySelector('.saleL');const V=c.querySelector('.vediSale');const st=L?getComputedStyle(L):null;
   return {film:c.classList.contains('film'),titolo:c.querySelector('h2').textContent,
-    sale:[...c.querySelectorAll('.sala')].map(s=>({nome:s.querySelector('.salaN b').textContent,orari:s.querySelectorAll('.salaO span').length,
+    sale:[...c.querySelectorAll('.sala,.salaC')].map(s=>({nome:s.querySelector('.salaN b').textContent,orari:s.querySelectorAll('.salaO span').length,
       dentro:(()=>{const r=s.querySelector('.salaN').getBoundingClientRect(),k=c.getBoundingClientRect();return r.right<=k.right+1&&r.left>=k.left-1})()})),
-    os:st?st.overscrollBehaviorY:'',scorre:L?L.scrollHeight>L.clientHeight+2:false,
+    vedi:V?+V.textContent.replace(/\\D/g,''):0,
     foglio:(()=>{const f=c.querySelector('.sale');if(!f)return null;const r=f.getBoundingClientRect(),k=c.getBoundingClientRect();return {basso:r.bottom<=k.bottom+1,alto:r.top>=k.top}})(),
     sovrapposto:(()=>{const f=c.querySelector('.sale'),ro=c.querySelector('.rotaia');if(!f||!ro)return false;const a=f.getBoundingClientRect(),b=ro.getBoundingClientRect();return a.right>b.left+2&&a.bottom>b.top&&a.top<b.bottom})()}}"""
 
@@ -54,19 +54,28 @@ def giro(pg, base, nome):
     pg.wait_for_timeout(1300)
     s = pg.evaluate(SCHEDA)
     if not s or not s["film"]: DIFETTI.append(f"{nome}: «{g['t']}» in {g['n']} cinema ma la scheda grande non ha il foglio delle sale"); return
-    if len(s["sale"]) != g["n"]: DIFETTI.append(f"{nome}: «{g['t']}»: il riquadro dice {g['n']} cinema, la scheda ne mostra {len(s['sale'])}")
+    if g["n"] > 6:
+        if s["vedi"] != g["n"] or len(s["sale"]) != 5: DIFETTI.append(f"{nome}: «{g['t']}» in {g['n']} cinema: nella scheda {len(s['sale'])} sale e «Vedi tutte» {s['vedi']}")
+        pg.evaluate("()=>{const F=document.getElementById('flusso').getBoundingClientRect().top;[...document.querySelectorAll('#flusso .carta')].find(c=>{const r=c.getBoundingClientRect().top;return r>F-5&&r<F+45}).querySelector('.vediSale').click()}")
+        pg.wait_for_timeout(700)
+        f = pg.evaluate("""()=>{const t=document.querySelector('.tendina.su');if(!t)return null;const L=t.querySelector('.tLista');return {n:L.querySelectorAll('.sala').length,nomi:[...L.querySelectorAll('.salaN b')].map(b=>b.textContent),os:getComputedStyle(L).overscrollBehaviorY,
+          dentro:(()=>{const r=t.querySelector('.tFoglio').getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight+1})()}}""")
+        if not f: DIFETTI.append(f"{nome}: «Vedi tutte» non apre il foglio delle sale")
+        else:
+            if f["n"] != g["n"]: DIFETTI.append(f"{nome}: il foglio mostra {f['n']} sale invece di {g['n']}")
+            fuori = [x for x in f["nomi"] if x not in nomi]
+            if fuori: DIFETTI.append(f"{nome}: nel foglio sale che non danno il film: {fuori}")
+            if f["os"] != "contain": DIFETTI.append(f"{nome}: il foglio trascinerebbe la scheda (overscroll {f['os']!r})")
+            if not f["dentro"]: DIFETTI.append(f"{nome}: il foglio esce dallo schermo")
+            pg.evaluate("()=>document.querySelector('.tendina .tChiudi').click()"); pg.wait_for_timeout(500)
+            if pg.evaluate("()=>!!document.querySelector('.tendina')"): DIFETTI.append(f"{nome}: il ✕ non chiude il foglio")
+    elif len(s["sale"]) != g["n"]: DIFETTI.append(f"{nome}: «{g['t']}»: il riquadro dice {g['n']} cinema, la scheda ne mostra {len(s['sale'])}")
     fuori = [x["nome"] for x in s["sale"] if x["nome"] not in nomi]
     if fuori: DIFETTI.append(f"{nome}: «{g['t']}»: sale che nei dati non danno il film: {fuori}")
     for x in s["sale"]:
         if not x["dentro"]: DIFETTI.append(f"{nome}: «{g['t']}»: il nome di {x['nome']} esce dalla scheda")
-    if s["os"] != "contain": DIFETTI.append(f"{nome}: l'elenco delle sale trascinerebbe la scheda (overscroll {s['os']!r})")
-    if not s["foglio"] or not s["foglio"]["basso"] or not s["foglio"]["alto"]: DIFETTI.append(f"{nome}: il foglio delle sale esce dalla scheda {s['foglio']}")
-    if s["sovrapposto"]: DIFETTI.append(f"{nome}: il foglio delle sale finisce sotto i tasti a destra")
-    if s["scorre"]:   # l'elenco scorre nel foglio: la scheda resta ferma
-        prima = pg.evaluate("()=>document.getElementById('flusso').scrollTop")
-        pg.evaluate("()=>{const F=document.getElementById('flusso').getBoundingClientRect().top;const c=[...document.querySelectorAll('#flusso .carta')].find(c=>{const r=c.getBoundingClientRect().top;return r>F-5&&r<F+45});c.querySelector('.saleL').scrollTop=9999}")
-        pg.wait_for_timeout(400)
-        if pg.evaluate("()=>document.getElementById('flusso').scrollTop") != prima: DIFETTI.append(f"{nome}: scorrendo le sale si è mossa la scheda")
+    if not s["foglio"] or not s["foglio"]["basso"] or not s["foglio"]["alto"]: DIFETTI.append(f"{nome}: il riquadro delle sale esce dalla scheda {s['foglio']}")
+    if s["sovrapposto"]: DIFETTI.append(f"{nome}: il riquadro delle sale finisce sotto i tasti a destra")
     primo = s["sale"][0]["nome"]
     pg.evaluate("()=>{const F=document.getElementById('flusso').getBoundingClientRect().top;const c=[...document.querySelectorAll('#flusso .carta')].find(c=>{const r=c.getBoundingClientRect().top;return r>F-5&&r<F+45});c.querySelector('.salaN').click()}")
     pg.wait_for_timeout(900)
@@ -101,7 +110,7 @@ if __name__ == "__main__":
         main()
     except ImportError:
         t = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
-        for s in ("function perFilm(", "function elencoSale(", "overscroll-behavior:contain", "perFilm(elenco())"):
+        for s in ("function perFilm(", "function apriFoglioSale(", "overscroll-behavior:contain", "perFilm(elenco())"):
             if s not in t: DIFETTI.append(f"scorri/index.html: manca {s}")
     if DIFETTI:
         print("prova_film_sale: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
