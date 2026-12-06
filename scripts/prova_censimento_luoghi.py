@@ -51,11 +51,14 @@ atteso("Palazzo Vecchio da guardare", not pv[0]["coperto"])
 atteso("priorità: cinema con film oggi = 0", C.priorita(pv[0]) == 0)
 atteso("priorità: San Rocco senza film = 2", C.priorita(c["Cinema Teatro San Rocco"]) == 2)
 
+import json  # noqa: E402
 tmp = tempfile.mkdtemp()
 try:
     C.USCITA = tmp
     rap = {"sigla": "ra", "nome": "Ravenna", "iso": "IT-RA", "data": "2026-12-06", "fonti": {"osm": 4, "wikidata": 1, "mymovies": 2},
            "errori": [], "comuni": ["Bagnacavallo", "Lugo"], "luoghi": [dict(l, priorita=C.priorita(l)) for l in u]}
+    # 6/12: nella cartella ci sono anche i calendari_<sigla>.json (senza «nome»): scrivi non deve cadere
+    json.dump({"sigla": "ra", "data": "2026-12-06", "luoghi": []}, open(os.path.join(tmp, "calendari_ra.json"), "w"))
     C.scrivi([rap])
     t = open(os.path.join(tmp, "LEGGIMI.md"), encoding="utf-8").read()
     atteso("LEGGIMI.md con Palazzo Vecchio in rosso", re.search(r"🔴 \*\*[^*]*Palazzo Vecchio\*\* \(Bagnacavallo\)", t) is not None)

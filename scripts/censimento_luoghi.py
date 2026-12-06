@@ -431,7 +431,9 @@ def scrivi(rapporti):
     for f in sorted(os.listdir(USCITA)):
         if f.endswith(".json"):
             try:
-                tutti.append(json.load(open(os.path.join(USCITA, f), encoding="utf-8")))
+                d = json.load(open(os.path.join(USCITA, f), encoding="utf-8"))
+                if "nome" in d and "sigla" in d and "fonti" in d:   # 6/12: non i calendari_<sigla>.json dei calendari
+                    tutti.append(d)
             except ValueError:
                 pass
     testa = ["# Censimento dei luoghi (cinema, teatri, locali, musei) per provincia", "",
@@ -505,7 +507,7 @@ def main(a):
     if "--confronta" in a:   # senza rete: rifà solo il confronto coi dati di oggi
         rap = []
         for f in sorted(os.listdir(USCITA)):
-            if f.endswith(".json"):
+            if re.match(r"^[a-z]{2}\.json$", f):
                 r = json.load(open(os.path.join(USCITA, f), encoding="utf-8"))
                 r["luoghi"] = confronta(r["luoghi"], noti(r["sigla"]))
                 for l in r["luoghi"]:
@@ -525,7 +527,7 @@ def main(a):
         nuova = (a[a.index("--sigla") + 1], a[a.index("--nome") + 1] if "--nome" in a else None,
                  a[a.index("--mymovies") + 1] if "--mymovies" in a else None)
     if "--applica" in a:   # solo le sale del cinema (gli altri luoghi si guardano a mano: dati/censimento_luoghi/LEGGIMI.md)
-        for s in (sigle or [f[:-5] for f in os.listdir(USCITA) if f.endswith(".json")]):
+        for s in (sigle or [f[:-5] for f in os.listdir(USCITA) if re.match(r"^[a-z]{2}\.json$", f)]):
             n = applica_cinema(s)
             print(f"{s}: sale del cinema aggiunte {len(n)}" + (": " + ", ".join(n) if n else ""))
         return
