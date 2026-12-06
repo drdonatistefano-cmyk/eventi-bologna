@@ -1,0 +1,34 @@
+"""Prova (6/12/2026): catalogo delle fonti e tabella della copertura (scripts/copertura.py, dati/catalogo_fonti.json).
+Il catalogo deve essere completo (ogni famiglia con sezioni, ambito, province, programma e accensione; ogni sezione della
+guida coperta da almeno una famiglia nazionale o regionale, così una provincia nuova parte già con qualcosa) e la tabella
+deve dare una riga per città con le cinque sezioni e segnare vuote e deboli."""
+import json, os, sys
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RADICE, "scripts"))
+import copertura as K  # noqa: E402
+import citta_cfg as CC  # noqa: E402
+D = []
+cat = json.load(open(os.path.join(RADICE, "dati", "catalogo_fonti.json"), encoding="utf-8"))
+for f in cat["famiglie"]:
+    for c in ("id", "nome", "sezioni", "ambito", "province", "programma", "accensione"):
+        if not f.get(c):
+            D.append(f"famiglia {f.get('id')}: manca «{c}»")
+    prog = f["programma"].split()[0]
+    if prog.endswith(".py") and not os.path.exists(os.path.join(RADICE, "scripts", prog)):
+        D.append(f"famiglia {f['id']}: il programma {prog} non esiste")
+for sez in ("spettacoli", "mostre", "cinema", "club"):
+    if not any(sez in f["sezioni"] and f["province"].startswith("tutte") for f in cat["famiglie"]):
+        D.append(f"nessuna famiglia valida per tutte le province copre «{sez}»: una provincia nuova partirebbe vuota")
+righe = K.tabella()
+if len(righe) != len(CC.TUTTE):
+    D.append(f"righe {len(righe)} invece di {len(CC.TUTTE)}")
+for r in righe:
+    if set(r["celle"]) != {"spettacoli", "mostre", "incontri", "club", "cinema"}:
+        D.append(f"{r['nome']}: sezioni sbagliate {list(r['celle'])}")
+    for s, c in r["celle"].items():
+        atteso = "vuota" if c["voci"] == 0 else "debole" if c["voci"] < K.SOGLIA[s] else "ok"
+        if c["stato"] != atteso:
+            D.append(f"{r['nome']} {s}: stato {c['stato']} invece di {atteso}")
+if D:
+    print("prova_copertura: FALLITA"); [print("  -", d) for d in D]; sys.exit(1)
+print("prova_copertura: riuscita")

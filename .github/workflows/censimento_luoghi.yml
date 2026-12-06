@@ -55,6 +55,7 @@ jobs:
         run: |
           python3 scripts/calendari_luoghi.py --tutte --applica
           python3 scripts/fonti.py --controlla && python3 scripts/fonti.py --scrivi && python3 scripts/fonti.py --md
+          python3 scripts/copertura.py >/dev/null   # tabella provincia × sezione (dati/COPERTURA.md)
       - name: Salva
         if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
-        run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md
+        run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md dati/COPERTURA.md

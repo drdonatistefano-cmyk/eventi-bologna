@@ -211,7 +211,16 @@ def prepara(s, nome, cartella=None, capoluogo=None, modello="fi", rad=RADICE, pr
         sale = sale_dal_censimento(cen)
         k.scrivi(pcin, json.dumps({"aggiornato": "", "giorno_orari": "", "sale": sale}, ensure_ascii=False, indent=1) + "\n",
                  f"{len(sale)} sale del cinema dal censimento")
-    # 6. che cosa resta da guardare
+    # 6. famiglie di fonti del catalogo: quali si accendono da sole e quali vanno cercate a mano per questa provincia
+    try:
+        cat = json.load(open(os.path.join(rad, "dati", "catalogo_fonti.json"), encoding="utf-8"))
+        a_mano = [f for f in cat["famiglie"] if not f["province"].startswith("tutte") and not f["accensione"].startswith("solo ")]
+        if a_mano:
+            k.avvisi.append("famiglie di fonti da cercare per questa provincia (dati/catalogo_fonti.json): " +
+                            "; ".join(f"{f['nome']} → {f['accensione']}" for f in a_mano))
+    except (OSError, ValueError, KeyError):
+        pass
+    # 7. che cosa resta da guardare
     altri = [l for l in cen.get("luoghi", []) if l["cat"] in ("teatro", "musica") and l.get("sito")]
     if altri:
         k.avvisi.append(f"{len(altri)} teatri e locali con sito nel censimento: le pagine del calendario vanno in dati/fonti.json "
