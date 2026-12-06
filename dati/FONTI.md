@@ -119,6 +119,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Guerrino Tramonti (Faenza) – mostre](https://www.tramontiguerrino.it/mostre.html) | museo | mostre | domenica e mercoledì |
 | [Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre](https://www.micfaenza.org/) | museo | mostre | domenica e mercoledì |
 | [Pinacoteca Comunale di Faenza (Faenza) – mostre](https://www.pinacotecafaenza.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [CinemaCity Multiplex (Ravenna) – eventi dal vivo](https://www.cinemacityravenna.it/content/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Ferrara
 
@@ -391,3 +392,4 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Guerrino Tramonti (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (21 date nei prossimi sei mesi)
 - **Museo Internazionale delle Ceramiche in Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
 - **Pinacoteca Comunale di Faenza (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **CinemaCity Multiplex (Ravenna) – eventi dal vivo**: 6/12/2026 (Stefano: il CinemaCity ha concerti e spettacoli con artisti dal vivo, es. Imaginaction 10-12/12 con Sabrina Salerno e Luca Barbarossa): la pagina «Eventi & Vos» del cinema
