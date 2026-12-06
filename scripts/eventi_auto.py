@@ -557,7 +557,39 @@ def portale():
     if not PROVA: json.dump(nuove, open(SFILE, "w"), ensure_ascii=False, indent=1)
     R["fonti"]["portale turistico"] = {"letti": letti, "aggiunti": n}
 
-for f in (dice, ticketmaster, portale, arte, wikiarte, locali_sito, siti_locali):
+def visitromagna():
+    """Mostre da visitromagna.it (6/12/2026: la Bassa Romagna non era coperta da nessuna fonte; mancava «In ponta d'pì» a
+    Bagnacavallo). Vale per tutte le città: entrano solo le mostre dei comuni del perimetro (Ravenna, Forlì-Cesena, Ferrara)."""
+    import visitromagna as V
+    nomi = sorted({re.sub(r"[^a-z0-9]+", "-", A.norm(c)).strip("-") for c in list(COMUNI) + list(ALIAS_C)}, key=len, reverse=True)
+    filtro = lambda u: any(re.search(r"/eventi/\d+/" + re.escape(n) + r"(-|$)", u) for n in nomi if len(n) >= 3)
+    voci, nuove = V.leggi(lambda u: get(u), os.path.join(RADICE, "dati", "visitromagna.json"), OGGI, filtro=filtro)
+    letti = n = 0
+    for v in voci:
+        if not V.e_mostra(v):   # solo mostre vere (la categoria «Mostre ed Arte» comprende anche sagre e feste)
+            continue
+        c = comune(v.get("localita", "").title(), " ".join([v.get("slug", "").title(), v.get("luogo", ""), v.get("descr", "")]))
+        if not c:
+            continue
+        letti += 1
+        tit, ini, fin = v["titolo"], v["inizio"], v["fine"]
+        if not (tit and ini and fin) or fin < OGGI or ini > LIMITE: continue
+        if (datetime.date.fromisoformat(fin) - datetime.date.fromisoformat(ini)).days > 730: continue
+        tt = tok(tit)
+        if any(len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6 for x in mo if tok(x["titolo"])): continue
+        sede = v.get("luogo") or c
+        testo = (tit + " " + v.get("sottotitolo", "") + " " + v.get("descr", "")).lower()
+        cat = next((k for rx, k in CAT if re.search(rx, testo)), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        de = (v["sottotitolo"].rstrip(".") + ". " if v.get("sottotitolo") else "") + f"Mostra {al}{sede}" + ("" if sede == c else f", {c}") + "."
+        ing = "gratuito" if re.search(r"(?i)gratu|libero", v.get("costo", "")) else ("a pagamento" if re.search(r"€|euro|\d", v.get("costo", "")) else "da verificare")
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": c, "inizio": ini, "fine": fin, "categoria": cat, "descrizione": de,
+                   "ingresso": ing, "orari": "", "fonte": v["url"], "sito": v.get("sito", ""), "biglietti": "", "biglietti_tipo": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede}, {c} (visitromagna.it)"); n += 1
+    R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
+
+
+for f in (dice, ticketmaster, portale, arte, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 
