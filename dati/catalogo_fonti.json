@@ -1,0 +1,234 @@
+{
+ "nota": "Catalogo delle famiglie di fonti di Ach's Events (6/12/2026, Stefano: «rivedi le fonti in modo strutturato affinché aggiungere nuove province sia automatico e strutturato»). Una famiglia = un modo di leggere; «province» dice dove è accesa; «accensione» come si accende per una provincia nuova. scripts/copertura.py incrocia catalogo e dati e scrive dati/COPERTURA.md; scripts/nuova_provincia.py stampa le famiglie da accendere a mano. Le singole pagine dei luoghi restano in dati/fonti.json.",
+ "famiglie": [
+  {
+   "id": "dice",
+   "nome": "DICE (biglietteria, concerti e club)",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "eventi_auto.py dice()",
+   "accensione": "automatico: codice «dice» in citta_cfg (nuova_provincia lo prova)"
+  },
+  {
+   "id": "ticketmaster",
+   "nome": "Ticketmaster / TicketOne (API Discovery)",
+   "sezioni": [
+    "spettacoli"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "eventi_auto.py ticketmaster()",
+   "accensione": "automatico: codice «tm» in citta_cfg"
+  },
+  {
+   "id": "cartelloni",
+   "nome": "TicketOne per provincia, Eventim, Songkick (flusso Cartelloni, browser vero)",
+   "sezioni": [
+    "spettacoli"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "cartelloni.py",
+   "accensione": "automatico: voce in cartelloni.py (cerca + sigla di provincia), scritta da nuova_provincia"
+  },
+  {
+   "id": "sentinella",
+   "nome": "Pagine dei luoghi in dati/fonti.json (sentinella e Cartelloni, ogni settimana)",
+   "sezioni": [
+    "spettacoli",
+    "club",
+    "mostre",
+    "incontri"
+   ],
+   "ambito": "luogo",
+   "province": "tutte",
+   "programma": "fonti.py, sentinella.json, cartelloni.py",
+   "accensione": "automatico per i luoghi del censimento (calendari_luoghi.py); a mano per le altre"
+  },
+  {
+   "id": "calendari",
+   "nome": "Pagine del programma di teatri, locali e musei trovate dal censimento",
+   "sezioni": [
+    "spettacoli",
+    "club",
+    "mostre"
+   ],
+   "ambito": "luogo",
+   "province": "tutte",
+   "programma": "calendari_luoghi.py (flusso Censimento dei luoghi, il 1° del mese)",
+   "accensione": "automatico"
+  },
+  {
+   "id": "siti_locali",
+   "nome": "Siti dei locali con calendario leggibile (JSON-LD, liste)",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "luogo",
+   "province": "bo mi",
+   "programma": "eventi_auto.py locali_sito(), siti_locali()",
+   "accensione": "a mano: LOCALI_SITO / locali_sito.py"
+  },
+  {
+   "id": "technoairlines",
+   "nome": "technoairlines.com, serate nei club",
+   "sezioni": [
+    "club"
+   ],
+   "ambito": "città",
+   "province": "bo mi fi ra",
+   "programma": "serate.py",
+   "accensione": "a mano: voce in CITTA di serate.py se il sito ha la pagina della città"
+  },
+  {
+   "id": "arte",
+   "nome": "arte.it, calendario delle mostre",
+   "sezioni": [
+    "mostre"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "eventi_auto.py arte()",
+   "accensione": "automatico: codice «arte» in citta_cfg"
+  },
+  {
+   "id": "wikiarte",
+   "nome": "wikiarte.com",
+   "sezioni": [
+    "mostre"
+   ],
+   "ambito": "città",
+   "province": "bo",
+   "programma": "eventi_auto.py wikiarte()",
+   "accensione": "solo Bologna"
+  },
+  {
+   "id": "portale_plone",
+   "nome": "Portali turistici ufficiali con API pubblica (Plone): ferrarainfo.com, visitmodena.it",
+   "sezioni": [
+    "mostre",
+    "incontri"
+   ],
+   "ambito": "provinciale",
+   "province": "fe mo",
+   "programma": "eventi_auto.py portale(), incontri_auto.py portale()",
+   "accensione": "a mano: indirizzo in PORTALI (eventi_auto) e PORTALE (incontri_auto) se il portale ha /++api++/@search"
+  },
+  {
+   "id": "turismo_ra",
+   "nome": "turismo.ra.it (Comune di Ravenna)",
+   "sezioni": [
+    "mostre",
+    "incontri"
+   ],
+   "ambito": "provinciale",
+   "province": "ra",
+   "programma": "turismo_ra.py",
+   "accensione": "solo Ravenna"
+  },
+  {
+   "id": "visitromagna",
+   "nome": "visitromagna.it, mostre di Romagna e Ferrarese (filtro e_mostra)",
+   "sezioni": [
+    "mostre"
+   ],
+   "ambito": "regionale",
+   "province": "tutte (entrano solo i comuni del perimetro: ra fc fe e Rimini)",
+   "programma": "visitromagna.py, eventi_auto.py visitromagna()",
+   "accensione": "automatico"
+  },
+  {
+   "id": "culturabologna",
+   "nome": "culturabologna.it, agenda del Comune",
+   "sezioni": [
+    "incontri"
+   ],
+   "ambito": "città",
+   "province": "bo",
+   "programma": "incontri_auto.py bologna()",
+   "accensione": "solo Bologna"
+  },
+  {
+   "id": "milano_incontri",
+   "nome": "Casa della Cultura, Fondazione Feltrinelli, BookCity",
+   "sezioni": [
+    "incontri"
+   ],
+   "ambito": "città",
+   "province": "mi",
+   "programma": "incontri_auto.py",
+   "accensione": "solo Milano"
+  },
+  {
+   "id": "movieplayer",
+   "nome": "movieplayer.it, sale e orari",
+   "sezioni": [
+    "cinema"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "cinema_auto.py",
+   "accensione": "automatico: codice «movieplayer» in citta_cfg"
+  },
+  {
+   "id": "cinemap",
+   "nome": "CineMap, sale per comune",
+   "sezioni": [
+    "cinema"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "cinema_auto.py (scoperta del lunedì)",
+   "accensione": "automatico (comuni del perimetro)"
+  },
+  {
+   "id": "mymovies",
+   "nome": "MyMovies, sale per località con film e orari di oggi",
+   "sezioni": [
+    "cinema"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "censimento_luoghi.py (sale), cinema_auto.py leggi_mymovies_sala()",
+   "accensione": "automatico: codice «mymovies» in citta_cfg; sale nuove dal censimento"
+  },
+  {
+   "id": "cineteca",
+   "nome": "Cineteca di Bologna",
+   "sezioni": [
+    "cinema"
+   ],
+   "ambito": "città",
+   "province": "bo",
+   "programma": "cinema_auto.py",
+   "accensione": "solo Bologna"
+  },
+  {
+   "id": "sport",
+   "nome": "Calendari ufficiali delle leghe (calcio, basket, volley)",
+   "sezioni": [
+    "sport"
+   ],
+   "ambito": "città",
+   "province": "bo mi",
+   "programma": "sport_auto.py",
+   "accensione": "a mano: squadre della città"
+  },
+  {
+   "id": "censimento",
+   "nome": "Censimento dei luoghi: OpenStreetMap, Wikidata, MyMovies",
+   "sezioni": [
+    "luoghi"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "programma": "censimento_luoghi.py (il 1° del mese)",
+   "accensione": "automatico (anche «nuova:xx:Nome»)"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Copertura della guida per provincia e sezione (6/12/2026, Stefano: «ricerca accurata affinché non siano rimasti fuori
+club, spettacoli, mostre, sale cinematografiche … rivedi le fonti in modo strutturato»).
+
+Incrocia il catalogo delle fonti (dati/catalogo_fonti.json: quali famiglie sono accese in ogni provincia per ogni sezione)
+con i dati pubblicati (quante voci nei prossimi 30 giorni) e con il censimento dei luoghi (cinema, teatri, locali e musei
+che esistono e la guida non legge). Scrive dati/COPERTURA.md: una tabella provincia × sezione con il numero di voci, le
+famiglie accese e il segnale 🔴 vuota / 🟠 debole / 🟢, poi l'elenco delle caselle da riempire con la causa probabile
+(nessuna famiglia accesa, famiglia accesa ma senza resa, luoghi del censimento fuori dalla guida).
+Gira senza rete: python3 scripts/copertura.py (anche nel flusso «Censimento dei luoghi»). Prova: prova_copertura.py.
+"""
+import datetime, json, os, sys
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citta_cfg as CC  # noqa: E402
+
+SEZIONI = [("spettacoli", "Spettacoli", ["eventi.js:eventi", "eventi-presto.js:eventi", "eventi-resto.js:eventi"]),
+           ("mostre", "Mostre", ["mostre.js:mostre"]), ("incontri", "Incontri", ["incontri.js:incontri"]),
+           ("club", "Club", ["serate.js:serate"]), ("cinema", "Cinema (sale con film)", ["cinema.js:sale"])]
+# sotto queste soglie (voci nei prossimi 30 giorni) la casella è debole: misure prese dalle province che vanno bene,
+# ridotte per le province piccole
+SOGLIA = {"spettacoli": 40, "mostre": 10, "incontri": 10, "club": 5, "cinema": 10}
+
+
+def leggi_js(p):
+    try:
+        t = open(p, encoding="utf-8").read()
+        return json.loads(t[t.index("{"):t.rindex("}") + 1])
+    except (OSError, ValueError):
+        return {}
+
+
+def conta(base, sez, file_, oggi, fine):
+    if sez == "cinema":
+        d = leggi_js(os.path.join(base, "cinema.js"))
+        return sum(1 for s in d.get("sale", []) if s.get("film"))
+    visti, n = set(), 0
+    for f in file_:
+        nome, chiave = f.split(":")
+        for e in leggi_js(os.path.join(base, nome)).get(chiave, []) or []:
+            ini = e.get("data") or e.get("inizio") or ""
+            fin = e.get("fino") or e.get("fine") or ini
+            k = (e.get("id"), ini, e.get("titolo") or e.get("artista"))
+            if k in visti or not ini:
+                continue
+            visti.add(k)
+            if ini <= fine and fin >= oggi:
+                n += 1
+    return n
+
+
+def famiglie(cat, sigla, sez):
+    out = []
+    for f in cat["famiglie"]:
+        if sez not in f["sezioni"]:
+            continue
+        p = f["province"]
+        if p.startswith("tutte") or sigla in p.split():
+            out.append(f["id"])
+    return out
+
+
+def censimento(sigla):
+    p = os.path.join(RADICE, "dati", "censimento_luoghi", f"{sigla}.json")
+    if not os.path.exists(p):
+        return {}
+    r = json.load(open(p, encoding="utf-8"))
+    fuori = {}
+    for l in r.get("luoghi", []):
+        if not l.get("coperto") and l.get("priorita", 2) <= 1:
+            fuori[l["cat"]] = fuori.get(l["cat"], 0) + 1
+    return fuori
+
+
+def tabella(oggi=None):
+    oggi = oggi or datetime.date.today()
+    o, f = oggi.isoformat(), (oggi + datetime.timedelta(days=30)).isoformat()
+    cat = json.load(open(os.path.join(RADICE, "dati", "catalogo_fonti.json"), encoding="utf-8"))
+    righe = []
+    for sigla, (nome, cart) in CC.TUTTE.items():
+        base = os.path.join(RADICE, cart) if cart else RADICE
+        cen = censimento(sigla)
+        r = {"sigla": sigla, "nome": nome, "celle": {}}
+        for sez, _, file_ in SEZIONI:
+            n = conta(base, sez, file_, o, f)
+            fam = famiglie(cat, sigla, sez if sez != "club" else "club")
+            stato = "vuota" if n == 0 else "debole" if n < SOGLIA[sez] else "ok"
+            luoghi_fuori = {"spettacoli": cen.get("teatro", 0), "club": cen.get("musica", 0), "mostre": cen.get("museo", 0),
+                            "cinema": cen.get("cinema", 0), "incontri": 0}[sez]
+            r["celle"][sez] = {"voci": n, "famiglie": fam, "stato": stato, "luoghi_fuori": luoghi_fuori}
+        righe.append(r)
+    return righe
+
+
+def scrivi(righe, oggi=None):
+    oggi = oggi or datetime.date.today()
+    seg = {"vuota": "🔴", "debole": "🟠", "ok": "🟢"}
+    t = ["# Copertura della guida per provincia e sezione", "",
+         f"Scritto da `scripts/copertura.py` il {oggi.isoformat()} (voci dei prossimi 30 giorni; cinema = sale con film). "
+         "Famiglie di fonti: `dati/catalogo_fonti.json`. Luoghi fuori: dal censimento dei luoghi (con sito o in due fonti).", "",
+         "| Provincia | " + " | ".join(t_ for _, t_, _ in SEZIONI) + " |", "|---|" + "---|" * len(SEZIONI)]
+    for r in righe:
+        t.append(f"| {r['nome']} | " + " | ".join(f"{seg[c['stato']]} {c['voci']}" for c in r["celle"].values()) + " |")
+    t += ["", "## Caselle da riempire", ""]
+    for r in righe:
+        for sez, c in r["celle"].items():
+            if c["stato"] == "ok":
+                continue
+            causa = "nessuna famiglia di fonti accesa per questa sezione" if not c["famiglie"] else \
+                f"famiglie accese ({', '.join(c['famiglie'])}) ma con poca resa"
+            if c["luoghi_fuori"]:
+                causa += f"; {c['luoghi_fuori']} luoghi del censimento fuori dalla guida"
+            t.append(f"- {seg[c['stato']]} **{r['nome']} · {sez}** ({c['voci']} voci): {causa}")
+    open(os.path.join(RADICE, "dati", "COPERTURA.md"), "w", encoding="utf-8").write("\n".join(t) + "\n")
+    return t
+
+
+if __name__ == "__main__":
+    print("\n".join(scrivi(tabella())[:16]))

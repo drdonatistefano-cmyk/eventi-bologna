@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
       lavoro:
-        description: "tutto (censimento, cinema, calendari) | calendari (solo i calendari dal censimento già fatto) | visitromagna (solo l'elenco delle schede, non salva)"
+        description: "tutto (censimento, cinema, calendari) | calendari (solo i calendari dal censimento già fatto) | visitromagna (solo l'elenco delle schede, non salva) | sonda (prova gli indirizzi in «citta», separati da spazi, non salva)"
         required: false
         default: "tutto"
   push:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Censimento
-        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' }}
+        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
         env:
           CITTA: ${{ github.event.inputs.citta }}
           ESEMPI: ${{ github.event_name == 'push' && '1' || '' }}
@@ -39,16 +39,22 @@ jobs:
           elif [ -n "$CITTA" ]; then python3 scripts/censimento_luoghi.py --citta "$CITTA"
           else python3 scripts/censimento_luoghi.py --tutte; fi
       - name: Sale del cinema nuove (con film oggi su MyMovies e assenti dalla guida)
-        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' }}
+        if: ${{ github.event.inputs.lavoro != 'calendari' && github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
         run: python3 scripts/censimento_luoghi.py --applica
+      - name: Sonda degli indirizzi (controllo di una fonte nuova, non salva)
+        if: ${{ github.event.inputs.lavoro == 'sonda' }}
+        env:
+          CITTA: ${{ github.event.inputs.citta }}
+        run: |
+          for u in $CITTA; do echo "=== $u"; curl -sL -m 30 -A "AchEventsCensimento/1.0 (+https://achevents.com)" -w "\n[HTTP %{http_code}, %{size_download} byte, %{content_type}]\n" "$u" | head -c 1500; echo; done
       - name: Visit Romagna, quali schede sono mostre (controllo, non salva)
         if: ${{ github.event.inputs.lavoro == 'visitromagna' }}
         run: python3 scripts/visitromagna.py --elenco ra fc fe
       - name: Pagine del programma di teatri e locali nella mappa delle fonti
-        if: ${{ github.event.inputs.lavoro != 'visitromagna' }}
+        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
         run: |
           python3 scripts/calendari_luoghi.py --tutte --applica
           python3 scripts/fonti.py --controlla && python3 scripts/fonti.py --scrivi && python3 scripts/fonti.py --md
       - name: Salva
-        if: ${{ github.event.inputs.lavoro != 'visitromagna' }}
+        if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' }}
         run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md
