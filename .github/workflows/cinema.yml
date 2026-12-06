@@ -40,8 +40,23 @@ jobs:
       - name: Firenze (film e orari di oggi)
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta fi ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Piacenza (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta pc ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Reggio Emilia (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta re ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Parma (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta pr ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Torino (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta to ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Rimini (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta rn ${{ inputs.scopri && '--scopri' || '' }}
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Cinema $(TZ=Europe/Rome date +%F)" dati/cinema.json dati/cinema_stato.json dati/film_info.json dati/film_wiki.json cinema.js milano/dati milano/cinema.js ravenna/dati ravenna/cinema.js ferrara/dati ferrara/cinema.js modena/dati modena/cinema.js forli-cesena/dati forli-cesena/cinema.js firenze/dati firenze/cinema.js
+        run: bash scripts/salva.sh "Cinema $(TZ=Europe/Rome date +%F)" dati/cinema.json dati/cinema_stato.json dati/film_info.json dati/film_wiki.json cinema.js milano/dati milano/cinema.js ravenna/dati ravenna/cinema.js ferrara/dati ferrara/cinema.js modena/dati modena/cinema.js forli-cesena/dati forli-cesena/cinema.js firenze/dati piacenza/dati reggio-emilia/dati parma/dati torino/dati rimini/dati firenze/cinema.js piacenza/cinema.js reggio-emilia/cinema.js parma/cinema.js torino/cinema.js rimini/cinema.js
       - name: Segnala il problema (Claude interviene come riserva)
         if: steps.leggi.outcome == 'failure'
         env:

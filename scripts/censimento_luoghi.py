@@ -116,6 +116,36 @@ out;"""
     raise RuntimeError(f"Overpass non risponde: {ultimo}")
 
 
+def comuni_esatti(punti, lotto=80):
+    """6/12/2026 (Hiroshima Mon Amour di Torino messo a Beinasco: il centro del comune più vicino sbaglia vicino alle città
+    grandi): il comune vero di ogni punto con is_in di Overpass, a lotti; dopo ogni punto un segnaposto (make) per non
+    perdere l'allineamento quando un punto non ha comune. punti: [(lat, lon)] → [nome del comune o ""]."""
+    out = []
+    for k0 in range(0, len(punti), lotto):
+        pezzo = punti[k0:k0 + lotto]
+        q = "[out:json][timeout:180];\n" + "\n".join(
+            f'is_in({la},{lo})->.a{i};area.a{i}["admin_level"="8"];out tags;make segno n="{i}";out;' for i, (la, lo) in enumerate(pezzo))
+        ris = None
+        for u in OVERPASS:
+            try:
+                ris = json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2))["elements"]
+                break
+            except Exception:
+                continue
+        if ris is None:
+            out += [""] * len(pezzo)
+            continue
+        nomi, cur = {}, None
+        for e in ris:
+            if e.get("type") == "segno":
+                nomi[int(e.get("tags", {}).get("n", -1))] = cur or ""
+                cur = None
+            elif e.get("tags", {}).get("name"):
+                cur = cur or e["tags"]["name"]
+        out += [nomi.get(i, "") for i in range(len(pezzo))]
+    return out
+
+
 def wikidata(iso):
     q = f"""SELECT ?item ?itemLabel ?comuneLabel ?coord ?sito ?tipo WHERE {{
   ?prov wdt:P300 "{iso}" .
@@ -433,8 +463,21 @@ def censisci(sigla, nome=None, prov_mm=None):
             c = e.get("center") or {"lat": e.get("lat"), "lon": e.get("lon")}
             grezzi.append({"nome": t["name"], "cat": CATEGORIE[tipo], "fonti": ["osm"], "osm": f'{e["type"]}/{e["id"]}',
                            "comune": comune_di(c.get("lat"), c.get("lon"), comuni_pt, t.get("addr:city", "")),
+                           "_citta_osm": bool(t.get("addr:city")),
                            "lat": c.get("lat"), "lon": c.get("lon"),
                            "sito": t.get("website") or t.get("contact:website") or ""})
+        # comune esatto per i luoghi di OpenStreetMap senza addr:city (il più vicino dei centri sbaglia nelle città grandi)
+        senza = [g for g in grezzi if g.get("lat") is not None and not g.get("_citta_osm")]
+        if senza:
+            esatti = comuni_esatti([(g["lat"], g["lon"]) for g in senza])
+            cambiati = 0
+            for g, c in zip(senza, esatti):
+                if c and c != g["comune"]:
+                    g["comune"], cambiati = c, cambiati + 1
+            rap["fonti"]["comune esatto"] = sum(1 for c in esatti if c)
+            passo(f"comune esatto per {rap['fonti']['comune esatto']} luoghi ({cambiati} corretti)")
+        for g in grezzi:
+            g.pop("_citta_osm", None)
         rap["fonti"]["osm"] = len(grezzi)
         passo("OpenStreetMap letto")
     except Exception as e:

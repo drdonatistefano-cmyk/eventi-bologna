@@ -190,8 +190,8 @@ if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.is
     os.remove(os.path.join(d, "ferrara", "mostre.js"))
     prova("città: un file dei dati che manca si vede", any("ferrara/mostre.js" in e for e in errori(d)))
     d = copia()
-    accendi(d, ["bo", "mi", "ra", "fe", "mo", "fc", "fi", "rn"])
-    prova("città: Rimini accesa solo in dati/citta_attive.json è un errore (non c'è in citta_cfg.py)",
+    accendi(d, ["bo", "mi", "ra", "fe", "mo", "fc", "fi", "zz"])   # 6/12: «zz» (Rimini ora è preparata davvero)
+    prova("città: una sigla accesa solo in dati/citta_attive.json è un errore (non c'è in citta_cfg.py)",
           any("citta_cfg.py" in x for x in errori(d)))
     d = copia()
     cambia(d, ".github/workflows/eventi_auto.yml", "ravenna/", "x/")

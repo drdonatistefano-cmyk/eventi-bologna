@@ -50,9 +50,29 @@ jobs:
         id: fi
         run: python3 scripts/incontri_auto.py fi $PROVA
         continue-on-error: true
+      - name: Piacenza
+        id: pc
+        run: python3 scripts/incontri_auto.py pc $PROVA
+        continue-on-error: true
+      - name: Reggio Emilia
+        id: re
+        run: python3 scripts/incontri_auto.py re $PROVA
+        continue-on-error: true
+      - name: Parma
+        id: pr
+        run: python3 scripts/incontri_auto.py pr $PROVA
+        continue-on-error: true
+      - name: Torino
+        id: to
+        run: python3 scripts/incontri_auto.py to $PROVA
+        continue-on-error: true
+      - name: Rimini
+        id: rn
+        run: python3 scripts/incontri_auto.py rn $PROVA
+        continue-on-error: true
       - name: Salva il risultato
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Incontri automatici $(date +%F)" incontri.js milano/incontri.js dati/incontri_bo.json dati/incontri_mi.json dati/incontri_schede.json ferrara/incontri.js dati/incontri_fe.json dati/incontri_portale_fe.json ravenna/incontri.js dati/incontri_ra.json dati/incontri_portale_ra.json dati/incontri_portale_mo.json modena/incontri.js dati/incontri_mo.json forli-cesena/incontri.js dati/incontri_fc.json firenze/incontri.js dati/incontri_fi.json
+        run: bash scripts/salva.sh "Incontri automatici $(date +%F)" incontri.js milano/incontri.js dati/incontri_bo.json dati/incontri_mi.json dati/incontri_schede.json ferrara/incontri.js dati/incontri_fe.json dati/incontri_portale_fe.json ravenna/incontri.js dati/incontri_ra.json dati/incontri_portale_ra.json dati/incontri_portale_mo.json modena/incontri.js dati/incontri_mo.json forli-cesena/incontri.js dati/incontri_fc.json firenze/incontri.js piacenza/incontri.js reggio-emilia/incontri.js parma/incontri.js torino/incontri.js rimini/incontri.js dati/incontri_fi.json dati/incontri_pc.json dati/incontri_re.json dati/incontri_pr.json dati/incontri_to.json dati/incontri_rn.json
       - name: Segnala se qualcosa non è andato
         if: ${{ !inputs.prova && (steps.bo.outcome == 'failure' || steps.mi.outcome == 'failure') }}
         env: { GH_TOKEN: "${{ github.token }}" }

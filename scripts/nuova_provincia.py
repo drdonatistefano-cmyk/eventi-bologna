@@ -167,7 +167,7 @@ def prepara(s, nome, cartella=None, capoluogo=None, modello="fi", rad=RADICE, pr
     if f'\n    "{cartella}": {{' not in t:
         i = t.index("\n}\nVUOTI")
         voce = (f'    "{cartella}": {{\n        "nome": "{nome}",\n        "area": "a {capoluogo} e in tutta la provincia",\n'
-                f'        "meta": "{nome} e provincia",\n        "url": "https://achevents.com/{cartella}/",\n    }},')
+                f'        "meta": "{nome} e provincia",\n        "url": "https://achevents.com/{cartella}/",\n    }},\n')   # 6/12: a capo, se no la seconda provincia non trova la fine
         t = t[:i + 1] + voce + t[i + 1:]
         k.scrivi("scripts/citta.py", t, "testi della pagina (da rileggere)")
     # 3. cartelloni del sabato/domenica: TicketOne per nome e sigla di provincia

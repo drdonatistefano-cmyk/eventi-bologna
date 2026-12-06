@@ -43,6 +43,12 @@ def main():
             pass
         except Exception as e:
             DIFETTI.append(f"un flusso non è più YAML valido: {e}")
+        # 6/12/2026: due province nuove di fila (la seconda non trovava più la fine di CITTA in citta.py: «},}»)
+        json.dump(dict(CEN, sigla="zz", nome="Zeta"), open(os.path.join(rad, "dati", "censimento_luoghi", "zz.json"), "w"))
+        r2 = gira(rad, "scripts/nuova_provincia.py", "zz", "Zeta", "--cartella", "zeta", "--capoluogo", "Zeta")
+        r3 = gira(rad, "-c", "import sys;sys.path.insert(0,'scripts');import citta;print(sorted(citta.CITTA))")
+        if r2.returncode or "zeta" not in r3.stdout or "reggio-emilia" not in r3.stdout:
+            DIFETTI.append("seconda provincia di fila: " + (r2.stderr or r3.stderr or r3.stdout)[-300:])
         prima = {f: open(os.path.join(rad, f)).read() for f in ("scripts/citta_cfg.py", ".github/workflows/cinema.yml", "scripts/salva.sh")}
         gira(rad, "scripts/nuova_provincia.py", "re", "Reggio Emilia", "--cartella", "reggio-emilia", "--capoluogo", "Reggio nell'Emilia")
         for f, t in prima.items():
