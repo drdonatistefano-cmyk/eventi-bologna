@@ -5,16 +5,12 @@ Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 
 
 ## Bologna (bo) — 2026-12-06
 
-Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nella guida 108
+Fonti: osm 328, wikidata 996, mymovies 41 · comuni 55 · luoghi 356, già nella guida 113
 
-### Cinema: 19 da guardare
-- 🔴 **Cinemax** (?) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/bologna/bazzano/5582/
-- 🔴 **Mattei** (Castiglione dei Pepoli) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/bologna/castiglionedeipepoli/5768/
-- 🔴 **Verdi** (Crevalcore) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/bologna/crevalcore/5456/
-- 🔴 **Cinema Teatro Pedagna** (Imola) — mymovies, osm · film oggi 2 · https://www.cinemapedagna.it/ · https://www.mymovies.it/cinema/bologna/imola/22941/
-- 🔴 **Cinema La Pergola** (Lizzano in Belvedere) — mymovies, wikidata · film oggi 1 · https://www.mymovies.it/cinema/bologna/lizzanoinbelvedere/5287/
-- 🔴 **Nuovo Cine Mandrioli** (Minerbio) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/bologna/minerbio/5968/
-- 🔴 **Massarenti** (Molinella) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/bologna/molinella/23751/
+### Cinema: 15 da guardare
+- 🔴 **Kursaal** (Castel di Casio) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/bologna/porrettaterme/5459/
+- 🔴 **Cinemax** (Gaggio Montano) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/bologna/bazzano/5582/
+- 🔴 **Multicinema Astra Star** (Gaggio Montano) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/bologna/bazzano/5583/
 - 🟠 **Cinema Teatro Antoniano** (Bologna) — osm, wikidata · https://antonianobologna.it/categoria-prodotto/cinema-teatro/
 - 🟠 **Drive In Imola** (Dozza) — osm · https://www.driveinimola.it/
 - ⚪ **Mandrioli** (Bentivoglio) — osm
@@ -28,7 +24,7 @@ Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nell
 - ⚪ **Cinema Scala** (Monzuno) — wikidata
 - ⚪ **Nuovo** (Vergato) — osm
 
-### Teatri e sale da concerto: 63 da guardare
+### Teatri e sale da concerto: 62 da guardare
 - 🟠 **Arena Joe Strummer** (Bologna) — osm, wikidata
 - 🟠 **Associazione Mattei Martelli** (Bologna) — osm · https://sites.google.com/site/crocedelbiacco/attivita/associazione-mattei-martelli
 - 🟠 **Camere D'Aria** (Bologna) — osm · https://www.cameredaria.net/
@@ -46,7 +42,6 @@ Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nell
 - 🟠 **Teatro Lolli** (Imola) — osm · https://www.tiltonline.org/teatrololli
 - 🟠 **Teatro dell'Osservanza** (Imola) — osm · https://www.teatrostignani.it/spettacoli-teatro
 - 🟠 **Cinema Teatro Palazzo Minerva** (Minerbio) — osm · https://www.palazzominerva.it/
-- 🟠 **Cinema-Teatro di Molinella** (Molinella) — osm, wikidata · https://massarenti.18tickets.it/
 - 🟠 **teatro Comunale** (Mordano) — wikidata · http://dati.emilia-romagna.it/id/ibc/www.teatrostabiledimordano.it
 - 🟠 **teatro comunale di San Giovanni in Persiceto** (San Giovanni in Persiceto) — osm, wikidata · http://www.comunepersiceto.it/gli-uffici-comunali/cultura/teatro/teatro-di-prosa-1
 - 🟠 **Teatro Comunale Ferdinando Bibiena** (Sant'Agata Bolognese) — wikidata · http://www.teatrobibiena.it/
@@ -89,7 +84,8 @@ Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nell
 - ⚪ **Teatro Le Rose** (Pianoro) — osm
 - ⚪ **Centro della Liuteria** (Pieve di Cento) — osm
 - ⚪ **ARCI Benassi** (San Lazzaro di Savena) — osm
-- … e altri 3 (nel file bo.json)
+- ⚪ **Centro Culturale Annalena Tonelli** (San Lazzaro di Savena) — osm
+- … e altri 2 (nel file bo.json)
 
 ### Locali con musica: 16 da guardare
 - 🟠 **ArlecchinoDisco** (Baricella) — osm · https://arle.arlecchinodisco.it/
@@ -259,10 +255,9 @@ Fonti: osm 113, wikidata 523, mymovies 12 · comuni 30 · luoghi 139, già nella
 
 ## Ferrara (fe) — 2026-12-06
 
-Fonti: osm 88, wikidata 435, mymovies 8 · comuni 21 · luoghi 99, già nella guida 27
+Fonti: osm 88, wikidata 409, mymovies 8 · comuni 21 · luoghi 99, già nella guida 28
 
-### Cinema: 5 da guardare
-- 🔴 **Teatro Arena** (Codigoro) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/ferrara/codigoro/5823/
+### Cinema: 4 da guardare
 - 🟠 **Cinemino** (Cento) — osm · https://www.cinemino.it
 - ⚪ **Cinema Teatro Orfeo** (Bondeno) — wikidata
 - ⚪ **Cinema Astra** (Ferrara) — wikidata
@@ -317,7 +312,7 @@ Fonti: osm 88, wikidata 435, mymovies 8 · comuni 21 · luoghi 99, già nella gu
 - 🟠 **Museo anatomico "G. Tumiati"** (Ferrara) — wikidata · http://www.unife.it/sma/it/i-musei/scatola/tumiati
 - 🟠 **Museo d'arte moderna e contemporanea Filippo de Pisis** (Ferrara) — osm, wikidata · https://www.museiferrara.it/palazzo-massari/museo-ottocento/
 - 🟠 **Museo di Casa Romei** (Ferrara) — osm, wikidata · https://casaromei.cultura.gov.it
-- 🟠 **Museo di Paleontologia e Preistoria "Piero Leonardi"** (Ferrara) — osm, wikidata · http://www.museoferrara.unife.it
+- 🟠 **Museo di Paleontologia e Preistoria "Piero Leonardi"** (Ferrara) — osm, wikidata · http://www.gallerie-estensi.beniculturali.it/pinacoteca-nazionale/
 - 🟠 **Museo ebraico di Ferrara** (Ferrara) — osm, wikidata
 - 🟠 **Palazzina di Marfisa D'Este** (Ferrara) — osm, wikidata · https://www.ferraraterraeacqua.it/it/ferrara/scopri-il-territorio/arte-e-cultura/ville-dimore-teatri-storici/palazzina-marfisa-deste
 - 🟠 **Palazzo Bonacossi** (Ferrara) — wikidata · https://www.museiferrara.it/palazzo-bonacossi/
@@ -343,11 +338,11 @@ Fonti: osm 88, wikidata 435, mymovies 8 · comuni 21 · luoghi 99, già nella gu
 
 ## Firenze (fi) — 2026-12-06
 
-Fonti: osm 380, wikidata 1928, mymovies 38 · comuni 41 · luoghi 367, già nella guida 102
+Fonti: osm 380, wikidata 1928, mymovies 38 · comuni 41 · luoghi 367, già nella guida 103
 
-### Cinema: 14 da guardare
-- 🔴 **Olimpia** (?) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/
-- 🔴 **Cinema Teatro Buondelmonti** (Impruneta) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/firenze/impruneta/4856/
+### Cinema: 13 da guardare
+- 🔴 **Olimpia** (Barberino Tavarnelle) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/firenze/tavarnellevaldipesa/20147/
+- 🔴 **Garibaldi** (Scarperia e San Piero) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/firenze/scarperia/6166/
 - 🟠 **Arena Cinecittà Teatro San Quirico** (Firenze) — osm, wikidata · http://www.cinecittafirenze.it/
 - 🟠 **Cinema Fulgor** (Firenze) — osm, wikidata
 - ⚪ **Cinema Teatro Salesiani** (Figline e Incisa Valdarno) — osm
@@ -358,7 +353,6 @@ Fonti: osm 380, wikidata 1928, mymovies 38 · comuni 41 · luoghi 367, già nell
 - ⚪ **Cinema Officine Cinematografiche - Sala Signori** (Firenze) — osm
 - ⚪ **Cinema Vittoria** (Firenze) — wikidata
 - ⚪ **Spazio Uno** (Firenze) — wikidata
-- ⚪ **Cinema Sotto Le Stelle** (Impruneta) — osm
 - ⚪ **CinemaTeatroModerno** (Signa) — osm
 
 ### Teatri e sale da concerto: 67 da guardare
@@ -490,9 +484,9 @@ Fonti: osm 380, wikidata 1928, mymovies 38 · comuni 41 · luoghi 367, già nell
 
 ## Milano (mi) — 2026-12-06
 
-Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nella guida 149
+Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 541, già nella guida 152
 
-### Cinema: 57 da guardare
+### Cinema: 53 da guardare
 - 🔴 **Al Corso** (Abbiategrasso) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/milano/abbiategrasso/5795/
 - 🔴 **Sant'Ambrogio** (Arluno) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/milano/arluno/20060/
 - 🔴 **Arcadia** (Bellinzago Lombardo) — mymovies, osm · film oggi 16 · https://www.mymovies.it/cinema/milano/bellinzagolombardo/20721/
@@ -504,12 +498,8 @@ Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nell
 - 🔴 **Cine-Teatro San Giovanni Bosco** (Gessate) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/milano/gessate/7271/
 - 🔴 **Sala Della Comunità "Oasi"** (Locate di Triulzi) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/milano/locateditriulzi/24364/
 - 🔴 **Teatro Nuovo** (Magenta) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/milano/magenta/6247/
-- 🔴 **Multiplex Arcadia** (Melzo) — mymovies, osm · film oggi 11 · https://www.arcadiacinema.com/melzo/prog.php · https://www.mymovies.it/cinema/milano/melzo/5452/
-- 🔴 **Gregorianum** (Milano) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/milano/6483/
-- 🔴 **Wanted Clan** (Milano) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/milano/22892/
-- 🔴 **Cinema Multisala Le Giraffe** (Paderno Dugnano) — mymovies, osm · film oggi 18 · https://www.legiraffe.it/il-multisala.html · https://www.mymovies.it/cinema/milano/padernodugnano/6759/
+- 🔴 **Multiplex Arcadia** (Melzo) — mymovies, osm · film oggi 10 · https://www.arcadiacinema.com/melzo/prog.php · https://www.mymovies.it/cinema/milano/melzo/5452/
 - 🔴 **Cinema Agorà** (Robecco sul Naviglio) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/milano/robeccosulnaviglio/5598/
-- 🔴 **Fellini** (Rozzano) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/milano/rozzano/6139/
 - 🔴 **Auditorium Settimo Milanese** (Settimo Milanese) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/milano/settimomilanese/6144/
 - 🟠 **Ex Cineteatro San Giorgio** (Casorezzo) — osm, wikidata
 - 🟠 **Auditorium San Luigi** (Garbagnate Milanese) — osm · https://www.cineteatrogarbagnate.it/
@@ -718,7 +708,7 @@ Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nell
 - 🟠 **Ars Antiqua** (Milano) — osm · https://www.arsantiquasrl.com/
 - 🟠 **Casa-museo Boschi Di Stefano** (Milano) — osm, wikidata · https://www.fondazioneboschidistefano.it/
 - 🟠 **Civica raccolta delle stampe Achille Bertarelli** (Milano) — osm, wikidata · http://www.bertarelli.org/ita/index.html
-- 🟠 **Civico museo archeologico di Milano** (Milano) — osm · https://www.museoarcheologicomilano.it/
+- 🟠 **Civico museo archeologico di Milano** (Milano) — osm, wikidata · https://www.museoarcheologicomilano.it/
 - 🟠 **Domenico Colanzi** (Milano) — osm · https://www.domenicocolanzi.it/
 - 🟠 **EF Arte** (Milano) — osm · https://efarte.com/
 - 🟠 **Fonderia Napoleonica Eugenia** (Milano) — osm · https://www.fonderianapoleonica.it/
@@ -730,7 +720,7 @@ Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nell
 
 ## Modena (mo) — 2026-12-06
 
-Fonti: osm 126, wikidata 604, mymovies 12 · comuni 47 · luoghi 169, già nella guida 31
+Fonti: osm 126, wikidata 604, mymovies 12 · comuni 47 · luoghi 170, già nella guida 31
 
 ### Cinema: 9 da guardare
 - 🔴 **Nuovo Multisala** (Castelfranco Emilia) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/modena/castelfrancoemilia/5898/
@@ -797,7 +787,7 @@ Fonti: osm 126, wikidata 604, mymovies 12 · comuni 47 · luoghi 169, già nella
 - ⚪ **Villa CastelCresecente** (Ravarino) — osm
 - ⚪ **Sala Biasin** (Sassuolo) — osm
 
-### Musei e gallerie (mostre): 81 da guardare
+### Musei e gallerie (mostre): 82 da guardare
 - 🟠 **Museo della civiltà contadina di Bastiglia** (Bastiglia) — wikidata · http://www.museimodenesi.it/page.asp?IDCategoria=280&IDSezione=5433
 - 🟠 **Museo della Bilancia** (Campogalliano) — osm, wikidata · http://www.museodellabilancia.it
 - 🟠 **Campo di Fossoli** (Carpi) — wikidata · https://www.fondazionefossoli.org/
@@ -817,37 +807,34 @@ Fonti: osm 126, wikidata 604, mymovies 12 · comuni 47 · luoghi 169, già nella
 - 🟠 **Centro visite Borgo dei Sassi** (Guiglia) — wikidata · http://www.sassidiroccamalatina.it/
 - 🟠 **Museo del borlengo** (Guiglia) — wikidata · https://www.castellodiguiglia.it/
 - 🟠 **Museo giardino delle rose antiche** (Maranello) — osm, wikidata · https://www.museoroseantiche.it
+- 🟠 **Collezione BPER Banca** (Modena) — wikidata · https://www.lagalleriabper.it/
 - 🟠 **Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore** (Modena) — osm, wikidata · http://www.lagalleriabper.it
-- 🟠 **Collezione Macchine matematiche - Sistema dei musei e orto botanico museomore** (Modena) — wikidata · http://www.caffecagliari.it
 - 🟠 **Gipsoteca Giuseppe Graziosi** (Modena) — osm · https://www.museocivicomodena.it/it/raccolte/read-more-arte/gipsoteca-giuseppe-graziosi
 - 🟠 **MaTa** (Modena) — osm · http://www.mata.modena.it/
-- 🟠 **Musei del duomo di Modena** (Modena) — osm, wikidata · https://museidelduomodimodena.it
 - 🟠 **Museo Enzo Ferrari** (Modena) — osm, wikidata · https://www.ferrari.com/museums/enzo-ferrari-modena
+- 🟠 **Museo Lapidario del Duomo** (Modena) — osm, wikidata · http://www.museidelduomodimodena.it/
 - 🟠 **Museo Muratoriano** (Modena) — osm, wikidata · http://www.centrostudimuratoriani.it
 - 🟠 **Museo Parrocchiale d'Arte Sacra** (Modena) — wikidata · https://www.castelbolognese.org/edifici-e-monumenti/chiese/chiesa-di-san-petronio/chiesa-di-san-petronio-itinerario-artistico/
 - 🟠 **Museo Universitario Gemma** (Modena) — osm, wikidata · https://www.museogemma.unimore.it
-- 🟠 **Museo astronomico geofisico di Modena** (Modena) — wikidata · http://www.museoastrogeo.unimo.it/
 - 🟠 **Museo auto storica "Stanguellini"** (Modena) — osm, wikidata · https://www.stanguellini.it/en/
 - 🟠 **Museo civico archeologico etnologico di Modena** (Modena) — osm, wikidata · https://gallerie-estensi.beniculturali.it/
 - 🟠 **Museo del combattente di Modena** (Modena) — osm, wikidata
+- 🟠 **Museo storico dell’accademia militare** (Modena) — wikidata · http://www.museoastrogeo.unimo.it/
 - 🟠 **Raccolta d'Arte della Provincia di Modena** (Modena) — wikidata · http://www.museimodenesi.it
+- 🟠 **collezione Caffè Cagliari - Le macchine da caffè** (Modena) — wikidata · http://www.mmlab.unimore.it
 - 🟠 **Museo del Caprile** (Montecreto) — wikidata · https://www.comune.montecreto.mo.it/home/vivere/cultura/museo-del-caprile-di-magrignana.html
 - 🟠 **Museo della comunità di Montecreto** (Montecreto) — wikidata · https://www.comune.montecreto.mo.it/home/vivere/cultura/museo-della-comunit--di-montecreto.html
 - 🟠 **Museo della Repubblica di Montefiorino e della Resistenza italiana** (Montefiorino) — osm, wikidata · https://resistenzamontefiorino.it/
 - 🟠 **Museo di Iola di Montese** (Montese) — osm, wikidata · http://www.sulleormedeinostripadri.it
 - 🟠 **Museo diffuso della Linea Gotica di Montese** (Montese) — wikidata · https://www.lineagoticamontese.eu/
 - 🟠 **Museo storico di Montese** (Montese) — osm, wikidata · http://www.comune.montese.mo.it
-- 🟠 **raccolta Augusto Righi** (Montese) — wikidata · https://bbcc.regione.emilia-romagna.it/pater/loadcard.do?id_card=26575&force=1
-- … e altri 21 (nel file mo.json)
+- … e altri 22 (nel file mo.json)
 
 ## Ravenna (ra) — 2026-12-06
 
-Fonti: osm 122, wikidata 523, mymovies 14 · comuni 18 · luoghi 152, già nella guida 30
+Fonti: osm 122, wikidata 505, mymovies 14 · comuni 18 · luoghi 152, già nella guida 33
 
-### Cinema: 7 da guardare
-- 🔴 **Palazzo Vecchio** (Bagnacavallo) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/
-- 🔴 **Cinema Senio** (Casola Valsenio) — mymovies, osm · film oggi 1 · http://cinemasenio.blogspot.it/ · https://www.mymovies.it/cinema/ravenna/casolavalsenio/20366/
-- 🔴 **Moderno** (Castel Bolognese) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/ravenna/castelbolognese/6601/
+### Cinema: 4 da guardare
 - 🔴 **Comunale** (Riolo Terme) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/ravenna/rioloterme/6339/
 - 🟠 **Teatro Comunale** (Riolo Terme) — wikidata · http://www.comune.rioloterme.ra.it/Citta/Sport-e-tempo-libero/Cinema
 - ⚪ **Cinema parrocchiale** (Conselice) — osm
@@ -906,13 +893,13 @@ Fonti: osm 122, wikidata 523, mymovies 14 · comuni 18 · luoghi 152, già nella
 - 🟠 **Casa natale di Vincenzo Monti** (Alfonsine) — wikidata · http://www.comune.alfonsine.ra.it/Citta-e-territorio/Cultura-e-Tempo-Libero/Musei/Casa-Monti
 - 🟠 **Ecomuseo della civiltà palustre** (Bagnacavallo) — osm, wikidata · https://www.erbepalustri.it/
 - 🟠 **Museo parrocchiale Monsignor Alberto Mongardi** (Bagnara di Romagna) — osm, wikidata · http://www.bagnaraturismoalcastello.it/
-- 🟠 **Centro Documentazione della Resistenza - Cà di Malanca** (Brisighella) — wikidata · http://www.camalanca.it
+- 🟠 **Centro Documentazione della Resistenza - Cà di Malanca** (Brisighella) — wikidata · https://www.camalanca.it/
 - 🟠 **Museo civico Giuseppe Ugonia** (Brisighella) — osm, wikidata · https://www.brisighella.org/scopri-brisighella/il-borgo/museo-civico-ugonia/
 - 🟠 **Museo del lavoro contadino nelle vallate del Lamone, Marzeno e Senio** (Brisighella) — wikidata · http://www.comune.brisighella.ra.it
 - 🟠 **Il Cardello Casa Oriani** (Casola Valsenio) — wikidata · http://www.fondazionecasadioriani.it
 - 🟠 **Museo della Resistenza "Cà Malanca"** (Casola Valsenio) — osm, wikidata · https://www.camalanca.it/
 - 🟠 **Museo civico di Castel Bolognese** (Castel Bolognese) — osm, wikidata · https://old.comune.castelbolognese.ra.it/Turismo/Arte-e-Cultura/Museo-Civico
-- 🟠 **Centro visite Salina di Cervia** (Cervia) — wikidata · https://ecomuseocervia.it/it/le-antenne/salina-camillone.html
+- 🟠 **Centro visite Salina di Cervia** (Cervia) — wikidata · https://www.parcodeltapo.it/it/centri-visita-dettaglio.php?id=208
 - 🟠 **Ecomuseo del sale e del mare di Cervia** (Cervia) — osm, wikidata · https://musa.comunecervia.it/it/
 - 🟠 **Mostra permanente Maceo Casadei** (Cervia) — wikidata · https://www.turismo.comunecervia.it/it/scopri-il-territorio/arte-e-cultura/musei-gallerie/galleria-maceo-casadei
 - 🟠 **Museo dell'aquilone** (Cervia) — wikidata · https://www.museodellaquilone.it/
