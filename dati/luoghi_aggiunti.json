@@ -1,24 +1,245 @@
 {
  "_leggimi": "Luoghi che le fonti aperte del censimento (OpenStreetMap, Wikidata, MyMovies) non hanno o hanno senza sito. Il censimento li aggiunge come gli altri (fonte «a mano») e i calendari provano il sito ogni mese: se ha almeno 3 date future la pagina entra da sola nella mappa delle fonti. cat: teatro, musica (club e locali con musica), evento, museo, biblioteca, cinema. Aggiunto il 6/12/2026 per i club fuori da Bologna e Milano.",
  "mo": [
-  {"nome": "Vibra Club", "comune": "Modena", "cat": "musica", "sito": "https://www.vibra.tv", "nota": "programma in prima pagina (sonda del 6/12/2026)"},
-  {"nome": "Mattatoyo", "comune": "Carpi", "cat": "musica", "sito": "", "nota": "circolo Arci, Suner; sito da trovare"},
-  {"nome": "OFF", "comune": "Modena", "cat": "musica", "sito": "", "nota": "via Morandi 71; sito da trovare"}
+  {
+   "nome": "Vibra Club",
+   "comune": "Modena",
+   "cat": "musica",
+   "sito": "https://www.vibra.tv",
+   "nota": "programma in prima pagina (sonda del 6/12/2026)"
+  },
+  {
+   "nome": "Mattatoyo",
+   "comune": "Carpi",
+   "cat": "musica",
+   "sito": "",
+   "nota": "circolo Arci, Suner; sito da trovare"
+  },
+  {
+   "nome": "OFF",
+   "comune": "Modena",
+   "cat": "musica",
+   "sito": "",
+   "nota": "via Morandi 71; sito da trovare"
+  }
  ],
  "ra": [
-  {"nome": "Bronson", "comune": "Ravenna", "cat": "musica", "sito": "https://www.bronsonproduzioni.com", "nota": "Madonna dell'Albero; il sito risponde 202 ai programmi (protezione): se i calendari non lo leggono va guardato a mano"},
-  {"nome": "Mama's Club", "comune": "Ravenna", "cat": "musica", "sito": "", "nota": "Suner; sito da trovare"},
-  {"nome": "Brainstorm", "comune": "Fusignano", "cat": "musica", "sito": "", "nota": "Suner; sito da trovare"}
+  {
+   "nome": "Bronson",
+   "comune": "Ravenna",
+   "cat": "musica",
+   "sito": "https://www.bronsonproduzioni.com",
+   "nota": "Madonna dell'Albero; il sito risponde 202 ai programmi (protezione): se i calendari non lo leggono va guardato a mano"
+  },
+  {
+   "nome": "Mama's Club",
+   "comune": "Ravenna",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  },
+  {
+   "nome": "Brainstorm",
+   "comune": "Fusignano",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  }
  ],
  "fe": [
-  {"nome": "Jazz Club Ferrara", "comune": "Ferrara", "cat": "musica", "sito": "https://www.jazzclubferrara.com", "nota": "Torrione San Giovanni (Visit Romagna: Ferrara in Jazz)"},
-  {"nome": "Circolo Arci Bolognesi", "comune": "Ferrara", "cat": "musica", "sito": "", "nota": "Suner; sito da trovare"},
-  {"nome": "Officina Meca", "comune": "Ferrara", "cat": "musica", "sito": "", "nota": "Suner; sito da trovare"}
+  {
+   "nome": "Jazz Club Ferrara",
+   "comune": "Ferrara",
+   "cat": "musica",
+   "sito": "https://www.jazzclubferrara.com",
+   "nota": "Torrione San Giovanni (Visit Romagna: Ferrara in Jazz)"
+  },
+  {
+   "nome": "Circolo Arci Bolognesi",
+   "comune": "Ferrara",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  },
+  {
+   "nome": "Officina Meca",
+   "comune": "Ferrara",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  }
  ],
  "fc": [
-  {"nome": "Vidia Club", "comune": "Cesena", "cat": "musica", "sito": "https://www.vidia.it", "nota": "San Vittore; il sito risponde 202 (protezione)"},
-  {"nome": "Arci Magazzino Parallelo", "comune": "Cesena", "cat": "musica", "sito": "", "nota": "sito da trovare"},
-  {"nome": "Spazio Marte", "comune": "Cesena", "cat": "musica", "sito": "", "nota": "sito da trovare"},
-  {"nome": "Diagonal", "comune": "Forlì", "cat": "musica", "sito": "", "nota": "sito da trovare"}
+  {
+   "nome": "Vidia Club",
+   "comune": "Cesena",
+   "cat": "musica",
+   "sito": "https://www.vidia.it",
+   "nota": "San Vittore; il sito risponde 202 (protezione)"
+  },
+  {
+   "nome": "Arci Magazzino Parallelo",
+   "comune": "Cesena",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  },
+  {
+   "nome": "Spazio Marte",
+   "comune": "Cesena",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  },
+  {
+   "nome": "Diagonal",
+   "comune": "Forlì",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  }
+ ],
+ "rn": [
+  {
+   "nome": "Altromondo Studios",
+   "comune": "Rimini",
+   "cat": "musica",
+   "sito": "https://www.altromondo.com",
+   "nota": "Miramare; aperto venerdì e sabato"
+  },
+  {
+   "nome": "Carnaby",
+   "comune": "Rimini",
+   "cat": "musica",
+   "sito": "",
+   "nota": "club storico; sito da trovare"
+  },
+  {
+   "nome": "Cocoricò",
+   "comune": "Riccione",
+   "cat": "musica",
+   "sito": "https://www.cocorico.it",
+   "nota": "stagionale (Pasqua-settembre)"
+  },
+  {
+   "nome": "Peter Pan",
+   "comune": "Riccione",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  },
+  {
+   "nome": "Villa delle Rose",
+   "comune": "Misano Adriatico",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  },
+  {
+   "nome": "Byblos",
+   "comune": "Misano Adriatico",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  }
+ ],
+ "to": [
+  {
+   "nome": "Hiroshima Mon Amour",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "https://www.hiroshimamonamour.org",
+   "nota": "via Bossoli 83 (Lingotto)"
+  },
+  {
+   "nome": "Bunker",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "",
+   "nota": "club techno (technoairlines); sito da trovare"
+  },
+  {
+   "nome": "Q35 Warehouse",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Lungo Dora Firenze; sito da trovare"
+  },
+  {
+   "nome": "Azimut",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "",
+   "nota": "club techno; sito da trovare"
+  },
+  {
+   "nome": "Audiodrome Live Club",
+   "comune": "Moncalieri",
+   "cat": "musica",
+   "sito": "",
+   "nota": "strada Mongina 9; sito da trovare"
+  },
+  {
+   "nome": "Cap10100",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "",
+   "nota": "corso Moncalieri 18; sito da trovare"
+  },
+  {
+   "nome": "Magazzino sul Po",
+   "comune": "Torino",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Murazzi; sito da trovare"
+  }
+ ],
+ "pr": [
+  {
+   "nome": "Circolo Arci Post Colombofili",
+   "comune": "Parma",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  },
+  {
+   "nome": "Arci CDC",
+   "comune": "Parma",
+   "cat": "musica",
+   "sito": "",
+   "nota": "viale Mentana 31/a; sito da trovare"
+  }
+ ],
+ "re": [
+  {
+   "nome": "Circolo Arci Fuori Orario",
+   "comune": "Gattatico",
+   "cat": "musica",
+   "sito": "https://www.arcifuori.it",
+   "nota": "Taneto di Gattatico"
+  },
+  {
+   "nome": "Circolo Tunnel",
+   "comune": "Reggio nell'Emilia",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  },
+  {
+   "nome": "Kessel",
+   "comune": "Cavriago",
+   "cat": "musica",
+   "sito": "",
+   "nota": "sito da trovare"
+  }
+ ],
+ "pc": [
+  {
+   "nome": "Circolo Arci Belleri",
+   "comune": "Piacenza",
+   "cat": "musica",
+   "sito": "",
+   "nota": "Suner; sito da trovare"
+  }
  ]
 }

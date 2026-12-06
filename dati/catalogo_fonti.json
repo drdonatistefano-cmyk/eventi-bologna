@@ -230,6 +230,41 @@
    "province": "tutte",
    "programma": "censimento_luoghi.py (il 1° del mese)",
    "accensione": "automatico (anche «nuova:xx:Nome»)"
+  },
+  {
+   "id": "visitemilia",
+   "nome": "Visit Emilia (visitemilia.com), portale ufficiale di Parma, Piacenza e Reggio Emilia",
+   "sezioni": [
+    "mostre",
+    "spettacoli"
+   ],
+   "ambito": "regione",
+   "province": "pr re pc",
+   "programma": "da fare (come visitromagna.py)",
+   "accensione": "a mano: lettore da scrivere dopo una sonda della pagina eventi"
+  },
+  {
+   "id": "songkick",
+   "nome": "Songkick, concerti per area metropolitana (es. metro-areas/30349-italy-parma)",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "città",
+   "province": "candidata per tutte",
+   "programma": "da valutare (robots.txt e condizioni d'uso prima)",
+   "accensione": "a mano, solo se le condizioni lo permettono"
+  },
+  {
+   "id": "cinema_live",
+   "nome": "Eventi dal vivo nei cinema (concerti, esibizioni, stand-up: es. CinemaCity Ravenna)",
+   "sezioni": [
+    "spettacoli"
+   ],
+   "ambito": "luogo",
+   "province": "tutte",
+   "programma": "calendari_luoghi.py (categoria cinema)",
+   "accensione": "automatico dal censimento (anche per le sale già nella guida)"
   }
  ]
 }

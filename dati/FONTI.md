@@ -232,6 +232,141 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Biblioteca del Museo della Ceramica (Montelupo Fiorentino) – incontri](https://www.comune.montelupo-fiorentino.fi.it/home/vivere-il-comune/eventi/) | biblioteca | incontri | domenica e mercoledì |
 | [Biblioteca del Centro di Documentazione e Produzione didattica del Comune di Scandicci (Scandicci) – incontri](https://www.comune.scandicci.fi.it/vivere-il-comune/eventi) | biblioteca | incontri | domenica e mercoledì |
 
+## Rimini
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale di Riccione (Riccione) – incontri](https://www.comune.riccione.rn.it/it/events) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Centrale Campus di Rimini (Rimini) – incontri](https://rimini.sba.unibo.it/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Museo delle conchiglie (Bellaria-Igea Marina) – mostre](https://www.comune.bellaria-igea-marina.rn.it/it/eventi/bim-christmas-2026-2027) | museo | mostre | domenica e mercoledì |
+| [Palazzi dell'Arte Rimini (Rimini) – mostre](https://palazziarterimini.it/mostre/rimini-rinascimenti/) | museo | mostre | domenica e mercoledì |
+| [Museo civico archeologico di Verucchio (Verucchio) – mostre](https://www.museoarcheologicoverucchio.it/) | museo | mostre | domenica e mercoledì |
+| [Cocoricò (Riccione) – programma](https://www.cocorico.it/next-events/) | locale | concerti | domenica e mercoledì |
+| [Coconuts (Rimini) – programma](https://coconuts.it/eventi/) | locale | concerti | domenica e mercoledì |
+| [Teatro dimora dell‘Arboreto (Mondaino) – programma](https://www.arboreto.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Angelo Mariani (Sant'Agata Feltria) – programma](https://www.teatromariani.it/stagione-2023-24/) | teatro | spettacoli | domenica e mercoledì |
+
+## Torino
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Centro documentazione e biblioteca pedagogica (Collegno) – incontri](https://bct.comune.torino.it/tipologia-evento/incontri-con-gli-autori) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Civica (Oulx) – incontri](https://comune.oulx.to.it/vivere-il-comune/luoghi/biblioteca-civica/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca comunale Giorgio Colli (Rivara) – incontri](https://comune.rivara.to.it/it-it/vivere-il-comune/eventi/oggi) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Archimede (Settimo Torinese) – incontri](https://www.bibliotecarchimede.it/news-eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Polo bibliotecario Norberto Bobbio (Torino) – incontri](https://www.bibliotecabobbio.unito.it/it) | biblioteca | incontri | domenica e mercoledì |
+| [Museo delle contadinerie e del giocattolo antico (Andezeno) – mostre](https://www.piemonteitalia.eu/it/eventi) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo della Resistenza (Bricherasio) – mostre](https://www.comune.bricherasio.to.it/it-it/home) | museo | mostre | domenica e mercoledì |
+| [Munlab Ecomuseo dell'Argilla (Cambiano) – mostre](https://www.munlabtorino.it/eventi-2026/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo della cultura e della lavorazione della canapa (Carmagnola) – mostre](https://www.comune.carmagnola.to.it/index.php) | museo | mostre | domenica e mercoledì |
+| [ecomuseo dell'Anfiteatro Morenico di Ivrea (Chiaverano) – mostre](https://www.ecomuseoami.it/) | museo | mostre | domenica e mercoledì |
+| [Fucina del Rame (Ingria) – mostre](https://turismotorino.org/it/visita/eventi/agenda) | museo | mostre | domenica e mercoledì |
+| [castello di Moncalieri (Moncalieri) – mostre](https://www.castellodimoncalieri.it/eventi-al-castello) | museo | mostre | domenica e mercoledì |
+| [Fondazione Ordine Mauriziano (Nichelino) – mostre](https://www.ordinemauriziano.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Archeologia e Antropologia (Pinerolo) – mostre](https://www.museocavalleria.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Centro visitatori del Parco naturale della Val Troncea (Pragelato) – mostre](https://www.parchialpicozie.it/it/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo delle Miniere e della Val Germanasca (Prali) – mostre](https://ecomuseominiere.it/esposizione-museale/) | museo | mostre | domenica e mercoledì |
+| [Museo Casa del Conte Verde (Rivoli) – mostre](https://www.comune.rivoli.to.it/Novita/Notizie/Museo-Casa-del-Conte-Verde-calendario-espositivo-gennaio-dicembre-2026) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte contemporanea del castello di Rivoli (Rivoli) – mostre](https://www.castellodirivoli.org/mostre-2/) | museo | mostre | domenica e mercoledì |
+| [Fondazione Arte Nuova (Romano Canavese) – mostre](https://www.fondazioneartenova.org/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo del Centro visitatori del Parco nazionale del Gran Paradiso di Ronco Canavese (Ronco Canavese) – mostre](https://www.pngp.it/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo del Freidano (Settimo Torinese) – mostre](https://www.ecomuseodelfreidano.it/) | museo | mostre | domenica e mercoledì |
+| [Camera - Centro Italiano per la Fotografia (Torino) – mostre](https://camera.to/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo Urbano Circoscrizione 6 (Torino) – mostre](https://www.pinacotecalbertina.it/) | museo | mostre | domenica e mercoledì |
+| [Galleria civica d'arte moderna e contemporanea di Torino (Torino) – mostre](https://www.gamtorino.it/it/) | museo | mostre | domenica e mercoledì |
+| [MAO Museo di Arte Orientale (Torino) – mostre](https://www.maotorino.it/it/) | museo | mostre | domenica e mercoledì |
+| [MIAAO - Museo Internazionale delle Arti Applicate Oggi (Torino) – mostre](https://www.museoegizio.it/it/) | museo | mostre | domenica e mercoledì |
+| [Mostra permanente del giocattolo della tradizione popolare - Centro per la cultura Walter Ferrarotti (Torino) – mostre](https://www.palazzomadamatorino.it/it/) | museo | mostre | domenica e mercoledì |
+| [Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà (Torino) – mostre](https://www.ilmuseoimpossibile.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Diocesano di Torino (Torino) – mostre](https://museireali.cultura.gov.it/events/mostra-still-image-fotografie-di-jessica-lange/) | museo | mostre | domenica e mercoledì |
+| [Museo Ettore Fico (Torino) – mostre](https://www.museofico.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo Nazionale della Montagna "Duca degli Abruzzi" (Torino) – mostre](https://www.museomontagna.org/area-espositiva/mostre-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Museo della radio e della televisione di Torino (Torino) – mostre](https://www.museocinema.it/it/pianifica-una-visita/calendario-mostre-e-attivita) | museo | mostre | domenica e mercoledì |
+| [Museo di Arte Urbana Aumentata (Torino) – mostre](https://www.museoarteurbana.it/) | museo | mostre | domenica e mercoledì |
+| [Museo etnografico e di scienze naturali Istituto Missioni della Consolata (Torino) – mostre](https://mrsntorino.it/it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Officina della Scrittura (Torino) – mostre](https://www.officinadellascrittura.it/categorie-eventi/mostre-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Sant'Agostino Casa d'Aste (Torino) – mostre](https://www.santagostinoaste.it/mostre.asp) | museo | mostre | domenica e mercoledì |
+| [SimóndiI Gallery (Torino) – mostre](https://simondi.gallery/ita/mostre) | museo | mostre | domenica e mercoledì |
+| [Juventus Museum (Venaria Reale) – mostre](https://www.juventus.com/it/club/juventus-museum) | museo | mostre | domenica e mercoledì |
+| [pinacoteca comunale (Donazione Michele Baretta) (Vigone) – mostre](https://www.comune.vigone.to.it/novita/eventi) | museo | mostre | domenica e mercoledì |
+| [Inalpi Arena (Torino) – programma](https://www.inalpiarena.it) | locale | concerti | domenica e mercoledì |
+| [sPAZIO211 (Torino) – programma](https://www.spazio211.com/eventi/) | locale | concerti | domenica e mercoledì |
+| [Hiroshima Mon Amour (Torino) – programma](https://hiroshimamonamour.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Lavanderia a Vapore (Collegno) – programma](https://www.lavanderiaavapore.eu) | teatro | spettacoli | domenica e mercoledì |
+| [Don Andrea Flecchia (Lanzo Torinese) – programma](https://www.comune.lanzotorinese.to.it/Eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Villa Lascaris (Pianezza) – programma](https://www.villalascaris.it/eventi-e-attivita/) | teatro | spettacoli | domenica e mercoledì |
+| [Casa Fools (Torino) – programma](https://www.casafools.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Centro Protagonismo Giovanile (Torino) – programma](https://www.cpgtorino.it/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Cine Teatro Baretti (Torino) – programma](https://cineteatrobaretti.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Fondazione Sandretto Re Rebaudengo (Torino) – programma](https://fsrr.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Officine Grandi Riparazioni di Torino (Torino) – programma](https://www.officinecaos.net/index.php/ds2026-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Palazzo Falletti di Barolo (Torino) – programma](https://www.lacaduta.org/spettacoliinsala) | teatro | spettacoli | domenica e mercoledì |
+| [Polo del '900 (Torino) – programma](https://polodel900.it/agenda/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Astra (Torino) – programma](https://www.fondazionetpe.it/calendario-stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Carignano (Torino) – programma](https://www.teatrostabiletorino.it/stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Gioiello (Torino) – programma](https://www.teatrogioiellotorino.it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Piccolo Valdocco (Torino) – programma](https://teatrovaldocco.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Regio Torino (Torino) – programma](https://www.teatroregio.torino.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Stabile di Torino (Torino) – programma](https://www.raicultura.it/orchestrarai) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Vittorio Alfieri (Torino) – programma](https://www.teatroalfieritorino.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro della Concordia (Venaria Reale) – programma](https://www.teatrodellaconcordia.it/programma-prossimi-eventi/programma-stagione-teatrale-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+
+## Parma
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Centro studi movimenti (Parma) – incontri](https://www.csmovimenti.org/category/incontri/conferenze-incontri/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo nazionale Giuseppe Verdi (Busseto) – mostre](https://bussetolive.com/it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo del pomodoro (Collecchio) – mostre](https://www.museidelcibo.it/event/) | museo | mostre | domenica e mercoledì |
+| [Museo del Duomo di Fidenza (Fidenza) – mostre](https://www.museoduomofidenza.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Collezione d'arte Franco Maria Ricci (Fontanellato) – mostre](https://www.labirintodifrancomariaricci.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della tipografia Fernando Libassi (Noceto) – mostre](https://vascavotivadinoceto.it/attivita/calendario-appuntamenti/) | museo | mostre | domenica e mercoledì |
+| [Casa della Musica (Parma) – mostre](https://www.lacasadellamusica.it/it-IT/Mostre.aspx) | museo | mostre | domenica e mercoledì |
+| [Castello dei Burattini - Museo Giordano Ferrari (Parma) – mostre](https://cultura.comune.parma.it/luogo/it-IT/Pinacoteca-Stuard.aspx) | museo | mostre | domenica e mercoledì |
+| [Museo Glauco Lombardi (Parma) – mostre](https://www.museoglaucolombardi.it/prestiti-a-mostre-esterne/) | museo | mostre | domenica e mercoledì |
+| [Museo d'Arte Cinese ed Etnografico (Parma) – mostre](https://museocineseparma.org/it/museo/esposizioni) | museo | mostre | domenica e mercoledì |
+| [Museo di storia naturale di Parma (Parma) – mostre](https://www.sma.unipr.it/it/event/museo-di-storia-naturale-chiusa-la-galleria-della-sistematica/) | museo | mostre | domenica e mercoledì |
+| [Fondazione Magnani-Rocca (Traversetolo) – mostre](https://www.magnanirocca.it/man-ray/) | museo | mostre | domenica e mercoledì |
+| [Museo Renato Brozzi (Traversetolo) – mostre](https://www.museobrozzi.it/mostre-eventi-ed-esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Teatro Due (Parma) – programma](https://www.teatrodue.org/teatro-due-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Regio (Parma) – programma](https://teatroregioparma.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Reggio emilia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca comunale Gian Battista Toschi (Baiso) – incontri](https://biblioteche.provincia.re.it/agenda/) | biblioteca | incontri | domenica e mercoledì |
+| [castello di Canossa e Museo nazionale Naborre Campanini (Canossa) – mostre](https://www.castellodicanossa.it/category/news/) | museo | mostre | domenica e mercoledì |
+| [Museo Civiltà Contadina "Fratelli Cervi" (Gattatico) – mostre](https://www.istitutocervi.it) | museo | mostre | domenica e mercoledì |
+| [Museo documentario e Centro studi Antonio Ligabue (Gualtieri) – mostre](https://www.comune.gualtieri.re.it/it) | museo | mostre | domenica e mercoledì |
+| [Museo della città di Guastalla (Guastalla) – mostre](https://www.castellidelducato.it/castellidelducato/eventi.asp) | museo | mostre | domenica e mercoledì |
+| [Museo nazionale delle arti naïves Cesare Zavattini (Luzzara) – mostre](https://www.fondazioneunpaese.org/pac2026-piano-per-larte-contemporanea/) | museo | mostre | domenica e mercoledì |
+| [Museo della civiltà contadina (Novellara) – mostre](https://roccadellacultura.it/news-e-eventi/natale-a-novellara-2026) | museo | mostre | domenica e mercoledì |
+| [Collezione Maramotti (Reggio Emilia) – mostre](https://www.collezionemaramotti.org/mostre-temporanee/alain-urrutia-collezione-maramotti) | museo | mostre | domenica e mercoledì |
+| [Museo Chierici di Paletnologia (Reggio Emilia) – mostre](https://www.musei.re.it/appuntamenti/categoria/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo Diocesano Reggio-Guastalla (Reggio Emilia) – mostre](https://www.diocesi.re.it/visita-la-diocesi/museo-diocesano-reggio-emilia/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte contemporanea di Vetto (Vetto) – mostre](https://www.comune.vetto.re.it/) | museo | mostre | domenica e mercoledì |
+| [Arena Bosco dell'Impero (Canossa) – programma](https://spettacolo.emiliaromagnacultura.it/it/eventi-e-news/calendario-festival/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale Bismantova (Castelnovo ne' Monti) – programma](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Bonifazio Asioli (Correggio) – programma](https://www.teatroasioli.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro della Rocca Franco Tagliavini (Novellara) – programma](https://teatronovellara.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Ludovico Ariosto (Reggio Emilia) – programma](https://www.iteatri.re.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale di Rio Saliceto (Rio Saliceto) – programma](https://www.teatrocomunaleriosaliceto.it/stagione-teatrale-2026-2027) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Herberia (Rubiera) – programma](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | teatro | spettacoli | domenica e mercoledì |
+
+## Piacenza
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro di Villa Raggio (Pontenure) – incontri](https://visitpiacenza.it/events/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo della Rocca Viscontea (Castell'Arquato) – mostre](https://castellarquatoturismo.it/eventi-fiorenzuola-stagioneteatroverdi/) | museo | mostre | domenica e mercoledì |
+| [acquario e museo etnografico del Po (Monticelli d'Ongina) – mostre](https://www.museodelpo.it/wordpress/gruppo-culturale-mostre-2/) | museo | mostre | domenica e mercoledì |
+| [Galleria d'arte moderna Ricci Oddi (Piacenza) – mostre](https://riccioddi.it) | museo | mostre | domenica e mercoledì |
+| [KRONOS Museo della Cattedrale Piacenza - Salita alla cupola (Piacenza) – mostre](https://piacenzapace.it/eventi/list/) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Piacenza (Piacenza) – mostre](https://www.palazzofarnese.piacenza.it/it/news) | museo | mostre | domenica e mercoledì |
+| [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
+| [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -411,3 +546,113 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Lapidario del Duomo (Modena) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
 - **Centro visite e museo sul carsismo e la speleologia (Brisighella) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
 - **casa-museo Raffaele Bendandi (Faenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Biblioteca Comunale di Riccione (Riccione) – incontri**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Biblioteca Centrale Campus di Rimini (Rimini) – incontri**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo delle conchiglie (Bellaria-Igea Marina) – mostre**: dal censimento dei luoghi del 2026-12-06 (32 date nei prossimi sei mesi)
+- **Palazzi dell'Arte Rimini (Rimini) – mostre**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
+- **Museo civico archeologico di Verucchio (Verucchio) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Cocoricò (Riccione) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Coconuts (Rimini) – programma**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Teatro dimora dell‘Arboreto (Mondaino) – programma**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Teatro Angelo Mariani (Sant'Agata Feltria) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Centro documentazione e biblioteca pedagogica (Collegno) – incontri**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Biblioteca Civica (Oulx) – incontri**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Biblioteca comunale Giorgio Colli (Rivara) – incontri**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Biblioteca Archimede (Settimo Torinese) – incontri**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Polo bibliotecario Norberto Bobbio (Torino) – incontri**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo delle contadinerie e del giocattolo antico (Andezeno) – mostre**: dal censimento dei luoghi del 2026-12-06 (13 date nei prossimi sei mesi)
+- **Ecomuseo della Resistenza (Bricherasio) – mostre**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
+- **Munlab Ecomuseo dell'Argilla (Cambiano) – mostre**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Ecomuseo della cultura e della lavorazione della canapa (Carmagnola) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **ecomuseo dell'Anfiteatro Morenico di Ivrea (Chiaverano) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Fucina del Rame (Ingria) – mostre**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **castello di Moncalieri (Moncalieri) – mostre**: dal censimento dei luoghi del 2026-12-06 (26 date nei prossimi sei mesi)
+- **Fondazione Ordine Mauriziano (Nichelino) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo civico di Archeologia e Antropologia (Pinerolo) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Centro visitatori del Parco naturale della Val Troncea (Pragelato) – mostre**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Ecomuseo delle Miniere e della Val Germanasca (Prali) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Casa del Conte Verde (Rivoli) – mostre**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
+- **Museo d'arte contemporanea del castello di Rivoli (Rivoli) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Fondazione Arte Nuova (Romano Canavese) – mostre**: dal censimento dei luoghi del 2026-12-06 (18 date nei prossimi sei mesi)
+- **Museo del Centro visitatori del Parco nazionale del Gran Paradiso di Ronco Canavese (Ronco Canavese) – mostre**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Ecomuseo del Freidano (Settimo Torinese) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Camera - Centro Italiano per la Fotografia (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Ecomuseo Urbano Circoscrizione 6 (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Galleria civica d'arte moderna e contemporanea di Torino (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **MAO Museo di Arte Orientale (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (15 date nei prossimi sei mesi)
+- **MIAAO - Museo Internazionale delle Arti Applicate Oggi (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Mostra permanente del giocattolo della tradizione popolare - Centro per la cultura Walter Ferrarotti (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (14 date nei prossimi sei mesi)
+- **Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Diocesano di Torino (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Museo Ettore Fico (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo Nazionale della Montagna "Duca degli Abruzzi" (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo della radio e della televisione di Torino (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo di Arte Urbana Aumentata (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo etnografico e di scienze naturali Istituto Missioni della Consolata (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (22 date nei prossimi sei mesi)
+- **Officina della Scrittura (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Sant'Agostino Casa d'Aste (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **SimóndiI Gallery (Torino) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Juventus Museum (Venaria Reale) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **pinacoteca comunale (Donazione Michele Baretta) (Vigone) – mostre**: dal censimento dei luoghi del 2026-12-06 (15 date nei prossimi sei mesi)
+- **Inalpi Arena (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (23 date nei prossimi sei mesi)
+- **sPAZIO211 (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
+- **Hiroshima Mon Amour (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Lavanderia a Vapore (Collegno) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Don Andrea Flecchia (Lanzo Torinese) – programma**: dal censimento dei luoghi del 2026-12-06 (16 date nei prossimi sei mesi)
+- **Villa Lascaris (Pianezza) – programma**: dal censimento dei luoghi del 2026-12-06 (7 date nei prossimi sei mesi)
+- **Casa Fools (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Centro Protagonismo Giovanile (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Cine Teatro Baretti (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (41 date nei prossimi sei mesi)
+- **Fondazione Sandretto Re Rebaudengo (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Officine Grandi Riparazioni di Torino (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Palazzo Falletti di Barolo (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (15 date nei prossimi sei mesi)
+- **Polo del '900 (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatro Astra (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (28 date nei prossimi sei mesi)
+- **Teatro Carignano (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (31 date nei prossimi sei mesi)
+- **Teatro Gioiello (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (39 date nei prossimi sei mesi)
+- **Teatro Piccolo Valdocco (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Teatro Regio Torino (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (24 date nei prossimi sei mesi)
+- **Teatro Stabile di Torino (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (36 date nei prossimi sei mesi)
+- **Teatro Vittorio Alfieri (Torino) – programma**: dal censimento dei luoghi del 2026-12-06 (43 date nei prossimi sei mesi)
+- **Teatro della Concordia (Venaria Reale) – programma**: dal censimento dei luoghi del 2026-12-06 (53 date nei prossimi sei mesi)
+- **Centro studi movimenti (Parma) – incontri**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo nazionale Giuseppe Verdi (Busseto) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Museo del pomodoro (Collecchio) – mostre**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Museo del Duomo di Fidenza (Fidenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Collezione d'arte Franco Maria Ricci (Fontanellato) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Museo della tipografia Fernando Libassi (Noceto) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Casa della Musica (Parma) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Castello dei Burattini - Museo Giordano Ferrari (Parma) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Glauco Lombardi (Parma) – mostre**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
+- **Museo d'Arte Cinese ed Etnografico (Parma) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Museo di storia naturale di Parma (Parma) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Fondazione Magnani-Rocca (Traversetolo) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Renato Brozzi (Traversetolo) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Teatro Due (Parma) – programma**: dal censimento dei luoghi del 2026-12-06 (23 date nei prossimi sei mesi)
+- **Teatro Regio (Parma) – programma**: dal censimento dei luoghi del 2026-12-06 (21 date nei prossimi sei mesi)
+- **Biblioteca comunale Gian Battista Toschi (Baiso) – incontri**: dal censimento dei luoghi del 2026-12-06 (30 date nei prossimi sei mesi)
+- **castello di Canossa e Museo nazionale Naborre Campanini (Canossa) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo Civiltà Contadina "Fratelli Cervi" (Gattatico) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Museo documentario e Centro studi Antonio Ligabue (Gualtieri) – mostre**: dal censimento dei luoghi del 2026-12-06 (6 date nei prossimi sei mesi)
+- **Museo della città di Guastalla (Guastalla) – mostre**: dal censimento dei luoghi del 2026-12-06 (18 date nei prossimi sei mesi)
+- **Museo nazionale delle arti naïves Cesare Zavattini (Luzzara) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo della civiltà contadina (Novellara) – mostre**: dal censimento dei luoghi del 2026-12-06 (16 date nei prossimi sei mesi)
+- **Collezione Maramotti (Reggio Emilia) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo Chierici di Paletnologia (Reggio Emilia) – mostre**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Museo Diocesano Reggio-Guastalla (Reggio Emilia) – mostre**: dal censimento dei luoghi del 2026-12-06 (4 date nei prossimi sei mesi)
+- **Museo d'arte contemporanea di Vetto (Vetto) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Arena Bosco dell'Impero (Canossa) – programma**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Teatro Comunale Bismantova (Castelnovo ne' Monti) – programma**: dal censimento dei luoghi del 2026-12-06 (15 date nei prossimi sei mesi)
+- **Teatro Bonifazio Asioli (Correggio) – programma**: dal censimento dei luoghi del 2026-12-06 (16 date nei prossimi sei mesi)
+- **Teatro della Rocca Franco Tagliavini (Novellara) – programma**: dal censimento dei luoghi del 2026-12-06 (12 date nei prossimi sei mesi)
+- **Teatro Ludovico Ariosto (Reggio Emilia) – programma**: dal censimento dei luoghi del 2026-12-06 (57 date nei prossimi sei mesi)
+- **Teatro Comunale di Rio Saliceto (Rio Saliceto) – programma**: dal censimento dei luoghi del 2026-12-06 (8 date nei prossimi sei mesi)
+- **Teatro Herberia (Rubiera) – programma**: dal censimento dei luoghi del 2026-12-06 (9 date nei prossimi sei mesi)
+- **Teatro di Villa Raggio (Pontenure) – incontri**: dal censimento dei luoghi del 2026-12-06 (5 date nei prossimi sei mesi)
+- **Museo della Rocca Viscontea (Castell'Arquato) – mostre**: dal censimento dei luoghi del 2026-12-06 (17 date nei prossimi sei mesi)
+- **acquario e museo etnografico del Po (Monticelli d'Ongina) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Galleria d'arte moderna Ricci Oddi (Piacenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **KRONOS Museo della Cattedrale Piacenza - Salita alla cupola (Piacenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
+- **Museo civico di Piacenza (Piacenza) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **castello di San Pietro in Cerro (San Pietro in Cerro) – mostre**: dal censimento dei luoghi del 2026-12-06 (2 date nei prossimi sei mesi)
+- **Teatro Municipale di Piacenza (Piacenza) – programma**: dal censimento dei luoghi del 2026-12-06 (20 date nei prossimi sei mesi)

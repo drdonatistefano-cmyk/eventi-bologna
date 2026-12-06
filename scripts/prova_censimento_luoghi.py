@@ -126,6 +126,17 @@ try:   # un censimento senza OpenStreetMap non sostituisce quello di prima
 finally:
     shutil.rmtree(tmp2, ignore_errors=True)
 
+# 6/12/2026: comune esatto con is_in (segnaposto dopo ogni punto, anche quando un punto non ha comune)
+_sc = C.scarica
+C.scarica = lambda u, dati=None, pausa=0, prove=2: json.dumps({"elements": [
+    {"type": "area", "tags": {"name": "Torino", "admin_level": "8"}}, {"type": "segno", "tags": {"n": "0"}},
+    {"type": "segno", "tags": {"n": "1"}},
+    {"type": "area", "tags": {"name": "Beinasco", "admin_level": "8"}}, {"type": "segno", "tags": {"n": "2"}}]})
+try:
+    atteso("comune esatto: Torino, niente, Beinasco", C.comuni_esatti([(45.03, 7.66), (44.0, 10.0), (45.02, 7.58)]) == ["Torino", "", "Beinasco"])
+finally:
+    C.scarica = _sc
+
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")
