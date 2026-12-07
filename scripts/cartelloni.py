@@ -266,7 +266,7 @@ def ticketone(c, cart, cand):
                     g["productCount"] = len(g["products"])   # dopo il filtro: le date rimaste sono tutte quelle in provincia
                     if g["products"]: gruppi[g["productGroupId"]] = g
                 if pag >= int(d.get("totalPages") or 1): break
-                time.sleep(1.5)
+                time.sleep(0.5)   # API pubblica di Eventim: mezzo secondo basta
         REP["ticketone_ricerca"] = f"per nome «{CITTA[c]['cerca']}», provincia {pr}: {len(gruppi)} gruppi"
     G = list(gruppi.values())
     json.dump(G, open(os.path.join(cart, c, "ticketone.json"), "w"), ensure_ascii=False)
@@ -401,8 +401,11 @@ def main():
     os.makedirs(os.path.join(cart, c), exist_ok=True)
     ev = carica_guida(c)
     cand = []
-    for nome, f in (("cartelloni", lambda: cartelloni(c, cart, cand, ev)), ("ticketone", lambda: ticketone(c, cart, cand)),
-                    ("songkick", lambda: songkick(c, cart, cand, ev)), ("schede povere", lambda: schede_povere(c, cart))):
+    passi = (("cartelloni", lambda: cartelloni(c, cart, cand, ev)), ("ticketone", lambda: ticketone(c, cart, cand)),
+             ("songkick", lambda: songkick(c, cart, cand, ev)), ("schede povere", lambda: schede_povere(c, cart)))
+    if os.environ.get("SOLO_TICKETONE"):   # 7/12/2026: giro veloce, solo TicketOne comune per comune (minuti, non un'ora)
+        passi = passi[1:2]
+    for nome, f in passi:
         try: f()
         except Exception as e: REP["errori"].append(f"{nome}: {type(e).__name__}: {str(e)[:200]}")
     # niente abbonamenti e carnet, niente doppioni fra fonti (stesso giorno, stesso titolo e luogo)
