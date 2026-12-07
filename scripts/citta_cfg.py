@@ -255,6 +255,7 @@ CITTA = {
         "dice": "", "arte": "roma", "tm": "Roma", "movieplayer": "roma", "mymovies": "roma", "techno": "rome",
         "zone": {
             "Roma": ["Roma"],
+            "Provincia": ["Affile", "Agosta", "Albano Laziale", "Allumiere", "Anguillara Sabazia", "Anticoli Corrado", "Anzio", "Arcinazzo Romano", "Ardea", "Ariccia", "Arsoli", "Artena", "Bellegra", "Bracciano", "Camerata Nuova", "Campagnano di Roma", "Canale Monterano", "Canterano", "Capena", "Capranica Prenestina", "Carpineto Romano", "Casape", "Castel Gandolfo", "Castel Madama", "Castel San Pietro Romano", "Castelnuovo di Porto", "Cave", "Cerreto Laziale", "Cervara di Roma", "Cerveteri", "Ciampino", "Ciciliano", "Cineto Romano", "Civitavecchia", "Civitella San Paolo", "Colleferro", "Colonna", "Fiano Romano", "Filacciano", "Fiumicino", "Fonte Nuova", "Formello", "Frascati", "Gallicano nel Lazio", "Gavignano", "Genazzano", "Genzano di Roma", "Gerano", "Gorga", "Grottaferrata", "Guidonia Montecelio", "Jenne", "Labico", "Ladispoli", "Lanuvio", "Lariano", "Licenza", "Magliano Romano", "Mandela", "Manziana", "Marano Equo", "Marcellina", "Marino", "Mazzano Romano", "Mentana", "Monte Compatri", "Monte Porzio Catone", "Monteflavio", "Montelanico", "Montelibretti", "Monterotondo", "Montorio Romano", "Moricone", "Morlupo", "Nazzano", "Nemi", "Nerola", "Nettuno", "Olevano Romano", "Palestrina", "Palombara Sabina", "Percile", "Pisoniano", "Poli", "Pomezia", "Ponzano Romano", "Riano", "Rignano Flaminio", "Riofreddo", "Rocca Canterano", "Rocca Priora", "Rocca Santo Stefano", "Rocca di Cave", "Rocca di Papa", "Roccagiovine", "Roiate", "Roviano", "Sacrofano", "Sambuci", "San Cesareo", "San Gregorio da Sassola", "San Polo dei Cavalieri", "San Vito Romano", "Sant'Angelo Romano", "Sant'Oreste", "Santa Marinella", "Saracinesco", "Segni", "Subiaco", "Tivoli", "Tolfa", "Torrita Tiberina", "Trevignano Romano", "Vallepietra", "Vallinfreda", "Valmontone", "Velletri", "Vicovaro", "Vivaro Romano", "Zagarolo"],
         },
         "alias": {"roma (rm)": "Roma"},
     },
@@ -274,6 +275,7 @@ CITTA = {
         "dice": "", "arte": "napoli", "tm": "Napoli", "movieplayer": "napoli", "mymovies": "napoli", "techno": "naples",
         "zone": {
             "Napoli": ["Napoli"],
+            "Provincia": ["Acerra", "Afragola", "Agerola", "Anacapri", "Arzano", "Bacoli", "Barano d'Ischia", "Boscoreale", "Boscotrecase", "Brusciano", "Caivano", "Calvizzano", "Camposano", "Capri", "Carbonara di Nola", "Cardito", "Casalnuovo di Napoli", "Casamarciano", "Casamicciola Terme", "Casandrino", "Casavatore", "Casola di Napoli", "Casoria", "Castellammare di Stabia", "Castello di Cisterna", "Cercola", "Cicciano", "Cimitile", "Comiziano", "Crispano", "Ercolano", "Forio", "Frattamaggiore", "Frattaminore", "Giugliano in Campania", "Gragnano", "Grumo Nevano", "Ischia", "Lacco Ameno", "Lettere", "Liveri", "Marano di Napoli", "Mariglianella", "Marigliano", "Massa Lubrense", "Massa di Somma", "Melito di Napoli", "Meta", "Monte di Procida", "Mugnano di Napoli", "Nola", "Ottaviano", "Palma Campania", "Piano di Sorrento", "Pimonte", "Poggiomarino", "Pollena Trocchia", "Pomigliano d'Arco", "Pompei", "Portici", "Pozzuoli", "Procida", "Qualiano", "Quarto", "Roccarainola", "San Gennaro Vesuviano", "San Giorgio a Cremano", "San Giuseppe Vesuviano", "San Paolo Bel Sito", "San Sebastiano al Vesuvio", "San Vitaliano", "Sant'Agnello", "Sant'Anastasia", "Sant'Antimo", "Sant'Antonio Abate", "Santa Maria la Carità", "Saviano", "Scisciano", "Serrara Fontana", "Somma Vesuviana", "Sorrento", "Striano", "Terzigno", "Torre Annunziata", "Torre del Greco", "Trecase", "Tufino", "Vico Equense", "Villaricca", "Visciano", "Volla"],
         },
         "alias": {"napoli (na)": "Napoli"},
     },
@@ -301,6 +303,7 @@ CITTA = {
         "dice": "", "arte": "bari", "tm": "Bari", "movieplayer": "bari", "mymovies": "bari", "techno": "bari",
         "zone": {
             "Bari": ["Bari"],
+            "Provincia": ["Acquaviva delle Fonti", "Adelfia", "Alberobello", "Altamura", "Binetto", "Bitetto", "Bitonto", "Bitritto", "Capurso", "Casamassima", "Cassano delle Murge", "Castellana Grotte", "Cellamare", "Conversano", "Corato", "Gioia del Colle", "Giovinazzo", "Gravina in Puglia", "Grumo Appula", "Locorotondo", "Modugno", "Mola di Bari", "Molfetta", "Monopoli", "Noci", "Noicattaro", "Palo del Colle", "Poggiorsini", "Polignano a Mare", "Putignano", "Rutigliano", "Ruvo di Puglia", "Sammichele di Bari", "Sannicandro di Bari", "Santeramo in Colle", "Terlizzi", "Toritto", "Triggiano", "Turi", "Valenzano"],
         },
         "alias": {"bari (ba)": "Bari"},
     },

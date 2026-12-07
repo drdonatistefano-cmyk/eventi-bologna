@@ -27,7 +27,7 @@ import citta_cfg as CC  # noqa: E402
 
 USCITA = os.path.join(RADICE, "dati", "censimento_luoghi")
 UA = "AchEventsCensimento/1.0 (+https://achevents.com; guida degli eventi, censimento mensile dei luoghi)"
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]   # 8/12: terzo specchio (Roma senza risposta con 7 province in parallelo)
 WIKIDATA = "https://query.wikidata.org/sparql"
 # sigla -> pagina provincia su mymovies (quando non è in citta_cfg)
 MYMOVIES = {"bo": "bologna", "mi": "milano"}
@@ -97,7 +97,7 @@ def scarica(url, dati=None, pausa=1.0, prove=2):
 
 # ---------------------------------------------------------------- fonti
 def osm(iso):
-    q = f"""[out:json][timeout:240];
+    q = f"""[out:json][timeout:600];
 area["ISO3166-2"="{iso}"]->.p;
 (nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall|library)$"];
  nwr(area.p)["tourism"~"^(museum|gallery)$"];
@@ -109,7 +109,7 @@ out center tags;
 node(area.p)["place"~"^(town|village|hamlet|suburb|quarter|neighbourhood)$"];
 out;"""
     ultimo = None
-    for giro in range(3):        # 6/12: Ferrara e Forlì-Cesena senza risposta (troppe richieste di fila): si riprova dopo una pausa
+    for giro in range(5):        # 8/12: 5 giri (Roma); 6/12: Ferrara e Forlì-Cesena senza risposta (troppe richieste di fila): si riprova dopo una pausa
         for u in OVERPASS:
             try:
                 return json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2 + 40 * giro))["elements"]
