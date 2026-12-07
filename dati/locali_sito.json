@@ -278,125 +278,11 @@
  ],
  "to": [
   {
-   "nome": "Teatro Carignano",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.teatrostabiletorino.it",
-   "sedi": {
-    "Carignano": "Teatro Carignano",
-    "Gobetti": "Teatro Gobetti",
-    "Limone": [
-     "Fonderie Limone",
-     "Moncalieri"
-    ]
-   },
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Carignano",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": [
-    "https://www.teatrostabiletorino.it/spettacoli/",
-    "https://www.teatrostabiletorino.it/"
-   ],
-   "sedi": {
-    "Carignano": "Teatro Carignano",
-    "Gobetti": "Teatro Gobetti",
-    "Limone": [
-     "Fonderie Limone",
-     "Moncalieri"
-    ]
-   },
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Carignano",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": [
-    "https://www.teatrostabiletorino.it/spettacoli/",
-    "https://www.teatrostabiletorino.it/"
-   ],
-   "sedi": {
-    "Carignano": "Teatro Carignano",
-    "Gobetti": "Teatro Gobetti",
-    "Limone": [
-     "Fonderie Limone",
-     "Moncalieri"
-    ]
-   },
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Regio",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.teatroregio.torino.it",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Teatro Regio",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": [
-    "https://www.teatroregio.torino.it/calendario",
-    "https://www.teatroregio.torino.it/"
-   ],
-   "genere": "Classica"
-  },
-  {
    "nome": "Teatro Regio",
    "comune": "Torino",
    "metodo": "elenco",
-   "url": [
-    "https://www.teatroregio.torino.it/calendario",
-    "https://www.teatroregio.torino.it/"
-   ],
+   "url": "https://www.teatroregio.torino.it/calendario",
    "genere": "Classica"
-  },
-  {
-   "nome": "Teatro Colosseo",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.teatrocolosseo.it"
-  },
-  {
-   "nome": "Teatro Colosseo",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.teatrocolosseo.it/"
-  },
-  {
-   "nome": "Teatro Colosseo",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.teatrocolosseo.it/"
-  },
-  {
-   "nome": "Teatro Alfieri",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.torinospettacoli.com",
-   "sedi": {
-    "Alfieri": "Teatro Alfieri",
-    "Erba": "Teatro Erba",
-    "Gioiello": "Teatro Gioiello"
-   }
-  },
-  {
-   "nome": "Teatro Alfieri",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.torinospettacoli.com/",
-   "sedi": {
-    "Alfieri": "Teatro Alfieri",
-    "Erba": "Teatro Erba",
-    "Gioiello": "Teatro Gioiello"
-   }
   },
   {
    "nome": "Teatro Alfieri",
@@ -410,102 +296,16 @@
    }
   },
   {
-   "nome": "Teatro Gioiello",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.teatrogioiellotorino.it"
-  },
-  {
-   "nome": "Teatro Gioiello",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.teatrogioiellotorino.it/"
-  },
-  {
-   "nome": "Teatro Gioiello",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.teatrogioiellotorino.it/"
-  },
-  {
-   "nome": "Hiroshima Mon Amour",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://hiroshimamonamour.org"
-  },
-  {
-   "nome": "Hiroshima Mon Amour",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://hiroshimamonamour.org/"
-  },
-  {
    "nome": "Hiroshima Mon Amour",
    "comune": "Torino",
    "metodo": "elenco",
-   "url": "https://hiroshimamonamour.org/"
-  },
-  {
-   "nome": "sPAZIO211",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.spazio211.com"
-  },
-  {
-   "nome": "sPAZIO211",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.spazio211.com/"
+   "url": "https://hiroshimamonamour.org/eventi/"
   },
   {
    "nome": "sPAZIO211",
    "comune": "Torino",
    "metodo": "elenco",
    "url": "https://www.spazio211.com/"
-  },
-  {
-   "nome": "CAP10100",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.cap10100.com"
-  },
-  {
-   "nome": "CAP10100",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.cap10100.com/"
-  },
-  {
-   "nome": "CAP10100",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.cap10100.com/"
-  },
-  {
-   "nome": "Teatro Superga",
-   "comune": "Nichelino",
-   "metodo": "tribe",
-   "url": "https://teatrosuperga.it"
-  },
-  {
-   "nome": "Teatro Superga",
-   "comune": "Nichelino",
-   "metodo": "jsonld",
-   "url": "https://teatrosuperga.it/"
-  },
-  {
-   "nome": "Teatro Superga",
-   "comune": "Nichelino",
-   "metodo": "elenco",
-   "url": "https://teatrosuperga.it/"
-  },
-  {
-   "nome": "Lavanderia a Vapore",
-   "comune": "Collegno",
-   "metodo": "tribe",
-   "url": "https://www.lavanderiaavapore.eu",
-   "genere": "Teatro",
-   "tipo": "Danza"
   },
   {
    "nome": "Lavanderia a Vapore",
@@ -516,182 +316,18 @@
    "tipo": "Danza"
   },
   {
-   "nome": "Lavanderia a Vapore",
-   "comune": "Collegno",
-   "metodo": "elenco",
-   "url": "https://www.lavanderiaavapore.eu/",
-   "genere": "Teatro",
-   "tipo": "Danza"
-  },
-  {
-   "nome": "Teatro Astra",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.tpeteatroastra.it",
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Astra",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.tpeteatroastra.it/",
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
    "nome": "Teatro Astra",
    "comune": "Torino",
    "metodo": "elenco",
-   "url": "https://www.tpeteatroastra.it/",
+   "url": "https://www.fondazionetpe.it/stagione/",
    "genere": "Teatro",
    "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Cardinal Massaia",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.teatrocardinalmassaia.it"
-  },
-  {
-   "nome": "Teatro Cardinal Massaia",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.teatrocardinalmassaia.it/"
-  },
-  {
-   "nome": "Teatro Cardinal Massaia",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.teatrocardinalmassaia.it/"
-  },
-  {
-   "nome": "Cine Teatro Baretti",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.cineteatrobaretti.it"
-  },
-  {
-   "nome": "Cine Teatro Baretti",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.cineteatrobaretti.it/"
-  },
-  {
-   "nome": "Cine Teatro Baretti",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.cineteatrobaretti.it/"
-  },
-  {
-   "nome": "Casa del Teatro Ragazzi e Giovani",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.casateatroragazzi.it"
-  },
-  {
-   "nome": "Casa del Teatro Ragazzi e Giovani",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.casateatroragazzi.it/"
-  },
-  {
-   "nome": "Casa del Teatro Ragazzi e Giovani",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.casateatroragazzi.it/"
-  },
-  {
-   "nome": "Off Topic",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.offtopictorino.it"
-  },
-  {
-   "nome": "Off Topic",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.offtopictorino.it/"
-  },
-  {
-   "nome": "Off Topic",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.offtopictorino.it/"
-  },
-  {
-   "nome": "Folk Club",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.folkclub.it"
-  },
-  {
-   "nome": "Folk Club",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.folkclub.it/"
   },
   {
    "nome": "Folk Club",
    "comune": "Torino",
    "metodo": "elenco",
-   "url": "https://www.folkclub.it/"
-  },
-  {
-   "nome": "Jazz Club Torino",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.jazzclub.torino.it",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Jazz Club Torino",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.jazzclub.torino.it/",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Jazz Club Torino",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.jazzclub.torino.it/",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Unione Musicale",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.unionemusicale.it",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Unione Musicale",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.unionemusicale.it/",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Unione Musicale",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.unionemusicale.it/",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Lingotto Musica",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.lingottomusica.it",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Lingotto Musica",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.lingottomusica.it/",
-   "genere": "Classica"
+   "url": "https://www.folkclub.it/concerti/"
   },
   {
    "nome": "Lingotto Musica",
@@ -703,68 +339,14 @@
   {
    "nome": "Teatro della Concordia",
    "comune": "Venaria Reale",
-   "metodo": "tribe",
-   "url": "https://www.teatrodellaconcordia.it"
-  },
-  {
-   "nome": "Teatro della Concordia",
-   "comune": "Venaria Reale",
-   "metodo": "jsonld",
-   "url": "https://www.teatrodellaconcordia.it/"
-  },
-  {
-   "nome": "Teatro della Concordia",
-   "comune": "Venaria Reale",
    "metodo": "elenco",
-   "url": "https://www.teatrodellaconcordia.it/"
-  },
-  {
-   "nome": "Inalpi Arena",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "https://www.inalpiarena.it"
-  },
-  {
-   "nome": "Inalpi Arena",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.inalpiarena.it/"
+   "url": "https://www.teatrodellaconcordia.it/programma-prossimi-eventi/"
   },
   {
    "nome": "Inalpi Arena",
    "comune": "Torino",
    "metodo": "elenco",
    "url": "https://www.inalpiarena.it/"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Torino",
-   "metodo": "tribe",
-   "url": "http://www.teatronuovo.torino.it"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "http://www.teatronuovo.torino.it/"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "http://www.teatronuovo.torino.it/"
-  },
-  {
-   "nome": "Teatro Giacosa",
-   "comune": "Ivrea",
-   "metodo": "tribe",
-   "url": "https://www.ilcontato.it"
-  },
-  {
-   "nome": "Teatro Giacosa",
-   "comune": "Ivrea",
-   "metodo": "jsonld",
-   "url": "https://www.ilcontato.it/teatri/ivrea"
   },
   {
    "nome": "Teatro Giacosa",
@@ -779,92 +361,36 @@
    "url": "https://www.blahblahtorino.com"
   },
   {
-   "nome": "Blah Blah",
-   "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://www.blahblahtorino.com/"
-  },
-  {
-   "nome": "Blah Blah",
-   "comune": "Torino",
+   "nome": "Villa Lascaris",
+   "comune": "Pianezza",
    "metodo": "elenco",
-   "url": "https://www.blahblahtorino.com/"
+   "url": "https://www.villalascaris.it/eventi-e-attivita/"
   },
   {
-   "nome": "OGR Torino",
+   "nome": "Casa Fools",
    "comune": "Torino",
    "metodo": "tribe",
-   "url": "https://ogrtorino.it"
+   "url": "https://www.casafools.it"
   },
   {
-   "nome": "OGR Torino",
+   "nome": "Officine Grandi Riparazioni di Torino",
    "comune": "Torino",
-   "metodo": "jsonld",
-   "url": "https://ogrtorino.it/"
+   "metodo": "ics",
+   "url": "https://www.officinecaos.net/index.php/events/?ical=1"
   },
   {
-   "nome": "OGR Torino",
+   "nome": "Teatro Piccolo Valdocco",
    "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://ogrtorino.it/"
+   "metodo": "ics",
+   "url": "https://teatrovaldocco.it/events/?ical=1"
   }
  ],
  "pr": [
   {
    "nome": "Teatro Regio",
    "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.teatroregioparma.it"
-  },
-  {
-   "nome": "Teatro Regio",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.teatroregioparma.it/"
-  },
-  {
-   "nome": "Teatro Regio",
-   "comune": "Parma",
    "metodo": "elenco",
    "url": "https://www.teatroregioparma.it/"
-  },
-  {
-   "nome": "Teatro Due",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.teatrodue.org",
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Due",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.teatrodue.org/",
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Teatro Due",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "https://www.teatrodue.org/",
-   "genere": "Teatro",
-   "tipo": "Prosa"
-  },
-  {
-   "nome": "Auditorium Paganini",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.fondazionetoscanini.it",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Auditorium Paganini",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.fondazionetoscanini.it/",
-   "genere": "Classica"
   },
   {
    "nome": "Auditorium Paganini",
@@ -874,187 +400,16 @@
    "genere": "Classica"
   },
   {
-   "nome": "Teatro al Parco",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.solaresonline.it"
-  },
-  {
-   "nome": "Teatro al Parco",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.solaresonline.it/"
-  },
-  {
-   "nome": "Teatro al Parco",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "https://www.solaresonline.it/"
-  },
-  {
-   "nome": "Casa della Musica",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.societaconcertiparma.it",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Casa della Musica",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.societaconcertiparma.it/",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Casa della Musica",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "https://www.societaconcertiparma.it/",
-   "genere": "Classica"
-  },
-  {
-   "nome": "Teatro Magnani",
-   "comune": "Fidenza",
-   "metodo": "tribe",
-   "url": "https://www.teatromagnani.com"
-  },
-  {
-   "nome": "Teatro Magnani",
-   "comune": "Fidenza",
-   "metodo": "jsonld",
-   "url": "https://www.teatromagnani.com/"
-  },
-  {
-   "nome": "Teatro Magnani",
-   "comune": "Fidenza",
-   "metodo": "elenco",
-   "url": "https://www.teatromagnani.com/"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Salsomaggiore Terme",
-   "metodo": "tribe",
-   "url": "https://teatronuovosalsomaggiore.com"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Salsomaggiore Terme",
-   "metodo": "jsonld",
-   "url": "https://teatronuovosalsomaggiore.com/"
-  },
-  {
-   "nome": "Teatro Nuovo",
-   "comune": "Salsomaggiore Terme",
-   "metodo": "elenco",
-   "url": "https://teatronuovosalsomaggiore.com/"
-  },
-  {
-   "nome": "Teatro Crystal",
-   "comune": "Collecchio",
-   "metodo": "tribe",
-   "url": "http://www.teatrocrystal.com"
-  },
-  {
-   "nome": "Teatro Crystal",
-   "comune": "Collecchio",
-   "metodo": "jsonld",
-   "url": "http://www.teatrocrystal.com/"
-  },
-  {
-   "nome": "Teatro Crystal",
-   "comune": "Collecchio",
-   "metodo": "elenco",
-   "url": "http://www.teatrocrystal.com/"
-  },
-  {
-   "nome": "Campus Industry Music",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "http://www.campusindustrymusic.com"
-  },
-  {
-   "nome": "Campus Industry Music",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "http://www.campusindustrymusic.com/"
-  },
-  {
-   "nome": "Campus Industry Music",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "http://www.campusindustrymusic.com/"
-  },
-  {
-   "nome": "Astrolabio",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://astrolabio.club"
-  },
-  {
-   "nome": "Astrolabio",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://astrolabio.club/"
-  },
-  {
-   "nome": "Astrolabio",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "https://astrolabio.club/"
-  },
-  {
-   "nome": "Lenz Teatro",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.lenzfondazione.it"
-  },
-  {
-   "nome": "Lenz Teatro",
-   "comune": "Parma",
-   "metodo": "jsonld",
-   "url": "https://www.lenzfondazione.it/"
-  },
-  {
-   "nome": "Lenz Teatro",
-   "comune": "Parma",
-   "metodo": "elenco",
-   "url": "https://www.lenzfondazione.it/"
-  },
-  {
-   "nome": "Teatro del Cerchio",
-   "comune": "Parma",
-   "metodo": "tribe",
-   "url": "https://www.teatrodelcerchio.it"
-  },
-  {
    "nome": "Teatro del Cerchio",
    "comune": "Parma",
    "metodo": "jsonld",
    "url": "https://www.teatrodelcerchio.it/"
   },
   {
-   "nome": "Teatro del Cerchio",
+   "nome": "Corale G. Verdi",
    "comune": "Parma",
    "metodo": "elenco",
-   "url": "https://www.teatrodelcerchio.it/"
-  },
-  {
-   "nome": "Teatro Pompeo Piazza",
-   "comune": "Fontanellato",
-   "metodo": "tribe",
-   "url": "http://teatrofontanellato.it"
-  },
-  {
-   "nome": "Teatro Pompeo Piazza",
-   "comune": "Fontanellato",
-   "metodo": "jsonld",
-   "url": "http://teatrofontanellato.it/wp/"
-  },
-  {
-   "nome": "Teatro Pompeo Piazza",
-   "comune": "Fontanellato",
-   "metodo": "elenco",
-   "url": "http://teatrofontanellato.it/wp/"
+   "url": "https://www.coraleverdiparma.it/it/"
   }
  ],
  "pc": [
@@ -1069,131 +424,6 @@
    }
   },
   {
-   "nome": "Teatro Municipale",
-   "comune": "Piacenza",
-   "metodo": "jsonld",
-   "url": "https://teatripiacenza.it/",
-   "sedi": {
-    "Municipale": "Teatro Municipale",
-    "Filodrammatici": "Teatro dei Filodrammatici"
-   }
-  },
-  {
-   "nome": "Teatro Municipale",
-   "comune": "Piacenza",
-   "metodo": "elenco",
-   "url": "https://teatripiacenza.it/",
-   "sedi": {
-    "Municipale": "Teatro Municipale",
-    "Filodrammatici": "Teatro dei Filodrammatici"
-   }
-  },
-  {
-   "nome": "Teatro Gioia",
-   "comune": "Piacenza",
-   "metodo": "tribe",
-   "url": "https://www.teatrogioia.it"
-  },
-  {
-   "nome": "Teatro Gioia",
-   "comune": "Piacenza",
-   "metodo": "jsonld",
-   "url": "https://www.teatrogioia.it/"
-  },
-  {
-   "nome": "Teatro Gioia",
-   "comune": "Piacenza",
-   "metodo": "elenco",
-   "url": "https://www.teatrogioia.it/"
-  },
-  {
-   "nome": "Teatro President",
-   "comune": "Piacenza",
-   "metodo": "tribe",
-   "url": "https://www.teatropresident.it"
-  },
-  {
-   "nome": "Teatro President",
-   "comune": "Piacenza",
-   "metodo": "jsonld",
-   "url": "https://www.teatropresident.it/"
-  },
-  {
-   "nome": "Teatro President",
-   "comune": "Piacenza",
-   "metodo": "elenco",
-   "url": "https://www.teatropresident.it/"
-  },
-  {
-   "nome": "Milestone",
-   "comune": "Piacenza",
-   "metodo": "tribe",
-   "url": "https://www.milestonelive.it",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Milestone",
-   "comune": "Piacenza",
-   "metodo": "jsonld",
-   "url": "https://www.milestonelive.it/",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Milestone",
-   "comune": "Piacenza",
-   "metodo": "elenco",
-   "url": "https://www.milestonelive.it/",
-   "genere": "Jazz"
-  },
-  {
-   "nome": "Teatro San Matteo",
-   "comune": "Piacenza",
-   "metodo": "tribe",
-   "url": "https://www.teatrosanmatteo.it"
-  },
-  {
-   "nome": "Teatro San Matteo",
-   "comune": "Piacenza",
-   "metodo": "jsonld",
-   "url": "https://www.teatrosanmatteo.it/"
-  },
-  {
-   "nome": "Teatro San Matteo",
-   "comune": "Piacenza",
-   "metodo": "elenco",
-   "url": "https://www.teatrosanmatteo.it/"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Fiorenzuola d'Arda",
-   "metodo": "tribe",
-   "url": "https://www.teatroverdifiorenzuola.it"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Fiorenzuola d'Arda",
-   "metodo": "jsonld",
-   "url": "https://www.teatroverdifiorenzuola.it/"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Fiorenzuola d'Arda",
-   "metodo": "elenco",
-   "url": "https://www.teatroverdifiorenzuola.it/"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Castel San Giovanni",
-   "metodo": "tribe",
-   "url": "https://visitpiacenza.it"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Castel San Giovanni",
-   "metodo": "jsonld",
-   "url": "https://visitpiacenza.it/events/"
-  },
-  {
    "nome": "Teatro Verdi",
    "comune": "Castel San Giovanni",
    "metodo": "elenco",
@@ -1202,224 +432,42 @@
  ],
  "rn": [
   {
-   "nome": "Teatro Amintore Galli",
-   "comune": "Rimini",
-   "metodo": "tribe",
-   "url": "https://www.teatrogalli.it",
-   "sedi": {
-    "Galli": "Teatro Amintore Galli",
-    "Atti": "Teatro degli Atti"
-   }
-  },
-  {
-   "nome": "Teatro Amintore Galli",
-   "comune": "Rimini",
-   "metodo": "jsonld",
-   "url": [
-    "https://www.teatrogalli.it/",
-    "https://www.teatrogalli.it/stagione/"
-   ],
-   "sedi": {
-    "Galli": "Teatro Amintore Galli",
-    "Atti": "Teatro degli Atti"
-   }
-  },
-  {
-   "nome": "Teatro Amintore Galli",
-   "comune": "Rimini",
-   "metodo": "elenco",
-   "url": [
-    "https://www.teatrogalli.it/",
-    "https://www.teatrogalli.it/stagione/"
-   ],
-   "sedi": {
-    "Galli": "Teatro Amintore Galli",
-    "Atti": "Teatro degli Atti"
-   }
-  },
-  {
-   "nome": "Teatro Ermete Novelli",
-   "comune": "Rimini",
-   "metodo": "tribe",
-   "url": "http://www.teatroermetenovelli.it"
-  },
-  {
-   "nome": "Teatro Ermete Novelli",
-   "comune": "Rimini",
-   "metodo": "jsonld",
-   "url": "http://www.teatroermetenovelli.it/"
-  },
-  {
-   "nome": "Teatro Ermete Novelli",
-   "comune": "Rimini",
-   "metodo": "elenco",
-   "url": "http://www.teatroermetenovelli.it/"
-  },
-  {
-   "nome": "Palazzo del Turismo",
-   "comune": "Riccione",
-   "metodo": "tribe",
-   "url": "https://www.riccioneteatro.it"
-  },
-  {
-   "nome": "Palazzo del Turismo",
-   "comune": "Riccione",
-   "metodo": "jsonld",
-   "url": "https://www.riccioneteatro.it/"
-  },
-  {
    "nome": "Palazzo del Turismo",
    "comune": "Riccione",
    "metodo": "elenco",
-   "url": "https://www.riccioneteatro.it/"
+   "url": "https://www.riccioneteatro.it/calendario"
   },
   {
    "nome": "Teatro della Regina",
    "comune": "Cattolica",
    "metodo": "tribe",
-   "url": "https://www.teatrodellaregina.it"
+   "url": "https://teatrodellaregina.it"
   },
   {
-   "nome": "Teatro della Regina",
-   "comune": "Cattolica",
-   "metodo": "jsonld",
-   "url": "https://www.teatrodellaregina.it/"
-  },
-  {
-   "nome": "Teatro della Regina",
-   "comune": "Cattolica",
+   "nome": "Teatro dimora dell‘Arboreto",
+   "comune": "Mondaino",
    "metodo": "elenco",
-   "url": "https://www.teatrodellaregina.it/"
+   "url": "https://www.arboreto.org/programma/"
   },
   {
-   "nome": "Teatro Astra",
-   "comune": "Bellaria-Igea Marina",
-   "metodo": "tribe",
-   "url": "https://www.teatroastrabim.it"
-  },
-  {
-   "nome": "Teatro Astra",
-   "comune": "Bellaria-Igea Marina",
-   "metodo": "jsonld",
-   "url": "https://www.teatroastrabim.it/"
-  },
-  {
-   "nome": "Teatro Astra",
-   "comune": "Bellaria-Igea Marina",
+   "nome": "Teatro Vittoria",
+   "comune": "Pennabilli",
    "metodo": "elenco",
-   "url": "https://www.teatroastrabim.it/"
+   "url": "http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4"
   },
   {
-   "nome": "Teatro Corte",
-   "comune": "Coriano",
-   "metodo": "tribe",
-   "url": "http://www.corianoteatro.it"
-  },
-  {
-   "nome": "Teatro Corte",
-   "comune": "Coriano",
-   "metodo": "jsonld",
-   "url": "http://www.corianoteatro.it/"
-  },
-  {
-   "nome": "Teatro Corte",
-   "comune": "Coriano",
+   "nome": "Casa Motus",
+   "comune": "San Giovanni in Marignano",
    "metodo": "elenco",
-   "url": "http://www.corianoteatro.it/"
-  },
-  {
-   "nome": "Bradipop",
-   "comune": "Rimini",
-   "metodo": "tribe",
-   "url": "https://www.bradipop.com"
-  },
-  {
-   "nome": "Bradipop",
-   "comune": "Rimini",
-   "metodo": "jsonld",
-   "url": "https://www.bradipop.com/"
-  },
-  {
-   "nome": "Bradipop",
-   "comune": "Rimini",
-   "metodo": "elenco",
-   "url": "https://www.bradipop.com/"
-  },
-  {
-   "nome": "Teatro Angelo Mariani",
-   "comune": "Sant'Agata Feltria",
-   "metodo": "tribe",
-   "url": "http://www.teatromariani.it"
-  },
-  {
-   "nome": "Teatro Angelo Mariani",
-   "comune": "Sant'Agata Feltria",
-   "metodo": "jsonld",
-   "url": "http://www.teatromariani.it/"
-  },
-  {
-   "nome": "Teatro Angelo Mariani",
-   "comune": "Sant'Agata Feltria",
-   "metodo": "elenco",
-   "url": "http://www.teatromariani.it/"
-  },
-  {
-   "nome": "Supercinema",
-   "comune": "Santarcangelo di Romagna",
-   "metodo": "tribe",
-   "url": "https://www.santarcangelofestival.com"
-  },
-  {
-   "nome": "Supercinema",
-   "comune": "Santarcangelo di Romagna",
-   "metodo": "jsonld",
-   "url": "https://www.santarcangelofestival.com/"
-  },
-  {
-   "nome": "Supercinema",
-   "comune": "Santarcangelo di Romagna",
-   "metodo": "elenco",
-   "url": "https://www.santarcangelofestival.com/"
+   "url": "https://www.casamotus.com/eventi"
   }
  ],
  "re": [
   {
    "nome": "Teatro Municipale Valli",
    "comune": "Reggio Emilia",
-   "metodo": "tribe",
-   "url": "https://www.iteatri.re.it",
-   "sedi": {
-    "Valli": "Teatro Municipale Valli",
-    "Ariosto": "Teatro Ariosto",
-    "Cavallerizza": "Teatro Cavallerizza",
-    "Sala Verdi": "Sala Verdi",
-    "Reggiane": "Reggiane Parco Innovazione"
-   }
-  },
-  {
-   "nome": "Teatro Municipale Valli",
-   "comune": "Reggio Emilia",
-   "metodo": "jsonld",
-   "url": [
-    "https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all",
-    "https://www.iteatri.re.it/"
-   ],
-   "sedi": {
-    "Valli": "Teatro Municipale Valli",
-    "Ariosto": "Teatro Ariosto",
-    "Cavallerizza": "Teatro Cavallerizza",
-    "Sala Verdi": "Sala Verdi",
-    "Reggiane": "Reggiane Parco Innovazione"
-   }
-  },
-  {
-   "nome": "Teatro Municipale Valli",
-   "comune": "Reggio Emilia",
    "metodo": "elenco",
-   "url": [
-    "https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all",
-    "https://www.iteatri.re.it/"
-   ],
+   "url": "https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all",
    "sedi": {
     "Valli": "Teatro Municipale Valli",
     "Ariosto": "Teatro Ariosto",
@@ -1427,24 +475,12 @@
     "Sala Verdi": "Sala Verdi",
     "Reggiane": "Reggiane Parco Innovazione"
    }
-  },
-  {
-   "nome": "Teatro Asioli",
-   "comune": "Correggio",
-   "metodo": "tribe",
-   "url": "https://www.teatroasioli.it"
-  },
-  {
-   "nome": "Teatro Asioli",
-   "comune": "Correggio",
-   "metodo": "jsonld",
-   "url": "https://www.teatroasioli.it/"
   },
   {
    "nome": "Teatro Asioli",
    "comune": "Correggio",
    "metodo": "elenco",
-   "url": "https://www.teatroasioli.it/"
+   "url": "https://www.teatroasioli.it/stagioni/stagione-26-27/"
   },
   {
    "nome": "Teatro Novellara",
@@ -1453,82 +489,10 @@
    "url": "https://teatronovellara.it"
   },
   {
-   "nome": "Teatro Novellara",
-   "comune": "Novellara",
-   "metodo": "jsonld",
-   "url": "https://teatronovellara.it/"
-  },
-  {
-   "nome": "Teatro Novellara",
-   "comune": "Novellara",
-   "metodo": "elenco",
-   "url": "https://teatronovellara.it/"
-  },
-  {
-   "nome": "Teatro Herberia",
-   "comune": "Rubiera",
-   "metodo": "tribe",
-   "url": "https://corteospitale.org"
-  },
-  {
-   "nome": "Teatro Herberia",
-   "comune": "Rubiera",
-   "metodo": "jsonld",
-   "url": "https://corteospitale.org/"
-  },
-  {
    "nome": "Teatro Herberia",
    "comune": "Rubiera",
    "metodo": "elenco",
-   "url": "https://corteospitale.org/"
-  },
-  {
-   "nome": "Teatro Boiardo",
-   "comune": "Scandiano",
-   "metodo": "tribe",
-   "url": "https://www.teatroboiardo.com"
-  },
-  {
-   "nome": "Teatro Boiardo",
-   "comune": "Scandiano",
-   "metodo": "jsonld",
-   "url": "https://www.teatroboiardo.com/"
-  },
-  {
-   "nome": "Teatro Boiardo",
-   "comune": "Scandiano",
-   "metodo": "elenco",
-   "url": "https://www.teatroboiardo.com/"
-  },
-  {
-   "nome": "Teatro Ruggeri",
-   "comune": "Guastalla",
-   "metodo": "tribe",
-   "url": "https://www.teatroruggeri.it"
-  },
-  {
-   "nome": "Teatro Ruggeri",
-   "comune": "Guastalla",
-   "metodo": "jsonld",
-   "url": "https://www.teatroruggeri.it/"
-  },
-  {
-   "nome": "Teatro Ruggeri",
-   "comune": "Guastalla",
-   "metodo": "elenco",
-   "url": "https://www.teatroruggeri.it/"
-  },
-  {
-   "nome": "Teatro Bismantova",
-   "comune": "Castelnovo ne' Monti",
-   "metodo": "tribe",
-   "url": "https://www.teatrobismantova.it"
-  },
-  {
-   "nome": "Teatro Bismantova",
-   "comune": "Castelnovo ne' Monti",
-   "metodo": "jsonld",
-   "url": "https://www.teatrobismantova.it/"
+   "url": "https://corteospitale.org/site/"
   },
   {
    "nome": "Teatro Bismantova",
@@ -1539,44 +503,8 @@
   {
    "nome": "Teatro Sociale",
    "comune": "Gualtieri",
-   "metodo": "tribe",
-   "url": "http://www.teatrosocialegualtieri.it"
-  },
-  {
-   "nome": "Teatro Sociale",
-   "comune": "Gualtieri",
-   "metodo": "jsonld",
-   "url": "http://www.teatrosocialegualtieri.it/"
-  },
-  {
-   "nome": "Teatro Sociale",
-   "comune": "Gualtieri",
    "metodo": "elenco",
-   "url": "http://www.teatrosocialegualtieri.it/"
-  },
-  {
-   "nome": "Fonderia Aterballetto",
-   "comune": "Reggio Emilia",
-   "metodo": "tribe",
-   "url": "https://www.aterballetto.it",
-   "genere": "Teatro",
-   "tipo": "Danza"
-  },
-  {
-   "nome": "Fonderia Aterballetto",
-   "comune": "Reggio Emilia",
-   "metodo": "jsonld",
-   "url": "https://www.aterballetto.it/",
-   "genere": "Teatro",
-   "tipo": "Danza"
-  },
-  {
-   "nome": "Fonderia Aterballetto",
-   "comune": "Reggio Emilia",
-   "metodo": "elenco",
-   "url": "https://www.aterballetto.it/",
-   "genere": "Teatro",
-   "tipo": "Danza"
+   "url": "https://www.teatrosocialegualtieri.it/biglietteria/"
   }
  ]
 }
