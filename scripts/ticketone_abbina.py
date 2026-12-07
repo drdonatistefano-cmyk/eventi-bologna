@@ -66,10 +66,15 @@ CAT = {"Pop & Rock": ("Pop e altra musica", ""), "Night life": ("Pop e altra mus
        "Prosa": ("Teatro", "Prosa"), "Musical e varietà": ("Teatro", "Musical"), "Cabaret": ("Teatro", "Comicità"),
        "Stand Up Comedy": ("Teatro", "Comicità"), "Talk e Creator": ("Teatro", "Incontro"), "Balletto classico e moderno": ("Teatro", "Danza"),
        "Concerti di musica classica": ("Classica", ""), "Teatro lirico": ("Classica", "Opera"), "Altri eventi teatrali": ("Teatro", "")}
+# 8/12/2026: Roma («Brancaccio Card - Stagione 2026-27», «Sala Umberto - Abbonamenti Stagione 26-27»): fuori i non spettacoli
+NON_SPETTACOLO = re.compile(r"(?i)\babbonament|\bcard\b|\bcarnet\b|\bgift\b|\bvoucher\b|buono regalo|\bpacchetto\b")
+def apostrofo(s):   # TicketOne toglie gli apostrofi: «Teatro dellOpera di Roma», «Stadio DallAra»
+    return re.sub(r"\b([DdNnSs][ae]ll|[Uu]n)(?=[AEIOU][a-z])", r"\1'", s)
 nuovi = []
 if AGG:
     for g in G:
         if g["productGroupId"] in usati: continue
+        if NON_SPETTACOLO.search(g["name"]): continue   # 8/12: abbonamenti, card, carnet e simili non sono spettacoli (Roma)
         sub = [c["name"] for c in g["categories"] if "parentCategory" in c]
         k = next((s for s in sub if s in CAT), None)
         if not k: continue
@@ -99,7 +104,7 @@ if AGG:
                 continue
             le0, le1 = pp[0]["typeAttributes"]["liveEntertainment"], pp[-1]["typeAttributes"]["liveEntertainment"]
             s, f = le0["startDate"][:10], le1["startDate"][:10]
-            luogo = re.sub(r"^TAM - ", "", le0["location"]["name"]).replace(" - ING", "").replace(" (Arena Milano)", "")
+            luogo = apostrofo(re.sub(r"^TAM - ", "", le0["location"]["name"])).replace(" - ING", "").replace(" (Arena Milano)", "")
             luogo = {"Teatro Arcimboldi Milano": "Teatro Arcimboldi", "Allo Sbagliato - Teatro Principe": "Teatro Principe",
                      "Ippodromo Snai - San Siro": "Ippodromo SNAI San Siro", "Kozel Carroponte": "Carroponte", "teatro oscar": "Teatro Oscar",
                      "Blue Note": "Blue Note Milano", "Stadio DallAra": "Stadio Dall'Ara"}.get(luogo, luogo)
