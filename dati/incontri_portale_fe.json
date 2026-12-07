@@ -220,19 +220,6 @@
   "prezzi": " Ingresso gratuito ",
   "cat": "meetings_conferences"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/festival-delle-parole-young-adult": {
-  "modified": "2026-11-30T09:11:14+00:00",
-  "titolo": "Festival delle parole - Young Adult",
-  "start": "2026-12-04T12:00:00+00:00",
-  "end": "2026-12-06T13:00:00+00:00",
-  "rec": "DTSTART:20261204T120000Z\nRRULE:UNTIL=20261206T130000Z;FREQ=DAILY;INTERVAL=1",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Factory Grisù - Via Ortigara",
-  "descr": "Tre giornate dedicate ai ragazzi delle scuole di Ferrara",
-  "prezzi": "",
-  "cat": "meetings_conferences"
- },
  "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/tra-natura-e-presepi-il-fascino-delle-valli-dinverno": {
   "modified": "2026-11-16T10:35:20+00:00",
   "titolo": "Tra natura e presepi: il fascino delle Valli d’inverno",
@@ -244,19 +231,6 @@
   "via": "Stazione Foce",
   "descr": "Passeggiata tra gli argini della valle e caratteristici presepi ",
   "prezzi": "  Tariffe:  €10,00 intero  €5,00 bambini da 6-10 anni  Gratuito bambini 0-5 anni  ",
-  "cat": "guided_tours"
- },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/visita-guidata-a-voghenza-e-belriguardo-dai-romani-agli-este": {
-  "modified": "2026-11-28T16:10:41+00:00",
-  "titolo": "Visita guidata a Voghenza e Belriguardo: dai Romani agli Este",
-  "start": "2026-12-06T14:00:00+00:00",
-  "end": "2026-12-06T17:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Voghiera",
-  "via": "Delizia di Belriguardo - Via Provinciale, 274",
-  "descr": "Voghenza, una domenica tra Roma antica, Rinascimento estense e scuola di Raffaello\n",
-  "prezzi": " A pagamento ",
   "cat": "guided_tours"
  },
  "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/comacchio-tra-storia-e-presepi-il-natale-si-specchia-sullacqua": {
@@ -311,6 +285,19 @@
   "prezzi": " Evento online ",
   "cat": "meetings_conferences"
  },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/ferrara-nel-tempo": {
+  "modified": "2026-12-07T15:00:46+00:00",
+  "titolo": "Ferrara nel tempo",
+  "start": "2026-12-11T16:00:00+00:00",
+  "end": "2026-12-19T18:00:00+00:00",
+  "rec": "DTSTART:20261211T140000Z\nRRULE:UNTIL=20261219T150000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=FR,SA\nEXDATE:20261212T140000Z,20261218T140000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Via Boccaleone 19",
+  "descr": "Due appuntamenti dedicati alla storia e alla cultura del territorio, tra racconti, immagini, musica e ricostruzioni digitali",
+  "prezzi": " Ingresso libero ",
+  "cat": "meetings_conferences"
+ },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/dietro-le-quinte-dellopera": {
   "modified": "2026-12-03T08:07:38+00:00",
   "titolo": "Dietro le quinte dell'opera",
@@ -323,6 +310,19 @@
   "descr": "",
   "prezzi": " 8 euro, 5 euro per gli abbonati. ",
   "cat": "guided_tours"
+ },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/incontri-al-centro-documentazione-donna": {
+  "modified": "2026-12-07T09:29:32+00:00",
+  "titolo": "Incontri al Centro Documentazione Donna",
+  "start": "2026-12-12T16:00:00+00:00",
+  "end": "2026-12-12T18:00:00+00:00",
+  "rec": "",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Centro Documentazione Donna via Terranuova 12/b",
+  "descr": "Conferenze e presentazioni librarie ",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
  },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/biblioteca-popolare-giardino": {
   "modified": "2026-12-03T14:54:52+00:00",
