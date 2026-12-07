@@ -437,24 +437,18 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
 
-## Palermo
+## Lecce
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
-| [Museo Civico di Castelbuono (Castelbuono) – mostre](https://www.museocivico.eu/category/mostre/) | museo | mostre | domenica e mercoledì |
-| [Collezione Fondazione Ignazio Buttitta - Galleria delle arti popolari (Geraci Siculo) – mostre](https://www.fondazioneignaziobuttitta.org/mostre-2/) | museo | mostre | domenica e mercoledì |
-| [MEC Museum (Palermo) – mostre](https://www.mecmuseum.it/) | museo | mostre | domenica e mercoledì |
-| [Museo etnografico siciliano Giuseppe Pitrè (Palermo) – mostre](https://turismo.comune.palermo.it/palermo-welcome-news.php) | museo | mostre | domenica e mercoledì |
-| [Villa Malfitano Whitaker (Palermo) – mostre](https://www.fondazionewhitaker.it/eventi/) | museo | mostre | domenica e mercoledì |
-| [area archeologica Villa Bonanno (Palermo) – mostre](https://www.palermoweb.it/magazine/si-chiude-con-80-eventi-distribuiti-in-5-mesi-lottava-edizione-della-stagione-culturale-di-piazzetta-bagnasco/) | museo | mostre | domenica e mercoledì |
-| [museo d'arte e archeologia "Ignazio Mormino" (Palermo) – mostre](https://www.villazito.it/mostre/) | museo | mostre | domenica e mercoledì |
-| [Kursaal Biondo (Palermo) – programma](https://teatrobiondo.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Opera dei Pupi teatro Carlo Magno Enzo Mancuso (Palermo) – programma](https://www.figlidartecuticchio.com/calendario/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro AppArte (Palermo) – programma](https://www.teatroapparte.com/services) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Bellini (Palermo) – programma](https://terradamare.org/eventi/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro al Massimo (Palermo) – programma](https://www.teatroalmassimo.it/stagione/2026-2027/) | teatro | spettacoli | domenica e mercoledì |
-| [chiesa di Santa Maria dello Spasimo (Palermo) – programma](https://www.santosepolcrosicilia.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Cinema Rouge et noir (Palermo) – eventi dal vivo](https://www.rougeetnoirpalermo.it/organizzazione-eventi-palermo/super-cineclub/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Biblioteca Comunale (Ex Oratorio di S. Angelo) (Gallipoli) – incontri](https://www.comune.gallipoli.le.it/) | biblioteca | incontri | domenica e mercoledì |
+| [MUST - Museo Storico della Città di Lecce (Lecce) – mostre](https://mustlecce.it/mostre/il-leccio-e-la-lupa/) | museo | mostre | domenica e mercoledì |
+| [Museo Ferroviario della Puglia (Lecce) – mostre](https://www.museoferroviariodellapuglia.it/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte moderna e contemporanea "Fondazione Biscozzi Rimbaud" (Lecce) – mostre](https://www.fondazionebiscozzirimbaud.it/it/) | museo | mostre | domenica e mercoledì |
+| [Presepe Artistico (Salice Salentino) – mostre](https://www.presepesalice.it/ORARI_PERIODI_ESPOSIZIONE.htm) | museo | mostre | domenica e mercoledì |
+| [Cantieri Teatrali Koreja (Lecce) – programma](https://www.teatrokoreja.it/laboratori-teatrali-di-koreja-stagione-26_27/) | teatro | spettacoli | domenica e mercoledì |
+| [NASCA il teatro (Lecce) – programma](https://www.ippolitochiarello.it/progetto-unica-nasca/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Politeama Greco (San Cesario di Lecce) – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -805,17 +799,11 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Gran Teatro La Fenice (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (65 date nei prossimi sei mesi)
 - **Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
 - **Teatro a l'Avogaria (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Museo Civico di Castelbuono (Castelbuono) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Collezione Fondazione Ignazio Buttitta - Galleria delle arti popolari (Geraci Siculo) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
-- **MEC Museum (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo etnografico siciliano Giuseppe Pitrè (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Villa Malfitano Whitaker (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
-- **area archeologica Villa Bonanno (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **museo d'arte e archeologia "Ignazio Mormino" (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
-- **Kursaal Biondo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
-- **Opera dei Pupi teatro Carlo Magno Enzo Mancuso (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
-- **Teatro AppArte (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
-- **Teatro Bellini (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
-- **Teatro al Massimo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
-- **chiesa di Santa Maria dello Spasimo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Cinema Rouge et noir (Palermo) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (131 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Ex Oratorio di S. Angelo) (Gallipoli) – incontri**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **MUST - Museo Storico della Città di Lecce (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo Ferroviario della Puglia (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo d'arte moderna e contemporanea "Fondazione Biscozzi Rimbaud" (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Presepe Artistico (Salice Salentino) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Cantieri Teatrali Koreja (Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **NASCA il teatro (Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (23 date nei prossimi sei mesi)
+- **Teatro Politeama Greco (San Cesario di Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
