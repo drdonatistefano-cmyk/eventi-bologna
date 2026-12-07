@@ -1119,300 +1119,92 @@ Comuni ISTAT 47 — combaciano con OpenStreetMap e col perimetro
 - 🟠 **Memo** (Modena) — osm · https://www.comune.modena.it/memo
 - ⚪ **Mabic** (Maranello) — osm
 
-## Napoli (na) — 2026-12-07
+## Palermo (pa) — 2026-12-07
 
-Fonti: comune esatto 181, osm 381, istat 92, wikidata 933, mymovies 18 · comuni 92 · luoghi 390, già nella guida 0
-Comuni ISTAT 92 · **mancano nel perimetro della guida**: Acerra, Afragola, Agerola, Anacapri, Arzano, Bacoli, Barano d'Ischia, Boscoreale, Boscotrecase, Brusciano, Caivano, Calvizzano, Camposano, Capri, Carbonara di Nola, Cardito, Casalnuovo di Napoli, Casamarciano, Casamicciola Terme, Casandrino, Casavatore, Casola di Napoli, Casoria, Castellammare di Stabia, Castello di Cisterna, Cercola, Cicciano, Cimitile, Comiziano, Crispano, Ercolano, Forio, Frattamaggiore, Frattaminore, Giugliano in Campania, Gragnano, Grumo Nevano, Ischia, Lacco Ameno, Lettere, Liveri, Marano di Napoli, Mariglianella, Marigliano, Massa Lubrense, Massa di Somma, Melito di Napoli, Meta, Monte di Procida, Mugnano di Napoli, Nola, Ottaviano, Palma Campania, Piano di Sorrento, Pimonte, Poggiomarino, Pollena Trocchia, Pomigliano d'Arco, Pompei, Portici, Pozzuoli, Procida, Qualiano, Quarto, Roccarainola, San Gennaro Vesuviano, San Giorgio a Cremano, San Giuseppe Vesuviano, San Paolo Bel Sito, San Sebastiano al Vesuvio, San Vitaliano, Sant'Agnello, Sant'Anastasia, Sant'Antimo, Sant'Antonio Abate, Santa Maria la Carità, Saviano, Scisciano, Serrara Fontana, Somma Vesuviana, Sorrento, Striano, Terzigno, Torre Annunziata, Torre del Greco, Trecase, Tufino, Vico Equense, Villaricca, Visciano, Volla
+Fonti: istat 82, wikidata 386, mymovies 14 · comuni 82 · luoghi 103, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
+Comuni ISTAT 82 · non su OpenStreetMap: Alia, Alimena, Aliminusa, Altavilla Milicia, Altofonte, Bagheria, Balestrate, Baucina, Belmonte Mezzagno, Bisacquino, Blufi, Bolognetta, Bompietro, Borgetto, Caccamo, Caltavuturo, Campofelice di Fitalia, Campofelice di Roccella, Campofiorito, Camporeale, Capaci, Carini, Castelbuono, Casteldaccia, Castellana Sicula, Castronovo di Sicilia, Cefalà Diana, Cefalù, Cerda, Chiusa Sclafani, Ciminna, Cinisi, Collesano, Contessa Entellina, Corleone, Ficarazzi, Gangi, Geraci Siculo, Giardinello, Giuliana, Godrano, Gratteri, Isnello, Isola delle Femmine, Lascari, Lercara Friddi, Marineo, Mezzojuso, Misilmeri, Monreale, Montelepre, Montemaggiore Belsito, Palazzo Adriano, Partinico, Petralia Soprana, Petralia Sottana, Piana degli Albanesi, Polizzi Generosa, Pollina, Prizzi, Roccamena, Roccapalumba, San Cipirello, San Giuseppe Jato, San Mauro Castelverde, Santa Cristina Gela, Santa Flavia, Sciara, Scillato, Sclafani Bagni, Termini Imerese, Terrasini, Torretta, Trabia, Trappeto, Ustica, Valledolmo, Ventimiglia di Sicilia, Vicari, Villabate, Villafrati · **mancano nel perimetro della guida**: Alia, Alimena, Aliminusa, Altavilla Milicia, Altofonte, Bagheria, Balestrate, Baucina, Belmonte Mezzagno, Bisacquino, Blufi, Bolognetta, Bompietro, Borgetto, Caccamo, Caltavuturo, Campofelice di Fitalia, Campofelice di Roccella, Campofiorito, Camporeale, Capaci, Carini, Castelbuono, Casteldaccia, Castellana Sicula, Castronovo di Sicilia, Cefalà Diana, Cefalù, Cerda, Chiusa Sclafani, Ciminna, Cinisi, Collesano, Contessa Entellina, Corleone, Ficarazzi, Gangi, Geraci Siculo, Giardinello, Giuliana, Godrano, Gratteri, Isnello, Isola delle Femmine, Lascari, Lercara Friddi, Marineo, Mezzojuso, Misilmeri, Monreale, Montelepre, Montemaggiore Belsito, Palazzo Adriano, Partinico, Petralia Soprana, Petralia Sottana, Piana degli Albanesi, Polizzi Generosa, Pollina, Prizzi, Roccamena, Roccapalumba, San Cipirello, San Giuseppe Jato, San Mauro Castelverde, Santa Cristina Gela, Santa Flavia, Sciara, Scillato, Sclafani Bagni, Termini Imerese, Terrasini, Torretta, Trabia, Trappeto, Ustica, Valledolmo, Ventimiglia di Sicilia, Vicari, Villabate, Villafrati
 
-### Cinema: 60 da guardare
-- 🔴 **Happy MaxiCinema** (Afragola) — mymovies, osm · film oggi 19 · https://happy.stellafilm.stellafilm.it/ · https://www.mymovies.it/cinema/napoli/afragola/5673/
-- 🔴 **Multisala Magic Vision** (Casalnuovo di Napoli) — mymovies, osm · film oggi 6 · https://www.mymovies.it/cinema/napoli/casalnuovodinapoli/5843/
-- 🔴 **UCI Cinemas Casoria** (Casoria) — mymovies, osm · film oggi 16 · https://www.mymovies.it/cinema/napoli/casoria/6068/
-- 🔴 **Stabia Hall** (Castellammare di Stabia) — mymovies, osm · film oggi 7 · https://www.mymovies.it/cinema/napoli/castellammaredistabia/20027/
-- 🔴 **CasaCinema** (Napoli) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/napoli/24531/
-- 🔴 **Cinema America Hall** (Napoli) — mymovies, osm, wikidata · film oggi 3 · https://www.mymovies.it/cinema/napoli/6717/
-- 🔴 **Cinema Martos Metropolitan** (Napoli) — mymovies, osm, wikidata · film oggi 12 · https://www.circuitocinema.com/cinema/metropolitan/ · https://www.mymovies.it/cinema/napoli/5882/
-- 🔴 **Cinema Teatro la Perla** (Napoli) — mymovies, osm, wikidata · film oggi 3 · http://www.cineteatrolaperla.it · https://www.mymovies.it/cinema/napoli/5320/
-- 🔴 **Multicinema Modernissimo** (Napoli) — mymovies, osm, wikidata · film oggi 9 · https://www.casacinemanapoli.it/programmazione-casacinema-napoli/ · https://www.mymovies.it/cinema/napoli/5322/
-- 🔴 **Museo civico Gaetano Filangieri** (Napoli) — mymovies, osm, wikidata · film oggi 3 · https://www.cinemafilangieri.it/ · https://www.mymovies.it/cinema/napoli/5319/
-- 🔴 **Plaza - ingresso Kerbaker** (Napoli) — mymovies, osm, wikidata · film oggi 6 · https://www.mymovies.it/cinema/napoli/5315/
-- 🔴 **Space Cinema Med Maxicinema** (Napoli) — mymovies, osm, wikidata · film oggi 19 · https://www.thespacecinema.it/cinema/napoli/al-cinema · https://www.mymovies.it/cinema/napoli/6055/
-- 🔴 **Villa Vittoria Posillipo** (Napoli) — mymovies, osm, wikidata · film oggi 8 · http://www.cineclubvittoria.it · https://www.mymovies.it/cinema/napoli/5321/
-- 🔴 **Savoia Multisala** (Nola) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/napoli/nola/6059/
-- 🔴 **The Space Cinema** (Nola) — mymovies, osm · film oggi 16 · https://www.mymovies.it/cinema/napoli/nola/20751/
-- 🔴 **Eliseo** (Poggiomarino) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/napoli/poggiomarino/5302/
-- 🔴 **Nexus Pompei** (Torre Annunziata) — mymovies · film oggi 14 · https://www.mymovies.it/cinema/napoli/torreannunziata/24532/
-- 🔴 **Aequa** (Vico Equense) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/napoli/vicoequense/24370/
-- 🟠 **Cine-Teatro Excelsior** (Ischia) — osm, wikidata
-- 🟠 **Arena Accordi e Disaccordi** (Napoli) — wikidata · http://www.accordiedisaccordi.com
-- 🟠 **Cinema Iride** (Napoli) — osm, wikidata
-- 🟠 **Cinema Teatro Acacia** (Napoli) — osm, wikidata
-- 🟠 **Cinema delle Palme** (Napoli) — osm, wikidata
-- 🟠 **Reel Time Theater** (Napoli) — wikidata · http://www.cnic.navy.mil/Naples/FleetAndFamilyReadiness/ThingsToDo/Entertainment/Movies/index.htm
-- 🟠 **Reel Times 2 Theater** (Napoli) — wikidata · http://www.cnic.navy.mil/Naples/FleetAndFamilyReadiness/ThingsToDo/Entertainment/Movies/index.htm
-- 🟠 **Cinema Sofia** (Pozzuoli) — osm · http://www.multisalasofia.com/
-- 🟠 **Cinema Armida** (Sorrento) — osm, wikidata · http://www.armida.eu/
-- 🟠 **Cinema Politeama** (Torre Annunziata) — osm · http://www.cinematorreannunziata.it
-- ⚪ **Cinema Apollo** (Anacapri) — wikidata
-- ⚪ **Auditorium Palazzo dei Congressi** (Capri) — wikidata
-- ⚪ **Cinema Montil** (Castellammare di Stabia) — osm
-- ⚪ **Supercinema** (Castellammare di Stabia) — osm
-- ⚪ **Cinema Delle Vittorie** (Forio) — osm
-- ⚪ **Cinema Adriano** (Napoli) — wikidata
-- ⚪ **Cinema Agora** (Napoli) — wikidata
-- ⚪ **Cinema Alcione** (Napoli) — wikidata
-- ⚪ **Cinema Ambasciatori** (Napoli) — wikidata
-- ⚪ **Cinema Amedeo** (Napoli) — wikidata
-- ⚪ **Cinema Arcobaleno** (Napoli) — wikidata
-- ⚪ **Cinema Arlecchino** (Napoli) — wikidata
-- ⚪ **Cinema Corso** (Napoli) — wikidata
-- ⚪ **Cinema Duel** (Napoli) — wikidata
-- ⚪ **Cinema Eden** (Napoli) — wikidata
-- ⚪ **Cinema Empire** (Napoli) — wikidata
-- ⚪ **Cinema Felix** (Napoli) — wikidata
-- ⚪ **Cinema Fiamma** (Napoli) — wikidata
-- ⚪ **Cinema Maestoso** (Napoli) — wikidata
-- ⚪ **Cinema President** (Napoli) — wikidata
-- ⚪ **Cinema Santa Lucia** (Napoli) — wikidata
-- ⚪ **Cinema Smeraldo** (Napoli) — wikidata
-- ⚪ **Odeon** (Napoli) — osm
-- ⚪ **Cinema delle Rose** (Piano di Sorrento) — osm
-- ⚪ **Teatro Cinema Gloria** (Pomigliano d'Arco) — osm
-- ⚪ **Teatro Vittoria** (Portici) — wikidata
-- ⚪ **Drive-In Sotto le Stelle** (Pozzuoli) — wikidata
-- ⚪ **Procida Hall** (Procida) — osm
-- ⚪ **Metropolitan** (Sant'Anastasia) — osm
-- ⚪ **Cinema Arlecchino** (Somma Vesuviana) — wikidata
-- ⚪ **NEXUS CineTeatro** (Torre Annunziata) — osm
-- ⚪ **Teatro Metropolitan** (Torre Annunziata) — wikidata
+### Cinema: 18 da guardare
+- 🔴 **Aurora** (Palermo) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/palermo/5198/
+- 🔴 **Cityplex Metropolitan** (Palermo) — mymovies · film oggi 11 · https://www.mymovies.it/cinema/palermo/5624/
+- 🔴 **Gaudium** (Palermo) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/palermo/6505/
+- 🔴 **Lux** (Palermo) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/palermo/5625/
+- 🔴 **Marconi** (Palermo) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/palermo/5683/
+- 🔴 **Rouge Et Noir** (Palermo) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/palermo/5618/
+- 🔴 **Cine Teatro Grifeo** (Petralia Sottana) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/palermo/petraliasottana/6486/
+- 🔴 **Supercinema** (Termini Imerese) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/palermo/terminiimerese/6021/
+- 🔴 **Ambassador** (Villabate) — mymovies · film oggi 19 · https://www.mymovies.it/cinema/palermo/villabate/6525/
+- 🟠 **Kursaal Biondo** (?) — wikidata · https://www.beniculturalionline.it/location-1806_Kursaal-Biondo.php
+- 🟠 **Museo del Risorgimento Vittorio Emanuele Orlando** (?) — wikidata · http://www.teatroalmassimo.it/
+- ⚪ **Cine Polizzi** (?) — wikidata
+- ⚪ **Cinema Astoria** (?) — wikidata
+- ⚪ **Cinema Etoile** (?) — wikidata
+- ⚪ **Cinema Orfeo** (?) — wikidata
+- ⚪ **Ariston** (Palermo) — mymovies · film oggi 0 · https://www.mymovies.it/cinema/palermo/5199/
+- ⚪ **Eplanet La Torre CC** (Palermo) — mymovies · film oggi 0 · https://www.mymovies.it/cinema/palermo/22457/
+- ⚪ **Uci Cinemas Palermo** (Palermo) — mymovies · film oggi 0 · https://www.mymovies.it/cinema/palermo/21221/
 
-### Teatri e sale da concerto: 62 da guardare
-- 🟠 **Teatro Eduardo De Filippo** (Arzano) — osm · https://www.teatroeduardo.it/
-- 🟠 **Teatro Barone** (Melito di Napoli) — wikidata · https://www.teatrobarone.com/
-- 🟠 **Centro culturale «Domus Ars»** (Napoli) — osm · https://www.fondazioneilcantodivirgilio.it/domus-ars
-- 🟠 **Cinema Galleria Toledo** (Napoli) — osm, wikidata · https://www.galleriatoledo.it
-- 🟠 **Cinema Teatro Pierrot** (Napoli) — osm, wikidata
-- 🟠 **Officina 99** (Napoli) — osm · http://www.officina99.org/
-- 🟠 **Teatrino di corte** (Napoli) — wikidata · http://palazzorealenapoli.it/cms/
-- 🟠 **Teatro Bellini** (Napoli) — osm, wikidata · http://www.teatrobellini.it
-- 🟠 **Teatro Bracco** (Napoli) — osm · https://teatrobracco.it/
-- 🟠 **Teatro Cilea** (Napoli) — osm · https://teatrocilea.it/
-- 🟠 **Teatro Mediterraneo** (Napoli) — osm, wikidata · https://www.mostradoltremare.it/la-mostra/teatro-mediterraneo/
-- 🟠 **Teatro Mercadante** (Napoli) — osm, wikidata · https://www.teatrostabilenapoli.it/
-- 🟠 **Teatro Nuovo** (Napoli) — osm, wikidata · https://www.teatronuovonapoli.it/
-- 🟠 **Teatro Palapartenope** (Napoli) — osm, wikidata
-- 🟠 **Teatro Politeama** (Napoli) — osm, wikidata
-- 🟠 **Teatro San Ferdinando** (Napoli) — osm, wikidata · http://www.teatrostabilenapoli.it
-- 🟠 **Teatro Sannazaro** (Napoli) — osm, wikidata · https://www.teatrosannazaro.it/
-- 🟠 **Teatro Trianon** (Napoli) — osm, wikidata · http://www.teatrotrianon.org/
-- 🟠 **Teatro Troisi** (Napoli) — osm, wikidata · https://www.teatrotroisinapoli.it/
-- 🟠 **Teatro antico di Neapolis** (Napoli) — osm, wikidata · http://www.archeona.beniculturali.it
-- 🟠 **Teatro di San Carlo** (Napoli) — osm · https://www.teatrosancarlo.it/en/pages/laboratori-vigliena.html
-- 🟠 **Teatro di Villa Patrizi** (Napoli) — osm, wikidata
-- 🟠 **sala degli Arredi sacri - basilica di San Domenico Maggiore** (Napoli) — osm, wikidata · http://www.parteneapolis.it
-- 🟠 **La Festa dei Folli** (Nola) — osm · https://lafestadeifollinola.wordpress.com/
-- 🟠 **Teatro Umberto** (Nola) — wikidata · http://www.clubbingitalia.it/umberto/
-- 🟠 **Teatro Piccolo (VIII.7.17)** (Pompei) — osm, wikidata · https://www.teatrodinapoli.it/pompei/
-- 🟠 **Associazione Deshi** (Pozzuoli) — osm · http://www.deshi.it/
-- 🟠 **Centro Teatro Spazio** (San Giorgio a Cremano) — wikidata · https://www.centroteatrospazio.it/
-- 🟠 **Teatro Tasso** (Sorrento) — osm · https://www.teatrotassosorrento.it
-- ⚪ **Sant'Alfonso** (Acerra) — osm
-- ⚪ **Teatro Italia** (Acerra) — osm
-- ⚪ **Gelsomino** (Afragola) — osm
-- ⚪ **Centro Congressi - mons. Gallo** (Agerola) — osm
-- ⚪ **Odéon de Bacoli** (Bacoli) — wikidata
-- ⚪ **Auditorium del centro Culturale Villa Regina** (Boscoreale) — osm
-- ⚪ **Cine Teatro Minerva** (Boscoreale) — wikidata
-- ⚪ **Anfiteatro Parco Taglia** (Cardito) — osm
-- ⚪ **Teatro Francesco I** (Castellammare di Stabia) — wikidata
-- ⚪ **Teatro Karol** (Castellammare di Stabia) — osm
-- ⚪ **Centro Nadur** (Cicciano) — osm
-- ⚪ **Teatro De Rosa** (Frattamaggiore) — osm
-- ⚪ **Teatro Sole** (Grumo Nevano) — osm
-- ⚪ **Arena Cinematografica** (Napoli) — osm
-- ⚪ **Cabaret Port'Alba** (Napoli) — osm
-- ⚪ **Gran Teatro Edenlandia** (Napoli) — osm
-- ⚪ **Porta del Parco** (Napoli) — osm
-- ⚪ **Teatro Bolivar** (Napoli) — osm
-- ⚪ **Teatro Denza** (Napoli) — osm
-- ⚪ **Teatro Diana** (Napoli) — osm
-- ⚪ **Teatro Paradiso** (Napoli) — osm
-- ⚪ **Teatro San Bartolomeo** (Napoli) — wikidata
-- ⚪ **Teatro Sancarluccio** (Napoli) — osm
-- ⚪ **Teatro Totò** (Napoli) — osm
-- ⚪ **Teatro dei Fiorentini** (Napoli) — wikidata
-- ⚪ **Teatro dei Piccoli** (Napoli) — osm
-- ⚪ **Teatro della Verzura** (Napoli) — wikidata
-- ⚪ **Faccio Cose** (Pomigliano d'Arco) — osm
-- ⚪ **Di Costanzo Mattiello** (Pompei) — osm
-- ⚪ **Edificio I - Teatro** (Pozzuoli) — osm
-- ⚪ **Teatro Le Nuvole** (Pozzuoli) — osm
-- … e altri 2 (nel file na.json)
+### Teatri e sale da concerto: 17 da guardare
+- 🟠 **Teatro Bellini** (?) — wikidata · https://www.terradamare.org/real-teatro-bellini-di-palermo/
+- 🟠 **Teatro Ditirammu** (?) — wikidata · https://www.teatroditirammu.it/
+- 🟠 **Teatro Franco Zappalà** (?) — wikidata · https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=18&id=219
+- 🟠 **Teatro Nuovo Montevergini** (?) — wikidata · http://www.nuovomontevergini.com/it/index.jsp
+- 🟠 **Teatro di Santa Cecilia** (?) — wikidata · http://www.thebrassgroup.it/
+- 🟠 **teatro Politeama Garibaldi** (?) — wikidata · https://orchestrasinfonicasiciliana.it/it/fondazione-oss/il-politeama-garibaldi
+- ⚪ **Real Teatro Umberto I** (?) — wikidata
+- ⚪ **Teatro Comunale** (?) — wikidata
+- ⚪ **Teatro Grifeo** (?) — wikidata
+- ⚪ **Teatro Libero** (?) — wikidata
+- ⚪ **Teatro dei Pupi Santa Rosalia** (?) — wikidata
+- ⚪ **Teatro di Hippana** (?) — wikidata
+- ⚪ **Teatro di Monte Jato** (?) — wikidata
+- ⚪ **Teatro di Solunto** (?) — wikidata
+- ⚪ **Teatro di Verdura** (?) — wikidata
+- ⚪ **teatro Pietra Rosa** (?) — wikidata
+- ⚪ **teatro all'aperto** (?) — wikidata
 
-### Locali con musica: 35 da guardare
-- 🟠 **Bar fly** (Napoli) — osm · https://barflynapoli.it/
-- 🟠 **Fire of Dance Academy** (Napoli) — osm, wikidata · http://www.astra.unina.it
-- 🟠 **Terraza Flegrea** (Napoli) — osm, wikidata · https://www.arenaflegrea.com/
-- 🟠 **lanificio25** (Napoli) — osm · https://www.lanificio25.it/
-- 🟠 **Duel Club** (Pozzuoli) — osm · https://duelclub.it/
-- 🟠 **scavi archeologici di Oplonti** (Torre Annunziata) — osm, wikidata · http://www.pompeiisites.org
-- ⚪ **New Dance and Music School** (Bacoli) — osm
-- ⚪ **Passional Dance** (Boscoreale) — osm
-- ⚪ **HEART BALLET ASD** (Cardito) — osm
-- ⚪ **SCIUSCIA' CLUB** (Ercolano) — osm
-- ⚪ **Sound Music Club** (Frattamaggiore) — osm
-- ⚪ **Latino Angels** (Mariglianella) — osm
-- ⚪ **Si Ma Dance** (Mariglianella) — osm
-- ⚪ **Malanga's dance school** (Marigliano) — osm
-- ⚪ **Queen Dance Academy** (Melito di Napoli) — osm
-- ⚪ **Centro Studi Danza a.s.d. Happy Dancing** (Monte di Procida) — osm
-- ⚪ **Stappo! the enogustoclub** (Monte di Procida) — osm
-- ⚪ **Club Partenopeo** (Napoli) — osm
-- ⚪ **Fiori di Maggio** (Napoli) — osm
-- ⚪ **Galleria 19 Disco Club** (Napoli) — osm
-- ⚪ **Le Terrazze di Virgilio** (Napoli) — osm
-- ⚪ **Moses club** (Napoli) — osm
-- ⚪ **Strip club:club21** (Napoli) — osm
-- ⚪ **The Wall** (Napoli) — osm
-- ⚪ **Scuola di Danza Patty Schisa** (Piano di Sorrento) — osm
-- ⚪ **Brusco Wine & Audio Room** (Pozzuoli) — osm
-- ⚪ **Scuola di Danza - DAM** (Pozzuoli) — osm
-- ⚪ **Tonga** (Pozzuoli) — osm
-- ⚪ **Dream Dance** (Sant'Anastasia) — osm
-- ⚪ **Talent Dance** (Sant'Anastasia) — osm
-- ⚪ **Agaji Ville** (Somma Vesuviana) — osm
-- ⚪ **Sweet Life** (Somma Vesuviana) — osm
-- ⚪ **Fauno Notte Club** (Sorrento) — osm
-- ⚪ **Circolo Sociale Metropoli** (Torre Annunziata) — osm
-- ⚪ **Toneca Dance Academy** (Torre del Greco) — osm
-
-### Spazi per eventi: 56 da guardare
-- 🟠 **Piscina mirabilis** (Bacoli) — osm, wikidata · https://www.villamirabilis.it/
-- 🟠 **Sohal Beach Events** (Bacoli) — osm · www.sohal.it
-- 🟠 **Villa Baia dei Cesari** (Bacoli) — osm · http://www.baiadeicesari.org/
-- 🟠 **Villa Epitaffio** (Bacoli) — osm · https://www.villaepitaffio.it/
-- 🟠 **Villa Il Soffione** (Bacoli) — osm · http://www.villailsoffione.com/
-- 🟠 **Villa Punta Pennata** (Bacoli) — osm · https://www.villapuntapennata.it
-- 🟠 **Blue Marlin Club** (Boscotrecase) — osm · https://www.bluemarlinclub.it
-- 🟠 **Villa Egle Luxury Events** (Casoria) — osm · http://villa.hotelbusinesscafe.it/
-- 🟠 **Villa Andrea di Isernia Eventi** (Ercolano) — osm · https://whiteeventi.it/
-- 🟠 **New Scotch** (Frattamaggiore) — osm · https://www.newscotch.com/
-- 🟠 **Ventiquattromilabaci** (Frattamaggiore) — osm · https://www.24milabaci.it/
-- 🟠 **Torre San Severino** (Giugliano in Campania) — osm · https://torresanseverino.eu
-- 🟠 **Capriccio Wedding & Events** (Massa di Somma) — osm · https://www.capriccioeventi.it/
-- 🟠 **Puntaromana** (Monte di Procida) — osm · https://www.puntaromana.it/
-- 🟠 **Cenacolo Belvedere** (Napoli) — osm · https://www.cenacolobelvederecarafa.com
-- 🟠 **Lounge Italo Club** (Napoli) — osm · https://www.trenitalia.com/tcom/Offerte-e-servizi/Freccia-Club
-- 🟠 **Villa Fattorusso** (Napoli) — osm · https://www.villafattorusso.it/
-- 🟠 **Villa Imperiale** (Napoli) — osm · https://www.villaimperiale.eu/
-- 🟠 **Villa del Vecchio Pozzo** (Napoli) — osm · https://www.villadelvecchiopozzo.it/
-- 🟠 **Villa "La Sorgente" Eventi** (Somma Vesuviana) — osm · https://villalasorgente.it/
-- 🟠 **Maravì** (Sorrento) — osm · https://www.maravi.it/
-- 🟠 **Villa Tiberiade** (Torre Annunziata) — osm · http://www.villatiberiade.it
-- 🟠 **Torre Bassano** (Torre del Greco) — osm · https://www.torrebassano.it/
-- 🟠 **Villa Prota** (Torre del Greco) — osm · https://www.villaprota.it/
-- 🟠 **Villa delle Ginestre** (Torre del Greco) — osm · https://www.villevesuviane.net/
-- 🟠 **Tenuta Tambaro** (Villaricca) — osm · https://www.tenutatambaro.it/
-- ⚪ **La Sciarrera** (Bacoli) — osm
-- ⚪ **Le Boom Eventi** (Bacoli) — osm
-- ⚪ **Sala del Sindaco** (Bacoli) — osm
-- ⚪ **Vision** (Bacoli) — osm
-- ⚪ **White Bunker** (Bacoli) — osm
-- ⚪ **a tammurriata cruise** (Casalnuovo di Napoli) — osm
-- ⚪ **Atlantis Eventi** (Giugliano in Campania) — osm
-- ⚪ **Enjoy** (Marano di Napoli) — osm
-- ⚪ **Wonderwall** (Marigliano) — osm
-- ⚪ **La Dimora di Gea** (Monte di Procida) — osm
-- ⚪ **Nabilah Beach Club** (Monte di Procida) — osm
-- ⚪ **Tibidabo** (Monte di Procida) — osm
-- ⚪ **Villa Aragonese** (Monte di Procida) — osm
-- ⚪ **Casina Pompeiana** (Napoli) — osm
-- ⚪ **Castello de Vita** (Napoli) — osm
-- ⚪ **Nereidi** (Napoli) — osm
-- ⚪ **Ondina Club** (Napoli) — osm
-- ⚪ **Silver** (Napoli) — osm
-- ⚪ **Stelle Hotel The Businest** (Napoli) — osm
-- ⚪ **Tiempo Centro Congressi** (Napoli) — osm
-- ⚪ **Villa Diamante** (Napoli) — osm
-- ⚪ **Villa Ermes Luxury Events** (Napoli) — osm
-- ⚪ **Villa Mazzarella** (Napoli) — osm
-- ⚪ **Parco San Laise** (Pozzuoli) — osm
-- ⚪ **Villa Anthea** (Pozzuoli) — osm
-- ⚪ **Villa Espero** (Pozzuoli) — osm
-- ⚪ **Hollywood Napoli** (Qualiano) — osm
-- ⚪ **Bukumba** (Sant'Antimo) — osm
-- ⚪ **Golding** (Sant'Antimo) — osm
-- ⚪ **Masseria Tre Pizzi - Wedding & Events** (Somma Vesuviana) — osm
-
-### Musei e gallerie (mostre): 152 da guardare
-- 🟠 **Museo di Pulcinella, del folklore e della civiltà contadina** (Acerra) — osm, wikidata · http://www.pulcinellamuseo.it
-- 🟠 **Museo diocesano di Acerra** (Acerra) — wikidata · http://www.pulcinellamuseo.it
-- 🟠 **Cappella di San Michele** (Anacapri) — osm, wikidata · https://www.villasanmichele.eu/
-- 🟠 **Grotta Azzurra** (Anacapri) — wikidata · http://www.polomusealecampania.beniculturali.it/index.php/la-grotta
-- 🟠 **Villa Damecuta** (Anacapri) — wikidata · http://www.archeona.beniculturali.it
-- 🟠 **Cento Camerelle** (Bacoli) — wikidata · http://www.archeona.beniculturali.it
-- 🟠 **Sacello degli Augustali** (Bacoli) — wikidata · http://www.archeona.beniculturali.it
-- 🟠 **anfiteatro romano di Cuma** (Bacoli) — wikidata · https://pafleg.cultura.gov.it/it/4388/localit/58/anfiteatro-cumano
-- 🟠 **parco archeologico dei Campi Flegrei - parco monumentale di Baia** (Bacoli) — osm, wikidata · https://pafleg.cultura.gov.it/
-- 🟠 **Museo archeologico nazionale di Capri** (Capri) — osm, wikidata · https://cultura.gov.it/luogo/certosa-di-san-giacomo
-- 🟠 **Museo del centro caprense Ignazio Cerio** (Capri) — osm, wikidata · https://www.centrocaprense.org/museo/
-- 🟠 **Villa Jovis** (Capri) — wikidata · http://www.polomusealecampania.beniculturali.it
-- 🟠 **Museo Civico di Casamicciola Terme nell'Isola d'Ischia** (Casamicciola Terme) — wikidata · http://www.comunecasamicciola.it
-- 🟠 **CAM Casoria Contemporary Art Museum** (Casoria) — osm, wikidata · http://www.casoriacontemporaryartmuseum.com
-- 🟠 **Museo Diocesano Sorrentino Stabiese** (Castellammare di Stabia) — osm, wikidata · https://www.diocesisorrentocmare.it/enti-ed-istituzioni/mudiss-museo-diocesano-sorrentino-stabiese/
-- 🟠 **Museo archeologico di Stabia Libero d'Orsi** (Castellammare di Stabia) — wikidata · https://pompeiisites.org/reggia-quisisana/museo-archeologico-di-stabia-libero-dorsi/
-- 🟠 **scavi archeologici di Stabia** (Castellammare di Stabia) — wikidata · https://pompeiisites.org/stabiae/
-- 🟠 **Antiquarium di Ercolano** (Ercolano) — osm, wikidata
-- 🟠 **Museo Archeologico Virtuale di Ercolano** (Ercolano) — osm, wikidata · https://www.museomav.it/
-- 🟠 **Museo del Reale Osservatorio Vesuviano** (Ercolano) — osm, wikidata · https://www.ov.ingv.it/index.php/il-real-museo
-- 🟠 **museo sansossiano di arte sacra** (Frattamaggiore) — wikidata · http://www.sansossio.it/museo.htm
-- 🟠 **Museo della Biodiversità - CITES** (Gragnano) — wikidata · http://www.pronaturastabia.it
-- 🟠 **Mudis - Museo Diocesano di Ischia** (Ischia) — osm, wikidata · https://www.mudis.it/
-- 🟠 **Museo del Mare** (Ischia) — osm, wikidata · http://www.museodelmareischia.it
-- 🟠 **Museo e sala da musica W. Walton** (Lacco Ameno) — osm, wikidata · http://www.lamortella.org
-- 🟠 **S. Restituta museo greco romano** (Lacco Ameno) — osm, wikidata
-- 🟠 **Villa Gingero - Centro Multimediale** (Lacco Ameno) — osm, wikidata · https://www.pithecusae.it/
-- 🟠 **complesso museale di Villa Arbusto** (Lacco Ameno) — wikidata · http://www.museoangelorizzoli.it/
-- 🟠 **ARCA - Museo di Arte Religiosa Contemporanea** (Napoli) — osm, wikidata · http://www.oltreilchiostro.org/museale.html
-- 🟠 **Acquedotto augusteo** (Napoli) — osm, wikidata · https://www.aquaaugusta.it
-- 🟠 **Casa Morra** (Napoli) — osm · https://www.fondazionemorra.org/
-- 🟠 **Chiesa di Santa Luciella a San Biagio dei Librai** (Napoli) — osm, wikidata
-- 🟠 **Città della Scienza** (Napoli) — osm, wikidata · https://www.cittadellascienza.it
-- 🟠 **Complesso Museale dell'Augustissima Arciconfraternita dei Pellegrini** (Napoli) — osm, wikidata · https://www.lapismuseum.com/
-- 🟠 **Complesso Museale dell'Augustissima Arciconfraternita dei Pellegrini** (Napoli) — osm, wikidata · https://museodeipellegrini.it/
-- 🟠 **Fondazione Circolo Artistico Politecnico Onlus - MUSAP** (Napoli) — osm, wikidata · https://www.fondazionecircoloartistico.it/
-- 🟠 **Galeria Lia Rumma** (Napoli) — osm · https://liarumma.it/
-- 🟠 **Galleria Borbonica** (Napoli) — osm · https://www.galleriaborbonica.com
-- 🟠 **Galleria e Gipsoteca dell'Accademia** (Napoli) — osm, wikidata · http://www.abana.it/it/
-- 🟠 **Il Più Piccolo Museo del Mondo della Tipografia** (Napoli) — osm, wikidata · https://www.musa.unicampania.it/index.php/le-sezioni/anatomia
-- … e altri 92 (nel file na.json)
-
-### Biblioteche (incontri e presentazioni): 25 da guardare
-- 🟠 **Biblioteca comunale di Afragola** (Afragola) — osm · https://www.comune.afragola.na.it/
-- 🟠 **Biblioteca Santissimo Redentore - sezione Don Mimì** (Frattamaggiore) — osm · https://www.bibliotecassredentore.it/
-- 🟠 **Biblioteca dell’Istituto italiano per gli studi storici** (Napoli) — osm · http://www.fondazionebenedettocroce.it/
-- 🟠 **Biblioteca di Area Scienze dell'Università degli Studi di Napoli Federico II** (Napoli) — osm, wikidata · https://www.emerotecatucci.it/it/home/
-- 🟠 **Biblioteca Popolare Monachelle** (Pozzuoli) — osm · http://www.palazzotoledo.comune.pozzuoli.na.it/index.php/dove-siamo
-- 🟠 **Biblioteca Comunale “Enzo Aprea”** (Torre del Greco) — osm · https://www.comune.torredelgreco.na.it/index_html/urp/servizi-comunali/politiche-giovanili-culturali-sport/biblioteca
-- ⚪ **Biblioteca Comunale** (Acerra) — osm
-- ⚪ **Biblioteca Comunale** (Bacoli) — osm
-- ⚪ **Francesco Cangemi** (Boscoreale) — osm
-- ⚪ **Biblioteca Comunale Stelio Maria Martini** (Caivano) — osm
-- ⚪ **Biblioteca Comunale P.Pasolini** (Casalnuovo di Napoli) — osm
-- ⚪ **Biblioteca Comunale "Don Vincenzo Pica"** (Casandrino) — osm
-- ⚪ **Biblioteca Comunale di Casoria "Monsignor Mauro Piscopo"** (Casoria) — osm
-- ⚪ **Biblioteca comunale** (Frattaminore) — osm
-- ⚪ **Biblioteca Comunale** (Giugliano in Campania) — osm
-- ⚪ **Biblioteca comunale di Gragnano** (Gragnano) — osm
-- ⚪ **Biblioteca del Convento francescano di Santa Caterina** (Grumo Nevano) — osm
-- ⚪ **Biblioteca donchisciotte** (Nola) — osm
-- ⚪ **Biblioteca Comunale Palma Campania** (Palma Campania) — osm
-- ⚪ **Biblioteca Comunale** (Piano di Sorrento) — osm
-- ⚪ **Mondadori Point** (Piano di Sorrento) — osm
-- ⚪ **Biblioteca Comunale** (Portici) — osm
-- ⚪ **Biblioteca comunale di Qualiano** (Qualiano) — osm
-- ⚪ **Archivio Storico di Torre Annunziata** (Torre Annunziata) — osm
-- ⚪ **Biblioteca Comunale** (Torre Annunziata) — osm
+### Musei e gallerie (mostre): 68 da guardare
+- 🟠 **Bagni di Cefalà Diana** (?) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=324&IdSito=156&IdC=&IdS=&IdAS=
+- 🟠 **Casa Memoria Peppino e Felicia Impastato** (?) — wikidata · https://casamemoria.it
+- 🟠 **Casa Museo del Beato Giuseppe Puglisi** (?) — wikidata · http://www.casamuseobeatopuglisi.it
+- 🟠 **Galleria d'arte moderna Sant'Anna** (?) — wikidata · https://www.gampalermo.it/
+- 🟠 **Iaitas** (?) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=94&IdSito=64
+- 🟠 **Museo Civico di Gangi** (?) — wikidata · https://www.comune.gangi.pa.it/turismo/museo-civico/
+- 🟠 **Museo Etnoantropologico Godranopoli e Pinacoteca Francesco Carbone** (?) — wikidata · http://www.museominapalumbo.it
+- 🟠 **Museo Guttuso** (?) — wikidata · http://comune.bagheria.pa.it/museo-guttuso/
+- 🟠 **Museo Mandralisca** (?) — wikidata · https://www.fondazionemandralisca.it/
+- 🟠 **Museo Storico della Basilica di Sant'Agata V.M.** (?) — wikidata · http://www.museomotori.unipa.it
+- 🟠 **Museo ambientalistico Madonita** (?) — wikidata · http://www.mam.pa.it
+- 🟠 **Museo civico Nicola Barbato** (?) — wikidata · https://www.visitpiana.com/museo-barbato
+- 🟠 **Museo civico di Castelbuono** (?) — wikidata · http://www.museocivico.eu/
+- 🟠 **Museo civico di Corleone** (?) — wikidata · http://www.comune.corleone.pa.it/museo.html
+- 🟠 **Museo civico jetino** (?) — wikidata · http://www.comune.sancipirello.pa.it
+- 🟠 **Museo d'arte islamica** (?) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=11&IdSito=56
+- 🟠 **Museo degli ex-voto santuario madonna della Milicia** (?) — wikidata · http://www.madonnamilicia.it
+- 🟠 **Museo del Risorgimento** (?) — wikidata · http://www.prolococastelbuono.it/dettagli_scheda.php?ID_SEZIONE=4&sottosezione=47&sezione=Castelbuono&titolo=Cosa%20vedere
+- 🟠 **Museo del costume "Raffaello Piraino"** (?) — wikidata · http://www.museopiraino.it
+- 🟠 **Museo della casa contadina** (?) — wikidata · http://www.dallevallialmare.it/museologica/portfolio-items/museo-della-casa-contadina-bolognetta/?portfolioCats=30
+- 🟠 **Museo della radiologia** (?) — wikidata · https://www.unipa.it/Museo-della-Radiologia-00001/
+- 🟠 **Museo della targa Florio** (?) — wikidata · http://www.museotargaflorio.it/il-museo.html
+- 🟠 **Museo di Arte Urbana Aumentata** (?) — wikidata · https://www.mauamuseum.com
+- 🟠 **Museo di paleontologia e geologia Gaetano Giorgio Gemmellaro** (?) — wikidata · http://www.museogeologia.unipa.it/
+- 🟠 **Museo di scienze naturali ITG "Filippo Parlatore"** (?) — wikidata · http://www.itgparlatore.it
+- 🟠 **Museo di zoologia Pietro Doderlein** (?) — wikidata · http://www.museozoologia.unipa.it
+- 🟠 **Museo euromediterraneo delle arti contemporanee** (?) — wikidata · https://turismo.comune.palermo.it/palermo-welcome-cantieri-culturali-alla-zisa.php
+- 🟠 **Museo internazionale delle marionette Antonio Pasqualino** (?) — wikidata · https://www.museodellemarionette.it/
+- 🟠 **Museo regionale di Palazzo Mirto** (?) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=10&IdSito=55
+- 🟠 **Museum - Osservatorio dell'arte in Sicilia** (?) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=7&IdSito=54
+- 🟠 **Museum - Osservatorio dell'arte in Sicilia** (?) — wikidata · https://www.museoartecontemporanea.it/museo_Riso/
+- 🟠 **Palazzina Cinese** (?) — wikidata · https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=273
+- 🟠 **Palazzo Ajutamicristo** (?) — wikidata · http://www.stanzealgenio.it
+- 🟠 **Palazzo Ziino** (?) — wikidata · http://www.palermocultura.it/MediaCenter/FE/articoli/palazzo-ziino.html
+- 🟠 **Palazzo d'Aumale** (?) — wikidata · https://www.museoartecontemporanea.it/museo_dAumale/
+- 🟠 **Parco Archeologico di Himera, Solunto e Iato- Castello Beccadelli Bologna-museo Archeologico della Valle dell'eleuterio e Area Archeologica Montagnola** (?) — wikidata · https://www2.regione.sicilia.it/bbccaa/salinas/
+- 🟠 **Tesoro della Cattedrale di Palermo** (?) — wikidata · http://www.museodiocesanopa.it
+- 🟠 **Villa Malfitano Whitaker** (?) — wikidata · http://www.fondazionewhitaker.it/
+- 🟠 **antiquarium comunale di Contessa Entellina** (?) — wikidata · http://comunedicontessaentellina.it
+- 🟠 **area archeologica Villa Bonanno** (?) — wikidata · http://www.palermoweb.com
+- … e altri 8 (nel file pa.json)
 
 ## Piacenza (pc) — 2026-12-06
 

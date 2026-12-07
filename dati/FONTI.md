@@ -423,6 +423,18 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Q136607306 () – mostre](https://www.fondazionebiscozzirimbaud.it/it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Politeama () – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
 
+## Palermo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo del Risorgimento Vittorio Emanuele Orlando () – eventi dal vivo](https://www.teatroalmassimo.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo civico di Castelbuono () – mostre](https://www.museocivico.eu/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo euromediterraneo delle arti contemporanee () – mostre](https://turismo.comune.palermo.it/palermo-welcome-news.php) | museo | mostre | domenica e mercoledì |
+| [Museo internazionale delle marionette Antonio Pasqualino () – mostre](https://www.museodellemarionette.it/news/news-museo/3007-pupi-da-vicino-gesti-mani-e-sguardi-attivita-collaterali-della-mostra-l-opera-die-pupi-dal-manufatto-al-3d) | museo | mostre | domenica e mercoledì |
+| [Villa Malfitano Whitaker () – mostre](https://www.fondazionewhitaker.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [area archeologica Villa Bonanno () – mostre](https://www.palermoweb.it/magazine/si-chiude-con-80-eventi-distribuiti-in-5-mesi-lottava-edizione-della-stagione-culturale-di-piazzetta-bagnasco/) | museo | mostre | domenica e mercoledì |
+| [teatro Politeama Garibaldi () – programma](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -736,6 +748,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
 - **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
 - **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
-- **Museo Emanuele Barba () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Q136607306 () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Teatro Politeama () – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo del Risorgimento Vittorio Emanuele Orlando () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Museo civico di Castelbuono () – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo euromediterraneo delle arti contemporanee () – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo internazionale delle marionette Antonio Pasqualino () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Villa Malfitano Whitaker () – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **area archeologica Villa Bonanno () – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **teatro Politeama Garibaldi () – programma**: dal censimento dei luoghi del 2026-12-07 (48 date nei prossimi sei mesi)

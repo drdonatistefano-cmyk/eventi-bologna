@@ -1,0 +1,1895 @@
+{
+ "sigla": "pa",
+ "nome": "Palermo",
+ "iso": "IT-PA",
+ "data": "2026-12-07",
+ "fonti": {
+  "istat": 82,
+  "wikidata": 386,
+  "mymovies": 14
+ },
+ "errori": [
+  "OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "comuni": [
+  "Alia",
+  "Alimena",
+  "Aliminusa",
+  "Altavilla Milicia",
+  "Altofonte",
+  "Bagheria",
+  "Balestrate",
+  "Baucina",
+  "Belmonte Mezzagno",
+  "Bisacquino",
+  "Blufi",
+  "Bolognetta",
+  "Bompietro",
+  "Borgetto",
+  "Caccamo",
+  "Caltavuturo",
+  "Campofelice di Fitalia",
+  "Campofelice di Roccella",
+  "Campofiorito",
+  "Camporeale",
+  "Capaci",
+  "Carini",
+  "Castelbuono",
+  "Casteldaccia",
+  "Castellana Sicula",
+  "Castronovo di Sicilia",
+  "Cefalà Diana",
+  "Cefalù",
+  "Cerda",
+  "Chiusa Sclafani",
+  "Ciminna",
+  "Cinisi",
+  "Collesano",
+  "Contessa Entellina",
+  "Corleone",
+  "Ficarazzi",
+  "Gangi",
+  "Geraci Siculo",
+  "Giardinello",
+  "Giuliana",
+  "Godrano",
+  "Gratteri",
+  "Isnello",
+  "Isola delle Femmine",
+  "Lascari",
+  "Lercara Friddi",
+  "Marineo",
+  "Mezzojuso",
+  "Misilmeri",
+  "Monreale",
+  "Montelepre",
+  "Montemaggiore Belsito",
+  "Palazzo Adriano",
+  "Palermo",
+  "Partinico",
+  "Petralia Soprana",
+  "Petralia Sottana",
+  "Piana degli Albanesi",
+  "Polizzi Generosa",
+  "Pollina",
+  "Prizzi",
+  "Roccamena",
+  "Roccapalumba",
+  "San Cipirello",
+  "San Giuseppe Jato",
+  "San Mauro Castelverde",
+  "Santa Cristina Gela",
+  "Santa Flavia",
+  "Sciara",
+  "Scillato",
+  "Sclafani Bagni",
+  "Termini Imerese",
+  "Terrasini",
+  "Torretta",
+  "Trabia",
+  "Trappeto",
+  "Ustica",
+  "Valledolmo",
+  "Ventimiglia di Sicilia",
+  "Vicari",
+  "Villabate",
+  "Villafrati"
+ ],
+ "controllo_comuni": {
+  "istat": 82,
+  "osm": 1,
+  "mancano_in_osm": [
+   "Alia",
+   "Alimena",
+   "Aliminusa",
+   "Altavilla Milicia",
+   "Altofonte",
+   "Bagheria",
+   "Balestrate",
+   "Baucina",
+   "Belmonte Mezzagno",
+   "Bisacquino",
+   "Blufi",
+   "Bolognetta",
+   "Bompietro",
+   "Borgetto",
+   "Caccamo",
+   "Caltavuturo",
+   "Campofelice di Fitalia",
+   "Campofelice di Roccella",
+   "Campofiorito",
+   "Camporeale",
+   "Capaci",
+   "Carini",
+   "Castelbuono",
+   "Casteldaccia",
+   "Castellana Sicula",
+   "Castronovo di Sicilia",
+   "Cefalà Diana",
+   "Cefalù",
+   "Cerda",
+   "Chiusa Sclafani",
+   "Ciminna",
+   "Cinisi",
+   "Collesano",
+   "Contessa Entellina",
+   "Corleone",
+   "Ficarazzi",
+   "Gangi",
+   "Geraci Siculo",
+   "Giardinello",
+   "Giuliana",
+   "Godrano",
+   "Gratteri",
+   "Isnello",
+   "Isola delle Femmine",
+   "Lascari",
+   "Lercara Friddi",
+   "Marineo",
+   "Mezzojuso",
+   "Misilmeri",
+   "Monreale",
+   "Montelepre",
+   "Montemaggiore Belsito",
+   "Palazzo Adriano",
+   "Partinico",
+   "Petralia Soprana",
+   "Petralia Sottana",
+   "Piana degli Albanesi",
+   "Polizzi Generosa",
+   "Pollina",
+   "Prizzi",
+   "Roccamena",
+   "Roccapalumba",
+   "San Cipirello",
+   "San Giuseppe Jato",
+   "San Mauro Castelverde",
+   "Santa Cristina Gela",
+   "Santa Flavia",
+   "Sciara",
+   "Scillato",
+   "Sclafani Bagni",
+   "Termini Imerese",
+   "Terrasini",
+   "Torretta",
+   "Trabia",
+   "Trappeto",
+   "Ustica",
+   "Valledolmo",
+   "Ventimiglia di Sicilia",
+   "Vicari",
+   "Villabate",
+   "Villafrati"
+  ],
+  "in_osm_non_istat": [],
+  "perimetro": 1,
+  "mancano_nel_perimetro": [
+   "Alia",
+   "Alimena",
+   "Aliminusa",
+   "Altavilla Milicia",
+   "Altofonte",
+   "Bagheria",
+   "Balestrate",
+   "Baucina",
+   "Belmonte Mezzagno",
+   "Bisacquino",
+   "Blufi",
+   "Bolognetta",
+   "Bompietro",
+   "Borgetto",
+   "Caccamo",
+   "Caltavuturo",
+   "Campofelice di Fitalia",
+   "Campofelice di Roccella",
+   "Campofiorito",
+   "Camporeale",
+   "Capaci",
+   "Carini",
+   "Castelbuono",
+   "Casteldaccia",
+   "Castellana Sicula",
+   "Castronovo di Sicilia",
+   "Cefalà Diana",
+   "Cefalù",
+   "Cerda",
+   "Chiusa Sclafani",
+   "Ciminna",
+   "Cinisi",
+   "Collesano",
+   "Contessa Entellina",
+   "Corleone",
+   "Ficarazzi",
+   "Gangi",
+   "Geraci Siculo",
+   "Giardinello",
+   "Giuliana",
+   "Godrano",
+   "Gratteri",
+   "Isnello",
+   "Isola delle Femmine",
+   "Lascari",
+   "Lercara Friddi",
+   "Marineo",
+   "Mezzojuso",
+   "Misilmeri",
+   "Monreale",
+   "Montelepre",
+   "Montemaggiore Belsito",
+   "Palazzo Adriano",
+   "Partinico",
+   "Petralia Soprana",
+   "Petralia Sottana",
+   "Piana degli Albanesi",
+   "Polizzi Generosa",
+   "Pollina",
+   "Prizzi",
+   "Roccamena",
+   "Roccapalumba",
+   "San Cipirello",
+   "San Giuseppe Jato",
+   "San Mauro Castelverde",
+   "Santa Cristina Gela",
+   "Santa Flavia",
+   "Sciara",
+   "Scillato",
+   "Sclafani Bagni",
+   "Termini Imerese",
+   "Terrasini",
+   "Torretta",
+   "Trabia",
+   "Trappeto",
+   "Ustica",
+   "Valledolmo",
+   "Ventimiglia di Sicilia",
+   "Vicari",
+   "Villabate",
+   "Villafrati"
+  ],
+  "nel_perimetro_non_istat": []
+ },
+ "comuni_osm": [
+  "Palermo"
+ ],
+ "luoghi": [
+  {
+   "nome": "Aurora",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5198/",
+   "film_oggi": 4,
+   "indirizzo": "Via Tommaso Natale, 177 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cityplex Metropolitan",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5624/",
+   "film_oggi": 11,
+   "indirizzo": "Viale Strasburgo, 358 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Gaudium",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/6505/",
+   "film_oggi": 3,
+   "indirizzo": "Via Damiani Almeyda, 32 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Lux",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5625/",
+   "film_oggi": 2,
+   "indirizzo": "Via Francesco Paolo Di Blasi, 25/27 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5683/",
+   "film_oggi": 4,
+   "indirizzo": "Via Cuba 12 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Rouge Et Noir",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5618/",
+   "film_oggi": 4,
+   "indirizzo": "Piazza Giuseppe Verdi, 8 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cine Teatro Grifeo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Petralia Sottana",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/petraliasottana/6486/",
+   "film_oggi": 1,
+   "indirizzo": "Corso Paolo Agliata, 108 - Petralia Sottana (Palermo)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Supercinema",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Termini Imerese",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/terminiimerese/6021/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza Francesco Crispi, 9 - Termini Imerese (Palermo)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Ambassador",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Villabate",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/villabate/6525/",
+   "film_oggi": 19,
+   "indirizzo": "Corso Vittorio Emanuele, 442 - Villabate (Palermo)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Kursaal Biondo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q103780011",
+   "lat": 38.124585,
+   "lon": 13.356772,
+   "comune": "",
+   "sito": "https://www.beniculturalionline.it/location-1806_Kursaal-Biondo.php",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Risorgimento Vittorio Emanuele Orlando",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982208",
+   "lat": 38.119782,
+   "lon": 13.357954,
+   "comune": "",
+   "sito": "http://www.teatroalmassimo.it/",
+   "altri_nomi": [
+    "Teatro Massimo Vittorio Emanuele",
+    "Teatro al Massimo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Bagni di Cefalà Diana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q799941",
+   "lat": 37.93037222,
+   "lon": 13.47247222,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=324&IdSito=156&IdC=&IdS=&IdAS=",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Memoria Peppino e Felicia Impastato",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q106128885",
+   "lat": 38.1586,
+   "lon": 13.10508,
+   "comune": "",
+   "sito": "https://casamemoria.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo del Beato Giuseppe Puglisi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113134178",
+   "lat": 38.102443715,
+   "lon": 13.385009688,
+   "comune": "",
+   "sito": "http://www.casamuseobeatopuglisi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria d'arte moderna Sant'Anna",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1492337",
+   "lat": 38.115159,
+   "lon": 13.3657,
+   "comune": "",
+   "sito": "https://www.gampalermo.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Iaitas",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1655395",
+   "lat": 37.963394,
+   "lon": 13.175925,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=94&IdSito=64",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico di Gangi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113144786",
+   "lat": 37.795254574,
+   "lon": 14.207824964,
+   "comune": "",
+   "sito": "https://www.comune.gangi.pa.it/turismo/museo-civico/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Etnoantropologico Godranopoli e Pinacoteca Francesco Carbone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16336390",
+   "lat": 37.92971,
+   "lon": 14.087001,
+   "comune": "",
+   "sito": "http://www.museominapalumbo.it",
+   "altri_nomi": [
+    "Museo naturalistico Francesco Minà Palumbo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Guttuso",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867610",
+   "lat": 38.0899,
+   "lon": 13.5015,
+   "comune": "",
+   "sito": "http://comune.bagheria.pa.it/museo-guttuso/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Mandralisca",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1954251",
+   "lat": 38.03965833,
+   "lon": 14.02099444,
+   "comune": "",
+   "sito": "https://www.fondazionemandralisca.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Storico della Basilica di Sant'Agata V.M.",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55105282",
+   "lat": 38.104397,
+   "lon": 13.347099,
+   "comune": "",
+   "sito": "http://www.museomotori.unipa.it",
+   "altri_nomi": [
+    "Museo storico dei motori e dei meccanismi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo ambientalistico Madonita",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386413",
+   "lat": 37.812828,
+   "lon": 14.000731,
+   "comune": "",
+   "sito": "http://www.mam.pa.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Nicola Barbato",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q79794409",
+   "lat": 37.99675399,
+   "lon": 13.2834133,
+   "comune": "",
+   "sito": "https://www.visitpiana.com/museo-barbato",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Castelbuono",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867812",
+   "lat": 37.93462005,
+   "lon": 14.08849667,
+   "comune": "",
+   "sito": "http://www.museocivico.eu/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Corleone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359693",
+   "lat": 37.81162,
+   "lon": 13.301938,
+   "comune": "",
+   "sito": "http://www.comune.corleone.pa.it/museo.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico jetino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359743",
+   "lat": 37.96236,
+   "lon": 13.175516,
+   "comune": "",
+   "sito": "http://www.comune.sancipirello.pa.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte islamica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1954317",
+   "lat": 38.11662,
+   "lon": 13.341095,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=11&IdSito=56",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo degli ex-voto santuario madonna della Milicia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359671",
+   "lat": 38.054203,
+   "lon": 13.530253,
+   "comune": "",
+   "sito": "http://www.madonnamilicia.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Risorgimento",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q65127533",
+   "lat": 37.93266,
+   "lon": 14.08766,
+   "comune": "",
+   "sito": "http://www.prolococastelbuono.it/dettagli_scheda.php?ID_SEZIONE=4&sottosezione=47&sezione=Castelbuono&titolo=Cosa%20vedere",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del costume \"Raffaello Piraino\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359718",
+   "lat": 38.113834,
+   "lon": 13.360681,
+   "comune": "",
+   "sito": "http://www.museopiraino.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della casa contadina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21234180",
+   "lat": 37.965816,
+   "lon": 13.455625,
+   "comune": "",
+   "sito": "http://www.dallevallialmare.it/museologica/portfolio-items/museo-della-casa-contadina-bolognetta/?portfolioCats=30",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della radiologia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868107",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "https://www.unipa.it/Museo-della-Radiologia-00001/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della targa Florio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q64821788",
+   "lat": 37.9212044,
+   "lon": 13.935423,
+   "comune": "",
+   "sito": "http://www.museotargaflorio.it/il-museo.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Arte Urbana Aumentata",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q134292408",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "https://www.mauamuseum.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di paleontologia e geologia Gaetano Giorgio Gemmellaro",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1954246",
+   "lat": 38.10882,
+   "lon": 13.359267,
+   "comune": "",
+   "sito": "http://www.museogeologia.unipa.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di scienze naturali ITG \"Filippo Parlatore\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359724",
+   "lat": 38.115208,
+   "lon": 13.358581,
+   "comune": "",
+   "sito": "http://www.itgparlatore.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di zoologia Pietro Doderlein",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867607",
+   "lat": 38.111988,
+   "lon": 13.371721,
+   "comune": "",
+   "sito": "http://www.museozoologia.unipa.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo euromediterraneo delle arti contemporanee",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3655766",
+   "lat": 38.117736,
+   "lon": 13.33998,
+   "comune": "",
+   "sito": "https://turismo.comune.palermo.it/palermo-welcome-cantieri-culturali-alla-zisa.php",
+   "altri_nomi": [
+    "cantieri Culturali alla Zisa"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo internazionale delle marionette Antonio Pasqualino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1954250",
+   "lat": 38.118546,
+   "lon": 13.370709,
+   "comune": "",
+   "sito": "https://www.museodellemarionette.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo regionale di Palazzo Mirto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55378090",
+   "lat": 38.116592,
+   "lon": 13.368641,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=10&IdSito=55",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museum - Osservatorio dell'arte in Sicilia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1255652",
+   "lat": 38.11666667,
+   "lon": 13.37111111,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=7&IdSito=54",
+   "altri_nomi": [
+    "Galleria Regionale della Sicilia",
+    "Museo d'arte contemporanea della Sicilia",
+    "Palazzo Abatellis",
+    "oratorio dei Bianchi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museum - Osservatorio dell'arte in Sicilia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1421391",
+   "lat": 38.11633,
+   "lon": 13.363147,
+   "comune": "",
+   "sito": "https://www.museoartecontemporanea.it/museo_Riso/",
+   "altri_nomi": [
+    "Museo d'arte contemporanea della Sicilia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzina Cinese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2047508",
+   "lat": 38.166552,
+   "lon": 13.330373,
+   "comune": "",
+   "sito": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=273",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Ajutamicristo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3968266",
+   "lat": 38.11291,
+   "lon": 13.36735,
+   "comune": "",
+   "sito": "http://www.stanzealgenio.it",
+   "altri_nomi": [
+    "Stanze al Genio"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Ziino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3891122",
+   "lat": 38.124073,
+   "lon": 13.351703,
+   "comune": "",
+   "sito": "http://www.palermocultura.it/MediaCenter/FE/articoli/palazzo-ziino.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo d'Aumale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q110955675",
+   "lat": 38.153798,
+   "lon": 13.079545,
+   "comune": "",
+   "sito": "https://www.museoartecontemporanea.it/museo_dAumale/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Parco Archeologico di Himera, Solunto e Iato- Castello Beccadelli Bologna-museo Archeologico della Valle dell'eleuterio e Area Archeologica Montagnola",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1954237",
+   "lat": 38.12095,
+   "lon": 13.360072,
+   "comune": "",
+   "sito": "https://www2.regione.sicilia.it/bbccaa/salinas/",
+   "altri_nomi": [
+    "Museo archeologico regionale Antonino Salinas",
+    "Museo archeologico regionale della Valle Eleutero"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Tesoro della Cattedrale di Palermo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q518412",
+   "lat": 38.113743,
+   "lon": 13.355606,
+   "comune": "",
+   "sito": "http://www.museodiocesanopa.it",
+   "altri_nomi": [
+    "Museo diocesano di Palermo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Malfitano Whitaker",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4012242",
+   "lat": 38.121944,
+   "lon": 13.343247,
+   "comune": "",
+   "sito": "http://www.fondazionewhitaker.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "antiquarium comunale di Contessa Entellina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359691",
+   "lat": 37.729538,
+   "lon": 13.183355,
+   "comune": "",
+   "sito": "http://comunedicontessaentellina.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "area archeologica Villa Bonanno",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55676850",
+   "lat": 38.111706,
+   "lon": 13.355265,
+   "comune": "",
+   "sito": "http://www.palermoweb.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "catacombe dei Cappuccini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1728834",
+   "lat": 38.111667,
+   "lon": 13.339167,
+   "comune": "",
+   "sito": "http://www.scienzainrete.it/contenuto/articolo/i-segreti-della-mummia-bambina",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "chiesa di Santa Maria dello Spasimo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2066497",
+   "lat": 38.114722222,
+   "lon": 13.3625,
+   "comune": "",
+   "sito": "http://www.santosepolcrosicilia.it",
+   "altri_nomi": [
+    "chiesa di San Cataldo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "chiostro di Santa Maria La Nuova in Monreale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359699",
+   "lat": 38.081571,
+   "lon": 13.292188,
+   "comune": "",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=49&IdSito=63",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo civico Baldassare Romano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359751",
+   "lat": 37.986537,
+   "lon": 13.695841,
+   "comune": "",
+   "sito": "http://www.comuneterminiimerese.pa.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo diocesano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16336836",
+   "lat": 38.082764,
+   "lon": 13.292477,
+   "comune": "",
+   "sito": "http://www.museodiocesanomonreale.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "tesoro della Cappella Palatina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1473825",
+   "lat": 38.111282,
+   "lon": 13.35341,
+   "comune": "",
+   "sito": "http://www.comune.palermo.it/musei/palatina/index.html",
+   "altri_nomi": [
+    "Palazzo dei Normanni"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Bellini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981917",
+   "lat": 38.1149931,
+   "lon": 13.3630067,
+   "comune": "",
+   "sito": "https://www.terradamare.org/real-teatro-bellini-di-palermo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Ditirammu",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981962",
+   "lat": 38.1171094,
+   "lon": 13.3724028,
+   "comune": "",
+   "sito": "https://www.teatroditirammu.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Franco Zappalà",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981989",
+   "lat": 38.141594,
+   "lon": 13.35474,
+   "comune": "",
+   "sito": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=18&id=219",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Nuovo Montevergini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982082",
+   "lat": 38.115186,
+   "lon": 13.358399,
+   "comune": "",
+   "sito": "http://www.nuovomontevergini.com/it/index.jsp",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro di Santa Cecilia",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982136",
+   "lat": 38.114217,
+   "lon": 13.365631,
+   "comune": "",
+   "sito": "http://www.thebrassgroup.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "teatro Politeama Garibaldi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1478356",
+   "lat": 38.125,
+   "lon": 13.356667,
+   "comune": "",
+   "sito": "https://orchestrasinfonicasiciliana.it/it/fondazione-oss/il-politeama-garibaldi",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cine Polizzi",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37159410",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Astoria",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37164891",
+   "lat": 38.1216387,
+   "lon": 13.3568479,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Etoile",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37164935",
+   "lat": 38.1220464,
+   "lon": 13.355225,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Orfeo",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37164957",
+   "lat": 38.1109228,
+   "lon": 13.3645592,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ariston",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5199/",
+   "film_oggi": 0,
+   "indirizzo": "Via Pirandello, 5 - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Eplanet La Torre CC",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/22457/",
+   "film_oggi": 0,
+   "indirizzo": "Via Assoro, 25/bis (presso Centro Commerciale) - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Uci Cinemas Palermo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Palermo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/21221/",
+   "film_oggi": 0,
+   "indirizzo": "Forum Palermo Via Pecoraino, snc - Palermo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Albergo dei Poveri",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3607965",
+   "lat": 38.109184,
+   "lon": 13.345379,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Camera delle meraviglie",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q60837038",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Castello Beccadelli Bologna",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q87877531",
+   "lat": 37.9887111,
+   "lon": 13.6994004,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Riparo del Castello"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Complesso Monumentale Guglielmo II",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113134176",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Giardino di Villa Napoli e Piccola Cuba",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q532823",
+   "lat": 38.107778,
+   "lon": 13.3425,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Palazzo della Cuba"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Grotta Grattara",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q73014885",
+   "lat": 37.960805,
+   "lon": 13.973411,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55173857",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Fra Giammaria da Tusa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867602",
+   "lat": 37.98707778,
+   "lon": 14.01897778,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Geonaturalistico del Permiano del Sosio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q27992764",
+   "lat": 37.6818814,
+   "lon": 13.3786297,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "museo del cinema"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Pirro Marconi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q86440181",
+   "lat": 37.972383,
+   "lon": 13.824636,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico Real Casina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q27992770",
+   "lat": 37.6827855,
+   "lon": 13.3796436,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico di Bisacquino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359675",
+   "lat": 37.70148,
+   "lon": 13.259484,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo dell'orologio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552170",
+   "lat": 37.705112,
+   "lon": 13.259024,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della zolfara",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55676840",
+   "lat": 37.74942,
+   "lon": 13.597106,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Casa Professa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q132544636",
+   "lat": 38.112522509,
+   "lon": 13.361716387,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Roccamena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q31181141",
+   "lat": 37.83659,
+   "lon": 13.15395,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di arte Contemporanea SottoSale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125870678",
+   "lat": 37.794538,
+   "lon": 14.137898,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo etno-antropologico e amicizia tra i popoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113134175",
+   "lat": 37.857692577,
+   "lon": 14.151347259,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Museo etno-antropologico delle Madonie"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo fra Alberto Farina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113145978",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "ecomuseo urbano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56258432",
+   "lat": 38.1086579,
+   "lon": 13.3807273,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo d'arte e archeologia \"Ignazio Mormino\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867861",
+   "lat": 38.134476,
+   "lon": 13.349109,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "oratorio dei Bianchi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2028335",
+   "lat": 38.115423,
+   "lon": 13.372059,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Real Teatro Umberto I",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46013448",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46502690",
+   "lat": 38.038067475,
+   "lon": 14.019996355,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Grifeo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46497681",
+   "lat": 37.807421723,
+   "lon": 14.092697211,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Libero",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982035",
+   "lat": 38.116858,
+   "lon": 13.368534,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro dei Pupi Santa Rosalia",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112689047",
+   "lat": 38.120916107,
+   "lon": 13.35927852,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di Hippana",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982325",
+   "lat": 37.701615,
+   "lon": 13.432589,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di Monte Jato",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16612562",
+   "lat": 37.9675638,
+   "lon": 13.1978946,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di Solunto",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q15695908",
+   "lat": 38.09419,
+   "lon": 13.53188,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di Verdura",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982335",
+   "lat": 38.16055556,
+   "lon": 13.33416667,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro Pietra Rosa",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55978518",
+   "lat": 37.99234,
+   "lon": 14.14363,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro all'aperto",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q31181395",
+   "lat": 37.83881,
+   "lon": 13.15826,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}
