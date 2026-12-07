@@ -201,7 +201,7 @@ if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.is
     os.remove(os.path.join(d, "modena", "index.html"))
     prova("città: una città accesa senza la sua pagina è un errore", any("modena/index.html" in x for x in errori(d)))
     d = copia()
-    cambia(d, "index.html", '["Firenze", "/firenze"]', '')
+    cambia(d, "index.html", '["Firenze", "/firenze", "Toscana"]', '')   # 6/12: con la regione
     prova("città: una città che manca nel pulsante delle città si vede", any("pulsante delle città" in x for x in errori(d)))
     # 28/11/2026: Modena, Forlì-Cesena e Firenze preparate ma spente
     d = copia()
@@ -229,12 +229,12 @@ if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.is
     _sp.run([sys.executable, os.path.join(d, "scripts", "mappa_sito.py")], cwd=d, capture_output=True)
     _fi = open(os.path.join(d, "firenze", "index.html"), encoding="utf-8").read()
     prova("città: accesa la provincia, la sua pagina perde il noindex, entra nel pulsante e nella mappa del sito",
-          "noindex" not in _fi[:6000] and '["Firenze", "/firenze"]' in open(os.path.join(d, "index.html"), encoding="utf-8").read()
+          "noindex" not in _fi[:6000] and '["Firenze", "/firenze"' in open(os.path.join(d, "index.html"), encoding="utf-8").read()
           and "achevents.com/firenze/" in open(os.path.join(d, "sitemap.xml"), encoding="utf-8").read()
           and "cinema a Firenze e Città metropolitana" in _fi)
     prova("città: il pulsante delle città mostra solo quelle accese",
-          '["Ferrara", "/ferrara"]' in leggi("ferrara") + open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read()
-          and '["Modena", "/modena"]' not in open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read())
+          '["Ferrara", "/ferrara"' in leggi("ferrara") + open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read()
+          and '["Modena", "/modena"' not in open(os.path.join(d, "ferrara", "index.html"), encoding="utf-8").read())
 else:
     print("(prove delle città saltate: file del repository non presenti)")
 

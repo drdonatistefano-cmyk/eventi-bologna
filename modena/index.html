@@ -340,9 +340,40 @@ nav.basso small{font-size:10px;background:var(--terra);color:#fff;border-radius:
 .foglio[hidden]{display:none}
 .foglio>div{width:100%;background:var(--paper);border-radius:20px 20px 0 0;padding:16px 14px calc(18px + env(safe-area-inset-bottom))}
 .foglio h4{font-family:var(--serif);font-size:18px;color:var(--terra-ink);margin-bottom:10px}
-#elencoCitta button{display:block;width:100%;text-align:left;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650}
-#elencoCitta button.on,#elencoCitta a.on{color:var(--terra)}
-#elencoCitta a{display:block;padding:12px 6px;border-bottom:1px solid var(--line);font-size:16px;font-weight:650;color:var(--ink);text-decoration:none}
+/* 6/12/2026 (Stefano: «il filtro delle città è antiestetico e poco funzionale»): foglio con maniglia, ricerca, città
+   raggruppate per regione in una griglia di schede, quella scelta col segno di spunta; scorre da solo quando le città crescono */
+#foglio>div{max-height:82dvh;display:flex;flex-direction:column;padding-top:8px}
+.maniglia{width:40px;height:5px;border-radius:999px;background:var(--line);margin:0 auto 10px;flex:none}
+#foglio h4{display:flex;align-items:baseline;justify-content:space-between;font-size:21px;margin-bottom:12px}
+#foglio h4 small{font-family:system-ui,sans-serif;font-size:13px;font-weight:650;color:var(--mute)}
+.cercaCitta{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:0 12px;margin-bottom:12px;flex:none}
+.cercaCitta[hidden]{display:none}
+.cercaCitta svg{width:18px;height:18px;flex:none;stroke:var(--mute);fill:none;stroke-width:2.2;stroke-linecap:round}
+.cercaCitta input{flex:1;min-width:0;border:0;background:none;font:16px system-ui,sans-serif;color:var(--ink);padding:12px 0;outline:none}
+#elencoCitta{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px 4px}
+#elencoCitta h5{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:14px 2px 8px}
+#elencoCitta h5:first-child{margin-top:2px}
+.grigliaCitta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.schedaCitta{display:flex;align-items:center;gap:9px;min-height:54px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--paper);
+  color:var(--ink);text-decoration:none;text-align:left;font:650 16px/1.2 system-ui,sans-serif;transition:background .15s,border-color .15s,transform .1s}
+.schedaCitta:active{transform:scale(.98)}
+.schedaCitta .pin{width:30px;height:30px;flex:none;border-radius:999px;background:var(--terra-soft);display:flex;align-items:center;justify-content:center}
+.schedaCitta .pin svg{width:16px;height:16px;fill:var(--terra)}
+.schedaCitta.on{border-color:var(--terra);background:var(--terra-soft);color:var(--terra-ink)}
+.schedaCitta.on .pin{background:var(--terra)}.schedaCitta.on .pin svg{fill:#fff}
+.schedaCitta .spunta{margin-left:auto;width:18px;height:18px;flex:none;stroke:var(--terra);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.nessunaCitta{padding:18px 4px;color:var(--mute);font-size:15px}
+@media (min-width:700px){.grigliaCitta{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 6/12/2026 (Stefano: «ingrandisci sopra e sotto leggermente le icone e le scritture»): un po' più grandi, non tanto */
+.marchio{font-size:20.5px}.marchio .sig{width:37px;height:37px}
+.tondo{font-size:10.5px}.tondo svg{width:33px;height:33px}
+#cittab{font-size:15px;padding:7px 13px 7px 10px}#cittab::before{width:15px;height:15px}
+.sezioni button{font-size:12px}.sezioni .ic{width:48px;height:32px}.sezioni svg{width:25px;height:25px}.sezioni button small{font-size:10.5px}
+.filtri.tempo .chip{font-size:14px}.filtri .chip{font-size:14px}
+:root{--basso:68px}
+nav.basso button{font-size:12px;gap:3px}nav.basso svg{width:26px;height:26px}
+nav.basso button.on svg{width:48px;height:32px}
+@media (max-width:379px){.tondo svg{width:30px;height:30px}.marchio span{font-size:18px}.marchio .sig{width:34px;height:34px}}
 .avvisoSV{position:fixed;z-index:60;left:0;right:0;bottom:0;background:#fbf3d9;color:#3d3220;border-top:1px solid #e3d3a3;padding:10px 14px;font:14px/1.45 system-ui,sans-serif;text-align:center}
 .avvisoNV{position:fixed;z-index:70;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 10px);background:var(--terra);color:#fff;font:700 14px/1.3 system-ui,sans-serif;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);white-space:nowrap}
 /* ================= iPad (da 700 px): tutta la larghezza, elenco su due colonne ================= */
@@ -621,9 +652,9 @@ header,nav.basso{will-change:transform}
   <div class="lato-piede"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a><br><a href="/collaborano/">Collaborano con noi</a></div>
 </nav>
 <div class="foglio filtrif" id="filtrifoglio" hidden><div></div></div>
-<div class="foglio" id="foglio" hidden><div><h4>Scegli la città</h4><div id="elencoCitta"></div></div></div>
+<div class="foglio" id="foglio" hidden><div role="dialog" aria-modal="true" aria-labelledby="titoloCitta"><span class="maniglia" aria-hidden="true"></span><h4 id="titoloCitta">Scegli la città <small id="nCitta"></small></h4><label class="cercaCitta" id="cercaCittaBox" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cercaCitta" type="search" placeholder="Cerca una città" autocomplete="off" aria-label="Cerca una città"></label><div id="elencoCitta"></div></div></div>
 <script src="/lib/mappa/leaflet.js"></script>
-<script>window.ACH_PAGINA={"citta":"Modena"};window.ACH_CITTA=[["Bologna", ".."], ["Milano", "/milano"], ["Ravenna", "/ravenna"], ["Ferrara", "/ferrara"], ["Modena", "/modena"], ["Forlì-Cesena", "/forli-cesena"], ["Firenze", "/firenze"]];</script>
+<script>window.ACH_PAGINA={"citta":"Modena"};window.ACH_CITTA=[["Bologna", "..", "Emilia-Romagna"], ["Milano", "/milano", "Lombardia"], ["Ravenna", "/ravenna", "Emilia-Romagna"], ["Ferrara", "/ferrara", "Emilia-Romagna"], ["Modena", "/modena", "Emilia-Romagna"], ["Forlì-Cesena", "/forli-cesena", "Emilia-Romagna"], ["Firenze", "/firenze", "Toscana"]];</script>
 <script>
 (function(){
 "use strict";
@@ -637,7 +668,7 @@ function giorno(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLoc
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pianoT(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
 /* ---------- città e sezioni, come nella guida ---------- */
-var CITTA=window.ACH_CITTA||[["Bologna",".."],["Milano","/milano"],["Firenze","/firenze"],["Ferrara","/ferrara"],["Ravenna","/ravenna"],["Modena","/modena"],["Forlì-Cesena","/forli-cesena"]];
+var CITTA=window.ACH_CITTA||[["Bologna","..","Emilia-Romagna"],["Ferrara","/ferrara","Emilia-Romagna"],["Ravenna","/ravenna","Emilia-Romagna"],["Modena","/modena","Emilia-Romagna"],["Forlì-Cesena","/forli-cesena","Emilia-Romagna"],["Milano","/milano","Lombardia"],["Firenze","/firenze","Toscana"]];
 var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista:"serate"},
  {k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
  {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"},
@@ -1408,10 +1439,39 @@ function tutto(){
 }
 document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){chiudiScorri();stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
 var foglio=document.getElementById("foglio");
-document.getElementById("cittab").onclick=function(){var el=document.getElementById("elencoCitta");el.innerHTML="";
-  CITTA.forEach(function(c){var b=document.createElement("button");b.textContent=c[0];if(c[0]===stato.citta)b.className="on";
-    b.onclick=function(){foglio.hidden=true;stato.citta=c[0];stato.f={};ricorda();prepara(c[0]).then(tutto)};el.appendChild(b)});foglio.hidden=false};
+/* 6/12/2026: il foglio delle città. CITTA = [nome, cartella, regione]; raggruppate per regione nell'ordine in cui arrivano,
+   ricerca quando sono più di 8. comeLink: sulle pagine delle città ogni scheda è un link alla pagina di quella città. */
+var PIN='<span class="pin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12zm0-9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>',
+    SPUNTA='<svg class="spunta" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+function pianoC(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim()}
+function apriFoglioCitta(comeLink){
+  var el=document.getElementById("elencoCitta"),box=document.getElementById("cercaCittaBox"),inp=document.getElementById("cercaCitta");
+  document.getElementById("nCitta").textContent=CITTA.length>3?CITTA.length+" città":"";
+  box.hidden=CITTA.length<=8;inp.value="";
+  function disegna(q){
+    q=pianoC(q);el.innerHTML="";var gruppi=[],per={};
+    CITTA.forEach(function(c){if(q&&pianoC(c[0]).indexOf(q)<0&&pianoC(c[2]).indexOf(q)<0)return;var r=c[2]||"Altre città";
+      if(!per[r]){per[r]=[];gruppi.push(r)}per[r].push(c)});
+    if(!gruppi.length){el.innerHTML='<p class="nessunaCitta">Nessuna città con questo nome, per ora.</p>';return}
+    var molte=gruppi.length>1;
+    gruppi.forEach(function(r){
+      if(molte){var h=document.createElement("h5");h.textContent=r;el.appendChild(h)}
+      var g=document.createElement("div");g.className="grigliaCitta";
+      per[r].forEach(function(c){var on=c[0]===stato.citta,b=document.createElement(comeLink?"a":"button");
+        b.className="schedaCitta"+(on?" on":"");b.innerHTML=PIN+"<span></span>"+(on?SPUNTA:"");b.children[1].textContent=c[0];
+        if(on)b.setAttribute("aria-current","true");
+        if(comeLink){b.href=urlCitta(c[0]);b.onclick=function(){stato.citta=c[0];ricorda()}}
+        else b.onclick=function(){foglio.hidden=true;stato.citta=c[0];stato.f={};ricorda();prepara(c[0]).then(tutto)};
+        g.appendChild(b)});
+      el.appendChild(g)})}
+  inp.oninput=function(){disegna(inp.value)};
+  inp.onkeydown=function(e){if(e.key==="Enter"){var p=el.querySelector(".schedaCitta");if(p)p.click()}};
+  disegna("");foglio.hidden=false;el.scrollTop=0;
+  var su=el.querySelector(".schedaCitta.on");if(su&&su.scrollIntoView)su.scrollIntoView({block:"nearest"})}
+document.getElementById("cittab").onclick=function(){apriFoglioCitta(false)};
+window.provaCitta=function(l){CITTA.length=0;l.forEach(function(x){CITTA.push(x)});apriFoglioCitta(false)};   // per scripts/prova_foglio_citta.py
 foglio.onclick=function(e){if(e.target===foglio)foglio.hidden=true};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!foglio.hidden)foglio.hidden=true});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiScorri()});
 document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
 function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px");
@@ -1434,9 +1494,7 @@ if(PAG){
   var memC=stato.citta;stato.citta=PAG.citta;
   if(PAG.citta==="Bologna"&&memC&&memC!=="Bologna"&&!location.search&&!location.hash&&SU_WEB&&!(document.referrer&&new URL(document.referrer).host===location.host)){location.replace(urlCitta(memC));return}
   ricorda();
-  document.getElementById("cittab").onclick=function(){var el=document.getElementById("elencoCitta");el.innerHTML="";
-    CITTA.forEach(function(c){var b=document.createElement("a");b.textContent=c[0];b.href=urlCitta(c[0]);b.className="cittaLink"+(c[0]===stato.citta?" on":"");
-      b.onclick=function(){stato.citta=c[0];ricorda()};el.appendChild(b)});foglio.hidden=false};
+  document.getElementById("cittab").onclick=function(){apriFoglioCitta(true)};
 }
 var GCONTO="eventibologna";   // 3/12/2026: si chiamava GC e copriva i colori dei generi (var GC più su): tutto usciva blu
 if(SU_WEB){try{var gs=document.createElement("script");gs.async=true;gs.dataset.goatcounter="https://"+GCONTO+".goatcounter.com/count";gs.src="https://gc.zgo.at/count.js";document.body.appendChild(gs)}catch(e){}}

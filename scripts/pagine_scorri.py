@@ -76,7 +76,8 @@ def main():
     accese = CC.attive(RADICE)
     testi = {"": BOLOGNA, **{k: v for k, v in CI.CITTA.items()}}
     # l'elenco del pulsante della città: le accese, nell'ordine di citta_attive.json, come nel modello ([nome, "/cartella"])
-    elenco = [[CC.TUTTE[k][0], "/" + CC.TUTTE[k][1] if CC.TUTTE[k][1] else ".."] for k in accese if k in CC.TUTTE]
+    # 6/12/2026: col terzo elemento, la regione (il foglio delle città le raggruppa)
+    elenco = [[CC.TUTTE[k][0], "/" + CC.TUTTE[k][1] if CC.TUTTE[k][1] else "..", CC.regione(k)] for k in accese if k in CC.TUTTE]
     scritte = []
     for k, (nome, cartella) in CC.TUTTE.items():
         c = testi.get(cartella)
