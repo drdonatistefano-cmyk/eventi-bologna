@@ -379,15 +379,7 @@
     "Filodrammatici": "Teatro dei Filodrammatici"
    },
    "genere": "Teatro",
-   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Castel San Giovanni",
-   "metodo": "elenco",
-   "url": "https://visitpiacenza.it/events/",
-   "genere": "Teatro",
-   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
   },
   {
    "nome": "vivipiacenza – musica",
@@ -399,7 +391,8 @@
    ],
    "luogo_da_evento": true,
    "misto": true,
-   "max": 120
+   "max": 120,
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
   },
   {
    "nome": "vivipiacenza – teatro",
@@ -411,7 +404,8 @@
    ],
    "luogo_da_evento": true,
    "genere": "Teatro",
-   "max": 120
+   "max": 120,
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
   }
  ],
  "rn": [
