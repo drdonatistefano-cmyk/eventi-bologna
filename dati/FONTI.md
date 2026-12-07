@@ -409,31 +409,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Bracco (Napoli) – programma](https://teatrobracco.it/stagione/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Cilea (Napoli) – programma](https://teatrocilea.it/campagna-abbonamenti-26-27/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Mediterraneo (Napoli) – programma](https://mostradoltremare.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Mercadante (Napoli) – programma](https://www.teatrodinapoli.it/la-stagione/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Nuovo (Napoli) – programma](https://www.teatronuovonapoli.it/stagione/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Sannazaro (Napoli) – programma](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Trianon (Napoli) – programma](https://www.teatrotrianon.org/live-in-napoli-programmazione-stagione-20242025/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Troisi (Napoli) – programma](https://www.teatrotroisinapoli.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
-
-## Lecce
-
-| fonte | tipo | copre | controllo |
-|---|---|---|---|
-| [Museo Emanuele Barba () – mostre](https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/eventi-in-evidenza) | museo | mostre | domenica e mercoledì |
-| [Q136607306 () – mostre](https://www.fondazionebiscozzirimbaud.it/it/) | museo | mostre | domenica e mercoledì |
-| [Teatro Politeama () – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
-
-## Palermo
-
-| fonte | tipo | copre | controllo |
-|---|---|---|---|
-| [Museo del Risorgimento Vittorio Emanuele Orlando () – eventi dal vivo](https://www.teatroalmassimo.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
-| [Museo civico di Castelbuono () – mostre](https://www.museocivico.eu/category/mostre/) | museo | mostre | domenica e mercoledì |
-| [Museo euromediterraneo delle arti contemporanee () – mostre](https://turismo.comune.palermo.it/palermo-welcome-news.php) | museo | mostre | domenica e mercoledì |
-| [Museo internazionale delle marionette Antonio Pasqualino () – mostre](https://www.museodellemarionette.it/news/news-museo/3007-pupi-da-vicino-gesti-mani-e-sguardi-attivita-collaterali-della-mostra-l-opera-die-pupi-dal-manufatto-al-3d) | museo | mostre | domenica e mercoledì |
-| [Villa Malfitano Whitaker () – mostre](https://www.fondazionewhitaker.it/eventi/) | museo | mostre | domenica e mercoledì |
-| [area archeologica Villa Bonanno () – mostre](https://www.palermoweb.it/magazine/si-chiude-con-80-eventi-distribuiti-in-5-mesi-lottava-edizione-della-stagione-culturale-di-piazzetta-bagnasco/) | museo | mostre | domenica e mercoledì |
-| [teatro Politeama Garibaldi () – programma](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
 
 ## Venezia
 
@@ -461,6 +436,25 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Gran Teatro La Fenice (Venezia) – programma](https://www.teatrolafenice.it/nuova-stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
+
+## Palermo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo Civico di Castelbuono (Castelbuono) – mostre](https://www.museocivico.eu/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Collezione Fondazione Ignazio Buttitta - Galleria delle arti popolari (Geraci Siculo) – mostre](https://www.fondazioneignaziobuttitta.org/mostre-2/) | museo | mostre | domenica e mercoledì |
+| [MEC Museum (Palermo) – mostre](https://www.mecmuseum.it/) | museo | mostre | domenica e mercoledì |
+| [Museo etnografico siciliano Giuseppe Pitrè (Palermo) – mostre](https://turismo.comune.palermo.it/palermo-welcome-news.php) | museo | mostre | domenica e mercoledì |
+| [Villa Malfitano Whitaker (Palermo) – mostre](https://www.fondazionewhitaker.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [area archeologica Villa Bonanno (Palermo) – mostre](https://www.palermoweb.it/magazine/si-chiude-con-80-eventi-distribuiti-in-5-mesi-lottava-edizione-della-stagione-culturale-di-piazzetta-bagnasco/) | museo | mostre | domenica e mercoledì |
+| [museo d'arte e archeologia "Ignazio Mormino" (Palermo) – mostre](https://www.villazito.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Kursaal Biondo (Palermo) – programma](https://teatrobiondo.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Opera dei Pupi teatro Carlo Magno Enzo Mancuso (Palermo) – programma](https://www.figlidartecuticchio.com/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro AppArte (Palermo) – programma](https://www.teatroapparte.com/services) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Bellini (Palermo) – programma](https://terradamare.org/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro al Massimo (Palermo) – programma](https://www.teatroalmassimo.it/stagione/2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [chiesa di Santa Maria dello Spasimo (Palermo) – programma](https://www.santosepolcrosicilia.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Rouge et noir (Palermo) – eventi dal vivo](https://www.rougeetnoirpalermo.it/organizzazione-eventi-palermo/super-cineclub/) | cinema | spettacoli, concerti | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -765,16 +759,30 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo della Fondazione Fioroni (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Ossario di Custoza (Sommacampagna) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Museo africano di Verona (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Dorian Gray (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
-- **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
-- **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Cinema Teatro la Perla (Napoli) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Villa delle Ginestre (Torre del Greco) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **CAM Casoria Contemporary Art Museum (Casoria) – mostre**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Museo archeologico di Stabia Libero d'Orsi (Castellammare di Stabia) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Mudis - Museo Diocesano di Ischia (Ischia) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Villa Gingero - Centro Multimediale (Lacco Ameno) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Galeria Lia Rumma (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Mu - Casa Museo Murolo (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Museo Archivio/Laboratorio per le Arti Contemporanee Hermann Nitsch (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
+- **Museo Madre (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo Nazionale Ferroviario di Pietrarsa (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo Pignatelli (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo della Società Africana d'Italia (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **PLART - Plastica e Arte di Maria Pia Incutti Paliotto (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Pompeii Children's Museum (Pompei) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **SyArt Gallery (Sorrento) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Duel Club (Pozzuoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Teatro Barone (Melito di Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Centro culturale «Domus Ars» (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Cinema Galleria Toledo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
+- **Teatro Bellini (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (73 date nei prossimi sei mesi)
+- **Teatro Bracco (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Cilea (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
+- **Teatro Mediterraneo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
 - **Teatro San Benedetto (Venezia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
 - **Museo Letterario Ippolito Nievo (Fossalta di Portogruaro) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
 - **La fabbrica della Scienza (Jesolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
@@ -797,3 +805,17 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Gran Teatro La Fenice (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (65 date nei prossimi sei mesi)
 - **Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
 - **Teatro a l'Avogaria (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo Civico di Castelbuono (Castelbuono) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Collezione Fondazione Ignazio Buttitta - Galleria delle arti popolari (Geraci Siculo) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **MEC Museum (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo etnografico siciliano Giuseppe Pitrè (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Villa Malfitano Whitaker (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **area archeologica Villa Bonanno (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **museo d'arte e archeologia "Ignazio Mormino" (Palermo) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Kursaal Biondo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
+- **Opera dei Pupi teatro Carlo Magno Enzo Mancuso (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Teatro AppArte (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **Teatro Bellini (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Teatro al Massimo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **chiesa di Santa Maria dello Spasimo (Palermo) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Cinema Rouge et noir (Palermo) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (131 date nei prossimi sei mesi)
