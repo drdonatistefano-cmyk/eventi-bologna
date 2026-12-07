@@ -245,6 +245,14 @@ def ticketone(c, cart, cand):
     if not gruppi and CITTA[c].get("cerca"):   # l'id non ha dato nulla: ricerca per nome, filtrata per provincia
         pr = CITTA[c].get("provincia")
         cerche = CITTA[c]["cerca"] if isinstance(CITTA[c]["cerca"], list) else [CITTA[c]["cerca"]]   # 28/11: anche più nomi (Forlì, Cesena)
+        # 7/12/2026 (Stefano: «tutti i comuni della provincia coperti»): anche ogni comune che nel censimento ha un cinema, un
+        # teatro o un locale (Nichelino, Collecchio, Cortemaggiore…): TicketOne vende anche lì
+        try:
+            cen = json.load(open(os.path.join(RAD if "RAD" in globals() else os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "censimento_luoghi", f"{c}.json"), encoding="utf-8"))
+            extra = sorted({x["comune"] for x in cen.get("luoghi", []) if x.get("cat") in ("teatro", "musica", "cinema") and x.get("comune")})
+            cerche = list(dict.fromkeys(cerche + extra))
+        except Exception:
+            pass
         for termine, cat in [(t, k) for t in cerche for k in CATEGORIE]:
             for pag in range(1, 9):
                 u = ("https://public-api.eventim.com/websearch/search/api/exploration/v2/productGroups?webId=web__ticketone-it&language=it"
