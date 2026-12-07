@@ -1,0 +1,25 @@
+name: Prova dei lettori dei siti
+# 7/12/2026 (Stefano: «cerca impostando la mappa delle fonti»): prova i lettori dei programmi di teatri e locali
+# (dati/locali_sito.json, scripts/locali_sito.py --prova) per le sigle in dati/prova_lettori.txt. Non salva niente:
+# il risultato si legge nel registro del flusso. Parte da solo quando su un ramo claude/events-fonti-* cambia la configurazione.
+on:
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/locali_sito.json", "dati/prova_lettori.txt", "scripts/locali_sito.py", ".github/workflows/prova_lettori.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: prova-lettori-${{ github.ref }}, cancel-in-progress: true }
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lettori
+        run: |
+          for s in $(cat dati/prova_lettori.txt 2>/dev/null || echo "rn to pr re pc"); do
+            echo "############ $s"; python3 -u scripts/locali_sito.py --prova "$s" || echo "(errore nella prova di $s)"
+          done
