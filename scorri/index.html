@@ -738,7 +738,7 @@ var ltS=function(e){const v=norm(e.luogo);
    - Spettacoli: tutto il resto (teatro, comici, classica, musical, danza, jazz, cantautori, pop e rock nei teatri e nelle arene).
    Teatro, classica, comicità, opera, musical e danza restano sempre in Spettacoli. */
 var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano/i;
-var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco\b|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
+var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco ?(music|party|night|dance|inferno)|serata disco|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
 function isClub(e){
   if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
   if(e.genere==="Serate e club")return true;
