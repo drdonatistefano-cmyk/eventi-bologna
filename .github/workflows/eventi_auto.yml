@@ -42,9 +42,10 @@ jobs:
           EVENTO: ${{ github.event_name }}
         run: |
           if [ -n "$SCELTE" ]; then L="$SCELTE"
-          elif [ "$EVENTO" = "push" ] && [ -f dati/prova_auto.txt ]; then L=$(cat dati/prova_auto.txt)
+          elif [ "$EVENTO" = "push" ] && [ -f dati/prova_auto.txt ]; then L=$(grep -v '^#' dati/prova_auto.txt)
           else L=$(python3 -c "import json;print(' '.join(json.load(open('dati/citta_attive.json'))['attive']))"); fi
-          echo "citta=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1].split()))" "$L")" >> "$GITHUB_OUTPUT"
+          # solo sigle di due lettere (una riga di commento o un orario non diventano «città»)
+          echo "citta=$(python3 -c "import json,re,sys;print(json.dumps([x for x in sys.argv[1].split() if re.fullmatch(r'[a-z]{2}',x)]))" "$L")" >> "$GITHUB_OUTPUT"
   leggi:
     needs: elenco
     runs-on: ubuntu-latest
