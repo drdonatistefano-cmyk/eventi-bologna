@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Cinema Corso|Piacenza":[45.05075,9.69082,"luogo"],"Cinema Le Grazie|Bobbio":[44.76716,9.38626,"luogo"],"Nuovo Jolly|Piacenza":[45.05348,9.69475,"comune"],"Politeama Multisala|Piacenza":[45.04986,9.69043,"luogo"],"The Screen Cinemas|Piacenza":[45.05348,9.69475,"comune"]};
