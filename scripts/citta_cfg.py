@@ -285,6 +285,7 @@ CITTA = {
         "dice": "", "arte": "venezia", "tm": "Venezia", "movieplayer": "venezia", "mymovies": "venezia", "techno": "venice",
         "zone": {
             "Venezia": ["Venezia"],
+            "Provincia": ["Annone Veneto", "Campagna Lupia", "Campolongo Maggiore", "Camponogara", "Caorle", "Cavallino-Treporti", "Cavarzere", "Ceggia", "Chioggia", "Cinto Caomaggiore", "Cona", "Concordia Sagittaria", "Dolo", "Eraclea", "Fiesso d'Artico", "Fossalta di Piave", "Fossalta di Portogruaro", "Fossò", "Gruaro", "Jesolo", "Marcon", "Martellago", "Meolo", "Mira", "Mirano", "Musile di Piave", "Noale", "Noventa di Piave", "Pianiga", "Portogruaro", "Pramaggiore", "Quarto d'Altino", "Salzano", "San Donà di Piave", "San Michele al Tagliamento", "San Stino di Livenza", "Santa Maria di Sala", "Scorzè", "Spinea", "Stra", "Teglio Veneto", "Torre di Mosto", "Vigonovo"],
         },
         "alias": {"venezia (ve)": "Venezia"},
     },
@@ -313,6 +314,7 @@ CITTA = {
         "dice": "", "arte": "lecce", "tm": "Lecce", "movieplayer": "lecce", "mymovies": "lecce", "techno": "lecce",
         "zone": {
             "Lecce": ["Lecce"],
+            "Provincia": ["Alessano", "Alezio", "Alliste", "Andrano", "Aradeo", "Arnesano", "Bagnolo del Salento", "Botrugno", "Calimera", "Campi Salentina", "Cannole", "Caprarica di Lecce", "Carmiano", "Carpignano Salentino", "Casarano", "Castri di Lecce", "Castrignano de' Greci", "Castrignano del Capo", "Castro", "Cavallino", "Collepasso", "Copertino", "Corigliano d'Otranto", "Corsano", "Cursi", "Cutrofiano", "Diso", "Gagliano del Capo", "Galatina", "Galatone", "Gallipoli", "Giuggianello", "Giurdignano", "Guagnano", "Lequile", "Leverano", "Lizzanello", "Maglie", "Martano", "Martignano", "Matino", "Melendugno", "Melissano", "Melpignano", "Miggiano", "Minervino di Lecce", "Monteroni di Lecce", "Montesano Salentino", "Morciano di Leuca", "Muro Leccese", "Nardò", "Neviano", "Nociglia", "Novoli", "Ortelle", "Otranto", "Palmariggi", "Parabita", "Patù", "Poggiardo", "Porto Cesareo", "Presicce-Acquarica", "Racale", "Ruffano", "Salice Salentino", "Salve", "San Cassiano", "San Cesario di Lecce", "San Donato di Lecce", "San Pietro in Lama", "Sanarica", "Sannicola", "Santa Cesarea Terme", "Scorrano", "Seclì", "Sogliano Cavour", "Soleto", "Specchia", "Spongano", "Squinzano", "Sternatia", "Supersano", "Surano", "Surbo", "Taurisano", "Taviano", "Tiggiano", "Trepuzzi", "Tricase", "Tuglie", "Ugento", "Uggiano la Chiesa", "Veglie", "Vernole", "Zollino"],
         },
         "alias": {"lecce (le)": "Lecce"},
     },
@@ -322,6 +324,7 @@ CITTA = {
         "dice": "", "arte": "palermo", "tm": "Palermo", "movieplayer": "palermo", "mymovies": "palermo", "techno": "palermo",
         "zone": {
             "Palermo": ["Palermo"],
+            "Provincia": ["Alia", "Alimena", "Aliminusa", "Altavilla Milicia", "Altofonte", "Bagheria", "Balestrate", "Baucina", "Belmonte Mezzagno", "Bisacquino", "Blufi", "Bolognetta", "Bompietro", "Borgetto", "Caccamo", "Caltavuturo", "Campofelice di Fitalia", "Campofelice di Roccella", "Campofiorito", "Camporeale", "Capaci", "Carini", "Castelbuono", "Casteldaccia", "Castellana Sicula", "Castronovo di Sicilia", "Cefalà Diana", "Cefalù", "Cerda", "Chiusa Sclafani", "Ciminna", "Cinisi", "Collesano", "Contessa Entellina", "Corleone", "Ficarazzi", "Gangi", "Geraci Siculo", "Giardinello", "Giuliana", "Godrano", "Gratteri", "Isnello", "Isola delle Femmine", "Lascari", "Lercara Friddi", "Marineo", "Mezzojuso", "Misilmeri", "Monreale", "Montelepre", "Montemaggiore Belsito", "Palazzo Adriano", "Partinico", "Petralia Soprana", "Petralia Sottana", "Piana degli Albanesi", "Polizzi Generosa", "Pollina", "Prizzi", "Roccamena", "Roccapalumba", "San Cipirello", "San Giuseppe Jato", "San Mauro Castelverde", "Santa Cristina Gela", "Santa Flavia", "Sciara", "Scillato", "Sclafani Bagni", "Termini Imerese", "Terrasini", "Torretta", "Trabia", "Trappeto", "Ustica", "Valledolmo", "Ventimiglia di Sicilia", "Vicari", "Villabate", "Villafrati"],
         },
         "alias": {"palermo (pa)": "Palermo"},
     },
