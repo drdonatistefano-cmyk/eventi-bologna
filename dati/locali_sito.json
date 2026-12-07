@@ -293,7 +293,8 @@
     "Alfieri": "Teatro Alfieri",
     "Erba": "Teatro Erba",
     "Gioiello": "Teatro Gioiello"
-   }
+   },
+   "genere": "Teatro"
   },
   {
    "nome": "Hiroshima Mon Amour",
@@ -325,16 +326,11 @@
    "genere": "Classica"
   },
   {
-   "nome": "Inalpi Arena",
-   "comune": "Torino",
-   "metodo": "elenco",
-   "url": "https://www.inalpiarena.it/"
-  },
-  {
    "nome": "Teatro Giacosa",
    "comune": "Ivrea",
    "metodo": "elenco",
-   "url": "https://www.ilcontato.it/teatri/ivrea"
+   "url": "https://www.ilcontato.it/teatri/ivrea",
+   "genere": "Teatro"
   },
   {
    "nome": "Blah Blah",
@@ -354,7 +350,8 @@
    "nome": "Teatro Regio",
    "comune": "Parma",
    "metodo": "elenco",
-   "url": "https://www.teatroregioparma.it/"
+   "url": "https://www.teatroregioparma.it/",
+   "genere": "Teatro"
   },
   {
    "nome": "Auditorium Paganini",
@@ -367,7 +364,8 @@
    "nome": "Teatro del Cerchio",
    "comune": "Parma",
    "metodo": "jsonld",
-   "url": "https://www.teatrodelcerchio.it/"
+   "url": "https://www.teatrodelcerchio.it/",
+   "genere": "Teatro"
   }
  ],
  "pc": [
@@ -379,13 +377,15 @@
    "sedi": {
     "Municipale": "Teatro Municipale",
     "Filodrammatici": "Teatro dei Filodrammatici"
-   }
+   },
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro Verdi",
    "comune": "Castel San Giovanni",
    "metodo": "elenco",
-   "url": "https://visitpiacenza.it/events/"
+   "url": "https://visitpiacenza.it/events/",
+   "genere": "Teatro"
   }
  ],
  "rn": [
@@ -399,13 +399,15 @@
    "nome": "Teatro della Regina",
    "comune": "Cattolica",
    "metodo": "tribe",
-   "url": "https://teatrodellaregina.it"
+   "url": "https://teatrodellaregina.it",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro dimora dell‘Arboreto",
    "comune": "Mondaino",
    "metodo": "elenco",
-   "url": "https://www.arboreto.org/programma/"
+   "url": "https://www.arboreto.org/programma/",
+   "genere": "Teatro"
   }
  ],
  "re": [
@@ -420,31 +422,36 @@
     "Cavallerizza": "Teatro Cavallerizza",
     "Sala Verdi": "Sala Verdi",
     "Reggiane": "Reggiane Parco Innovazione"
-   }
+   },
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro Asioli",
    "comune": "Correggio",
    "metodo": "elenco",
-   "url": "https://www.teatroasioli.it/stagioni/stagione-26-27/"
+   "url": "https://www.teatroasioli.it/stagioni/stagione-26-27/",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro Novellara",
    "comune": "Novellara",
    "metodo": "tribe",
-   "url": "https://teatronovellara.it"
+   "url": "https://teatronovellara.it",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro Bismantova",
    "comune": "Castelnovo ne' Monti",
    "metodo": "elenco",
-   "url": "https://www.teatrobismantova.it/"
+   "url": "https://www.teatrobismantova.it/",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro Sociale",
    "comune": "Gualtieri",
    "metodo": "elenco",
-   "url": "https://www.teatrosocialegualtieri.it/biglietteria/"
+   "url": "https://www.teatrosocialegualtieri.it/biglietteria/",
+   "genere": "Teatro"
   }
  ]
 }
