@@ -102,6 +102,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Laboratorio Nuova Arte di Chiara Crepaldi (Bresso) – programma](https://www.chiaracrepaldi.it/workshop-ed-eventi/) | teatro | spettacoli | domenica e mercoledì |
 | [Noise il cinemino (Milano) – eventi dal vivo](https://www.noisecinemino.it/live/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Regio Ducale (Milano) – eventi dal vivo](https://cinenauta.it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre](https://www.policlinico.mi.it/beniculturali/evento/2026-05-25/1287/mostra-prendersi-cura-uno-sguardo-poetico-sullarte-dellaiuto) | museo | mostre | domenica e mercoledì |
 
 ## Ravenna
 
@@ -321,6 +322,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Stabile di Torino (Torino) – programma](https://www.raicultura.it/orchestrarai) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Vittorio Alfieri (Torino) – programma](https://www.teatroalfieritorino.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro della Concordia (Venaria Reale) – programma](https://www.teatrodellaconcordia.it/programma-prossimi-eventi/programma-stagione-teatrale-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [casa-museo - Coulege dei Barba (Angrogna) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
+| [Magazzino sul Po (Torino) – programma](https://thebeachmurazzi.it/) | locale | concerti | domenica e mercoledì |
 
 ## Parma
 
@@ -678,3 +681,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Regio Ducale (Milano) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (11 date nei prossimi sei mesi)
 - **Arena Cinema Europa (Faenza) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (3 date nei prossimi sei mesi)
 - **Teatro Cinema Giardino (Brisighella) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-06 (10 date nei prossimi sei mesi)
+- **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)

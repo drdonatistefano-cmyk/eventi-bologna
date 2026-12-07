@@ -1,13 +1,346 @@
 {
  "sigla": "fe",
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "luoghi": [
+  {
+   "nome": "Biblioteca scolastica del Liceo Ginnasio Statale “Giuseppe Cevolani”",
+   "comune": "Cento",
+   "cat": "biblioteca",
+   "sito": "http://biblioteca.comune.cento.fe.it/",
+   "pagina": "https://www.comune.cento.fe.it/it/events",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale Giorgio Bassani",
+   "comune": "Codigoro",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.codigoro.fe.it/biblioteca-comunale-e-archivio-storico",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale Ludovico Antonio Muratori",
+   "comune": "Comacchio",
+   "cat": "biblioteca",
+   "sito": "http://195.62.166.245/comacchio/common/AmvSezione.do?MVPD=0&",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale \"Bruno Pasini\"",
+   "comune": "Fiscaglia",
+   "cat": "biblioteca",
+   "sito": "http://195.62.166.245/fiscaglia/common/AmvSezione.do?MVPD=0&MVSZ=46",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Goro",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.goro.fe.it/c038025/zf/index.php/uffici/index/detail/categoria/80/id/12",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Jolanda di Savoia",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.jolandadisavoia.fe.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Lagosanto",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.lagosanto.fe.it/lagosanto/common/AmvSezione.do?MVPD=0&",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Masi Torello",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.masitorello.fe.it/c038012/zf/index.php/uffici/index/detail/id/9",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Mesola",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.mesola.fe.it/mesola/common/AmvSezione.do?MVPD=0&MVSZ=6",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Portomaggiore",
+   "cat": "biblioteca",
+   "sito": "http://www.facebook.com/bibliotecaportomaggiore/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Riva del Po",
+   "cat": "biblioteca",
+   "sito": "http://www.comuneberra.gov.it/canali-tematici/centro-di-documentazione-culturale-biblioteca/scheda-illustrativa-del-centro-di-documentazione-culturale-biblioteca-comunale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
   {
    "nome": "Cinemino",
    "comune": "Cento",
    "cat": "cinema",
    "sito": "https://www.cinemino.it",
    "pagina": "https://www.cinemino.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Delizia di Benvignante",
+   "comune": "Argenta",
+   "cat": "museo",
+   "sito": "https://castelliemiliaromagna.it/it/s/argenta/7042-delizia-estense-di-benvignante",
+   "pagina": "https://www.visitemiliaromagna.com/it/cosa-fare/castelli/delizia-estense-di-benvignante",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della bonifica",
+   "comune": "Argenta",
+   "cat": "museo",
+   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-della-bonifica/",
+   "pagina": "https://www.vallidiargenta.org/eventi/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "ex chiesa di San Domenico",
+   "comune": "Argenta",
+   "cat": "museo",
+   "sito": "https://www.vallidiargenta.org/lecomuseo/museo-civico/",
+   "pagina": "https://www.vallidiargenta.org/eventi/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Galleria d'arte moderna Aroldo Bonzagni",
+   "comune": "Cento",
+   "cat": "museo",
+   "sito": "http://bonzagni.comune.cento.fe.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell'Abbazia di Pomposa",
+   "comune": "Codigoro",
+   "cat": "museo",
+   "sito": "https://polomusealeemiliaromagna.beniculturali.it/musei/abbazia-di-pomposa-e-museo-pomposiano",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa Museo Remo Brindisi",
+   "comune": "Comacchio",
+   "cat": "museo",
+   "sito": "https://www.casamuseoremobrindisi.it/",
+   "pagina": "https://www.casamuseoremobrindisi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "manifattura dei marinati",
+   "comune": "Comacchio",
+   "cat": "museo",
+   "sito": "http://www.parcodeltapo.it",
+   "pagina": "https://www.parcodeltapo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle tradizioni e della cultura materiale del copparese \"La Tratta\"",
+   "comune": "Copparo",
+   "cat": "museo",
+   "sito": "http://www.comune.copparo.fe.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "centro studi Dante Bighi",
+   "comune": "Copparo",
+   "cat": "museo",
+   "sito": "http://www.centri-contemporaneo-er.it",
+   "pagina": "https://centri-contemporaneo-er.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro di documentazione del mondo agricolo ferrarese",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "http://www.latorrettagriturismo.com",
+   "pagina": "https://latorrettagriturismo.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Musei civici di arte antica",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "http://www.artecultura.fe.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Civico di Storia Naturale",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "https://storianaturale.comune.ferrara.it/",
+   "pagina": "https://storianaturale.comune.ferrara.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo anatomico \"G. Tumiati\"",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "http://www.unife.it/sma/it/i-musei/scatola/tumiati",
+   "pagina": "https://www.unife.it/sma/it/i-musei/scatola/tumiati",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Casa Romei",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "https://casaromei.cultura.gov.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Palazzo Bonacossi",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "https://www.museiferrara.it/palazzo-bonacossi/",
+   "pagina": "https://www.museiferrara.it/mostre/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "chiesa di San Cristoforo alla Certosa",
+   "comune": "Ferrara",
+   "cat": "museo",
+   "sito": "http://www.ferraratua.it/",
+   "pagina": "https://www.ferraratua.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo parrocchiale di Massa Fiscaglia",
+   "comune": "Fiscaglia",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/http//www.ferraraterraeacqua.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Museo del bosco e del cervo della Mesola",
+   "comune": "Mesola",
+   "cat": "museo",
+   "sito": "https://castellodimesola.it/museo-del-cervo/",
+   "pagina": "https://castellodimesola.it/museo-del-cervo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico del territorio di Ostellato",
+   "comune": "Ostellato",
+   "cat": "museo",
+   "sito": "http://www.comune.ostellato.fe.it/2/139/vivere-ostellato/museo-del-territorio",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo del Trotto",
+   "comune": "Ostellato",
+   "cat": "museo",
+   "sito": "http://www.ferraraterraeacqua.it/it/fiscaglia/scopri-il-territorio/arte-e-cultura/musei-gallerie/centro-del-trotto",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo della civiltà contadina \"Rodolfo e Luigi Sessa\"",
+   "comune": "Terre del Reno",
+   "cat": "museo",
+   "sito": "https://ilmuseodimirabello.com/",
+   "pagina": "https://ilmuseodimirabello.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del modellismo storico",
+   "comune": "Voghiera",
+   "cat": "museo",
+   "sito": "http://www.museomodellismostorico.it",
+   "pagina": "http://www.museomodellismostorico.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "teatro Giuseppe Verdi",
+   "comune": "Ferrara",
+   "cat": "teatro",
+   "sito": "http://www.asdpmstudio.org/",
+   "pagina": "https://www.asdpmstudio.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Comunale Barattoni",
+   "comune": "Ostellato",
+   "cat": "teatro",
+   "sito": "https://www.comune.ostellato.fe.it/11/11/teatro-barattoni",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Comunale '900",
+   "comune": "Tresignana",
+   "cat": "teatro",
+   "sito": "https://www.teatro900tresigallo.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "teatrino di Villa Massari Ricasoli",
+   "comune": "Voghiera",
+   "cat": "teatro",
+   "sito": "https://www.villamassari.eu/it/villa",
+   "pagina": "https://www.villamassari.eu/it/villa",
    "date_future": 0,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
