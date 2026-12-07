@@ -1,0 +1,5401 @@
+{
+ "sigla": "rm",
+ "nome": "Roma",
+ "iso": "IT-RM",
+ "data": "2026-12-07",
+ "fonti": {
+  "istat": 121,
+  "wikidata": 2081,
+  "mymovies": 56
+ },
+ "errori": [
+  "OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "comuni": [
+  "Affile",
+  "Agosta",
+  "Albano Laziale",
+  "Allumiere",
+  "Anguillara Sabazia",
+  "Anticoli Corrado",
+  "Anzio",
+  "Arcinazzo Romano",
+  "Ardea",
+  "Ariccia",
+  "Arsoli",
+  "Artena",
+  "Bellegra",
+  "Bracciano",
+  "Camerata Nuova",
+  "Campagnano di Roma",
+  "Canale Monterano",
+  "Canterano",
+  "Capena",
+  "Capranica Prenestina",
+  "Carpineto Romano",
+  "Casape",
+  "Castel Gandolfo",
+  "Castel Madama",
+  "Castel San Pietro Romano",
+  "Castelnuovo di Porto",
+  "Cave",
+  "Cerreto Laziale",
+  "Cervara di Roma",
+  "Cerveteri",
+  "Ciampino",
+  "Ciciliano",
+  "Cineto Romano",
+  "Civitavecchia",
+  "Civitella San Paolo",
+  "Colleferro",
+  "Colonna",
+  "Fiano Romano",
+  "Filacciano",
+  "Fiumicino",
+  "Fonte Nuova",
+  "Formello",
+  "Frascati",
+  "Gallicano nel Lazio",
+  "Gavignano",
+  "Genazzano",
+  "Genzano di Roma",
+  "Gerano",
+  "Gorga",
+  "Grottaferrata",
+  "Guidonia Montecelio",
+  "Jenne",
+  "Labico",
+  "Ladispoli",
+  "Lanuvio",
+  "Lariano",
+  "Licenza",
+  "Magliano Romano",
+  "Mandela",
+  "Manziana",
+  "Marano Equo",
+  "Marcellina",
+  "Marino",
+  "Mazzano Romano",
+  "Mentana",
+  "Monte Compatri",
+  "Monte Porzio Catone",
+  "Monteflavio",
+  "Montelanico",
+  "Montelibretti",
+  "Monterotondo",
+  "Montorio Romano",
+  "Moricone",
+  "Morlupo",
+  "Nazzano",
+  "Nemi",
+  "Nerola",
+  "Nettuno",
+  "Olevano Romano",
+  "Palestrina",
+  "Palombara Sabina",
+  "Percile",
+  "Pisoniano",
+  "Poli",
+  "Pomezia",
+  "Ponzano Romano",
+  "Riano",
+  "Rignano Flaminio",
+  "Riofreddo",
+  "Rocca Canterano",
+  "Rocca Priora",
+  "Rocca Santo Stefano",
+  "Rocca di Cave",
+  "Rocca di Papa",
+  "Roccagiovine",
+  "Roiate",
+  "Roma",
+  "Roviano",
+  "Sacrofano",
+  "Sambuci",
+  "San Cesareo",
+  "San Gregorio da Sassola",
+  "San Polo dei Cavalieri",
+  "San Vito Romano",
+  "Sant'Angelo Romano",
+  "Sant'Oreste",
+  "Santa Marinella",
+  "Saracinesco",
+  "Segni",
+  "Subiaco",
+  "Tivoli",
+  "Tolfa",
+  "Torrita Tiberina",
+  "Trevignano Romano",
+  "Vallepietra",
+  "Vallinfreda",
+  "Valmontone",
+  "Velletri",
+  "Vicovaro",
+  "Vivaro Romano",
+  "Zagarolo"
+ ],
+ "controllo_comuni": {
+  "istat": 121,
+  "osm": 1,
+  "mancano_in_osm": [
+   "Affile",
+   "Agosta",
+   "Albano Laziale",
+   "Allumiere",
+   "Anguillara Sabazia",
+   "Anticoli Corrado",
+   "Anzio",
+   "Arcinazzo Romano",
+   "Ardea",
+   "Ariccia",
+   "Arsoli",
+   "Artena",
+   "Bellegra",
+   "Bracciano",
+   "Camerata Nuova",
+   "Campagnano di Roma",
+   "Canale Monterano",
+   "Canterano",
+   "Capena",
+   "Capranica Prenestina",
+   "Carpineto Romano",
+   "Casape",
+   "Castel Gandolfo",
+   "Castel Madama",
+   "Castel San Pietro Romano",
+   "Castelnuovo di Porto",
+   "Cave",
+   "Cerreto Laziale",
+   "Cervara di Roma",
+   "Cerveteri",
+   "Ciampino",
+   "Ciciliano",
+   "Cineto Romano",
+   "Civitavecchia",
+   "Civitella San Paolo",
+   "Colleferro",
+   "Colonna",
+   "Fiano Romano",
+   "Filacciano",
+   "Fiumicino",
+   "Fonte Nuova",
+   "Formello",
+   "Frascati",
+   "Gallicano nel Lazio",
+   "Gavignano",
+   "Genazzano",
+   "Genzano di Roma",
+   "Gerano",
+   "Gorga",
+   "Grottaferrata",
+   "Guidonia Montecelio",
+   "Jenne",
+   "Labico",
+   "Ladispoli",
+   "Lanuvio",
+   "Lariano",
+   "Licenza",
+   "Magliano Romano",
+   "Mandela",
+   "Manziana",
+   "Marano Equo",
+   "Marcellina",
+   "Marino",
+   "Mazzano Romano",
+   "Mentana",
+   "Monte Compatri",
+   "Monte Porzio Catone",
+   "Monteflavio",
+   "Montelanico",
+   "Montelibretti",
+   "Monterotondo",
+   "Montorio Romano",
+   "Moricone",
+   "Morlupo",
+   "Nazzano",
+   "Nemi",
+   "Nerola",
+   "Nettuno",
+   "Olevano Romano",
+   "Palestrina",
+   "Palombara Sabina",
+   "Percile",
+   "Pisoniano",
+   "Poli",
+   "Pomezia",
+   "Ponzano Romano",
+   "Riano",
+   "Rignano Flaminio",
+   "Riofreddo",
+   "Rocca Canterano",
+   "Rocca Priora",
+   "Rocca Santo Stefano",
+   "Rocca di Cave",
+   "Rocca di Papa",
+   "Roccagiovine",
+   "Roiate",
+   "Roviano",
+   "Sacrofano",
+   "Sambuci",
+   "San Cesareo",
+   "San Gregorio da Sassola",
+   "San Polo dei Cavalieri",
+   "San Vito Romano",
+   "Sant'Angelo Romano",
+   "Sant'Oreste",
+   "Santa Marinella",
+   "Saracinesco",
+   "Segni",
+   "Subiaco",
+   "Tivoli",
+   "Tolfa",
+   "Torrita Tiberina",
+   "Trevignano Romano",
+   "Vallepietra",
+   "Vallinfreda",
+   "Valmontone",
+   "Velletri",
+   "Vicovaro",
+   "Vivaro Romano",
+   "Zagarolo"
+  ],
+  "in_osm_non_istat": [],
+  "perimetro": 1,
+  "mancano_nel_perimetro": [
+   "Affile",
+   "Agosta",
+   "Albano Laziale",
+   "Allumiere",
+   "Anguillara Sabazia",
+   "Anticoli Corrado",
+   "Anzio",
+   "Arcinazzo Romano",
+   "Ardea",
+   "Ariccia",
+   "Arsoli",
+   "Artena",
+   "Bellegra",
+   "Bracciano",
+   "Camerata Nuova",
+   "Campagnano di Roma",
+   "Canale Monterano",
+   "Canterano",
+   "Capena",
+   "Capranica Prenestina",
+   "Carpineto Romano",
+   "Casape",
+   "Castel Gandolfo",
+   "Castel Madama",
+   "Castel San Pietro Romano",
+   "Castelnuovo di Porto",
+   "Cave",
+   "Cerreto Laziale",
+   "Cervara di Roma",
+   "Cerveteri",
+   "Ciampino",
+   "Ciciliano",
+   "Cineto Romano",
+   "Civitavecchia",
+   "Civitella San Paolo",
+   "Colleferro",
+   "Colonna",
+   "Fiano Romano",
+   "Filacciano",
+   "Fiumicino",
+   "Fonte Nuova",
+   "Formello",
+   "Frascati",
+   "Gallicano nel Lazio",
+   "Gavignano",
+   "Genazzano",
+   "Genzano di Roma",
+   "Gerano",
+   "Gorga",
+   "Grottaferrata",
+   "Guidonia Montecelio",
+   "Jenne",
+   "Labico",
+   "Ladispoli",
+   "Lanuvio",
+   "Lariano",
+   "Licenza",
+   "Magliano Romano",
+   "Mandela",
+   "Manziana",
+   "Marano Equo",
+   "Marcellina",
+   "Marino",
+   "Mazzano Romano",
+   "Mentana",
+   "Monte Compatri",
+   "Monte Porzio Catone",
+   "Monteflavio",
+   "Montelanico",
+   "Montelibretti",
+   "Monterotondo",
+   "Montorio Romano",
+   "Moricone",
+   "Morlupo",
+   "Nazzano",
+   "Nemi",
+   "Nerola",
+   "Nettuno",
+   "Olevano Romano",
+   "Palestrina",
+   "Palombara Sabina",
+   "Percile",
+   "Pisoniano",
+   "Poli",
+   "Pomezia",
+   "Ponzano Romano",
+   "Riano",
+   "Rignano Flaminio",
+   "Riofreddo",
+   "Rocca Canterano",
+   "Rocca Priora",
+   "Rocca Santo Stefano",
+   "Rocca di Cave",
+   "Rocca di Papa",
+   "Roccagiovine",
+   "Roiate",
+   "Roviano",
+   "Sacrofano",
+   "Sambuci",
+   "San Cesareo",
+   "San Gregorio da Sassola",
+   "San Polo dei Cavalieri",
+   "San Vito Romano",
+   "Sant'Angelo Romano",
+   "Sant'Oreste",
+   "Santa Marinella",
+   "Saracinesco",
+   "Segni",
+   "Subiaco",
+   "Tivoli",
+   "Tolfa",
+   "Torrita Tiberina",
+   "Trevignano Romano",
+   "Vallepietra",
+   "Vallinfreda",
+   "Valmontone",
+   "Velletri",
+   "Vicovaro",
+   "Vivaro Romano",
+   "Zagarolo"
+  ],
+  "nel_perimetro_non_istat": []
+ },
+ "comuni_osm": [
+  "Roma"
+ ],
+ "luoghi": [
+  {
+   "nome": "The Space Cinema Guidonia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/guidonia/5858/",
+   "film_oggi": 16,
+   "indirizzo": "Via Antonio De Curtis, snc - 00012 Guidonia Montecelio - Guidonia (Roma). Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Uci Cinemas Porta",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/20642/",
+   "film_oggi": 21,
+   "indirizzo": "Via delle Vigne Nuove, snc - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Astoria",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Anzio",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/anzio/5022/",
+   "film_oggi": 3,
+   "indirizzo": "Via Giacomo Matteotti, 8 - Anzio (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Moderno Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Anzio",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/anzio/5822/",
+   "film_oggi": 9,
+   "indirizzo": "Piazza della Pace, 9 - Anzio (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Il Piccolissimo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ciampino",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/ciampino/21300/",
+   "film_oggi": 3,
+   "indirizzo": "Via Palermo, 18 a/b/c - Ciampino (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Royal",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Civitavecchia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/civitavecchia/5018/",
+   "film_oggi": 6,
+   "indirizzo": "Piazza Regina Margherita, 7 - Civitavecchia (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Sala Buonarroti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Civitavecchia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/civitavecchia/21576/",
+   "film_oggi": 3,
+   "indirizzo": "Via Michelangelo Buonarroti, 13/B - Civitavecchia (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Ariston",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Colleferro",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/colleferro/5273/",
+   "film_oggi": 10,
+   "indirizzo": "Via degli Atleti, 5 - Colleferro (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Madison Cinemas Feronia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Fiano Romano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/fianoromano/5102/",
+   "film_oggi": 15,
+   "indirizzo": "Via Tiberina km 19 - Via Milano, 19 - Fiano Romano (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Politeama",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Frascati",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/frascati/5274/",
+   "film_oggi": 13,
+   "indirizzo": "Largo Augusto Panizza, 5 - Frascati (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cynthianum",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Genzano di Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/genzanodiroma/5021/",
+   "film_oggi": 12,
+   "indirizzo": "Viale Giuseppe Mazzini, 6 - Genzano di Roma (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Madison",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Grottaferrata",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/grottaferrata/5016/",
+   "film_oggi": 7,
+   "indirizzo": "Viale I Maggio, 82 - Grottaferrata (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cineteatro Massimo Freccia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Ladispoli",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/ladispoli/24444/",
+   "film_oggi": 2,
+   "indirizzo": "Via Settevene Palo snc - Ladispoli (Roma). Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Mancini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Monterotondo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/monterotondo/5014/",
+   "film_oggi": 4,
+   "indirizzo": "Corso Giacomo Matteotti, 56 - Monterotondo (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Astoria",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Nettuno",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/nettuno/24657/",
+   "film_oggi": 2,
+   "indirizzo": "Via Capitano Dante Canducci, 29/A - Nettuno (Roma). Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Adriano",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5263/",
+   "film_oggi": 20,
+   "indirizzo": "Piazza Cavour, 22 - Prati - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Alhambra",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5157/",
+   "film_oggi": 1,
+   "indirizzo": "Via Pier delle Vigne, 4 - Boccea - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Andromeda",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5264/",
+   "film_oggi": 16,
+   "indirizzo": "Via Mattia Battistini, 195 - Boccea - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Antares",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5259/",
+   "film_oggi": 4,
+   "indirizzo": "Viale Adriatico, 15/21 - Montesacro - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Atlantic",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5261/",
+   "film_oggi": 17,
+   "indirizzo": "Via Tuscolana, 745 - Cinecittà - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Augustus - Welcome To Rome",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5260/",
+   "film_oggi": 1,
+   "indirizzo": "Corso Vittorio Emanuele II, 203 - Centro - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Azzurro Scipioni",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5313/",
+   "film_oggi": 19,
+   "indirizzo": "Via degli Scipioni, 82 - Prati - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Barberini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5258/",
+   "film_oggi": 13,
+   "indirizzo": "Piazza Barberini, 24/26 - Centro - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Broadway",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5262/",
+   "film_oggi": 10,
+   "indirizzo": "Via dei Narcisi, 26 - Centocelle - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cineland",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5292/",
+   "film_oggi": 15,
+   "indirizzo": "Via dei Romagnoli, 515 - Ostia Lido - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Dei Piccoli",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4968/",
+   "film_oggi": 5,
+   "indirizzo": "Viale della Pineta, 15 - Porta Pinciana, Villa Borghese - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Doria",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5253/",
+   "film_oggi": 5,
+   "indirizzo": "Via Andrea Doria, 52/60 - Trionfale - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Eden",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5255/",
+   "film_oggi": 6,
+   "indirizzo": "Piazza Cola di Rienzo, 74 - Prati - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Eurcine Multisala",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4966/",
+   "film_oggi": 10,
+   "indirizzo": "Via Liszt, 32 - Eur - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Farnese",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/6891/",
+   "film_oggi": 6,
+   "indirizzo": "Piazza Campo De' Fiori, 56 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Giulio Cesare",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5249/",
+   "film_oggi": 12,
+   "indirizzo": "Viale Giulio Cesare, 229 - Prati - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Greenwich",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5247/",
+   "film_oggi": 5,
+   "indirizzo": "Via Giovan Battista Bodoni, 59 - Testaccio - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Intrastevere",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5245/",
+   "film_oggi": 6,
+   "indirizzo": "Vicolo Moroni, 3/a - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Jolly",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5244/",
+   "film_oggi": 8,
+   "indirizzo": "Via Giano della Bella, 4 - Nomentano - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Madison",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4916/",
+   "film_oggi": 18,
+   "indirizzo": "Via Gabriello Chiabrera, 121 - Ostiense - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Mignon",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4912/",
+   "film_oggi": 3,
+   "indirizzo": "Via Viterbo, 11 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Lux",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4914/",
+   "film_oggi": 21,
+   "indirizzo": "Via Massaciuccoli, 31 - Salario - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Odeon",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4911/",
+   "film_oggi": 10,
+   "indirizzo": "Piazza Stefano Jacini, 22 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Nuovo Cinema Aquila",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/20764/",
+   "film_oggi": 3,
+   "indirizzo": "Via l'Aquila, 66/74 - Pigneto - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Nuovo Olimpia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4910/",
+   "film_oggi": 4,
+   "indirizzo": "Via in Lucina 16 - Centro - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Nuovo Sacher",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5268/",
+   "film_oggi": 1,
+   "indirizzo": "Largo Ascianghi, 1 - Trastevere - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Quattro Fontane",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4907/",
+   "film_oggi": 6,
+   "indirizzo": "Via Quattro Fontane, 23 - Centro - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Savoy",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/4905/",
+   "film_oggi": 5,
+   "indirizzo": "Via Bergamo, 17/25 - Porta Pia - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Don Bosco",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5234/",
+   "film_oggi": 2,
+   "indirizzo": "Via Publio Valerio, 63 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "The Screen Cinemas Roma Ottavia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5876/",
+   "film_oggi": 16,
+   "indirizzo": "Via della Lucchina, 90 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "The Space Cinema Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5271/",
+   "film_oggi": 2,
+   "indirizzo": "Piazza della Repubblica - Centro - Roma. Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "The Space Cinema Parco de Medici",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5270/",
+   "film_oggi": 22,
+   "indirizzo": "Parco De' Medici - Magliana - Roma. Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Tiziano",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5235/",
+   "film_oggi": 4,
+   "indirizzo": "Via Guido Reni 2/e - Flaminio - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Trianon",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5236/",
+   "film_oggi": 9,
+   "indirizzo": "Via Muzio Scevola, 99 - Appio - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Troisi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/5243/",
+   "film_oggi": 5,
+   "indirizzo": "Via Induno, 1 - Trastevere - Roma. Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Uci Cinemas Parco Leonardo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/6882/",
+   "film_oggi": 16,
+   "indirizzo": "Via Gian Lorenzo Bernini, 20/22 - Fiumicino - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Uci Cinemas Roma Est",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/20401/",
+   "film_oggi": 17,
+   "indirizzo": "Via Collatina, 858 - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Uci Luce Maximo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Roma",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/24052/",
+   "film_oggi": 11,
+   "indirizzo": "Via Laurentina, 865 c/o Maximo Shopping Center - Roma",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Teatro Giuseppetti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Tivoli",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/tivoli/5293/",
+   "film_oggi": 2,
+   "indirizzo": "Vicolo dell'Inversata, 5 - Tivoli (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Palma",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Trevignano Romano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/trevignanoromano/5023/",
+   "film_oggi": 4,
+   "indirizzo": "Viale Giuseppe Garibaldi, 48 - Trevignano Romano (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Ambra Multiplex",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Velletri",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/roma/velletri/6074/",
+   "film_oggi": 8,
+   "indirizzo": "Via Filippo Turati, 5 - Velletri (Roma)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Azzurro Scipioni",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000279",
+   "lat": 41.9085145,
+   "lon": 12.4582246,
+   "comune": "",
+   "sito": "http://www.byweek.com/scipioni/azzurroeng.asp",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Barberini",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000295",
+   "lat": 41.9040521,
+   "lon": 12.4888171,
+   "comune": "",
+   "sito": "http://www.multisalabarberini.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Farnese",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000354",
+   "lat": 41.89528188,
+   "lon": 12.472676656,
+   "comune": "",
+   "sito": "http://www.cinemafarnese.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Fiamma",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000377",
+   "lat": 41.9052697,
+   "lon": 12.4926129,
+   "comune": "",
+   "sito": "http://www.circuitocinema.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Nuovo Olimpia",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000496",
+   "lat": 41.902848,
+   "lon": 12.4789173,
+   "comune": "",
+   "sito": "http://www.circuitocinema.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Maestoso",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q128786805",
+   "lat": 41.875028246,
+   "lon": 12.521711451,
+   "comune": "",
+   "sito": "http://www.circuitocinema.com",
+   "altri_nomi": [
+    "Cinema Maestoso"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Eden Film Center",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000613",
+   "lat": 41.9087014,
+   "lon": 12.4682041,
+   "comune": "",
+   "sito": "http://www.circuitocinema.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Salone Margherita",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3945740",
+   "lat": 41.9044497,
+   "lon": 12.4836534,
+   "comune": "",
+   "sito": "http://www.salonemargherita.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Space Cinema Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000649",
+   "lat": 41.9024533,
+   "lon": 12.4962616,
+   "comune": "",
+   "sito": "https://www.thespacecinema.it/al-cinema/roma-moderno",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Adriano",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981895",
+   "lat": 41.905894,
+   "lon": 12.469771,
+   "comune": "",
+   "sito": "http://www.ferrerocinemas.it/index.php?id_menu=31",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Arcobaleno",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q36625847",
+   "lat": 41.90512,
+   "lon": 12.4959,
+   "comune": "",
+   "sito": "http://www.teatroarcobaleno.it/?link=teatro",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Nazionale",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q36786529",
+   "lat": 41.8996602,
+   "lon": 12.4948774,
+   "comune": "",
+   "sito": "http://operaroma.it/il_teatro/strutture/teatro_nazionale",
+   "altri_nomi": [
+    "Tiffany Cine"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Olimpico",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982086",
+   "lat": 41.9264,
+   "lon": 12.4619,
+   "comune": "",
+   "sito": "http://www.teatroolimpico.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Quattro Fontane",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q36673428",
+   "lat": 41.901884,
+   "lon": 12.490534,
+   "comune": "",
+   "sito": "http://www.circuitocinema.com",
+   "altri_nomi": [
+    "Cinema 4 Fontane"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Sistina",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3516773",
+   "lat": 41.9043,
+   "lon": 12.487,
+   "comune": "",
+   "sito": "http://www.ilsistina.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "UCI Cinema Roma Est",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q36786553",
+   "lat": 41.9144503,
+   "lon": 12.6609148,
+   "comune": "",
+   "sito": "https://www.ucicinemas.it/cinema/lazio/roma/uci-cinemas-romaest-roma/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca e museo teatrale del Burcardo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3639675",
+   "lat": 41.833106975,
+   "lon": 12.474898324,
+   "comune": "",
+   "sito": "http://www.bibliotecateatralesiae.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Capo di Bove",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2205213",
+   "lat": 41.848234,
+   "lon": 12.523727,
+   "comune": "",
+   "sito": "https://www.parcoarcheologicoappiaantica.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa di Goethe",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q959650",
+   "lat": 41.90897,
+   "lon": 12.477078,
+   "comune": "",
+   "sito": "http://www.casadigoethe.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa di Pirandello",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3661302",
+   "lat": 41.9165,
+   "lon": 12.514194,
+   "comune": "",
+   "sito": "http://www.studiodiluigipirandello.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa museo di Giorgio de Chirico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q323726",
+   "lat": 41.9055396,
+   "lon": 12.4825087,
+   "comune": "",
+   "sito": "http://www.fondazionedechirico.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Castello Orsini-Odescalchi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867810",
+   "lat": 42.10364,
+   "lon": 12.176785,
+   "comune": "",
+   "sito": "https://www.museocivicodibracciano.it/",
+   "altri_nomi": [
+    "Museo Civico di Bracciano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Chiostro del Bramante",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q25100007",
+   "lat": 41.900073496,
+   "lon": 12.471596686,
+   "comune": "",
+   "sito": "https://www.chiostrodelbramante.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Sala Trevi - Alberto Sordi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112031858",
+   "lat": 41.921146946,
+   "lon": 12.466245362,
+   "comune": "",
+   "sito": "https://www.casaalbertomoravia.it/",
+   "altri_nomi": [
+    "casa museo Alberto Moravia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Collezione di giocattoli antichi di Roma Capitale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3683042",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "https://collezionefarnesina.esteri.it",
+   "altri_nomi": [
+    "Collezione Farnesina"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Colosseo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q10285",
+   "lat": 41.890277777,
+   "lon": 12.492222222,
+   "comune": "",
+   "sito": "https://colosseo.it/area/colosseo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Crypta Balbi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3005742",
+   "lat": 41.8944,
+   "lon": 12.4786,
+   "comune": "",
+   "sito": "http://www.museonazionaleromano.beniculturali.it/it/169/crypta-balbi",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Domus Aurea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q622438",
+   "lat": 41.891388888,
+   "lon": 12.495277777,
+   "comune": "",
+   "sito": "https://parcocolosseo.it/area/domus-aurea/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Domus Romane di Palazzo Valentini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24248172",
+   "lat": 41.721714,
+   "lon": 12.701998,
+   "comune": "",
+   "sito": "http://www.polomusealelazio.beniculturali.it/index.php?it/229/museo-delle-navi-romane",
+   "altri_nomi": [
+    "Museo delle navi romane di Nemi"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo Casilino ad Duas Lauros",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q85862060",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.ecomuseocasilino.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Explora - Museo dei bambini di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55377956",
+   "lat": 41.9147,
+   "lon": 12.474759,
+   "comune": "",
+   "sito": "http://www.mdbr.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ferrovia-Museo della Stazione di Colonna",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673237",
+   "lat": 41.89763611,
+   "lon": 12.48421389,
+   "comune": "",
+   "sito": "http://www.ferroviamuseo-colonna.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Fondazione Giovanni Pierluigi da Palestrina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q53016445",
+   "lat": 41.838837,
+   "lon": 12.892099,
+   "comune": "",
+   "sito": "http://www.fondpalestrina.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria Nazionale d'Arte Moderna e Contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1492387",
+   "lat": 41.917046,
+   "lon": 12.4799803,
+   "comune": "",
+   "sito": "https://gnamc.cultura.gov.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria Spada",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3757699",
+   "lat": 41.894234,
+   "lon": 12.471891,
+   "comune": "",
+   "sito": "http://galleriaspada.beniculturali.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria comunale d'arte moderna e contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3757712",
+   "lat": 41.903840871,
+   "lon": 12.485766122,
+   "comune": "",
+   "sito": "http://www.galleriaartemodernaroma.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria nazionale di Palazzo Corsini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3757768",
+   "lat": 41.89333,
+   "lon": 12.46659,
+   "comune": "",
+   "sito": "http://www.barberinicorsini.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Lapidario di San Paolo fuori le mura",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q126208544",
+   "lat": 41.8734,
+   "lon": 12.5014,
+   "comune": "",
+   "sito": "http://www.museodellemuraroma.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Lucus Feroniae",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3265994",
+   "lat": 42.128323,
+   "lon": 12.596635,
+   "comune": "",
+   "sito": "http://musei.beniculturali.it/musei?mid=368&nome=antiquarium-e-area-archeologica-di-lucus-feroniae",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "MAXXI - Museo nazionale delle arti del XXI secolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1881229",
+   "lat": 41.92807,
+   "lon": 12.46648,
+   "comune": "",
+   "sito": "http://www.fondazionemaxxi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Miac - Museo Italiano dell'Audiovisivo e del Cinema",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078173",
+   "lat": 41.850549,
+   "lon": 12.573493,
+   "comune": "",
+   "sito": "http://www.museomiac.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente \"La casa delle antiche scatole di latta\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q53016498",
+   "lat": 41.933025,
+   "lon": 12.993471,
+   "comune": "",
+   "sito": "http://www.infioratadigerano.org",
+   "altri_nomi": [
+    "Museo dell’infiorata"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Musei Capitolini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q333906",
+   "lat": 41.893055555,
+   "lon": 12.482777777,
+   "comune": "",
+   "sito": "https://museicapitolini.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Agostinelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867570",
+   "lat": 41.780222,
+   "lon": 12.3385,
+   "comune": "",
+   "sito": "http://www.musei.it/lazio/roma/museo-d_-agostinelli.asp",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Aristaios",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55674639",
+   "lat": 41.901516,
+   "lon": 12.460773,
+   "comune": "",
+   "sito": "http://www.auditorium.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Birra Peroni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360096",
+   "lat": 41.90482,
+   "lon": 12.598422,
+   "comune": "",
+   "sito": "http://www.birraperoni.it/museo",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Boncompagni Ludovisi per le arti decorative",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867580",
+   "lat": 41.908608,
+   "lon": 12.495161,
+   "comune": "",
+   "sito": "http://www.polomusealelazio.beniculturali.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Canonica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867582",
+   "lat": 41.914272,
+   "lon": 12.486173,
+   "comune": "",
+   "sito": "http://www.museocanonica.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Canova Tadolini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55377976",
+   "lat": 41.90769,
+   "lon": 12.47981,
+   "comune": "",
+   "sito": "http://www.canovatadolini.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Carlo Bilotti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867587",
+   "lat": 41.913357,
+   "lon": 12.482759,
+   "comune": "",
+   "sito": "http://www.museocarlobilotti.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Casina delle Civette",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867590",
+   "lat": 41.91418475,
+   "lon": 12.512890595,
+   "comune": "",
+   "sito": "http://www.museivillatorlonia.it/casina_delle_civette",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Castrum Vivarii",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q111396060",
+   "lat": 42.100045105,
+   "lon": 13.006887202,
+   "comune": "",
+   "sito": "https://www.museocastrumvivarii.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico Città di Cave",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078153",
+   "lat": 41.8178289,
+   "lon": 12.9294968,
+   "comune": "",
+   "sito": "https://www.comune.cave.rm.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico di Arte Moderna e Contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113512602",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.comunecerretolaziale.rm.it/apertura-museo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Diocesano d'Arte Sacra Mons. Carlo Chenis",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360219",
+   "lat": 41.682846,
+   "lon": 12.775827,
+   "comune": "",
+   "sito": "https://www.diocesivelletrisegni.it/",
+   "altri_nomi": [
+    "Museo diocesano",
+    "Museo diocesano di Albano Laziale"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Geofisico di Rocca di Papa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868214",
+   "lat": 41.76034722,
+   "lon": 12.71029722,
+   "comune": "",
+   "sito": "http://museoroccadipapa.ingv.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Giacomo Manzù",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24941206",
+   "lat": 41.60803,
+   "lon": 12.541289,
+   "comune": "",
+   "sito": "https://direzionemuseiroma.cultura.gov.it/museo-giacomo-manzu/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Hendrik Christian Andersen",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867611",
+   "lat": 41.914032,
+   "lon": 12.472649,
+   "comune": "",
+   "sito": "http://www.polomusealelazio.beniculturali.it/index.php?it/248/museo-hendrik-christian-andersen",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Istituto Centrale per il Restauro e la Conservazione del Patrimonio Archivistico e Librario",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868484",
+   "lat": 41.9015,
+   "lon": 12.4627,
+   "comune": "",
+   "sito": "http://www.museiscientificiroma.eu/artesanitaria/info.html",
+   "altri_nomi": [
+    "Istituto di Studi Pirandelliani e sul Teatro Contemporaneo",
+    "Museo dell'Istituto centrale di patologia del libro \"Alfonso Gallo\"",
+    "Museo francescano dell'Istituto storico dei Cappuccini",
+    "Museo storico nazionale dell'arte sanitaria"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Luigi Ceselli del Monastero di Santa Scolastica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55378026",
+   "lat": 41.92789,
+   "lon": 13.094754,
+   "comune": "",
+   "sito": "http://www.benedettinisubiaco.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Mario Praz",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1094986",
+   "lat": 41.901337,
+   "lon": 12.472968,
+   "comune": "",
+   "sito": "https://museonazionaleromano.beniculturali.it/palazzo-altemps/",
+   "altri_nomi": [
+    "Palazzo Altemps"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Neolitico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55676156",
+   "lat": 42.064857,
+   "lon": 12.29164,
+   "comune": "",
+   "sito": "http://www.percorsifrancigena.eu",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Tuscolano Scuderie Aldobrandini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552312",
+   "lat": 41.805887222,
+   "lon": 12.680983055,
+   "comune": "",
+   "sito": "http://www.scuderiealdobrandini.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Venanzo Crocetti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q18715459",
+   "lat": 41.95949,
+   "lon": 12.453717,
+   "comune": "",
+   "sito": "http://www.fondazionecrocetti.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico naturalistico Adolfo Klitsche De La Grange",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3329978",
+   "lat": 41.876719,
+   "lon": 12.481446,
+   "comune": "",
+   "sito": "http://archeoroma.beniculturali.it/musei/museo-ostiense-porta-spaolo",
+   "altri_nomi": [
+    "Museo archeologico ostiense",
+    "Museo archeologico territoriale",
+    "Museo della Via Ostiense"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico nazionale di Civitavecchia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867673",
+   "lat": 41.722443,
+   "lon": 13.011585,
+   "comune": "",
+   "sito": "http://www.comune.monterotondo.rm.it/d-viverecitta/museocivico.aspx",
+   "altri_nomi": [
+    "Museo archeologico del territorio toleriense"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo centrale del Risorgimento",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1054090",
+   "lat": 41.86703,
+   "lon": 12.478991,
+   "comune": "",
+   "sito": "http://www.centralemontemartini.org",
+   "altri_nomi": [
+    "Centrale Montemartini"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo centro studi sulla pittura di paesaggio europea del Lazio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q53635218",
+   "lat": 41.85889,
+   "lon": 13.036815,
+   "comune": "",
+   "sito": "https://www.museumgrandtour.com/portfolio-item/museo-civico-darte-olevano-romano/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo città di Pomezia - Laboratorio del Novecento",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q108220045",
+   "lat": 41.669604467,
+   "lon": 12.502264668,
+   "comune": "",
+   "sito": "https://www.museodellamente.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Umberto Mastroianni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q124830920",
+   "lat": 41.900998095,
+   "lon": 12.469335354,
+   "comune": "",
+   "sito": "https://www.salaumberto.com/",
+   "altri_nomi": [
+    "Galleria Umberto Mastroianni"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico degli ex-voto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360215",
+   "lat": 41.92683,
+   "lon": 13.230804,
+   "comune": "",
+   "sito": "http://beni-culturali.provincia.roma.it/content/museo-civico-degli-ex-voto",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Albano Laziale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867756",
+   "lat": 41.728,
+   "lon": 12.6579,
+   "comune": "",
+   "sito": "http://www.museicivicialbano.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Tolfa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552064",
+   "lat": 42.149704,
+   "lon": 11.938065,
+   "comune": "",
+   "sito": "http://poloculturaletolfa.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di zoologia di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867830",
+   "lat": 41.9193,
+   "lon": 12.4884,
+   "comune": "",
+   "sito": "https://www.museiincomuneroma.it/it/infopage/museo-civico-di-zoologia",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico etrusco romano Prof. G. Bianchini di Trevignano Romano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21551973",
+   "lat": 41.756348,
+   "lon": 12.329933,
+   "comune": "",
+   "sito": "http://www.crt-ecomuseo.it",
+   "altri_nomi": [
+    "Ecomuseo del litorale romano (Polo di Maccarese)",
+    "ecomuseo del litorale romano (Polo ostiense)"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico oraziano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867842",
+   "lat": 42.072372,
+   "lon": 12.902432,
+   "comune": "",
+   "sito": "http://www.centrostudioraziani.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo criminologico MUCRI",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867843",
+   "lat": 41.897667,
+   "lon": 12.466556,
+   "comune": "",
+   "sito": "http://museocriminologico.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo degli orrori di Dario Argento",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867887",
+   "lat": 41.909058,
+   "lon": 12.466438,
+   "comune": "",
+   "sito": "http://www.profondorossostore.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo degli strumenti musicali dell'Accademia nazionale di Santa Cecilia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q338523",
+   "lat": 41.90166,
+   "lon": 12.483586,
+   "comune": "",
+   "sito": "https://accademiasanluca.it/web",
+   "altri_nomi": [
+    "Accademia nazionale di San Luca"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Castello di Civita Lavinia e il Carcere di Stendhal",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q841506",
+   "lat": 41.91421,
+   "lon": 12.492144,
+   "comune": "",
+   "sito": "https://galleriaborghese.cultura.gov.it/",
+   "altri_nomi": [
+    "Castello Orsini-Cesi-Borghese",
+    "Galleria Borghese",
+    "Villa Borghese Pinciana"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Collegio Teutonico del Camposanto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55183670",
+   "lat": 41.9012451,
+   "lon": 12.4546308,
+   "comune": "",
+   "sito": "http://www.vatican.va/various/teutonico/2.htm",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Fiume",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552141",
+   "lat": 42.228603,
+   "lon": 12.597355,
+   "comune": "",
+   "sito": "http://www.culturalazio.it/musei/nazzano/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Santuario della Madre del Buon Consiglio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q53010814",
+   "lat": 41.83614,
+   "lon": 12.973345,
+   "comune": "",
+   "sito": "http://https://www.madredelbuonconsiglio.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Saxofono",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078182",
+   "lat": 41.87743,
+   "lon": 12.23554,
+   "comune": "",
+   "sito": "https://www.museodelsaxofono.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Teatro Argentina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360123",
+   "lat": 41.896168,
+   "lon": 12.47606,
+   "comune": "",
+   "sito": "http://www.sovraintendenzaroma.it/i_luoghi/musei/altri_musei_e_collezioni/museo_del_teatro_argentina",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Vicino Oriente Antico, Egitto e Mediterraneo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360208",
+   "lat": 41.96224,
+   "lon": 12.796945,
+   "comune": "",
+   "sito": "http://www.museolibroantico.com",
+   "altri_nomi": [
+    "Museo didattico del libro antico"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del barbiere",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q63494797",
+   "lat": 41.904180457,
+   "lon": 12.482135717,
+   "comune": "",
+   "sito": "http://www.museodelbarbiere.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del giocattolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q52905823",
+   "lat": 41.838298,
+   "lon": 12.831388,
+   "comune": "",
+   "sito": "http://www.museogiocattolo.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del rugby",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867970",
+   "lat": 41.738869,
+   "lon": 12.915913,
+   "comune": "",
+   "sito": "https://www.museodelrugby.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del videogioco di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q28402919",
+   "lat": 41.916764,
+   "lon": 12.45958,
+   "comune": "",
+   "sito": "http://www.vigamus.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Abbazia Greca di San Nilo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078139",
+   "lat": 41.7857116,
+   "lon": 12.6667499,
+   "comune": "",
+   "sito": "http://www.abbaziagreca.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Agro veientano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552158",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "https://comune.formello.rm.it/museo",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Ara Pacis",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867996",
+   "lat": 41.907654,
+   "lon": 12.474738,
+   "comune": "",
+   "sito": "http://www.arapacis.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Arte Classica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868096",
+   "lat": 41.90333,
+   "lon": 12.51583,
+   "comune": "",
+   "sito": "https://web.uniroma1.it/polomuseale/museo-arte-classica",
+   "altri_nomi": [
+    "Museo della matematica"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Astronomia e Planetario",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q66057542",
+   "lat": 41.830911,
+   "lon": 12.477479,
+   "comune": "",
+   "sito": "http://www.planetarioroma.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Opera del Duomo di santo Stefano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078150",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.forumclodii.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'immagine fotografica e delle arti visuali",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868026",
+   "lat": 41.853363,
+   "lon": 12.605231,
+   "comune": "",
+   "sito": "http://www.mifav.uniroma2.it/mifav/index.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Civiltà Contadina Valle dell'Aniene",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868086",
+   "lat": 42.026226,
+   "lon": 12.993674,
+   "comune": "",
+   "sito": "https://www.beniculturali.it/luogo/museo-della-civilta-contadina-valle-dell-aniene",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Forma Urbis",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q124309673",
+   "lat": 41.8866685,
+   "lon": 12.4908611,
+   "comune": "",
+   "sito": "https://www.sovraintendenzaroma.it/content/il-museo-della-forma-urbis",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Repubblica Romana e della memoria garibaldina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3661799",
+   "lat": 41.91482097,
+   "lon": 12.51132121,
+   "comune": "",
+   "sito": "https://www.museivillatorlonia.it/it/casino_nobile/il_casino_nobile",
+   "altri_nomi": [
+    "Musei di Villa Torlonia",
+    "Museo Casino Nobile",
+    "Museo della Scuola Romana"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Repubblica Romana e della memoria garibaldina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868045",
+   "lat": 41.888444,
+   "lon": 12.4615,
+   "comune": "",
+   "sito": "http://www.museodellarepubblicaromana.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Scuola e dell'Educazione \"Mauro Laeng\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868478",
+   "lat": 41.901714,
+   "lon": 12.505463,
+   "comune": "",
+   "sito": "https://scienzeformazione.uniroma3.it/terza-missione/mused/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Zecca Italiana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868432",
+   "lat": 41.943632,
+   "lon": 12.507838,
+   "comune": "",
+   "sito": "http://www.museozecca.ipzs.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della canapa di Pisoniano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q53016481",
+   "lat": 41.908756,
+   "lon": 12.957212,
+   "comune": "",
+   "sito": "http://www.members.tripod.com/canap",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della confraternita di sant'Eligio dei Ferrari",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868033",
+   "lat": 41.889834138,
+   "lon": 12.481910894,
+   "comune": "",
+   "sito": "http://www.060608.it/it/cultura-e-svago/beni-culturali/musei/museo-della-camera-storica.html",
+   "altri_nomi": [
+    "Museo della Camera storica"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della matematica del comune di Roma \"I racconti di Numeria\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360142",
+   "lat": 41.901756,
+   "lon": 12.512097,
+   "comune": "",
+   "sito": "https://web.uniroma1.it/museoorigini/",
+   "altri_nomi": [
+    "Museo delle origini",
+    "Museo di antropologia \"Giuseppe Sergi\""
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della montagna",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55377844",
+   "lat": 41.987843,
+   "lon": 13.067715,
+   "comune": "",
+   "sito": "http://www.comune.cervaradiroma.rm.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle Attività Cartarie e della Stampa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112758830",
+   "lat": 41.9262,
+   "lon": 13.094963888,
+   "comune": "",
+   "sito": "http://www.roccadisubiaco.it/il-macs/il-museo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle Terme di Diocleziano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3330142",
+   "lat": 41.903873,
+   "lon": 12.498708,
+   "comune": "",
+   "sito": "http://www.museonazionaleromano.beniculturali.it/it/163/terme-di-diocleziano",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle Vie e Storie nella Chiesa di Santa Maria Grazie",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113512605",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.parcolucretili.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle carrozze d'epoca",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868136",
+   "lat": 41.816975,
+   "lon": 12.519553,
+   "comune": "",
+   "sito": "http://www.lecarrozzedepoca.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle culture di Villa Garibaldi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552209",
+   "lat": 42.05959,
+   "lon": 12.997822,
+   "comune": "",
+   "sito": "https://museodiriofreddo.art/en/welcome/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle maschere teatrali e del teatro dei burattini",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868146",
+   "lat": 42.03385955,
+   "lon": 12.637561365,
+   "comune": "",
+   "sito": "http://www.comune.mentana.rm.it/index.php?option=com_content&view=article&id=40:museo-delle-maschere-teatrali-e-dei-burattini&catid=14&Itemid=149",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle navi di Fiumicino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3328414",
+   "lat": 41.786808,
+   "lon": 12.254038,
+   "comune": "",
+   "sito": "https://www.ostiaantica.beniculturali.it/it/aree-archeologiche-e-monumentali/porti-imperiali-di-claudio-e-traiano/museo-delle-navi-di-fiumicino/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dello sbarco alleato-22 gennaio 1944",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360008",
+   "lat": 41.44795,
+   "lon": 12.629052,
+   "comune": "",
+   "sito": "http://www.sbarcodianzio.it",
+   "altri_nomi": [
+    "Museo dello sbarco di Anzio"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell’ordine dei Ministri degli infermi Camilliani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55379101",
+   "lat": 41.90018,
+   "lon": 12.476591,
+   "comune": "",
+   "sito": "http://www.camilliani.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Casal de' Pazzi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868167",
+   "lat": 41.928358,
+   "lon": 12.563841,
+   "comune": "",
+   "sito": "http://www.museocasaldepazzi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Geologia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113125480",
+   "lat": 41.902816246,
+   "lon": 12.518304581,
+   "comune": "",
+   "sito": "http://www.tetide.geo.uniroma1.it/musei/museo_geologia/index.htm",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Idraulica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078168",
+   "lat": 41.89312116,
+   "lon": 12.492920039,
+   "comune": "",
+   "sito": "http://web.uniroma1.it/polomuseale/museo-idraulica",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Palazzo Doria Pamphilj",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1203458",
+   "lat": 41.897669,
+   "lon": 12.481145,
+   "comune": "",
+   "sito": "https://www.doriapamphilj.it/en/rome/",
+   "altri_nomi": [
+    "Galleria Doria Pamphilj"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Roma a palazzo Braschi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2729588",
+   "lat": 41.8968527,
+   "lon": 12.472610472,
+   "comune": "",
+   "sito": "http://www.museobarracco.it",
+   "altri_nomi": [
+    "Museo Barracco"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Roma in Trastevere",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868182",
+   "lat": 41.88986,
+   "lon": 12.46897,
+   "comune": "",
+   "sito": "http://www.museodiromaintrastevere.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di arte moderna e contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3678771",
+   "lat": 42.0094216,
+   "lon": 12.9876275,
+   "comune": "",
+   "sito": "http://www.museoanticoli.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di geopaleontologia e preistoria dei Colli Albani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55379104",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.comune.velletri.rm.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di storia della medicina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q22161863",
+   "lat": 41.90512,
+   "lon": 12.51437,
+   "comune": "",
+   "sito": "https://web.uniroma1.it/museostoriamedicina/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diffuso di Testaccio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q118287320",
+   "lat": 41.880003552,
+   "lon": 12.474328306,
+   "comune": "",
+   "sito": "http://www.mercatoditestaccio.it/museo-diffuso-testaccio/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo francescano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868378",
+   "lat": 41.858278,
+   "lon": 12.376957,
+   "comune": "",
+   "sito": "http://www.db.ofmcap.org/pls/ofmcap/redirect.alias?url=istcap%2Fmusei&tipo=p&rifi=&rifp=",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo internazionale del cinema e dello spettacolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868385",
+   "lat": 41.87716,
+   "lon": 12.46807,
+   "comune": "",
+   "sito": "https://museojosepantieri.wordpress.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo la Reggia dei Volsci",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868395",
+   "lat": 41.60548,
+   "lon": 13.086111,
+   "comune": "",
+   "sito": "http://lareggiadeivolsci.it;https://www.facebook.com/profile.php?id=100007007355458",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo multipolare della scienza e dell'informazione scientifica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868406",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.ips.it/musis/musis.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo napoleonico di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q15141205",
+   "lat": 41.901974,
+   "lon": 12.471775,
+   "comune": "",
+   "sito": "http://www.museonapoleonico.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo naturalistico del Monte Soratte",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552289",
+   "lat": 42.234184,
+   "lon": 12.519923,
+   "comune": "",
+   "sito": "http://www.avventurasoratte.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale cerite",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3328387",
+   "lat": 41.99862,
+   "lon": 12.09946,
+   "comune": "",
+   "sito": "https://pact.cultura.gov.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale dell'Alto Medioevo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1318133",
+   "lat": 41.832464694,
+   "lon": 12.471673638,
+   "comune": "",
+   "sito": "http://www.museorientale.beniculturali.it",
+   "altri_nomi": [
+    "Museo nazionale Giuseppe Tucci"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale della campagna dell'Agro Romano per la liberazione di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q6756984",
+   "lat": 41.8919,
+   "lon": 12.477653,
+   "comune": "",
+   "sito": "http://www.museoebraico.roma.it/",
+   "altri_nomi": [
+    "Museo Ebraico di Roma",
+    "Museo di arte contemporanea di Roma"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale delle arti e tradizioni popolari Lamberto Loria",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868427",
+   "lat": 41.83385,
+   "lon": 12.47216,
+   "comune": "",
+   "sito": "https://museocivilta.beniculturali.it/museo-loria/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale delle paste alimentari",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868428",
+   "lat": 41.918483,
+   "lon": 12.472887,
+   "comune": "",
+   "sito": "https://www.fondazionevincenzoagnesi.it/storia-del-museo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale etrusco di Villa Giulia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q15055388",
+   "lat": 41.918636,
+   "lon": 12.476265,
+   "comune": "",
+   "sito": "https://www.museoetru.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo parigino a Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868440",
+   "lat": 41.910777,
+   "lon": 12.51934,
+   "comune": "",
+   "sito": "http://www.museoparigino.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico della fisica e Centro di studi e ricerche \"Enrico Fermi\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360196",
+   "lat": 41.820934,
+   "lon": 12.481655,
+   "comune": "",
+   "sito": "http://www.pelagus.it/fiume-rijeka",
+   "altri_nomi": [
+    "Archivio museo storico di Fiume",
+    "Museo storico della comunicazione",
+    "Museo storico-artistico Castello Odescalchi",
+    "Società di studi fiumani"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico della motorizzazione militare",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868475",
+   "lat": 41.906253,
+   "lon": 12.458978,
+   "comune": "",
+   "sito": "http://www.carabinieri.it/arma/ieri/museo-storico",
+   "altri_nomi": [
+    "Museo storico dell'arma dei carabinieri"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo tipologico internazionale del presepio Angelo Stefanucci",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55685976",
+   "lat": 41.903065,
+   "lon": 12.466276,
+   "comune": "",
+   "sito": "http://castelsantangelo.beniculturali.it/",
+   "altri_nomi": [
+    "Museo nazionale di Castel Sant'Angelo"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Chigi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3889845",
+   "lat": 41.661816,
+   "lon": 12.685061,
+   "comune": "",
+   "sito": "https://www.palazzochigiariccia.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Massimo alle Terme",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3890451",
+   "lat": 41.901537156,
+   "lon": 12.498061687,
+   "comune": "",
+   "sito": "https://museonazionaleromano.beniculturali.it/palazzo-massimo/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Merulana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078176",
+   "lat": 41.889990187,
+   "lon": 12.503340554,
+   "comune": "",
+   "sito": "http://www.palazzomerulana.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Pallavicini Rospigliosi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55183489",
+   "lat": 41.898233065,
+   "lon": 12.487707673,
+   "comune": "",
+   "sito": "https://www.scuderiequirinale.it",
+   "altri_nomi": [
+    "Casino dell'Aurora Pallavicini"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo delle Esposizioni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2579612",
+   "lat": 41.899444,
+   "lon": 12.49,
+   "comune": "",
+   "sito": "https://www.palazzoesposizioniroma.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Pantheon",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q99309",
+   "lat": 41.898611111,
+   "lon": 12.476944444,
+   "comune": "",
+   "sito": "https://pantheonroma.org/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Quadriennale di Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2669814",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.quadriennalediroma.org/?page_id=3552",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Rocca di Ostia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3939487",
+   "lat": 41.75937,
+   "lon": 12.30114,
+   "comune": "",
+   "sito": "http://www.ostiaantica.net/borgo.php",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Sacrario delle bandiere",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3944600",
+   "lat": 41.894963888,
+   "lon": 12.483711111,
+   "comune": "",
+   "sito": "https://www.difesa.it/smd/ramdife/sacrariodellebandiere/index.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Spezieria di Santa Maria della Scala",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2120100",
+   "lat": 41.892222222,
+   "lon": 12.467222222,
+   "comune": "",
+   "sito": "https://www.fondazionetorlonia.org/it/la-collezione-torlonia/",
+   "altri_nomi": [
+    "Museo Torlonia"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Terme Taurine",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3984387",
+   "lat": 42.1095,
+   "lon": 11.83591944,
+   "comune": "",
+   "sito": "http://musei.beniculturali.it/musei?mid=370&nome=terme-taurine-o-di-traiano",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Tricromia Galleria d'Arte",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16337976",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.tricromia.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa dei Quintili",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1235515",
+   "lat": 41.8314288,
+   "lon": 12.552482,
+   "comune": "",
+   "sito": "http://www.parcoarcheologicoappiaantica.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa dei Sette Bassi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4012682",
+   "lat": 41.8426981,
+   "lon": 12.5760694,
+   "comune": "",
+   "sito": "https://www.parcoarcheologicoappiaantica.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa dei Volusii",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55685668",
+   "lat": 42.1328,
+   "lon": 12.60061,
+   "comune": "",
+   "sito": "http://sabap-rm-met.beniculturali.it/it/300/la-villa-dei-volusii",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa di Massenzio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2363459",
+   "lat": 41.855474242,
+   "lon": 12.519411878,
+   "comune": "",
+   "sito": "https://www.villadimassenzio.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa di Orazio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4012755",
+   "lat": 42.06629,
+   "lon": 12.901157,
+   "comune": "",
+   "sito": "http://musei.beniculturali.it/musei?mid=5219&nome=villa-di-orazio",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "antiquarim comunale \"Don Celestino Piccolini\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360031",
+   "lat": 41.999817,
+   "lon": 12.726297,
+   "comune": "",
+   "sito": "http://www.romaepiu.it/content/antiquarium-comunale-don-celestino-piccolini",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "antiquarium di Pyrgi e Area archeologica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21551891",
+   "lat": 41.89081,
+   "lon": 12.48911,
+   "comune": "",
+   "sito": "http://www.comune.nettuno.roma.it",
+   "altri_nomi": [
+    "antiquarium comunale di Nettuno"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "basilica sotterranea di Porta Maggiore",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2887175",
+   "lat": 41.89114,
+   "lon": 12.515484,
+   "comune": "",
+   "sito": "https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "mausoleo delle Fosse Ardeatine",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3852975",
+   "lat": 42.03939,
+   "lon": 12.6523,
+   "comune": "",
+   "sito": "https://www.cimiteromentana.it/",
+   "altri_nomi": [
+    "Mausoleo Ossario Garibaldino",
+    "Mausoleo Zwobada"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "mitreo di Santa Prisca",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3859479",
+   "lat": 41.883,
+   "lon": 12.484,
+   "comune": "",
+   "sito": "https://www.soprintendenzaspecialeroma.it/schede/mitreo-di-santa-prisca_3024/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo di merceologia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q93435865",
+   "lat": 41.905513,
+   "lon": 12.518786,
+   "comune": "",
+   "sito": "https://web.uniroma1.it/polomuseale/museo-merceologia-storia",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "osservatorio astronomico di Monte Porzio Catone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360043",
+   "lat": 41.813126,
+   "lon": 12.702579,
+   "comune": "",
+   "sito": "http://www.mporzio.astro.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "parco archeologico di Ostia antica - area archeologica dei Porti Imperiali di Claudio e Traiano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2266081",
+   "lat": 41.902779717,
+   "lon": 12.489527499,
+   "comune": "",
+   "sito": "https://www.barberinicorsini.org/",
+   "altri_nomi": [
+    "Gallerie nazionali d'arte antica",
+    "Museo del mare e della navigazione antica"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Auditorium Parco della Musica",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q570949",
+   "lat": 41.92916667,
+   "lon": 12.47472222,
+   "comune": "",
+   "sito": "https://www.auditorium.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Puff",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3925450",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.ilpuff.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Silvano Toti Globe Theatre",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3960674",
+   "lat": 41.91445,
+   "lon": 12.48561111,
+   "comune": "",
+   "sito": "https://www.globetheatreroma.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Ambra Jovinelli",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981904",
+   "lat": 41.895625,
+   "lon": 12.507977,
+   "comune": "",
+   "sito": "http://www.ambrajovinelli.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Belli",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46501275",
+   "lat": 41.88997,
+   "lon": 12.4708,
+   "comune": "",
+   "sito": "https://www.teatrobelli.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Brancaccio",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3637183",
+   "lat": 41.893539,
+   "lon": 12.500519,
+   "comune": "",
+   "sito": "http://www.teatrobrancaccio.it",
+   "altri_nomi": [
+    "Beat '72"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Duse",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981968",
+   "lat": 41.883369,
+   "lon": 12.521605,
+   "comune": "",
+   "sito": "http://www.duseteatro.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Eliseo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3516757",
+   "lat": 41.8979,
+   "lon": 12.4886,
+   "comune": "",
+   "sito": "http://www.teatroeliseo.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Euclide",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24938785",
+   "lat": 41.92735,
+   "lon": 12.48041,
+   "comune": "",
+   "sito": "https://teatroeuclide.wordpress.com/teatro-2/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Flaiano",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981980",
+   "lat": 41.896773188,
+   "lon": 12.479146606,
+   "comune": "",
+   "sito": "http://www.teatroflaiano.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Italia",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46200866",
+   "lat": 41.910777777,
+   "lon": 12.514888888,
+   "comune": "",
+   "sito": "http://www.teatroitalia.info/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Mongiovino",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q138302006",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "https://www.accettellateatro.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Palladium",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3516766",
+   "lat": 41.8625,
+   "lon": 12.4855,
+   "comune": "",
+   "sito": "http://teatropalladium.uniroma3.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Parioli",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q25400268",
+   "lat": 41.92613,
+   "lon": 12.48822,
+   "comune": "",
+   "sito": "https://www.ilparioli.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Petrolini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16612514",
+   "lat": 41.880219,
+   "lon": 12.473998,
+   "comune": "",
+   "sito": "http://www.teatropetrolini.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Quirino",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982110",
+   "lat": 41.899858,
+   "lon": 12.482521,
+   "comune": "",
+   "sito": "http://www.teatroquirino.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro San Genesio",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q60437673",
+   "lat": 41.91733,
+   "lon": 12.46578,
+   "comune": "",
+   "sito": "http://www.teatrosangenesio.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Tendastrisce",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982176",
+   "lat": 41.90166667,
+   "lon": 12.57333333,
+   "comune": "",
+   "sito": "http://www.tendastrisce.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Tor Bella Monaca",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982178",
+   "lat": 41.869391666,
+   "lon": 12.633166666,
+   "comune": "",
+   "sito": "http://www.teatrotorbellamonaca.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Tordinona",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3516772",
+   "lat": 41.9018,
+   "lon": 12.4712,
+   "comune": "",
+   "sito": "http://www.teatrotordinona.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Traiano",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982181",
+   "lat": 42.09145556,
+   "lon": 11.79344167,
+   "comune": "",
+   "sito": "http://www.teatrotraianocivitavecchia.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro del Lido",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982275",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "http://www.teatrodellido.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cineland",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3677155",
+   "lat": 41.746749,
+   "lon": 12.286394,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Airone",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000220",
+   "lat": 41.8726686,
+   "lon": 12.5104202,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Ambasciatori",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000234",
+   "lat": 41.8977003,
+   "lon": 12.5097274,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema America",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000253",
+   "lat": 41.8873962,
+   "lon": 12.4713517,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Avorio",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000265",
+   "lat": 41.8892278,
+   "lon": 12.5264478,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Bologna",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21548897",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Imperiale",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000399",
+   "lat": 41.9043666,
+   "lon": 12.4798011,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Impero",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000413",
+   "lat": 41.8861894,
+   "lon": 12.5432838,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Metropolitan",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000453",
+   "lat": 41.9095871,
+   "lon": 12.4768134,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Moulin Rouge",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000476",
+   "lat": 41.8641576,
+   "lon": 12.4680717,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Nuovo Sacher",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2972777",
+   "lat": 41.884155688,
+   "lon": 12.472911906,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Rialto",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000521",
+   "lat": 41.896823,
+   "lon": 12.4872347,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Teatro Volturno",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000574",
+   "lat": 41.9045084,
+   "lon": 12.4996111,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Ulisse",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000594",
+   "lat": 41.9080994,
+   "lon": 12.5354839,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema dei Piccoli",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000332",
+   "lat": 41.9112525,
+   "lon": 12.4880119,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Metro Drive-In",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000430",
+   "lat": 41.755212,
+   "lon": 12.366535,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Spazio Etoile",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37000676",
+   "lat": 41.9036597,
+   "lon": 12.4779059,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Arco di Malborghetto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3621780",
+   "lat": 42.052398,
+   "lon": 12.487033,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro culturale del MACRO",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q68673253",
+   "lat": 41.875425,
+   "lon": 12.473286,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Keats-Shelley Museum (Rome)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21177157",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Mulino Vecchio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q69557253",
+   "lat": 42.02203,
+   "lon": 12.80694,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Archivio di fotografia storica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672420",
+   "lat": 41.886227,
+   "lon": 12.476394,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico Torre dell'Orologio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113078151",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Lasalliano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113110981",
+   "lat": 41.899298185,
+   "lon": 12.423600681,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo anatomico Eugenio Morelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867659",
+   "lat": 41.86532,
+   "lon": 12.45146,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo condominiale di Tor Marancia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131736720",
+   "lat": 41.855791213,
+   "lon": 12.497527152,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del Castello di Civita Lavinia e il Carcere di Stendhal",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867839",
+   "lat": 41.675847,
+   "lon": 12.697647,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Museo civico lanuvino"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del Territorio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q66058169",
+   "lat": 42.016288,
+   "lon": 11.958876,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Cartolina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113125478",
+   "lat": 41.8931311,
+   "lon": 12.490166796,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Congregazione dei Sacri Cuori di Gesù e di Maria (Picpus)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113110982",
+   "lat": 41.901155036,
+   "lon": 12.412135996,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Resistenza e degli Undici Martiri",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113110989",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Villa Doria Phampilj",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55378704",
+   "lat": 41.88911,
+   "lon": 12.445095,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo delle Forze Alleate Roma",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q68324388",
+   "lat": 41.919478,
+   "lon": 12.514303,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo delle Icone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q54855189",
+   "lat": 41.86956,
+   "lon": 12.568359,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Santa Maria Immacolata a via Veneto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131690638",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Santa Sabina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131674364",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di arte contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868196",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di scienze naturali ed ambientali di Mentana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360039",
+   "lat": 42.03536,
+   "lon": 12.638628,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo protostorico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q132166231",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo tassiano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868485",
+   "lat": 41.897694,
+   "lon": 12.461167,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Palatino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q200642",
+   "lat": 41.888333333,
+   "lon": 12.486944444,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Pinacoteca capitolina",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q114159639",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Terme di Caracalla",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q502098",
+   "lat": 41.880264,
+   "lon": 12.492764,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Villa di Livia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q639179",
+   "lat": 42.00208,
+   "lon": 12.493622,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo civico delle telecomunicazioni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3683041",
+   "lat": 41.7307,
+   "lon": 13.00314,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "necropoli della Banditaccia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q859735",
+   "lat": 41.999083,
+   "lon": 12.096765,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "tempio di Minerva Medica",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1411575",
+   "lat": 41.89399,
+   "lon": 12.51184,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "villa Adriana e Villa d'Este - Mensa ponderaria e Augusteum",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q100605232",
+   "lat": 41.9652613,
+   "lon": 12.7969663,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Mensa Ponderaria di Tivoli"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Anfiteatro Quercia del Tasso",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3616668",
+   "lat": 41.906,
+   "lon": 12.4764,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Anfiteatro Correa"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium Rai del Foro Italico",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q62006957",
+   "lat": 41.93179,
+   "lon": 12.45737,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "GranTeatro",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3774297",
+   "lat": 41.975094,
+   "lon": 12.496582,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55162246",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Alhambra",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981903",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Capranica",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981921",
+   "lat": 41.9002,
+   "lon": 12.4778,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Carmelo Bene",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981927",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro India",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982016",
+   "lat": 41.8686,
+   "lon": 12.4717,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro La Fenice",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46497684",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Metastasio",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46497690",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Piccolo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982093",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Rossini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982122",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Tenda",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982175",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Vascello",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q141524050",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro de' Servi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q120689715",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro dei Coronari",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982259",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro dei Sensibili",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982270",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro della Pace",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q105761986",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro delle Dame",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q18708327",
+   "lat": 41.8962584,
+   "lon": 12.4632232,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro delle Vittorie",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982319",
+   "lat": 41.917498,
+   "lon": 12.463329,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro di Marcello",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q659138",
+   "lat": 41.891911,
+   "lon": 12.479483,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro sul Campidoglio",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982378",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro della cometa",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q131144724",
+   "lat": 41.893492,
+   "lon": 12.481485,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro nella Villa di Domiziano",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2291009",
+   "lat": 41.8972,
+   "lon": 12.4734,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Odeon di Domiziano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}

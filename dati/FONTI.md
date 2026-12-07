@@ -381,20 +381,57 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
 
-## Verona
+## Roma
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
-| [Museo della Fondazione Fioroni (Legnago) – mostre](https://fondazione-fioroni.it/category/eventi/) | museo | mostre | domenica e mercoledì |
-| [centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre](https://www.centroambientalearcheologico.it/) | museo | mostre | domenica e mercoledì |
-| [Ossario di Custoza (Sommacampagna) – mostre](https://ossariocustoza.it/eventi/) | museo | mostre | domenica e mercoledì |
-| [Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre](https://www.museocamposilvano.it/) | museo | mostre | domenica e mercoledì |
-| [Museo africano di Verona (Verona) – mostre](https://www.museoafricano.org/category/mostre/mostre-passate/) | museo | mostre | domenica e mercoledì |
-| [Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre](https://www.carnevaleverona.it/) | museo | mostre | domenica e mercoledì |
-| [Dorian Gray (Verona) – programma](https://www.discotecadoriangray.it/events/) | locale | concerti | domenica e mercoledì |
-| [Modus (Verona) – programma](https://modusverona.it/calendario/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Nuovo (Verona) – programma](https://www.teatrostabileverona.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Ristori (Verona) – programma](https://www.teatroristori.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Salone Margherita () – eventi dal vivo](https://www.salonemargherita.com/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Arcobaleno () – eventi dal vivo](https://www.teatroarcobaleno.it/?link=teatro) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Olimpico () – eventi dal vivo](https://www.teatroolimpico.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Teatro Sistina () – eventi dal vivo](https://ilsistina.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Capo di Bove () – mostre](https://www.parcoarcheologicoappiaantica.it/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Casa di Pirandello () – mostre](https://www.studiodiluigipirandello.it/) | museo | mostre | domenica e mercoledì |
+| [Chiostro del Bramante () – mostre](https://www.chiostrodelbramante.it/mostra-food/) | museo | mostre | domenica e mercoledì |
+| [Cinema Sala Trevi - Alberto Sordi () – mostre](https://www.casaalbertomoravia.it/) | museo | mostre | domenica e mercoledì |
+| [Galleria comunale d'arte moderna e contemporanea () – mostre](https://www.galleriaartemodernaroma.it/) | museo | mostre | domenica e mercoledì |
+| [Galleria nazionale di Palazzo Corsini () – mostre](https://barberinicorsini.org/) | museo | mostre | domenica e mercoledì |
+| [Lapidario di San Paolo fuori le mura () – mostre](https://www.museodellemuraroma.it/) | museo | mostre | domenica e mercoledì |
+| [MAXXI - Museo nazionale delle arti del XXI secolo () – mostre](https://www.maxxi.art/events/takk-con-vivere/) | museo | mostre | domenica e mercoledì |
+| [Musei Capitolini () – mostre](https://museicapitolini.org/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo Aristaios () – mostre](https://www.auditorium.com/it/) | museo | mostre | domenica e mercoledì |
+| [Museo Canonica () – mostre](https://www.museocanonica.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Carlo Bilotti () – mostre](https://www.museocarlobilotti.it/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo Geofisico di Rocca di Papa () – mostre](https://museoroccadipapa.ingv.it/index.php/eventi/eventi-in-corso) | museo | mostre | domenica e mercoledì |
+| [Museo Venanzo Crocetti () – mostre](https://www.museocrocetti.it/esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Museo centrale del Risorgimento () – mostre](https://www.centralemontemartini.org/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo civico di zoologia di Roma () – mostre](https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo del Saxofono () – mostre](https://www.museodelsaxofono.com) | museo | mostre | domenica e mercoledì |
+| [Museo del Teatro Argentina () – mostre](https://www.sovraintendenzaroma.it/cosa_facciamo/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo del giocattolo () – mostre](https://www.museogiocattolo.it/eventi-mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Ara Pacis () – mostre](https://www.arapacis.it/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Astronomia e Planetario () – mostre](https://www.planetarioroma.it/it/mostra-evento/programmazione-del-planetario-dal-1-dicembre-al-3-gennaio-2027) | museo | mostre | domenica e mercoledì |
+| [Museo della Repubblica Romana e della memoria garibaldina () – mostre](https://www.museivillatorlonia.it/it/mostre_ed_eventi/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo di Roma a palazzo Braschi () – mostre](https://www.museobarracco.it/) | museo | mostre | domenica e mercoledì |
+| [Museo di Roma in Trastevere () – mostre](https://www.museodiromaintrastevere.it/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo di geopaleontologia e preistoria dei Colli Albani () – mostre](https://www.comune.velletri.rm.it/) | museo | mostre | domenica e mercoledì |
+| [Museo diffuso di Testaccio () – mostre](https://www.mercatoditestaccio.it/museo-diffuso-testaccio/) | museo | mostre | domenica e mercoledì |
+| [Museo napoleonico di Roma () – mostre](https://www.museonapoleonico.it/) | museo | mostre | domenica e mercoledì |
+| [Museo nazionale etrusco di Villa Giulia () – mostre](https://www.museoetru.it/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Chigi () – mostre](https://www.palazzochigiariccia.it/esposizioni-a-palazzo-chigi-ariccia/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Pallavicini Rospigliosi () – mostre](https://scuderiequirinale.it/news/quando-sara-possibile-acquistare-i-biglietti-della-mostra-pontormo/) | museo | mostre | domenica e mercoledì |
+| [Palazzo delle Esposizioni () – mostre](https://www.palazzoesposizioniroma.it/mostra/fireworks-ileana-sonnabend-e-il-boom-dellarte-contemporanea) | museo | mostre | domenica e mercoledì |
+| [Spezieria di Santa Maria della Scala () – mostre](https://www.fondazionetorlonia.org/it/mostre) | museo | mostre | domenica e mercoledì |
+| [Villa di Massenzio () – mostre](https://www.villadimassenzio.it/) | museo | mostre | domenica e mercoledì |
+| [antiquarium di Pyrgi e Area archeologica () – mostre](https://www.comune.nettuno.roma.it:443/) | museo | mostre | domenica e mercoledì |
+| [Teatro Ambra Jovinelli () – programma](https://www.ambrajovinelli.org/category/stagione-in-corso/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Belli () – programma](https://teatrobelli.it/stagioni.php) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Brancaccio () – programma](https://teatrobrancaccio.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Italia () – programma](https://teatroitalia.info/spettacoli) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Mongiovino () – programma](https://www.accettellateatro.it/programmazione-per-le-scuole/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Palladium () – programma](https://teatropalladium.uniroma3.it/stagione/accordi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Parioli () – programma](https://www.ilparioli.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Quirino () – programma](https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Traiano () – programma](https://www.teatrotraianocivitavecchia.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -699,13 +736,50 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo della Fondazione Fioroni (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Ossario di Custoza (Sommacampagna) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Museo africano di Verona (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Dorian Gray (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
-- **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
-- **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Salone Margherita () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Teatro Arcobaleno () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Teatro Olimpico () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
+- **Teatro Sistina () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Capo di Bove () – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Casa di Pirandello () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Chiostro del Bramante () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Cinema Sala Trevi - Alberto Sordi () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Galleria comunale d'arte moderna e contemporanea () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Galleria nazionale di Palazzo Corsini () – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Lapidario di San Paolo fuori le mura () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **MAXXI - Museo nazionale delle arti del XXI secolo () – mostre**: dal censimento dei luoghi del 2026-12-07 (36 date nei prossimi sei mesi)
+- **Musei Capitolini () – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo Aristaios () – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **Museo Canonica () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo Carlo Bilotti () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo Geofisico di Rocca di Papa () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo Venanzo Crocetti () – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo centrale del Risorgimento () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo civico di zoologia di Roma () – mostre**: dal censimento dei luoghi del 2026-12-07 (30 date nei prossimi sei mesi)
+- **Museo del Saxofono () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo del Teatro Argentina () – mostre**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo del giocattolo () – mostre**: dal censimento dei luoghi del 2026-12-07 (33 date nei prossimi sei mesi)
+- **Museo dell'Ara Pacis () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Museo dell'Astronomia e Planetario () – mostre**: dal censimento dei luoghi del 2026-12-07 (22 date nei prossimi sei mesi)
+- **Museo della Repubblica Romana e della memoria garibaldina () – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Museo di Roma a palazzo Braschi () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo di Roma in Trastevere () – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo di geopaleontologia e preistoria dei Colli Albani () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Museo diffuso di Testaccio () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Museo napoleonico di Roma () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo nazionale etrusco di Villa Giulia () – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Palazzo Chigi () – mostre**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Palazzo Pallavicini Rospigliosi () – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Palazzo delle Esposizioni () – mostre**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Spezieria di Santa Maria della Scala () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Villa di Massenzio () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **antiquarium di Pyrgi e Area archeologica () – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Teatro Ambra Jovinelli () – programma**: dal censimento dei luoghi del 2026-12-07 (37 date nei prossimi sei mesi)
+- **Teatro Belli () – programma**: dal censimento dei luoghi del 2026-12-07 (164 date nei prossimi sei mesi)
+- **Teatro Brancaccio () – programma**: dal censimento dei luoghi del 2026-12-07 (38 date nei prossimi sei mesi)
+- **Teatro Italia () – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
+- **Teatro Mongiovino () – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Teatro Palladium () – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Teatro Parioli () – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Teatro Quirino () – programma**: dal censimento dei luoghi del 2026-12-07 (20 date nei prossimi sei mesi)
+- **Teatro Traiano () – programma**: dal censimento dei luoghi del 2026-12-07 (12 date nei prossimi sei mesi)
