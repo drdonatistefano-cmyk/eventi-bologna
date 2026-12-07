@@ -761,31 +761,47 @@ function costruisci(citta){
   if(SV&&citta===stato.citta)d.k.unshift(SV);
   D[citta]=d;
 }
+/* 7/12/2026 10:56 (Stefano: «sì, parti» = disegnare la pagina senza aspettare cinema, incontri e sport):
+   all'apertura si aspettano solo gli spettacoli dei prossimi 14 giorni (eventi-presto.js), i club (serate.js) e la sezione
+   che si sta guardando (quella ricordata o quella di un link ?apri=); gli altri file arrivano subito dopo, insieme a
+   eventi-resto.js, e i numeri delle sezioni si completano senza spostare quello che si sta guardando.
+   COMPLETO[citta] diventa vero solo quando è arrivato tutto: i link ?luogo= e ?apri= lo aspettano come prima.
+   Ogni file si legge appena arriva (prima si leggevano tutti alla fine). */
+function sezioniSubito(){var p={k:1,s:1};p[stato.sez]=1;
+  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimcp]-/.test(a))p[a[0]]=1;return p}
+function leggiSez(cart,v,s,R,f){return carica(conImpronta(cart,f||s.file,v)).then(function(){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
-  return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0];
-    var file=SEZ.map(function(s){return s.k==="s"?"eventi-presto.js":s.file});
-    return Promise.all(file.map(function(f){return carica(conImpronta(cart,f,v))})).then(function(){
-      var R={};SEZ.forEach(function(s){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null});
+  return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0],R={},pr=sezioniSubito();
+    var subito=SEZ.filter(function(s){return pr[s.k]}),dopo=SEZ.filter(function(s){return !pr[s.k]});
+    SEZ.forEach(function(s){R[s.k]=[]});
+    return Promise.all(subito.map(function(s){return leggiSez(cart,v,s,R,s.k==="s"?"eventi-presto.js":null)})).then(function(){
       R.eventi=R.s;R.serate=R.k;R.parziale=!!(window.ACH_VERSIONI&&v["eventi-presto"]);RAW[citta]=R;
-      if(!v["eventi-presto"]){COMPLETO[citta]=true}
+      var manca=[];
+      if(v["eventi-presto"])manca.push(function(){return resto(citta,cart,v)});
+      if(dopo.length)manca.push(function(){return Promise.all(dopo.map(function(s){return leggiSez(cart,v,s,RAW[citta])})).then(function(){
+        R.serate=R.k;costruisci(citta);rinfresca(citta)})});
+      if(!manca.length)COMPLETO[citta]=true;
       costruisci(citta);
-      if(!COMPLETO[citta])ATTESA[citta]=new Promise(function(ok){setTimeout(function(){resto(citta,cart,v).then(ok,ok)},0)});
+      if(manca.length)ATTESA[citta]=new Promise(function(ok){setTimeout(function(){
+        Promise.all(manca.map(function(f){return f().catch(function(){})})).then(function(){COMPLETO[citta]=true;ok()},ok)},0)});
     });
   });
 }
 var ATTESA={};
 function resto(citta,cart,v){
   window.EVENTI_RESTO=null;
-  return ATTESA[citta]=carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){
+  return carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){
     var r=(window.EVENTI_RESTO&&window.EVENTI_RESTO.eventi)||[];window.EVENTI_RESTO=null;
-    RAW[citta].eventi=RAW[citta].eventi.concat(r);COMPLETO[citta]=true;costruisci(citta);
-    if(citta!==stato.citta)return;
-    var P=document.querySelector("#vista .elenco-pag"),sc=P?P.scrollTop:0,comp=document.body.classList.contains("compatto");
-    if(stato.vista==="luogo"||document.getElementById("schermo")&&!document.getElementById("schermo").hidden){disegnaSezioni();return}
-    tutto();var P2=document.querySelector("#vista .elenco-pag");if(P2)P2.scrollTop=sc;compatta(comp);
+    RAW[citta].eventi=RAW[citta].s=RAW[citta].eventi.concat(r);costruisci(citta);rinfresca(citta);
   });
+}
+function rinfresca(citta){   // ridisegna con i dati arrivati dopo, lasciando la pagina dov'era
+  if(citta!==stato.citta)return;
+  var P=document.querySelector("#vista .elenco-pag"),sc=P?P.scrollTop:0,comp=document.body.classList.contains("compatto");
+  if(stato.vista==="luogo"||document.getElementById("schermo")&&!document.getElementById("schermo").hidden){disegnaSezioni();return}
+  tutto();var P2=document.querySelector("#vista .elenco-pag");if(P2)P2.scrollTop=sc;compatta(comp);
 }
 function completo(citta){return COMPLETO[citta]?Promise.resolve():(ATTESA[citta]||Promise.resolve())}
 function tipoLuogo(n,sez){n=pianoT(n);

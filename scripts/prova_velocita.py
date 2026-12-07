@@ -25,6 +25,8 @@ for p in pagine:
         errori.append(f"{nome}: il foglio di stile della carta blocca ancora il disegno")
     if "function caricaMappa()" not in t or "caricaMappa().then" not in t:
         errori.append(f"{nome}: la mappa non chiede la carta con caricaMappa() prima di usarla")
+    if "function sezioniSubito()" not in t or "rinfresca(citta)" not in t:
+        errori.append(f"{nome}: all'apertura si aspettano ancora tutte le sezioni invece di quelle che servono subito")
     if "mappaConCalma();" not in t:
         errori.append(f"{nome}: la carta non viene preparata con calma dopo il primo disegno")
     i = t.find("function vistaMappa(")
@@ -60,6 +62,14 @@ try:
             prima = [u for (t, u) in chieste if "leaflet" in u and t <= disegno]
             if prima:
                 errori.append("nel browser la carta è stata chiesta prima che la pagina fosse disegnata")
+            # le sezioni secondarie (cinema, incontri, sport, mostre) arrivano dopo il primo disegno e completano i numeri
+            # (sezioni: Clubs, Spettacoli, Incontri, Mostre, Cinema, Sport): i numeri di Incontri, Mostre e Cinema compaiono dopo
+            try:
+                pg.wait_for_function("(function(){var b=document.querySelectorAll('#sezioni button');"
+                                     "return b.length===6&&[2,3,4].every(function(i){return b[i].querySelector('small')})})()",
+                                     timeout=20000)
+            except Exception:  # noqa: BLE001
+                errori.append("dopo il primo disegno i numeri di Incontri, Mostre e Cinema non sono arrivati")
             pg.click('button[data-v="mappa"]')
             pg.wait_for_selector("#carta.leaflet-container", timeout=20000)
             if err:
