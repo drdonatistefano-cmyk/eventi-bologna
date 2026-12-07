@@ -1,6 +1,6 @@
 {
  "sigla": "rn",
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "luoghi": [
   {
    "nome": "Multiplex Le Befane",
@@ -21,6 +21,51 @@
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   },
   {
+   "nome": "Museo La Casa Rossa di Alfredo Panzini",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "biblioteca",
+   "sito": "http://www.casapanzini.it",
+   "pagina": "https://www.casapanzini.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Don Milani",
+   "comune": "Poggio Torriana",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.verucchio.rn.it/biblioteca",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Riccione",
+   "comune": "Riccione",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.riccione.rn.it/biblioteca",
+   "pagina": "https://www.comune.riccione.rn.it/it/events",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Centrale Campus di Rimini",
+   "comune": "Rimini",
+   "cat": "biblioteca",
+   "sito": "https://www.unibo.it/it/campus-rimini/biblioteca",
+   "pagina": "https://rimini.sba.unibo.it/eventi",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale Publio Francesco Modesti",
+   "comune": "Saludecio",
+   "cat": "biblioteca",
+   "sito": "https://www.comunesaludecio.it/index.php/biblioteca",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
    "nome": "Cinema Multisala Settebello",
    "comune": "Rimini",
    "cat": "cinema",
@@ -36,6 +81,600 @@
    "sito": "https://www.cinemafulgor.com/",
    "pagina": "https://www.cinemafulgor.com/",
    "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "",
+   "cat": "museo",
+   "sito": "https://parcozolfomarcheromagna.it/",
+   "pagina": "https://parcozolfomarcheromagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "La Casa Rossa",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "museo",
+   "sito": "http://www.casapanzini.it/",
+   "pagina": "https://www.casapanzini.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Radio d'Epoca",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "museo",
+   "sito": "https://www.comune.bellaria-igea-marina.rn.it/cultura/cms/page/musei-radiodepoca/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo delle conchiglie",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "museo",
+   "sito": "http://www.comune.bellaria-igea-marina.rn.it",
+   "pagina": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/bim-christmas-2026-2027",
+   "date_future": 31,
+   "esito": "ok"
+  },
+  {
+   "nome": "Noi. Museo della Storia e della Memoria",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "museo",
+   "sito": "https://www.comune.bellaria-igea-marina.rn.it/cultura/cms/page/noimuseo-noimuseo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Casteldelci - Casa Museo",
+   "comune": "Casteldelci",
+   "cat": "museo",
+   "sito": "https://www.comune.casteldelci.rn.it/luogo/casa-museo-sandro-colarieti",
+   "pagina": "https://www.comune.casteldelci.rn.it/luogo/casa-museo-sandro-colarieti",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro della Regina",
+   "comune": "Cattolica",
+   "cat": "museo",
+   "sito": "https://comune.cattolica.rn.it/it/vivere/755956",
+   "pagina": "https://comune.cattolica.rn.it/it/vivere/755956",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Marco Simoncelli - La storia del Sic",
+   "comune": "Coriano",
+   "cat": "museo",
+   "sito": "https://lastoriadelsic.com/",
+   "pagina": "https://lastoriadelsic.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo naturalistico della riserva orientata di Onferno",
+   "comune": "Gemmano",
+   "cat": "museo",
+   "sito": "http://www.grotteonferno.it",
+   "pagina": "https://www.urlaub-in-italien.de/grotte-di-onferno-grotten-von-onferno/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Forte di San Leo",
+   "comune": "Maiolo",
+   "cat": "museo",
+   "sito": "https://www.musleo.com/",
+   "pagina": "https://www.musleo.com/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'arte sacra di San Leo",
+   "comune": "Maiolo",
+   "cat": "museo",
+   "sito": "http://comune.san-leo.ps.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Mostra permanente delle maioliche mondainesi",
+   "comune": "Mondaino",
+   "cat": "museo",
+   "sito": "https://comune.mondaino.rn.it/vivere-il-comune/luoghi/mostra-fisarmoniche-galanti/",
+   "pagina": "https://comune.mondaino.rn.it/vivere-il-comune/luoghi/mostra-fisarmoniche-galanti/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo paleontologico comunale",
+   "comune": "Mondaino",
+   "cat": "museo",
+   "sito": "http://www.mondaino.com",
+   "pagina": "https://comune.mondaino.rn.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Collezione Permanente della Rocca Malatestiana",
+   "comune": "Montefiore Conca",
+   "cat": "museo",
+   "sito": "https://www.comune.montefiore-conca.rn.it/rocca-di-montefiore-conca/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della Linea dei Goti di Montegridolfo",
+   "comune": "Montegridolfo",
+   "cat": "museo",
+   "sito": "http://museolineadeigoti.altervista.org/",
+   "pagina": "http://museolineadeigoti.altervista.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Linea Gotica Orientale",
+   "comune": "Montescudo-Monte Colombo",
+   "cat": "museo",
+   "sito": "http://comune-montescudo-montecolombo.rn.it/museo-della-linea-gotica-orientale/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo etnografico di Valliano",
+   "comune": "Montescudo-Monte Colombo",
+   "cat": "museo",
+   "sito": "http://comune-montescudo-montecolombo.rn.it/vivere-il-comune-e-il-territorio/i-musei-montescudo-montecolombo/museo-etnografico-valliano/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "Novafeltria",
+   "cat": "museo",
+   "sito": "https://www.museosulphur.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "museo Sulphur",
+   "comune": "Novafeltria",
+   "cat": "museo",
+   "sito": "https://www.museosulphur.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "museo pinacoteca Gualtieri \"lo splendore del reale\"",
+   "comune": "Novafeltria",
+   "cat": "museo",
+   "sito": "https://www.gualtierimuseum.it/",
+   "pagina": "https://www.gualtierimuseum.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Mateureka - Museo del calcolo",
+   "comune": "Pennabilli",
+   "cat": "museo",
+   "sito": "https://www.mateureka.it/",
+   "pagina": "https://www.mateureka.it/prolungata-mostra-leonardo-da-vinci.html",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Naturalistico del Parco Sasso Simone e Simoncello",
+   "comune": "Pennabilli",
+   "cat": "museo",
+   "sito": "https://sassosimonesimoncello.it/museo-naturalistico-sasso-simone/",
+   "pagina": "https://sassosimonesimoncello.it/museo-naturalistico-sasso-simone/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo diocesano del Montefeltro",
+   "comune": "Pennabilli",
+   "cat": "museo",
+   "sito": "https://www.museoiluoghidellanima.it/angelo-coi-baffi",
+   "pagina": "https://www.museoiluoghidellanima.it/angelo-coi-baffi",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Mulino Sapignoli",
+   "comune": "Poggio Torriana",
+   "cat": "museo",
+   "sito": "http://www.pubbliesercizipoggioberni.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Ossevatorio Naturalistico Valmarecchia",
+   "comune": "Poggio Torriana",
+   "cat": "museo",
+   "sito": "https://www.atlantide.net/amaparco/osservatorio-naturalistico-valmarecchia/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Galleria d'arte moderna e contemporanea \"Villa Franceschi\"",
+   "comune": "Riccione",
+   "cat": "museo",
+   "sito": "https://www.comune.riccione.rn.it/villafranceschi",
+   "pagina": "https://www.comune.riccione.rn.it/it/events",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Nazionale del Motociclo",
+   "comune": "Riccione",
+   "cat": "museo",
+   "sito": "https://www.museomotociclo.it/",
+   "pagina": "https://www.museomotociclo.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Territorio \"Luigi Ghirotti\"",
+   "comune": "Riccione",
+   "cat": "museo",
+   "sito": "https://www.comune.riccione.rn.it/museodelterritorio",
+   "pagina": "https://www.comune.riccione.rn.it/it/events",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo degli sguardi. Raccolte etnografiche di Rimini",
+   "comune": "Rimini",
+   "cat": "museo",
+   "sito": "https://www.museicomunalirimini.it/musei/museo-degli-sguardi-raccolte-etnografiche-rimini",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della città di Rimini Luigi Tonini",
+   "comune": "Rimini",
+   "cat": "museo",
+   "sito": "https://museicomunalirimini.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Palazzi dell'Arte Rimini",
+   "comune": "Rimini",
+   "cat": "museo",
+   "sito": "https://palazziarterimini.it/",
+   "pagina": "https://palazziarterimini.it/mostre/rimini-rinascimenti/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Parco tematico e Museo dell'Aviazione",
+   "comune": "Rimini",
+   "cat": "museo",
+   "sito": "https://www.museoaviazione.com/",
+   "pagina": "https://www.museoaviazione.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Tesoro della Cattedrale di Rimini",
+   "comune": "Rimini",
+   "cat": "museo",
+   "sito": "http://www.diocesi.rimini.it",
+   "pagina": "https://www.diocesi.rimini.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro Studi Naturalistici Valconca - Museo di storia naturale",
+   "comune": "San Giovanni in Marignano",
+   "cat": "museo",
+   "sito": "https://csnvalconca.wixsite.com/website",
+   "pagina": "https://csnvalconca.wixsite.com/website",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Piadina Experience",
+   "comune": "San Giovanni in Marignano",
+   "cat": "museo",
+   "sito": "https://piadinaexperience.com/",
+   "pagina": "https://piadinaexperience.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Raccolta storica e archeologica",
+   "comune": "San Giovanni in Marignano",
+   "cat": "museo",
+   "sito": "http://www.comune.san-giovanni-in-marignano.rn.it",
+   "pagina": "https://comune.san-giovanni-in-marignano.rn.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ecomuseo del Tartufo",
+   "comune": "Sant'Agata Feltria",
+   "cat": "museo",
+   "sito": "https://www.comune.santagatafeltria.rn.it/c041055/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/4",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "La Rocca delle Fiabe",
+   "comune": "Sant'Agata Feltria",
+   "cat": "museo",
+   "sito": "http://www.roccadellefiabe.it",
+   "pagina": "https://www.roccadellefiabe.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle Arti Rurali",
+   "comune": "Sant'Agata Feltria",
+   "cat": "museo",
+   "sito": "https://www.museoartirurali.info/",
+   "pagina": "https://www.museoartirurali.info/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Rocca Fregoso",
+   "comune": "Sant'Agata Feltria",
+   "cat": "museo",
+   "sito": "https://www.roccadellefiabe.it/",
+   "pagina": "https://www.roccadellefiabe.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "Sant'Agata Feltria",
+   "cat": "museo",
+   "sito": "https://parcozolfomarcheromagna.it/",
+   "pagina": "https://parcozolfomarcheromagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "MET Museo Etnografico degli usi e costumi della gente di Romagna",
+   "comune": "Santarcangelo di Romagna",
+   "cat": "museo",
+   "sito": "http://www.metweb.org/met/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo della radio e delle telecomunicazioni",
+   "comune": "Santarcangelo di Romagna",
+   "cat": "museo",
+   "sito": "https://marcogore62.wixsite.com/museodelbottone",
+   "pagina": "https://marcogore62.wixsite.com/museodelbottone",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Gualtieri",
+   "comune": "Talamello",
+   "cat": "museo",
+   "sito": "http://www.gualtierimuseum.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "Talamello",
+   "cat": "museo",
+   "sito": "https://parcozolfomarcheromagna.it/",
+   "pagina": "https://parcozolfomarcheromagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico archeologico di Verucchio",
+   "comune": "Verucchio",
+   "cat": "museo",
+   "sito": "http://www.museoarcheologicoverucchio.it",
+   "pagina": "https://www.museoarcheologicoverucchio.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Beky Bay",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "musica",
+   "sito": "https://bekybay.com/",
+   "pagina": "https://bekybay.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Bikini Disco Dinner",
+   "comune": "Cattolica",
+   "cat": "musica",
+   "sito": "https://www.bikinidiscodinner.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Cocoricò",
+   "comune": "Riccione",
+   "cat": "musica",
+   "sito": "https://www.cocorico.it/",
+   "pagina": "https://www.cocorico.it/next-events/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Space",
+   "comune": "Riccione",
+   "cat": "musica",
+   "sito": "https://spacericcione.com/",
+   "pagina": "https://spacericcione.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Carnaby Club",
+   "comune": "Rimini",
+   "cat": "musica",
+   "sito": "https://www.carnaby.it/",
+   "pagina": "https://www.carnaby.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Coconuts",
+   "comune": "Rimini",
+   "cat": "musica",
+   "sito": "https://www.coconuts.it/",
+   "pagina": "https://coconuts.it/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Astra",
+   "comune": "Bellaria-Igea Marina",
+   "cat": "teatro",
+   "sito": "https://www.teatroastrabim.it/",
+   "pagina": "https://www.teatroastrabim.it/altri-eventi/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Corte Coriano",
+   "comune": "Coriano",
+   "cat": "teatro",
+   "sito": "http://www.corianoteatro.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro dimora dell‘Arboreto",
+   "comune": "Mondaino",
+   "cat": "teatro",
+   "sito": "https://www.arboreto.org/",
+   "pagina": "https://www.arboreto.org/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "teatro comunale Malatesta",
+   "comune": "Montefiore Conca",
+   "cat": "teatro",
+   "sito": "https://www.romagna.net/montefiore-conca/luoghi-di-interesse/teatro-comunale-malatesta/",
+   "pagina": "https://www.romagna.net/eventi/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Francesco Rosaspina",
+   "comune": "Montescudo-Monte Colombo",
+   "cat": "teatro",
+   "sito": "https://comune-montescudo-montecolombo.rn.it/vivere-il-comune-e-il-territorio/il-teatro/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Vittoria",
+   "comune": "Pennabilli",
+   "cat": "teatro",
+   "sito": "http://www.teatrivalmarecchia.it/pennabilli.asp",
+   "pagina": "http://www.teatrivalmarecchia.it/stagione_novafeltria.asp",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Accademia Antonella Bartolacci \"La danza a Riccione\"",
+   "comune": "Riccione",
+   "cat": "teatro",
+   "sito": "http://accademiariccione.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Centro Andrej Tarkovskij",
+   "comune": "Rimini",
+   "cat": "teatro",
+   "sito": "https://riminiturismo.it/guida-pratica/fiere-e-congressi/centro-andrej-tarkovskij",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Corte degli Agostiniani",
+   "comune": "Rimini",
+   "cat": "teatro",
+   "sito": "https://www.teatrogalli.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Amintore Galli",
+   "comune": "Rimini",
+   "cat": "teatro",
+   "sito": "https://www.teatrogalli.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Ermete Novelli",
+   "comune": "Rimini",
+   "cat": "teatro",
+   "sito": "http://www.teatroermetenovelli.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa Motus",
+   "comune": "San Giovanni in Marignano",
+   "cat": "teatro",
+   "sito": "https://www.casamotus.com/",
+   "pagina": "https://www.casamotus.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Angelo Mariani",
+   "comune": "Sant'Agata Feltria",
+   "cat": "teatro",
+   "sito": "http://www.teatromariani.it/",
+   "pagina": "https://www.teatromariani.it/stagione-2023-24/",
+   "date_future": 8,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo vivente delle Arti grafiche Pazzini 130 anni",
+   "comune": "Verucchio",
+   "cat": "teatro",
+   "sito": "http://www.pazzinieditore.it",
+   "pagina": "https://www.pazzinieditore.it/sezione/eventi/",
+   "date_future": 2,
    "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
   }
  ]
