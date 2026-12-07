@@ -1,0 +1,23 @@
+name: Testi delle pagine per le descrizioni
+# 8/12/2026 (province nuove): per le schede con descrizione generica delle sigle in dati/testi_fonti.txt stampa il testo delle
+# pagine «fonte» (non TicketOne), come materiale per scrivere a mano le descrizioni con parole nostre. Non salva niente.
+on:
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/testi_fonti.txt"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: testi-fonti-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  testi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Testi
+        run: python3 -u scripts/testi_fonti.py $(grep -v '^#' dati/testi_fonti.txt)
