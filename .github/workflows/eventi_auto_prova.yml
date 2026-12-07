@@ -1,10 +1,10 @@
 name: Lettura automatica di alcune città (ramo di prova)
 # 7/12/2026: sulla mappa delle fonti di una provincia non serve rifare tutte le 12 città (80 minuti): su un ramo
 # claude/events-fonti-* si scrivono le sigle in dati/prova_auto.txt e la lettura gira solo per quelle e salva sul ramo.
+# 7/12/2026 18:40: SOSTITUITO da «Eventi e mostre automatici», che legge le città in parallelo anche sui rami di prova
+# (dati/prova_auto.txt). Resta solo da lanciare a mano; si può togliere col sì di Stefano.
 on:
-  push:
-    branches: ["claude/events-fonti-*"]
-    paths: ["dati/prova_auto.txt"]
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
