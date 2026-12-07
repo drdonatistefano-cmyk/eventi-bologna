@@ -63,7 +63,10 @@ jobs:
       - name: Pagine del programma di teatri e locali nella mappa delle fonti
         if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
         run: |
-          if [ "${{ github.event.inputs.lavoro }}" = "cinema" ]; then python3 scripts/calendari_luoghi.py --tutte --cat cinema --applica; else python3 scripts/calendari_luoghi.py --tutte --applica; fi
+          # 7/12/2026: con delle province scelte, i calendari solo di quelle (prima --tutte in ogni lancio: tre lanci = tre volte tutto)
+          SIGLE=$(echo "${{ github.event.inputs.citta }}" | tr ' ' '\n' | sed -E 's/^nuova:([a-z]{2}):.*/\1/' | grep -E '^[a-z]{2}$' | tr '\n' ' ')
+          QUALI=""; for x in $SIGLE; do QUALI="$QUALI --citta $x"; done; [ -n "$QUALI" ] || QUALI="--tutte"
+          if [ "${{ github.event.inputs.lavoro }}" = "cinema" ]; then python3 scripts/calendari_luoghi.py $QUALI --cat cinema --applica; else python3 scripts/calendari_luoghi.py $QUALI --applica; fi
           python3 scripts/fonti.py --controlla && python3 scripts/fonti.py --scrivi && python3 scripts/fonti.py --md
           python3 scripts/copertura.py >/dev/null   # tabella provincia × sezione (dati/COPERTURA.md)
       - name: Salva
