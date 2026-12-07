@@ -3,21 +3,40 @@ name: Cartelloni letti da GitHub
 # testo e candidati nel ramo «cartelloni». Il giro di Claude del lunedì legge solo quei file:
 # niente Firecrawl, niente pagine aperte da Claude (REGOLE §1). I link TicketOne sugli eventi già in
 # guida li scrive subito, passando da aggiorna.py. Domenica sera, dopo la sentinella.
+# 7/12/2026 (Stefano: «operazioni veloci»): una macchina per città, tutte insieme; un ultimo lavoro salva.
 on:
   schedule:
     - cron: "7 22 * * 0"
   workflow_dispatch:
     inputs:
       citta:
-        description: "Città (bo mi ...)"
-        default: "bo mi ra fe mo fc fi pc re pr to rn"
+        description: "Città (vuoto = tutte le accese)"
+        default: ""
 permissions:
   contents: write
 concurrency: { group: cartelloni, cancel-in-progress: false }
 jobs:
+  elenco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      citta: ${{ steps.c.outputs.citta }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: dati }
+      - id: c
+        env: { SCELTE: "${{ github.event.inputs.citta }}" }
+        run: |
+          L="$SCELTE"; [ -n "$L" ] || L=$(python3 -c "import json;print(' '.join(json.load(open('dati/citta_attive.json'))['attive']))")
+          echo "citta=$(python3 -c "import json,re,sys;print(json.dumps([x for x in sys.argv[1].split() if re.fullmatch(r'[a-z]{2}',x)]))" "$L")" >> "$GITHUB_OUTPUT"
   leggi:
+    needs: elenco
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        sigla: ${{ fromJSON(needs.elenco.outputs.citta) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,14 +47,42 @@ jobs:
         run: |
           mkdir -p /tmp/car
           if git fetch -q --depth=1 origin cartelloni; then git archive FETCH_HEAD | tar -x -C /tmp/car; fi
-      - name: Leggi
+      - name: Leggi ${{ matrix.sigla }}
+        run: python3 scripts/cartelloni.py "${{ matrix.sigla }}" /tmp/car || echo "::warning::${{ matrix.sigla }} non completata"
+      - name: Prepara i risultati
+        env: { S: "${{ matrix.sigla }}" }
         run: |
-          for c in ${{ github.event.inputs.citta || 'bo mi ra fe mo fc fi pc re pr to rn' }}; do
-            python3 scripts/cartelloni.py "$c" /tmp/car || echo "::warning::$c non completata"
+          C=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as K;print(K.TUTTE['$S'][1] or '.')")
+          mkdir -p /tmp/out/car /tmp/out/guida/"$C"
+          [ -d "/tmp/car/$S" ] && cp -r "/tmp/car/$S" /tmp/out/car/
+          cp "$C/eventi.js" /tmp/out/guida/"$C"/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with: { name: "cartelloni-${{ matrix.sigla }}", path: /tmp/out, retention-days: 2 }
+  salva:
+    needs: [elenco, leggi]
+    if: ${{ always() && needs.elenco.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/arrivi }
+      - name: Rimetti insieme cartelloni e link TicketOne
+        run: |
+          mkdir -p /tmp/car
+          if git fetch -q --depth=1 origin cartelloni; then git archive FETCH_HEAD | tar -x -C /tmp/car; fi
+          F=""
+          for d in /tmp/arrivi/cartelloni-*; do
+            [ -d "$d/car" ] && cp -r "$d/car/." /tmp/car/
+            if [ -d "$d/guida" ]; then
+              for f in $(cd "$d/guida" && find . -name eventi.js | sed 's#^\./##'); do cp "$d/guida/$f" "$f"; F="$F $f"; done
+            fi
           done
+          echo "$F" > /tmp/guida.txt
       - name: Salva i link TicketOne nella guida
-        run: |
-          bash scripts/salva.sh "Cartelloni, link TicketOne $(date +%F)" eventi.js milano/eventi.js ravenna/eventi.js ferrara/eventi.js modena/eventi.js forli-cesena/eventi.js firenze/eventi.js piacenza/eventi.js reggio-emilia/eventi.js parma/eventi.js torino/eventi.js rimini/eventi.js
+        run: bash scripts/salva.sh "Cartelloni, link TicketOne $(date +%F)" $(cat /tmp/guida.txt)
       - name: Salva testi e candidati nel ramo cartelloni
         run: |
           set -e
