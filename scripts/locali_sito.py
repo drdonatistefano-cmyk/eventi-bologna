@@ -194,6 +194,23 @@ def m_ics(c):
     return out
 
 
+def m_ics_pagine(c):
+    """7/12/2026 (Stefano: «fai una ricerca più accurata su Piacenza»): siti-agenda come vivipiacenza.it, dove ogni evento ha il
+    suo calendario «<pagina evento>.ics». url: pagine elenco (lista); link: espressione delle pagine evento; max: quante."""
+    out, visti = [], []
+    for pg in (c["url"] if isinstance(c["url"], list) else [c["url"]]):
+        if not permesso(pg): continue
+        f, h = get(pg)
+        for a in re.findall(r'href="([^"#?]+)"', h or ""):
+            a = urllib.parse.urljoin(f, html.unescape(a))
+            if re.search(c.get("link", r"/eventi/[a-z0-9-]+$"), a) and a not in visti: visti.append(a)
+    for a in visti[:c.get("max", 150)]:
+        for e in m_ics({"url": a.rstrip("/") + ".ics"}):
+            e["fonte"] = e.get("fonte") or a
+            out.append(e)
+    return out
+
+
 def scopri(base, rx):
     """Pagina del calendario: tra prima pagina e link «eventi/calendario/programma…» quella con più link a pagine evento."""
     f, h = get(base)
@@ -300,7 +317,7 @@ def m_elenco(c):
 GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo)\s*$")
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco}
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine}
 
 
 def leggi(c):
@@ -328,7 +345,11 @@ def leggi(c):
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
-        if c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
+        if c.get("luogo_da_evento") and not e.get("sede"): continue
+        if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
+            luogo, com = luogo_comune(e["sede"], c)
+            if not luogo: continue   # un'agenda senza il nome del luogo non dice dove: si salta
+        elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
@@ -346,6 +367,24 @@ def leggi(c):
     unite = [e for e in unite if not GENERICI.match(e["titolo"])]
     unite.sort(key=lambda e: (e["data"], e["ora"]))
     return unite, "ok"
+
+
+def luogo_comune(sede, c):
+    """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
+    parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
+    if not parti: return None, None
+    luogo = parti[0]
+    com = None
+    try:
+        comuni = {x.lower(): x for x in _CC.comuni(c["citta"])} if c.get("citta") else {}
+    except Exception:
+        comuni = {}
+    for x in reversed(parti):
+        k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
+        if k in comuni: com = comuni[k]; break
+    if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo)\b", luogo) or luogo.lower() in comuni:
+        luogo = None   # senza nome del luogo: resta il nome della fonte
+    return luogo, com
 
 
 def config(citta):

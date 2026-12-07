@@ -388,6 +388,30 @@
    "url": "https://visitpiacenza.it/events/",
    "genere": "Teatro",
    "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
+  },
+  {
+   "nome": "vivipiacenza – musica",
+   "comune": "Piacenza",
+   "citta": "pc",
+   "metodo": "ics_pagine",
+   "url": [
+    "https://vivipiacenza.it/agenda/musica"
+   ],
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 120
+  },
+  {
+   "nome": "vivipiacenza – teatro",
+   "comune": "Piacenza",
+   "citta": "pc",
+   "metodo": "ics_pagine",
+   "url": [
+    "https://vivipiacenza.it/agenda/teatro"
+   ],
+   "luogo_da_evento": true,
+   "genere": "Teatro",
+   "max": 120
   }
  ],
  "rn": [
