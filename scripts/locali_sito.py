@@ -363,7 +363,7 @@ def leggi(c):
         if c.get("luogo_da_evento") and not e.get("sede"): continue
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             luogo, com = luogo_comune(e["sede"], c)
-            if not luogo: continue   # un'agenda senza il nome del luogo non dice dove: si salta
+            if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
@@ -397,6 +397,15 @@ def luogo_comune(sede, c):
     for x in reversed(parti):
         k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
         if k in comuni: com = comuni[k]; break
+    if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
+        altri = set()
+        for k in getattr(_CC, "CITTA", {}):
+            if k != c.get("citta"):
+                try: altri |= {x.lower() for x in _CC.comuni(k)}
+                except Exception: pass
+        altri |= {"bologna", "milano"} - set(comuni)
+        if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
+            return None, "FUORI"
     if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo)\b", luogo) or luogo.lower() in comuni:
         luogo = None   # senza nome del luogo: resta il nome della fonte
     return luogo, com

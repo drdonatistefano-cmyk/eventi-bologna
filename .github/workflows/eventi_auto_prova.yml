@@ -25,7 +25,8 @@ jobs:
         run: |
           F=""
           for s in $(cat dati/prova_auto.txt); do
-            c=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(C.CITTA['$s']['cartella'] if '$s'!='bo' else '.')")
+            # 7/12/2026: TUTTE comprende anche Bologna e Milano (CITTA no: il giro delle 17:04 ha perso tutto per «KeyError: 'mi'»)
+            c=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(C.TUTTE['$s'][1] or '.')")
             F="$F $c/eventi.js $c/mostre.js dati/auto_$s.json"
           done
           bash scripts/salva.sh "Lettura automatica di prova $(date +%F) $(cat dati/prova_auto.txt)" $F

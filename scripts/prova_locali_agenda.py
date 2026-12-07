@@ -21,5 +21,6 @@ z = L.m_ics.__wrapped__ if hasattr(L.m_ics, "__wrapped__") else None
 PAG["https://x.it/z.ics"] = "BEGIN:VEVENT\nDTSTART:20270115T200000Z\nSUMMARY:Michael\nEND:VEVENT"
 r = L.m_ics({"url": "https://x.it/z.ics"})
 if not r or r[0]["ora"] != "21:00": D.append(f"ora UTC non passata all'ora italiana: {r}")
+if L.luogo_comune("Teatro Luigi Rasi, Via di Roma 39, Ravenna", {"citta": "fc"})[1] != "FUORI": D.append("un teatro di Ravenna è finito fra gli eventi di Forlì-Cesena")
 for x in D: print("FALLITA", x)
 print("prova_locali_agenda:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
