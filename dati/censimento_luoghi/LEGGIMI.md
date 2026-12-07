@@ -1768,3 +1768,208 @@ Comuni ISTAT 312 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Front) — osm
 - … e altri 25 (nel file to.json)
 
+## Verona (vr) — 2026-12-07
+
+Fonti: comune esatto 80, osm 219, istat 98, wikidata 284, mymovies 14 · comuni 98 · luoghi 216, già nella guida 0
+Comuni ISTAT 98 · **mancano nel perimetro della guida**: Affi, Albaredo d'Adige, Angiari, Arcole, Badia Calavena, Bardolino, Belfiore, Bevilacqua, Bonavigo, Boschi Sant'Anna, Bosco Chiesanuova, Bovolone, Brentino Belluno, Brenzone sul Garda, Bussolengo, Buttapietra, Caldiero, Caprino Veronese, Casaleone, Castagnaro, Castel d'Azzano, Castelnuovo del Garda, Cavaion Veronese, Cazzano di Tramigna, Cerea, Cerro Veronese, Cologna Veneta, Colognola ai Colli, Concamarise, Costermano sul Garda, Dolcè, Erbezzo, Erbè, Ferrara di Monte Baldo, Fumane, Garda, Gazzo Veronese, Grezzana, Illasi, Isola Rizza, Isola della Scala, Lavagno, Lazise, Legnago, Malcesine, Marano di Valpolicella, Mezzane di Sotto, Minerbe, Montecchia di Crosara, Monteforte d'Alpone, Mozzecane, Negrar di Valpolicella, Nogara, Nogarole Rocca, Oppeano, Palù, Pastrengo, Pescantina, Peschiera del Garda, Povegliano Veronese, Pressana, Rivoli Veronese, Ronco all'Adige, Roncà, Roverchiara, Roveredo di Guà, Roverè Veronese, Salizzole, San Bonifacio, San Giovanni Ilarione, San Giovanni Lupatoto, San Martino Buon Albergo, San Mauro di Saline, San Pietro di Morubio, San Pietro in Cariano, San Zeno di Montagna, Sanguinetto, Sant'Ambrogio di Valpolicella, Sant'Anna d'Alfaedo, Selva di Progno, Soave, Sommacampagna, Sona, Sorgà, Terrazzo, Torri del Benaco, Tregnago, Trevenzuolo, Valeggio sul Mincio, Velo Veronese, Veronella, Vestenanova, Vigasio, Villa Bartolomea, Villafranca di Verona, Zevio, Zimella
+
+### Cinema: 26 da guardare
+- 🔴 **Nuovo** (Caprino Veronese) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/verona/caprinoveronese/21419/
+- 🔴 **Teatro Capitan Bovo** (Isola della Scala) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/verona/isoladellascala/20074/
+- 🔴 **Cinergia** (Legnago) — mymovies, osm · film oggi 12 · https://www.mymovies.it/cinema/verona/legnago/23749/
+- 🔴 **Cinema Cristallo** (San Bonifacio) — mymovies, osm · film oggi 7 · https://www.mymovies.it/cinema/verona/sanbonifacio/5413/
+- 🔴 **UCI Cinemas** (San Giovanni Lupatoto) — mymovies, osm · film oggi 17 · https://ucicinemas.it/cinema/uci-cinemas-verona · https://www.mymovies.it/cinema/verona/sangiovannilupatoto/5002/
+- 🔴 **Cinetorri** (Torri del Benaco) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/verona/torridelbenaco/22468/
+- 🔴 **Arena estiva Fiume** (Verona) — mymovies, osm · film oggi 1 · https://www.cinemafiume.it/ · https://www.mymovies.it/cinema/verona/5416/
+- 🔴 **Cinema Diamante** (Verona) — mymovies, osm · film oggi 1 · https://cinemafiume.it/cinema/cinema-diamante/ · https://www.mymovies.it/cinema/verona/5417/
+- 🔴 **Cinema Pindemonte** (Verona) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/verona/5415/
+- 🔴 **Cinema Teatro Aurora** (Verona) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/verona/20655/
+- 🔴 **Kappadue** (Verona) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/verona/5037/
+- 🔴 **Multisala Rivoli** (Verona) — mymovies, osm, wikidata · film oggi 7 · https://www.multisalarivoli.it/ · https://www.mymovies.it/cinema/verona/20726/
+- 🟠 **The Space Cinemas** (Sona) — osm · http://www.thespacecinema.it/portal/default/cinema/verona#!tab=programmazione
+- ⚪ **Cinema Teatro Nuovo** (Caprino Veronese) — osm
+- ⚪ **4D Cinema** (Castelnuovo del Garda) — osm
+- ⚪ **Cinema Mignon** (Cerea) — osm
+- ⚪ **Cinema Principe** (Cerea) — osm
+- ⚪ **Cinema Teatro Contardo Ferrini** (Cologna Veneta) — osm
+- ⚪ **Cap. Bovo** (Isola della Scala) — osm
+- ⚪ **Andoid 3D** (Lazise) — osm
+- ⚪ **Cinema teatro Salus** (Legnago) — osm
+- ⚪ **David** (San Giovanni Lupatoto) — osm
+- ⚪ **Cinema K2** (Verona) — osm
+- ⚪ **Cinema Nuovo S. Michele** (Verona) — osm
+- ⚪ **Cinema Teatro Alcione** (Verona) — osm
+- ⚪ **Metropol** (Villafranca di Verona) — osm
+
+### Teatri e sale da concerto: 60 da guardare
+- 🟠 **Teatro degli Ulivi** (Brenzone sul Garda) — osm · https://ctgbrenzone.org/teatro-degli-ulivi/
+- 🟠 **Teatro Comunale** (Cologna Veneta) — osm, wikidata
+- 🟠 **CEA - centro educazione artistica** (Grezzana) — osm · https://www.prolocogrezzana.it/
+- 🟠 **Festa Grande Santa Viola** (Grezzana) — osm · https://www.santaviola.com/
+- 🟠 **ValART - Valpantena arts centre** (Grezzana) — osm · https://www.valart.it/
+- 🟠 **Teatro Salieri** (Legnago) — osm, wikidata · http://www.teatrosalieri.it
+- 🟠 **Astra** (San Giovanni Lupatoto) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/verona/sangiovannilupatoto/20624/
+- 🟠 **Cinema Teatro Smeraldo** (Valeggio sul Mincio) — osm · http://www.teatrosmeraldovaleggio.it/
+- 🟠 **Arena di Verona** (Verona) — osm, wikidata · https://www.arena.it/
+- 🟠 **Cineteatro San Massimo** (Verona) — mymovies, osm · film oggi 1 · https://biblioteche.comune.verona.it/nqcontent.cfm?a_id=80135 · https://www.mymovies.it/cinema/verona/20635/
+- 🟠 **Laboratorio Autogestito Paratod@s** (Verona) — osm · https://www.facebook.com/ParatodosVr
+- 🟠 **Modus** (Verona) — osm · https://modusverona.it/
+- 🟠 **Teatro Filarmonico** (Verona) — osm, wikidata · http://www.accademiafilarmonica.org
+- 🟠 **Teatro Nuovo** (Verona) — osm, wikidata · https://www.teatrostabileverona.it/
+- 🟠 **Teatro Ristori** (Verona) — osm, wikidata · https://www.teatroristori.org/
+- 🟠 **Teatro Santa Teresa** (Verona) — osm · https://www.teatrosantateresa.org
+- ⚪ **Palazzo della Cultura "Dino Coltro"** (Albaredo d'Adige) — osm
+- ⚪ **Cinema Teatro Corallo** (Bardolino) — osm
+- ⚪ **Teatro Vittoria** (Bosco Chiesanuova) — osm
+- ⚪ **Teatro Pisciotta** (Casaleone) — wikidata
+- ⚪ **Arena Hawaii** (Castelnuovo del Garda) — osm
+- ⚪ **Gardaland Theatre** (Castelnuovo del Garda) — osm
+- ⚪ **Pagoda Giappoese** (Castelnuovo del Garda) — osm
+- ⚪ **Teatro Comunale Diego Martinelli** (Castelnuovo del Garda) — osm
+- ⚪ **Teatro della Fantasia** (Castelnuovo del Garda) — osm
+- ⚪ **Teatro Arena Torcolo** (Cavaion Veronese) — osm
+- ⚪ **Teatro di Asparetto** (Cerea) — osm
+- ⚪ **Teatro Sociale** (Isola della Scala) — wikidata
+- ⚪ **La Quercia Theatre** (Lazise) — osm
+- ⚪ **Palco Esterno U.S. Army** (Lazise) — osm
+- ⚪ **Lacaòr Teatro all'aperto** (Malcesine) — osm
+- ⚪ **Centro sociale Gioacchino Benini** (Mozzecane) — osm
+- ⚪ **Teatro di verzura** (Negrar di Valpolicella) — osm
+- ⚪ **Animation** (Peschiera del Garda) — osm
+- ⚪ **Teatro Parrocchiale** (Povegliano Veronese) — osm
+- ⚪ **Teatro San Nicolò** (Roverè Veronese) — osm
+- ⚪ **Cinema Teatro Centrale** (San Bonifacio) — osm
+- ⚪ **Teatro Parrocchiale di Castello** (San Giovanni Ilarione) — osm
+- ⚪ **Teatro Parrocchiale di San Giovanni Ilarione** (San Giovanni Ilarione) — osm
+- ⚪ **Circolo NOI** (San Pietro in Cariano) — osm
+- ⚪ **Giovanni Paolo II** (San Pietro in Cariano) — osm
+- ⚪ **Teatro Comunale** (Sanguinetto) — osm
+- ⚪ **Teatro comunale** (Sant'Anna d'Alfaedo) — osm
+- ⚪ **Auditorium Mirella Urbani** (Sommacampagna) — osm
+- ⚪ **Teatro sociale di Villa Bartolomea** (Terrazzo) — osm
+- ⚪ **Auditorium di Tregnago** (Tregnago) — osm
+- ⚪ **Arena Verde** (Trevenzuolo) — osm
+- ⚪ **Sala Prove di via Salisburgo** (Verona) — osm
+- ⚪ **Sara Sperti Art** (Verona) — osm
+- ⚪ **Teatro Blu** (Verona) — osm
+- ⚪ **Teatro Camploy** (Verona) — osm
+- ⚪ **Teatro Canossa** (Verona) — osm
+- ⚪ **Teatro Romano** (Verona) — osm
+- ⚪ **Teatro alle Stimate** (Verona) — osm
+- ⚪ **Sala della comunità** (Vigasio) — osm
+- ⚪ **Teatro Sociale** (Villa Bartolomea) — wikidata
+- ⚪ **Auditorium Comunale** (Villafranca di Verona) — osm
+- ⚪ **Circolo NOI** (Villafranca di Verona) — osm
+- ⚪ **Teatro Comunale** (Villafranca di Verona) — wikidata
+- ⚪ **Ex Municipio** (Zevio) — osm
+
+### Locali con musica: 18 da guardare
+- 🟠 **Caribe** (Cerea) — osm · https://www.caribe.it/
+- 🟠 **Corte degli Angeli** (Cerea) — osm · http://www.cortedegliangeli.com/
+- 🟠 **Danza Si a.s.d.** (San Giovanni Lupatoto) — osm · https://www.danzasi.com/
+- 🟠 **Berfi's Club** (Verona) — osm · http://www.berfis.com
+- 🟠 **Discoteca Love Verona** (Verona) — osm · https://www.discoloveverona.com/
+- 🟠 **Dorian Gray** (Verona) — osm · https://www.discotecadoriangray.it/
+- 🟠 **Mad' in Italy** (Verona) — osm · https://www.madverona.it/
+- 🟠 **Studio danza Verona** (Verona) — osm · https://www.studiodanzaverona.com/
+- 🟠 **Veniceberg** (Verona) — osm · https://www.veniceberg.com/
+- ⚪ **Hollywood** (Bardolino) — osm
+- ⚪ **Dance Studio Bovolone** (Bovolone) — osm
+- ⚪ **Nuovo Club** (Nogara) — osm
+- ⚪ **Damage Inc.** (San Giovanni Lupatoto) — osm
+- ⚪ **The Factory** (San Martino Buon Albergo) — osm
+- ⚪ **Flair House** (Sommacampagna) — osm
+- ⚪ **IL GIARDINO 2.0** (Sona) — osm
+- ⚪ **Colorificio Kroen** (Verona) — osm
+- ⚪ **Interzona** (Verona) — osm
+
+### Spazi per eventi: 3 da guardare
+- 🟠 **Dogana Veneta** (Lazise) — osm · https://www.doganaveneta.it
+- ⚪ **Tenuta San Martino** (Angiari) — osm
+- ⚪ **Stage** (Lazise) — osm
+
+### Musei e gallerie (mostre): 68 da guardare
+- 🟠 **Museo Napoleonico G.A. Antonelli** (Arcole) — osm, wikidata · http://acbeniculturali.altervista.org/blog/?page_id=479
+- 🟠 **Museo del Vino** (Bardolino) — osm, wikidata · https://www.zeni.it
+- 🟠 **Museo dell'Olio d'Oliva** (Bardolino) — osm, wikidata · https://www.museum.it/
+- 🟠 **Museo civico etnografico di Bosco Chiesanuova** (Bosco Chiesanuova) — wikidata · http://www.lessinia.musei.it
+- 🟠 **Villa Carlotti** (Caprino Veronese) — wikidata · http://www.comune.caprinoveronese.vr.it
+- 🟠 **Museo civico archeologico di Cavaion Veronese** (Cavaion Veronese) — wikidata · http://www.comunecavaion.it
+- 🟠 **Museo civico archeologico di Cologna Veneta** (Cologna Veneta) — osm, wikidata · http://www.comune.cologna-veneta.vr.it
+- 🟠 **Villa Del Bene** (Dolcè) — wikidata · http://www.villadelbene.com
+- 🟠 **Museo del Garda** (Garda) — osm · https://museoterritorialedelgarda.weebly.com
+- 🟠 **Museo Civico Archeologico di Gazzo Veronese** (Gazzo Veronese) — wikidata · http://verona.com/it/verona/gazzo-il-museo-archeologico/
+- 🟠 **ARCHEOLAND "Lupo Azzurro"** (Grezzana) — osm · https://www.facebook.com/archeoland/?locale=it_IT
+- 🟠 **Museo della Fondazione Fioroni** (Legnago) — osm, wikidata · http://www.fondazione-fioroni.it/
+- 🟠 **centro ambientale archeologico museo civico Pianura di Legnago** (Legnago) — osm, wikidata · http://www.centroambientalearcheologico.it
+- 🟠 **Museo del Lago** (Malcesine) — osm, wikidata · https://www.visitmalcesine.com/it/museo-del-lago-di-cassone
+- 🟠 **Museo di storia naturale del Monte Baldo e del Garda** (Malcesine) — osm, wikidata · https://www.comunemalcesine.it/cultura-e-storia-il-museo-di-storia-naturale/
+- 🟠 **Museo del Vino di Ca' Rugate** (Montecchia di Crosara) — osm, wikidata · https://enomuseocarugate.it
+- 🟠 **Museo del Convegno** (Peschiera del Garda) — wikidata · http://www.peschieramuseo.it
+- 🟠 **Museo della Palazzina Storica** (Peschiera del Garda) — osm, wikidata · https://www.amicidelgondolin.it
+- 🟠 **Museo Archeologico di Povegliano Veronese** (Povegliano Veronese) — wikidata · https://www.museoarcheologico-povegliano-vr.com/museo-archeologico.html
+- 🟠 **Museo Walter Rama** (Rivoli Veronese) — osm · https://www.museowalterrama.it/
+- 🟠 **museo Paleontologico di Roncà** (Roncà) — osm, wikidata · http://www.museopaleontologicodironca.it
+- 🟠 **museo civico geopaleontologico** (San Bonifacio) — osm, wikidata · http://www.abbaziavillanova.org
+- 🟠 **Museo dei trombini** (Selva di Progno) — wikidata · http://www.cimbri.it
+- 🟠 **Ossario di Custoza** (Sommacampagna) — wikidata · http://www.ossariocustoza.it
+- 🟠 **Museo paleontologico di Sona** (Sona) — wikidata · http://www.comune.sona.vr.it
+- 🟠 **castello scaligero di Torri del Benaco** (Torri del Benaco) — osm, wikidata · http://www.museodelcastelloditorridelbenaco.it
+- 🟠 **Museo geopaleontologico di Camposilvano** (Velo Veronese) — osm, wikidata · https://www.museocamposilvano.it/
+- 🟠 **Centro Internazionale di fotografia Scavi Scaligeri** (Verona) — osm, wikidata · https://scaviscaligeri.comune.verona.it/nqcontent.cfm?a_id=42705
+- 🟠 **Children's Museum Verona** (Verona) — osm, wikidata · https://www.cmverona.it/museo/
+- 🟠 **Galleria d'Arte Moderna Achille Forti** (Verona) — osm, wikidata · https://gam.comune.verona.it
+- 🟠 **Iris Galerie** (Verona) — osm · https://irisgalerie.com/
+- 🟠 **Museo Archeologico Nazionale di Verona** (Verona) — osm, wikidata · https://www.beniculturali.it/luogo/museo-archeologico-nazionale-di-verona
+- 🟠 **Museo africano di Verona** (Verona) — osm, wikidata · https://www.museoafricano.org/
+- 🟠 **Museo civico di storia naturale di Verona** (Verona) — osm, wikidata · http://www.museostorianaturaleverona.it
+- 🟠 **Museo degli affreschi Giovanni Battista Cavalcaselle** (Verona) — osm, wikidata · http://museodegliaffreschi.comune.verona.it
+- 🟠 **Museo degli errori della medicina** (Verona) — osm, wikidata
+- 🟠 **Museo degli strumenti antichi di Fisica** (Verona) — osm · http://studenti.messedaglia.it/
+- 🟠 **Museo del Carnevale di Verona Luigi D'Agostino “Ginetto”** (Verona) — osm, wikidata · https://www.carnevaleverona.it/
+- 🟠 **Museo della Radio** (Verona) — osm · http://www.museodellaradio.com
+- 🟠 **Museo di Castelvecchio** (Verona) — osm, wikidata · https://museodicastelvecchio.comune.verona.it/
+- … e altri 8 (nel file vr.json)
+
+### Biblioteche (incontri e presentazioni): 41 da guardare
+- 🟠 **Biblioteca Comunale "Don Sasselli D'Era"** (Albaredo d'Adige) — osm · https://sbpvr.comperio.it/library/albaredo/
+- 🟠 **Biblioteca comunale "Vittorio Salvaro"** (Montecchia di Crosara) — osm · https://sbpvr.comperio.it/library/Montecchia/
+- 🟠 **Biblioteca Comunale Di Nogarole Rocca** (Nogarole Rocca) — osm · https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Nogarole-Rocca/
+- 🟠 **Biblioteca di San Giovanni Ilarione** (San Giovanni Ilarione) — osm · https://sbpvr.comperio.it/library/S-Giovanni-Ilarione/
+- 🟠 **Biblioteca Comunale di Sommacampagna** (Sommacampagna) — osm · https://sbpvr.comperio.it/library/caselle-di-sommacampagna/orari-di-apertura-e-attivita/
+- 🟠 **Biblioteca Comunale "Pietro Maggi"** (Sona) — osm · http://biblioteca.comune.sona.vr.it/
+- 🟠 **Biblioteca Comunale Valeggio** (Valeggio sul Mincio) — osm · https://sbpvr.comperio.it/library/biblioteca-valeggio/
+- 🟠 **Biblioteca comunale Santa Lucia "6 Maggio 1848"** (Verona) — osm, wikidata · https://biblioteche.comune.verona.it/nqcontent.cfm?a_id=17009
+- ⚪ **Biblioteca Comunale di Affi** (Affi) — osm
+- ⚪ **Biblioteca Comunale "Beato Giuseppe Nascimbeni"** (Arcole) — osm
+- ⚪ **Biblioteca Comunale** (Badia Calavena) — osm
+- ⚪ **Biblioteca Comunale Bardolino - Villa Carrara Bottagisio** (Bardolino) — osm
+- ⚪ **Biblioteca comunale di Belfiore** (Belfiore) — osm
+- ⚪ **Biblioteca Comunale** (Bosco Chiesanuova) — osm
+- ⚪ **Biblioteca civica** (Bovolone) — osm
+- ⚪ **Biblioteca Civica Luigi Motta** (Bussolengo) — osm
+- ⚪ **Biblioteca comunale** (Caldiero) — osm
+- ⚪ **Biblioteca Comunale di Caprino Veronese  "Giovanni Arduino"** (Caprino Veronese) — osm
+- ⚪ **BIBLIOTECA** (Casaleone) — osm
+- ⚪ **Biblioteca Comunale** (Castagnaro) — osm
+- ⚪ **Centro di Lettura Dossobuono** (Castel d'Azzano) — osm
+- ⚪ **Biblioteca Comunale** (Castelnuovo del Garda) — osm
+- ⚪ **Biblioteca di Cerea** (Cerea) — osm
+- ⚪ **Biblioteca Civica** (Cologna Veneta) — osm
+- ⚪ **Biblioteca Comunale "Gino Sandri"** (Colognola ai Colli) — osm
+- ⚪ **Biblioteca comunale** (Ferrara di Monte Baldo) — osm
+- ⚪ **Biblioteca Comunale di Grezzana** (Grezzana) — osm
+- ⚪ **Biblioteca Comunale** (Isola della Scala) — osm
+- ⚪ **Biblioteca Civica** (Lazise) — osm
+- ⚪ **Biblioteca pubblica Gervasio Bellinato** (Legnago) — osm
+- ⚪ **Biblioteca comunale** (Peschiera del Garda) — osm
+- ⚪ **Biblioteca Povegliano Veroense** (Povegliano Veronese) — osm
+- ⚪ **Biblioteca Civica** (San Bonifacio) — osm
+- ⚪ **Biblioteca Comunale** (Tregnago) — osm
+- ⚪ **Biblioteca Comunale "Ugo Sesini"** (Trevenzuolo) — osm
+- ⚪ **Bibloteca di quartiere "G.Caliari"** (Verona) — osm
+- ⚪ **Centro culturale circoscrizionale "6 maggio 1848"** (Verona) — osm
+- ⚪ **Provianda Santa Marta** (Verona) — osm
+- ⚪ **Verona Fumetti** (Verona) — osm
+- ⚪ **Biblioteca comunale** (Villafranca di Verona) — osm
+

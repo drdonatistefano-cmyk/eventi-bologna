@@ -381,6 +381,21 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
 
+## Verona
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo della Fondazione Fioroni (Legnago) – mostre](https://fondazione-fioroni.it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre](https://www.centroambientalearcheologico.it/) | museo | mostre | domenica e mercoledì |
+| [Ossario di Custoza (Sommacampagna) – mostre](https://ossariocustoza.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre](https://www.museocamposilvano.it/) | museo | mostre | domenica e mercoledì |
+| [Museo africano di Verona (Verona) – mostre](https://www.museoafricano.org/category/mostre/mostre-passate/) | museo | mostre | domenica e mercoledì |
+| [Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre](https://www.carnevaleverona.it/) | museo | mostre | domenica e mercoledì |
+| [Dorian Gray (Verona) – programma](https://www.discotecadoriangray.it/events/) | locale | concerti | domenica e mercoledì |
+| [Modus (Verona) – programma](https://modusverona.it/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Nuovo (Verona) – programma](https://www.teatrostabileverona.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Ristori (Verona) – programma](https://www.teatroristori.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -684,3 +699,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo della Fondazione Fioroni (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Ossario di Custoza (Sommacampagna) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo africano di Verona (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Dorian Gray (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
+- **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
