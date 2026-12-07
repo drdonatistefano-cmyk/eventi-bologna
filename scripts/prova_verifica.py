@@ -195,9 +195,9 @@ if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.is
     prova("città: una sigla accesa solo in dati/citta_attive.json è un errore (non c'è in citta_cfg.py)",
           any("citta_cfg.py" in x for x in errori(d)))
     d = copia()
-    cambia(d, ".github/workflows/eventi_auto.yml", "ravenna/", "x/")
-    cambia(d, ".github/workflows/eventi_auto.yml", "ravenna/", "x/")
-    prova("città: un flusso che non salva più la città si vede", any("eventi_auto.yml" in x for x in errori(d)))
+    # 7/12/2026: eventi_auto.yml ora vale per tutte le città da solo (lettura in parallelo); si prova su incontri.yml
+    for _ in range(3): cambia(d, ".github/workflows/incontri.yml", "ravenna/", "x/")
+    prova("città: un flusso che non salva più la città si vede", any("incontri.yml" in x for x in errori(d)))
     d = copia()
     os.remove(os.path.join(d, "modena", "index.html"))
     prova("città: una città accesa senza la sua pagina è un errore", any("modena/index.html" in x for x in errori(d)))
