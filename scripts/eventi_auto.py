@@ -435,9 +435,9 @@ def siti_locali():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import locali_sito as LS
     rep = {}
-    for c in LS.config(CITTA):
-        t0 = time.time()
-        evs, esito = LS.leggi(c)
+    conf = LS.config(CITTA)
+    for c, (evs, esito, dt) in zip(conf, LS.leggi_tutti(conf)):   # 7/12/2026: i siti si leggono insieme (prima uno alla volta)
+        t0 = time.time() - dt
         luogo = c.get("luogo") or c["nome"]; com = c.get("comune") or CFG["nome"]      # nome esatto della guida, non quello «più corto» simile
         n = 0
         for e in evs:

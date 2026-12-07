@@ -413,6 +413,19 @@ def luogo_comune(sede, c):
     return luogo, com
 
 
+def leggi_tutti(conf, lavori=8):
+    """7/12/2026 (Stefano: «più veloce, ma senza perdere in qualità»): legge i siti di più luoghi INSIEME (fino a 8 alla volta).
+    Ogni sito resta letto con le sue pause e il suo robots.txt; si sovrappongono solo siti diversi. Stesso ordine di conf."""
+    import concurrent.futures as cf
+    def uno(c):
+        t0 = time.time()
+        try: ev, esito = leggi(c)
+        except Exception as ex: ev, esito = [], f"errore: {str(ex)[:80]}"
+        return ev, esito, time.time() - t0
+    with cf.ThreadPoolExecutor(max_workers=lavori) as ex:
+        return list(ex.map(uno, conf))
+
+
 def config(citta):
     p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "locali_sito.json")
     return json.load(open(p)).get(citta, []) if os.path.exists(p) else []
@@ -424,9 +437,9 @@ if __name__ == "__main__":
         rad = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         f = os.path.join(rad, _CC.file_di(citta, "eventi.js"))
         s = open(f).read(); G = json.loads(s[s.index("=") + 1:].rstrip().rstrip(";"))["eventi"]
-        for c in config(citta):
-            if solo and solo not in c["nome"].lower(): continue
-            t0 = time.time(); ev, esito = leggi(c)
+        conf = [c for c in config(citta) if not solo or solo in c["nome"].lower()]
+        for c, (ev, esito, dt) in zip(conf, leggi_tutti(conf)):
+            t0 = time.time() - dt
             nostri = [e for e in G if e["luogo"] == c["nome"] and (e.get("fino") or e["data"]) >= OGGI]
             print(f"\n== {c['nome']} [{c['metodo']}] sito {len(ev)} · guida {len(nostri)} · {esito} · {time.time()-t0:.0f}s · {c.get('url_trovato') or c['url']}")
             for e in ev[:6]: print("   ", e["data"], e["ora"] or "--:--", e["titolo"][:55], "|", (e["biglietti"] or "-")[:50])
