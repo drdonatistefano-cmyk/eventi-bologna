@@ -51,11 +51,14 @@ atteso("Palazzo Vecchio da guardare", not pv[0]["coperto"])
 atteso("priorità: cinema con film oggi = 0", C.priorita(pv[0]) == 0)
 atteso("priorità: San Rocco senza film = 2", C.priorita(c["Cinema Teatro San Rocco"]) == 2)
 
+import json  # noqa: E402
 tmp = tempfile.mkdtemp()
 try:
     C.USCITA = tmp
     rap = {"sigla": "ra", "nome": "Ravenna", "iso": "IT-RA", "data": "2026-12-06", "fonti": {"osm": 4, "wikidata": 1, "mymovies": 2},
            "errori": [], "comuni": ["Bagnacavallo", "Lugo"], "luoghi": [dict(l, priorita=C.priorita(l)) for l in u]}
+    # 6/12: nella cartella ci sono anche i calendari_<sigla>.json (senza «nome»): scrivi non deve cadere
+    json.dump({"sigla": "ra", "data": "2026-12-06", "luoghi": []}, open(os.path.join(tmp, "calendari_ra.json"), "w"))
     C.scrivi([rap])
     t = open(os.path.join(tmp, "LEGGIMI.md"), encoding="utf-8").read()
     atteso("LEGGIMI.md con Palazzo Vecchio in rosso", re.search(r"🔴 \*\*[^*]*Palazzo Vecchio\*\* \(Bagnacavallo\)", t) is not None)
@@ -88,6 +91,53 @@ atteso("flusso: aggiunge le sale del cinema", "--applica" in wf)
 atteso("flusso: il 1° del mese", '"17 4 1 * *"' in wf)
 atteso("flusso: salva dati/censimento_luoghi", "dati/censimento_luoghi" in wf and "salva.sh" in wf)
 
+# 6/12/2026: più province nuove nello stesso giro (--nuova rn:Rimini --nuova re:Reggio_Emilia) e nome inglese nelle sonde
+chiamate = []
+_cen, _scr = C.censisci, C.scrivi
+C.censisci = lambda s, n=None, p=None: chiamate.append((s, n)) or {"sigla": s, "fonti": {}, "luoghi": [], "errori": []}
+C.scrivi = lambda r: None
+try:
+    C.main(["--citta", "ra", "--nuova", "rn:Rimini", "--nuova", "re:Reggio_Emilia"])
+finally:
+    C.censisci, C.scrivi = _cen, _scr
+atteso("--nuova: tre province nello stesso giro", chiamate == [("ra", None), ("rn", "Rimini"), ("re", "Reggio Emilia")])
+atteso("nome inglese per Torino", C.INGLESE.get("torino") == "turin")
+import calendari_luoghi as CL  # noqa: E402
+atteso("calendari: provincia non ancora preparata tenuta da parte", "non ancora nella guida" in open(CL.__file__, encoding="utf-8").read())
+
+# 6/12/2026: comuni ufficiali ISTAT (CSV con ; e intestazioni lunghe) e confronto con OpenStreetMap e perimetro
+csv_finto = ("Codice Regione;Denominazione in italiano;Denominazione altra lingua;Sigla automobilistica;Altro\n"
+             "08;Rimini;;RN;x\n08;Riccione;;RN;x\n08;Poggio Torriana;;RN;x\n08;Bologna;;BO;x\n")
+uff = C.comuni_istat("rn", csv_finto)
+atteso("ISTAT: i comuni della provincia RN", uff == ["Poggio Torriana", "Riccione", "Rimini"])
+r = C.confronta_comuni("rn", uff, ["Rimini", "Riccione", "Torriana"], ["Rimini", "Riccione", "Poggio Torriana", "Gabicce"])
+atteso("confronto: Poggio Torriana manca in OSM, Torriana (vecchio comune) non è ISTAT",
+       r["mancano_in_osm"] == ["Poggio Torriana"] and r["in_osm_non_istat"] == ["Torriana"])
+atteso("confronto: Gabicce nel perimetro ma fuori provincia", r["nel_perimetro_non_istat"] == ["Gabicce"] and r["mancano_nel_perimetro"] == [])
+
+atteso("nomi OSM → ISTAT: Reggio Emilia e Torriana", C.abbina_nomi(["Reggio Emilia", "Torriana", "Rimini"], ["Reggio nell'Emilia", "Poggio Torriana"])
+       == {"Reggio Emilia": "Reggio nell'Emilia", "Torriana": "Poggio Torriana"})
+tmp2 = tempfile.mkdtemp()
+try:   # un censimento senza OpenStreetMap non sostituisce quello di prima
+    C.USCITA = tmp2
+    json.dump({"sigla": "ra", "nome": "Ravenna", "fonti": {"osm": 9}, "luoghi": [], "errori": [], "data": "x"}, open(os.path.join(tmp2, "ra.json"), "w"))
+    C.scrivi([{"sigla": "ra", "nome": "Ravenna", "fonti": {}, "luoghi": [], "errori": ["OpenStreetMap: Overpass non risponde"], "data": "y"}])
+    atteso("OpenStreetMap muto: resta il censimento di prima", json.load(open(os.path.join(tmp2, "ra.json")))["fonti"] == {"osm": 9})
+finally:
+    shutil.rmtree(tmp2, ignore_errors=True)
+
+# 6/12/2026: comune esatto con is_in (segnaposto dopo ogni punto, anche quando un punto non ha comune)
+_sc = C.scarica
+C.scarica = lambda u, dati=None, pausa=0, prove=2: json.dumps({"elements": [
+    {"type": "area", "tags": {"name": "Torino", "admin_level": "8"}}, {"type": "segno", "tags": {"n": "0"}},
+    {"type": "segno", "tags": {"n": "1"}},
+    {"type": "area", "tags": {"name": "Beinasco", "admin_level": "8"}}, {"type": "segno", "tags": {"n": "2"}}]})
+try:
+    atteso("comune esatto: Torino, niente, Beinasco", C.comuni_esatti([(45.03, 7.66), (44.0, 10.0), (45.02, 7.58)]) == ["Torino", "", "Beinasco"])
+finally:
+    C.scarica = _sc
+
 if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")
+

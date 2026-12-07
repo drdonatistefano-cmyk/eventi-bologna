@@ -4,12 +4,419 @@
  "iso": "IT-FC",
  "data": "2026-12-06",
  "fonti": {
-  "osm": 113,
+  "osm": 133,
+  "istat": 30,
   "wikidata": 523,
-  "mymovies": 12
+  "mymovies": 12,
+  "a mano": 4
  },
  "errori": [],
+ "localita": {
+  "castrocaro terme": "Castrocaro Terme e Terra del Sole",
+  "selvapiana": "Bagno di Romagna",
+  "sala di cesenatico": "Cesenatico",
+  "monteleone": "Roncofreddo",
+  "montecodruzzo": "Roncofreddo",
+  "montenovo": "Montiano",
+  "martorano": "Cesena",
+  "la caserma": "Forlimpopoli",
+  "carpinello": "Forlì",
+  "pievequinta": "Forlimpopoli",
+  "ronco": "Forlì",
+  "rotta": "Forlì",
+  "san giorgio": "Cesena",
+  "borgo sisa": "Forlì",
+  "barisano": "Forlì",
+  "roncadello": "Forlì",
+  "san martino in villafranca": "Forlì",
+  "villafranca": "Forlì",
+  "branzolino": "Forlì",
+  "poggio": "Forlì",
+  "malmissole": "Forlì",
+  "ardiano": "Roncofreddo",
+  "santa maria nuova spallicci": "Forlimpopoli",
+  "sant andrea": "Forlimpopoli",
+  "san leonardo": "Forlimpopoli",
+  "ospedaletto": "Bagno di Romagna",
+  "polenta": "Bertinoro",
+  "collinello": "Bertinoro",
+  "ponte uso": "Sogliano al Rubicone",
+  "lo stradone": "Borghi",
+  "villanova": "Forlì",
+  "bagnolo": "Forlì",
+  "san piero in bagno": "Bagno di Romagna",
+  "bagnile": "Cesenatico",
+  "il botteghino": "Cesenatico",
+  "sant andrea in bagnolo": "Bertinoro",
+  "artigianale quattro": "Forlì",
+  "carpena": "Forlimpopoli",
+  "pieve salutare": "Castrocaro Terme e Terra del Sole",
+  "quattro": "Forlì",
+  "rovere": "Castrocaro Terme e Terra del Sole",
+  "sadurano": "Castrocaro Terme e Terra del Sole",
+  "san lorenzo in noceto": "Castrocaro Terme e Terra del Sole",
+  "villagrappa": "Castrocaro Terme e Terra del Sole",
+  "aie": "Cesena",
+  "bracciano": "Bertinoro",
+  "capocolle": "Bertinoro",
+  "case della chiesa": "Bertinoro",
+  "case franchini": "Cesena",
+  "case gabanini": "Gambettola",
+  "case lago": "Bertinoro",
+  "case scuola vecchia": "Cesena",
+  "celletta": "Cesena",
+  "cesuola rio dell eremo": "Cesena",
+  "dorgagnano": "Bertinoro",
+  "i casetti": "Cesenatico",
+  "madonna dell ulivo": "Cesena",
+  "mesola": "Cesena",
+  "monte grande": "Meldola",
+  "paderno": "Cesena",
+  "rio marano": "Cesena",
+  "redichiaro": "Cesena",
+  "san tomaso": "Cesena",
+  "san cristoforo": "Bertinoro",
+  "settecrociari": "Cesena",
+  "san carlo": "Cesena",
+  "acquarola": "Cesena",
+  "sorrivoli": "Roncofreddo",
+  "diolaguardia": "Roncofreddo",
+  "saiano": "Cesena",
+  "ciola": "Mercato Saraceno",
+  "crocetta": "Longiano",
+  "alfero": "Verghereto",
+  "montecoronaro": "Verghereto",
+  "valgianna": "Bagno di Romagna",
+  "mazzi": "Verghereto",
+  "riofreddo": "Verghereto",
+  "fratta terme": "Bertinoro",
+  "teodorano": "Meldola",
+  "borello": "Mercato Saraceno",
+  "montevecchio": "Roncofreddo",
+  "calisese": "Montiano",
+  "sant angelo": "Gatteo",
+  "ruffio": "Gambettola",
+  "bagnarola": "Cesenatico",
+  "macerone": "Gambettola",
+  "piavola": "Mercato Saraceno",
+  "osteria di piavola": "Mercato Saraceno",
+  "san romano": "Mercato Saraceno",
+  "linaro": "Mercato Saraceno",
+  "ranchio": "Sarsina",
+  "spinello": "Bagno di Romagna",
+  "civorio": "Sarsina",
+  "pietra dell uso": "Sogliano al Rubicone",
+  "montetiffi": "Sogliano al Rubicone",
+  "monte castello": "Mercato Saraceno",
+  "borgostecchi": "Mercato Saraceno",
+  "cella": "Cesenatico",
+  "bivio montegelli": "Mercato Saraceno",
+  "gualdo": "Meldola",
+  "rontagnano": "Sogliano al Rubicone",
+  "barbotto": "Sogliano al Rubicone",
+  "montegelli": "Sogliano al Rubicone",
+  "santa maria riopetra": "Sogliano al Rubicone",
+  "strigara": "Sogliano al Rubicone",
+  "san martino in converseto": "Borghi",
+  "tribola": "Borghi",
+  "villamarina": "Cesenatico",
+  "cannucceto": "Cesenatico",
+  "villalta": "Cesenatico",
+  "la pioppa": "Cesenatico",
+  "calabrina": "Cesenatico",
+  "ronta": "Cesena",
+  "san martino in fiume": "Bertinoro",
+  "san pietro in guardiano": "Forlimpopoli",
+  "selbagnone": "Forlimpopoli",
+  "vitignano": "Meldola",
+  "rocca delle caminate": "Predappio",
+  "san savino": "Predappio",
+  "bagno": "Predappio",
+  "tontola": "Predappio",
+  "santa marina": "Rocca San Casciano",
+  "strada san zeno": "Galeata",
+  "cusercoli": "Civitella di Romagna",
+  "san colombano": "Meldola",
+  "rico": "Meldola",
+  "fiumicino": "Savignano sul Rubicone",
+  "bocconi": "Portico e San Benedetto",
+  "ottignana": "Tredozio",
+  "villaggio monte busca": "Tredozio",
+  "valverde": "Cesenatico",
+  "gatteo a mare": "Cesenatico",
+  "san benedetto in alpe": "Portico e San Benedetto",
+  "biserno": "Santa Sofia",
+  "corniolo": "Premilcuore",
+  "poggio alla lastra": "Santa Sofia",
+  "sant agata di montalto": "Premilcuore",
+  "castel dell alpe": "Premilcuore",
+  "strabatenza": "Santa Sofia",
+  "casanova dell alpe": "Santa Sofia",
+  "san vittore": "Cesena",
+  "formignano": "Meldola",
+  "pian del grado": "Premilcuore",
+  "berleta": "Santa Sofia",
+  "cabelli": "Santa Sofia",
+  "isola": "Santa Sofia",
+  "san martino": "Santa Sofia",
+  "pianetto": "Galeata",
+  "mercatale": "Galeata",
+  "voltre": "Civitella di Romagna",
+  "giaggiolo": "Civitella di Romagna",
+  "montevescovo": "Meldola",
+  "san marino": "Sogliano al Rubicone",
+  "le ville del monte": "Sogliano al Rubicone",
+  "ca domenichino": "Sogliano al Rubicone",
+  "biancolino": "Sogliano al Rubicone",
+  "durazzanino": "Forlì",
+  "montilgallo": "Longiano",
+  "provezza ii": "Bertinoro",
+  "provezza iii": "Bertinoro",
+  "provezza i": "Bertinoro",
+  "pievesestina": "Bertinoro",
+  "virano": "Castrocaro Terme e Terra del Sole",
+  "bora": "Mercato Saraceno",
+  "bacciolino": "Mercato Saraceno",
+  "borgo ronta": "Cesena",
+  "gattolino": "Cesenatico",
+  "capannaguzzo": "Cesenatico",
+  "villa calabra": "Cesena",
+  "ponte pietra": "Gambettola",
+  "casanova": "Rocca San Casciano",
+  "acquapartita": "Bagno di Romagna",
+  "diegaro": "Cesena",
+  "le ville di montecoronaro": "Verghereto",
+  "masrola": "Borghi",
+  "felloniche": "Longiano",
+  "vignola": "Sogliano al Rubicone",
+  "san giovanni in galilea": "Borghi",
+  "gorolo": "Borghi",
+  "camposonaldo": "Santa Sofia",
+  "calci": "Santa Sofia",
+  "fantella": "Rocca San Casciano",
+  "ponte fantella": "Rocca San Casciano",
+  "sasso": "Roncofreddo",
+  "san varano": "Forlì",
+  "musicisti": "Forlì",
+  "vecchiazzano": "Forlì",
+  "cava": "Forlì",
+  "foro boario": "Forlì",
+  "pieve acquedotto": "Forlì",
+  "coriano": "Forlì",
+  "magliano": "Forlimpopoli",
+  "schiavonia san biagio": "Forlì",
+  "cotogni": "Forlì",
+  "petrignone": "Castrocaro Terme e Terra del Sole",
+  "castiglione": "Roncofreddo",
+  "san martino in strada": "Forlì",
+  "la selva": "Forlì",
+  "resistenza": "Forlì",
+  "ravaldino": "Forlì",
+  "ronco dell asino": "Verghereto",
+  "la strada": "Verghereto",
+  "pastorale": "Verghereto",
+  "colorio": "Verghereto",
+  "trappola": "Verghereto",
+  "pereto": "Verghereto",
+  "capanne": "Verghereto",
+  "grandi italiani": "Forlì",
+  "fiumana": "Castrocaro Terme e Terra del Sole",
+  "lago": "Premilcuore",
+  "campigna": "Premilcuore",
+  "san mauro mare": "San Mauro Pascoli",
+  "romiti": "Forlì",
+  "bussecchio": "Forlì",
+  "grisignano": "Forlì",
+  "quartiere oltre savio": "Cesena",
+  "massa": "Castrocaro Terme e Terra del Sole",
+  "balignano": "Longiano",
+  "badia": "Montiano",
+  "budrio": "Gambettola",
+  "cento": "Longiano",
+  "ponte ospedaletto": "Gambettola",
+  "castelpriore": "Verghereto",
+  "pagno": "Sarsina",
+  "quarto": "Sarsina",
+  "tavolicci": "Verghereto",
+  "porcentico": "Galeata",
+  "tezzo": "Sarsina",
+  "vetracchio": "Mercato Saraceno",
+  "montalto": "Sarsina",
+  "turrito": "Sarsina",
+  "valbiano": "Sarsina",
+  "montebora": "Roncofreddo",
+  "oriola": "Roncofreddo",
+  "piandispino": "Meldola",
+  "montione": "Verghereto",
+  "santa paola": "Roncofreddo",
+  "valdinoce": "Meldola",
+  "ponte abbadesse": "Cesena",
+  "musella": "Mercato Saraceno",
+  "pieve di rivoschio": "Civitella di Romagna",
+  "cigno": "Civitella di Romagna",
+  "savignano di rigo": "Sogliano al Rubicone",
+  "montepetra": "Mercato Saraceno",
+  "bora alta": "Mercato Saraceno",
+  "casone": "Dovadola",
+  "la torre": "Sarsina",
+  "sorbano": "Sarsina",
+  "casalino": "Sarsina",
+  "calbano": "Sarsina",
+  "luzzena": "Mercato Saraceno",
+  "santo stefano": "Rocca San Casciano",
+  "case missiroli": "Gambettola",
+  "para": "Meldola",
+  "seguno": "Civitella di Romagna",
+  "portico di romagna": "Tredozio",
+  "borella": "Cesenatico",
+  "madonnina santa teresa": "Cesenatico",
+  "castelnuovo": "Meldola",
+  "villa di sant alessio": "Verghereto",
+  "monteriolo": "Sarsina",
+  "falera": "Verghereto",
+  "nuvoleto di sotto": "Mercato Saraceno",
+  "ardiano alta": "Roncofreddo",
+  "rivoschio vecchio": "Civitella di Romagna",
+  "alpicella": "Santa Sofia",
+  "le ville": "Mercato Saraceno",
+  "monte jottone": "Mercato Saraceno",
+  "bareto": "Mercato Saraceno",
+  "le piane": "Premilcuore",
+  "fregiolo": "Modigliana",
+  "tessello": "Meldola",
+  "capaccio": "Santa Sofia",
+  "monteaguzzo": "Roncofreddo",
+  "ca renicci": "Verghereto",
+  "fronticella": "Premilcuore",
+  "vilaggio ravenna montana": "Bagno di Romagna",
+  "ridracoli": "Santa Sofia",
+  "crocedevoli": "Bagno di Romagna",
+  "raggio": "Bagno di Romagna",
+  "san paolo": "Bagno di Romagna",
+  "villaggio gamberini": "Bagno di Romagna",
+  "castellina": "Bagno di Romagna",
+  "castello di larciano": "Bagno di Romagna",
+  "montegranelli": "Bagno di Romagna",
+  "scarzana": "Portico e San Benedetto",
+  "castellare": "Tredozio",
+  "pezzuolo": "Rocca San Casciano",
+  "cantina": "Predappio",
+  "molino di castagnolo": "Civitella di Romagna",
+  "nespoli": "Civitella di Romagna",
+  "massera": "Predappio",
+  "seggio": "Civitella di Romagna",
+  "la guna": "Premilcuore",
+  "case giumella": "Premilcuore",
+  "castagnoli": "Premilcuore",
+  "santa maria in montalto": "Premilcuore",
+  "valfrancia": "Galeata",
+  "sambuco": "Santa Sofia",
+  "versara": "Galeata",
+  "sasseto": "Santa Sofia",
+  "montriolo": "Bagno di Romagna",
+  "collina": "Galeata",
+  "schiazzano": "Mercato Saraceno",
+  "zadina": "Cesenatico",
+  "quartiere al mare": "Gambettola",
+  "quartiere cervese nord": "Cesenatico",
+  "quartiere ravennate": "Cesena",
+  "quartiere dismano": "Bertinoro",
+  "quartiere valle savio": "Cesena",
+  "quartiere borello": "Meldola",
+  "quartiere rubicone": "Montiano",
+  "quartiere cervese sud": "Cesena",
+  "quartiere cesuola": "Cesena",
+  "quartiere centro urbano": "Cesena",
+  "quartiere fiorenzuola": "Cesena",
+  "savignano a mare": "Gatteo",
+  "tipano": "Cesena",
+  "bulgarno": "Gambettola",
+  "lizzano": "Cesena",
+  "montemaggiore di predappio": "Predappio",
+  "roversano": "Cesena",
+  "borgo paglia": "Cesena",
+  "san tome": "Forlì",
+  "terra del sole": "Castrocaro Terme e Terra del Sole",
+  "torre del moro": "Cesena",
+  "gigante": "Forlì",
+  "fiumicello": "Premilcuore",
+  "collina di pondo": "Galeata",
+  "saviana": "Santa Sofia",
+  "panighina": "Bertinoro",
+  "san pietro ai prati": "Forlimpopoli",
+  "case zoli": "Forlimpopoli",
+  "melatello": "Bertinoro",
+  "velle": "Verghereto",
+  "vessa": "Bagno di Romagna",
+  "brioli": "Bagno di Romagna",
+  "borgo delle rose": "Mercato Saraceno",
+  "san pietro": "Forlì",
+  "passo vico": "Forlì",
+  "il trebbo": "Cesena",
+  "predappio alta": "Predappio",
+  "serra": "Sogliano al Rubicone",
+  "tornano": "Sogliano al Rubicone",
+  "montesorbo": "Mercato Saraceno",
+  "carpineta": "Montiano",
+  "bulgaria": "Gambettola",
+  "montesasso": "Mercato Saraceno",
+  "colonnata": "Mercato Saraceno",
+  "san silvestro": "Bagno di Romagna",
+  "ca di nardo": "Mercato Saraceno",
+  "saligata": "Sarsina",
+  "meleto di sopra": "Sogliano al Rubicone",
+  "meleto di sotto": "Sogliano al Rubicone",
+  "il piano": "Sogliano al Rubicone",
+  "san paolo in acquiliano": "Civitella di Romagna",
+  "balze": "Verghereto",
+  "villaggio baviera": "Borghi",
+  "ca ossi": "Forlì",
+  "pianta": "Forlì",
+  "san benedetto": "Forlì",
+  "spazzoli campo di marte benefattori": "Forlì"
+ },
  "comuni": [
+  "Bagno di Romagna",
+  "Bertinoro",
+  "Borghi",
+  "Castrocaro Terme e Terra del Sole",
+  "Cesena",
+  "Cesenatico",
+  "Civitella di Romagna",
+  "Dovadola",
+  "Forlimpopoli",
+  "Forlì",
+  "Galeata",
+  "Gambettola",
+  "Gatteo",
+  "Longiano",
+  "Meldola",
+  "Mercato Saraceno",
+  "Modigliana",
+  "Montiano",
+  "Portico e San Benedetto",
+  "Predappio",
+  "Premilcuore",
+  "Rocca San Casciano",
+  "Roncofreddo",
+  "San Mauro Pascoli",
+  "Santa Sofia",
+  "Sarsina",
+  "Savignano sul Rubicone",
+  "Sogliano al Rubicone",
+  "Tredozio",
+  "Verghereto"
+ ],
+ "controllo_comuni": {
+  "istat": 30,
+  "osm": 30,
+  "mancano_in_osm": [],
+  "in_osm_non_istat": [],
+  "perimetro": 30,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
+ },
+ "comuni_osm": [
   "Bagno di Romagna",
   "Bertinoro",
   "Borghi",
@@ -89,9 +496,10 @@
    "lat": 43.8363184,
    "lon": 11.9608189,
    "sito": "https://www.bagnodiromagnaturismo.it/-/bagno-oratorio-della-madonna-del-carmine-a-bagno-di-romagna-cappelle",
-   "wikidata": "Q113492952",
+   "wikidata": "Q55086973",
    "altri_nomi": [
-    "Oratorio del Carmine"
+    "Oratorio del Carmine",
+    "Oratorio della Madonna del Carmine"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -110,26 +518,6 @@
    "lon": 12.1333366,
    "sito": "http://www.museointerreligioso.it",
    "wikidata": "Q3868392",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo e biblioteca F. Renzi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4986488911",
-   "comune": "Borghi",
-   "lat": 43.9998613,
-   "lon": 12.3505697,
-   "sito": "https://cultura.gov.it/luogo/museo-e-biblioteca-f-renzi",
-   "wikidata": "Q35973226",
-   "altri_nomi": [
-    "Museo e biblioteca Renzi"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -261,23 +649,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo archeologico di Cesena",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4677162899",
-   "comune": "Cesena",
-   "lat": 44.1392113,
-   "lon": 12.244067,
-   "sito": "http://www.comune.cesena.fc.it/malatestiana",
-   "wikidata": "Q1113843",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo degli Strumenti Musicali Meccanici",
    "cat": "museo",
    "fonti": [
@@ -347,28 +718,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Marineria di Cesenatico",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/7883240573",
-   "comune": "Cesenatico",
-   "lat": 44.1987607,
-   "lon": 12.3940798,
-   "sito": "https://www.casamoretti.it/",
-   "altri_nomi": [
-    "Casa Musei di Marino Moretti",
-    "Museo della marineria",
-    "antiquarium comunale di Cesenatico"
-   ],
-   "wikidata": "Q16268243",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Spazio Pantani - Museo Marco Pantani",
    "cat": "museo",
    "fonti": [
@@ -399,23 +748,6 @@
    "lat": 44.1789215,
    "lon": 12.0979366,
    "sito": "https://www.forlimpopolicittartusiana.it/arte-e-storia/acquedotto-spinadello/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Archeologico Civico \"Tobia Aldini\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6585986591",
-   "comune": "Forlimpopoli",
-   "lat": 44.187027,
-   "lon": 12.1266439,
-   "sito": "https://www.maforlimpopoli.it",
-   "wikidata": "Q35992838",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -502,16 +834,39 @@
    "priorita": 1
   },
   {
+   "nome": "Museo romagnolo del teatro",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3845836158",
+   "comune": "Forlì",
+   "lat": 44.2242668,
+   "lon": 12.0354321,
+   "sito": "http://www.turismoforlivese.it/servizi/menu/dinamica.aspx?ID=4466",
+   "altri_nomi": [
+    "Museo del Risorgimento"
+   ],
+   "wikidata": "Q3868456",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "collezione d’arte della Cassa dei Risparmio di Forlì",
    "cat": "museo",
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q55386509",
+   "wikidata": "Q634622",
    "lat": 44.22149,
    "lon": 12.042075,
    "comune": "Forlì",
-   "sito": "https://www.fondazionecariforli.it/it/sede_contatti/",
+   "sito": "https://www.collezioneverzocchi.com/",
+   "altri_nomi": [
+    "Collezione Verzocchi"
+   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -558,7 +913,7 @@
    "lat": 44.0725959,
    "lon": 12.324965,
    "sito": "https://www.fondazionetitobalestra.org/",
-   "wikidata": "Q25247873",
+   "wikidata": "Q30890731",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -719,23 +1074,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Archeologico Nazionale di Sarsina",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3326125929",
-   "comune": "Sarsina",
-   "lat": 43.9196872,
-   "lon": 12.14391,
-   "sito": "https://www.polomusealeemiliaromagna.beniculturali.it/musei/museo-archeologico-nazionale-di-sarsina",
-   "wikidata": "Q3868318",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Casa Pascoli",
    "cat": "museo",
    "fonti": [
@@ -751,21 +1089,6 @@
    "altri_nomi": [
     "Casa Pascoli"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico del Compito \"Don Giorgio Franchini\"",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55360735",
-   "lat": 44.096752,
-   "lon": 12.381332,
-   "comune": "Savignano sul Rubicone",
-   "sito": "http://www.museodelcompito.com",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -934,26 +1257,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Errico Petrella",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/185370410",
-   "comune": "Longiano",
-   "lat": 44.0746506,
-   "lon": 12.3269026,
-   "sito": "http://ilteatropetrella.it",
-   "wikidata": "Q3981975",
-   "altri_nomi": [
-    "Teatro Petrella"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "teatro comunale di Predappio",
    "cat": "teatro",
    "fonti": [
@@ -1002,6 +1305,36 @@
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
+  },
+  {
+   "nome": "Natura Rerum",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/185433008",
+   "comune": "Forlì",
+   "lat": 44.2285813,
+   "lon": 12.0537759,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro culturale Gli Antonelli",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1824138071",
+   "comune": "Gatteo",
+   "lat": 44.107355,
+   "lon": 12.3854431,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
   },
   {
    "nome": "Cinema Arcobaleno",
@@ -1154,21 +1487,6 @@
    "priorita": 2
   },
   {
-   "nome": "Lapidario della Biblioteca Malatestiana",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q131546498",
-   "lat": null,
-   "lon": null,
-   "comune": "Cesena",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Museo della centuriazione (Cesena)",
    "cat": "museo",
    "fonti": [
@@ -1208,21 +1526,6 @@
    "lat": 44.122043,
    "lon": 11.88699,
    "comune": "Dovadola",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo Casa Artusi",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q67116688",
-   "lat": 44.18851,
-   "lon": 12.12651,
-   "comune": "Forlimpopoli",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -1542,6 +1845,21 @@
    "lat": 44.2235748,
    "lon": 12.0428257,
    "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Diagonal",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Forlì",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "sito da trovare",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -1956,6 +2274,93 @@
    "priorita": 0
   },
   {
+   "nome": "Lapidario della Biblioteca Malatestiana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/255368379",
+   "comune": "Cesena",
+   "lat": 44.1388386,
+   "lon": 12.243707,
+   "sito": "http://www.comune.cesena.fc.it/malatestiana",
+   "wikidata": "Q131546498",
+   "altri_nomi": [
+    "Biblioteca Malatestiana"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale don Giovanni Verità e della Accademia degli Incamminati",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4774366721",
+   "comune": "Dovadola",
+   "lat": 44.1214646,
+   "lon": 11.8868455,
+   "sito": "https://www.comune.modigliana.fc.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Accademia Perduta Romagna Teatri (Teatro Diego Fabbri, Forlì)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale Pellegrino Artusi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4764102902",
+   "comune": "Forlimpopoli",
+   "lat": 44.1883706,
+   "lon": 12.1263889,
+   "sito": "https://www.casartusi.it/it/biblioteca/",
+   "wikidata": "Q67116688",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Risorgimento Aurelio Saffi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1266573494",
+   "comune": "Forlì",
+   "lat": 44.2203521,
+   "lon": 12.0444869,
+   "sito": "https://forli.sba.unibo.it/",
+   "wikidata": "Q4012490",
+   "altri_nomi": [
+    "Biblioteca comunale Aurelio Saffi"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Saffi",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8646477822",
+   "comune": "Gambettola",
+   "lat": 44.117745,
+   "lon": 12.3388926,
+   "sito": "https://www.comune.gambettola.fc.it/servizi/Menu/dinamica.aspx?idSezione=616&idArea=19003&idCat=20546&ID=21253&TipoElemento=categoria",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 1
+  },
+  {
    "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
    "cat": "museo",
    "fonti": [
@@ -1968,6 +2373,43 @@
    "sito": "https://parcozolfomarcheromagna.it/",
    "coperto": true,
    "coperto_da": "sala del cinema: UCI Cinemas Romagna",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo e biblioteca F. Renzi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4986488911",
+   "comune": "Borghi",
+   "lat": 43.9998613,
+   "lon": 12.3505697,
+   "sito": "https://cultura.gov.it/luogo/museo-e-biblioteca-f-renzi",
+   "wikidata": "Q35973226",
+   "altri_nomi": [
+    "Museo e biblioteca Renzi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico di Cesena",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4677162899",
+   "comune": "Cesena",
+   "lat": 44.1392113,
+   "lon": 12.244067,
+   "sito": "http://www.cesenacultura.it",
+   "wikidata": "Q3867685",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico Civico \"Tobia Aldini\" (Forlimpopoli)",
    "priorita": 1
   },
   {
@@ -1986,24 +2428,42 @@
    "priorita": 1
   },
   {
-   "nome": "Museo del Risorgimento Aurelio Saffi",
+   "nome": "Museo della Marineria di Cesenatico",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/3845836158",
-   "comune": "Forlì",
-   "lat": 44.2242668,
-   "lon": 12.0354321,
-   "sito": "http://www.turismoforlivese.it/servizi/menu/dinamica.aspx?ID=4466",
+   "osm": "node/7883240573",
+   "comune": "Cesenatico",
+   "lat": 44.1987607,
+   "lon": 12.3940798,
+   "sito": "https://www.casamoretti.it/",
    "altri_nomi": [
-    "Museo del Risorgimento",
-    "Museo romagnolo del teatro"
+    "Casa Musei di Marino Moretti",
+    "Museo della marineria",
+    "antiquarium comunale di Cesenatico"
    ],
-   "wikidata": "Q3868456",
+   "wikidata": "Q16268243",
    "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Saffi",
+   "coperto_da": "mappa delle fonti: Museo della Marineria di Cesenatico (Cesenatico)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Civico \"Tobia Aldini\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6585986591",
+   "comune": "Forlimpopoli",
+   "lat": 44.187027,
+   "lon": 12.1266439,
+   "sito": "https://www.maforlimpopoli.it",
+   "wikidata": "Q35992838",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico Civico \"Tobia Aldini\" (Forlimpopoli)",
    "priorita": 1
   },
   {
@@ -2044,6 +2504,38 @@
    "priorita": 1
   },
   {
+   "nome": "Museo Archeologico Nazionale di Sarsina",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3326125929",
+   "comune": "Sarsina",
+   "lat": 43.9196872,
+   "lon": 12.14391,
+   "sito": "https://www.polomusealeemiliaromagna.beniculturali.it/musei/museo-archeologico-nazionale-di-sarsina",
+   "wikidata": "Q3867717",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico Civico \"Tobia Aldini\" (Forlimpopoli)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico del Compito \"Don Giorgio Franchini\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360735",
+   "lat": 44.096752,
+   "lon": 12.381332,
+   "comune": "Savignano sul Rubicone",
+   "sito": "http://www.museodelcompito.com",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico Civico \"Tobia Aldini\" (Forlimpopoli)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo Agostino Venanzio Reali - Arte e poesia",
    "cat": "museo",
    "fonti": [
@@ -2068,6 +2560,7 @@
    "nome": "Vidia Club",
    "cat": "musica",
    "fonti": [
+    "a mano",
     "osm"
    ],
    "osm": "node/11803497726",
@@ -2198,6 +2691,26 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Errico Petrella",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/185370410",
+   "comune": "Longiano",
+   "lat": 44.0746506,
+   "lon": 12.3269026,
+   "sito": "http://ilteatropetrella.it",
+   "wikidata": "Q3981975",
+   "altri_nomi": [
+    "Teatro Petrella"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Errico Petrella (Longiano)",
+   "priorita": 1
+  },
+  {
    "nome": "teatro Gian Andrea Dragoni",
    "cat": "teatro",
    "fonti": [
@@ -2237,6 +2750,141 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca comunale Aldo Spallicci",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8646393997",
+   "comune": "Bertinoro",
+   "lat": 44.1494602,
+   "lon": 12.1332572,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Plebino Battanini - Sezione Domenica Ancarani-Tronconi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4764111590",
+   "comune": "Castrocaro Terme e Terra del Sole",
+   "lat": 44.1788319,
+   "lon": 11.9528501,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/430542598",
+   "comune": "Cesenatico",
+   "lat": 44.2014193,
+   "lon": 12.3978551,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Galeata",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11750907972",
+   "comune": "Galeata",
+   "lat": 43.9968477,
+   "lon": 11.9109843,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1727924353",
+   "comune": "Meldola",
+   "lat": 44.1277119,
+   "lon": 12.0629238,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9675517682",
+   "comune": "Mercato Saraceno",
+   "lat": 43.9560985,
+   "lon": 12.1964605,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4774408303",
+   "comune": "Rocca San Casciano",
+   "lat": 44.0613087,
+   "lon": 11.8429991,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Tito Maccio Plauto",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7729180876",
+   "comune": "Sarsina",
+   "lat": 43.9187151,
+   "lon": 12.1419041,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1719365016",
+   "comune": "Savignano sul Rubicone",
+   "lat": 44.1068399,
+   "lon": 12.4161119,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo e biblioteca F. Renzi (Borghi)",
+   "priorita": 2
+  },
+  {
    "nome": "Cinema Eliseo",
    "cat": "cinema",
    "fonti": [
@@ -2267,21 +2915,6 @@
    "priorita": 2
   },
   {
-   "nome": "Casa museo di Aurelio Saffi",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q4012490",
-   "lat": 44.212421,
-   "lon": 12.015907,
-   "comune": "Forlì",
-   "sito": "",
-   "coperto": true,
-   "coperto_da": "sala del cinema: Cinema Saffi",
-   "priorita": 2
-  },
-  {
    "nome": "Museo \"Leonardo da Vinci e la Romagna\"",
    "cat": "museo",
    "fonti": [
@@ -2294,6 +2927,36 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Accademia Perduta Romagna Teatri (Teatro Diego Fabbri, Forlì)",
+   "priorita": 2
+  },
+  {
+   "nome": "Arci Magazzino Parallelo",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Cesena",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "sito da trovare",
+   "coperto": true,
+   "coperto_da": "eventi: Magazzino Parallelo",
+   "priorita": 2
+  },
+  {
+   "nome": "Spazio Marte",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Cesena",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "sito da trovare",
+   "coperto": true,
+   "coperto_da": "eventi: Spazio Marte",
    "priorita": 2
   },
   {

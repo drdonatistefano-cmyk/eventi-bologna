@@ -40,6 +40,11 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "pc": {"nome": "Piacenza", "eventi": "piacenza/eventi.js", "eventim": None, "cerca": ["Piacenza"], "provincia": "PC", "songkick": None},
+    "re": {"nome": "Reggio Emilia", "eventi": "reggio-emilia/eventi.js", "eventim": None, "cerca": ["Reggio nell'Emilia"], "provincia": "RE", "songkick": None},
+    "pr": {"nome": "Parma", "eventi": "parma/eventi.js", "eventim": None, "cerca": ["Parma"], "provincia": "PR", "songkick": None},
+    "to": {"nome": "Torino", "eventi": "torino/eventi.js", "eventim": None, "cerca": ["Torino"], "provincia": "TO", "songkick": None},
+    "rn": {"nome": "Rimini", "eventi": "rimini/eventi.js", "eventim": None, "cerca": ["Rimini"], "provincia": "RN", "songkick": None},
 }
 CATEGORIE = ["Concerti", "Teatro", "Mostre e Musei"]
 BLOCCO = re.compile(r"(?i)502 bad gateway|503 service|504 gateway|verifica di sicurezza|just a moment|checking your browser|attention required"

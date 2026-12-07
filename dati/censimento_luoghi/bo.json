@@ -68,129 +68,6 @@
  ],
  "luoghi": [
   {
-   "nome": "Cinemax",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5582/",
-   "film_oggi": 2,
-   "indirizzo": "Viale Carducci, 17 - Bazzano (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Mattei",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Castiglione dei Pepoli",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/castiglionedeipepoli/5768/",
-   "film_oggi": 1,
-   "indirizzo": "Via Del Corso, 58 - lagaro (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Verdi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Crevalcore",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/crevalcore/5456/",
-   "film_oggi": 1,
-   "indirizzo": "Piazzale di Porta Bologna, 13 - Crevalcore (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Teatro Pedagna",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/6450745672",
-   "comune": "Imola",
-   "lat": 44.3460389,
-   "lon": 11.6824308,
-   "sito": "https://www.cinemapedagna.it/",
-   "mymovies": "https://www.mymovies.it/cinema/bologna/imola/22941/",
-   "film_oggi": 2,
-   "indirizzo": "Via Vivaldi, 70 - Imola (Bologna)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema La Pergola",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "wikidata"
-   ],
-   "wikidata": "Q62587690",
-   "lat": 44.170286,
-   "lon": 10.873982,
-   "comune": "Lizzano in Belvedere",
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/bologna/lizzanoinbelvedere/5287/",
-   "film_oggi": 1,
-   "indirizzo": "Via Marconi, 27 - Vidiciatico - Vidiciatico (Bologna). Sito ufficiale ❯ Facebook ❯",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Nuovo Cine Mandrioli",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Minerbio",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/minerbio/5968/",
-   "film_oggi": 2,
-   "indirizzo": "Via Barche, 6 - Ca de Fabbri (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Massarenti",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Molinella",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/bologna/molinella/23751/",
-   "film_oggi": 3,
-   "indirizzo": "Via Mazzini, 85 - Molinella (Bologna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
    "nome": "Cinema Teatro Antoniano",
    "cat": "cinema",
    "fonti": [
@@ -256,21 +133,6 @@
    "priorita": 1
   },
   {
-   "nome": "Villa San Pietro",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/119018944",
-   "comune": "San Pietro in Casale",
-   "lat": 44.6997314,
-   "lon": 11.4154926,
-   "sito": "https://www.villasanpietro.eu/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del legno",
    "cat": "museo",
    "fonti": [
@@ -308,41 +170,6 @@
    "priorita": 1
   },
   {
-   "nome": "Gelato Museum Carpigiani",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q16268403",
-   "lat": 44.54076152,
-   "lon": 11.210140532,
-   "comune": "Anzola dell'Emilia",
-   "sito": "http://gelatomuseum.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico ambientale (Anzola dell'Emilia)",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13977466375",
-   "comune": "Anzola dell'Emilia",
-   "lat": 44.5458725,
-   "lon": 11.1942914,
-   "sito": "https://museoarcheologicoambientale.it/",
-   "wikidata": "Q105451605",
-   "altri_nomi": [
-    "Museo Archeologico Ambientale"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Ferruccio Lamborghini",
    "cat": "museo",
    "fonti": [
@@ -355,26 +182,6 @@
    "lon": 11.3681674,
    "sito": "https://www.museolamborghini.com/",
    "wikidata": "Q48789692",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della civiltà contadina e della canapa \"G. Romagnoli\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3736330574",
-   "comune": "Bentivoglio",
-   "lat": 44.6033194,
-   "lon": 11.4169749,
-   "sito": "https://www.museociviltacontadina.bo.it/",
-   "wikidata": "Q55360515",
-   "altri_nomi": [
-    "Museo della Civiltà contadina settore B"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -677,23 +484,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo di Mineralogia \"Luigi Bombicci\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1704237892",
-   "comune": "Bologna",
-   "lat": 44.4981949,
-   "lon": 11.3554439,
-   "sito": "https://sma.unibo.it/it/il-sistema-museale/collezione-di-geologia-giovanni-capellini",
-   "wikidata": "Q53239454",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo di San Giuseppe",
    "cat": "museo",
    "fonti": [
@@ -799,23 +589,6 @@
    "priorita": 1
   },
   {
-   "nome": "Opificio delle Acque",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13450386013",
-   "comune": "Bologna",
-   "lat": 44.4972592,
-   "lon": 11.3282986,
-   "sito": "https://www.fondazionegolinelli.it/it",
-   "wikidata": "Q110571409",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Vena del Gesso Romagnola",
    "cat": "museo",
    "fonti": [
@@ -865,28 +638,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo civico archeologico e paleoambientale \"Elsa Silvestri\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/367773156",
-   "comune": "Budrio",
-   "lat": 44.537645,
-   "lon": 11.5371958,
-   "sito": "https://www.comune.budrio.bo.it",
-   "altri_nomi": [
-    "Museo Archeologico e Paleoambientale Elsa Silvestri",
-    "Museo dei Burattini",
-    "Museo dell'ocarina"
-   ],
-   "wikidata": "Q23035381",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Valle dell'Idice",
    "cat": "museo",
    "fonti": [
@@ -897,21 +648,6 @@
    "lon": null,
    "comune": "Budrio",
    "sito": "http://www.museodellavalledellidice.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Archeologico Ambientale - Sede di Calderara di Reno",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112338392",
-   "lat": null,
-   "lon": null,
-   "comune": "Calderara di Reno",
-   "sito": "http://www.museoarcheologicoambientale.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1176,23 +912,6 @@
    "priorita": 1
   },
   {
-   "nome": "MUV - Museo della civiltà Villanoviana",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/150819121",
-   "comune": "Castenaso",
-   "lat": 44.497144,
-   "lon": 11.4279042,
-   "sito": "https://muvcastenaso.it",
-   "wikidata": "Q55675752",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Valle dell'Idice - Fondazione Cervellati",
    "cat": "museo",
    "fonti": [
@@ -1255,43 +974,6 @@
    "altri_nomi": [
     "Palazzo Sersanti"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo parrocchiale d’arte sacra \"Don G. Polo\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4522596635",
-   "comune": "Dozza",
-   "lat": 44.3592967,
-   "lon": 11.6288295,
-   "sito": "https://www.fondazionedozza.it",
-   "wikidata": "Q55360615",
-   "altri_nomi": [
-    "Museo d'Arte Sacra don Giovanni Paolo"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo Tozzoni",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/724190119",
-   "comune": "Dozza",
-   "lat": 44.3525819,
-   "lon": 11.7118782,
-   "sito": "https://imolamusei.it/palazzo-tozzoni/",
-   "wikidata": "Q3891009",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1374,23 +1056,6 @@
    "lat": 44.3587068,
    "lon": 11.7236478,
    "sito": "https://www.motorvalley.it/collezioni/collezione-battilani",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Checco Costa",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5119786071",
-   "comune": "Imola",
-   "lat": 44.3446236,
-   "lon": 11.7148302,
-   "sito": "https://www.motorvalley.it/partner/musei/museo-multimediale-autodromo-di-imola-checco-costa/",
-   "wikidata": "Q123348232",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1532,23 +1197,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Civiltà Contadina dell'Appenino",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/154780831",
-   "comune": "Monghidoro",
-   "lat": 44.2037306,
-   "lon": 11.3160311,
-   "sito": "",
-   "wikidata": "Q55360639",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Badia del Lavino",
    "cat": "museo",
    "fonti": [
@@ -1578,26 +1226,6 @@
    "wikidata": "Q117447266",
    "altri_nomi": [
     "Casa Museo di Gino Pellegrini"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico \"Luigi Fantini\" di Monterenzio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1701627562",
-   "comune": "Monterenzio",
-   "lat": 44.3275941,
-   "lon": 11.4040466,
-   "sito": "http://www.montebibele.eu",
-   "wikidata": "Q28668692",
-   "altri_nomi": [
-    "Museo Archeologico Luigi Fantini"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -1713,41 +1341,6 @@
    "priorita": 1
   },
   {
-   "nome": "MAGI '900 - Museo delle eccellenze artistiche e storiche",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/892827706",
-   "comune": "Pieve di Cento",
-   "lat": 44.7111921,
-   "lon": 11.3039407,
-   "sito": "https://www.magi900.com/",
-   "wikidata": "Q3841198",
-   "altri_nomi": [
-    "MAGI'900 - Museo"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "museo della canapa",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q65929305",
-   "lat": 44.7125811,
-   "lon": 11.3098853,
-   "comune": "Pieve di Cento",
-   "sito": "https://www.comune.pievedicento.bo.it/scoprire-pieve/museo-della-canapa",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "pinacoteca civica (Pieve di Cento)",
    "cat": "museo",
    "fonti": [
@@ -1836,56 +1429,6 @@
    "altri_nomi": [
     "museo Macchina a Vapore"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico ambientale (San Giovanni in Persiceto)",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/361141712",
-   "comune": "San Giovanni in Persiceto",
-   "lat": 44.6403315,
-   "lon": 11.1891066,
-   "sito": "https://museoarcheologicoambientale.it/",
-   "wikidata": "Q55360658",
-   "altri_nomi": [
-    "Museo Archeoambientale"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo d'arte sacra di San Giovanni in Persiceto",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55360663",
-   "lat": 44.63841,
-   "lon": 11.187426,
-   "comune": "San Giovanni in Persiceto",
-   "sito": "http://parrocchiapersiceto.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Cielo e della Terra",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q6034407",
-   "lat": 44.635834,
-   "lon": 11.181732,
-   "comune": "San Giovanni in Persiceto",
-   "sito": "http://www.museocieloeterra.org",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1991,21 +1534,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Archeologico Ambientale - Sede di Sant'Agata Bolognese",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112275052",
-   "lat": null,
-   "lon": null,
-   "comune": "Sant'Agata Bolognese",
-   "sito": "http://www.museoarcheologicoambientale.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Automobili Lamborghini",
    "cat": "museo",
    "fonti": [
@@ -2052,23 +1580,6 @@
    "lon": 11.0314775,
    "sito": "https://www.frb.valsamoggia.bo.it/musei/ecomuseo-della-collina-del-vino-new/",
    "wikidata": "Q55360610",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo civico archeologico Arsenio Crespellani",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5264787983",
-   "comune": "Valsamoggia",
-   "lat": 44.5031059,
-   "lon": 11.0835126,
-   "sito": "https://www.frb.valsamoggia.bo.it/musei/museo-archeologico-bazzano/",
-   "wikidata": "Q3867787",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2198,21 +1709,6 @@
    "lat": 44.4995474,
    "lon": 11.275587,
    "sito": "https://matis-club.business.site/?utm_source=gmb&utm_medium=referral#summary",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Circolo Red",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10572818452",
-   "comune": "Castenaso",
-   "lat": 44.5012906,
-   "lon": 11.411479,
-   "sito": "https://www.redbologna.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2355,26 +1851,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatrino di villa Aldrovandi Mazzacorati",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/150825530",
-   "comune": "Bologna",
-   "lat": 44.4694371,
-   "lon": 11.3700116,
-   "sito": "https://www.teatromazzacorati1763.it/",
-   "wikidata": "Q46497013",
-   "altri_nomi": [
-    "Teatro di Villa Aldrovandi Mazzacorati"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro Alemanni",
    "cat": "teatro",
    "fonti": [
@@ -2442,21 +1918,6 @@
    "priorita": 1
   },
   {
-   "nome": "TAG - teatro granarolo",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4782401412",
-   "comune": "Granarolo dell'Emilia",
-   "lat": 44.5546299,
-   "lon": 11.4481136,
-   "sito": "https://www.teatroagranarolo.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Centro musicale Ca' Vaina",
    "cat": "teatro",
    "fonti": [
@@ -2502,41 +1963,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cinema Teatro Palazzo Minerva",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1470822197",
-   "comune": "Minerbio",
-   "lat": 44.6230106,
-   "lon": 11.4890105,
-   "sito": "https://www.palazzominerva.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema-Teatro di Molinella",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13386775192",
-   "comune": "Molinella",
-   "lat": 44.6198055,
-   "lon": 11.6684369,
-   "sito": "https://massarenti.18tickets.it/",
-   "wikidata": "Q56478247",
-   "altri_nomi": [
-    "Cinema Teatro Massarenti"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "teatro Comunale",
    "cat": "teatro",
    "fonti": [
@@ -2567,36 +1993,6 @@
    "altri_nomi": [
     "Teatro comunale Politeama"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Comunale Ferdinando Bibiena",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q46496856",
-   "lat": 44.664546111,
-   "lon": 11.134075,
-   "comune": "Sant'Agata Bolognese",
-   "sito": "http://www.teatrobibiena.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro delle Ariette",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/156841469",
-   "comune": "Valsamoggia",
-   "lat": 44.4604589,
-   "lon": 11.0494106,
-   "sito": "https://www.teatrodelleariette.it/index.asp",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2707,21 +2103,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema-Teatro di Molinella",
-   "cat": "cinema",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q56478247",
-   "lat": 44.61978,
-   "lon": 11.66846,
-   "comune": "Molinella",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Scala",
    "cat": "cinema",
    "fonti": [
@@ -2777,24 +2158,6 @@
    "lat": 44.5080671,
    "lon": 11.3639851,
    "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Sala parrocchiale Giovanni Paolo II",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13233491926",
-   "comune": "Castel Guelfo di Bologna",
-   "lat": 44.4761912,
-   "lon": 11.6380954,
-   "sito": "",
-   "altri_nomi": [
-    "Sala Don Bosco"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -3229,21 +2592,6 @@
    "lat": 44.4541101,
    "lon": 11.1963234,
    "comune": "Monte San Pietro",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo Zoologico dell'istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55360645",
-   "lat": 44.443584,
-   "lon": 11.470525,
-   "comune": "Ozzano dell'Emilia",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3820,21 +3168,6 @@
    "priorita": 2
   },
   {
-   "nome": "Sementerie Artistiche",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12994321030",
-   "comune": "Crevalcore",
-   "lat": 44.7324375,
-   "lon": 11.1778942,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "teatro comunale di Crevalcore",
    "cat": "teatro",
    "fonti": [
@@ -4076,6 +3409,23 @@
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
+  },
+  {
+   "nome": "Cinemax",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/bazzano/5582/",
+   "film_oggi": 2,
+   "indirizzo": "Viale Carducci, 17 - Bazzano (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Cinemax",
+   "priorita": 0
   },
   {
    "nome": "Kursaal",
@@ -4568,6 +3918,40 @@
    "priorita": 0
   },
   {
+   "nome": "Mattei",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Castiglione dei Pepoli",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/castiglionedeipepoli/5768/",
+   "film_oggi": 1,
+   "indirizzo": "Via Del Corso, 58 - lagaro (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Mattei",
+   "priorita": 0
+  },
+  {
+   "nome": "Verdi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Crevalcore",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/crevalcore/5456/",
+   "film_oggi": 1,
+   "indirizzo": "Piazzale di Porta Bologna, 13 - Crevalcore (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Verdi",
+   "priorita": 0
+  },
+  {
    "nome": "Centrale",
    "cat": "cinema",
    "fonti": [
@@ -4602,6 +3986,25 @@
    "priorita": 0
   },
   {
+   "nome": "Cinema Teatro Pedagna",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/6450745672",
+   "comune": "Imola",
+   "lat": 44.3460389,
+   "lon": 11.6824308,
+   "sito": "https://www.cinemapedagna.it/",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/imola/22941/",
+   "film_oggi": 2,
+   "indirizzo": "Via Vivaldi, 70 - Imola (Bologna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Pedagna",
+   "priorita": 0
+  },
+  {
    "nome": "Cristallo",
    "cat": "cinema",
    "fonti": [
@@ -4616,6 +4019,59 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Cristallo",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema La Pergola",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "wikidata"
+   ],
+   "wikidata": "Q62587690",
+   "lat": 44.170286,
+   "lon": 10.873982,
+   "comune": "Lizzano in Belvedere",
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/lizzanoinbelvedere/5287/",
+   "film_oggi": 1,
+   "indirizzo": "Via Marconi, 27 - Vidiciatico - Vidiciatico (Bologna). Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema La Pergola",
+   "priorita": 0
+  },
+  {
+   "nome": "Nuovo Cine Mandrioli",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Minerbio",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/minerbio/5968/",
+   "film_oggi": 2,
+   "indirizzo": "Via Barche, 6 - Ca de Fabbri (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Nuovo Cine Mandrioli",
+   "priorita": 0
+  },
+  {
+   "nome": "Massarenti",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Molinella",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/bologna/molinella/23751/",
+   "film_oggi": 3,
+   "indirizzo": "Via Mazzini, 85 - Molinella (Bologna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Massarenti",
    "priorita": 0
   },
   {
@@ -4802,6 +4258,21 @@
    "priorita": 1
   },
   {
+   "nome": "Villa San Pietro",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/119018944",
+   "comune": "San Pietro in Casale",
+   "lat": 44.6997314,
+   "lon": 11.4154926,
+   "sito": "https://www.villasanpietro.eu/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatrino di villa Aldrovandi Mazzacorati (Bologna)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo tipografico di Porretta Terme",
    "cat": "museo",
    "fonti": [
@@ -4814,6 +4285,61 @@
    "sito": "https://www.discoveraltorenoterme.it/il-museo-tipografico/",
    "coperto": true,
    "coperto_da": "eventi: Porretta Terme (sedi varie)",
+   "priorita": 1
+  },
+  {
+   "nome": "Gelato Museum Carpigiani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16268403",
+   "lat": 44.54076152,
+   "lon": 11.210140532,
+   "comune": "Anzola dell'Emilia",
+   "sito": "http://gelatomuseum.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Gelato Museum Carpigiani (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico ambientale (Anzola dell'Emilia)",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13977466375",
+   "comune": "Anzola dell'Emilia",
+   "lat": 44.5458725,
+   "lon": 11.1942914,
+   "sito": "https://museoarcheologicoambientale.it/",
+   "wikidata": "Q105451605",
+   "altri_nomi": [
+    "Museo Archeologico Ambientale"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della civiltà contadina e della canapa \"G. Romagnoli\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3736330574",
+   "comune": "Bentivoglio",
+   "lat": 44.6033194,
+   "lon": 11.4169749,
+   "sito": "https://www.museociviltacontadina.bo.it/",
+   "wikidata": "Q55360515",
+   "altri_nomi": [
+    "Museo della Civiltà contadina settore B"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della civiltà contadina e della canapa \"G. Romagnoli\" (Bentivoglio)",
    "priorita": 1
   },
   {
@@ -5028,6 +4554,23 @@
    "priorita": 1
   },
   {
+   "nome": "Museo di Mineralogia \"Luigi Bombicci\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1704237892",
+   "comune": "Bologna",
+   "lat": 44.4981949,
+   "lon": 11.3554439,
+   "sito": "https://sma.unibo.it/it/il-sistema-museale/collezione-di-geologia-giovanni-capellini",
+   "wikidata": "Q53239454",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo di Mineralogia \"Luigi Bombicci\" (Bologna)",
+   "priorita": 1
+  },
+  {
    "nome": "Museo storico del soldatino Mario Massacesi",
    "cat": "museo",
    "fonti": [
@@ -5045,6 +4588,23 @@
    ],
    "coperto": true,
    "coperto_da": "incontri: Archivio storico comunale",
+   "priorita": 1
+  },
+  {
+   "nome": "Opificio delle Acque",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13450386013",
+   "comune": "Bologna",
+   "lat": 44.4972592,
+   "lon": 11.3282986,
+   "sito": "https://www.fondazionegolinelli.it/it",
+   "wikidata": "Q110571409",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Opificio delle Acque (Bologna)",
    "priorita": 1
   },
   {
@@ -5131,6 +4691,151 @@
    "priorita": 1
   },
   {
+   "nome": "Museo civico archeologico e paleoambientale \"Elsa Silvestri\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/367773156",
+   "comune": "Budrio",
+   "lat": 44.537645,
+   "lon": 11.5371958,
+   "sito": "https://www.comune.budrio.bo.it",
+   "altri_nomi": [
+    "Museo Archeologico e Paleoambientale Elsa Silvestri",
+    "Museo dei Burattini",
+    "Museo dell'ocarina"
+   ],
+   "wikidata": "Q23035381",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Ambientale - Sede di Calderara di Reno",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112338392",
+   "lat": null,
+   "lon": null,
+   "comune": "Calderara di Reno",
+   "sito": "http://www.museoarcheologicoambientale.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "MUV - Museo della civiltà Villanoviana",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/150819121",
+   "comune": "Castenaso",
+   "lat": 44.497144,
+   "lon": 11.4279042,
+   "sito": "https://muvcastenaso.it",
+   "wikidata": "Q55675752",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della civiltà contadina e della canapa \"G. Romagnoli\" (Bentivoglio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo parrocchiale d’arte sacra \"Don G. Polo\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4522596635",
+   "comune": "Dozza",
+   "lat": 44.3592967,
+   "lon": 11.6288295,
+   "sito": "https://www.fondazionedozza.it",
+   "wikidata": "Q55360615",
+   "altri_nomi": [
+    "Museo d'Arte Sacra don Giovanni Paolo"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo parrocchiale d’arte sacra \"Don G. Polo\" (Dozza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Tozzoni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/724190119",
+   "comune": "Dozza",
+   "lat": 44.3525819,
+   "lon": 11.7118782,
+   "sito": "https://imolamusei.it/palazzo-tozzoni/",
+   "wikidata": "Q3891009",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Palazzo Tozzoni (Dozza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Checco Costa",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5119786071",
+   "comune": "Imola",
+   "lat": 44.3446236,
+   "lon": 11.7148302,
+   "sito": "https://www.motorvalley.it/partner/musei/museo-multimediale-autodromo-di-imola-checco-costa/",
+   "wikidata": "Q123348232",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Checco Costa (Imola)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Civiltà Contadina dell'Appenino",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/154780831",
+   "comune": "Monghidoro",
+   "lat": 44.2037306,
+   "lon": 11.3160311,
+   "sito": "",
+   "wikidata": "Q55360639",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della civiltà contadina e della canapa \"G. Romagnoli\" (Bentivoglio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico \"Luigi Fantini\" di Monterenzio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1701627562",
+   "comune": "Monterenzio",
+   "lat": 44.3275941,
+   "lon": 11.4040466,
+   "sito": "http://www.montebibele.eu",
+   "wikidata": "Q28668692",
+   "altri_nomi": [
+    "Museo Archeologico Luigi Fantini"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
    "nome": "Archivio Fotografico Giovanni Melloni presso Porta Bologna",
    "cat": "museo",
    "fonti": [
@@ -5143,6 +4848,123 @@
    "sito": "http://www.museodellestoriedipieve.it/sale",
    "coperto": true,
    "coperto_da": "mappa delle fonti: Bologna Welcome",
+   "priorita": 1
+  },
+  {
+   "nome": "MAGI '900 - Museo delle eccellenze artistiche e storiche",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/892827706",
+   "comune": "Pieve di Cento",
+   "lat": 44.7111921,
+   "lon": 11.3039407,
+   "sito": "https://www.magi900.com/",
+   "wikidata": "Q3841198",
+   "altri_nomi": [
+    "MAGI'900 - Museo"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento)",
+   "priorita": 1
+  },
+  {
+   "nome": "museo della canapa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q65929305",
+   "lat": 44.7125811,
+   "lon": 11.3098853,
+   "comune": "Pieve di Cento",
+   "sito": "https://www.comune.pievedicento.bo.it/scoprire-pieve/museo-della-canapa",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della civiltà contadina e della canapa \"G. Romagnoli\" (Bentivoglio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico ambientale (San Giovanni in Persiceto)",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/361141712",
+   "comune": "San Giovanni in Persiceto",
+   "lat": 44.6403315,
+   "lon": 11.1891066,
+   "sito": "https://museoarcheologicoambientale.it/",
+   "wikidata": "Q55360658",
+   "altri_nomi": [
+    "Museo Archeoambientale"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte sacra di San Giovanni in Persiceto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360663",
+   "lat": 44.63841,
+   "lon": 11.187426,
+   "comune": "San Giovanni in Persiceto",
+   "sito": "http://parrocchiapersiceto.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo parrocchiale d’arte sacra \"Don G. Polo\" (Dozza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Cielo e della Terra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q6034407",
+   "lat": 44.635834,
+   "lon": 11.181732,
+   "comune": "San Giovanni in Persiceto",
+   "sito": "http://www.museocieloeterra.org",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del Cielo e della Terra (San Giovanni in Persiceto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Ambientale - Sede di Sant'Agata Bolognese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112275052",
+   "lat": null,
+   "lon": null,
+   "comune": "Sant'Agata Bolognese",
+   "sito": "http://www.museoarcheologicoambientale.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico Arsenio Crespellani",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5264787983",
+   "comune": "Valsamoggia",
+   "lat": 44.5031059,
+   "lon": 11.0835126,
+   "sito": "https://www.frb.valsamoggia.bo.it/musei/museo-archeologico-bazzano/",
+   "wikidata": "Q3867787",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
    "priorita": 1
   },
   {
@@ -5206,6 +5028,21 @@
    "sito": "https://qubodiscotecabologna.com/",
    "coperto": true,
    "coperto_da": "mostre: Palazzo Pepoli – Museo della Storia di Bologna",
+   "priorita": 1
+  },
+  {
+   "nome": "Circolo Red",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10572818452",
+   "comune": "Castenaso",
+   "lat": 44.5012906,
+   "lon": 11.411479,
+   "sito": "https://www.redbologna.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Circolo Red (Castenaso)",
    "priorita": 1
   },
   {
@@ -5335,6 +5172,26 @@
    "wikidata": "Q3981878",
    "coperto": true,
    "coperto_da": "eventi: Teatri di Vita",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatrino di villa Aldrovandi Mazzacorati",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/150825530",
+   "comune": "Bologna",
+   "lat": 44.4694371,
+   "lon": 11.3700116,
+   "sito": "https://www.teatromazzacorati1763.it/",
+   "wikidata": "Q46497013",
+   "altri_nomi": [
+    "Teatro di Villa Aldrovandi Mazzacorati"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatrino di villa Aldrovandi Mazzacorati (Bologna)",
    "priorita": 1
   },
   {
@@ -5566,6 +5423,21 @@
    "priorita": 1
   },
   {
+   "nome": "TAG - teatro granarolo",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4782401412",
+   "comune": "Granarolo dell'Emilia",
+   "lat": 44.5546299,
+   "lon": 11.4481136,
+   "sito": "https://www.teatroagranarolo.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: TAG - teatro granarolo (Granarolo dell'Emilia)",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro comunale Ebe Stignani",
    "cat": "teatro",
    "fonti": [
@@ -5580,6 +5452,41 @@
    "wikidata": "Q3982229",
    "coperto": true,
    "coperto_da": "eventi: Teatro Ebe Stignani",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Palazzo Minerva",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1470822197",
+   "comune": "Minerbio",
+   "lat": 44.6230106,
+   "lon": 11.4890105,
+   "sito": "https://www.palazzominerva.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Palazzo Minerva (Minerbio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema-Teatro di Molinella",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13386775192",
+   "comune": "Molinella",
+   "lat": 44.6198055,
+   "lon": 11.6684369,
+   "sito": "https://massarenti.18tickets.it/",
+   "wikidata": "Q56478247",
+   "altri_nomi": [
+    "Cinema Teatro Massarenti"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Massarenti",
    "priorita": 1
   },
   {
@@ -5615,6 +5522,36 @@
    "sito": "https://www.itcteatro.it/",
    "coperto": true,
    "coperto_da": "eventi: ITC Teatro",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Ferdinando Bibiena",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46496856",
+   "lat": 44.664546111,
+   "lon": 11.134075,
+   "comune": "Sant'Agata Bolognese",
+   "sito": "http://www.teatrobibiena.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Comunale Ferdinando Bibiena (Sant'Agata Bolognese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro delle Ariette",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/156841469",
+   "comune": "Valsamoggia",
+   "lat": 44.4604589,
+   "lon": 11.0494106,
+   "sito": "https://www.teatrodelleariette.it/index.asp",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro delle Ariette (Valsamoggia)",
    "priorita": 1
   },
   {
@@ -5663,6 +5600,21 @@
    "priorita": 2
   },
   {
+   "nome": "Cinema-Teatro di Molinella",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56478247",
+   "lat": 44.61978,
+   "lon": 11.66846,
+   "comune": "Molinella",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema-Teatro di Molinella (Molinella)",
+   "priorita": 2
+  },
+  {
    "nome": "APS Efesto House",
    "cat": "evento",
    "fonti": [
@@ -5675,6 +5627,24 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "eventi: APS Efesto House",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala parrocchiale Giovanni Paolo II",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13233491926",
+   "comune": "Castel Guelfo di Bologna",
+   "lat": 44.4761912,
+   "lon": 11.6380954,
+   "sito": "",
+   "altri_nomi": [
+    "Sala Don Bosco"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del Cielo e della Terra (San Giovanni in Persiceto)",
    "priorita": 2
   },
   {
@@ -5705,6 +5675,21 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "mostre: Palazzo Albergati",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Zoologico dell'istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55360645",
+   "lat": 44.443584,
+   "lon": 11.470525,
+   "comune": "Ozzano dell'Emilia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo archeologico ambientale (Anzola dell'Emilia) (Anzola dell'Emilia)",
    "priorita": 2
   },
   {
@@ -5963,6 +5948,21 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "eventi: Teatro Comunale di Castiglione dei Pepoli",
+   "priorita": 2
+  },
+  {
+   "nome": "Sementerie Artistiche",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12994321030",
+   "comune": "Crevalcore",
+   "lat": 44.7324375,
+   "lon": 11.1778942,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: MAGI '900 - Museo delle eccellenze artistiche e storiche (Pieve di Cento)",
    "priorita": 2
   },
   {

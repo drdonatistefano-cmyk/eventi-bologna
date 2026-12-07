@@ -47,6 +47,36 @@ CITTA = {
         "meta": "Firenze e Città metropolitana",
         "url": "https://achevents.com/firenze/",
     },
+    "rimini": {
+        "nome": "Rimini",
+        "area": "a Rimini e in tutta la provincia",
+        "meta": "Rimini e provincia",
+        "url": "https://achevents.com/rimini/",
+    },
+    "torino": {
+        "nome": "Torino",
+        "area": "a Torino e in tutta la Città metropolitana",
+        "meta": "Torino e Città metropolitana",
+        "url": "https://achevents.com/torino/",
+    },
+    "parma": {
+        "nome": "Parma",
+        "area": "a Parma e in tutta la provincia",
+        "meta": "Parma e provincia",
+        "url": "https://achevents.com/parma/",
+    },
+    "reggio-emilia": {
+        "nome": "Reggio Emilia",
+        "area": "a Reggio Emilia e in tutta la provincia",
+        "meta": "Reggio Emilia e provincia",
+        "url": "https://achevents.com/reggio-emilia/",
+    },
+    "piacenza": {
+        "nome": "Piacenza",
+        "area": "a Piacenza e in tutta la provincia",
+        "meta": "Piacenza e provincia",
+        "url": "https://achevents.com/piacenza/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

@@ -19,7 +19,7 @@ Uso (gira nel flusso «Censimento dei luoghi», GitHub, minuti gratuiti; da qui 
     python3 scripts/censimento_luoghi.py --confronta     # solo il confronto, senza rete, sui file già scaricati
 Prova: scripts/prova_censimento_luoghi.py.
 """
-import html, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import html, json, math, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -83,6 +83,12 @@ def scarica(url, dati=None, pausa=1.0, prove=2):
                                                                   "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=200) as r:
                 return r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            # 6/12/2026: una pagina che non c'è (404, 410) non si riprova: con i 312 comuni di Torino le pagine
+            # inesistenti di MyMovies, riprovate dopo 10 secondi, facevano durare il censimento più di un'ora
+            if e.code in (404, 410) or i == prove - 1:
+                raise
+            time.sleep(10)
         except Exception:
             if i == prove - 1:
                 raise
@@ -108,6 +114,36 @@ out;"""
             except Exception as e:
                 ultimo = e
     raise RuntimeError(f"Overpass non risponde: {ultimo}")
+
+
+def comuni_esatti(punti, lotto=80):
+    """6/12/2026 (Hiroshima Mon Amour di Torino messo a Beinasco: il centro del comune più vicino sbaglia vicino alle città
+    grandi): il comune vero di ogni punto con is_in di Overpass, a lotti; dopo ogni punto un segnaposto (make) per non
+    perdere l'allineamento quando un punto non ha comune. punti: [(lat, lon)] → [nome del comune o ""]."""
+    out = []
+    for k0 in range(0, len(punti), lotto):
+        pezzo = punti[k0:k0 + lotto]
+        q = "[out:json][timeout:180];\n" + "\n".join(
+            f'is_in({la},{lo})->.a{i};area.a{i}["admin_level"="8"];out tags;make segno n="{i}";out;' for i, (la, lo) in enumerate(pezzo))
+        ris = None
+        for u in OVERPASS:
+            try:
+                ris = json.loads(scarica(u, urllib.parse.urlencode({"data": q}).encode(), pausa=2))["elements"]
+                break
+            except Exception:
+                continue
+        if ris is None:
+            out += [""] * len(pezzo)
+            continue
+        nomi, cur = {}, None
+        for e in ris:
+            if e.get("type") == "segno":
+                nomi[int(e.get("tags", {}).get("n", -1))] = cur or ""
+                cur = None
+            elif e.get("tags", {}).get("name"):
+                cur = cur or e["tags"]["name"]
+        out += [nomi.get(i, "") for i in range(len(pezzo))]
+    return out
 
 
 def wikidata(iso):
@@ -174,20 +210,28 @@ def mymovies(prov, comuni):
     return sale
 
 
+INGLESE = {"milano": "milan", "firenze": "florence", "torino": "turin", "roma": "rome", "napoli": "naples", "venezia": "venice",
+           "genova": "genoa", "padova": "padua", "mantova": "mantua", "siracusa": "syracuse"}
+
+
 def sonde(nome, prov_mm):
     """per una provincia nuova: quali indirizzi delle fonti automatiche esistono (codici per citta_cfg.py)."""
     s, out = re.sub(r"[^a-z0-9]+", "-", chiave(nome)).strip("-"), {}
+    en = INGLESE.get(s, s)   # 6/12/2026: DICE e technoairlines usano il nome inglese (milan, florence, turin)
+    nomi = list(dict.fromkeys([en, s]))
     prove = {"mymovies": [(prov_mm, f"https://www.mymovies.it/cinema/{prov_mm}/")],
              "movieplayer": [(s, f"https://movieplayer.it/cinema/{s}/")],
              "arte": [(s, f"https://www.arte.it/calendario-arte/{s}/")],
-             "dice": [(s, f"https://dice.fm/browse/{s}")],
+             "dice": [(x, f"https://dice.fm/browse/{x}") for x in nomi],
              # 6/12/2026: serate nei club (serate.py legge il codice «techno» di citta_cfg); la pagina deve avere le serate
-             "techno": [(s, f"https://www.technoairlines.com/events/{s}")]}
+             "techno": [(x, f"https://www.technoairlines.com/events/{x}") for x in nomi]}
     for k, lista in prove.items():
         for cod, url in lista:
             try:
                 h = scarica(url)
                 if k == "techno" and "Techno events in" not in h:   # il sito risponde anche per città che non ha
+                    continue
+                if k == "dice" and "__NEXT_DATA__" not in h:
                     continue
                 if len(h) > 2000 and not re.search(r"pagina non trovata|page not found|404", h[:3000], re.I):
                     out[k] = cod
@@ -195,6 +239,84 @@ def sonde(nome, prov_mm):
             except Exception:
                 pass
     return out
+
+
+# ---------------------------------------------------------------- controllo dei comuni (6/12/2026)
+# Stefano 6/12 19:07: «guarda bene anche la provincia, i comuni». L'elenco ufficiale dei comuni è quello dell'ISTAT
+# (aggiornato a ogni fusione); il censimento li confronta con i comuni di OpenStreetMap e con il perimetro di citta_cfg.
+ISTAT = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv"
+
+
+def comuni_istat(sigla, testo=None):
+    """I comuni della provincia (sigla automobilistica) secondo l'ISTAT. testo: il CSV già letto (per le prove)."""
+    import csv
+    import io
+    if testo is None:
+        req = urllib.request.Request(ISTAT, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            grezzo = r.read()
+        for cod in ("utf-8-sig", "cp1252", "latin-1"):
+            try:
+                testo = grezzo.decode(cod)
+                break
+            except UnicodeDecodeError:
+                continue
+    righe = list(csv.reader(io.StringIO(testo), delimiter=";"))
+    testa = [chiave(x) for x in righe[0]]
+    i_nome = next(i for i, x in enumerate(testa) if x.startswith("denominazione in italiano"))
+    i_sigla = next(i for i, x in enumerate(testa) if x.startswith("sigla automobilistica"))
+    return sorted({r[i_nome].strip() for r in righe[1:] if len(r) > max(i_nome, i_sigla) and r[i_sigla].strip().lower() == sigla.lower()})
+
+
+def confronta_comuni(sigla, ufficiali, osm_comuni, perimetro=None):
+    """Differenze fra l'elenco ISTAT e quelli di OpenStreetMap e di citta_cfg (per nome normalizzato)."""
+    k = lambda l: {chiave(x): x for x in l}  # noqa: E731
+    u, o = k(ufficiali), k(osm_comuni)
+    out = {"istat": len(ufficiali), "osm": len(osm_comuni),
+           "mancano_in_osm": sorted(u[x] for x in u.keys() - o.keys()),
+           "in_osm_non_istat": sorted(o[x] for x in o.keys() - u.keys())}
+    if perimetro is not None:
+        pz = k(perimetro)
+        out["perimetro"] = len(perimetro)
+        out["mancano_nel_perimetro"] = sorted(u[x] for x in u.keys() - pz.keys())
+        out["nel_perimetro_non_istat"] = sorted(pz[x] for x in pz.keys() - u.keys())
+    return out
+
+
+def abbina_nomi(osm_nomi, istat_nomi):
+    """{nome OSM: nome ISTAT} per le coppie che si riconoscono (tutte le parole significative di uno nell'altro, una sola scelta)."""
+    out = {}
+    par = lambda s: {w for w in chiave(s).split() if len(w) > 2 and w not in ("nell", "nella", "del", "della", "di", "sul", "sulla")}  # noqa: E731
+    for o in osm_nomi:
+        cand = [u for u in istat_nomi if par(o) and (par(o) <= par(u) or par(u) <= par(o))]
+        if len(cand) == 1:
+            out[o] = cand[0]
+    return out
+
+
+def controlla_comuni(sigle):
+    """Stampa e restituisce il confronto per ogni sigla (dal censimento salvato e da citta_cfg)."""
+    tutto = {}
+    for s in sigle:
+        try:
+            uff = comuni_istat(s)
+        except Exception as e:
+            print(f"{s}: elenco ISTAT non letto ({e})")
+            continue
+        try:
+            cen = json.load(open(os.path.join(USCITA, f"{s}.json"), encoding="utf-8")).get("comuni", [])
+        except (OSError, ValueError):
+            cen = []
+        per = CC.comuni(s) if s in CC.CITTA else None
+        r = confronta_comuni(s, uff, cen, per)
+        tutto[s] = r
+        ok = not r["mancano_in_osm"] and not r["in_osm_non_istat"] and not r.get("mancano_nel_perimetro") and not r.get("nel_perimetro_non_istat")
+        print(f"{s}: ISTAT {r['istat']}, censimento {r['osm']}" + (f", perimetro {r['perimetro']}" if per is not None else "")
+              + (" — tutto combacia" if ok else ""))
+        for c in ("mancano_in_osm", "in_osm_non_istat", "mancano_nel_perimetro", "nel_perimetro_non_istat"):
+            if r.get(c):
+                print(f"   {c}: {', '.join(r[c])}")
+    return tutto
 
 
 # ---------------------------------------------------------------- quello che la guida già legge
@@ -319,6 +441,9 @@ def censisci(sigla, nome=None, prov_mm=None):
     prov_mm = prov_mm or (CC.CITTA.get(sigla, {}).get("mymovies") or MYMOVIES.get(sigla) or slug_mm(nome))
     rap = {"sigla": sigla, "nome": nome, "iso": iso, "data": time.strftime("%Y-%m-%d"), "fonti": {}, "errori": []}
     grezzi, comuni_pt = [], {}
+    t0 = time.time()
+    passo = lambda cosa: print(f"  {sigla}: {cosa} ({int(time.time() - t0)} s)", flush=True)  # noqa: E731
+    passo("inizio")
     try:
         el = osm(iso)
         for e in el:
@@ -338,12 +463,42 @@ def censisci(sigla, nome=None, prov_mm=None):
             c = e.get("center") or {"lat": e.get("lat"), "lon": e.get("lon")}
             grezzi.append({"nome": t["name"], "cat": CATEGORIE[tipo], "fonti": ["osm"], "osm": f'{e["type"]}/{e["id"]}',
                            "comune": comune_di(c.get("lat"), c.get("lon"), comuni_pt, t.get("addr:city", "")),
+                           "_citta_osm": bool(t.get("addr:city")),
                            "lat": c.get("lat"), "lon": c.get("lon"),
                            "sito": t.get("website") or t.get("contact:website") or ""})
+        # comune esatto per i luoghi di OpenStreetMap senza addr:city (il più vicino dei centri sbaglia nelle città grandi)
+        senza = [g for g in grezzi if g.get("lat") is not None and not g.get("_citta_osm")]
+        if senza:
+            esatti = comuni_esatti([(g["lat"], g["lon"]) for g in senza])
+            cambiati = 0
+            for g, c in zip(senza, esatti):
+                if c and c != g["comune"]:
+                    g["comune"], cambiati = c, cambiati + 1
+            rap["fonti"]["comune esatto"] = sum(1 for c in esatti if c)
+            passo(f"comune esatto per {rap['fonti']['comune esatto']} luoghi ({cambiati} corretti)")
+        for g in grezzi:
+            g.pop("_citta_osm", None)
         rap["fonti"]["osm"] = len(grezzi)
+        passo("OpenStreetMap letto")
     except Exception as e:
         rap["errori"].append(f"OpenStreetMap: {e}")
     rap["comuni"] = sorted(comuni_pt) or (CC.comuni(sigla) if sigla in CC.CITTA else [nome])
+    try:   # 6/12/2026: l'elenco ufficiale ISTAT vale più di OpenStreetMap (fusioni recenti, nomi esatti)
+        uff = comuni_istat(sigla)
+        if uff:
+            rap["controllo_comuni"] = confronta_comuni(sigla, uff, rap["comuni"], CC.comuni(sigla) if sigla in CC.CITTA else None)
+            rap["comuni_osm"], rap["comuni"] = rap["comuni"], uff
+            rap["fonti"]["istat"] = len(uff)
+            # nomi di OpenStreetMap diversi da quelli ISTAT («Reggio Emilia» → «Reggio nell'Emilia»): i luoghi prendono il nome ufficiale
+            cc = rap["controllo_comuni"]
+            rin = abbina_nomi(cc["in_osm_non_istat"], cc["mancano_in_osm"])
+            if rin:
+                rap["comuni_rinominati"] = rin
+                for g in grezzi:
+                    if g.get("comune") in rin:
+                        g["comune"] = rin[g["comune"]]
+    except Exception as e:
+        rap["errori"].append(f"ISTAT: {e}")
     try:
         n0 = len(grezzi)
         for b in wikidata(iso):
@@ -357,6 +512,7 @@ def censisci(sigla, nome=None, prov_mm=None):
                            "comune": comune_di(lat, lon, comuni_pt, com if com in comuni_pt else ""),
                            "sito": b.get("sito", {}).get("value", "")})
         rap["fonti"]["wikidata"] = len(grezzi) - n0
+        passo("Wikidata letto")
     except Exception as e:
         rap["errori"].append(f"Wikidata: {e}")
     try:
@@ -373,6 +529,7 @@ def censisci(sigla, nome=None, prov_mm=None):
             grezzi.append({"nome": s["nome"], "cat": "cinema", "fonti": ["mymovies"], "comune": com, "lat": None, "lon": None,
                            "mymovies": s["url"], "film_oggi": s.get("film_oggi"), "indirizzo": s.get("indirizzo", ""), "sito": ""})
         rap["fonti"]["mymovies"] = len(mm)
+        passo("MyMovies letto")
     except Exception as e:
         rap["errori"].append(f"MyMovies: {e}")
     # 6/12/2026: luoghi che le fonti aperte non hanno (club e circoli spesso mancano su OpenStreetMap), scritti a mano in
@@ -401,6 +558,11 @@ def riassunto(rap):
     cop = sum(l["coperto"] for l in rap["luoghi"])
     r.append(f"Fonti: " + ", ".join(f"{k} {v}" for k, v in rap["fonti"].items()) + f" · comuni {len(rap.get('comuni', []))}"
              + f" · luoghi {tot}, già nella guida {cop}" + (f" · **errori: {'; '.join(rap['errori'])}**" if rap["errori"] else ""))
+    cc = rap.get("controllo_comuni")
+    if cc:   # 6/12/2026: comuni ufficiali ISTAT contro OpenStreetMap e perimetro della guida
+        dif = [f"{n}: {', '.join(cc[c])}" for c, n in (("mancano_in_osm", "non su OpenStreetMap"), ("in_osm_non_istat", "su OpenStreetMap ma non ISTAT"),
+               ("mancano_nel_perimetro", "**mancano nel perimetro della guida**"), ("nel_perimetro_non_istat", "**nel perimetro ma non ISTAT**")) if cc.get(c)]
+        r.append(f"Comuni ISTAT {cc['istat']}" + (" — combaciano con OpenStreetMap" + (" e col perimetro" if "perimetro" in cc else "") if not dif else " · " + " · ".join(dif)))
     r.append("")
     for cat, titolo in NOMI_CAT.items():
         manca = [l for l in rap["luoghi"] if l["cat"] == cat and not l["coperto"]]
@@ -426,12 +588,19 @@ def riassunto(rap):
 def scrivi(rapporti):
     os.makedirs(USCITA, exist_ok=True)
     for rap in rapporti:
-        json.dump(rap, open(os.path.join(USCITA, f"{rap['sigla']}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        vecchio = os.path.join(USCITA, f"{rap['sigla']}.json")
+        # 6/12/2026: se OpenStreetMap non ha risposto (Ravenna, Overpass vuoto) il censimento è a metà: si tiene quello di prima
+        if any(e.startswith("OpenStreetMap") for e in rap.get("errori", [])) and os.path.exists(vecchio):
+            print(f"{rap['sigla']}: OpenStreetMap non ha risposto, tengo il censimento di prima", flush=True)
+            continue
+        json.dump(rap, open(vecchio, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     tutti = []
     for f in sorted(os.listdir(USCITA)):
         if f.endswith(".json"):
             try:
-                tutti.append(json.load(open(os.path.join(USCITA, f), encoding="utf-8")))
+                d = json.load(open(os.path.join(USCITA, f), encoding="utf-8"))
+                if "nome" in d and "sigla" in d and "fonti" in d:   # 6/12: non i calendari_<sigla>.json dei calendari
+                    tutti.append(d)
             except ValueError:
                 pass
     testa = ["# Censimento dei luoghi (cinema, teatri, locali, musei) per provincia", "",
@@ -502,10 +671,15 @@ def applica_cinema(sigla, rad=RADICE):
 
 
 def main(a):
+    if "--controlla-comuni" in a:   # 6/12/2026: comuni ISTAT contro censimento e perimetro (stampa, non salva)
+        i = a.index("--controlla-comuni")
+        sig = a[i + 1].replace(",", " ").split() if len(a) > i + 1 and not a[i + 1].startswith("--") else list(CC.TUTTE)
+        controlla_comuni(sig)
+        return
     if "--confronta" in a:   # senza rete: rifà solo il confronto coi dati di oggi
         rap = []
         for f in sorted(os.listdir(USCITA)):
-            if f.endswith(".json"):
+            if re.match(r"^[a-z]{2}\.json$", f):
                 r = json.load(open(os.path.join(USCITA, f), encoding="utf-8"))
                 r["luoghi"] = confronta(r["luoghi"], noti(r["sigla"]))
                 for l in r["luoghi"]:
@@ -520,18 +694,21 @@ def main(a):
     for i, x in enumerate(a):
         if x == "--citta":
             sigle += [s for s in a[i + 1].replace(",", " ").split() if s]
+    nuove = [x.split(":", 1) for i, x in enumerate(a[1:]) if a[i] == "--nuova"]   # 6/12/2026: più province nuove in un giro
     nuova = None
     if "--sigla" in a:
         nuova = (a[a.index("--sigla") + 1], a[a.index("--nome") + 1] if "--nome" in a else None,
                  a[a.index("--mymovies") + 1] if "--mymovies" in a else None)
     if "--applica" in a:   # solo le sale del cinema (gli altri luoghi si guardano a mano: dati/censimento_luoghi/LEGGIMI.md)
-        for s in (sigle or [f[:-5] for f in os.listdir(USCITA) if f.endswith(".json")]):
+        for s in (sigle or [f[:-5] for f in os.listdir(USCITA) if re.match(r"^[a-z]{2}\.json$", f)]):
             n = applica_cinema(s)
             print(f"{s}: sale del cinema aggiunte {len(n)}" + (": " + ", ".join(n) if n else ""))
         return
     rap = [censisci(s) for s in dict.fromkeys(sigle)]
     if nuova:
         rap.append(censisci(*nuova))
+    for s, n in nuove:
+        rap.append(censisci(s, n.replace("_", " ")))   # «nuova:re:Reggio_Emilia»
     scrivi(rap)
     for r in rap:
         print(f"{r['sigla']}: " + ", ".join(f"{k} {v}" for k, v in r["fonti"].items())

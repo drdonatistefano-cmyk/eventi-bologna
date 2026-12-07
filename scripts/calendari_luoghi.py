@@ -19,6 +19,8 @@ Prova: scripts/prova_calendari_luoghi.py.
 import datetime, html, json, os, re, sys, time, urllib.parse, urllib.request
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citta_cfg as CC  # noqa: E402
 CEN = os.path.join(RADICE, "dati", "censimento_luoghi")
 FONTI = os.path.join(RADICE, "dati", "fonti.json")
 UA = "AchEventsCensimento/1.0 (+https://achevents.com; ricerca dei calendari dei luoghi)"
@@ -32,13 +34,18 @@ CAT_FONTE = {"teatro": ("teatro", ["spettacoli"]), "musica": ("locale", ["concer
              # 6/12/2026 (mostre deboli a Modena e Forlì-Cesena): anche i musei, con la pagina delle mostre temporanee
              "museo": ("museo", ["mostre"]),
              # 6/12/2026 (incontri vuoti a Modena, Forlì-Cesena e Firenze): le biblioteche, con la pagina di incontri e presentazioni
-             "biblioteca": ("biblioteca", ["incontri"])}
+             "biblioteca": ("biblioteca", ["incontri"]),
+             # 6/12/2026 (Stefano: il CinemaCity di Ravenna ha concerti e spettacoli con artisti dal vivo che non
+             # comparivano): anche i cinema, con la pagina degli eventi dal vivo, pure quando la sala è già nella guida
+             "cinema": ("cinema", ["spettacoli", "concerti"])}
 PAROLE_MOSTRE = [("mostre", 5), ("mostra", 5), ("esposizion", 5), ("exhibition", 4), ("in corso", 4), ("temporane", 4),
                  ("eventi", 2), ("calendario", 2), ("agenda", 2), ("news", 0)]
 PAROLE_INCONTRI = [("incontri", 5), ("presentazion", 5), ("autori", 4), ("eventi", 4), ("iniziative", 4), ("appuntamenti", 4),
                    ("conferenz", 3), ("calendario", 2), ("agenda", 2), ("news", 0)]
 # categorie con una pagina speciale: (parole per scegliere il link, di che cosa deve parlare la pagina, date future minime)
-SPECIALI = {"museo": (PAROLE_MOSTRE, r"(?i)mostr|esposizion|exhibition", 2),
+PAROLE_LIVE = [("eventi", 5), ("live", 5), ("spettacoli", 5), ("concerti", 5), ("teatro", 3), ("rassegn", 3), ("calendario", 2), ("news", 0)]
+SPECIALI = {"cinema": (PAROLE_LIVE, r"(?i)esibizion|dal vivo|\blive\b|concerto|stand.?up|spettacolo teatrale|in scena|sul palco", 2),
+            "museo": (PAROLE_MOSTRE, r"(?i)mostr|esposizion|exhibition", 2),
             "biblioteca": (PAROLE_INCONTRI, r"(?i)incontr|presentazion|autor|conferenz|lettur", 2)}
 
 
@@ -125,12 +132,15 @@ def calendario(sito, oggi, museo=False, cat=None):
     return migliore, n_m, "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
 
 
-def cerca(sigla, oggi=None, limite=400):
+def cerca(sigla, oggi=None, limite=400, solo=None):
     oggi = oggi or datetime.date.today()
     r = json.load(open(os.path.join(CEN, f"{sigla}.json"), encoding="utf-8"))
     out = []
     for l in r["luoghi"]:
-        if l["coperto"] or l["cat"] not in CAT_FONTE or not l.get("sito") or l.get("priorita", 2) > 1:
+        # la sala del cinema è già nella guida per i film, ma i suoi eventi dal vivo no: si guarda lo stesso
+        if solo and l["cat"] not in solo:
+            continue
+        if (l["coperto"] and l["cat"] != "cinema") or l["cat"] not in CAT_FONTE or not l.get("sito") or l.get("priorita", 2) > 1:
             continue
         if len(out) >= limite:
             break
@@ -156,10 +166,10 @@ def applica(sigla, data=None):
             continue
         if not l["pagina"].startswith("https://"):   # la mappa delle fonti vuole indirizzi https (fonti.py --controlla)
             continue
-        if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
+        if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b|scolastic|\bliceo\b|istituto (comprensivo|tecnico|superiore)|universit", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
             continue
         tipo, copre = CAT_FONTE[l["cat"]]
-        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + {"museo": "mostre", "biblioteca": "incontri"}.get(l["cat"], "programma"), "url": l["pagina"], "tipo": tipo,
+        f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + {"museo": "mostre", "biblioteca": "incontri", "cinema": "eventi dal vivo"}.get(l["cat"], "programma"), "url": l["pagina"], "tipo": tipo,
                             "copre": copre, "sorveglia": True,
                             "note": f"dal censimento dei luoghi del {c['data']} ({l['date_future']} date nei prossimi sei mesi)"})
         noti.add((sigla, dom(l["pagina"])))
@@ -177,9 +187,14 @@ def main(a):
             sigle += a[i + 1].replace(",", " ").split()
     for s in dict.fromkeys(sigle):
         if "--solo-applica" not in a:
-            out = cerca(s)
+            solo = set(a[a.index("--cat") + 1].replace(",", " ").split()) if "--cat" in a else None   # es. --cat cinema
+            out = cerca(s, solo=solo)
             print(f"{s}: {len(out)} siti guardati, calendario trovato {sum(x['esito'] == 'ok' for x in out)}")
-        if "--applica" in a or "--solo-applica" in a:
+        if ("--applica" in a or "--solo-applica" in a) and s not in CC.TUTTE:
+            # 6/12/2026: provincia censita ma non ancora preparata (nuova_provincia.py): i calendari restano in
+            # calendari_<sigla>.json e entrano nella mappa delle fonti dopo, con --solo-applica
+            print(f"{s}: provincia non ancora nella guida, pagine tenute in calendari_{s}.json")
+        elif "--applica" in a or "--solo-applica" in a:
             n = applica(s)
             print(f"{s}: pagine nuove nella mappa delle fonti {len(n)}" + (": " + ", ".join(n) if n else ""))
 

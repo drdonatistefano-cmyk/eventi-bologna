@@ -116,10 +116,17 @@ def browser():
             pg = b.new_page(viewport={"width": 390, "height": 844})
             e = []
             pg.on("pageerror", lambda x: e.append(str(x)))
-            pg.goto(B + "milano/?cerca=Sofonisba")
+            # 7/12/2026: una parola di uno spettacolo di Milano ancora in corso (prima «Sofonisba», finito il 6/12: la prova cadeva da sola)
+            import datetime as _dt
+            _t = open(os.path.join(RADICE, "milano", "eventi.js"), encoding="utf-8").read()
+            _ev = json.loads(_t[_t.index("{"):_t.rindex("}") + 1])["eventi"]
+            _oggi = _dt.date.today().isoformat()
+            _par = next((w for e2 in _ev if (e2.get("fino") or e2.get("data", "")) >= _oggi and e2.get("data", "") <= _oggi
+                         for w in re.findall(r"[A-Za-zÀ-ÿ]{8,}", e2.get("artista", ""))), "Sofonisba")
+            pg.goto(B + "milano/?cerca=" + _par)
             pg.wait_for_timeout(2500)
-            if pg.locator("#q").count() == 0 or pg.input_value("#q") != "Sofonisba" or pg.locator(".risultato").count() == 0:
-                err.append("?cerca=Sofonisba: la ricerca non si apre con il risultato")
+            if pg.locator("#q").count() == 0 or pg.input_value("#q") != _par or pg.locator(".risultato").count() == 0:
+                err.append(f"?cerca={_par}: la ricerca non si apre con il risultato")
             pg.goto(B + "milano/?luogo=Teatro%20Elfo%20Puccini&modo=s")
             pg.wait_for_timeout(2500)
             if "Teatro Elfo Puccini" not in (pg.inner_text(".luogo-pag") if pg.locator(".luogo-pag").count() else ""):

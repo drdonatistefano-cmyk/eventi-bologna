@@ -51,9 +51,29 @@ jobs:
         id: fi
         run: python3 scripts/eventi_auto.py fi $PROVA
         continue-on-error: true
+      - name: Piacenza
+        id: pc
+        run: python3 scripts/eventi_auto.py pc $PROVA
+        continue-on-error: true
+      - name: Reggio Emilia
+        id: re
+        run: python3 scripts/eventi_auto.py re $PROVA
+        continue-on-error: true
+      - name: Parma
+        id: pr
+        run: python3 scripts/eventi_auto.py pr $PROVA
+        continue-on-error: true
+      - name: Torino
+        id: to
+        run: python3 scripts/eventi_auto.py to $PROVA
+        continue-on-error: true
+      - name: Rimini
+        id: rn
+        run: python3 scripts/eventi_auto.py rn $PROVA
+        continue-on-error: true
       - name: Salva il risultato
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" eventi.js mostre.js milano/eventi.js milano/mostre.js ravenna/eventi.js ravenna/mostre.js ferrara/eventi.js ferrara/mostre.js modena/eventi.js modena/mostre.js forli-cesena/eventi.js forli-cesena/mostre.js firenze/eventi.js firenze/mostre.js dati/auto_bo.json dati/auto_mi.json dati/auto_ra.json dati/auto_fe.json dati/auto_mo.json dati/auto_fc.json dati/auto_fi.json dati/portale_fe.json dati/portale_ra.json dati/portale_mo.json dati/generi_artisti.json dati/visitromagna.json
+        run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" eventi.js mostre.js milano/eventi.js milano/mostre.js ravenna/eventi.js ravenna/mostre.js ferrara/eventi.js ferrara/mostre.js modena/eventi.js modena/mostre.js forli-cesena/eventi.js forli-cesena/mostre.js firenze/eventi.js piacenza/eventi.js reggio-emilia/eventi.js parma/eventi.js torino/eventi.js rimini/eventi.js firenze/mostre.js piacenza/mostre.js reggio-emilia/mostre.js parma/mostre.js torino/mostre.js rimini/mostre.js dati/auto_bo.json dati/auto_mi.json dati/auto_ra.json dati/auto_fe.json dati/auto_mo.json dati/auto_fc.json dati/auto_fi.json dati/auto_pc.json dati/auto_re.json dati/auto_pr.json dati/auto_to.json dati/auto_rn.json dati/portale_fe.json dati/portale_ra.json dati/portale_mo.json dati/generi_artisti.json dati/visitromagna.json
       - name: Segnala se qualcosa non è andato
         if: ${{ !inputs.prova && (steps.bo.outcome == 'failure' || steps.mi.outcome == 'failure') }}
         env: { GH_TOKEN: "${{ github.token }}" }

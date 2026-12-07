@@ -31,59 +31,6 @@
  ],
  "luoghi": [
   {
-   "nome": "Palazzo Vecchio",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Bagnacavallo",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza della Libertà, 5 - Bagnacavallo (Ravenna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Senio",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/109794165",
-   "comune": "Casola Valsenio",
-   "lat": 44.2238739,
-   "lon": 11.6235776,
-   "sito": "http://cinemasenio.blogspot.it/",
-   "mymovies": "https://www.mymovies.it/cinema/ravenna/casolavalsenio/20366/",
-   "film_oggi": 1,
-   "indirizzo": "Via Roma 46/a - Casola Valsenio (Ravenna)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Moderno",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Castel Bolognese",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/ravenna/castelbolognese/6601/",
-   "film_oggi": 1,
-   "indirizzo": "Via Morini, 24 - Castel Bolognese (Ravenna)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
    "nome": "Comunale",
    "cat": "cinema",
    "fonti": [
@@ -235,26 +182,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo civico Giuseppe Ugonia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12944687616",
-   "comune": "Brisighella",
-   "lat": 44.223626,
-   "lon": 11.773766,
-   "sito": "https://www.brisighella.org/scopri-brisighella/il-borgo/museo-civico-ugonia/",
-   "wikidata": "Q34598966",
-   "altri_nomi": [
-    "Museo Ugonia"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del lavoro contadino nelle vallate del Lamone, Marzeno e Senio",
    "cat": "museo",
    "fonti": [
@@ -325,24 +252,6 @@
    "priorita": 1
   },
   {
-   "nome": "Centro visite Salina di Cervia",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112343003",
-   "lat": 44.25197,
-   "lon": 12.33527,
-   "comune": "Cervia",
-   "sito": "https://ecomuseocervia.it/it/le-antenne/salina-camillone.html",
-   "altri_nomi": [
-    "Salina Camillone"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Ecomuseo del sale e del mare di Cervia",
    "cat": "museo",
    "fonti": [
@@ -358,21 +267,6 @@
    "altri_nomi": [
     "MUSA - Museo del sale"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Mostra permanente Maceo Casadei",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55368634",
-   "lat": 44.26114,
-   "lon": 12.349534,
-   "comune": "Cervia",
-   "sito": "https://www.turismo.comunecervia.it/it/scopri-il-territorio/arte-e-cultura/musei-gallerie/galleria-maceo-casadei",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -410,21 +304,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo civico Luigi Varoli",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q35991089",
-   "lat": 44.3838701,
-   "lon": 11.9389334,
-   "comune": "Cotignola",
-   "sito": "https://www.museovaroli.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Bottega Gatti di Faenza",
    "cat": "museo",
    "fonti": [
@@ -445,23 +324,6 @@
    "priorita": 1
   },
   {
-   "nome": "Casa Museo \"Raffaele Bendandi\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/508660524",
-   "comune": "Faenza",
-   "lat": 44.288424,
-   "lon": 11.8840264,
-   "sito": "https://www.osservatoriobendandi.it/",
-   "wikidata": "Q55368647",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Musei Rionali del Palio del Niballo - Rione Bianco",
    "cat": "museo",
    "fonti": [
@@ -472,38 +334,6 @@
    "lon": null,
    "comune": "Faenza",
    "sito": "http://www.rionebianco.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Guerrino Tramonti",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4751654351",
-   "comune": "Faenza",
-   "lat": 44.2845447,
-   "lon": 11.8940129,
-   "sito": "https://www.tramontiguerrino.it/",
-   "wikidata": "Q55685673",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Internazionale delle Ceramiche in Faenza",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/549092723",
-   "comune": "Faenza",
-   "lat": 44.2894707,
-   "lon": 11.8810593,
-   "sito": "https://www.micfaenza.org/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -646,23 +476,6 @@
    "priorita": 1
   },
   {
-   "nome": "Pinacoteca Comunale di Faenza",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4751587009",
-   "comune": "Faenza",
-   "lat": 44.2860064,
-   "lon": 11.8798065,
-   "sito": "https://www.pinacotecafaenza.it/",
-   "wikidata": "Q3905086",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Civico San Rocco e Centro Culturale",
    "cat": "museo",
    "fonti": [
@@ -675,21 +488,6 @@
    "lon": 11.9580813,
    "sito": "http://www.comune.fusignano.ra.it",
    "wikidata": "Q55368685",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Romagna Air Finders",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112275082",
-   "lat": null,
-   "lon": null,
-   "comune": "Fusignano",
-   "sito": "http://www.romagnaairfinders.com",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -960,26 +758,6 @@
    "priorita": 1
   },
   {
-   "nome": "Centro visite e museo sul carsismo e la speleologia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/161429093",
-   "comune": "Riolo Terme",
-   "lat": 44.2587945,
-   "lon": 11.6643259,
-   "sito": "https://www.venadelgesso.it/stanza1.html",
-   "wikidata": "Q117426050",
-   "altri_nomi": [
-    "Centro Visite sul Carsismo e la Speleologia"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Ecomuseo del paesaggio dell'Appennino faentino",
    "cat": "museo",
    "fonti": [
@@ -1008,43 +786,6 @@
    "lon": null,
    "comune": "Russi",
    "sito": "https://www.aquaemundi.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Vita Contadina in Romagna",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/181596650",
-   "comune": "Russi",
-   "lat": 44.3608467,
-   "lon": 12.0806233,
-   "sito": "http://www.racine.ra.it/russi/vitacontadina",
-   "wikidata": "Q55368772",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Pinacoteca Alfredo Baccarini",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11854143126",
-   "comune": "Russi",
-   "lat": 44.3726643,
-   "lon": 12.0320873,
-   "sito": "https://www.comune.russi.ra.it/vivere-russi/luoghi/luoghi-culturali/museo-civico",
-   "altri_nomi": [
-    "Museo civico"
-   ],
-   "wikidata": "Q55368766",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1315,23 +1056,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Comunale di Russi",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/13519086983",
-   "comune": "Russi",
-   "lat": 44.3712551,
-   "lon": 12.0330013,
-   "sito": "https://www.ater.emr.it/it/gestiti/teatro-comunale-di-russi",
-   "wikidata": "Q46496698",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cinema parrocchiale",
    "cat": "cinema",
    "fonti": [
@@ -1416,21 +1140,6 @@
    "comune": "Bagnacavallo",
    "lat": 44.4482613,
    "lon": 12.0108006,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Centro visite Cà Carnè",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4973618058",
-   "comune": "Brisighella",
-   "lat": 44.2268307,
-   "lon": 11.7375924,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -1812,21 +1521,6 @@
    "priorita": 2
   },
   {
-   "nome": "Planet Kart Romagna",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7195072728",
-   "comune": "Massa Lombarda",
-   "lat": 44.4958218,
-   "lon": 11.8188193,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Ca' del Liscio",
    "cat": "musica",
    "fonti": [
@@ -1977,24 +1671,6 @@
    "priorita": 2
   },
   {
-   "nome": "Teatro Giuseppe Mazzini",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q46013542",
-   "lat": 44.260427,
-   "lon": 12.255647,
-   "comune": "Ravenna",
-   "sito": "",
-   "altri_nomi": [
-    "Teatro Mazzini"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Sala del Carmine",
    "cat": "teatro",
    "fonti": [
@@ -2024,6 +1700,59 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "sala del cinema: Cinema Gulliver",
+   "priorita": 0
+  },
+  {
+   "nome": "Palazzo Vecchio",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Bagnacavallo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/bagnacavallo/21597/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza della Libertà, 5 - Bagnacavallo (Ravenna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Palazzo Vecchio",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Senio",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/109794165",
+   "comune": "Casola Valsenio",
+   "lat": 44.2238739,
+   "lon": 11.6235776,
+   "sito": "http://cinemasenio.blogspot.it/",
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/casolavalsenio/20366/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma 46/a - Casola Valsenio (Ravenna)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Senio",
+   "priorita": 0
+  },
+  {
+   "nome": "Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Castel Bolognese",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/ravenna/castelbolognese/6601/",
+   "film_oggi": 1,
+   "indirizzo": "Via Morini, 24 - Castel Bolognese (Ravenna)",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Moderno",
    "priorita": 0
   },
   {
@@ -2245,6 +1974,155 @@
    "priorita": 1
   },
   {
+   "nome": "Museo civico Giuseppe Ugonia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12944687616",
+   "comune": "Brisighella",
+   "lat": 44.223626,
+   "lon": 11.773766,
+   "sito": "https://www.brisighella.org/scopri-brisighella/il-borgo/museo-civico-ugonia/",
+   "wikidata": "Q34598966",
+   "altri_nomi": [
+    "Museo Ugonia"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico Giuseppe Ugonia (Brisighella)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro visite Salina di Cervia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112343003",
+   "lat": 44.25197,
+   "lon": 12.33527,
+   "comune": "Cervia",
+   "sito": "https://ecomuseocervia.it/it/le-antenne/salina-camillone.html",
+   "altri_nomi": [
+    "Salina Camillone"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro visite e museo sul carsismo e la speleologia (Brisighella)",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente Maceo Casadei",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55368634",
+   "lat": 44.26114,
+   "lon": 12.349534,
+   "comune": "Cervia",
+   "sito": "https://www.turismo.comunecervia.it/it/scopri-il-territorio/arte-e-cultura/musei-gallerie/galleria-maceo-casadei",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Mostra permanente Maceo Casadei (Cervia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Luigi Varoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q35991089",
+   "lat": 44.3838701,
+   "lon": 11.9389334,
+   "comune": "Cotignola",
+   "sito": "https://www.museovaroli.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico Luigi Varoli (Cotignola)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo \"Raffaele Bendandi\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/508660524",
+   "comune": "Faenza",
+   "lat": 44.288424,
+   "lon": 11.8840264,
+   "sito": "https://www.osservatoriobendandi.it/",
+   "wikidata": "Q55368647",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: casa-museo Raffaele Bendandi (Faenza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Guerrino Tramonti",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751654351",
+   "comune": "Faenza",
+   "lat": 44.2845447,
+   "lon": 11.8940129,
+   "sito": "https://www.tramontiguerrino.it/",
+   "wikidata": "Q55685673",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Guerrino Tramonti (Faenza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Internazionale delle Ceramiche in Faenza",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/549092723",
+   "comune": "Faenza",
+   "lat": 44.2894707,
+   "lon": 11.8810593,
+   "sito": "https://www.micfaenza.org/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Internazionale delle Ceramiche in Faenza (Faenza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Comunale di Faenza",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4751587009",
+   "comune": "Faenza",
+   "lat": 44.2860064,
+   "lon": 11.8798065,
+   "sito": "https://www.pinacotecafaenza.it/",
+   "wikidata": "Q3905086",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Pinacoteca Comunale di Faenza (Faenza)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Romagna Air Finders",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112275082",
+   "lat": null,
+   "lon": null,
+   "comune": "Fusignano",
+   "sito": "http://www.romagnaairfinders.com",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Bassa Romagna Mia",
+   "priorita": 1
+  },
+  {
    "nome": "Basilica di San Vitale e Mausoleo di Galla Placidia",
    "cat": "museo",
    "fonti": [
@@ -2355,6 +2233,63 @@
    "priorita": 1
   },
   {
+   "nome": "Centro visite e museo sul carsismo e la speleologia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/161429093",
+   "comune": "Riolo Terme",
+   "lat": 44.2587945,
+   "lon": 11.6643259,
+   "sito": "https://www.venadelgesso.it/stanza1.html",
+   "wikidata": "Q117426050",
+   "altri_nomi": [
+    "Centro Visite sul Carsismo e la Speleologia"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro visite e museo sul carsismo e la speleologia (Brisighella)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Vita Contadina in Romagna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/181596650",
+   "comune": "Russi",
+   "lat": 44.3608467,
+   "lon": 12.0806233,
+   "sito": "http://www.racine.ra.it/russi/vitacontadina",
+   "wikidata": "Q55368772",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Bassa Romagna Mia",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Alfredo Baccarini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11854143126",
+   "comune": "Russi",
+   "lat": 44.3726643,
+   "lon": 12.0320873,
+   "sito": "https://www.comune.russi.ra.it/vivere-russi/luoghi/luoghi-culturali/museo-civico",
+   "altri_nomi": [
+    "Museo civico"
+   ],
+   "wikidata": "Q55368766",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Pinacoteca Comunale di Faenza (Faenza)",
+   "priorita": 1
+  },
+  {
    "nome": "Bronson Club",
    "cat": "musica",
    "fonti": [
@@ -2461,6 +2396,23 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Comunale di Russi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13519086983",
+   "comune": "Russi",
+   "lat": 44.3712551,
+   "lon": 12.0330013,
+   "sito": "https://www.ater.emr.it/it/gestiti/teatro-comunale-di-russi",
+   "wikidata": "Q46496698",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Comunale di Russi (Russi)",
+   "priorita": 1
+  },
+  {
    "nome": "Casa-Museo Rossini",
    "cat": "teatro",
    "fonti": [
@@ -2526,6 +2478,21 @@
    "priorita": 2
   },
   {
+   "nome": "Centro visite Cà Carnè",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4973618058",
+   "comune": "Brisighella",
+   "lat": 44.2268307,
+   "lon": 11.7375924,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro visite e museo sul carsismo e la speleologia (Brisighella)",
+   "priorita": 2
+  },
+  {
    "nome": "Planetario",
    "cat": "museo",
    "fonti": [
@@ -2538,6 +2505,39 @@
    "sito": "",
    "coperto": true,
    "coperto_da": "incontri: Planetario di Ravenna e altri luoghi",
+   "priorita": 2
+  },
+  {
+   "nome": "Planet Kart Romagna",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7195072728",
+   "comune": "Massa Lombarda",
+   "lat": 44.4958218,
+   "lon": 11.8188193,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Bassa Romagna Mia",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Giuseppe Mazzini",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46013542",
+   "lat": 44.260427,
+   "lon": 12.255647,
+   "comune": "Ravenna",
+   "sito": "",
+   "altri_nomi": [
+    "Teatro Mazzini"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico Giuseppe Ugonia (Brisighella)",
    "priorita": 2
   }
  ]
