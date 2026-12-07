@@ -161,7 +161,8 @@ if os.path.exists(os.path.join(RAD, "dati", "citta_attive.json")) and os.path.is
         os.makedirs(os.path.join(d, "dati"))
         for f in ("sentinella.json", "citta_attive.json"):
             _sh.copy(os.path.join(RAD, "dati", f), os.path.join(d, "dati"))
-        for c in ("milano", "ravenna", "ferrara", "modena", "forli-cesena", "firenze"):
+        # 7/12/2026: tutte le cartelle delle città (anche le province accese dopo), non un elenco scritto a mano
+        for c in sorted(x for x in os.listdir(RAD) if os.path.isfile(os.path.join(RAD, x, "eventi.js"))):
             os.makedirs(os.path.join(d, c))
             for f in CC.DATI_PAGINA:
                 if os.path.exists(os.path.join(RAD, c, f)):

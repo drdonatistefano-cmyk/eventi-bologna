@@ -66,7 +66,7 @@ def browser():
                     err.append(f"{nome}: elenco vuoto senza spiegazione")
                 pg.click("#cittab")
                 hr = pg.evaluate("[...document.querySelectorAll('#elencoCitta a')].map(a=>a.getAttribute('href'))")
-                if "/milano/" not in hr or "/" not in hr or len(hr) != 7:
+                if "/milano/" not in hr or "/" not in hr or len(hr) != len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):   # 7/12: tante quante le città accese
                     err.append(f"{nome}: il pulsante della città non porta alle pagine delle città ({hr})")
                 if e:
                     err.append(f"{nome}: errori nella pagina: {e[:2]}")

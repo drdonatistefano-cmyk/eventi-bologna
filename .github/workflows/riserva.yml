@@ -28,6 +28,11 @@ jobs:
             forli-cesena/dati
             firenze/dati
             ravenna/dati
+            rimini/dati
+            torino/dati
+            parma/dati
+            reggio-emilia/dati
+            piacenza/dati
       - name: Controlla e rilancia
         env:
           GH_TOKEN: ${{ github.token }}
@@ -62,7 +67,7 @@ jobs:
 
           # Cinema: ogni città deve avere gli orari di oggi
           vecchie = []
-          for c in ["dati", "milano/dati", "ferrara/dati", "ravenna/dati", "modena/dati", "forli-cesena/dati", "firenze/dati"]:
+          for c in ["dati", "milano/dati", "ferrara/dati", "ravenna/dati", "modena/dati", "forli-cesena/dati", "firenze/dati", "rimini/dati", "torino/dati", "parma/dati", "reggio-emilia/dati", "piacenza/dati"]:
               p = f"{c}/cinema_stato.json"
               if not os.path.exists(p):
                   continue
