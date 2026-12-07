@@ -958,5 +958,176 @@
    "url": "https://www.teatronuovonapoli.it/stagione/",
    "genere": "Teatro"
   }
+ ],
+ "ve": [
+  {
+   "nome": "Teatro La Fenice",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrolafenice.it/calendario/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Goldoni",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrostabileveneto.it/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Corso",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrocorso.it/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Argo16",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://argo16.it/eventi/"
+  }
+ ],
+ "ge": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Carlo Felice",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.carlofelice.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Nazionale di Genova",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro della Tosse",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://teatrodellatosse.it/rassegne/teatri-di-sant-agostino.htm",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Crazy Bull",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.crazybullgenova.it/"
+  }
+ ],
+ "ba": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Petruzzelli",
+   "comune": "Bari",
+   "metodo": "elenco",
+   "url": "https://www.fondazionepetruzzelli.it/",
+   "genere": "Classica"
+  }
+ ],
+ "le": [
+  {
+   "nome": "Cantieri Teatrali Koreja",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://www.teatrokoreja.it/rassegna/strade-maestre-26_27/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Officine Cantelmo",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://www.officinecantelmo.it/eventi"
+  }
+ ],
+ "pa": [
+  {
+   "nome": "Teatro Massimo",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://www.teatromassimo.it/stagione/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Politeama Garibaldi",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://orchestrasinfonicasiciliana.it/it/attivita/stagione",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Al Massimo",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://www.teatroalmassimo.it/stagione/fuori-abbonamento/",
+   "genere": "Teatro"
+  }
  ]
 }
