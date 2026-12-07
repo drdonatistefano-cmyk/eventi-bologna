@@ -24,7 +24,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Events">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="/lib/mappa/leaflet.css">
 <!-- 2/12/2026. Stefano 21:32: «riscrivere il sito con le tecnologie di TikTok o comunque fornendo la medesima esperienza
      utente? nel caso prototipo». 21:38: «così perdiamo funzionalità, possiamo inserire anche le varie funzionalità e
      schede? usa i colori events». Prototipo v2: lo scorrimento a tutto schermo di TikTok, con dentro tutto quello che fa la
@@ -654,7 +653,6 @@ header,nav.basso{will-change:transform}
 </nav>
 <div class="foglio filtrif" id="filtrifoglio" hidden><div></div></div>
 <div class="foglio" id="foglio" hidden><div role="dialog" aria-modal="true" aria-labelledby="titoloCitta"><span class="maniglia" aria-hidden="true"></span><h4 id="titoloCitta">Scegli la città <small id="nCitta"></small></h4><label class="cercaCitta" id="cercaCittaBox" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cercaCitta" type="search" placeholder="Cerca una città" autocomplete="off" aria-label="Cerca una città"></label><div id="elencoCitta"></div></div></div>
-<script src="/lib/mappa/leaflet.js"></script>
 <script>window.ACH_PAGINA={"citta":"Parma"};window.ACH_CITTA=[["Bologna", "..", "Emilia-Romagna"], ["Milano", "/milano", "Lombardia"], ["Ravenna", "/ravenna", "Emilia-Romagna"], ["Ferrara", "/ferrara", "Emilia-Romagna"], ["Modena", "/modena", "Emilia-Romagna"], ["Forlì-Cesena", "/forli-cesena", "Emilia-Romagna"], ["Firenze", "/firenze", "Toscana"]];</script>
 <script>
 (function(){
@@ -764,31 +762,47 @@ function costruisci(citta){
   if(SV&&citta===stato.citta)d.k.unshift(SV);
   D[citta]=d;
 }
+/* 7/12/2026 10:56 (Stefano: «sì, parti» = disegnare la pagina senza aspettare cinema, incontri e sport):
+   all'apertura si aspettano solo gli spettacoli dei prossimi 14 giorni (eventi-presto.js), i club (serate.js) e la sezione
+   che si sta guardando (quella ricordata o quella di un link ?apri=); gli altri file arrivano subito dopo, insieme a
+   eventi-resto.js, e i numeri delle sezioni si completano senza spostare quello che si sta guardando.
+   COMPLETO[citta] diventa vero solo quando è arrivato tutto: i link ?luogo= e ?apri= lo aspettano come prima.
+   Ogni file si legge appena arriva (prima si leggevano tutti alla fine). */
+function sezioniSubito(){var p={k:1,s:1};p[stato.sez]=1;
+  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimcp]-/.test(a))p[a[0]]=1;return p}
+function leggiSez(cart,v,s,R,f){return carica(conImpronta(cart,f||s.file,v)).then(function(){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
   var cart=CITTA.find(function(c){return c[0]===citta})[1];
-  return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0];
-    var file=SEZ.map(function(s){return s.k==="s"?"eventi-presto.js":s.file});
-    return Promise.all(file.map(function(f){return carica(conImpronta(cart,f,v))})).then(function(){
-      var R={};SEZ.forEach(function(s){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null});
+  return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0],R={},pr=sezioniSubito();
+    var subito=SEZ.filter(function(s){return pr[s.k]}),dopo=SEZ.filter(function(s){return !pr[s.k]});
+    SEZ.forEach(function(s){R[s.k]=[]});
+    return Promise.all(subito.map(function(s){return leggiSez(cart,v,s,R,s.k==="s"?"eventi-presto.js":null)})).then(function(){
       R.eventi=R.s;R.serate=R.k;R.parziale=!!(window.ACH_VERSIONI&&v["eventi-presto"]);RAW[citta]=R;
-      if(!v["eventi-presto"]){COMPLETO[citta]=true}
+      var manca=[];
+      if(v["eventi-presto"])manca.push(function(){return resto(citta,cart,v)});
+      if(dopo.length)manca.push(function(){return Promise.all(dopo.map(function(s){return leggiSez(cart,v,s,RAW[citta])})).then(function(){
+        R.serate=R.k;costruisci(citta);rinfresca(citta)})});
+      if(!manca.length)COMPLETO[citta]=true;
       costruisci(citta);
-      if(!COMPLETO[citta])ATTESA[citta]=new Promise(function(ok){setTimeout(function(){resto(citta,cart,v).then(ok,ok)},0)});
+      if(manca.length)ATTESA[citta]=new Promise(function(ok){setTimeout(function(){
+        Promise.all(manca.map(function(f){return f().catch(function(){})})).then(function(){COMPLETO[citta]=true;ok()},ok)},0)});
     });
   });
 }
 var ATTESA={};
 function resto(citta,cart,v){
   window.EVENTI_RESTO=null;
-  return ATTESA[citta]=carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){
+  return carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){
     var r=(window.EVENTI_RESTO&&window.EVENTI_RESTO.eventi)||[];window.EVENTI_RESTO=null;
-    RAW[citta].eventi=RAW[citta].eventi.concat(r);COMPLETO[citta]=true;costruisci(citta);
-    if(citta!==stato.citta)return;
-    var P=document.querySelector("#vista .elenco-pag"),sc=P?P.scrollTop:0,comp=document.body.classList.contains("compatto");
-    if(stato.vista==="luogo"||document.getElementById("schermo")&&!document.getElementById("schermo").hidden){disegnaSezioni();return}
-    tutto();var P2=document.querySelector("#vista .elenco-pag");if(P2)P2.scrollTop=sc;compatta(comp);
+    RAW[citta].eventi=RAW[citta].s=RAW[citta].eventi.concat(r);costruisci(citta);rinfresca(citta);
   });
+}
+function rinfresca(citta){   // ridisegna con i dati arrivati dopo, lasciando la pagina dov'era
+  if(citta!==stato.citta)return;
+  var P=document.querySelector("#vista .elenco-pag"),sc=P?P.scrollTop:0,comp=document.body.classList.contains("compatto");
+  if(stato.vista==="luogo"||document.getElementById("schermo")&&!document.getElementById("schermo").hidden){disegnaSezioni();return}
+  tutto();var P2=document.querySelector("#vista .elenco-pag");if(P2)P2.scrollTop=sc;compatta(comp);
 }
 function completo(citta){return COMPLETO[citta]?Promise.resolve():(ATTESA[citta]||Promise.resolve())}
 function tipoLuogo(n,sez){n=pianoT(n);
@@ -1375,13 +1389,22 @@ function perMappa(){
   var l=tutti.filter(function(x){return !stato.mt||(stato.mt==="oggi"?oggiC(x):st[x.id]===stato.mt)});
   return {l:l,n:n,st:st};
 }
+/* 7/12/2026 10:11 (Stefano: «velocizza il sito»): la carta (Leaflet, 150 KB, quasi metà di quello che si scaricava
+   all'apertura) si carica solo quando serve: quando si apre la mappa, oppure con calma dopo che la pagina si è disegnata.
+   Prima bloccava il disegno della pagina anche a chi la mappa non la apre mai. */
+var MAPPA_=null;
+function caricaMappa(){if(window.L)return Promise.resolve();if(MAPPA_)return MAPPA_;
+  var c=document.createElement("link");c.rel="stylesheet";c.href="/lib/mappa/leaflet.css";document.head.appendChild(c);
+  return MAPPA_=carica("/lib/mappa/leaflet.js")}
+function mappaConCalma(){var f=function(){caricaMappa()};if(window.requestIdleCallback)requestIdleCallback(f,{timeout:6000});else setTimeout(f,3000)}
 function vistaMappa(){
   var V=document.getElementById("vista");
   if(carta_&&document.getElementById("carta")&&mappaCitta===stato.citta&&!fuoco)return disegnaPunti(false);   // resta ferma
   if(carta_){try{carta_.remove()}catch(e){}carta_=null}
   V.innerHTML='<div id="carta"></div><div class="mseg" id="mseg"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
+  caricaMappa().then(function(){
   if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
-  coordinate().then(function(){
+  return coordinate().then(function(){
     carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);mappaCitta=stato.citta;
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
     strato=L.layerGroup().addTo(carta_);
@@ -1393,7 +1416,7 @@ function vistaMappa(){
         function(){avvisoM("Posizione non disponibile.")},{enableHighAccuracy:true,timeout:8000})};
     disegnaPunti(true);
   });
-}
+})}
 function disegnaPunti(centra){
   if(!carta_||!strato)return;var P=perMappa(),per={},punti=[],f=fuoco;fuoco=null;
   var conOra=stato.sez!=="m",S=document.getElementById("mseg");
@@ -1525,6 +1548,7 @@ if(Q.get("sv")==="1"&&(Q.get("n")||"").trim()){
 }
 contaSalvati();
 prepara(stato.citta).then(function(){
+  mappaConCalma();   // la carta arriva con calma, dopo il primo disegno
   if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
   var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");
   function ceLuogo(){var c=D[stato.citta];return SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})})}
