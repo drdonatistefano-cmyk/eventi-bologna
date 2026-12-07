@@ -1,0 +1,19 @@
+name: Controllo dei flussi
+# 7/12/2026 (Stefano: «fai in modo che quell'errore non accada più»): a ogni push che tocca i flussi o gli script .sh,
+# su qualunque ramo, prova la sintassi di tutti i flussi (un flusso con YAML rotto non parte e GitHub lo dice solo col nome
+# del file). Se fallisce, questo flusso è rosso e il registro dice quale file e perché.
+on:
+  push:
+    paths: [".github/workflows/**", "scripts/*.sh", "scripts/prova_sintassi_flussi.py"]
+permissions:
+  contents: read
+jobs:
+  sintassi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Sintassi dei flussi
+        run: pip install -q pyyaml && python3 scripts/prova_sintassi_flussi.py

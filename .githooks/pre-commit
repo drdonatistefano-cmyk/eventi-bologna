@@ -1,0 +1,7 @@
+#!/bin/sh
+# 7/12/2026 (Stefano: «fai in modo che quell'errore non accada più. Regola»): prima di ogni commit che tocca i flussi GitHub
+# o gli script .sh, la prova della sintassi (YAML valido, bash valido). Se fallisce il commit non si fa.
+# Si attiva una volta per copia: git config core.hooksPath .githooks
+if git diff --cached --name-only | grep -qE '^\.github/workflows/|^scripts/.*\.sh$|^scripts/prova_sintassi_flussi\.py$'; then
+  python3 scripts/prova_sintassi_flussi.py || { echo "COMMIT FERMATO: correggere i flussi (python3 scripts/prova_sintassi_flussi.py)"; exit 1; }
+fi
