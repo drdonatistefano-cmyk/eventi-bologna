@@ -17,5 +17,9 @@ if len(ev) != 1 or ev[0]["luogo"] != "Teatro Politeama" or ev[0]["comune"] != "P
     D.append(f"letti: {ev} {esito}")
 if L.luogo_comune("Milestone Live Club - Via Musso 5 - 29122 Piacenza", {"citta": "pc"}) != ("Milestone Live Club", "Piacenza"):
     D.append("luogo e comune dall'indirizzo")
+z = L.m_ics.__wrapped__ if hasattr(L.m_ics, "__wrapped__") else None
+PAG["https://x.it/z.ics"] = "BEGIN:VEVENT\nDTSTART:20270115T200000Z\nSUMMARY:Michael\nEND:VEVENT"
+r = L.m_ics({"url": "https://x.it/z.ics"})
+if not r or r[0]["ora"] != "21:00": D.append(f"ora UTC non passata all'ora italiana: {r}")
 for x in D: print("FALLITA", x)
 print("prova_locali_agenda:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

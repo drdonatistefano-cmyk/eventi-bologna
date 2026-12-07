@@ -185,6 +185,10 @@ def m_ics(c):
         f = lambda k: (re.search(r"^%s[^:\n]*:(.*)$" % k, b, re.M) or [None, ""])[1].strip()
         ds, de = f("DTSTART"), f("DTEND")
         if not re.match(r"\d{8}", ds): continue
+        if re.match(r"\d{8}T\d{6}Z$", ds):   # 7/12/2026: ora in UTC («…Z», vivipiacenza.it): si passa all'ora italiana
+            import zoneinfo
+            u = datetime.datetime.strptime(ds, "%Y%m%dT%H%M%SZ").replace(tzinfo=datetime.timezone.utc).astimezone(zoneinfo.ZoneInfo("Europe/Rome"))
+            ds = u.strftime("%Y%m%dT%H%M%S")
         ini = f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}"; ora = f"{ds[9:11]}:{ds[11:13]}" if len(ds) >= 13 else ""
         fin = f"{de[:4]}-{de[4:6]}-{de[6:8]}" if re.match(r"\d{8}", de) else ini
         if not ora and fin > ini: fin = (datetime.date.fromisoformat(fin) - datetime.timedelta(days=1)).isoformat()
