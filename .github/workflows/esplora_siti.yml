@@ -1,0 +1,23 @@
+name: Esplorazione dei siti
+# 7/12/2026 (regola di Stefano sulle province nuove: leggere il calendario di tutti i luoghi): per ogni sito in dati/esplora.txt
+# dice come si legge il programma (tribe, ICS, JSON-LD, pagine evento) e stampa un CONSIGLIO. Non salva niente.
+on:
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/esplora.txt", "scripts/esplora_siti.py", ".github/workflows/esplora_siti.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: esplora-siti-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  esplora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Esplora
+        run: python3 -u scripts/esplora_siti.py --file dati/esplora.txt
