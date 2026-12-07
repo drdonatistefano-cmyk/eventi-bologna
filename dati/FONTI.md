@@ -415,6 +415,25 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Trianon (Napoli) – programma](https://www.teatrotrianon.org/live-in-napoli-programmazione-stagione-20242025/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Troisi (Napoli) – programma](https://www.teatrotroisinapoli.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
 
+## Bari
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo Civico di Bari (Bari) – mostre](https://www.museocivicobari.it/portfolio/mostra-a-fest/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca comunale Francesco Netti (Conversano) – mostre](https://www.comune.conversano.ba.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della Città e del Territorio (Corato) – mostre](https://sistemamuseo.it/) | museo | mostre | domenica e mercoledì |
+| [museo comunale d'arte contemporanea Pino Pascali (Polignano a Mare) – mostre](https://www.fondazionepascali.it/it/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo della civiltà contadina Dino Bianco (Sammichele di Bari) – mostre](https://www.museodinobianco.it/eventi-a-sammichele-di-bari/) | museo | mostre | domenica e mercoledì |
+| [Adsum Arte (Terlizzi) – mostre](https://retearte.it/eventi) | museo | mostre | domenica e mercoledì |
+| [Demodè Club (Modugno) – programma](https://demodeclub.it/eventi/) | locale | concerti | domenica e mercoledì |
+| [Casa di Pulcinella (Bari) – programma](https://casadipulcinella.it/index.php/it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Abeliano (Bari) – programma](https://www.nuovoteatroabeliano.com/incartellone/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Margherita (Bari) – programma](https://www.spaziomurat.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Petruzzelli (Bari) – programma](https://www.fondazionepetruzzelli.it/events/concertistica-2025/) | teatro | spettacoli | domenica e mercoledì |
+| [Palatour Frecciarossa (Bitritto) – programma](https://palatour.it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro "Metamorfosi" (Rutigliano) – programma](https://teatrometamorfosi.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro "Il Saltimbanco" (Santeramo in Colle) – programma](https://www.ilsaltimbanco.org/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -718,32 +737,27 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Cinema Teatro la Perla (Napoli) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
-- **Villa delle Ginestre (Torre del Greco) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **CAM Casoria Contemporary Art Museum (Casoria) – mostre**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
-- **Museo archeologico di Stabia Libero d'Orsi (Castellammare di Stabia) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **Mudis - Museo Diocesano di Ischia (Ischia) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Villa Gingero - Centro Multimediale (Lacco Ameno) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Galeria Lia Rumma (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Mu - Casa Museo Murolo (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
-- **Museo Archivio/Laboratorio per le Arti Contemporanee Hermann Nitsch (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
-- **Museo Madre (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo Nazionale Ferroviario di Pietrarsa (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo Pignatelli (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Museo della Società Africana d'Italia (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **PLART - Plastica e Arte di Maria Pia Incutti Paliotto (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Pompeii Children's Museum (Pompei) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **SyArt Gallery (Sorrento) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **Duel Club (Pozzuoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
-- **Teatro Barone (Melito di Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **Centro culturale «Domus Ars» (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
-- **Cinema Galleria Toledo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
-- **Teatro Bellini (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (73 date nei prossimi sei mesi)
-- **Teatro Bracco (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **Teatro Cilea (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
-- **Teatro Mediterraneo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Teatro Mercadante (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (28 date nei prossimi sei mesi)
-- **Teatro Nuovo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
-- **Teatro Sannazaro (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (18 date nei prossimi sei mesi)
-- **Teatro Trianon (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (57 date nei prossimi sei mesi)
-- **Teatro Troisi (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Museo della Fondazione Fioroni (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **centro ambientale archeologico museo civico Pianura di Legnago (Legnago) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Ossario di Custoza (Sommacampagna) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo geopaleontologico di Camposilvano (Velo Veronese) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo africano di Verona (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo del Carnevale di Verona Luigi D'Agostino “Ginetto” (Verona) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Dorian Gray (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
+- **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo Civico di Bari (Bari) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Pinacoteca comunale Francesco Netti (Conversano) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo della Città e del Territorio (Corato) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **museo comunale d'arte contemporanea Pino Pascali (Polignano a Mare) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo della civiltà contadina Dino Bianco (Sammichele di Bari) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Adsum Arte (Terlizzi) – mostre**: dal censimento dei luoghi del 2026-12-07 (29 date nei prossimi sei mesi)
+- **Demodè Club (Modugno) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Casa di Pulcinella (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
+- **Teatro Abeliano (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (21 date nei prossimi sei mesi)
+- **Teatro Margherita (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (22 date nei prossimi sei mesi)
+- **Teatro Petruzzelli (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Palatour Frecciarossa (Bitritto) – programma**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
+- **Teatro "Metamorfosi" (Rutigliano) – programma**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Teatro "Il Saltimbanco" (Santeramo in Colle) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)

@@ -3,6 +3,211 @@
 Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 1° del mese e a mano). Fonti aperte: OpenStreetMap, Wikidata, MyMovies. «Da guardare» = c'è nelle fonti ma non nella guida (né sale del cinema, né luoghi di eventi/mostre/incontri/serate, né mappa delle fonti).
 🔴 cinema con film oggi (da aggiungere subito) · 🟠 con sito ufficiale o in due fonti · ⚪ da verificare (può essere chiuso).
 
+## Bari (ba) — 2026-12-07
+
+Fonti: comune esatto 64, osm 229, istat 41, wikidata 343, mymovies 8 · comuni 41 · luoghi 218, già nella guida 0
+Comuni ISTAT 41 · su OpenStreetMap ma non ISTAT: Museo comunale della Civiltà Contadina · **mancano nel perimetro della guida**: Acquaviva delle Fonti, Adelfia, Alberobello, Altamura, Binetto, Bitetto, Bitonto, Bitritto, Capurso, Casamassima, Cassano delle Murge, Castellana Grotte, Cellamare, Conversano, Corato, Gioia del Colle, Giovinazzo, Gravina in Puglia, Grumo Appula, Locorotondo, Modugno, Mola di Bari, Molfetta, Monopoli, Noci, Noicattaro, Palo del Colle, Poggiorsini, Polignano a Mare, Putignano, Rutigliano, Ruvo di Puglia, Sammichele di Bari, Sannicandro di Bari, Santeramo in Colle, Terlizzi, Toritto, Triggiano, Turi, Valenzano
+
+### Cinema: 28 da guardare
+- 🔴 **Teatro dei Trulli** (Alberobello) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/bari/alberobello/21283/
+- 🔴 **Nuovo Splendor** (Bari) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/bari/5336/
+- 🔴 **Milleluci** (Castellana Grotte) — mymovies, osm · film oggi 2 · https://cinemamilleluci.it/ · https://www.mymovies.it/cinema/bari/castellanagrotte/6282/
+- 🔴 **Arena Vignola** (Polignano a Mare) — mymovies, osm · film oggi 6 · https://www.mymovies.it/cinema/bari/polignanoamare/5372/
+- 🔴 **Pixel Cinema** (Santeramo in Colle) — mymovies, osm · film oggi 9 · https://www.mymovies.it/cinema/bari/santeramoincolle/5374/
+- 🔴 **Piccolo Osservatorio Garzia** (Terlizzi) — mymovies, osm · film oggi 1 · https://www.piccologarzia.it/ · https://www.mymovies.it/cinema/bari/terlizzi/20320/
+- 🟠 **AncheCinema Teatro Polifunzionale** (Bari) — osm · https://www.anchecinema.com/
+- 🟠 **Cinema Esedra** (Bari) — osm · http://www.cinemaesedra.it/
+- 🟠 **Multicinema Galleria** (Bari) — osm · https://www.multicinemagalleria.it/
+- 🟠 **UCI Cinemas Showville** (Bari) — osm · https://www.ucicinemas.it/cinema/puglia/bari/uci-cinemas-showville-bari/
+- 🟠 **The Space Cinema - Casamassima** (Casamassima) — osm · https://www.thespacecinema.it/al-cinema/casamassima
+- 🟠 **UCI Cinemas Seven Gioia Del Colle** (Gioia del Colle) — osm · https://www.ucicinemas.it/cinema/puglia/bari/uci-cinemas-seven-gioia-del-colle/
+- 🟠 **Il Piccolo** (Giovinazzo) — osm · https://www.cinemapiccolo.it/
+- 🟠 **UCI Cinemas multisala** (Molfetta) — osm · https://www.ucicinemas.it/cinema/puglia/bari/uci-cinemas-molfetta-bari/
+- 🟠 **Red Carpet Cinema - Monopoli** (Polignano a Mare) — osm · https://redcarpetcinema.it/
+- ⚪ **ABCinema** (Bari) — osm
+- ⚪ **Cinema Arena Airiciclotteri** (Bari) — osm
+- ⚪ **ExpostModerno** (Bari) — osm
+- ⚪ **Sala Cinema Cineporto** (Bari) — osm
+- ⚪ **Coviello** (Bitonto) — osm
+- ⚪ **Cinema Alfieri** (Corato) — osm
+- ⚪ **Cinema Elia** (Corato) — osm
+- ⚪ **Cinema all'aperto** (Gioia del Colle) — osm
+- ⚪ **Cinema Santa Lucia** (Modugno) — osm
+- ⚪ **Multisala Metropolis** (Mola di Bari) — osm
+- ⚪ **Cinema Odeon** (Molfetta) — osm
+- ⚪ **La Cittadella degli Artisti** (Molfetta) — osm
+- ⚪ **Palazzo Ex Enal** (Santeramo in Colle) — wikidata
+
+### Teatri e sale da concerto: 53 da guardare
+- 🟠 **Teatro comunale** (Acquaviva delle Fonti) — osm, wikidata
+- 🟠 **Teatro Mercadante** (Altamura) — osm, wikidata · http://teatromercadantealtamura.it/
+- 🟠 **Auditorium Diocesano Vallisa** (Bari) — osm · https://www.vallisa.it/
+- 🟠 **Casa di Pulcinella** (Bari) — osm · http://www.casadipulcinella.it/
+- 🟠 **Piccolo teatro** (Bari) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/bari/5333/
+- 🟠 **Spazio 13** (Bari) — osm · https://spazio13.org
+- 🟠 **Teatro Abeliano** (Bari) — osm · https://www.nuovoteatroabeliano.com/
+- 🟠 **Teatro Kismet** (Bari) — osm · https://www.teatridibari.it/
+- 🟠 **Teatro Kursaal Santalucia** (Bari) — osm, wikidata
+- 🟠 **Teatro Margherita** (Bari) — osm, wikidata · https://www.spaziomurat.it/
+- 🟠 **Teatro Petruzzelli** (Bari) — osm, wikidata · https://www.fondazionepetruzzelli.it/
+- 🟠 **Teatro Piccinni** (Bari) — osm, wikidata · http://www.fondazionepetruzzelli.it/
+- 🟠 **Teatro Team** (Bari) — osm · https://www.teatroteam.it/
+- 🟠 **Teatro Traetta** (Bitonto) — osm, wikidata · https://www.teatropubblicopugliese.it/teatro/teatro-traetta-2/
+- 🟠 **Palatour Frecciarossa** (Bitritto) — osm · https://palatour.it
+- 🟠 **Casa delle Arti** (Conversano) — osm · http://casadellearti.com
+- 🟠 **CineTeatro Norba** (Conversano) — mymovies, osm · film oggi 5 · https://www.mymovies.it/cinema/bari/conversano/5364/
+- 🟠 **Teatro Comunale** (Corato) — osm, wikidata
+- 🟠 **Teatro comunale Rossini** (Gioia del Colle) — osm, wikidata · http://www.comune.gioiadelcolle.ba.it/cms/teatro_rossini
+- 🟠 **Ipogeo Dell'Arte** (Giovinazzo) — osm · https://www.leonardobasile.it/index.htm
+- 🟠 **Teatro Nicolò Van Westerhout** (Mola di Bari) — osm, wikidata
+- 🟠 **Cine Teatro Radar** (Monopoli) — osm, wikidata
+- 🟠 **Teatro Comunale di Putignano** (Putignano) — osm, wikidata · https://www.museoromanazzicarducci.it/
+- 🟠 **Teatro "Metamorfosi"** (Rutigliano) — osm · https://teatrometamorfosi.it/
+- 🟠 **Teatro Comunale Internazionale di Ruvo di Puglia** (Ruvo di Puglia) — osm · https://www.teatrocomunaleruvo.it/
+- 🟠 **Teatro "Il Saltimbanco"** (Santeramo in Colle) — osm · https://www.ilsaltimbanco.org/
+- 🟠 **Teatro Comunale Millico** (Terlizzi) — osm, wikidata
+- ⚪ **Anfiteatro** (Altamura) — osm
+- ⚪ **Anfiteatro della Pace** (Bari) — osm
+- ⚪ **Auditorium "Nino Rota"** (Bari) — osm
+- ⚪ **BLUorg** (Bari) — osm
+- ⚪ **Spaccabari** (Bari) — osm
+- ⚪ **Teatro Bravò** (Bari) — osm
+- ⚪ **Teatro Forma** (Bari) — osm
+- ⚪ **Teatro Palazzo** (Bari) — osm
+- ⚪ **Teatro dell'Anonima** (Bari) — osm
+- ⚪ **La Bottega dell'Arte** (Bitonto) — osm
+- ⚪ **Auditorium dell'Addolorata** (Casamassima) — osm
+- ⚪ **Cineteatro So.C.R.A.Te** (Castellana Grotte) — osm
+- ⚪ **Anfiteatro** (Conversano) — osm
+- ⚪ **Circolo ARCI 37 "Tressett"** (Giovinazzo) — osm
+- ⚪ **Janfko Country Jam** (Modugno) — osm
+- ⚪ **Teatro Oratorio "San Giovanni Bosco"** (Modugno) — osm
+- ⚪ **Anfiteatro Don Tonino Bello** (Molfetta) — osm
+- ⚪ **La bottega dei sogni di Manù** (Molfetta) — osm
+- ⚪ **Parco della Musica sant'Achille** (Molfetta) — osm
+- ⚪ **Teatro Cittadino** (Noicattaro) — wikidata
+- ⚪ **Laboratorio Urbano Rigenera** (Palo del Colle) — osm
+- ⚪ **Teatro Comunale** (Putignano) — wikidata
+- ⚪ **Chiostro delle Clarisse** (Terlizzi) — osm
+- ⚪ **MAT** (Terlizzi) — osm
+- ⚪ **MuHa** (Terlizzi) — osm
+- ⚪ **Auditorium comunale** (Triggiano) — osm
+
+### Locali con musica: 11 da guardare
+- 🟠 **Demodè Club** (Modugno) — osm · https://demodeclub.it/
+- ⚪ **DAS KLUB** (Adelfia) — osm
+- ⚪ **Hyper maxi disco** (Alberobello) — osm
+- ⚪ **A.S.D. Nuova Danzarte** (Bari) — osm
+- ⚪ **Kabuki** (Bari) — osm
+- ⚪ **NOVA Club Culture** (Bari) — osm
+- ⚪ **Cloud** (Castellana Grotte) — osm
+- ⚪ **Jubliee Disco Club** (Corato) — osm
+- ⚪ **Nautilus Club** (Giovinazzo) — osm
+- ⚪ **Eremo Club** (Molfetta) — osm
+- ⚪ **Bylla Bong** (Monopoli) — osm
+
+### Spazi per eventi: 31 da guardare
+- 🟠 **Extreme Music Academy** (Bari) — osm · https://extrememusicacademy.it/
+- 🟠 **Il giardino delle feste** (Bari) — osm · https://www.facebook.com/Il-Giardino-delle-Feste-488044918015511/
+- 🟠 **Palazzo Starita** (Bari) — osm · https://www.palazzostarita.it
+- 🟠 **Villa Rotondo** (Bari) — osm · https://www.villarotondo.it/
+- 🟠 **Tenuta Dei Ruggero** (Bitonto) — osm · https://tenutadelucci.it/
+- 🟠 **Tenuta Barberio** (Castellana Grotte) — osm · https://www.tenutabarberio.com
+- 🟠 **Villa Morisco** (Giovinazzo) — osm · https://www.villamorisco.it/
+- 🟠 **Jolly Garden** (Modugno) — osm · https://www.jollygardenbari.it/
+- 🟠 **VIII Talento** (Modugno) — osm · https://www.viiitalento.com/
+- 🟠 **La Perla del Doge** (Molfetta) — osm · https://www.laperladeldoge.it/
+- 🟠 **Nettuno Ricevimenti** (Molfetta) — osm · https://www.nettunoricevimenti.it/
+- 🟠 **Murgia Garden Ricevimenti** (Toritto) — osm · https://www.murgiagardenricevimenti.it
+- ⚪ **Events 5** (Acquaviva delle Fonti) — osm
+- ⚪ **Amaltea** (Bari) — osm
+- ⚪ **Auditorium Parrocchiale San Girolamo** (Bari) — osm
+- ⚪ **Aury Bakery & Coffee** (Bari) — osm
+- ⚪ **Masseria De Tullio** (Bari) — osm
+- ⚪ **Morisco Eventi** (Bari) — osm
+- ⚪ **Mulata** (Bari) — osm
+- ⚪ **Sala Ex Tesoreria** (Bari) — osm
+- ⚪ **Villa De Grecis** (Bari) — osm
+- ⚪ **Villa Renoir** (Bari) — osm
+- ⚪ **White Garden** (Bari) — osm
+- ⚪ **Way Out Production - Tipografo** (Bitetto) — osm
+- ⚪ **Villa La Siragusa** (Bitonto) — osm
+- ⚪ **Cristalli di Sale** (Corato) — osm
+- ⚪ **Borgo degli ulivi** (Giovinazzo) — osm
+- ⚪ **Torre Domini** (Giovinazzo) — osm
+- ⚪ **Villa Maresciallo** (Gravina in Puglia) — osm
+- ⚪ **Salone parrocchiale** (Modugno) — osm
+- ⚪ **Sala Grande Villa Lamparelli** (Terlizzi) — osm
+
+### Musei e gallerie (mostre): 71 da guardare
+- 🟠 **Museo del territorio "Casa Pezzolla" (o Museo della civiltà contadina di Alberobello)** (Alberobello) — osm, wikidata · http://www.sylvanet.it
+- 🟠 **Museo del vino di Alberobello** (Alberobello) — wikidata · http://www.albeavini.com
+- 🟠 **Trullo Sovrano** (Alberobello) — osm, wikidata · https://www.trullosovrano.eu/
+- 🟠 **Grotta di Lamalunga** (Altamura) — wikidata · https://uomodialtamura.it/centro-visite-lamalunga/3
+- 🟠 **Museo Archeologico Nazionale di Altamura** (Altamura) — osm, wikidata · http://www.musei.puglia.beniculturali.it/
+- 🟠 **Museo Arte Presepiale Antonio Colonna** (Altamura) — osm, wikidata · https://www.museodelpaneforte.it/
+- 🟠 **Museo Etnografico dell'Alta Murgia** (Altamura) — wikidata · http://www.comune.altamura.ba.it/la-citta/luoghi-darte/il-museo-etnografico.html
+- 🟠 **Museo d'arte tipografica Portoghese** (Altamura) — wikidata · http://www.museoartetipograficaportoghese.it/
+- 🟠 **Palazzo Baldassarre - Museo dell'Uomo di Altamura** (Altamura) — osm, wikidata · https://www.uomodialtamura.it/
+- 🟠 **Galleria 1957** (Bari) — osm · galleria1957.it
+- 🟠 **Museo Archeologico di Santa Scolastica** (Bari) — osm, wikidata · https://www.museoarcheologicosantascolastica.it/index.php/it/
+- 🟠 **Museo Civico di Bari** (Bari) — osm, wikidata · https://www.museocivicobari.it/
+- 🟠 **Museo dei pigmenti naturali colorati - Centro d'Arte Santa Teresa dei Maschi** (Bari) — osm, wikidata · http://www.archeopuglia.beniculturali.it/
+- 🟠 **Museo della Legione Allievi di Bari** (Bari) — wikidata · http://museostorico.gdf.it/
+- 🟠 **Museo della gipsoteca del castello normanno-svevo di Bari** (Bari) — osm, wikidata · https://musei.puglia.beniculturali.it/musei/castello-svevo-di-bari/
+- 🟠 **Museo dell’acqua - Acquedotto pugliese** (Bari) — wikidata · http://www.aqp.it
+- 🟠 **Museo di zoologia di Bari** (Bari) — osm, wikidata · http://www.uniba.it
+- 🟠 **Museo raccolta di fisica (o collezione storico-scientifica del Dipartimento di chimica)** (Bari) — osm, wikidata · http://www.cismus.uniba.it/fisica.htm
+- 🟠 **Museo sala del tesoro della Basilica di San Nicola** (Bari) — osm, wikidata · http://www.arcidiocesibaribitonto.it
+- 🟠 **Pinacoteca Metropolitana "Corrado Giaquinto"** (Bari) — osm, wikidata · https://www.pinacotecabari.it/
+- 🟠 **sacrario dei caduti d'oltremare di Bari** (Bari) — wikidata · https://www.esercito.difesa.it/storia/Pagine/Il-Sacrario-Militare-dei-Caduti-dOltremare.aspx
+- 🟠 **Asteria Space** (Bitonto) — osm · https://www.asteriaspace.it/
+- 🟠 **Galleria Nazionale della Puglia "Girolamo e Rosaria Devanna"** (Bitonto) — osm, wikidata · https://museipuglia.cultura.gov.it/musei-puglia/galleria-nazionale-girolamo-e-rosaria-devanna-di-bitonto/
+- 🟠 **Museo Archeologico - Fondazione "De Palo-Ungaro"** (Bitonto) — osm, wikidata · https://www.fondazionedepaloungaro.it
+- 🟠 **Museo Speleologico "Franco Anelli"** (Castellana Grotte) — osm, wikidata
+- 🟠 **Pinacoteca comunale Francesco Netti** (Conversano) — wikidata · http://www.comune.conversano.ba.it
+- 🟠 **Polo Museale – Castello Conti Acquaviva D’Aragona** (Conversano) — osm, wikidata
+- 🟠 **Museo della Città e del Territorio** (Corato) — osm, wikidata · http://www.sistemamuseo.it/
+- 🟠 **Museo Archeologico Nazionale di Gioia del Colle** (Gioia del Colle) — osm, wikidata · https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153188&pagename=157031
+- 🟠 **Raccolta Archeologica di Giovinazzo** (Giovinazzo) — wikidata · http://www.giovinazzo.com
+- 🟠 **Museo della Fondazione Ettore Pomarici Santomasi** (Gravina in Puglia) — osm, wikidata · http://fondazionesantomasi.it/
+- 🟠 **Ecomuseo di Valle d'Itria (sede legale)** (Locorotondo) — osm, wikidata · http://www.ecomuseovalleditria.it
+- 🟠 **Cittadella Mediterranea della Scienza** (Modugno) — osm, wikidata
+- 🟠 **Ecomuseo del Poggio delle Antiche Ville** (Mola di Bari) — wikidata · https://www.anticheville.it/
+- 🟠 **Museo civico archeologico del Pulo** (Molfetta) — osm, wikidata · http://www.museocivicoarcheologicodelpulo.it/
+- 🟠 **Museo diocesano di Molfetta** (Molfetta) — wikidata · http://www.museodiocesanomolfetta.it
+- 🟠 **basilica della Madonna dei Martiri** (Molfetta) — wikidata · https://web.archive.org/web/20050210202557/http://www.madonnadeimartiri.it/
+- 🟠 **raccolta civica d'arte contemporanea di Molfetta** (Molfetta) — osm, wikidata
+- 🟠 **Ingresso Rifugio Antiaereo** (Monopoli) — osm, wikidata
+- 🟠 **Museo e Sito Archeologico Cripta Romanica di Romualdo** (Monopoli) — osm, wikidata · http://www.museodiocesanomonopoli.it/
+- … e altri 11 (nel file ba.json)
+
+### Biblioteche (incontri e presentazioni): 24 da guardare
+- 🟠 **Museo dell'Archivio-Biblioteca-Museo Civico di Altamura** (Altamura) — osm, wikidata · http://www.altamuraweb.it/cosavisitare/museocivico.asp
+- 🟠 **Biblioteca del Dipartimento di Architettura e Urbanistica** (Bari) — osm · https://www.bibliotecaricchetti.it/
+- 🟠 **Teca del Mediterraneo** (Bari) — osm · http://www.bcr.puglia.it/tdm/home.htm
+- 🟠 **Associazione Don Saverio Bavaro - Biblioteca dei Ragazzi Antonio Daconto Onlus** (Giovinazzo) — osm · https://biblioteche.comune.bari.it/SebinaOpac/library/Biblioteca%20Catino/PUG80
+- 🟠 **Museo del Libro - Casa della Cultura (Palazzo Caputi)** (Ruvo di Puglia) — osm, wikidata · http://cartapulia.it/dettaglio?id=133081
+- 🟠 **Biblioteca Comunale "Luigi Larocca"** (Sammichele di Bari) — osm · https://www.comune.sammicheledibari.ba.it/jver/index.php?option=com_content&view=article&id=34&Itemid=42
+- ⚪ **G. Maselli Campagna** (Acquaviva delle Fonti) — osm
+- ⚪ **Archivio Storico di Bari** (Bari) — osm
+- ⚪ **Bib. Biologia** (Bari) — osm
+- ⚪ **Biblioteca Comunale "Eustachio Rogadeo"** (Bitonto) — osm
+- ⚪ **Biblioteca Comunale D'Addosio** (Capurso) — osm
+- ⚪ **Biblioteca Civica "Giacomo Tauro"** (Castellana Grotte) — osm
+- ⚪ **Biblioteca civica M. Marangelli** (Conversano) — osm
+- ⚪ **Biblioteca Comunale M. R. Imbriani** (Corato) — osm
+- ⚪ **Biblioteca comunale centro di cultura popolare "Antonio Bruno"** (Locorotondo) — osm
+- ⚪ **Biblioteca comunale "Carlo Perrone"** (Modugno) — osm
+- ⚪ **Casa delle Culture** (Mola di Bari) — osm
+- ⚪ **Biblioteca civica Prospero Rendella** (Monopoli) — osm
+- ⚪ **Biblioteca Comunale Raffaele Chiantera** (Polignano a Mare) — osm
+- ⚪ **Biblioteca Comunale di Putignano** (Putignano) — osm
+- ⚪ **Palazzo San Domenico** (Rutigliano) — osm
+- ⚪ **Biblioteca Comunale "Giovanni Colonna"** (Santeramo in Colle) — osm
+- ⚪ **Biblioteca comunale "Luigi Giovene Marinelli"** (Terlizzi) — osm
+- ⚪ **Biblioteca Comunale** (Triggiano) — osm
+
 ## Bologna (bo) — 2026-12-06
 
 Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nella guida 147
