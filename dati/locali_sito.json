@@ -830,5 +830,191 @@
    "titolo_dopo_barra": true
   }
  ],
- "fi": []
+ "fi": [],
+ "rm": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Auditorium Parco della Musica",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.auditorium.com/it/eventi/"
+  },
+  {
+   "nome": "Teatro di Roma",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.teatrodiroma.net/la-fondazione/teatro-argentina/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro dell'Opera di Roma",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.operaroma.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Accademia di Santa Cecilia",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://santacecilia.it/concerti/calendario-concerti/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Olimpico",
+   "comune": "Roma",
+   "metodo": "tribe",
+   "url": "https://www.teatroolimpico.it",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Sistina",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://ilsistina.it/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Brancaccio",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Ambra Jovinelli",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.ambrajovinelli.org/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Quirino",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Spazio Rossellini",
+   "comune": "Roma",
+   "metodo": "tribe",
+   "url": "https://www.spaziorossellini.it"
+  },
+  {
+   "nome": "Largo Venue",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://largovenue.com/"
+  },
+  {
+   "nome": "Alcazar Live",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://alcazarlive.it/"
+  },
+  {
+   "nome": "Casa del Jazz",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.casadeljazz.com/eventi/",
+   "genere": "Jazz"
+  }
+ ],
+ "vr": [
+  {
+   "nome": "Fondazione Arena di Verona",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.arena.it/arena-opera-festival/spettacoli/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Ristori",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.teatroristori.org/calendario/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Satiro Off",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://teatrosatirooff.altervista.org/category/spettacoli/",
+   "genere": "Teatro"
+  }
+ ],
+ "na": [
+  {
+   "nome": "Teatro di San Carlo",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatrosancarlo.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro di Napoli (Mercadante, San Ferdinando)",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatrodinapoli.it/la-stagione/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Diana",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://teatrodiana.it/eventi/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatronuovonapoli.it/stagione/",
+   "genere": "Teatro"
+  }
+ ]
 }
