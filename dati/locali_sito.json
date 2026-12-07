@@ -378,19 +378,21 @@
     "Municipale": "Teatro Municipale",
     "Filodrammatici": "Teatro dei Filodrammatici"
    },
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
   },
   {
    "nome": "Teatro Verdi",
    "comune": "Castel San Giovanni",
    "metodo": "elenco",
    "url": "https://visitpiacenza.it/events/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
   }
  ],
  "rn": [
   {
-   "nome": "Palazzo del Turismo",
+   "nome": "Spazio Tondelli",
    "comune": "Riccione",
    "metodo": "elenco",
    "url": "https://www.riccioneteatro.it/calendario"
