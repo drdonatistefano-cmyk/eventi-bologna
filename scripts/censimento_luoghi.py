@@ -100,7 +100,9 @@ def osm(iso):
     q = f"""[out:json][timeout:240];
 area["ISO3166-2"="{iso}"]->.p;
 (nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall|library)$"];
- nwr(area.p)["tourism"~"^(museum|gallery)$"];);
+ nwr(area.p)["tourism"~"^(museum|gallery)$"];
+ nwr(area.p)["leisure"~"^(dance|dance_hall)$"];
+ nwr(area.p)["amenity"~"^(dancing|dance_hall|disco)$"];);
 out center tags;
 rel(area.p)["boundary"="administrative"]["admin_level"="8"];
 out center tags;
@@ -458,6 +460,8 @@ def censisci(sigla, nome=None, prov_mm=None):
         for e in el:
             t = e.get("tags", {})
             tipo = t.get("amenity") if t.get("amenity") in CATEGORIE else t.get("tourism")
+            if t.get("leisure") in ("dance", "dance_hall") or t.get("amenity") in ("dancing", "dance_hall", "disco"):
+                tipo = "nightclub"   # 7/12/2026 (Stefano: «discoteche, ex discoteche, sale da ballo»): balere e sale da ballo → club
             if tipo not in CATEGORIE or not t.get("name"):
                 continue
             c = e.get("center") or {"lat": e.get("lat"), "lon": e.get("lon")}

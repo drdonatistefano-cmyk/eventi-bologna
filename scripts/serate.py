@@ -147,11 +147,12 @@ def scrivi(chiave, righe):
     vis, out = set(), []
     for r in sorted(righe, key=lambda r: (r["data"], r["ora"], r["luogo"])):
         k = r["fonte"]
-        if k in vis or r["data"] < oggi: continue
-        vis.add(k); out.append(r)
+        k2 = (r["data"], r["luogo"].lower())   # 7/12/2026: la stessa serata da technoairlines e da Clubbel
+        if k in vis or k2 in vis or r["data"] < oggi: continue
+        vis.add(k); vis.add(k2); out.append(r)
     pref = "s" + chiave
     for i, r in enumerate(out, 1): r["id"] = f"{pref}{i:03d}"
-    d = {"aggiornato": oggi, "fonte": "technoairlines.com", "serate": out}
+    d = {"aggiornato": oggi, "fonte": "technoairlines.com, clubbel.com", "serate": out}
     open(file, "w", encoding="utf-8").write("window.SERATE_DATA=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
     luoghi = len({r["luogo"] for r in out})
     print(f"{capo}: {len(out)} serate in {luoghi} locali -> {file}")
@@ -187,6 +188,72 @@ def programmi(ch):
     return out
 
 
+# ---------- Clubbel (7/12/2026, Stefano: «perché su Ravenna non ci sono le Cupole?… cerca discoteche, ex discoteche, sale da ballo»)
+# clubbel.com elenca le serate dei locali di Romagna (Ravenna, Forlì-Cesena, Rimini) anche delle discoteche multisala e del liscio
+# che technoairlines non ha (Le Cupole di Castel Bolognese). Ogni pagina evento ha i dati schema.org (nome, inizio, luogo, comune).
+# Le serate da ballare vanno nei Clubs; i concerti (band dal vivo, «concerto», «live») restano con genere musicale: la pagina li
+# mette fra gli spettacoli se il luogo non è un club.
+CLUBBEL = {"ra": "ravenna", "fc": "forli-cesena", "rn": "rimini"}
+if _CC:   # le province di Clubbel senza pagina technoairlines (Forlì-Cesena) hanno le serate solo da Clubbel
+    for _k in CLUBBEL:
+        if _k not in CITTA and _k in _CC.CITTA:
+            CITTA[_k] = ("", _CC.CITTA[_k]["nome"], f"{_CC.CITTA[_k]['cartella']}/serate.js")
+CONCERTO = re.compile(r"(?i)\b(concerto|in concerto|live band|tour \d{4}|tribute band|unplugged|orchestra sinfonica)\b")
+
+
+def clubbel_eventi(t):
+    """Link alle pagine evento di una pagina elenco di Clubbel."""
+    return list(dict.fromkeys(re.findall(r'href="((?:https://www\.clubbel\.com)?/events/[a-z0-9][a-z0-9-]+)"', t)))
+
+
+def clubbel_scheda(t, url, ch):
+    """Una serata dalla pagina evento (JSON-LD), o None se fuori provincia o senza data."""
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', t, re.S):
+        try: d = json.loads(m.group(1))
+        except Exception: continue
+        for e in (d if isinstance(d, list) else [d]):
+            if not isinstance(e, dict) or not str(e.get("@type", "")).endswith("Event") or not e.get("startDate"): continue
+            data, ora = e["startDate"][:10], (e["startDate"][11:16] or "n.d.")
+            loc = e.get("location") or {}
+            luogo = html.unescape((loc.get("name") or "").split("|")[0]).strip()
+            com = html.unescape(((loc.get("address") or {}).get("addressLocality") or "").strip())
+            if not luogo or SCARTA_LUOGHI.match(luogo): return None
+            ok = ({c.lower() for c in _CC.comuni(ch)} | set(_CC.CITTA[ch].get("alias", {}))) if _CC and ch in _CC.CITTA else COMUNI_OK.get(ch, set())
+            if ok and com and com.lower() not in ok and com.lower() not in {k.lower() for k in NOMI_CITTA if k}: return None   # tutta la provincia
+            titolo = html.unescape(re.sub(r"\s+", " ", e.get("name") or "")).strip()
+            if not titolo: return None
+            desc = html.unescape(re.sub(r"\s+", " ", e.get("description") or "")).strip()
+            frase = re.split(r"(?<=[.!?])\s", desc)[0][:260] if desc else ""
+            citta = NOMI_CITTA.get(com) or ALIAS.get(com.lower(), com) or CITTA[ch][1]
+            conc = bool(CONCERTO.search(titolo + " " + frase))
+            return {"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": RINOMINA.get(luogo, luogo),
+                    "citta": citta, "genere": "Pop e altra musica" if conc else "Serate e club", "tipo": "Concerto" if conc else "",
+                    "rassegna": "", "descrizione": frase or descrizione_serata(titolo, luogo, [], ora), "fonte": url,
+                    "biglietti": url, "biglietti_tipo": "Info", "disp": "da verificare", "disp_nota": "", "disp_verificata": "",
+                    "sito_luogo": ""}
+    return None
+
+
+def clubbel(ch, massimo=150):
+    if ch not in CLUBBEL: return []
+    righe, base = [], f"https://www.clubbel.com/eventi/{CLUBBEL[ch]}"
+    link = []
+    for pag in range(1, 6):
+        try: t = scarica(base + ("" if pag == 1 else f"?page={pag}"))
+        except Exception as ex: print("clubbel", ch, "errore", ex); break
+        nuovi = [u for u in clubbel_eventi(t) if u not in link]
+        if not nuovi: break
+        link += nuovi; time.sleep(2)
+    for u in link[:massimo]:
+        u = u if u.startswith("http") else "https://www.clubbel.com" + u
+        try: r = clubbel_scheda(scarica(u), u, ch)
+        except Exception: r = None
+        if r and r["data"] >= datetime.date.today().isoformat(): righe.append(r)
+        time.sleep(1.5)
+    print(f"Clubbel {ch}: {len(link)} pagine, {len(righe)} serate")
+    return righe
+
+
 def main():
     if "--file" in sys.argv:
         i = sys.argv.index("--file"); t = open(sys.argv[i + 1], encoding="utf-8").read(); ch = sys.argv[i + 2]
@@ -201,14 +268,16 @@ def main():
     errori = 0
     for ch, (slug, capo, file) in CITTA.items():
         righe, lette = [], 0
-        for m in mesi():
+        for m in (mesi() if slug else []):   # senza pagina technoairlines solo Clubbel
             url = f"https://www.technoairlines.com/events/{slug}/{m}"
             try:
                 righe += leggi_pagina(scarica(url), ch); lette += 1
             except Exception as ex:
                 print("errore", url, ex); errori += 1
             time.sleep(2)
-        if lette == 0:
+        try: righe += clubbel(ch)   # 7/12/2026: le discoteche e le sale da ballo della Romagna
+        except Exception as ex: print("clubbel", ch, ex)
+        if lette == 0 and not righe:
             print(f"{capo}: nessuna pagina letta, lascio il file com'è"); continue
         if not righe:
             print(f"{capo}: zero serate (pagina cambiata?), lascio il file com'è"); errori += ch not in PICCOLE; continue

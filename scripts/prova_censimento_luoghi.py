@@ -141,3 +141,11 @@ if DIFETTI:
     print("prova_censimento_luoghi: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
 print("prova_censimento_luoghi: riuscita")
 
+
+# 7/12/2026 (Stefano: «per ogni provincia cerca discoteche, ex discoteche, sale da ballo»): la richiesta a OpenStreetMap
+# comprende balere e sale da ballo, che diventano «musica» (i club del censimento)
+import inspect as _ins
+_q = _ins.getsource(C.osm)
+if 'leisure"~"^(dance|dance_hall)$' not in _q or "dancing|dance_hall|disco" not in _q:
+    print("FALLITA: il censimento non cerca le sale da ballo"); sys.exit(1)
+print("prova_censimento_luoghi: sale da ballo comprese")
