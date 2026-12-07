@@ -27,5 +27,8 @@ if S.titolo_cb("BALLO LISCIO CON LUCA BERGAMINI\u2063\u200b") != "Ballo Liscio c
 if S.clubbel_scheda(pag("APERITIVO IMMACOLATO", "Ravenna"), "u4", "ra") is not None: D.append("un aperitivo è finito fra le serate")
 x = S.clubbel_scheda(pag("SABATO \u200bCUPOLE", "Castel Bolognese", "Testo\u2063 di Clubbel."), "u5", "ra")
 if not x or "Clubbel" in x["descrizione"] or "\u2063" in x["descrizione"] + x["artista"]: D.append(f"testo copiato o caratteri invisibili: {x}")
+if S.descrizione_cb("Ballo Liscio con Luca Bergamini", "Le Cupole", "Castel Bolognese") != "Le Cupole, Castel Bolognese: serata di ballo liscio con l'orchestra dal vivo.":
+    D.append(f"descrizione: {S.descrizione_cb('Ballo Liscio con Luca Bergamini', 'Le Cupole', 'Castel Bolognese')!r}")
+if "tango" not in S.descrizione_cb("Milonga con Tdj", "Il Grillo Bianco", "Rimini"): D.append("milonga non riconosciuta")
 for x in D: print("FALLITA", x)
 print("prova_serate_clubbel:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

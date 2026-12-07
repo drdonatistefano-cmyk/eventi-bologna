@@ -215,6 +215,27 @@ def titolo_cb(t):
 CONCERTO = re.compile(r"(?i)\b(concerto|in concerto|live band|tour \d{4}|tribute band|unplugged|orchestra sinfonica)\b")
 
 
+TIPI_CB = [(r"liscio|orchestra|filuzzi|folk romagnol", "serata di ballo liscio con l'orchestra dal vivo"),
+           (r"milonga|tango", "milonga, serata di tango argentino"),
+           (r"bachata|salsa|kizomba|latin|reggaeton|merengue", "serata di balli latini"),
+           (r"karaoke", "serata karaoke"),
+           (r"balli di gruppo|boogie|swing|rock ?(and|&|n) ?roll|country", "serata di ballo (balli di gruppo, boogie, swing)"),
+           (r"anni ?'?(60|70|80|90)|revival|remember|disco ?music|vintage", "serata revival con la musica degli anni passati"),
+           (r"techno|house|tech|elettronic|electro|drum|bass|trance", "serata di musica elettronica con dj"),
+           (r"hip ?hop|rap|trap|r&b|urban", "serata hip hop e urban"),
+           (r"multisala|piste", "serata in più sale, ognuna con un genere diverso"),
+           (r"\bdj\b|dj ?set", "dj set"),
+           (r"live|band|concerto|unplugged|acustic", "musica dal vivo"),
+           (r"party|festa|fest|capodanno|veglione|carnevale", "festa con musica e ballo")]
+
+
+def descrizione_cb(titolo, luogo, citta):
+    """Descrizione nostra, dai fatti: che serata è (dalle parole del titolo) e dove."""
+    tipo = next((d for r, d in TIPI_CB if re.search(r, titolo, re.I)), "serata con musica e ballo")
+    dove = luogo + (f", {citta}" if citta and citta.lower() not in luogo.lower() else "")
+    return f"{dove}: {tipo}."
+
+
 def clubbel_eventi(t):
     """Link alle pagine evento di una pagina elenco di Clubbel."""
     return list(dict.fromkeys(re.findall(r'href="((?:https://www\.clubbel\.com)?/events/[a-z0-9][a-z0-9-]+)"', t)))
@@ -243,7 +264,7 @@ def clubbel_scheda(t, url, ch):
             conc = bool(CONCERTO.search(titolo + " " + frase))
             return {"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": RINOMINA.get(luogo, luogo),
                     "citta": citta, "genere": "Pop e altra musica" if conc else "Serate e club", "tipo": "Concerto" if conc else "",
-                    "rassegna": "", "descrizione": frase or descrizione_serata(titolo, luogo, [], ora), "fonte": url,
+                    "rassegna": "", "descrizione": descrizione_cb(titolo, RINOMINA.get(luogo, luogo), citta), "fonte": url,
                     "biglietti": url, "biglietti_tipo": "Info", "disp": "da verificare", "disp_nota": "", "disp_verificata": "",
                     "sito_luogo": ""}
     return None
