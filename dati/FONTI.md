@@ -435,6 +435,33 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [area archeologica Villa Bonanno () – mostre](https://www.palermoweb.it/magazine/si-chiude-con-80-eventi-distribuiti-in-5-mesi-lottava-edizione-della-stagione-culturale-di-piazzetta-bagnasco/) | museo | mostre | domenica e mercoledì |
 | [teatro Politeama Garibaldi () – programma](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
 
+## Venezia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro San Benedetto (Venezia) – eventi dal vivo](https://www.mymovies.it/cinema/eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo Letterario Ippolito Nievo (Fossalta di Portogruaro) – mostre](https://cortinofratta.it/) | museo | mostre | domenica e mercoledì |
+| [La fabbrica della Scienza (Jesolo) – mostre](https://www.lafabbricadellascienza.it/) | museo | mostre | domenica e mercoledì |
+| [Museo di storia naturale di Jesolo (Jesolo) – mostre](https://jmuseo.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo provinciale di Torcello (Quarto d'Altino) – mostre](https://museoditorcello.cittametropolitana.ve.it/) | museo | mostre | domenica e mercoledì |
+| [MUVEC - Centro delle Contemporaneità (Spinea) – mostre](https://muvemestre.visitmuve.it/mostra/klimt-schiele-kokoschka/) | museo | mostre | domenica e mercoledì |
+| [Museo del paesaggio di Torre di Mosto (Torre di Mosto) – mostre](https://museodelpaesaggio.ve.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo (Venezia) – mostre](https://msn.visitmuve.it/evento/presentazione-digitalizzazione/) | museo | mostre | domenica e mercoledì |
+| [Collezione Peggy Guggenheim (Venezia) – mostre](https://www.guggenheim-venice.it/it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Merletto di Burano (Venezia) – mostre](https://museomerletto.visitmuve.it/mostra/merletti-autore-2026/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Opera del Palazzo Ducale di Venezia (Venezia) – mostre](https://palazzoducale.visitmuve.it/evento/ospiti-palazzo-vicentino/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Contarini del Bovolo (Venezia) – mostre](https://fortuny.visitmuve.it/evento/grecia-express-a-venezia/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia) – mostre](https://www.pinaultcollection.com/palazzograssi/fr) | museo | mostre | domenica e mercoledì |
+| [Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà (Venezia) – mostre](https://interactivedavincimuseum.com/) | museo | mostre | domenica e mercoledì |
+| [museo del vetro di Murano (Venezia) – mostre](https://museovetro.visitmuve.it/mostra/babel/) | museo | mostre | domenica e mercoledì |
+| [Capannina Beach (Jesolo) – programma](https://capanninabeach.it/eventi/) | locale | concerti | domenica e mercoledì |
+| [il Muretto (Jesolo) – programma](https://www.ilmuretto.org/prossimi-eventi/) | locale | concerti | domenica e mercoledì |
+| [Teatro Luigi Russolo (Portogruaro) – programma](https://www.teatrorussolo.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Arnaldo Momo (Spinea) – programma](https://www.comune.venezia.it/eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Gran Teatro La Fenice (Venezia) – programma](https://www.teatrolafenice.it/nuova-stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -748,10 +775,25 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
 - **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
 - **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
-- **Museo del Risorgimento Vittorio Emanuele Orlando () – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
-- **Museo civico di Castelbuono () – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Museo euromediterraneo delle arti contemporanee () – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **Museo internazionale delle marionette Antonio Pasqualino () – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
-- **Villa Malfitano Whitaker () – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
-- **area archeologica Villa Bonanno () – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **teatro Politeama Garibaldi () – programma**: dal censimento dei luoghi del 2026-12-07 (48 date nei prossimi sei mesi)
+- **Teatro San Benedetto (Venezia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
+- **Museo Letterario Ippolito Nievo (Fossalta di Portogruaro) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **La fabbrica della Scienza (Jesolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Museo di storia naturale di Jesolo (Jesolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Museo provinciale di Torcello (Quarto d'Altino) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **MUVEC - Centro delle Contemporaneità (Spinea) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Museo del paesaggio di Torre di Mosto (Torre di Mosto) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Collezione Peggy Guggenheim (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Museo del Merletto di Burano (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Museo dell'Opera del Palazzo Ducale di Venezia (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Palazzo Contarini del Bovolo (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **museo del vetro di Murano (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Capannina Beach (Jesolo) – programma**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
+- **il Muretto (Jesolo) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Teatro Luigi Russolo (Portogruaro) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Arnaldo Momo (Spinea) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Gran Teatro La Fenice (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (65 date nei prossimi sei mesi)
+- **Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Teatro a l'Avogaria (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)

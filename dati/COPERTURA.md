@@ -69,11 +69,11 @@ Scritto da `scripts/copertura.py` il 2026-12-07 (voci dei prossimi 30 giorni; ci
 - 🔴 **Napoli · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa
 - 🔴 **Napoli · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
 - 🔴 **Napoli · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa
-- 🔴 **Venezia · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa
-- 🔴 **Venezia · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa
-- 🔴 **Venezia · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
-- 🔴 **Venezia · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🔴 **Venezia · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa
+- 🔴 **Venezia · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 20 luoghi del censimento fuori dalla guida
+- 🔴 **Venezia · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 77 luoghi del censimento fuori dalla guida
+- 🔴 **Venezia · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 12 luoghi del censimento fuori dalla guida
+- 🔴 **Venezia · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🔴 **Venezia · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida
 - 🔴 **Genova · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa
 - 🔴 **Genova · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa
 - 🔴 **Genova · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
@@ -89,8 +89,8 @@ Scritto da `scripts/copertura.py` il 2026-12-07 (voci dei prossimi 30 giorni; ci
 - 🔴 **Lecce · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
 - 🔴 **Lecce · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
 - 🔴 **Lecce · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa
-- 🔴 **Palermo · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 6 luoghi del censimento fuori dalla guida
-- 🔴 **Palermo · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 46 luoghi del censimento fuori dalla guida
+- 🔴 **Palermo · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa
+- 🔴 **Palermo · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa
 - 🔴 **Palermo · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
 - 🔴 **Palermo · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🔴 **Palermo · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 11 luoghi del censimento fuori dalla guida
+- 🔴 **Palermo · cinema** (0 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa

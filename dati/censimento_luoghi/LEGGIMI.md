@@ -2280,6 +2280,206 @@ Comuni ISTAT 312 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Front) — osm
 - … e altri 25 (nel file to.json)
 
+## Venezia (ve) — 2026-12-07
+
+Fonti: comune esatto 48, osm 300, istat 44, wikidata 591, mymovies 0 · comuni 44 · luoghi 253, già nella guida 0
+Comuni ISTAT 44 · **mancano nel perimetro della guida**: Annone Veneto, Campagna Lupia, Campolongo Maggiore, Camponogara, Caorle, Cavallino-Treporti, Cavarzere, Ceggia, Chioggia, Cinto Caomaggiore, Cona, Concordia Sagittaria, Dolo, Eraclea, Fiesso d'Artico, Fossalta di Piave, Fossalta di Portogruaro, Fossò, Gruaro, Jesolo, Marcon, Martellago, Meolo, Mira, Mirano, Musile di Piave, Noale, Noventa di Piave, Pianiga, Portogruaro, Pramaggiore, Quarto d'Altino, Salzano, San Donà di Piave, San Michele al Tagliamento, San Stino di Livenza, Santa Maria di Sala, Scorzè, Spinea, Stra, Teglio Veneto, Torre di Mosto, Vigonovo
+
+### Cinema: 20 da guardare
+- 🟠 **Cinema Teatro Don Bosco** (Chioggia) — osm, wikidata · https://www.salesianichioggia.it
+- 🟠 **UCI Luxe** (Marcon) — osm · https://www.ucicinemas.it/cinema/veneto/venezia/uci-cinemas-venezia-marcon/
+- 🟠 **IMG Piazza Candiani** (Spinea) — osm, wikidata
+- 🟠 **Cinema Dante d'Essai** (Venezia) — osm, wikidata · https://www.comune.venezia.it/it/luoghi-eventi/cinema-dante-dessai
+- 🟠 **Giorgione Movie d'essai** (Venezia) — osm, wikidata
+- 🟠 **Palazzo del Cinema di Venezia** (Venezia) — osm, wikidata
+- 🟠 **Teatro San Benedetto** (Venezia) — osm, wikidata · https://www.mymovies.it/cinema/venezia/21454/
+- ⚪ **Cinema Verdi** (Cavarzere) — osm
+- ⚪ **Cinema Italia Dolo** (Dolo) — osm
+- ⚪ **cinema di mirano** (Mirano) — osm
+- ⚪ **Cinema San Mauro** (Noventa di Piave) — osm
+- ⚪ **Cinema 200** (Portogruaro) — osm
+- ⚪ **Cinema Don Bosco** (San Donà di Piave) — osm
+- ⚪ **Al Giovane** (San Michele al Tagliamento) — osm
+- ⚪ **Ai bersaglieri** (Spinea) — osm
+- ⚪ **Casa del Cinema** (Venezia) — osm
+- ⚪ **Cinema Piave** (Venezia) — wikidata
+- ⚪ **Cinema Teatro Corso and Corsino** (Venezia) — wikidata
+- ⚪ **Cinema Teatro Progresso** (Venezia) — wikidata
+- ⚪ **Cinema Marconi** (Vigonovo) — wikidata
+
+### Teatri e sale da concerto: 60 da guardare
+- 🟠 **Villa Dotti** (Dolo) — osm · https://villadotti.com/
+- 🟠 **Filarmonica di Mirano - Banda Cittadina** (Mirano) — osm · https://www.filarmonicadimirano.com/
+- 🟠 **Teatro Luigi Russolo** (Portogruaro) — osm, wikidata · http://www.teatrorussolo.it/
+- 🟠 **Teatro Metropolitano Astra** (San Donà di Piave) — osm, wikidata · http://teatrometropolitanoastra.it
+- 🟠 **Teatro Arnaldo Momo** (Spinea) — osm, wikidata · https://www.comune.venezia.it/content/teatro-momo
+- 🟠 **C.T.R. (centro teatrale di ricerca)** (Venezia) — osm · https://www.ctrteatro.it/
+- 🟠 **DoppioFondo** (Venezia) — osm · https://www.doppiofondofondo.org
+- 🟠 **Fortuny Showroom and Factory** (Venezia) — osm, wikidata · http://fortuny.visitmuve.it/
+- 🟠 **Giudecca Art District (GAD)** (Venezia) — osm · https://www.facebook.com/giudeccaartdistrict
+- 🟠 **Gran Teatro La Fenice** (Venezia) — osm, wikidata · https://www.teatrolafenice.it/
+- 🟠 **Istituto Ellenico di Studi Bizantini e Postbizantini** (Venezia) — osm, wikidata · https://www.teatrostabileveneto.it/
+- 🟠 **Laboratorio Occupato Morion** (Venezia) — osm · https://www.facebook.com/laboratorioccupatomorion
+- 🟠 **Museo della Musica** (Venezia) — osm · https://www.museodellamusica.com/
+- 🟠 **Teatro Malibran** (Venezia) — osm, wikidata · http://www.comune.venezia.it/flex/cm/pages/ServeBLOB.php/L/EN/IDPagina/189
+- 🟠 **Teatro Marinoni Bene Comune** (Venezia) — osm, wikidata
+- 🟠 **Teatro San Gallo** (Venezia) — wikidata · http://www.teatrosangallo.net/Venezia/Welcome.html
+- 🟠 **Teatro Toniolo** (Venezia) — osm, wikidata · http://www.culturaspettacolovenezia.it/toniolo
+- 🟠 **Teatro a l'Avogaria** (Venezia) — osm, wikidata · https://www.teatro-avogaria.it/
+- 🟠 **Teatro alle Tese** (Venezia) — osm, wikidata · https://www.labiennale.org/en/venues/teatro-alle-tese
+- 🟠 **Teatro del Parco** (Venezia) — osm · https://www.comune.venezia.it/it/content/teatro-parco
+- ⚪ **Teatro del Mondo** (?) — wikidata
+- ⚪ **Teatro "Maestra Elsa Marchior"** (Campolongo Maggiore) — osm
+- ⚪ **Sala Teatro Parrochiale** (Camponogara) — osm
+- ⚪ **Sala Teatro Polivalente "Emilia Naureda Caldon"** (Camponogara) — osm
+- ⚪ **Teatro Comunale Dario Fò ex Casa del Fascio** (Camponogara) — osm
+- ⚪ **Happy Arena** (Caorle) — osm
+- ⚪ **Mini-Club** (Caorle) — osm
+- ⚪ **Teatro A. Bafile** (Caorle) — osm
+- ⚪ **Animationi** (Cavallino-Treporti) — osm
+- ⚪ **Animazione Music** (Cavallino-Treporti) — osm
+- ⚪ **Centro culturale Pascoli** (Cavallino-Treporti) — osm
+- ⚪ **Teatro Tullio Serafin** (Cavarzere) — wikidata
+- ⚪ **Auditorium** (Ceggia) — osm
+- ⚪ **Arena** (Chioggia) — osm
+- ⚪ **Teatro tenda** (Chioggia) — osm
+- ⚪ **Centro di Educazione Ambientale "Perla Verde"** (Eraclea) — osm
+- ⚪ **Arena Show** (Jesolo) — osm
+- ⚪ **Teatro Antonio Vivaldi** (Jesolo) — osm
+- ⚪ **Teatro Piazza Giacomo Matteotti** (Jesolo) — osm
+- ⚪ **Teatro Verde** (Jesolo) — osm
+- ⚪ **Villa dei Leoni** (Mira) — osm
+- ⚪ **Teatro comunale di Pianiga** (Pianiga) — osm
+- ⚪ **PAB PuntoArteBenandante** (Portogruaro) — osm
+- ⚪ **Centro Espositivo Agorà** (San Donà di Piave) — osm
+- ⚪ **Teatro** (San Michele al Tagliamento) — osm
+- ⚪ **Theatre open air** (San Michele al Tagliamento) — osm
+- ⚪ **Teatro Aurora** (Spinea) — osm
+- ⚪ **Auditorium Santa Margherita** (Venezia) — osm
+- ⚪ **Casa Sanlorenzo** (Venezia) — osm
+- ⚪ **Prüfungszentrum Goethe-Institut** (Venezia) — osm
+- ⚪ **Teatro Balbi** (Venezia) — wikidata
+- ⚪ **Teatro Fondamente Nove** (Venezia) — osm
+- ⚪ **Teatro Junghans** (Venezia) — osm
+- ⚪ **Teatro San Samuele** (Venezia) — wikidata
+- ⚪ **Teatro Sant'Angelo** (Venezia) — wikidata
+- ⚪ **Teatro Sant'Apollinare** (Venezia) — wikidata
+- ⚪ **Teatro Santi Giovanni e Paolo** (Venezia) — wikidata
+- ⚪ **Teatro Verde** (Venezia) — osm
+- ⚪ **Teatro del Mondo** (Venezia) — wikidata
+- ⚪ **Virtuosi de Venezia** (Venezia) — osm
+
+### Locali con musica: 25 da guardare
+- 🟠 **Discoteca Palmariva** (Fossalta di Portogruaro) — osm · https://www.palmariva.it/
+- 🟠 **Fabriq** (Fossalta di Portogruaro) — osm · https://m.facebook.com/Fabriq.Discoteca/
+- 🟠 **Capannina Beach** (Jesolo) — osm · https://capanninabeach.it/
+- 🟠 **King's Club** (Jesolo) — osm · https://www.kingsclubjesolo.it/
+- 🟠 **il Muretto** (Jesolo) — osm · https://www.ilmuretto.org/
+- 🟠 **Kocò Music Club** (San Michele al Tagliamento) — osm · http://www.kococlub.it/
+- 🟠 **Venice Jazz Club** (Venezia) — osm · https://www.venicejazzclub.com/
+- ⚪ **Piñacolada Disco Club** (Cavallino-Treporti) — osm
+- ⚪ **Sound Beach - Disco Beach Club** (Cavallino-Treporti) — osm
+- ⚪ **Cocoloco** (Chioggia) — osm
+- ⚪ **Target Club** (Dolo) — osm
+- ⚪ **Vanilla Club** (Jesolo) — osm
+- ⚪ **Terminal Venezia** (Marcon) — osm
+- ⚪ **Area City** (Martellago) — osm
+- ⚪ **Ateneo Del Balletto** (Martellago) — osm
+- ⚪ **THIS** (Mirano) — osm
+- ⚪ **After Caposile** (Musile di Piave) — osm
+- ⚪ **Night and Day** (Noale) — osm
+- ⚪ **Tnt Kamasutra** (Portogruaro) — osm
+- ⚪ **Discoteca Hollywood** (Salzano) — osm
+- ⚪ **Revolver** (San Donà di Piave) — osm
+- ⚪ **Ari's Club** (San Stino di Livenza) — osm
+- ⚪ **Argo 16** (Spinea) — osm
+- ⚪ **Studio25** (Spinea) — osm
+- ⚪ **Centro Danza Classica e Moderna** (Venezia) — osm
+
+### Spazi per eventi: 4 da guardare
+- 🟠 **Villa Giulia** (Jesolo) — osm · https://villagiuliajesolo.com/
+- 🟠 **Palazzo Rocca Contarini Corfu** (Venezia) — osm · https://www.palazzorocca.it/
+- ⚪ **Sala San Bartolomeo** (Salzano) — osm
+- ⚪ **Europarty** (San Michele al Tagliamento) — osm
+
+### Musei e gallerie (mostre): 111 da guardare
+- 🟠 **Museo Archeologico di Santa Maria di Lugo** (Campagna Lupia) — osm, wikidata · http://www.comune.campagnalupia.ve.it
+- 🟠 **Museo Nazionale di Archeologia del Mare** (Caorle) — osm, wikidata · https://polomusealeveneto.beniculturali.it/musei/museo-nazionale-di-archeologia-del-mare
+- 🟠 **Museo del tesoro del Duomo di Caorle** (Caorle) — wikidata · http://www.caorleduomo.altervista.org/museo.html
+- 🟠 **Batteria Vettor Pisani** (Cavallino-Treporti) — osm · https://www.fortificazioni.net/VENEZIA/PISANI.htm
+- 🟠 **Museo civico della Laguna Sud "San Francesco fuori le mura"** (Chioggia) — osm, wikidata · https://museo.chioggia.org
+- 🟠 **Museo di zoologia adriatica Giuseppe Olivi** (Chioggia) — osm, wikidata · http://chioggia.scienze.unipd.it/museoolivi/home.html
+- 🟠 **Museo diocesano d'arte sacra** (Chioggia) — osm, wikidata · http://poloculturale.wd-chioggia.ispdiocesi-prod.glauco.it/museo-diocesano-darte-sacra/
+- 🟠 **pinacoteca della santissima Trinità** (Chioggia) — osm, wikidata · https://poloculturale.diocesidichioggia.it/chiesa-pinacoteca-della-ss-ma-trinita/
+- 🟠 **Sale Museali del Palazzo Municipale di Concordia Sagittaria** (Concordia Sagittaria) — wikidata · http://www.comune.concordiasagittaria.ve.it/myportal/c_c950/home
+- 🟠 **Museo Letterario Ippolito Nievo** (Fossalta di Portogruaro) — wikidata · http://www.cortinofratta.it/
+- 🟠 **La fabbrica della Scienza** (Jesolo) — osm · https://www.lafabbricadellascienza.it/
+- 🟠 **Museo Storico Militare"Vidotto"** (Jesolo) — osm, wikidata · https://museomilitarevidotto.it/
+- 🟠 **Museo di storia naturale di Jesolo** (Jesolo) — osm, wikidata · https://jmuseo.it/
+- 🟠 **Parco Internazionale di Scultura di Villa Fürstenberg** (Martellago) — osm · https://www.bancaifis.it/la-nostra-sostenibilita/ifis-art/parco-internazionale-di-scultura/
+- 🟠 **MUMA - Museo di Malcontenta** (Mira) — wikidata · http://www.lamalcontenta.com
+- 🟠 **Villa Foscari** (Mira) — wikidata · https://www.lamalcontenta.com/
+- 🟠 **Museo Storia Naturale e Scienze Naturali di Noventa di Piave** (Noventa di Piave) — wikidata · http://www.ilpendolino.it
+- 🟠 **Area Archeologica di Concordia Sagittaria** (Portogruaro) — osm, wikidata
+- 🟠 **Museo archeologico nazionale concordiese** (Portogruaro) — osm, wikidata · https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-concordiense
+- 🟠 **Museo della Città Torre Sant'Agnese** (Portogruaro) — osm, wikidata · https://www.comune.portogruaro.ve.it/it/page/museo-della-citta-torre-di-sant-agnese
+- 🟠 **Museo Etnografico di Belfiore** (Pramaggiore) — osm, wikidata · https://www.comune.pramaggiore.ve.it/index.php?area=4&menu=31072
+- 🟠 **Museo Archeologico Nazionale di Altino** (Quarto d'Altino) — osm, wikidata · https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-e-area-archeologica-di-altino
+- 🟠 **Museo Nazionale e Area Archeologica di Altino** (Quarto d'Altino) — wikidata · http://www.polomusealeveneto.it
+- 🟠 **Museo provinciale di Torcello** (Quarto d'Altino) — osm, wikidata · https://museoditorcello.cittametropolitana.ve.it/
+- 🟠 **Museo della Filanda** (Salzano) — osm · https://www.filandadisalzano.it/il-museo
+- 🟠 **Museo di San Pio X di Salzano** (Salzano) — osm, wikidata · https://www.museosanpiox.it
+- 🟠 **Galleria Civica d'Arte Moderna e Contemporanea (San Donà di Piave)** (San Donà di Piave) — wikidata · https://www.museicivici.sandonadipiave.net
+- 🟠 **Museo Della Bonifica** (San Donà di Piave) — osm, wikidata · http://www.museicivici.sandonadipiave.net
+- 🟠 **Librarsi tra le Nuvole** (San Michele al Tagliamento) — osm · https://www.comunesanmichele.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/2283
+- 🟠 **M9 Museo 900** (Spinea) — osm, wikidata · https://www.m9digital.it/
+- 🟠 **MUVEC - Centro delle Contemporaneità** (Spinea) — osm · https://muvemestre.visitmuve.it/muvec/
+- 🟠 **Museo della Calzatura di Villa Foscarini Rossi** (Stra) — osm, wikidata · http://www.museodellacalzatura.it/
+- 🟠 **Villa Pisani** (Stra) — wikidata · http://villapisani.beniculturali.it/
+- 🟠 **Museo del paesaggio di Torre di Mosto** (Torre di Mosto) — wikidata · http://museodelpaesaggio.ve.it
+- 🟠 **Alessandro Zoppi Gallery** (Venezia) — osm · https://www.zoppiantiques.it
+- 🟠 **Arsenale Institute for Politics of Representation** (Venezia) — osm, wikidata · http://labiannale.org
+- 🟠 **Ateneo Veneto** (Venezia) — wikidata · http://www.ateneoveneto.org
+- 🟠 **Berggruen Arts & Culture** (Venezia) — osm · https://berggruenarts.org
+- 🟠 **Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo** (Venezia) — osm, wikidata · https://msn.visitmuve.it/
+- 🟠 **Collezione Peggy Guggenheim** (Venezia) — osm, wikidata · https://www.guggenheim-venice.it/
+- … e altri 51 (nel file ve.json)
+
+### Biblioteche (incontri e presentazioni): 33 da guardare
+- 🟠 **Biblioteca di Burano** (Cavallino-Treporti) — osm · https://www.comune.venezia.it/it/content/burano
+- 🟠 **Biblioteca Comunale di Dolo** (Dolo) — osm · https://www.comune.dolo.ve.it/it/il-comune/uffici/biblioteca/
+- 🟠 **Biblioteca Comunale di Zelarino** (Martellago) — osm · https://www.biblioteca.martellago.ve.it/
+- 🟠 **Biblioteca Comunale** (Mirano) — osm · https://www.comune.mirano.ve.it/it/page/biblioteca-01
+- 🟠 **Biblioteca comunale Filippo Farsetti** (Santa Maria di Sala) — osm · https://bimetrove.regione.veneto.it/SebinaOpac/.do?pb=VIAV9
+- 🟠 **Biblioteca comunale di Scorzè** (Scorzè) — osm · https://www.comune.scorze.ve.it/myportal/C_I551/dettaglio/contenuto/biblioteca-orari
+- 🟠 **Biblioteca del Centro studi storici di Mestre** (Spinea) — osm · https://www.comune.venezia.it/it/content/vez-biblioteca-civica-mestre
+- 🟠 **Biblioteca Nazionale Marciana** (Venezia) — osm · https://marciana.venezia.sbn.it
+- 🟠 **Ca’ Foscari Zattere** (Venezia) — osm, wikidata · https://www.unive.it/cfz
+- 🟠 **Centro Tedesco di Studi Veneziani** (Venezia) — osm · http://www.dszv.it/
+- 🟠 **Fondazione Eni Enrico Mattei** (Venezia) — osm, wikidata · https://www.feem.it/
+- 🟠 **Museo delle attivitā umane tradizionali dell'entroterra veneziano** (Venezia) — osm, wikidata · https://www.comune.venezia.it/it/content/venezia-castello
+- ⚪ **Biblioteca comunale 'Luigi Meneghello'** (Campolongo Maggiore) — osm
+- ⚪ **Biblioteca comunale di Campagna Lupia** (Camponogara) — osm
+- ⚪ **Biblioteca Civica** (Caorle) — osm
+- ⚪ **Biblioteca comunale "Palazzo Danielato"** (Cavarzere) — osm
+- ⚪ **Biblioteca Comunale** (Ceggia) — osm
+- ⚪ **Biblioteca** (Concordia Sagittaria) — osm
+- ⚪ **Biblioteca Comunale Primo Maggio** (Fiesso d'Artico) — osm
+- ⚪ **Biblioteca comunale** (Gruaro) — osm
+- ⚪ **Biblioteca di Jesolo** (Jesolo) — osm
+- ⚪ **Biblioteca Comunale** (Marcon) — osm
+- ⚪ **Biblioteca Comunale di Oriago** (Mira) — osm
+- ⚪ **Biblioteca comunale di Pianiga** (Pianiga) — osm
+- ⚪ **Biblioteca Civica** (Portogruaro) — osm
+- ⚪ **Biblioteca Annone Veneto** (Pramaggiore) — osm
+- ⚪ **Biblioteca Salzano** (Salzano) — osm
+- ⚪ **Biblioteca civica** (San Donà di Piave) — osm
+- ⚪ **Centro Culturale** (San Donà di Piave) — osm
+- ⚪ **Biblioteca Comunale** (San Michele al Tagliamento) — osm
+- ⚪ **Biblioludoteca Terraferma** (Spinea) — osm
+- ⚪ **Padiglione Centrale** (Venezia) — osm
+- ⚪ **Biblioteca Civica "Pietro Zampieri"** (Vigonovo) — osm
+
 ## Verona (vr) — 2026-12-07
 
 Fonti: comune esatto 80, osm 219, istat 98, wikidata 284, mymovies 14 · comuni 98 · luoghi 216, già nella guida 0
