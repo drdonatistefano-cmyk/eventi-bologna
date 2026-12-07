@@ -77,6 +77,24 @@ CITTA = {
         "meta": "Piacenza e provincia",
         "url": "https://achevents.com/piacenza/",
     },
+    "roma": {
+        "nome": "Roma",
+        "area": "a Roma e in tutta la provincia",
+        "meta": "Roma e provincia",
+        "url": "https://achevents.com/roma/",
+    },
+    "verona": {
+        "nome": "Verona",
+        "area": "a Verona e in tutta la provincia",
+        "meta": "Verona e provincia",
+        "url": "https://achevents.com/verona/",
+    },
+    "napoli": {
+        "nome": "Napoli",
+        "area": "a Napoli e in tutta la provincia",
+        "meta": "Napoli e provincia",
+        "url": "https://achevents.com/napoli/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

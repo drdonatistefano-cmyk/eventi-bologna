@@ -20,7 +20,8 @@ on:
     paths: ["scripts/censimento_luoghi.py", ".github/workflows/censimento_luoghi.yml"]
 permissions:
   contents: write
-concurrency: { group: censimento-luoghi, cancel-in-progress: false }
+# 7/12/2026 (Stefano: «più veloce senza perdere qualità»): un gruppo per lancio, così più province si censiscono in parallelo
+concurrency: { group: "censimento-luoghi-${{ github.event.inputs.citta || 'tutte' }}-${{ github.event.inputs.lavoro || 'tutto' }}", cancel-in-progress: false }
 jobs:
   censimento:
     runs-on: ubuntu-latest

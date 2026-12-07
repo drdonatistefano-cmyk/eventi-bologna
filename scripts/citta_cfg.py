@@ -249,6 +249,33 @@ CITTA = {
                   "borgonovo": "Borgonovo Val Tidone", "nibbiano": "Alta Val Tidone", "pecorara": "Alta Val Tidone", "caminata": "Alta Val Tidone",
                   "grazzano visconti": "Vigolzone", "lugagnano": "Lugagnano Val d'Arda"},
     },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "rm": {
+        "cartella": "roma", "nome": "Roma", "minimo": 5,
+        "dice": "", "arte": "roma", "tm": "Roma", "movieplayer": "roma", "mymovies": "roma", "techno": "rome",
+        "zone": {
+            "Roma": ["Roma"],
+        },
+        "alias": {"roma (rm)": "Roma"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "vr": {
+        "cartella": "verona", "nome": "Verona", "minimo": 5,
+        "dice": "", "arte": "verona", "tm": "Verona", "movieplayer": "verona", "mymovies": "verona", "techno": "verona",
+        "zone": {
+            "Verona": ["Verona"],
+        },
+        "alias": {"verona (vr)": "Verona"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "na": {
+        "cartella": "napoli", "nome": "Napoli", "minimo": 5,
+        "dice": "", "arte": "napoli", "tm": "Napoli", "movieplayer": "napoli", "mymovies": "napoli", "techno": "naples",
+        "zone": {
+            "Napoli": ["Napoli"],
+        },
+        "alias": {"napoli (na)": "Napoli"},
+    },
 }
 
 
