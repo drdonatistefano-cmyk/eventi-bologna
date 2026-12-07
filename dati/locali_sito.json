@@ -128,18 +128,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda bolognatoday.it – musica",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda bolognatoday.it – teatro",
    "comune": "",
    "citta": "bo",
@@ -150,30 +138,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda bolognatoday.it – spettacoli",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda bolognatoday.it – serate",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda bolognatoday.it – discoteche",
@@ -319,18 +283,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda milanotoday.it – musica",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda milanotoday.it – teatro",
    "comune": "",
    "citta": "mi",
@@ -341,30 +293,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda milanotoday.it – spettacoli",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda milanotoday.it – serate",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda milanotoday.it – discoteche",
@@ -414,18 +342,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda ravennatoday.it – musica",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda ravennatoday.it – teatro",
    "comune": "",
    "citta": "ra",
@@ -436,30 +352,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ravennatoday.it – spettacoli",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ravennatoday.it – serate",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda ravennatoday.it – discoteche",
@@ -584,18 +476,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda ferraratoday.it – musica",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda ferraratoday.it – teatro",
    "comune": "",
    "citta": "fe",
@@ -606,30 +486,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ferraratoday.it – spettacoli",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ferraratoday.it – serate",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda ferraratoday.it – discoteche",
@@ -725,18 +581,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda torinotoday.it – musica",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda torinotoday.it – teatro",
    "comune": "",
    "citta": "to",
@@ -747,30 +591,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda torinotoday.it – spettacoli",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda torinotoday.it – serate",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda torinotoday.it – discoteche",
@@ -860,18 +680,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda parmatoday.it – musica",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda parmatoday.it – teatro",
    "comune": "",
    "citta": "pr",
@@ -882,30 +690,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda parmatoday.it – spettacoli",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda parmatoday.it – serate",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda parmatoday.it – discoteche",
@@ -1012,18 +796,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda ilpiacenza.it – musica",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda ilpiacenza.it – teatro",
    "comune": "",
    "citta": "pc",
@@ -1034,30 +806,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ilpiacenza.it – spettacoli",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ilpiacenza.it – serate",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda ilpiacenza.it – discoteche",
@@ -1146,18 +894,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda riminitoday.it – musica",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda riminitoday.it – teatro",
    "comune": "",
    "citta": "rn",
@@ -1168,30 +904,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda riminitoday.it – spettacoli",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda riminitoday.it – serate",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda riminitoday.it – discoteche",
@@ -1302,18 +1014,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda reggiotoday.it – musica",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda reggiotoday.it – teatro",
    "comune": "",
    "citta": "re",
@@ -1324,30 +1024,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda reggiotoday.it – spettacoli",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda reggiotoday.it – serate",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda reggiotoday.it – discoteche",
@@ -1416,18 +1092,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda modenatoday.it – musica",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda modenatoday.it – teatro",
    "comune": "",
    "citta": "mo",
@@ -1438,30 +1102,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda modenatoday.it – spettacoli",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda modenatoday.it – serate",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda modenatoday.it – discoteche",
@@ -1530,18 +1170,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda forlitoday.it – musica",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda forlitoday.it – teatro",
    "comune": "",
    "citta": "fc",
@@ -1552,30 +1180,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda forlitoday.it – spettacoli",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda forlitoday.it – serate",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda forlitoday.it – discoteche",
@@ -1604,18 +1208,6 @@
    "misto": true
   },
   {
-   "nome": "Agenda firenzetoday.it – musica",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/musica/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
    "nome": "Agenda firenzetoday.it – teatro",
    "comune": "",
    "citta": "fi",
@@ -1626,30 +1218,6 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda firenzetoday.it – spettacoli",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/spettacoli/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda firenzetoday.it – serate",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/serate/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   },
   {
    "nome": "Agenda firenzetoday.it – discoteche",
