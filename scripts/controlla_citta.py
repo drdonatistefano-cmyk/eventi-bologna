@@ -130,7 +130,8 @@ def controlla(rad="."):
         if f'"{k}"' not in cartelloni:
             avv("scripts/cartelloni.py: manca in CITTA (niente TicketOne né cartelloni dei teatri la domenica)")
         car = _leggi(rad, ".github", "workflows", "cartelloni.yml")
-        if not re.search(r"inputs\.citta \|\| '[^']*\b" + k + r"\b", car) or f"{c}/eventi.js" not in car:
+        tutte_car = "citta_attive.json" in car and "matrix" in car   # 7/12/2026: giro in parallelo su tutte le città accese
+        if not tutte_car and (not re.search(r"inputs\.citta \|\| '[^']*\b" + k + r"\b", car) or f"{c}/eventi.js" not in car):
             avv("cartelloni.yml: la città non è nel giro della domenica (o i suoi link TicketOne non vengono salvati)")
         if not any(p.get("citta") == k for p in sent):
             avv("dati/sentinella.json: nessuna pagina di teatri o locali da sorvegliare")
