@@ -1,0 +1,31 @@
+name: Lettura automatica di alcune città (ramo di prova)
+# 7/12/2026: sulla mappa delle fonti di una provincia non serve rifare tutte le 12 città (80 minuti): su un ramo
+# claude/events-fonti-* si scrivono le sigle in dati/prova_auto.txt e la lettura gira solo per quelle e salva sul ramo.
+on:
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/prova_auto.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: eventi-auto-prova-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  eventi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lettura
+        run: |
+          for s in $(cat dati/prova_auto.txt); do echo "######## $s"; python3 scripts/eventi_auto.py "$s" || echo "(errore in $s)"; done
+      - name: Salva sul ramo
+        run: |
+          F=""
+          for s in $(cat dati/prova_auto.txt); do
+            c=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(C.CITTA['$s']['cartella'] if '$s'!='bo' else '.')")
+            F="$F $c/eventi.js $c/mostre.js dati/auto_$s.json"
+          done
+          bash scripts/salva.sh "Lettura automatica di prova $(date +%F) $(cat dati/prova_auto.txt)" $F
