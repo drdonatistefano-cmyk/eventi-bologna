@@ -961,6 +961,39 @@
  ],
  "ve": [
   {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
    "nome": "Teatro La Fenice",
    "comune": "Venezia",
    "metodo": "elenco",
@@ -1093,6 +1126,39 @@
   }
  ],
  "le": [
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
   {
    "nome": "Cantieri Teatrali Koreja",
    "comune": "Lecce",
