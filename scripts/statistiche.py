@@ -9,7 +9,7 @@ pagine ed eventi (clic, filtri, ricerche, condivisioni) e scrive:
   dati/statistiche.md    – riepilogo leggibile
 Senza GOATCOUNTER_TOKEN non scrive nulla ed esce senza errore.
 """
-import json, os, sys, re, datetime, urllib.request, urllib.parse, urllib.error, collections
+import json, os, sys, re, datetime, time, urllib.request, urllib.parse, urllib.error, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 
@@ -23,12 +23,20 @@ def chiedi(percorso, **param):
     req = urllib.request.Request(url, headers={
         "Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"],
         "Content-Type": "application/json", "User-Agent": "eventi-bologna-statistiche"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        print(f"Errore {e.code} da GoatCounter su {percorso}: {e.read().decode('utf-8', 'replace')[:500]}")
-        raise
+    # 7/12/2026 (coordinamento): il giro delle 8:30 UTC è caduto per un 404 di GoatCounter su /stats/hits, fra due giri
+    # riusciti con le stesse domande: un intoppo loro. Ora si riprova fino a 3 volte prima di arrendersi.
+    for prova in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            print(f"Errore {e.code} da GoatCounter su {percorso}: {e.read().decode('utf-8', 'replace')[:500]}")
+            if prova == 2 or e.code in (401, 403):
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if prova == 2:
+                raise
+        time.sleep(10 * (prova + 1))
 
 
 def ora_iso(giorno, fine=False):
