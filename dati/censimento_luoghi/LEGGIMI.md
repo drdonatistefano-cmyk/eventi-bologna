@@ -710,6 +710,67 @@ Comuni ISTAT 41 — combaciano con OpenStreetMap e col perimetro
 - ⚪ **Distro** (Sesto Fiorentino) — osm
 - ⚪ **Villa Reghini** (Vinci) — osm
 
+## Lecce (le) — 2026-12-07
+
+Fonti: istat 96, wikidata 248, mymovies 7 · comuni 96 · luoghi 50, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
+Comuni ISTAT 96 · non su OpenStreetMap: Alessano, Alezio, Alliste, Andrano, Aradeo, Arnesano, Bagnolo del Salento, Botrugno, Calimera, Campi Salentina, Cannole, Caprarica di Lecce, Carmiano, Carpignano Salentino, Casarano, Castri di Lecce, Castrignano de' Greci, Castrignano del Capo, Castro, Cavallino, Collepasso, Copertino, Corigliano d'Otranto, Corsano, Cursi, Cutrofiano, Diso, Gagliano del Capo, Galatina, Galatone, Gallipoli, Giuggianello, Giurdignano, Guagnano, Lequile, Leverano, Lizzanello, Maglie, Martano, Martignano, Matino, Melendugno, Melissano, Melpignano, Miggiano, Minervino di Lecce, Monteroni di Lecce, Montesano Salentino, Morciano di Leuca, Muro Leccese, Nardò, Neviano, Nociglia, Novoli, Ortelle, Otranto, Palmariggi, Parabita, Patù, Poggiardo, Porto Cesareo, Presicce-Acquarica, Racale, Ruffano, Salice Salentino, Salve, San Cassiano, San Cesario di Lecce, San Donato di Lecce, San Pietro in Lama, Sanarica, Sannicola, Santa Cesarea Terme, Scorrano, Seclì, Sogliano Cavour, Soleto, Specchia, Spongano, Squinzano, Sternatia, Supersano, Surano, Surbo, Taurisano, Taviano, Tiggiano, Trepuzzi, Tricase, Tuglie, Ugento, Uggiano la Chiesa, Veglie, Vernole, Zollino · **mancano nel perimetro della guida**: Alessano, Alezio, Alliste, Andrano, Aradeo, Arnesano, Bagnolo del Salento, Botrugno, Calimera, Campi Salentina, Cannole, Caprarica di Lecce, Carmiano, Carpignano Salentino, Casarano, Castri di Lecce, Castrignano de' Greci, Castrignano del Capo, Castro, Cavallino, Collepasso, Copertino, Corigliano d'Otranto, Corsano, Cursi, Cutrofiano, Diso, Gagliano del Capo, Galatina, Galatone, Gallipoli, Giuggianello, Giurdignano, Guagnano, Lequile, Leverano, Lizzanello, Maglie, Martano, Martignano, Matino, Melendugno, Melissano, Melpignano, Miggiano, Minervino di Lecce, Monteroni di Lecce, Montesano Salentino, Morciano di Leuca, Muro Leccese, Nardò, Neviano, Nociglia, Novoli, Ortelle, Otranto, Palmariggi, Parabita, Patù, Poggiardo, Porto Cesareo, Presicce-Acquarica, Racale, Ruffano, Salice Salentino, Salve, San Cassiano, San Cesario di Lecce, San Donato di Lecce, San Pietro in Lama, Sanarica, Sannicola, Santa Cesarea Terme, Scorrano, Seclì, Sogliano Cavour, Soleto, Specchia, Spongano, Squinzano, Sternatia, Supersano, Surano, Surbo, Taurisano, Taviano, Tiggiano, Trepuzzi, Tricase, Tuglie, Ugento, Uggiano la Chiesa, Veglie, Vernole, Zollino
+
+### Cinema: 8 da guardare
+- 🔴 **Elio** (?) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/lecce/calimeradilecce/6044/
+- 🔴 **Teatro Tartaro** (Galatina) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/lecce/galatina/20599/
+- 🔴 **Italia** (Gallipoli) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/lecce/gallipoli/5382/
+- 🔴 **Schipa** (Gallipoli) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/lecce/gallipoli/5383/
+- 🔴 **Multiplex Teatro Fasano** (Taviano) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/lecce/taviano/20722/
+- 🔴 **Moderno** (Tricase) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lecce/tricase/5773/
+- 🔴 **Paradiso** (Tricase) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/lecce/tricase/5772/
+- 🟠 **Multisala Massimo** (?) — wikidata · http://www.multisalamassimo.it/
+
+### Teatri e sale da concerto: 6 da guardare
+- 🟠 **Teatro Comunale** (?) — wikidata · http://www.comune.novoli.le.it/territorio/da-visitare/item/teatro-comunale-2
+- 🟠 **Teatro Politeama** (?) — wikidata · http://www.politeamagreco.it/
+- 🟠 **Teatro comunale Giovanni Paisiello** (?) — wikidata · http://www.teatropubblicopugliese.it/teatro/teatro-paisiello_60.html
+- ⚪ **Cinema Teatro Tito Schipa** (?) — wikidata
+- ⚪ **Teatro Garibaldi** (?) — wikidata
+- ⚪ **Teatro Tartaro** (?) — wikidata
+
+### Musei e gallerie (mostre): 36 da guardare
+- 🟠 **Abbazia di Santa Maria a Cerrate** (?) — wikidata · https://fondoambiente.it/luoghi/abbazia-di-santa-maria-di-cerrate
+- 🟠 **Casa Museo Spada Antichi Strumenti Musicali** (?) — wikidata · http://www.collezionespada.it/
+- 🟠 **MIMAC - Museo Internazionale Mariano d’Arte Contemporanea** (?) — wikidata · http://www.ameipuglia.it
+- 🟠 **MUSA - Museo storico archeologico** (?) — wikidata · https://www.unisalento.it/musei/museo-storico-archeologico
+- 🟠 **Museo Ambiente (Storia della Scienza e della Natura)** (?) — wikidata · http://www.museomissionariocinese.org
+- 🟠 **Museo Civico Pietro Cavoti** (?) — wikidata · http://www.museocavoti.it
+- 🟠 **Museo Civico di Paleontologia e Paletnologia “Decio de Lorentiis"** (?) — wikidata · http://www.comune.maglie.le.it
+- 🟠 **Museo Colosso** (?) — wikidata · http://www.sistemamusealeugento.it
+- 🟠 **Museo Diffuso di Borgo Terra** (?) — wikidata · http://www.museomuro.it
+- 🟠 **Museo Emanuele Barba** (?) — wikidata · https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/da-visitare/item/museo-civico-emanuele-barba
+- 🟠 **Museo Pompiliano** (?) — wikidata · http://www.ameipuglia.it
+- 🟠 **Museo Vito Mele** (?) — wikidata · http://www.museomele.it
+- 🟠 **Museo archeologico provinciale Sigismondo Castromediano** (?) — wikidata · http://www.anzianitorrepaduli.it
+- 🟠 **Museo degli affreschi della Cripta di Santa Maria degli Angeli** (?) — wikidata · http://www.poggiardo.com
+- 🟠 **Museo dei ragazzi** (?) — wikidata · http://www.museodeiragazzi.it
+- 🟠 **Museo della radio di Tuglie** (?) — wikidata · http://www.museoradiotuglie.it/
+- 🟠 **Museo delle Arti e delle Tradizioni Popolari del Salento** (?) — wikidata · http://www.museopapirologico.eu/
+- 🟠 **Museo di Specchia - Dalla civiltà contadina al Museo del bosco e delle fonti rinnovabili** (?) — wikidata · http://www.museodellaciviltacontadina.net
+- 🟠 **Museo di biologia marina di Porto Cesareo** (?) — wikidata · http://siba2.unisalento.it/sbm/
+- 🟠 **Museo diocesano "Mons. Aldo Garzia" - sezione di Nardò** (?) — wikidata · http://www.museodiocesanogallipoli.it/en/
+- 🟠 **Museo malacologico delle argille e Parco dei fossili** (?) — wikidata · http://www.japigia.com/parcodeifossili/museo.shtml
+- 🟠 **Q136607306** (?) — wikidata · https://www.fondazionebiscozzirimbaud.it
+- 🟠 **anfiteatro romano di Lecce** (?) — wikidata · http://www.musei.puglia.beniculturali.it/
+- 🟠 **castello di Copertino** (?) — wikidata · http://www.castellodicopertino.beniculturali.it
+- 🟠 **frantoi ipogei di Palazzo Granafei** (?) — wikidata · http://www.gallipolinostra.it
+- ⚪ **Casa Bortone** (?) — wikidata
+- ⚪ **Casa Museo del Tarantismo** (?) — wikidata
+- ⚪ **Frantoio di Palazzo Briganti** (?) — wikidata
+- ⚪ **Museo civico Messapico** (?) — wikidata
+- ⚪ **Museo civico di San Cesario di Lecce** (?) — wikidata
+- ⚪ **Museo comunale della ceramica** (?) — wikidata
+- ⚪ **Museo del Parco dei Guerrieri** (?) — wikidata
+- ⚪ **Museo della Citta e del Territorio** (?) — wikidata
+- ⚪ **Palazzo Baronale** (?) — wikidata
+- ⚪ **Palazzo Turrisi - Palumbo** (?) — wikidata
+- ⚪ **Pinacoteca Enrico Giannelli** (?) — wikidata
+
 ## Milano (mi) — 2026-12-06
 
 Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nella guida 198

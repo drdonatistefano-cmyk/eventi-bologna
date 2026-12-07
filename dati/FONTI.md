@@ -415,24 +415,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Trianon (Napoli) – programma](https://www.teatrotrianon.org/live-in-napoli-programmazione-stagione-20242025/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Troisi (Napoli) – programma](https://www.teatrotroisinapoli.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
 
-## Bari
+## Lecce
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
-| [Museo Civico di Bari (Bari) – mostre](https://www.museocivicobari.it/portfolio/mostra-a-fest/) | museo | mostre | domenica e mercoledì |
-| [Pinacoteca comunale Francesco Netti (Conversano) – mostre](https://www.comune.conversano.ba.it/) | museo | mostre | domenica e mercoledì |
-| [Museo della Città e del Territorio (Corato) – mostre](https://sistemamuseo.it/) | museo | mostre | domenica e mercoledì |
-| [museo comunale d'arte contemporanea Pino Pascali (Polignano a Mare) – mostre](https://www.fondazionepascali.it/it/mostre) | museo | mostre | domenica e mercoledì |
-| [Museo della civiltà contadina Dino Bianco (Sammichele di Bari) – mostre](https://www.museodinobianco.it/eventi-a-sammichele-di-bari/) | museo | mostre | domenica e mercoledì |
-| [Adsum Arte (Terlizzi) – mostre](https://retearte.it/eventi) | museo | mostre | domenica e mercoledì |
-| [Demodè Club (Modugno) – programma](https://demodeclub.it/eventi/) | locale | concerti | domenica e mercoledì |
-| [Casa di Pulcinella (Bari) – programma](https://casadipulcinella.it/index.php/it/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Abeliano (Bari) – programma](https://www.nuovoteatroabeliano.com/incartellone/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Margherita (Bari) – programma](https://www.spaziomurat.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro Petruzzelli (Bari) – programma](https://www.fondazionepetruzzelli.it/events/concertistica-2025/) | teatro | spettacoli | domenica e mercoledì |
-| [Palatour Frecciarossa (Bitritto) – programma](https://palatour.it) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro "Metamorfosi" (Rutigliano) – programma](https://teatrometamorfosi.it/) | teatro | spettacoli | domenica e mercoledì |
-| [Teatro "Il Saltimbanco" (Santeramo in Colle) – programma](https://www.ilsaltimbanco.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo Emanuele Barba () – mostre](https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/eventi-in-evidenza) | museo | mostre | domenica e mercoledì |
+| [Q136607306 () – mostre](https://www.fondazionebiscozzirimbaud.it/it/) | museo | mostre | domenica e mercoledì |
+| [Teatro Politeama () – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -747,17 +736,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Modus (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
 - **Teatro Nuovo (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (41 date nei prossimi sei mesi)
 - **Teatro Ristori (Verona) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
-- **Museo Civico di Bari (Bari) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
-- **Pinacoteca comunale Francesco Netti (Conversano) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
-- **Museo della Città e del Territorio (Corato) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
-- **museo comunale d'arte contemporanea Pino Pascali (Polignano a Mare) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Museo della civiltà contadina Dino Bianco (Sammichele di Bari) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
-- **Adsum Arte (Terlizzi) – mostre**: dal censimento dei luoghi del 2026-12-07 (29 date nei prossimi sei mesi)
-- **Demodè Club (Modugno) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
-- **Casa di Pulcinella (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
-- **Teatro Abeliano (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (21 date nei prossimi sei mesi)
-- **Teatro Margherita (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (22 date nei prossimi sei mesi)
-- **Teatro Petruzzelli (Bari) – programma**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
-- **Palatour Frecciarossa (Bitritto) – programma**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
-- **Teatro "Metamorfosi" (Rutigliano) – programma**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
-- **Teatro "Il Saltimbanco" (Santeramo in Colle) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo Emanuele Barba () – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Q136607306 () – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Teatro Politeama () – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
