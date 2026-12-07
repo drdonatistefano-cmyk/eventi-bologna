@@ -82,6 +82,17 @@ def pulisci_titolo(t, sito=""):
     return t.strip(" -–|"), esaurito
 
 
+def sede_ld(loc):
+    """7/12/2026: luogo di un evento schema.org come «Nome, Via, Comune» (per le agende con luoghi diversi)."""
+    if isinstance(loc, list): loc = loc[0] if loc else {}
+    if isinstance(loc, str): return loc
+    if not isinstance(loc, dict): return ""
+    ad = loc.get("address") or {}
+    if isinstance(ad, str): return ", ".join(x for x in (str(loc.get("name") or ""), ad) if x)
+    return ", ".join(x for x in (str(loc.get("name") or "").strip(), str(ad.get("streetAddress") or "").strip(),
+                                 str(ad.get("addressLocality") or "").strip()) if x)
+
+
 def jsonld(h):
     out = []
     for b in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h, re.S):
@@ -101,7 +112,7 @@ def jsonld(h):
                 out.append({"titolo": str(x.get("name") or ""), "inizio": str(x.get("startDate")), "fine": str(x.get("endDate") or ""),
                             "url": str(x.get("url") or ""), "biglietti": str((off or {}).get("url") or "") if isinstance(off, dict) else "",
                             "stato": str(x.get("eventStatus") or "") + " " + str((off or {}).get("availability") or "" if isinstance(off, dict) else ""),
-                            "descrizione": str(x.get("description") or "")})
+                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location"))})
             for v in x.values():
                 if isinstance(v, (dict, list)): st.append(v)
     return out
@@ -185,12 +196,33 @@ def m_ics(c):
         f = lambda k: (re.search(r"^%s[^:\n]*:(.*)$" % k, b, re.M) or [None, ""])[1].strip()
         ds, de = f("DTSTART"), f("DTEND")
         if not re.match(r"\d{8}", ds): continue
+        if re.match(r"\d{8}T\d{6}Z$", ds):   # 7/12/2026: ora in UTC («…Z», vivipiacenza.it): si passa all'ora italiana
+            import zoneinfo
+            u = datetime.datetime.strptime(ds, "%Y%m%dT%H%M%SZ").replace(tzinfo=datetime.timezone.utc).astimezone(zoneinfo.ZoneInfo("Europe/Rome"))
+            ds = u.strftime("%Y%m%dT%H%M%S")
         ini = f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}"; ora = f"{ds[9:11]}:{ds[11:13]}" if len(ds) >= 13 else ""
         fin = f"{de[:4]}-{de[4:6]}-{de[6:8]}" if re.match(r"\d{8}", de) else ini
         if not ora and fin > ini: fin = (datetime.date.fromisoformat(fin) - datetime.timedelta(days=1)).isoformat()
         un = lambda s: s.replace("\\,", ",").replace("\\;", ";").replace("\\n", " ").strip()
         out.append({"titolo": un(f("SUMMARY")), "data": ini, "fino": max(fin, ini), "ora": ora, "fonte": f("URL"), "biglietti": "",
                     "descrizione": un(f("DESCRIPTION"))[:300], "categorie": un(f("CATEGORIES")), "sede": un(f("LOCATION"))})
+    return out
+
+
+def m_ics_pagine(c):
+    """7/12/2026 (Stefano: «fai una ricerca più accurata su Piacenza»): siti-agenda come vivipiacenza.it, dove ogni evento ha il
+    suo calendario «<pagina evento>.ics». url: pagine elenco (lista); link: espressione delle pagine evento; max: quante."""
+    out, visti = [], []
+    for pg in (c["url"] if isinstance(c["url"], list) else [c["url"]]):
+        if not permesso(pg): continue
+        f, h = get(pg)
+        for a in re.findall(r'href="([^"#?]+)"', h or ""):
+            a = urllib.parse.urljoin(f, html.unescape(a))
+            if re.search(c.get("link", r"/eventi/[a-z0-9-]+$"), a) and a not in visti: visti.append(a)
+    for a in visti[:c.get("max", 150)]:
+        for e in m_ics({"url": a.rstrip("/") + ".ics"}):
+            e["fonte"] = e.get("fonte") or a
+            out.append(e)
     return out
 
 
@@ -236,7 +268,7 @@ def m_jsonld(c):
             ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"], "data": ini, "fino": fin or ini, "ora": ora, "fonte": e["url"] or f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else "", "descrizione": testo(e["descrizione"])[:300],
-                        "stato": e["stato"]})
+                        "stato": e["stato"], "sede": e.get("sede", "")})
     return out
 
 
@@ -276,7 +308,7 @@ def m_elenco(c):
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
-                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo})
+                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", "")})
             continue
         md = re.search(r'itemprop="startDate"[^>]*content="([^"]+)"', h) or re.search(r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"', h)
         corpo = h
@@ -300,7 +332,7 @@ def m_elenco(c):
 GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo)\s*$")
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco}
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine}
 
 
 def leggi(c):
@@ -316,6 +348,8 @@ def leggi(c):
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("sede") and e.get("sede") and not re.search(c["sede"], e["sede"], re.I): continue      # evento del locale ma in un'altra sede
         if c.get("sede") and re.search(r"(?i)\b(al|a|presso)\s+(planetario|villa|casa|museo|palazzo|chiesa|basilica)\b", e["titolo"]): continue
+        if c.get("titolo_dopo_barra") and " | " in e["titolo"]:   # 7/12/2026 Il Tacco di Bacco: «Piacenza | Vincenzo Schettini - …»
+            e = dict(e, titolo=e["titolo"].split(" | ", 1)[1])
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
         st = (e.get("stato") or "").lower()
@@ -328,7 +362,11 @@ def leggi(c):
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
-        if c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
+        if c.get("luogo_da_evento") and not e.get("sede"): continue
+        if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
+            luogo, com = luogo_comune(e["sede"], c)
+            if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
+        elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
@@ -346,6 +384,33 @@ def leggi(c):
     unite = [e for e in unite if not GENERICI.match(e["titolo"])]
     unite.sort(key=lambda e: (e["data"], e["ora"]))
     return unite, "ok"
+
+
+def luogo_comune(sede, c):
+    """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
+    parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
+    if not parti: return None, None
+    luogo = parti[0]
+    com = None
+    try:
+        comuni = {x.lower(): x for x in _CC.comuni(c["citta"])} if c.get("citta") else {}
+    except Exception:
+        comuni = {}
+    for x in reversed(parti):
+        k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
+        if k in comuni: com = comuni[k]; break
+    if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
+        altri = set()
+        for k in getattr(_CC, "CITTA", {}):
+            if k != c.get("citta"):
+                try: altri |= {x.lower() for x in _CC.comuni(k)}
+                except Exception: pass
+        altri |= {"bologna", "milano"} - set(comuni)
+        if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
+            return None, "FUORI"
+    if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo)\b", luogo) or luogo.lower() in comuni:
+        luogo = None   # senza nome del luogo: resta il nome della fonte
+    return luogo, com
 
 
 def config(citta):

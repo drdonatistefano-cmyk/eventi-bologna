@@ -49,6 +49,9 @@ def esplora(riga):
     tit = re.sub(r"\s+", " ", (re.search(r"(?is)<title>(.*?)</title>", h) or [None, ""])[1]).strip()[:80]
     base = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(fin))
     print(f"   arrivo {fin} · «{tit}» · JSON-LD eventi {evento_jsonld(h)} · WordPress {'sì' if 'wp-content' in h else 'no'}")
+    if "--ld" in sys.argv:   # 7/12/2026: mostra il primo blocco schema.org con un evento (per capire dove stanno titolo e luogo)
+        for blk in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h):
+            if "Event" in blk: print("   LD:", re.sub(r"\s+", " ", blk)[:1500]); break
     trib = 0
     _, t = LS.get(base + "/wp-json/tribe/events/v1/events?per_page=50")
     if t.strip().startswith("{"):
@@ -83,6 +86,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["--file"]:
         righe = [r.strip() for r in open(a[1], encoding="utf-8") if r.strip() and not r.startswith("#")]
+        a = [x for x in a if x != "--ld"]
     else: righe = a
     t0 = time.time()
     for r in righe:

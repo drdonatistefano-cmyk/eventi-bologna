@@ -1,4 +1,10 @@
 name: Eventi e mostre automatici
+# 7/12/2026 18:28 (Stefano: «non puoi impiegare 3 ore e 22 a fare una cosa … ho bisogno di operazioni veloci»): le città si
+# leggono IN PARALLELO, una macchina per città (prima una dopo l'altra: circa 80 minuti con 12 città). Il tempo totale è
+# quello della città più lenta. Un ultimo lavoro raccoglie i file di tutte, unisce le memorie in comune (generi, Visit
+# Romagna, portali: sono dizionari) e salva una volta sola.
+# Città: tutte quelle accese (dati/citta_attive.json), oppure quelle scritte a mano nel lancio, oppure, su un ramo di prova
+# claude/events-fonti-*, quelle di dati/prova_auto.txt (il salvataggio va sul ramo, mai su main).
 on:
   schedule:
     - cron: "41 4 * * 1,4"   # lunedì e giovedì alle 5:41 ora italiana (inverno)
@@ -8,74 +14,89 @@ on:
         description: "Solo prova: legge le fonti ma non salva"
         type: boolean
         default: false
+      citta:
+        description: "Sigle separate da spazi (vuoto = tutte le città accese)"
+        required: false
+        default: ""
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/prova_auto.txt"]
 permissions:
   contents: write
   issues: write
-concurrency: { group: eventi-auto, cancel-in-progress: false }
+concurrency:
+  group: eventi-auto-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
-  eventi:
+  elenco:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 5
+    outputs:
+      citta: ${{ steps.c.outputs.citta }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: dati }
+      - id: c
+        env:
+          SCELTE: ${{ github.event.inputs.citta }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          if [ -n "$SCELTE" ]; then L="$SCELTE"
+          elif [ "$EVENTO" = "push" ] && [ -f dati/prova_auto.txt ]; then L=$(grep -v '^#' dati/prova_auto.txt)
+          else L=$(python3 -c "import json;print(' '.join(json.load(open('dati/citta_attive.json'))['attive']))"); fi
+          # solo sigle di due lettere (una riga di commento o un orario non diventano «città»)
+          echo "citta=$(python3 -c "import json,re,sys;print(json.dumps([x for x in sys.argv[1].split() if re.fullmatch(r'[a-z]{2}',x)]))" "$L")" >> "$GITHUB_OUTPUT"
+  leggi:
+    needs: elenco
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        sigla: ${{ fromJSON(needs.elenco.outputs.citta) }}
     env:
       TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
-      PROVA: ${{ inputs.prova && '--prova' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Bologna
-        id: bo
-        run: python3 scripts/eventi_auto.py bo $PROVA
+      - name: Leggi ${{ matrix.sigla }}
+        id: l
         continue-on-error: true
-      - name: Milano
-        id: mi
-        run: python3 scripts/eventi_auto.py mi $PROVA
-        continue-on-error: true
-      - name: Ravenna
-        id: ra
-        run: python3 scripts/eventi_auto.py ra $PROVA
-        continue-on-error: true
-      - name: Ferrara
-        id: fe
-        run: python3 scripts/eventi_auto.py fe $PROVA
-        continue-on-error: true
-      - name: Modena
-        id: mo
-        run: python3 scripts/eventi_auto.py mo $PROVA
-        continue-on-error: true
-      - name: Forlì-Cesena
-        id: fc
-        run: python3 scripts/eventi_auto.py fc $PROVA
-        continue-on-error: true
-      - name: Firenze
-        id: fi
-        run: python3 scripts/eventi_auto.py fi $PROVA
-        continue-on-error: true
-      - name: Piacenza
-        id: pc
-        run: python3 scripts/eventi_auto.py pc $PROVA
-        continue-on-error: true
-      - name: Reggio Emilia
-        id: re
-        run: python3 scripts/eventi_auto.py re $PROVA
-        continue-on-error: true
-      - name: Parma
-        id: pr
-        run: python3 scripts/eventi_auto.py pr $PROVA
-        continue-on-error: true
-      - name: Torino
-        id: to
-        run: python3 scripts/eventi_auto.py to $PROVA
-        continue-on-error: true
-      - name: Rimini
-        id: rn
-        run: python3 scripts/eventi_auto.py rn $PROVA
-        continue-on-error: true
+        run: python3 scripts/eventi_auto.py ${{ matrix.sigla }} ${{ inputs.prova && '--prova' || '' }}
+      - name: Prepara i file della città
+        env: { S: "${{ matrix.sigla }}", ESITO: "${{ steps.l.outcome }}" }
+        run: |
+          C=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as K;print(K.TUTTE['$S'][1] or '.')")
+          mkdir -p /tmp/out
+          echo "$ESITO" > /tmp/out/esito_$S.txt
+          for f in "$C/eventi.js" "$C/mostre.js" "dati/auto_$S.json" "dati/portale_$S.json" dati/generi_artisti.json dati/visitromagna.json; do
+            if [ -e "$f" ]; then mkdir -p "/tmp/out/$(dirname "$f")"; cp "$f" "/tmp/out/$f"; fi
+          done
+          find /tmp/out -type f | sed 's#/tmp/out/##'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citta-${{ matrix.sigla }}
+          path: /tmp/out
+          retention-days: 2
+  salva:
+    needs: [elenco, leggi]
+    if: ${{ always() && !inputs.prova && needs.elenco.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/arrivi }
+      - name: Unisci i file di tutte le città
+        run: python3 scripts/unisci_auto.py /tmp/arrivi
       - name: Salva il risultato
-        if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" eventi.js mostre.js milano/eventi.js milano/mostre.js ravenna/eventi.js ravenna/mostre.js ferrara/eventi.js ferrara/mostre.js modena/eventi.js modena/mostre.js forli-cesena/eventi.js forli-cesena/mostre.js firenze/eventi.js piacenza/eventi.js reggio-emilia/eventi.js parma/eventi.js torino/eventi.js rimini/eventi.js firenze/mostre.js piacenza/mostre.js reggio-emilia/mostre.js parma/mostre.js torino/mostre.js rimini/mostre.js dati/auto_bo.json dati/auto_mi.json dati/auto_ra.json dati/auto_fe.json dati/auto_mo.json dati/auto_fc.json dati/auto_fi.json dati/auto_pc.json dati/auto_re.json dati/auto_pr.json dati/auto_to.json dati/auto_rn.json dati/portale_fe.json dati/portale_ra.json dati/portale_mo.json dati/generi_artisti.json dati/visitromagna.json
+        run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" $(cat /tmp/file_da_salvare.txt)
       - name: Segnala se qualcosa non è andato
-        if: ${{ !inputs.prova && (steps.bo.outcome == 'failure' || steps.mi.outcome == 'failure') }}
+        if: ${{ github.ref_name == 'main' }}
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          bash scripts/allarme.sh "Eventi automatici: errore" "Lo script scripts/eventi_auto.py non ha completato una delle due città (vedi il log del flusso «Eventi e mostre automatici» e dati/auto_bo.json, dati/auto_mi.json). I dati già pubblicati restano invariati."
+          F=$(cat /tmp/citta_fallite.txt 2>/dev/null || true)
+          case " $F " in *" bo "*|*" mi "*) bash scripts/allarme.sh "Eventi automatici: errore" "La lettura automatica non ha completato: $F (vedi il flusso «Eventi e mostre automatici» e dati/auto_<sigla>.json). I dati già pubblicati restano invariati.";; esac

@@ -107,6 +107,10 @@ def controlla(rad="."):
         if f"{c}/*.js" not in wf["versioni.yml"] and f"{c}/eventi.js" not in wf["versioni.yml"]:
             err("versioni.yml: manca il percorso dei dati della città")
         for f, cosa in FLUSSI_DATI.items():
+            # 7/12/2026: la lettura automatica in parallelo prende le città da dati/citta_attive.json e salva quello che
+            # ogni città ha scritto (unisci_auto.py): vale per tutte, senza elencarle a mano
+            if f == "eventi_auto.yml" and "citta_attive.json" in wf[f] and "unisci_auto.py" in wf[f]:
+                continue
             if f"{c}/" not in wf[f]:
                 err(f"{f}: {cosa} della città non vengono salvati")
         for f in DATI_PAGINA:

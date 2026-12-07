@@ -756,16 +756,16 @@ var ltS=function(e){const v=norm(e.luogo);
    - Spettacoli: tutto il resto (teatro, comici, classica, musical, danza, jazz, cantautori, pop e rock nei teatri e nelle arene).
    Teatro, classica, comicità, opera, musical e danza restano sempre in Spettacoli. */
 var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano/i;
-var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco\b|hip ?hop|\btrap\b|\brap\b|\bperreo\b/i;   // solo fuori da teatri e arene
-var INDIE=/\bindie\b|alternative|alt[- ]rock|post[- ]punk|\bpunk\b|\boi!|hardcore|shoegaze|\bnoise\b|garage|psych|\bemo\b|grunge|stoner|\bmetal\b|thrash|crossover|underground|lo-?fi|new wave|darkwave|synth ?pop|industrial|post[- ]rock|math rock|\bska\b/i;
+var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco ?(music|party|night|dance|inferno)|serata disco|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
 function isClub(e){
   if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
   if(e.genere==="Serate e club")return true;
   var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||""),lt=ltS(e),grande=/^(Palazzetti|Stadi|Teatri|Auditorium|Palazzi e musei|Chiese)$/.test(lt);
   if(BALLO.test(s))return true;                         // da ballare: ovunque
   if(grande)return false;                               // nei teatri, nelle arene e negli auditorium il resto è spettacolo
-  if(BALLO2.test(s)||INDIE.test(s))return true;         // elettronica, hip hop, indie, punk, metal… nei locali
-  return lt==="Club e locali";                          // i concerti nei club e nei locali (Locomotiv, Covo, Magnolia…)
+  /* 7/12/2026 15:05 (Stefano: i concerti nei locali vanno negli «Spettacoli»): nei Clubs restano solo le serate (dj, party,
+     disco, ballo); i concerti nei club e nei locali (Locomotiv, Covo, Magnolia…), anche indie, punk, metal, rap, vanno negli Spettacoli. */
+  return BALLO2.test(s);                                // party, disco, elettronica nei locali
 }
 
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}

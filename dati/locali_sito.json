@@ -74,6 +74,50 @@
    "metodo": "elenco",
    "scopri": true,
    "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "mi": [
@@ -274,6 +318,50 @@
    "sede": "micheli",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "to": [
@@ -366,6 +454,50 @@
    "metodo": "jsonld",
    "url": "https://www.teatrodelcerchio.it/",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "pc": [
@@ -379,15 +511,77 @@
     "Filodrammatici": "Teatro dei Filodrammatici"
    },
    "genere": "Teatro",
-   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
   },
   {
-   "nome": "Teatro Verdi",
-   "comune": "Castel San Giovanni",
-   "metodo": "elenco",
-   "url": "https://visitpiacenza.it/events/",
+   "nome": "vivipiacenza – musica",
+   "comune": "Piacenza",
+   "citta": "pc",
+   "metodo": "ics_pagine",
+   "url": [
+    "https://vivipiacenza.it/agenda/musica"
+   ],
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 120,
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
+  },
+  {
+   "nome": "vivipiacenza – teatro",
+   "comune": "Piacenza",
+   "citta": "pc",
+   "metodo": "ics_pagine",
+   "url": [
+    "https://vivipiacenza.it/agenda/teatro"
+   ],
+   "luogo_da_evento": true,
    "genere": "Teatro",
-   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab"
+   "max": 120,
+   "escludi": "(?i)progetto didattic|laborator|scuol|matinée|young|Opera Media Lab|prima di andare in scena|\\brassegna\\b|stagione su misura|mercatin|visita guidata"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "rn": [
@@ -410,6 +604,50 @@
    "metodo": "elenco",
    "url": "https://www.arboreto.org/programma/",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "re": [
@@ -454,6 +692,143 @@
    "metodo": "elenco",
    "url": "https://www.teatrosocialegualtieri.it/biglietteria/",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
- ]
+ ],
+ "mo": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
+  }
+ ],
+ "fc": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/concerti/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true,
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/spettacoli/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica",
+   "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/nightlife/",
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
+  }
+ ],
+ "fi": []
 }
