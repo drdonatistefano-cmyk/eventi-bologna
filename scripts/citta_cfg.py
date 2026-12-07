@@ -276,6 +276,51 @@ CITTA = {
         },
         "alias": {"napoli (na)": "Napoli"},
     },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ve": {
+        "cartella": "venezia", "nome": "Venezia", "minimo": 5,
+        "dice": "", "arte": "venezia", "tm": "Venezia", "movieplayer": "venezia", "mymovies": "venezia", "techno": "venice",
+        "zone": {
+            "Venezia": ["Venezia"],
+        },
+        "alias": {"venezia (ve)": "Venezia"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ge": {
+        "cartella": "genova", "nome": "Genova", "minimo": 5,
+        "dice": "", "arte": "genova", "tm": "Genova", "movieplayer": "genova", "mymovies": "genova", "techno": "genoa",
+        "zone": {
+            "Genova": ["Genova"],
+        },
+        "alias": {"genova (ge)": "Genova"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ba": {
+        "cartella": "bari", "nome": "Bari", "minimo": 5,
+        "dice": "", "arte": "bari", "tm": "Bari", "movieplayer": "bari", "mymovies": "bari", "techno": "bari",
+        "zone": {
+            "Bari": ["Bari"],
+        },
+        "alias": {"bari (ba)": "Bari"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "le": {
+        "cartella": "lecce", "nome": "Lecce", "minimo": 5,
+        "dice": "", "arte": "lecce", "tm": "Lecce", "movieplayer": "lecce", "mymovies": "lecce", "techno": "lecce",
+        "zone": {
+            "Lecce": ["Lecce"],
+        },
+        "alias": {"lecce (le)": "Lecce"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "pa": {
+        "cartella": "palermo", "nome": "Palermo", "minimo": 5,
+        "dice": "", "arte": "palermo", "tm": "Palermo", "movieplayer": "palermo", "mymovies": "palermo", "techno": "palermo",
+        "zone": {
+            "Palermo": ["Palermo"],
+        },
+        "alias": {"palermo (pa)": "Palermo"},
+    },
 }
 
 

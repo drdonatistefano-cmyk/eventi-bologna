@@ -40,6 +40,21 @@ jobs:
       - name: Firenze (film e orari di oggi)
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta fi ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Palermo (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta pa ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Lecce (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta le ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Bari (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta ba ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Genova (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta ge ${{ inputs.scopri && '--scopri' || '' }}
+      - name: Venezia (film e orari di oggi)
+        continue-on-error: true
+        run: python3 scripts/cinema_auto.py --citta ve ${{ inputs.scopri && '--scopri' || '' }}
       - name: Napoli (film e orari di oggi)
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta na ${{ inputs.scopri && '--scopri' || '' }}
@@ -65,7 +80,7 @@ jobs:
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta rn ${{ inputs.scopri && '--scopri' || '' }}
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Cinema $(TZ=Europe/Rome date +%F)" dati/cinema.json dati/cinema_stato.json dati/film_info.json dati/film_wiki.json cinema.js milano/dati milano/cinema.js ravenna/dati ravenna/cinema.js ferrara/dati ferrara/cinema.js modena/dati modena/cinema.js forli-cesena/dati forli-cesena/cinema.js firenze/dati napoli/dati verona/dati roma/dati piacenza/dati reggio-emilia/dati parma/dati torino/dati rimini/dati firenze/cinema.js napoli/cinema.js verona/cinema.js roma/cinema.js piacenza/cinema.js reggio-emilia/cinema.js parma/cinema.js torino/cinema.js rimini/cinema.js
+        run: bash scripts/salva.sh "Cinema $(TZ=Europe/Rome date +%F)" dati/cinema.json dati/cinema_stato.json dati/film_info.json dati/film_wiki.json cinema.js milano/dati milano/cinema.js ravenna/dati ravenna/cinema.js ferrara/dati ferrara/cinema.js modena/dati modena/cinema.js forli-cesena/dati forli-cesena/cinema.js firenze/dati palermo/dati lecce/dati bari/dati genova/dati venezia/dati napoli/dati verona/dati roma/dati piacenza/dati reggio-emilia/dati parma/dati torino/dati rimini/dati firenze/cinema.js palermo/cinema.js lecce/cinema.js bari/cinema.js genova/cinema.js venezia/cinema.js napoli/cinema.js verona/cinema.js roma/cinema.js piacenza/cinema.js reggio-emilia/cinema.js parma/cinema.js torino/cinema.js rimini/cinema.js
       - name: Segnala il problema (Claude interviene come riserva)
         if: steps.leggi.outcome == 'failure'
         env:

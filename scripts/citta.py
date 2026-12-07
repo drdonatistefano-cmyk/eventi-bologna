@@ -95,6 +95,36 @@ CITTA = {
         "meta": "Napoli e provincia",
         "url": "https://achevents.com/napoli/",
     },
+    "venezia": {
+        "nome": "Venezia",
+        "area": "a Venezia e in tutta la provincia",
+        "meta": "Venezia e provincia",
+        "url": "https://achevents.com/venezia/",
+    },
+    "genova": {
+        "nome": "Genova",
+        "area": "a Genova e in tutta la provincia",
+        "meta": "Genova e provincia",
+        "url": "https://achevents.com/genova/",
+    },
+    "bari": {
+        "nome": "Bari",
+        "area": "a Bari e in tutta la provincia",
+        "meta": "Bari e provincia",
+        "url": "https://achevents.com/bari/",
+    },
+    "lecce": {
+        "nome": "Lecce",
+        "area": "a Lecce e in tutta la provincia",
+        "meta": "Lecce e provincia",
+        "url": "https://achevents.com/lecce/",
+    },
+    "palermo": {
+        "nome": "Palermo",
+        "area": "a Palermo e in tutta la provincia",
+        "meta": "Palermo e provincia",
+        "url": "https://achevents.com/palermo/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
