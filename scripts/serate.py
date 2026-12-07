@@ -198,6 +198,20 @@ if _CC:   # le province di Clubbel senza pagina technoairlines (Forlì-Cesena) h
     for _k in CLUBBEL:
         if _k not in CITTA and _k in _CC.CITTA:
             CITTA[_k] = ("", _CC.CITTA[_k]["nome"], f"{_CC.CITTA[_k]['cartella']}/serate.js")
+INVISIBILI = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")   # Clubbel mette caratteri invisibili nei testi: si tolgono
+NON_SERATA = re.compile(r"(?i)\b(aperitivo|apericena|aperi-?cena|brunch|tapas|degustazion|cena(?! (e|&) ballo)|pranzo|mercatin|corso di|lezione)\b")
+SIGLE_CB = {"DJ", "MC", "B2B", "LIVE", "ANNI", "80", "90", "VS", "NYE"}
+
+
+def titolo_cb(t):
+    """MAIUSCOLE → maiuscole solo all'inizio delle parole (le sigle restano)."""
+    t = INVISIBILI.sub("", t).strip()
+    if t.upper() != t: return t
+    PIC = {"CON", "E", "DI", "DA", "IN", "PER", "IL", "LA", "LE", "LO", "GLI", "AL", "ALLA", "DEL", "DELLA", "DEI", "A", "ED", "SU", "TRA", "FRA"}
+    p = t.split()
+    return " ".join(w if w in SIGLE_CB else (w.lower() if (w in PIC and i) else w.capitalize()) for i, w in enumerate(p))
+
+
 CONCERTO = re.compile(r"(?i)\b(concerto|in concerto|live band|tour \d{4}|tribute band|unplugged|orchestra sinfonica)\b")
 
 
@@ -220,10 +234,11 @@ def clubbel_scheda(t, url, ch):
             if not luogo or SCARTA_LUOGHI.match(luogo): return None
             ok = ({c.lower() for c in _CC.comuni(ch)} | set(_CC.CITTA[ch].get("alias", {}))) if _CC and ch in _CC.CITTA else COMUNI_OK.get(ch, set())
             if ok and com and com.lower() not in ok and com.lower() not in {k.lower() for k in NOMI_CITTA if k}: return None   # tutta la provincia
-            titolo = html.unescape(re.sub(r"\s+", " ", e.get("name") or "")).strip()
-            if not titolo: return None
-            desc = html.unescape(re.sub(r"\s+", " ", e.get("description") or "")).strip()
-            frase = re.split(r"(?<=[.!?])\s", desc)[0][:260] if desc else ""
+            titolo = titolo_cb(html.unescape(re.sub(r"\s+", " ", e.get("name") or "")))
+            luogo = INVISIBILI.sub("", luogo); com = INVISIBILI.sub("", com)
+            if not titolo or NON_SERATA.search(titolo): return None          # aperitivi, cene, brunch: non sono serate
+            if ora != "n.d." and ora < "19:00" and not re.search(r"(?i)party|fest|dj|disco|ballo|liscio", titolo): return None
+            frase = ""   # 7/12: la descrizione la scriviamo noi dai fatti (titolo, locale, ora), non si copia il testo di Clubbel
             citta = NOMI_CITTA.get(com) or ALIAS.get(com.lower(), com) or CITTA[ch][1]
             conc = bool(CONCERTO.search(titolo + " " + frase))
             return {"id": "", "data": data, "fino": data, "ora": ora, "artista": titolo, "luogo": RINOMINA.get(luogo, luogo),
@@ -234,11 +249,11 @@ def clubbel_scheda(t, url, ch):
     return None
 
 
-def clubbel(ch, massimo=150):
+def clubbel(ch, massimo=450):
     if ch not in CLUBBEL: return []
     righe, base = [], f"https://www.clubbel.com/eventi/{CLUBBEL[ch]}"
     link = []
-    for pag in range(1, 6):
+    for pag in range(1, 21):
         try: t = scarica(base + ("" if pag == 1 else f"?page={pag}"))
         except Exception as ex: print("clubbel", ch, "errore", ex); break
         nuovi = [u for u in clubbel_eventi(t) if u not in link]
