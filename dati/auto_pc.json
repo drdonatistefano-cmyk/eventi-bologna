@@ -1,6 +1,37 @@
 {
  "aggiunti": [
-  "mostra 2026-11-22→2027-02-28 Armando Spadini. Pittore moderno del Novecento – Galleria d’Arte Moderna Ricci Oddi (arte.it)"
+  "mostra 2026-11-22→2027-02-28 Armando Spadini. Pittore moderno del Novecento – Galleria d’Arte Moderna Ricci Oddi (arte.it)",
+  "2026-12-13 Prima di andare in Scena – Teatro Municipale (Teatro Municipale)",
+  "2026-12-14 Opera Media Lab – Teatro Municipale (Teatro Municipale)",
+  "2026-12-14 Siberia – Teatro Municipale (Teatro Municipale)",
+  "2026-12-31 Concerto di San Silvestro 2026 – Teatro Municipale (Teatro Municipale)",
+  "2027-01-03 Il Lago dei Cigni – Teatro Municipale (Teatro Municipale)",
+  "2027-01-16 L’anno che verrà – Teatro Municipale (Teatro Municipale)",
+  "2027-01-21 Verdi Graffiti – Teatro Municipale (Teatro Municipale)",
+  "2027-01-24 Eleonora Abbagnato e le Stelle dell’Opera di Roma – Teatro Municipale (Teatro Municipale)",
+  "2027-02-07 Prima di andare in Scena – Teatro Municipale (Teatro Municipale)",
+  "2027-02-10 La Cenerentola – Teatro Municipale (Teatro Municipale)",
+  "2027-02-20 FIlarmonica Arturo Toscanini – Teatro Municipale (Teatro Municipale)",
+  "2027-02-27 Prima di andare in Scena – Teatro Municipale (Teatro Municipale)",
+  "2027-03-03 La clemenza di Tito – Teatro Municipale (Teatro Municipale)",
+  "2027-03-09 Il barbiere di Siviglia e la rosa incantata – Teatro Municipale (Teatro Municipale)",
+  "2027-03-14 La fille mal gardée – Teatro Municipale (Teatro Municipale)",
+  "2027-03-21 Prima di andare in Scena – Teatro Municipale (Teatro Municipale)",
+  "2027-03-31 Simon Boccanegra – Teatro Municipale (Teatro Municipale)",
+  "2027-04-18 Suite flamenca – Teatro Municipale (Teatro Municipale)",
+  "2027-04-23 FIlarmonica Arturo Toscanini – Teatro Municipale (Teatro Municipale)",
+  "2027-05-09 Giselle – Teatro Municipale (Teatro Municipale)",
+  "2027-05-13 Opera Media Lab – Teatro Municipale (Teatro Municipale)",
+  "2027-05-19 Bambini all’opera – Teatro Municipale (Teatro Municipale)",
+  "2027-05-22 Orchestra CinqueQuarti 2027 – Teatro Municipale (Teatro Municipale)",
+  "2027-05-25 E bravo Figaro! – Teatro Municipale (Teatro Municipale)",
+  "2027-05-28 Il Canto della Terra – Teatro Municipale (Teatro Municipale)",
+  "2027-11-14 Prima di andare in Scena – Teatro Municipale (Teatro Municipale)",
+  "2027-11-19 Aida – Teatro Municipale (Teatro Municipale)",
+  "2026-12-13 Natale a Gazzola – Teatro Verdi (Teatro Verdi)",
+  "2026-12-13 Creare – Teatro Verdi (Teatro Verdi)",
+  "2027-03-08 Manufatto – Teatro Verdi (Teatro Verdi)",
+  "2027-03-15 I mercatini di Curiosando a Castell'Arquato – Teatro Verdi (Teatro Verdi)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -15,13 +46,27 @@
    "aggiunti": 0,
    "schede nuove lette": 3
   },
-  "siti dei locali": {}
+  "siti dei locali": {
+   "Teatro Municipale": {
+    "sul_sito": 27,
+    "in_guida": 29,
+    "aggiunti": 27,
+    "esito": "ok",
+    "secondi": 39
+   },
+   "Teatro Verdi": {
+    "sul_sito": 4,
+    "in_guida": 4,
+    "aggiunti": 4,
+    "esito": "ok",
+    "secondi": 30
+   }
+  }
  },
  "errori": [
-  "convalida: Eventi validi: 0 · tolti perché finiti: 0 · privati: 0 · doppioni uniti: 0\nEventi Fever/Candlelight lunghi senza elenco di date: 0\nDescrizioni generiche: 0 su 0\nSchede senza descrizione (tutte le sezioni): 201 — DA COMPLETARE prima del «pubblica» (python3 scripts/schede_vuote.py)\nPer zona: \nComuni con eventi: 0/46\n\nERRORE: meno di 5 eventi, probabilmente l'elenco è incompleto – niente è stato scritto.\n",
   "convalida: Mostre valide: 1 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 5 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
- "data": "2026-12-07T09:26",
- "eventi_totali": 0,
+ "data": "2026-12-07T12:41",
+ "eventi_totali": 63,
  "mostre_totali": 1
 }

@@ -1,5 +1,28 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-13 Concerto di Santa Lucia – Teatro Regio (Teatro Regio)",
+  "2026-12-13 Ospitalità – Teatro Regio (Teatro Regio)",
+  "2026-12-14 Natale Insieme 2026 – Teatro Regio (Teatro Regio)",
+  "2026-12-19 Il pipistrello – Teatro Regio (Teatro Regio)",
+  "2026-12-27 Orchestra e Ballo della Fondazione Arena di Verona – Teatro Regio (Teatro Regio)",
+  "2027-01-01 Concerto di Capodanno – Teatro Regio (Teatro Regio)",
+  "2027-01-14 Guida all'ascolto – Teatro Regio (Teatro Regio)",
+  "2027-01-16 Prima che si alzi il sipario – Teatro Regio (Teatro Regio)",
+  "2027-01-18 Prove under30 – Teatro Regio (Teatro Regio)",
+  "2027-01-26 Quintetto d’Archi dei Berliner Philharmoniker – Teatro Regio (Teatro Regio)",
+  "2027-02-16 Jordi Savall Hespèrion XXI – Teatro Regio (Teatro Regio)",
+  "2027-02-22 Eva Gevorgyan – Teatro Regio (Teatro Regio)",
+  "2027-03-25 Nicoletta Manni, Timofej Andrijashenko – Teatro Regio (Teatro Regio)",
+  "2027-04-30 CCN/Aterballetto – Teatro Regio (Teatro Regio)",
+  "2027-05-05 São Paulo Companhia de Dança – Teatro Regio (Teatro Regio)",
+  "2026-12-13 Trio Costea, Nappi e Gromoglasova – Auditorium Paganini (Auditorium Paganini)",
+  "2027-01-15 Baroque Anatomy: Lesson 1 – Auditorium Paganini (Auditorium Paganini)",
+  "2027-01-29 Cuore d’Europa – Auditorium Paganini (Auditorium Paganini)",
+  "2026-12-12 Le renne di Babbbo Natale – Teatro del Cerchio (Teatro del Cerchio)",
+  "2026-12-19 Trappola di Natale – Teatro del Cerchio (Teatro del Cerchio)",
+  "2026-12-27 Le palline di Natale – Teatro del Cerchio (Teatro del Cerchio)",
+  "2027-01-03 Cenerentola È il Tuo Tempo! – Teatro del Cerchio (Teatro del Cerchio)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
@@ -15,12 +38,32 @@
    "aggiunti": 0,
    "schede nuove lette": 3
   },
-  "siti dei locali": {}
+  "siti dei locali": {
+   "Teatro Regio": {
+    "sul_sito": 15,
+    "in_guida": 24,
+    "aggiunti": 15,
+    "esito": "ok",
+    "secondi": 57
+   },
+   "Auditorium Paganini": {
+    "sul_sito": 3,
+    "in_guida": 29,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 13
+   },
+   "Teatro del Cerchio": {
+    "sul_sito": 4,
+    "in_guida": 4,
+    "aggiunti": 4,
+    "esito": "ok",
+    "secondi": 8
+   }
+  }
  },
- "errori": [
-  "convalida: Eventi validi: 0 · tolti perché finiti: 0 · privati: 0 · doppioni uniti: 0\nEventi Fever/Candlelight lunghi senza elenco di date: 0\nDescrizioni generiche: 0 su 0\nSchede senza descrizione (tutte le sezioni): 201 — DA COMPLETARE prima del «pubblica» (python3 scripts/schede_vuote.py)\nPer zona: \nComuni con eventi: 0/44\n\nERRORE: meno di 5 eventi, probabilmente l'elenco è incompleto – niente è stato scritto.\n"
- ],
- "data": "2026-12-07T09:27",
- "eventi_totali": 0,
+ "errori": [],
+ "data": "2026-12-07T12:47",
+ "eventi_totali": 65,
  "mostre_totali": 7
 }

@@ -1,6 +1,35 @@
 {
  "aggiunti": [
-  "mostra 2026-07-18→2027-01-10 Il codice della Passione. Bellini e Mantegna allo specchio – Museo della Città (arte.it)"
+  "mostra 2026-07-18→2027-01-10 Il codice della Passione. Bellini e Mantegna allo specchio – Museo della Città (arte.it)",
+  "2026-12-11 Chi ha ucciso il pianeta? – Palazzo del Turismo (Palazzo del Turismo)",
+  "2027-01-14 Poveri cristi – Palazzo del Turismo (Palazzo del Turismo)",
+  "2026-12-10 Dodeskaden – Teatro della Regina (Teatro della Regina)",
+  "2026-12-12 Belle e la Bestia – Teatro della Regina (Teatro della Regina)",
+  "2026-12-13 Natale a Suon di Hip Hop – Teatro della Regina (Teatro della Regina)",
+  "2026-12-18 Breaking Brecht – Teatro della Regina (Teatro della Regina)",
+  "2026-12-20 Concerto Degli Auguri – Teatro della Regina (Teatro della Regina)",
+  "2027-01-05 Lo Schiaccianoci – Teatro della Regina (Teatro della Regina)",
+  "2027-01-16 La Città Dei Vivi – Teatro della Regina (Teatro della Regina)",
+  "2027-01-17 Balloon Adventures – Teatro della Regina (Teatro della Regina)",
+  "2027-01-21 Abitare la Terra – Teatro della Regina (Teatro della Regina)",
+  "2027-01-30 Fuori di Tela – Teatro della Regina (Teatro della Regina)",
+  "2027-02-02 Nuda Preghiera – Teatro della Regina (Teatro della Regina)",
+  "2027-02-11 Gli Sprecati – Teatro della Regina (Teatro della Regina)",
+  "2027-02-14 La Regina Delle Rane Non Può Bagnarsi i Piedi – Teatro della Regina (Teatro della Regina)",
+  "2027-02-25 80 Centesimi – Teatro della Regina (Teatro della Regina)",
+  "2027-02-28 A Place OF Safety – Teatro della Regina (Teatro della Regina)",
+  "2027-03-06 Metadietro – Teatro della Regina (Teatro della Regina)",
+  "2027-03-11 Barock’ N’ Roll – Teatro della Regina (Teatro della Regina)",
+  "2027-03-14 Becco di Rame – Teatro della Regina (Teatro della Regina)",
+  "2027-03-19 Gonzalo Plays Pino – Teatro della Regina (Teatro della Regina)",
+  "2027-03-24 Le Sacre DU Printemps – Teatro della Regina (Teatro della Regina)",
+  "2027-04-03 Eumenidi – Teatro della Regina (Teatro della Regina)",
+  "2027-04-13 Malinconico – Teatro della Regina (Teatro della Regina)",
+  "2026-12-07 Sedute Alchemiche – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)",
+  "2026-12-12 Wow – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)",
+  "2026-12-16 Primo Avvicinamento – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)",
+  "2026-12-20 Primo Avvicinamento – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)",
+  "2027-03-06 Categorie – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -15,13 +44,34 @@
    "aggiunti": 0,
    "schede nuove lette": 119
   },
-  "siti dei locali": {}
+  "siti dei locali": {
+   "Palazzo del Turismo": {
+    "sul_sito": 2,
+    "in_guida": 2,
+    "aggiunti": 2,
+    "esito": "ok",
+    "secondi": 41
+   },
+   "Teatro della Regina": {
+    "sul_sito": 22,
+    "in_guida": 26,
+    "aggiunti": 22,
+    "esito": "ok",
+    "secondi": 33
+   },
+   "Teatro dimora dell‘Arboreto": {
+    "sul_sito": 5,
+    "in_guida": 5,
+    "aggiunti": 5,
+    "esito": "ok",
+    "secondi": 30
+   }
+  }
  },
  "errori": [
-  "convalida: Eventi validi: 0 · tolti perché finiti: 0 · privati: 0 · doppioni uniti: 0\nEventi Fever/Candlelight lunghi senza elenco di date: 0\nDescrizioni generiche: 0 su 0\nSchede senza descrizione (tutte le sezioni): 201 — DA COMPLETARE prima del «pubblica» (python3 scripts/schede_vuote.py)\nPer zona: \nComuni con eventi: 0/27\n\nERRORE: meno di 5 eventi, probabilmente l'elenco è incompleto – niente è stato scritto.\n",
   "convalida: Mostre valide: 1 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 5 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
- "data": "2026-12-07T09:31",
- "eventi_totali": 0,
+ "data": "2026-12-07T13:01",
+ "eventi_totali": 40,
  "mostre_totali": 1
 }
