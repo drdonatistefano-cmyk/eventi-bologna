@@ -348,6 +348,8 @@ def leggi(c):
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("sede") and e.get("sede") and not re.search(c["sede"], e["sede"], re.I): continue      # evento del locale ma in un'altra sede
         if c.get("sede") and re.search(r"(?i)\b(al|a|presso)\s+(planetario|villa|casa|museo|palazzo|chiesa|basilica)\b", e["titolo"]): continue
+        if c.get("titolo_dopo_barra") and " | " in e["titolo"]:   # 7/12/2026 Il Tacco di Bacco: «Piacenza | Vincenzo Schettini - …»
+            e = dict(e, titolo=e["titolo"].split(" | ", 1)[1])
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
         st = (e.get("stato") or "").lower()

@@ -22,5 +22,8 @@ PAG["https://x.it/z.ics"] = "BEGIN:VEVENT\nDTSTART:20270115T200000Z\nSUMMARY:Mic
 r = L.m_ics({"url": "https://x.it/z.ics"})
 if not r or r[0]["ora"] != "21:00": D.append(f"ora UTC non passata all'ora italiana: {r}")
 if L.luogo_comune("Teatro Luigi Rasi, Via di Roma 39, Ravenna", {"citta": "fc"})[1] != "FUORI": D.append("un teatro di Ravenna è finito fra gli eventi di Forlì-Cesena")
+PAG["https://y.it/t/"] = '<script type="application/ld+json">{"@type":"Event","name":"Piacenza | Vincenzo Schettini - Viaggio al centro della fisica","startDate":"' + G[:4] + "-" + G[4:6] + "-" + G[6:] + '","location":{"name":"Cinema Politeama Multisala","address":{"addressLocality":"Piacenza","streetAddress":"Via San Siro, 7"}}}</script>'
+ev2, _ = L.leggi({"nome": "t", "citta": "pc", "metodo": "jsonld", "url": "https://y.it/t/", "luogo_da_evento": True, "titolo_dopo_barra": True})
+if not ev2 or not ev2[0]["titolo"].startswith("Vincenzo Schettini") or ev2[0]["luogo"] != "Cinema Politeama Multisala": D.append(f"Tacco di Bacco: {ev2}")
 for x in D: print("FALLITA", x)
 print("prova_locali_agenda:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

@@ -83,7 +83,8 @@
    "url": "https://iltaccodibacco.it/bologna/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -93,7 +94,8 @@
    "url": "https://iltaccodibacco.it/bologna/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -103,7 +105,8 @@
    "url": "https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -113,43 +116,8 @@
    "url": "https://iltaccodibacco.it/bologna/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda bolognatoday.it – concerti",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda bolognatoday.it – teatro",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda bolognatoday.it – discoteche",
-   "comune": "",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.bolognatoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "mi": [
@@ -269,42 +237,6 @@
    "scopri": true,
    "genere": "Teatro",
    "tipo": "Prosa"
-  },
-  {
-   "nome": "Agenda milanotoday.it – concerti",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda milanotoday.it – teatro",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda milanotoday.it – discoteche",
-   "comune": "",
-   "citta": "mi",
-   "metodo": "elenco",
-   "url": "https://www.milanotoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   }
  ],
  "ra": [
@@ -328,42 +260,6 @@
    "comune": "Faenza",
    "genere": "Teatro",
    "tipo": "Prosa"
-  },
-  {
-   "nome": "Agenda ravennatoday.it – concerti",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda ravennatoday.it – teatro",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ravennatoday.it – discoteche",
-   "comune": "",
-   "citta": "ra",
-   "metodo": "elenco",
-   "url": "https://www.ravennatoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   }
  ],
  "fe": [
@@ -431,7 +327,8 @@
    "url": "https://iltaccodibacco.it/ferrara/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -441,7 +338,8 @@
    "url": "https://iltaccodibacco.it/ferrara/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -451,7 +349,8 @@
    "url": "https://iltaccodibacco.it/ferrara/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -461,43 +360,8 @@
    "url": "https://iltaccodibacco.it/ferrara/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda ferraratoday.it – concerti",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda ferraratoday.it – teatro",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ferraratoday.it – discoteche",
-   "comune": "",
-   "citta": "fe",
-   "metodo": "elenco",
-   "url": "https://www.ferraratoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "to": [
@@ -567,42 +431,6 @@
    "comune": "Torino",
    "metodo": "tribe",
    "url": "https://www.casafools.it"
-  },
-  {
-   "nome": "Agenda torinotoday.it – concerti",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda torinotoday.it – teatro",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda torinotoday.it – discoteche",
-   "comune": "",
-   "citta": "to",
-   "metodo": "elenco",
-   "url": "https://www.torinotoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
   }
  ],
  "pr": [
@@ -635,7 +463,8 @@
    "url": "https://iltaccodibacco.it/parma/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -645,7 +474,8 @@
    "url": "https://iltaccodibacco.it/parma/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -655,7 +485,8 @@
    "url": "https://iltaccodibacco.it/parma/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -665,43 +496,8 @@
    "url": "https://iltaccodibacco.it/parma/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda parmatoday.it – concerti",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda parmatoday.it – teatro",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda parmatoday.it – discoteche",
-   "comune": "",
-   "citta": "pr",
-   "metodo": "elenco",
-   "url": "https://www.parmatoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "pc": [
@@ -751,7 +547,8 @@
    "url": "https://iltaccodibacco.it/piacenza/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -761,7 +558,8 @@
    "url": "https://iltaccodibacco.it/piacenza/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -771,7 +569,8 @@
    "url": "https://iltaccodibacco.it/piacenza/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -781,43 +580,8 @@
    "url": "https://iltaccodibacco.it/piacenza/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda ilpiacenza.it – concerti",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda ilpiacenza.it – teatro",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda ilpiacenza.it – discoteche",
-   "comune": "",
-   "citta": "pc",
-   "metodo": "elenco",
-   "url": "https://www.ilpiacenza.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "rn": [
@@ -849,7 +613,8 @@
    "url": "https://iltaccodibacco.it/rimini/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -859,7 +624,8 @@
    "url": "https://iltaccodibacco.it/rimini/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -869,7 +635,8 @@
    "url": "https://iltaccodibacco.it/rimini/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -879,43 +646,8 @@
    "url": "https://iltaccodibacco.it/rimini/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda riminitoday.it – concerti",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda riminitoday.it – teatro",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda riminitoday.it – discoteche",
-   "comune": "",
-   "citta": "rn",
-   "metodo": "elenco",
-   "url": "https://www.riminitoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "re": [
@@ -969,7 +701,8 @@
    "url": "https://iltaccodibacco.it/reggio-emilia/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -979,7 +712,8 @@
    "url": "https://iltaccodibacco.it/reggio-emilia/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -989,7 +723,8 @@
    "url": "https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -999,43 +734,8 @@
    "url": "https://iltaccodibacco.it/reggio-emilia/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda reggiotoday.it – concerti",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda reggiotoday.it – teatro",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda reggiotoday.it – discoteche",
-   "comune": "",
-   "citta": "re",
-   "metodo": "elenco",
-   "url": "https://www.reggiotoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "mo": [
@@ -1047,7 +747,8 @@
    "url": "https://iltaccodibacco.it/modena/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -1057,7 +758,8 @@
    "url": "https://iltaccodibacco.it/modena/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -1067,7 +769,8 @@
    "url": "https://iltaccodibacco.it/modena/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -1077,43 +780,8 @@
    "url": "https://iltaccodibacco.it/modena/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda modenatoday.it – concerti",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda modenatoday.it – teatro",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda modenatoday.it – discoteche",
-   "comune": "",
-   "citta": "mo",
-   "metodo": "elenco",
-   "url": "https://www.modenatoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
  "fc": [
@@ -1125,7 +793,8 @@
    "url": "https://iltaccodibacco.it/cesena/concerti/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
+   "misto": true,
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – spettacoli",
@@ -1135,7 +804,8 @@
    "url": "https://iltaccodibacco.it/cesena/spettacoli/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
@@ -1145,7 +815,8 @@
    "url": "https://iltaccodibacco.it/cesena/classica-lirica-sinfonica/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Classica"
+   "genere": "Classica",
+   "titolo_dopo_barra": true
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -1155,81 +826,9 @@
    "url": "https://iltaccodibacco.it/cesena/nightlife/",
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  },
-  {
-   "nome": "Agenda forlitoday.it – concerti",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda forlitoday.it – teatro",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda forlitoday.it – discoteche",
-   "comune": "",
-   "citta": "fc",
-   "metodo": "elenco",
-   "url": "https://www.forlitoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
+   "genere": "Serate e club",
+   "titolo_dopo_barra": true
   }
  ],
- "fi": [
-  {
-   "nome": "Agenda firenzetoday.it – concerti",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/concerti/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "misto": true
-  },
-  {
-   "nome": "Agenda firenzetoday.it – teatro",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/teatro/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda firenzetoday.it – discoteche",
-   "comune": "",
-   "citta": "fi",
-   "metodo": "elenco",
-   "url": "https://www.firenzetoday.it/eventi/discoteche/",
-   "link": "/eventi/[a-z0-9-]+\\.html$",
-   "max": 80,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
-   "genere": "Serate e club"
-  }
- ]
+ "fi": []
 }
