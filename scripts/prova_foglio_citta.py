@@ -43,7 +43,7 @@ try:
         pg = b.new_page(viewport={"width": 390, "height": 844})
         err = []
         pg.on("pageerror", lambda x: err.append(str(x)))
-        pg.goto("http://localhost:8798/")
+        pg.goto("http://localhost:8798/?menu=vecchio")   # 7/12: il foglio di prima resta con ?menu=vecchio
         pg.wait_for_timeout(2500)
         pg.click("#cittab")
         pg.wait_for_timeout(300)
@@ -82,7 +82,7 @@ try:
             D.append("errori nella pagina: " + "; ".join(err[:3]))
         # 2. tante città (12 finte): ricerca, gruppi, nessun risultato, scorrimento, tocco fuori
         pg = b.new_page(viewport={"width": 390, "height": 844})
-        pg.goto("http://localhost:8798/scorri/")
+        pg.goto("http://localhost:8798/scorri/?menu=vecchio")
         pg.wait_for_timeout(2500)
         pg.click("#cittab")
         pg.wait_for_timeout(300)

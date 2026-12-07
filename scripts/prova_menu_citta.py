@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Prova del PROTOTIPO dei menu delle città (7/12/2026 11:19, Stefano: «menu selezione delle città modello TikTok o
-modello Airbnb», con tasti e icone più grandi). Sul telefono (390x844), pagina di Bologna:
-- senza ?menu resta il pulsante di sempre; il selettore «Attuale · TikTok · Airbnb» porta ai tre modelli;
-- ?menu=tiktok: la fila di città scorre in orizzontale, Bologna è segnata, toccando Milano la pagina passa a Milano;
-- ?menu=airbnb: la barra «Dove?» apre il foglio a tutto schermo, la ricerca filtra, i tasti delle regioni filtrano,
+modello Airbnb», con tasti e icone più grandi). 11:41 Stefano: «pubblica … il menu città modello Airbnb» → è il menu fisso; ?menu=vecchio rimette quello di prima.
+Sul telefono (390x844), pagina di Bologna:
+- la barra «Dove?» apre il foglio a tutto schermo, la ricerca filtra, i tasti delle regioni filtrano,
   «Vedi gli eventi» passa alla città scelta e il foglio si chiude;
 - le icone delle sezioni sono almeno di 28 px e quelle della barra in basso di 29 px; nessun errore nella pagina.
 Uso: python3 scripts/prova_menu_citta.py
@@ -34,40 +33,23 @@ try:
             return pg, err
 
         def citta(pg):
-            return pg.inner_text("#cittab").replace("▾", "").strip()
+            return pg.evaluate("document.getElementById('cittab').textContent").replace("▾", "").strip()
 
-        # 0. senza menu
-        pg, err = pagina("")
-        if not pg.locator("#cittab").is_visible():
-            errori.append("senza ?menu il pulsante della città non si vede")
-        if pg.locator(".provaMenu a").count() != 3:
-            errori.append("manca il selettore Attuale · TikTok · Airbnb")
+        # 0. misure; con ?menu=vecchio torna il pulsante di prima
+        pg, err = pagina("?menu=vecchio")
+        if not pg.locator("#cittab").is_visible() or pg.locator(".abDove").count():
+            errori.append("con ?menu=vecchio il pulsante di prima non torna")
         w = pg.evaluate("document.querySelector('.sezioni svg').getBoundingClientRect().width")
         wb = pg.evaluate("document.querySelector('nav.basso svg').getBoundingClientRect().width")
         if w < 28 or wb < 29:
             errori.append(f"icone ancora piccole: sezioni {w:.0f} px, barra in basso {wb:.0f} px")
         if pg.evaluate("document.querySelector('.sezioni').scrollWidth>document.querySelector('.sezioni').clientWidth+2"):
             errori.append("con le icone più grandi le sezioni escono dallo schermo")
-        errori += ["senza menu: " + e for e in err]
-        pg.close()
-
-        # 1. TikTok
-        pg, err = pagina("?menu=tiktok")
-        if pg.locator(".ttCitta button").count() < 7:
-            errori.append("TikTok: la fila delle città non c'è")
-        if pg.locator(".ttCitta button.on").inner_text() != "Bologna":
-            errori.append("TikTok: Bologna non è segnata")
-        if pg.locator("#cittab").is_visible():
-            errori.append("TikTok: il vecchio pulsante si vede ancora")
-        pg.locator(".ttCitta button", has_text="Milano").click()
-        pg.wait_for_timeout(1500)
-        if pg.locator(".ttCitta button.on").inner_text() != "Milano" or citta(pg) != "Milano":
-            errori.append(f"TikTok: toccando Milano la pagina non passa a Milano ({citta(pg)})")
-        errori += ["TikTok: " + e for e in err]
+        errori += ["menu vecchio: " + e for e in err]
         pg.close()
 
         # 2. Airbnb
-        pg, err = pagina("?menu=airbnb")
+        pg, err = pagina("")
         if "Bologna" not in pg.inner_text(".abDove"):
             errori.append("Airbnb: la barra «Dove?» non dice la città")
         pg.click(".abDove")
@@ -89,7 +71,9 @@ try:
         pg.wait_for_timeout(1500)
         if pg.evaluate("document.querySelector('.abFoglio').classList.contains('aperto')"):
             errori.append("Airbnb: dopo «Vedi gli eventi» il foglio resta aperto")
-        if citta(pg) != "Firenze" or "Firenze" not in pg.inner_text(".abDove"):
+        if pg.locator("#cittab").is_visible():
+            errori.append("Airbnb: il vecchio pulsante si vede ancora")
+        if "Firenze" not in pg.inner_text(".abDove") and "firenze" not in pg.url:
             errori.append(f"Airbnb: la pagina non è passata a Firenze ({citta(pg)})")
         errori += ["Airbnb: " + e for e in err]
         pg.close()

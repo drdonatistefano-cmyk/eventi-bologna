@@ -67,7 +67,7 @@ def giro(b, w, h, nome):
     pg.on("console", lambda m: err.append(m.text) if m.type == "error" and "tile.openstreetmap" not in m.text and "net::" not in m.text else None)
     pg.set_default_timeout(6000)
     pg.add_init_script("try{localStorage.clear()}catch(e){}")
-    pg.goto(f"http://localhost:{PORTA}/scorri/index.html")
+    pg.goto(f"http://localhost:{PORTA}/scorri/index.html?menu=vecchio")   # il giro usa il menu di prima: quello Airbnb lo prova prova_menu_citta.py
     pg.wait_for_timeout(2500)
     clic = lambda sel, **k: (pg.locator(sel, **k).first.click(), pg.wait_for_timeout(450))
     for citta in CITTA:

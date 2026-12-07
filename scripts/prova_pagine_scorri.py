@@ -64,8 +64,12 @@ def browser():
                     err.append(f"{nome}: la pagina mostra la città {pg.inner_text('#cittab')!r}")
                 if pg.locator(".voce").count() == 0 and pg.locator(".vuoto").count() == 0:
                     err.append(f"{nome}: elenco vuoto senza spiegazione")
-                pg.click("#cittab")
-                hr = pg.evaluate("[...document.querySelectorAll('#elencoCitta a')].map(a=>a.getAttribute('href'))")
+                # 7/12/2026: il menu delle città è la barra «Dove?» (modello Airbnb); ogni città è un link alla sua pagina
+                if nome not in pg.inner_text(".abDove"):
+                    err.append(f"{nome}: la barra «Dove?» non dice la città")
+                pg.click(".abDove")
+                pg.wait_for_timeout(400)
+                hr = pg.evaluate("[...new Set([...document.querySelectorAll('.abLista a.abRiga')].map(a=>a.getAttribute('href')))]")
                 if "/milano/" not in hr or "/" not in hr or len(hr) != len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):   # 7/12: tante quante le città accese
                     err.append(f"{nome}: il pulsante della città non porta alle pagine delle città ({hr})")
                 if e:
