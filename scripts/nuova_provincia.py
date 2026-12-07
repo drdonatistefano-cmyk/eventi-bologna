@@ -181,7 +181,14 @@ def prepara(s, nome, cartella=None, capoluogo=None, modello="fi", rad=RADICE, pr
     if f'\n    "{s}": {{' not in t:
         m = re.search(r'\n    "' + modello + r'": \{[^\n]*\},?\n', t)
         if m:
-            voce = (f'    "{s}": {{"nome": "{nome}", "eventi": "{cartella}/eventi.js", "eventim": None, "cerca": ["{capoluogo}"], '
+            # 7/12/2026: TicketOne si cerca per nome del comune; oltre al capoluogo (nome ISTAT e nome d'uso: «Reggio
+            # nell'Emilia» non trova nulla, «Reggio Emilia» sì) i 5 comuni con più luoghi del censimento (Riccione, Moncalieri…)
+            conta = {}
+            for l in cen.get("luoghi", []):
+                if l.get("comune") and l["comune"] not in (capoluogo, nome):
+                    conta[l["comune"]] = conta.get(l["comune"], 0) + 1
+            nomi = list(dict.fromkeys([nome, capoluogo] + [c for c, _ in sorted(conta.items(), key=lambda x: -x[1])[:5]]))
+            voce = (f'    "{s}": {{"nome": "{nome}", "eventi": "{cartella}/eventi.js", "eventim": None, "cerca": {json.dumps(nomi, ensure_ascii=False)}, '
                     f'"provincia": "{s.upper()}", "songkick": None}},\n')
             t = t[:m.end()] + voce + t[m.end():]
             k.scrivi("scripts/cartelloni.py", t, "TicketOne per nome e sigla di provincia")

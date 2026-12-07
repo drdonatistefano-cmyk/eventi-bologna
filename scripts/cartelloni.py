@@ -40,11 +40,11 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
-    "pc": {"nome": "Piacenza", "eventi": "piacenza/eventi.js", "eventim": None, "cerca": ["Piacenza"], "provincia": "PC", "songkick": None},
-    "re": {"nome": "Reggio Emilia", "eventi": "reggio-emilia/eventi.js", "eventim": None, "cerca": ["Reggio nell'Emilia"], "provincia": "RE", "songkick": None},
-    "pr": {"nome": "Parma", "eventi": "parma/eventi.js", "eventim": None, "cerca": ["Parma"], "provincia": "PR", "songkick": None},
-    "to": {"nome": "Torino", "eventi": "torino/eventi.js", "eventim": None, "cerca": ["Torino"], "provincia": "TO", "songkick": None},
-    "rn": {"nome": "Rimini", "eventi": "rimini/eventi.js", "eventim": None, "cerca": ["Rimini"], "provincia": "RN", "songkick": None},
+    "pc": {"nome": "Piacenza", "eventi": "piacenza/eventi.js", "eventim": None, "cerca": ["Piacenza", "Bobbio", "Castel San Giovanni", "Castell'Arquato", "Fiorenzuola d'Arda"], "provincia": "PC", "songkick": None},
+    "re": {"nome": "Reggio Emilia", "eventi": "reggio-emilia/eventi.js", "eventim": None, "cerca": ["Reggio Emilia", "Reggio nell'Emilia", "Correggio", "Scandiano", "Rubiera", "Guastalla"], "provincia": "RE", "songkick": None},
+    "pr": {"nome": "Parma", "eventi": "parma/eventi.js", "eventim": None, "cerca": ["Parma", "Fidenza", "Salsomaggiore Terme", "Busseto", "Noceto"], "provincia": "PR", "songkick": None},
+    "to": {"nome": "Torino", "eventi": "torino/eventi.js", "eventim": None, "cerca": ["Torino", "Moncalieri", "Venaria Reale", "Collegno", "Rivoli", "Ivrea", "Pinerolo", "Chieri"], "provincia": "TO", "songkick": None},
+    "rn": {"nome": "Rimini", "eventi": "rimini/eventi.js", "eventim": None, "cerca": ["Rimini", "Riccione", "Cattolica", "Santarcangelo di Romagna", "Bellaria-Igea Marina"], "provincia": "RN", "songkick": None},
 }
 CATEGORIE = ["Concerti", "Teatro", "Mostre e Musei"]
 BLOCCO = re.compile(r"(?i)502 bad gateway|503 service|504 gateway|verifica di sicurezza|just a moment|checking your browser|attention required"
