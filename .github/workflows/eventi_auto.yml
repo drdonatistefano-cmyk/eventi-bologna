@@ -15,7 +15,7 @@ concurrency: { group: eventi-auto, cancel-in-progress: false }
 jobs:
   eventi:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150   # 7/12/2026: con le 12 città e i lettori dei siti il giro dura circa 80 minuti
     env:
       TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
       PROVA: ${{ inputs.prova && '--prova' || '' }}
