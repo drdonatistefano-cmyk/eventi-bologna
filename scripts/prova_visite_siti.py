@@ -11,5 +11,8 @@ ok = [x["artista"] for x in v] == ["Discover Bologna - Visita guidata del centro
      and v[1]["luogo"] == "Torre Asinelli" and v[0]["_f"] == "Bologna Welcome" and v[0]["biglietti"] == "https://x/1"
 v2 = VS.schede(dict(c, solo_visite=False, luogo="Centro storico"), ev, "Bologna")
 ok = ok and len(v2) == 3 and v2[1]["luogo"] == "Centro storico"
+m = {"pagine": [{"citta": "bo", "url": "https://www.bolognawelcome.com/it/eventi/visite-guidate/"}]}
+conf = {"_nota": "x", "bo": [dict(c, url=["https://www.bolognawelcome.com/it/eventi/visite-guidate", "https://altro.it/visite"])]}
+ok = ok and VS.in_mappa(conf, m) == 1 and m["pagine"][-1]["copre"] == ["visite"] and m["pagine"][-1]["sorveglia"] is True
 print("prova_visite_siti: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

@@ -50,6 +50,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [MUV - Museo della civiltà Villanoviana (Castenaso) – mostre](https://muvcastenaso.it) | museo | mostre | domenica e mercoledì |
 | [Cinema Teatro Antoniano (Bologna) – eventi dal vivo](https://antonianobologna.it/categoria-prodotto/eventi-cat/teatro-cat/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Cinema Galliera (Bologna) – eventi dal vivo](https://www.cinemateatrogalliera.it/category/concerti/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Bologna Welcome – visite guidate](https://www.bolognawelcome.com/it/eventi/visite-guidate) | portale | visite | domenica e mercoledì |
+| [Bologna Welcome – visite guidate](https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Milano
 
@@ -103,6 +107,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Noise il cinemino (Milano) – eventi dal vivo](https://www.noisecinemino.it/live/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Regio Ducale (Milano) – eventi dal vivo](https://cinenauta.it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre](https://www.policlinico.mi.it/beniculturali/evento/2026-05-25/1287/mostra-prendersi-cura-uno-sguardo-poetico-sullarte-dellaiuto) | museo | mostre | domenica e mercoledì |
+| [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Ravenna
 
@@ -131,6 +137,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [CinemaCity Multiplex (Ravenna) – eventi dal vivo](https://www.cinemacityravenna.it/content/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Arena Cinema Europa (Faenza) – eventi dal vivo](https://www.cinemaeuropa.it/archivio-eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Cinema Giardino (Brisighella) – eventi dal vivo](https://www.cinemagiardino.it/teatro/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Ferrara
 
@@ -150,6 +158,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre](https://www.museiferrara.it/mostre/) | museo | mostre | domenica e mercoledì |
 | [Palazzina di Marfisa D'Este (Ferrara) – mostre](https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky) | museo | mostre | domenica e mercoledì |
 | [Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre](https://museorisorgimentoresistenzaferrara.wordpress.com/) | museo | mostre | domenica e mercoledì |
+| [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Modena
 
@@ -174,6 +184,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo del Castagno e del Borlengo (Zocca) – mostre](https://www.museodelcastagnoedelborlengo.it/) | museo | mostre | domenica e mercoledì |
 | [Biblioteca comunale Campi - Costa Giani (San Felice sul Panaro) – incontri](https://biblioteca.comunesanfelice.net/) | biblioteca | incontri | domenica e mercoledì |
 | [Museo Lapidario del Duomo (Modena) – mostre](https://www.museidelduomodimodena.it/it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -192,6 +204,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo e biblioteca F. Renzi (Borghi) – mostre](https://cultura.gov.it/evento/un-pomeriggio-per-le-famiglie-allarchivio-di-stato-di-milano-apertura-straordinaria-tra-mostre-giochi-e-anteprima-degli-ausili-didattici-del-progetto-archimparo) | museo | mostre | domenica e mercoledì |
 | [Museo della Marineria di Cesenatico (Cesenatico) – mostre](https://casamoretti.it/eventi-e-news/) | museo | mostre | domenica e mercoledì |
 | [Museo Archeologico Civico "Tobia Aldini" (Forlimpopoli) – mostre](https://www.maforlimpopoli.it/news-eventi/) | museo | mostre | domenica e mercoledì |
+| [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Firenze
 
@@ -243,6 +257,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cinema Teatro Odeon (Firenze) – eventi dal vivo](https://www.giuntiodeon.com/it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Cinema Italia (Pontassieve) – eventi dal vivo](https://www.teatrocinemaitalia.it) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Cinema Auditorium Stensen (Firenze) – eventi dal vivo](https://stensen.org/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Rimini
 
@@ -257,6 +273,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Coconuts (Rimini) – programma](https://coconuts.it/eventi/) | locale | concerti | domenica e mercoledì |
 | [Teatro dimora dell‘Arboreto (Mondaino) – programma](https://www.arboreto.org/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Angelo Mariani (Sant'Agata Feltria) – programma](https://www.teatromariani.it/stagione-2023-24/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Torino
 
@@ -324,6 +342,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro della Concordia (Venaria Reale) – programma](https://www.teatrodellaconcordia.it/programma-prossimi-eventi/programma-stagione-teatrale-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [casa-museo - Coulege dei Barba (Angrogna) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
 | [Magazzino sul Po (Torino) – programma](https://thebeachmurazzi.it/) | locale | concerti | domenica e mercoledì |
+| [Turismo Torino – visite guidate](https://www.turismotorino.org/it/visita/eventi/visite-guidate) | portale | visite | domenica e mercoledì |
+| [Turismo Torino – visite guidate](https://www.turismotorino.org/it/visita/eventi/visite-guidate?page=1) | portale | visite | domenica e mercoledì |
+| [Mentelocale Torino – itinerari](https://www.mentelocale.it/torino/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Torino – itinerari](https://www.mentelocale.it/torino/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Parma
 
@@ -344,6 +366,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Renato Brozzi (Traversetolo) – mostre](https://www.museobrozzi.it/mostre-eventi-ed-esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
 | [Teatro Due (Parma) – programma](https://www.teatrodue.org/teatro-due-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Regio (Parma) – programma](https://teatroregioparma.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Reggio emilia
 
@@ -367,6 +391,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Ludovico Ariosto (Reggio Emilia) – programma](https://www.iteatri.re.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Comunale di Rio Saliceto (Rio Saliceto) – programma](https://www.teatrocomunaleriosaliceto.it/stagione-teatrale-2026-2027) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Herberia (Rubiera) – programma](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Piacenza
 
@@ -380,6 +406,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo civico di Piacenza (Piacenza) – mostre](https://www.palazzofarnese.piacenza.it/it/news) | museo | mostre | domenica e mercoledì |
 | [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Roma
 
@@ -465,12 +493,20 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Verde (Roma) – programma](https://www.teatroverde.it/scuole-a-teatro/cartellone-scuole/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro de' Servi (Roma) – programma](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | teatro | spettacoli | domenica e mercoledì |
 | [Baia incantata (Valmontone) – programma](https://magicland.it/it/eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Turismo Roma – visite guidate](https://www.turismoroma.it/it/tipo-evento/visite-guidate) | portale | visite | domenica e mercoledì |
+| [Turismo Roma – visite guidate](https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1) | portale | visite | domenica e mercoledì |
+| [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Verona
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
 | [Teatro Ristori (Verona) – calendario](https://www.teatroristori.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Visit Verona – calendario](https://www.visitverona.it/it/calendario-eventi) | portale | visite | domenica e mercoledì |
+| [Visit Verona – calendario](https://www.visitverona.it/it/motivazioni/chiese-musei-ville-e-castelli-a-verona) | portale | visite | domenica e mercoledì |
+| [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Napoli
 
@@ -500,6 +536,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Bracco (Napoli) – programma](https://teatrobracco.it/stagione/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Cilea (Napoli) – programma](https://teatrocilea.it/campagna-abbonamenti-26-27/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Mediterraneo (Napoli) – programma](https://mostradoltremare.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Venezia
 
@@ -527,6 +565,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Gran Teatro La Fenice (Venezia) – programma](https://www.teatrolafenice.it/nuova-stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Genova
 
@@ -552,12 +592,16 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro dell'Ortica (Genova) – programma](https://www.teatrortica.it/stagione-teatrale-26-27/) | teatro | spettacoli | domenica e mercoledì |
 | [teatro dell'Arca (Genova) – programma](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/) | teatro | spettacoli | domenica e mercoledì |
 | [Cinema teatro Verdi (Genova) – eventi dal vivo](https://verditeatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Bari
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
 | [Teatro Petruzzelli (Bari) – stagione](https://www.fondazionepetruzzelli.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Lecce
 
@@ -571,6 +615,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cantieri Teatrali Koreja (Lecce) – programma](https://www.teatrokoreja.it/laboratori-teatrali-di-koreja-stagione-26_27/) | teatro | spettacoli | domenica e mercoledì |
 | [NASCA il teatro (Lecce) – programma](https://www.ippolitochiarello.it/progetto-unica-nasca/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Politeama Greco (San Cesario di Lecce) – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Palermo
 
@@ -578,6 +624,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 |---|---|---|---|
 | [Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Al Massimo (Palermo) – fuori abbonamento](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | teatro | spettacoli | domenica e mercoledì |
+| [Balarm – visite ed escursioni](https://www.balarm.it/visite-itinerari-ed-escursioni-a-palermo-e-provincia-di-questa-settimana) | portale | visite | domenica e mercoledì |
+| [Balarm – visite ed escursioni](https://www.balarm.it/itinerari-e-visite-turistiche-in-sicilia-di-domani) | portale | visite | domenica e mercoledì |
+| [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -601,6 +651,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | `sport.yml` | lunedì e giovedì | bo mi mo fi | fixturedownload.com (Serie A); UEFA (coppe); legabasket.it, EuroLeague; legavolley.it, legavolleyfemminile.it; siti di Inter, Bologna FC, Fortitudo, Milano Hockey |
 | `serate.yml` | lunedì e giovedì 6:23 | bo mi | technoairlines.com (calendari mensili) |
 | `protagonisti.yml` | lunedì e giovedì 7:23 | tutte | la pagina fonte di ogni spettacolo senza nomi (mai TicketOne né DICE) |
+| `visite_siti.yml` | lunedì e giovedì 6:23 | tutte | le pagine con copre «visite» di questa mappa (dati/visite_fonti.json): portali turistici, Mentelocale Itinerari, Balarm, Visit Verona; le visite guidate dei portali letti dagli incontri (incontri_auto.py); dati/visite_a_mano.json |
+| `visite_places.yml` | il 2 di ogni mese | tutte | i siti ufficiali dei luoghi di Ach's Places nelle province di Events: le pagine con un calendario di visite entrano in questa mappa |
 
 ## Buchi noti
 
@@ -1040,3 +1092,53 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Petruzzelli (Bari) – stagione**: 8/12/2026: accensione di Bari (fonte già letta in locali_sito.json)
 - **Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana**: 8/12/2026: accensione di Palermo
 - **Teatro Al Massimo (Palermo) – fuori abbonamento**: 8/12/2026: accensione di Palermo
+- **Bologna Welcome – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Bologna Welcome – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bologna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bologna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Torino – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Torino – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Torino – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Torino – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Roma – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Roma – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Roma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Roma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Balarm – visite ed escursioni**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Balarm – visite ed escursioni**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Palermo – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Palermo – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Visit Verona – calendario**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Visit Verona – calendario**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Verona – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Verona – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Milano – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Milano – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Genova – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Genova – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Napoli – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Napoli – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Firenze – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Firenze – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Venezia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Venezia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Modena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Modena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Forlì-Cesena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Forlì-Cesena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Parma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Parma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Reggio Emilia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Reggio Emilia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ravenna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ravenna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ferrara – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ferrara – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bari – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bari – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)

@@ -37,10 +37,34 @@ def schede(c, eventi, nome_citta):
     return out
 
 
+def in_mappa(conf=None, mappa=None):
+    """8/12/2026 (Stefano: «organizza tutte le fonti che hai trovato all'interno della mappa, per cui poi diventa
+    semplicissimo aggiornare tutte le settimane gratis»): ogni pagina di dati/visite_fonti.json sta anche nella mappa
+    delle fonti (dati/fonti.json) con copre ["visite"] e «sorveglia»: true. Restituisce quante pagine ha aggiunto."""
+    conf = json.load(open(FONTI, encoding="utf-8")) if conf is None else conf
+    pm = os.path.join(R, "dati", "fonti.json")
+    m = json.load(open(pm, encoding="utf-8")) if mappa is None else mappa
+    noti = {(p["citta"], p["url"].rstrip("/")) for p in m["pagine"]}
+    n = 0
+    for s, fonti in conf.items():
+        if s.startswith("_"): continue
+        for c in fonti:
+            for u in ([c["url"]] if isinstance(c["url"], str) else c["url"]):
+                if not u.startswith("https://") or (s, u.rstrip("/")) in noti: continue
+                noti.add((s, u.rstrip("/"))); n += 1
+                m["pagine"].append({"citta": s, "nome": c["nome"], "url": u, "tipo": c.get("tipo_mappa", "portale"), "copre": ["visite"],
+                                    "sorveglia": True, "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"})
+    if n and mappa is None:
+        json.dump(m, open(pm, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        open(pm, "a", encoding="utf-8").write("\n")
+    return n
+
+
 def main(a):
     import locali_sito as LS
     import visite
     conf = json.load(open(FONTI, encoding="utf-8")) if os.path.exists(FONTI) else {}
+    if "--prova" not in a: print(f"mappa delle fonti: {in_mappa(conf)} pagine di visite aggiunte")
     sigle = [s for s in conf if not s.startswith("_")] if "--tutte" in a else [a[i + 1] for i, x in enumerate(a) if x == "--citta"]
     for s in sigle:
         fonti = conf.get(s, [])
