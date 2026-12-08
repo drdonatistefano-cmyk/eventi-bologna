@@ -1993,6 +1993,17 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "8/12/2026: L'Altro Teatro (Comune di Verona)"
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.teatronuovoverona.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: stagioni Il Grande Teatro e Divertiamoci a Teatro (Teatro Stabile di Verona)"
   }
  ],
  "na": [
@@ -2168,21 +2179,28 @@
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrolafenice.it/calendario/",
-   "genere": "Classica"
+   "genere": "Classica",
+   "link": "/(it/|en/)?event/[a-z0-9-]+/?$",
+   "misto": true,
+   "max": 80
   },
   {
    "nome": "Teatro Goldoni",
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrostabileveneto.it/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "scopri": true,
+   "misto": true
   },
   {
    "nome": "Teatro Corso",
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrocorso.it/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "scopri": true,
+   "misto": true
   },
   {
    "nome": "Argo16",
