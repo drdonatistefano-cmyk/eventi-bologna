@@ -11,7 +11,7 @@ Regole: non toglie mai eventi o mostre (lo fa aggiorna.py solo per quelli finiti
 aggiunge solo ciò che manca, completa il link biglietti dove manca, e scrive solo
 se aggiorna.py convalida tutto. Riepilogo in dati/auto_<città>.json."""
 import json, re, sys, os, time, datetime, unicodedata, urllib.request, urllib.parse, subprocess, html
-if __name__ != "__main__":   # 8/12/2026: importato da un altro programma faceva partire un giro intero e riscriveva i dati
+if __name__ not in ("__main__", "eventi_auto_prova"):   # 8/12/2026 (prova_dati_events carica solo le funzioni): importato da un altro programma faceva partire un giro intero e riscriveva i dati
     raise ImportError("eventi_auto.py è un programma, non un modulo: non si importa (le funzioni comuni stanno in testi.py e regole_auto.py)")
 
 QUI = os.path.dirname(os.path.abspath(__file__))
