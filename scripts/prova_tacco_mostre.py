@@ -10,7 +10,7 @@ m = re.search(r"^for f in \(([^)]*)\):", src, re.M)
 if not m or "tacco_mostre" not in m.group(1): D.append("tacco_mostre non chiamata tra le fonti")
 if "/mostre/" not in src: D.append("indirizzo della categoria mostre mancante")
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
-for s, slug in {"rm": "roma", "ve": "venezia", "ge": "genova", "ba": "bari", "le": "lecce"}.items():
+for s, slug in {"rm": "roma", "ve": "venezia", "ge": "genova", "ba": "bari", "le": "lecce", "na": "napoli", "pa": "palermo", "vr": "verona"}.items():
     u = {e["url"] for e in L.get(s, [])}
     for cat in ("nightlife", "jazz", "cabaret", "danza", "musical"):
         if f"https://iltaccodibacco.it/{slug}/{cat}/" not in u: D.append(f"{s}: manca {cat}")
