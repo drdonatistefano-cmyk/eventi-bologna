@@ -23,6 +23,20 @@ def evento_jsonld(h):
     return n
 
 
+def moduli(h):
+    """8/12/2026 (Visite guidate): campi dei moduli di ricerca (select/input con name e valori) e indirizzi di API
+    trovati negli script (fetch/ajax/json), per leggere i calendari che si caricano con JavaScript."""
+    out = []
+    for nome, corpo in re.findall(r'(?is)<select[^>]*name="([^"]+)"[^>]*>(.*?)</select>', h):
+        val = [v for v in re.findall(r'(?i)<option[^>]*value="([^"]*)"', corpo) if v][:25]
+        out.append(f"select {nome}: {', '.join(val)}")
+    for nome in re.findall(r'(?i)<input[^>]*name="([^"]+)"', h):
+        if not re.match(r"(?i)(form_|_token|csrf)", nome): out.append(f"input {nome}")
+    api = sorted(set(re.findall(r'["\'](/?(?:[\w.-]+/)*(?:api|ajax|json|wp-json|graphql)[\w./?=&%-]*)["\']', h)))[:15]
+    if api: out.append("api: " + " ".join(api))
+    return list(dict.fromkeys(out))
+
+
 def collegamenti(base, h):
     out = []
     for href, txt in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', h):
@@ -52,6 +66,8 @@ def esplora(riga):
     if "--ld" in sys.argv:   # 7/12/2026: mostra il primo blocco schema.org con un evento (per capire dove stanno titolo e luogo)
         for blk in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h):
             if "Event" in blk: print("   LD:", re.sub(r"\s+", " ", blk)[:1500]); break
+    if "--moduli" in sys.argv:
+        for r in moduli(h): print("   MODULO", r[:400])
     trib = 0
     _, t = LS.get(base + "/wp-json/tribe/events/v1/events?per_page=50")
     if t.strip().startswith("{"):
@@ -86,7 +102,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["--file"]:
         righe = [r.strip() for r in open(a[1], encoding="utf-8") if r.strip() and not r.startswith("#")]
-        a = [x for x in a if x != "--ld"]
+        a = [x for x in a if x not in ("--ld", "--moduli")]
     else: righe = a
     t0 = time.time()
     for r in righe:
