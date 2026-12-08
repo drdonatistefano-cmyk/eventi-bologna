@@ -113,6 +113,10 @@ def mostre(src, oggi, out):
         if not (valida_data(m.get("inizio")) and valida_data(m.get("fine"))): errori.append(f"{rif}: date non valide"); continue
         if m["fine"] < m["inizio"]: errori.append(f"{rif}: la fine precede l'inizio")
         if m["fine"] < oggi: finite += 1; continue
+        # 8/12/2026 21:23 (controllo di tutte le schede: a Bari «Presentazione libro…» stava fra le mostre): una presentazione
+        # di libro, un concerto o uno spettacolo non sono mostre
+        if re.search(r"(?i)^\s*presentazione (?:del )?(?:libro|volume|romanzo)|\bin concerto\b|\bspettacolo teatrale\b", m.get("titolo") or ""):
+            avvisi.append(f"{rif}: non è una mostra, tolta"); continue
         c = ALIAS.get((m.get("citta") or "Bologna").lower(), m.get("citta") or "Bologna")
         if c not in COMUNE: errori.append(f"{rif}: comune sconosciuto '{c}'")
         m["citta"] = c
@@ -178,6 +182,9 @@ def main():
         if e["fino"] < oggi: passati += 1; continue
         # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
         if re.match(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", e.get("artista") or "", re.I): privati += 1; continue
+        # 8/12/2026 21:23 (controllo di tutte le schede: «I mercatini di Curiosando a Castell'Arquato» fra gli Spettacoli):
+        # un mercatino o una sagra non sono spettacoli
+        if re.match(r"^\s*(?:i |il |la |le )?(?:mercatin[oi]|sagra|fiera)\b", e.get("artista") or "", re.I): privati += 1; continue
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)

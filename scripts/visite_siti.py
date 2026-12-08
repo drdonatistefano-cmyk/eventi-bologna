@@ -107,12 +107,19 @@ def main(a):
     conf = json.load(open(FONTI, encoding="utf-8")) if os.path.exists(FONTI) else {}
     if "--prova" not in a: print(f"mappa delle fonti: {in_mappa(conf)} pagine di visite aggiunte")
     sigle = [s for s in conf if not s.startswith("_")] if "--tutte" in a else [a[i + 1] for i, x in enumerate(a) if x == "--citta"]
+    # 8/12/2026 21:23 (Stefano: «reingegnerizza in modo che sia veloce»): tutte le fonti di tutte le città lette INSIEME
+    # (16 alla volta; ogni sito resta con la sua pausa, vedi locali_sito.get), poi divise per città. Prima: una città dopo
+    # l'altra, circa due ore.
+    coppie = [(s, c) for s in sigle for c in conf.get(s, [])]
+    letti = dict(zip(range(len(coppie)), LS.leggi_tutti([dict(espandi(c), citta=s) for s, c in coppie], lavori=16)))
     for s in sigle:
         fonti = conf.get(s, [])
         if not fonti: continue
         nome = CC.TUTTE[s][0]
         tutte, esiti = [], []
-        for c, (ev, esito, dt) in zip(fonti, LS.leggi_tutti([dict(espandi(c), citta=s) for c in fonti])):
+        for i, (s2, c) in enumerate(coppie):
+            if s2 != s: continue
+            ev, esito, dt = letti[i]
             v = schede(c, ev, nome)
             esiti.append(f"{c['nome']}: {len(v)} visite ({esito}, {dt:.0f}s)")
             tutte += v

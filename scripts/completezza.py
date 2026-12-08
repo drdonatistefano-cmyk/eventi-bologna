@@ -57,11 +57,17 @@ def fonti_sorvegliate():
 BALLO = re.compile(r"\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano", re.I)
 
 
+SPET_T = re.compile(r"musical|orchestra|\bcoro\b|choir|gospel|liric[oa]|cabaret|\bspettacolo\b|commedia|balletto|recital", re.I)
+
+
 def e_club(e):
     if re.match(r"^(Teatro|Classica|Jazz)$", e.get("genere") or "") or re.match(
             r"^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$", e.get("tipo") or ""):
         return False
-    return e.get("genere") == "Serate e club" or bool(BALLO.search(f"{e.get('artista','')} {e.get('descrizione','')} {e.get('tipo','')}"))
+    if e.get("genere") == "Serate e club":   # come isClub della pagina (8/12/2026): musical, orchestre, cori… restano spettacoli
+        a = e.get("artista") or ""
+        return not (SPET_T.search(a) and not BALLO.search(a) and not re.search(r"(?i)capodann|party|dancing|discotec|balera", a + " " + (e.get("luogo") or "")))
+    return bool(BALLO.search(f"{e.get('artista','')} {e.get('descrizione','')} {e.get('tipo','')}"))
 
 
 def controlla(s, cart, sp=None, fonti=None):

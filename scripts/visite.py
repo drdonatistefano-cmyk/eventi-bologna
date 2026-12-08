@@ -103,6 +103,28 @@ DA_VISITA = re.compile(r"(?i)visit[ae]|tour guidat|percors|dietro le quinte|back
                        r"segret|porte aperte|open day|guidat")
 
 
+VISITA_IN_SPETTACOLI = re.compile(r"(?i)^\s*visit[ae] guidat")
+
+
+def da_spettacoli(sigla):
+    """8/12/2026 21:23 (controllo di tutte le schede: «Visite Guidate» al Teatro Filodrammatici stava fra gli Spettacoli):
+    le schede di eventi.js il cui titolo comincia con «Visita/Visite guidata/e» sono visite; la pagina le toglie dagli
+    Spettacoli con la stessa regola (VISITA_SP in scorri/index.html)."""
+    try:
+        t = open(os.path.join(R, CC.file_di(sigla, "eventi.js")), encoding="utf-8").read()
+        ev = json.loads(t[t.index("{"):t.rindex("}") + 1].replace("<\\/", "</")).get("eventi", [])
+    except (OSError, ValueError, KeyError):
+        return []
+    out = []
+    for e in ev:
+        if not VISITA_IN_SPETTACOLI.search(e.get("artista") or ""): continue
+        v = {k: e.get(k) for k in ("data", "fino", "ora", "artista", "luogo", "citta", "descrizione", "fonte", "biglietti") if e.get(k)}
+        if re.fullmatch(r"(?i)\s*visit[ae] guidat[ae]\s*", v["artista"]) and v.get("luogo"): v["artista"] = f"Visite guidate: {v['luogo']}"
+        if re.search(r"(?i)compila il form|newsletter|cookie", v.get("descrizione") or ""): v.pop("descrizione")
+        out.append(v)
+    return out
+
+
 def luoghi_di_spettacolo(sigla):
     """I luoghi dove la città ha concerti, serate o spettacoli (eventi.js e serate.js): lì una scheda è una visita solo se
     il titolo parla di visita."""
@@ -139,7 +161,7 @@ def prepara(sigla, auto, oggi=None, mostre=None):
     out, visti, tolte = [], set(), 0
     spett = luoghi_di_spettacolo(sigla) if sigla in CC.TUTTE else set()
     SCARTATE[sigla] = []
-    for v in list(auto) + siti(sigla) + [dict(x, _f="a mano") for x in a_mano(sigla)]:
+    for v in list(auto) + siti(sigla) + (da_spettacoli(sigla) if sigla in CC.TUTTE else []) + [dict(x, _f="a mano") for x in a_mano(sigla)]:
         fidata = v.get("_f") in ("a mano", "Ministero della Cultura")
         v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k != "_f"}
         if not e_visita(v, spett, fidata): SCARTATE.setdefault(sigla, []).append(v.get("artista")); continue

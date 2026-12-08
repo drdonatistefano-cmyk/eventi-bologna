@@ -3,7 +3,7 @@ pagina scorri/index.html le regole BALLO, BALLO2 e isClub e le prova con node su
 import json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 t = open(os.path.join(R, "scorri", "index.html"), encoding="utf-8").read()
-pezzi = [re.search(r"var BALLO=.*?;\n", t).group(0), re.search(r"var BALLO2=.*?;", t).group(0)]
+pezzi = [re.search(r"var BALLO=.*?;\n", t).group(0), re.search(r"var BALLO2=.*?;", t).group(0), re.search(r"var SPET_T=.*?;", t).group(0)]
 i = t.index("function isClub(e){"); j = t.index("\n}", i) + 2
 pezzi.append(t[i:j])
 CASI = [  # (evento, tipo di luogo, nei Clubs?)
@@ -13,6 +13,12 @@ CASI = [  # (evento, tipo di luogo, nei Clubs?)
     ({"artista": "Techno Night con DJ Y", "genere": "Pop e altra musica", "tipo": "", "descrizione": ""}, "Club e locali", True),
     ({"artista": "Sabato Cupole", "genere": "Serate e club", "tipo": "", "descrizione": "Serata di ballo liscio."}, "Club e locali", True),
     ({"artista": "Disco Party anni 80", "genere": "Pop e altra musica", "tipo": "", "descrizione": ""}, "Club e locali", True),
+    # 8/12/2026 21:23: «Serate e club» della fonte non basta per un musical, un'orchestra, un coro gospel
+    ({"artista": "Lupin il Musical", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Alighieri"}, "Club e locali", False),
+    ({"artista": "Orchestra Giovanile Luigi Cherubini - James Conlon", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Rossini"}, "Club e locali", False),
+    ({"artista": "To Be Choir - Coro Gospel", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Jazzamore"}, "Club e locali", False),
+    ({"artista": "Serata Folk con Orchestra Storia di Romagna", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Euroclub Dancing"}, "Club e locali", True),
+    ({"artista": "Vida Loca - Teatro Verdi", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Verdi Cesena"}, "Club e locali", True),
     ({"artista": "Aida", "genere": "Classica", "tipo": "Opera", "descrizione": ""}, "Teatri", False),
 ]
 js = "\n".join(pezzi) + "\nvar LT;function ltS(e){return LT}\nvar casi=" + json.dumps(CASI) + \

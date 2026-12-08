@@ -96,8 +96,10 @@ try:
         if fs < 12 or ic < 26:
             D.append(f"barra in basso: scritte {fs}px, icone {ic}px (attese almeno 12 e 26)")
         sz = pg.eval_on_selector("#sezioni", "e=>[e.scrollWidth,e.clientWidth,[...e.children].map(b=>Math.round(b.getBoundingClientRect().width))]")
-        if sz[0] > sz[1] + 1:
-            D.append(f"le sezioni non stanno nello schermo del telefono: {sz[0]}px su {sz[1]} ({sz[2]})")
+        # 8/12/2026 20:30 (Stefano: «troppo stretti… fai in modo che scorrano, ma ben leggibili»): la fila può scorrere,
+        # ogni linguetta però è larga almeno 78 px (prova_menu_citta.py controlla anche lo spazio fra l'una e l'altra)
+        if min(sz[2]) < 78:
+            D.append(f"linguette delle sezioni troppo strette sul telefono: {sz[2]}")
         if err:
             D.append("errori nella pagina: " + "; ".join(err[:3]))
         # 2. tante città (12 finte): ricerca, gruppi, nessun risultato, scorrimento, tocco fuori

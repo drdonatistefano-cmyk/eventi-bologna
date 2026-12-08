@@ -86,7 +86,8 @@ try:
             # (sezioni: Clubs, Spettacoli, Incontri, Mostre, Cinema, Sport): i numeri di Incontri, Mostre e Cinema compaiono dopo
             try:
                 pg.wait_for_function("(function(){var b=document.querySelectorAll('#sezioni button');"
-                                     "return b.length===6&&[2,3,4].every(function(i){return b[i].querySelector('small')})})()",
+                                     "return ['Incontri','Mostre','Cinema'].every(function(n){return [].some.call(b,function(x){"
+                                     "return x.textContent.indexOf(n)>=0&&x.querySelector('small')})})})()",   # 8/12/2026: c'è anche Visite guidate, 7 sezioni
                                      timeout=20000)
             except Exception:  # noqa: BLE001
                 errori.append("dopo il primo disegno i numeri di Incontri, Mostre e Cinema non sono arrivati")
