@@ -1,0 +1,861 @@
+{
+ "sigla": "ge",
+ "data": "2026-12-08",
+ "luoghi": [
+  {
+   "nome": "Cinema Sivori",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://circuitocinemagenova.com/sivori/",
+   "pagina": "https://circuitocinemagenova.com/sivori/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Nuovo Cinema Palmaro",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://www.nuovocinemapalmaro.it/",
+   "pagina": "https://www.nuovocinemapalmaro.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "UCI Cinemas Fiumara",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://ucicinemas.it/cinema/uci-cinemas-fiumara-genova",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca civica Niccolò Cuneo",
+   "comune": "Camogli",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.camogli.ge.it/c010007/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20008",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "La Millenaria",
+   "comune": "Camogli",
+   "cat": "biblioteca",
+   "sito": "https://sites.google.com/site/bibliotecadiruta/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Biblioteca AMES (Associazione per la mutualit la storia e la cultura dell'economia sociale)",
+   "comune": "Genova",
+   "cat": "biblioteca",
+   "sito": "https://www.ecn.org/ferrer",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca di Mignanego",
+   "comune": "Mignanego",
+   "cat": "biblioteca",
+   "sito": "https://bibliotecamignanego.net",
+   "pagina": "https://bibliotecamignanego.net",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Giuseppe Di Vittorio",
+   "comune": "Sant'Olcese",
+   "cat": "biblioteca",
+   "sito": "https://www.bibliotechedigenova.it/saffi",
+   "pagina": "https://www.bibliotechedigenova.it/eventi",
+   "date_future": 25,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cinema Teatro Cantero",
+   "comune": "Chiavari",
+   "cat": "cinema",
+   "sito": "http://www.cantero.it",
+   "pagina": "http://www.cantero.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dei Cappuccini di Genova",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "http://www.bccgenova.org",
+   "pagina": "https://www.bccgenova.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di fisica \"Giovanni Boato\"",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://www.difi.unige.it/it/dipartimento/museo",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Odeon",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://circuitocinemagenova.com/odeon/",
+   "pagina": "https://circuitocinemagenova.com/odeon/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Sala Diana",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://www.teatrogarage.it/",
+   "pagina": "https://www.teatrogarage.it/spettacoli_tg/",
+   "date_future": 32,
+   "esito": "ok"
+  },
+  {
+   "nome": "Muvita Science Center",
+   "comune": "Arenzano",
+   "cat": "museo",
+   "sito": "http://www.muvita.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo delle Campane - Antica Fonderia Picasso",
+   "comune": "Avegno",
+   "cat": "museo",
+   "sito": "http://www.turismoinliguria.com/it/riviere-liguri/riviera-del-levante/golfo-paradiso/avegno/museo-delle-campane-di-avegno.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Galleria d'arte moderna di Genova",
+   "comune": "Bogliasco",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/gam-galleria-darte-moderna",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Giannettino Luxoro",
+   "comune": "Bogliasco",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/villa-giannettino-luxoro",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Raccolte Frugone",
+   "comune": "Bogliasco",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/raccolte-frugone",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Esposizione multimediale \"Un port@Le sul mare\"",
+   "comune": "Camogli",
+   "cat": "museo",
+   "sito": "http://www.unportalesulmare.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Marinaro Gio Bono Ferrari",
+   "comune": "Camogli",
+   "cat": "museo",
+   "sito": "https://www.museomarinaro.it/",
+   "pagina": "https://museomarinaro.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico della Filigrana Pietro Carlo Bosio",
+   "comune": "Campo Ligure",
+   "cat": "museo",
+   "sito": "http://www.museofiligrana.org/",
+   "pagina": "https://www.museofiligrana.org/it/news",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle marionette Angelo Cenderelli",
+   "comune": "Campomorone",
+   "cat": "museo",
+   "sito": "http://www.comune.campomorone.ge.it",
+   "pagina": "https://www.comune.campomorone.ge.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parma Gemma",
+   "comune": "Casarza Ligure",
+   "cat": "museo",
+   "sito": "http://www.trigoso.it",
+   "pagina": "http://www.trigoso.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo storico della Croce Rossa",
+   "comune": "Ceranesi",
+   "cat": "museo",
+   "sito": "http://www.cricampomorone.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Storico del Risorgimento",
+   "comune": "Chiavari",
+   "cat": "museo",
+   "sito": "http://www.societaeconomica.com",
+   "pagina": "http://www.societaeconomica.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico nazionale di Chiavari",
+   "comune": "Chiavari",
+   "cat": "museo",
+   "sito": "https://www.musei.liguria.beniculturali.it/musei?mid=187&nome=museo-archeologico-di-chiavari-palazzo-rocca",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo scientifico Sanguineti-Leonardini",
+   "comune": "Chiavari",
+   "cat": "museo",
+   "sito": "http://www.diocesichiavari.it/",
+   "pagina": "https://www.diocesichiavari.it/vescovo/agenda/",
+   "date_future": 13,
+   "esito": "ok"
+  },
+  {
+   "nome": "Casa della Resistenza",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.caibolzaneto.it",
+   "pagina": "https://www.caibolzaneto.it/it/events/i-prossimi-eventi/002-1/index.html",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Città dei Bambini e dei Ragazzi",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.cittadeibambini.net/",
+   "pagina": "https://www.cittadeibambini.net/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "FantaCinema",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museointernazionaledelcinema.it/",
+   "pagina": "https://www.museointernazionaledelcinema.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria Nazionale di Palazzo Spinola",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.palazzospinola.beniculturali.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Musei di Strada Nuova - Galleria di Palazzo Bianco",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/palazzo-rosso-0",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Certosa di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/muce-museo-certosa-di-genova",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Emanuele Luzzati",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://casaluzzati.it/",
+   "pagina": "https://casaluzzati.it/mostre.php",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Gipsoteca Studio Venzano",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.luigivenzano.it",
+   "pagina": "https://www.luigivenzano.it/museo-gipsoteca-studio-venzano/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Palazzo Reale di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://palazzorealegenova.beniculturali.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo d'arte contemporanea Villa Croce",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/en/contemporary-art-museum-villa-croce",
+   "pagina": "https://www.museidigenova.it/it/centanni-di-grande-genova-un-racconto-cantiere",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'arte orientale Edoardo Chiossone",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/content/museo-darte-orientale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo del Jazz Gianni Dagnino - Italian Jazz Institute",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.palazzoducale.genova.it/",
+   "pagina": "https://palazzoducale.genova.it/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Risorgimento e Casa di Giuseppe Mazzini",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.musei.it/liguria/genova/museo-del-risorgimento---casa-mazzini.asp",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell'Accademia Ligustica di Belle Arti",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://museo.accademialigustica.it/",
+   "pagina": "https://museo.accademialigustica.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Carta",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museocartamele.it/",
+   "pagina": "https://www.museocartamele.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Torre della Lanterna",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.laternadigenova.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della Villetta di Negro (Museo Etnografia Ligure)",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.museidigenova.it/it/content/museo-di-archeologia",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo delle culture del mondo",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.castellodalbertisgenova.it/",
+   "pagina": "https://www.regione.liguria.it/homepage-ambiente.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Sant'Agostino",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.museidigenova.it/spip.php?rubrique27",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo di etnomedicina Antonio Scarpa",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.etnomedicina.unige.it",
+   "pagina": "https://www.etnomedicina.unige.it/le-mostre-temporanee/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo ebraico di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/MenuPrincipale/LuoghiDellaCultura/Ricerca/index.html?action=show&idluogo=100354",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo garibaldino di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museogaribaldino.it",
+   "pagina": "https://www.museogaribaldino.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo navale di Pegli",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/villa%20doria%20a%20pegli",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo nazionale dell'Antartide - Sede di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.fondazionegenoa.com/",
+   "pagina": "https://www.fondazionegenoa.com/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Orto botanico dell'Università di Genova",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.ortobotanicoitalia.it/liguria/genova/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Palazzo Carrega-Cataldi",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.rolliestradenuove.it/rollo/11-palazzo-di-tobia-pallavicino/",
+   "pagina": "https://www.rolliestradenuove.it/news/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Villa del Principe",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "https://www.museidigenova.it/it/villa-del-principe",
+   "pagina": "https://www.museidigenova.it/it/mostre-ed-eventi",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "archivio del regista Aldo Trionfo",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.lunariateatro.it/archiviotrionfodaniele/indextrionfo.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "casa di Cristoforo Colombo",
+   "comune": "Genova",
+   "cat": "museo",
+   "sito": "http://www.associazione-portasoprana.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Archeologico Alta Valle Scrivia",
+   "comune": "Isola del Cantone",
+   "cat": "museo",
+   "sito": "http://www.museoarcheologicoaltavallescrivia.it/",
+   "pagina": "http://www.museoarcheologicoaltavallescrivia.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Casa Carbone",
+   "comune": "Lavagna",
+   "cat": "museo",
+   "sito": "http://www.visitfai.it/dimore/casacarbone/",
+   "pagina": "https://fondoambiente.it/luoghi/beni-fai",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle Ardesie",
+   "comune": "Lavagna",
+   "cat": "museo",
+   "sito": "http://www.comune.lavagna.ge.it",
+   "pagina": "https://comune.lavagna.ge.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del damasco",
+   "comune": "Lorsica",
+   "cat": "museo",
+   "sito": "http://www.entroterragenovese.it/attrazioni.php?id_attrazioni=59&gett=s",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo mineralogico di Reppia",
+   "comune": "Ne",
+   "cat": "museo",
+   "sito": "http://minieradigambatesa.com/",
+   "pagina": "http://minieradigambatesa.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo minerario miniera di Gambatesa",
+   "comune": "Ne",
+   "cat": "museo",
+   "sito": "http://minieradigambatesa.com/",
+   "pagina": "http://minieradigambatesa.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Partigiano",
+   "comune": "Propata",
+   "cat": "museo",
+   "sito": "https://comune.propata.ge.it",
+   "pagina": "https://comune.propata.ge.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Merletto",
+   "comune": "Rapallo",
+   "cat": "museo",
+   "sito": "http://www.comune.rapallo.ge.it/pagina516_il-museo-del-merletto.html",
+   "pagina": "https://www.comune.rapallo.ge.it/pagina516_il-museo-del-merletto.html",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Casermetta Museo del bosco",
+   "comune": "Rezzoaglio",
+   "cat": "museo",
+   "sito": "http://www.parcoaveto.it",
+   "pagina": "https://www.parcoaveto.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "casa museo del XVII secolo",
+   "comune": "Rezzoaglio",
+   "cat": "museo",
+   "sito": "https://www.comune.rezzoaglio.ge.it/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/1",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo storico Alta Valle Scrivia Sezione fotografica",
+   "comune": "Ronco Scrivia",
+   "cat": "museo",
+   "sito": "https://www.mastodontedeigiovi.com/",
+   "pagina": "https://www.mastodontedeigiovi.com/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro Visita il Lupo in Liguria",
+   "comune": "Rondanina",
+   "cat": "museo",
+   "sito": "https://www.parcoantola.it/dettaglio.php?id=32549",
+   "pagina": "https://www.parcoantola.it/dettaglio.php?id=32549",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Passatempo - Moto Cicli Oggetti del 900 Collezione privata Minetti & Pizzorno",
+   "comune": "Rossiglione",
+   "cat": "museo",
+   "sito": "https://www.museopassatempo.it/",
+   "pagina": "https://www.museopassatempo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Lascito Cuneo",
+   "comune": "San Colombano Certenoli",
+   "cat": "museo",
+   "sito": "http://www.lascitocuneo.it/museo.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo marinaro Tommasino-Andreatta",
+   "comune": "San Colombano Certenoli",
+   "cat": "museo",
+   "sito": "http://modellismo-navale.it",
+   "pagina": "http://modellismo-navale.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'Acqua e del Gas",
+   "comune": "Sant'Olcese",
+   "cat": "museo",
+   "sito": "http://www.fondazioneamga.org",
+   "pagina": "https://www.fondazioneamga.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Durazzo-Centurione",
+   "comune": "Santa Margherita Ligure",
+   "cat": "museo",
+   "sito": "http://www.villadurazzo.it",
+   "pagina": "https://villadurazzo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo degli alpini di Savignone",
+   "comune": "Savignone",
+   "cat": "museo",
+   "sito": "http://www.museoalpini.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Galleria Rizzi",
+   "comune": "Sestri Levante",
+   "cat": "museo",
+   "sito": "http://www.galleriarizzi.com/",
+   "pagina": "https://www.galleriarizzi.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Musel - Museo Archeologico e della Città di Sestri Levante",
+   "comune": "Sestri Levante",
+   "cat": "museo",
+   "sito": "https://www.sestri-levante.net/il-musel/",
+   "pagina": "https://www.sestri-levante.net/il-musel/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo degli orologi da torre Roberto Trebino",
+   "comune": "Uscio",
+   "cat": "museo",
+   "sito": "https://www.trebino.it/museo/",
+   "pagina": "https://www.trebino.it/museo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del jazz di Genova",
+   "comune": "Genova",
+   "cat": "musica",
+   "sito": "http://www.italianjazzinstitute.com",
+   "pagina": "http://www.italianjazzinstitute.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Sociale",
+   "comune": "Camogli",
+   "cat": "teatro",
+   "sito": "https://www.teatrosocialecamogli.it",
+   "pagina": "https://www.teatrosocialecamogli.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro di Cicagna",
+   "comune": "Cicagna",
+   "cat": "teatro",
+   "sito": "http://www.teatrodicicagna.it/",
+   "pagina": "https://www.teatrodicicagna.it/stagione-2026-2027/",
+   "date_future": 14,
+   "esito": "ok"
+  },
+  {
+   "nome": "A.C. IDEE & ARTE",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.idee-arte.com",
+   "pagina": "https://www.idee-arte.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Albatros",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.albatroscinema.it/",
+   "pagina": "https://www.albatroscinema.it/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Contadino della Val Varenna e Archivio Storico",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "http://filarmonicasestrese.it",
+   "pagina": "https://filarmonicasestrese.com/programma-eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "StradaNuova Teatro Auditorium",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.sarabanda-associazione.it/attivit%C3%A0/tiqu-teatro-internazionale-di-quartiere-genova/",
+   "pagina": "https://www.sarabanda-associazione.it/attivit%C3%A0/tiqu-teatro-internazionale-di-quartiere-genova/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Akropolis",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.teatroakropolis.com/",
+   "pagina": "https://www.teatroakropolis.com/",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Carignano",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.sacrocuorecarignano.com/teatro.php",
+   "pagina": "https://www.sacrocuorecarignano.com/teatro.php",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Garage",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.teatrogarage.it/",
+   "pagina": "https://www.teatrogarage.it/spettacoli_tg/",
+   "date_future": 32,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Gustavo Modena",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.archivolto.it/interna2.asp?IDPAGE=SALAMERCATO",
+   "pagina": "https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm",
+   "date_future": 42,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro del Ponente",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://teatrodellatosse.it/teatro-del-ponente/",
+   "pagina": "https://teatrodellatosse.it/teatro-del-ponente/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro del Ricreatorio San Luigi Gonzaga",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "http://www.ricreatorio.it/",
+   "pagina": "http://www.ricreatorio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro dell'Ortica",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.teatrortica.it/",
+   "pagina": "https://www.teatrortica.it/stagione-teatrale-26-27/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "teatro dell'Arca",
+   "comune": "Genova",
+   "cat": "teatro",
+   "sito": "https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/",
+   "pagina": "https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "ex monastero delle Clarisse",
+   "comune": "Rapallo",
+   "cat": "teatro",
+   "sito": "http://www.comune.rapallo.ge.it",
+   "pagina": "https://www.comune.rapallo.ge.it/index.php",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema teatro Verdi",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://verditeatro.it/",
+   "pagina": "https://verditeatro.it/",
+   "date_future": 32,
+   "esito": "ok"
+  },
+  {
+   "nome": "Circuito sul mare",
+   "comune": "Genova",
+   "cat": "cinema",
+   "sito": "https://circuitocinemagenova.com/circuito-sul-mare/",
+   "pagina": "https://circuitocinemagenova.com/circuito-sul-mare/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}
