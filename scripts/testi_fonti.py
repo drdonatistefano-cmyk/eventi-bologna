@@ -59,7 +59,22 @@ def schede(sigla):
     return [e for e in ev if D.generica(e.get("descrizione", ""))]
 
 
+def campi_dice(citta_dice):
+    """8/12/2026: che cosa dà DICE per ogni evento (chiavi e campi con artisti e testo), per scrivere le descrizioni."""
+    r = urllib.request.Request("https://dice.fm/browse/" + citta_dice, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "it"})
+    with urllib.request.urlopen(r, timeout=30) as f: s = f.read().decode("utf-8", "replace")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', s, re.S)
+    evs = json.loads(m.group(1))["props"]["pageProps"].get("events") or []
+    print("eventi", len(evs))
+    for x in evs[:3]:
+        print("CHIAVI", sorted(x.keys()))
+        for k, v in x.items():
+            if re.search(r"(?i)artist|lineup|about|desc|summary|tag|genre|type", k): print("  ", k, json.dumps(v, ensure_ascii=False)[:400])
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] and sys.argv[1].startswith("dice:"):
+        campi_dice(sys.argv[1][5:]); sys.exit(0)
     L = [(s, e) for s in sys.argv[1:] for e in schede(s)]
     with ThreadPoolExecutor(8) as ex:
         T = list(ex.map(lambda x: leggi(x[1].get("fonte") or ""), L))
