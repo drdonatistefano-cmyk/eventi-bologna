@@ -12,7 +12,7 @@ on:
         default: false
   push:   # i giri di prova partono dal ramo di lavoro quando cambiano le fonti
     branches: ["claude/events-schede-rm-na-ve-le"]
-    paths: ["dati/visite_fonti.json", "scripts/visite_siti.py", ".github/workflows/visite_siti.yml"]
+    paths: ["dati/visite_fonti.json", "scripts/visite_siti.py", "scripts/visite_mic.py", ".github/workflows/visite_siti.yml"]
 permissions:
   contents: write
 concurrency: { group: eventi-auto, cancel-in-progress: false }
@@ -28,6 +28,10 @@ jobs:
         env:
           PROVA: ${{ inputs.prova && '--prova' || '' }}
         run: python3 scripts/visite_siti.py --tutte $PROVA
+      - name: Visite guidate del Ministero della Cultura (tutti i luoghi statali, anche nei comuni piccoli)
+        env:
+          PROVA: ${{ inputs.prova && '--prova' || '' }}
+        run: python3 -u scripts/visite_mic.py $PROVA || echo "lettura del Ministero non riuscita"
       - name: Salva
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Visite guidate dai siti $(date +%F)" visite.js */visite.js dati/visite_siti_*.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json
+        run: bash scripts/salva.sh "Visite guidate dai siti $(date +%F)" visite.js */visite.js dati/visite_siti_*.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json dati/fonti.json
