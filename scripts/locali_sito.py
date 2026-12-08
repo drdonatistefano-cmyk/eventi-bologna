@@ -386,26 +386,39 @@ def leggi(c):
     return unite, "ok"
 
 
+_PERIM = {}
+def comuni_di(sigla):
+    """Comuni del perimetro. 8/12/2026: Bologna e Milano non stanno in citta_cfg.CITTA (zone in scripts/aggiorna.py): prima
+    tutto il Tacco di Bologna finiva «fuori provincia» perché «bologna» risultava comune di un'altra città."""
+    if sigla in _PERIM: return _PERIM[sigla]
+    try: v = list(_CC.comuni(sigla))
+    except Exception:
+        v = []
+        if sigla in ("bo", "mi"):
+            import ast
+            src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py"), encoding="utf-8").read()
+            nome = "ZONE" if sigla == "bo" else "ZONE_MI"
+            m = re.search(r"^%s = (\{.*?\n\})" % nome, src, re.S | re.M)
+            if m: v = [x for cs in ast.literal_eval(m.group(1)).values() for x in cs]
+    _PERIM[sigla] = v
+    return v
+
+
 def luogo_comune(sede, c):
     """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
     parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
     if not parti: return None, None
     luogo = parti[0]
     com = None
-    try:
-        comuni = {x.lower(): x for x in _CC.comuni(c["citta"])} if c.get("citta") else {}
-    except Exception:
-        comuni = {}
+    comuni = {x.lower(): x for x in comuni_di(c["citta"])} if c.get("citta") else {}
     for x in reversed(parti):
         k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
         if k in comuni: com = comuni[k]; break
     if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
         altri = set()
-        for k in getattr(_CC, "CITTA", {}):
-            if k != c.get("citta"):
-                try: altri |= {x.lower() for x in _CC.comuni(k)}
-                except Exception: pass
-        altri |= {"bologna", "milano"} - set(comuni)
+        for k in list(getattr(_CC, "CITTA", {})) + ["bo", "mi"]:
+            if k != c.get("citta"): altri |= {x.lower() for x in comuni_di(k)}
+        altri -= set(comuni)
         if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
             return None, "FUORI"
     if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo)\b", luogo) or luogo.lower() in comuni:
