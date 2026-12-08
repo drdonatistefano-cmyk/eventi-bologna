@@ -7,7 +7,8 @@ Per ogni scheda degli Spettacoli vuota (schede_vuote.vuota) si cerca, in tutte l
 una sala («al Teatro Verdi», «porta al …», «produzione Teatro …»): in un'altra città sarebbero sbagliate.
 
 Prima delle descrizioni delle altre città vale dati/spettacoli_a_mano.json (titolo → descrizione verificata, scritta a
-mano per gli spettacoli in tournée che nessuna fonte descrive): resta anche quando i giri rifanno le schede.
+mano per gli spettacoli in tournée che nessuna fonte descrive; oppure titolo → {"descrizione", "chi"} quando serve anche chi
+è in scena): resta anche quando i giri rifanno le schede.
 
 Uso: import descrizioni_gemelle; descrizioni_gemelle.applica(eventi)   (aggiorna.py lo fa a ogni giro)
      python3 scripts/descrizioni_gemelle.py      applica a tutti gli eventi.js delle città
@@ -50,12 +51,12 @@ def libreria(altri=None):
     lib = {}
     try:
         for t, d in json.load(open(os.path.join(R, "dati", "spettacoli_a_mano.json"), encoding="utf-8")).items():
-            if not t.startswith("_"): lib[norm(t)] = d
+            if not t.startswith("_"): lib[norm(t)] = (d["descrizione"], d.get("chi")) if isinstance(d, dict) else (d, None)
     except FileNotFoundError:
         pass
     for e in altri:
         k = norm(e.get("artista"))
-        if len(k) >= 6 and buona(e): lib.setdefault(k, e["descrizione"].strip())
+        if len(k) >= 6 and buona(e): lib.setdefault(k, (e["descrizione"].strip(), e.get("chi")))
     return lib
 
 
@@ -66,7 +67,13 @@ def applica(eventi, lib=None):
     for e in eventi:
         if SV.vuota("Spettacoli", e):
             d = lib.get(norm(e.get("artista")))
-            if d: e["descrizione"] = d; n += 1
+            if isinstance(d, str): d = (d, None)
+            if d:
+                e["descrizione"] = d[0]; n += 1
+                if d[1] and not e.get("chi"): e["chi"] = d[1]   # chi è in scena: la regola dei nomi vuole il riquadro
+    for e in eventi:   # schede già completate a un giro precedente senza «chi»
+        d = lib.get(norm(e.get("artista")))
+        if isinstance(d, tuple) and d[1] and not e.get("chi") and (e.get("descrizione") or "").strip() == d[0]: e["chi"] = d[1]
     return n
 
 
@@ -74,8 +81,9 @@ def main():
     lib = libreria(); tot = 0
     for p in [os.path.join(R, "eventi.js")] + sorted(glob.glob(os.path.join(R, "*", "eventi.js"))):
         s = open(p, encoding="utf-8").read(); d = json.loads(s[s.index("{"):s.rindex("}") + 1].replace("<\\/", "</"))
+        prima = json.dumps(d["eventi"], ensure_ascii=False)
         n = applica(d["eventi"], lib)
-        if n:
+        if json.dumps(d["eventi"], ensure_ascii=False) != prima:
             blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
             open(p, "w", encoding="utf-8").write("window.EVENTI_DATA=" + blob + ";\n")
             j = os.path.join(os.path.dirname(p), "eventi.json")

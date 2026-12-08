@@ -457,6 +457,9 @@ def main():
         if not (re.match(r"^\d{4}-\d{2}-\d{2}$", v["data"]) and v["artista"] and v["luogo"] and v["fonte"].startswith("https://")): continue
         ok.append(v)
     ok.sort(key=lambda v: (v["data"], v["ora"] or "99", v["artista"]))
+    # 8/12/2026 (Stefano: sezione «Visite guidate» dopo le Mostre): le visite guidate vanno in visite.js, non negli Incontri
+    visite_trovate = [v for v in ok if v["genere"] == "Visite guidate"]
+    ok = [v for v in ok if v["genere"] != "Visite guidate"]
     for i, v in enumerate(ok): v["id"] = f"i{i + 1:03d}"
     for v in ok: R["per_genere"][v["genere"]] = R["per_genere"].get(v["genere"], 0) + 1
     R["totale"] = len(ok); R["gratuiti"] = sum(v["disp"] == "gratuito" for v in ok); R["giorno"] = OGGI.isoformat()
@@ -464,6 +467,8 @@ def main():
     if PROVA:
         for v in ok[:40]: print(v["data"], v["ora"], v["genere"][:8], v["disp"][:4], "|", v["artista"][:50], "|", v["luogo"][:30], v["citta"], "|", v["descrizione"][:60])
         return
+    import visite
+    visite.scrivi(CITTA, visite_trovate)
     if not ok:
         print("nessun incontro: file lasciato com'era"); sys.exit(1)
     import protagonisti

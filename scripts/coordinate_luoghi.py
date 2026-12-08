@@ -36,7 +36,7 @@ DATI = os.path.join(RADICE, "dati")
 RETE = "--senza-rete" not in sys.argv
 CACHE_P = os.path.join(DATI, "coordinate_nominatim.json")
 UA = {"User-Agent": "achevents-mappa/1.0 (redazione@achplaces.com)"}
-FILE_DATI = ("eventi.js", "eventi-presto.js", "eventi-resto.js", "incontri.js", "mostre.js", "cinema.js", "sport.js",
+FILE_DATI = ("eventi.js", "eventi-presto.js", "eventi-resto.js", "incontri.js", "visite.js", "mostre.js", "cinema.js", "sport.js",
              "serate.js")
 PROVINCIA_OSM = {"fc": "Forlì-Cesena"}
 
@@ -62,7 +62,7 @@ def luoghi_della_citta(cart, capo):
         d = leggi_js(os.path.join(RADICE, cart, f))
         if d is None:
             continue
-        righe = d if isinstance(d, list) else [x for k in ("eventi", "incontri", "mostre", "serate", "sale")
+        righe = d if isinstance(d, list) else [x for k in ("eventi", "incontri", "visite", "mostre", "serate", "sale")
                                                  for x in (d.get(k) or []) if isinstance(x, dict)]
         for e in righe:
             luogo = (e.get("luogo") or e.get("sede") or (e.get("nome") if f == "cinema.js" else "") or "").strip()

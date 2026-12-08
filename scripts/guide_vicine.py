@@ -19,7 +19,7 @@ from pagine_eventi import leggi_js  # noqa: E402
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARTELLE = ["", "milano", "firenze", "ferrara", "ravenna", "modena", "forli-cesena"]
-FILE = [("eventi.js", "eventi", "citta"), ("serate.js", "serate", "citta"), ("incontri.js", "incontri", "citta"),
+FILE = [("eventi.js", "eventi", "citta"), ("serate.js", "serate", "citta"), ("incontri.js", "incontri", "citta"), ("visite.js", "visite", "citta"),
         ("mostre.js", "mostre", "citta"), ("sport.js", "eventi", "citta"), ("cinema.js", "sale", "citta")]
 PROV_EVENTS = ["bo", "mi", "fi", "fe", "ra", "mo", "fc"]
 CAPO = {"": "Bologna", "milano": "Milano", "firenze": "Firenze", "ferrara": "Ferrara", "ravenna": "Ravenna", "modena": "Modena",

@@ -48,7 +48,7 @@ try:
             err = []
             pg.on("pageerror", lambda x: err.append(str(x)))
             pg.goto(U + q)
-            pg.wait_for_function("document.querySelectorAll('#sezioni button').length===6", timeout=20000)
+            pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
             pg.wait_for_timeout(400)
             return pg, err
 

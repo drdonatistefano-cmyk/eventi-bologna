@@ -62,12 +62,13 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 header{background:rgba(246,239,228,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:0;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(60,40,20,.06)}
 #cittab{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:750;font-size:14px;border-radius:999px;padding:6px 12px 6px 9px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
 #cittab::before{content:"";width:14px;height:14px;background:var(--terra);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat}
-.sezioni{display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:2px 4px 4px;overflow:visible}
-.sezioni button{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:750;color:var(--mute);padding:6px 0 7px;border-radius:14px;background:none;position:relative}
+.sezioni{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;padding:2px 2px 4px;overflow:visible}
+.sezioni button{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:clamp(9px,2.55vw,11px);letter-spacing:-.02em;line-height:1.15;text-align:center;font-weight:750;color:var(--mute);padding:6px 0 7px;min-width:0;border-radius:14px;background:none;position:relative}
 .sezioni .ic{position:relative;display:grid;place-items:center;width:44px;height:30px;border-radius:999px;transition:background .2s}
 .sezioni svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .sezioni button small{position:absolute;top:-4px;right:-6px;min-width:18px;height:16px;padding:0 4px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--mute);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
 .sezioni button.on{background:none;color:var(--terra)}
+@media(max-width:385px){.sezioni{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.sezioni button{flex:0 0 62px;font-size:10px}}
 .sezioni button.on .ic{background:var(--terra-soft)}
 .sezioni button.on small{background:var(--terra);border-color:var(--terra);color:#fff}
 .filtri.tempo{margin:0 10px 7px;padding:3px;gap:2px;background:rgba(35,29,24,.07);border-radius:999px}
@@ -693,12 +694,13 @@ var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista
  {k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
  {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"},
  {k:"m",nome:"Mostre",em:"🖼️",file:"mostre.js",dato:"MOSTRE_DATA",lista:"mostre"},
+ {k:"v",nome:"Visite guidate",em:"🧭",file:"visite.js",dato:"VISITE_DATA",lista:"visite"},
  {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
  {k:"p",nome:"Sport",em:"🏟️",file:"sport.js",dato:"SPORT_DATA",lista:"eventi"}];
 /* colori di Events per genere (gli stessi della guida) */
 var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Indie":"--pop","Punk e metal":"--rock","Serate":"--club",
  "Rock":"--rock","Jazz":"--jazz","Pop":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
- "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
+ "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Visite guidate":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
  "Cinema":"--cinema"};
 var FGC=[[/commedia|comic/i,"#c99a2e"],[/dramm|biograf|storic|guerra/i,"#7a5a8c"],[/thriller|giallo|polizi|noir|crime/i,"#4c5a6b"],[/horror/i,"#9a3b3b"],
  [/animazione|cartoni/i,"#d9783a"],[/azione|avventura|western/i,"#3d6fa8"],[/fantascienza|fantasy|fantastic/i,"#2a8a8f"],[/sentiment|romantic/i,"#c4527c"],
@@ -790,7 +792,7 @@ function costruisci(citta){
    COMPLETO[citta] diventa vero solo quando è arrivato tutto: i link ?luogo= e ?apri= lo aspettano come prima.
    Ogni file si legge appena arriva (prima si leggevano tutti alla fine). */
 function sezioniSubito(){var p={k:1,s:1};p[stato.sez]=1;
-  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimcp]-/.test(a))p[a[0]]=1;return p}
+  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimvcp]-/.test(a))p[a[0]]=1;return p}
 function leggiSez(cart,v,s,R,f){return carica(conImpronta(cart,f||s.file,v)).then(function(){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
@@ -968,6 +970,7 @@ var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"]
  k:[["genere","Genere"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
  m:[["genere","Categoria"],["dove","Dove"],["tipoLuogo","Tipo di sede"],["luogo","Museo o sede"],["ingresso","Ingresso"]],
  i:[["genere","Tipo"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
+ v:[["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
  p:[["genere","Sport"],["rassegna","Squadra"],["tipo","Competizione"],["luogo","Impianto"]],
  c:[["genereFilm","Genere del film"],["sala","Tipo di sala"],["dove","Dove"],["luogo","Cinema"],["lingua","Lingua"]]};
 function valori(x,campo){var v=x.f&&x.f[campo];return Array.isArray(v)?v:(v?[v]:[])}
@@ -1007,6 +1010,7 @@ var ICS={k:'<path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx=
  s:'<path d="M4 5h16v5a3 3 0 0 0 0 4v5H4v-5a3 3 0 0 0 0-4z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/>',
  i:'<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>',
  m:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/>',
+ v:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
  c:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',
  p:'<circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/><path d="M12 3v4M21 10l-5 0M16.5 20l-2-5M7.5 20l2-5M3 10h5"/>'};
 function disegnaSezioni(){
@@ -1166,7 +1170,7 @@ function carta(x){
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
    (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
+   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
@@ -1278,7 +1282,7 @@ function voce(x,i){
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
     "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
@@ -1288,7 +1292,7 @@ function vistaElenco(lista,salvatiPag){
     (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
+  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
   var corr="",PEZZO=40;
   function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
     if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}

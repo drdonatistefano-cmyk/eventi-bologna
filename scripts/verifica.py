@@ -378,7 +378,7 @@ def vista_dati():
                  prima + ("" if prima.endswith(": 0") else " — " + "; ".join(x.split("\t")[1] + " " + x.split("\t")[3] for x in r.text.splitlines()[1:6] if x.count("\t") >= 3)))
         else:
             v.errore("Events: protagonisti con il nome nel riquadro (tutte le città)", "manca dati/nomi_sospetti.txt")
-        for f, chiave in (("mostre.js", "mostre"), ("serate.js", "serate"), ("incontri.js", "incontri"), ("sport.js", "eventi"), ("cinema.js", "sale")):
+        for f, chiave in (("mostre.js", "mostre"), ("serate.js", "serate"), ("incontri.js", "incontri"), ("visite.js", "visite"), ("sport.js", "eventi"), ("cinema.js", "sale")):
             r, _ = prendi(B["events"] + f)
             if r is None or r.status_code != 200:
                 v.errore(f"Events: {f}", "manca")
