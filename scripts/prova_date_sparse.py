@@ -76,8 +76,29 @@ try:
              {"id": "e3", "data": "2026-12-04", "fino": "2026-12-04", "ora": "21:00", "artista": "Concerto Normale", "luogo": "Teatro",
               "citta": "Bologna", "genere": "Pop e altra musica", "descrizione": "x"}]
     async def pagina():
+        # 8/12/2026 (Cobra): se la porta risponde già, è un server rimasto da un'altra prova: si dice subito
+        # invece di provare il sito sbagliato
+        try:
+            import urllib.request as _ur
+            _ur.urlopen("http://localhost:8897/", timeout=1).close()
+            raise SystemExit("ERRORE: la porta 8897 è già occupata da un altro server (rimasto da un'altra prova?)")
+        except SystemExit:
+            raise
+        except Exception:
+            pass
         srv = subprocess.Popen([sys.executable, "-m", "http.server", "8897"], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        import time; time.sleep(1)
+        # 8/12/2026 (Cobra, REGOLE 12.20): nel giro notturno, con il carico, un secondo fisso non bastava al server per partire
+        # (prova_scorri di Dinners, 6/12): si aspetta che risponda, fino a 30 s; se il server si ferma (porta occupata) lo si dice
+        import time
+        import urllib.request as _ur
+        for _ in range(60):
+            if srv.poll() is not None:
+                raise SystemExit("ERRORE: il server locale sulla porta 8897 non è partito (porta già occupata da un'altra prova?)")
+            try:
+                _ur.urlopen("http://localhost:8897/", timeout=2).close()
+                break
+            except Exception:
+                time.sleep(0.5)
         try:
             async with async_playwright() as p:
                 b = await p.chromium.launch(); pg = await b.new_page(viewport={"width": 390, "height": 844}, is_mobile=True)

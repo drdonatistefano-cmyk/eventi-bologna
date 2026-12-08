@@ -16,8 +16,28 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 errori = []
 from playwright.sync_api import sync_playwright  # noqa: E402
 
+# 8/12/2026 (Cobra): se la porta risponde già, è un server rimasto da un'altra prova: si dice subito
+# invece di provare il sito sbagliato
+try:
+    import urllib.request as _ur
+    _ur.urlopen("http://localhost:8795/", timeout=1).close()
+    raise SystemExit("ERRORE: la porta 8795 è già occupata da un altro server (rimasto da un'altra prova?)")
+except SystemExit:
+    raise
+except Exception:
+    pass
 srv = subprocess.Popen([sys.executable, "-m", "http.server", "8795"], cwd=R, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-time.sleep(1)
+# 8/12/2026 (Cobra, REGOLE 12.20): nel giro notturno, con il carico, un secondo fisso non bastava al server per partire
+# (prova_scorri di Dinners, 6/12): si aspetta che risponda, fino a 30 s; se il server si ferma (porta occupata) lo si dice
+import urllib.request as _ur
+for _ in range(60):
+    if srv.poll() is not None:
+        raise SystemExit("ERRORE: il server locale sulla porta 8795 non è partito (porta già occupata da un'altra prova?)")
+    try:
+        _ur.urlopen("http://localhost:8795/", timeout=2).close()
+        break
+    except Exception:
+        time.sleep(0.5)
 U = "http://localhost:8795/"
 try:
     with sync_playwright() as p:
