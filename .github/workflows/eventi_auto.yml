@@ -70,6 +70,10 @@ jobs:
           C=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as K;print(K.TUTTE['$S'][1] or '.')")
           mkdir -p /tmp/out
           echo "$ESITO" > /tmp/out/esito_$S.txt
+          # 8/12/2026: la base (file da cui la lettura è partita) per l'unione a tre vie in unisci_auto.py
+          for f in "$C/eventi.js" "$C/mostre.js"; do
+            if git cat-file -e "HEAD:${f#./}" 2>/dev/null; then mkdir -p "/tmp/out/base/$(dirname "$f")"; git show "HEAD:${f#./}" > "/tmp/out/base/$f"; fi
+          done
           for f in "$C/eventi.js" "$C/mostre.js" "dati/auto_$S.json" "dati/portale_$S.json" dati/generi_artisti.json dati/visitromagna.json; do
             if [ -e "$f" ]; then mkdir -p "/tmp/out/$(dirname "$f")"; cp "$f" "/tmp/out/$f"; fi
           done

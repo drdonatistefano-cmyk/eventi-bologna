@@ -54,6 +54,10 @@ try:
         D.append("la pagina nuova deve essere sorvegliata e di tipo teatro")
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
+# 8/12/2026: un link malformato (Genova, «http://[caldera_form id=…]») si salta, non fa fallire il censimento
+import datetime as _dt
+if K.link_programma("https://x.it/", '<a href="http://[caldera_form id=CF5]/p">programma</a><a href="/programma">programma</a>', _dt.date.today()) != ["https://x.it/programma"]:
+    D.append("link malformato non saltato")
 if D:
     print("prova_calendari_luoghi: FALLITA"); [print("  -", d) for d in D]; sys.exit(1)
 print("prova_calendari_luoghi: riuscita")
