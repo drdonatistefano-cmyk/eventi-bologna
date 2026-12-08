@@ -168,12 +168,40 @@ def nuovo(artista, d, fino, ora, luogo, citta, genere, tipo, url, disp, fonte):
             "disp": disp, "disp_nota": "", "disp_verificata": OGGI if disp != "da verificare" else "", "sito_luogo": ""}
 
 
+def descr_nomi(nomi, titolo, genere):
+    """8/12/2026 (descrizioni generiche dalle agende: DICE, Xceed, Tacco): se la fonte dà i nomi in cartellone, la scheda dice
+    chi suona invece di «Serata nel club X». Solo nomi veri (fino a 4) e solo se aggiungono qualcosa al titolo."""
+    vis, ok = set(), []
+    for n in nomi or []:
+        n = re.sub(r"\s+", " ", str(n or "")).strip(" ,;")
+        if 2 <= len(n) <= 60 and n.lower() not in vis and not re.match(r"(?i)(tba|tbc|special guest|guest|dj set|live|vari|various)$", n):
+            vis.add(n.lower()); ok.append(n)
+    if not ok or all(n.lower() in titolo.lower() for n in ok): return ""
+    ok = ok[:4]
+    elenco = ok[0] if len(ok) == 1 else ", ".join(ok[:-1]) + " e " + ok[-1]
+    return f"Serata con {elenco} in consolle." if genere == "Serate e club" else f"In cartellone {elenco}."
+
+
+def nomi_dice(x):
+    """Nomi in cartellone di un evento DICE (__NEXT_DATA__): summary_lineup.top_artists, lineup o artists, se ci sono."""
+    out = []
+    for a in ((x.get("summary_lineup") or {}).get("top_artists") or []) + (x.get("artists") or []):
+        out.append(a.get("name") if isinstance(a, dict) else a)
+    for a in x.get("lineup") or []:
+        out.append((a.get("details") or a.get("name")) if isinstance(a, dict) else a)
+    return [n for n in out if n]
+
+
 def aggiungi(x, fonte_nome):
     e = gia(x)
     if e:
         if not re.match(r"^https://", e.get("biglietti") or "") and x["biglietti"]:
             e["biglietti"], e["biglietti_tipo"] = x["biglietti"], "Acquista"
             R["link_biglietti"] += 1
+        # 8/12/2026: una scheda già in guida con la frase generica prende la descrizione migliore arrivata ora (nomi, sito)
+        import descrizioni as DE
+        if DE.generica(e.get("descrizione", "")) and not DE.generica(x.get("descrizione", "")):
+            e["descrizione"] = x["descrizione"]; R.setdefault("descrizioni_migliorate", 0); R["descrizioni_migliorate"] += 1
         return False
     ev.append(x)
     R["aggiunti"].append(f'{x["data"]} {x["artista"]} – {x["luogo"]} ({fonte_nome})')
@@ -219,7 +247,10 @@ def dice():
             st = (x.get("status") or "").lower()
             disp = "sold out" if "sold" in st else "disponibile" if st == "on-sale" else "da verificare"
             url = "https://dice.fm/event/" + x["id"]
-            n += aggiungi(nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url), "DICE")
+            ev_n = nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url)
+            dn = descr_nomi(nomi_dice(x), x["name"], g)   # 8/12/2026: chi suona, invece della frase generica
+            if dn: ev_n["descrizione"] = dn
+            n += aggiungi(ev_n, "DICE")
     R["fonti"]["DICE"] = {"letti": len(visti), "aggiunti": n}
 
 
@@ -488,6 +519,9 @@ def siti_locali():
             if bl and re.search(r"/venue/|/biglietti/?$|shop\.", bl): x["biglietti_tipo"] = "Biglietteria"
             de = RA.pulisci_descrizione(e["descrizione"], e["titolo"], luogo) if e["descrizione"] else ""   # 23/11: menu, contatti, intestazioni via
             if de and len(de) > 30 and not re.match(r"\s*(https?://|www\.)", de): x["descrizione"] = de
+            elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
+                dn = descr_nomi(e["artisti"], e["titolo"], g)
+                if dn: x["descrizione"] = dn
             n += aggiungi(x, c["nome"])
         nostri = sum(1 for e in ev if e["luogo"] == luogo and (e.get("fino") or e["data"]) >= OGGI)
         rep[c["nome"] + ("" if c["nome"] not in rep else " (2)")] = {"sul_sito": len(evs), "in_guida": nostri, "aggiunti": n, "esito": esito, "secondi": round(time.time() - t0)}

@@ -93,6 +93,12 @@ def sede_ld(loc):
                                  str(ad.get("addressLocality") or "").strip()) if x)
 
 
+def nomi_ld(p):
+    """Nomi dei performer schema.org (dict, lista di dict o di stringhe)."""
+    p = p if isinstance(p, list) else [p] if p else []
+    return [str(x.get("name") if isinstance(x, dict) else x).strip() for x in p if (x.get("name") if isinstance(x, dict) else x)]
+
+
 def jsonld(h):
     out = []
     for b in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h, re.S):
@@ -112,7 +118,8 @@ def jsonld(h):
                 out.append({"titolo": str(x.get("name") or ""), "inizio": str(x.get("startDate")), "fine": str(x.get("endDate") or ""),
                             "url": str(x.get("url") or ""), "biglietti": str((off or {}).get("url") or "") if isinstance(off, dict) else "",
                             "stato": str(x.get("eventStatus") or "") + " " + str((off or {}).get("availability") or "" if isinstance(off, dict) else ""),
-                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location"))})
+                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location")),
+                            "artisti": nomi_ld(x.get("performer"))})   # 8/12/2026: nomi in cartellone (Xceed, Tacco)
             for v in x.values():
                 if isinstance(v, (dict, list)): st.append(v)
     return out
@@ -268,7 +275,7 @@ def m_jsonld(c):
             ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"], "data": ini, "fino": fin or ini, "ora": ora, "fonte": e["url"] or f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else "", "descrizione": testo(e["descrizione"])[:300],
-                        "stato": e["stato"], "sede": e.get("sede", "")})
+                        "stato": e["stato"], "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
     return out
 
 
@@ -308,7 +315,7 @@ def m_elenco(c):
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
-                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", "")})
+                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
             continue
         md = re.search(r'itemprop="startDate"[^>]*content="([^"]+)"', h) or re.search(r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"', h)
         corpo = h
@@ -371,7 +378,7 @@ def leggi(c):
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
-                    "descrizione": frase, "categorie": e.get("categorie", "")})
+                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti", [])})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:
