@@ -24,6 +24,7 @@ casi = [
     # dati grezzi finiti nel testo (Teatro della Tosse, Genova)
     ('Serata di canzoni vecchie e nuove dedicato a Francesco Guccini", "TitoloCompleto": "Assemblea Musicale Teatrale -',
      "Serata di canzoni vecchie e nuove dedicato a Francesco Guccini…"),
+    ('{ "Id": "377", "Titolo": "Assemblea"', ""),
     ("", ""),
 ]
 ok = True

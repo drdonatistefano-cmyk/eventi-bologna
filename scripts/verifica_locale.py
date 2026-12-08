@@ -57,7 +57,14 @@ def controlla(guida, cartella):
         V = importlib.reload(sys.modules["verifica"]) if "verifica" in sys.modules else importlib.import_module("verifica")
         V.VISTE.clear()
         V.vista_dati()
-        return [(c["esito"], c["nome"], c["dettaglio"]) for vi in V.VISTE for c in vi["controlli"]]
+        esiti = [(c["esito"], c["nome"], c["dettaglio"]) for vi in V.VISTE for c in vi["controlli"]]
+        if guida == "events":   # 8/12/2026 (Stefano: «fai in modo che non accada più»): i testi di tutte le città prima del «pubblica»
+            import qualita_dati as QD
+            for citta, r in QD.tutte().items():
+                g = [x for x in r if x[1]]
+                esiti.append(("errore" if g else "ok", f"Events {citta}: qualità dei testi",
+                              f"{len(g)} errori (es. {'; '.join(f'{i} {t}' for t, _g, i, _x in g[:3])}); elenco: python3 scripts/qualita_dati.py" if g else "frasi intere, niente dati grezzi, date sane, nessun doppione"))
+        return esiti
     finally:
         srv.shutdown()
         for g in GUIDE + ("SOLO",):

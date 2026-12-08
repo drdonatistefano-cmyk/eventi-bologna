@@ -115,7 +115,7 @@ def chi(e):
     for nome, testo in A_MANO:
         if nome and nome in d: return testo
     k = CREDITI.get(e.get("fonte") or "")
-    if k and k.get("chi") and norm(k.get("titolo")) == norm(e.get("artista")): return k["chi"]
+    if k and k.get("chi") and (k.get("verificato") or k.get("a_mano")) and norm(k.get("titolo")) == norm(e.get("artista")): return k["chi"]   # solo dopo il controllo a mano
     return ""
 
 def _chi_regole(e):

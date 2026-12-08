@@ -600,7 +600,18 @@ def vista_citta():
                      f"{len(r['vuote'])} su {r['tot']} senza descrizione (es. {es_}); elenco: python3 scripts/schede_vuote.py", grave=grave)
 
     protetto(v, "Events: descrizioni pulite", descrizioni)
+    def qualita_dati():
+        """8/12/2026 (Stefano: «fai un ultimo controllo… fai in modo che non accada più»): in ogni città nessuna descrizione
+        a metà frase, niente dati grezzi o HTML nei testi, date sane, nessun doppione, nessun riquadro con crediti letti
+        da una pagina e non verificati a mano. Elenco: python3 scripts/qualita_dati.py"""
+        import qualita_dati as QD
+        for citta, r in QD.tutte().items():
+            gravi = [x for x in r if x[1]]
+            es_ = "; ".join(f"{i} {t}" for t, _g, i, _x in gravi[:3])
+            v.se(not gravi, f"Events {citta}: qualità dei testi", f"{len(gravi)} errori (es. {es_}); elenco: python3 scripts/qualita_dati.py")
+
     protetto(v, "Events: schede con descrizione (tutte le sezioni)", schede_vuote)
+    protetto(v, "Events: qualità dei testi (tutte le città)", qualita_dati)
     protetto(v, "Spettacoli in due parti", due_parti)
     protetto(v, "Pagine dei singoli spettacoli", pagine_evento)
     protetto(v, "Nuove province: soglia del business plan", soglia)

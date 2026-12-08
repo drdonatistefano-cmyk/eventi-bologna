@@ -28,6 +28,8 @@ def italiano(t):
 
 def chiudi(t, minimo=40, quota=0.4):
     t = re.sub(r"\s+", " ", t or "").strip()
+    if re.match(r"^[{\[]\s*\"", t):
+        return ""                                               # è un pezzo di dati, non un testo (Genova, 8/12)
     m = GREZZO.search(t)
     if m:
         t = t[:m.start()].rstrip(' ",;:')

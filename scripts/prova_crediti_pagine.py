@@ -62,6 +62,8 @@ prova("una pagina senza nomi si riprova dopo 14 giorni",
 # il riquadro dei protagonisti usa i crediti solo per lo stesso titolo
 vecchio = P.CREDITI
 P.CREDITI = {"https://teatro.it/ciliegi": {"chi": "Giuliana Vigogna, regia di Leonardo Lidi", "titolo": "Il giardino dei ciliegi"}}
+prova("un credito NON verificato a mano non si mostra", P.chi(dict(ev[0])) == "")
+P.CREDITI["https://teatro.it/ciliegi"]["verificato"] = True
 prova("protagonisti.chi usa i crediti della pagina", P.chi(dict(ev[0])) == "Giuliana Vigogna, regia di Leonardo Lidi")
 prova("…ma non per un altro titolo sulla stessa pagina", P.chi({"artista": "Amleto", "fonte": "https://teatro.it/ciliegi", "descrizione": "x"}) == "")
 prova("…e un «chi» scritto a mano vince", P.chi({"chi": "Tizio Caio", "artista": "Il giardino dei ciliegi", "fonte": "https://teatro.it/ciliegi"}) == "Tizio Caio")
@@ -85,5 +87,9 @@ with tempfile.TemporaryDirectory() as tmp:
     prova("giro: la seconda volta niente da rileggere", lette == ["https://teatro.it/ciliegi"])
     CC.file_di = vero
 
+mm = {"https://a.it/1": {"chi": "Anna Verdi", "titolo": "Uno"}, "https://a.it/2": {"chi": "Luca Neri", "titolo": "Due", "verificato": True}}
+prova("elenco dei crediti da verificare", list(C.da_verificare(mm)) == ["https://a.it/1"])
+C.segna(mm, ["https://a.it/1"], "scartato")
+prova("uno scartato a mano non è più da verificare e non si rilegge", C.da_verificare(mm) == {} and mm["https://a.it/1"]["scartato"])
 print("prova_crediti_pagine: " + ("riuscita" if not DIFETTI else "FALLITA"))
 sys.exit(1 if DIFETTI else 0)

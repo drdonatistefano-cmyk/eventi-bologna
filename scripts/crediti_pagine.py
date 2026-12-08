@@ -158,11 +158,44 @@ def principale(sigle, scarica, permesso, attesa=0.2):
     os.makedirs(os.path.dirname(FILE), exist_ok=True)
     json.dump(memoria, open(FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     trovati = sum(1 for _, e in lavoro if memoria.get(e["fonte"], {}).get("chi"))
-    print(f"crediti dalle pagine: {len(lavoro)} pagine lette, {trovati} con nomi")
+    print(f"crediti dalle pagine: {len(lavoro)} pagine lette, {trovati} con nomi — da verificare a mano: {len(da_verificare(memoria))} (python3 scripts/crediti_pagine.py --da-verificare)")
+    if da_verificare(memoria) and os.environ.get("GITHUB_ACTIONS"):
+        print(f"::warning::{len(da_verificare(memoria))} crediti nuovi da verificare a mano prima che si vedano (scripts/crediti_pagine.py --da-verificare)")
     for s, e in lavoro:
         c = memoria.get(e["fonte"], {})
         print(f"  {s} {e['id']} | {e['artista'][:45]} | {c.get('chi') or '—'} {('(' + c['nota'] + ')') if c.get('nota') else ''}")
     return trovati
+
+
+def da_verificare(memoria):
+    return {u: v for u, v in memoria.items() if v.get("chi") and not (v.get("verificato") or v.get("a_mano") or v.get("scartato"))}
+
+
+def segna(memoria, voci, come):
+    """come = "verificato" (si mostra) oppure "scartato" (non si mostra e non si rilegge più)"""
+    n = 0
+    for u in voci:
+        if u in memoria:
+            if come == "verificato": memoria[u]["verificato"] = True
+            else: memoria[u].update(chi="", scartato=True, nota="scartato a mano")
+            n += 1
+    return n
+
+
+if __name__ == "__main__" and sys.argv[1:2] in (["--da-verificare"], ["--verifica"], ["--scarta"]):
+    # REGOLA 8/12/2026: un nome letto da una pagina entra nel riquadro SOLO dopo il controllo a mano (8/12: su 75 trovati
+    # 49 erano sbagliati). python3 scripts/crediti_pagine.py --da-verificare        elenco con la pagina da aprire
+    #                     python3 scripts/crediti_pagine.py --verifica URL …       giusti: si mostrano
+    #                     python3 scripts/crediti_pagine.py --scarta URL …         sbagliati: mai più
+    memoria = json.load(open(FILE, encoding="utf-8")) if os.path.exists(FILE) else {}
+    if sys.argv[1] == "--da-verificare":
+        dv = da_verificare(memoria)
+        for u, v in dv.items(): print(f"{v['titolo'][:45]:45} | {v['chi']} | {u}")
+        print(f"crediti da verificare a mano: {len(dv)}")
+        sys.exit(0)
+    n = segna(memoria, sys.argv[2:], "verificato" if sys.argv[1] == "--verifica" else "scartato")
+    json.dump(memoria, open(FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f"{n} voci segnate"); sys.exit(0)
 
 
 if __name__ == "__main__":
