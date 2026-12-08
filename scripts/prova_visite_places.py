@@ -17,6 +17,11 @@ finto = {"https://torre.it/": ("nessuna", "", 0), "https://chiesa.it/": ("calend
 r = {l["nome"]: VP.esito_luogo(l, datetime.date(2026, 12, 8), lambda s, o: finto[s]) for l in L}
 ok = ok and r["Torre"]["esito"] == "su prenotazione" and r["Chiesa"]["esito"] == "calendario" and r["Chiesa"]["pagina"].endswith("/visite")
 ok = ok and VP.CL.date_future("Visite guidate: 12 dicembre, 19 dicembre 2026", datetime.date(2026, 12, 8)) == 2
+pf = os.path.join(d, "vf.json")
+n = VP.in_lettura("bo", list(r.values()), pf) + VP.in_lettura("bo", list(r.values()), pf)
+import json as _j
+c = _j.load(open(pf))["bo"]
+ok = ok and n == 1 and len(c) == 1 and c[0]["luogo"] == "Chiesa" and c[0]["url"].endswith("/visite") and c[0]["max"] == 12
 shutil.rmtree(d)
 print("prova_visite_places: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

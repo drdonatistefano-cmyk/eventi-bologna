@@ -115,7 +115,25 @@ def applica(sigla, risultati):
     if nuovi:
         json.dump(f, open(CL.FONTI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         open(CL.FONTI, "a", encoding="utf-8").write("\n")
+    in_lettura(sigla, risultati)
     return nuovi
+
+
+def in_lettura(sigla, risultati, percorso=None):
+    """Le stesse pagine anche in dati/visite_fonti.json, così visite_siti.py le legge ogni settimana: metodo «elenco»
+    con i link evento standard, al massimo 12 pagine, luogo = il luogo di Places. Restituisce quante ne ha aggiunte."""
+    p = percorso or os.path.join(RADICE, "dati", "visite_fonti.json")
+    conf = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    L = conf.setdefault(sigla, [])
+    noti = {u.rstrip("/") for c in L for u in ([c["url"]] if isinstance(c["url"], str) else c["url"])}
+    n = 0
+    for r in risultati:
+        if r["esito"] != "calendario" or not r["pagina"].startswith("https://") or r["pagina"].rstrip("/") in noti: continue
+        noti.add(r["pagina"].rstrip("/")); n += 1
+        L.append({"nome": f"{r['nome']} – visite guidate", "comune": r["comune"], "metodo": "elenco", "url": r["pagina"], "max": 12,
+                  "luogo": r["nome"], "solo_visite": True, "da_places": r["slug"]})
+    if n: json.dump(conf, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return n
 
 
 def main(a):

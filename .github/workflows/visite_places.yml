@@ -12,9 +12,6 @@ on:
         description: "sigle separate da spazi (vuoto = tutte le province di Events)"
         required: false
         default: ""
-  push:   # 8/12/2026: il primo giro parte dal ramo di lavoro (workflow_dispatch vuole il flusso su main)
-    branches: ["claude/events-schede-rm-na-ve-le"]
-    paths: [".github/workflows/visite_places.yml", "scripts/visite_places.py"]
 permissions:
   contents: write
 concurrency: { group: "visite-places", cancel-in-progress: false }
@@ -63,4 +60,4 @@ jobs:
           mkdir -p dati/visite_places && cp /tmp/visite/*.json dati/visite_places/ 2>/dev/null || true
           python3 scripts/visite_places.py --tutte --solo-applica
       - name: Salva
-        run: bash scripts/salva.sh "Visite guidate dai luoghi di Places $(date +%F)" dati/visite_places dati/fonti.json
+        run: bash scripts/salva.sh "Visite guidate dai luoghi di Places $(date +%F)" dati/visite_places dati/fonti.json dati/visite_fonti.json
