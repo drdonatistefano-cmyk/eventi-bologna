@@ -34,6 +34,17 @@ prova("titolo con accenti e maiuscole diverse",
 cl = C.crediti(C.testo_pagina("<main><h2>Concerto di Natale</h2><p>Orchestra del Teatro, direttore Riccardo Frizza</p></main>"), "Concerto di Natale", "Classica")
 prova(f"classica: «dirige» («{cl}»)", cl == "dirige Riccardo Frizza")
 
+prova("«il film di Roman Polanski» non è la regia dello spettacolo",
+      "Polanski" not in C.crediti(C.testo_pagina("<main><h2>Le Dieu du carnage</h2><p>con Alessia Giuliani e Andrea Di Casa</p><p>Dal testo portato al cinema nel film di Roman Polanski</p></main>"), "Le Dieu du carnage", "Teatro"))
+prova("personaggio storico con gli anni fra parentesi: no",
+      C.crediti(C.testo_pagina("<main><h2>Boemia</h2><p>diretta da Hans von Bülow (1830-1894) nella prima</p></main>"), "Boemia", "Classica") == "")
+mem = {"https://s.it/a": {"chi": "dirige Nikolai Lugansky", "titolo": "Uno"}, "https://s.it/b": {"chi": "dirige Nikolai Lugansky", "titolo": "Due"},
+       "https://s.it/c": {"chi": "regia di Anna Verdi", "titolo": "Tre"}, "https://altro.it/d": {"chi": "dirige Nikolai Lugansky", "titolo": "Quattro"}}
+prova("nome ripetuto su due spettacoli dello stesso sito: scartato da tutti e due", C.scarta_ripetuti(mem) == 2
+      and not mem["https://s.it/a"]["chi"] and mem["https://s.it/a"]["scartato"] and mem["https://s.it/c"]["chi"] and mem["https://altro.it/d"]["chi"])
+prova("una pagina scartata non si rilegge mai", C.da_leggere([{"artista": "Uno", "genere": "Teatro", "fonte": "https://s.it/a", "descrizione": "x"}], mem, "2027-06-01") == [])
+prova("mentelocale non si apre (colonna con gli altri spettacoli)", any("mentelocale" in x for x in C.MAI))
+
 ev = [{"id": "e1", "artista": "Il giardino dei ciliegi", "genere": "Teatro", "fonte": "https://teatro.it/ciliegi", "descrizione": "Spettacolo."},
       {"id": "e2", "artista": "Rossi - Il monologo", "genere": "Teatro", "fonte": "https://teatro.it/rossi", "descrizione": "Spettacolo."},
       {"id": "e3", "artista": "Stagione", "genere": "Teatro", "fonte": "https://teatro.it/stagione", "descrizione": "x"},

@@ -70,6 +70,8 @@ def crediti(testo, titolo, genere=""):
         for m in rx.finditer(pezzo):
             for n in re.split(r"\s*(?:,|\be\b|\bed\b|&)\s*", m.group(1)):
                 n = n.strip()
+                if P.FILM.search(pezzo[max(0, m.start() - 40):m.start()]): break    # «il film di Roman Polanski»: non è la regia dello spettacolo
+                if re.match(r"\s*\(\s*\d{4}", pezzo[pezzo.find(n, m.start()) + len(n):][:12]): continue   # «Hans von Bülow (1830-1894)»: personaggio storico
                 if n and P.buono(n, titolo) and all(n not in v for v in ruoli.values()):
                     ruoli[ruolo].append(n)
     con = ruoli["con"][:3]
@@ -82,6 +84,25 @@ def crediti(testo, titolo, genere=""):
         parti.append("dirige " + ruoli["dirige"][0])
     t = ", ".join(parti)
     return t if len(t) <= 80 else t[:80].rsplit(",", 1)[0]
+
+
+def scarta_ripetuti(memoria):
+    """Un nome trovato per due spettacoli diversi dello stesso sito viene da una parte comune della pagina (colonna con
+    gli altri titoli, piede, pubblicità): si scarta da tutti (8/12/2026: «dirige Nikolai Lugansky» su sei concerti di
+    Ferrara Musica, Marisa Laurito su venti schede di mentelocale)."""
+    from urllib.parse import urlsplit
+    visti = {}
+    for u, v in memoria.items():
+        for n in re.split(r",\s*|\s+e\s+|regia di |dirige ", v.get("chi") or ""):
+            n = n.strip()
+            if n: visti.setdefault((urlsplit(u).netloc, n), set()).add(norm(v.get("titolo")))
+    tolti = 0
+    for u, v in memoria.items():
+        nomi = [n.strip() for n in re.split(r",\s*|\s+e\s+|regia di |dirige ", v.get("chi") or "") if n.strip()]
+        if any(len(visti[(urlsplit(u).netloc, n)]) > 1 for n in nomi):
+            v["chi"], v["nota"], v["scartato"] = "", "nome ripetuto su più spettacoli dello stesso sito", True
+            tolti += 1
+    return tolti
 
 
 def da_leggere(eventi, memoria, oggi):
@@ -97,13 +118,15 @@ def da_leggere(eventi, memoria, oggi):
         if not u.startswith("http") or any(x in u for x in MAI) or u in viste: continue
         if len(titoli_per_fonte.get(u, ())) > 1: continue                         # una pagina per più spettacoli: no
         c = memoria.get(u)
+        if c and c.get("scartato"): continue                                      # scartato (ripetuto o a mano): mai più
         if c and (c.get("chi") or (datetime.date.fromisoformat(c.get("visto", oggi)) + datetime.timedelta(days=RIPROVA_GIORNI)).isoformat() > oggi):
             continue
         viste.add(u); out.append(e)
     return out
 
 
-MAI = ("ticketone.", "eventim.", "dice.fm", "songkick.", "facebook.", "instagram.", "vivaticket.", "ticketmaster.", "fever", "xceed.")
+MAI = ("ticketone.", "eventim.", "dice.fm", "songkick.", "facebook.", "instagram.", "vivaticket.", "ticketmaster.", "fever", "xceed.",
+       "mentelocale.")   # 8/12/2026: mentelocale ha una colonna con gli altri spettacoli: i loro nomi finivano su tutte le schede
 
 
 def principale(sigle, scarica, permesso, attesa=0.2):
@@ -131,6 +154,7 @@ def principale(sigle, scarica, permesso, attesa=0.2):
     with ThreadPoolExecutor(8) as ex:
         for u, r in ex.map(uno, lavoro):
             memoria[u] = r
+    scarta_ripetuti(memoria)
     os.makedirs(os.path.dirname(FILE), exist_ok=True)
     json.dump(memoria, open(FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     trovati = sum(1 for _, e in lavoro if memoria.get(e["fonte"], {}).get("chi"))
