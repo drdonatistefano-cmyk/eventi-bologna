@@ -6,6 +6,9 @@ Per ogni scheda degli Spettacoli vuota (schede_vuote.vuota) si cerca, in tutte l
 (lettere e cifre, senza maiuscole) e una descrizione buona; se c'è, la si copia. Non si copiano descrizioni che nominano
 una sala («al Teatro Verdi», «porta al …», «produzione Teatro …»): in un'altra città sarebbero sbagliate.
 
+Prima delle descrizioni delle altre città vale dati/spettacoli_a_mano.json (titolo → descrizione verificata, scritta a
+mano per gli spettacoli in tournée che nessuna fonte descrive): resta anche quando i giri rifanno le schede.
+
 Uso: import descrizioni_gemelle; descrizioni_gemelle.applica(eventi)   (aggiorna.py lo fa a ogni giro)
      python3 scripts/descrizioni_gemelle.py      applica a tutti gli eventi.js delle città
 Prova: scripts/prova_descrizioni_gemelle.py.
@@ -45,6 +48,11 @@ def libreria(altri=None):
             try: altri += _carica(p)
             except Exception: pass
     lib = {}
+    try:
+        for t, d in json.load(open(os.path.join(R, "dati", "spettacoli_a_mano.json"), encoding="utf-8")).items():
+            if not t.startswith("_"): lib[norm(t)] = d
+    except FileNotFoundError:
+        pass
     for e in altri:
         k = norm(e.get("artista"))
         if len(k) >= 6 and buona(e): lib.setdefault(k, e["descrizione"].strip())
