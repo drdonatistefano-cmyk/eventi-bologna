@@ -19,7 +19,7 @@ concurrency: { group: eventi-auto, cancel-in-progress: false }
 jobs:
   visite:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

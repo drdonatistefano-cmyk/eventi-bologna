@@ -22,6 +22,10 @@ n = VP.in_lettura("bo", list(r.values()), pf) + VP.in_lettura("bo", list(r.value
 import json as _j
 c = _j.load(open(pf))["bo"]
 ok = ok and n == 1 and len(c) == 1 and c[0]["luogo"] == "Chiesa" and c[0]["url"].endswith("/visite") and c[0]["max"] == 12
+r2 = [dict(r["Chiesa"], nome="A", pagina="https://portale.it/natale"), dict(r["Chiesa"], nome="B", pagina="https://portale.it/natale")]
+pf2 = os.path.join(d, "vf2.json"); VP.in_lettura("fi", r2, pf2)
+c2 = _j.load(open(pf2))["fi"]
+ok = ok and len(c2) == 1 and c2[0].get("luogo_da_evento") and "luogo" not in c2[0]
 shutil.rmtree(d)
 print("prova_visite_places: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

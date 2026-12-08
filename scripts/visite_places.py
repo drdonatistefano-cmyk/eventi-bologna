@@ -126,12 +126,21 @@ def in_lettura(sigla, risultati, percorso=None):
     conf = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
     L = conf.setdefault(sigla, [])
     noti = {u.rstrip("/") for c in L for u in ([c["url"]] if isinstance(c["url"], str) else c["url"])}
+    # una pagina trovata da più luoghi è un portale (es. l'articolo di Natale di destinationflorence.com per 94 luoghi):
+    # lì il luogo si legge da ogni visita, non si scrive quello del primo luogo
+    quanti = {}
+    for r in risultati:
+        if r["esito"] == "calendario": quanti[r["pagina"].rstrip("/")] = quanti.get(r["pagina"].rstrip("/"), 0) + 1
     n = 0
     for r in risultati:
         if r["esito"] != "calendario" or not r["pagina"].startswith("https://") or r["pagina"].rstrip("/") in noti: continue
         noti.add(r["pagina"].rstrip("/")); n += 1
-        L.append({"nome": f"{r['nome']} – visite guidate", "comune": r["comune"], "metodo": "elenco", "url": r["pagina"], "max": 12,
-                  "luogo": r["nome"], "solo_visite": True, "da_places": r["slug"]})
+        if quanti[r["pagina"].rstrip("/")] > 1:
+            L.append({"nome": f"{urllib.parse.urlparse(r['pagina']).netloc.replace('www.', '')} – visite guidate", "comune": r["comune"],
+                      "metodo": "elenco", "url": r["pagina"], "max": 30, "luogo_da_evento": True, "solo_visite": True, "da_places": "più luoghi"})
+        else:
+            L.append({"nome": f"{r['nome']} – visite guidate", "comune": r["comune"], "metodo": "elenco", "url": r["pagina"], "max": 12,
+                      "luogo": r["nome"], "solo_visite": True, "da_places": r["slug"]})
     if n: json.dump(conf, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return n
 
