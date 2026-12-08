@@ -466,6 +466,12 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro de' Servi (Roma) – programma](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | teatro | spettacoli | domenica e mercoledì |
 | [Baia incantata (Valmontone) – programma](https://magicland.it/it/eventi) | teatro | spettacoli | domenica e mercoledì |
 
+## Verona
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro Ristori (Verona) – calendario](https://www.teatroristori.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Napoli
 
 | fonte | tipo | copre | controllo |
@@ -547,6 +553,12 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [teatro dell'Arca (Genova) – programma](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/) | teatro | spettacoli | domenica e mercoledì |
 | [Cinema teatro Verdi (Genova) – eventi dal vivo](https://verditeatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
 
+## Bari
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro Petruzzelli (Bari) – stagione](https://www.fondazionepetruzzelli.it/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Lecce
 
 | fonte | tipo | copre | controllo |
@@ -559,6 +571,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cantieri Teatrali Koreja (Lecce) – programma](https://www.teatrokoreja.it/laboratori-teatrali-di-koreja-stagione-26_27/) | teatro | spettacoli | domenica e mercoledì |
 | [NASCA il teatro (Lecce) – programma](https://www.ippolitochiarello.it/progetto-unica-nasca/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Politeama Greco (San Cesario di Lecce) – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Palermo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Al Massimo (Palermo) – fuori abbonamento](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | teatro | spettacoli | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -1017,3 +1036,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro dell'Ortica (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (5 date nei prossimi sei mesi)
 - **teatro dell'Arca (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi)
 - **Cinema teatro Verdi (Genova) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-08 (32 date nei prossimi sei mesi)
+- **Teatro Ristori (Verona) – calendario**: 8/12/2026: accensione di Verona (fonte già letta in locali_sito.json)
+- **Teatro Petruzzelli (Bari) – stagione**: 8/12/2026: accensione di Bari (fonte già letta in locali_sito.json)
+- **Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana**: 8/12/2026: accensione di Palermo
+- **Teatro Al Massimo (Palermo) – fuori abbonamento**: 8/12/2026: accensione di Palermo
