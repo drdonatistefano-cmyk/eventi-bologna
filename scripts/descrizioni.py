@@ -8,6 +8,9 @@ Prove: prova_verifica.py.
 """
 import glob, json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import testi as _TX
+
 GENERICHE = [
     r"^Concerto\.?$",
     r"^Concerto dal vivo\.?$",
@@ -29,7 +32,8 @@ SOGLIA_ERRORE = 0.02
 
 def generica(testo):
     t = (testo or "").strip()
-    return not t or any(re.search(p, t) for p in GENERICHE)
+    # 8/12/2026: un testo copiato in inglese o spagnolo vale come generico (va scritto in italiano)
+    return not t or any(re.search(p, t) for p in GENERICHE) or not _TX.italiano(t)
 
 
 def generiche(eventi):

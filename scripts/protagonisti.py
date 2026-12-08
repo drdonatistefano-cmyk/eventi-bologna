@@ -99,6 +99,14 @@ try:
 except OSError:
     A_MANO = []
 
+# 8/12/2026 (Stefano: «guarda che ci siano gli autori e gli interpreti»): regia e interpreti letti dalla pagina dello
+# spettacolo da scripts/crediti_pagine.py, quando la descrizione (spesso tagliata dalla fonte) non dà nomi.
+# Valgono solo per lo stesso titolo: una pagina riusata per un altro spettacolo non porta nomi.
+try:
+    CREDITI = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "dati", "crediti_pagine.json"), encoding="utf-8"))
+except (OSError, ValueError):
+    CREDITI = {}
+
 def chi(e):
     if (e.get("chi") or "").strip(): return e["chi"].strip()
     c = _chi_regole(e)
@@ -106,6 +114,8 @@ def chi(e):
     d = unicodedata.normalize("NFC", e.get("descrizione") or "")
     for nome, testo in A_MANO:
         if nome and nome in d: return testo
+    k = CREDITI.get(e.get("fonte") or "")
+    if k and k.get("chi") and norm(k.get("titolo")) == norm(e.get("artista")): return k["chi"]
     return ""
 
 def _chi_regole(e):

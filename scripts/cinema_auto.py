@@ -267,6 +267,7 @@ def titolo_pulito(t):
     t = re.sub(r"\s[-–]\s(rassegna|festival|cineforum|evento|anteprima|ingresso|domenica|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|alla presenza|incontro|proiezione|v\.?o\.?|versione|in lingua)\b.*$", "", t, flags=re.I)
     t = re.sub(r"\s*\((v\.?o\.?|vos|versione originale|in lingua originale|sottotitolato|4k|restaurato)[^)]*\)\s*$", "", t, flags=re.I)
     t = re.sub(r"\s+(autism friendly|in lingua originale|v\.?o\.?s?\.?)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+(in|in versione|in lingua)\s*$", "", t, flags=re.I)   # 8/12/2026: resto di «… in versione originale»
     t = re.sub(r"\s*\+\s.*$", "", t)
     return t.strip(" -–") or (t or "")
 
@@ -356,7 +357,7 @@ def leggi_cinemap(h, pagina, oggi):
         if g < oggi or g > oggi + datetime.timedelta(days=7):
             continue
         vo = bool(re.search(r"(?i)\b(original version|versione originale|v\.o\.|sottotitol|subtitled)\b", nome))
-        titolo = re.sub(r"(?i)\s*[-–(]?\s*(original version|versione originale|v\.o\.?s?|sottotitolato|subtitled)\)?\s*$", "", nome).strip() or nome
+        titolo = re.sub(r"(?i)\s*[-–(]?\s*(in\s+)?(original version|versione originale|lingua originale|v\.o\.?s?|sottotitolato|subtitled)\)?\s*$", "", nome).strip() or nome   # 8/12/2026: anche «in versione originale» (Firenze: restava «Rocky in»)
         lingua = re.search(r'"inLanguage":"([a-z]{2})"', coda)
         offerta = re.search(r'"offers":\{"@type":"Offer","url":"([^"]+)"', coda)
         f = film.setdefault(chiave(titolo), {"titolo": titolo, "orari": [], "giorni": {}, "versione": "", "genere": "", "regia": "", "_vo": set(), "_tutti": set()})

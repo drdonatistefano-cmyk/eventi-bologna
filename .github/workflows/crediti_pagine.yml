@@ -1,0 +1,33 @@
+name: Crediti dalle pagine
+# 8/12/2026 (Stefano: «guarda che ci siano gli autori e gli interpreti»): per gli spettacoli di Teatro e Classica senza
+# nomi apre una volta la pagina «fonte» (robots.txt permettendo, mai TicketOne/DICE) e salva regia e interpreti in
+# dati/crediti_pagine.json; protagonisti.py li mostra nel riquadro. Gratis: solo le pagine dei teatri e delle agende.
+# Lunedì dopo la lettura automatica (giro a costo basso: si leggono solo le pagine nuove) o a mano con dati/crediti_pagine.txt.
+on:
+  schedule:
+    - cron: "17 7 * * 1"   # lunedì alle 8:17 ora italiana (inverno), dopo «Eventi e mostre automatici»
+  push:
+    branches: ["claude/events-*"]
+    paths: ["dati/crediti_pagine.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: crediti-pagine-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  crediti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Crediti
+        run: |
+          S=$(grep -v '^#' dati/crediti_pagine.txt 2>/dev/null | tr -s ' \n' ' ')
+          [ -n "$S" ] || S=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(' '.join(C.TUTTE))")
+          python3 -u scripts/crediti_pagine.py $S
+      - name: Salva
+        run: bash scripts/salva.sh "Crediti dalle pagine (regia e interpreti) $(date +%F)" dati/crediti_pagine.json

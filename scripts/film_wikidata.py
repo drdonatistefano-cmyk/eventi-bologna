@@ -128,7 +128,7 @@ def arricchisci(d, log, scarica, attesa=0.5):
     for s in d.get("sale", []):
         for f in s.get("film", []):
             u = f.get("scheda", "")
-            if not u.startswith("https://it.wikipedia.org/wiki/") or (f.get("genere") and f.get("regia")):
+            if not u.startswith("https://it.wikipedia.org/wiki/") or (f.get("genere") and f.get("regia") and f.get("interpreti")):   # 8/12/2026 (Stefano: «guarda che ci siano gli autori e gli interpreti»): anche gli interpreti
                 continue
             c = cache.get(u)
             vecchio = c is not None and not c.get("regia") and not c.get("genere") and \

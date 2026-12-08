@@ -168,13 +168,7 @@ def nuovo(artista, d, fino, ora, luogo, citta, genere, tipo, url, disp, fonte):
             "disp": disp, "disp_nota": "", "disp_verificata": OGGI if disp != "da verificare" else "", "sito_luogo": ""}
 
 
-IT = set("il lo la i gli le di da del della dei delle con per tra fra un una che e è al alla nel nella sul sulla ogni serata".split())
-STRANIERE = set("the and with for night join taking over our your this you we el los las una noche vuelve con nuestra fiesta der die das und".split()) - {"una", "con"}
-def italiano(t):
-    """8/12/2026: la frase è in italiano? (parole comuni italiane contro inglesi, spagnole, tedesche)"""
-    w = re.findall(r"[a-zàèéìòù]+", (t or "").lower())
-    f = sum(x in STRANIERE for x in w)
-    return not (f >= 2 and f > sum(x in IT for x in w))
+from testi import IT, STRANIERE, italiano  # 8/12/2026: in comune con aggiorna.py (scripts/testi.py)
 
 
 def descr_nomi(nomi, titolo, genere, stile=""):
