@@ -1,5 +1,5 @@
 """Film completati a mano (dati/film_a_mano.json), 8/12/2026: per i titoli che mymovies, Wikipedia e Wikidata non
-riconoscono la scheda mostrava solo il titolo. Si riempiono solo i campi vuoti (genere, regia, paese, anno).
+riconoscono la scheda mostrava solo il titolo. Si riempiono solo i campi vuoti (genere, regia, paese, anno, durata, descrizione).
 Uso: import film_a_mano; film_a_mano.applica(d) su un dizionario con "sale" → "film";
      python3 scripts/film_a_mano.py   applica a tutti i cinema.js delle città."""
 import glob, json, os, re
@@ -40,7 +40,7 @@ def applica(d, tab=None):
         for f in s.get("film", []):
             v = cerca(f.get("titolo"), tab)
             if not v: continue
-            for c in ("genere", "regia", "paese", "anno"):
+            for c in ("genere", "regia", "paese", "anno", "durata", "descrizione"):
                 if v.get(c) and not f.get(c):
                     f[c] = v[c]; n += 1
     return n

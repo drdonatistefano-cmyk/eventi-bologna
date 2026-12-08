@@ -77,6 +77,48 @@ def applica(eventi, lib=None):
     return n
 
 
+# 8/12/2026 23:50 (Stefano: «trova quelle info e fai le sintesi nelle schede»): le descrizioni scritte a mano valgono anche
+# per Mostre (titolo), Visite guidate e Club (artista); qui solo quelle a mano, mai copiate da altre città.
+FILE_SEZIONI = (("mostre.js", "mostre", "Mostre", "titolo"), ("visite.js", "visite", "Visite guidate", "artista"),
+                ("serate.js", "serate", "Club", "artista"), ("incontri.js", "incontri", "Incontri", "artista"))
+
+
+def a_mano():
+    lib = {}
+    try:
+        for t, d in json.load(open(os.path.join(R, "dati", "spettacoli_a_mano.json"), encoding="utf-8")).items():
+            if not t.startswith("_"): lib[norm(t)] = d["descrizione"] if isinstance(d, dict) else d
+    except FileNotFoundError:
+        pass
+    return lib
+
+
+def applica_sezione(schede, sezione, campo, lib=None):
+    """Completa con le descrizioni a mano le schede vuote di una sezione diversa dagli Spettacoli; quante."""
+    lib = a_mano() if lib is None else lib
+    n = 0
+    for e in schede:
+        if SV.vuota(sezione, e) and lib.get(norm(e.get(campo))):
+            e["descrizione"] = lib[norm(e.get(campo))]; n += 1
+    return n
+
+
+def main_sezioni():
+    lib = a_mano(); tot = 0
+    for nome, chiave, sezione, campo in FILE_SEZIONI:
+        for p in [os.path.join(R, nome)] + sorted(glob.glob(os.path.join(R, "*", nome))):
+            if not os.path.exists(p): continue
+            s = open(p, encoding="utf-8").read(); pre = s[:s.index("{")]
+            d = json.loads(s[s.index("{"):s.rindex("}") + 1].replace("<\\/", "</"))
+            n = applica_sezione(d.get(chiave, []), sezione, campo, lib)
+            if not n: continue
+            open(p, "w", encoding="utf-8").write(pre + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n")
+            j = p[:-3] + ".json"
+            if os.path.exists(j): json.dump(d[chiave], open(j, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print(f"{os.path.relpath(p, R)}: {n} descrizioni a mano"); tot += n
+    return tot
+
+
 def main():
     lib = libreria(); tot = 0
     for p in [os.path.join(R, "eventi.js")] + sorted(glob.glob(os.path.join(R, "*", "eventi.js"))):
@@ -90,6 +132,7 @@ def main():
             if os.path.exists(j): json.dump(d["eventi"], open(j, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print(f"{os.path.relpath(p, R)}: {n} descrizioni copiate"); tot += n
     print(f"descrizioni_gemelle: {tot} schede completate")
+    print(f"descrizioni_gemelle: {main_sezioni()} schede di mostre, visite e club completate a mano")
 
 
 if __name__ == "__main__":

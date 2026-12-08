@@ -150,6 +150,8 @@ def mostre(src, oggi, out):
     # 28/11/2026: --minimo N per le province nuove con poche mostre vere (Forlì-Cesena ne ha 3): si scrive solo a mano, mai nei flussi
     min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 5
     if len(unici) < min_m: print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
+    import descrizioni_gemelle as _GMm   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le mostre
+    print(f"Mostre completate a mano: {_GMm.applica_sezione(unici, 'Mostre', 'titolo')}")
     blob = json.dumps({"aggiornato": oggi, "mostre": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     open(out, "w", encoding="utf-8").write("window.MOSTRE_DATA=" + blob + ";\n")
     json.dump(unici, open("mostre.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
