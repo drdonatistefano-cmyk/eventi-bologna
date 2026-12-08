@@ -623,6 +623,12 @@ def main():
         film_wikidata.arricchisci(d, log, scarica)
     except Exception as e:
         log.append(f"wikidata non letta: {e}")
+    # 8/12/2026 (Stefano: «devi completare le schede vuote»): film che nessuna fonte riconosce, completati a mano
+    try:
+        import film_a_mano
+        log.append(f"film a mano: {film_a_mano.applica(d)} campi completati")
+    except Exception as e:
+        log.append(f"film a mano non applicati: {e}")
     # 5/12/2026: un film di rassegna che resta senza genere e regia dice almeno di quale rassegna fa parte
     for s in d["sale"]:
         for f in s["film"]:

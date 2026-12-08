@@ -64,6 +64,13 @@ def controlla(guida, cartella):
                 g = [x for x in r if x[1]]
                 esiti.append(("errore" if g else "ok", f"Events {citta}: qualità dei testi",
                               f"{len(g)} errori (es. {'; '.join(f'{i} {t}' for t, _g, i, _x in g[:3])}); elenco: python3 scripts/qualita_dati.py" if g else "frasi intere, niente dati grezzi, date sane, nessun doppione"))
+            import completezza as K   # 8/12/2026 (Stefano: «non deve accadere che una provincia esca incompleta»)
+            acc = K.attive(); sp = K.sale_principali(); fo = K.fonti_sorvegliate()
+            for s, (nome, cart) in K.C.TUTTE.items():
+                if s not in acc: continue
+                p = K.controlla(s, cart, sp, fo)
+                esiti.append(("errore" if p else "ok", f"Events {nome}: provincia completa",
+                              "; ".join(p) + "; elenco: python3 scripts/completezza.py" if p else "spettacoli, mostre, cinema, club e sale principali"))
         return esiti
     finally:
         srv.shutdown()

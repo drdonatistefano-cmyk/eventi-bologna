@@ -13,7 +13,7 @@ Scrive window.SERATE_DATA={"aggiornato","fonte","serate":[...]} con lo stesso fo
 eventi (genere "Serate e club"): la pagina le unisce agli spettacoli e salta quelle già presenti
 (stesso giorno e stesso locale). Non tocca eventi.js.
 """
-import datetime, html, json, re, sys, time, urllib.request
+import datetime, os, html, json, re, sys, time, urllib.request
 
 UA = "AchEventsGuide/1.0 (+https://achevents.com)"
 CITTA = {"bo": ("bologna", "Bologna", "serate.js"), "mi": ("milan", "Milano", "milano/serate.js"),
@@ -90,6 +90,39 @@ def nomi_dal_titolo(titolo):
     return [x for x in pezzi if 1 < len(x) <= 40 and not vieta.match(x)][:5]
 
 
+def lineup_pagina(h):
+    """8/12/2026 (schede vuote di Roma e Napoli): la pagina della singola serata dice «Lineup: DE:MA, Ireen Amnes, David
+    August.» nella sua descrizione anche quando il calendario del mese non dà i nomi. Restituisce i nomi (al massimo 5)."""
+    m = re.search(r'name=["\']description["\'][^>]*content=["\']([^"\']*)', h or "", re.I) or \
+        re.search(r'property=["\']og:description["\'][^>]*content=["\']([^"\']*)', h or "", re.I)
+    if not m: return []
+    l = re.search(r"Lineup:\s*(.+?)(?:\.\s|\.$|\s\d+ going)", html.unescape(m.group(1)))
+    if not l: return []
+    vieta = re.compile(r"^(tba|tbc|special guests?|guests?|more|and more|resident djs?)$", re.I)
+    nomi = [re.sub(r"\s*\((?:[A-Z]{2,3})\)$", "", x).strip(" .") for x in l.group(1).split(",")]
+    return [x for x in nomi if 1 < len(x) <= 40 and not vieta.match(x)][:5]
+
+
+MAX_PAGINE_SERATA = 80   # pagine di singole serate aperte a ogni giro (solo quelle senza nomi), con una pausa
+
+
+def completa_nomi(righe, scarica_, pausa=1.0):
+    """per le serate senza nomi (descrizione «Serata di musica elettronica al …») apre la loro pagina e prende la lineup"""
+    aperte = 0
+    for r in righe:
+        if " con " in r["descrizione"] or "technoairlines.com/event/" not in r["fonte"] or aperte >= MAX_PAGINE_SERATA:
+            continue
+        aperte += 1
+        try:
+            nomi = lineup_pagina(scarica_(r["fonte"]))
+        except Exception:
+            continue
+        if nomi:
+            r["descrizione"] = descrizione_serata(r["artista"], r["luogo"], nomi, r["ora"])
+        if pausa: time.sleep(pausa)
+    return aperte
+
+
 def descrizione_serata(titolo, luogo, artisti, ora):
     """Descrizione della serata: chi suona (dai dati della pagina o dal titolo) e dove; mai solo «Serata di musica elettronica.»."""
     nomi = artisti or nomi_dal_titolo(titolo)
@@ -141,6 +174,23 @@ def mesi(n=3):
         d = (d + datetime.timedelta(days=32)).replace(day=1)
 
 
+SERATE_A_MANO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "serate_a_mano.json")
+
+
+def a_mano(righe, tabella=None):
+    """8/12/2026, Stefano: «Devi completare le schede vuote.» serate.js si riscrive a ogni giro, quindi le descrizioni
+    verificate a mano stanno in dati/serate_a_mano.json (chiave: l'indirizzo «fonte» della serata) e si rimettono qui.
+    Restituisce quante serate ha completato."""
+    if tabella is None:
+        try: tabella = json.load(open(SERATE_A_MANO, encoding="utf-8"))
+        except FileNotFoundError: tabella = {}
+    n = 0
+    for r in righe:
+        d = tabella.get(r.get("fonte") or "")
+        if d and r.get("descrizione") != d: r["descrizione"] = d; n += 1
+    return n
+
+
 def scrivi(chiave, righe):
     _, capo, file = CITTA[chiave]
     oggi = datetime.date.today().isoformat()
@@ -152,6 +202,7 @@ def scrivi(chiave, righe):
         vis.add(k); vis.add(k2); out.append(r)
     pref = "s" + chiave
     for i, r in enumerate(out, 1): r["id"] = f"{pref}{i:03d}"
+    a_mano(out)
     d = {"aggiornato": oggi, "fonte": "technoairlines.com, clubbel.com", "serate": out}
     open(file, "w", encoding="utf-8").write("window.SERATE_DATA=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
     luoghi = len({r["luogo"] for r in out})
@@ -311,6 +362,8 @@ def main():
             except Exception as ex:
                 print("errore", url, ex); errori += 1
             time.sleep(2)
+        try: completa_nomi(righe, scarica)   # 8/12/2026: lineup dalla pagina della serata quando il calendario non la dà
+        except Exception as ex: print("lineup", ch, ex)
         try: righe += clubbel(ch)   # 7/12/2026: le discoteche e le sale da ballo della Romagna
         except Exception as ex: print("clubbel", ch, ex)
         if lette == 0 and not righe:

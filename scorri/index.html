@@ -62,12 +62,13 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 header{background:rgba(246,239,228,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:0;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(60,40,20,.06)}
 #cittab{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:750;font-size:14px;border-radius:999px;padding:6px 12px 6px 9px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
 #cittab::before{content:"";width:14px;height:14px;background:var(--terra);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat}
-.sezioni{display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:2px 4px 4px;overflow:visible}
-.sezioni button{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:750;color:var(--mute);padding:6px 0 7px;border-radius:14px;background:none;position:relative}
+.sezioni{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;padding:2px 2px 4px;overflow:visible}
+.sezioni button{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:clamp(9px,2.55vw,11px);letter-spacing:-.02em;line-height:1.15;text-align:center;font-weight:750;color:var(--mute);padding:6px 0 7px;min-width:0;border-radius:14px;background:none;position:relative}
 .sezioni .ic{position:relative;display:grid;place-items:center;width:44px;height:30px;border-radius:999px;transition:background .2s}
 .sezioni svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .sezioni button small{position:absolute;top:-4px;right:-6px;min-width:18px;height:16px;padding:0 4px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--mute);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
 .sezioni button.on{background:none;color:var(--terra)}
+@media(max-width:385px){.sezioni{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.sezioni button{flex:0 0 62px;font-size:10px}}
 .sezioni button.on .ic{background:var(--terra-soft)}
 .sezioni button.on small{background:var(--terra);border-color:var(--terra);color:#fff}
 .filtri.tempo{margin:0 10px 7px;padding:3px;gap:2px;background:rgba(35,29,24,.07);border-radius:999px}
@@ -650,6 +651,50 @@ body.menu-airbnb #cittab{display:none}
 .abPiede{display:flex;justify-content:space-between;align-items:center;padding:12px 18px calc(env(safe-area-inset-bottom) + 14px);background:#fff;border-top:1px solid #ebebeb}
 .abPiede a,.abPiede button.x{font:650 16px var(--sans);color:#222;text-decoration:underline}
 .abPiede .vai{background:var(--terra);color:#fff;font:750 16px var(--sans);border-radius:12px;padding:14px 22px}
+/* 8/12/2026 18:52 PROTOTIPO (Stefano: «in chiave Airbnb, ma cambi solo le icone dei filtri, non tutto. O al limite più compatto»):
+   ?filtri=airbnb icona sopra e nome sotto, sottolineato il scelto; ?filtri=compatto icona piccola accanto al nome */
+.filtri.fa,.filtri.fc{border-bottom:1px solid var(--line);margin-bottom:6px}
+.filtri.fa{gap:6px;padding-top:4px;align-items:flex-end}
+.filtri.fa .chip:not(.filtrib),.filtri.fc .chip:not(.filtrib){border:0;background:none;box-shadow:none;border-radius:0;border-bottom:2px solid transparent;color:var(--mute)}
+.filtri.fa .chip:not(.filtrib){flex:0 0 54px;width:54px;flex-direction:column;gap:3px;padding:2px 0 5px;font-size:10.5px;font-weight:800;letter-spacing:-.01em}
+.filtri.fa .chip:not(.filtrib)>span,.filtri.fc .chip:not(.filtrib)>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filtri.fa .chip:not(.filtrib)>span{max-width:54px}
+.filtri.fc{gap:4px}.filtri.fc .chip:not(.filtrib){flex:0 0 108px;width:108px;gap:7px;padding:4px 2px 6px;font-size:12.5px;font-weight:800}
+.filtri.fc .chip:not(.filtrib)>span{flex:1;min-width:0;text-align:left}
+.filtri.fa .chip.on:not(.filtrib),.filtri.fc .chip.on:not(.filtrib){background:none;color:var(--ink);border-bottom-color:var(--ink)}
+/* la piastrella dell'icona: tinta del colore del genere; scelta = piena */
+.filtri .gw{position:relative;display:flex;align-items:center;justify-content:center;flex:none;font-style:normal;transition:background .15s,color .15s}
+.filtri.fa .gw{width:30px;height:30px;border-radius:10px}.filtri.fc .gw{width:26px;height:26px;border-radius:8px}
+.filtri .chip.on .gw{background:var(--c)!important;color:#fff!important;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.filtri .gw small{position:absolute;top:-5px;right:-8px;min-width:16px;padding:0 4px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
+.filtri.fc .gw small{top:-6px;right:-9px}
+.filtri .chip .gi{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.filtri.fa .chip .gi{width:17px;height:17px}.filtri.fc .chip .gi{width:15px;height:15px;stroke-width:2.1}
+.filtri.fa .filtrib,.filtri.fc .filtrib{align-self:center;margin:0 0 5px}
+/* il foglio dei filtri in chiave TikTok (solo nel prototipo) */
+.filtrif.tt{background:rgba(0,0,0,.55);align-items:flex-end!important;justify-content:center}
+.filtrif.tt>div{background:#121212;color:#fff;max-width:560px;border-radius:16px 16px 0 0!important;font-family:var(--sans)}
+.filtrif.tt>div:before{content:"";display:block;width:38px;height:4px;border-radius:2px;background:#4a4a4a;margin:8px auto 0}
+.filtrif.tt .ftesta{border:0;padding:8px 16px 4px;justify-content:center;position:relative}
+.filtrif.tt .ftesta h4{font-family:var(--sans);font-size:16px;font-weight:800;color:#fff}
+.filtrif.tt .fx{position:absolute;right:10px;color:#bbb}
+.filtrif.tt .fcorpo{padding:0 0 6px}
+.filtrif.tt .fgr{border:0;padding:10px 0 4px}
+.filtrif.tt .fgr h5{padding:0 16px;font-size:14px;text-transform:none;letter-spacing:0;color:#fff;margin-bottom:8px}
+.filtrif.tt .fsel{color:#8a8a8a}.filtrif.tt .fcaret{display:none}
+.filtrif.tt .fsotto{padding:0 16px;color:#8a8a8a;font-size:11px;margin:2px 0 6px}
+.filtrif.tt .fgr .fchips,.filtrif.tt .fgr:not(.aperto) .fchips{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 16px 4px;gap:6px}
+.filtrif.tt .fchips::-webkit-scrollbar{display:none}
+.filtrif.tt .fchips .chip{flex:0 0 auto;background:#2a2a2a;border:0!important;color:#fff;border-radius:8px;padding:8px 12px;font-size:13.5px;font-weight:700}
+.filtrif.tt .fchips .chip small{color:#8a8a8a}
+.filtrif.tt .fchips .chip.on{background:#fff;color:#000}.filtrif.tt .fchips .chip.on small{color:#555}
+.filtrif.tt .fz{color:#ff3d6e;flex:0 0 auto}
+.filtrif.tt .fpiede{border-top:1px solid #262626}
+.filtrif.tt .fpiede button{border:0!important;font-family:var(--sans)}
+.filtrif.tt .fazz{background:#2a2a2a;color:#fff}
+.filtrif.tt .fpiede .fvedi{background:#ff3d6e;color:#fff}
+.provafiltri{position:fixed;right:10px;bottom:84px;z-index:60;display:flex;gap:2px;padding:3px;background:var(--ink);border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.provafiltri a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px}.provafiltri a.on{background:#fff;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -693,12 +738,13 @@ var SEZ=[{k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista
  {k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
  {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"},
  {k:"m",nome:"Mostre",em:"🖼️",file:"mostre.js",dato:"MOSTRE_DATA",lista:"mostre"},
+ {k:"v",nome:"Visite guidate",em:"🧭",file:"visite.js",dato:"VISITE_DATA",lista:"visite"},
  {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
  {k:"p",nome:"Sport",em:"🏟️",file:"sport.js",dato:"SPORT_DATA",lista:"eventi"}];
 /* colori di Events per genere (gli stessi della guida) */
 var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Indie":"--pop","Punk e metal":"--rock","Serate":"--club",
  "Rock":"--rock","Jazz":"--jazz","Pop":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
- "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
+ "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Visite guidate":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
  "Cinema":"--cinema"};
 var FGC=[[/commedia|comic/i,"#c99a2e"],[/dramm|biograf|storic|guerra/i,"#7a5a8c"],[/thriller|giallo|polizi|noir|crime/i,"#4c5a6b"],[/horror/i,"#9a3b3b"],
  [/animazione|cartoni/i,"#d9783a"],[/azione|avventura|western/i,"#3d6fa8"],[/fantascienza|fantasy|fantastic/i,"#2a8a8f"],[/sentiment|romantic/i,"#c4527c"],
@@ -790,7 +836,7 @@ function costruisci(citta){
    COMPLETO[citta] diventa vero solo quando è arrivato tutto: i link ?luogo= e ?apri= lo aspettano come prima.
    Ogni file si legge appena arriva (prima si leggevano tutti alla fine). */
 function sezioniSubito(){var p={k:1,s:1};p[stato.sez]=1;
-  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimcp]-/.test(a))p[a[0]]=1;return p}
+  var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimvcp]-/.test(a))p[a[0]]=1;return p}
 function leggiSez(cart,v,s,R,f){return carica(conImpronta(cart,f||s.file,v)).then(function(){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
   if(D[citta])return Promise.resolve();
@@ -968,6 +1014,7 @@ var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"]
  k:[["genere","Genere"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
  m:[["genere","Categoria"],["dove","Dove"],["tipoLuogo","Tipo di sede"],["luogo","Museo o sede"],["ingresso","Ingresso"]],
  i:[["genere","Tipo"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
+ v:[["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
  p:[["genere","Sport"],["rassegna","Squadra"],["tipo","Competizione"],["luogo","Impianto"]],
  c:[["genereFilm","Genere del film"],["sala","Tipo di sala"],["dove","Dove"],["luogo","Cinema"],["lingua","Lingua"]]};
 function valori(x,campo){var v=x.f&&x.f[campo];return Array.isArray(v)?v:(v?[v]:[])}
@@ -1007,6 +1054,7 @@ var ICS={k:'<path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx=
  s:'<path d="M4 5h16v5a3 3 0 0 0 0 4v5H4v-5a3 3 0 0 0 0-4z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/>',
  i:'<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>',
  m:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/>',
+ v:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
  c:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',
  p:'<circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/><path d="M12 3v4M21 10l-5 0M16.5 20l-2-5M7.5 20l2-5M3 10h5"/>'};
 function disegnaSezioni(){
@@ -1015,32 +1063,68 @@ function disegnaSezioni(){
     var l=elenco(s.k),n=s.k==="c"?nFilm(l):l.length;b.innerHTML='<span class="ic"><svg viewBox="0 0 24 24">'+ICS[s.k]+"</svg>"+(n?"<small>"+(n>999?"999+":n)+"</small>":"")+"</span><span>"+s.nome+"</span>";
     b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
+/* 8/12/2026 PROTOTIPO filtri con icone (?filtri=airbnb | compatto): un'icona a linee per ogni genere o categoria */
+var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
+var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
+ [/musical/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
+ [/club|serat|dj|elettron|disco/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'],
+ [/rock|punk|metal/i,'M13 2L4 14h7l-1 8 9-12h-7z'],
+ [/jazz|blues|swing/i,'M9 18V5l12-2v13M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'],
+ [/classic|lirica|opera|sinfon|orchest|camera/i,'M6 4v16M10 4v16M14 4v16M18 4v16M4 20h16'],
+ [/pop|cantaut|altra musica|music|concert|canzon/i,'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3'],
+ [/danza|ballett|ballo/i,'M12 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM8 22l3-8 3 3v5M11 14l1-6 4 2M12 8L8 6'],
+ [/comic|cabaret|stand|umor|ridere/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 14c1 1.5 2.5 2 4 2s3-.5 4-2M9 9h.01M15 9h.01'],
+ [/bambin|famigl|ragazz|ragazzi|kids/i,'M12 3a5 5 0 0 1 5 5c0 4-5 7-5 7s-5-3-5-7a5 5 0 0 1 5-5zM12 15v6'],
+ [/teatr|prosa|spettacol|circo|magia/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 14c1.5 1.5 4.5 1.5 6 0M9 9h.01M15 9h.01'],
+ [/cinema|film|proiez|video/i,'M3 5h18v14H3zM7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4'],
+ [/fotograf/i,'M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'],
+ [/scultur|ceramic|design|artigian/i,'M12 3l4 4-4 4-4-4zM8 11h8v4H8zM6 15h12v5H6z'],
+ [/contempor|installaz|multimed|immersiv|esperienz/i,'M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5'],
+ [/pittur|dipint|arte|pittor/i,'M18 3l3 3-9 9-3-3zM9 12l-4 4a3 3 0 0 0 4 4l3-3'],
+ [/storia|archeolog|antic|risorgim/i,'M4 21h16M6 18V9M10 18V9M14 18V9M18 18V9M3 9l9-5 9 5z'],
+ [/disegn|grafic|illustr|fumett|stamp/i,'M4 20l4-1 11-11-3-3L5 16zM14 6l3 3'],
+ [/scienz|tecnic|natura|ambient/i,'M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3'],
+ [/libr|lettur|presentaz|letterat|poesi/i,'M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14'],
+ [/incontr|conferenz|dibatt|talk|festival|convegn/i,'M4 5h16v11H9l-5 4z'],
+ [/visit|museo|tour|passegg|itinerar|escursion/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z'],
+ [/calcio|basket|volley|rugby|sport|hockey|tennis|pallavolo/i,'M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6']];
+function iconaFiltro(t){for(var i=0;i<GI.length;i++)if(GI[i][0].test(t))return GI[i][1];return 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'}
+var PAL_F=["--rock","--pop","--jazz","--classica","--teatro","--club","--mostra","--confer","--libri","--basket","--calcio","--cinema"];
+function coloreFiltro(g,sez){if(GC[g])return col(g,sez);var h=0;for(var i=0;i<g.length;i++)h=(h*31+g.charCodeAt(i))%9973;return CSS.getPropertyValue(PAL_F[h%PAL_F.length]).trim()||col(g,sez)}
+function PROTO_FILTRI(){return MODO_FILTRI==="airbnb"||MODO_FILTRI==="compatto"}
+function conIcona(t,n,c){if(MODO_FILTRI!=="airbnb"&&MODO_FILTRI!=="compatto")return null;c=/^#[0-9a-f]{6}$/i.test(c||"")?c:"#231d18";
+  return '<i class="gw" style="--c:'+c+';background:'+c+'1f;color:'+c+'"><svg viewBox="0 0 24 24" class="gi" aria-hidden="true"><path d="'+iconaFiltro(t)+'"/></svg>'+(n==null?"":"<small>"+n+"</small>")+'</i><span>'+esc(t)+'</span>'}
 function disegnaFiltri(){
   var T=document.getElementById("tempo"),el=document.getElementById("filtri");T.innerHTML="";el.innerHTML="";
+  el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
   function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
   var Q=quandoDi();if(!Q[stato.quando])stato.quando="oggi";
-  Object.keys(Q).forEach(function(k){chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
+  Object.keys(Q).forEach(function(k){if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&stato.quando!==k&&k!==Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0})[0])return;chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
   var on=T.querySelector(".on");if(on)setTimeout(function(){on.scrollIntoView({inline:"center",block:"nearest"})},0);
   var n=nFiltri();chip(el,'<svg viewBox="0 0 24 24" class="ics"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtri'+(n?' <small class="nb">'+n+"</small>":""),n>0,apriFiltri,"filtrib");
   var campo=GRUPPI[stato.sez][0][0],conta={};
   (D[stato.citta]&&D[stato.citta][stato.sez]||[]).forEach(function(x){if(passa(x,campo))valori(x,campo).forEach(function(v){conta[v]=(conta[v]||0)+1})});
   var sel=stato.f[campo]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
-  chip(el,"Tutti",!sel.length,function(){stato.f[campo]=[];tutto()});
-  Object.keys(conta).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]}).forEach(function(g){
-    chip(el,(campo==="genere"?'<i class="pt" style="background:'+col(g,stato.sez)+'"></i>':"")+esc(g)+" <small>"+conta[g]+"</small>",sel.indexOf(g)>=0,function(){alternaFiltro(campo,g);tutto()})});
+  chip(el,conIcona("Tutti",null,"#231d18")||"Tutti",!sel.length,function(){stato.f[campo]=[];tutto()});
+  var ordine=Object.keys(conta).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]});
+  if(stato.sez==="c"&&PROTO_FILTRI())ordine=ordine.filter(function(g,i){return i<6||sel.indexOf(g)>=0});
+  ordine.forEach(function(g){
+    chip(el,conIcona(g,conta[g],coloreFiltro(g,stato.sez))||(campo==="genere"?'<i class="pt" style="background:'+col(g,stato.sez)+'"></i>':"")+esc(g)+" <small>"+conta[g]+"</small>",sel.indexOf(g)>=0,function(){alternaFiltro(campo,g);tutto()})});
   if(n||stato.q)chip(el,"✕ Azzera",false,function(){stato.f={};stato.q="";tutto()});
 }
+if(FILTRI_PAR)document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("nav");d.className="provafiltri";d.setAttribute("aria-label","Modello dei filtri");
+  [["","Attuali"],["airbnb","Airbnb"],["compatto","Compatti"]].forEach(function(m){var a=document.createElement("a");var u=new URL(location.href);if(m[0])u.searchParams.set("filtri",m[0]);else u.searchParams.set("filtri","no");a.href=u.pathname+u.search;a.textContent=m[1];if(MODO_FILTRI===m[0]||(!m[0]&&MODO_FILTRI==="no"))a.className="on";d.appendChild(a)});document.body.appendChild(d)});
 function alternaFiltro(c,v){var a=stato.f[c]=stato.f[c]||[],i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v)}
 /* il foglio dei filtri: un gruppo per sottomenu, con i numeri, come «Filtri» nella guida */
 var apertiF={};
 function apriFiltri(){
-  var F=document.getElementById("filtrifoglio");F.hidden=false;
+  var F=document.getElementById("filtrifoglio");F.hidden=false;F.classList.toggle("tt",PROTO_FILTRI());
   function disegna(){
     var l=(D[stato.citta]&&D[stato.citta][stato.sez])||[],sez=SEZ.find(function(s){return s.k===stato.sez});
     var h='<div class="ftesta"><h4>Filtri · '+esc(sez.nome)+'</h4><button class="fx" data-chiudi>✕</button></div><div class="fcorpo">';
     var Q=quandoDi(),giorni=Object.keys(Q).filter(function(k){return k.indexOf("mese:")<0}),mesi=Object.keys(Q).filter(function(k){return k.indexOf("mese:")===0});
     function qchip(k){var n=l.filter(function(x){return passa(x,null,k)}).length;return '<button class="chip'+(stato.quando===k?" on":"")+'" data-q="'+k+'">'+Q[k]+' <small>'+n+"</small></button>"}
-    h+='<section class="fgr aperto"><h5>🗓 Quando</h5><div class="fsotto">Giorni</div><div class="fchips">'+giorni.map(qchip).join("")+'</div><div class="fsotto">Mesi</div><div class="fchips">'+mesi.map(qchip).join("")+"</div></section>";
+    h+='<section class="fgr aperto"><h5>'+(PROTO_FILTRI()?"Quando":"🗓 Quando")+'</h5><div class="fsotto">Giorni</div><div class="fchips">'+giorni.map(qchip).join("")+'</div><div class="fsotto">Mesi</div><div class="fchips">'+mesi.map(qchip).join("")+"</div></section>";
     GRUPPI[stato.sez].forEach(function(g,gi){var c=g[0],conta={};
       l.forEach(function(x){if(passa(x,c))valori(x,c).forEach(function(v){conta[v]=(conta[v]||0)+1})});
       var sel=stato.f[c]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
@@ -1166,7 +1250,7 @@ function carta(x){
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
    (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"?"Info":"Biglietti")+'</span></a>':"")+
+   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
@@ -1278,7 +1362,7 @@ function voce(x,i){
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
     "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
@@ -1288,7 +1372,7 @@ function vistaElenco(lista,salvatiPag){
     (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
+  if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
   var corr="",PEZZO=40;
   function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
     if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}

@@ -244,6 +244,8 @@ def main():
     _dc = [e for e in unici if _DSP.da_controllare(e)]   # 4/12/2026: Fever/Candlelight lunghi senza «date» (date sparse?)
     print(f"Eventi Fever/Candlelight lunghi senza elenco di date: {len(_dc)}" + (" — DA CONTROLLARE prima del «pubblica»: se le serate non sono tutti i giorni, scrivi «date» (PROCEDURA)" if _dc else ""))
     for e in _dc[:30]: print(f"  date da controllare: {e.get('id', 'nuovo')} {e.get('data')} → {e.get('fino')} {e.get('artista')} | {e.get('luogo')}")
+    import descrizioni_gemelle as _GM   # 8/12/2026: stesso spettacolo, descrizione buona in un'altra città → si copia
+    print(f"Descrizioni copiate dallo stesso spettacolo in altre città: {_GM.applica(unici)}")
     import descrizioni as _DS   # 29/11/2026: le schede con descrizione generica si vedono a ogni giro
     _gen = _DS.generiche(unici)
     print(f"Descrizioni generiche: {len(_gen)} su {len(unici)}" + (" — DA SCRIVERE prima del «pubblica» (python3 scripts/descrizioni.py)" if _gen else ""))

@@ -1,0 +1,2482 @@
+{
+ "_nota": "Fonti delle visite guidate (8/12/2026, Stefano): stesso formato di dati/locali_sito.json, lette da scripts/visite_siti.py. solo_visite (predefinito true): tiene solo le schede che parlano di visite/tour/percorsi; false per le pagine che hanno solo visite.",
+ "bo": [
+  {
+   "nome": "Bologna Welcome – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": [
+    "https://www.bolognawelcome.com/it/eventi/visite-guidate",
+    "https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2"
+   ],
+   "link": "/it/eventi/visite-guidate/[a-z0-9-]+",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  },
+  {
+   "nome": "Mentelocale Bologna – itinerari",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bologna/itinerari/",
+    "https://www.mentelocale.it/bologna/argomenti/itinerari/"
+   ],
+   "link": "/bologna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Accademia Filarmonica – Sala Mozart – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://accademiafilarmonica.it/",
+   "max": 12,
+   "luogo": "Accademia Filarmonica – Sala Mozart",
+   "solo_visite": true,
+   "da_places": "bologna-bo--accademia-filarmonica"
+  },
+  {
+   "nome": "Archiginnasio e Teatro Anatomico – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.bolognawelcome.com/it/luoghi/torri-edifici-storici/archiginnasio",
+   "max": 12,
+   "luogo": "Archiginnasio e Teatro Anatomico",
+   "solo_visite": true,
+   "da_places": "bologna-bo--archiginnasio"
+  },
+  {
+   "nome": "Casa Carducci e Museo civico del Risorgimento – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.casacarducci.it/",
+   "max": 12,
+   "luogo": "Casa Carducci e Museo civico del Risorgimento",
+   "solo_visite": true,
+   "da_places": "bologna-bo--casa-carducci"
+  },
+  {
+   "nome": "sma.unibo.it – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://sma.unibo.it/it/agenda/visite-guidate-per-adulti-e-famiglie-ottobre-dicembre-2026",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria Modernissimo – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://cinetecadibologna.it/",
+   "max": 12,
+   "luogo": "Galleria Modernissimo",
+   "solo_visite": true,
+   "da_places": "bologna-bo--galleria-modernissimo"
+  },
+  {
+   "nome": "MAMbo e Museo Morandi – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/mambo---museo-darte-moderna-di-bologna",
+   "max": 12,
+   "luogo": "MAMbo e Museo Morandi",
+   "solo_visite": true,
+   "da_places": "bologna-bo--mambo"
+  },
+  {
+   "nome": "Collezione di Mineralogia «Museo Luigi Bombicci» – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://sma.unibo.it/it/agenda",
+   "max": 12,
+   "luogo": "Collezione di Mineralogia «Museo Luigi Bombicci»",
+   "solo_visite": true,
+   "da_places": "bologna-bo--museo-bombicci"
+  },
+  {
+   "nome": "Museo Ottocento Bologna – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-ottocento-bologna",
+   "max": 12,
+   "luogo": "Museo Ottocento Bologna",
+   "solo_visite": true,
+   "da_places": "bologna-bo--museo-ottocento-bologna"
+  },
+  {
+   "nome": "Palazzo Fava – Palazzo delle Esposizioni – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://genusbononiae.it/palazzo-fava/",
+   "max": 12,
+   "luogo": "Palazzo Fava – Palazzo delle Esposizioni",
+   "solo_visite": true,
+   "da_places": "bologna-bo--palazzo-fava"
+  },
+  {
+   "nome": "Palazzo Pallavicini – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.palazzopallavicini.com/",
+   "max": 12,
+   "luogo": "Palazzo Pallavicini",
+   "solo_visite": true,
+   "da_places": "bologna-bo--palazzo-pallavicini"
+  },
+  {
+   "nome": "Pinacoteca Nazionale di Bologna – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://pinacotecabologna.cultura.gov.it/en/visita-e-orari",
+   "max": 12,
+   "luogo": "Pinacoteca Nazionale di Bologna",
+   "solo_visite": true,
+   "da_places": "bologna-bo--pinacoteca"
+  },
+  {
+   "nome": "Complesso di Santo Stefano (Sette Chiese) – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.santostefanobologna.it/it/visite-guidate-gratuite/",
+   "max": 12,
+   "luogo": "Complesso di Santo Stefano (Sette Chiese)",
+   "solo_visite": true,
+   "da_places": "bologna-bo--santo-stefano"
+  },
+  {
+   "nome": "Torre dell'Orologio e Collezioni Comunali d'Arte – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": "https://www.bolognawelcome.com/it/esperienze/300685/Visita-alla-Torre-dell-Orologio-e-alle-Collezioni-Comunali-d-Arte",
+   "max": 12,
+   "luogo": "Torre dell'Orologio e Collezioni Comunali d'Arte",
+   "solo_visite": true,
+   "da_places": "bologna-bo--torre-orologio"
+  },
+  {
+   "nome": "Museo di San Domenico – visite guidate",
+   "comune": "Imola",
+   "metodo": "elenco",
+   "url": "https://imolamusei.it/eventi-news/",
+   "max": 12,
+   "luogo": "Museo di San Domenico",
+   "solo_visite": true,
+   "da_places": "imola-bo--museo-di-san-domenico"
+  },
+  {
+   "nome": "Palazzo Tozzoni – visite guidate",
+   "comune": "Imola",
+   "metodo": "elenco",
+   "url": "https://imolamusei.it/eventi/giornata-internazionale-delle-persone-con-disabilita-2026/",
+   "max": 12,
+   "luogo": "Palazzo Tozzoni",
+   "solo_visite": true,
+   "da_places": "imola-bo--palazzo-tozzoni"
+  },
+  {
+   "nome": "Kainua, città etrusca, e Museo nazionale etrusco Pompeo Aria – visite guidate",
+   "comune": "Marzabotto",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/luogo/museo-nazionale-etrusco-pompeo-aria",
+   "max": 12,
+   "luogo": "Kainua, città etrusca, e Museo nazionale etrusco Pompeo Aria",
+   "solo_visite": true,
+   "da_places": "marzabotto-bo--kainua-citta-etrusca-e-museo-nazionale-e"
+  },
+  {
+   "nome": "Grotta del Farneto – visite guidate",
+   "comune": "San Lazzaro di Savena",
+   "metodo": "elenco",
+   "url": "https://enteparchi.bo.it/index.php",
+   "max": 12,
+   "luogo": "Grotta del Farneto",
+   "solo_visite": true,
+   "da_places": "san-lazzaro-di-savena-bo--grotta-del-farneto"
+  }
+ ],
+ "to": [
+  {
+   "nome": "Turismo Torino – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": [
+    "https://www.turismotorino.org/it/visita/eventi/visite-guidate",
+    "https://www.turismotorino.org/it/visita/eventi/visite-guidate?page=1"
+   ],
+   "link": "/it/visita/eventi/visite-guidate/[a-z0-9-]+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  },
+  {
+   "nome": "Mentelocale Torino – itinerari",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/torino/itinerari/",
+    "https://www.mentelocale.it/torino/argomenti/itinerari/"
+   ],
+   "link": "/torino/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Precettoria di Sant'Antonio di Ranverso – visite guidate",
+   "comune": "Buttigliera Alta",
+   "metodo": "elenco",
+   "url": "https://www.ordinemauriziano.it/precettoria-di-sant-antonio-ranverso/",
+   "max": 12,
+   "luogo": "Precettoria di Sant'Antonio di Ranverso",
+   "solo_visite": true,
+   "da_places": "buttigliera-alta-to--precettoria-di-sant-antonio-di-ranverso"
+  },
+  {
+   "nome": "munlabtorino.it – visite guidate",
+   "comune": "Cambiano",
+   "metodo": "elenco",
+   "url": "https://www.munlabtorino.it/eventi-2026/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Castello e Parco di Masino – visite guidate",
+   "comune": "Caravino",
+   "metodo": "elenco",
+   "url": "https://fondoambiente.it/luoghi/castello-e-parco-di-masino/visita",
+   "max": 12,
+   "luogo": "Castello e Parco di Masino",
+   "solo_visite": true,
+   "da_places": "caravino-to--castello-e-parco-di-masino"
+  },
+  {
+   "nome": "Palazzo Santa Chiara e Teatrino Civico – visite guidate",
+   "comune": "Chivasso",
+   "metodo": "elenco",
+   "url": "https://www.comune.chivasso.to.it/it/events",
+   "max": 12,
+   "luogo": "Palazzo Santa Chiara e Teatrino Civico",
+   "solo_visite": true,
+   "da_places": "chivasso-to--palazzo-santa-chiara-e-teatrino-civico"
+  },
+  {
+   "nome": "Palazzina di Caccia di Stupinigi – visite guidate",
+   "comune": "Nichelino",
+   "metodo": "elenco",
+   "url": "https://www.ordinemauriziano.it/palazzina-di-caccia-di-stupinigi/visita-stupinigi/",
+   "max": 12,
+   "luogo": "Palazzina di Caccia di Stupinigi",
+   "solo_visite": true,
+   "da_places": "nichelino-to--palazzina-di-caccia-di-stupinigi"
+  },
+  {
+   "nome": "Resti del castello e Galleria di Maria Bricca – visite guidate",
+   "comune": "Pianezza",
+   "metodo": "elenco",
+   "url": "https://www.comune.pianezza.to.it/en-us/vivere-il-comune/eventi/oggi",
+   "max": 12,
+   "luogo": "Resti del castello e Galleria di Maria Bricca",
+   "solo_visite": true,
+   "da_places": "pianezza-to--resti-del-castello-e-galleria-di-maria-b"
+  },
+  {
+   "nome": "Vigneti dei Ramìe – visite guidate",
+   "comune": "Pomaretto",
+   "metodo": "elenco",
+   "url": "https://ecomuseominiere.it/riapertura-dellesposizione-gli-antichi-mestieri-pomaretto/",
+   "max": 12,
+   "luogo": "Vigneti dei Ramìe",
+   "solo_visite": true,
+   "da_places": "pomaretto-to--vigneti-dei-ramie"
+  },
+  {
+   "nome": "Ecomuseo delle Miniere e della Valle Germanasca (ScopriMiniera e ScopriAlpi) – visite guidate",
+   "comune": "Prali",
+   "metodo": "elenco",
+   "url": "https://ecomuseominiere.it/gateway/",
+   "max": 12,
+   "luogo": "Ecomuseo delle Miniere e della Valle Germanasca (ScopriMiniera e ScopriAlpi)",
+   "solo_visite": true,
+   "da_places": "prali-to--ecomuseo-delle-miniere-e-della-valle-ger"
+  },
+  {
+   "nome": "Castello e Parco di Miradolo – visite guidate",
+   "comune": "San Secondo di Pinerolo",
+   "metodo": "elenco",
+   "url": "https://www.fondazionecosso.com/",
+   "max": 12,
+   "luogo": "Castello e Parco di Miradolo",
+   "solo_visite": true,
+   "da_places": "san-secondo-di-pinerolo-to--castello-e-parco-di-miradolo"
+  },
+  {
+   "nome": "Castello Cavour e Memoriale Cavour – visite guidate",
+   "comune": "Santena",
+   "metodo": "elenco",
+   "url": "https://fondazionecavour.it/",
+   "max": 12,
+   "luogo": "Castello Cavour e Memoriale Cavour",
+   "solo_visite": true,
+   "da_places": "santena-to--castello-cavour-e-memoriale-cavour"
+  },
+  {
+   "nome": "Basilica di Superga – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.basilicadisuperga.org/eventi-e-news/eventi.html",
+   "max": 12,
+   "luogo": "Basilica di Superga",
+   "solo_visite": true,
+   "da_places": "torino-to--basilica-di-superga"
+  },
+  {
+   "nome": "italia.it – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.italia.it/en/piedmont/turin",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "CAMERA – Centro Italiano per la Fotografia – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://camera.to/",
+   "max": 12,
+   "luogo": "CAMERA – Centro Italiano per la Fotografia",
+   "solo_visite": true,
+   "da_places": "torino-to--camera-centro-italiano-per-la-fotografia"
+  },
+  {
+   "nome": "Centro Storico Fiat – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://centrostoricofiat.com/pianifica-la-tua-visita/",
+   "max": 12,
+   "luogo": "Centro Storico Fiat",
+   "solo_visite": true,
+   "da_places": "torino-to--centro-storico-fiat"
+  },
+  {
+   "nome": "Museo Egizio – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.museoegizio.it/it/",
+   "max": 12,
+   "luogo": "Museo Egizio",
+   "solo_visite": true,
+   "da_places": "torino-to--museo-egizio"
+  },
+  {
+   "nome": "Museo Regionale di Scienze Naturali – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://mrsntorino.it/it/",
+   "max": 12,
+   "luogo": "Museo Regionale di Scienze Naturali",
+   "solo_visite": true,
+   "da_places": "torino-to--museo-regionale-di-scienze-naturali"
+  },
+  {
+   "nome": "Orto Botanico – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.ortobotanico.unito.it/it",
+   "max": 12,
+   "luogo": "Orto Botanico",
+   "solo_visite": true,
+   "da_places": "torino-to--orto-botanico"
+  },
+  {
+   "nome": "Palazzo Barolo – Appartamenti storici – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.operabarolo.it/palazzo-falletti-di-barolo/la-visita/",
+   "max": 12,
+   "luogo": "Palazzo Barolo – Appartamenti storici",
+   "solo_visite": true,
+   "da_places": "torino-to--palazzo-barolo-appartamenti-storici"
+  },
+  {
+   "nome": "Palazzo Madama – Museo Civico d'Arte Antica – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": "https://www.palazzomadamatorino.it/it/",
+   "max": 12,
+   "luogo": "Palazzo Madama – Museo Civico d'Arte Antica",
+   "solo_visite": true,
+   "da_places": "torino-to--palazzo-madama-museo-civico-d-arte-antic"
+  },
+  {
+   "nome": "Chiesa di San Martino e Priorato Mauriziano – visite guidate",
+   "comune": "Torre Pellice",
+   "metodo": "elenco",
+   "url": "https://comune.torrepellice.to.it/novita/eventi",
+   "max": 12,
+   "luogo": "Chiesa di San Martino e Priorato Mauriziano",
+   "solo_visite": true,
+   "da_places": "torre-pellice-to--chiesa-di-san-martino-e-priorato-maurizi"
+  },
+  {
+   "nome": "Santuario di Nostra Signora della Stella – visite guidate",
+   "comune": "Trana",
+   "metodo": "elenco",
+   "url": "https://www.comune.trana.to.it/Eventi",
+   "max": 12,
+   "luogo": "Santuario di Nostra Signora della Stella",
+   "solo_visite": true,
+   "da_places": "trana-to--santuario-di-nostra-signora-della-stella"
+  }
+ ],
+ "rm": [
+  {
+   "nome": "Turismo Roma – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": [
+    "https://www.turismoroma.it/it/tipo-evento/visite-guidate",
+    "https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1"
+   ],
+   "link": "/it/eventi/[a-z0-9-]+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  },
+  {
+   "nome": "Mentelocale Roma – itinerari",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/roma/itinerari/",
+    "https://www.mentelocale.it/roma/argomenti/itinerari/"
+   ],
+   "link": "/roma/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Santuario di Giunone Sospita – visite guidate",
+   "comune": "Lanuvio",
+   "metodo": "elenco",
+   "url": "https://comune.lanuvio.rm.it/vivere-il-comune/eventi",
+   "max": 12,
+   "luogo": "Santuario di Giunone Sospita",
+   "solo_visite": true,
+   "da_places": "lanuvio-rm--santuario-di-giunone-sospita"
+  },
+  {
+   "nome": "Museo di Geoscienze MUGEOS (Museo Geofisico) – visite guidate",
+   "comune": "Rocca di Papa",
+   "metodo": "elenco",
+   "url": "https://museoroccadipapa.ingv.it/",
+   "max": 12,
+   "luogo": "Museo di Geoscienze MUGEOS (Museo Geofisico)",
+   "solo_visite": true,
+   "da_places": "rocca-di-papa-rm--museo-di-geoscienze-mugeos-museo-geofisi"
+  },
+  {
+   "nome": "colosseo.it – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://colosseo.it/orari-e-biglietti/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Basilica di Santa Maria Maggiore – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.basilicasantamariamaggiore.va/it/eventi-e-novita/2026/bernini-un-percorso-condiviso-tra-santa-maria-maggiore-e-palazzo.html",
+   "max": 12,
+   "luogo": "Basilica di Santa Maria Maggiore",
+   "solo_visite": true,
+   "da_places": "roma-rm--basilica-di-santa-maria-maggiore"
+  },
+  {
+   "nome": "Case Romane del Celio – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/case-romane-del-celio-biglietti-l163268/?partner=awinit&sv1=affiliate&sv_campaign_id=3146807&awc=12427_1796747064_79decbead8702fadabc7cbb3fdff3d77&utm_source=Awin&utm_medium=affiliate&utm_campaign=Awin",
+   "max": 12,
+   "luogo": "Case Romane del Celio",
+   "solo_visite": true,
+   "da_places": "roma-rm--case-romane-del-celio"
+  },
+  {
+   "nome": "Castel Sant'Angelo – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/",
+   "max": 12,
+   "luogo": "Castel Sant'Angelo",
+   "solo_visite": true,
+   "da_places": "roma-rm--castel-sant-angelo"
+  },
+  {
+   "nome": "parcoarcheologicoappiaantica.it – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.parcoarcheologicoappiaantica.it/news-eventi/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria d'Arte Moderna di Roma Capitale – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.galleriaartemodernaroma.it",
+   "max": 12,
+   "luogo": "Galleria d'Arte Moderna di Roma Capitale",
+   "solo_visite": true,
+   "da_places": "roma-rm--galleria-d-arte-moderna-di-roma-capitale"
+  },
+  {
+   "nome": "Galleria Nazionale d'Arte Moderna e Contemporanea – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://gnamc.cultura.gov.it/",
+   "max": 12,
+   "luogo": "Galleria Nazionale d'Arte Moderna e Contemporanea",
+   "solo_visite": true,
+   "da_places": "roma-rm--galleria-nazionale-d-arte-moderna-e-cont"
+  },
+  {
+   "nome": "Gallerie Nazionali di Arte Antica: Palazzo Barberini e Palazzo Corsini – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://barberinicorsini.org/",
+   "max": 12,
+   "luogo": "Gallerie Nazionali di Arte Antica: Palazzo Barberini e Palazzo Corsini",
+   "solo_visite": true,
+   "da_places": "roma-rm--gallerie-nazionali-di-arte-antica-palazz"
+  },
+  {
+   "nome": "MAXXI - Museo nazionale delle arti del XXI secolo – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.maxxi.art/",
+   "max": 12,
+   "luogo": "MAXXI - Museo nazionale delle arti del XXI secolo",
+   "solo_visite": true,
+   "da_places": "roma-rm--maxxi-museo-nazionale-delle-arti-del-xxi"
+  },
+  {
+   "nome": "Musei Capitolini – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://museicapitolini.org/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-diego-rivera-0",
+   "max": 12,
+   "luogo": "Musei Capitolini",
+   "solo_visite": true,
+   "da_places": "roma-rm--musei-capitolini"
+  },
+  {
+   "nome": "Musei Vaticani e Cappella Sistina – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/biglietti-hop-on-hop-off-bus-tours-rome-l205422/",
+   "max": 12,
+   "luogo": "Musei Vaticani e Cappella Sistina",
+   "solo_visite": true,
+   "da_places": "roma-rm--musei-vaticani-e-cappella-sistina"
+  },
+  {
+   "nome": "Museo del Teatro Argentina – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.sovraintendenzaroma.it/didattica/didattica_per_tutti",
+   "max": 12,
+   "luogo": "Museo del Teatro Argentina",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-del-teatro-argentina"
+  },
+  {
+   "nome": "Museo dell'Ara Pacis – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.arapacis.it",
+   "max": 12,
+   "luogo": "Museo dell'Ara Pacis",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-dell-ara-pacis"
+  },
+  {
+   "nome": "Museo delle Civiltà – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.museodellecivilta.it/agenda-new-a-2/",
+   "max": 12,
+   "luogo": "Museo delle Civiltà",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-delle-civilta"
+  },
+  {
+   "nome": "Museo di Roma a Palazzo Braschi – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.museodiroma.it/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-keith-haring",
+   "max": 12,
+   "luogo": "Museo di Roma a Palazzo Braschi",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-di-roma-a-palazzo-braschi"
+  },
+  {
+   "nome": "Museo Napoleonico – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.museonapoleonico.it",
+   "max": 12,
+   "luogo": "Museo Napoleonico",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-napoleonico"
+  },
+  {
+   "nome": "Museo Nazionale di Palazzo Venezia – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://vive.cultura.gov.it/it/mostre-ed-eventi",
+   "max": 12,
+   "luogo": "Museo Nazionale di Palazzo Venezia",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-nazionale-di-palazzo-venezia"
+  },
+  {
+   "nome": "Museo Nazionale Etrusco di Villa Giulia – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.museoetru.it/",
+   "max": 12,
+   "luogo": "Museo Nazionale Etrusco di Villa Giulia",
+   "solo_visite": true,
+   "da_places": "roma-rm--museo-nazionale-etrusco-di-villa-giulia"
+  },
+  {
+   "nome": "Palazzo delle Esposizioni – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.palazzoesposizioniroma.it",
+   "max": 12,
+   "luogo": "Palazzo delle Esposizioni",
+   "solo_visite": true,
+   "da_places": "roma-rm--palazzo-delle-esposizioni"
+  },
+  {
+   "nome": "Santa Maria della Concezione e Cripta dei Cappuccini – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/attrazioni-roma-c71631/biglietti-per-roma-tour-guidato-delle-catacombe-e-della-cripta-dei-cappuccini-trasferimento-p1089187/",
+   "max": 12,
+   "luogo": "Santa Maria della Concezione e Cripta dei Cappuccini",
+   "solo_visite": true,
+   "da_places": "roma-rm--santa-maria-della-concezione-e-cripta-de"
+  },
+  {
+   "nome": "Villa di Livia a Prima Porta – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/evento/arteterapia-e-yoga-per-bambini-visite-guidate",
+   "max": 12,
+   "luogo": "Villa di Livia a Prima Porta",
+   "solo_visite": true,
+   "da_places": "roma-rm--villa-di-livia-a-prima-porta"
+  },
+  {
+   "nome": "Biblioteca Statale del Monumento Nazionale di Santa Scolastica – visite guidate",
+   "comune": "Subiaco",
+   "metodo": "elenco",
+   "url": "https://biblioteche.cultura.gov.it/it/calendario-eventi/",
+   "max": 12,
+   "luogo": "Biblioteca Statale del Monumento Nazionale di Santa Scolastica",
+   "solo_visite": true,
+   "da_places": "subiaco-rm--biblioteca-statale-del-monumento-naziona"
+  },
+  {
+   "nome": "Villa Gregoriana – visite guidate",
+   "comune": "Tivoli",
+   "metodo": "elenco",
+   "url": "https://fondoambiente.it/luoghi/parco-villa-gregoriana/visita",
+   "max": 12,
+   "luogo": "Villa Gregoriana",
+   "solo_visite": true,
+   "da_places": "tivoli-rm--villa-gregoriana"
+  },
+  {
+   "nome": "museogiocattolo.it – visite guidate",
+   "comune": "Zagarolo",
+   "metodo": "elenco",
+   "url": "https://www.museogiocattolo.it/eventi-mostre/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "pa": [
+  {
+   "nome": "Balarm – visite ed escursioni",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.balarm.it/visite-itinerari-ed-escursioni-a-palermo-e-provincia-di-questa-settimana",
+    "https://www.balarm.it/itinerari-e-visite-turistiche-in-sicilia-di-domani"
+   ],
+   "link": "/eventi/[a-z0-9-]+-\\d+$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Mentelocale Palermo – itinerari",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/palermo/itinerari/",
+    "https://www.mentelocale.it/palermo/argomenti/itinerari/"
+   ],
+   "link": "/palermo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "turismo.cittametropolitana.pa.it – visite guidate",
+   "comune": "Bagheria",
+   "metodo": "elenco",
+   "url": "https://turismo.cittametropolitana.pa.it/i-comuni-della-provincia/bagheria/da-visitare/?lang=en",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Villa Palagonia (Villa dei Mostri) – visite guidate",
+   "comune": "Bagheria",
+   "metodo": "elenco",
+   "url": "https://villapalagonia.it/blog/notizie/visite-serali-con-terradamare-2025/1879229,1002867",
+   "max": 12,
+   "luogo": "Villa Palagonia (Villa dei Mostri)",
+   "solo_visite": true,
+   "da_places": "bagheria-pa--villa-palagonia-villa-dei-mostri"
+  },
+  {
+   "nome": "Chiostro della Cattedrale – visite guidate",
+   "comune": "Monreale",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/biglietti-tour-a-piedi-in-sicilia-l236130/",
+   "max": 12,
+   "luogo": "Chiostro della Cattedrale",
+   "solo_visite": true,
+   "da_places": "monreale-pa--chiostro-della-cattedrale"
+  }
+ ],
+ "vr": [
+  {
+   "nome": "Visit Verona – calendario",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": [
+    "https://www.visitverona.it/it/calendario-eventi",
+    "https://www.visitverona.it/it/motivazioni/chiese-musei-ville-e-castelli-a-verona"
+   ],
+   "link": "/(it|en)/eventi?/[a-z0-9-]+$",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Mentelocale Verona – itinerari",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/verona/itinerari/",
+    "https://www.mentelocale.it/verona/argomenti/itinerari/"
+   ],
+   "link": "/verona/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "visitverona.it – visite guidate",
+   "comune": "Bosco Chiesanuova",
+   "metodo": "elenco",
+   "url": "https://www.visitverona.it/it/luoghi/museo-etnografico-luxino-bosco-chiesanuova",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Fiera del riso e risotto al Vialone Nano – visite guidate",
+   "comune": "Isola della Scala",
+   "metodo": "elenco",
+   "url": "https://www.comune.isoladellascala.vr.it/Eventi",
+   "max": 12,
+   "luogo": "Fiera del riso e risotto al Vialone Nano",
+   "solo_visite": true,
+   "da_places": "isola-della-scala-vr--fiera-del-riso-e-risotto-al-vialone-nano"
+  },
+  {
+   "nome": "Castello Scaligero – visite guidate",
+   "comune": "Valeggio sul Mincio",
+   "metodo": "elenco",
+   "url": "https://www.veneto.eu/it/eventi/tutti-gli-eventi",
+   "max": 12,
+   "luogo": "Castello Scaligero",
+   "solo_visite": true,
+   "da_places": "valeggio-sul-mincio-vr--castello-scaligero"
+  },
+  {
+   "nome": "Arena di Verona – visite guidate",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/cose-da-fare-verona-c71506/biglietti-per-tour-della-citta-di-verona-p978153/",
+   "max": 12,
+   "luogo": "Arena di Verona",
+   "solo_visite": true,
+   "da_places": "verona-vr--arena-di-verona"
+  },
+  {
+   "nome": "Museo Africano – visite guidate",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.museoafricano.org/category/eventi/",
+   "max": 12,
+   "luogo": "Museo Africano",
+   "solo_visite": true,
+   "da_places": "verona-vr--museo-africano"
+  }
+ ],
+ "mi": [
+  {
+   "nome": "Mentelocale Milano – itinerari",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/milano/itinerari/",
+    "https://www.mentelocale.it/milano/argomenti/itinerari/"
+   ],
+   "link": "/milano/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "in-lombardia.it – visite guidate",
+   "comune": "Cernusco sul Naviglio",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/cernusco-sul-naviglio",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "MUNAF - Museo Nazionale di Fotografia – visite guidate",
+   "comune": "Cinisello Balsamo",
+   "metodo": "elenco",
+   "url": "https://www.musei.regione.lombardia.it/wps/portal/site/musei-riconosciuti-in-lombardia/percorsi-e-attivita",
+   "max": 12,
+   "luogo": "MUNAF - Museo Nazionale di Fotografia",
+   "solo_visite": true,
+   "da_places": "cinisello-balsamo-mi--munaf-museo-nazionale-di-fotografia"
+  },
+  {
+   "nome": "Villa Clerici e il Naviglio Grande a Castelletto – visite guidate",
+   "comune": "Cuggiono",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/en/villa-clerici",
+   "max": 12,
+   "luogo": "Villa Clerici e il Naviglio Grande a Castelletto",
+   "solo_visite": true,
+   "da_places": "cuggiono-mi--villa-clerici-e-il-naviglio-grande-a-cas"
+  },
+  {
+   "nome": "villalittalainate.it – visite guidate",
+   "comune": "Lainate",
+   "metodo": "elenco",
+   "url": "https://villalittalainate.it/eventi.php",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Basilica di Sant'Eustorgio e Cappella Portinari – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/church-of-sant-eustorgio",
+   "max": 12,
+   "luogo": "Basilica di Sant'Eustorgio e Cappella Portinari",
+   "solo_visite": true,
+   "da_places": "milano-mi--basilica-di-sant-eustorgio-e-cappella-po"
+  },
+  {
+   "nome": "Belvedere di Palazzo Lombardia – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/evento/visite-al-belvedere",
+   "max": 12,
+   "luogo": "Belvedere di Palazzo Lombardia",
+   "solo_visite": true,
+   "da_places": "milano-mi--belvedere-di-palazzo-lombardia"
+  },
+  {
+   "nome": "ambrosiana.it – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.ambrosiana.it/events/la-meraviglia-del-natale-visite-guidate-con-i-dottori-dellambrosiana/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Fondazione Arnaldo Pomodoro – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.fondazionearnaldopomodoro.it/",
+   "max": 12,
+   "luogo": "Fondazione Arnaldo Pomodoro",
+   "solo_visite": true,
+   "da_places": "milano-mi--fondazione-arnaldo-pomodoro"
+  },
+  {
+   "nome": "Fondazione Luigi Rovati – Museo d'arte – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.fondazioneluigirovati.org/it/visita/",
+   "max": 12,
+   "luogo": "Fondazione Luigi Rovati – Museo d'arte",
+   "solo_visite": true,
+   "da_places": "milano-mi--fondazione-luigi-rovati-museo-d-arte"
+  },
+  {
+   "nome": "Gallerie d'Italia – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://gallerieditalia.com/it/milano/pianifica-la-tua-visita/",
+   "max": 12,
+   "luogo": "Gallerie d'Italia",
+   "solo_visite": true,
+   "da_places": "milano-mi--gallerie-d-italia"
+  },
+  {
+   "nome": "I Tesori della Ca' Granda – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.policlinico.mi.it/beniculturali/visita",
+   "max": 12,
+   "luogo": "I Tesori della Ca' Granda",
+   "solo_visite": true,
+   "da_places": "milano-mi--i-tesori-della-ca-granda"
+  },
+  {
+   "nome": "MIC – Museo Interattivo del Cinema – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.cinetecamilano.it/",
+   "max": 12,
+   "luogo": "MIC – Museo Interattivo del Cinema",
+   "solo_visite": true,
+   "da_places": "milano-mi--mic-museo-interattivo-del-cinema"
+  },
+  {
+   "nome": "in-lombardia.it – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/museums-milan/mudec",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Museo Bagatti Valsecchi – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.museobagattivalsecchi.org/it",
+   "max": 12,
+   "luogo": "Museo Bagatti Valsecchi",
+   "solo_visite": true,
+   "da_places": "milano-mi--museo-bagatti-valsecchi"
+  },
+  {
+   "nome": "Museo Poldi Pezzoli – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://museopoldipezzoli.it/visita/info-utili/",
+   "max": 12,
+   "luogo": "Museo Poldi Pezzoli",
+   "solo_visite": true,
+   "da_places": "milano-mi--museo-poldi-pezzoli"
+  },
+  {
+   "nome": "Orto botanico Città Studi (ex Cascina Rosa) – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://ortibotanici.unimi.it/visita-lorto-di-citta-studi/",
+   "max": 12,
+   "luogo": "Orto botanico Città Studi (ex Cascina Rosa)",
+   "solo_visite": true,
+   "da_places": "milano-mi--orto-botanico-citta-studi-ex-cascina-ros"
+  },
+  {
+   "nome": "PAC – Padiglione d'Arte Contemporanea – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://www.pacmilano.it",
+   "max": 12,
+   "luogo": "PAC – Padiglione d'Arte Contemporanea",
+   "solo_visite": true,
+   "da_places": "milano-mi--pac-padiglione-d-arte-contemporanea"
+  },
+  {
+   "nome": "pinacotecabrera.org – visite guidate",
+   "comune": "Milano",
+   "metodo": "elenco",
+   "url": "https://pinacotecabrera.org/educazione/visite-guidate/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Chiesa abbaziale di Santa Maria di Morimondo – visite guidate",
+   "comune": "Morimondo",
+   "metodo": "elenco",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/abbey-of-morimondo",
+   "max": 12,
+   "luogo": "Chiesa abbaziale di Santa Maria di Morimondo",
+   "solo_visite": true,
+   "da_places": "morimondo-mi--chiesa-abbaziale-di-santa-maria-di-morim"
+  },
+  {
+   "nome": "Monastero e Museo dell'Abbazia – visite guidate",
+   "comune": "Morimondo",
+   "metodo": "elenco",
+   "url": "https://www.abbaziamorimondo.it/attivit%C3%A0/visite-guidate",
+   "max": 12,
+   "luogo": "Monastero e Museo dell'Abbazia",
+   "solo_visite": true,
+   "da_places": "morimondo-mi--monastero-e-museo-dell-abbazia"
+  },
+  {
+   "nome": "Museo civico Angelo Comolli – visite guidate",
+   "comune": "Morimondo",
+   "metodo": "elenco",
+   "url": "https://www.abbaziamorimondo.it/musei/museo-comolli",
+   "max": 12,
+   "luogo": "Museo civico Angelo Comolli",
+   "solo_visite": true,
+   "da_places": "morimondo-mi--museo-civico-angelo-comolli"
+  }
+ ],
+ "ge": [
+  {
+   "nome": "Mentelocale Genova – itinerari",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/genova/itinerari/",
+    "https://www.mentelocale.it/genova/argomenti/itinerari/"
+   ],
+   "link": "/genova/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "tiqets.com – visite guidate",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/biglietti-bus-tours-genoa-l205447/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria Nazionale di Palazzo Spinola – visite guidate",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://palazzospinola.cultura.gov.it/visita/",
+   "max": 12,
+   "luogo": "Galleria Nazionale di Palazzo Spinola",
+   "solo_visite": true,
+   "da_places": "genova-ge--galleria-nazionale-di-palazzo-spinola"
+  },
+  {
+   "nome": "Villa del Principe – visite guidate",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.doriapamphilj.it/roma/la-visita/",
+   "max": 12,
+   "luogo": "Villa del Principe",
+   "solo_visite": true,
+   "da_places": "genova-ge--villa-del-principe"
+  },
+  {
+   "nome": "villadurazzo.it – visite guidate",
+   "comune": "Santa Margherita Ligure",
+   "metodo": "elenco",
+   "url": "https://villadurazzo.it/natale-al-museo-e-villa-durazzo-christmas-tour-2/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "na": [
+  {
+   "nome": "Mentelocale Napoli – itinerari",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/napoli/itinerari/",
+    "https://www.mentelocale.it/napoli/argomenti/itinerari/"
+   ],
+   "link": "/napoli/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Baia di Ieranto – visite guidate",
+   "comune": "Massa Lubrense",
+   "metodo": "elenco",
+   "url": "https://fondoambiente.it/luoghi/baia-di-ieranto/visita",
+   "max": 12,
+   "luogo": "Baia di Ieranto",
+   "solo_visite": true,
+   "da_places": "massa-lubrense-na--baia-di-ieranto"
+  },
+  {
+   "nome": "Certosa e Museo di San Martino – visite guidate",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/luogo/certosa-e-museo-di-san-martino",
+   "max": 12,
+   "luogo": "Certosa e Museo di San Martino",
+   "solo_visite": true,
+   "da_places": "napoli-na--certosa-e-museo-di-san-martino"
+  },
+  {
+   "nome": "Città della Scienza – visite guidate",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/napoli-tour-in-autobus-hop-on-hop-off-citta-della-scienza-napoli-b11137/",
+   "max": 12,
+   "luogo": "Città della Scienza",
+   "solo_visite": true,
+   "da_places": "napoli-na--citta-della-scienza"
+  },
+  {
+   "nome": "Museo Civico Gaetano Filangieri – visite guidate",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://filangierimuseo.it/eventi/",
+   "max": 12,
+   "luogo": "Museo Civico Gaetano Filangieri",
+   "solo_visite": true,
+   "da_places": "napoli-na--museo-civico-gaetano-filangieri"
+  },
+  {
+   "nome": "Museo e Real Bosco di Capodimonte – visite guidate",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://capodimonte.cultura.gov.it/attivita-ed-eventi/",
+   "max": 12,
+   "luogo": "Museo e Real Bosco di Capodimonte",
+   "solo_visite": true,
+   "da_places": "napoli-na--museo-e-real-bosco-di-capodimonte"
+  },
+  {
+   "nome": "parconazionaledelvesuvio.it – visite guidate",
+   "comune": "Sant'Anastasia",
+   "metodo": "elenco",
+   "url": "https://www.parconazionaledelvesuvio.it/visita-il-parco/edifici-storici-e-ville/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Villa delle Ginestre – visite guidate",
+   "comune": "Torre del Greco",
+   "metodo": "elenco",
+   "url": "https://www.villevesuviane.net/",
+   "max": 12,
+   "luogo": "Villa delle Ginestre",
+   "solo_visite": true,
+   "da_places": "torre-del-greco-na--villa-delle-ginestre"
+  }
+ ],
+ "fi": [
+  {
+   "nome": "Mentelocale Firenze – itinerari",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/firenze/itinerari/",
+    "https://www.mentelocale.it/firenze/argomenti/itinerari/"
+   ],
+   "link": "/firenze/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "destinationflorence.com – visite guidate",
+   "comune": "Bagno a Ripoli",
+   "metodo": "elenco",
+   "url": "https://www.destinationflorence.com/it/dalla-redazione/natale-2026-eventi-attivita-e-tradizioni",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "BeGo, Museo Benozzo Gozzoli – visite guidate",
+   "comune": "Castelfiorentino",
+   "metodo": "elenco",
+   "url": "https://www.museobenozzogozzoli.it/organizza-la-tua-visita/",
+   "max": 12,
+   "luogo": "BeGo, Museo Benozzo Gozzoli",
+   "solo_visite": true,
+   "da_places": "castelfiorentino-fi--bego-museo-benozzo-gozzoli"
+  },
+  {
+   "nome": "museidifiesole.it – visite guidate",
+   "comune": "Fiesole",
+   "metodo": "elenco",
+   "url": "https://www.museidifiesole.it/allcategories-it-it/visita",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Basilica di San Lorenzo – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://sanlorenzofirenze.it/visite-guidate-gratuita-scuole/",
+   "max": 12,
+   "luogo": "Basilica di San Lorenzo",
+   "solo_visite": true,
+   "da_places": "firenze-fi--basilica-di-san-lorenzo"
+  },
+  {
+   "nome": "Basilica di Santa Croce – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.santacroceopera.it/organizza-la-visita/",
+   "max": 12,
+   "luogo": "Basilica di Santa Croce",
+   "solo_visite": true,
+   "da_places": "firenze-fi--basilica-di-santa-croce"
+  },
+  {
+   "nome": "Casa Buonarroti – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.casabuonarroti.it/",
+   "max": 12,
+   "luogo": "Casa Buonarroti",
+   "solo_visite": true,
+   "da_places": "firenze-fi--casa-buonarroti"
+  },
+  {
+   "nome": "uffizi.it – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.uffizi.it/visite-speciali/un-avvento-ad-arte-iniziative-in-famiglia",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria dell'Accademia – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.galleriaaccademiafirenze.it/eventi/eterno-contemporaneo-michelangelo-550/",
+   "max": 12,
+   "luogo": "Galleria dell'Accademia",
+   "solo_visite": true,
+   "da_places": "firenze-fi--galleria-dell-accademia"
+  },
+  {
+   "nome": "Museo Archeologico Nazionale di Firenze – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://museitoscana.cultura.gov.it/news/i-luoghi-della-cultura-della-direzione-regionale-musei-della-toscana-aperti-a-ingresso-gratuito-il-25-aprile-2024/",
+   "max": 12,
+   "luogo": "Museo Archeologico Nazionale di Firenze",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-archeologico-nazionale-di-firenze"
+  },
+  {
+   "nome": "Museo dell'Opificio delle Pietre Dure – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://opificiodellepietredure.cultura.gov.it/",
+   "max": 12,
+   "luogo": "Museo dell'Opificio delle Pietre Dure",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-dell-opificio-delle-pietre-dure"
+  },
+  {
+   "nome": "Museo di San Marco – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/",
+   "max": 12,
+   "luogo": "Museo di San Marco",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-di-san-marco"
+  },
+  {
+   "nome": "Museo Galileo – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.museogalileo.it/it/organizza-la-visita/orari-e-prezzi.html",
+   "max": 12,
+   "luogo": "Museo Galileo",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-galileo"
+  },
+  {
+   "nome": "Museo Horne – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.museohorne.it",
+   "max": 12,
+   "luogo": "Museo Horne",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-horne"
+  },
+  {
+   "nome": "Museo La Specola – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.sma.unifi.it/vp-937-visite-guidate.html",
+   "max": 12,
+   "luogo": "Museo La Specola",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-la-specola"
+  },
+  {
+   "nome": "Museo Novecento – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://musefirenze.it/en/museum/museo-novecento/",
+   "max": 12,
+   "luogo": "Museo Novecento",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-novecento"
+  },
+  {
+   "nome": "Museo Stibbert – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.museostibbert.it/frontend/index.php?sez=page&isOrari=1",
+   "max": 12,
+   "luogo": "Museo Stibbert",
+   "solo_visite": true,
+   "da_places": "firenze-fi--museo-stibbert"
+  },
+  {
+   "nome": "Orto botanico, Giardino dei Semplici – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
+   "max": 12,
+   "luogo": "Orto botanico, Giardino dei Semplici",
+   "solo_visite": true,
+   "da_places": "firenze-fi--orto-botanico-giardino-dei-semplici"
+  },
+  {
+   "nome": "Palazzo Strozzi – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://www.palazzostrozzi.org/",
+   "max": 12,
+   "luogo": "Palazzo Strozzi",
+   "solo_visite": true,
+   "da_places": "firenze-fi--palazzo-strozzi"
+  },
+  {
+   "nome": "Villa medicea della Petraia – visite guidate",
+   "comune": "Firenze",
+   "metodo": "elenco",
+   "url": "https://web.archive.org/web/20260331145715/https://museitoscana.cultura.gov.it/luoghi_della_cultura/villa_medicea_della_petraia/",
+   "max": 12,
+   "luogo": "Villa medicea della Petraia",
+   "solo_visite": true,
+   "da_places": "firenze-fi--villa-medicea-della-petraia"
+  },
+  {
+   "nome": "museomontelupo.it – visite guidate",
+   "comune": "Montelupo Fiorentino",
+   "metodo": "elenco",
+   "url": "https://museomontelupo.it/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Museo Ginori della Manifattura di Doccia – visite guidate",
+   "comune": "Sesto Fiorentino",
+   "metodo": "elenco",
+   "url": "https://museoginori.org/news/alchimia-ginori-un-incontro-di-studi-online",
+   "max": 12,
+   "luogo": "Museo Ginori della Manifattura di Doccia",
+   "solo_visite": true,
+   "da_places": "sesto-fiorentino-fi--museo-ginori-della-manifattura-di-doccia"
+  },
+  {
+   "nome": "museoleonardiano.it – visite guidate",
+   "comune": "Vinci",
+   "metodo": "elenco",
+   "url": "https://museoleonardiano.it/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "ve": [
+  {
+   "nome": "Mentelocale Venezia – itinerari",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/venezia/itinerari/",
+    "https://www.mentelocale.it/venezia/argomenti/itinerari/"
+   ],
+   "link": "/venezia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Oasi WWF di Valle Averto – visite guidate",
+   "comune": "Campagna Lupia",
+   "metodo": "elenco",
+   "url": "https://www.wwf.it/cosa-facciamo/eventi/",
+   "max": 12,
+   "luogo": "Oasi WWF di Valle Averto",
+   "solo_visite": true,
+   "da_places": "campagna-lupia-ve--oasi-wwf-di-valle-averto"
+  },
+  {
+   "nome": "veneto.eu – visite guidate",
+   "comune": "Caorle",
+   "metodo": "elenco",
+   "url": "https://www.veneto.eu/it/eventi/tutti-gli-eventi",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Area archeologica sotto la Cattedrale – visite guidate",
+   "comune": "Concordia Sagittaria",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/luogo/concordia-sagittaria-area-archeologica-sotto-la-cattedrale",
+   "max": 12,
+   "luogo": "Area archeologica sotto la Cattedrale",
+   "solo_visite": true,
+   "da_places": "concordia-sagittaria-ve--area-archeologica-sotto-la-cattedrale"
+  },
+  {
+   "nome": "Museo nazionale concordiese – visite guidate",
+   "comune": "Portogruaro",
+   "metodo": "elenco",
+   "url": "https://museoportogruaro.cultura.gov.it/",
+   "max": 12,
+   "luogo": "Museo nazionale concordiese",
+   "solo_visite": true,
+   "da_places": "portogruaro-ve--museo-nazionale-concordiese"
+  },
+  {
+   "nome": "tiqets.com – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/biglietti-tour-delle-isole-di-murano-e-burano-l205405/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Basilica di Santa Maria della Salute – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://basilicasalutevenezia.it/orari-e-visite-turistiche/",
+   "max": 12,
+   "luogo": "Basilica di Santa Maria della Salute",
+   "solo_visite": true,
+   "da_places": "venezia-ve--basilica-di-santa-maria-della-salute"
+  },
+  {
+   "nome": "Ca' Pesaro – Galleria Internazionale d'Arte Moderna e Museo d'Arte Orientale – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://capesaro.visitmuve.it/informazioni-pratiche/",
+   "max": 12,
+   "luogo": "Ca' Pesaro – Galleria Internazionale d'Arte Moderna e Museo d'Arte Orientale",
+   "solo_visite": true,
+   "da_places": "venezia-ve--ca-pesaro-galleria-internazionale-d-arte"
+  },
+  {
+   "nome": "Ca' Rezzonico – Museo del Settecento Veneziano – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://carezzonico.visitmuve.it/informazioni-pratiche/",
+   "max": 12,
+   "luogo": "Ca' Rezzonico – Museo del Settecento Veneziano",
+   "solo_visite": true,
+   "da_places": "venezia-ve--ca-rezzonico-museo-del-settecento-venezi"
+  },
+  {
+   "nome": "Collezione Peggy Guggenheim – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.tiqets.com/it/cose-da-fare-venezia-c71510/",
+   "max": 12,
+   "luogo": "Collezione Peggy Guggenheim",
+   "solo_visite": true,
+   "da_places": "venezia-ve--collezione-peggy-guggenheim"
+  },
+  {
+   "nome": "Fondazione Querini Stampalia – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.querinistampalia.org/it/giornata-in-querini/",
+   "max": 12,
+   "luogo": "Fondazione Querini Stampalia",
+   "solo_visite": true,
+   "da_places": "venezia-ve--fondazione-querini-stampalia"
+  },
+  {
+   "nome": "Gallerie dell'Accademia – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.gallerieaccademia.it/",
+   "max": 12,
+   "luogo": "Gallerie dell'Accademia",
+   "solo_visite": true,
+   "da_places": "venezia-ve--gallerie-dell-accademia"
+  },
+  {
+   "nome": "Murano e Museo del Vetro – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://museovetro.visitmuve.it/informazioni-pratiche/",
+   "max": 12,
+   "luogo": "Murano e Museo del Vetro",
+   "solo_visite": true,
+   "da_places": "venezia-ve--murano-e-museo-del-vetro"
+  },
+  {
+   "nome": "Museo Correr e Museo Archeologico Nazionale – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://correr.visitmuve.it/informazioni-pratiche/",
+   "max": 12,
+   "luogo": "Museo Correr e Museo Archeologico Nazionale",
+   "solo_visite": true,
+   "da_places": "venezia-ve--museo-correr-e-museo-archeologico-nazion"
+  },
+  {
+   "nome": "Negozio Olivetti – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://fondoambiente.it/luoghi/negozio-olivetti/visita",
+   "max": 12,
+   "luogo": "Negozio Olivetti",
+   "solo_visite": true,
+   "da_places": "venezia-ve--negozio-olivetti"
+  },
+  {
+   "nome": "Palazzo Ducale e Ponte dei Sospiri – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://palazzoducale.visitmuve.it/informazioni-pratiche/",
+   "max": 12,
+   "luogo": "Palazzo Ducale e Ponte dei Sospiri",
+   "solo_visite": true,
+   "da_places": "venezia-ve--palazzo-ducale-e-ponte-dei-sospiri"
+  },
+  {
+   "nome": "Scuola Grande di San Giovanni Evangelista – visite guidate",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.scuolasangiovanni.it/visita-guidata/",
+   "max": 12,
+   "luogo": "Scuola Grande di San Giovanni Evangelista",
+   "solo_visite": true,
+   "da_places": "venezia-ve--scuola-grande-di-san-giovanni-evangelist"
+  }
+ ],
+ "mo": [
+  {
+   "nome": "Mentelocale Modena – itinerari",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/modena/itinerari/",
+    "https://www.mentelocale.it/modena/argomenti/itinerari/"
+   ],
+   "link": "/modena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Galleria Estense – visite guidate",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": "https://gallerie-estensi.beniculturali.it/galleria-estense-modena/",
+   "max": 12,
+   "luogo": "Galleria Estense",
+   "solo_visite": true,
+   "da_places": "modena-mo--galleria-estense"
+  },
+  {
+   "nome": "Museo Enzo Ferrari – visite guidate",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": "https://www.visitmodena.it/it/scopri-modena/terra-di-motori/i-luoghi-dei-motori/motori-museo-enzo-ferrari-modena",
+   "max": 12,
+   "luogo": "Museo Enzo Ferrari",
+   "solo_visite": true,
+   "da_places": "modena-mo--museo-enzo-ferrari"
+  },
+  {
+   "nome": "Palazzo Ducale – visite guidate",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": "https://www.visitmodena.it/it?set_language=it",
+   "max": 12,
+   "luogo": "Palazzo Ducale",
+   "solo_visite": true,
+   "da_places": "modena-mo--palazzo-ducale"
+  },
+  {
+   "nome": "Teatro Comunale Pavarotti-Freni – visite guidate",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": "https://www.visitmodena.it/it/esperienze/pagani-factory-and-museum-tour",
+   "max": 12,
+   "luogo": "Teatro Comunale Pavarotti-Freni",
+   "solo_visite": true,
+   "da_places": "modena-mo--teatro-comunale-pavarotti-freni"
+  },
+  {
+   "nome": "Rocca di Vignola – visite guidate",
+   "comune": "Vignola",
+   "metodo": "elenco",
+   "url": "https://www.roccadivignola.it/categorie/eventi/visite-teatrali/",
+   "max": 12,
+   "luogo": "Rocca di Vignola",
+   "solo_visite": true,
+   "da_places": "vignola-mo--rocca-di-vignola"
+  }
+ ],
+ "fc": [
+  {
+   "nome": "Mentelocale Forlì-Cesena – itinerari",
+   "comune": "Forlì-Cesena",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/forli-cesena/itinerari/",
+    "https://www.mentelocale.it/forli-cesena/argomenti/itinerari/"
+   ],
+   "link": "/forli-cesena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "comune.forli.fc.it – visite guidate",
+   "comune": "Forlì",
+   "metodo": "elenco",
+   "url": "https://www.comune.forli.fc.it/it/events",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "pr": [
+  {
+   "nome": "Mentelocale Parma – itinerari",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/parma/itinerari/",
+    "https://www.mentelocale.it/parma/argomenti/itinerari/"
+   ],
+   "link": "/parma/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "parmawelcome.it – visite guidate",
+   "comune": "Bardi",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/bardi/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Santuario della Madonna di San Marco – visite guidate",
+   "comune": "Bedonia",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/santuario-della-madonna-di-san-marco/",
+   "max": 12,
+   "luogo": "Santuario della Madonna di San Marco",
+   "solo_visite": true,
+   "da_places": "bedonia-pr--santuario-della-madonna-di-san-marco"
+  },
+  {
+   "nome": "Museo Martino Jasoni – visite guidate",
+   "comune": "Berceto",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-martino-jasoni/",
+   "max": 12,
+   "luogo": "Museo Martino Jasoni",
+   "solo_visite": true,
+   "da_places": "berceto-pr--museo-martino-jasoni"
+  },
+  {
+   "nome": "castellidelducato.it – visite guidate",
+   "comune": "Busseto",
+   "metodo": "elenco",
+   "url": "https://www.castellidelducato.it/castellidelducato/eventi.asp",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Museo del Pomodoro – visite guidate",
+   "comune": "Collecchio",
+   "metodo": "elenco",
+   "url": "https://www.museidelcibo.it/info-pratiche/servizi-per-i-visitatori/",
+   "max": 12,
+   "luogo": "Museo del Pomodoro",
+   "solo_visite": true,
+   "da_places": "collecchio-pr--museo-del-pomodoro"
+  },
+  {
+   "nome": "Museo della Pasta – visite guidate",
+   "comune": "Collecchio",
+   "metodo": "elenco",
+   "url": "https://pasta.museidelcibo.it/informazioni-e-contatti/informazioni/",
+   "max": 12,
+   "luogo": "Museo della Pasta",
+   "solo_visite": true,
+   "da_places": "collecchio-pr--museo-della-pasta"
+  },
+  {
+   "nome": "Cappella ducale di San Liborio – visite guidate",
+   "comune": "Colorno",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/in-bici-verso-colorno/",
+   "max": 12,
+   "luogo": "Cappella ducale di San Liborio",
+   "solo_visite": true,
+   "da_places": "colorno-pr--cappella-ducale-di-san-liborio"
+  },
+  {
+   "nome": "Reggia di Colorno – visite guidate",
+   "comune": "Colorno",
+   "metodo": "elenco",
+   "url": "https://reggiadicolorno.it/orari-di-apertura/",
+   "max": 12,
+   "luogo": "Reggia di Colorno",
+   "solo_visite": true,
+   "da_places": "colorno-pr--reggia-di-colorno"
+  },
+  {
+   "nome": "Museo Massonico Internazionale – visite guidate",
+   "comune": "Compiano",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/compiano-localita/",
+   "max": 12,
+   "luogo": "Museo Massonico Internazionale",
+   "solo_visite": true,
+   "da_places": "compiano-pr--museo-massonico-internazionale"
+  },
+  {
+   "nome": "salamedifelino.museidelcibo.it – visite guidate",
+   "comune": "Felino",
+   "metodo": "elenco",
+   "url": "https://salamedifelino.museidelcibo.it/informazioni-e-contatti/informazioni/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Rocca Sanvitale – visite guidate",
+   "comune": "Fontanellato",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/rocca-sanvitale-di-fontanellato/",
+   "max": 12,
+   "luogo": "Rocca Sanvitale",
+   "solo_visite": true,
+   "da_places": "fontanellato-pr--rocca-sanvitale"
+  },
+  {
+   "nome": "Teatro comunale Pompeo Piazza – visite guidate",
+   "comune": "Fontanellato",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/teatro-comunale-di-fontanellato-pompeo-piazza/",
+   "max": 12,
+   "luogo": "Teatro comunale Pompeo Piazza",
+   "solo_visite": true,
+   "da_places": "fontanellato-pr--teatro-comunale-pompeo-piazza"
+  },
+  {
+   "nome": "Museo storico dei lucchetti – Collezione Vittorio Cavalli – visite guidate",
+   "comune": "Neviano degli Arduini",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-storico-dei-lucchetti-collezione-vittorio-cavalli/",
+   "max": 12,
+   "luogo": "Museo storico dei lucchetti – Collezione Vittorio Cavalli",
+   "solo_visite": true,
+   "da_places": "neviano-degli-arduini-pr--museo-storico-dei-lucchetti-collezione-v"
+  },
+  {
+   "nome": "Museo storico della Resistenza di Sasso – visite guidate",
+   "comune": "Neviano degli Arduini",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-storico-della-resistenza/",
+   "max": 12,
+   "luogo": "Museo storico della Resistenza di Sasso",
+   "solo_visite": true,
+   "da_places": "neviano-degli-arduini-pr--museo-storico-della-resistenza-di-sasso"
+  },
+  {
+   "nome": "Castello della Musica – Museo della Liuteria e Museo del Disco – visite guidate",
+   "comune": "Noceto",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/castello-della-musica/",
+   "max": 12,
+   "luogo": "Castello della Musica – Museo della Liuteria e Museo del Disco",
+   "solo_visite": true,
+   "da_places": "noceto-pr--castello-della-musica-museo-della-liuter"
+  },
+  {
+   "nome": "Museo della tipografia Ferdinando Libassi – visite guidate",
+   "comune": "Noceto",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-della-tipografia-ferdinando-libassi/",
+   "max": 12,
+   "luogo": "Museo della tipografia Ferdinando Libassi",
+   "solo_visite": true,
+   "da_places": "noceto-pr--museo-della-tipografia-ferdinando-libass"
+  },
+  {
+   "nome": "Museo della Vasca votiva – visite guidate",
+   "comune": "Noceto",
+   "metodo": "elenco",
+   "url": "https://vascavotivadinoceto.it",
+   "max": 12,
+   "luogo": "Museo della Vasca votiva",
+   "solo_visite": true,
+   "da_places": "noceto-pr--museo-della-vasca-votiva"
+  },
+  {
+   "nome": "complessopilotta.it – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://complessopilotta.it/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Battistero e Museo Diocesano – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://www.piazzaduomoparma.com/orari-e-permessi-di-visita/",
+   "max": 12,
+   "luogo": "Battistero e Museo Diocesano",
+   "solo_visite": true,
+   "da_places": "parma-pr--battistero-e-museo-diocesano"
+  },
+  {
+   "nome": "Casa natale e Museo Arturo Toscanini – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/casa-natale-e-museo-di-arturo-toscanini/",
+   "max": 12,
+   "luogo": "Casa natale e Museo Arturo Toscanini",
+   "solo_visite": true,
+   "da_places": "parma-pr--casa-natale-e-museo-arturo-toscanini"
+  },
+  {
+   "nome": "Chiesa di Santa Croce – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/parma-a-pedali/",
+   "max": 12,
+   "luogo": "Chiesa di Santa Croce",
+   "solo_visite": true,
+   "da_places": "parma-pr--chiesa-di-santa-croce"
+  },
+  {
+   "nome": "CSAC, Centro Studi e Archivio della Comunicazione – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-dello-csac/",
+   "max": 12,
+   "luogo": "CSAC, Centro Studi e Archivio della Comunicazione",
+   "solo_visite": true,
+   "da_places": "parma-pr--csac-centro-studi-e-archivio-della-comun"
+  },
+  {
+   "nome": "Museo d'Arte Cinese ed Etnografico – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://museocineseparma.org/it/orari",
+   "max": 12,
+   "luogo": "Museo d'Arte Cinese ed Etnografico",
+   "solo_visite": true,
+   "da_places": "parma-pr--museo-d-arte-cinese-ed-etnografico"
+  },
+  {
+   "nome": "Museo Glauco Lombardi – visite guidate",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-glauco-lombardi/",
+   "max": 12,
+   "luogo": "Museo Glauco Lombardi",
+   "solo_visite": true,
+   "da_places": "parma-pr--museo-glauco-lombardi"
+  },
+  {
+   "nome": "Museo Il Mondo piccolo – visite guidate",
+   "comune": "Roccabianca",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/museo-il-mondo-piccolo/",
+   "max": 12,
+   "luogo": "Museo Il Mondo piccolo",
+   "solo_visite": true,
+   "da_places": "roccabianca-pr--museo-il-mondo-piccolo"
+  },
+  {
+   "nome": "Rocca (Castello) di Roccabianca – visite guidate",
+   "comune": "Roccabianca",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/castello-di-roccabianca/",
+   "max": 12,
+   "luogo": "Rocca (Castello) di Roccabianca",
+   "solo_visite": true,
+   "da_places": "roccabianca-pr--rocca-castello-di-roccabianca"
+  },
+  {
+   "nome": "Pieve di San Genesio – visite guidate",
+   "comune": "San Secondo Parmense",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/pieve-di-san-genesio-san-secondo-parmense/",
+   "max": 12,
+   "luogo": "Pieve di San Genesio",
+   "solo_visite": true,
+   "da_places": "san-secondo-parmense-pr--pieve-di-san-genesio"
+  },
+  {
+   "nome": "Rocca dei Rossi – visite guidate",
+   "comune": "San Secondo Parmense",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/rocca-dei-rossi/",
+   "max": 12,
+   "luogo": "Rocca dei Rossi",
+   "solo_visite": true,
+   "da_places": "san-secondo-parmense-pr--rocca-dei-rossi"
+  },
+  {
+   "nome": "Sinagoga e Museo ebraico «Fausto Levi» – visite guidate",
+   "comune": "Soragna",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/sinagoga-e-museo-ebraico-fausto-levi/",
+   "max": 12,
+   "luogo": "Sinagoga e Museo ebraico «Fausto Levi»",
+   "solo_visite": true,
+   "da_places": "soragna-pr--sinagoga-e-museo-ebraico-fausto-levi"
+  },
+  {
+   "nome": "parmawelcome.it – visite guidate",
+   "comune": "Traversetolo",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/traversetolo/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Fondazione Magnani-Rocca – visite guidate",
+   "comune": "Traversetolo",
+   "metodo": "elenco",
+   "url": "https://www.magnanirocca.it/orari-e-biglietti/",
+   "max": 12,
+   "luogo": "Fondazione Magnani-Rocca",
+   "solo_visite": true,
+   "da_places": "traversetolo-pr--fondazione-magnani-rocca"
+  },
+  {
+   "nome": "parmawelcome.it – visite guidate",
+   "comune": "Valmozzola",
+   "metodo": "elenco",
+   "url": "https://parmawelcome.it/scheda/valmozzola/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "re": [
+  {
+   "nome": "Mentelocale Reggio Emilia – itinerari",
+   "comune": "Reggio Emilia",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/reggio-emilia/itinerari/",
+    "https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/"
+   ],
+   "link": "/reggio-emilia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  }
+ ],
+ "pc": [
+  {
+   "nome": "Mentelocale Piacenza – itinerari",
+   "comune": "Piacenza",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/piacenza/itinerari/",
+    "https://www.mentelocale.it/piacenza/argomenti/itinerari/"
+   ],
+   "link": "/piacenza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Castello di Rivalta – visite guidate",
+   "comune": "Gazzola",
+   "metodo": "elenco",
+   "url": "https://www.castellodirivalta.it/castello-visite-guidate",
+   "max": 12,
+   "luogo": "Castello di Rivalta",
+   "solo_visite": true,
+   "da_places": "gazzola-pc--castello-di-rivalta"
+  },
+  {
+   "nome": "comune.piacenza.it – visite guidate",
+   "comune": "Piacenza",
+   "metodo": "elenco",
+   "url": "https://www.comune.piacenza.it/it/eventi/621809",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria d'arte moderna Ricci Oddi – visite guidate",
+   "comune": "Piacenza",
+   "metodo": "elenco",
+   "url": "https://riccioddi.it/news.php",
+   "max": 12,
+   "luogo": "Galleria d'arte moderna Ricci Oddi",
+   "solo_visite": true,
+   "da_places": "piacenza-pc--galleria-d-arte-moderna-ricci-oddi"
+  },
+  {
+   "nome": "Kronos, Museo della Cattedrale e salita alla cupola – visite guidate",
+   "comune": "Piacenza",
+   "metodo": "elenco",
+   "url": "https://piacenzapace.it/eventi/list/",
+   "max": 12,
+   "luogo": "Kronos, Museo della Cattedrale e salita alla cupola",
+   "solo_visite": true,
+   "da_places": "piacenza-pc--kronos-museo-della-cattedrale-e-salita-a"
+  },
+  {
+   "nome": "comune.piacenza.it – visite guidate",
+   "comune": "Piacenza",
+   "metodo": "elenco",
+   "url": "https://www.comune.piacenza.it/it/events",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Castello di San Pietro in Cerro – visite guidate",
+   "comune": "San Pietro in Cerro",
+   "metodo": "elenco",
+   "url": "https://www.castellodisanpietro.it/",
+   "max": 12,
+   "luogo": "Castello di San Pietro in Cerro",
+   "solo_visite": true,
+   "da_places": "san-pietro-in-cerro-pc--castello-di-san-pietro-in-cerro"
+  },
+  {
+   "nome": "parcoarcheologicoditravo.it – visite guidate",
+   "comune": "Travo",
+   "metodo": "elenco",
+   "url": "https://parcoarcheologicoditravo.it/attivita/calendario-appuntamenti/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "rn": [
+  {
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "comune": "Rimini",
+   "metodo": "elenco",
+   "url": [
+    "https://riviera.rimini.it/it/eventi",
+    "https://riviera.rimini.it/it/arte-e-cultura",
+    "https://riviera.rimini.it/it/itinerari"
+   ],
+   "link": "/it/offerta/eventi/\\d+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Mentelocale Rimini – itinerari",
+   "comune": "Rimini",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/rimini/itinerari/",
+    "https://www.mentelocale.it/rimini/argomenti/itinerari/"
+   ],
+   "link": "/rimini/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Grotte e Riserva naturale di Onferno – visite guidate",
+   "comune": "Gemmano",
+   "metodo": "elenco",
+   "url": "https://web.archive.org/web/20260609113917/https://riviera.rimini.it/it/offerta",
+   "max": 12,
+   "luogo": "Grotte e Riserva naturale di Onferno",
+   "solo_visite": true,
+   "da_places": "gemmano-rn--grotte-e-riserva-naturale-di-onferno"
+  },
+  {
+   "nome": "Fellini Museum: Castel Sismondo e Palazzo del Fulgor – visite guidate",
+   "comune": "Rimini",
+   "metodo": "elenco",
+   "url": "https://fellinimuseum.it/",
+   "max": 12,
+   "luogo": "Fellini Museum: Castel Sismondo e Palazzo del Fulgor",
+   "solo_visite": true,
+   "da_places": "rimini-rn--fellini-museum-castel-sismondo-e-palazzo"
+  },
+  {
+   "nome": "Museo civico archeologico villanoviano – visite guidate",
+   "comune": "Verucchio",
+   "metodo": "elenco",
+   "url": "https://riviera.rimini.it/en/events/eventi/10119",
+   "max": 12,
+   "luogo": "Museo civico archeologico villanoviano",
+   "solo_visite": true,
+   "da_places": "verucchio-rn--museo-civico-archeologico-villanoviano"
+  }
+ ],
+ "ra": [
+  {
+   "nome": "Mentelocale Ravenna – itinerari",
+   "comune": "Ravenna",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ravenna/itinerari/",
+    "https://www.mentelocale.it/ravenna/argomenti/itinerari/"
+   ],
+   "link": "/ravenna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Museo Internazionale delle Ceramiche (MIC) – visite guidate",
+   "comune": "Faenza",
+   "metodo": "elenco",
+   "url": "https://www.micfaenza.org/",
+   "max": 12,
+   "luogo": "Museo Internazionale delle Ceramiche (MIC)",
+   "solo_visite": true,
+   "da_places": "faenza-ra--museo-internazionale-delle-ceramiche-mic"
+  },
+  {
+   "nome": "Palazzo Milzetti, Museo nazionale dell'età neoclassica – visite guidate",
+   "comune": "Faenza",
+   "metodo": "elenco",
+   "url": "https://palazzomilzetti.cultura.gov.it/events/mese/2026-01/",
+   "max": 12,
+   "luogo": "Palazzo Milzetti, Museo nazionale dell'età neoclassica",
+   "solo_visite": true,
+   "da_places": "faenza-ra--palazzo-milzetti-museo-nazionale-dell-et"
+  },
+  {
+   "nome": "ravennamosaici.it – visite guidate",
+   "comune": "Ravenna",
+   "metodo": "elenco",
+   "url": "https://www.ravennamosaici.it/visite-guidate/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "turismo.ra.it – visite guidate",
+   "comune": "Ravenna",
+   "metodo": "elenco",
+   "url": "https://www.turismo.ra.it/eventi?s=&post_type=events&date=&filtro-categorie_eventi%5B%5D=4219",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "MAR, Museo d'Arte della città – visite guidate",
+   "comune": "Ravenna",
+   "metodo": "elenco",
+   "url": "https://mar.ra.it/",
+   "max": 12,
+   "luogo": "MAR, Museo d'Arte della città",
+   "solo_visite": true,
+   "da_places": "ravenna-ra--mar-museo-d-arte-della-citta"
+  },
+  {
+   "nome": "Museo Nazionale di Ravenna – visite guidate",
+   "comune": "Ravenna",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/evento/all-ora-del-te-sorseggiando-il-museo-una-collezione-alla-volta-museo-nazionale-di-ravenna",
+   "max": 12,
+   "luogo": "Museo Nazionale di Ravenna",
+   "solo_visite": true,
+   "da_places": "ravenna-ra--museo-nazionale-di-ravenna"
+  }
+ ],
+ "fe": [
+  {
+   "nome": "Mentelocale Ferrara – itinerari",
+   "comune": "Ferrara",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ferrara/itinerari/",
+    "https://www.mentelocale.it/ferrara/argomenti/itinerari/"
+   ],
+   "link": "/ferrara/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Civica Pinacoteca Il Guercino – visite guidate",
+   "comune": "Cento",
+   "metodo": "elenco",
+   "url": "https://www.civicapinacotecailguercino.it/",
+   "max": 12,
+   "luogo": "Civica Pinacoteca Il Guercino",
+   "solo_visite": true,
+   "da_places": "cento-fe--civica-pinacoteca-il-guercino"
+  },
+  {
+   "nome": "Teatro comunale Giuseppe Borgatti – visite guidate",
+   "comune": "Cento",
+   "metodo": "elenco",
+   "url": "https://www.comune.cento.fe.it/it/events",
+   "max": 12,
+   "luogo": "Teatro comunale Giuseppe Borgatti",
+   "solo_visite": true,
+   "da_places": "cento-fe--teatro-comunale-giuseppe-borgatti"
+  },
+  {
+   "nome": "Museo Delta Antico – visite guidate",
+   "comune": "Comacchio",
+   "metodo": "elenco",
+   "url": "https://www.museodeltaantico.com/museo/visita/",
+   "max": 12,
+   "luogo": "Museo Delta Antico",
+   "solo_visite": true,
+   "da_places": "comacchio-fe--museo-delta-antico"
+  },
+  {
+   "nome": "MEIS, Museo Nazionale dell'Ebraismo Italiano e della Shoah – visite guidate",
+   "comune": "Ferrara",
+   "metodo": "elenco",
+   "url": "https://meis.museum/",
+   "max": 12,
+   "luogo": "MEIS, Museo Nazionale dell'Ebraismo Italiano e della Shoah",
+   "solo_visite": true,
+   "da_places": "ferrara-fe--meis-museo-nazionale-dell-ebraismo-itali"
+  },
+  {
+   "nome": "Palazzo Barbantini-Koch – La Galleria BPER – visite guidate",
+   "comune": "Ferrara",
+   "metodo": "elenco",
+   "url": "https://www.lagalleriabper.it/prenota",
+   "max": 12,
+   "luogo": "Palazzo Barbantini-Koch – La Galleria BPER",
+   "solo_visite": true,
+   "da_places": "ferrara-fe--palazzo-barbantini-koch-la-galleria-bper"
+  },
+  {
+   "nome": "Palazzo dei Diamanti – visite guidate",
+   "comune": "Ferrara",
+   "metodo": "elenco",
+   "url": "https://www.palazzodiamanti.it/contenuti-mostre/organizza-la-tua-visita/",
+   "max": 12,
+   "luogo": "Palazzo dei Diamanti",
+   "solo_visite": true,
+   "da_places": "ferrara-fe--palazzo-dei-diamanti"
+  },
+  {
+   "nome": "Pinacoteca Nazionale di Ferrara – visite guidate",
+   "comune": "Ferrara",
+   "metodo": "elenco",
+   "url": "https://gallerie-estensi.beniculturali.it/pinacoteca-nazionale/",
+   "max": 12,
+   "luogo": "Pinacoteca Nazionale di Ferrara",
+   "solo_visite": true,
+   "da_places": "ferrara-fe--pinacoteca-nazionale-di-ferrara"
+  }
+ ],
+ "ba": [
+  {
+   "nome": "Mentelocale Bari – itinerari",
+   "comune": "Bari",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bari/itinerari/",
+    "https://www.mentelocale.it/bari/argomenti/itinerari/"
+   ],
+   "link": "/bari/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "italia.it – visite guidate",
+   "comune": "Bari",
+   "metodo": "elenco",
+   "url": "https://www.italia.it/en/puglia/bari",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  },
+  {
+   "nome": "Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» – visite guidate",
+   "comune": "Bitonto",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/luogo/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna",
+   "max": 12,
+   "luogo": "Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna»",
+   "solo_visite": true,
+   "da_places": "bitonto-ba--galleria-nazionale-della-puglia-girolamo"
+  },
+  {
+   "nome": "Castello normanno-svevo e Museo archeologico nazionale – visite guidate",
+   "comune": "Gioia del Colle",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-e-castello",
+   "max": 12,
+   "luogo": "Castello normanno-svevo e Museo archeologico nazionale",
+   "solo_visite": true,
+   "da_places": "gioia-del-colle-ba--castello-normanno-svevo-e-museo-archeolo"
+  },
+  {
+   "nome": "Fondazione Museo Pino Pascali – visite guidate",
+   "comune": "Polignano a Mare",
+   "metodo": "elenco",
+   "url": "https://www.fondazionepascali.it/it",
+   "max": 12,
+   "luogo": "Fondazione Museo Pino Pascali",
+   "solo_visite": true,
+   "da_places": "polignano-a-mare-ba--fondazione-museo-pino-pascali"
+  },
+  {
+   "nome": "borghipiubelliditalia.it – visite guidate",
+   "comune": "Sammichele di Bari",
+   "metodo": "elenco",
+   "url": "https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ],
+ "le": [
+  {
+   "nome": "Mentelocale Lecce – itinerari",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/lecce/itinerari/",
+    "https://www.mentelocale.it/lecce/argomenti/itinerari/"
+   ],
+   "link": "/lecce/\\d+-[a-z0-9-]+\\.htm",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Abbazia di Santa Maria di Cerrate – visite guidate",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://fondoambiente.it/luoghi/abbazia-di-santa-maria-di-cerrate/visita",
+   "max": 12,
+   "luogo": "Abbazia di Santa Maria di Cerrate",
+   "solo_visite": true,
+   "da_places": "lecce-le--abbazia-di-santa-maria-di-cerrate"
+  },
+  {
+   "nome": "cultura.gov.it – visite guidate",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://cultura.gov.it/evento/venationes-gli-spettacoli-ai-tempi-dei-romani-visita-guidata-tematica-con-rievocatori-storici-ed-interprete-lis",
+   "max": 30,
+   "luogo_da_evento": true,
+   "solo_visite": true,
+   "da_places": "più luoghi"
+  }
+ ]
+}

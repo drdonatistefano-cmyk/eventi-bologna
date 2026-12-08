@@ -50,6 +50,27 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [MUV - Museo della civiltà Villanoviana (Castenaso) – mostre](https://muvcastenaso.it) | museo | mostre | domenica e mercoledì |
 | [Cinema Teatro Antoniano (Bologna) – eventi dal vivo](https://antonianobologna.it/categoria-prodotto/eventi-cat/teatro-cat/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Cinema Galliera (Bologna) – eventi dal vivo](https://www.cinemateatrogalliera.it/category/concerti/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Accademia Filarmonica – Sala Mozart (Bologna) – visite guidate](https://accademiafilarmonica.it/) | museo | visite | domenica e mercoledì |
+| [Archiginnasio e Teatro Anatomico (Bologna) – visite guidate](https://www.bolognawelcome.com/it/luoghi/torri-edifici-storici/archiginnasio) | museo | visite | domenica e mercoledì |
+| [Casa Carducci e Museo civico del Risorgimento (Bologna) – visite guidate](https://www.casacarducci.it/) | museo | visite | domenica e mercoledì |
+| [Cattedrale di San Pietro (Bologna) – visite guidate](https://www.bolognawelcome.com/it/eventi/visite-guidate) | museo | visite | domenica e mercoledì |
+| [Collezione delle Cere Anatomiche «Luigi Cattaneo» (Bologna) – visite guidate](https://sma.unibo.it/it/agenda/visite-guidate-per-adulti-e-famiglie-ottobre-dicembre-2026) | museo | visite | domenica e mercoledì |
+| [Galleria Modernissimo (Bologna) – visite guidate](https://cinetecadibologna.it/) | museo | visite | domenica e mercoledì |
+| [MAMbo e Museo Morandi (Bologna) – visite guidate](https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/mambo---museo-darte-moderna-di-bologna) | museo | visite | domenica e mercoledì |
+| [Collezione di Mineralogia «Museo Luigi Bombicci» (Bologna) – visite guidate](https://sma.unibo.it/it/agenda) | museo | visite | domenica e mercoledì |
+| [Museo Ottocento Bologna (Bologna) – visite guidate](https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-ottocento-bologna) | museo | visite | domenica e mercoledì |
+| [Palazzo Fava – Palazzo delle Esposizioni (Bologna) – visite guidate](https://genusbononiae.it/palazzo-fava/) | museo | visite | domenica e mercoledì |
+| [Palazzo Pallavicini (Bologna) – visite guidate](https://www.palazzopallavicini.com/) | museo | visite | domenica e mercoledì |
+| [Pinacoteca Nazionale di Bologna (Bologna) – visite guidate](https://pinacotecabologna.cultura.gov.it/en/visita-e-orari) | museo | visite | domenica e mercoledì |
+| [Complesso di Santo Stefano (Sette Chiese) (Bologna) – visite guidate](https://www.santostefanobologna.it/it/visite-guidate-gratuite/) | museo | visite | domenica e mercoledì |
+| [Torre dell'Orologio e Collezioni Comunali d'Arte (Bologna) – visite guidate](https://www.bolognawelcome.com/it/esperienze/300685/Visita-alla-Torre-dell-Orologio-e-alle-Collezioni-Comunali-d-Arte) | museo | visite | domenica e mercoledì |
+| [Museo di San Domenico (Imola) – visite guidate](https://imolamusei.it/eventi-news/) | museo | visite | domenica e mercoledì |
+| [Palazzo Tozzoni (Imola) – visite guidate](https://imolamusei.it/eventi/giornata-internazionale-delle-persone-con-disabilita-2026/) | museo | visite | domenica e mercoledì |
+| [Kainua, città etrusca, e Museo nazionale etrusco Pompeo Aria (Marzabotto) – visite guidate](https://cultura.gov.it/luogo/museo-nazionale-etrusco-pompeo-aria) | museo | visite | domenica e mercoledì |
+| [Grotta del Farneto (San Lazzaro di Savena) – visite guidate](https://enteparchi.bo.it/index.php) | museo | visite | domenica e mercoledì |
+| [Bologna Welcome – visite guidate](https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Milano
 
@@ -103,6 +124,28 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Noise il cinemino (Milano) – eventi dal vivo](https://www.noisecinemino.it/live/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Regio Ducale (Milano) – eventi dal vivo](https://cinenauta.it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre](https://www.policlinico.mi.it/beniculturali/evento/2026-05-25/1287/mostra-prendersi-cura-uno-sguardo-poetico-sullarte-dellaiuto) | museo | mostre | domenica e mercoledì |
+| [Santuario di Santa Maria Addolorata (Cernusco sul Naviglio) – visite guidate](https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/cernusco-sul-naviglio) | museo | visite | domenica e mercoledì |
+| [MUNAF - Museo Nazionale di Fotografia (Cinisello Balsamo) – visite guidate](https://www.musei.regione.lombardia.it/wps/portal/site/musei-riconosciuti-in-lombardia/percorsi-e-attivita) | museo | visite | domenica e mercoledì |
+| [Villa Clerici e il Naviglio Grande a Castelletto (Cuggiono) – visite guidate](https://www.in-lombardia.it/en/villa-clerici) | museo | visite | domenica e mercoledì |
+| [Basilica di Sant'Eustorgio e Cappella Portinari (Milano) – visite guidate](https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/church-of-sant-eustorgio) | museo | visite | domenica e mercoledì |
+| [Belvedere di Palazzo Lombardia (Milano) – visite guidate](https://www.in-lombardia.it/evento/visite-al-belvedere) | museo | visite | domenica e mercoledì |
+| [Biblioteca e Pinacoteca Ambrosiana (Milano) – visite guidate](https://www.ambrosiana.it/events/la-meraviglia-del-natale-visite-guidate-con-i-dottori-dellambrosiana/) | museo | visite | domenica e mercoledì |
+| [Fondazione Arnaldo Pomodoro (Milano) – visite guidate](https://www.fondazionearnaldopomodoro.it/) | museo | visite | domenica e mercoledì |
+| [Fondazione Luigi Rovati – Museo d'arte (Milano) – visite guidate](https://www.fondazioneluigirovati.org/it/visita/) | museo | visite | domenica e mercoledì |
+| [Gallerie d'Italia (Milano) – visite guidate](https://gallerieditalia.com/it/milano/pianifica-la-tua-visita/) | museo | visite | domenica e mercoledì |
+| [I Tesori della Ca' Granda (Milano) – visite guidate](https://www.policlinico.mi.it/beniculturali/visita) | museo | visite | domenica e mercoledì |
+| [MIC – Museo Interattivo del Cinema (Milano) – visite guidate](https://www.cinetecamilano.it/) | museo | visite | domenica e mercoledì |
+| [Mudec Museo delle Culture (Milano) – visite guidate](https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/museums-milan/mudec) | museo | visite | domenica e mercoledì |
+| [Museo Bagatti Valsecchi (Milano) – visite guidate](https://www.museobagattivalsecchi.org/it) | museo | visite | domenica e mercoledì |
+| [Museo Poldi Pezzoli (Milano) – visite guidate](https://museopoldipezzoli.it/visita/info-utili/) | museo | visite | domenica e mercoledì |
+| [Orto botanico Città Studi (ex Cascina Rosa) (Milano) – visite guidate](https://ortibotanici.unimi.it/visita-lorto-di-citta-studi/) | museo | visite | domenica e mercoledì |
+| [PAC – Padiglione d'Arte Contemporanea (Milano) – visite guidate](https://www.pacmilano.it) | museo | visite | domenica e mercoledì |
+| [Palazzo Citterio (Milano) – visite guidate](https://pinacotecabrera.org/educazione/visite-guidate/) | museo | visite | domenica e mercoledì |
+| [Chiesa abbaziale di Santa Maria di Morimondo (Morimondo) – visite guidate](https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/abbey-of-morimondo) | museo | visite | domenica e mercoledì |
+| [Monastero e Museo dell'Abbazia (Morimondo) – visite guidate](https://www.abbaziamorimondo.it/attivit%C3%A0/visite-guidate) | museo | visite | domenica e mercoledì |
+| [Museo civico Angelo Comolli (Morimondo) – visite guidate](https://www.abbaziamorimondo.it/musei/museo-comolli) | museo | visite | domenica e mercoledì |
+| [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Ravenna
 
@@ -131,6 +174,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [CinemaCity Multiplex (Ravenna) – eventi dal vivo](https://www.cinemacityravenna.it/content/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Arena Cinema Europa (Faenza) – eventi dal vivo](https://www.cinemaeuropa.it/archivio-eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Cinema Giardino (Brisighella) – eventi dal vivo](https://www.cinemagiardino.it/teatro/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Palazzo Milzetti, Museo nazionale dell'età neoclassica (Faenza) – visite guidate](https://palazzomilzetti.cultura.gov.it/events/mese/2026-01/) | museo | visite | domenica e mercoledì |
+| [Basilica di San Vitale (Ravenna) – visite guidate](https://www.ravennamosaici.it/visite-guidate/) | museo | visite | domenica e mercoledì |
+| [La Casa delle Marionette (Ravenna) – visite guidate](https://www.turismo.ra.it/eventi?s=&post_type=events&date=&filtro-categorie_eventi%5B%5D=4219) | museo | visite | domenica e mercoledì |
+| [MAR, Museo d'Arte della città (Ravenna) – visite guidate](https://mar.ra.it/) | museo | visite | domenica e mercoledì |
+| [Museo Nazionale di Ravenna (Ravenna) – visite guidate](https://cultura.gov.it/evento/all-ora-del-te-sorseggiando-il-museo-una-collezione-alla-volta-museo-nazionale-di-ravenna) | museo | visite | domenica e mercoledì |
+| [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Ferrara
 
@@ -150,6 +200,15 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo d'arte moderna e contemporanea Filippo de Pisis (Ferrara) – mostre](https://www.museiferrara.it/mostre/) | museo | mostre | domenica e mercoledì |
 | [Palazzina di Marfisa D'Este (Ferrara) – mostre](https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/mostre/da-monet-a-van-gogh-a-kandinsky) | museo | mostre | domenica e mercoledì |
 | [Museo di Paleontologia e Preistoria "Piero Leonardi" (Ferrara) – mostre](https://museorisorgimentoresistenzaferrara.wordpress.com/) | museo | mostre | domenica e mercoledì |
+| [Civica Pinacoteca Il Guercino (Cento) – visite guidate](https://www.civicapinacotecailguercino.it/) | museo | visite | domenica e mercoledì |
+| [Teatro comunale Giuseppe Borgatti (Cento) – visite guidate](https://www.comune.cento.fe.it/it/events) | museo | visite | domenica e mercoledì |
+| [Museo Delta Antico (Comacchio) – visite guidate](https://www.museodeltaantico.com/museo/visita/) | museo | visite | domenica e mercoledì |
+| [MEIS, Museo Nazionale dell'Ebraismo Italiano e della Shoah (Ferrara) – visite guidate](https://meis.museum/) | museo | visite | domenica e mercoledì |
+| [Palazzo Barbantini-Koch – La Galleria BPER (Ferrara) – visite guidate](https://www.lagalleriabper.it/prenota) | museo | visite | domenica e mercoledì |
+| [Palazzo dei Diamanti (Ferrara) – visite guidate](https://www.palazzodiamanti.it/contenuti-mostre/organizza-la-tua-visita/) | museo | visite | domenica e mercoledì |
+| [Pinacoteca Nazionale di Ferrara (Ferrara) – visite guidate](https://gallerie-estensi.beniculturali.it/pinacoteca-nazionale/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Modena
 
@@ -174,6 +233,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo del Castagno e del Borlengo (Zocca) – mostre](https://www.museodelcastagnoedelborlengo.it/) | museo | mostre | domenica e mercoledì |
 | [Biblioteca comunale Campi - Costa Giani (San Felice sul Panaro) – incontri](https://biblioteca.comunesanfelice.net/) | biblioteca | incontri | domenica e mercoledì |
 | [Museo Lapidario del Duomo (Modena) – mostre](https://www.museidelduomodimodena.it/it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [Galleria Estense (Modena) – visite guidate](https://gallerie-estensi.beniculturali.it/galleria-estense-modena/) | museo | visite | domenica e mercoledì |
+| [Museo Enzo Ferrari (Modena) – visite guidate](https://www.visitmodena.it/it/scopri-modena/terra-di-motori/i-luoghi-dei-motori/motori-museo-enzo-ferrari-modena) | museo | visite | domenica e mercoledì |
+| [Palazzo Ducale (Modena) – visite guidate](https://www.visitmodena.it/it?set_language=it) | museo | visite | domenica e mercoledì |
+| [Teatro Comunale Pavarotti-Freni (Modena) – visite guidate](https://www.visitmodena.it/it/esperienze/pagani-factory-and-museum-tour) | museo | visite | domenica e mercoledì |
+| [Rocca di Vignola (Vignola) – visite guidate](https://www.roccadivignola.it/categorie/eventi/visite-teatrali/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -192,6 +258,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo e biblioteca F. Renzi (Borghi) – mostre](https://cultura.gov.it/evento/un-pomeriggio-per-le-famiglie-allarchivio-di-stato-di-milano-apertura-straordinaria-tra-mostre-giochi-e-anteprima-degli-ausili-didattici-del-progetto-archimparo) | museo | mostre | domenica e mercoledì |
 | [Museo della Marineria di Cesenatico (Cesenatico) – mostre](https://casamoretti.it/eventi-e-news/) | museo | mostre | domenica e mercoledì |
 | [Museo Archeologico Civico "Tobia Aldini" (Forlimpopoli) – mostre](https://www.maforlimpopoli.it/news-eventi/) | museo | mostre | domenica e mercoledì |
+| [Basilica di San Pellegrino Laziosi (Forlì) – visite guidate](https://www.comune.forli.fc.it/it/events) | museo | visite | domenica e mercoledì |
+| [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Firenze
 
@@ -243,6 +312,27 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cinema Teatro Odeon (Firenze) – eventi dal vivo](https://www.giuntiodeon.com/it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Teatro Cinema Italia (Pontassieve) – eventi dal vivo](https://www.teatrocinemaitalia.it) | cinema | spettacoli, concerti | domenica e mercoledì |
 | [Cinema Auditorium Stensen (Firenze) – eventi dal vivo](https://stensen.org/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Antico Spedale del Bigallo (Bagno a Ripoli) – visite guidate](https://www.destinationflorence.com/it/dalla-redazione/natale-2026-eventi-attivita-e-tradizioni) | museo | visite | domenica e mercoledì |
+| [BeGo, Museo Benozzo Gozzoli (Castelfiorentino) – visite guidate](https://www.museobenozzogozzoli.it/organizza-la-tua-visita/) | museo | visite | domenica e mercoledì |
+| [Area archeologica e Museo archeologico di Fiesole (Fiesole) – visite guidate](https://www.museidifiesole.it/allcategories-it-it/visita) | museo | visite | domenica e mercoledì |
+| [Basilica di San Lorenzo (Firenze) – visite guidate](https://sanlorenzofirenze.it/visite-guidate-gratuita-scuole/) | museo | visite | domenica e mercoledì |
+| [Basilica di Santa Croce (Firenze) – visite guidate](https://www.santacroceopera.it/organizza-la-visita/) | museo | visite | domenica e mercoledì |
+| [Casa Buonarroti (Firenze) – visite guidate](https://www.casabuonarroti.it/) | museo | visite | domenica e mercoledì |
+| [Corridoio Vasariano (Firenze) – visite guidate](https://www.uffizi.it/visite-speciali/un-avvento-ad-arte-iniziative-in-famiglia) | museo | visite | domenica e mercoledì |
+| [Galleria dell'Accademia (Firenze) – visite guidate](https://www.galleriaaccademiafirenze.it/eventi/eterno-contemporaneo-michelangelo-550/) | museo | visite | domenica e mercoledì |
+| [Museo Archeologico Nazionale di Firenze (Firenze) – visite guidate](https://museitoscana.cultura.gov.it/news/i-luoghi-della-cultura-della-direzione-regionale-musei-della-toscana-aperti-a-ingresso-gratuito-il-25-aprile-2024/) | museo | visite | domenica e mercoledì |
+| [Museo dell'Opificio delle Pietre Dure (Firenze) – visite guidate](https://opificiodellepietredure.cultura.gov.it/) | museo | visite | domenica e mercoledì |
+| [Museo di San Marco (Firenze) – visite guidate](https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/) | museo | visite | domenica e mercoledì |
+| [Museo Galileo (Firenze) – visite guidate](https://www.museogalileo.it/it/organizza-la-visita/orari-e-prezzi.html) | museo | visite | domenica e mercoledì |
+| [Museo La Specola (Firenze) – visite guidate](https://www.sma.unifi.it/vp-937-visite-guidate.html) | museo | visite | domenica e mercoledì |
+| [Museo Novecento (Firenze) – visite guidate](https://musefirenze.it/en/museum/museo-novecento/) | museo | visite | domenica e mercoledì |
+| [Museo Stibbert (Firenze) – visite guidate](https://www.museostibbert.it/frontend/index.php?sez=page&isOrari=1) | museo | visite | domenica e mercoledì |
+| [Palazzo Strozzi (Firenze) – visite guidate](https://www.palazzostrozzi.org/) | museo | visite | domenica e mercoledì |
+| [Villa medicea della Petraia (Firenze) – visite guidate](https://web.archive.org/web/20260331145715/https://museitoscana.cultura.gov.it/luoghi_della_cultura/villa_medicea_della_petraia/) | museo | visite | domenica e mercoledì |
+| [Museo Ginori della Manifattura di Doccia (Sesto Fiorentino) – visite guidate](https://museoginori.org/news/alchimia-ginori-un-incontro-di-studi-online) | museo | visite | domenica e mercoledì |
+| [Casa natale di Leonardo ad Anchiano (Vinci) – visite guidate](https://museoleonardiano.it/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Rimini
 
@@ -257,6 +347,14 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Coconuts (Rimini) – programma](https://coconuts.it/eventi/) | locale | concerti | domenica e mercoledì |
 | [Teatro dimora dell‘Arboreto (Mondaino) – programma](https://www.arboreto.org/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Angelo Mariani (Sant'Agata Feltria) – programma](https://www.teatromariani.it/stagione-2023-24/) | teatro | spettacoli | domenica e mercoledì |
+| [Grotte e Riserva naturale di Onferno (Gemmano) – visite guidate](https://web.archive.org/web/20260609113917/https://riviera.rimini.it/it/offerta) | museo | visite | domenica e mercoledì |
+| [Fellini Museum: Castel Sismondo e Palazzo del Fulgor (Rimini) – visite guidate](https://fellinimuseum.it/) | museo | visite | domenica e mercoledì |
+| [Museo civico archeologico villanoviano (Verucchio) – visite guidate](https://riviera.rimini.it/en/events/eventi/10119) | museo | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/eventi) | portale | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/arte-e-cultura) | portale | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/itinerari) | portale | visite | domenica e mercoledì |
+| [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Torino
 
@@ -324,6 +422,27 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro della Concordia (Venaria Reale) – programma](https://www.teatrodellaconcordia.it/programma-prossimi-eventi/programma-stagione-teatrale-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [casa-museo - Coulege dei Barba (Angrogna) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
 | [Magazzino sul Po (Torino) – programma](https://thebeachmurazzi.it/) | locale | concerti | domenica e mercoledì |
+| [Precettoria di Sant'Antonio di Ranverso (Buttigliera Alta) – visite guidate](https://www.ordinemauriziano.it/precettoria-di-sant-antonio-ranverso/) | museo | visite | domenica e mercoledì |
+| [Castello e Parco di Masino (Caravino) – visite guidate](https://fondoambiente.it/luoghi/castello-e-parco-di-masino/visita) | museo | visite | domenica e mercoledì |
+| [Palazzo Santa Chiara e Teatrino Civico (Chivasso) – visite guidate](https://www.comune.chivasso.to.it/it/events) | museo | visite | domenica e mercoledì |
+| [Palazzina di Caccia di Stupinigi (Nichelino) – visite guidate](https://www.ordinemauriziano.it/palazzina-di-caccia-di-stupinigi/visita-stupinigi/) | museo | visite | domenica e mercoledì |
+| [Resti del castello e Galleria di Maria Bricca (Pianezza) – visite guidate](https://www.comune.pianezza.to.it/en-us/vivere-il-comune/eventi/oggi) | museo | visite | domenica e mercoledì |
+| [Vigneti dei Ramìe (Pomaretto) – visite guidate](https://ecomuseominiere.it/riapertura-dellesposizione-gli-antichi-mestieri-pomaretto/) | museo | visite | domenica e mercoledì |
+| [Ecomuseo delle Miniere e della Valle Germanasca (ScopriMiniera e ScopriAlpi) (Prali) – visite guidate](https://ecomuseominiere.it/gateway/) | museo | visite | domenica e mercoledì |
+| [Castello e Parco di Miradolo (San Secondo di Pinerolo) – visite guidate](https://www.fondazionecosso.com/) | museo | visite | domenica e mercoledì |
+| [Castello Cavour e Memoriale Cavour (Santena) – visite guidate](https://fondazionecavour.it/) | museo | visite | domenica e mercoledì |
+| [Basilica di Superga (Torino) – visite guidate](https://www.basilicadisuperga.org/eventi-e-news/eventi.html) | museo | visite | domenica e mercoledì |
+| [Borgo e Rocca Medievale (Torino) – visite guidate](https://www.italia.it/en/piedmont/turin) | museo | visite | domenica e mercoledì |
+| [Centro Storico Fiat (Torino) – visite guidate](https://centrostoricofiat.com/pianifica-la-tua-visita/) | museo | visite | domenica e mercoledì |
+| [Museo Regionale di Scienze Naturali (Torino) – visite guidate](https://mrsntorino.it/it/) | museo | visite | domenica e mercoledì |
+| [Orto Botanico (Torino) – visite guidate](https://www.ortobotanico.unito.it/it) | museo | visite | domenica e mercoledì |
+| [Palazzo Barolo – Appartamenti storici (Torino) – visite guidate](https://www.operabarolo.it/palazzo-falletti-di-barolo/la-visita/) | museo | visite | domenica e mercoledì |
+| [Chiesa di San Martino e Priorato Mauriziano (Torre Pellice) – visite guidate](https://comune.torrepellice.to.it/novita/eventi) | museo | visite | domenica e mercoledì |
+| [Santuario di Nostra Signora della Stella (Trana) – visite guidate](https://www.comune.trana.to.it/Eventi) | museo | visite | domenica e mercoledì |
+| [Turismo Torino – visite guidate](https://www.turismotorino.org/it/visita/eventi/visite-guidate) | portale | visite | domenica e mercoledì |
+| [Turismo Torino – visite guidate](https://www.turismotorino.org/it/visita/eventi/visite-guidate?page=1) | portale | visite | domenica e mercoledì |
+| [Mentelocale Torino – itinerari](https://www.mentelocale.it/torino/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Torino – itinerari](https://www.mentelocale.it/torino/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Parma
 
@@ -344,6 +463,40 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Renato Brozzi (Traversetolo) – mostre](https://www.museobrozzi.it/mostre-eventi-ed-esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
 | [Teatro Due (Parma) – programma](https://www.teatrodue.org/teatro-due-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Regio (Parma) – programma](https://teatroregioparma.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Castello di Bardi (Bardi) – visite guidate](https://parmawelcome.it/scheda/bardi/) | museo | visite | domenica e mercoledì |
+| [Santuario della Madonna di San Marco (Bedonia) – visite guidate](https://parmawelcome.it/scheda/santuario-della-madonna-di-san-marco/) | museo | visite | domenica e mercoledì |
+| [Museo Martino Jasoni (Berceto) – visite guidate](https://parmawelcome.it/scheda/museo-martino-jasoni/) | museo | visite | domenica e mercoledì |
+| [Casa natale di Giuseppe Verdi (Busseto) – visite guidate](https://www.castellidelducato.it/castellidelducato/eventi.asp) | museo | visite | domenica e mercoledì |
+| [Museo del Pomodoro (Collecchio) – visite guidate](https://www.museidelcibo.it/info-pratiche/servizi-per-i-visitatori/) | museo | visite | domenica e mercoledì |
+| [Museo della Pasta (Collecchio) – visite guidate](https://pasta.museidelcibo.it/informazioni-e-contatti/informazioni/) | museo | visite | domenica e mercoledì |
+| [Cappella ducale di San Liborio (Colorno) – visite guidate](https://parmawelcome.it/scheda/in-bici-verso-colorno/) | museo | visite | domenica e mercoledì |
+| [Reggia di Colorno (Colorno) – visite guidate](https://reggiadicolorno.it/orari-di-apertura/) | museo | visite | domenica e mercoledì |
+| [Museo Massonico Internazionale (Compiano) – visite guidate](https://parmawelcome.it/scheda/compiano-localita/) | museo | visite | domenica e mercoledì |
+| [Castello di Felino (Felino) – visite guidate](https://salamedifelino.museidelcibo.it/informazioni-e-contatti/informazioni/) | museo | visite | domenica e mercoledì |
+| [Rocca Sanvitale (Fontanellato) – visite guidate](https://parmawelcome.it/scheda/rocca-sanvitale-di-fontanellato/) | museo | visite | domenica e mercoledì |
+| [Teatro comunale Pompeo Piazza (Fontanellato) – visite guidate](https://parmawelcome.it/scheda/teatro-comunale-di-fontanellato-pompeo-piazza/) | museo | visite | domenica e mercoledì |
+| [Museo storico dei lucchetti – Collezione Vittorio Cavalli (Neviano degli Arduini) – visite guidate](https://parmawelcome.it/scheda/museo-storico-dei-lucchetti-collezione-vittorio-cavalli/) | museo | visite | domenica e mercoledì |
+| [Museo storico della Resistenza di Sasso (Neviano degli Arduini) – visite guidate](https://parmawelcome.it/scheda/museo-storico-della-resistenza/) | museo | visite | domenica e mercoledì |
+| [Castello della Musica – Museo della Liuteria e Museo del Disco (Noceto) – visite guidate](https://parmawelcome.it/scheda/castello-della-musica/) | museo | visite | domenica e mercoledì |
+| [Museo della tipografia Ferdinando Libassi (Noceto) – visite guidate](https://parmawelcome.it/scheda/museo-della-tipografia-ferdinando-libassi/) | museo | visite | domenica e mercoledì |
+| [Museo della Vasca votiva (Noceto) – visite guidate](https://vascavotivadinoceto.it) | museo | visite | domenica e mercoledì |
+| [Antica Spezieria di San Giovanni (Parma) – visite guidate](https://complessopilotta.it/) | museo | visite | domenica e mercoledì |
+| [Battistero e Museo Diocesano (Parma) – visite guidate](https://www.piazzaduomoparma.com/orari-e-permessi-di-visita/) | museo | visite | domenica e mercoledì |
+| [Casa natale e Museo Arturo Toscanini (Parma) – visite guidate](https://parmawelcome.it/scheda/casa-natale-e-museo-di-arturo-toscanini/) | museo | visite | domenica e mercoledì |
+| [Chiesa di Santa Croce (Parma) – visite guidate](https://parmawelcome.it/scheda/parma-a-pedali/) | museo | visite | domenica e mercoledì |
+| [CSAC, Centro Studi e Archivio della Comunicazione (Parma) – visite guidate](https://parmawelcome.it/scheda/museo-dello-csac/) | museo | visite | domenica e mercoledì |
+| [Museo d'Arte Cinese ed Etnografico (Parma) – visite guidate](https://museocineseparma.org/it/orari) | museo | visite | domenica e mercoledì |
+| [Museo Glauco Lombardi (Parma) – visite guidate](https://parmawelcome.it/scheda/museo-glauco-lombardi/) | museo | visite | domenica e mercoledì |
+| [Museo Il Mondo piccolo (Roccabianca) – visite guidate](https://parmawelcome.it/scheda/museo-il-mondo-piccolo/) | museo | visite | domenica e mercoledì |
+| [Rocca (Castello) di Roccabianca (Roccabianca) – visite guidate](https://parmawelcome.it/scheda/castello-di-roccabianca/) | museo | visite | domenica e mercoledì |
+| [Pieve di San Genesio (San Secondo Parmense) – visite guidate](https://parmawelcome.it/scheda/pieve-di-san-genesio-san-secondo-parmense/) | museo | visite | domenica e mercoledì |
+| [Rocca dei Rossi (San Secondo Parmense) – visite guidate](https://parmawelcome.it/scheda/rocca-dei-rossi/) | museo | visite | domenica e mercoledì |
+| [Sinagoga e Museo ebraico «Fausto Levi» (Soragna) – visite guidate](https://parmawelcome.it/scheda/sinagoga-e-museo-ebraico-fausto-levi/) | museo | visite | domenica e mercoledì |
+| [Corte civica Bruno Agresti e Sala Proferio Grossi (Traversetolo) – visite guidate](https://parmawelcome.it/scheda/traversetolo/) | museo | visite | domenica e mercoledì |
+| [Fondazione Magnani-Rocca (Traversetolo) – visite guidate](https://www.magnanirocca.it/orari-e-biglietti/) | museo | visite | domenica e mercoledì |
+| [Museo della Resistenza (Valmozzola) – visite guidate](https://parmawelcome.it/scheda/valmozzola/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Reggio emilia
 
@@ -367,6 +520,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Ludovico Ariosto (Reggio Emilia) – programma](https://www.iteatri.re.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Comunale di Rio Saliceto (Rio Saliceto) – programma](https://www.teatrocomunaleriosaliceto.it/stagione-teatrale-2026-2027) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Herberia (Rubiera) – programma](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Piacenza
 
@@ -380,6 +535,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo civico di Piacenza (Piacenza) – mostre](https://www.palazzofarnese.piacenza.it/it/news) | museo | mostre | domenica e mercoledì |
 | [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Castello di Rivalta (Gazzola) – visite guidate](https://www.castellodirivalta.it/castello-visite-guidate) | museo | visite | domenica e mercoledì |
+| [Cappella Ducale di Palazzo Farnese (Piacenza) – visite guidate](https://www.comune.piacenza.it/it/eventi/621809) | museo | visite | domenica e mercoledì |
+| [Galleria d'arte moderna Ricci Oddi (Piacenza) – visite guidate](https://riccioddi.it/news.php) | museo | visite | domenica e mercoledì |
+| [Palazzo Costa, Fondazione Horak (Piacenza) – visite guidate](https://www.comune.piacenza.it/it/events) | museo | visite | domenica e mercoledì |
+| [Museo civico archeologico nel Castello Anguissola (Travo) – visite guidate](https://parcoarcheologicoditravo.it/attivita/calendario-appuntamenti/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Roma
 
@@ -465,12 +627,45 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Verde (Roma) – programma](https://www.teatroverde.it/scuole-a-teatro/cartellone-scuole/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro de' Servi (Roma) – programma](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | teatro | spettacoli | domenica e mercoledì |
 | [Baia incantata (Valmontone) – programma](https://magicland.it/it/eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Santuario di Giunone Sospita (Lanuvio) – visite guidate](https://comune.lanuvio.rm.it/vivere-il-comune/eventi) | museo | visite | domenica e mercoledì |
+| [Museo di Geoscienze MUGEOS (Museo Geofisico) (Rocca di Papa) – visite guidate](https://museoroccadipapa.ingv.it/) | museo | visite | domenica e mercoledì |
+| [Arco di Costantino (Roma) – visite guidate](https://colosseo.it/orari-e-biglietti/) | museo | visite | domenica e mercoledì |
+| [Basilica di Santa Maria Maggiore (Roma) – visite guidate](https://www.basilicasantamariamaggiore.va/it/eventi-e-novita/2026/bernini-un-percorso-condiviso-tra-santa-maria-maggiore-e-palazzo.html) | museo | visite | domenica e mercoledì |
+| [Case Romane del Celio (Roma) – visite guidate](https://www.tiqets.com/it/case-romane-del-celio-biglietti-l163268/?partner=awinit&sv1=affiliate&sv_campaign_id=3146807&awc=12427_1796747064_79decbead8702fadabc7cbb3fdff3d77&utm_source=Awin&utm_medium=affiliate&utm_campaign=Awin) | museo | visite | domenica e mercoledì |
+| [Castel Sant'Angelo (Roma) – visite guidate](https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/) | museo | visite | domenica e mercoledì |
+| [Complesso di Capo di Bove (Roma) – visite guidate](https://www.parcoarcheologicoappiaantica.it/news-eventi/) | museo | visite | domenica e mercoledì |
+| [Galleria Nazionale d'Arte Moderna e Contemporanea (Roma) – visite guidate](https://gnamc.cultura.gov.it/) | museo | visite | domenica e mercoledì |
+| [Musei Capitolini (Roma) – visite guidate](https://museicapitolini.org/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-diego-rivera-0) | museo | visite | domenica e mercoledì |
+| [Musei Vaticani e Cappella Sistina (Roma) – visite guidate](https://www.tiqets.com/it/biglietti-hop-on-hop-off-bus-tours-rome-l205422/) | museo | visite | domenica e mercoledì |
+| [Museo del Teatro Argentina (Roma) – visite guidate](https://www.sovraintendenzaroma.it/didattica/didattica_per_tutti) | museo | visite | domenica e mercoledì |
+| [Museo delle Civiltà (Roma) – visite guidate](https://www.museodellecivilta.it/agenda-new-a-2/) | museo | visite | domenica e mercoledì |
+| [Museo di Roma a Palazzo Braschi (Roma) – visite guidate](https://www.museodiroma.it/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-keith-haring) | museo | visite | domenica e mercoledì |
+| [Museo Napoleonico (Roma) – visite guidate](https://www.museonapoleonico.it) | museo | visite | domenica e mercoledì |
+| [Museo Nazionale di Palazzo Venezia (Roma) – visite guidate](https://vive.cultura.gov.it/it/mostre-ed-eventi) | museo | visite | domenica e mercoledì |
+| [Palazzo delle Esposizioni (Roma) – visite guidate](https://www.palazzoesposizioniroma.it) | museo | visite | domenica e mercoledì |
+| [Santa Maria della Concezione e Cripta dei Cappuccini (Roma) – visite guidate](https://www.tiqets.com/it/attrazioni-roma-c71631/biglietti-per-roma-tour-guidato-delle-catacombe-e-della-cripta-dei-cappuccini-trasferimento-p1089187/) | museo | visite | domenica e mercoledì |
+| [Villa di Livia a Prima Porta (Roma) – visite guidate](https://cultura.gov.it/evento/arteterapia-e-yoga-per-bambini-visite-guidate) | museo | visite | domenica e mercoledì |
+| [Biblioteca Statale del Monumento Nazionale di Santa Scolastica (Subiaco) – visite guidate](https://biblioteche.cultura.gov.it/it/calendario-eventi/) | museo | visite | domenica e mercoledì |
+| [Villa Gregoriana (Tivoli) – visite guidate](https://fondoambiente.it/luoghi/parco-villa-gregoriana/visita) | museo | visite | domenica e mercoledì |
+| [Turismo Roma – visite guidate](https://www.turismoroma.it/it/tipo-evento/visite-guidate) | portale | visite | domenica e mercoledì |
+| [Turismo Roma – visite guidate](https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1) | portale | visite | domenica e mercoledì |
+| [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Verona
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
 | [Teatro Ristori (Verona) – calendario](https://www.teatroristori.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Baito della Coletta (Bosco Chiesanuova) – visite guidate](https://www.visitverona.it/it/luoghi/museo-etnografico-luxino-bosco-chiesanuova) | museo | visite | domenica e mercoledì |
+| [Fiera del riso e risotto al Vialone Nano (Isola della Scala) – visite guidate](https://www.comune.isoladellascala.vr.it/Eventi) | museo | visite | domenica e mercoledì |
+| [Castello Scaligero (Valeggio sul Mincio) – visite guidate](https://www.veneto.eu/it/eventi/tutti-gli-eventi) | museo | visite | domenica e mercoledì |
+| [Arena di Verona (Verona) – visite guidate](https://www.tiqets.com/it/cose-da-fare-verona-c71506/biglietti-per-tour-della-citta-di-verona-p978153/) | museo | visite | domenica e mercoledì |
+| [Museo Africano (Verona) – visite guidate](https://www.museoafricano.org/category/eventi/) | museo | visite | domenica e mercoledì |
+| [Visit Verona – calendario](https://www.visitverona.it/it/calendario-eventi) | portale | visite | domenica e mercoledì |
+| [Visit Verona – calendario](https://www.visitverona.it/it/motivazioni/chiese-musei-ville-e-castelli-a-verona) | portale | visite | domenica e mercoledì |
+| [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Napoli
 
@@ -500,6 +695,14 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Bracco (Napoli) – programma](https://teatrobracco.it/stagione/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Cilea (Napoli) – programma](https://teatrocilea.it/campagna-abbonamenti-26-27/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Mediterraneo (Napoli) – programma](https://mostradoltremare.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Baia di Ieranto (Massa Lubrense) – visite guidate](https://fondoambiente.it/luoghi/baia-di-ieranto/visita) | museo | visite | domenica e mercoledì |
+| [Certosa e Museo di San Martino (Napoli) – visite guidate](https://cultura.gov.it/luogo/certosa-e-museo-di-san-martino) | museo | visite | domenica e mercoledì |
+| [Città della Scienza (Napoli) – visite guidate](https://www.tiqets.com/it/napoli-tour-in-autobus-hop-on-hop-off-citta-della-scienza-napoli-b11137/) | museo | visite | domenica e mercoledì |
+| [Museo Civico Gaetano Filangieri (Napoli) – visite guidate](https://filangierimuseo.it/eventi/) | museo | visite | domenica e mercoledì |
+| [Museo e Real Bosco di Capodimonte (Napoli) – visite guidate](https://capodimonte.cultura.gov.it/attivita-ed-eventi/) | museo | visite | domenica e mercoledì |
+| [Santuario della Madonna dell'Arco e Museo degli ex voto (Sant'Anastasia) – visite guidate](https://www.parconazionaledelvesuvio.it/visita-il-parco/edifici-storici-e-ville/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Venezia
 
@@ -527,6 +730,24 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Gran Teatro La Fenice (Venezia) – programma](https://www.teatrolafenice.it/nuova-stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
 | [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
+| [Oasi WWF di Valle Averto (Campagna Lupia) – visite guidate](https://www.wwf.it/cosa-facciamo/eventi/) | museo | visite | domenica e mercoledì |
+| [Laguna di Caorle e i casoni (Caorle) – visite guidate](https://www.veneto.eu/it/eventi/tutti-gli-eventi) | museo | visite | domenica e mercoledì |
+| [Area archeologica sotto la Cattedrale (Concordia Sagittaria) – visite guidate](https://cultura.gov.it/luogo/concordia-sagittaria-area-archeologica-sotto-la-cattedrale) | museo | visite | domenica e mercoledì |
+| [Museo nazionale concordiese (Portogruaro) – visite guidate](https://museoportogruaro.cultura.gov.it/) | museo | visite | domenica e mercoledì |
+| [Basilica di San Marco (Venezia) – visite guidate](https://www.tiqets.com/it/biglietti-tour-delle-isole-di-murano-e-burano-l205405/) | museo | visite | domenica e mercoledì |
+| [Basilica di Santa Maria della Salute (Venezia) – visite guidate](https://basilicasalutevenezia.it/orari-e-visite-turistiche/) | museo | visite | domenica e mercoledì |
+| [Ca' Pesaro – Galleria Internazionale d'Arte Moderna e Museo d'Arte Orientale (Venezia) – visite guidate](https://capesaro.visitmuve.it/informazioni-pratiche/) | museo | visite | domenica e mercoledì |
+| [Ca' Rezzonico – Museo del Settecento Veneziano (Venezia) – visite guidate](https://carezzonico.visitmuve.it/informazioni-pratiche/) | museo | visite | domenica e mercoledì |
+| [Collezione Peggy Guggenheim (Venezia) – visite guidate](https://www.tiqets.com/it/cose-da-fare-venezia-c71510/) | museo | visite | domenica e mercoledì |
+| [Fondazione Querini Stampalia (Venezia) – visite guidate](https://www.querinistampalia.org/it/giornata-in-querini/) | museo | visite | domenica e mercoledì |
+| [Gallerie dell'Accademia (Venezia) – visite guidate](https://www.gallerieaccademia.it/) | museo | visite | domenica e mercoledì |
+| [Murano e Museo del Vetro (Venezia) – visite guidate](https://museovetro.visitmuve.it/informazioni-pratiche/) | museo | visite | domenica e mercoledì |
+| [Museo Correr e Museo Archeologico Nazionale (Venezia) – visite guidate](https://correr.visitmuve.it/informazioni-pratiche/) | museo | visite | domenica e mercoledì |
+| [Negozio Olivetti (Venezia) – visite guidate](https://fondoambiente.it/luoghi/negozio-olivetti/visita) | museo | visite | domenica e mercoledì |
+| [Palazzo Ducale e Ponte dei Sospiri (Venezia) – visite guidate](https://palazzoducale.visitmuve.it/informazioni-pratiche/) | museo | visite | domenica e mercoledì |
+| [Scuola Grande di San Giovanni Evangelista (Venezia) – visite guidate](https://www.scuolasangiovanni.it/visita-guidata/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Genova
 
@@ -552,12 +773,25 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro dell'Ortica (Genova) – programma](https://www.teatrortica.it/stagione-teatrale-26-27/) | teatro | spettacoli | domenica e mercoledì |
 | [teatro dell'Arca (Genova) – programma](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/) | teatro | spettacoli | domenica e mercoledì |
 | [Cinema teatro Verdi (Genova) – eventi dal vivo](https://verditeatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Acquario di Genova e Biosfera (Genova) – visite guidate](https://www.tiqets.com/it/biglietti-bus-tours-genoa-l205447/) | museo | visite | domenica e mercoledì |
+| [Galleria Nazionale di Palazzo Spinola (Genova) – visite guidate](https://palazzospinola.cultura.gov.it/visita/) | museo | visite | domenica e mercoledì |
+| [Villa del Principe (Genova) – visite guidate](https://www.doriapamphilj.it/roma/la-visita/) | museo | visite | domenica e mercoledì |
+| [Museo Scampoli Multimediali Camillo Sbarbaro (Santa Margherita Ligure) – visite guidate](https://villadurazzo.it/natale-al-museo-e-villa-durazzo-christmas-tour-2/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Bari
 
 | fonte | tipo | copre | controllo |
 |---|---|---|---|
 | [Teatro Petruzzelli (Bari) – stagione](https://www.fondazionepetruzzelli.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Area archeologica di San Pietro (Bari) – visite guidate](https://www.italia.it/en/puglia/bari) | museo | visite | domenica e mercoledì |
+| [Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» (Bitonto) – visite guidate](https://cultura.gov.it/luogo/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna) | museo | visite | domenica e mercoledì |
+| [Castello normanno-svevo e Museo archeologico nazionale (Gioia del Colle) – visite guidate](https://cultura.gov.it/luogo/museo-archeologico-nazionale-e-castello) | museo | visite | domenica e mercoledì |
+| [Fondazione Museo Pino Pascali (Polignano a Mare) – visite guidate](https://www.fondazionepascali.it/it) | museo | visite | domenica e mercoledì |
+| [Chiesa della Maddalena (Sammichele di Bari) – visite guidate](https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/) | museo | visite | domenica e mercoledì |
+| [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Lecce
 
@@ -571,6 +805,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Cantieri Teatrali Koreja (Lecce) – programma](https://www.teatrokoreja.it/laboratori-teatrali-di-koreja-stagione-26_27/) | teatro | spettacoli | domenica e mercoledì |
 | [NASCA il teatro (Lecce) – programma](https://www.ippolitochiarello.it/progetto-unica-nasca/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Politeama Greco (San Cesario di Lecce) – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Abbazia di Santa Maria di Cerrate (Lecce) – visite guidate](https://fondoambiente.it/luoghi/abbazia-di-santa-maria-di-cerrate/visita) | museo | visite | domenica e mercoledì |
+| [Anfiteatro romano (Lecce) – visite guidate](https://cultura.gov.it/evento/venationes-gli-spettacoli-ai-tempi-dei-romani-visita-guidata-tematica-con-rievocatori-storici-ed-interprete-lis) | museo | visite | domenica e mercoledì |
+| [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Palermo
 
@@ -578,6 +816,13 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 |---|---|---|---|
 | [Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Al Massimo (Palermo) – fuori abbonamento](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | teatro | spettacoli | domenica e mercoledì |
+| [Bottega del pittore Michele Ducato (Bagheria) – visite guidate](https://turismo.cittametropolitana.pa.it/i-comuni-della-provincia/bagheria/da-visitare/?lang=en) | museo | visite | domenica e mercoledì |
+| [Villa Palagonia (Villa dei Mostri) (Bagheria) – visite guidate](https://villapalagonia.it/blog/notizie/visite-serali-con-terradamare-2025/1879229,1002867) | museo | visite | domenica e mercoledì |
+| [Chiostro della Cattedrale (Monreale) – visite guidate](https://www.tiqets.com/it/biglietti-tour-a-piedi-in-sicilia-l236130/) | museo | visite | domenica e mercoledì |
+| [Balarm – visite ed escursioni](https://www.balarm.it/visite-itinerari-ed-escursioni-a-palermo-e-provincia-di-questa-settimana) | portale | visite | domenica e mercoledì |
+| [Balarm – visite ed escursioni](https://www.balarm.it/itinerari-e-visite-turistiche-in-sicilia-di-domani) | portale | visite | domenica e mercoledì |
+| [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/itinerari/) | portale | visite | domenica e mercoledì |
+| [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -601,6 +846,8 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | `sport.yml` | lunedì e giovedì | bo mi mo fi | fixturedownload.com (Serie A); UEFA (coppe); legabasket.it, EuroLeague; legavolley.it, legavolleyfemminile.it; siti di Inter, Bologna FC, Fortitudo, Milano Hockey |
 | `serate.yml` | lunedì e giovedì 6:23 | bo mi | technoairlines.com (calendari mensili) |
 | `protagonisti.yml` | lunedì e giovedì 7:23 | tutte | la pagina fonte di ogni spettacolo senza nomi (mai TicketOne né DICE) |
+| `visite_siti.yml` | lunedì e giovedì 6:23 | tutte | le pagine con copre «visite» di questa mappa (dati/visite_fonti.json): portali turistici, Mentelocale Itinerari, Balarm, Visit Verona; le visite guidate dei portali letti dagli incontri (incontri_auto.py); dati/visite_a_mano.json |
+| `visite_places.yml` | il 2 di ogni mese | tutte | i siti ufficiali dei luoghi di Ach's Places nelle province di Events: le pagine con un calendario di visite entrano in questa mappa |
 
 ## Buchi noti
 
@@ -1040,3 +1287,248 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Petruzzelli (Bari) – stagione**: 8/12/2026: accensione di Bari (fonte già letta in locali_sito.json)
 - **Teatro Politeama Garibaldi (Palermo) – stagione dell'Orchestra Sinfonica Siciliana**: 8/12/2026: accensione di Palermo
 - **Teatro Al Massimo (Palermo) – fuori abbonamento**: 8/12/2026: accensione di Palermo
+- **Accademia Filarmonica – Sala Mozart (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Archiginnasio e Teatro Anatomico (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Casa Carducci e Museo civico del Risorgimento (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Cattedrale di San Pietro (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Collezione delle Cere Anatomiche «Luigi Cattaneo» (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (15 date nei prossimi sei mesi)
+- **Galleria Modernissimo (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **MAMbo e Museo Morandi (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Collezione di Mineralogia «Museo Luigi Bombicci» (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo Ottocento Bologna (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Palazzo Fava – Palazzo delle Esposizioni (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Palazzo Pallavicini (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Pinacoteca Nazionale di Bologna (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Complesso di Santo Stefano (Sette Chiese) (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Torre dell'Orologio e Collezioni Comunali d'Arte (Bologna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo di San Domenico (Imola) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (10 date nei prossimi sei mesi)
+- **Palazzo Tozzoni (Imola) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Kainua, città etrusca, e Museo nazionale etrusco Pompeo Aria (Marzabotto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Grotta del Farneto (San Lazzaro di Savena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Santuario di Santa Maria Addolorata (Cernusco sul Naviglio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (16 date nei prossimi sei mesi)
+- **MUNAF - Museo Nazionale di Fotografia (Cinisello Balsamo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Villa Clerici e il Naviglio Grande a Castelletto (Cuggiono) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (15 date nei prossimi sei mesi)
+- **Basilica di Sant'Eustorgio e Cappella Portinari (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (15 date nei prossimi sei mesi)
+- **Belvedere di Palazzo Lombardia (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (22 date nei prossimi sei mesi)
+- **Biblioteca e Pinacoteca Ambrosiana (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Fondazione Arnaldo Pomodoro (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Fondazione Luigi Rovati – Museo d'arte (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Gallerie d'Italia (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **I Tesori della Ca' Granda (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **MIC – Museo Interattivo del Cinema (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (14 date nei prossimi sei mesi)
+- **Mudec Museo delle Culture (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (16 date nei prossimi sei mesi)
+- **Museo Bagatti Valsecchi (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Museo Poldi Pezzoli (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Orto botanico Città Studi (ex Cascina Rosa) (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **PAC – Padiglione d'Arte Contemporanea (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Palazzo Citterio (Milano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Chiesa abbaziale di Santa Maria di Morimondo (Morimondo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (16 date nei prossimi sei mesi)
+- **Monastero e Museo dell'Abbazia (Morimondo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo civico Angelo Comolli (Morimondo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Palazzo Milzetti, Museo nazionale dell'età neoclassica (Faenza) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Basilica di San Vitale (Ravenna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **La Casa delle Marionette (Ravenna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (9 date nei prossimi sei mesi)
+- **MAR, Museo d'Arte della città (Ravenna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Museo Nazionale di Ravenna (Ravenna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (9 date nei prossimi sei mesi)
+- **Civica Pinacoteca Il Guercino (Cento) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Teatro comunale Giuseppe Borgatti (Cento) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Museo Delta Antico (Comacchio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **MEIS, Museo Nazionale dell'Ebraismo Italiano e della Shoah (Ferrara) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Palazzo Barbantini-Koch – La Galleria BPER (Ferrara) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Palazzo dei Diamanti (Ferrara) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Pinacoteca Nazionale di Ferrara (Ferrara) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Galleria Estense (Modena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Museo Enzo Ferrari (Modena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Palazzo Ducale (Modena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Teatro Comunale Pavarotti-Freni (Modena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Rocca di Vignola (Vignola) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Basilica di San Pellegrino Laziosi (Forlì) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (13 date nei prossimi sei mesi)
+- **Antico Spedale del Bigallo (Bagno a Ripoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **BeGo, Museo Benozzo Gozzoli (Castelfiorentino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Area archeologica e Museo archeologico di Fiesole (Fiesole) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Basilica di San Lorenzo (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Basilica di Santa Croce (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Casa Buonarroti (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Corridoio Vasariano (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Galleria dell'Accademia (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Museo Archeologico Nazionale di Firenze (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo dell'Opificio delle Pietre Dure (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo di San Marco (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo Galileo (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo La Specola (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (22 date nei prossimi sei mesi)
+- **Museo Novecento (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Stibbert (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Palazzo Strozzi (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Villa medicea della Petraia (Firenze) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Ginori della Manifattura di Doccia (Sesto Fiorentino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Casa natale di Leonardo ad Anchiano (Vinci) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Grotte e Riserva naturale di Onferno (Gemmano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (23 date nei prossimi sei mesi)
+- **Fellini Museum: Castel Sismondo e Palazzo del Fulgor (Rimini) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (9 date nei prossimi sei mesi)
+- **Museo civico archeologico villanoviano (Verucchio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Precettoria di Sant'Antonio di Ranverso (Buttigliera Alta) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Castello e Parco di Masino (Caravino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Palazzo Santa Chiara e Teatrino Civico (Chivasso) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (12 date nei prossimi sei mesi)
+- **Palazzina di Caccia di Stupinigi (Nichelino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (13 date nei prossimi sei mesi)
+- **Resti del castello e Galleria di Maria Bricca (Pianezza) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Vigneti dei Ramìe (Pomaretto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Ecomuseo delle Miniere e della Valle Germanasca (ScopriMiniera e ScopriAlpi) (Prali) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Castello e Parco di Miradolo (San Secondo di Pinerolo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Castello Cavour e Memoriale Cavour (Santena) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Basilica di Superga (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Borgo e Rocca Medievale (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Centro Storico Fiat (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Museo Regionale di Scienze Naturali (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Orto Botanico (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Palazzo Barolo – Appartamenti storici (Torino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Chiesa di San Martino e Priorato Mauriziano (Torre Pellice) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Santuario di Nostra Signora della Stella (Trana) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Castello di Bardi (Bardi) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Santuario della Madonna di San Marco (Bedonia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Martino Jasoni (Berceto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Casa natale di Giuseppe Verdi (Busseto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (19 date nei prossimi sei mesi)
+- **Museo del Pomodoro (Collecchio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo della Pasta (Collecchio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Cappella ducale di San Liborio (Colorno) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Reggia di Colorno (Colorno) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Museo Massonico Internazionale (Compiano) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Castello di Felino (Felino) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Rocca Sanvitale (Fontanellato) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Teatro comunale Pompeo Piazza (Fontanellato) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo storico dei lucchetti – Collezione Vittorio Cavalli (Neviano degli Arduini) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo storico della Resistenza di Sasso (Neviano degli Arduini) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Castello della Musica – Museo della Liuteria e Museo del Disco (Noceto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo della tipografia Ferdinando Libassi (Noceto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo della Vasca votiva (Noceto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Antica Spezieria di San Giovanni (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Battistero e Museo Diocesano (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Casa natale e Museo Arturo Toscanini (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Chiesa di Santa Croce (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **CSAC, Centro Studi e Archivio della Comunicazione (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo d'Arte Cinese ed Etnografico (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Museo Glauco Lombardi (Parma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Museo Il Mondo piccolo (Roccabianca) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Rocca (Castello) di Roccabianca (Roccabianca) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Pieve di San Genesio (San Secondo Parmense) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Rocca dei Rossi (San Secondo Parmense) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Sinagoga e Museo ebraico «Fausto Levi» (Soragna) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Corte civica Bruno Agresti e Sala Proferio Grossi (Traversetolo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Fondazione Magnani-Rocca (Traversetolo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Museo della Resistenza (Valmozzola) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Castello di Rivalta (Gazzola) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Cappella Ducale di Palazzo Farnese (Piacenza) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Galleria d'arte moderna Ricci Oddi (Piacenza) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (55 date nei prossimi sei mesi)
+- **Palazzo Costa, Fondazione Horak (Piacenza) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (10 date nei prossimi sei mesi)
+- **Museo civico archeologico nel Castello Anguissola (Travo) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Santuario di Giunone Sospita (Lanuvio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (13 date nei prossimi sei mesi)
+- **Museo di Geoscienze MUGEOS (Museo Geofisico) (Rocca di Papa) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Arco di Costantino (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Basilica di Santa Maria Maggiore (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Case Romane del Celio (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Castel Sant'Angelo (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Complesso di Capo di Bove (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Galleria Nazionale d'Arte Moderna e Contemporanea (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (10 date nei prossimi sei mesi)
+- **Musei Capitolini (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Musei Vaticani e Cappella Sistina (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo del Teatro Argentina (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (33 date nei prossimi sei mesi)
+- **Museo delle Civiltà (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo di Roma a Palazzo Braschi (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (7 date nei prossimi sei mesi)
+- **Museo Napoleonico (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Nazionale di Palazzo Venezia (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (61 date nei prossimi sei mesi)
+- **Palazzo delle Esposizioni (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (9 date nei prossimi sei mesi)
+- **Santa Maria della Concezione e Cripta dei Cappuccini (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Villa di Livia a Prima Porta (Roma) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Biblioteca Statale del Monumento Nazionale di Santa Scolastica (Subiaco) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Villa Gregoriana (Tivoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Baito della Coletta (Bosco Chiesanuova) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Fiera del riso e risotto al Vialone Nano (Isola della Scala) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (19 date nei prossimi sei mesi)
+- **Castello Scaligero (Valeggio sul Mincio) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Arena di Verona (Verona) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Africano (Verona) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Baia di Ieranto (Massa Lubrense) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Certosa e Museo di San Martino (Napoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Città della Scienza (Napoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo Civico Gaetano Filangieri (Napoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Museo e Real Bosco di Capodimonte (Napoli) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Santuario della Madonna dell'Arco e Museo degli ex voto (Sant'Anastasia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Oasi WWF di Valle Averto (Campagna Lupia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Laguna di Caorle e i casoni (Caorle) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Area archeologica sotto la Cattedrale (Concordia Sagittaria) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo nazionale concordiese (Portogruaro) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Basilica di San Marco (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Basilica di Santa Maria della Salute (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Ca' Pesaro – Galleria Internazionale d'Arte Moderna e Museo d'Arte Orientale (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (11 date nei prossimi sei mesi)
+- **Ca' Rezzonico – Museo del Settecento Veneziano (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Collezione Peggy Guggenheim (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Fondazione Querini Stampalia (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (5 date nei prossimi sei mesi)
+- **Gallerie dell'Accademia (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (32 date nei prossimi sei mesi)
+- **Murano e Museo del Vetro (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Museo Correr e Museo Archeologico Nazionale (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (9 date nei prossimi sei mesi)
+- **Negozio Olivetti (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Palazzo Ducale e Ponte dei Sospiri (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Scuola Grande di San Giovanni Evangelista (Venezia) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Acquario di Genova e Biosfera (Genova) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Galleria Nazionale di Palazzo Spinola (Genova) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (12 date nei prossimi sei mesi)
+- **Villa del Principe (Genova) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo Scampoli Multimediali Camillo Sbarbaro (Santa Margherita Ligure) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Area archeologica di San Pietro (Bari) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» (Bitonto) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Castello normanno-svevo e Museo archeologico nazionale (Gioia del Colle) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Fondazione Museo Pino Pascali (Polignano a Mare) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (4 date nei prossimi sei mesi)
+- **Chiesa della Maddalena (Sammichele di Bari) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (6 date nei prossimi sei mesi)
+- **Abbazia di Santa Maria di Cerrate (Lecce) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (8 date nei prossimi sei mesi)
+- **Anfiteatro romano (Lecce) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Bottega del pittore Michele Ducato (Bagheria) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Villa Palagonia (Villa dei Mostri) (Bagheria) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi)
+- **Chiostro della Cattedrale (Monreale) – visite guidate**: dai luoghi di Ach's Places, 2026-12-08 (3 date nei prossimi sei mesi)
+- **Bologna Welcome – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bologna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bologna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Torino – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Torino – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Torino – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Torino – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Roma – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Turismo Roma – visite guidate**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Roma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Roma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Balarm – visite ed escursioni**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Balarm – visite ed escursioni**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Palermo – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Palermo – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Visit Verona – calendario**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Visit Verona – calendario**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Verona – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Verona – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Milano – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Milano – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Genova – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Genova – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Napoli – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Napoli – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Firenze – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Firenze – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Venezia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Venezia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Modena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Modena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Forlì-Cesena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Forlì-Cesena – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Parma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Parma – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Reggio Emilia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Reggio Emilia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ravenna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ravenna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ferrara – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Ferrara – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bari – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Bari – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)

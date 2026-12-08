@@ -25,7 +25,7 @@ PERCORSO = {"Bologna": "", "Milano": "milano/", "Firenze": "firenze/", "Ferrara"
 CITTA = [("Bologna", "", "bo"), ("Milano", "milano", "mi"), ("Firenze", "firenze", "fi"), ("Ferrara", "ferrara", "fe"),
          ("Ravenna", "ravenna", "ra"), ("Modena", "modena", "mo"), ("Forlì-Cesena", "forli-cesena", "fc")]
 SEZ = [("Spettacoli", "eventi.js", "eventi"), ("Clubs", "serate.js", "serate"), ("Incontri", "incontri.js", "incontri"),
-       ("Mostre", "mostre.js", "mostre"), ("Sport", "sport.js", "eventi"), ("Cinema", "cinema.js", "sale")]
+       ("Mostre", "mostre.js", "mostre"), ("Visite guidate", "visite.js", "visite"), ("Sport", "sport.js", "eventi"), ("Cinema", "cinema.js", "sale")]
 GUIDE = ["https://achdinners.com/", "https://achplaces.com/", "https://achdishes.com/"]
 PIEDE = ["/chi-siamo/", "/privacy/", "/collaborano/"]
 OGGI = datetime.date.today().isoformat()
@@ -177,6 +177,7 @@ def conta_dati(nome):
           and e["data"] + "|" + vkey(e["luogo"]) not in gia]
     mo = [m for m in L("mostre.js", "mostre") if m and ISO.match(m.get("inizio") or "") and ISO.match(m.get("fine") or "") and m.get("titolo") and m.get("sede")]
     return {"ks": sum(map(fut, ev + se)), "i": sum(1 for e in L("incontri.js", "incontri") if e and ISO.match(e.get("data") or "") and fut(e)),
+            "v": sum(1 for e in L("visite.js", "visite") if e and ISO.match(e.get("data") or "") and fut(e)),
             "m": sum(1 for m in mo if m["fine"] >= OGGI), "p": sum(1 for e in L("sport.js", "eventi") if e and ISO.match(e.get("data") or "") and fut(e))}
 
 

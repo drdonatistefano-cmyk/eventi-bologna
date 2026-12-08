@@ -1,0 +1,63 @@
+name: Visite guidate dai luoghi di Places
+# 8/12/2026 (Stefano: «parti dalle province che sono su events in places, guarda tutti i luoghi di places delle province
+# di events e verifica se in tutti i luoghi di places ci sono visite guidate»). Ogni provincia gira da sola, in parallelo:
+# per ogni luogo di achplaces.com apre il sito ufficiale e cerca le visite guidate con date. Alla fine le pagine con un
+# calendario di visite entrano nella mappa delle fonti (copre «visite»). Repository pubblici: minuti gratuiti.
+on:
+  schedule:
+    - cron: "41 3 2 * *"   # ogni mese, il 2 alle 4:41 ora italiana
+  workflow_dispatch:
+    inputs:
+      citta:
+        description: "sigle separate da spazi (vuoto = tutte le province di Events)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: { group: "visite-places", cancel-in-progress: false }
+jobs:
+  elenco:
+    runs-on: ubuntu-latest
+    outputs:
+      sigle: ${{ steps.s.outputs.sigle }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: s
+        env: { CITTA: "${{ github.event.inputs.citta }}" }
+        run: |
+          if [ -n "$CITTA" ]; then S="$CITTA"; else S=$(python3 -c "import sys; sys.path.insert(0,'scripts'); import citta_cfg as C; print(' '.join(C.TUTTE))"); fi
+          echo "sigle=$(python3 -c "import json,sys; print(json.dumps(sys.argv[1:]))" $S)" >> "$GITHUB_OUTPUT"
+  provincia:
+    needs: elenco
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { sigla: "${{ fromJSON(needs.elenco.outputs.sigle) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Luoghi di Places della provincia
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/drdonatistefano-cmyk/achplaces /tmp/achplaces
+          cd /tmp/achplaces && git sparse-checkout set --no-cone "/luogo/*-${{ matrix.sigla }}--*/index.html"
+          ls -d /tmp/achplaces/luogo/* | wc -l
+      - name: Visite guidate
+        run: python3 scripts/visite_places.py --places /tmp/achplaces --citta ${{ matrix.sigla }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "visite-${{ matrix.sigla }}", path: "dati/visite_places/${{ matrix.sigla }}.json" }
+  unisci:
+    needs: provincia
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/visite, pattern: "visite-*", merge-multiple: true }
+      - name: Mappa delle fonti
+        run: |
+          mkdir -p dati/visite_places && cp /tmp/visite/*.json dati/visite_places/ 2>/dev/null || true
+          python3 scripts/visite_places.py --tutte --solo-applica
+      - name: Salva
+        run: bash scripts/salva.sh "Visite guidate dai luoghi di Places $(date +%F)" dati/visite_places dati/fonti.json dati/visite_fonti.json

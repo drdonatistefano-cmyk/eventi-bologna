@@ -46,7 +46,7 @@ CITTA = {
     "ge": {"nome": "Genova", "eventi": "genova/eventi.js", "eventim": None, "cerca": ["Genova"], "provincia": "GE", "songkick": None},
     "ve": {"nome": "Venezia", "eventi": "venezia/eventi.js", "eventim": None, "cerca": ["Venezia"], "provincia": "VE", "songkick": None},
     "na": {"nome": "Napoli", "eventi": "napoli/eventi.js", "eventim": None, "cerca": ["Napoli"], "provincia": "NA", "songkick": None},
-    "vr": {"nome": "Verona", "eventi": "verona/eventi.js", "eventim": None, "cerca": ["Verona"], "provincia": "VR", "songkick": None},
+    "vr": {"nome": "Verona", "eventi": "verona/eventi.js", "eventim": None, "cerca": ["Verona"], "provincia": "VR", "songkick": "https://www.songkick.com/metro-areas/30388-italy-verona"},
     "rm": {"nome": "Roma", "eventi": "roma/eventi.js", "eventim": None, "cerca": ["Roma"], "provincia": "RM", "songkick": None},
     "pc": {"nome": "Piacenza", "eventi": "piacenza/eventi.js", "eventim": None, "cerca": ["Piacenza", "Bobbio", "Castel San Giovanni", "Castell'Arquato", "Fiorenzuola d'Arda"], "provincia": "PC", "songkick": None},
     "re": {"nome": "Reggio Emilia", "eventi": "reggio-emilia/eventi.js", "eventim": None, "cerca": ["Reggio Emilia", "Reggio nell'Emilia", "Correggio", "Scandiano", "Rubiera", "Guastalla"], "provincia": "RE", "songkick": None},

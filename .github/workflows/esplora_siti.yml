@@ -4,7 +4,7 @@ name: Esplorazione dei siti
 on:
   push:
     branches: ["claude/events-fonti-*"]
-    paths: ["dati/esplora.txt", "scripts/esplora_siti.py", ".github/workflows/esplora_siti.yml"]
+    paths: ["dati/esplora.txt", "dati/esplora_campione.txt", "scripts/esplora_siti.py", ".github/workflows/esplora_siti.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,4 +20,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Esplora
-        run: python3 -u scripts/esplora_siti.py --file dati/esplora.txt --ld
+        run: python3 -u scripts/esplora_siti.py --file dati/esplora.txt --ld --moduli $(cat dati/esplora_campione.txt 2>/dev/null)

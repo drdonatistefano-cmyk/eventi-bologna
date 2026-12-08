@@ -378,7 +378,7 @@ def vista_dati():
                  prima + ("" if prima.endswith(": 0") else " — " + "; ".join(x.split("\t")[1] + " " + x.split("\t")[3] for x in r.text.splitlines()[1:6] if x.count("\t") >= 3)))
         else:
             v.errore("Events: protagonisti con il nome nel riquadro (tutte le città)", "manca dati/nomi_sospetti.txt")
-        for f, chiave in (("mostre.js", "mostre"), ("serate.js", "serate"), ("incontri.js", "incontri"), ("sport.js", "eventi"), ("cinema.js", "sale")):
+        for f, chiave in (("mostre.js", "mostre"), ("serate.js", "serate"), ("incontri.js", "incontri"), ("visite.js", "visite"), ("sport.js", "eventi"), ("cinema.js", "sale")):
             r, _ = prendi(B["events"] + f)
             if r is None or r.status_code != 200:
                 v.errore(f"Events: {f}", "manca")
@@ -612,6 +612,16 @@ def vista_citta():
 
     protetto(v, "Events: schede con descrizione (tutte le sezioni)", schede_vuote)
     protetto(v, "Events: qualità dei testi (tutte le città)", qualita_dati)
+    def completezza():
+        """8/12/2026 (Stefano: «non deve accadere che una provincia esca incompleta»): ogni provincia accesa ha spettacoli
+        in numero adeguato, mostre, cinema con film, club e una fonte per ogni sala principale. Elenco: python3 scripts/completezza.py"""
+        import completezza as K
+        acc = K.attive(); sp = K.sale_principali(); fo = K.fonti_sorvegliate()
+        for s, (nome, cart) in K.C.TUTTE.items():
+            if s not in acc: continue
+            p = K.controlla(s, cart, sp, fo)
+            v.se(not p, f"Events {nome}: provincia completa", "; ".join(p) + "; elenco: python3 scripts/completezza.py")
+    protetto(v, "Events: province complete", completezza)
     protetto(v, "Spettacoli in due parti", due_parti)
     protetto(v, "Pagine dei singoli spettacoli", pagine_evento)
     protetto(v, "Nuove province: soglia del business plan", soglia)

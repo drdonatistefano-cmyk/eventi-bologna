@@ -984,6 +984,17 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Campus Industry",
+   "comune": "Parma",
+   "metodo": "elenco",
+   "url": "https://campusindustry.it/",
+   "link": "/eventi/[a-z0-9-]+/?$",
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "misto": true,
+   "note": "8/12/2026: discoteca e live club"
   }
  ],
  "pc": [
@@ -1473,6 +1484,17 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Vibra Club",
+   "comune": "Modena",
+   "metodo": "elenco",
+   "url": "https://www.vibra.tv/",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "misto": true,
+   "note": "8/12/2026: reggae rock club, serate dj e concerti"
   }
  ],
  "fc": [
@@ -1960,6 +1982,104 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Filarmonico",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.arena.it/it/teatro-filarmonico",
+   "link": "/teatro-filarmonico-verona/[a-z0-9-]+/?$",
+   "genere": "Classica",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: Fondazione Arena di Verona, stagione d'opera, balletto e sinfonica"
+  },
+  {
+   "nome": "Arena di Verona",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.arena.it/it/arena-di-verona-opera-festival",
+   "link": "/arena-di-verona-opera-festival/",
+   "scopri": true,
+   "genere": "Classica",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: Arena di Verona Opera Festival (giugno-settembre)"
+  },
+  {
+   "nome": "Teatro Camploy",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.spettacoloverona.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "8/12/2026: L'Altro Teatro (Comune di Verona)"
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.teatronuovoverona.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: stagioni Il Grande Teatro e Divertiamoci a Teatro (Teatro Stabile di Verona)"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30388-italy-verona",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "8/12/2026: concerti di Verona e provincia (dati schema.org della pagina)"
+  },
+  {
+   "nome": "veronaevents – concerti",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/concerti",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "veronaevents – teatro",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/teatro",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Teatro",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "veronaevents – opera",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/opera",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Classica",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
   }
  ],
  "na": [
@@ -2085,6 +2205,17 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Augusteo",
+   "comune": "Napoli",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/teatro-augusteo",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
   }
  ],
  "ve": [
@@ -2126,21 +2257,28 @@
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrolafenice.it/calendario/",
-   "genere": "Classica"
+   "genere": "Classica",
+   "link": "/(it/|en/)?event/[a-z0-9-]+/?$",
+   "misto": true,
+   "max": 80
   },
   {
    "nome": "Teatro Goldoni",
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrostabileveneto.it/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "scopri": true,
+   "misto": true
   },
   {
    "nome": "Teatro Corso",
    "comune": "Venezia",
    "metodo": "elenco",
    "url": "https://www.teatrocorso.it/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "scopri": true,
+   "misto": true
   },
   {
    "nome": "Argo16",
@@ -2216,6 +2354,16 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Toniolo",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.culturavenezia.it/toniolo",
+   "genere": "Teatro",
+   "misto": true,
+   "scopri": true,
+   "note": "8/12/2026: la pagina-sala del Tacco («teatro-toniolo») mescola eventi di Treviso e titoli col nome del comune: non si usa"
   }
  ],
  "ge": [
@@ -2347,6 +2495,17 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Politeama Genovese",
+   "comune": "Genova",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/politeama-genovese",
+   "genere": "Teatro",
+   "misto": true,
+   "note_vecchio_url": "https://www.politeamagenovese.it/",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
   }
  ],
  "ba": [
@@ -2458,6 +2617,29 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Team",
+   "comune": "Bari",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/teatro-team",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
+  },
+  {
+   "nome": "Teatro Piccinni",
+   "comune": "Bari",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/teatro-piccinni",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "8/12/2026: Teatri di Bari (Piccinni, Kismet)",
+   "note_vecchio_url": "https://www.teatridibari.it/",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
   }
  ],
  "le": [
@@ -2575,6 +2757,17 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Apollo",
+   "comune": "Lecce",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/teatro-apollo/",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
   }
  ],
  "pa": [
@@ -2693,6 +2886,30 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Massimo",
+   "comune": "Palermo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/teatro-massimo",
+   "genere": "Classica",
+   "misto": true,
+   "max": 80,
+   "note": "8/12/2026: Fondazione Teatro Massimo",
+   "note_vecchio_url": "https://www.teatromassimo.it/event/",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
+  },
+  {
+   "nome": "Teatro Biondo",
+   "comune": "Palermo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/teatro-biondo",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note_vecchio_url": "https://www.teatrobiondo.it/",
+   "titolo_dopo_barra": true,
+   "luogo_da_evento": true
   }
  ]
 }
