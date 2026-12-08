@@ -1,0 +1,80 @@
+"""Descrizioni «gemelle», 8/12/2026: lo stesso spettacolo in tournée ha spesso una buona descrizione in una città e una
+scheda vuota in un'altra («Shamzy - Wasabi» scritto a Bologna, vuoto a Bari, Milano, Napoli e Roma).
+Stefano 8/12: «Devi completare le schede vuote.»
+
+Per ogni scheda degli Spettacoli vuota (schede_vuote.vuota) si cerca, in tutte le città, una scheda con lo stesso titolo
+(lettere e cifre, senza maiuscole) e una descrizione buona; se c'è, la si copia. Non si copiano descrizioni che nominano
+una sala («al Teatro Verdi», «porta al …», «produzione Teatro …»): in un'altra città sarebbero sbagliate.
+
+Uso: import descrizioni_gemelle; descrizioni_gemelle.applica(eventi)   (aggiorna.py lo fa a ogni giro)
+     python3 scripts/descrizioni_gemelle.py      applica a tutti gli eventi.js delle città
+Prova: scripts/prova_descrizioni_gemelle.py.
+"""
+import glob, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import schede_vuote as SV  # noqa: E402
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NOMINA_SALA = re.compile(r"\b(al|alla|all'|allo|nel|nella|presso|produzione)\s+(teatro|cinema|auditorium|palazzetto|"
+                         r"pala\w*|arena|sala|club|circolo|piazza|stadio|forum)\b|\bporta al\b", re.I)
+DEBOLE = re.compile(r"^spettacolo dal vivo di ", re.I)
+# un ciclo («lezione del ciclo 4Dummies») ha lo stesso titolo ma un tema diverso a ogni data: non si copia
+CICLO = re.compile(r"\b(ciclo|rassegna|serie|puntata|appuntamento)\b", re.I)
+
+
+def norm(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+
+
+def _carica(p):
+    s = open(p, encoding="utf-8").read()
+    return json.loads(s[s.index("{"):s.rindex("}") + 1]).get("eventi", [])
+
+
+def buona(e):
+    d = (e.get("descrizione") or "").strip()
+    return bool(d) and not SV.vuota("Spettacoli", e) and not NOMINA_SALA.search(d) and not DEBOLE.match(d) and not CICLO.search(d)
+
+
+def libreria(altri=None):
+    """titolo normalizzato → descrizione buona, da tutti gli eventi.js (o dall'elenco dato)."""
+    if altri is None:
+        altri = []
+        for p in [os.path.join(R, "eventi.js")] + sorted(glob.glob(os.path.join(R, "*", "eventi.js"))):
+            try: altri += _carica(p)
+            except Exception: pass
+    lib = {}
+    for e in altri:
+        k = norm(e.get("artista"))
+        if len(k) >= 6 and buona(e): lib.setdefault(k, e["descrizione"].strip())
+    return lib
+
+
+def applica(eventi, lib=None):
+    """Completa le schede vuote di eventi; restituisce quante."""
+    lib = libreria() if lib is None else lib
+    n = 0
+    for e in eventi:
+        if SV.vuota("Spettacoli", e):
+            d = lib.get(norm(e.get("artista")))
+            if d: e["descrizione"] = d; n += 1
+    return n
+
+
+def main():
+    lib = libreria(); tot = 0
+    for p in [os.path.join(R, "eventi.js")] + sorted(glob.glob(os.path.join(R, "*", "eventi.js"))):
+        s = open(p, encoding="utf-8").read(); d = json.loads(s[s.index("{"):s.rindex("}") + 1].replace("<\\/", "</"))
+        n = applica(d["eventi"], lib)
+        if n:
+            blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+            open(p, "w", encoding="utf-8").write("window.EVENTI_DATA=" + blob + ";\n")
+            j = os.path.join(os.path.dirname(p), "eventi.json")
+            if os.path.exists(j): json.dump(d["eventi"], open(j, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print(f"{os.path.relpath(p, R)}: {n} descrizioni copiate"); tot += n
+    print(f"descrizioni_gemelle: {tot} schede completate")
+
+
+if __name__ == "__main__":
+    main()
