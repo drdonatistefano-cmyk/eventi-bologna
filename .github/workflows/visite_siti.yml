@@ -1,0 +1,33 @@
+name: Visite guidate dai siti
+# 8/12/2026 (Stefano: «ricerca accurata perché ce ne sono molte»): legge le fonti di dati/visite_fonti.json e rifà visite.js
+# di ogni città (con le visite dei portali e quelle scritte a mano). Repository pubblico: minuti gratuiti.
+on:
+  schedule:
+    - cron: "23 5 * * 1,4"   # lunedì e giovedì, dopo gli incontri
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Solo prova: legge le fonti ma non salva"
+        type: boolean
+        default: false
+  push:   # i giri di prova partono dal ramo di lavoro quando cambiano le fonti
+    branches: ["claude/events-schede-rm-na-ve-le"]
+    paths: ["dati/visite_fonti.json", "scripts/visite_siti.py", ".github/workflows/visite_siti.yml"]
+permissions:
+  contents: write
+concurrency: { group: eventi-auto, cancel-in-progress: false }
+jobs:
+  visite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Visite guidate
+        env:
+          PROVA: ${{ inputs.prova && '--prova' || '' }}
+        run: python3 scripts/visite_siti.py --tutte $PROVA
+      - name: Salva
+        if: ${{ !inputs.prova }}
+        run: bash scripts/salva.sh "Visite guidate dai siti $(date +%F)" visite.js */visite.js dati/visite_siti_*.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json

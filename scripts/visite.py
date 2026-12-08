@@ -8,7 +8,8 @@ ripetono solo in certi giorni: {"2026-12-12":"10:30", ...}).
 Da dove vengono:
   1. le visite guidate che incontri_auto.py trova nei portali (genere «Visite guidate»): incontri_auto le passa qui e non
      le mette più negli Incontri;
-  2. dati/visite_a_mano.json: visite cercate e verificate a mano (chiave = sigla della città, lista di schede).
+  2. i siti di dati/visite_fonti.json, letti da scripts/visite_siti.py (dati/visite_siti_<sigla>.json);
+  3. dati/visite_a_mano.json: visite cercate e verificate a mano (chiave = sigla della città, lista di schede).
 Non entrano le visite a una mostra che è già nella sezione Mostre della stessa città (la mostra c'è già: «solo laddove
 non ci sono già mostre»), né le visite passate.
 
@@ -56,6 +57,12 @@ def e_mostra(v, mostre):
     return bool(ALLA_MOSTRA.search(v.get("artista") or "")) and bool(mostre) and any(m[:12] in t for m in mostre)
 
 
+def siti(sigla):
+    """Le visite lette dai siti di dati/visite_fonti.json (scripts/visite_siti.py)."""
+    try: return json.load(open(os.path.join(R, "dati", f"visite_siti_{sigla}.json"), encoding="utf-8"))
+    except (OSError, ValueError): return []
+
+
 def a_mano(sigla):
     try: d = json.load(open(A_MANO, encoding="utf-8"))
     except (OSError, ValueError): return []
@@ -70,8 +77,8 @@ def prepara(sigla, auto, oggi=None, mostre=None):
     mostre = titoli_mostre(sigla) if mostre is None else mostre
     nome = CC.TUTTE[sigla][0] if sigla in CC.TUTTE else ""
     out, visti, tolte = [], set(), 0
-    for v in list(auto) + a_mano(sigla):
-        v = dict(v); v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
+    for v in list(auto) + siti(sigla) + a_mano(sigla):
+        v = {k: x for k, x in v.items() if k != "_f"}; v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
         if isinstance(v.get("date"), dict):
             v["date"] = {g: o for g, o in v["date"].items() if g >= oggi}
             if not v["date"]: continue
