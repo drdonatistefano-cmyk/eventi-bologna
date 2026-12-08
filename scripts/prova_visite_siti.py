@@ -20,5 +20,12 @@ ok = ok and len(v2) == 3 and v2[1]["luogo"] == "Centro storico"
 m = {"pagine": [{"citta": "bo", "url": "https://www.bolognawelcome.com/it/eventi/visite-guidate/"}]}
 conf = {"_nota": "x", "bo": [dict(c, url=["https://www.bolognawelcome.com/it/eventi/visite-guidate", "https://altro.it/visite"])]}
 ok = ok and VS.in_mappa(conf, m) == 1 and m["pagine"][-1]["copre"] == ["visite"] and m["pagine"][-1]["sorveglia"] is True
+import datetime
+e = VS.espandi({"url": "https://t.it/d?a={fine:%m/%d/%Y}&b={inizio:%m/%d/%Y}&page={p}", "finestre": [8, 4]}, datetime.date(2026, 12, 30))
+ok = ok and e["url"] == ["https://t.it/d?a=01/02/2027&b=12/30/2026&page={p}", "https://t.it/d?a=01/06/2027&b=01/03/2027&page={p}"]
+e = VS.espandi({"url": "https://n.it/eventi-napoli-oggi-{giorno_it}", "giorni": 2}, datetime.date(2026, 12, 31))
+ok = ok and e["url"] == ["https://n.it/eventi-napoli-oggi-31-dicembre-2026", "https://n.it/eventi-napoli-oggi-1-gennaio-2027"]
+ok = ok and VS.espandi({"url": "https://a.it/x?page={p0}", "pagine0": 2})["url"] == ["https://a.it/x?page=0", "https://a.it/x?page=1"]
+ok = ok and VS.espandi({"url": "https://a.it/x"})["url"] == "https://a.it/x"
 print("prova_visite_siti: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

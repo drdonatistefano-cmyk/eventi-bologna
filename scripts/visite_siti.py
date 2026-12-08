@@ -73,6 +73,34 @@ def in_mappa(conf=None, mappa=None):
     return n
 
 
+MESI_IT = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+
+
+def espandi(c, oggi=None):
+    """8/12/2026 (Stefano: «8 visite guidate a Roma?»): un indirizzo con {inizio:%m/%d/%Y} e {fine:...} diventa una serie
+    di finestre di date a partire da oggi («finestre»: [giorni in tutto, giorni per finestra], predefinito [60, 4]);
+    {giorno_it} diventa «8-dicembre-2026», un indirizzo per ogni giorno dei «giorni» seguenti (predefinito 14);
+    {p0} diventa 0, 1, 2… («pagine0», predefinito 3)."""
+    oggi = oggi or datetime.date.today()
+    urls = c["url"] if isinstance(c["url"], list) else [c["url"]]
+    out = []
+    for u in urls:
+        if "{inizio" in u or "{fine" in u:
+            tot, passo = c.get("finestre", [60, 4])
+            for k in range(0, tot, passo):
+                d = {"inizio": oggi + datetime.timedelta(days=k), "fine": oggi + datetime.timedelta(days=k + passo - 1)}
+                out.append(re.sub(r"\{(inizio|fine):([^}]+)\}", lambda m: d[m.group(1)].strftime(m.group(2)), u))
+        elif "{giorno_it}" in u:
+            for k in range(c.get("giorni", 14)):
+                g = oggi + datetime.timedelta(days=k)
+                out.append(u.replace("{giorno_it}", f"{g.day}-{MESI_IT[g.month - 1]}-{g.year}"))
+        else:
+            out.append(u)
+    if any("{p0}" in u for u in out):   # pagine contate da 0 (Drupal: ?page=0, 1, 2…)
+        out = [u.replace("{p0}", str(k)) for u in out for k in range(int(c.get("pagine0", 3)))]
+    return dict(c, url=out if len(out) > 1 or isinstance(c["url"], list) else out[0])
+
+
 def main(a):
     import locali_sito as LS
     import visite
@@ -84,7 +112,7 @@ def main(a):
         if not fonti: continue
         nome = CC.TUTTE[s][0]
         tutte, esiti = [], []
-        for c, (ev, esito, dt) in zip(fonti, LS.leggi_tutti([dict(c, citta=s) for c in fonti])):
+        for c, (ev, esito, dt) in zip(fonti, LS.leggi_tutti([dict(espandi(c), citta=s) for c in fonti])):
             v = schede(c, ev, nome)
             esiti.append(f"{c['nome']}: {len(v)} visite ({esito}, {dt:.0f}s)")
             tutte += v
