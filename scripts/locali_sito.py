@@ -65,6 +65,10 @@ def testo(h):
 
 
 def pulisci_titolo(t, sito=""):
+    # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
+    import unicodedata
+    t = unicodedata.normalize("NFKC", t or "")
+    t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f"))
     t = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or ""))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
     parti = re.split(r"\s+[|–—-]\s+", t)
     if len(parti) > 1:
