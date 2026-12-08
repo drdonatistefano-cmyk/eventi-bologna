@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-07",
- "giorno_orari": "2026-12-07",
+ "aggiornato": "2026-12-08",
+ "giorno_orari": "2026-12-08",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-08": [
        "18:30"
@@ -57,12 +59,10 @@
     {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [
+      "16:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "21:00"
-      ],
       "2026-12-08": [
        "16:30",
        "21:00"
@@ -167,12 +167,10 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
+      "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "21:00"
-      ],
       "2026-12-08": [
        "18:30",
        "21:00"
@@ -191,12 +189,10 @@
     {
      "titolo": "È andata così",
      "orari": [
+      "19:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "21:00"
-      ],
       "2026-12-08": [
        "19:00",
        "21:00"
@@ -215,12 +211,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "19:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:00"
-      ],
       "2026-12-08": [
        "17:00"
       ],
@@ -264,21 +257,18 @@
      "genere": "Thriller",
      "regia": "Andrew Patterson",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/5039",
-     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api",
      "interpreti": "Matthew McConaughey, Kurt Russell e Cole Sprouse",
-     "paese": "Stati Uniti, Regno Unito",
      "durata": 131,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "19:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "21:00"
-      ],
       "2026-12-08": [
        "19:00",
        "21:00"
@@ -329,20 +319,17 @@
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/5039",
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "paese": "USA",
      "durata": 116,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Shrek",
      "orari": [
-      "19:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:00"
-      ],
       "2026-12-08": [
        "17:00"
       ],
@@ -368,7 +355,9 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-08": [
        "16:00"
@@ -404,12 +393,10 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
+      "15:00",
       "22:10"
      ],
      "giorni": {
-      "2026-12-07": [
-       "22:10"
-      ],
       "2026-12-08": [
        "15:00",
        "22:10"
@@ -435,10 +422,6 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-07": [
-       "20:30",
-       "22:35"
-      ],
       "2026-12-08": [
        "20:30",
        "22:35"
@@ -446,6 +429,18 @@
       "2026-12-09": [
        "20:30",
        "22:35"
+      ],
+      "2026-12-10": [
+       "22:30"
+      ],
+      "2026-12-11": [
+       "22:30"
+      ],
+      "2026-12-12": [
+       "22:30"
+      ],
+      "2026-12-13": [
+       "22:30"
       ]
      },
      "versione": "",
@@ -476,11 +471,10 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/6201",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29",
      "interpreti": "Timothée Chalamet, Rebecca Ferguson e Josh Brolin",
-     "paese": "Stati Uniti, Ungheria",
      "durata": 155,
-     "anno": 2021
+     "anno": 2021,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29"
     },
     {
      "titolo": "Dune - Parte due",
@@ -497,15 +491,19 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/6201",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
      "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "paese": "Stati Uniti, Canada",
      "durata": 165,
-     "anno": 2024
+     "anno": 2024,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "16:00",
+      "17:05",
+      "18:15"
+     ],
      "giorni": {
       "2026-12-08": [
        "15:00",
@@ -516,6 +514,22 @@
       "2026-12-09": [
        "17:05",
        "18:15"
+      ],
+      "2026-12-10": [
+       "17:30"
+      ],
+      "2026-12-11": [
+       "17:30"
+      ],
+      "2026-12-12": [
+       "15:00",
+       "16:00",
+       "17:20"
+      ],
+      "2026-12-13": [
+       "15:00",
+       "16:00",
+       "17:20"
       ]
      },
      "versione": "",
@@ -531,14 +545,11 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
+      "16:15",
       "19:25",
       "21:40"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:25",
-       "21:40"
-      ],
       "2026-12-08": [
        "16:15",
        "19:25",
@@ -546,6 +557,24 @@
       ],
       "2026-12-09": [
        "19:25",
+       "21:40"
+      ],
+      "2026-12-10": [
+       "19:40",
+       "21:40"
+      ],
+      "2026-12-11": [
+       "19:40",
+       "21:40"
+      ],
+      "2026-12-12": [
+       "16:30",
+       "19:40",
+       "21:40"
+      ],
+      "2026-12-13": [
+       "16:30",
+       "19:40",
        "21:40"
       ]
      },
@@ -560,14 +589,54 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "titolo": "Il mio nemico immaginario",
      "orari": [],
+     "giorni": {
+      "2026-12-10": [
+       "18:00"
+      ],
+      "2026-12-11": [
+       "18:00"
+      ],
+      "2026-12-12": [
+       "15:00",
+       "18:20"
+      ],
+      "2026-12-13": [
+       "15:00",
+       "18:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/6201"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-08": [
        "15:00"
       ],
       "2026-12-09": [
        "17:20"
+      ],
+      "2026-12-10": [
+       "17:30"
+      ],
+      "2026-12-11": [
+       "17:30"
+      ],
+      "2026-12-12": [
+       "15:15",
+       "17:30"
+      ],
+      "2026-12-13": [
+       "15:15",
+       "17:30"
       ]
      },
      "versione": "",
@@ -581,7 +650,9 @@
     },
     {
      "titolo": "Kiki - Consegne a domicilio",
-     "orari": [],
+     "orari": [
+      "17:20"
+     ],
      "giorni": {
       "2026-12-08": [
        "17:20"
@@ -602,7 +673,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "17:45"
+     ],
      "giorni": {
       "2026-12-08": [
        "15:45",
@@ -610,6 +684,22 @@
       ],
       "2026-12-09": [
        "17:45"
+      ],
+      "2026-12-10": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-11": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-12": [
+       "17:00",
+       "20:30"
+      ],
+      "2026-12-13": [
+       "17:00",
+       "20:30"
       ]
      },
      "versione": "",
@@ -625,12 +715,10 @@
     {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [
+      "17:35",
       "22:10"
      ],
      "giorni": {
-      "2026-12-07": [
-       "22:10"
-      ],
       "2026-12-08": [
        "17:35",
        "22:10"
@@ -657,10 +745,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:45",
-       "21:50"
-      ],
       "2026-12-08": [
        "19:45",
        "21:50"
@@ -668,6 +752,22 @@
       "2026-12-09": [
        "19:40",
        "21:50"
+      ],
+      "2026-12-10": [
+       "18:45",
+       "22:00"
+      ],
+      "2026-12-11": [
+       "18:45",
+       "22:00"
+      ],
+      "2026-12-12": [
+       "16:30",
+       "22:00"
+      ],
+      "2026-12-13": [
+       "16:30",
+       "22:00"
       ]
      },
      "versione": "",
@@ -675,25 +775,41 @@
      "regia": "John G. Avildsen",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/6201",
      "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "paese": "USA",
      "durata": 119,
      "anno": 1976,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Rocky"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "17:20",
       "22:15"
      ],
      "giorni": {
-      "2026-12-07": [
-       "22:15"
-      ],
       "2026-12-08": [
        "17:20",
        "22:15"
       ],
       "2026-12-09": [
+       "22:15"
+      ],
+      "2026-12-10": [
+       "19:45",
+       "22:15"
+      ],
+      "2026-12-11": [
+       "19:45",
+       "22:15"
+      ],
+      "2026-12-12": [
+       "17:20",
+       "19:45",
+       "22:15"
+      ],
+      "2026-12-13": [
+       "17:20",
+       "19:45",
        "22:15"
       ]
      },
@@ -713,9 +829,6 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:35"
-      ],
       "2026-12-08": [
        "19:35"
       ],
@@ -736,12 +849,11 @@
     {
      "titolo": "Shrek",
      "orari": [
+      "15:00",
+      "17:00",
       "19:30"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:30"
-      ],
       "2026-12-08": [
        "15:00",
        "17:00",
@@ -750,6 +862,18 @@
       "2026-12-09": [
        "17:00",
        "19:30"
+      ],
+      "2026-12-10": [
+       "19:40"
+      ],
+      "2026-12-11": [
+       "19:40"
+      ],
+      "2026-12-12": [
+       "19:40"
+      ],
+      "2026-12-13": [
+       "19:40"
       ]
      },
      "versione": "",
@@ -768,13 +892,16 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:00"
-      ],
       "2026-12-08": [
        "19:00"
       ],
       "2026-12-09": [
+       "19:00"
+      ],
+      "2026-12-12": [
+       "19:00"
+      ],
+      "2026-12-13": [
        "19:00"
       ]
      },
@@ -791,14 +918,12 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "15:00",
+      "17:15",
       "19:30",
       "21:45"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:30",
-       "21:45"
-      ],
       "2026-12-08": [
        "15:00",
        "17:15",
@@ -808,6 +933,22 @@
       "2026-12-09": [
        "17:30",
        "19:45"
+      ],
+      "2026-12-10": [
+       "17:30",
+       "19:45"
+      ],
+      "2026-12-11": [
+       "17:30",
+       "19:45"
+      ],
+      "2026-12-12": [
+       "15:10",
+       "19:00"
+      ],
+      "2026-12-13": [
+       "15:10",
+       "19:00"
       ]
      },
      "versione": "",
@@ -827,15 +968,27 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:45",
-       "22:00"
-      ],
       "2026-12-08": [
        "19:45",
        "22:00"
       ],
       "2026-12-09": [
+       "22:00"
+      ],
+      "2026-12-10": [
+       "19:45",
+       "22:00"
+      ],
+      "2026-12-11": [
+       "19:45",
+       "22:00"
+      ],
+      "2026-12-12": [
+       "19:45",
+       "22:00"
+      ],
+      "2026-12-13": [
+       "19:45",
        "22:00"
       ]
      },
@@ -856,10 +1009,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-07": [
-       "19:50",
-       "22:30"
-      ],
       "2026-12-08": [
        "19:50",
        "22:30"
@@ -906,6 +1055,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
@@ -916,7 +1066,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
+      "2026-12-08": [
+       "16:00",
        "18:30",
        "21:00"
       ]
@@ -939,7 +1090,8 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "18:15"
+      "17:45",
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -948,8 +1100,9 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
-       "18:15"
+      "2026-12-08": [
+       "17:45",
+       "20:30"
       ]
      },
      "paese": "Norvegia",
@@ -958,7 +1111,7 @@
     {
      "titolo": "Storie parallele",
      "orari": [
-      "21:00"
+      "15:00"
      ],
      "versione": "",
      "genere": "Drammatico, Thriller",
@@ -967,8 +1120,8 @@
      "durata": 139,
      "anno": 2027,
      "giorni": {
-      "2026-12-07": [
-       "21:00"
+      "2026-12-08": [
+       "15:00"
       ]
      },
      "paese": "Francia",
@@ -989,6 +1142,7 @@
     {
      "titolo": "Behemoth! Una Vita. Da Ricomporre.",
      "orari": [
+      "18:30",
       "21:00"
      ],
      "versione": "",
@@ -998,7 +1152,8 @@
      "durata": 124,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
+      "2026-12-08": [
+       "18:30",
        "21:00"
       ]
      },
@@ -1008,6 +1163,7 @@
     {
      "titolo": "È andata così",
      "orari": [
+      "19:00",
       "21:00"
      ],
      "versione": "",
@@ -1017,7 +1173,8 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
+      "2026-12-08": [
+       "19:00",
        "21:00"
       ]
      },
@@ -1027,7 +1184,7 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "19:00"
+      "17:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1036,8 +1193,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
-       "19:00"
+      "2026-12-08": [
+       "17:00"
       ]
      },
      "paese": "USA",
@@ -1046,6 +1203,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "19:00",
       "21:00"
      ],
      "versione": "",
@@ -1055,7 +1213,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
+      "2026-12-08": [
+       "19:00",
        "21:00"
       ]
      },
@@ -1065,7 +1224,7 @@
     {
      "titolo": "Shrek",
      "orari": [
-      "19:00"
+      "17:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1074,8 +1233,8 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-07": [
-       "19:00"
+      "2026-12-08": [
+       "17:00"
       ]
      },
      "paese": "USA",
@@ -1084,7 +1243,7 @@
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "18:30"
+      "16:00"
      ],
      "versione": "",
      "genere": "Commedia, Drammatico",
@@ -1093,8 +1252,8 @@
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-07": [
-       "18:30"
+      "2026-12-08": [
+       "16:00"
       ]
      },
      "paese": "Regno Unito",
