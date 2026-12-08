@@ -185,7 +185,7 @@ def descr_nomi(nomi, titolo, genere, stile=""):
         n = re.sub(r"\s+", " ", str(n or "")).strip(" ,;")
         if 2 <= len(n) <= 60 and n.lower() not in vis and not re.match(r"(?i)(tba|tbc|special guest|guest|dj set|live|vari|various)$", n):
             vis.add(n.lower()); ok.append(n)
-    if not ok or (all(n.lower() in titolo.lower() for n in ok) and not (stile and genere == "Serate e club")): return ""
+    if not ok or (all(n.lower() in titolo.lower() for n in ok) and genere != "Serate e club"): return ""   # serate: chi suona, sempre
     ok = ok[:4]
     elenco = ok[0] if len(ok) == 1 else ", ".join(ok[:-1]) + " e " + ok[-1]
     if genere == "Serate e club": return f"Serata {stile + ' ' if stile else ''}con {elenco} in consolle."
