@@ -71,6 +71,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Bologna Welcome – visite guidate](https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2) | portale | visite | domenica e mercoledì |
 | [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Bologna – itinerari](https://www.mentelocale.it/bologna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Milano
 
@@ -146,6 +147,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo civico Angelo Comolli (Morimondo) – visite guidate](https://www.abbaziamorimondo.it/musei/museo-comolli) | museo | visite | domenica e mercoledì |
 | [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Milano – itinerari](https://www.mentelocale.it/milano/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Ravenna
 
@@ -181,6 +183,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Nazionale di Ravenna (Ravenna) – visite guidate](https://cultura.gov.it/evento/all-ora-del-te-sorseggiando-il-museo-una-collezione-alla-volta-museo-nazionale-di-ravenna) | museo | visite | domenica e mercoledì |
 | [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Ravenna – itinerari](https://www.mentelocale.it/ravenna/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Ferrara
 
@@ -209,6 +212,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Pinacoteca Nazionale di Ferrara (Ferrara) – visite guidate](https://gallerie-estensi.beniculturali.it/pinacoteca-nazionale/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Ferrara – itinerari](https://www.mentelocale.it/ferrara/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Modena
 
@@ -240,6 +244,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Rocca di Vignola (Vignola) – visite guidate](https://www.roccadivignola.it/categorie/eventi/visite-teatrali/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Modena – itinerari](https://www.mentelocale.it/modena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Forlì-cesena
 
@@ -261,6 +266,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Basilica di San Pellegrino Laziosi (Forlì) – visite guidate](https://www.comune.forli.fc.it/it/events) | museo | visite | domenica e mercoledì |
 | [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Forlì-Cesena – itinerari](https://www.mentelocale.it/forli-cesena/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Firenze
 
@@ -333,6 +339,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Casa natale di Leonardo ad Anchiano (Vinci) – visite guidate](https://museoleonardiano.it/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Firenze – itinerari](https://www.mentelocale.it/firenze/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Rimini
 
@@ -350,11 +357,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Grotte e Riserva naturale di Onferno (Gemmano) – visite guidate](https://web.archive.org/web/20260609113917/https://riviera.rimini.it/it/offerta) | museo | visite | domenica e mercoledì |
 | [Fellini Museum: Castel Sismondo e Palazzo del Fulgor (Rimini) – visite guidate](https://fellinimuseum.it/) | museo | visite | domenica e mercoledì |
 | [Museo civico archeologico villanoviano (Verucchio) – visite guidate](https://riviera.rimini.it/en/events/eventi/10119) | museo | visite | domenica e mercoledì |
-| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/eventi) | portale | visite | domenica e mercoledì |
-| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/arte-e-cultura) | portale | visite | domenica e mercoledì |
-| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/itinerari) | portale | visite | domenica e mercoledì |
 | [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Torino
 
@@ -497,6 +502,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo della Resistenza (Valmozzola) – visite guidate](https://parmawelcome.it/scheda/valmozzola/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Parma – itinerari](https://www.mentelocale.it/parma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Reggio emilia
 
@@ -522,6 +528,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Herberia (Rubiera) – programma](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | teatro | spettacoli | domenica e mercoledì |
 | [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Reggio Emilia – itinerari](https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Piacenza
 
@@ -542,6 +549,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo civico archeologico nel Castello Anguissola (Travo) – visite guidate](https://parcoarcheologicoditravo.it/attivita/calendario-appuntamenti/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Piacenza – itinerari](https://www.mentelocale.it/piacenza/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Roma
 
@@ -651,6 +659,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Turismo Roma – visite guidate](https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1) | portale | visite | domenica e mercoledì |
 | [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Verona
 
@@ -666,6 +675,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Visit Verona – calendario](https://www.visitverona.it/it/motivazioni/chiese-musei-ville-e-castelli-a-verona) | portale | visite | domenica e mercoledì |
 | [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Verona – itinerari](https://www.mentelocale.it/verona/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Napoli
 
@@ -703,6 +713,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Santuario della Madonna dell'Arco e Museo degli ex voto (Sant'Anastasia) – visite guidate](https://www.parconazionaledelvesuvio.it/visita-il-parco/edifici-storici-e-ville/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Venezia
 
@@ -748,6 +759,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Scuola Grande di San Giovanni Evangelista (Venezia) – visite guidate](https://www.scuolasangiovanni.it/visita-guidata/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Venezia – itinerari](https://www.mentelocale.it/venezia/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Genova
 
@@ -779,6 +791,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo Scampoli Multimediali Camillo Sbarbaro (Santa Margherita Ligure) – visite guidate](https://villadurazzo.it/natale-al-museo-e-villa-durazzo-christmas-tour-2/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Genova – itinerari](https://www.mentelocale.it/genova/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Bari
 
@@ -792,6 +805,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Chiesa della Maddalena (Sammichele di Bari) – visite guidate](https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/) | museo | visite | domenica e mercoledì |
 | [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Bari – itinerari](https://www.mentelocale.it/bari/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Lecce
 
@@ -809,6 +823,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Anfiteatro romano (Lecce) – visite guidate](https://cultura.gov.it/evento/venationes-gli-spettacoli-ai-tempi-dei-romani-visita-guidata-tematica-con-rievocatori-storici-ed-interprete-lis) | museo | visite | domenica e mercoledì |
 | [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Lecce – itinerari](https://www.mentelocale.it/lecce/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Palermo
 
@@ -823,6 +838,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Balarm – visite ed escursioni](https://www.balarm.it/itinerari-e-visite-turistiche-in-sicilia-di-domani) | portale | visite | domenica e mercoledì |
 | [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
+| [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
 ## Tutte le città
 
@@ -1519,9 +1535,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Mentelocale Reggio Emilia – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Piacenza – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
-- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
-- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
-- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Rimini – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Ravenna – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
@@ -1532,3 +1545,22 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Mentelocale Bari – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Mentelocale Lecce – itinerari**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py

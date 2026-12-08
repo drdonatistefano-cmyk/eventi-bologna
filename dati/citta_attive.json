@@ -1,5 +1,5 @@
 {
- "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40).",
+ "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40). 8/12/2026 20:19 (Stefano: «pubblica»): accese Roma, Napoli e Lecce (completezza ok); Venezia resta spenta finché non arriva a 150 spettacoli.",
  "attive": [
   "bo",
   "mi",
@@ -16,6 +16,9 @@
   "vr",
   "ge",
   "ba",
-  "pa"
+  "pa",
+  "rm",
+  "na",
+  "le"
  ]
 }
