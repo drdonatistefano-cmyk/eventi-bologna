@@ -38,8 +38,8 @@ def testo(pagina):
         m = re.search(pat, pagina, re.S | re.I)
         if m and pulisci(m.group(1)): out.append(pulisci(m.group(1)))
     par = [pulisci(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", pagina, re.S | re.I)]
-    out += [p for p in par if len(p) > 60][:3]
-    return " ‖ ".join(out)[:900]
+    out += [p for p in par if len(p) > 60][:5]
+    return " ‖ ".join(out)[:1400]
 
 
 def leggi(u):
@@ -75,7 +75,16 @@ def campi_dice(citta_dice):
 if __name__ == "__main__":
     if sys.argv[1:2] and sys.argv[1].startswith("dice:"):
         campi_dice(sys.argv[1][5:]); sys.exit(0)
-    L = [(s, e) for s in sys.argv[1:] for e in schede(s)]
+    # 8/12/2026: «file:percorso» = elenco «chiave<TAB>indirizzo» (schede vuote di mostre e club, non solo spettacoli)
+    L = []
+    for s in sys.argv[1:]:
+        if s.startswith("file:"):
+            for r in open(os.path.join(RADICE, s[5:]), encoding="utf-8"):
+                if "\t" in r and not r.startswith("#"):
+                    k, u = r.rstrip("\n").split("\t", 1)
+                    L.append((k, {"id": "", "data": "", "artista": k, "luogo": "", "fonte": u.strip()}))
+        else:
+            L += [(s, e) for e in schede(s)]
     with ThreadPoolExecutor(8) as ex:
         T = list(ex.map(lambda x: leggi(x[1].get("fonte") or ""), L))
     for (s, e), tx in zip(L, T):
