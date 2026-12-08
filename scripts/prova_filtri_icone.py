@@ -25,5 +25,7 @@ else:
     if r1["senza"]: D.append("generi senza icona: " + ", ".join(r1["senza"]))
     if 'class="gi"' not in r1["html"] or "<small>3</small>" not in r1["html"]: D.append("chip con icona: " + r1["html"])
     if json.loads(r2) is not None: D.append("senza il parametro i filtri cambiano")
+if s.count('PROTO_FILTRI()&&k.indexOf("mese:")===0') != 1: D.append("striscia Quando: i mesi non escono nel prototipo")
+if 'F.classList.toggle("tt",PROTO_FILTRI())' not in s or ".filtrif.tt>div{" not in s: D.append("foglio dei filtri in chiave TikTok mancante")
 for x in D: print("FALLITA", x)
 print("prova_filtri_icone:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

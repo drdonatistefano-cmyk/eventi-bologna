@@ -604,16 +604,40 @@ body.menu-airbnb #cittab{display:none}
 .abPiede a,.abPiede button.x{font:650 16px var(--sans);color:#222;text-decoration:underline}
 .abPiede .vai{background:var(--terra);color:#fff;font:750 16px var(--sans);border-radius:12px;padding:14px 22px}
 .filtri.fa,.filtri.fc{border-bottom:1px solid var(--line);margin-bottom:6px}
-.filtri.fa{gap:18px;padding-top:2px;align-items:flex-end}
+.filtri.fa{gap:2px;padding-top:2px;align-items:flex-end}
 .filtri.fa .chip:not(.filtrib),.filtri.fc .chip:not(.filtrib){border:0;background:none;box-shadow:none;border-radius:0;border-bottom:2px solid transparent;color:var(--mute)}
-.filtri.fa .chip:not(.filtrib){flex-direction:column;gap:3px;padding:4px 2px 8px;font-size:12px;font-weight:650}
-.filtri.fc{gap:12px}.filtri.fc .chip:not(.filtrib){gap:5px;padding:6px 3px 8px;font-size:13px}
+.filtri.fa .chip:not(.filtrib){position:relative;flex:0 0 60px;width:60px;flex-direction:column;gap:2px;padding:6px 0 6px;font-size:10.5px;font-weight:700}
+.filtri.fa .chip:not(.filtrib) span{display:block;max-width:58px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filtri.fa .chip small{position:absolute;top:0;left:34px;min-width:15px;padding:0 3px;border-radius:999px;background:var(--line);color:var(--ink);font-size:9.5px;line-height:15px;text-align:center}
+.filtri.fa .chip.on small{background:var(--ink);color:#fff}
+.filtri.fc{gap:4px}.filtri.fc .chip:not(.filtrib){flex:0 0 104px;width:104px;gap:5px;padding:6px 2px 7px;font-size:12.5px}
+.filtri.fc .chip:not(.filtrib) span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
 .filtri.fa .chip.on:not(.filtrib),.filtri.fc .chip.on:not(.filtrib){background:none;color:var(--ink);border-bottom-color:var(--ink)}
-.filtri.fa .chip.on small,.filtri.fc .chip.on small{color:var(--mute)}
-.filtri.fa small{font-size:10.5px}
-.filtri .chip .gi{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.filtri.fa .chip .gi{width:24px;height:24px}.filtri.fc .chip .gi{width:17px;height:17px;stroke-width:1.9}
-.filtri.fa .filtrib{align-self:center;margin-bottom:8px}
+.filtri.fc .chip.on small{color:var(--mute)}
+.filtri .chip .gi{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.filtri.fa .chip .gi{width:20px;height:20px}.filtri.fc .chip .gi{width:16px;height:16px;stroke-width:1.9}
+.filtri.fa .filtrib,.filtri.fc .filtrib{align-self:center;margin:0 6px 4px 0}
+.filtrif.tt{background:rgba(0,0,0,.55);align-items:flex-end!important;justify-content:center}
+.filtrif.tt>div{background:#121212;color:#fff;max-width:560px;border-radius:16px 16px 0 0!important;font-family:var(--sans)}
+.filtrif.tt>div:before{content:"";display:block;width:38px;height:4px;border-radius:2px;background:#4a4a4a;margin:8px auto 0}
+.filtrif.tt .ftesta{border:0;padding:8px 16px 4px;justify-content:center;position:relative}
+.filtrif.tt .ftesta h4{font-family:var(--sans);font-size:16px;font-weight:800;color:#fff}
+.filtrif.tt .fx{position:absolute;right:10px;color:#bbb}
+.filtrif.tt .fcorpo{padding:0 0 6px}
+.filtrif.tt .fgr{border:0;padding:10px 0 4px}
+.filtrif.tt .fgr h5{padding:0 16px;font-size:14px;text-transform:none;letter-spacing:0;color:#fff;margin-bottom:8px}
+.filtrif.tt .fsel{color:#8a8a8a}.filtrif.tt .fcaret{display:none}
+.filtrif.tt .fsotto{padding:0 16px;color:#8a8a8a;font-size:11px;margin:2px 0 6px}
+.filtrif.tt .fgr .fchips,.filtrif.tt .fgr:not(.aperto) .fchips{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 16px 4px;gap:6px}
+.filtrif.tt .fchips::-webkit-scrollbar{display:none}
+.filtrif.tt .fchips .chip{flex:0 0 auto;background:#2a2a2a;border:0!important;color:#fff;border-radius:8px;padding:8px 12px;font-size:13.5px;font-weight:700}
+.filtrif.tt .fchips .chip small{color:#8a8a8a}
+.filtrif.tt .fchips .chip.on{background:#fff;color:#000}.filtrif.tt .fchips .chip.on small{color:#555}
+.filtrif.tt .fz{color:#ff3d6e;flex:0 0 auto}
+.filtrif.tt .fpiede{border-top:1px solid #262626}
+.filtrif.tt .fpiede button{border:0!important;font-family:var(--sans)}
+.filtrif.tt .fazz{background:#2a2a2a;color:#fff}
+.filtrif.tt .fpiede .fvedi{background:#ff3d6e;color:#fff}
 .provafiltri{position:fixed;right:10px;bottom:84px;z-index:60;display:flex;gap:2px;padding:3px;background:var(--ink);border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .provafiltri a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px}.provafiltri a.on{background:#fff;color:var(--ink)}
 </style>
@@ -953,13 +977,14 @@ var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
 [/visit|museo|tour|passegg|itinerar|escursion/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z'],
 [/calcio|basket|volley|rugby|sport|hockey|tennis|pallavolo/i,'M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6']];
 function iconaFiltro(t){for(var i=0;i<GI.length;i++)if(GI[i][0].test(t))return GI[i][1];return 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'}
+function PROTO_FILTRI(){return MODO_FILTRI==="airbnb"||MODO_FILTRI==="compatto"}
 function conIcona(t,n){if(MODO_FILTRI!=="airbnb"&&MODO_FILTRI!=="compatto")return null;return '<svg viewBox="0 0 24 24" class="gi" aria-hidden="true"><path d="'+iconaFiltro(t)+'"/></svg><span>'+esc(t)+'</span>'+(n==null?"":" <small>"+n+"</small>")}
 function disegnaFiltri(){
 var T=document.getElementById("tempo"),el=document.getElementById("filtri");T.innerHTML="";el.innerHTML="";
 el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
 function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
 var Q=quandoDi();if(!Q[stato.quando])stato.quando="oggi";
-Object.keys(Q).forEach(function(k){chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
+Object.keys(Q).forEach(function(k){if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&stato.quando!==k)return;chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
 var on=T.querySelector(".on");if(on)setTimeout(function(){on.scrollIntoView({inline:"center",block:"nearest"})},0);
 var n=nFiltri();chip(el,'<svg viewBox="0 0 24 24" class="ics"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtri'+(n?' <small class="nb">'+n+"</small>":""),n>0,apriFiltri,"filtrib");
 var campo=GRUPPI[stato.sez][0][0],conta={};
@@ -975,13 +1000,13 @@ if(MODO_FILTRI)document.addEventListener("DOMContentLoaded",function(){var d=doc
 function alternaFiltro(c,v){var a=stato.f[c]=stato.f[c]||[],i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v)}
 var apertiF={};
 function apriFiltri(){
-var F=document.getElementById("filtrifoglio");F.hidden=false;
+var F=document.getElementById("filtrifoglio");F.hidden=false;F.classList.toggle("tt",PROTO_FILTRI());
 function disegna(){
 var l=(D[stato.citta]&&D[stato.citta][stato.sez])||[],sez=SEZ.find(function(s){return s.k===stato.sez});
 var h='<div class="ftesta"><h4>Filtri · '+esc(sez.nome)+'</h4><button class="fx" data-chiudi>✕</button></div><div class="fcorpo">';
 var Q=quandoDi(),giorni=Object.keys(Q).filter(function(k){return k.indexOf("mese:")<0}),mesi=Object.keys(Q).filter(function(k){return k.indexOf("mese:")===0});
 function qchip(k){var n=l.filter(function(x){return passa(x,null,k)}).length;return '<button class="chip'+(stato.quando===k?" on":"")+'" data-q="'+k+'">'+Q[k]+' <small>'+n+"</small></button>"}
-h+='<section class="fgr aperto"><h5>🗓 Quando</h5><div class="fsotto">Giorni</div><div class="fchips">'+giorni.map(qchip).join("")+'</div><div class="fsotto">Mesi</div><div class="fchips">'+mesi.map(qchip).join("")+"</div></section>";
+h+='<section class="fgr aperto"><h5>'+(PROTO_FILTRI()?"Quando":"🗓 Quando")+'</h5><div class="fsotto">Giorni</div><div class="fchips">'+giorni.map(qchip).join("")+'</div><div class="fsotto">Mesi</div><div class="fchips">'+mesi.map(qchip).join("")+"</div></section>";
 GRUPPI[stato.sez].forEach(function(g,gi){var c=g[0],conta={};
 l.forEach(function(x){if(passa(x,c))valori(x,c).forEach(function(v){conta[v]=(conta[v]||0)+1})});
 var sel=stato.f[c]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
