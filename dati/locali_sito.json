@@ -1126,7 +1126,8 @@
    "nome": "Spazio Tondelli",
    "comune": "Riccione",
    "metodo": "elenco",
-   "url": "https://www.riccioneteatro.it/calendario"
+   "url": "https://www.riccioneteatro.it/calendario",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro della Regina",
@@ -2699,17 +2700,6 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Balarm – eventi di oggi",
-   "comune": "",
-   "citta": "pa",
-   "metodo": "elenco",
-   "url": "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-oggi",
-   "max": 60,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa|visite guidate|lezion|cucina|vegan|yoga|tour|passeggiat",
-   "link": "/eventi/"
   }
  ]
 }

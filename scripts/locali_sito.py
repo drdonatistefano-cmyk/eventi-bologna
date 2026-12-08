@@ -355,7 +355,10 @@ def leggi(c):
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("sede") and e.get("sede") and not re.search(c["sede"], e["sede"], re.I): continue      # evento del locale ma in un'altra sede
         if c.get("sede") and re.search(r"(?i)\b(al|a|presso)\s+(planetario|villa|casa|museo|palazzo|chiesa|basilica)\b", e["titolo"]): continue
+        if c.get("citta") and fuori_regione_tacco(e.get("fonte") or "", c["citta"]): continue   # 8/12: dintorni di un'altra regione
+        citta_barra = ""
         if c.get("titolo_dopo_barra") and " | " in e["titolo"]:   # 7/12/2026 Il Tacco di Bacco: «Piacenza | Vincenzo Schettini - …»
+            citta_barra = e["titolo"].split(" | ", 1)[0].strip()
             e = dict(e, titolo=e["titolo"].split(" | ", 1)[1])
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
@@ -373,6 +376,13 @@ def leggi(c):
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             luogo, com = luogo_comune(e["sede"], c)
             if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
+            if not com and c.get("citta"):
+                # 8/12/2026: il Tacco mette nella pagina di una città anche i dintorni di altre regioni (Rovigo per Ferrara,
+                # Viadana per Parma, Pesaro e San Marino per Rimini): il comune davanti alla barra deve essere della provincia
+                if citta_barra:
+                    com = comune_perimetro(citta_barra, c["citta"])
+                    if not com: continue
+                else: com = comune_perimetro(e["sede"].split(",")[-1], c["citta"]) or None
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
@@ -409,6 +419,28 @@ def comuni_di(sigla):
             if m: v = [x for cs in ast.literal_eval(m.group(1)).values() for x in cs]
     _PERIM[sigla] = v
     return v
+
+
+# 8/12/2026: regione di ogni provincia, come la scrive il Tacco di Bacco nell'indirizzo dell'evento (iltaccodibacco.it/<regione>/eventi/…)
+REGIONE_TACCO = {"bo": "emiliaromagna", "ra": "emiliaromagna", "fe": "emiliaromagna", "mo": "emiliaromagna", "fc": "emiliaromagna",
+                 "rn": "emiliaromagna", "pr": "emiliaromagna", "re": "emiliaromagna", "pc": "emiliaromagna", "mi": "lombardia",
+                 "fi": "toscana", "to": "piemonte", "rm": "lazio", "vr": "veneto", "ve": "veneto", "na": "campania", "ba": "puglia",
+                 "le": "puglia", "ge": "liguria", "pa": "sicilia"}
+
+
+def fuori_regione_tacco(url, sigla):
+    m = re.search(r"iltaccodibacco\.it/([a-z]+)/eventi/", url or "")
+    return bool(m and sigla in REGIONE_TACCO and m.group(1) != REGIONE_TACCO[sigla])
+
+
+def comune_perimetro(nome, sigla):
+    """Il comune del perimetro della provincia per un nome di città (anche frazione nota, alias in citta_cfg); "" se fuori."""
+    k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", (nome or "")).strip().lower()
+    if not k: return ""
+    cs = {x.lower(): x for x in comuni_di(sigla)}
+    if k in cs: return cs[k]
+    al = (getattr(_CC, "CITTA", {}).get(sigla) or {}).get("alias") or {}
+    return al.get(k, "")
 
 
 def luogo_comune(sede, c):
