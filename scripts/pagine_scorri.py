@@ -45,6 +45,30 @@ def testa(c):
         '<meta name="apple-mobile-web-app-title" content="Events">'])
 
 
+def snella(s):
+    """8/12/2026 (Stefano: «velocizza il sito»): la pagina che arriva al telefono senza commenti e senza rientri.
+    I commenti (le note del perché di ogni scelta) restano nel modello scorri/index.html; nella pagina pubblicata erano
+    17 KB (il 14% del compresso). Prudente: si toglie solo un commento /* … */ che comincia a inizio riga o dopo ; { } , ),
+    una riga che è tutta un commento //, i commenti HTML; mai dentro una riga di codice. Prova: prova_pagine_snelle.py
+    (ogni script resta codice valido per Node, la pagina pesa meno, non resta un commento)."""
+    def js(m):
+        apre, corpo, chiude = m.group(1), m.group(2), m.group(3)
+        corpo = re.sub(r"(?s)(^|(?<=[;{},)\]]))[ \t]*/\*.*?\*/", r"\1", corpo, flags=re.M)
+        corpo = re.sub(r"(?m)^[ \t]*//[^\n]*\n", "", corpo)
+        corpo = re.sub(r"(?m)^[ \t]+", "", corpo)
+        corpo = re.sub(r"\n{2,}", "\n", corpo)
+        return apre + corpo + chiude
+    def css(m):
+        corpo = re.sub(r"(?s)/\*.*?\*/", "", m.group(2))
+        corpo = re.sub(r"(?m)^[ \t]+", "", corpo)
+        corpo = re.sub(r"\n{2,}", "\n", corpo)
+        return m.group(1) + corpo + m.group(3)
+    s = re.sub(r"(?s)<!--(?!\s*Pagina generata).*?-->\n?", "", s)
+    s = re.sub(r"(?s)(<script>)(.*?)(</script>)", js, s)
+    s = re.sub(r"(?s)(<style[^>]*>)(.*?)(</style>)", css, s)
+    return s
+
+
 def pagina(modello, c, cartella, accesa, elenco):
     nome = c["nome"]
     s = modello
@@ -64,6 +88,12 @@ def pagina(modello, c, cartella, accesa, elenco):
     s = s[:i] + f'<script>window.ACH_PAGINA={{"citta":"{nome}"}};window.ACH_CITTA={json.dumps(elenco, ensure_ascii=False)};</script>\n' + s[i:]
     s = s.replace("</body>", '<script src="/installa.js" data-colore="#3d5f7d" data-icona="/icona-192.png" data-sw="/sw.js" defer></script>\n</body>', 1)
     s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Pagina generata da scripts/pagine_scorri.py dal modello scorri/index.html: si corregge il modello, non questa pagina. -->", 1)
+    # 8/12/2026 (Stefano: «velocizza il sito»): versioni.js della città si chiede appena arriva l'intestazione, con lo
+    # stesso indirizzo che userà il codice (al minuto): i dati partono senza aspettare che tutto il codice sia eseguito.
+    vurl = ("/" + cartella if cartella else "") + "/versioni.js?t="
+    s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n<script>(function(){var l=document.createElement("link");'
+                  f'l.rel="preload";l.as="script";l.href="{vurl}"+Math.floor(Date.now()/6e4);document.head.appendChild(l)}})()</script>', 1)
+    s = snella(s)
     dest = os.path.join(RADICE, cartella, "index.html")
     open(dest, "w", encoding="utf-8").write(s)
     return dest
