@@ -22,5 +22,8 @@ for nome, l in (("cur", cur), ("inc", inc), ("base", base)):
 U.unisci_file(os.path.join(t, "cur.js"), os.path.join(t, "inc.js"), os.path.join(t, "base.js"))
 _, d = U.leggi_js(os.path.join(t, "cur.js"))
 if len(d["eventi"]) != 3: D.append(f"file unito: {len(d['eventi'])} eventi")
+sv = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "salva.sh"), encoding="utf-8").read()
+fl = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github", "workflows", "eventi_auto.yml"), encoding="utf-8").read()
+if "RIUNISCI" not in sv or "reset -q --hard" not in sv or "RIUNISCI:" not in fl: D.append("salvataggio senza nuova unione a ogni tentativo")
 for x in D: print("FALLITA", x)
 print("prova_tre_vie:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

@@ -25,7 +25,7 @@ def aggiorna(sigle, resa, oggi):
         for nome, v in rep.items():
             nome = nome.replace(" (2)", "")
             st = resa.setdefault(s, {}).setdefault(nome, [])
-            if st and st[-1]["data"] == data: st.pop()
+            if st and st[-1]["data"][:10] == data[:10]: st.pop()   # 8/12/2026: un giro al giorno (le prove ripetute non contano)
             st.append({"data": data, "sul_sito": int(v.get("sul_sito") or 0), "secondi": int(v.get("secondi") or 0), "esito": str(v.get("esito", ""))[:40]})
             del st[:-GIRI]
     return resa

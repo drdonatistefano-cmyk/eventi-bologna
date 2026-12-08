@@ -101,6 +101,7 @@ jobs:
           python3 scripts/resa_fonti.py
           echo " dati/resa_fonti.json dati/fonti_in_pausa.json" >> /tmp/file_da_salvare.txt
       - name: Salva il risultato
+        env: { RIUNISCI: "python3 scripts/unisci_auto.py /tmp/arrivi && python3 scripts/resa_fonti.py && echo ' dati/resa_fonti.json dati/fonti_in_pausa.json' >> /tmp/file_da_salvare.txt" }
         run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" $(cat /tmp/file_da_salvare.txt)
       - name: Segnala se qualcosa non è andato
         if: ${{ github.ref_name == 'main' }}

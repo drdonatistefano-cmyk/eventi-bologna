@@ -18,6 +18,21 @@ fissi() { for f in versioni.js index.html eventi-presto.js eventi-resto.js milan
 # incontri), «git add» falliva per intero, si aggiungevano solo le impronte e gli incontri restavano fuori: il rebase
 # si rifiutava («unstaged changes») e «Incontri automatici» non salvava più dal 30/11.
 chiesti() { for f in "$@"; do [ -e "$f" ] && echo "$f" || echo "salva.sh: $f non esiste, saltato" >&2; done; }
+# 8/12/2026 (Bari: descrizioni scritte a mano durante il giro perse nel rebase -X theirs): con RIUNISCI (lettura automatica)
+# a ogni tentativo si riparte dal ramo com'è adesso e si rifà l'unione a tre vie, poi si salva. Niente lavoro altrui ricoperto.
+if [ -n "${RIUNISCI:-}" ]; then
+  for i in 1 2 3 4 5; do
+    git fetch -q --depth=50 origin "$RAMO" && git reset -q --hard "origin/$RAMO"
+    eval "$RIUNISCI"
+    python3 scripts/versioni.py
+    git add $(chiesti $(cat /tmp/file_da_salvare.txt)) $(fissi)
+    if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
+    git commit -q -m "$MSG"
+    if git push -q origin "HEAD:$RAMO"; then echo "salvato al tentativo $i (unione a tre vie)"; exit 0; fi
+    sleep $((5 * i))
+  done
+  echo "push non riuscito dopo 5 tentativi"; exit 1
+fi
 git add $(chiesti "$@") $(fissi)
 if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
 git commit -q -m "$MSG"

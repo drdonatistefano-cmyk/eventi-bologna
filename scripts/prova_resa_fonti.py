@@ -16,5 +16,7 @@ t, _ = LS.pulisci_titolo("&amp;quot;Himera.&amp;#x20;Dalle&amp;#x20;ceneri&amp;q
 if t != '"Himera. Dalle ceneri"': D.append(f"titolo: {t!r}")
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "locali_sito.py"), encoding="utf-8").read()
 if "fonti_in_pausa.json" not in src or "TUTTE_LE_FONTI" not in src or "day <= 7" not in src: D.append("config non salta le fonti in pausa")
+src2 = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "resa_fonti.py"), encoding="utf-8").read()
+if '["data"][:10] == data[:10]' not in src2: D.append("più giri nello stesso giorno contano come giri diversi")
 for x in D: print("FALLITA", x)
 print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
