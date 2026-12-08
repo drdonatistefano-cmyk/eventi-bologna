@@ -72,6 +72,7 @@ def a_mano(sigla):
 
 
 MOSTRE_MANCANTI = {}
+SCARTATE = {}
 
 
 def sciogli(t):
@@ -83,10 +84,52 @@ def sciogli(t):
     return t
 
 
-# 8/12/2026 (primo controllo: «Alla scoperta di Morricone» al Teatro Golden, «Il Tenace Soldatino di Stagno» al Goldoni): in un
-# teatro o un auditorium è una visita solo se il titolo parla di visita, tour, percorso o dietro le quinte
-IN_TEATRO = re.compile(r"(?i)\b(teatro|auditorium|palazzetto|arena|cinema)\b")
-DA_VISITA = re.compile(r"(?i)visit[ae]|\btour\b|percors|dietro le quinte|backstage|passeggiat|alla scoperta del teatro|sale della|segret|porte aperte|open day|guidat")
+# 8/12/2026 19:42 (Stefano: «che ci fa una visita guidata all'Estragon, citando un concerto? Rivedi tutti i criteri»): una
+# scheda è una visita guidata SOLO se il titolo lo dice con parole di visita, o se lo dice la descrizione e il titolo non è
+# quello di un concerto o di uno spettacolo. Fuori sempre: concerti, live, dj, show, tournée («Tour 2026», «Mdma Tour»),
+# spettacoli, festival; e ogni scheda in un luogo dove la città ha concerti, serate o spettacoli (club, teatri, palazzetti,
+# auditorium) quando il titolo non parla di visita a quel luogo.
+VISITA_TITOLO = re.compile(r"(?i)\bvisit[ae]\b|visite? guidat|tour guidat|guided tour|walking tour|city tour|welcome tour|"
+                           r"passeggiat|itinerar|escursion|percors[oi] guidat|trekking|alla scoperta d|caccia al tesoro|"
+                           r"aperture? straordinari|porte aperte|open day|cortili aperti|dietro le quinte|backstage|"
+                           r"camminat|sotterrane|tesori nascosti|\bguidat[ae]\b|due passi|a spasso|storie e segreti|community tour")
+VISITA_DESCR = re.compile(r"(?i)visit[ae] guidat|tour guidat|percors[oi] guidat|accompagnat[ie] da (una )?guid|con la guida|guida turistica")
+SPETTACOLO_T = re.compile(r"(?i)\bconcert|\blive\b|\bdj\b|dj set|\bshow\b|\btour\s*20\d\d|\b[a-z0-9]+ tour\b(?!.*guidat)|"
+                          r"spettacol|musical|stand.?up|comedy|recital|sinfoni|orchestra|\bband\b|festival|in scena|"
+                          r"\bballetto\b|\bopera\b(?! d)|cabaret|serata|party|tributo|tribute")
+IN_TEATRO = re.compile(r"(?i)\b(teatro|auditorium|palazzetto|palasport|arena|cinema|club|live club|estragon|locomotiv|"
+                       r"unipol|forum|stadio|discoteca)\b")
+DA_VISITA = re.compile(r"(?i)visit[ae]|tour guidat|percors|dietro le quinte|backstage|passeggiat|alla scoperta del|sale della|"
+                       r"segret|porte aperte|open day|guidat")
+
+
+def luoghi_di_spettacolo(sigla):
+    """I luoghi dove la città ha concerti, serate o spettacoli (eventi.js e serate.js): lì una scheda è una visita solo se
+    il titolo parla di visita."""
+    out = set()
+    for f, k in (("eventi.js", "eventi"), ("serate.js", "serate")):
+        try:
+            t = open(os.path.join(R, CC.file_di(sigla, f)), encoding="utf-8").read()
+            for e in json.loads(t[t.index("{"):t.rindex("}") + 1].replace("<\\/", "</")).get(k, []):
+                # piazze, vie, parchi e centri storici ospitano concerti ma anche le partenze delle visite: non contano
+                if e.get("luogo") and not re.match(r"(?i)\s*(piazza|piazzale|via|viale|corso|centro|parco|giardin|lungomare|largo|porta)\b", e["luogo"]):
+                    out.add(norm(e["luogo"]))
+        except (OSError, ValueError, KeyError):
+            pass
+    return out
+
+
+def e_visita(v, luoghi_spett=(), fidata=False):
+    """True se la scheda è davvero una visita guidata (regole sopra). fidata: scritta a mano o del Ministero della Cultura
+    («Tipo Evento: Visita Guidata»): basta che il titolo non sia quello di un concerto o di uno spettacolo."""
+    t, d, l = v.get("artista") or "", v.get("descrizione") or "", v.get("luogo") or ""
+    if re.fullmatch(r"(?i)\s*(educazione|eventi|attivit[aà]|didattica|calendario|programma|visite guidate)\s*", t): return False   # titolo che è il nome di una pagina
+    if fidata: return not (SPETTACOLO_T.search(t) and not VISITA_TITOLO.search(t))
+    vt = VISITA_TITOLO.search(t)
+    if SPETTACOLO_T.search(t) and not vt: return False
+    if not vt and not VISITA_DESCR.search(d): return False
+    if (IN_TEATRO.search(l) or norm(l) in luoghi_spett) and not DA_VISITA.search(t): return False
+    return True
 
 
 def prepara(sigla, auto, oggi=None, mostre=None):
@@ -94,9 +137,12 @@ def prepara(sigla, auto, oggi=None, mostre=None):
     mostre = titoli_mostre(sigla) if mostre is None else mostre
     nome = CC.TUTTE[sigla][0] if sigla in CC.TUTTE else ""
     out, visti, tolte = [], set(), 0
-    for v in list(auto) + siti(sigla) + a_mano(sigla):
+    spett = luoghi_di_spettacolo(sigla) if sigla in CC.TUTTE else set()
+    SCARTATE[sigla] = []
+    for v in list(auto) + siti(sigla) + [dict(x, _f="a mano") for x in a_mano(sigla)]:
+        fidata = v.get("_f") in ("a mano", "Ministero della Cultura")
         v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k != "_f"}
-        if IN_TEATRO.search(v.get("luogo") or "") and not DA_VISITA.search(v.get("artista") or ""): continue
+        if not e_visita(v, spett, fidata): SCARTATE.setdefault(sigla, []).append(v.get("artista")); continue
         v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
         if isinstance(v.get("date"), dict):
             v["date"] = {g: o for g, o in v["date"].items() if g >= oggi}
