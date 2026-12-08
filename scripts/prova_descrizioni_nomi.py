@@ -18,7 +18,7 @@ if sl.count('"artisti": e.get("artisti"') < 3: D.append("i nomi non arrivano fin
 if "def dettagli_dice" not in src or "DICE_PAGINE[0] >= 40" not in src or "dettagli_dice(url" not in src: D.append("DICE: pagina dell'evento non letta per le schede generiche")
 if LS.nomi_xceed("Acquista biglietti. Una serata tech house con i migliori artisti: Frank Storm, Alexia, Emy Buono.") != ("tech house", ["Frank Storm", "Alexia", "Emy Buono"]): D.append("nomi Xceed")
 if ns["descr_nomi"](["Marco Tropeano"], "NO EGO W/Marco Tropeano all night long", "Serate e club", "house") != "Serata house con Marco Tropeano in consolle.": D.append("serata con stile")
-ns2 = {"re": re}; exec(src[src.index("IT = set("):src.index("def descr_nomi")], ns2)
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import testi as _TX; ns2 = {"italiano": _TX.italiano}   # 8/12/2026: italiano() sta in testi.py
 for frase, att in [("Yayo, Yanghi and Seeb taking over for another night dancing together.", False), ("El Mercado vuelve a encenderse.", False),
                    ("Concerto della band bolognese con gli amici di sempre.", True)]:
     if ns2["italiano"](frase) != att: D.append(f"lingua: {frase}")
