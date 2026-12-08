@@ -63,8 +63,10 @@ try:
         wb = pg.evaluate("document.querySelector('nav.basso svg').getBoundingClientRect().width")
         if w < 28 or wb < 29:
             errori.append(f"icone ancora piccole: sezioni {w:.0f} px, barra in basso {wb:.0f} px")
-        if pg.evaluate("document.querySelector('.sezioni').scrollWidth>document.querySelector('.sezioni').clientWidth+2"):
-            errori.append("con le icone più grandi le sezioni escono dallo schermo")
+        # 8/12/2026 20:30 (Stefano: le sezioni «troppo strette… fai in modo che scorrano, ma ben leggibili»): sul telefono la fila
+        # può scorrere; ogni linguetta però è larga almeno 78 px e il suo nome sta intero, senza toccare quello accanto
+        if pg.evaluate("[...document.querySelectorAll('.sezioni button')].some(b=>b.getBoundingClientRect().width<78||b.scrollWidth>b.clientWidth+1)"):
+            errori.append("linguette delle sezioni troppo strette o nome tagliato")
         errori += ["menu vecchio: " + e for e in err]
         pg.close()
 
