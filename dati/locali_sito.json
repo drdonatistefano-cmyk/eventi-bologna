@@ -994,28 +994,6 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Turismo Roma – teatro",
-   "comune": "",
-   "citta": "rm",
-   "metodo": "elenco",
-   "url": "https://www.turismoroma.it/it/tipo-evento/teatro",
-   "max": 60,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa",
-   "link": "/it/eventi/"
-  },
-  {
-   "nome": "Turismo Roma – Roma Live",
-   "comune": "",
-   "citta": "rm",
-   "metodo": "elenco",
-   "url": "https://www.turismoroma.it/it/romalive",
-   "max": 60,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa",
-   "link": "/it/eventi/"
   }
  ],
  "vr": [
@@ -1241,16 +1219,6 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Napolike – eventi",
-   "comune": "",
-   "citta": "na",
-   "metodo": "elenco",
-   "url": "https://www.napolike.it/eventi",
-   "max": 60,
-   "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa"
   }
  ],
  "ve": [
@@ -1875,7 +1843,7 @@
    "url": "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-oggi",
    "max": 60,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|maratona|corsa|visite guidate|lezion|cucina|vegan|yoga|tour|passeggiat",
    "link": "/eventi/"
   }
  ]

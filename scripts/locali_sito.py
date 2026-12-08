@@ -65,7 +65,7 @@ def testo(h):
 
 
 def pulisci_titolo(t, sito=""):
-    t = html.unescape(re.sub(r"<[^>]+>", " ", t or "")); t = re.sub(r"\s+", " ", t).strip()
+    t = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or ""))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
     parti = re.split(r"\s+[|–—-]\s+", t)
     if len(parti) > 1:
         dom = re.sub(r"^www\.|\.[a-z]+$", "", sito).replace("-", " ").lower()
@@ -426,9 +426,16 @@ def leggi_tutti(conf, lavori=8):
         return list(ex.map(uno, conf))
 
 
-def config(citta):
-    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "locali_sito.json")
-    return json.load(open(p)).get(citta, []) if os.path.exists(p) else []
+def config(citta, tutte=False):
+    """Fonti della città. 8/12/2026: salta quelle in dati/fonti_in_pausa.json (0 eventi negli ultimi 3 giri, vedi
+    scripts/resa_fonti.py), tranne nella prima settimana del mese, con TUTTE_LE_FONTI=1 o tutte=True (prove)."""
+    r = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    p = os.path.join(r, "dati", "locali_sito.json")
+    conf = json.load(open(p)).get(citta, []) if os.path.exists(p) else []
+    if tutte or os.environ.get("TUTTE_LE_FONTI") == "1" or datetime.date.today().day <= 7: return conf
+    try: pausa = set(json.load(open(os.path.join(r, "dati", "fonti_in_pausa.json"))).get(citta, []))
+    except Exception: pausa = set()
+    return [c for c in conf if c["nome"] not in pausa]
 
 
 if __name__ == "__main__":
@@ -437,7 +444,7 @@ if __name__ == "__main__":
         rad = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         f = os.path.join(rad, _CC.file_di(citta, "eventi.js"))
         s = open(f).read(); G = json.loads(s[s.index("=") + 1:].rstrip().rstrip(";"))["eventi"]
-        conf = [c for c in config(citta) if not solo or solo in c["nome"].lower()]
+        conf = [c for c in config(citta, tutte=True) if not solo or solo in c["nome"].lower()]
         for c, (ev, esito, dt) in zip(conf, leggi_tutti(conf)):
             t0 = time.time() - dt
             nostri = [e for e in G if e["luogo"] == c["nome"] and (e.get("fino") or e["data"]) >= OGGI]

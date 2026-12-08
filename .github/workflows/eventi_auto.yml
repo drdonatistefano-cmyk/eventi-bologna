@@ -92,6 +92,10 @@ jobs:
         with: { path: /tmp/arrivi }
       - name: Unisci i file di tutte le città
         run: python3 scripts/unisci_auto.py /tmp/arrivi
+      - name: Resa delle fonti (8/12/2026, fonti vuote in pausa, riprova la prima settimana del mese)
+        run: |
+          python3 scripts/resa_fonti.py
+          echo " dati/resa_fonti.json dati/fonti_in_pausa.json" >> /tmp/file_da_salvare.txt
       - name: Salva il risultato
         run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" $(cat /tmp/file_da_salvare.txt)
       - name: Segnala se qualcosa non è andato
