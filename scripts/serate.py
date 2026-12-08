@@ -13,7 +13,7 @@ Scrive window.SERATE_DATA={"aggiornato","fonte","serate":[...]} con lo stesso fo
 eventi (genere "Serate e club"): la pagina le unisce agli spettacoli e salta quelle già presenti
 (stesso giorno e stesso locale). Non tocca eventi.js.
 """
-import datetime, html, json, re, sys, time, urllib.request
+import datetime, os, html, json, re, sys, time, urllib.request
 
 UA = "AchEventsGuide/1.0 (+https://achevents.com)"
 CITTA = {"bo": ("bologna", "Bologna", "serate.js"), "mi": ("milan", "Milano", "milano/serate.js"),
@@ -174,6 +174,23 @@ def mesi(n=3):
         d = (d + datetime.timedelta(days=32)).replace(day=1)
 
 
+SERATE_A_MANO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "serate_a_mano.json")
+
+
+def a_mano(righe, tabella=None):
+    """8/12/2026, Stefano: «Devi completare le schede vuote.» serate.js si riscrive a ogni giro, quindi le descrizioni
+    verificate a mano stanno in dati/serate_a_mano.json (chiave: l'indirizzo «fonte» della serata) e si rimettono qui.
+    Restituisce quante serate ha completato."""
+    if tabella is None:
+        try: tabella = json.load(open(SERATE_A_MANO, encoding="utf-8"))
+        except FileNotFoundError: tabella = {}
+    n = 0
+    for r in righe:
+        d = tabella.get(r.get("fonte") or "")
+        if d and r.get("descrizione") != d: r["descrizione"] = d; n += 1
+    return n
+
+
 def scrivi(chiave, righe):
     _, capo, file = CITTA[chiave]
     oggi = datetime.date.today().isoformat()
@@ -185,6 +202,7 @@ def scrivi(chiave, righe):
         vis.add(k); vis.add(k2); out.append(r)
     pref = "s" + chiave
     for i, r in enumerate(out, 1): r["id"] = f"{pref}{i:03d}"
+    a_mano(out)
     d = {"aggiornato": oggi, "fonte": "technoairlines.com, clubbel.com", "serate": out}
     open(file, "w", encoding="utf-8").write("window.SERATE_DATA=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
     luoghi = len({r["luogo"] for r in out})
