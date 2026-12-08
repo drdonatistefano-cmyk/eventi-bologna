@@ -710,6 +710,203 @@ Comuni ISTAT 41 — combaciano con OpenStreetMap e col perimetro
 - ⚪ **Distro** (Sesto Fiorentino) — osm
 - ⚪ **Villa Reghini** (Vinci) — osm
 
+## Genova (ge) — 2026-12-08
+
+Fonti: comune esatto 133, osm 342, istat 67, wikidata 657, mymovies 23 · comuni 67 · luoghi 256, già nella guida 12
+Comuni ISTAT 67 · **mancano nel perimetro della guida**: Arenzano, Avegno, Bargagli, Bogliasco, Borzonasca, Busalla, Camogli, Campo Ligure, Campomorone, Carasco, Casarza Ligure, Casella, Castiglione Chiavarese, Ceranesi, Chiavari, Cicagna, Cogoleto, Cogorno, Coreglia Ligure, Crocefieschi, Davagna, Fascia, Favale di Malvaro, Fontanigorda, Gorreto, Isola del Cantone, Lavagna, Leivi, Lorsica, Lumarzo, Masone, Mele, Mezzanego, Mignanego, Moconesi, Moneglia, Montebruno, Montoggio, Ne, Neirone, Orero, Pieve Ligure, Portofino, Propata, Rapallo, Recco, Rezzoaglio, Ronco Scrivia, Rondanina, Rossiglione, Rovegno, San Colombano Certenoli, Sant'Olcese, Santa Margherita Ligure, Santo Stefano d'Aveto, Savignone, Serra Riccò, Sestri Levante, Sori, Tiglieto, Torriglia, Tribogna, Uscio, Valbrevenna, Vobbia, Zoagli
+
+### Cinema: 32 da guardare
+- 🔴 **Cinema Mignon** (Chiavari) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/chiavari/4883/
+- 🔴 **Ariston** (Genova) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/5096/
+- 🔴 **Cinema Corallo** (Genova) — mymovies, osm, wikidata · film oggi 3 · https://www.mymovies.it/cinema/genova/5097/
+- 🔴 **Cinema San Siro** (Genova) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/4875/
+- 🔴 **Cinema Sivori** (Genova) — mymovies, osm, wikidata · film oggi 2 · https://circuitocinemagenova.com/sivori/ · https://www.mymovies.it/cinema/genova/5859/
+- 🔴 **Club Amici del Cinema** (Genova) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/6383/
+- 🔴 **Nickelodeon** (Genova) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/6331/
+- 🔴 **Nuovo Cinema Palmaro** (Genova) — mymovies, osm · film oggi 2 · https://www.nuovocinemapalmaro.it/ · https://www.mymovies.it/cinema/genova/5881/
+- 🔴 **San Paolo - Cineclub Fritz Lang** (Genova) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/genova/6518/
+- 🔴 **The Space Cinema** (Genova) — mymovies, osm, wikidata · film oggi 12 · https://www.mymovies.it/cinema/genova/4874/
+- 🔴 **UCI Cinemas Fiumara** (Genova) — mymovies, osm · film oggi 17 · https://ucicinemas.it/cinema/uci-cinemas-fiumara-genova · https://www.mymovies.it/cinema/genova/5834/
+- 🔴 **Cinema Teatro Opera Monsignor Macciò** (Masone) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/genova/masone/20664/
+- 🔴 **Cinema Augustus** (Rapallo) — mymovies, osm · film oggi 4 · https://www.mymovies.it/cinema/genova/rapallo/4879/
+- 🔴 **Columbia** (Ronco Scrivia) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/genova/roncoscrivia/4881/
+- 🔴 **Municipale** (Rossiglione) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/genova/rossiglione/6378/
+- 🔴 **Cinema Centrale** (Santa Margherita Ligure) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/genova/santamargheritaligure/4880/
+- 🔴 **Cinema Ariston** (Sestri Levante) — mymovies, osm · film oggi 4 · https://www.mymovies.it/cinema/genova/sestrilevante/4877/
+- 🟠 **Cinema Teatro Cantero** (Chiavari) — wikidata · http://www.cantero.it
+- 🟠 **Museo dei Cappuccini di Genova** (Genova) — osm, wikidata · http://www.bccgenova.org
+- 🟠 **Museo di fisica "Giovanni Boato"** (Genova) — osm, wikidata · https://www.difi.unige.it/it/dipartimento/museo
+- 🟠 **Odeon** (Genova) — osm · https://circuitocinemagenova.com/odeon/
+- 🟠 **Sala Diana** (Genova) — wikidata · https://www.teatrogarage.it/
+- ⚪ **Nuovo Cinema Italia** (Arenzano) — osm
+- ⚪ **Cinema Teatro San Pietro** (Bogliasco) — osm
+- ⚪ **San Giuseppe** (Camogli) — osm
+- ⚪ **Chiabrera** (Genova) — osm
+- ⚪ **Cinema Eldorado** (Genova) — osm
+- ⚪ **Nuovo Gioiello** (Genova) — wikidata
+- ⚪ **Ritz** (Genova) — osm
+- ⚪ **Sìvori** (Genova) — osm
+- ⚪ **Cinema Comunale** (Rossiglione) — osm
+- ⚪ **Cinema di Torriglia** (Torriglia) — osm
+
+### Teatri e sale da concerto: 49 da guardare
+- 🟠 **Teatro Sociale** (Camogli) — osm, wikidata · https://www.teatrosocialecamogli.it
+- 🟠 **Teatro di Cicagna** (Cicagna) — osm, wikidata · http://www.teatrodicicagna.it/
+- 🟠 **A.C. IDEE & ARTE** (Genova) — osm · https://www.idee-arte.com
+- 🟠 **Cinema Albatros** (Genova) — mymovies, osm, wikidata · film oggi 4 · https://www.albatroscinema.it/ · https://www.mymovies.it/cinema/genova/21363/
+- 🟠 **Museo Contadino della Val Varenna e Archivio Storico** (Genova) — osm, wikidata · http://filarmonicasestrese.it
+- 🟠 **StradaNuova Teatro Auditorium** (Genova) — osm · https://www.sarabanda-associazione.it/attivit%C3%A0/tiqu-teatro-internazionale-di-quartiere-genova/
+- 🟠 **Teatro Akropolis** (Genova) — osm, wikidata · https://www.teatroakropolis.com/
+- 🟠 **Teatro Carignano** (Genova) — osm, wikidata · https://www.sacrocuorecarignano.com/teatro.php
+- 🟠 **Teatro Garage** (Genova) — osm, wikidata · https://www.teatrogarage.it/
+- 🟠 **Teatro Gustavo Modena** (Genova) — osm, wikidata · https://www.archivolto.it/interna2.asp?IDPAGE=SALAMERCATO
+- 🟠 **Teatro Von Pauer** (Genova) — osm, wikidata
+- 🟠 **Teatro del Ponente** (Genova) — osm, wikidata · https://teatrodellatosse.it/teatro-del-ponente/
+- 🟠 **Teatro del Ricreatorio San Luigi Gonzaga** (Genova) — osm · http://www.ricreatorio.it/
+- 🟠 **Teatro dell'Ortica** (Genova) — osm, wikidata · https://www.teatrortica.it/
+- 🟠 **teatro dell'Arca** (Genova) — wikidata · https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/
+- 🟠 **ex monastero delle Clarisse** (Rapallo) — osm, wikidata · http://www.comune.rapallo.ge.it
+- ⚪ **Teatro del Mondo** (?) — wikidata
+- ⚪ **Teatro "Il Sipario Strappato"** (Arenzano) — osm
+- ⚪ **Laboratorio di Ceramica** (Bogliasco) — osm
+- ⚪ **Teatro Fabrizio De Andrè** (Borzonasca) — osm
+- ⚪ **Cabannun** (Campomorone) — osm
+- ⚪ **Teatro** (Campomorone) — osm
+- ⚪ **Oratorio della Chiesa di Santa Maria Assunta** (Ceranesi) — osm
+- ⚪ **Casa Charitas** (Chiavari) — osm
+- ⚪ **Auditorium B. Berellini** (Cogoleto) — osm
+- ⚪ **GALA** (Cogoleto) — osm
+- ⚪ **Anfiteatro** (Genova) — osm
+- ⚪ **Arena all'aperto** (Genova) — osm
+- ⚪ **Circolo Culturale Ricreativo Valtorbella** (Genova) — osm
+- ⚪ **Filarmonica Sestrese** (Genova) — osm
+- ⚪ **L'Angelo Azzurro Club** (Genova) — osm
+- ⚪ **Radice Comune** (Genova) — osm
+- ⚪ **Sala Dogana** (Genova) — osm
+- ⚪ **Scuola Musicale Giuseppe Conte** (Genova) — osm
+- ⚪ **Teatro Beppe De Ferrari** (Genova) — osm
+- ⚪ **Teatro Diurno** (Genova) — wikidata
+- ⚪ **Teatro Paganini** (Genova) — wikidata
+- ⚪ **Teatro S.O.C** (Genova) — osm
+- ⚪ **Teatro della Maddalena** (Genova) — wikidata
+- ⚪ **Teatro di San Francesco d'Albaro** (Genova) — wikidata
+- ⚪ **cinema teatro Instabile** (Genova) — osm
+- ⚪ **Arena Colombi** (Mele) — osm
+- ⚪ **Salone parrocchiale S. Maria Assunta** (Recco) — osm
+- ⚪ **Società di Polanesi** (Recco) — osm
+- ⚪ **Anfiteatro Umberto Bindi** (Santa Margherita Ligure) — osm
+- ⚪ **Sala della Comunità Paolo Botto** (Savignone) — osm
+- ⚪ **Teatro Arena Conchiglia** (Sestri Levante) — osm
+- ⚪ **Teatro Lavagnina** (Sestri Levante) — osm
+- ⚪ **Teatro del Levante** (Sori) — osm
+
+### Locali con musica: 30 da guardare
+- 🟠 **Museo del jazz di Genova** (Genova) — osm, wikidata · http://www.italianjazzinstitute.com
+- ⚪ **La kascia** (Arenzano) — osm
+- ⚪ **Groovies** (Busalla) — osm
+- ⚪ **Dancing Paradise** (Camogli) — osm
+- ⚪ **Sala da ballo del paese** (Fascia) — osm
+- ⚪ **A.S.D. CDE Liguria** (Genova) — osm
+- ⚪ **Casa Mia Club** (Genova) — osm
+- ⚪ **DadoBlu** (Genova) — osm
+- ⚪ **Discoteca Cezanne** (Genova) — osm
+- ⚪ **Il Mondo Night Pub** (Genova) — osm
+- ⚪ **La Rosa dei Venti** (Genova) — osm
+- ⚪ **Lucrezia social bar** (Genova) — osm
+- ⚪ **Mako** (Genova) — osm
+- ⚪ **Masnada** (Genova) — osm
+- ⚪ **Naima Academy** (Genova) — osm
+- ⚪ **Quaalude** (Genova) — osm
+- ⚪ **Sauna Aqua Club** (Genova) — osm
+- ⚪ **Tabarca Night Club** (Genova) — osm
+- ⚪ **chez vous** (Lavagna) — osm
+- ⚪ **Associazione dilettantistica world dance Liguria** (Sant'Olcese) — osm
+- ⚪ **Ateneo della danza** (Sant'Olcese) — osm
+- ⚪ **Circolo 47 Club** (Sant'Olcese) — osm
+- ⚪ **Le ali per la danza** (Sant'Olcese) — osm
+- ⚪ **Vogue** (Sant'Olcese) — osm
+- ⚪ **Covo di Nord-Est** (Santa Margherita Ligure) — osm
+- ⚪ **ASD Punto Arte e Movimento** (Serra Riccò) — osm
+- ⚪ **Arte Danza** (Serra Riccò) — osm
+- ⚪ **SKS Art Dancing Academy** (Serra Riccò) — osm
+- ⚪ **Laguna Beach** (Sestri Levante) — osm
+- ⚪ **Pietra di Luna** (Zoagli) — osm
+
+### Spazi per eventi: 3 da guardare
+- ⚪ **Antiche Cappe Rosse** (Genova) — osm
+- ⚪ **Personaggi in cerca d'autore** (Genova) — osm
+- ⚪ **Cava Ardé** (Orero) — osm
+
+### Musei e gallerie (mostre): 105 da guardare
+- 🟠 **Muvita Science Center** (Arenzano) — osm, wikidata · http://www.muvita.it
+- 🟠 **Museo delle Campane - Antica Fonderia Picasso** (Avegno) — osm, wikidata · http://www.turismoinliguria.com/it/riviere-liguri/riviera-del-levante/golfo-paradiso/avegno/museo-delle-campane-di-avegno.html
+- 🟠 **Galleria d'arte moderna di Genova** (Bogliasco) — osm, wikidata · https://www.museidigenova.it/it/gam-galleria-darte-moderna
+- 🟠 **Museo Giannettino Luxoro** (Bogliasco) — osm, wikidata · https://www.museidigenova.it/it/villa-giannettino-luxoro
+- 🟠 **Raccolte Frugone** (Bogliasco) — osm, wikidata · https://www.museidigenova.it/it/raccolte-frugone
+- 🟠 **Esposizione multimediale "Un port@Le sul mare"** (Camogli) — wikidata · http://www.unportalesulmare.it
+- 🟠 **Museo Marinaro Gio Bono Ferrari** (Camogli) — osm, wikidata · https://www.museomarinaro.it/
+- 🟠 **Museo civico della Filigrana Pietro Carlo Bosio** (Campo Ligure) — osm, wikidata · http://www.museofiligrana.org/
+- 🟠 **Museo delle marionette Angelo Cenderelli** (Campomorone) — osm, wikidata · http://www.comune.campomorone.ge.it
+- 🟠 **Museo archeominerario di Masso** (Casarza Ligure) — osm, wikidata
+- 🟠 **Parma Gemma** (Casarza Ligure) — wikidata · http://www.trigoso.it
+- 🟠 **Museo storico della Croce Rossa** (Ceranesi) — osm, wikidata · http://www.cricampomorone.com
+- 🟠 **Museo Storico del Risorgimento** (Chiavari) — osm, wikidata · http://www.societaeconomica.com
+- 🟠 **Museo archeologico nazionale di Chiavari** (Chiavari) — osm, wikidata · https://www.musei.liguria.beniculturali.it/musei?mid=187&nome=museo-archeologico-di-chiavari-palazzo-rocca
+- 🟠 **Museo scientifico Sanguineti-Leonardini** (Chiavari) — osm, wikidata · http://www.diocesichiavari.it/
+- 🟠 **Ecomuseo dell'Ardesia - La Via della Pietra Nera** (Cicagna) — osm, wikidata
+- 🟠 **Tipica casa contadina ligure di Sciarborasca** (Cogoleto) — osm, wikidata
+- 🟠 **Museo paleontologico di Crocefieschi** (Crocefieschi) — osm, wikidata
+- 🟠 **Museo Casa Giannini o Museo dell'Emigrante** (Favale di Malvaro) — osm, wikidata
+- 🟠 **Casa della Resistenza** (Genova) — osm, wikidata · http://www.caibolzaneto.it
+- 🟠 **Città dei Bambini e dei Ragazzi** (Genova) — osm, wikidata · https://www.cittadeibambini.net/
+- 🟠 **FantaCinema** (Genova) — osm · https://www.museointernazionaledelcinema.it/
+- 🟠 **Galleria Nazionale di Palazzo Spinola** (Genova) — osm, wikidata · https://www.palazzospinola.beniculturali.it
+- 🟠 **Musei di Strada Nuova - Galleria di Palazzo Bianco** (Genova) — osm, wikidata · https://www.museidigenova.it/it/palazzo-rosso-0
+- 🟠 **Museo Certosa di Genova** (Genova) — osm · https://www.museidigenova.it/it/muce-museo-certosa-di-genova
+- 🟠 **Museo Emanuele Luzzati** (Genova) — osm · https://casaluzzati.it/
+- 🟠 **Museo Gipsoteca Studio Venzano** (Genova) — osm, wikidata · http://www.luigivenzano.it
+- 🟠 **Museo Palazzo Reale di Genova** (Genova) — osm, wikidata · https://palazzorealegenova.beniculturali.it/
+- 🟠 **Museo d'arte contemporanea Villa Croce** (Genova) — osm, wikidata · https://www.museidigenova.it/en/contemporary-art-museum-villa-croce
+- 🟠 **Museo d'arte orientale Edoardo Chiossone** (Genova) — osm, wikidata · https://www.museidigenova.it/it/content/museo-darte-orientale
+- 🟠 **Museo del Jazz Gianni Dagnino - Italian Jazz Institute** (Genova) — osm, wikidata · https://www.palazzoducale.genova.it/
+- 🟠 **Museo del Risorgimento e Casa di Giuseppe Mazzini** (Genova) — osm, wikidata · http://www.musei.it/liguria/genova/museo-del-risorgimento---casa-mazzini.asp
+- 🟠 **Museo dell'Accademia Ligustica di Belle Arti** (Genova) — osm, wikidata · https://museo.accademialigustica.it/
+- 🟠 **Museo della Carta** (Genova) — osm, wikidata · https://www.museocartamele.it/
+- 🟠 **Museo della Torre della Lanterna** (Genova) — osm, wikidata · http://www.laternadigenova.it
+- 🟠 **Museo della Villetta di Negro (Museo Etnografia Ligure)** (Genova) — osm, wikidata · http://www.museidigenova.it/it/content/museo-di-archeologia
+- 🟠 **Museo delle culture del mondo** (Genova) — osm, wikidata · http://www.castellodalbertisgenova.it/
+- 🟠 **Museo di Sant'Agostino** (Genova) — osm, wikidata · http://www.museidigenova.it/spip.php?rubrique27
+- 🟠 **Museo di etnomedicina Antonio Scarpa** (Genova) — osm, wikidata · https://www.etnomedicina.unige.it
+- 🟠 **Museo ebraico di Genova** (Genova) — wikidata · http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/MenuPrincipale/LuoghiDellaCultura/Ricerca/index.html?action=show&idluogo=100354
+- … e altri 45 (nel file ge.json)
+
+### Biblioteche (incontri e presentazioni): 25 da guardare
+- 🟠 **Biblioteca civica Niccolò Cuneo** (Camogli) — osm · https://www.comune.camogli.ge.it/c010007/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20008
+- 🟠 **La Millenaria** (Camogli) — osm · https://sites.google.com/site/bibliotecadiruta/
+- 🟠 **Biblioteca AMES (Associazione per la mutualit la storia e la cultura dell'economia sociale)** (Genova) — osm, wikidata · https://www.ecn.org/ferrer
+- 🟠 **Biblioteca di Mignanego** (Mignanego) — osm · https://bibliotecamignanego.net
+- 🟠 **Biblioteca Giuseppe Di Vittorio** (Sant'Olcese) — osm · https://www.bibliotechedigenova.it/saffi
+- ⚪ **Biblioteca civica Giuseppe Mazzini** (Arenzano) — osm
+- ⚪ **Biblioteca del Collegio Emiliani - Padri Somaschi** (Bogliasco) — osm
+- ⚪ **Biblioteca Bertha Von Suttner** (Busalla) — osm
+- ⚪ **Biblioteca comunale di Castiglione Chiavarese** (Castiglione Chiavarese) — osm
+- ⚪ **Biblioteca dell'Istituto Internazionale di Studi Liguri - Sezione Tigullia** (Chiavari) — osm
+- ⚪ **Centro di Documentazione Zucchero Amaro** (Chiavari) — osm
+- ⚪ **Bibliothek Goethe Institut Genua** (Genova) — osm
+- ⚪ **Centro Servizi Bibliotecari - Economia** (Genova) — osm
+- ⚪ **Centro studi e documentazione scout "Mario Mazza"** (Genova) — osm
+- ⚪ **Il Librificio del Borgo** (Genova) — osm
+- ⚪ **Sala di Lettura Luigi Tenco** (Genova) — osm
+- ⚪ **Biblioteca Civica di Lavagna** (Lavagna) — osm
+- ⚪ **Biblioteca Civica Il treno di carta** (Pieve Ligure) — osm
+- ⚪ **Biblioteca Civica Internazionale Città di Rapallo** (Rapallo) — osm
+- ⚪ **Biblioteca Comunale** (Ronco Scrivia) — osm
+- ⚪ **Centro Servizio Bibliotecario di Biologia, Scienze della Terra e del Mare (C.S.B.- B.T.M.)** (Sant'Olcese) — osm
+- ⚪ **Biblioteca Edoardo Firpo** (Serra Riccò) — osm
+- ⚪ **Biblioteca Comunale** (Sori) — osm
+- ⚪ **Biblioteca Popolare di Torriglia** (Torriglia) — osm
+- ⚪ **Biblioteca per Bambini e Ragazzi Musica di Libri** (Tribogna) — osm
+
 ## Lecce (le) — 2026-12-07
 
 Fonti: comune esatto 80, osm 178, istat 96, wikidata 248, mymovies 7 · comuni 96 · luoghi 186, già nella guida 0
