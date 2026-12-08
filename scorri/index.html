@@ -1537,10 +1537,16 @@ function vistaLuoghi(){
   var I=document.getElementById("lq"),tm;I.oninput=function(){clearTimeout(tm);tm=setTimeout(function(){luoghiF.q=I.value;disegna()},120)};
 }
 /* ---------- Mappa, con «Vicino a me» ---------- */
-var COORD=null,carta_=null;
+var COORD=null,carta_=null; var CENTRI={"Bologna":[44.4949,11.3426],"Ferrara":[44.8381,11.6198],"Ravenna":[44.4184,12.2035],"Modena":[44.6471,10.9252],"Forlì-Cesena":[44.2227,12.0407],"Firenze":[43.7696,11.2558],"Rimini":[44.0678,12.5695],"Torino":[45.0703,7.6869],"Parma":[44.8015,10.3279],"Reggio Emilia":[44.6983,10.6312],"Piacenza":[45.0526,9.6930],"Verona":[45.4384,10.9916],"Genova":[44.4056,8.9463],"Bari":[41.1171,16.8719],"Palermo":[38.1157,13.3615],"Roma":[41.9028,12.4964],"Napoli":[40.8518,14.2681],"Lecce":[40.3515,18.1750],"Venezia":[45.4408,12.3155],"Milano":[45.4642,9.1900]};
+function centroCitta(c){return CENTRI[c||stato.citta]||CENTRI.Bologna}
+
 function coordinate(){if(COORD)return Promise.resolve(COORD);return fetch("../dati/coordinate_luoghi.json").then(function(r){return r.json()}).then(function(d){COORD=d;return d}).catch(function(){COORD={};return COORD})}
+/* stesso luogo senza «2», «sala 3»…; e solo se è nella stessa città o a meno di 60 km dal suo centro (mai il Jolly di Bologna
+   per il Nuovo Jolly di Piacenza) */
+function senzaSala(t){return pianoT(t).replace(/^(cinema|cine|multisala|cineteatro)\s+/,"").replace(/\s*[-–·,]?\s*(sala|screen)?\s*\d+\s*$/,"").trim()}
+function vicino(p){var c=centroCitta();return p&&Math.abs(p[0]-c[0])<.55&&Math.abs(p[1]-c[1])<.75}
 function puntoDi(x){if(x._lat&&x._lon)return [x._lat,x._lon];if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
-  if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
+  if(!p){var n=senzaSala(x.luogo),cc=pianoT(x.citta||stato.citta);for(var kk in COORD){var q=kk.split("|");if(senzaSala(q[0])===n&&(pianoT(q[1])===cc||vicino(COORD[kk]))){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
 var fuoco=null;
 function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
 /* Mappa come sul sito: Tutti / Oggi / In corso / In arrivo. In corso = cominciato da meno di 2 ore e mezza (i dati hanno
@@ -1576,7 +1582,8 @@ function vistaMappa(){
   caricaMappa().then(function(){
   if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
   return coordinate().then(function(){
-    carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);mappaCitta=stato.citta;
+    carta_=L.map("carta",{zoomControl:false}).setView(centroCitta(),13);   // 8/12/2026 (Stefano: «a Piacenza sono finito a Bologna»): si parte dalla città scelta
+mappaCitta=stato.citta;
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
     strato=L.layerGroup().addTo(carta_);
     carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){apriLuogo(b.dataset.l)}});
@@ -1620,7 +1627,9 @@ function trovaLuogo(f){
   function niente(){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";
     a.innerHTML="Non abbiamo ancora la posizione di «"+esc(f.luogo)+"». <a href=\"https://www.openstreetmap.org/search?query="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta))+"\" target=\"_blank\" rel=\"noopener\">Cercalo su OpenStreetMap ›</a>";
     V.appendChild(a);setTimeout(function(){a.remove()},9000)}
-  fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&q="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta)))
+  var cc=centroCitta(),vb=[cc[1]-.75,cc[0]+.55,cc[1]+.75,cc[0]-.55].join(",");
+  carta_.setView(cc,13);   // intanto la città giusta, mai un'altra
+  fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&bounded=1&viewbox="+vb+"&q="+encodeURIComponent(f.luogo.replace(/\s+\d+$/,"")+", "+(f.citta||stato.citta)))
    .then(function(r){return r.json()}).then(function(d){if(d&&d[0]){var p=[+d[0].lat,+d[0].lon];cs[k]=p;try{localStorage.setItem("ach-coord",JSON.stringify(cs))}catch(e){}metti(p,true)}else niente()})
    .catch(niente)}
 function avvisoM(t){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
