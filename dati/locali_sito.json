@@ -2038,6 +2038,48 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "8/12/2026: concerti di Verona e provincia (dati schema.org della pagina)"
+  },
+  {
+   "nome": "veronaevents – concerti",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/concerti",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "veronaevents – teatro",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/teatro",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Teatro",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "veronaevents – opera",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://www.veronaevents.it/eventi/opera",
+   "link": "/evento/[a-z0-9-]+/?$",
+   "max": 120,
+   "luogo_da_evento": true,
+   "genere": "Classica",
+   "misto": true,
+   "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
+   "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
   }
  ],
  "na": [
