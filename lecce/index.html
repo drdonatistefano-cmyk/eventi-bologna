@@ -605,22 +605,22 @@ body.menu-airbnb #cittab{display:none}
 .abPiede a,.abPiede button.x{font:650 16px var(--sans);color:#222;text-decoration:underline}
 .abPiede .vai{background:var(--terra);color:#fff;font:750 16px var(--sans);border-radius:12px;padding:14px 22px}
 .filtri.fa,.filtri.fc{border-bottom:1px solid var(--line);margin-bottom:6px}
-.filtri.fa{gap:2px;padding-top:4px;align-items:flex-end}
+.filtri.fa{gap:6px;padding-top:4px;align-items:flex-end}
 .filtri.fa .chip:not(.filtrib),.filtri.fc .chip:not(.filtrib){border:0;background:none;box-shadow:none;border-radius:0;border-bottom:2px solid transparent;color:var(--mute)}
-.filtri.fa .chip:not(.filtrib){flex:0 0 62px;width:62px;flex-direction:column;gap:4px;padding:2px 0 6px;font-size:10.5px;font-weight:700}
+.filtri.fa .chip:not(.filtrib){flex:0 0 54px;width:54px;flex-direction:column;gap:3px;padding:2px 0 5px;font-size:10.5px;font-weight:800;letter-spacing:-.01em}
 .filtri.fa .chip:not(.filtrib)>span,.filtri.fc .chip:not(.filtrib)>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.filtri.fa .chip:not(.filtrib)>span{max-width:60px}
-.filtri.fc{gap:4px}.filtri.fc .chip:not(.filtrib){flex:0 0 108px;width:108px;gap:7px;padding:4px 2px 6px;font-size:12.5px}
+.filtri.fa .chip:not(.filtrib)>span{max-width:54px}
+.filtri.fc{gap:4px}.filtri.fc .chip:not(.filtrib){flex:0 0 108px;width:108px;gap:7px;padding:4px 2px 6px;font-size:12.5px;font-weight:800}
 .filtri.fc .chip:not(.filtrib)>span{flex:1;min-width:0;text-align:left}
 .filtri.fa .chip.on:not(.filtrib),.filtri.fc .chip.on:not(.filtrib){background:none;color:var(--ink);border-bottom-color:var(--ink)}
 .filtri .gw{position:relative;display:flex;align-items:center;justify-content:center;flex:none;font-style:normal;transition:background .15s,color .15s}
-.filtri.fa .gw{width:34px;height:34px;border-radius:11px}.filtri.fc .gw{width:26px;height:26px;border-radius:8px}
+.filtri.fa .gw{width:30px;height:30px;border-radius:10px}.filtri.fc .gw{width:26px;height:26px;border-radius:8px}
 .filtri .chip.on .gw{background:var(--c)!important;color:#fff!important;box-shadow:0 3px 8px rgba(0,0,0,.18)}
 .filtri .gw small{position:absolute;top:-5px;right:-8px;min-width:16px;padding:0 4px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
 .filtri.fc .gw small{top:-6px;right:-9px}
 .filtri .chip .gi{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.filtri.fa .chip .gi{width:19px;height:19px}.filtri.fc .chip .gi{width:15px;height:15px;stroke-width:2.1}
-.filtri.fa .filtrib,.filtri.fc .filtrib{align-self:center;margin:0 6px 4px 0}
+.filtri.fa .chip .gi{width:17px;height:17px}.filtri.fc .chip .gi{width:15px;height:15px;stroke-width:2.1}
+.filtri.fa .filtrib,.filtri.fc .filtrib{align-self:center;margin:0 0 5px}
 .filtrif.tt{background:rgba(0,0,0,.55);align-items:flex-end!important;justify-content:center}
 .filtrif.tt>div{background:#121212;color:#fff;max-width:560px;border-radius:16px 16px 0 0!important;font-family:var(--sans)}
 .filtrif.tt>div:before{content:"";display:block;width:38px;height:4px;border-radius:2px;background:#4a4a4a;margin:8px auto 0}
@@ -956,7 +956,7 @@ SEZ.forEach(function(s){var b=document.createElement("button");b.setAttribute("r
 var l=elenco(s.k),n=s.k==="c"?nFilm(l):l.length;b.innerHTML='<span class="ic"><svg viewBox="0 0 24 24">'+ICS[s.k]+"</svg>"+(n?"<small>"+(n>999?"999+":n)+"</small>":"")+"</span><span>"+s.nome+"</span>";
 b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
-var MODO_FILTRI=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase();
+var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
 [/musical/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
 [/club|serat|dj|elettron|disco/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'],
@@ -998,11 +998,13 @@ var campo=GRUPPI[stato.sez][0][0],conta={};
 (D[stato.citta]&&D[stato.citta][stato.sez]||[]).forEach(function(x){if(passa(x,campo))valori(x,campo).forEach(function(v){conta[v]=(conta[v]||0)+1})});
 var sel=stato.f[campo]||[];sel.forEach(function(v){if(!(v in conta))conta[v]=0});
 chip(el,conIcona("Tutti",null,"#231d18")||"Tutti",!sel.length,function(){stato.f[campo]=[];tutto()});
-Object.keys(conta).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]}).forEach(function(g){
+var ordine=Object.keys(conta).sort(function(a,b){return ULT(a)-ULT(b)||conta[b]-conta[a]});
+if(stato.sez==="c"&&PROTO_FILTRI())ordine=ordine.filter(function(g,i){return i<6||sel.indexOf(g)>=0});
+ordine.forEach(function(g){
 chip(el,conIcona(g,conta[g],coloreFiltro(g,stato.sez))||(campo==="genere"?'<i class="pt" style="background:'+col(g,stato.sez)+'"></i>':"")+esc(g)+" <small>"+conta[g]+"</small>",sel.indexOf(g)>=0,function(){alternaFiltro(campo,g);tutto()})});
 if(n||stato.q)chip(el,"✕ Azzera",false,function(){stato.f={};stato.q="";tutto()});
 }
-if(MODO_FILTRI)document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("nav");d.className="provafiltri";d.setAttribute("aria-label","Modello dei filtri");
+if(FILTRI_PAR)document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("nav");d.className="provafiltri";d.setAttribute("aria-label","Modello dei filtri");
 [["","Attuali"],["airbnb","Airbnb"],["compatto","Compatti"]].forEach(function(m){var a=document.createElement("a");var u=new URL(location.href);if(m[0])u.searchParams.set("filtri",m[0]);else u.searchParams.set("filtri","no");a.href=u.pathname+u.search;a.textContent=m[1];if(MODO_FILTRI===m[0]||(!m[0]&&MODO_FILTRI==="no"))a.className="on";d.appendChild(a)});document.body.appendChild(d)});
 function alternaFiltro(c,v){var a=stato.f[c]=stato.f[c]||[],i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v)}
 var apertiF={};
