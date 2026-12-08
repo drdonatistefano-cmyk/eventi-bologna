@@ -26,8 +26,8 @@
     "https://www.mentelocale.it/bologna/itinerari/",
     "https://www.mentelocale.it/bologna/argomenti/itinerari/"
    ],
-   "link": "/bologna/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/bologna/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -228,8 +228,8 @@
     "https://www.mentelocale.it/torino/itinerari/",
     "https://www.mentelocale.it/torino/argomenti/itinerari/"
    ],
-   "link": "/torino/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/torino/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -480,8 +480,8 @@
     "https://www.mentelocale.it/roma/itinerari/",
     "https://www.mentelocale.it/roma/argomenti/itinerari/"
    ],
-   "link": "/roma/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/roma/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -772,8 +772,8 @@
     "https://www.mentelocale.it/palermo/itinerari/",
     "https://www.mentelocale.it/palermo/argomenti/itinerari/"
    ],
-   "link": "/palermo/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/palermo/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -834,8 +834,8 @@
     "https://www.mentelocale.it/verona/itinerari/",
     "https://www.mentelocale.it/verona/argomenti/itinerari/"
    ],
-   "link": "/verona/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/verona/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -903,8 +903,8 @@
     "https://www.mentelocale.it/milano/itinerari/",
     "https://www.mentelocale.it/milano/argomenti/itinerari/"
    ],
-   "link": "/milano/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/milano/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1132,8 +1132,8 @@
     "https://www.mentelocale.it/genova/itinerari/",
     "https://www.mentelocale.it/genova/argomenti/itinerari/"
    ],
-   "link": "/genova/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/genova/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1206,8 +1206,8 @@
     "https://www.mentelocale.it/napoli/itinerari/",
     "https://www.mentelocale.it/napoli/argomenti/itinerari/"
    ],
-   "link": "/napoli/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/napoli/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1295,8 +1295,8 @@
     "https://www.mentelocale.it/firenze/itinerari/",
     "https://www.mentelocale.it/firenze/argomenti/itinerari/"
    ],
-   "link": "/firenze/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/firenze/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1534,8 +1534,8 @@
     "https://www.mentelocale.it/venezia/itinerari/",
     "https://www.mentelocale.it/venezia/argomenti/itinerari/"
    ],
-   "link": "/venezia/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/venezia/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1713,8 +1713,8 @@
     "https://www.mentelocale.it/modena/itinerari/",
     "https://www.mentelocale.it/modena/argomenti/itinerari/"
    ],
-   "link": "/modena/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/modena/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1782,8 +1782,8 @@
     "https://www.mentelocale.it/forli-cesena/itinerari/",
     "https://www.mentelocale.it/forli-cesena/argomenti/itinerari/"
    ],
-   "link": "/forli-cesena/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/forli-cesena/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -1811,8 +1811,8 @@
     "https://www.mentelocale.it/parma/itinerari/",
     "https://www.mentelocale.it/parma/argomenti/itinerari/"
    ],
-   "link": "/parma/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/parma/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2150,8 +2150,8 @@
     "https://www.mentelocale.it/reggio-emilia/itinerari/",
     "https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/"
    ],
-   "link": "/reggio-emilia/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/reggio-emilia/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   }
@@ -2169,8 +2169,8 @@
     "https://www.mentelocale.it/piacenza/itinerari/",
     "https://www.mentelocale.it/piacenza/argomenti/itinerari/"
    ],
-   "link": "/piacenza/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/piacenza/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2272,8 +2272,8 @@
     "https://www.mentelocale.it/rimini/itinerari/",
     "https://www.mentelocale.it/rimini/argomenti/itinerari/"
    ],
-   "link": "/rimini/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/rimini/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2321,8 +2321,8 @@
     "https://www.mentelocale.it/ravenna/itinerari/",
     "https://www.mentelocale.it/ravenna/argomenti/itinerari/"
    ],
-   "link": "/ravenna/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/ravenna/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2400,8 +2400,8 @@
     "https://www.mentelocale.it/ferrara/itinerari/",
     "https://www.mentelocale.it/ferrara/argomenti/itinerari/"
    ],
-   "link": "/ferrara/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/ferrara/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2489,8 +2489,8 @@
     "https://www.mentelocale.it/bari/itinerari/",
     "https://www.mentelocale.it/bari/argomenti/itinerari/"
    ],
-   "link": "/bari/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/bari/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },
@@ -2558,8 +2558,8 @@
     "https://www.mentelocale.it/lecce/itinerari/",
     "https://www.mentelocale.it/lecce/argomenti/itinerari/"
    ],
-   "link": "/lecce/\\d+-[a-z0-9-]+\\.htm",
-   "max": 120,
+   "link": "/lecce/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
+   "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
   },

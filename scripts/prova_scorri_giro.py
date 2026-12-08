@@ -13,8 +13,8 @@ import os, re, sys, json, subprocess, time
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTA = 8798
-CITTA = ["Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì-Cesena"]
-SEZIONI = ["Clubs", "Spettacoli", "Incontri", "Mostre", "Cinema", "Sport"]
+CITTA = [c for c in ["Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì-Cesena"] if not os.environ.get("SOLO_CITTA") or c == os.environ["SOLO_CITTA"]]
+SEZIONI = ["Clubs", "Spettacoli", "Incontri", "Mostre", "Visite", "Cinema", "Sport"]
 difetti = []
 
 
@@ -81,9 +81,11 @@ def giro(b, w, h, nome):
           try:
             clic("#sezioni button", has_text=sez)
             # tutti i periodi
-            n = pg.locator("#tempo button").count()
+            # 8/12/2026: «Altri mesi ▾» apre e chiude i mesi: si cliccano solo i bottoni che si vedono in quel momento
+            n = pg.locator("#tempo button:visible").count()
             for i in range(n):
-                pg.locator("#tempo button").nth(i).click()
+                if i >= pg.locator("#tempo button:visible").count(): break
+                pg.locator("#tempo button:visible").nth(i).click()
                 pg.wait_for_timeout(250)
                 testa = pg.locator(".testa").first.inner_text() if pg.locator(".testa").count() else ""
                 attese = numero(testa) if testa else 0
@@ -94,7 +96,7 @@ def giro(b, w, h, nome):
                 if sez == "Cinema":   # 6/12/2026: un film in più sale è un riquadro solo, «In N cinema»: N proiezioni
                     trovate = pg.evaluate("()=>[...document.querySelectorAll('.voce')].reduce((s,v)=>{const g=v.querySelector('.vsale b');return s+(g?+g.textContent.replace(/\\D/g,''):1)},0)")
                 if testa and attese != trovate:
-                    difetti.append(f"{dove} · {sez} · {pg.locator('#tempo button').nth(i).inner_text()}: la testata dice {attese}, le schede sono {trovate}")
+                    difetti.append(f"{dove} · {sez} · {pg.locator('#tempo button:visible').nth(i).inner_text()}: la testata dice {attese}, le schede sono {trovate}")
             controlla(pg, f"{dove} · {sez}")
             # filtri: apri, scegli il primo valore, mostra, azzera
             clic("#filtri button", has_text="Filtri")
@@ -150,7 +152,7 @@ def giro(b, w, h, nome):
                     pg.wait_for_timeout(300)
                     clic("#lind")
           except Exception as ex:
-            difetti.append(f"{dove} · {sez}: passo non riuscito: {str(ex).splitlines()[0][:140]}")
+            difetti.append(f"{dove} · {sez}: passo non riuscito: {' | '.join(str(ex).splitlines()[:3])[:300]}")
             pg.keyboard.press("Escape")
             pg.evaluate("document.querySelectorAll('.foglio').forEach(f=>f.hidden=true)")
         print(f"  {nome} {citta} fatto", flush=True)
