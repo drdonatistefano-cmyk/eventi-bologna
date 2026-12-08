@@ -12,9 +12,10 @@ finti = [{"id": "a", "artista": "X", "data": "2026-12-10", "luogo": "L", "descri
          {"id": "c", "artista": "Z", "data": "2026-12-10", "fino": "2026-12-01", "luogo": "L", "descrizione": "Bene."},
          {"id": "d", "artista": "W", "data": "2026-12-10", "luogo": "L", "descrizione": "Concerto &amp; festa."},
          {"id": "e", "artista": "W", "data": "2026-12-10", "luogo": "L", "descrizione": "Doppio."},
-         {"id": "f", "artista": "K", "data": "2026-12-10", "luogo": "L", "descrizione": "Bene.", "fonte": "https://t.it/k", "chi": "Anna Verdi"}]
+         {"id": "f", "artista": "K", "data": "2026-12-10", "luogo": "L", "descrizione": "Bene.", "fonte": "https://t.it/k", "chi": "Anna Verdi"},
+         {"id": "g", "artista": "Mestre", "data": "2026-12-11", "luogo": "Teatro Toniolo", "descrizione": "Bene."}]
 tipi = {t for t, g, i, x in Q.controlla(finti, {"https://t.it/k": {"chi": "Anna Verdi", "titolo": "K"}})}
-for atteso in ("descrizione a metà frase", "dati grezzi nel testo", "data rotta", "entità o tag HTML", "doppione", "riquadro dai crediti non verificato"):
+for atteso in ("descrizione a metà frase", "dati grezzi nel testo", "data rotta", "entità o tag HTML", "doppione", "riquadro dai crediti non verificato", "titolo = nome di una città"):
     if atteso not in tipi: D.append(f"il controllo non vede «{atteso}»")
 res = Q.tutte()
 gravi = [(c, i, t, x) for c, v in res.items() for t, g, i, x in v if g]
