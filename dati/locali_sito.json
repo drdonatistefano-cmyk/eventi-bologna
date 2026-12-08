@@ -1966,8 +1966,7 @@
    "comune": "Verona",
    "metodo": "elenco",
    "url": "https://www.arena.it/it/teatro-filarmonico",
-   "link": "/teatro-filarmonico/",
-   "scopri": true,
+   "link": "/teatro-filarmonico-verona/[a-z0-9-]+/?$",
    "genere": "Classica",
    "misto": true,
    "max": 60,
@@ -2263,11 +2262,11 @@
   {
    "nome": "Teatro Toniolo",
    "comune": "Venezia",
-   "metodo": "elenco",
-   "url": "https://www.culturavenezia.it/toniolo",
-   "scopri": true,
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/teatro-toniolo",
    "genere": "Teatro",
-   "misto": true
+   "misto": true,
+   "note_vecchio_url": "https://www.culturavenezia.it/toniolo"
   }
  ],
  "ge": [
@@ -2403,11 +2402,11 @@
   {
    "nome": "Politeama Genovese",
    "comune": "Genova",
-   "metodo": "elenco",
-   "url": "https://www.politeamagenovese.it/",
-   "scopri": true,
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/politeama-genovese",
    "genere": "Teatro",
-   "misto": true
+   "misto": true,
+   "note_vecchio_url": "https://www.politeamagenovese.it/"
   }
  ],
  "ba": [
@@ -2532,12 +2531,12 @@
   {
    "nome": "Teatro Piccinni",
    "comune": "Bari",
-   "metodo": "elenco",
-   "url": "https://www.teatridibari.it/",
-   "scopri": true,
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/teatro-piccinni",
    "genere": "Teatro",
    "tipo": "Prosa",
-   "note": "8/12/2026: Teatri di Bari (Piccinni, Kismet)"
+   "note": "8/12/2026: Teatri di Bari (Piccinni, Kismet)",
+   "note_vecchio_url": "https://www.teatridibari.it/"
   }
  ],
  "le": [
@@ -2786,23 +2785,22 @@
   {
    "nome": "Teatro Massimo",
    "comune": "Palermo",
-   "metodo": "elenco",
-   "url": "https://www.teatromassimo.it/event/",
-   "link": "/event/[^/]+/?$",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/teatro-massimo",
    "genere": "Classica",
    "misto": true,
-   "pagine": 3,
    "max": 80,
-   "note": "8/12/2026: Fondazione Teatro Massimo"
+   "note": "8/12/2026: Fondazione Teatro Massimo",
+   "note_vecchio_url": "https://www.teatromassimo.it/event/"
   },
   {
    "nome": "Teatro Biondo",
    "comune": "Palermo",
-   "metodo": "elenco",
-   "url": "https://www.teatrobiondo.it/",
-   "scopri": true,
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/teatro-biondo",
    "genere": "Teatro",
-   "tipo": "Prosa"
+   "tipo": "Prosa",
+   "note_vecchio_url": "https://www.teatrobiondo.it/"
   }
  ]
 }
