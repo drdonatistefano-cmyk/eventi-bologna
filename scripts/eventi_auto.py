@@ -311,6 +311,35 @@ def arte():
     R["fonti"]["arte.it"] = {"letti": letti, "aggiunti": n, "scartate": scarti}
 
 
+# ---------- mostre dal Tacco di Bacco (8/12/2026, Stefano: «quante più mostre possibili» nelle province nuove) ----------
+def tacco_mostre():
+    """Mostre dalla categoria «Arte e fotografia» del Tacco di Bacco (iltaccodibacco.it/<città>/mostre/, JSON-LD), per ogni
+    città che ha già il Tacco tra le fonti. Solo mostre nei comuni della provincia, non permanenti, non già in guida."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import locali_sito as LS, regole_auto as RA
+    slug = next((m.group(1) for e in LS.config(CITTA) for m in [re.search(r"iltaccodibacco\.it/([^/]+)/", str(e.get("url")))] if m), None)
+    if not slug: return
+    c = {"nome": "Il Tacco di Bacco – mostre", "metodo": "jsonld", "url": f"https://iltaccodibacco.it/{slug}/mostre/", "citta": CITTA,
+         "comune": "", "luogo_da_evento": True, "titolo_dopo_barra": True}
+    evs, esito = LS.leggi(c)
+    n = 0
+    for e in evs:
+        tit, ini, fin, sede, com = e["titolo"], e["data"], e["fino"], e["luogo"], comune(e["comune"] or "")
+        if not com or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        if re.search(r"(?i)\bfestival|laborator|visita guidata|mercatin", tit): continue
+        tt = tok(tit)
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        testo = (tit + " " + (e.get("descrizione") or "")).lower()
+        cat = next((v for rx, v in CAT if re.search(rx, testo)), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        de = e.get("descrizione") or ""
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
+                   "descrizione": de if len(de) > 30 else f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "",
+                   "fonte": e["fonte"] or c["url"], "sito": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Tacco di Bacco)"); n += 1
+    R["fonti"]["Il Tacco di Bacco – mostre"] = {"letti": len(evs), "aggiunti": n, "esito": esito}
+
+
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
 MESI_EN = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 
@@ -605,7 +634,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, ticketmaster, portale, arte, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 
