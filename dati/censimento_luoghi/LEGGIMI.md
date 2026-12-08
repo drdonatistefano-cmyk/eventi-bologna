@@ -2211,162 +2211,311 @@ Comuni ISTAT 42 · non su OpenStreetMap: Reggio nell'Emilia · su OpenStreetMap 
 
 ## Roma (rm) — 2026-12-07
 
-Fonti: istat 121, wikidata 2081, mymovies 56 · comuni 121 · luoghi 317, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
-Comuni ISTAT 121 · non su OpenStreetMap: Affile, Agosta, Albano Laziale, Allumiere, Anguillara Sabazia, Anticoli Corrado, Anzio, Arcinazzo Romano, Ardea, Ariccia, Arsoli, Artena, Bellegra, Bracciano, Camerata Nuova, Campagnano di Roma, Canale Monterano, Canterano, Capena, Capranica Prenestina, Carpineto Romano, Casape, Castel Gandolfo, Castel Madama, Castel San Pietro Romano, Castelnuovo di Porto, Cave, Cerreto Laziale, Cervara di Roma, Cerveteri, Ciampino, Ciciliano, Cineto Romano, Civitavecchia, Civitella San Paolo, Colleferro, Colonna, Fiano Romano, Filacciano, Fiumicino, Fonte Nuova, Formello, Frascati, Gallicano nel Lazio, Gavignano, Genazzano, Genzano di Roma, Gerano, Gorga, Grottaferrata, Guidonia Montecelio, Jenne, Labico, Ladispoli, Lanuvio, Lariano, Licenza, Magliano Romano, Mandela, Manziana, Marano Equo, Marcellina, Marino, Mazzano Romano, Mentana, Monte Compatri, Monte Porzio Catone, Monteflavio, Montelanico, Montelibretti, Monterotondo, Montorio Romano, Moricone, Morlupo, Nazzano, Nemi, Nerola, Nettuno, Olevano Romano, Palestrina, Palombara Sabina, Percile, Pisoniano, Poli, Pomezia, Ponzano Romano, Riano, Rignano Flaminio, Riofreddo, Rocca Canterano, Rocca Priora, Rocca Santo Stefano, Rocca di Cave, Rocca di Papa, Roccagiovine, Roiate, Roviano, Sacrofano, Sambuci, San Cesareo, San Gregorio da Sassola, San Polo dei Cavalieri, San Vito Romano, Sant'Angelo Romano, Sant'Oreste, Santa Marinella, Saracinesco, Segni, Subiaco, Tivoli, Tolfa, Torrita Tiberina, Trevignano Romano, Vallepietra, Vallinfreda, Valmontone, Velletri, Vicovaro, Vivaro Romano, Zagarolo · **mancano nel perimetro della guida**: Affile, Agosta, Albano Laziale, Allumiere, Anguillara Sabazia, Anticoli Corrado, Anzio, Arcinazzo Romano, Ardea, Ariccia, Arsoli, Artena, Bellegra, Bracciano, Camerata Nuova, Campagnano di Roma, Canale Monterano, Canterano, Capena, Capranica Prenestina, Carpineto Romano, Casape, Castel Gandolfo, Castel Madama, Castel San Pietro Romano, Castelnuovo di Porto, Cave, Cerreto Laziale, Cervara di Roma, Cerveteri, Ciampino, Ciciliano, Cineto Romano, Civitavecchia, Civitella San Paolo, Colleferro, Colonna, Fiano Romano, Filacciano, Fiumicino, Fonte Nuova, Formello, Frascati, Gallicano nel Lazio, Gavignano, Genazzano, Genzano di Roma, Gerano, Gorga, Grottaferrata, Guidonia Montecelio, Jenne, Labico, Ladispoli, Lanuvio, Lariano, Licenza, Magliano Romano, Mandela, Manziana, Marano Equo, Marcellina, Marino, Mazzano Romano, Mentana, Monte Compatri, Monte Porzio Catone, Monteflavio, Montelanico, Montelibretti, Monterotondo, Montorio Romano, Moricone, Morlupo, Nazzano, Nemi, Nerola, Nettuno, Olevano Romano, Palestrina, Palombara Sabina, Percile, Pisoniano, Poli, Pomezia, Ponzano Romano, Riano, Rignano Flaminio, Riofreddo, Rocca Canterano, Rocca Priora, Rocca Santo Stefano, Rocca di Cave, Rocca di Papa, Roccagiovine, Roiate, Roviano, Sacrofano, Sambuci, San Cesareo, San Gregorio da Sassola, San Polo dei Cavalieri, San Vito Romano, Sant'Angelo Romano, Sant'Oreste, Santa Marinella, Saracinesco, Segni, Subiaco, Tivoli, Tolfa, Torrita Tiberina, Trevignano Romano, Vallepietra, Vallinfreda, Valmontone, Velletri, Vicovaro, Vivaro Romano, Zagarolo
+Fonti: comune esatto 347, osm 906, istat 121, wikidata 2038, mymovies 45 · comuni 121 · luoghi 743, già nella guida 50
+Comuni ISTAT 121 — combaciano con OpenStreetMap e col perimetro
 
-### Cinema: 89 da guardare
-- 🔴 **The Space Cinema Guidonia** (?) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/roma/guidonia/5858/
-- 🔴 **Uci Cinemas Porta** (?) — mymovies · film oggi 21 · https://www.mymovies.it/cinema/roma/20642/
-- 🔴 **Astoria** (Anzio) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/roma/anzio/5022/
-- 🔴 **Moderno Multisala** (Anzio) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/roma/anzio/5822/
-- 🔴 **Il Piccolissimo** (Ciampino) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/roma/ciampino/21300/
+### Cinema: 56 da guardare
+- 🔴 **Astoria** (Anzio) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/roma/anzio/5022/
 - 🔴 **Royal** (Civitavecchia) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/roma/civitavecchia/5018/
-- 🔴 **Sala Buonarroti** (Civitavecchia) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/roma/civitavecchia/21576/
-- 🔴 **Ariston** (Colleferro) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/roma/colleferro/5273/
 - 🔴 **Madison Cinemas Feronia** (Fiano Romano) — mymovies · film oggi 15 · https://www.mymovies.it/cinema/roma/fianoromano/5102/
-- 🔴 **Politeama** (Frascati) — mymovies · film oggi 13 · https://www.mymovies.it/cinema/roma/frascati/5274/
-- 🔴 **Cynthianum** (Genzano di Roma) — mymovies · film oggi 12 · https://www.mymovies.it/cinema/roma/genzanodiroma/5021/
-- 🔴 **Madison** (Grottaferrata) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/roma/grottaferrata/5016/
-- 🔴 **Cineteatro Massimo Freccia** (Ladispoli) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/roma/ladispoli/24444/
-- 🔴 **Mancini** (Monterotondo) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/roma/monterotondo/5014/
 - 🔴 **Astoria** (Nettuno) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/roma/nettuno/24657/
-- 🔴 **Adriano** (Roma) — mymovies · film oggi 20 · https://www.mymovies.it/cinema/roma/5263/
-- 🔴 **Alhambra** (Roma) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/roma/5157/
-- 🔴 **Andromeda** (Roma) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/roma/5264/
-- 🔴 **Antares** (Roma) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/roma/5259/
-- 🔴 **Atlantic** (Roma) — mymovies · film oggi 17 · https://www.mymovies.it/cinema/roma/5261/
-- 🔴 **Augustus - Welcome To Rome** (Roma) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/roma/5260/
-- 🔴 **Azzurro Scipioni** (Roma) — mymovies · film oggi 19 · https://www.mymovies.it/cinema/roma/5313/
-- 🔴 **Barberini** (Roma) — mymovies · film oggi 13 · https://www.mymovies.it/cinema/roma/5258/
-- 🔴 **Broadway** (Roma) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/roma/5262/
-- 🔴 **Cineland** (Roma) — mymovies · film oggi 15 · https://www.mymovies.it/cinema/roma/5292/
-- 🔴 **Dei Piccoli** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/4968/
-- 🔴 **Doria** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/5253/
-- 🔴 **Eden** (Roma) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/roma/5255/
-- 🔴 **Eurcine Multisala** (Roma) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/roma/4966/
-- 🔴 **Farnese** (Roma) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/roma/6891/
-- 🔴 **Giulio Cesare** (Roma) — mymovies · film oggi 12 · https://www.mymovies.it/cinema/roma/5249/
-- 🔴 **Greenwich** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/5247/
-- 🔴 **Intrastevere** (Roma) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/roma/5245/
-- 🔴 **Jolly** (Roma) — mymovies · film oggi 8 · https://www.mymovies.it/cinema/roma/5244/
-- 🔴 **Madison** (Roma) — mymovies · film oggi 18 · https://www.mymovies.it/cinema/roma/4916/
-- 🔴 **Mignon** (Roma) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/roma/4912/
-- 🔴 **Multisala Lux** (Roma) — mymovies · film oggi 21 · https://www.mymovies.it/cinema/roma/4914/
-- 🔴 **Multisala Odeon** (Roma) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/roma/4911/
-- 🔴 **Nuovo Cinema Aquila** (Roma) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/roma/20764/
-- 🔴 **Nuovo Olimpia** (Roma) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/roma/4910/
-- 🔴 **Nuovo Sacher** (Roma) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/roma/5268/
-- 🔴 **Quattro Fontane** (Roma) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/roma/4907/
-- 🔴 **Savoy** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/4905/
-- 🔴 **Teatro Don Bosco** (Roma) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/roma/5234/
-- 🔴 **The Screen Cinemas Roma Ottavia** (Roma) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/roma/5876/
-- 🔴 **The Space Cinema Moderno** (Roma) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/roma/5271/
-- 🔴 **The Space Cinema Parco de Medici** (Roma) — mymovies · film oggi 22 · https://www.mymovies.it/cinema/roma/5270/
-- 🔴 **Tiziano** (Roma) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/roma/5235/
-- 🔴 **Trianon** (Roma) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/roma/5236/
-- 🔴 **Troisi** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/5243/
-- 🔴 **Uci Cinemas Parco Leonardo** (Roma) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/roma/6882/
-- 🔴 **Uci Cinemas Roma Est** (Roma) — mymovies · film oggi 17 · https://www.mymovies.it/cinema/roma/20401/
-- 🔴 **Uci Luce Maximo** (Roma) — mymovies · film oggi 11 · https://www.mymovies.it/cinema/roma/24052/
-- 🔴 **Cinema Teatro Giuseppetti** (Tivoli) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/roma/tivoli/5293/
-- 🔴 **Palma** (Trevignano Romano) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/roma/trevignanoromano/5023/
-- 🔴 **Ambra Multiplex** (Velletri) — mymovies · film oggi 8 · https://www.mymovies.it/cinema/roma/velletri/6074/
-- 🟠 **Cinema Azzurro Scipioni** (?) — wikidata · http://www.byweek.com/scipioni/azzurroeng.asp
-- 🟠 **Cinema Barberini** (?) — wikidata · http://www.multisalabarberini.it
-- 🟠 **Cinema Farnese** (?) — wikidata · http://www.cinemafarnese.it
-- 🟠 **Cinema Fiamma** (?) — wikidata · http://www.circuitocinema.com
-- … e altri 29 (nel file rm.json)
+- 🔴 **FCE Majestic** (Roma) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/roma/24682/
+- 🔴 **Arena Cinema Palma** (Trevignano Romano) — mymovies, osm · film oggi 4 · https://www.cinemapalma.com/ · https://www.mymovies.it/cinema/roma/trevignanoromano/5023/
+- 🟠 **Moderno** (Anzio) — mymovies, osm · film oggi 0 · https://www.mymovies.it/cinema/roma/anzio/5822/
+- 🟠 **Multisala Virgilio** (Bracciano) — osm · https://www.fronteracinemas.com/#virgilio
+- 🟠 **Cineteatro Buonarroti** (Civitavecchia) — osm · www.cineteatrobuonarroti.it
+- 🟠 **Ariston** (Colleferro) — osm · https://multisale-ariston.it/
+- 🟠 **Politeama Cityplex** (Frascati) — osm · https://politeama.it/
+- 🟠 **Cinema Multisala Cynthianum** (Genzano di Roma) — osm · https://www.cinemagenzano.it/
+- 🟠 **Cinema Alfellini** (Grottaferrata) — osm · http://www.cinemaalfellini.it/alfellini/index.php
+- 🟠 **UCI Cinema Roma Est** (Guidonia Montecelio) — osm, wikidata · https://www.ucicinemas.it/cinema/lazio/roma/uci-cinemas-romaest-roma/
+- 🟠 **Multiplex Cinema** (Pomezia) — osm · http://www.multiplexcinemapomezia.it/
+- 🟠 **CineClub Podere Rosa** (Roma) — osm · https://www.cinedetour.it/
+- 🟠 **Cinema Ambasciatori** (Roma) — osm, wikidata
+- 🟠 **Cinema Europa** (Roma) — osm · https://www.mycityplex.it/europa/index.php
+- 🟠 **Cinema Fiamma** (Roma) — osm, wikidata · http://www.circuitocinema.com
+- 🟠 **Cinema Teatro Maestoso** (Roma) — wikidata · http://www.circuitocinema.com
+- 🟠 **Royal** (Roma) — osm · https://www.ferrerocinemas.it/royal/index.php
+- 🟠 **Sala delle Provincie d'Essai** (Roma) — osm · https://www.cinemadelleprovincie.it/
+- 🟠 **Stardust Village** (Roma) — osm · https://stardustvillage.it/
+- 🟠 **Starplex** (Roma) — osm · romaottavia.starplex.it
+- 🟠 **Volarium** (Roma) — osm · https://www.cinecittaworld.it/it/parco/attrazioni/volarium
+- 🟠 **Ambra Multiplex** (Velletri) — osm · https://www.ambracinema.com/
+- ⚪ **Uci Cinemas Porta** (?) — mymovies · film oggi 0 · https://www.mymovies.it/cinema/roma/20642/
+- ⚪ **Multisala Lido** (Anzio) — osm
+- ⚪ **Il Piccolissimo** (Ciampino) — osm
+- ⚪ **Cineferonia** (Fiano Romano) — osm
+- ⚪ **UCI Cinemas Parco Leonardo** (Fiumicino) — osm
+- ⚪ **The Space Cinema Guidonia** (Guidonia Montecelio) — osm
+- ⚪ **QuanteStorie** (Manziana) — osm
+- ⚪ **Mancini** (Monterotondo) — osm
+- ⚪ **Cinema 4D** (Pomezia) — osm
+- ⚪ **Brodway** (Roma) — osm
+- ⚪ **Cinecittà** (Roma) — osm
+- ⚪ **Cinema Airone** (Roma) — wikidata
+- ⚪ **Cinema Avorio** (Roma) — wikidata
+- ⚪ **Cinema Bologna** (Roma) — wikidata
+- ⚪ **Cinema Capitol** (Roma) — wikidata
+- ⚪ **Cinema Imperiale** (Roma) — wikidata
+- ⚪ **Cinema Metropolitan** (Roma) — wikidata
+- ⚪ **Cinema Moulin Rouge** (Roma) — wikidata
+- ⚪ **Cinema Ulisse** (Roma) — wikidata
+- ⚪ **Cinestar Cassia** (Roma) — osm
+- ⚪ **EUR Cine** (Roma) — osm
+- ⚪ **Filmstudio** (Roma) — osm
+- ⚪ **Galaxy** (Roma) — osm
+- ⚪ **Metro Drive-In** (Roma) — wikidata
+- ⚪ **Reale** (Roma) — osm
+- ⚪ **Spazio Etoile** (Roma) — wikidata
+- ⚪ **Tibur** (Roma) — osm
+- ⚪ **Tiffany Cine** (Roma) — wikidata
+- ⚪ **Time Elevator** (Roma) — osm
+- ⚪ **Cinema Giuseppetti** (Tivoli) — osm
 
-### Teatri e sale da concerto: 46 da guardare
-- 🟠 **Auditorium Parco della Musica** (?) — wikidata · https://www.auditorium.com/
-- 🟠 **Puff** (?) — wikidata · http://www.ilpuff.it
-- 🟠 **Silvano Toti Globe Theatre** (?) — wikidata · https://www.globetheatreroma.com/
-- 🟠 **Teatro Ambra Jovinelli** (?) — wikidata · http://www.ambrajovinelli.org
-- 🟠 **Teatro Belli** (?) — wikidata · https://www.teatrobelli.it/
-- 🟠 **Teatro Brancaccio** (?) — wikidata · http://www.teatrobrancaccio.it
-- 🟠 **Teatro Duse** (?) — wikidata · http://www.duseteatro.it/
-- 🟠 **Teatro Eliseo** (?) — wikidata · http://www.teatroeliseo.com/
-- 🟠 **Teatro Euclide** (?) — wikidata · https://teatroeuclide.wordpress.com/teatro-2/
-- 🟠 **Teatro Flaiano** (?) — wikidata · http://www.teatroflaiano.it
-- 🟠 **Teatro Italia** (?) — wikidata · http://www.teatroitalia.info/
-- 🟠 **Teatro Mongiovino** (?) — wikidata · https://www.accettellateatro.it/
-- 🟠 **Teatro Palladium** (?) — wikidata · http://teatropalladium.uniroma3.it/
-- 🟠 **Teatro Parioli** (?) — wikidata · https://www.ilparioli.it/
-- 🟠 **Teatro Petrolini** (?) — wikidata · http://www.teatropetrolini.com
-- 🟠 **Teatro Quirino** (?) — wikidata · http://www.teatroquirino.it/
-- 🟠 **Teatro San Genesio** (?) — wikidata · http://www.teatrosangenesio.it/
-- 🟠 **Teatro Tendastrisce** (?) — wikidata · http://www.tendastrisce.it
-- 🟠 **Teatro Tor Bella Monaca** (?) — wikidata · http://www.teatrotorbellamonaca.it
-- 🟠 **Teatro Tordinona** (?) — wikidata · http://www.teatrotordinona.it
-- 🟠 **Teatro Traiano** (?) — wikidata · http://www.teatrotraianocivitavecchia.it
-- 🟠 **Teatro del Lido** (?) — wikidata · http://www.teatrodellido.it/
-- ⚪ **Anfiteatro Quercia del Tasso** (?) — wikidata
-- ⚪ **Auditorium Rai del Foro Italico** (?) — wikidata
-- ⚪ **GranTeatro** (?) — wikidata
-- ⚪ **Teatro** (?) — wikidata
-- ⚪ **Teatro Alhambra** (?) — wikidata
-- ⚪ **Teatro Capranica** (?) — wikidata
-- ⚪ **Teatro Carmelo Bene** (?) — wikidata
-- ⚪ **Teatro India** (?) — wikidata
-- ⚪ **Teatro La Fenice** (?) — wikidata
-- ⚪ **Teatro Metastasio** (?) — wikidata
-- ⚪ **Teatro Piccolo** (?) — wikidata
-- ⚪ **Teatro Rossini** (?) — wikidata
-- ⚪ **Teatro Tenda** (?) — wikidata
-- ⚪ **Teatro Vascello** (?) — wikidata
-- ⚪ **Teatro de' Servi** (?) — wikidata
-- ⚪ **Teatro dei Coronari** (?) — wikidata
-- ⚪ **Teatro dei Sensibili** (?) — wikidata
-- ⚪ **Teatro della Pace** (?) — wikidata
-- ⚪ **Teatro delle Dame** (?) — wikidata
-- ⚪ **Teatro delle Vittorie** (?) — wikidata
-- ⚪ **Teatro di Marcello** (?) — wikidata
-- ⚪ **Teatro sul Campidoglio** (?) — wikidata
-- ⚪ **teatro della cometa** (?) — wikidata
-- ⚪ **teatro nella Villa di Domiziano** (?) — wikidata
+### Teatri e sale da concerto: 190 da guardare
+- 🟠 **Teatro del lago Delia Scala** (Bracciano) — osm · https://www.comune.bracciano.rm.it/vivere-il-comune/luoghi/teatro-del-lago-delia-scala/
+- 🟠 **Teatro Traiano** (Civitavecchia) — osm, wikidata · https://www.teatrotraianocivitavecchia.it/
+- 🟠 **Teatro Comunale J.P. Velly** (Formello) — osm · http://www.teatroformello.it/
+- 🟠 **Spazio teatro Faber** (Frascati) — osm · http://www.novadanzafrascati.com/spazio-teatro-faber/
+- 🟠 **Teatro Capocroce** (Frascati) — osm · teatrocapocroce.com
+- 🟠 **CSOA Ipo'** (Marino) — osm · https://csoaipo.noblogs.org/
+- 🟠 **Teatro Aldo Fabrizi** (Morlupo) — osm · http://teatroaldofabrizi.it
+- 🟠 **Associazione Musicale Bandistica "Giovanni Pierluigi da Palestrina"** (Palestrina) — osm, wikidata · http://www.auditoriumpalestrina.it
+- 🟠 **Teatro civico Rocca di Papa** (Rocca di Papa) — osm · https://www.associazioneacs.it/pagtea.htm
+- 🟠 **Accademia nazionale di San Luca** (Roma) — osm, wikidata · https://accademiasanluca.it/web
+- 🟠 **Amici Del Teatro Di Documenti** (Roma) — osm · http://teatrodidocumenti.it
+- 🟠 **Anemos Arts** (Roma) — osm · http://anemosarts.com/
+- 🟠 **Anfiteatro Quercia del Tasso** (Roma) — osm, wikidata · https://colosseo.it/
+- 🟠 **Arancio e blu** (Roma) — osm · https://www.arancioeblu.com/
+- 🟠 **Auditorium Conciliazione** (Roma) — osm · https://auditoriumconciliazione.it/
+- 🟠 **Auditorium Parco della Musica Ennio Morricone** (Roma) — osm, wikidata · https://www.auditorium.com
+- 🟠 **Auditorium Santa Chiara** (Roma) — osm · https://auditoriumsantachiara.it/
+- 🟠 **CSOA Forte Prenestino** (Roma) — osm · https://forteprenestino.net/
+- 🟠 **Centro Romano di Fotografia e Cinema** (Roma) — osm, wikidata · https://centroromanodifotografia.com/
+- 🟠 **Cinema Rialto** (Roma) — osm, wikidata
+- 🟠 **Cinema Teatro Volturno** (Roma) — osm, wikidata
+- 🟠 **Defrag** (Roma) — osm · https://associazionedefrag.com/
+- 🟠 **Forum Austriaco di Cultura** (Roma) — osm · https://www.austriacult.roma.it/
+- 🟠 **Galleria Umberto Mastroianni** (Roma) — osm, wikidata · https://www.salaumberto.com/
+- 🟠 **Gigi Proietti Globe Theatre Silvano Toti** (Roma) — osm, wikidata · https://www.globetheatreroma.com/
+- 🟠 **Il Deposito Studio Danza** (Roma) — osm · http://www.teatroargotstudio.com
+- 🟠 **Il Mitreo - Arte contemporanea** (Roma) — osm, wikidata · https://www.mitreoiside.com/
+- 🟠 **Il Sistino Chapiteau** (Roma) — osm · https://ilsistinachapiteau.it/
+- 🟠 **Institut Français Italia** (Roma) — osm · https://www.institutfrancais.it/roma
+- 🟠 **L’arciliuto** (Roma) — osm · https://www.arciliuto.it/
+- 🟠 **Mattatoio** (Roma) — osm · https://www.mattatoioroma.it
+- 🟠 **Metro Core Circolo ARCI** (Roma) — osm · https://linktr.ee/metrocore
+- 🟠 **Motori... Ciak, Azione !** (Roma) — osm · https://www.teatrociakroma.it/
+- 🟠 **Museo Nazionale Romano - Terme di Diocleziano** (Roma) — osm, wikidata · https://www.villamedici.it/
+- 🟠 **Museo del Teatro Argentina** (Roma) — osm, wikidata · https://www.teatrodiroma.net/
+- 🟠 **Museo di Roma in Trastevere** (Roma) — osm, wikidata · https://www.teatrotrastevere.it/
+- 🟠 **Museo nazionale delle arti e tradizioni popolari Lamberto Loria** (Roma) — osm, wikidata · https://postocentroculturale.wordpress.com/
+- 🟠 **Museo tipologico internazionale del presepio Angelo Stefanucci** (Roma) — osm, wikidata · https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/
+- 🟠 **Off-Off theatre** (Roma) — osm · https://off-offtheatre.com/
+- 🟠 **Officine Fotografiche** (Roma) — osm · http://www.officinefotografiche.org
+- 🟠 **Oratorio del Gonfalone** (Roma) — osm · https://www.oratoriogonfalone.eu/
+- 🟠 **Puff** (Roma) — wikidata · http://www.ilpuff.it
+- 🟠 **Rhinoceros** (Roma) — osm · https://www.rhinocerosroma.com/
+- 🟠 **Snodo Mandrione** (Roma) — osm · https://www.snodomandrione.net/home/
+- 🟠 **Spazio Impero** (Roma) — osm, wikidata · https://eventionstage.com/
+- 🟠 **Tavola Rotonda** (Roma) — osm · https://www.tavolarotonda.org/
+- 🟠 **Teatro Ambra Jovinelli** (Roma) — osm, wikidata · https://www.ambrajovinelli.org/
+- 🟠 **Teatro Belli** (Roma) — osm, wikidata · https://teatrobelli.it/
+- 🟠 **Teatro Capranica** (Roma) — osm, wikidata
+- 🟠 **Teatro Cyrano** (Roma) — osm · teatrocyrano.net
+- 🟠 **Teatro Dafne** (Roma) — osm · https://www.teatrodafne.com/
+- 🟠 **Teatro Duse** (Roma) — osm, wikidata · http://www.duseteatro.it/
+- 🟠 **Teatro Eduardo De Filippo** (Roma) — osm · https://officinapasolini.it/
+- 🟠 **Teatro Euclide** (Roma) — wikidata · https://teatroeuclide.wordpress.com/teatro-2/
+- 🟠 **Teatro Flaiano** (Roma) — wikidata · http://www.teatroflaiano.it
+- 🟠 **Teatro Garbatella** (Roma) — osm · https://www.teatrogarbatella.it
+- 🟠 **Teatro Golden** (Roma) — osm · https://www.teatrogolden.it/
+- 🟠 **Teatro India** (Roma) — osm, wikidata · https://www.teatrodiroma.net/adon.pl?act=doc&doc=271
+- 🟠 **Teatro Le Maschere** (Roma) — osm · https://www.teatrolemaschere.it/
+- 🟠 **Teatro Mongiovino** (Roma) — osm, wikidata · https://www.accettellateatro.it/
+- … e altri 130 (nel file rm.json)
 
-### Musei e gallerie (mostre): 182 da guardare
-- 🟠 **Biblioteca e museo teatrale del Burcardo** (?) — wikidata · http://www.bibliotecateatralesiae.it
-- 🟠 **Capo di Bove** (?) — wikidata · https://www.parcoarcheologicoappiaantica.it/
-- 🟠 **Casa di Goethe** (?) — wikidata · http://www.casadigoethe.it
-- 🟠 **Casa di Pirandello** (?) — wikidata · http://www.studiodiluigipirandello.it
-- 🟠 **Casa museo di Giorgio de Chirico** (?) — wikidata · http://www.fondazionedechirico.it
-- 🟠 **Castello Orsini-Odescalchi** (?) — wikidata · https://www.museocivicodibracciano.it/
-- 🟠 **Chiostro del Bramante** (?) — wikidata · https://www.chiostrodelbramante.it/
-- 🟠 **Cinema Sala Trevi - Alberto Sordi** (?) — wikidata · https://www.casaalbertomoravia.it/
-- 🟠 **Collezione di giocattoli antichi di Roma Capitale** (?) — wikidata · https://collezionefarnesina.esteri.it
-- 🟠 **Colosseo** (?) — wikidata · https://colosseo.it/area/colosseo/
-- 🟠 **Crypta Balbi** (?) — wikidata · http://www.museonazionaleromano.beniculturali.it/it/169/crypta-balbi
-- 🟠 **Domus Aurea** (?) — wikidata · https://parcocolosseo.it/area/domus-aurea/
-- 🟠 **Domus Romane di Palazzo Valentini** (?) — wikidata · http://www.polomusealelazio.beniculturali.it/index.php?it/229/museo-delle-navi-romane
-- 🟠 **Ecomuseo Casilino ad Duas Lauros** (?) — wikidata · http://www.ecomuseocasilino.it
-- 🟠 **Explora - Museo dei bambini di Roma** (?) — wikidata · http://www.mdbr.it
-- 🟠 **Ferrovia-Museo della Stazione di Colonna** (?) — wikidata · http://www.ferroviamuseo-colonna.it
-- 🟠 **Fondazione Giovanni Pierluigi da Palestrina** (?) — wikidata · http://www.fondpalestrina.org
-- 🟠 **Galleria Nazionale d'Arte Moderna e Contemporanea** (?) — wikidata · https://gnamc.cultura.gov.it/
-- 🟠 **Galleria Spada** (?) — wikidata · http://galleriaspada.beniculturali.it/
-- 🟠 **Galleria comunale d'arte moderna e contemporanea** (?) — wikidata · http://www.galleriaartemodernaroma.it
-- 🟠 **Galleria nazionale di Palazzo Corsini** (?) — wikidata · http://www.barberinicorsini.org/
-- 🟠 **Lapidario di San Paolo fuori le mura** (?) — wikidata · http://www.museodellemuraroma.it/
-- 🟠 **Lucus Feroniae** (?) — wikidata · http://musei.beniculturali.it/musei?mid=368&nome=antiquarium-e-area-archeologica-di-lucus-feroniae
-- 🟠 **MAXXI - Museo nazionale delle arti del XXI secolo** (?) — wikidata · http://www.fondazionemaxxi.it
-- 🟠 **Miac - Museo Italiano dell'Audiovisivo e del Cinema** (?) — wikidata · http://www.museomiac.it
-- 🟠 **Mostra permanente "La casa delle antiche scatole di latta"** (?) — wikidata · http://www.infioratadigerano.org
-- 🟠 **Musei Capitolini** (?) — wikidata · https://museicapitolini.org/
-- 🟠 **Museo Agostinelli** (?) — wikidata · http://www.musei.it/lazio/roma/museo-d_-agostinelli.asp
-- 🟠 **Museo Aristaios** (?) — wikidata · http://www.auditorium.com
-- 🟠 **Museo Birra Peroni** (?) — wikidata · http://www.birraperoni.it/museo
-- 🟠 **Museo Boncompagni Ludovisi per le arti decorative** (?) — wikidata · http://www.polomusealelazio.beniculturali.it
-- 🟠 **Museo Canonica** (?) — wikidata · http://www.museocanonica.it
-- 🟠 **Museo Canova Tadolini** (?) — wikidata · http://www.canovatadolini.com/
-- 🟠 **Museo Carlo Bilotti** (?) — wikidata · http://www.museocarlobilotti.it/
-- 🟠 **Museo Casina delle Civette** (?) — wikidata · http://www.museivillatorlonia.it/casina_delle_civette
-- 🟠 **Museo Castrum Vivarii** (?) — wikidata · https://www.museocastrumvivarii.it/
-- 🟠 **Museo Civico Città di Cave** (?) — wikidata · https://www.comune.cave.rm.it/
-- 🟠 **Museo Civico di Arte Moderna e Contemporanea** (?) — wikidata · http://www.comunecerretolaziale.rm.it/apertura-museo/
-- 🟠 **Museo Diocesano d'Arte Sacra Mons. Carlo Chenis** (?) — wikidata · https://www.diocesivelletrisegni.it/
-- 🟠 **Museo Geofisico di Rocca di Papa** (?) — wikidata · http://museoroccadipapa.ingv.it/
-- … e altri 122 (nel file rm.json)
+### Locali con musica: 74 da guardare
+- 🟠 **Orion** (Ciampino) — osm · https://www.orionliveclub.com/
+- 🟠 **Studio 1 Entertainment Clubbing** (Grottaferrata) — osm · https://studio1roma.it/
+- 🟠 **Caraibe** (Guidonia Montecelio) — osm · caraibe.it
+- 🟠 **Olimpo Club** (Ladispoli) — osm · https://www.olimpoclub.com/
+- 🟠 **Puravìda** (Ladispoli) — osm · https://palestrapuravida.it/
+- 🟠 **28DiVino Jazz** (Roma) — osm · http://www.28divino.com
+- 🟠 **Arca Dancing** (Roma) — osm · https://www.arcadancing.com
+- 🟠 **Atlantico Live!** (Roma) — osm · http://www.atlanticoroma.it/
+- 🟠 **Barrio Latino** (Roma) — osm · ilbarriolatino.it
+- 🟠 **Blue Night Strip Bar** (Roma) — osm · https://blue-night-strip-bar.business.site/
+- 🟠 **Centro Danza Concept Lab** (Roma) — osm · https://www.conceptlabroma.it
+- 🟠 **Danz'è** (Roma) — osm · https://www.danz-e.it/
+- 🟠 **EXE ROMA** (Roma) — osm · exe.discotecadiroma.it
+- 🟠 **Escopazzo** (Roma) — osm · https://www.escopazzo.it/
+- 🟠 **Fiesta** (Roma) — osm · fiesta.it
+- 🟠 **IL PIPISTRELLO** (Roma) — osm · https://pipistrello-nightclub.it/
+- 🟠 **Il Bosco delle Fragole** (Roma) — osm · https://ilboscodellefragole.it/
+- 🟠 **Kalimba Club** (Roma) — osm · kalimba.it
+- 🟠 **Lanificio** (Roma) — osm · https://www.lanificio.com/
+- 🟠 **Largo Venue** (Roma) — osm · https://www.largovenue.com/
+- 🟠 **Level Club** (Roma) — osm · http://levelroma.eu/
+- 🟠 **Malika** (Roma) — osm · https://scuoladidanzamalika.it/
+- 🟠 **Molinari Art Center** (Roma) — osm · https://molinariartcenter.it/
+- 🟠 **Monkey Lab** (Roma) — osm · https://www.monkeylabaerialstudio.it/
+- 🟠 **Museo della Scuola e dell'Educazione "Mauro Laeng"** (Roma) — osm, wikidata · https://www.tangoinprogress.it/
+- 🟠 **Museo storico della fisica e Centro di studi e ricerche "Enrico Fermi"** (Roma) — osm, wikidata · https://projectroma.it/
+- 🟠 **PalaCavicchi Ciampino** (Roma) — osm · http://www.palacavicchieventi.com/
+- 🟠 **Pianeta danza** (Roma) — osm · https://pianetadanza.com/
+- 🟠 **Piper Club** (Roma) — osm · https://piperclub.it/
+- 🟠 **Qube** (Roma) — osm · qubedisco.com
+- 🟠 **Relevé Danza** (Roma) — osm · http://www.relevedanza.it/danza-classica-torre-maura/
+- 🟠 **Studio7 Roma** (Roma) — osm · https://studio7roma.it/
+- 🟠 **Teatro dell'Opera di Roma** (Roma) — osm, wikidata · https://www.operaroma.it/
+- 🟠 **The Cotton Club** (Roma) — osm · http://www.cottonclubroma.it/
+- 🟠 **Too Club** (Roma) — osm · https://tooclub.it/
+- 🟠 **Traffic Live** (Roma) — osm · https://www.trafficlive.org/
+- 🟠 **Trenta Formiche** (Roma) — osm · http://www.30formiche.it
+- ⚪ **Hollywood** (Anguillara Sabazia) — osm
+- ⚪ **L'Arcobaleno** (Anguillara Sabazia) — osm
+- ⚪ **Meraki** (Ariccia) — osm
+- ⚪ **Tuscolana Arte e Cultura** (Frascati) — osm
+- ⚪ **Pinar Club** (Ladispoli) — osm
+- ⚪ **Sala Musica Comunale** (Mazzano Romano) — osm
+- ⚪ **Mambostar Scuola di Ballo** (Pomezia) — osm
+- ⚪ **Micahela School** (Pomezia) — osm
+- ⚪ **Akab Club** (Roma) — osm
+- ⚪ **Art in Motion** (Roma) — osm
+- ⚪ **Barkabar** (Roma) — osm
+- ⚪ **Belleville** (Roma) — osm
+- ⚪ **Billions** (Roma) — osm
+- ⚪ **Club Epoque** (Roma) — osm
+- ⚪ **Elite 2** (Roma) — osm
+- ⚪ **Essenza della danza** (Roma) — osm
+- ⚪ **Ex Cartiera Latina** (Roma) — osm
+- ⚪ **Life'85** (Roma) — osm
+- ⚪ **Maison de la Dance** (Roma) — osm
+- ⚪ **Malecón Roma** (Roma) — osm
+- ⚪ **New World Dance** (Roma) — osm
+- ⚪ **Nice** (Roma) — osm
+- ⚪ **Olimpo** (Roma) — osm
+- … e altri 14 (nel file rm.json)
+
+### Spazi per eventi: 31 da guardare
+- 🟠 **Villa Fornarola** (Albano Laziale) — osm · https://www.villafornarolaevents.it/
+- 🟠 **Mary Poppins** (Frascati) — osm · http://www.marypoppinsfrascati.com/
+- 🟠 **Casale 500** (Pomezia) — osm · https://www.casale500.com/
+- 🟠 **Casale della Certosa** (Roma) — osm · http://www.casalecertosa.it/
+- 🟠 **Chalet del Lago** (Roma) — osm · https://www.chaletdellagoromaeur.it/
+- 🟠 **Il fantastico mondo del fantastico** (Roma) — osm · https://www.fantasticomondo.it/
+- 🟠 **Industrie Fluviali** (Roma) — osm · https://www.industriefluviali.it/
+- 🟠 **Jungle Joy** (Roma) — osm · https://www.junglejoy.it/
+- 🟠 **Kids Animazione** (Roma) — osm · https://www.kidsanimazione.it/
+- 🟠 **Locanda Atlantide** (Roma) — osm · http://www.facebook.com/locanda.atlantide
+- 🟠 **Residenza Castelverde** (Roma) — osm · https://www.residenzacastelverde.it/
+- 🟠 **Saloni di Palazzo Brancaccio** (Roma) — osm, wikidata · https://www.palazzobrancaccio.com
+- 🟠 **Tenuta di Polline** (Roma) — osm · https://www.tenutadipolline.com/
+- 🟠 **Vigna San Sebastiano** (Roma) — osm · http://www.vignasansebastiano.com
+- 🟠 **Museo del Castello di Santa Severa** (Santa Marinella) — osm, wikidata · https://www.castellosantamarinella.it/
+- ⚪ **CMP** (Anguillara Sabazia) — osm
+- ⚪ **Moomy Events** (Anguillara Sabazia) — osm
+- ⚪ **Sala Conferenze** (Campagnano di Roma) — osm
+- ⚪ **Villa Grande** (Castel Gandolfo) — osm
+- ⚪ **Case Grifoni** (Cerveteri) — osm
+- ⚪ **Le Querce Incantate** (Cerveteri) — osm
+- ⚪ **Villa Campo Selva** (Pomezia) — osm
+- ⚪ **Casina dell'Orologio - Location per matrimoni** (Rocca di Papa) — osm
+- ⚪ **Aranciera di San Sisto** (Roma) — osm
+- ⚪ **Croce Rossa Italiana - Sala Solferino** (Roma) — osm
+- ⚪ **Ginger** (Roma) — osm
+- ⚪ **Il Seminterrato di via Siena** (Roma) — osm
+- ⚪ **Mood** (Roma) — osm
+- ⚪ **Palazzo degli Esami** (Roma) — osm
+- ⚪ **Wow** (Roma) — osm
+- ⚪ **Dissesto Cult** (Tivoli) — osm
+
+### Musei e gallerie (mostre): 278 da guardare
+- 🟠 **Museo Archeologico di Albano** (Albano Laziale) — osm · http://www.museicivicialbano.it/
+- 🟠 **Museo Civico "Mario Antonacci"** (Albano Laziale) — osm · http://www.museicivicialbano.it/index.html
+- 🟠 **Museo civico di Albano Laziale** (Albano Laziale) — osm, wikidata · http://www.museicivicialbano.it/
+- 🟠 **Museo del Barocco romano** (Albano Laziale) — osm, wikidata · https://www.palazzochigiariccia.it/museo-del-barocco/
+- 🟠 **Museo diocesano di Albano Laziale** (Albano Laziale) — wikidata · http://www.museodiocesanodialbano.it
+- 🟠 **Museo Archeologico-Naturalistico-Minerario A. Klitsche de La Grange** (Allumiere) — osm, wikidata · https://museocivicoallumiere.it/
+- 🟠 **Museo Civiltà Contadina e Cultura Popolare** (Anguillara Sabazia) — osm · http://www.associazioneculturalesabate.it
+- 🟠 **Museo Neolitico** (Anguillara Sabazia) — osm, wikidata · https://www.beniculturali.it/luogo/museo-neolitico
+- 🟠 **Museo Storico dell’Aeronautica Militare** (Anguillara Sabazia) — osm · https://www.aeronautica.difesa.it/home/storia-e-tradizione/museo-storico/
+- 🟠 **Museo di arte moderna e contemporanea** (Anticoli Corrado) — wikidata · http://www.museoanticoli.it
+- 🟠 **Museo dello sbarco di Anzio** (Anzio) — osm, wikidata · https://www.sbarcodianzio.it/
+- 🟠 **Sito Archeologico Palazzo Imperiale (Villa di Nerone)** (Anzio) — osm, wikidata · http://www.anzio.it/www.anzio.it/Foto_Anzio/Pagine/Parco_Archeologico.html
+- 🟠 **Museo Civico Archeologico "Villa di Traiano"** (Arcinazzo Romano) — wikidata · http://www.comunearcinazzoromano.it/
+- 🟠 **Museo della cultura contadina** (Arcinazzo Romano) — wikidata · http://www.arcinazzo.org
+- 🟠 **Museo Giacomo Manzù** (Ardea) — osm, wikidata · https://www.polomusealelazio.beniculturali.it/index.php?it/247/museo-giacomo-manz
+- 🟠 **Palazzo Chigi** (Ariccia) — wikidata · https://www.palazzochigiariccia.it
+- 🟠 **Museo delle tradizioni musicali** (Arsoli) — wikidata · http://www.comunediarsoli.it
+- 🟠 **Museo Civico Archeologico "Roger Lambrechts"** (Artena) — osm, wikidata · https://www.associazioneborgodellarte.it/index.php/il-museo/
+- 🟠 **Museo del rugby** (Artena) — osm, wikidata · https://www.museodelrugby.it/
+- 🟠 **Museo dell'Opera del Duomo di santo Stefano** (Bracciano) — wikidata · http://www.forumclodii.org
+- 🟠 **Museo storico-artistico Castello Odescalchi** (Bracciano) — osm, wikidata · https://www.odescalchi.it/
+- 🟠 **Museo archeologico del pellegrino (map)** (Campagnano di Roma) — wikidata · http://www.comunecampagnano.it
+- 🟠 **Antiquarium di Lucus Feroniae** (Capena) — osm, wikidata · https://www.sabap-rm-met.beniculturali.it/it/388/antiquarium-di-lucus-feroniae
+- 🟠 **Museo naturalistico dei Monti Prenestini** (Capranica Prenestina) — wikidata · http://www.comunecapranica.it
+- 🟠 **Museo la Reggia dei Volsci** (Carpineto Romano) — wikidata · http://lareggiadeivolsci.it;https://www.facebook.com/profile.php?id=100007007355458
+- 🟠 **Museo Civico Città di Cave** (Cave) — wikidata · https://www.comune.cave.rm.it/
+- 🟠 **Museo Civico di Arte Moderna e Contemporanea** (Cerreto Laziale) — wikidata · http://www.comunecerretolaziale.rm.it/apertura-museo/
+- 🟠 **Museo della montagna** (Cervara di Roma) — wikidata · http://www.comune.cervaradiroma.rm.it
+- 🟠 **Museo Nazionale Cerite "Claudia Ruspoli"** (Cerveteri) — osm, wikidata · https://www.polomusealelazio.beniculturali.it/index.php?it/230/museo-nazionale-archeologico-cerite-e-necropoli-della-banditaccia
+- 🟠 **Villa dei Quintili** (Ciampino) — wikidata · http://www.parcoarcheologicoappiaantica.it
+- 🟠 **Villa dei Sette Bassi** (Ciampino) — wikidata · https://www.parcoarcheologicoappiaantica.it/
+- 🟠 **antiquarium di Lucrezia Romana** (Ciampino) — wikidata · https://www.parcoarcheologicoappiaantica.it/
+- 🟠 **Museo archeologico nazionale di Civitavecchia** (Civitavecchia) — osm, wikidata · https://www.polomusealelazio.beniculturali.it/index.php?it/227/museo-archeologico-nazionale-civitavecchia
+- 🟠 **Terme Taurine** (Civitavecchia) — wikidata · http://musei.beniculturali.it/musei?mid=370&nome=terme-taurine-o-di-traiano
+- 🟠 **Museo civico delle Telecomunicazioni** (Colleferro) — osm, wikidata
+- 🟠 **Villa dei Volusii** (Fiano Romano) — wikidata · http://sabap-rm-met.beniculturali.it/it/300/la-villa-dei-volusii
+- 🟠 **Ecomuseo del litorale romano (Polo di Maccarese)** (Fiumicino) — wikidata · http://www.ecomuseocrt.it
+- 🟠 **Museo del Saxofono** (Fiumicino) — osm, wikidata · https://www.museodelsaxofono.com/
+- 🟠 **Museo delle navi di Fiumicino** (Fiumicino) — osm, wikidata · http://www.itnw.roma.it/ostia/scavi/showquestion.php?faq=1&fldAuto=12
+- 🟠 **parco archeologico di Ostia antica - area archeologica dei Porti Imperiali di Claudio e Traiano** (Fiumicino) — wikidata · https://www.ostiaantica.beniculturali.it/it/aree-archeologiche-e-monumentali/ostia-antica/il-museo-ostiense/
+- … e altri 218 (nel file rm.json)
+
+### Biblioteche (incontri e presentazioni): 64 da guardare
+- 🟠 **Biblioteca di Albano Laziale - Sede centrale** (Albano Laziale) — osm · http://www.consorziosbcr.net/
+- 🟠 **Biblioteca comunale** (Allumiere) — osm · http://www.comune.allumiere.rm.it/
+- 🟠 **Biblioteca Comunale "Angela Zucconi"** (Anguillara Sabazia) — osm · https://www.comune.anguillara-sabazia.roma.it/i_servizi/188-biblioteca-comunale/
+- 🟠 **Biblioteca multimediale Chris Cappel** (Anzio) — osm · https://bibliotecacomunaledianzio.it/
+- 🟠 **Biblioteca "Bartolomea Orsini"** (Bracciano) — osm · https://opac.regione.lazio.it/SebinaOpac/library/Bracciano%20-%20Biblioteca%20Comunale/RL1A1
+- 🟠 **Biblioteca Pier Paolo Pasolini** (Ciampino) — osm · http://sistema-bibliotecario.provincia.roma.it/content/biblioteca-comunale-ciampino
+- 🟠 **Biblioteca Comunale Formello** (Formello) — osm · http://sistema-bibliotecario.provincia.roma.it/content/biblioteca-comunale-formello
+- 🟠 **Biblioteca diocesana Eboracense** (Frascati) — osm · http://www.basc.it/
+- 🟠 **Casa di Pia** (Frascati) — osm · http://www.basc.it/
+- 🟠 **Biblioteca Comunale "Carlo Levi"** (Genzano di Roma) — osm · https://www.bibliotechecastelliromani.it/biblioteche-scr/biblioteca-di-genzano-di-roma/
+- 🟠 **Biblioteca Statale del Monumento Nazionale di Grottaferrata** (Grottaferrata) — osm · https://bibliotecagrottaferrata.cultura.gov.it/
+- 🟠 **Biblioteca Comunale** (Manziana) — osm · https://www.comune.manziana.rm.it/home/esplorare/cultura/biblioteca/
+- 🟠 **Biblioteca dell'Osservatorio Astronomico di Roma.** (Monte Porzio Catone) — osm, wikidata · http://www.mporzio.astro.it/
+- 🟠 **Mediateca di Cocciano** (Monte Porzio Catone) — osm · http://www.basc.it/
+- 🟠 **Biblioteca Comunale Fantoniana** (Palestrina) — osm · https://www.bibliotecheprenestine.it/
+- 🟠 **Associazione Culturale Castalia Teatro Arcobaleno** (Roma) — osm, wikidata · http://www.centroaldofabrizi.roma.it/
+- 🟠 **Bibilioteca Lelio Basso** (Roma) — osm · https://www.fondazionebasso.it/
+- 🟠 **Biblioteca del Dipartimento di Sanità pubblica e malattie infettive Vittorio Del Vecchio (Sede principale Igiene, Microbiologia e Parassitologia)** (Roma) — osm, wikidata · http://www.archeologica.librari.beniculturali.it/
+- 🟠 **Bibliotheca Hertziana** (Roma) — osm · https://www.biblhertz.it/en/home
+- 🟠 **Bibliothèque de l'École française de Rome** (Roma) — osm · https://www.efrome.it/bibliotheque
+- 🟠 **Biblopoint Cardarelli** (Roma) — osm · http://biblopointcardarelli.it
+- 🟠 **Casa delle Letterature** (Roma) — osm · https://www.bibliotechediroma.it/opac/library/Biblioteca%20Casa%20delle%20Letterature/RMBA7
+- 🟠 **Centro Ricerca e Documentazione Arti Visive** (Roma) — osm · https://www.sovraintendenzaroma.it/per_approfondire/centri_di_documentazione/centro_di_ricerca_e_documentazione_arti_visive
+- 🟠 **Fondo Andrea Camilleri** (Roma) — osm · https://www.fondoandreacamilleri.it/
+- 🟠 **MIAC - Museo Italiano dell’Audiovisivo e del Cinema** (Roma) — osm, wikidata · https://www.museomiac.it/
+- 🟠 **Zalib - Circolo Arci** (Roma) — osm · https://www.libreriazalib.com/
+- 🟠 **Museo del Mare e della Navigazione Antica** (Santa Marinella) — osm, wikidata · http://www.castellodisantasevera.it/museo-del-mare-e-della-navigazione-antica/
+- 🟠 **Biblioteca Comunale** (Tivoli) — osm · https://www.comune.tivoli.rm.it/home_biblioteca
+- ⚪ **Biblioteca Comunale** (Campagnano di Roma) — osm
+- ⚪ **Biblioteca Comunale** (Cerveteri) — osm
+- ⚪ **Biblioteca Comunale Fiumicino "Giulio Regeni"** (Fiumicino) — osm
+- ⚪ **Biblioteca comunale** (Genazzano) — osm
+- ⚪ **Biblioteca Comunale "Fabrizio Orlandi"** (Guidonia Montecelio) — osm
+- ⚪ **Biblioteca Comunale "Peppino Impastato"** (Ladispoli) — osm
+- ⚪ **Biblioteca Comunale** (Lanuvio) — osm
+- ⚪ **Biblioteca comunale** (Marcellina) — osm
+- ⚪ **Biblioteca Comunale Vittoria Colonna** (Marino) — osm
+- ⚪ **Biblioteca Comunale** (Mazzano Romano) — osm
+- ⚪ **Biblioteca Comunale** (Mentana) — osm
+- ⚪ **Biblioteca di Monte Compatri Marco Mastrofini** (Monte Compatri) — osm
+- … e altri 4 (nel file rm.json)
 
 ## Rimini (rn) — 2026-12-06
 
