@@ -87,8 +87,12 @@ def link_programma(base, h, oggi, parole=None):
     dom = urllib.parse.urlparse(base).netloc.replace("www.", "")
     out = {}
     for href, txt in re.findall(r'<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S | re.I):
-        u = urllib.parse.urljoin(base, html.unescape(href))
-        p = urllib.parse.urlparse(u)
+        try:   # 8/12/2026: un link malformato («[caldera_form id=…]», Genova) faceva fallire tutto il censimento
+            u = urllib.parse.urljoin(base, html.unescape(href))
+            p = urllib.parse.urlparse(u)
+            _ = p.hostname
+        except ValueError:
+            continue
         if p.scheme not in ("http", "https") or p.netloc.replace("www.", "") != dom or re.search(r"\.(pdf|jpe?g|png|zip)$", p.path, re.I):
             continue
         chi = (p.path + " " + testo(txt)).lower()
@@ -144,7 +148,8 @@ def cerca(sigla, oggi=None, limite=400, solo=None):
             continue
         if len(out) >= limite:
             break
-        pag, n, esito = calendario(l["sito"], oggi, cat=l["cat"])
+        try: pag, n, esito = calendario(l["sito"], oggi, cat=l["cat"])
+        except Exception as ex: pag, n, esito = "", 0, f"errore: {str(ex)[:80]}"   # 8/12/2026: un sito rotto non ferma gli altri
         out.append({"nome": l["nome"], "comune": l["comune"], "cat": l["cat"], "sito": l["sito"], "pagina": pag, "date_future": n, "esito": esito})
     json.dump({"sigla": sigla, "data": oggi.isoformat(), "luoghi": out}, open(os.path.join(CEN, f"calendari_{sigla}.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

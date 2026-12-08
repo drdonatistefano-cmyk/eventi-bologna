@@ -65,7 +65,11 @@ def testo(h):
 
 
 def pulisci_titolo(t, sito=""):
-    t = html.unescape(re.sub(r"<[^>]+>", " ", t or "")); t = re.sub(r"\s+", " ", t).strip()
+    # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
+    import unicodedata
+    t = unicodedata.normalize("NFKC", t or "")
+    t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f"))
+    t = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or ""))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
     parti = re.split(r"\s+[|–—-]\s+", t)
     if len(parti) > 1:
         dom = re.sub(r"^www\.|\.[a-z]+$", "", sito).replace("-", " ").lower()
@@ -93,6 +97,29 @@ def sede_ld(loc):
                                  str(ad.get("addressLocality") or "").strip()) if x)
 
 
+def data_vecchia(testo, data):
+    """Il testo cita lo stesso giorno e mese dell'evento ma di un anno precedente («10 dicembre 2025» per il 10/12/2026):
+    pagina della stagione passata. 8/12/2026 (Teatro Massimo, Teatro Apollo di Lecce, Ravenna)."""
+    try: a, m, g = int(data[:4]), int(data[5:7]), int(data[8:10])
+    except Exception: return False
+    for gg, mm, aa in re.findall(r"\b(\d{1,2})\s+(%s)\.?\s+(20\d\d)\b" % MRX, (testo or "")[:600], re.I):
+        if int(gg) == g and MESI.get(mm.lower().rstrip(".")) == m and int(aa) < a: return True
+    return False
+
+
+def nomi_ld(p):
+    """Nomi dei performer schema.org (dict, lista di dict o di stringhe)."""
+    p = p if isinstance(p, list) else [p] if p else []
+    return [str(x.get("name") if isinstance(x, dict) else x).strip() for x in p if (x.get("name") if isinstance(x, dict) else x)]
+
+
+def nomi_xceed(d):
+    """8/12/2026: Xceed scrive «Una serata tech house con i migliori artisti: Frank Storm, Alexia.» → («tech house», [nomi])."""
+    m = re.search(r"Una serata (?:([\w &/-]{2,30}?) )?con i migliori artisti:\s*([^.]+)", d or "")
+    if not m: return "", []
+    return (m.group(1) or "").strip().lower(), [x.strip() for x in m.group(2).split(",") if x.strip()]
+
+
 def jsonld(h):
     out = []
     for b in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h, re.S):
@@ -112,7 +139,8 @@ def jsonld(h):
                 out.append({"titolo": str(x.get("name") or ""), "inizio": str(x.get("startDate")), "fine": str(x.get("endDate") or ""),
                             "url": str(x.get("url") or ""), "biglietti": str((off or {}).get("url") or "") if isinstance(off, dict) else "",
                             "stato": str(x.get("eventStatus") or "") + " " + str((off or {}).get("availability") or "" if isinstance(off, dict) else ""),
-                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location"))})
+                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location")),
+                            "artisti": nomi_ld(x.get("performer"))})   # 8/12/2026: nomi in cartellone (Xceed, Tacco)
             for v in x.values():
                 if isinstance(v, (dict, list)): st.append(v)
     return out
@@ -268,7 +296,7 @@ def m_jsonld(c):
             ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"], "data": ini, "fino": fin or ini, "ora": ora, "fonte": e["url"] or f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else "", "descrizione": testo(e["descrizione"])[:300],
-                        "stato": e["stato"], "sede": e.get("sede", "")})
+                        "stato": e["stato"], "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
     return out
 
 
@@ -308,7 +336,8 @@ def m_elenco(c):
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
-                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", "")})
+                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
+                        "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
             continue
         md = re.search(r'itemprop="startDate"[^>]*content="([^"]+)"', h) or re.search(r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"', h)
         corpo = h
@@ -348,7 +377,10 @@ def leggi(c):
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("sede") and e.get("sede") and not re.search(c["sede"], e["sede"], re.I): continue      # evento del locale ma in un'altra sede
         if c.get("sede") and re.search(r"(?i)\b(al|a|presso)\s+(planetario|villa|casa|museo|palazzo|chiesa|basilica)\b", e["titolo"]): continue
+        if c.get("citta") and fuori_regione_tacco(e.get("fonte") or "", c["citta"]): continue   # 8/12: dintorni di un'altra regione
+        citta_barra = ""
         if c.get("titolo_dopo_barra") and " | " in e["titolo"]:   # 7/12/2026 Il Tacco di Bacco: «Piacenza | Vincenzo Schettini - …»
+            citta_barra = e["titolo"].split(" | ", 1)[0].strip()
             e = dict(e, titolo=e["titolo"].split(" | ", 1)[1])
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
@@ -359,6 +391,10 @@ def leggi(c):
         if k in visti: continue
         visti.add(k)
         d = re.sub(r"\s+", " ", e.get("descrizione") or "").strip()
+        # 8/12/2026 (Teatro Massimo: pagine della stagione passata lette con l'anno nuovo): se il testo cita solo anni
+        # precedenti a quello dell'evento la pagina è vecchia; e un titolo «Cancellato», «Posticipato» non è uno spettacolo
+        if data_vecchia(d, e["data"]): continue
+        if re.match(r"(?i)(cancellat|annullat|posticipat|rinviat)[oa]?\b", e["titolo"].strip()): continue
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
@@ -366,12 +402,20 @@ def leggi(c):
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             luogo, com = luogo_comune(e["sede"], c)
             if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
+            if not com and c.get("citta"):
+                # 8/12/2026: il Tacco mette nella pagina di una città anche i dintorni di altre regioni (Rovigo per Ferrara,
+                # Viadana per Parma, Pesaro e San Marino per Rimini): il comune davanti alla barra deve essere della provincia
+                if citta_barra:
+                    com = comune_perimetro(citta_barra, c["citta"])
+                    if not com: continue
+                else: com = comune_perimetro(e["sede"].split(",")[-1], c["citta"]) or None
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
-                    "descrizione": frase, "categorie": e.get("categorie", "")})
+                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
+                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0]})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:
@@ -386,26 +430,61 @@ def leggi(c):
     return unite, "ok"
 
 
+_PERIM = {}
+def comuni_di(sigla):
+    """Comuni del perimetro. 8/12/2026: Bologna e Milano non stanno in citta_cfg.CITTA (zone in scripts/aggiorna.py): prima
+    tutto il Tacco di Bologna finiva «fuori provincia» perché «bologna» risultava comune di un'altra città."""
+    if sigla in _PERIM: return _PERIM[sigla]
+    try: v = list(_CC.comuni(sigla))
+    except Exception:
+        v = []
+        if sigla in ("bo", "mi"):
+            import ast
+            src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py"), encoding="utf-8").read()
+            nome = "ZONE" if sigla == "bo" else "ZONE_MI"
+            m = re.search(r"^%s = (\{.*?\n\})" % nome, src, re.S | re.M)
+            if m: v = [x for cs in ast.literal_eval(m.group(1)).values() for x in cs]
+    _PERIM[sigla] = v
+    return v
+
+
+# 8/12/2026: regione di ogni provincia, come la scrive il Tacco di Bacco nell'indirizzo dell'evento (iltaccodibacco.it/<regione>/eventi/…)
+REGIONE_TACCO = {"bo": "emiliaromagna", "ra": "emiliaromagna", "fe": "emiliaromagna", "mo": "emiliaromagna", "fc": "emiliaromagna",
+                 "rn": "emiliaromagna", "pr": "emiliaromagna", "re": "emiliaromagna", "pc": "emiliaromagna", "mi": "lombardia",
+                 "fi": "toscana", "to": "piemonte", "rm": "lazio", "vr": "veneto", "ve": "veneto", "na": "campania", "ba": "puglia",
+                 "le": "puglia", "ge": "liguria", "pa": "sicilia"}
+
+
+def fuori_regione_tacco(url, sigla):
+    m = re.search(r"iltaccodibacco\.it/([a-z]+)/eventi/", url or "")
+    return bool(m and sigla in REGIONE_TACCO and m.group(1) != REGIONE_TACCO[sigla])
+
+
+def comune_perimetro(nome, sigla):
+    """Il comune del perimetro della provincia per un nome di città (anche frazione nota, alias in citta_cfg); "" se fuori."""
+    k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", (nome or "")).strip().lower()
+    if not k: return ""
+    cs = {x.lower(): x for x in comuni_di(sigla)}
+    if k in cs: return cs[k]
+    al = (getattr(_CC, "CITTA", {}).get(sigla) or {}).get("alias") or {}
+    return al.get(k, "")
+
+
 def luogo_comune(sede, c):
     """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
     parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
     if not parti: return None, None
     luogo = parti[0]
     com = None
-    try:
-        comuni = {x.lower(): x for x in _CC.comuni(c["citta"])} if c.get("citta") else {}
-    except Exception:
-        comuni = {}
+    comuni = {x.lower(): x for x in comuni_di(c["citta"])} if c.get("citta") else {}
     for x in reversed(parti):
         k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
         if k in comuni: com = comuni[k]; break
     if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
         altri = set()
-        for k in getattr(_CC, "CITTA", {}):
-            if k != c.get("citta"):
-                try: altri |= {x.lower() for x in _CC.comuni(k)}
-                except Exception: pass
-        altri |= {"bologna", "milano"} - set(comuni)
+        for k in list(getattr(_CC, "CITTA", {})) + ["bo", "mi"]:
+            if k != c.get("citta"): altri |= {x.lower() for x in comuni_di(k)}
+        altri -= set(comuni)
         if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
             return None, "FUORI"
     if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo)\b", luogo) or luogo.lower() in comuni:
@@ -413,9 +492,29 @@ def luogo_comune(sede, c):
     return luogo, com
 
 
-def config(citta):
-    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "locali_sito.json")
-    return json.load(open(p)).get(citta, []) if os.path.exists(p) else []
+def leggi_tutti(conf, lavori=8):
+    """7/12/2026 (Stefano: «più veloce, ma senza perdere in qualità»): legge i siti di più luoghi INSIEME (fino a 8 alla volta).
+    Ogni sito resta letto con le sue pause e il suo robots.txt; si sovrappongono solo siti diversi. Stesso ordine di conf."""
+    import concurrent.futures as cf
+    def uno(c):
+        t0 = time.time()
+        try: ev, esito = leggi(c)
+        except Exception as ex: ev, esito = [], f"errore: {str(ex)[:80]}"
+        return ev, esito, time.time() - t0
+    with cf.ThreadPoolExecutor(max_workers=lavori) as ex:
+        return list(ex.map(uno, conf))
+
+
+def config(citta, tutte=False):
+    """Fonti della città. 8/12/2026: salta quelle in dati/fonti_in_pausa.json (0 eventi negli ultimi 3 giri, vedi
+    scripts/resa_fonti.py), tranne nella prima settimana del mese, con TUTTE_LE_FONTI=1 o tutte=True (prove)."""
+    r = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    p = os.path.join(r, "dati", "locali_sito.json")
+    conf = json.load(open(p)).get(citta, []) if os.path.exists(p) else []
+    if tutte or os.environ.get("TUTTE_LE_FONTI") == "1" or datetime.date.today().day <= 7: return conf
+    try: pausa = set(json.load(open(os.path.join(r, "dati", "fonti_in_pausa.json"))).get(citta, []))
+    except Exception: pausa = set()
+    return [c for c in conf if c["nome"] not in pausa]
 
 
 if __name__ == "__main__":
@@ -424,9 +523,9 @@ if __name__ == "__main__":
         rad = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         f = os.path.join(rad, _CC.file_di(citta, "eventi.js"))
         s = open(f).read(); G = json.loads(s[s.index("=") + 1:].rstrip().rstrip(";"))["eventi"]
-        for c in config(citta):
-            if solo and solo not in c["nome"].lower(): continue
-            t0 = time.time(); ev, esito = leggi(c)
+        conf = [c for c in config(citta, tutte=True) if not solo or solo in c["nome"].lower()]
+        for c, (ev, esito, dt) in zip(conf, leggi_tutti(conf)):
+            t0 = time.time() - dt
             nostri = [e for e in G if e["luogo"] == c["nome"] and (e.get("fino") or e["data"]) >= OGGI]
             print(f"\n== {c['nome']} [{c['metodo']}] sito {len(ev)} · guida {len(nostri)} · {esito} · {time.time()-t0:.0f}s · {c.get('url_trovato') or c['url']}")
             for e in ev[:6]: print("   ", e["data"], e["ora"] or "--:--", e["titolo"][:55], "|", (e["biglietti"] or "-")[:50])

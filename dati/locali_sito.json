@@ -118,6 +118,69 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bologna/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/bologna/events",
+   "link": "/it/bologna/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   }
  ],
  "mi": [
@@ -237,6 +300,117 @@
    "scopri": true,
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/milano/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/milano/events",
+   "link": "/it/milano/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   }
  ],
  "ra": [
@@ -260,6 +434,105 @@
    "comune": "Faenza",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ravenna/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "fe": [
@@ -362,6 +635,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/ferrara/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "to": [
@@ -431,6 +755,117 @@
    "comune": "Torino",
    "metodo": "tribe",
    "url": "https://www.casafools.it"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/torino/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "to",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/torino/events",
+   "link": "/it/torino/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   }
  ],
  "pr": [
@@ -498,6 +933,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/parma/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "pc": [
@@ -582,6 +1068,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/piacenza/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "rn": [
@@ -589,7 +1126,8 @@
    "nome": "Spazio Tondelli",
    "comune": "Riccione",
    "metodo": "elenco",
-   "url": "https://www.riccioneteatro.it/calendario"
+   "url": "https://www.riccioneteatro.it/calendario",
+   "genere": "Teatro"
   },
   {
    "nome": "Teatro della Regina",
@@ -648,6 +1186,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/rimini/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "re": [
@@ -736,6 +1325,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "re",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/reggio-emilia/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "mo": [
@@ -782,6 +1422,57 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/modena/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
  "fc": [
@@ -828,7 +1519,1180 @@
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
    "genere": "Serate e club",
    "titolo_dopo_barra": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/cesena/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
   }
  ],
- "fi": []
+ "fi": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/firenze/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/firenze/events",
+   "link": "/it/firenze/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "rm": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Auditorium Parco della Musica",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.auditorium.com/it/eventi/"
+  },
+  {
+   "nome": "Teatro di Roma",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.teatrodiroma.net/la-fondazione/teatro-argentina/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro dell'Opera di Roma",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.operaroma.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Accademia di Santa Cecilia",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://santacecilia.it/concerti/calendario-concerti/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Olimpico",
+   "comune": "Roma",
+   "metodo": "tribe",
+   "url": "https://www.teatroolimpico.it",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Brancaccio",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Quirino",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Spazio Rossellini",
+   "comune": "Roma",
+   "metodo": "tribe",
+   "url": "https://www.spaziorossellini.it"
+  },
+  {
+   "nome": "Casa del Jazz",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.casadeljazz.com/eventi/",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/roma/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/roma/events",
+   "link": "/it/roma/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "vr": [
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/verona/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true
+  },
+  {
+   "nome": "Teatro Ristori",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.teatroristori.org/calendario/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/verona/events",
+   "link": "/it/verona/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "na": [
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true
+  },
+  {
+   "nome": "Teatro di San Carlo",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatrosancarlo.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro di Napoli (Mercadante, San Ferdinando)",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatrodinapoli.it/la-stagione/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Nuovo",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": "https://www.teatronuovonapoli.it/stagione/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "na",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/napoli/events",
+   "link": "/it/napoli/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "ve": [
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Teatro La Fenice",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrolafenice.it/calendario/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Goldoni",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrostabileveneto.it/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro Corso",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.teatrocorso.it/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Argo16",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://argo16.it/eventi/"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/venezia/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/venezia/events",
+   "link": "/it/venezia/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "ge": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Carlo Felice",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.carlofelice.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Nazionale di Genova",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Teatro della Tosse",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://teatrodellatosse.it/rassegne/teatri-di-sant-agostino.htm",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Crazy Bull",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.crazybullgenova.it/"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/genova/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/genova/events",
+   "link": "/it/genova/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "ba": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Petruzzelli",
+   "comune": "Bari",
+   "metodo": "elenco",
+   "url": "https://www.fondazionepetruzzelli.it/",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/bari/events",
+   "link": "/it/bari/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "le": [
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|laborator|scuol|corso di",
+   "misto": true
+  },
+  {
+   "nome": "Cantieri Teatrali Koreja",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://www.teatrokoreja.it/rassegna/strade-maestre-26_27/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Officine Cantelmo",
+   "comune": "Lecce",
+   "metodo": "elenco",
+   "url": "https://www.officinecantelmo.it/eventi"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "le",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "le",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/lecce/events",
+   "link": "/it/lecce/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ],
+ "pa": [
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/palermo/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "misto": true
+  },
+  {
+   "nome": "Teatro Politeama Garibaldi",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://orchestrasinfonicasiciliana.it/it/attivita/stagione",
+   "genere": "Classica"
+  },
+  {
+   "nome": "Teatro Al Massimo",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://www.teatroalmassimo.it/stagione/fuori-abbonamento/",
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/palermo/events",
+   "link": "/it/palermo/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
+ ]
 }

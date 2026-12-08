@@ -254,6 +254,9 @@ def main(a):
         print("ATTENZIONE: " + v)
     if not k.prova:   # pagine, impronte e controllo, come fanno i flussi
         import subprocess
+        # 8/12/2026 (Stefano: «plug and play ogni volta che si aggiunge una provincia»): le fonti standard (Tacco, Xceed)
+        r = subprocess.run([sys.executable, "scripts/fonti_standard.py", a[0]], cwd=RADICE, capture_output=True, text=True)
+        print(r.stdout.strip())
         for c in (["scripts/citta.py"], ["scripts/versioni.py"], ["scripts/pagine_scorri.py"], ["scripts/controlla_citta.py"]):
             r = subprocess.run([sys.executable, *c], cwd=RADICE, capture_output=True, text=True)
             if c[0].endswith("controlla_citta.py"):

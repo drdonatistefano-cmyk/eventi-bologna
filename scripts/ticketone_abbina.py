@@ -27,6 +27,25 @@ gr_luogo = {g["productGroupId"]: g["products"][0]["typeAttributes"]["liveEnterta
 
 def url(x): return x["url"]["domain"] + x["url"]["path"]
 
+# 8/12/2026 (Venezia: «Verona» e «Bibione» tra le date di un gruppo): si tengono solo le date nei comuni della provincia;
+# le frazioni note diventano il loro comune. Province senza perimetro in citta_cfg: nessun filtro.
+FRAZIONI = {"Bibione": "San Michele al Tagliamento", "Mestre": "Venezia", "Lido di Venezia": "Venezia", "Marghera": "Venezia",
+            "Jesolo Lido": "Jesolo", "Sottomarina": "Chioggia", "Pompei Scavi": "Pompei", "Ostia": "Roma", "Mondello": "Palermo",
+            "Nervi": "Genova", "Sampierdarena": "Genova", "Torre a Mare": "Bari", "San Giorgio a Cremano": "San Giorgio a Cremano"}
+def comuni_cartella(c):
+    try:
+        import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import citta_cfg as CC
+        nome = os.path.basename(os.path.abspath(c))
+        for s, (n, cart_) in CC.TUTTE.items():
+            if (cart_ or "bologna") == nome or (cart_ == "" and nome in ("", ".")): return set(CC.comuni(s))
+    except Exception: pass
+    return set()
+COMUNI = comuni_cartella(cart)
+def comune_di(p):
+    c = (p["typeAttributes"]["liveEntertainment"]["location"].get("city") or "").strip()
+    return FRAZIONI.get(c, c)
+def in_provincia(p): return not COMUNI or not comune_di(p) or comune_di(p) in COMUNI
+
 # link già presenti → gruppo già coperto
 u2g = {}
 for g in G:
@@ -66,16 +85,21 @@ CAT = {"Pop & Rock": ("Pop e altra musica", ""), "Night life": ("Pop e altra mus
        "Prosa": ("Teatro", "Prosa"), "Musical e varietà": ("Teatro", "Musical"), "Cabaret": ("Teatro", "Comicità"),
        "Stand Up Comedy": ("Teatro", "Comicità"), "Talk e Creator": ("Teatro", "Incontro"), "Balletto classico e moderno": ("Teatro", "Danza"),
        "Concerti di musica classica": ("Classica", ""), "Teatro lirico": ("Classica", "Opera"), "Altri eventi teatrali": ("Teatro", "")}
+# 8/12/2026: Roma («Brancaccio Card - Stagione 2026-27», «Sala Umberto - Abbonamenti Stagione 26-27»): fuori i non spettacoli
+NON_SPETTACOLO = re.compile(r"(?i)\babbonament|\bcard\b|\bcarnet\b|\bgift\b|\bvoucher\b|buono regalo|\bpacchetto\b")
+def apostrofo(s):   # TicketOne toglie gli apostrofi: «Teatro dellOpera di Roma», «Stadio DallAra»
+    return re.sub(r"\b([DdNnSs][ae]ll|[Uu]n)(?=[AEIOU][a-z])", r"\1'", s)
 nuovi = []
 if AGG:
     for g in G:
         if g["productGroupId"] in usati: continue
+        if NON_SPETTACOLO.search(g["name"]): continue   # 8/12: abbonamenti, card, carnet e simili non sono spettacoli (Roma)
         sub = [c["name"] for c in g["categories"] if "parentCategory" in c]
         k = next((s for s in sub if s in CAT), None)
         if not k: continue
         gen, tipo = CAT[k]
         P = sorted(g["products"], key=lambda p: p["typeAttributes"]["liveEntertainment"]["startDate"])
-        P = [p for p in P if p["typeAttributes"]["liveEntertainment"]["startDate"][:10] >= OGGI]
+        P = [p for p in P if p["typeAttributes"]["liveEntertainment"]["startDate"][:10] >= OGGI and in_provincia(p)]
         if not P: continue
         d = (g.get("description") or "").split(". ")[0].strip()
         d = re.sub(r"(?i)\s*(acquista|scopri)[^.]*$", "", d).strip()
@@ -99,11 +123,11 @@ if AGG:
                 continue
             le0, le1 = pp[0]["typeAttributes"]["liveEntertainment"], pp[-1]["typeAttributes"]["liveEntertainment"]
             s, f = le0["startDate"][:10], le1["startDate"][:10]
-            luogo = re.sub(r"^TAM - ", "", le0["location"]["name"]).replace(" - ING", "").replace(" (Arena Milano)", "")
+            luogo = apostrofo(re.sub(r"^TAM - ", "", le0["location"]["name"])).replace(" - ING", "").replace(" (Arena Milano)", "")
             luogo = {"Teatro Arcimboldi Milano": "Teatro Arcimboldi", "Allo Sbagliato - Teatro Principe": "Teatro Principe",
                      "Ippodromo Snai - San Siro": "Ippodromo SNAI San Siro", "Kozel Carroponte": "Carroponte", "teatro oscar": "Teatro Oscar",
                      "Blue Note": "Blue Note Milano", "Stadio DallAra": "Stadio Dall'Ara"}.get(luogo, luogo)
-            citta = {"Unipol Forum": "Assago", "Circolo Magnolia": "Segrate", "Carroponte": "Sesto San Giovanni", "Fiera Milano Live": "Rho"}.get(luogo, le0["location"].get("city") or CAPO)
+            citta = {"Unipol Forum": "Assago", "Circolo Magnolia": "Segrate", "Carroponte": "Sesto San Giovanni", "Fiera Milano Live": "Rho"}.get(luogo, comune_di(pp[0]) or CAPO)
             ora = le0["startDate"][11:16] if len(pp) == 1 else "n.d."
             if ora == "00:00": ora = "n.d."
             nuovi.append({"id": "", "data": s, "fino": f, "ora": ora, "artista": g["name"], "luogo": luogo, "citta": citta,

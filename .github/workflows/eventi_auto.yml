@@ -70,6 +70,10 @@ jobs:
           C=$(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as K;print(K.TUTTE['$S'][1] or '.')")
           mkdir -p /tmp/out
           echo "$ESITO" > /tmp/out/esito_$S.txt
+          # 8/12/2026: la base (file da cui la lettura è partita) per l'unione a tre vie in unisci_auto.py
+          for f in "$C/eventi.js" "$C/mostre.js"; do
+            if git cat-file -e "HEAD:${f#./}" 2>/dev/null; then mkdir -p "/tmp/out/base/$(dirname "$f")"; git show "HEAD:${f#./}" > "/tmp/out/base/$f"; fi
+          done
           for f in "$C/eventi.js" "$C/mostre.js" "dati/auto_$S.json" "dati/portale_$S.json" dati/generi_artisti.json dati/visitromagna.json; do
             if [ -e "$f" ]; then mkdir -p "/tmp/out/$(dirname "$f")"; cp "$f" "/tmp/out/$f"; fi
           done
@@ -92,7 +96,12 @@ jobs:
         with: { path: /tmp/arrivi }
       - name: Unisci i file di tutte le città
         run: python3 scripts/unisci_auto.py /tmp/arrivi
+      - name: Resa delle fonti (8/12/2026, fonti vuote in pausa, riprova la prima settimana del mese)
+        run: |
+          python3 scripts/resa_fonti.py
+          echo " dati/resa_fonti.json dati/fonti_in_pausa.json" >> /tmp/file_da_salvare.txt
       - name: Salva il risultato
+        env: { RIUNISCI: "python3 scripts/unisci_auto.py /tmp/arrivi && python3 scripts/resa_fonti.py && echo ' dati/resa_fonti.json dati/fonti_in_pausa.json' >> /tmp/file_da_salvare.txt" }
         run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" $(cat /tmp/file_da_salvare.txt)
       - name: Segnala se qualcosa non è andato
         if: ${{ github.ref_name == 'main' }}

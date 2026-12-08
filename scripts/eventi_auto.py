@@ -11,6 +11,8 @@ Regole: non toglie mai eventi o mostre (lo fa aggiorna.py solo per quelli finiti
 aggiunge solo ciò che manca, completa il link biglietti dove manca, e scrive solo
 se aggiorna.py convalida tutto. Riepilogo in dati/auto_<città>.json."""
 import json, re, sys, os, time, datetime, unicodedata, urllib.request, urllib.parse, subprocess, html
+if __name__ not in ("__main__", "eventi_auto_prova"):   # 8/12/2026 (prova_dati_events carica solo le funzioni): importato da un altro programma faceva partire un giro intero e riscriveva i dati
+    raise ImportError("eventi_auto.py è un programma, non un modulo: non si importa (le funzioni comuni stanno in testi.py e regole_auto.py)")
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 RADICE = os.path.dirname(QUI)
@@ -168,12 +170,66 @@ def nuovo(artista, d, fino, ora, luogo, citta, genere, tipo, url, disp, fonte):
             "disp": disp, "disp_nota": "", "disp_verificata": OGGI if disp != "da verificare" else "", "sito_luogo": ""}
 
 
+from testi import IT, STRANIERE, italiano  # 8/12/2026: in comune con aggiorna.py (scripts/testi.py)
+
+
+def descr_nomi(nomi, titolo, genere, stile=""):
+    """8/12/2026 (descrizioni generiche dalle agende: DICE, Xceed, Tacco): se la fonte dà i nomi in cartellone, la scheda dice
+    chi suona invece di «Serata nel club X». Solo nomi veri (fino a 4) e solo se aggiungono qualcosa al titolo."""
+    vis, ok = set(), []
+    for n in nomi or []:
+        n = re.sub(r"\s+", " ", str(n or "")).strip(" ,;")
+        if 2 <= len(n) <= 60 and n.lower() not in vis and not re.match(r"(?i)(tba|tbc|special guest|guest|dj set|live|vari|various)$", n):
+            vis.add(n.lower()); ok.append(n)
+    if not ok or (all(n.lower() in titolo.lower() for n in ok) and genere != "Serate e club"): return ""   # serate: chi suona, sempre
+    ok = ok[:4]
+    elenco = ok[0] if len(ok) == 1 else ", ".join(ok[:-1]) + " e " + ok[-1]
+    if genere == "Serate e club": return f"Serata {stile + ' ' if stile else ''}con {elenco} in consolle."
+    return f"In cartellone {elenco}."
+
+
+DICE_PAGINE = [0]
+def dettagli_dice(url, titolo, luogo, genere):
+    """8/12/2026 (Milano: 49 schede DICE con la frase generica; l'elenco di DICE non dà né artisti né testo): apre la pagina
+    dell'evento, se il robots.txt lo permette, e ne prende dal JSON-LD i nomi in cartellone o la prima frase della
+    descrizione (ripulita). Al massimo 40 pagine a giro, solo per schede nuove o ancora generiche."""
+    if DICE_PAGINE[0] >= 40: return ""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import locali_sito as LS
+    try:
+        if not LS.permesso(url): return ""
+        DICE_PAGINE[0] += 1
+        f, h = LS.get(url)
+    except Exception: return ""
+    for e in LS.jsonld(h or ""):
+        dn = descr_nomi(e.get("artisti"), titolo, genere)
+        if dn: return dn
+        de = RA.pulisci_descrizione(LS.testo(e.get("descrizione") or ""), titolo, luogo) if e.get("descrizione") else ""
+        frase = re.split(r"(?<=[.!?])\s", de)[0] if de else ""
+        if 30 <= len(frase) <= 220 and not re.match(r"\s*(https?://|www\.)", frase): return frase
+    return ""
+
+
+def nomi_dice(x):
+    """Nomi in cartellone di un evento DICE (__NEXT_DATA__): summary_lineup.top_artists, lineup o artists, se ci sono."""
+    out = []
+    for a in ((x.get("summary_lineup") or {}).get("top_artists") or []) + (x.get("artists") or []):
+        out.append(a.get("name") if isinstance(a, dict) else a)
+    for a in x.get("lineup") or []:
+        out.append((a.get("details") or a.get("name")) if isinstance(a, dict) else a)
+    return [n for n in out if n]
+
+
 def aggiungi(x, fonte_nome):
     e = gia(x)
     if e:
         if not re.match(r"^https://", e.get("biglietti") or "") and x["biglietti"]:
             e["biglietti"], e["biglietti_tipo"] = x["biglietti"], "Acquista"
             R["link_biglietti"] += 1
+        # 8/12/2026: una scheda già in guida con la frase generica prende la descrizione migliore arrivata ora (nomi, sito)
+        import descrizioni as DE
+        if DE.generica(e.get("descrizione", "")) and not DE.generica(x.get("descrizione", "")):
+            e["descrizione"] = x["descrizione"]; R.setdefault("descrizioni_migliorate", 0); R["descrizioni_migliorate"] += 1
         return False
     ev.append(x)
     R["aggiunti"].append(f'{x["data"]} {x["artista"]} – {x["luogo"]} ({fonte_nome})')
@@ -219,7 +275,14 @@ def dice():
             st = (x.get("status") or "").lower()
             disp = "sold out" if "sold" in st else "disponibile" if st == "on-sale" else "da verificare"
             url = "https://dice.fm/event/" + x["id"]
-            n += aggiungi(nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url), "DICE")
+            ev_n = nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url)
+            dn = descr_nomi(nomi_dice(x), x["name"], g)   # 8/12/2026: chi suona, invece della frase generica
+            if not dn:
+                import descrizioni as DE
+                ge = gia(ev_n)
+                if not ge or DE.generica(ge.get("descrizione", "")): dn = dettagli_dice(url, x["name"], luogo, g)
+            if dn: ev_n["descrizione"] = dn
+            n += aggiungi(ev_n, "DICE")
     R["fonti"]["DICE"] = {"letti": len(visti), "aggiunti": n}
 
 
@@ -309,6 +372,35 @@ def arte():
     if letti and not n and not scarti.get("già in guida"):
         R["errori"].append(f"arte.it: {letti} mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({scarti})")
     R["fonti"]["arte.it"] = {"letti": letti, "aggiunti": n, "scartate": scarti}
+
+
+# ---------- mostre dal Tacco di Bacco (8/12/2026, Stefano: «quante più mostre possibili» nelle province nuove) ----------
+def tacco_mostre():
+    """Mostre dalla categoria «Arte e fotografia» del Tacco di Bacco (iltaccodibacco.it/<città>/mostre/, JSON-LD), per ogni
+    città che ha già il Tacco tra le fonti. Solo mostre nei comuni della provincia, non permanenti, non già in guida."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import locali_sito as LS, regole_auto as RA
+    slug = next((m.group(1) for e in LS.config(CITTA) for m in [re.search(r"iltaccodibacco\.it/([^/]+)/", str(e.get("url")))] if m), None)
+    if not slug: return
+    c = {"nome": "Il Tacco di Bacco – mostre", "metodo": "jsonld", "url": f"https://iltaccodibacco.it/{slug}/mostre/", "citta": CITTA,
+         "comune": "", "luogo_da_evento": True, "titolo_dopo_barra": True}
+    evs, esito = LS.leggi(c)
+    n = 0
+    for e in evs:
+        tit, ini, fin, sede, com = e["titolo"], e["data"], e["fino"], e["luogo"], comune(e["comune"] or "")
+        if not com or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        if re.search(r"(?i)\bfestival|laborator|visita guidata|mercatin", tit): continue
+        tt = tok(tit)
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        testo = (tit + " " + (e.get("descrizione") or "")).lower()
+        cat = next((v for rx, v in CAT if re.search(rx, testo)), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        de = e.get("descrizione") or ""
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
+                   "descrizione": de if len(de) > 30 else f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "",
+                   "fonte": e["fonte"] or c["url"], "sito": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Tacco di Bacco)"); n += 1
+    R["fonti"]["Il Tacco di Bacco – mostre"] = {"letti": len(evs), "aggiunti": n, "esito": esito}
 
 
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
@@ -435,9 +527,9 @@ def siti_locali():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import locali_sito as LS
     rep = {}
-    for c in LS.config(CITTA):
-        t0 = time.time()
-        evs, esito = LS.leggi(c)
+    conf = LS.config(CITTA)
+    for c, (evs, esito, dt) in zip(conf, LS.leggi_tutti(conf)):   # 7/12/2026: i siti si leggono insieme (prima uno alla volta)
+        t0 = time.time() - dt
         luogo = c.get("luogo") or c["nome"]; com = c.get("comune") or CFG["nome"]      # nome esatto della guida, non quello «più corto» simile
         n = 0
         for e in evs:
@@ -458,7 +550,11 @@ def siti_locali():
                       "sold out" if e["esaurito"] else ("disponibile" if bl else "da verificare"), e["fonte"] or (c["url"] if isinstance(c["url"], str) else c["url"][0]))
             if bl and re.search(r"/venue/|/biglietti/?$|shop\.", bl): x["biglietti_tipo"] = "Biglietteria"
             de = RA.pulisci_descrizione(e["descrizione"], e["titolo"], luogo) if e["descrizione"] else ""   # 23/11: menu, contatti, intestazioni via
+            if de and not italiano(de): de = ""   # 8/12/2026: niente testi in inglese o spagnolo copiati (Xceed)
             if de and len(de) > 30 and not re.match(r"\s*(https?://|www\.)", de): x["descrizione"] = de
+            elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
+                dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
+                if dn: x["descrizione"] = dn
             n += aggiungi(x, c["nome"])
         nostri = sum(1 for e in ev if e["luogo"] == luogo and (e.get("fino") or e["data"]) >= OGGI)
         rep[c["nome"] + ("" if c["nome"] not in rep else " (2)")] = {"sul_sito": len(evs), "in_guida": nostri, "aggiunti": n, "esito": esito, "secondi": round(time.time() - t0)}
@@ -605,7 +701,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, ticketmaster, portale, arte, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

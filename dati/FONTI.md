@@ -381,6 +381,185 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [castello di San Pietro in Cerro (San Pietro in Cerro) – mostre](https://www.castellodisanpietro.it/) | museo | mostre | domenica e mercoledì |
 | [Teatro Municipale di Piacenza (Piacenza) – programma](https://teatripiacenza.it/stagioni/stagione-26-27/) | teatro | spettacoli | domenica e mercoledì |
 
+## Roma
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca multimediale Chris Cappel (Anzio) – incontri](https://www.bibliotecacomunaledianzio.it/category/iniziative-adulti/) | biblioteca | incontri | domenica e mercoledì |
+| [Bibilioteca Lelio Basso (Roma) – incontri](https://www.fondazionebasso.it/2015/category/agenda/) | biblioteca | incontri | domenica e mercoledì |
+| [Fondo Andrea Camilleri (Roma) – incontri](https://www.fondoandreacamilleri.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Sala delle Provincie d'Essai (Roma) – eventi dal vivo](https://www.cinemadelleprovincie.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Volarium (Roma) – eventi dal vivo](https://www.cinecittaworld.it/it/eventi/calendario-eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Ambra Multiplex (Velletri) – eventi dal vivo](https://www.ambracinema.com/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Mary Poppins (Frascati) – programma](https://www.marypoppinsfrascati.com/copia-di-cuccioloteca) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo del Barocco romano (Albano Laziale) – mostre](https://www.palazzochigiariccia.it/esposizioni-a-palazzo-chigi-ariccia/) | museo | mostre | domenica e mercoledì |
+| [Museo Storico dell’Aeronautica Militare (Anguillara Sabazia) – mostre](https://www.aeronautica.difesa.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Villa dei Quintili (Ciampino) – mostre](https://www.parcoarcheologicoappiaantica.it/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo del Saxofono (Fiumicino) – mostre](https://www.museodelsaxofono.com/) | museo | mostre | domenica e mercoledì |
+| [Museo civico archeologico Rodolfo Lanciani (Guidonia Montecelio) – mostre](https://www.comune.guidoniamontecelio.rm.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del fiume (Nazzano) – mostre](https://www.museiresina.it/musei/museo-del-fiume-2/) | museo | mostre | domenica e mercoledì |
+| [antiquarium comunale di Nettuno (Nettuno) – mostre](https://www.comune.nettuno.roma.it:443/) | museo | mostre | domenica e mercoledì |
+| [Museo Casa Natale (Palestrina) – mostre](https://www.fondazionepierluigipalestrina.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo Geofisico di Rocca di Papa (Rocca di Papa) – mostre](https://museoroccadipapa.ingv.it/index.php/eventi/eventi-in-corso) | museo | mostre | domenica e mercoledì |
+| [Aree Archeologiche di Ostia Antica e Isola Sacra (Roma) – mostre](https://www.museodiroma.it/) | museo | mostre | domenica e mercoledì |
+| [Casa di Pirandello (Roma) – mostre](https://www.studiodiluigipirandello.it/) | museo | mostre | domenica e mercoledì |
+| [Chiostro del Bramante (Roma) – mostre](https://www.chiostrodelbramante.it/mostra-food/) | museo | mostre | domenica e mercoledì |
+| [Cinema Sala Trevi - Alberto Sordi (Roma) – mostre](https://www.casaalbertomoravia.it/) | museo | mostre | domenica e mercoledì |
+| [Esposizione permanente Fausto delle Chiaie (Roma) – mostre](https://www.arapacis.it/) | museo | mostre | domenica e mercoledì |
+| [Fondazione Roma Museo - Museo del Corso (Roma) – mostre](https://museodelcorso.com/) | museo | mostre | domenica e mercoledì |
+| [Galleria Nazionale d'Arte Moderna e Contemporanea (Roma) – mostre](https://lagallerianazionale.com/mostra/artista-alla-gnam-emilio-isgro-protagonista-2024) | museo | mostre | domenica e mercoledì |
+| [Galleria comunale d'arte moderna e contemporanea (Roma) – mostre](https://www.galleriaartemodernaroma.it/) | museo | mostre | domenica e mercoledì |
+| [Galleria nazionale d'arte antica di palazzo Corsini (Roma) – mostre](https://barberinicorsini.org/) | museo | mostre | domenica e mercoledì |
+| [Lapidario di San Paolo fuori le mura (Roma) – mostre](https://www.museodellemuraroma.it) | museo | mostre | domenica e mercoledì |
+| [MACRO - Museo d'Arte Contemporanea di Roma (Roma) – mostre](https://www.museomacro.it/mostra/alessandro-sciarroni-f-o-o-l-falling-out-of-love-2007-2027-000) | museo | mostre | domenica e mercoledì |
+| [MAXXI - Museo nazionale delle arti del XXI secolo (Roma) – mostre](https://www.maxxi.art/) | museo | mostre | domenica e mercoledì |
+| [Macri - Museo Ambiente e Crimine (Roma) – mostre](https://www.bioparco.it/attivita-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Musei Capitolini (Roma) – mostre](https://www.museicapitolini.org/it/mostre_ed_eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo Aristaios (Roma) – mostre](https://www.auditorium.com/it/) | museo | mostre | domenica e mercoledì |
+| [Museo Casino Nobile (Roma) – mostre](https://www.museivillatorlonia.it/it/mostre_ed_eventi/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo Nazionale Etrusco di Villa Giulia (Roma) – mostre](https://www.museoetru.it) | museo | mostre | domenica e mercoledì |
+| [Museo Pietro Canonica (Roma) – mostre](https://www.museocanonica.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Venanzo Crocetti (Roma) – mostre](https://www.museocrocetti.it/esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Museo dei Frati Cappuccini e Cripta Ossario (Roma) – mostre](https://www.museoecriptacappuccini.it/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Astronomia e Planetario (Roma) – mostre](https://www.planetarioroma.it/it/mostra-evento/programmazione-del-planetario-dal-1-dicembre-al-3-gennaio-2027) | museo | mostre | domenica e mercoledì |
+| [Museo di antropologia "Giuseppe Sergi" (Roma) – mostre](https://www.museodellecivilta.it/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Pallavicini Rospigliosi (Roma) – mostre](https://scuderiequirinale.it/news/quando-sara-possibile-acquistare-i-biglietti-della-mostra-pontormo/) | museo | mostre | domenica e mercoledì |
+| [Palazzo delle Esposizioni (Roma) – mostre](https://www.palazzoesposizioniroma.it/mostra/fireworks-ileana-sonnabend-e-il-boom-dellarte-contemporanea) | museo | mostre | domenica e mercoledì |
+| [Technotown (Roma) – mostre](https://www.technotown.it/) | museo | mostre | domenica e mercoledì |
+| [Villa di Massenzio (Roma) – mostre](https://www.villadimassenzio.it/) | museo | mostre | domenica e mercoledì |
+| [Museo civico etrusco romano Prof. G. Bianchini di Trevignano Romano (Trevignano Romano) – mostre](https://www.comune.trevignanoromano.rm.it:443/) | museo | mostre | domenica e mercoledì |
+| [Museo civico archeologico "Oreste Nardini" (Velletri) – mostre](https://www.comune.velletri.rm.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Giocattolo (Zagarolo) – mostre](https://www.museogiocattolo.it/eventi-mostre/) | museo | mostre | domenica e mercoledì |
+| [Orion (Ciampino) – programma](https://www.orionliveclub.com/tutti-gli-eventi/) | locale | concerti | domenica e mercoledì |
+| [Olimpo Club (Ladispoli) – programma](https://www.olimpoclub.com/eventi/) | locale | concerti | domenica e mercoledì |
+| [Molinari Art Center (Roma) – programma](https://www.molinariartcenter.com/portfolio-1) | locale | concerti | domenica e mercoledì |
+| [Teatro dell'Opera di Roma (Roma) – programma](https://www.operaroma.it/) | locale | concerti | domenica e mercoledì |
+| [Teatro del lago Delia Scala (Bracciano) – programma](https://www.comune.bracciano.rm.it/vivere-il-comune/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Traiano (Civitavecchia) – programma](https://www.teatrotraianocivitavecchia.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
+| [Amici Del Teatro Di Documenti (Roma) – programma](https://www.teatrodidocumenti.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Auditorium Conciliazione (Roma) – programma](https://auditoriumconciliazione.it/) | teatro | spettacoli | domenica e mercoledì |
+| [CSOA Forte Prenestino (Roma) – programma](https://forteprenestino.net/39-iniziative/concerti/3691-sona-come-mejo-credi-2026-2027) | teatro | spettacoli | domenica e mercoledì |
+| [Forum Austriaco di Cultura (Roma) – programma](https://www.austriacult.roma.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Galleria Umberto Mastroianni (Roma) – programma](https://salaumberto.com/) | teatro | spettacoli | domenica e mercoledì |
+| [Mattatoio (Roma) – programma](https://www.mattatoioroma.it/calendario) | teatro | spettacoli | domenica e mercoledì |
+| [Museo Nazionale Romano - Terme di Diocleziano (Roma) – programma](https://villamedici.it/programme/soleil-noir/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo del Teatro Argentina (Roma) – programma](https://www.teatrodiroma.net/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo di Roma in Trastevere (Roma) – programma](https://www.teatrotrastevere.it/la-stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Officine Fotografiche (Roma) – programma](https://roma.officinefotografiche.org/) | teatro | spettacoli | domenica e mercoledì |
+| [Oratorio del Gonfalone (Roma) – programma](https://www.oratoriogonfalone.eu/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Ambra Jovinelli (Roma) – programma](https://www.ambrajovinelli.org/category/stagione-in-corso/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Belli (Roma) – programma](https://teatrobelli.it/stagioni.php) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Eduardo De Filippo (Roma) – programma](https://officinapasolini.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Garbatella (Roma) – programma](https://www.teatrogarbatella.it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Golden (Roma) – programma](https://www.teatrogolden.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Le Maschere (Roma) – programma](https://www.teatrolemaschere.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Mongiovino (Roma) – programma](https://www.accettellateatro.it/programmazione-per-le-scuole/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Nino Manfredi (Roma) – programma](https://www.teatroninomanfredi.it/spettacoli/stagione-teatrale/2026-2027) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Olimpico (Roma) – programma](https://www.teatroolimpico.it/stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Palladium (Roma) – programma](https://teatropalladium.uniroma3.it/stagione/accordi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Petrolini (Roma) – programma](https://www.teatrovittoria.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Quirino (Roma) – programma](https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Salone Margherita (Roma) – programma](https://www.salonemargherita.com/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Sette (Roma) – programma](https://www.teatro7.it/category/cartellone-25-26/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Sistina (Roma) – programma](https://ilsistina.it/calendario/stagione-2018-2019/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Verde (Roma) – programma](https://www.teatroverde.it/scuole-a-teatro/cartellone-scuole/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro de' Servi (Roma) – programma](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | teatro | spettacoli | domenica e mercoledì |
+| [Baia incantata (Valmontone) – programma](https://magicland.it/it/eventi) | teatro | spettacoli | domenica e mercoledì |
+
+## Napoli
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Cinema Teatro la Perla (Napoli) – eventi dal vivo](https://www.cineteatrolaperla.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Villa delle Ginestre (Torre del Greco) – programma](https://www.villevesuviane.net/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [CAM Casoria Contemporary Art Museum (Casoria) – mostre](https://casoriacontemporaryartmuseum.com/it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico di Stabia Libero d'Orsi (Castellammare di Stabia) – mostre](https://pompeiisites.org/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Mudis - Museo Diocesano di Ischia (Ischia) – mostre](https://www.mudis.it/) | museo | mostre | domenica e mercoledì |
+| [Villa Gingero - Centro Multimediale (Lacco Ameno) – mostre](https://www.pithecusae.it/exhibitions/mattoncini-a-lacco-ameno/) | museo | mostre | domenica e mercoledì |
+| [Galeria Lia Rumma (Napoli) – mostre](https://liarumma.it/mostre) | museo | mostre | domenica e mercoledì |
+| [Mu - Casa Museo Murolo (Napoli) – mostre](https://www.casamuseomurolo.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Archivio/Laboratorio per le Arti Contemporanee Hermann Nitsch (Napoli) – mostre](https://www.museonitsch.org/it/mostre-conferenze-laboratori/) | museo | mostre | domenica e mercoledì |
+| [Museo Madre (Napoli) – mostre](https://www.madrenapoli.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Nazionale Ferroviario di Pietrarsa (Napoli) – mostre](https://www.fondazionefs.it/it/esplora-il-museo/visita-pietrarsa.html) | museo | mostre | domenica e mercoledì |
+| [Museo Pignatelli (Napoli) – mostre](https://palazzorealedinapoli.org/sedi/villa-pignatelli/) | museo | mostre | domenica e mercoledì |
+| [Museo della Società Africana d'Italia (Napoli) – mostre](https://gallerieditalia.com/it/milano/mostre-e-iniziative/) | museo | mostre | domenica e mercoledì |
+| [PLART - Plastica e Arte di Maria Pia Incutti Paliotto (Napoli) – mostre](https://fondazioneplart.it/) | museo | mostre | domenica e mercoledì |
+| [Pompeii Children's Museum (Pompei) – mostre](https://www.pompeiichildrensmuseum.it/) | museo | mostre | domenica e mercoledì |
+| [SyArt Gallery (Sorrento) – mostre](https://www.syartgallery.com/eventi) | museo | mostre | domenica e mercoledì |
+| [Duel Club (Pozzuoli) – programma](https://duelclub.it/events/) | locale | concerti | domenica e mercoledì |
+| [Teatro Barone (Melito di Napoli) – programma](https://www.teatrobarone.com/annunci/eventi-in-programma/%f0%9f%8d%80-quadrifoglio-2026-2027-%f0%9f%8d%80/) | teatro | spettacoli | domenica e mercoledì |
+| [Centro culturale «Domus Ars» (Napoli) – programma](https://www.fondazioneilcantodivirgilio.it/spettacoli/stagione-2026) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Galleria Toledo (Napoli) – programma](https://www.galleriatoledo.it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Bellini (Napoli) – programma](https://www.teatrobellini.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Bracco (Napoli) – programma](https://teatrobracco.it/stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Cilea (Napoli) – programma](https://teatrocilea.it/campagna-abbonamenti-26-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Mediterraneo (Napoli) – programma](https://mostradoltremare.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Venezia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro San Benedetto (Venezia) – eventi dal vivo](https://www.mymovies.it/cinema/eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo Letterario Ippolito Nievo (Fossalta di Portogruaro) – mostre](https://cortinofratta.it/) | museo | mostre | domenica e mercoledì |
+| [La fabbrica della Scienza (Jesolo) – mostre](https://www.lafabbricadellascienza.it/) | museo | mostre | domenica e mercoledì |
+| [Museo di storia naturale di Jesolo (Jesolo) – mostre](https://jmuseo.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo provinciale di Torcello (Quarto d'Altino) – mostre](https://museoditorcello.cittametropolitana.ve.it/) | museo | mostre | domenica e mercoledì |
+| [MUVEC - Centro delle Contemporaneità (Spinea) – mostre](https://muvemestre.visitmuve.it/mostra/klimt-schiele-kokoschka/) | museo | mostre | domenica e mercoledì |
+| [Museo del paesaggio di Torre di Mosto (Torre di Mosto) – mostre](https://museodelpaesaggio.ve.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo (Venezia) – mostre](https://msn.visitmuve.it/evento/presentazione-digitalizzazione/) | museo | mostre | domenica e mercoledì |
+| [Collezione Peggy Guggenheim (Venezia) – mostre](https://www.guggenheim-venice.it/it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Merletto di Burano (Venezia) – mostre](https://museomerletto.visitmuve.it/mostra/merletti-autore-2026/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Opera del Palazzo Ducale di Venezia (Venezia) – mostre](https://palazzoducale.visitmuve.it/evento/ospiti-palazzo-vicentino/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Contarini del Bovolo (Venezia) – mostre](https://fortuny.visitmuve.it/evento/grecia-express-a-venezia/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia) – mostre](https://www.pinaultcollection.com/palazzograssi/fr) | museo | mostre | domenica e mercoledì |
+| [Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà (Venezia) – mostre](https://interactivedavincimuseum.com/) | museo | mostre | domenica e mercoledì |
+| [museo del vetro di Murano (Venezia) – mostre](https://museovetro.visitmuve.it/mostra/babel/) | museo | mostre | domenica e mercoledì |
+| [Capannina Beach (Jesolo) – programma](https://capanninabeach.it/eventi/) | locale | concerti | domenica e mercoledì |
+| [il Muretto (Jesolo) – programma](https://www.ilmuretto.org/prossimi-eventi/) | locale | concerti | domenica e mercoledì |
+| [Teatro Luigi Russolo (Portogruaro) – programma](https://www.teatrorussolo.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Arnaldo Momo (Spinea) – programma](https://www.comune.venezia.it/eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Gran Teatro La Fenice (Venezia) – programma](https://www.teatrolafenice.it/nuova-stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro a l'Avogaria (Venezia) – programma](https://www.teatro-avogaria.it/i-martedi-dellavogaria-stagione-2022-23-seconda-parte/) | teatro | spettacoli | domenica e mercoledì |
+
+## Genova
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca di Mignanego (Mignanego) – incontri](https://bibliotecamignanego.net) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Giuseppe Di Vittorio (Sant'Olcese) – incontri](https://www.bibliotechedigenova.it/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Sala Diana (Genova) – eventi dal vivo](https://www.teatrogarage.it/spettacoli_tg/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Galleria d'arte moderna di Genova (Bogliasco) – mostre](https://www.museidigenova.it/it/mostre-ed-eventi) | museo | mostre | domenica e mercoledì |
+| [Museo scientifico Sanguineti-Leonardini (Chiavari) – mostre](https://www.diocesichiavari.it/vescovo/agenda/) | museo | mostre | domenica e mercoledì |
+| [Casa della Resistenza (Genova) – mostre](https://www.caibolzaneto.it/it/events/i-prossimi-eventi/002-1/index.html) | museo | mostre | domenica e mercoledì |
+| [Museo Emanuele Luzzati (Genova) – mostre](https://casaluzzati.it/mostre.php) | museo | mostre | domenica e mercoledì |
+| [Museo Gipsoteca Studio Venzano (Genova) – mostre](https://www.luigivenzano.it/museo-gipsoteca-studio-venzano/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo del Jazz Gianni Dagnino - Italian Jazz Institute (Genova) – mostre](https://palazzoducale.genova.it/) | museo | mostre | domenica e mercoledì |
+| [Museo nazionale dell'Antartide - Sede di Genova (Genova) – mostre](https://www.fondazionegenoa.com/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Carrega-Cataldi (Genova) – mostre](https://www.rolliestradenuove.it/news/) | museo | mostre | domenica e mercoledì |
+| [Musel - Museo Archeologico e della Città di Sestri Levante (Sestri Levante) – mostre](https://www.sestri-levante.net/il-musel/) | museo | mostre | domenica e mercoledì |
+| [Teatro di Cicagna (Cicagna) – programma](https://www.teatrodicicagna.it/stagione-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Albatros (Genova) – programma](https://www.albatroscinema.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo Contadino della Val Varenna e Archivio Storico (Genova) – programma](https://filarmonicasestrese.com/programma-eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Akropolis (Genova) – programma](https://www.teatroakropolis.com/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Gustavo Modena (Genova) – programma](https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro dell'Ortica (Genova) – programma](https://www.teatrortica.it/stagione-teatrale-26-27/) | teatro | spettacoli | domenica e mercoledì |
+| [teatro dell'Arca (Genova) – programma](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema teatro Verdi (Genova) – eventi dal vivo](https://verditeatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+
+## Lecce
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale (Ex Oratorio di S. Angelo) (Gallipoli) – incontri](https://www.comune.gallipoli.le.it/) | biblioteca | incontri | domenica e mercoledì |
+| [MUST - Museo Storico della Città di Lecce (Lecce) – mostre](https://mustlecce.it/mostre/il-leccio-e-la-lupa/) | museo | mostre | domenica e mercoledì |
+| [Museo Ferroviario della Puglia (Lecce) – mostre](https://www.museoferroviariodellapuglia.it/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte moderna e contemporanea "Fondazione Biscozzi Rimbaud" (Lecce) – mostre](https://www.fondazionebiscozzirimbaud.it/it/) | museo | mostre | domenica e mercoledì |
+| [Presepe Artistico (Salice Salentino) – mostre](https://www.presepesalice.it/ORARI_PERIODI_ESPOSIZIONE.htm) | museo | mostre | domenica e mercoledì |
+| [Cantieri Teatrali Koreja (Lecce) – programma](https://www.teatrokoreja.it/laboratori-teatrali-di-koreja-stagione-26_27/) | teatro | spettacoli | domenica e mercoledì |
+| [NASCA il teatro (Lecce) – programma](https://www.ippolitochiarello.it/progetto-unica-nasca/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Politeama Greco (San Cesario di Lecce) – programma](https://www.politeamagreco.it/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -684,3 +863,157 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Raccolte d'arte dell'Ospedale Maggiore di Milano (Milano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **casa-museo - Coulege dei Barba (Angrogna) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
 - **Magazzino sul Po (Torino) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Cinema Teatro la Perla (Napoli) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Villa delle Ginestre (Torre del Greco) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **CAM Casoria Contemporary Art Museum (Casoria) – mostre**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Museo archeologico di Stabia Libero d'Orsi (Castellammare di Stabia) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Mudis - Museo Diocesano di Ischia (Ischia) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Villa Gingero - Centro Multimediale (Lacco Ameno) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Galeria Lia Rumma (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Mu - Casa Museo Murolo (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Museo Archivio/Laboratorio per le Arti Contemporanee Hermann Nitsch (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
+- **Museo Madre (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo Nazionale Ferroviario di Pietrarsa (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo Pignatelli (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo della Società Africana d'Italia (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **PLART - Plastica e Arte di Maria Pia Incutti Paliotto (Napoli) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Pompeii Children's Museum (Pompei) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **SyArt Gallery (Sorrento) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Duel Club (Pozzuoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Teatro Barone (Melito di Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Centro culturale «Domus Ars» (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Cinema Galleria Toledo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
+- **Teatro Bellini (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (73 date nei prossimi sei mesi)
+- **Teatro Bracco (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Cilea (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (31 date nei prossimi sei mesi)
+- **Teatro Mediterraneo (Napoli) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Teatro San Benedetto (Venezia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
+- **Museo Letterario Ippolito Nievo (Fossalta di Portogruaro) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **La fabbrica della Scienza (Jesolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Museo di storia naturale di Jesolo (Jesolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Museo provinciale di Torcello (Quarto d'Altino) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **MUVEC - Centro delle Contemporaneità (Spinea) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Museo del paesaggio di Torre di Mosto (Torre di Mosto) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Collezione Peggy Guggenheim (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Museo del Merletto di Burano (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Museo dell'Opera del Palazzo Ducale di Venezia (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Palazzo Contarini del Bovolo (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **museo del vetro di Murano (Venezia) – mostre**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Capannina Beach (Jesolo) – programma**: dal censimento dei luoghi del 2026-12-07 (34 date nei prossimi sei mesi)
+- **il Muretto (Jesolo) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Teatro Luigi Russolo (Portogruaro) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Arnaldo Momo (Spinea) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Gran Teatro La Fenice (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (65 date nei prossimi sei mesi)
+- **Istituto Ellenico di Studi Bizantini e Postbizantini (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Teatro a l'Avogaria (Venezia) – programma**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Ex Oratorio di S. Angelo) (Gallipoli) – incontri**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **MUST - Museo Storico della Città di Lecce (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo Ferroviario della Puglia (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo d'arte moderna e contemporanea "Fondazione Biscozzi Rimbaud" (Lecce) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Presepe Artistico (Salice Salentino) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Cantieri Teatrali Koreja (Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **NASCA il teatro (Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (23 date nei prossimi sei mesi)
+- **Teatro Politeama Greco (San Cesario di Lecce) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Biblioteca multimediale Chris Cappel (Anzio) – incontri**: dal censimento dei luoghi del 2026-12-07 (25 date nei prossimi sei mesi)
+- **Bibilioteca Lelio Basso (Roma) – incontri**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Fondo Andrea Camilleri (Roma) – incontri**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Sala delle Provincie d'Essai (Roma) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Volarium (Roma) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (18 date nei prossimi sei mesi)
+- **Ambra Multiplex (Velletri) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Mary Poppins (Frascati) – programma**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo del Barocco romano (Albano Laziale) – mostre**: dal censimento dei luoghi del 2026-12-07 (10 date nei prossimi sei mesi)
+- **Museo Storico dell’Aeronautica Militare (Anguillara Sabazia) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Villa dei Quintili (Ciampino) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Museo del Saxofono (Fiumicino) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo civico archeologico Rodolfo Lanciani (Guidonia Montecelio) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo del fiume (Nazzano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **antiquarium comunale di Nettuno (Nettuno) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo Casa Natale (Palestrina) – mostre**: dal censimento dei luoghi del 2026-12-07 (18 date nei prossimi sei mesi)
+- **Museo Geofisico di Rocca di Papa (Rocca di Papa) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Aree Archeologiche di Ostia Antica e Isola Sacra (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Casa di Pirandello (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Chiostro del Bramante (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Cinema Sala Trevi - Alberto Sordi (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Esposizione permanente Fausto delle Chiaie (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Fondazione Roma Museo - Museo del Corso (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Galleria Nazionale d'Arte Moderna e Contemporanea (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Galleria comunale d'arte moderna e contemporanea (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Galleria nazionale d'arte antica di palazzo Corsini (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Lapidario di San Paolo fuori le mura (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **MACRO - Museo d'Arte Contemporanea di Roma (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **MAXXI - Museo nazionale delle arti del XXI secolo (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (37 date nei prossimi sei mesi)
+- **Macri - Museo Ambiente e Crimine (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Musei Capitolini (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo Aristaios (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **Museo Casino Nobile (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Museo Nazionale Etrusco di Villa Giulia (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Museo Pietro Canonica (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo Venanzo Crocetti (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (7 date nei prossimi sei mesi)
+- **Museo dei Frati Cappuccini e Cripta Ossario (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Museo dell'Astronomia e Planetario (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (22 date nei prossimi sei mesi)
+- **Museo di antropologia "Giuseppe Sergi" (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Palazzo Pallavicini Rospigliosi (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Palazzo delle Esposizioni (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (14 date nei prossimi sei mesi)
+- **Technotown (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Villa di Massenzio (Roma) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo civico etrusco romano Prof. G. Bianchini di Trevignano Romano (Trevignano Romano) – mostre**: dal censimento dei luoghi del 2026-12-07 (2 date nei prossimi sei mesi)
+- **Museo civico archeologico "Oreste Nardini" (Velletri) – mostre**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Museo del Giocattolo (Zagarolo) – mostre**: dal censimento dei luoghi del 2026-12-07 (33 date nei prossimi sei mesi)
+- **Orion (Ciampino) – programma**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Olimpo Club (Ladispoli) – programma**: dal censimento dei luoghi del 2026-12-07 (15 date nei prossimi sei mesi)
+- **Molinari Art Center (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (5 date nei prossimi sei mesi)
+- **Teatro dell'Opera di Roma (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (77 date nei prossimi sei mesi)
+- **Teatro del lago Delia Scala (Bracciano) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Teatro Traiano (Civitavecchia) – programma**: dal censimento dei luoghi del 2026-12-07 (12 date nei prossimi sei mesi)
+- **Amici Del Teatro Di Documenti (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (20 date nei prossimi sei mesi)
+- **Auditorium Conciliazione (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
+- **CSOA Forte Prenestino (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Forum Austriaco di Cultura (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Galleria Umberto Mastroianni (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (17 date nei prossimi sei mesi)
+- **Mattatoio (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (8 date nei prossimi sei mesi)
+- **Museo Nazionale Romano - Terme di Diocleziano (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Museo del Teatro Argentina (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (9 date nei prossimi sei mesi)
+- **Museo di Roma in Trastevere (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (21 date nei prossimi sei mesi)
+- **Officine Fotografiche (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (3 date nei prossimi sei mesi)
+- **Oratorio del Gonfalone (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (19 date nei prossimi sei mesi)
+- **Teatro Ambra Jovinelli (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (37 date nei prossimi sei mesi)
+- **Teatro Belli (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (164 date nei prossimi sei mesi)
+- **Teatro Eduardo De Filippo (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (6 date nei prossimi sei mesi)
+- **Teatro Garbatella (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Teatro Golden (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Le Maschere (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (12 date nei prossimi sei mesi)
+- **Teatro Mongiovino (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (16 date nei prossimi sei mesi)
+- **Teatro Nino Manfredi (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (25 date nei prossimi sei mesi)
+- **Teatro Olimpico (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (45 date nei prossimi sei mesi)
+- **Teatro Palladium (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Petrolini (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (22 date nei prossimi sei mesi)
+- **Teatro Quirino (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (20 date nei prossimi sei mesi)
+- **Teatro Salone Margherita (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (4 date nei prossimi sei mesi)
+- **Teatro Sette (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (11 date nei prossimi sei mesi)
+- **Teatro Sistina (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (13 date nei prossimi sei mesi)
+- **Teatro Verde (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (26 date nei prossimi sei mesi)
+- **Teatro de' Servi (Roma) – programma**: dal censimento dei luoghi del 2026-12-07 (30 date nei prossimi sei mesi)
+- **Baia incantata (Valmontone) – programma**: dal censimento dei luoghi del 2026-12-07 (30 date nei prossimi sei mesi)
+- **Biblioteca di Mignanego (Mignanego) – incontri**: dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi)
+- **Biblioteca Giuseppe Di Vittorio (Sant'Olcese) – incontri**: dal censimento dei luoghi del 2026-12-08 (25 date nei prossimi sei mesi)
+- **Sala Diana (Genova) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-08 (32 date nei prossimi sei mesi)
+- **Galleria d'arte moderna di Genova (Bogliasco) – mostre**: dal censimento dei luoghi del 2026-12-08 (16 date nei prossimi sei mesi)
+- **Museo scientifico Sanguineti-Leonardini (Chiavari) – mostre**: dal censimento dei luoghi del 2026-12-08 (13 date nei prossimi sei mesi)
+- **Casa della Resistenza (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (2 date nei prossimi sei mesi)
+- **Museo Emanuele Luzzati (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo Gipsoteca Studio Venzano (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi)
+- **Museo del Jazz Gianni Dagnino - Italian Jazz Institute (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (10 date nei prossimi sei mesi)
+- **Museo nazionale dell'Antartide - Sede di Genova (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (3 date nei prossimi sei mesi)
+- **Palazzo Carrega-Cataldi (Genova) – mostre**: dal censimento dei luoghi del 2026-12-08 (6 date nei prossimi sei mesi)
+- **Musel - Museo Archeologico e della Città di Sestri Levante (Sestri Levante) – mostre**: dal censimento dei luoghi del 2026-12-08 (10 date nei prossimi sei mesi)
+- **Teatro di Cicagna (Cicagna) – programma**: dal censimento dei luoghi del 2026-12-08 (14 date nei prossimi sei mesi)
+- **Cinema Albatros (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (7 date nei prossimi sei mesi)
+- **Museo Contadino della Val Varenna e Archivio Storico (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (3 date nei prossimi sei mesi)
+- **Teatro Akropolis (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (11 date nei prossimi sei mesi)
+- **Teatro Gustavo Modena (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (42 date nei prossimi sei mesi)
+- **Teatro dell'Ortica (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (5 date nei prossimi sei mesi)
+- **teatro dell'Arca (Genova) – programma**: dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi)
+- **Cinema teatro Verdi (Genova) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-08 (32 date nei prossimi sei mesi)

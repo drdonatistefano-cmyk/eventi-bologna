@@ -13,11 +13,26 @@ git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 python3 scripts/versioni.py
 # file delle impronte di tutte le città: solo quelli che esistono (git add si ferma su un file mancante)
-fissi() { for f in versioni.js index.html eventi-presto.js eventi-resto.js milano/versioni.js milano/index.html milano/eventi-presto.js milano/eventi-resto.js ravenna/versioni.js ravenna/index.html ravenna/eventi-presto.js ravenna/eventi-resto.js ferrara/versioni.js ferrara/index.html ferrara/eventi-presto.js ferrara/eventi-resto.js modena/versioni.js modena/index.html modena/eventi-presto.js modena/eventi-resto.js forli-cesena/versioni.js forli-cesena/index.html forli-cesena/eventi-presto.js forli-cesena/eventi-resto.js firenze/versioni.js piacenza/versioni.js reggio-emilia/versioni.js parma/versioni.js torino/versioni.js rimini/versioni.js firenze/index.html piacenza/index.html reggio-emilia/index.html parma/index.html torino/index.html rimini/index.html firenze/eventi-presto.js piacenza/eventi-presto.js reggio-emilia/eventi-presto.js parma/eventi-presto.js torino/eventi-presto.js rimini/eventi-presto.js firenze/eventi-resto.js piacenza/eventi-resto.js reggio-emilia/eventi-resto.js parma/eventi-resto.js torino/eventi-resto.js rimini/eventi-resto.js; do [ -e "$f" ] && echo "$f"; done; }
+fissi() { for f in versioni.js index.html eventi-presto.js eventi-resto.js milano/versioni.js milano/index.html milano/eventi-presto.js milano/eventi-resto.js ravenna/versioni.js ravenna/index.html ravenna/eventi-presto.js ravenna/eventi-resto.js ferrara/versioni.js ferrara/index.html ferrara/eventi-presto.js ferrara/eventi-resto.js modena/versioni.js modena/index.html modena/eventi-presto.js modena/eventi-resto.js forli-cesena/versioni.js forli-cesena/index.html forli-cesena/eventi-presto.js forli-cesena/eventi-resto.js firenze/versioni.js palermo/versioni.js lecce/versioni.js bari/versioni.js genova/versioni.js venezia/versioni.js napoli/versioni.js verona/versioni.js roma/versioni.js piacenza/versioni.js reggio-emilia/versioni.js parma/versioni.js torino/versioni.js rimini/versioni.js firenze/index.html palermo/index.html lecce/index.html bari/index.html genova/index.html venezia/index.html napoli/index.html verona/index.html roma/index.html piacenza/index.html reggio-emilia/index.html parma/index.html torino/index.html rimini/index.html firenze/eventi-presto.js palermo/eventi-presto.js lecce/eventi-presto.js bari/eventi-presto.js genova/eventi-presto.js venezia/eventi-presto.js napoli/eventi-presto.js verona/eventi-presto.js roma/eventi-presto.js piacenza/eventi-presto.js reggio-emilia/eventi-presto.js parma/eventi-presto.js torino/eventi-presto.js rimini/eventi-presto.js firenze/eventi-resto.js palermo/eventi-resto.js lecce/eventi-resto.js bari/eventi-resto.js genova/eventi-resto.js venezia/eventi-resto.js napoli/eventi-resto.js verona/eventi-resto.js roma/eventi-resto.js piacenza/eventi-resto.js reggio-emilia/eventi-resto.js parma/eventi-resto.js torino/eventi-resto.js rimini/eventi-resto.js; do [ -e "$f" ] && echo "$f"; done; }
 # 3/12/2026: solo i file chiesti che esistono. Prima, se uno mancava (dati/incontri_mo.json, _fc, _fi: città senza
 # incontri), «git add» falliva per intero, si aggiungevano solo le impronte e gli incontri restavano fuori: il rebase
 # si rifiutava («unstaged changes») e «Incontri automatici» non salvava più dal 30/11.
 chiesti() { for f in "$@"; do [ -e "$f" ] && echo "$f" || echo "salva.sh: $f non esiste, saltato" >&2; done; }
+# 8/12/2026 (Bari: descrizioni scritte a mano durante il giro perse nel rebase -X theirs): con RIUNISCI (lettura automatica)
+# a ogni tentativo si riparte dal ramo com'è adesso e si rifà l'unione a tre vie, poi si salva. Niente lavoro altrui ricoperto.
+if [ -n "${RIUNISCI:-}" ]; then
+  for i in 1 2 3 4 5; do
+    git fetch -q --depth=50 origin "$RAMO" && git reset -q --hard "origin/$RAMO"
+    eval "$RIUNISCI"
+    python3 scripts/versioni.py
+    git add $(chiesti $(cat /tmp/file_da_salvare.txt)) $(fissi)
+    if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
+    git commit -q -m "$MSG"
+    if git push -q origin "HEAD:$RAMO"; then echo "salvato al tentativo $i (unione a tre vie)"; exit 0; fi
+    sleep $((5 * i))
+  done
+  echo "push non riuscito dopo 5 tentativi"; exit 1
+fi
 git add $(chiesti "$@") $(fissi)
 if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
 git commit -q -m "$MSG"

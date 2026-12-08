@@ -1,0 +1,22 @@
+"""Prova (8/12/2026) di scripts/resa_fonti.py e del salto delle fonti in pausa in scripts/locali_sito.py: 0 eventi per 3 giri
+→ pausa; un giro con eventi → fuori dalla pausa; config() salta le fonti in pausa tranne la prima settimana del mese o con
+TUTTE_LE_FONTI=1; i titoli codificati due volte (Balarm) tornano leggibili."""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import resa_fonti as RF, locali_sito as LS
+D = []
+resa = {"pa": {"Vuota": [{"data": f"2026-12-0{i}", "sul_sito": 0, "secondi": 9, "esito": "ok"} for i in range(1, 4)],
+               "Piena": [{"data": "2026-12-01", "sul_sito": 0, "secondi": 3, "esito": "ok"}, {"data": "2026-12-02", "sul_sito": 0, "secondi": 3, "esito": "ok"},
+                         {"data": "2026-12-03", "sul_sito": 5, "secondi": 3, "esito": "ok"}],
+               "Nuova": [{"data": "2026-12-03", "sul_sito": 0, "secondi": 3, "esito": "ok"}]}}
+p = RF.in_pausa(resa)
+if p != {"pa": ["Vuota"]}: D.append(f"pausa: {p}")
+if "1 in pausa" not in RF.riassunto(resa, p): D.append("riassunto")
+t, _ = LS.pulisci_titolo("&amp;quot;Himera.&amp;#x20;Dalle&amp;#x20;ceneri&amp;quot;")
+if t != '"Himera. Dalle ceneri"': D.append(f"titolo: {t!r}")
+src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "locali_sito.py"), encoding="utf-8").read()
+if "fonti_in_pausa.json" not in src or "TUTTE_LE_FONTI" not in src or "day <= 7" not in src: D.append("config non salta le fonti in pausa")
+src2 = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "resa_fonti.py"), encoding="utf-8").read()
+if '["data"][:10] == data[:10]' not in src2: D.append("più giri nello stesso giorno contano come giri diversi")
+for x in D: print("FALLITA", x)
+print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

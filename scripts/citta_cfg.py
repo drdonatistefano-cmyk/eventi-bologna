@@ -249,6 +249,86 @@ CITTA = {
                   "borgonovo": "Borgonovo Val Tidone", "nibbiano": "Alta Val Tidone", "pecorara": "Alta Val Tidone", "caminata": "Alta Val Tidone",
                   "grazzano visconti": "Vigolzone", "lugagnano": "Lugagnano Val d'Arda"},
     },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "rm": {
+        "cartella": "roma", "nome": "Roma", "minimo": 5,
+        "dice": "", "arte": "roma", "tm": "Roma", "movieplayer": "roma", "mymovies": "roma", "techno": "rome",
+        "zone": {
+            "Roma": ["Roma"],
+            "Provincia": ["Affile", "Agosta", "Albano Laziale", "Allumiere", "Anguillara Sabazia", "Anticoli Corrado", "Anzio", "Arcinazzo Romano", "Ardea", "Ariccia", "Arsoli", "Artena", "Bellegra", "Bracciano", "Camerata Nuova", "Campagnano di Roma", "Canale Monterano", "Canterano", "Capena", "Capranica Prenestina", "Carpineto Romano", "Casape", "Castel Gandolfo", "Castel Madama", "Castel San Pietro Romano", "Castelnuovo di Porto", "Cave", "Cerreto Laziale", "Cervara di Roma", "Cerveteri", "Ciampino", "Ciciliano", "Cineto Romano", "Civitavecchia", "Civitella San Paolo", "Colleferro", "Colonna", "Fiano Romano", "Filacciano", "Fiumicino", "Fonte Nuova", "Formello", "Frascati", "Gallicano nel Lazio", "Gavignano", "Genazzano", "Genzano di Roma", "Gerano", "Gorga", "Grottaferrata", "Guidonia Montecelio", "Jenne", "Labico", "Ladispoli", "Lanuvio", "Lariano", "Licenza", "Magliano Romano", "Mandela", "Manziana", "Marano Equo", "Marcellina", "Marino", "Mazzano Romano", "Mentana", "Monte Compatri", "Monte Porzio Catone", "Monteflavio", "Montelanico", "Montelibretti", "Monterotondo", "Montorio Romano", "Moricone", "Morlupo", "Nazzano", "Nemi", "Nerola", "Nettuno", "Olevano Romano", "Palestrina", "Palombara Sabina", "Percile", "Pisoniano", "Poli", "Pomezia", "Ponzano Romano", "Riano", "Rignano Flaminio", "Riofreddo", "Rocca Canterano", "Rocca Priora", "Rocca Santo Stefano", "Rocca di Cave", "Rocca di Papa", "Roccagiovine", "Roiate", "Roviano", "Sacrofano", "Sambuci", "San Cesareo", "San Gregorio da Sassola", "San Polo dei Cavalieri", "San Vito Romano", "Sant'Angelo Romano", "Sant'Oreste", "Santa Marinella", "Saracinesco", "Segni", "Subiaco", "Tivoli", "Tolfa", "Torrita Tiberina", "Trevignano Romano", "Vallepietra", "Vallinfreda", "Valmontone", "Velletri", "Vicovaro", "Vivaro Romano", "Zagarolo"],
+        },
+        "alias": {"roma (rm)": "Roma"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "vr": {
+        "cartella": "verona", "nome": "Verona", "minimo": 5,
+        "dice": "", "arte": "verona", "tm": "Verona", "movieplayer": "verona", "mymovies": "verona", "techno": "verona",
+        "zone": {
+            "Verona": ["Verona"],
+            "Provincia": ["Affi", "Albaredo d'Adige", "Angiari", "Arcole", "Badia Calavena", "Bardolino", "Belfiore", "Bevilacqua", "Bonavigo", "Boschi Sant'Anna", "Bosco Chiesanuova", "Bovolone", "Brentino Belluno", "Brenzone sul Garda", "Bussolengo", "Buttapietra", "Caldiero", "Caprino Veronese", "Casaleone", "Castagnaro", "Castel d'Azzano", "Castelnuovo del Garda", "Cavaion Veronese", "Cazzano di Tramigna", "Cerea", "Cerro Veronese", "Cologna Veneta", "Colognola ai Colli", "Concamarise", "Costermano sul Garda", "Dolcè", "Erbezzo", "Erbè", "Ferrara di Monte Baldo", "Fumane", "Garda", "Gazzo Veronese", "Grezzana", "Illasi", "Isola Rizza", "Isola della Scala", "Lavagno", "Lazise", "Legnago", "Malcesine", "Marano di Valpolicella", "Mezzane di Sotto", "Minerbe", "Montecchia di Crosara", "Monteforte d'Alpone", "Mozzecane", "Negrar di Valpolicella", "Nogara", "Nogarole Rocca", "Oppeano", "Palù", "Pastrengo", "Pescantina", "Peschiera del Garda", "Povegliano Veronese", "Pressana", "Rivoli Veronese", "Ronco all'Adige", "Roncà", "Roverchiara", "Roveredo di Guà", "Roverè Veronese", "Salizzole", "San Bonifacio", "San Giovanni Ilarione", "San Giovanni Lupatoto", "San Martino Buon Albergo", "San Mauro di Saline", "San Pietro di Morubio", "San Pietro in Cariano", "San Zeno di Montagna", "Sanguinetto", "Sant'Ambrogio di Valpolicella", "Sant'Anna d'Alfaedo", "Selva di Progno", "Soave", "Sommacampagna", "Sona", "Sorgà", "Terrazzo", "Torri del Benaco", "Tregnago", "Trevenzuolo", "Valeggio sul Mincio", "Velo Veronese", "Veronella", "Vestenanova", "Vigasio", "Villa Bartolomea", "Villafranca di Verona", "Zevio", "Zimella"],
+        },
+        "alias": {"verona (vr)": "Verona"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "na": {
+        "cartella": "napoli", "nome": "Napoli", "minimo": 5,
+        "dice": "", "arte": "napoli", "tm": "Napoli", "movieplayer": "napoli", "mymovies": "napoli", "techno": "naples",
+        "zone": {
+            "Napoli": ["Napoli"],
+            "Provincia": ["Acerra", "Afragola", "Agerola", "Anacapri", "Arzano", "Bacoli", "Barano d'Ischia", "Boscoreale", "Boscotrecase", "Brusciano", "Caivano", "Calvizzano", "Camposano", "Capri", "Carbonara di Nola", "Cardito", "Casalnuovo di Napoli", "Casamarciano", "Casamicciola Terme", "Casandrino", "Casavatore", "Casola di Napoli", "Casoria", "Castellammare di Stabia", "Castello di Cisterna", "Cercola", "Cicciano", "Cimitile", "Comiziano", "Crispano", "Ercolano", "Forio", "Frattamaggiore", "Frattaminore", "Giugliano in Campania", "Gragnano", "Grumo Nevano", "Ischia", "Lacco Ameno", "Lettere", "Liveri", "Marano di Napoli", "Mariglianella", "Marigliano", "Massa Lubrense", "Massa di Somma", "Melito di Napoli", "Meta", "Monte di Procida", "Mugnano di Napoli", "Nola", "Ottaviano", "Palma Campania", "Piano di Sorrento", "Pimonte", "Poggiomarino", "Pollena Trocchia", "Pomigliano d'Arco", "Pompei", "Portici", "Pozzuoli", "Procida", "Qualiano", "Quarto", "Roccarainola", "San Gennaro Vesuviano", "San Giorgio a Cremano", "San Giuseppe Vesuviano", "San Paolo Bel Sito", "San Sebastiano al Vesuvio", "San Vitaliano", "Sant'Agnello", "Sant'Anastasia", "Sant'Antimo", "Sant'Antonio Abate", "Santa Maria la Carità", "Saviano", "Scisciano", "Serrara Fontana", "Somma Vesuviana", "Sorrento", "Striano", "Terzigno", "Torre Annunziata", "Torre del Greco", "Trecase", "Tufino", "Vico Equense", "Villaricca", "Visciano", "Volla"],
+        },
+        "alias": {"napoli (na)": "Napoli"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ve": {
+        "cartella": "venezia", "nome": "Venezia", "minimo": 5,
+        "dice": "", "arte": "venezia", "tm": "Venezia", "movieplayer": "venezia", "mymovies": "venezia", "techno": "venice",
+        "zone": {
+            "Venezia": ["Venezia"],
+            "Provincia": ["Annone Veneto", "Campagna Lupia", "Campolongo Maggiore", "Camponogara", "Caorle", "Cavallino-Treporti", "Cavarzere", "Ceggia", "Chioggia", "Cinto Caomaggiore", "Cona", "Concordia Sagittaria", "Dolo", "Eraclea", "Fiesso d'Artico", "Fossalta di Piave", "Fossalta di Portogruaro", "Fossò", "Gruaro", "Jesolo", "Marcon", "Martellago", "Meolo", "Mira", "Mirano", "Musile di Piave", "Noale", "Noventa di Piave", "Pianiga", "Portogruaro", "Pramaggiore", "Quarto d'Altino", "Salzano", "San Donà di Piave", "San Michele al Tagliamento", "San Stino di Livenza", "Santa Maria di Sala", "Scorzè", "Spinea", "Stra", "Teglio Veneto", "Torre di Mosto", "Vigonovo"],
+        },
+        "alias": {"venezia (ve)": "Venezia"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ge": {
+        "cartella": "genova", "nome": "Genova", "minimo": 5,
+        "dice": "", "arte": "genova", "tm": "Genova", "movieplayer": "genova", "mymovies": "genova", "techno": "genoa",
+        "zone": {
+            "Genova": ["Genova"],
+            "Provincia": ["Arenzano", "Avegno", "Bargagli", "Bogliasco", "Borzonasca", "Busalla", "Camogli", "Campo Ligure", "Campomorone", "Carasco", "Casarza Ligure", "Casella", "Castiglione Chiavarese", "Ceranesi", "Chiavari", "Cicagna", "Cogoleto", "Cogorno", "Coreglia Ligure", "Crocefieschi", "Davagna", "Fascia", "Favale di Malvaro", "Fontanigorda", "Gorreto", "Isola del Cantone", "Lavagna", "Leivi", "Lorsica", "Lumarzo", "Masone", "Mele", "Mezzanego", "Mignanego", "Moconesi", "Moneglia", "Montebruno", "Montoggio", "Ne", "Neirone", "Orero", "Pieve Ligure", "Portofino", "Propata", "Rapallo", "Recco", "Rezzoaglio", "Ronco Scrivia", "Rondanina", "Rossiglione", "Rovegno", "San Colombano Certenoli", "Sant'Olcese", "Santa Margherita Ligure", "Santo Stefano d'Aveto", "Savignone", "Serra Riccò", "Sestri Levante", "Sori", "Tiglieto", "Torriglia", "Tribogna", "Uscio", "Valbrevenna", "Vobbia", "Zoagli"],
+        },
+        "alias": {"genova (ge)": "Genova"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "ba": {
+        "cartella": "bari", "nome": "Bari", "minimo": 5,
+        "dice": "", "arte": "bari", "tm": "Bari", "movieplayer": "bari", "mymovies": "bari", "techno": "bari",
+        "zone": {
+            "Bari": ["Bari"],
+            "Provincia": ["Acquaviva delle Fonti", "Adelfia", "Alberobello", "Altamura", "Binetto", "Bitetto", "Bitonto", "Bitritto", "Capurso", "Casamassima", "Cassano delle Murge", "Castellana Grotte", "Cellamare", "Conversano", "Corato", "Gioia del Colle", "Giovinazzo", "Gravina in Puglia", "Grumo Appula", "Locorotondo", "Modugno", "Mola di Bari", "Molfetta", "Monopoli", "Noci", "Noicattaro", "Palo del Colle", "Poggiorsini", "Polignano a Mare", "Putignano", "Rutigliano", "Ruvo di Puglia", "Sammichele di Bari", "Sannicandro di Bari", "Santeramo in Colle", "Terlizzi", "Toritto", "Triggiano", "Turi", "Valenzano"],
+        },
+        "alias": {"bari (ba)": "Bari"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "le": {
+        "cartella": "lecce", "nome": "Lecce", "minimo": 5,
+        "dice": "", "arte": "lecce", "tm": "Lecce", "movieplayer": "lecce", "mymovies": "lecce", "techno": "lecce",
+        "zone": {
+            "Lecce": ["Lecce"],
+            "Provincia": ["Alessano", "Alezio", "Alliste", "Andrano", "Aradeo", "Arnesano", "Bagnolo del Salento", "Botrugno", "Calimera", "Campi Salentina", "Cannole", "Caprarica di Lecce", "Carmiano", "Carpignano Salentino", "Casarano", "Castri di Lecce", "Castrignano de' Greci", "Castrignano del Capo", "Castro", "Cavallino", "Collepasso", "Copertino", "Corigliano d'Otranto", "Corsano", "Cursi", "Cutrofiano", "Diso", "Gagliano del Capo", "Galatina", "Galatone", "Gallipoli", "Giuggianello", "Giurdignano", "Guagnano", "Lequile", "Leverano", "Lizzanello", "Maglie", "Martano", "Martignano", "Matino", "Melendugno", "Melissano", "Melpignano", "Miggiano", "Minervino di Lecce", "Monteroni di Lecce", "Montesano Salentino", "Morciano di Leuca", "Muro Leccese", "Nardò", "Neviano", "Nociglia", "Novoli", "Ortelle", "Otranto", "Palmariggi", "Parabita", "Patù", "Poggiardo", "Porto Cesareo", "Presicce-Acquarica", "Racale", "Ruffano", "Salice Salentino", "Salve", "San Cassiano", "San Cesario di Lecce", "San Donato di Lecce", "San Pietro in Lama", "Sanarica", "Sannicola", "Santa Cesarea Terme", "Scorrano", "Seclì", "Sogliano Cavour", "Soleto", "Specchia", "Spongano", "Squinzano", "Sternatia", "Supersano", "Surano", "Surbo", "Taurisano", "Taviano", "Tiggiano", "Trepuzzi", "Tricase", "Tuglie", "Ugento", "Uggiano la Chiesa", "Veglie", "Vernole", "Zollino"],
+        },
+        "alias": {"lecce (le)": "Lecce"},
+    },
+    # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
+    "pa": {
+        "cartella": "palermo", "nome": "Palermo", "minimo": 5,
+        "dice": "", "arte": "palermo", "tm": "Palermo", "movieplayer": "palermo", "mymovies": "palermo", "techno": "palermo",
+        "zone": {
+            "Palermo": ["Palermo"],
+            "Provincia": ["Alia", "Alimena", "Aliminusa", "Altavilla Milicia", "Altofonte", "Bagheria", "Balestrate", "Baucina", "Belmonte Mezzagno", "Bisacquino", "Blufi", "Bolognetta", "Bompietro", "Borgetto", "Caccamo", "Caltavuturo", "Campofelice di Fitalia", "Campofelice di Roccella", "Campofiorito", "Camporeale", "Capaci", "Carini", "Castelbuono", "Casteldaccia", "Castellana Sicula", "Castronovo di Sicilia", "Cefalà Diana", "Cefalù", "Cerda", "Chiusa Sclafani", "Ciminna", "Cinisi", "Collesano", "Contessa Entellina", "Corleone", "Ficarazzi", "Gangi", "Geraci Siculo", "Giardinello", "Giuliana", "Godrano", "Gratteri", "Isnello", "Isola delle Femmine", "Lascari", "Lercara Friddi", "Marineo", "Mezzojuso", "Misilmeri", "Monreale", "Montelepre", "Montemaggiore Belsito", "Palazzo Adriano", "Partinico", "Petralia Soprana", "Petralia Sottana", "Piana degli Albanesi", "Polizzi Generosa", "Pollina", "Prizzi", "Roccamena", "Roccapalumba", "San Cipirello", "San Giuseppe Jato", "San Mauro Castelverde", "Santa Cristina Gela", "Santa Flavia", "Sciara", "Scillato", "Sclafani Bagni", "Termini Imerese", "Terrasini", "Torretta", "Trabia", "Trappeto", "Ustica", "Valledolmo", "Ventimiglia di Sicilia", "Vicari", "Villabate", "Villafrati"],
+        },
+        "alias": {"palermo (pa)": "Palermo"},
+    },
 }
 
 

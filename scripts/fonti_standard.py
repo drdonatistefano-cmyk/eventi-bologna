@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Fonti standard di ogni provincia (8/12/2026, Stefano: «le impostazioni di ricerca degli eventi, spettacoli e quant'altro
+siano omogenee, plug and play ogni volta che si aggiunge una provincia»).
+Ogni provincia ha le stesse fonti di base in dati/locali_sito.json:
+  - Il Tacco di Bacco: concerti, spettacoli, classica, vita notturna, jazz, cabaret, danza, musical (le mostre del Tacco le
+    legge tacco_mostre in scripts/eventi_auto.py per ogni città che ha il Tacco);
+  - Xceed: serate e club (pagine degli eventi, JSON-LD).
+Il nome della città negli indirizzi è il capoluogo in minuscolo (eccezioni e fonti assenti in dati/fonti_standard.json).
+Le voci esistenti non si toccano; si aggiungono solo quelle che mancano. Lo chiama scripts/nuova_provincia.py.
+uso: python3 scripts/fonti_standard.py [sigle…] [--prova]   (senza sigle: tutte le province di scripts/citta_cfg.py)"""
+import json, os, re, sys, unicodedata
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(R, "scripts"))
+import citta_cfg as CC
+LOC, STD = os.path.join(R, "dati", "locali_sito.json"), os.path.join(R, "dati", "fonti_standard.json")
+ESC = "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra"
+TACCO = [("concerti", {"misto": True}), ("spettacoli", {"genere": "Teatro"}), ("classica-lirica-sinfonica", {"genere": "Classica"}),
+         ("nightlife", {"genere": "Serate e club"}), ("jazz", {"genere": "Jazz"}), ("cabaret", {"genere": "Teatro", "tipo": "Comicità"}),
+         ("danza", {"genere": "Teatro", "tipo": "Danza"}), ("musical", {"genere": "Teatro", "tipo": "Musical"})]
+
+
+def slugify(s):
+    s = unicodedata.normalize("NFD", s.lower()); s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def slug(sigla, quale, cfg):
+    o = (cfg.get("slug") or {}).get(sigla, {}).get(quale)
+    if o: return o
+    nome = CC.TUTTE[sigla][0]
+    return slugify(nome.split("-")[0])
+
+
+def voci(sigla, cfg):
+    senza = set((cfg.get("senza") or {}).get(sigla, []))
+    out = []
+    if "tacco" not in senza:
+        t = slug(sigla, "tacco", cfg)
+        for cat, x in TACCO:
+            e = {"nome": f"Il Tacco di Bacco – {cat}", "comune": "", "citta": sigla, "metodo": "jsonld", "url": f"https://iltaccodibacco.it/{t}/{cat}/",
+                 "luogo_da_evento": True, "titolo_dopo_barra": True, "escludi": ESC, "standard": True}
+            e.update(x); out.append(e)
+    if "xceed" not in senza:
+        x = slug(sigla, "xceed", cfg)
+        out.append({"nome": "Xceed – serate e club", "comune": "", "citta": sigla, "metodo": "elenco", "url": f"https://xceed.me/it/{x}/events",
+                    "link": f"/it/{x}/event/", "max": 80, "luogo_da_evento": True, "standard": True,
+                    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"})
+    return out
+
+
+def mancanti(sigla, L, cfg):
+    have = {e["nome"] for e in L.get(sigla, [])}
+    return [e for e in voci(sigla, cfg) if e["nome"] not in have]
+
+
+def applica(sigle=None, prova=False):
+    L = json.load(open(LOC, encoding="utf-8")); cfg = json.load(open(STD, encoding="utf-8"))
+    sigle = sigle or list(CC.TUTTE)
+    agg = {}
+    for s in sigle:
+        m = mancanti(s, L, cfg)
+        if m: agg[s] = len(m); L.setdefault(s, []).extend(m)
+    if not prova: json.dump(L, open(LOC, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return agg
+
+
+if __name__ == "__main__":
+    a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    r = applica(a or None, prova="--prova" in sys.argv)
+    print("Fonti standard aggiunte:", r or "nessuna (tutte le province sono già complete)")

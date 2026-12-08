@@ -8,6 +8,9 @@ Prove: prova_verifica.py.
 """
 import glob, json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import testi as _TX
+
 GENERICHE = [
     r"^Concerto\.?$",
     r"^Concerto dal vivo\.?$",
@@ -16,13 +19,21 @@ GENERICHE = [
     r"^Serata nel club ",
     r"^(Spettacolo|Prosa|Comicità|Musical|Danza|Family|Teatro|Opera)\.?$",
     r"^(Spettacolo|Prosa|Comicità|Musical|Danza|Family|Teatro|Opera) (al |all'|alla |allo )",
+    # 8/12/2026 (Stefano: «fallo bene»): frasi che non descrivono niente, prese dai siti delle agende
+    r"(?i)^\W*\d{1,2}\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+\d{1,2}[:.]\d{2}\b",   # «10 Dicembre 18:00 Sala Onu…»
+    r"(?i)^\W*(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+\d{1,2}\s+\w+\s+start ore",
+    r"(?i)^(area city|program\b|doors open|tickets)",
+    r"(?i)\bh\.$",
+    r"(?i)^torna nei teatri italiani uno degli spettacoli più amati",
+    r"(?i)^annunciati nuovi (concerti|appuntamenti)",
 ]
 SOGLIA_ERRORE = 0.02
 
 
 def generica(testo):
     t = (testo or "").strip()
-    return not t or any(re.search(p, t) for p in GENERICHE)
+    # 8/12/2026: un testo copiato in inglese o spagnolo vale come generico (va scritto in italiano)
+    return not t or any(re.search(p, t) for p in GENERICHE) or not _TX.italiano(t)
 
 
 def generiche(eventi):

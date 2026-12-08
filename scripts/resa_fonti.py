@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Resa delle fonti (8/12/2026, Stefano: «le ricerche del lunedì siano sempre a costo basso e super efficaci»).
+Dopo ogni giro della lettura automatica legge dati/auto_<sigla>.json (fonti → «siti dei locali») e tiene in
+dati/resa_fonti.json gli ultimi 8 giri di ogni fonte: eventi sul sito e secondi spesi. Una fonte che ha dato 0 eventi negli
+ultimi 3 giri va in dati/fonti_in_pausa.json e il giro normale la salta (scripts/locali_sito.py, config()). Nella prima
+settimana di ogni mese le fonti in pausa si rileggono tutte: chi torna a dare eventi esce da sola dalla pausa.
+Stampa il riassunto: fonti attive, in pausa, secondi risparmiati.
+uso: python3 scripts/resa_fonti.py [sigle…]   (senza sigle: tutte quelle con dati/auto_<sigla>.json)"""
+import datetime, glob, json, os, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RESA, PAUSA = os.path.join(R, "dati", "resa_fonti.json"), os.path.join(R, "dati", "fonti_in_pausa.json")
+GIRI, VUOTI = 8, 3
+
+
+def carica(p, vuoto):
+    try: return json.load(open(p, encoding="utf-8"))
+    except Exception: return vuoto
+
+
+def aggiorna(sigle, resa, oggi):
+    for s in sigle:
+        a = carica(os.path.join(R, "dati", f"auto_{s}.json"), {})
+        rep = (a.get("fonti") or {}).get("siti dei locali") or {}
+        data = a.get("data") or oggi
+        for nome, v in rep.items():
+            nome = nome.replace(" (2)", "")
+            st = resa.setdefault(s, {}).setdefault(nome, [])
+            if st and st[-1]["data"][:10] == data[:10]: st.pop()   # 8/12/2026: un giro al giorno (le prove ripetute non contano)
+            st.append({"data": data, "sul_sito": int(v.get("sul_sito") or 0), "secondi": int(v.get("secondi") or 0), "esito": str(v.get("esito", ""))[:40]})
+            del st[:-GIRI]
+    return resa
+
+
+def in_pausa(resa):
+    pausa = {}
+    for s, fonti in resa.items():
+        for nome, st in fonti.items():
+            if len(st) >= VUOTI and all(x["sul_sito"] == 0 for x in st[-VUOTI:]):
+                pausa.setdefault(s, []).append(nome)
+    return {s: sorted(v) for s, v in pausa.items()}
+
+
+def riassunto(resa, pausa):
+    tot = sum(len(f) for f in resa.values()); np = sum(len(v) for v in pausa.values())
+    sec = sum(st[-1]["secondi"] for s, v in pausa.items() for n in v for st in [resa[s][n]])
+    return f"Resa delle fonti: {tot} fonti seguite, {tot - np} attive, {np} in pausa (0 eventi negli ultimi {VUOTI} giri), circa {sec} secondi risparmiati a giro"
+
+
+if __name__ == "__main__":
+    oggi = datetime.date.today().isoformat()
+    sigle = sys.argv[1:] or sorted(os.path.basename(p)[5:7] for p in glob.glob(os.path.join(R, "dati", "auto_??.json")))
+    resa = aggiorna(sigle, carica(RESA, {}), oggi)
+    pausa = in_pausa(resa)
+    json.dump(resa, open(RESA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(pausa, open(PAUSA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(riassunto(resa, pausa))

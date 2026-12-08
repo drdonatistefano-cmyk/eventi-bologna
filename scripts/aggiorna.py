@@ -13,6 +13,7 @@ Se trova errori NON scrive nulla e termina con codice 1: correggi e rilancia.
 import json, os, re, sys, datetime, unicodedata, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import protagonisti as _P
+import testi as _TX   # 8/12/2026: descrizioni chiuse a fine frase e controllo della lingua
 import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «date»)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
@@ -124,6 +125,7 @@ def mostre(src, oggi, out):
             m[k] = v
         if m.get("biglietti"): m["biglietti_tipo"] = m.get("biglietti_tipo") if m.get("biglietti_tipo") in ("Acquista", "Biglietteria") else "Acquista"
         else: m["biglietti_tipo"] = ""
+        m["descrizione"] = _TX.chiudi(m.get("descrizione"))   # 8/12/2026: mai a metà frase (scripts/testi.py)
         if not m.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         for k in CAMPI_M: m.setdefault(k, "")
         ok.append({k: m[k] for k in CAMPI_M})
@@ -202,6 +204,7 @@ def main():
             e["biglietti"] += "#calendar-start=" + e["data"][:7]
         if e.get("biglietti_tipo") not in BIG: e["biglietti_tipo"] = "Info" if e.get("biglietti") else ""
         if not e.get("biglietti"): e["biglietti_tipo"] = ""
+        e["descrizione"] = _TX.chiudi(e.get("descrizione"))   # 8/12/2026: mai a metà frase, niente dati grezzi (scripts/testi.py)
         if not e.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")

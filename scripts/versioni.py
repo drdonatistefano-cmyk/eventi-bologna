@@ -28,6 +28,16 @@ def impronta(percorso):
         return hashlib.sha256(f.read()).hexdigest()[:10]
 
 
+NON_IN_PAGINA = ("disp_verificata",)   # campi che la pagina non usa mai
+
+
+def per_pagina(e):
+    """l'evento come serve alla pagina: senza campi vuoti e senza quelli che la pagina non legge"""
+    if not isinstance(e, dict):
+        return e
+    return {k: v for k, v in e.items() if v not in ("", None, [], {}) and k not in NON_IN_PAGINA}
+
+
 def dividi_eventi(d):
     """18/11/2026: eventi.js resta il file vero (lo scrivono i flussi e il giro del lunedì). Da lì si ricavano
     eventi-presto.js (quello che si vede nei prossimi 14 giorni, arriva all'apertura) ed eventi-resto.js (tutto il
@@ -50,6 +60,9 @@ def dividi_eventi(d):
     presto = [e for e in tutti if isinstance(e, dict) and (e.get("data") or "") <= b and (e.get("fino") or e.get("data") or "") >= a]
     ids = {id(e) for e in presto}
     resto = [e for e in tutti if id(e) not in ids]
+    # 8/12/2026 (Stefano: «velocizza il sito»): nei due file per la pagina niente campi vuoti (l'11% del file) né campi che la
+    # pagina non legge; la pagina li legge sempre con un valore di riserva (e.rassegna||""). eventi.js resta intero.
+    presto, resto = [per_pagina(e) for e in presto], [per_pagina(e) for e in resto]
     testa = {k: v for k, v in dati.items() if k != "eventi"}
     uscite = {
         "eventi-presto.js": "window.EVENTI_DATA=" + json.dumps({**testa, "parziale": True, "fino_a": b, "eventi": presto},
