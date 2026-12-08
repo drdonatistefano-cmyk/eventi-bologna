@@ -29,5 +29,7 @@ if s.count('PROTO_FILTRI()&&k.indexOf("mese:")===0') != 1: D.append("striscia Qu
 if 'F.classList.toggle("fx2",PROTO_FILTRI())' not in s or ".filtrif.fx2>div{" not in s or "function disegnaX2" not in s: D.append("foglio dei filtri in chiave futuristica mancante")
 if 'MODO_FILTRI=FILTRI_PAR||"airbnb"' not in s: D.append("il modello Airbnb non è quello normale")
 if 'i<6||sel.indexOf(g)>=0' not in s: D.append("generi dei film non ridotti")
+if 'incorso:"In corso",oggi:"Oggi"' not in s or 'if(q==="incorso")return statoOra(x,new Date())==="ora"' not in s: D.append("manca «In corso» prima di «Oggi»")
+if '"Altri mesi ▾"' not in s: D.append("manca «Altri mesi» nella striscia")
 for x in D: print("FALLITA", x)
 print("prova_filtri_icone:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

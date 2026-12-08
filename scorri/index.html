@@ -1018,7 +1018,7 @@ function elencoSale(x){return saleAnteprima(x)}
 var MESI=(function(){var o={},d=new Date(OGGI.getFullYear(),OGGI.getMonth(),1);for(var i=0;i<5;i++){var k="mese:"+d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");
   var n=d.toLocaleDateString("it-IT",{month:"long"});o[k]=n.charAt(0).toUpperCase()+n.slice(1)+(d.getFullYear()!==OGGI.getFullYear()?" "+d.getFullYear():"");d=new Date(d.getFullYear(),d.getMonth()+1,1)}return o})();
 function meseDa(q){var m=/^mese:(\d{4})-(\d{2})$/.exec(q);if(!m)return null;var a=m[1]+"-"+m[2]+"-01",ul=new Date(+m[1],+m[2],0).getDate();return [a<oggi?oggi:a,m[1]+"-"+m[2]+"-"+String(ul).padStart(2,"0")]}
-var QUANDO=Object.assign({oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI,{tutto:"Tutto"});
+var QUANDO=Object.assign({incorso:"In corso",oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI,{tutto:"Tutto"});
 var QUANDO_M=Object.assign({oggi:"Aperte oggi",weekend:"Weekend",ultimi:"Ultimi giorni",arrivo:"In arrivo"},MESI,{tutto:"Tutte"});
 function quandoDi(){return stato.sez==="m"?QUANDO_M:QUANDO}
 /* i sottomenu dei filtri, gli stessi della guida, sezione per sezione */
@@ -1031,6 +1031,7 @@ var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"]
  c:[["genereFilm","Genere del film"],["sala","Tipo di sala"],["dove","Dove"],["luogo","Cinema"],["lingua","Lingua"]]};
 function valori(x,campo){var v=x.f&&x.f[campo];return Array.isArray(v)?v:(v?[v]:[])}
 function nelPeriodo(x,q){
+  if(q==="incorso")return statoOra(x,new Date())==="ora";   // 8/12/2026 20:17 (Stefano): «In corso» prima di «Oggi»: cominciato da meno di 2 ore e mezza
   var a=x.inizio,b=x.fine,mm=meseDa(q);
   if(mm){if(x.sez==="c")return Object.keys(x.giorni||{}).some(function(d){return d>=mm[0]&&d<=mm[1]});return b>=oggi&&a<=mm[1]&&b>=mm[0]}
   if(x.sez==="c"){var g=Object.keys(x.giorni||{});if(q==="oggi")return g.indexOf(oggi)>=0||(x.orariOggi||[]).length>0;
@@ -1103,6 +1104,7 @@ var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
 function iconaFiltro(t){for(var i=0;i<GI.length;i++)if(GI[i][0].test(t))return GI[i][1];return 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'}
 var PAL_F=["--rock","--pop","--jazz","--classica","--teatro","--club","--mostra","--confer","--libri","--basket","--calcio","--cinema"];
 function coloreFiltro(g,sez){if(GC[g])return col(g,sez);var h=0;for(var i=0;i<g.length;i++)h=(h*31+g.charCodeAt(i))%9973;return CSS.getPropertyValue(PAL_F[h%PAL_F.length]).trim()||col(g,sez)}
+var MESI_APERTI=false;
 function PROTO_FILTRI(){return MODO_FILTRI==="airbnb"||MODO_FILTRI==="compatto"}
 function conIcona(t,n,c){if(MODO_FILTRI!=="airbnb"&&MODO_FILTRI!=="compatto")return null;c=/^#[0-9a-f]{6}$/i.test(c||"")?c:"#231d18";
   return '<i class="gw" style="--c:'+c+';background:'+c+'1f;color:'+c+'"><svg viewBox="0 0 24 24" class="gi" aria-hidden="true"><path d="'+iconaFiltro(t)+'"/></svg>'+(n==null?"":"<small>"+n+"</small>")+'</i><span>'+esc(t)+'</span>'}
@@ -1111,7 +1113,13 @@ function disegnaFiltri(){
   el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
   function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
   var Q=quandoDi();if(!Q[stato.quando])stato.quando="oggi";
-  Object.keys(Q).forEach(function(k){if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&stato.quando!==k&&k!==Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0})[0])return;chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
+  var mesiQ=Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0});
+  Object.keys(Q).forEach(function(k){
+    if(k==="tutto"&&PROTO_FILTRI()&&mesiQ.length>1)   // 8/12/2026 20:17 (Stefano: «nel menu metterei anche la selezione dei mesi»): «Altri mesi» apre tutti i mesi nella striscia
+      chip(T,MESI_APERTI?"Meno mesi ▴":"Altri mesi ▾",false,function(){MESI_APERTI=!MESI_APERTI;disegnaFiltri()},"mese");
+    if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&!MESI_APERTI&&stato.quando!==k&&k!==mesiQ[0])return;
+    if(k==="incorso"&&stato.quando!==k){var ora=new Date();if(!((D[stato.citta]&&D[stato.citta][stato.sez])||[]).some(function(x){return statoOra(x,ora)==="ora"}))return}   // niente in corso: il tasto non compare
+    chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
   var on=T.querySelector(".on");if(on)setTimeout(function(){on.scrollIntoView({inline:"center",block:"nearest"})},0);
   var n=nFiltri();chip(el,'<svg viewBox="0 0 24 24" class="ics"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtri'+(n?' <small class="nb">'+n+"</small>":""),n>0,apriFiltri,"filtrib");
   var campo=GRUPPI[stato.sez][0][0],conta={};
