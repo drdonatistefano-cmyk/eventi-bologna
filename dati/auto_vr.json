@@ -1,16 +1,36 @@
 {
  "aggiunti": [
-  "mostra 2026-11-21→2027-01-10 Photography changes everything – Centro Internazionale di Fotografia – Scavi Scaligeri (arte.it)",
-  "mostra 2026-10-31→2027-01-31 La Venere di Tiziano e il Rinascimento musicale. Musica per gli Occhi dal Museo del Prado alla Città di Verona – Museo di Castelvecchio (arte.it)",
-  "2026-12-28 ABBAdream – Teatro Nuovo (Il Tacco di Bacco – concerti)"
+  "2026-01-17 Visita guidata a teatro – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-12-12 Aspettando Beethoven – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-12-12 Black Swan – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-12-12 Calendario Spettacoli – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-12-12 Musei in musica: i concerti da camera di Fondazione Arena – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-12-13 Il Lago dei Cigni – Teatro Filarmonico (Teatro Filarmonico)",
+  "2027-01-17 Spettacoli in programma 2027 – Teatro Filarmonico (Teatro Filarmonico)",
+  "2026-10-27 Verona Grande Teatro 2026-2027 – Teatro Camploy (Teatro Camploy)",
+  "2026-12-12 Non dire gatto – Teatro Camploy (Teatro Camploy)",
+  "2027-01-23 La famiglia Addams – Teatro Camploy (Teatro Camploy)",
+  "2027-03-03 La Guerra COM'è – Teatro Camploy (Teatro Camploy)",
+  "2027-06-15 Teatro nei cortili – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 A Human Song_on Stage – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 Il Fuoco Era la Cura – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 La Conferenza Degli Uccelli – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 La Lettre – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 Misurare il Salto Delle Rane – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 Oltre – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 Tre Studi per una Crocifissione – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 Verona Altro Teatro City – Teatro Camploy (Teatro Camploy)",
+  "2027-06-26 È Bello Vivere Liberi! – Teatro Camploy (Teatro Camploy)"
  ],
  "link_biglietti": 0,
  "fonti": {
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 2,
-   "aggiunti": 2,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 2
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -35,56 +55,56 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 5,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 12,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 9,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Ristori": {
     "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 25
+    "secondi": 26
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
@@ -92,13 +112,39 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Teatro Filarmonico": {
+    "sul_sito": 9,
+    "in_guida": 8,
+    "aggiunti": 7,
+    "esito": "ok",
+    "secondi": 20
+   },
+   "Arena di Verona": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Teatro Camploy": {
+    "sul_sito": 15,
+    "in_guida": 15,
+    "aggiunti": 14,
+    "esito": "ok",
+    "secondi": 40
+   },
+   "Teatro Nuovo": {
+    "sul_sito": 0,
+    "in_guida": 9,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
    }
   }
  },
- "errori": [
-  "convalida: Mostre valide: 2 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 5 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
- ],
- "data": "2026-12-08T13:59",
- "eventi_totali": 66,
- "mostre_totali": 2
+ "errori": [],
+ "data": "2026-12-08T14:35",
+ "eventi_totali": 87,
+ "mostre_totali": 5
 }
