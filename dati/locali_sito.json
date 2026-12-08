@@ -1960,6 +1960,40 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Filarmonico",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.arena.it/it/teatro-filarmonico",
+   "link": "/teatro-filarmonico/",
+   "scopri": true,
+   "genere": "Classica",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: Fondazione Arena di Verona, stagione d'opera, balletto e sinfonica"
+  },
+  {
+   "nome": "Arena di Verona",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.arena.it/it/arena-di-verona-opera-festival",
+   "link": "/arena-di-verona-opera-festival/",
+   "scopri": true,
+   "genere": "Classica",
+   "misto": true,
+   "max": 60,
+   "note": "8/12/2026: Arena di Verona Opera Festival (giugno-settembre)"
+  },
+  {
+   "nome": "Teatro Camploy",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": "https://www.spettacoloverona.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "8/12/2026: L'Altro Teatro (Comune di Verona)"
   }
  ],
  "na": [
@@ -2085,6 +2119,15 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Augusteo",
+   "comune": "Napoli",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/napoli/teatro-augusteo",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco"
   }
  ],
  "ve": [
@@ -2216,6 +2259,15 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Toniolo",
+   "comune": "Venezia",
+   "metodo": "elenco",
+   "url": "https://www.culturavenezia.it/toniolo",
+   "scopri": true,
+   "genere": "Teatro",
+   "misto": true
   }
  ],
  "ge": [
@@ -2347,6 +2399,15 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Politeama Genovese",
+   "comune": "Genova",
+   "metodo": "elenco",
+   "url": "https://www.politeamagenovese.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "misto": true
   }
  ],
  "ba": [
@@ -2458,6 +2519,25 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Team",
+   "comune": "Bari",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/bari/teatro-team",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco"
+  },
+  {
+   "nome": "Teatro Piccinni",
+   "comune": "Bari",
+   "metodo": "elenco",
+   "url": "https://www.teatridibari.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "8/12/2026: Teatri di Bari (Piccinni, Kismet)"
   }
  ],
  "le": [
@@ -2575,6 +2655,15 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Apollo",
+   "comune": "Lecce",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/lecce/teatro-apollo/",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "8/12/2026: pagina della sala sul Tacco di Bacco"
   }
  ],
  "pa": [
@@ -2693,6 +2782,27 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Massimo",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://www.teatromassimo.it/event/",
+   "link": "/event/[^/]+/?$",
+   "genere": "Classica",
+   "misto": true,
+   "pagine": 3,
+   "max": 80,
+   "note": "8/12/2026: Fondazione Teatro Massimo"
+  },
+  {
+   "nome": "Teatro Biondo",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": "https://www.teatrobiondo.it/",
+   "scopri": true,
+   "genere": "Teatro",
+   "tipo": "Prosa"
   }
  ]
 }
