@@ -168,7 +168,7 @@ def nuovo(artista, d, fino, ora, luogo, citta, genere, tipo, url, disp, fonte):
             "disp": disp, "disp_nota": "", "disp_verificata": OGGI if disp != "da verificare" else "", "sito_luogo": ""}
 
 
-def descr_nomi(nomi, titolo, genere):
+def descr_nomi(nomi, titolo, genere, stile=""):
     """8/12/2026 (descrizioni generiche dalle agende: DICE, Xceed, Tacco): se la fonte dà i nomi in cartellone, la scheda dice
     chi suona invece di «Serata nel club X». Solo nomi veri (fino a 4) e solo se aggiungono qualcosa al titolo."""
     vis, ok = set(), []
@@ -176,10 +176,11 @@ def descr_nomi(nomi, titolo, genere):
         n = re.sub(r"\s+", " ", str(n or "")).strip(" ,;")
         if 2 <= len(n) <= 60 and n.lower() not in vis and not re.match(r"(?i)(tba|tbc|special guest|guest|dj set|live|vari|various)$", n):
             vis.add(n.lower()); ok.append(n)
-    if not ok or all(n.lower() in titolo.lower() for n in ok): return ""
+    if not ok or (all(n.lower() in titolo.lower() for n in ok) and not (stile and genere == "Serate e club")): return ""
     ok = ok[:4]
     elenco = ok[0] if len(ok) == 1 else ", ".join(ok[:-1]) + " e " + ok[-1]
-    return f"Serata con {elenco} in consolle." if genere == "Serate e club" else f"In cartellone {elenco}."
+    if genere == "Serate e club": return f"Serata {stile + ' ' if stile else ''}con {elenco} in consolle."
+    return f"In cartellone {elenco}."
 
 
 DICE_PAGINE = [0]
@@ -546,7 +547,7 @@ def siti_locali():
             de = RA.pulisci_descrizione(e["descrizione"], e["titolo"], luogo) if e["descrizione"] else ""   # 23/11: menu, contatti, intestazioni via
             if de and len(de) > 30 and not re.match(r"\s*(https?://|www\.)", de): x["descrizione"] = de
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
-                dn = descr_nomi(e["artisti"], e["titolo"], g)
+                dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
             n += aggiungi(x, c["nome"])
         nostri = sum(1 for e in ev if e["luogo"] == luogo and (e.get("fino") or e["data"]) >= OGGI)

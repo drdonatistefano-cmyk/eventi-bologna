@@ -103,6 +103,13 @@ def nomi_ld(p):
     return [str(x.get("name") if isinstance(x, dict) else x).strip() for x in p if (x.get("name") if isinstance(x, dict) else x)]
 
 
+def nomi_xceed(d):
+    """8/12/2026: Xceed scrive «Una serata tech house con i migliori artisti: Frank Storm, Alexia.» → («tech house», [nomi])."""
+    m = re.search(r"Una serata (?:([\w &/-]{2,30}?) )?con i migliori artisti:\s*([^.]+)", d or "")
+    if not m: return "", []
+    return (m.group(1) or "").strip().lower(), [x.strip() for x in m.group(2).split(",") if x.strip()]
+
+
 def jsonld(h):
     out = []
     for b in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h, re.S):
@@ -392,7 +399,8 @@ def leggi(c):
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
-                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti", [])})
+                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed(d)[1],
+                    "stile": nomi_xceed(d)[0]})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:

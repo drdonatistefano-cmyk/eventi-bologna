@@ -16,5 +16,7 @@ if LS.jsonld(h)[0].get("artisti") != ["Jane Fitz"]: D.append("performer dal JSON
 sl = open(os.path.join(QUI, "locali_sito.py"), encoding="utf-8").read()
 if sl.count('"artisti": e.get("artisti"') < 3: D.append("i nomi non arrivano fino a leggi()")
 if "def dettagli_dice" not in src or "DICE_PAGINE[0] >= 40" not in src or "dettagli_dice(url" not in src: D.append("DICE: pagina dell'evento non letta per le schede generiche")
+if LS.nomi_xceed("Acquista biglietti. Una serata tech house con i migliori artisti: Frank Storm, Alexia, Emy Buono.") != ("tech house", ["Frank Storm", "Alexia", "Emy Buono"]): D.append("nomi Xceed")
+if ns["descr_nomi"](["Marco Tropeano"], "NO EGO W/Marco Tropeano all night long", "Serate e club", "house") != "Serata house con Marco Tropeano in consolle.": D.append("serata con stile")
 for x in D: print("FALLITA", x)
 print("prova_descrizioni_nomi:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
