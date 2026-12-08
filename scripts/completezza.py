@@ -12,7 +12,7 @@ Uso:
   python3 scripts/completezza.py rm vr      solo queste
 Il controllo è obbligatorio prima di ogni «pubblica» che accende una provincia (PROCEDURA, CONTROLLI OBBLIGATORI).
 """
-import json, os, sys
+import json, os, re, sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
@@ -53,14 +53,26 @@ def fonti_sorvegliate():
     return t
 
 
+# 8/12/2026: come fa il sito (index.html, isClub): le serate lette fra gli spettacoli (Xceed, Tacco «nightlife») vanno nei Clubs
+BALLO = re.compile(r"\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano", re.I)
+
+
+def e_club(e):
+    if re.match(r"^(Teatro|Classica|Jazz)$", e.get("genere") or "") or re.match(
+            r"^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$", e.get("tipo") or ""):
+        return False
+    return e.get("genere") == "Serate e club" or bool(BALLO.search(f"{e.get('artista','')} {e.get('descrizione','')} {e.get('tipo','')}"))
+
+
 def controlla(s, cart, sp=None, fonti=None):
     """Elenco dei problemi della provincia s (vuoto = completa)."""
     b = os.path.join(R, cart) if cart else R
     oggi = __import__("datetime").date.today().isoformat()
-    ev = leggi(os.path.join(b, "eventi.js"), "eventi")
+    tutti = [e for e in leggi(os.path.join(b, "eventi.js"), "eventi") if (e.get("fino") or e.get("data") or "9999") >= oggi]
+    ev = [e for e in tutti if not e_club(e)]
     mo = [m for m in leggi(os.path.join(b, "mostre.js"), "mostre") if (m.get("fine") or "9999") >= oggi]
     ci = [x for x in leggi(os.path.join(b, "cinema.js"), "sale") if x.get("film") or x.get("spettacoli") or x.get("orari")]
-    se = leggi(os.path.join(b, "serate.js"), "serate")
+    se = [x for x in leggi(os.path.join(b, "serate.js"), "serate") if (x.get("fino") or x.get("data") or "9999") >= oggi] + [e for e in tutti if e_club(e)]
     t = taglia(s); out = []
     if len(ev) < SOGLIE[t]: out.append(f"spettacoli {len(ev)} (servono almeno {SOGLIE[t]} per una città {t})")
     if len(mo) < MOSTRE: out.append(f"mostre {len(mo)} (servono almeno {MOSTRE})")
