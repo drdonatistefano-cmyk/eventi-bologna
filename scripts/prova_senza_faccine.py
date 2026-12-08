@@ -48,7 +48,7 @@ async def main():
             # Filtri
             await pg.goto(f"http://localhost:{PORTA}/", wait_until="load"); await pg.wait_for_timeout(2000)
             await pg.click("#filtri .chip:has(.ics)"); await pg.wait_for_timeout(700)
-            h = await pg.evaluate("()=>{const e=document.querySelector('.ftesta h4');return e&&e.textContent}")
+            h = await pg.evaluate("()=>{const e=document.querySelector('.ftesta h4');if(e)return e.textContent;const x=document.querySelector('.x2testa small');return x&&('Filtri · '+x.textContent)}")   # 8/12/2026: anche il foglio futuristico
             if not h: DIFETTI.append("Filtri: titolo non trovato")
             elif EMOJI.search(h) or not h.startswith("Filtri"): DIFETTI.append(f"Filtri: titolo «{h}»")
             else: VISTI.append(f"titolo «{h}»")

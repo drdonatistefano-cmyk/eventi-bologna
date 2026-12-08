@@ -26,7 +26,7 @@ else:
     if 'class="gi"' not in r1["html"] or "<small>3</small>" not in r1["html"] or 'class="gw"' not in r1["html"]: D.append("chip con icona: " + r1["html"])
     if json.loads(r2) is not None: D.append("con ?filtri=no i filtri non tornano quelli di prima")
 if s.count('PROTO_FILTRI()&&k.indexOf("mese:")===0') != 1: D.append("striscia Quando: i mesi non escono nel prototipo")
-if 'F.classList.toggle("tt",PROTO_FILTRI())' not in s or ".filtrif.tt>div{" not in s: D.append("foglio dei filtri in chiave TikTok mancante")
+if 'F.classList.toggle("fx2",PROTO_FILTRI())' not in s or ".filtrif.fx2>div{" not in s or "function disegnaX2" not in s: D.append("foglio dei filtri in chiave futuristica mancante")
 if 'MODO_FILTRI=FILTRI_PAR||"airbnb"' not in s: D.append("il modello Airbnb non è quello normale")
 if 'i<6||sel.indexOf(g)>=0' not in s: D.append("generi dei film non ridotti")
 for x in D: print("FALLITA", x)
