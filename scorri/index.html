@@ -1523,7 +1523,8 @@ function vistaMappa(){
   });
 })}
 function disegnaPunti(centra){
-  if(!carta_||!strato)return;var P=perMappa(),per={},punti=[],f=fuoco;fuoco=null;
+  if(!carta_||!strato)return;var f=fuoco,P=perMappa(),per={},punti=[];fuoco=null;
+  if(f){P.l=[f];if(!puntoDi(f)){trovaLuogo(f);return}}   // 8/12/2026: dal bottone «Mappa» si vede sempre e solo quel luogo
   var conOra=stato.sez!=="m",S=document.getElementById("mseg");
   if(S){S.innerHTML=[["","Tutti"],["oggi","Oggi"]].concat(conOra?[["ora","<i></i>In corso"],["breve","In arrivo"]]:[]).map(function(b){
       return '<button class="mtm'+(b[0]==="ora"?" ora":"")+(stato.mt===b[0]?" on":"")+'" data-mt="'+b[0]+'">'+b[1]+" <small>"+P.n[b[0]]+"</small></button>"}).join("");
@@ -1540,6 +1541,22 @@ function disegnaPunti(centra){
   if(f&&punti.length)setTimeout(function(){strato.eachLayer(function(l){if(l.openPopup)l.openPopup()})},300);
   if(!punti.length)avvisoM(stato.mt==="ora"?"In questo momento non c'è niente in corso.":stato.mt==="breve"?"Nelle prossime due ore non c'è niente in arrivo.":stato.mt==="oggi"?"Oggi non c'è niente con questi filtri.":"Nessun luogo sulla mappa con questi filtri.");
 }
+/* 8/12/2026 19:47 (Stefano: «quando uno spinge sulla mappa, se è il bottone di un luogo, vede quel luogo sulla mappa e non una
+   mappa alla cazzo»): se il luogo non ha ancora coordinate le chiede una volta a OpenStreetMap (Nominatim, «luogo, comune»),
+   le tiene nel telefono e mette lì il punto; se non lo trova lo dice e dà il link per cercarlo, senza lasciare la città intera. */
+function coordSalvate(){try{return JSON.parse(localStorage.getItem("ach-coord")||"{}")}catch(e){return {}}}
+function trovaLuogo(f){
+  var k=f.luogo+"|"+(f.citta||stato.citta),cs=coordSalvate();
+  function metti(p,esatto){COORD=COORD||{};COORD[k]=p;f._lat=p[0];f._lon=p[1];strato.clearLayers();
+    var m=L.circleMarker(p,{radius:10,weight:3,color:"#fff",fillColor:col(f.genere,f.sez),fillOpacity:.95}).addTo(strato);
+    m.bindPopup("<b>"+esc(f.luogo)+"</b>"+(esatto?"":"<br><small>posizione indicativa</small>")+"<br>"+esc(f.titolo||"")).openPopup();carta_.setView(p,16)}
+  if(cs[k])return metti(cs[k],true);
+  function niente(){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";
+    a.innerHTML="Non abbiamo ancora la posizione di «"+esc(f.luogo)+"». <a href=\"https://www.openstreetmap.org/search?query="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta))+"\" target=\"_blank\" rel=\"noopener\">Cercalo su OpenStreetMap ›</a>";
+    V.appendChild(a);setTimeout(function(){a.remove()},9000)}
+  fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&q="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta)))
+   .then(function(r){return r.json()}).then(function(d){if(d&&d[0]){var p=[+d[0].lat,+d[0].lon];cs[k]=p;try{localStorage.setItem("ach-coord",JSON.stringify(cs))}catch(e){}metti(p,true)}else niente()})
+   .catch(niente)}
 function avvisoM(t){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
 /* ---------- Cerca ---------- */
 function vistaCerca(){
