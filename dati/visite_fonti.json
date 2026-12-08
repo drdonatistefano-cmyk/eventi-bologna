@@ -1,15 +1,78 @@
 {
  "_nota": "Fonti delle visite guidate (8/12/2026, Stefano): stesso formato di dati/locali_sito.json, lette da scripts/visite_siti.py. solo_visite (predefinito true): tiene solo le schede che parlano di visite/tour/percorsi; false per le pagine che hanno solo visite.",
  "bo": [
-  {"nome": "Bologna Welcome – visite guidate", "comune": "Bologna", "metodo": "elenco", "url": ["https://www.bolognawelcome.com/it/eventi/visite-guidate", "https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2"],
-   "link": "/it/eventi/visite-guidate/[a-z0-9-]+", "max": 60, "luogo_da_evento": true, "solo_visite": false}
+  {
+   "nome": "Bologna Welcome – visite guidate",
+   "comune": "Bologna",
+   "metodo": "elenco",
+   "url": [
+    "https://www.bolognawelcome.com/it/eventi/visite-guidate",
+    "https://www.bolognawelcome.com/it/eventi/visite-guidate?pag=2"
+   ],
+   "link": "/it/eventi/visite-guidate/[a-z0-9-]+",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  }
  ],
  "to": [
-  {"nome": "Turismo Torino – visite guidate", "comune": "Torino", "metodo": "elenco", "url": ["https://www.turismotorino.org/it/visita/eventi/visite-guidate", "https://www.turismotorino.org/it/visita/eventi/visite-guidate?page=1"],
-   "link": "/it/visita/eventi/visite-guidate/[a-z0-9-]+", "max": 80, "luogo_da_evento": true, "solo_visite": false}
+  {
+   "nome": "Turismo Torino – visite guidate",
+   "comune": "Torino",
+   "metodo": "elenco",
+   "url": [
+    "https://www.turismotorino.org/it/visita/eventi/visite-guidate",
+    "https://www.turismotorino.org/it/visita/eventi/visite-guidate?page=1"
+   ],
+   "link": "/it/visita/eventi/visite-guidate/[a-z0-9-]+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  }
  ],
  "rm": [
-  {"nome": "Turismo Roma – visite guidate", "comune": "Roma", "metodo": "elenco", "url": ["https://www.turismoroma.it/it/tipo-evento/visite-guidate", "https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1"],
-   "link": "/it/eventi/[a-z0-9-]+", "max": 80, "luogo_da_evento": true, "solo_visite": false}
+  {
+   "nome": "Turismo Roma – visite guidate",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": [
+    "https://www.turismoroma.it/it/tipo-evento/visite-guidate",
+    "https://www.turismoroma.it/it/tipo-evento/visite-guidate?page=1"
+   ],
+   "link": "/it/eventi/[a-z0-9-]+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": false
+  }
+ ],
+ "pa": [
+  {
+   "nome": "Balarm – visite ed escursioni",
+   "comune": "Palermo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.balarm.it/visite-itinerari-ed-escursioni-a-palermo-e-provincia-di-questa-settimana",
+    "https://www.balarm.it/itinerari-e-visite-turistiche-in-sicilia-di-domani"
+   ],
+   "link": "/eventi/[a-z0-9-]+-\\d+$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  }
+ ],
+ "vr": [
+  {
+   "nome": "Visit Verona – calendario",
+   "comune": "Verona",
+   "metodo": "elenco",
+   "url": [
+    "https://www.visitverona.it/it/calendario-eventi",
+    "https://www.visitverona.it/it/motivazioni/chiese-musei-ville-e-castelli-a-verona"
+   ],
+   "link": "/(it|en)/eventi?/[a-z0-9-]+$",
+   "max": 80,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  }
  ]
 }
