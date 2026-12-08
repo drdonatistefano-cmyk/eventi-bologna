@@ -15,5 +15,6 @@ h = '<script type="application/ld+json">{"@type":"MusicEvent","name":"BASIC","st
 if LS.jsonld(h)[0].get("artisti") != ["Jane Fitz"]: D.append("performer dal JSON-LD")
 sl = open(os.path.join(QUI, "locali_sito.py"), encoding="utf-8").read()
 if sl.count('"artisti": e.get("artisti"') < 3: D.append("i nomi non arrivano fino a leggi()")
+if "def dettagli_dice" not in src or "DICE_PAGINE[0] >= 40" not in src or "dettagli_dice(url" not in src: D.append("DICE: pagina dell'evento non letta per le schede generiche")
 for x in D: print("FALLITA", x)
 print("prova_descrizioni_nomi:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

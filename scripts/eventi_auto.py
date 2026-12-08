@@ -182,6 +182,28 @@ def descr_nomi(nomi, titolo, genere):
     return f"Serata con {elenco} in consolle." if genere == "Serate e club" else f"In cartellone {elenco}."
 
 
+DICE_PAGINE = [0]
+def dettagli_dice(url, titolo, luogo, genere):
+    """8/12/2026 (Milano: 49 schede DICE con la frase generica; l'elenco di DICE non dà né artisti né testo): apre la pagina
+    dell'evento, se il robots.txt lo permette, e ne prende dal JSON-LD i nomi in cartellone o la prima frase della
+    descrizione (ripulita). Al massimo 40 pagine a giro, solo per schede nuove o ancora generiche."""
+    if DICE_PAGINE[0] >= 40: return ""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import locali_sito as LS
+    try:
+        if not LS.permesso(url): return ""
+        DICE_PAGINE[0] += 1
+        f, h = LS.get(url)
+    except Exception: return ""
+    for e in LS.jsonld(h or ""):
+        dn = descr_nomi(e.get("artisti"), titolo, genere)
+        if dn: return dn
+        de = RA.pulisci_descrizione(LS.testo(e.get("descrizione") or ""), titolo, luogo) if e.get("descrizione") else ""
+        frase = re.split(r"(?<=[.!?])\s", de)[0] if de else ""
+        if 30 <= len(frase) <= 220 and not re.match(r"\s*(https?://|www\.)", frase): return frase
+    return ""
+
+
 def nomi_dice(x):
     """Nomi in cartellone di un evento DICE (__NEXT_DATA__): summary_lineup.top_artists, lineup o artists, se ci sono."""
     out = []
@@ -249,6 +271,10 @@ def dice():
             url = "https://dice.fm/event/" + x["id"]
             ev_n = nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url)
             dn = descr_nomi(nomi_dice(x), x["name"], g)   # 8/12/2026: chi suona, invece della frase generica
+            if not dn:
+                import descrizioni as DE
+                ge = gia(ev_n)
+                if not ge or DE.generica(ge.get("descrizione", "")): dn = dettagli_dice(url, x["name"], luogo, g)
             if dn: ev_n["descrizione"] = dn
             n += aggiungi(ev_n, "DICE")
     R["fonti"]["DICE"] = {"letti": len(visti), "aggiunti": n}
