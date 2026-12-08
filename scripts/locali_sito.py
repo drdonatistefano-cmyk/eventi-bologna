@@ -97,6 +97,16 @@ def sede_ld(loc):
                                  str(ad.get("addressLocality") or "").strip()) if x)
 
 
+def data_vecchia(testo, data):
+    """Il testo cita lo stesso giorno e mese dell'evento ma di un anno precedente («10 dicembre 2025» per il 10/12/2026):
+    pagina della stagione passata. 8/12/2026 (Teatro Massimo, Teatro Apollo di Lecce, Ravenna)."""
+    try: a, m, g = int(data[:4]), int(data[5:7]), int(data[8:10])
+    except Exception: return False
+    for gg, mm, aa in re.findall(r"\b(\d{1,2})\s+(%s)\.?\s+(20\d\d)\b" % MRX, (testo or "")[:600], re.I):
+        if int(gg) == g and MESI.get(mm.lower().rstrip(".")) == m and int(aa) < a: return True
+    return False
+
+
 def nomi_ld(p):
     """Nomi dei performer schema.org (dict, lista di dict o di stringhe)."""
     p = p if isinstance(p, list) else [p] if p else []
@@ -326,7 +336,8 @@ def m_elenco(c):
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
-                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
+                        "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
+                        "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
             continue
         md = re.search(r'itemprop="startDate"[^>]*content="([^"]+)"', h) or re.search(r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"', h)
         corpo = h
@@ -380,6 +391,10 @@ def leggi(c):
         if k in visti: continue
         visti.add(k)
         d = re.sub(r"\s+", " ", e.get("descrizione") or "").strip()
+        # 8/12/2026 (Teatro Massimo: pagine della stagione passata lette con l'anno nuovo): se il testo cita solo anni
+        # precedenti a quello dell'evento la pagina è vecchia; e un titolo «Cancellato», «Posticipato» non è uno spettacolo
+        if data_vecchia(d, e["data"]): continue
+        if re.match(r"(?i)(cancellat|annullat|posticipat|rinviat)[oa]?\b", e["titolo"].strip()): continue
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
@@ -399,8 +414,8 @@ def leggi(c):
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
-                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed(d)[1],
-                    "stile": nomi_xceed(d)[0]})
+                    "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
+                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0]})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:

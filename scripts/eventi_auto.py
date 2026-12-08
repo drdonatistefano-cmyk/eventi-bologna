@@ -168,6 +168,15 @@ def nuovo(artista, d, fino, ora, luogo, citta, genere, tipo, url, disp, fonte):
             "disp": disp, "disp_nota": "", "disp_verificata": OGGI if disp != "da verificare" else "", "sito_luogo": ""}
 
 
+IT = set("il lo la i gli le di da del della dei delle con per tra fra un una che e è al alla nel nella sul sulla ogni serata".split())
+STRANIERE = set("the and with for night join taking over our your this you we el los las una noche vuelve con nuestra fiesta der die das und".split()) - {"una", "con"}
+def italiano(t):
+    """8/12/2026: la frase è in italiano? (parole comuni italiane contro inglesi, spagnole, tedesche)"""
+    w = re.findall(r"[a-zàèéìòù]+", (t or "").lower())
+    f = sum(x in STRANIERE for x in w)
+    return not (f >= 2 and f > sum(x in IT for x in w))
+
+
 def descr_nomi(nomi, titolo, genere, stile=""):
     """8/12/2026 (descrizioni generiche dalle agende: DICE, Xceed, Tacco): se la fonte dà i nomi in cartellone, la scheda dice
     chi suona invece di «Serata nel club X». Solo nomi veri (fino a 4) e solo se aggiungono qualcosa al titolo."""
@@ -545,6 +554,7 @@ def siti_locali():
                       "sold out" if e["esaurito"] else ("disponibile" if bl else "da verificare"), e["fonte"] or (c["url"] if isinstance(c["url"], str) else c["url"][0]))
             if bl and re.search(r"/venue/|/biglietti/?$|shop\.", bl): x["biglietti_tipo"] = "Biglietteria"
             de = RA.pulisci_descrizione(e["descrizione"], e["titolo"], luogo) if e["descrizione"] else ""   # 23/11: menu, contatti, intestazioni via
+            if de and not italiano(de): de = ""   # 8/12/2026: niente testi in inglese o spagnolo copiati (Xceed)
             if de and len(de) > 30 and not re.match(r"\s*(https?://|www\.)", de): x["descrizione"] = de
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))

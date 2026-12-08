@@ -16,6 +16,13 @@ GENERICHE = [
     r"^Serata nel club ",
     r"^(Spettacolo|Prosa|Comicità|Musical|Danza|Family|Teatro|Opera)\.?$",
     r"^(Spettacolo|Prosa|Comicità|Musical|Danza|Family|Teatro|Opera) (al |all'|alla |allo )",
+    # 8/12/2026 (Stefano: «fallo bene»): frasi che non descrivono niente, prese dai siti delle agende
+    r"(?i)^\W*\d{1,2}\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+\d{1,2}[:.]\d{2}\b",   # «10 Dicembre 18:00 Sala Onu…»
+    r"(?i)^\W*(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+\d{1,2}\s+\w+\s+start ore",
+    r"(?i)^(area city|program\b|doors open|tickets)",
+    r"(?i)\bh\.$",
+    r"(?i)^torna nei teatri italiani uno degli spettacoli più amati",
+    r"(?i)^annunciati nuovi (concerti|appuntamenti)",
 ]
 SOGLIA_ERRORE = 0.02
 

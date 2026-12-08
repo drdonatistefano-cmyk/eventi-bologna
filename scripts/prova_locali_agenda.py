@@ -31,5 +31,13 @@ L.leggi = lambda c: (_t.sleep(0.3), ([{"x": c["nome"]}], "ok"))[1]
 _t0 = _t.time(); r = L.leggi_tutti([{"nome": str(i)} for i in range(8)])
 L.leggi = _vec
 if [x[0][0]["x"] for x in r] != [str(i) for i in range(8)] or _t.time() - _t0 > 1.5: D.append(f"lettura insieme: ordine o tempo sbagliati ({_t.time()-_t0:.1f}s)")
+# 8/12/2026: pagina della stagione passata (Teatro Massimo) e titoli «Cancellato» non entrano
+_vec2 = L.METODI.get("jsonld")
+L.METODI["prova_anno"] = lambda c: [
+    {"titolo": "Invito all'ascolto", "data": "2026-12-10", "fino": "2026-12-10", "ora": "18:00", "fonte": "", "biglietti": "", "descrizione": "10 Dicembre 18:00 Sala Onu Informazioni Mercoledì 10 dicembre 2025, ore 18", "stato": ""},
+    {"titolo": "Cancellato", "data": "2027-02-14", "fino": "2027-02-14", "ora": "", "fonte": "", "biglietti": "", "descrizione": "", "stato": ""},
+    {"titolo": "Concerto buono", "data": "2027-02-15", "fino": "2027-02-15", "ora": "", "fonte": "", "biglietti": "", "descrizione": "Stagione 2026-2027.", "stato": ""}]
+_r, _ = L.leggi({"nome": "x", "metodo": "prova_anno", "url": "https://x.it/"})
+if [e["titolo"] for e in _r] != ["Concerto buono"]: D.append(f"pagina vecchia o cancellato: {[e['titolo'] for e in _r]}")
 for x in D: print("FALLITA", x)
 print("prova_locali_agenda:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
