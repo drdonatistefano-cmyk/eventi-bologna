@@ -16,7 +16,7 @@ non ci sono già mostre»), né le visite passate.
 Uso: python3 scripts/visite.py [sigla ...]      rifà visite.js delle città (senza sigle: tutte)
      import visite; visite.scrivi(sigla, visite_dai_portali)
 Prova: scripts/prova_visite.py."""
-import datetime, glob, json, os, re, sys
+import datetime, glob, html, json, os, re, sys
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(QUI)
@@ -74,13 +74,30 @@ def a_mano(sigla):
 MOSTRE_MANCANTI = {}
 
 
+def sciogli(t):
+    """8/12/2026 (Balarm: «Castello&amp;#x20;dei&amp;#x20;Ventimiglia»): via le entità HTML anche quando sono codificate due o tre volte."""
+    for _ in range(4):
+        u = html.unescape(t)
+        if u == t: break
+        t = u
+    return t
+
+
+# 8/12/2026 (primo controllo: «Alla scoperta di Morricone» al Teatro Golden, «Il Tenace Soldatino di Stagno» al Goldoni): in un
+# teatro o un auditorium è una visita solo se il titolo parla di visita, tour, percorso o dietro le quinte
+IN_TEATRO = re.compile(r"(?i)\b(teatro|auditorium|palazzetto|arena|cinema)\b")
+DA_VISITA = re.compile(r"(?i)visit[ae]|\btour\b|percors|dietro le quinte|backstage|passeggiat|alla scoperta del teatro|sale della|segret|porte aperte|open day|guidat")
+
+
 def prepara(sigla, auto, oggi=None, mostre=None):
     oggi = oggi or datetime.date.today().isoformat()
     mostre = titoli_mostre(sigla) if mostre is None else mostre
     nome = CC.TUTTE[sigla][0] if sigla in CC.TUTTE else ""
     out, visti, tolte = [], set(), 0
     for v in list(auto) + siti(sigla) + a_mano(sigla):
-        v = {k: x for k, x in v.items() if k != "_f"}; v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
+        v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k != "_f"}
+        if IN_TEATRO.search(v.get("luogo") or "") and not DA_VISITA.search(v.get("artista") or ""): continue
+        v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
         if isinstance(v.get("date"), dict):
             v["date"] = {g: o for g, o in v["date"].items() if g >= oggi}
             if not v["date"]: continue
