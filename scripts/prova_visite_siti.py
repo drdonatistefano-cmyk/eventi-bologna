@@ -5,10 +5,16 @@ import visite_siti as VS
 c = {"nome": "Bologna Welcome", "url": "https://www.bolognawelcome.com/it/eventi/visite-guidate", "comune": "Bologna"}
 ev = [{"titolo": "Discover Bologna - Visita guidata del centro storico", "data": "2026-12-12", "ora": "11:00", "fonte": "https://x/1", "luogo": None, "comune": None},
       {"titolo": "Concerto di Natale", "data": "2026-12-12", "fonte": "https://x/2"},
-      {"titolo": "Le torri", "descrizione": "Un tour fra le torri medievali.", "data": "2026-12-13", "fonte": "https://x/3", "luogo": "Torre Asinelli", "comune": "Bologna"}]
+      {"titolo": "Le torri", "descrizione": "Una visita guidata fra le torri medievali.", "data": "2026-12-13", "fonte": "https://x/3", "luogo": "Torre Asinelli", "comune": "Bologna"}]
 v = VS.schede(c, ev, "Bologna")
 ok = [x["artista"] for x in v] == ["Discover Bologna - Visita guidata del centro storico", "Le torri"] and v[0]["luogo"] == "Bologna Welcome" \
      and v[1]["luogo"] == "Torre Asinelli" and v[0]["_f"] == "Bologna Welcome" and v[0]["biglietti"] == "https://x/1"
+ev3 = [{"titolo": "Irama in concerto: A chi ci sarà sempre Palasport 2026", "descrizione": "Alla scoperta del tour.", "data": "2026-12-08", "fonte": "f"},
+       {"titolo": "Imagine", "descrizione": "Una visita guidata alla galleria.", "data": "2026-12-08", "fino": "2027-11-13", "fonte": "f"},
+       {"titolo": "Visite guidate al Teatro Massimo", "data": "2026-12-08", "fino": "2026-12-31", "fonte": "f", "luogo": "Teatro&amp;#x20;Massimo"},
+       {"titolo": "La Buca", "descrizione": "Un percorso denso di sorprese.", "data": "2026-12-09", "fonte": "f"}]
+v3 = VS.schede(c, ev3, "Palermo")
+ok = ok and [x["artista"] for x in v3] == ["Visite guidate al Teatro Massimo"] and v3[0]["luogo"] == "Teatro Massimo"
 v2 = VS.schede(dict(c, solo_visite=False, luogo="Centro storico"), ev, "Bologna")
 ok = ok and len(v2) == 3 and v2[1]["luogo"] == "Centro storico"
 m = {"pagine": [{"citta": "bo", "url": "https://www.bolognawelcome.com/it/eventi/visite-guidate/"}]}
