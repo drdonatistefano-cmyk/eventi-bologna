@@ -90,6 +90,39 @@ def nomi_dal_titolo(titolo):
     return [x for x in pezzi if 1 < len(x) <= 40 and not vieta.match(x)][:5]
 
 
+def lineup_pagina(h):
+    """8/12/2026 (schede vuote di Roma e Napoli): la pagina della singola serata dice «Lineup: DE:MA, Ireen Amnes, David
+    August.» nella sua descrizione anche quando il calendario del mese non dà i nomi. Restituisce i nomi (al massimo 5)."""
+    m = re.search(r'name=["\']description["\'][^>]*content=["\']([^"\']*)', h or "", re.I) or \
+        re.search(r'property=["\']og:description["\'][^>]*content=["\']([^"\']*)', h or "", re.I)
+    if not m: return []
+    l = re.search(r"Lineup:\s*(.+?)(?:\.\s|\.$|\s\d+ going)", html.unescape(m.group(1)))
+    if not l: return []
+    vieta = re.compile(r"^(tba|tbc|special guests?|guests?|more|and more|resident djs?)$", re.I)
+    nomi = [re.sub(r"\s*\((?:[A-Z]{2,3})\)$", "", x).strip(" .") for x in l.group(1).split(",")]
+    return [x for x in nomi if 1 < len(x) <= 40 and not vieta.match(x)][:5]
+
+
+MAX_PAGINE_SERATA = 80   # pagine di singole serate aperte a ogni giro (solo quelle senza nomi), con una pausa
+
+
+def completa_nomi(righe, scarica_, pausa=1.0):
+    """per le serate senza nomi (descrizione «Serata di musica elettronica al …») apre la loro pagina e prende la lineup"""
+    aperte = 0
+    for r in righe:
+        if " con " in r["descrizione"] or "technoairlines.com/event/" not in r["fonte"] or aperte >= MAX_PAGINE_SERATA:
+            continue
+        aperte += 1
+        try:
+            nomi = lineup_pagina(scarica_(r["fonte"]))
+        except Exception:
+            continue
+        if nomi:
+            r["descrizione"] = descrizione_serata(r["artista"], r["luogo"], nomi, r["ora"])
+        if pausa: time.sleep(pausa)
+    return aperte
+
+
 def descrizione_serata(titolo, luogo, artisti, ora):
     """Descrizione della serata: chi suona (dai dati della pagina o dal titolo) e dove; mai solo «Serata di musica elettronica.»."""
     nomi = artisti or nomi_dal_titolo(titolo)
@@ -311,6 +344,8 @@ def main():
             except Exception as ex:
                 print("errore", url, ex); errori += 1
             time.sleep(2)
+        try: completa_nomi(righe, scarica)   # 8/12/2026: lineup dalla pagina della serata quando il calendario non la dà
+        except Exception as ex: print("lineup", ch, ex)
         try: righe += clubbel(ch)   # 7/12/2026: le discoteche e le sale da ballo della Romagna
         except Exception as ex: print("clubbel", ch, ex)
         if lette == 0 and not righe:
