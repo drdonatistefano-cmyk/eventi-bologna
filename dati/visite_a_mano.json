@@ -1,16 +1,100 @@
 {
  "_nota": "8/12/2026: visite guidate verificate a mano (fonte in ogni voce). visite.py le unisce a portali e siti.",
  "mi": [
-  {"data": "2026-12-13", "fino": "2027-01-04", "ora": "", "artista": "Natale nei Borghi: visite guidate gratuite nei Municipi", "luogo": "Borghi e chiese dei Municipi di Milano", "citta": "Milano", "descrizione": "Percorsi guidati gratuiti nei borghi storici dei Municipi, con prenotazione obbligatoria.", "fonte": "https://travel.thewom.it/italia/lombardia/milano/natale-nei-borgi-milano.html"},
-  {"data": "2026-12-19", "fino": "2026-12-19", "ora": "15:00", "artista": "Favole di Natale: visita guidata per famiglie", "luogo": "Museo Bagatti Valsecchi", "citta": "Milano", "descrizione": "Visita guidata interattiva con laboratorio per bambini e famiglie.", "fonte": "https://www.mentelocale.it/milano/113298-visita-e-laboratorio-per-famiglie-favole-di-natale.htm"}
+  {
+   "data": "2026-12-13",
+   "fino": "2027-01-04",
+   "ora": "",
+   "artista": "Natale nei Borghi: visite guidate gratuite nei Municipi",
+   "luogo": "Borghi e chiese dei Municipi di Milano",
+   "citta": "Milano",
+   "descrizione": "Percorsi guidati gratuiti nei borghi storici dei Municipi, con prenotazione obbligatoria.",
+   "fonte": "https://travel.thewom.it/italia/lombardia/milano/natale-nei-borgi-milano.html"
+  },
+  {
+   "data": "2026-12-19",
+   "fino": "2026-12-19",
+   "ora": "15:00",
+   "artista": "Favole di Natale: visita guidata per famiglie",
+   "luogo": "Museo Bagatti Valsecchi",
+   "citta": "Milano",
+   "descrizione": "Visita guidata interattiva con laboratorio per bambini e famiglie.",
+   "fonte": "https://www.mentelocale.it/milano/113298-visita-e-laboratorio-per-famiglie-favole-di-natale.htm"
+  }
  ],
  "na": [
-  {"data": "2026-11-12", "fino": "2026-12-30", "ora": "", "artista": "Vedi Napoli Sacra e Misteriosa: itinerari guidati gratuiti", "luogo": "Chiese e complessi monumentali di Napoli", "citta": "Napoli", "descrizione": "Visite guidate gratuite del MUDD Museo Diocesano Diffuso nel patrimonio sacro napoletano.", "fonte": "https://www.napolike.it/vedi-napoli-sacra-misteriosa-2026"}
+  {
+   "data": "2026-11-12",
+   "fino": "2026-12-30",
+   "ora": "",
+   "artista": "Vedi Napoli Sacra e Misteriosa: itinerari guidati gratuiti",
+   "luogo": "Chiese e complessi monumentali di Napoli",
+   "citta": "Napoli",
+   "descrizione": "Visite guidate gratuite del MUDD Museo Diocesano Diffuso nel patrimonio sacro napoletano.",
+   "fonte": "https://www.napolike.it/vedi-napoli-sacra-misteriosa-2026"
+  }
  ],
  "ba": [
-  {"data": "2026-12-13", "fino": "2026-12-13", "ora": "", "artista": "A More Bari: itinerario guidato a Ceglie del Campo", "luogo": "Ceglie del Campo", "citta": "Bari", "descrizione": "Visita guidata gratuita del quartiere con degustazione finale, prenotazione obbligatoria.", "fonte": "https://travel.thewom.it/destinazioni/news-lowcost/bari-partecipare-ai-tour-gratuiti-e-degustazioni-che-non-ti-aspetti.html"}
+  {
+   "data": "2026-12-13",
+   "fino": "2026-12-13",
+   "ora": "",
+   "artista": "A More Bari: itinerario guidato a Ceglie del Campo",
+   "luogo": "Ceglie del Campo",
+   "citta": "Bari",
+   "descrizione": "Visita guidata gratuita del quartiere con degustazione finale, prenotazione obbligatoria.",
+   "fonte": "https://travel.thewom.it/destinazioni/news-lowcost/bari-partecipare-ai-tour-gratuiti-e-degustazioni-che-non-ti-aspetti.html"
+  }
  ],
  "rm": [
-  {"date": {"2026-12-09": "", "2026-12-16": "", "2026-12-30": ""}, "ora": "", "artista": "Arte e Fede: visite guidate natalizie ai Musei Vaticani", "luogo": "Musei Vaticani", "citta": "Roma", "descrizione": "Visite guidate natalizie in italiano, accessibili alle persone con disabilità; prenotazione online.", "fonte": "https://www.turismoroma.it/fr/node/180527"}
+  {
+   "date": {
+    "2026-12-09": "",
+    "2026-12-16": "",
+    "2026-12-30": ""
+   },
+   "ora": "",
+   "artista": "Arte e Fede: visite guidate natalizie ai Musei Vaticani",
+   "luogo": "Musei Vaticani",
+   "citta": "Roma",
+   "descrizione": "Visite guidate natalizie in italiano, accessibili alle persone con disabilità; prenotazione online.",
+   "fonte": "https://www.turismoroma.it/fr/node/180527"
+  },
+  {
+   "date": {
+    "2026-12-10": "",
+    "2026-12-11": ""
+   },
+   "ora": "",
+   "artista": "Visite al giardino giapponese dell'Istituto Giapponese di Cultura",
+   "luogo": "Istituto Giapponese di Cultura",
+   "citta": "Roma",
+   "descrizione": "Visite al giardino giapponese dell'Istituto, segnalate fra le proposte gratuite o a basso costo di dicembre.",
+   "fonte": "https://www.turismoroma.it/it/node/179998"
+  },
+  {
+   "date": {
+    "2026-12-12": "",
+    "2026-12-19": ""
+   },
+   "ora": "",
+   "artista": "Visite all'Area archeologica del Mercato Testaccio",
+   "luogo": "Area archeologica Mercato Testaccio",
+   "citta": "Roma",
+   "descrizione": "Visite all'area archeologica sotto il Mercato di Testaccio.",
+   "fonte": "https://www.turismoroma.it/it/node/179998"
+  }
+ ],
+ "le": [
+  {
+   "data": "2026-12-13",
+   "fino": "2026-12-13",
+   "ora": "",
+   "artista": "Cortili Aperti: 19 dimore e chiese aperte, con visite guidate",
+   "luogo": "Palazzi e chiese del centro storico",
+   "citta": "Lecce",
+   "descrizione": "Le Dimore Storiche aprono 19 luoghi fra palazzi, chiese e gallerie; in alcuni visite guidate, mercatini e cori natalizi.",
+   "fonte": "https://www.nostrofiglio.it/famiglia/viaggi/lecce-aprono-i-portoni-segreti-19-tappe-magiche-da-scoprire-con-i-bambini-a-natale"
+  }
  ]
 }
