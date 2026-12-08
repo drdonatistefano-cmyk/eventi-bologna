@@ -8177,6 +8177,138 @@
    ],
    "sorveglia": true,
    "note": "visite guidate dei luoghi statali, lette da scripts/visite_mic.py"
+  },
+  {
+   "citta": "rm",
+   "nome": "Turismo Roma – calendario giorno per giorno",
+   "url": "https://www.turismoroma.it/it/daybydayall?field_periodo_08_value[value][date]={fine:%m/%d/%Y}&field_periodo_08_value2[value][date]={inizio:%m/%d/%Y}&field_tipo_evento_tid=All&page={p0}",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rm",
+   "nome": "Turismo Roma – manifestazioni",
+   "url": "https://www.turismoroma.it/it/tipo-evento/manifestazioni?page={p0}",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rm",
+   "nome": "Turismo Roma – eventi",
+   "url": "https://www.turismoroma.it/it/tipo-evento/eventi?page={p0}",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rm",
+   "nome": "Turismo Roma – Roma Live",
+   "url": "https://www.turismoroma.it/it/romalive",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – eventi di oggi (visite guidate e itinerari)",
+   "url": "https://www.napolike.it/eventi-napoli-oggi-{giorno_it}",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/cultura/visite-guidate-a-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/eventi",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/weekend-a-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/calendario-eventi-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/eventi",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/arte-e-cultura",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/itinerari",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
   }
  ],
  "flussi": [
