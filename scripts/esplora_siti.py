@@ -37,6 +37,12 @@ def moduli(h):
     return list(dict.fromkeys(out))
 
 
+def campione(h, cerca, n=2500):
+    """8/12/2026: il pezzo di HTML intorno alla prima volta che compare «cerca» (per scrivere un lettore nuovo)."""
+    i = h.find(cerca)
+    return "" if i < 0 else re.sub(r"\s+", " ", h[max(0, i - n // 3): i + n])
+
+
 def collegamenti(base, h):
     out = []
     for href, txt in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', h):
@@ -66,6 +72,8 @@ def esplora(riga):
     if "--ld" in sys.argv:   # 7/12/2026: mostra il primo blocco schema.org con un evento (per capire dove stanno titolo e luogo)
         for blk in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h):
             if "Event" in blk: print("   LD:", re.sub(r"\s+", " ", blk)[:1500]); break
+    if CAMPIONE:
+        print("   CAMPIONE", campione(h, CAMPIONE))
     if "--moduli" in sys.argv:
         for r in moduli(h): print("   MODULO", r[:400])
     trib = 0
@@ -97,7 +105,10 @@ def esplora(riga):
     print("   CONSIGLIO:", json.dumps(c, ensure_ascii=False) if c else "nessun programma leggibile trovato: pagina a mano (cartelloni)")
 
 
+CAMPIONE = ""
 if __name__ == "__main__":
+    if "--campione" in sys.argv:   # --campione TESTO: stampa l'HTML intorno a TESTO
+        k = sys.argv.index("--campione"); CAMPIONE = sys.argv[k + 1]; del sys.argv[k:k + 2]
     righe = []
     a = sys.argv[1:]
     if a[:1] == ["--file"]:

@@ -13,6 +13,7 @@ if not all(re.search(E.PAROLE, (u + t).lower()) for u, t in l): D.append("pagine
 m = E.moduli('<form><select name="tipo"><option value="">Tutte</option><option value="visita-guidata">Visita</option></select>'
              '<input name="data_inizio"><input name="_token"></form><script>fetch("/api/eventi?citta=vr")</script>')
 if m != ["select tipo: visita-guidata", "input data_inizio", "api: /api/eventi?citta=vr"]: D.append(f"moduli: {m}")
+if E.campione("aaa<b>bbb</b>ccc", "<b>", 9) != "aaa<b>bbb</b": D.append(f"campione: {E.campione('aaa<b>bbb</b>ccc', '<b>', 9)}")
 f = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "esplora.txt")
 if os.path.exists(f):
     for r in open(f, encoding="utf-8"):
