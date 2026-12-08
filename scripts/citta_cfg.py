@@ -295,6 +295,7 @@ CITTA = {
         "dice": "", "arte": "genova", "tm": "Genova", "movieplayer": "genova", "mymovies": "genova", "techno": "genoa",
         "zone": {
             "Genova": ["Genova"],
+            "Provincia": ["Arenzano", "Avegno", "Bargagli", "Bogliasco", "Borzonasca", "Busalla", "Camogli", "Campo Ligure", "Campomorone", "Carasco", "Casarza Ligure", "Casella", "Castiglione Chiavarese", "Ceranesi", "Chiavari", "Cicagna", "Cogoleto", "Cogorno", "Coreglia Ligure", "Crocefieschi", "Davagna", "Fascia", "Favale di Malvaro", "Fontanigorda", "Gorreto", "Isola del Cantone", "Lavagna", "Leivi", "Lorsica", "Lumarzo", "Masone", "Mele", "Mezzanego", "Mignanego", "Moconesi", "Moneglia", "Montebruno", "Montoggio", "Ne", "Neirone", "Orero", "Pieve Ligure", "Portofino", "Propata", "Rapallo", "Recco", "Rezzoaglio", "Ronco Scrivia", "Rondanina", "Rossiglione", "Rovegno", "San Colombano Certenoli", "Sant'Olcese", "Santa Margherita Ligure", "Santo Stefano d'Aveto", "Savignone", "Serra Riccò", "Sestri Levante", "Sori", "Tiglieto", "Torriglia", "Tribogna", "Uscio", "Valbrevenna", "Vobbia", "Zoagli"],
         },
         "alias": {"genova (ge)": "Genova"},
     },
