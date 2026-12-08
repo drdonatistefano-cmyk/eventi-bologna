@@ -53,6 +53,8 @@ def e_mostra(v, mostre):
     """La visita è a una mostra già in Mostre: il titolo della mostra compare nel titolo o nella descrizione."""
     t = norm((v.get("artista") or "") + " " + (v.get("descrizione") or ""))
     if any(m in t for m in mostre): return True
+    a = norm(v.get("artista"))
+    if len(a) >= 10 and any(a in m for m in mostre): return True   # «Natura in nummis» dentro «Il Medagliere si rivela. Natura in nummis»
     if PARLA_DI_MOSTRA.search((v.get("artista") or "") + " " + (v.get("descrizione") or "")): return True
     return bool(ALLA_MOSTRA.search(v.get("artista") or "")) and bool(mostre) and any(m[:12] in t for m in mostre)
 
@@ -87,7 +89,8 @@ def prepara(sigla, auto, oggi=None, mostre=None):
         if v["data"] < oggi: v["data"] = oggi
         if e_mostra(v, mostre):
             tolte += 1
-            if not any(m in norm(v["artista"] + " " + (v.get("descrizione") or "")) for m in mostre): MOSTRE_MANCANTI.setdefault(sigla, []).append(
+            gia = any(m in norm(v["artista"] + " " + (v.get("descrizione") or "")) or (len(norm(v["artista"])) >= 10 and norm(v["artista"]) in m) for m in mostre)
+            if not gia: MOSTRE_MANCANTI.setdefault(sigla, []).append(
                 {"titolo": v["artista"], "luogo": v.get("luogo"), "data": v["data"], "fonte": v.get("fonte") or v.get("biglietti")})
             continue
         k = (v["data"], (v.get("ora") or "")[:5], norm(v.get("artista")))
