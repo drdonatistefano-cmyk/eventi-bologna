@@ -194,6 +194,17 @@ nav.basso{transition:transform .25s ease}
   background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 10px;text-decoration:none;
   box-shadow:0 1px 4px rgba(60,40,20,.06)}
 .testa .collab:active{transform:scale(.97)}
+/* stile TikTok: pillola nera, scritta bianca con l'ombra doppia azzurra e rossa del marchio */
+.testa .collab.tt{background:#111;color:#fff;border:0;padding:6px 13px;font-size:12.5px;letter-spacing:.2px;
+  box-shadow:-2px -2px 0 #25F4EE,2px 2px 0 #FE2C55}
+/* stile Airbnb: una scheda bianca larga, icona tonda a sinistra, titolo e una riga di spiegazione, freccia a destra */
+.collabA{display:flex;align-items:center;gap:12px;margin:8px 4px 6px;padding:12px 14px;background:#fff;border-radius:16px;
+  border:1px solid var(--line);box-shadow:0 6px 16px rgba(0,0,0,.08);text-decoration:none;color:var(--ink);grid-column:1/-1}
+.collabA .cIco{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font-size:20px}
+.collabA .cTxt{flex:1;display:flex;flex-direction:column;line-height:1.25}
+.collabA .cTxt b{font-size:15px;font-weight:700}.collabA .cTxt small{font-size:12.5px;color:var(--mute)}
+.collabA .cVai{font-size:22px;color:var(--mute)}
+.collabA:active{transform:scale(.98)}
 .giorno{font-family:var(--serif);font-size:20px;color:var(--terra-ink);margin:12px 0 0;position:sticky;top:-8px;background:var(--bg);padding:8px 4px 6px;z-index:2}
 .voce{display:flex;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;margin-top:10px;box-shadow:0 1px 2px rgba(60,40,20,.06),0 4px 14px rgba(60,40,20,.06);cursor:pointer}
 .voce:active{transform:scale(.99)}
@@ -1100,6 +1111,9 @@ function disegnaSezioni(){
     b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
 /* 8/12/2026 PROTOTIPO filtri con icone (?filtri=airbnb | compatto): un'icona a linee per ogni genere o categoria */
+/* 9/12/2026 17:54 (Stefano: «Collaborano con noi, provalo in stile TikTok o in stile Airbnb»): prototipi ?collab=tiktok e
+   ?collab=airbnb; senza il parametro resta la pillola chiara */
+var MODO_COLLAB=(new URLSearchParams(location.search).get("collab")||"").toLowerCase();
 var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
  [/drammatic/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 15c1.5-1.5 4.5-1.5 6 0M9 9h.01M15 9h.01'],
@@ -1456,7 +1470,8 @@ function vistaElenco(lista,salvatiPag){
     (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-  if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+'</span><a class="collab" href="/collaborano/">🤝 Collaborano con noi<span aria-hidden="true">›</span></a></div>';
+  if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+'</span>'+(MODO_COLLAB==="airbnb"?"":'<a class="collab'+(MODO_COLLAB==="tiktok"?" tt":"")+'" href="/collaborano/">'+(MODO_COLLAB==="tiktok"?"Collaborano con noi":"🤝 Collaborano con noi")+'<span aria-hidden="true">›</span></a>')+"</div>"+
+    (MODO_COLLAB==="airbnb"?'<a class="collabA" href="/collaborano/"><span class="cIco" aria-hidden="true">🤝</span><span class="cTxt"><b>Collaborano con noi</b><small>Teatri e locali che lavorano con noi</small></span><span class="cVai" aria-hidden="true">›</span></a>':"");
   var corr="",PEZZO=40;
   function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
     if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
