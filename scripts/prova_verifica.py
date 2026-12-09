@@ -495,7 +495,8 @@ _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "verifica.p
 prova("Dinners: il tasto WhatsApp si cerca nella guida", '("Dinners, tasto WhatsApp", B["dinners"], "wa.me/")' in _src)
 prova("Dinners: /classica/ deve rimandare alla guida", '("Dinners, la vecchia /classica/ rimanda alla guida", B["dinners"] + "classica/", \'location.replace("/"\')' in _src)
 prova("Dinners: si controllano i file dell'inglese", '"en.json", "en.guida."' in _src and '"/lingua.js")' in _src)
-prova("Dinners: le schede nel browser si provano nella vista Cerca della guida", '"dinners": {"url": B["dinners"] + "#cerca=osteria"' in _src and 'g.get("riempi", "")' in _src)
+# 9/12/2026 (coordinamento): il browser apre BROWSER (copie dei siti servite, perché Bot Fight Mode lo ferma sui siti veri)
+prova("Dinners: le schede nel browser si provano nella vista Cerca della guida", ('"dinners": {"url": BROWSER["dinners"] + "#cerca=osteria"' in _src or '"dinners": {"url": B["dinners"] + "#cerca=osteria"' in _src) and 'g.get("riempi", "")' in _src)
 prova("Dinners: nessun controllo guarda ancora la guida classica", 'B["dinners"] + "classica/", "function waDin(' not in _src and "button.card" not in _src.split('"dinners": {')[1].split("}")[0])
 prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADICE-SCORRI"' in _src)
 
