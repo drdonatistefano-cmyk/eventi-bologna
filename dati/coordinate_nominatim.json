@@ -17770,7 +17770,13 @@
 "P|Vari luoghi della città, Palermo": "2026-12-09",
 "P|Instituto Cervantes, Palermo": "2026-12-09",
 "P|Cinema Supercinema, Termini Imerese": "2026-12-09",
-"P|Museo del Presepe Etnico di Spezzano Fiorano Modenese, Fiorano Modenese": "2026-12-09"
+"P|Museo del Presepe Etnico di Spezzano Fiorano Modenese, Fiorano Modenese": "2026-12-09",
+"Retro - Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
+"P|Retro - Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
+"Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
+"P|Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
+"Idea Village Olgiate Olona, Olgiate Olona": "2026-12-09",
+"Museo MA*GA, Gallarate": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -48342,6 +48348,258 @@
 "classe": "place",
 "comune": "Ferrara",
 "fonte": "photon"
+}
+],
+"Spazio Tondelli - Riccione, Riccione": [
+{
+"lat": 43.9978459,
+"lon": 12.6543569,
+"tipo": "theatre",
+"nome": "Spazio Tondelli",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"La Brezza - Rimini, Rimini": [
+{
+"lat": 44.1497788,
+"lon": 12.4622022,
+"tipo": "restaurant",
+"nome": "La Brezza",
+"classe": "amenity",
+"comune": "Bellaria-Igea Marina"
+}
+],
+"W|La Brezza - Rimini|Rimini": [],
+"Al Boccio \"dai ragazzi\", Riccione": [
+{
+"lat": 44.0045428,
+"lon": 12.6415577,
+"tipo": "cafe",
+"nome": "Al boccio dai ragazzi",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"Retro - Gloria e Giada Beach & Restaurant, Ravenna": [],
+"P|Retro - Gloria e Giada Beach & Restaurant, Ravenna": [],
+"Gloria e Giada Beach & Restaurant, Ravenna": [],
+"P|Gloria e Giada Beach & Restaurant, Ravenna": [],
+"W|Retro - Gloria e Giada Beach & Restaurant|Ravenna": [],
+"Busto Arsizio, provincia di Varese": [
+{
+"lat": 45.611932,
+"lon": 8.8518269,
+"tipo": "administrative",
+"nome": "Busto Arsizio",
+"classe": "boundary",
+"comune": "Busto Arsizio"
+}
+],
+"Teatro Sociale, Busto Arsizio": [
+{
+"lat": 45.6071973,
+"lon": 8.8498751,
+"tipo": "theatre",
+"nome": "Teatro Sociale Delia Cajelli",
+"classe": "amenity",
+"comune": "Busto Arsizio"
+}
+],
+"W|Teatro Sociale|Busto Arsizio": [
+[
+45.6634,
+12.2444
+],
+[
+46.1909,
+9.02118
+],
+[
+45.811471,
+9.0849
+],
+[
+44.888214,
+11.065579
+],
+[
+44.888255,
+11.065561
+],
+[
+45.70435,
+9.66239
+],
+[
+45.704253,
+9.662244
+]
+],
+"Idea Village Olgiate Olona, Olgiate Olona": [],
+"P|Idea Village Olgiate Olona, Olgiate Olona": [
+{
+"lat": 45.6342378,
+"lon": 8.8657457,
+"tipo": "restaurant",
+"nome": "Ristorante Idea Verde",
+"classe": "amenity",
+"comune": "Olgiate Olona",
+"fonte": "photon"
+},
+{
+"lat": 45.6340525,
+"lon": 8.8669755,
+"tipo": "nightclub",
+"nome": "Zero Village",
+"classe": "amenity",
+"comune": "Olgiate Olona",
+"fonte": "photon"
+},
+{
+"lat": 45.6231694,
+"lon": 8.8775316,
+"tipo": "neighbourhood",
+"nome": "Villaggio Primula",
+"classe": "place",
+"comune": "Olgiate Olona",
+"fonte": "photon"
+}
+],
+"W|Idea Village Olgiate Olona|Olgiate Olona": [],
+"Olgiate Olona, provincia di Varese": [
+{
+"lat": 45.6289083,
+"lon": 8.876282,
+"tipo": "administrative",
+"nome": "Olgiate Olona",
+"classe": "boundary",
+"comune": "Olgiate Olona"
+},
+{
+"lat": 45.6309999,
+"lon": 8.8898408,
+"tipo": "town",
+"nome": "Olgiate Olona",
+"classe": "place",
+"comune": "Olgiate Olona"
+}
+],
+"Chiesa di Santa Maria Nascente  Bodio Lomnago, Bodio Lomnago": [
+{
+"lat": 45.7892255,
+"lon": 8.754221,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria Nascente",
+"classe": "amenity",
+"comune": "Bodio Lomnago"
+}
+],
+"W|Chiesa di Santa Maria Nascente  Bodio Lomnago|Bodio Lomnago": [],
+"Bodio Lomnago, provincia di Varese": [
+{
+"lat": 45.7912295,
+"lon": 8.7510043,
+"tipo": "administrative",
+"nome": "Bodio Lomnago",
+"classe": "boundary",
+"comune": "Bodio Lomnago"
+}
+],
+"Museo MA*GA, Gallarate": [],
+"P|Museo MA*GA, Gallarate": [
+{
+"lat": 45.6542822,
+"lon": 8.7978851,
+"tipo": "museum",
+"nome": "Museo Arte Gallarate - MAGA",
+"classe": "tourism",
+"comune": "Gallarate",
+"fonte": "photon"
+},
+{
+"lat": 45.6385236,
+"lon": 8.9657622,
+"tipo": "museum",
+"nome": "Museo della Carrozza Equestre",
+"classe": "tourism",
+"comune": "Cislago",
+"fonte": "photon"
+}
+],
+"W|Museo MA*GA|Gallarate": [],
+"Gallarate, provincia di Varese": [
+{
+"lat": 45.6598951,
+"lon": 8.7932013,
+"tipo": "administrative",
+"nome": "Gallarate",
+"classe": "boundary",
+"comune": "Gallarate"
+}
+],
+"Gavirate, provincia di Varese": [
+{
+"lat": 45.8428264,
+"lon": 8.7176706,
+"tipo": "administrative",
+"nome": "Gavirate",
+"classe": "boundary",
+"comune": "Gavirate"
+}
+],
+"Prealpi, Saronno": [
+{
+"lat": 45.6253453,
+"lon": 9.0307625,
+"tipo": "station",
+"nome": "Saronno",
+"classe": "railway",
+"comune": "Saronno"
+},
+{
+"lat": 45.6328917,
+"lon": 9.0313169,
+"tipo": "suburb",
+"nome": "Volta-Prealpi",
+"classe": "place",
+"comune": "Saronno"
+},
+{
+"lat": 45.6307772,
+"lon": 9.027796,
+"tipo": "garden",
+"nome": "Aiuole angolo Prealpi",
+"classe": "leisure",
+"comune": "Saronno"
+}
+],
+"Via Prealpi, 1 - Saronno (Varese)": [
+{
+"lat": 45.6362757,
+"lon": 9.0326708,
+"tipo": "tertiary",
+"nome": "Via Prealpi",
+"classe": "highway",
+"comune": "Saronno"
+}
+],
+"Saronno, provincia di Varese": [
+{
+"lat": 45.6272691,
+"lon": 9.0345548,
+"tipo": "administrative",
+"nome": "Saronno",
+"classe": "boundary",
+"comune": "Saronno"
+},
+{
+"lat": 45.6256764,
+"lon": 9.0373283,
+"tipo": "town",
+"nome": "Saronno",
+"classe": "place",
+"comune": "Saronno"
 }
 ]
 }
