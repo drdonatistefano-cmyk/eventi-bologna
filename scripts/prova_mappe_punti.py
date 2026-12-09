@@ -87,6 +87,11 @@ def main():
         D.append("la lettura di OpenStreetMap non prende musei e gallerie (le mostre finiscono al centro del comune)")
     if "( Capitale)?$" not in ind:
         D.append("la lettura di OpenStreetMap non riconosce le province col nome lungo (Roma Capitale)")
+    from coordinate_luoghi import stesso_comune
+    if not stesso_comune("Reggio Emilia", "Reggio nell'Emilia"):
+        D.append("«Reggio Emilia» (OpenStreetMap) e «Reggio nell'Emilia» (dati) non sono riconosciuti come lo stesso comune")
+    if stesso_comune("Trezzano sul Naviglio", "Milano"):
+        D.append("Trezzano sul Naviglio confuso con Milano")
     if "si scrive dopo ogni città" not in s:
         D.append("il programma delle coordinate scrive solo alla fine")
     accese = {C.TUTTE[k][0] for k in C.attive(R) if k in C.TUTTE}

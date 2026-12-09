@@ -331,8 +331,20 @@ def giusto_comune(nomi, comune):
     return not (nomi.get("city") or nomi.get("town"))
 
 
+# 9/12/2026: OpenStreetMap chiama alcuni comuni col nome corto: senza questo, ogni indirizzo di Reggio nell'Emilia veniva
+# scartato («Reggio Emilia» ≠ «Reggio nell'Emilia») e il luogo finiva al centro del comune
+STESSO_NOME = {"reggio nell emilia": "reggio emilia", "reggio di calabria": "reggio calabria", "forli": "forli",
+               "bitritto bari": "bitritto"}
+
+
+def _comune(a):
+    n = norma(a)
+    return STESSO_NOME.get(n, n)
+
+
 def stesso_comune(a, b):
-    return norma(a) == norma(b) or norma(a).startswith(norma(b) + " ") or norma(b).startswith(norma(a) + " ")
+    a, b = _comune(a), _comune(b)
+    return a == b or a.startswith(b + " ") or b.startswith(a + " ")
 
 
 def indice_osm(osm):
