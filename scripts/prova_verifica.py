@@ -488,11 +488,15 @@ if os.path.isfile(os.path.join(_din, "manifest.json")):
     prova("verifica locale: la copia di achdinners.com qui accanto passa",
           not [e for e in _VL.controlla("dinners", _din) if e[0] == "errore"])
 
-# ---------------------------------------------------------------- Dinners: Scorri alla radice, guida di prima in /classica/
-# 3/12/2026 (Stefano, chat Dinners): i controlli che riguardano la guida classica (tasto WhatsApp, schede nel browser) guardano /classica/
+# ---------------------------------------------------------------- Dinners: la guida alla radice, la classica non si pubblica più
+# 3/12/2026 (Stefano, chat Dinners): guida nuova alla radice. 9/12/2026 («togli la classica»): /classica/ rimanda alla guida,
+# WhatsApp e schede nel browser si provano nella guida (vista Cerca), inglese con /en.json e lingua.js nelle altre pagine.
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "verifica.py"), encoding="utf-8").read()
-prova("Dinners: il tasto WhatsApp si cerca nella guida classica", '("Dinners, tasto WhatsApp", B["dinners"] + "classica/", "function waDin(")' in _src)
-prova("Dinners: le schede nel browser si provano nella guida classica", '"dinners": {"url": B["dinners"] + "classica/"' in _src)
+prova("Dinners: il tasto WhatsApp si cerca nella guida", '("Dinners, tasto WhatsApp", B["dinners"], "wa.me/")' in _src)
+prova("Dinners: /classica/ deve rimandare alla guida", '("Dinners, la vecchia /classica/ rimanda alla guida", B["dinners"] + "classica/", \'location.replace("/"\')' in _src)
+prova("Dinners: si controllano i file dell'inglese", '"en.json", "en.guida."' in _src and '"/lingua.js")' in _src)
+prova("Dinners: le schede nel browser si provano nella vista Cerca della guida", '"dinners": {"url": B["dinners"] + "#cerca=osteria"' in _src and 'g.get("riempi", "")' in _src)
+prova("Dinners: nessun controllo guarda ancora la guida classica", 'B["dinners"] + "classica/", "function waDin(' not in _src and "button.card" not in _src.split('"dinners": {')[1].split("}")[0])
 prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADICE-SCORRI"' in _src)
 
 print(f"\n{len(FALLITE)} prove fallite" if FALLITE else "\nTutte le prove passano")
