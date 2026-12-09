@@ -428,13 +428,16 @@ GENERICHE = {"cinema", "teatro", "museo", "galleria", "bar", "pub", "club", "caf
              "chiesa", "sala", "spazio", "centro", "auditorium", "parco", "villa", "palazzo", "piazza", "casa", "circolo"}
 
 
+_ovp_ko = 0
+
+
 def overpass_nome(luogo, comune, prov):
-    global _cache
+    global _cache, _ovp_ko
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     k = f"O|{luogo}|{comune}"
     if k not in _cache:
-        if not rete():
+        if not rete() or _ovp_ko >= 3:   # dopo 3 no di fila Overpass si salta (il giro dopo riprova)
             return None
         dist = sorted((w for w in parole(luogo) if w not in GENERICHE and w not in parole(comune) and len(w) > 2),
                       key=len, reverse=True)[:2]
@@ -446,9 +449,9 @@ def overpass_nome(luogo, comune, prov):
              f'nwr["name"~"{rx}",i](area.c);out center tags 20;')
         trovati = None
         from indirizzi_luoghi import OVERPASS
-        for url in OVERPASS:
+        for url in OVERPASS[:2]:
             try:
-                r = _web_json(url, data=urllib.parse.urlencode({"data": q}).encode(), timeout=60)
+                r = _web_json(url, data=urllib.parse.urlencode({"data": q}).encode(), timeout=25)
                 trovati = []
                 for el in r.get("elements", []):
                     t = el.get("tags", {})
@@ -456,11 +459,13 @@ def overpass_nome(luogo, comune, prov):
                     lon = el.get("lon") or (el.get("center") or {}).get("lon")
                     if lat and not t.get("highway"):
                         trovati.append({"nome": t.get("name", ""), "lat": lat, "lon": lon})
+                _ovp_ko = 0
                 break
             except Exception as ex:  # noqa: BLE001
-                print("Overpass (nome) non letto per", luogo, ex)
-                time.sleep(3)
+                print("Overpass (nome) non letto per", luogo, ex, flush=True)
+                time.sleep(2)
         if trovati is None:
+            _ovp_ko += 1
             return None
         _cache[k] = trovati
         time.sleep(1)
