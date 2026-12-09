@@ -17545,7 +17545,14 @@
 "Casagiove, città metropolitana di Napoli": "2026-12-09",
 "S2|Strada Torremassimo Chiurla||Bari": "2026-12-09",
 "Piazza San Francesco, Fiorenzuola d'Arda": "2026-12-09",
-"S2|Piazza San Francesco||Fiorenzuola d'Arda": "2026-12-09"
+"S2|Piazza San Francesco||Fiorenzuola d'Arda": "2026-12-09",
+"Strada Torre Massimo Chiurla, Bari": "2026-12-09",
+"S2|Strada Torre Massimo Chiurla||Bari": "2026-12-09",
+"Via Stoppelli 18, Bari": "2026-12-09",
+"Via Stoppelli, Bari": "2026-12-09",
+"S2|Via Stoppelli|18|Bari": "2026-12-09",
+"Strada Provinciale Lecce-Porto Cesareo, Monteroni di Lecce": "2026-12-09",
+"S2|Strada Provinciale Lecce-Porto Cesareo||Monteroni di Lecce": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -35090,5 +35097,178 @@
 "classe": "highway",
 "comune": "Lecce"
 }
-]
+],
+"Piazzetta Teatini 1, Rimini": [
+{
+"lat": 44.0606218,
+"lon": 12.5695483,
+"tipo": "house",
+"nome": "1",
+"classe": "place",
+"comune": "Rimini"
+}
+],
+"Caserta, Napoli": [
+{
+"lat": 40.9409132,
+"lon": 14.1877536,
+"tipo": "motorway_junction",
+"nome": "Caserta",
+"classe": "highway",
+"comune": "Giugliano in Campania"
+},
+{
+"lat": 40.9417929,
+"lon": 14.1930826,
+"tipo": "motorway_junction",
+"nome": "Caserta",
+"classe": "highway",
+"comune": "Giugliano in Campania"
+},
+{
+"lat": 40.978812,
+"lon": 14.4207539,
+"tipo": "motorway",
+"nome": "Autostrada A30 Caserta-Salerno",
+"classe": "highway",
+"comune": "Acerra"
+}
+],
+"Strada Torre Massimo Chiurla, Bari": [],
+"S2|Strada Torre Massimo Chiurla||Bari": [],
+"Largo Teatro Umberto I 17, Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"tipo": "residential",
+"nome": "Largo Teatro Umberto I",
+"classe": "highway",
+"comune": "Bitonto"
+}
+],
+"Largo Teatro Umberto I, Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"tipo": "residential",
+"nome": "Largo Teatro Umberto I",
+"classe": "highway",
+"comune": "Bitonto"
+}
+],
+"S2|Largo Teatro Umberto I|17|Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"classe": "highway",
+"nome": "Largo Teatro Umberto I",
+"comuni": {
+"town": "Bitonto",
+"city": "Bitonto"
+}
+}
+],
+"Via Amendola 28, Casamassima": [
+{
+"lat": 40.9579514,
+"lon": 16.9165138,
+"tipo": "residential",
+"nome": "Via Amendola",
+"classe": "highway",
+"comune": "Casamassima"
+}
+],
+"Via Silvio Pellico 7, Mola di Bari": [
+{
+"lat": 41.0606669,
+"lon": 17.0912598,
+"tipo": "living_street",
+"nome": "Via Silvio Pellico",
+"classe": "highway",
+"comune": "Mola di Bari"
+}
+],
+"Via Monteverde, Grumo Appula": [
+{
+"lat": 41.0110622,
+"lon": 16.7072576,
+"tipo": "residential",
+"nome": "Via Monteverde",
+"classe": "highway",
+"comune": "Grumo Appula"
+}
+],
+"Corso Domenico Morea, Conversano": [
+{
+"lat": 40.9687026,
+"lon": 17.1162333,
+"tipo": "pedestrian",
+"nome": "Corso Domenico Morea",
+"classe": "highway",
+"comune": "Conversano"
+}
+],
+"Via Lucarelli 130, Bari": [
+{
+"lat": 41.0934632,
+"lon": 16.8553606,
+"tipo": "tertiary",
+"nome": "Via Antonio Lucarelli",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 41.0932869,
+"lon": 16.857789,
+"tipo": "tertiary",
+"nome": "Via Antonio Lucarelli",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Vico Federico II di Svevia, Bari": [
+{
+"lat": 41.1271852,
+"lon": 16.8664751,
+"tipo": "pedestrian",
+"nome": "Vico Federico Secondo di Svevia",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Via Stoppelli 18, Bari": [],
+"Via Stoppelli, Bari": [],
+"S2|Via Stoppelli|18|Bari": [],
+"Corso Giuseppe Di Vagno 75, Mola di Bari": [
+{
+"lat": 41.0596221,
+"lon": 17.09413,
+"tipo": "residential",
+"nome": "Corso Giuseppe di Vagno",
+"classe": "highway",
+"comune": "Mola di Bari"
+}
+],
+"Strada Borrelli 45, Bari": [
+{
+"lat": 41.1134099,
+"lon": 16.8704829,
+"tipo": "service",
+"nome": "Strada Borrelli",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Piazza Cittadella 29, Piacenza": [
+{
+"lat": 45.0555311,
+"lon": 9.6959374,
+"tipo": "house",
+"nome": "29",
+"classe": "place",
+"comune": "Piacenza"
+}
+],
+"Strada Provinciale Lecce-Porto Cesareo, Monteroni di Lecce": [],
+"S2|Strada Provinciale Lecce-Porto Cesareo||Monteroni di Lecce": []
 }
