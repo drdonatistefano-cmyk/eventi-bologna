@@ -17546,11 +17546,15 @@
 "S2|Strada Torremassimo Chiurla||Bari": "2026-12-09",
 "Piazza San Francesco, Fiorenzuola d'Arda": "2026-12-09",
 "S2|Piazza San Francesco||Fiorenzuola d'Arda": "2026-12-09",
+"Via Siracusa 25, Rimini": "2026-12-09",
+"Via Siracusa, Rimini": "2026-12-09",
+"S2|Via Siracusa|25|Rimini": "2026-12-09",
 "Strada Torre Massimo Chiurla, Bari": "2026-12-09",
 "S2|Strada Torre Massimo Chiurla||Bari": "2026-12-09",
 "Via Stoppelli 18, Bari": "2026-12-09",
 "Via Stoppelli, Bari": "2026-12-09",
 "S2|Via Stoppelli|18|Bari": "2026-12-09",
+"Sori, provincia di Genova": "2026-12-09",
 "Strada Provinciale Lecce-Porto Cesareo, Monteroni di Lecce": "2026-12-09",
 "S2|Strada Provinciale Lecce-Porto Cesareo||Monteroni di Lecce": "2026-12-09"
 },
@@ -35098,6 +35102,55 @@
 "comune": "Lecce"
 }
 ],
+"Viale Amerigo Vespucci 12, Rimini": [
+{
+"lat": 44.0704368,
+"lon": 12.5789462,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Rimini"
+},
+{
+"lat": 43.9914347,
+"lon": 12.6743143,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Riccione"
+}
+],
+"Via Campo 9, Coriano": [
+{
+"lat": 43.952243,
+"lon": 12.584016,
+"tipo": "house",
+"nome": "9",
+"classe": "place",
+"comune": "Coriano"
+}
+],
+"Via Siracusa 25, Rimini": [],
+"Via Siracusa, Rimini": [],
+"S2|Via Siracusa|25|Rimini": [],
+"Via Santa Chiara 12, Rimini": [
+{
+"lat": 44.0567966,
+"lon": 12.5701946,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Rimini"
+},
+{
+"lat": 43.9685664,
+"lon": 12.7283865,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Cattolica"
+}
+],
 "Piazzetta Teatini 1, Rimini": [
 {
 "lat": 44.0606218,
@@ -35106,6 +35159,16 @@
 "nome": "1",
 "classe": "place",
 "comune": "Rimini"
+}
+],
+"Viale Gabriele D'Annunzio 185, Riccione": [
+{
+"lat": 44.0182905,
+"lon": 12.6385687,
+"tipo": "house",
+"nome": "185",
+"classe": "place",
+"comune": "Riccione"
 }
 ],
 "Caserta, Napoli": [
@@ -35132,6 +35195,16 @@
 "nome": "Autostrada A30 Caserta-Salerno",
 "classe": "highway",
 "comune": "Acerra"
+}
+],
+"Via Camillo Prampolini 55, Cesena": [
+{
+"lat": 44.140186,
+"lon": 12.2906667,
+"tipo": "yes",
+"nome": "55",
+"classe": "building",
+"comune": "Cesena"
 }
 ],
 "Strada Torre Massimo Chiurla, Bari": [],
@@ -35210,14 +35283,6 @@
 ],
 "Via Lucarelli 130, Bari": [
 {
-"lat": 41.0934632,
-"lon": 16.8553606,
-"tipo": "tertiary",
-"nome": "Via Antonio Lucarelli",
-"classe": "highway",
-"comune": "Bari"
-},
-{
 "lat": 41.0932869,
 "lon": 16.857789,
 "tipo": "tertiary",
@@ -35226,7 +35291,7 @@
 "comune": "Bari"
 }
 ],
-"Vico Federico II di Svevia, Bari": [
+"Vico Federico II di Svevia 43, Bari": [
 {
 "lat": 41.1271852,
 "lon": 16.8664751,
@@ -35259,6 +35324,134 @@
 "comune": "Bari"
 }
 ],
+"Viale Milano 11, Cervia": [
+{
+"lat": 44.2762331,
+"lon": 12.3481412,
+"tipo": "house",
+"nome": "11",
+"classe": "place",
+"comune": "Cervia"
+}
+],
+"Piazza Martiri del 7 Luglio, Reggio nell'Emilia": [
+{
+"lat": 44.7001223,
+"lon": 10.6314017,
+"tipo": "square",
+"nome": "Piazza Martiri del 7 Luglio",
+"classe": "place",
+"comune": "Reggio Emilia"
+},
+{
+"lat": 44.7000285,
+"lon": 10.6312421,
+"tipo": "pedestrian",
+"nome": "Piazza Martiri del 7 Luglio",
+"classe": "highway",
+"comune": "Reggio Emilia"
+}
+],
+"S2|Piazza Martiri del 7 Luglio||Reggio nell'Emilia": [
+{
+"lat": 44.7000285,
+"lon": 10.6312421,
+"classe": "highway",
+"nome": "Piazza Martiri del 7 Luglio",
+"comuni": {
+"suburb": "San Francesco-Giardini Pubblici",
+"city": "Reggio Emilia"
+}
+}
+],
+"Via Lazzaro Spallanzani 1, Reggio nell'Emilia": [
+{
+"lat": 44.7000377,
+"lon": 10.6319994,
+"tipo": "house",
+"nome": "1",
+"classe": "place",
+"comune": "Reggio Emilia"
+}
+],
+"Via Lazzaro Spallanzani, Reggio nell'Emilia": [
+{
+"lat": 44.7013412,
+"lon": 10.6322566,
+"tipo": "residential",
+"nome": "Via Lazzaro Spallanzani",
+"classe": "highway",
+"comune": "Reggio Emilia"
+},
+{
+"lat": 44.700072,
+"lon": 10.6318878,
+"tipo": "pedestrian",
+"nome": "Via Lazzaro Spallanzani",
+"classe": "highway",
+"comune": "Reggio Emilia"
+},
+{
+"lat": 44.7008678,
+"lon": 10.6321197,
+"tipo": "residential",
+"nome": "Via Lazzaro Spallanzani",
+"classe": "highway",
+"comune": "Reggio Emilia"
+}
+],
+"S2|Via Lazzaro Spallanzani|1|Reggio nell'Emilia": [
+{
+"lat": 44.7000377,
+"lon": 10.6319994,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "San Francesco-Giardini Pubblici",
+"city": "Reggio Emilia"
+}
+}
+],
+"Via Medaglie d'Oro della Resistenza 6, Reggio nell'Emilia": [
+{
+"lat": 44.6830121,
+"lon": 10.6403724,
+"tipo": "community_centre",
+"nome": "Centro Sociale Autogestito Rosta Nuova",
+"classe": "amenity",
+"comune": "Reggio Emilia"
+}
+],
+"Via Medaglie d'Oro della Resistenza, Reggio nell'Emilia": [
+{
+"lat": 44.6828273,
+"lon": 10.63909,
+"tipo": "residential",
+"nome": "Via Medaglie d'Oro della Resistenza",
+"classe": "highway",
+"comune": "Reggio Emilia"
+},
+{
+"lat": 44.6817406,
+"lon": 10.6379265,
+"tipo": "residential",
+"nome": "Via Medaglie d'Oro della Resistenza",
+"classe": "highway",
+"comune": "Reggio Emilia"
+}
+],
+"S2|Via Medaglie d'Oro della Resistenza|6|Reggio nell'Emilia": [
+{
+"lat": 44.6830121,
+"lon": 10.6403724,
+"classe": "amenity",
+"nome": "Centro Sociale Autogestito Rosta Nuova",
+"comuni": {
+"suburb": "Pappagnocca",
+"city": "Reggio Emilia"
+}
+}
+],
 "Piazza Cittadella 29, Piacenza": [
 {
 "lat": 45.0555311,
@@ -35267,6 +35460,49 @@
 "nome": "29",
 "classe": "place",
 "comune": "Piacenza"
+}
+],
+"Via Combattenti Alleati 9, Sori": [
+{
+"lat": 44.3735849,
+"lon": 9.105331,
+"tipo": "footway",
+"nome": "Via Combattenti Alleati",
+"classe": "highway",
+"comune": "Capreno"
+}
+],
+"Via Combattenti Alleati, Sori": [
+{
+"lat": 44.3735849,
+"lon": 9.105331,
+"tipo": "footway",
+"nome": "Via Combattenti Alleati",
+"classe": "highway",
+"comune": "Capreno"
+}
+],
+"S2|Via Combattenti Alleati|9|Sori": [
+{
+"lat": 44.3735849,
+"lon": 9.105331,
+"classe": "highway",
+"nome": "Via Combattenti Alleati",
+"comuni": {
+"hamlet": "San Bartolomeo",
+"village": "Capreno"
+}
+}
+],
+"Sori, provincia di Genova": [],
+"Sori, città metropolitana di Genova": [
+{
+"lat": 44.3733735,
+"lon": 9.1044467,
+"tipo": "administrative",
+"nome": "Sori",
+"classe": "boundary",
+"comune": "Sori"
 }
 ],
 "Strada Provinciale Lecce-Porto Cesareo, Monteroni di Lecce": [],
