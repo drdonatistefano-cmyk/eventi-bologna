@@ -125,6 +125,42 @@ CITTA = {
         "meta": "Palermo e provincia",
         "url": "https://achevents.com/palermo/",
     },
+    "mantova": {
+        "nome": "Mantova",
+        "area": "a Mantova e in tutta la provincia",
+        "meta": "Mantova e provincia",
+        "url": "https://achevents.com/mantova/",
+    },
+    "padova": {
+        "nome": "Padova",
+        "area": "a Padova e in tutta la provincia",
+        "meta": "Padova e provincia",
+        "url": "https://achevents.com/padova/",
+    },
+    "cagliari": {
+        "nome": "Cagliari",
+        "area": "a Cagliari e in tutta la provincia",
+        "meta": "Cagliari e provincia",
+        "url": "https://achevents.com/cagliari/",
+    },
+    "bolzano": {
+        "nome": "Bolzano",
+        "area": "a Bolzano e in tutta la provincia",
+        "meta": "Bolzano e provincia",
+        "url": "https://achevents.com/bolzano/",
+    },
+    "trento": {
+        "nome": "Trento",
+        "area": "a Trento e in tutta la provincia",
+        "meta": "Trento e provincia",
+        "url": "https://achevents.com/trento/",
+    },
+    "trieste": {
+        "nome": "Trieste",
+        "area": "a Trieste e in tutta la provincia",
+        "meta": "Trieste e provincia",
+        "url": "https://achevents.com/trieste/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
