@@ -40,6 +40,7 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "va": {"nome": "Varese", "eventi": "varese/eventi.js", "eventim": None, "cerca": ["Varese", "Busto Arsizio", "Gallarate", "Saronno", "Castiglione Olona", "Tradate"], "provincia": "VA", "songkick": None},
     "ts": {"nome": "Trieste", "eventi": "trieste/eventi.js", "eventim": None, "cerca": ["Trieste", "Duino Aurisina", "San Dorligo della Valle", "Muggia", "Monrupino", "Sgonico"], "provincia": "TS", "songkick": None},
     "tn": {"nome": "Trento", "eventi": "trento/eventi.js", "eventim": None, "cerca": ["Trento", "Rovereto", "Riva del Garda", "Pergine Valsugana", "Borgo Valsugana", "Levico Terme"], "provincia": "TN", "songkick": None},
     "bz": {"nome": "Bolzano", "eventi": "bolzano/eventi.js", "eventim": None, "cerca": ["Bolzano", "Merano", "Bressanone", "Brunico", "Laives", "Appiano sulla strada del vino"], "provincia": "BZ", "songkick": None},

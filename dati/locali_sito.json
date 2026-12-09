@@ -3589,5 +3589,118 @@
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   }
+ ],
+ "va": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/varese/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "va",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/varese/events",
+   "link": "/it/varese/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  }
  ]
 }

@@ -161,6 +161,12 @@ CITTA = {
         "meta": "Trieste e provincia",
         "url": "https://achevents.com/trieste/",
     },
+    "varese": {
+        "nome": "Varese",
+        "area": "a Varese e in tutta la provincia",
+        "meta": "Varese e provincia",
+        "url": "https://achevents.com/varese/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

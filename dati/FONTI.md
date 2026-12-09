@@ -969,6 +969,38 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Miela Bonawentura (Trieste) – programma](https://www.miela.it/calendario/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Rojan (Trieste) – programma](https://www.parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1) | teatro | spettacoli | domenica e mercoledì |
 
+## Varese
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Multisala Electric (Gavirate) – eventi dal vivo](https://www.multisalaelectric.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [il Kapannone dei libri (Angera) – incontri](https://www.kasadeilibri.it/archivio-mostre-e-appuntamenti-passati/) | biblioteca | incontri | domenica e mercoledì |
+| [Cinema Teatro Castellani (Azzate) – eventi dal vivo](https://www.cinemacastellani.it/altro/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Il Portico degli Amici (Induno Olona) – eventi dal vivo](https://www.ilporticodegliamici.com/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Cinema Teatro Nuovo (Tradate) – eventi dal vivo](https://www.cinemateatronuovo.it/prenotazioni/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Sala Civica M. Bergamaschi (Induno Olona) – programma](https://comune.induno-olona.va.it/argomenti/argomento-dettaglio/3106388) | locale | spettacoli, concerti | domenica e mercoledì |
+| [civico museo archeologico di Angera (Angera) – mostre](https://www.angera.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Civiche raccolte d'arte di palazzo Marliani-Cicogna (Busto Arsizio) – mostre](https://comune.bustoarsizio.va.it/it/events) | museo | mostre | domenica e mercoledì |
+| [Museo delle arti di palazzo Bandera (Busto Arsizio) – mostre](https://www.fondazionebandera.it/mostre-terminate/) | museo | mostre | domenica e mercoledì |
+| [Villa Della Porta Bozzolo (Casalzuigno) – mostre](https://fondoambiente.it:443/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai) | museo | mostre | domenica e mercoledì |
+| [Museo della Collegiata (Castiglione Olona) – mostre](https://www.museocollegiata.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Arte Gallarate - MAGA (Gallarate) – mostre](https://www.museomaga.it/it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo della Società Gallaratese per gli Studi Patri (Gallarate) – mostre](https://www.studipatri.it/eventi) | museo | mostre | domenica e mercoledì |
+| [Monastero di Torba (Gornate Olona) – mostre](https://fondoambiente.it/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai) | museo | mostre | domenica e mercoledì |
+| [Civico Museo Parisi - Valle (Maccagno con Pino e Veddasca) – mostre](https://www.museoparisivalle.it/eventi/aperiart-visita-guidata-alla-mostra-extinctions-e-aperitivo-domenica-25-ottobre) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Scienze Naturali Mario Realini (Malnate) – mostre](https://comune.malnate.va.it:443/) | museo | mostre | domenica e mercoledì |
+| [Gipsoteca Spazio Scultura Pellini Bozzolo (Marchirolo) – mostre](https://www.comune.marchirolo.varese.it/Eventi) | museo | mostre | domenica e mercoledì |
+| [collezione Francesco De Rocchi (Saronno) – mostre](https://www.ilchiostroarte.it/exhibitions.html) | museo | mostre | domenica e mercoledì |
+| [Volandia (Somma Lombardo) – mostre](https://volandia.it/news-eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo Fisogni (Tradate) – mostre](https://museo-fisogni.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [Cinema Teatro Lux (Busto Arsizio) – programma](https://www.cineteatrolux.com/cineforum-inverno-programma.html) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale (Cassano Valcuvia) – programma](https://teatroperiferico.it/programmazione/) | teatro | spettacoli | domenica e mercoledì |
+| [Black Inside (Lonate Ceppino) – programma](https://www.associazioneblackinside.org/programma-di-ottobre-5/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Sociale Fo Rame (Luino) – programma](https://www.comune.luino.va.it/eventi) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Giuditta Pasta (Saronno) – programma](https://www.teatrogiudittapasta.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese) – programma](https://www.premiochiara.it/festival/calendario-2026/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro di Varese (Varese) – programma](https://www.teatrodivarese.com/eventi/categoria/stagione-teatrale/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -1792,3 +1824,30 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Lirico Giuseppe Verdi (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
 - **Teatro Miela Bonawentura (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (26 date nei prossimi sei mesi)
 - **Teatro Rojan (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (22 date nei prossimi sei mesi)
+- **Multisala Electric (Gavirate) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (18 date nei prossimi sei mesi)
+- **il Kapannone dei libri (Angera) – incontri**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
+- **Cinema Teatro Castellani (Azzate) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Il Portico degli Amici (Induno Olona) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (12 date nei prossimi sei mesi)
+- **Cinema Teatro Nuovo (Tradate) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Sala Civica M. Bergamaschi (Induno Olona) – programma**: dal censimento dei luoghi del 2026-12-09 (67 date nei prossimi sei mesi)
+- **civico museo archeologico di Angera (Angera) – mostre**: dal censimento dei luoghi del 2026-12-09 (18 date nei prossimi sei mesi)
+- **Civiche raccolte d'arte di palazzo Marliani-Cicogna (Busto Arsizio) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Museo delle arti di palazzo Bandera (Busto Arsizio) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Villa Della Porta Bozzolo (Casalzuigno) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo della Collegiata (Castiglione Olona) – mostre**: dal censimento dei luoghi del 2026-12-09 (30 date nei prossimi sei mesi)
+- **Museo Arte Gallarate - MAGA (Gallarate) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo della Società Gallaratese per gli Studi Patri (Gallarate) – mostre**: dal censimento dei luoghi del 2026-12-09 (8 date nei prossimi sei mesi)
+- **Monastero di Torba (Gornate Olona) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Civico Museo Parisi - Valle (Maccagno con Pino e Veddasca) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Museo civico di Scienze Naturali Mario Realini (Malnate) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Gipsoteca Spazio Scultura Pellini Bozzolo (Marchirolo) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **collezione Francesco De Rocchi (Saronno) – mostre**: dal censimento dei luoghi del 2026-12-09 (24 date nei prossimi sei mesi)
+- **Volandia (Somma Lombardo) – mostre**: dal censimento dei luoghi del 2026-12-09 (39 date nei prossimi sei mesi)
+- **Museo Fisogni (Tradate) – mostre**: dal censimento dei luoghi del 2026-12-09 (22 date nei prossimi sei mesi)
+- **Cinema Teatro Lux (Busto Arsizio) – programma**: dal censimento dei luoghi del 2026-12-09 (20 date nei prossimi sei mesi)
+- **Teatro Comunale (Cassano Valcuvia) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Black Inside (Lonate Ceppino) – programma**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Teatro Sociale Fo Rame (Luino) – programma**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Teatro Giuditta Pasta (Saronno) – programma**: dal censimento dei luoghi del 2026-12-09 (23 date nei prossimi sei mesi)
+- **Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese) – programma**: dal censimento dei luoghi del 2026-12-09 (13 date nei prossimi sei mesi)
+- **Teatro di Varese (Varese) – programma**: dal censimento dei luoghi del 2026-12-09 (12 date nei prossimi sei mesi)
