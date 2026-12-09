@@ -94,7 +94,7 @@ jobs:
       - run: pip install -q requests
       - name: Prove del guardiano (16/11/2026, REGOLE §8 quater.2)
         # un guardiano che non prende più gli errori è peggio di nessun guardiano: se le prove falliscono non fa il giro
-        run: python3 scripts/prova_verifica.py && python3 scripts/prova_verifica_copie.py
+        run: python3 scripts/prova_verifica.py && python3 scripts/prova_verifica_copie.py && python3 scripts/prova_flussi_riprova.py
         env:
           VER_GUARDIANO: "1"   # 4/12/2026 (Stefano): la regola dei nomi (dati) non ferma il giro; esce in rosso nella vista Dati
       - name: Browser (dal livello 2)
