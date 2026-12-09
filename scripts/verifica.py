@@ -792,6 +792,16 @@ PROVE = {
 }
 
 
+def cosa_vede(pg):
+    """9/12/2026 (chat Places): quando una prova nel browser va in tempo scaduto, che cosa mostrava la pagina (indirizzo,
+    titolo, inizio del testo): distingue una guida rotta da una pagina di controllo di Cloudflare o da una pagina vuota."""
+    try:
+        t = pg.evaluate("(document.title||'')+' ¦ '+((document.body&&document.body.innerText)||'').replace(/\\s+/g,' ').slice(0,160)")
+        return f" · pagina: {pg.url[:80]} «{t}»"
+    except Exception as e:
+        return f" · pagina non leggibile ({type(e).__name__})"
+
+
 def vista_funzioni():
     v = Vista("Funzioni delle guide", "Le guide aperte in un browser come su telefono, tablet e computer: si caricano, si cerca, si apre una scheda")
     from playwright.sync_api import sync_playwright
@@ -839,7 +849,7 @@ def vista_funzioni():
                     gravi = [x for x in cons if not re.search(r"favicon|gc\.zgo\.at|goatcounter|ERR_BLOCKED|net::ERR|Failed to load resource", x)]
                     v.se(not gravi, f"{et}: nessun errore in console", "; ".join(gravi[:3]), grave=False)
                 except Exception as e:
-                    v.errore(f"{et}: prova interrotta", f"{type(e).__name__}: {str(e)[:200]}" + (" · errori: " + "; ".join(err[:2]) if err else ""))
+                    v.errore(f"{et}: prova interrotta", f"{type(e).__name__}: {str(e)[:120]}" + cosa_vede(pg) + (" · errori: " + "; ".join(err[:2]) if err else ""))
                 c.close()
         # funzioni particolari
         c = b.new_context(viewport={"width": 390, "height": 844})
@@ -849,7 +859,7 @@ def vista_funzioni():
             try:
                 fn()
             except Exception as e:
-                v.errore(nome, f"{type(e).__name__}: {str(e)[:200]}")
+                v.errore(nome, f"{type(e).__name__}: {str(e)[:120]}" + cosa_vede(pg))
 
         def cerca_link():
             pg.goto(B["events"] + "?cerca=Teatro", timeout=60000)
