@@ -22,5 +22,10 @@ if L.luogo_comune("Alcuni Teatro Sant’Anna, Viale Brigata Treviso 18, Treviso"
 if L.luogo_comune("New Age Club, Via Tiepolo 7, Roncade", {"citta": "ve"})[1] != "FUORI": D.append("Roncade dentro Venezia")
 if L.luogo_comune("Palazzo del Turismo, Piazza Brescia 11, Jesolo", {"citta": "ve"}) != ("Palazzo del Turismo", "Jesolo"): D.append("Jesolo escluso")
 if L.luogo_comune("Circolo, Via Roma 1, Montale", {"citta": "mo"})[1] == "FUORI": D.append("frazione Montale esclusa da Modena")
+if not L.testo_di_altro_posto("La Stagione 2025/2026 del Teatro Cavour di Imperia, con la direzione artistica di Sergio Maifredi", "ca"):
+    D.append("testo del Teatro Cavour di Imperia tenuto per uno spettacolo a Cagliari")
+if L.testo_di_altro_posto("Il Teatro Massimo di Cagliari presenta Ale e Franz", "ca"): D.append("testo giusto di Cagliari tolto")
+if "testo_di_altro_posto(d, c[\"citta\"])" not in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "locali_sito.py"), encoding="utf-8").read():
+    D.append("leggi() non controlla il testo")
 for x in D: print("FALLITA", x)
 print("prova_comune_perimetro:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

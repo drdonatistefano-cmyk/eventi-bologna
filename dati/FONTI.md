@@ -898,8 +898,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Biblioteca Comunale di Settimo San Pietro (Settimo San Pietro) – incontri](https://www.muasinnai.com/events/) | biblioteca | incontri | domenica e mercoledì |
 | [Museo del Duomo di Cagliari (Cagliari) – mostre](https://sistemamuseale.museicivicicagliari.it/palazzo-di-citta/) | museo | mostre | domenica e mercoledì |
 | [Saline Conti Vecchi (Elmas) – mostre](https://fondoambiente.it/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai) | museo | mostre | domenica e mercoledì |
-| [Museo del Cavallino della Giara (Nuragus) – mostre](https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/) | museo | mostre | domenica e mercoledì |
-| [Paleo Archeo Centro di Genoni (Nuragus) – mostre](https://parcgenoni.com/) | museo | mostre | domenica e mercoledì |
 | [Teatro delle Saline () – programma](https://www.teatrodellesaline.it/stagione-del-teatro-contemporaneo-2/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Lirico di Cagliari (Cagliari) – programma](https://www.liricocagliari.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro Massimo (Cagliari) – programma](https://teatromassimocagliari.it/programma/) | teatro | spettacoli | domenica e mercoledì |
@@ -1739,8 +1737,6 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Biblioteca Comunale di Settimo San Pietro (Settimo San Pietro) – incontri**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
 - **Museo del Duomo di Cagliari (Cagliari) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
 - **Saline Conti Vecchi (Elmas) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
-- **Museo del Cavallino della Giara (Nuragus) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
-- **Paleo Archeo Centro di Genoni (Nuragus) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
 - **Teatro delle Saline () – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
 - **Teatro Lirico di Cagliari (Cagliari) – programma**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
 - **Teatro Massimo (Cagliari) – programma**: dal censimento dei luoghi del 2026-12-09 (15 date nei prossimi sei mesi)

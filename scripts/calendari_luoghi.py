@@ -173,6 +173,9 @@ def applica(sigla, data=None):
             continue
         if re.search(r"(?i)\bscuola\b|\bbanda\b|corsi\b|scolastic|\bliceo\b|istituto (comprensivo|tecnico|superiore)|universit", l["nome"]):   # scuole e bande: niente cartellone per il pubblico
             continue
+        perim = {x.lower() for x in CC.comuni(sigla)} if hasattr(CC, "comuni") else set()
+        if l.get("comune") and perim and l["comune"].lower() not in perim:   # 9/12/2026: Nuragus fra le fonti di Cagliari
+            continue
         tipo, copre = CAT_FONTE[l["cat"]]
         f["pagine"].append({"citta": sigla, "nome": f"{l['nome']} ({l['comune']}) – " + {"museo": "mostre", "biblioteca": "incontri", "cinema": "eventi dal vivo"}.get(l["cat"], "programma"), "url": l["pagina"], "tipo": tipo,
                             "copre": copre, "sorveglia": True,

@@ -402,6 +402,8 @@ def leggi(c):
         # precedenti a quello dell'evento la pagina è vecchia; e un titolo «Cancellato», «Posticipato» non è uno spettacolo
         if data_vecchia(d, e["data"]): continue
         if re.match(r"(?i)(cancellat|annullat|posticipat|rinviat)[oa]?\b", e["titolo"].strip()): continue
+        if d and c.get("citta") and testo_di_altro_posto(d, c["citta"]):
+            d = ""   # 9/12/2026 (Cagliari, Ale e Franz al Teatro Massimo col testo del Teatro Cavour di Imperia): niente testo
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
@@ -475,6 +477,17 @@ def comune_perimetro(nome, sigla):
     if k in cs: return cs[k]
     al = (getattr(_CC, "CITTA", {}).get(sigla) or {}).get("alias") or {}
     return al.get(k, "")
+
+
+def testo_di_altro_posto(d, sigla):
+    """Vero se la descrizione parla di un teatro, una stagione o un festival di un comune fuori provincia
+    («La Stagione del Teatro Cavour di Imperia…» per uno spettacolo a Cagliari): la fonte ha incollato il testo di un'altra data."""
+    nostri = {x.lower() for x in comuni_di(sigla)}
+    for m in re.finditer(r"(?i)\b(?:teatro|stagione|festival|rassegna|auditorium|palazzetto|cartellone)\b[^.]{0,60}?\b(?:di|a)\s+([A-ZÀ-Ý][\w'’-]+(?:\s[A-ZÀ-Ý][\w'’-]+)?)", d):
+        nome = m.group(1).strip().lower()
+        if nome in comuni_italia() and nome not in nostri:
+            return True
+    return False
 
 
 _ITALIA = []
