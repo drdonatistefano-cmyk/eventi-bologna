@@ -17776,7 +17776,12 @@
 "Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
 "P|Gloria e Giada Beach & Restaurant, Ravenna": "2026-12-09",
 "Idea Village Olgiate Olona, Olgiate Olona": "2026-12-09",
-"Museo MA*GA, Gallarate": "2026-12-09"
+"Museo MA*GA, Gallarate": "2026-12-09",
+"Vino e Vino - Cesena, Cesena": "2026-12-09",
+"Circolo La Rimbomba - Bertinoro, Bertinoro": "2026-12-09",
+"P|Circolo La Rimbomba - Bertinoro, Bertinoro": "2026-12-09",
+"Vicolo Mercato, Savignano sul Rubicone": "2026-12-09",
+"Falegnameria - Castello di Longiano, Longiano": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -48600,6 +48605,213 @@
 "nome": "Saronno",
 "classe": "place",
 "comune": "Saronno"
+}
+],
+"Lumiere Pisa, Pisa": [
+{
+"lat": 43.7169964,
+"lon": 10.4004706,
+"tipo": "nightclub",
+"nome": "Lumiere",
+"classe": "amenity",
+"comune": "Pisa"
+},
+{
+"lat": 43.716951,
+"lon": 10.4004446,
+"tipo": "cinema",
+"nome": "Lumiere",
+"classe": "amenity",
+"comune": "Pisa"
+}
+],
+"Pisa, provincia di Pisa": [
+{
+"lat": 43.7159395,
+"lon": 10.4018624,
+"tipo": "administrative",
+"nome": "Pisa",
+"classe": "boundary",
+"comune": "Pisa"
+}
+],
+"Cascina, provincia di Pisa": [
+{
+"lat": 43.6766738,
+"lon": 10.5492244,
+"tipo": "administrative",
+"nome": "Cascina",
+"classe": "boundary",
+"comune": "Cascina"
+}
+],
+"Palazzo Blu, Pisa": [
+{
+"lat": 43.7156502,
+"lon": 10.3997452,
+"tipo": "museum",
+"nome": "Palazzo Blu - Museo d'Arte e Cultura",
+"classe": "tourism",
+"comune": "Pisa"
+},
+{
+"lat": 43.715525,
+"lon": 10.4004179,
+"tipo": "bicycle_rental",
+"nome": "Comune Palazzo Blu",
+"classe": "amenity",
+"comune": "Pisa"
+},
+{
+"lat": 43.655928,
+"lon": 10.6189585,
+"tipo": "hospital",
+"nome": "Ambulatorio Palazzo Blu",
+"classe": "amenity",
+"comune": "Pontedera"
+}
+],
+"PALP – Palazzo Pretorio, Pontedera": [
+{
+"lat": 43.6639063,
+"lon": 10.6367651,
+"tipo": "museum",
+"nome": "PALP Palazzo Pretorio Pontedera",
+"classe": "tourism",
+"comune": "Pontedera"
+}
+],
+"Pontedera, provincia di Pisa": [
+{
+"lat": 43.6634536,
+"lon": 10.6354851,
+"tipo": "administrative",
+"nome": "Pontedera",
+"classe": "boundary",
+"comune": "Pontedera"
+}
+],
+"Santa Croce sull'Arno, provincia di Pisa": [
+{
+"lat": 43.7101077,
+"lon": 10.7819415,
+"tipo": "administrative",
+"nome": "Santa Croce sull'Arno",
+"classe": "boundary",
+"comune": "Santa Croce sull'Arno"
+},
+{
+"lat": 43.7635248,
+"lon": 10.7091674,
+"tipo": "administrative",
+"nome": "Santa Croce sull'Arno",
+"classe": "boundary",
+"comune": "Santa Croce sull'Arno"
+}
+],
+"Caffè Capolinea - Cesena, Cesena": [
+{
+"lat": 44.1447502,
+"lon": 12.2495522,
+"tipo": "bar",
+"nome": "Caffe Capolinea",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Vino e Vino - Cesena, Cesena": [],
+"P|Vino e Vino - Cesena, Cesena": [
+{
+"lat": 44.1168724,
+"lon": 12.3239381,
+"tipo": "greengrocer",
+"nome": "Frutta Verdura Vino Negozio Agrintesa Gambettola",
+"classe": "shop",
+"comune": "Gambettola",
+"fonte": "photon"
+},
+{
+"lat": 44.236308,
+"lon": 12.0625179,
+"tipo": "supermarket",
+"nome": "Birrino - birra vino cibo",
+"classe": "shop",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.1335493,
+"lon": 11.9877135,
+"tipo": "restaurant",
+"nome": "Ristorante La Cittadella del Vino",
+"classe": "amenity",
+"comune": "Predappio",
+"fonte": "photon"
+}
+],
+"W|Vino e Vino - Cesena|Cesena": [],
+"Circolo La Rimbomba - Bertinoro, Bertinoro": [],
+"P|Circolo La Rimbomba - Bertinoro, Bertinoro": [],
+"W|Circolo La Rimbomba - Bertinoro|Bertinoro": [],
+"Vicolo Mercato, Savignano sul Rubicone": [],
+"P|Vicolo Mercato, Savignano sul Rubicone": [
+{
+"lat": 44.0913419,
+"lon": 12.4081104,
+"tipo": "yes",
+"nome": "Mercato ortofrutticolo",
+"classe": "building",
+"comune": "Savignano sul Rubicone",
+"fonte": "photon"
+},
+{
+"lat": 44.0928461,
+"lon": 12.3967611,
+"tipo": "unclassified",
+"nome": "Vicolo Montesi",
+"classe": "highway",
+"comune": "Savignano sul Rubicone",
+"fonte": "photon"
+},
+{
+"lat": 44.0920625,
+"lon": 12.3978029,
+"tipo": "unclassified",
+"nome": "Vicolo Tiziano Terzani",
+"classe": "highway",
+"comune": "Savignano sul Rubicone",
+"fonte": "photon"
+}
+],
+"W|Vicolo Mercato|Savignano sul Rubicone": [],
+"Falegnameria - Castello di Longiano, Longiano": [],
+"P|Falegnameria - Castello di Longiano, Longiano": [
+{
+"lat": 44.0725385,
+"lon": 12.3249018,
+"tipo": "castle",
+"nome": "Castello di Longiano",
+"classe": "historic",
+"comune": "Longiano",
+"fonte": "photon"
+},
+{
+"lat": 45.2394173,
+"lon": 9.4080374,
+"tipo": "yes",
+"nome": "Castello di Sant'Angelo Lodigiano",
+"classe": "building",
+"comune": "Sant'Angelo Lodigiano",
+"fonte": "photon"
+},
+{
+"lat": 43.4384854,
+"lon": 12.2670257,
+"tipo": "isolated_dwelling",
+"nome": "Longino",
+"classe": "place",
+"comune": "Città di Castello",
+"fonte": "photon"
 }
 ]
 }
