@@ -494,6 +494,20 @@ def overture(luogo, comune, prov, sigla):
     return None
 
 
+# 9/12/2026 21:02 (Stefano): punti letti sulla mappa da scripts/cerca_mappa.py (nome uguale e punto nel comune già controllati)
+_CERCATI = []
+
+
+def punto_cercato(chiave, comune, prov):
+    if not _CERCATI:
+        p = os.path.join(DATI, "punti_cercati.json")
+        _CERCATI.append(json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {})
+    v = _CERCATI[0].get(chiave) or {}
+    if v.get("lat") and dentro((v["lat"], v["lon"]), comune, prov):
+        return [v["lat"], v["lon"], "luogo"]
+    return None
+
+
 def main():
     manuali_p = os.path.join(DATI, "coordinate_manuali.json")
     manuali = json.load(open(manuali_p, encoding="utf-8")) if os.path.exists(manuali_p) else {}
@@ -588,6 +602,8 @@ def main():
                 p = overpass_nome(luogo, comune, prov)       # 9/12/2026: altra strada, il nome dentro il comune
             if p is None:
                 p = overture(luogo, comune, prov, k)         # 9/12/2026: altra strada, Overture Maps
+            if p is None:
+                p = punto_cercato(chiave, comune, prov)      # 9/12/2026: altra strada, il punto letto sulla mappa
             if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo":
                 p = vecchio[chiave]                          # il punto preciso trovato in un giro di prima
             if p is None:
