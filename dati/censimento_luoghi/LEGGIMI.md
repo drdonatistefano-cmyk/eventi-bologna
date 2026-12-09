@@ -3,6 +3,143 @@
 Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 1° del mese e a mano). Fonti aperte: OpenStreetMap, Wikidata, MyMovies. «Da guardare» = c'è nelle fonti ma non nella guida (né sale del cinema, né luoghi di eventi/mostre/incontri/serate, né mappa delle fonti).
 🔴 cinema con film oggi (da aggiungere subito) · 🟠 con sito ufficiale o in due fonti · ⚪ da verificare (può essere chiuso).
 
+## Arezzo (ar) — 2026-12-09
+
+Fonti: comune esatto 0, osm 221, istat 36, wikidata 651, mymovies 2 · comuni 36 · luoghi 157, già nella guida 0
+Comuni ISTAT 36 — combaciano con OpenStreetMap
+
+### Cinema: 6 da guardare
+- 🔴 **UCI Arezzo** (Arezzo) — mymovies, osm · film oggi 13 · https://www.mymovies.it/cinema/arezzo/6075/
+- 🔴 **Cine8** (Montevarchi) — mymovies, osm · film oggi 14 · https://www.mymovies.it/cinema/arezzo/montevarchi/6056/
+- ⚪ **Biblioteca comunale - Sezione di Ambra** (Bucine) — osm
+- ⚪ **Cinema Guido Guerra** (Montevarchi) — wikidata
+- ⚪ **Italia** (Poppi) — osm
+- ⚪ **Nuova Aurora** (Sansepolcro) — osm
+
+### Teatri e sale da concerto: 24 da guardare
+- 🟠 **Teatro dell'Accademia dei Ricomposti** (Anghiari) — osm, wikidata
+- 🟠 **Teatro Comunale Pietro Aretino** (Arezzo) — osm, wikidata
+- 🟠 **Teatro Petrarca** (Arezzo) — osm, wikidata
+- 🟠 **Teatro comunale Wanda Capodaglio** (Castelfranco Piandiscò) — osm, wikidata
+- 🟠 **Sala Espositiva Teatro Comunale** (Castiglion Fiorentino) — osm, wikidata
+- 🟠 **Teatro Signorelli** (Cortona) — osm, wikidata
+- 🟠 **Teatro Degli Antei** (Pratovecchio Stia) — osm, wikidata
+- 🟠 **Teatro Dante** (Sansepolcro) — wikidata · http://www.cinemateatrodante.net
+- ⚪ **Arezzo Factory** (Arezzo) — osm
+- ⚪ **Teatro Virginian** (Arezzo) — osm
+- ⚪ **Teatro tenda di Arezzo** (Arezzo) — osm
+- ⚪ **Teatro dei Dovizi** (Bibbiena) — wikidata
+- ⚪ **Teatro comunale** (Bucine) — wikidata
+- ⚪ **Teatro della Società filodrammatica** (Bucine) — wikidata
+- ⚪ **Teatro comunale** (Castiglion Fiorentino) — wikidata
+- ⚪ **Teatro Comunale** (Cavriglia) — wikidata
+- ⚪ **Teatro Garibaldi** (Foiano della Chiana) — wikidata
+- ⚪ **Auditorium Comunale** (Loro Ciuffenna) — osm
+- ⚪ **Teatro Rosini** (Lucignano) — wikidata
+- ⚪ **Teatro Verdi** (Monte San Savino) — wikidata
+- ⚪ **Teatro Cini** (Montevarchi) — wikidata
+- ⚪ **Teatro Comunale Giovanni Papini** (Pieve Santo Stefano) — osm
+- ⚪ **Auditorium Santa Chiara** (Sansepolcro) — osm
+- ⚪ **Teatro alla Misericordia** (Sansepolcro) — osm
+
+### Locali con musica: 14 da guardare
+- ⚪ **Dancing Paradise La Pace** (Arezzo) — osm
+- ⚪ **Il Principe** (Arezzo) — osm
+- ⚪ **Officina 7** (Arezzo) — osm
+- ⚪ **Seven Club** (Arezzo) — osm
+- ⚪ **Dolceverde** (Castiglion Fibocchi) — osm
+- ⚪ **Tartana discoteca** (Civitella in Val di Chiana) — osm
+- ⚪ **Dancing Crocodile** (Marciano della Chiana) — osm
+- ⚪ **NightClub** (Monterchi) — osm
+- ⚪ **Pepeverde NightClub** (Pieve Santo Stefano) — osm
+- ⚪ **River Piper Discoteca** (Poppi) — osm
+- ⚪ **Club 81** (Sansepolcro) — osm
+- ⚪ **Piscine Pincardini Discoteca** (Sansepolcro) — osm
+- ⚪ **Centro Polivalente Subbiano** (Subbiano) — osm
+- ⚪ **Nirvana Discoteca** (Terranuova Bracciolini) — osm
+
+### Spazi per eventi: 2 da guardare
+- 🟠 **Il Campino** (Loro Ciuffenna) — osm · https://www.comune.loro-ciuffenna.ar.it/
+- ⚪ **Il Fienile di Montelupone** (Capolona) — osm
+
+### Musei e gallerie (mostre): 78 da guardare
+- 🟠 **Museo delle arti e tradizioni popolari dell’Alta Valle del Tevere - Palazzo Taglieschi** (Anghiari) — osm, wikidata · www.palazzodellabattaglia.it
+- 🟠 **Basilica di S. Francesco - Affreschi di Piero della Francesca** (Arezzo) — osm, wikidata · http://www.comune.arezzo.it
+- 🟠 **Galleria comunale d'arte contemporanea di Arezzo** (Arezzo) — wikidata · http://www.comune.arezzo.it
+- 🟠 **Munacs - Museo Nazionale del Collezionismo Storico** (Arezzo) — osm, wikidata · https://www.museocomunicazione.it/
+- 🟠 **Museo Archeologico Nazionale "Gaio Cilnio Mecenate"** (Arezzo) — osm, wikidata · https://www.polomusealetoscana.beniculturali.it/index.php?it/196/arezzo-museo-archeologico-nazionale-gaio-cilnio-mecenate
+- 🟠 **Museo Nazionale di Arte Medievale e Moderna** (Arezzo) — osm, wikidata · https://www.polomusealetoscana.beniculturali.it/index.php?it/195/arezzo-museo-nazionale-darte-medievale-e-moderna
+- 🟠 **Museo Palazzo di Fraternita dei Laici** (Arezzo) — osm, wikidata · https://www.fondazioneivanbruschi.it/fondazione/la-vita-ivan-bruschi/
+- 🟠 **Museo aziendale della "Gori & Zucchi" (Uno A Erre)** (Arezzo) — osm, wikidata
+- 🟠 **Museo di Casa Vasari** (Arezzo) — osm, wikidata · https://www.polomusealetoscana.beniculturali.it/index.php?it/192/museo-di-casa-vasari-arezzo
+- 🟠 **Museo diocesano d'arte sacra (Arezzo)** (Arezzo) — wikidata · https://diocesi.arezzo.it/cultura/museo-diocesano/
+- 🟠 **Museo Comunale dell'Alta Valmarecchia Toscana** (Badia Tedalda) — osm, wikidata
+- 🟠 **Ecomuseo del Casentino - Il Sentiero dei Castelletti** (Bibbiena) — osm, wikidata · https://www.badiaprataglia.com/museo_forestale.htm
+- 🟠 **Ecomuseo del Casentino - Raccolta Rurale Casa Rossi** (Bibbiena) — osm, wikidata · https://www.arcamuseocasentino.it/
+- 🟠 **Museo Paleontologico di Bucine** (Bucine) — osm, wikidata · http://www.icbucine.it
+- 🟠 **Museo della Memoria di San Pancrazio** (Bucine) — osm, wikidata
+- 🟠 **Ecomuseo del Casentino - Centro di Documentazione e Polo Didattico dell'Acqua di Capolona** (Capolona) — osm, wikidata · http://www.ecomuseo.casentino.toscana.it
+- 🟠 **Museo Casa Natale di Michelangelo Buonarroti** (Caprese Michelangelo) — osm, wikidata
+- 🟠 **Museo dell'acqua e del mulino** (Caprese Michelangelo) — wikidata · http://www.capresemichelangelo.net/costume/museo_tradizioni_popolari/
+- 🟠 **Ecomuseo del Casentino - Centro di Documentazione Sulla Cultura Rurale del Casentino** (Castel Focognano) — osm, wikidata · http://www.ecomuseo.casentino.toscana.it
+- 🟠 **Ecomuseo del Casentino - Ecomuseo del Carbonaio di Cetica** (Castel San Niccolò) — osm, wikidata · http://www.ecomuseo.casentino.toscana.it
+- 🟠 **monastero di San Salvatore a Soffena** (Castelfranco Piandiscò) — wikidata · http://polomusealetoscana.beniculturali.it/index.php?it/175/castelfranco-piandisc-ar-abbazia-di-s-salvatore-a-soffena
+- 🟠 **Museo della Casa Contadina** (Castiglion Fibocchi) — osm, wikidata
+- 🟠 **Museo Civico Archeologico e Percorso Archeologico Sotterraneo di Castiglion Fiorentino** (Castiglion Fiorentino) — osm, wikidata · http://www.icec-cf.it
+- 🟠 **Museo Medagliere dell'Europa Napoleonica** (Castiglion Fiorentino) — wikidata · https://www.medaglierenapoleonico.com/
+- 🟠 **Museo della Civiltà Contadina** (Castiglion Fiorentino) — osm, wikidata
+- 🟠 **Museo della Pieve di San Giuliano** (Castiglion Fiorentino) — osm, wikidata · https://www.museopievesangiuliano.it/
+- 🟠 **Mine - Museo delle Miniere e del Territorio** (Cavriglia) — osm, wikidata · http://www.comune.cavriglia.ar.it/museominiera
+- 🟠 **Museo della Pieve di San Giovanni Battista (Cavriglia)** (Cavriglia) — osm, wikidata
+- 🟠 **Ecomuseo del Casentino - Ecomuseo del Contrabbando e della Polvere Da Sparo di Chitignano** (Chitignano) — osm, wikidata · https://www.ecomuseo.casentino.toscana.it/
+- 🟠 **Ecomuseo della Valle Santa** (Chiusi della Verna) — osm, wikidata · http://ecomuseodelcasentino.it/it/ecomuseo-della-vallesanta
+- 🟠 **Santuario della Verna** (Chiusi della Verna) — osm, wikidata · http://www.santuariolaverna.org
+- 🟠 **Museo della Vite e del Vino di Ciggiano** (Civitella in Val di Chiana) — osm, wikidata
+- 🟠 **Pinacoteca d'Arte Contemporanea** (Civitella in Val di Chiana) — osm, wikidata
+- 🟠 **Antiquarium di Farneta** (Cortona) — osm, wikidata
+- 🟠 **Fortezza Medicea del Girifalco** (Cortona) — osm, wikidata · http://www.fortezzadelgirifalco.it/
+- 🟠 **Il Museo ai Borghi** (Cortona) — osm · https://ilmuseoaiborghi.it/
+- 🟠 **MAEC - Museo dell'Accademia Etrusca e della Città di Cortona** (Cortona) — osm, wikidata · https://www.cortonamaec.org/
+- 🟠 **Museo diocesano di Cortona** (Cortona) — wikidata · https://www.cortonamia.com/en/museum-diocesano-cortona/
+- 🟠 **Chiesa-Museo della Fraternita di Santa Maria** (Foiano della Chiana) — osm, wikidata
+- 🟠 **Casa Venturi, Archivio Venturino Venturi, Centro di Documentazione per la Scultura Italiana del '900** (Loro Ciuffenna) — osm, wikidata · https://www.archivioventurinoventuri.com/
+- … e altri 18 (nel file ar.json)
+
+### Biblioteche (incontri e presentazioni): 33 da guardare
+- ⚪ **Biblioteca comunale** (Anghiari) — osm
+- ⚪ **Biblioteca dell'Archivio musicale Concorso polifonico Guido d'Arezzo e Concorso internazionale di composizione** (Arezzo) — osm
+- ⚪ **Biblioteca comunale** (Badia Tedalda) — osm
+- ⚪ **Biblioteca Comunale Giovanni Giovannini** (Bibbiena) — osm
+- ⚪ **Biblioteca comunale** (Capolona) — osm
+- ⚪ **Biblioteca comunale Michelangelo** (Caprese Michelangelo) — osm
+- ⚪ **Biblioteca dell'Accademia casentinese di lettere, arti, scienze ed economia** (Castel San Niccolò) — osm
+- ⚪ **Biblioteca Comunale "Aldo Merlini"** (Castelfranco Piandiscò) — osm
+- ⚪ **Biblioteca comunale** (Castiglion Fibocchi) — osm
+- ⚪ **Biblioteca comunale** (Castiglion Fiorentino) — osm
+- ⚪ **Biblioteca comunale** (Chitignano) — osm
+- ⚪ **Biblioteca monumentale della Verna** (Chiusi della Verna) — osm
+- ⚪ **Biblioteca Comunale** (Civitella in Val di Chiana) — osm
+- ⚪ **Biblioteca del Convento Santa Margherita da Cortona** (Cortona) — osm
+- ⚪ **Archivio ANPI (Resistenza in Valdichiana)** (Foiano della Chiana) — osm
+- ⚪ **Biblioteca comunale di Pergine Valdarno** (Laterina Pergine Valdarno) — osm
+- ⚪ **Biblioteca comunale di Loro Ciuffenna** (Loro Ciuffenna) — osm
+- ⚪ **Biblioteca comunale** (Lucignano) — osm
+- ⚪ **Biblioteca comunale** (Marciano della Chiana) — osm
+- ⚪ **Biblioteca comunale Cardinale Giovanni Colombo** (Monte San Savino) — osm
+- ⚪ **Biblioteca comunale** (Montemignaio) — osm
+- ⚪ **Biblioteca comunale** (Monterchi) — osm
+- ⚪ **Biblioteca comunale di Montevarchi - Ginestra Fabbrica della Conoscenza** (Montevarchi) — osm
+- ⚪ **Biblioteca della Fondazione Archivio diaristico nazionale onlus** (Pieve Santo Stefano) — osm
+- ⚪ **Biblioteca comunale Rilliana - Sezione moderna e Sezione storica** (Poppi) — osm
+- ⚪ **Biblioteca comunale Cristoforo Landino** (Pratovecchio Stia) — osm
+- ⚪ **Biblioteca del Conservatorio delle Suore Agostiniane** (San Giovanni Valdarno) — osm
+- ⚪ **Bibliotheca Antiqua di Aboca Museum** (Sansepolcro) — osm
+- ⚪ **Libreria del Frattempo** (Sansepolcro) — osm
+- ⚪ **Biblioteca comunale** (Sestino) — osm
+- ⚪ **Biblioteca comunale Orfeo Necci** (Subbiano) — osm
+- ⚪ **Biblioteca comunale** (Talla) — osm
+- ⚪ **Biblioteca dei ragazzi** (Terranuova Bracciolini) — osm
+
 ## Bari (ba) — 2026-12-07
 
 Fonti: comune esatto 64, osm 229, istat 41, wikidata 343, mymovies 8 · comuni 41 · luoghi 218, già nella guida 0
@@ -1444,6 +1581,146 @@ Comuni ISTAT 96 · **mancano nel perimetro della guida**: Alessano, Alezio, Alli
 - ⚪ **Biblioteca Comunale** (Ugento) — osm
 - ⚪ **Biblioteca comunale** (Vernole) — osm
 
+## Livorno (li) — 2026-12-09
+
+Fonti: comune esatto 20, osm 206, istat 19, wikidata 395, mymovies 6 · comuni 19 · luoghi 147, già nella guida 0
+Comuni ISTAT 19 — combaciano con OpenStreetMap
+
+### Cinema: 22 da guardare
+- 🔴 **Cinema Multisala Tirreno** (Cecina) — mymovies, osm · film oggi 2 · https://cinematirrenocecina.biz/ · https://www.mymovies.it/cinema/livorno/cecina/5783/
+- 🔴 **Moderno** (Cecina) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/livorno/cecina/4866/
+- 🔴 **Cinema La Gran Guardia** (Livorno) — mymovies, osm, wikidata · film oggi 3 · https://www.lagranguardia.it/ · https://www.mymovies.it/cinema/livorno/21573/
+- 🔴 **Cinema Teatro I 4 Mori** (Livorno) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/livorno/4864/
+- 🔴 **The Space Cinema** (Livorno) — mymovies, osm · film oggi 19 · https://www.mymovies.it/cinema/livorno/5893/
+- 🔴 **Nello Santi** (Portoferraio) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/livorno/portoferraio/6733/
+- 🟠 **Cinema Teatro Quattro Mori** (Collesalvetti) — osm, wikidata · https://www.cinema4mori.it/
+- 🟠 **Cinema arena Ardenza** (Livorno) — osm · http://www.arenardenzalivorno.it/
+- 🟠 **Cinema Teatro Metropolitan** (Piombino) — osm, wikidata · https://www.metropolitanpiombino.it
+- 🟠 **Cinema Teatro Solvay** (Rosignano Marittimo) — osm, wikidata · https://www.decima-musa.eu/
+- 🟠 **Cinema Teatro Verdi** (San Vincenzo) — osm, wikidata · http://cinemateatroverdi.altervista.org
+- ⚪ **Cinema Sefi** (Campiglia Marittima) — osm
+- ⚪ **Arena Etrusco** (Castagneto Carducci) — osm
+- ⚪ **Arena Estiva Villa Fabbricotti** (Livorno) — osm
+- ⚪ **Cinema Teatro Salesiani** (Livorno) — osm
+- ⚪ **Ex cinema teatro Lazzeri** (Livorno) — wikidata
+- ⚪ **Palazzo Grande** (Livorno) — wikidata
+- ⚪ **Cinemare** (Marciana Marina) — osm
+- ⚪ **Metropolis** (Marciana Marina) — osm
+- ⚪ **Cinema Odeon** (Piombino) — wikidata
+- ⚪ **Cinema Nello Santi** (Porto Azzurro) — osm
+- ⚪ **Cinema Arena La Pineta** (Rosignano Marittimo) — osm
+
+### Teatri e sale da concerto: 22 da guardare
+- 🟠 **Teatro Comunale dei Concordi** (Campiglia Marittima) — osm, wikidata · http://www.teatrodellaglio.org
+- 🟠 **Teatro Roma** (Castagneto Carducci) — osm, wikidata
+- 🟠 **Centro culturale teatro Vertigo** (Collesalvetti) — osm, wikidata
+- 🟠 **Nuovo Teatro delle Commedie** (Collesalvetti) — osm, wikidata
+- 🟠 **Teatro Carlo Goldoni** (Collesalvetti) — osm, wikidata · http://www.goldoniteatro.it/
+- 🟠 **Teatro Mascagni** (Collesalvetti) — osm, wikidata
+- 🟠 **MG 48° 50° Latitudine arte contemporanea** (Livorno) — osm · https://caricomassimo.org/
+- 🟠 **Museo del Teatro De' Vigilanti "Renato Cioni"** (Portoferraio) — osm, wikidata · https://www.visitaportoferraio.com/siti-culturali/teatro-dei-vigilanti-renato-cioni/
+- ⚪ **Flamingo** (Capoliveri) — osm
+- ⚪ **Magic Arena** (Castagneto Carducci) — osm
+- ⚪ **Palaverde** (Castagneto Carducci) — osm
+- ⚪ **Teatro** (Castagneto Carducci) — osm
+- ⚪ **Teatro Comunale Eduardo De Filippo** (Cecina) — osm
+- ⚪ **inCinquantina** (Cecina) — osm
+- ⚪ **Il Grattacielo** (Collesalvetti) — osm
+- ⚪ **Teatro di Collesalvetti** (Collesalvetti) — osm
+- ⚪ **Teatro Agricolo** (Livorno) — osm
+- ⚪ **Teatro Politeama** (Livorno) — wikidata
+- ⚪ **Centro per le arti visive e figurative** (Porto Azzurro) — osm
+- ⚪ **Anfiteatro Giuliano Scabia** (Rosignano Marittimo) — osm
+- ⚪ **Sala don Giovanni Nardini** (Rosignano Marittimo) — osm
+- ⚪ **Teatro L'Ordigno** (Rosignano Marittimo) — osm
+
+### Locali con musica: 16 da guardare
+- 🟠 **Associazione europea danza** (Collesalvetti) — osm · https://www.aed.dance/
+- ⚪ **Sugar Reef** (Capoliveri) — osm
+- ⚪ **La Zattera** (Castagneto Carducci) — osm
+- ⚪ **La Barcaccina** (Cecina) — osm
+- ⚪ **La Tavolozza Dancing** (Cecina) — osm
+- ⚪ **Tinì Soundgarden** (Cecina) — osm
+- ⚪ **Alcatraz** (Collesalvetti) — osm
+- ⚪ **Appendaun** (Collesalvetti) — osm
+- ⚪ **Artemisia** (Collesalvetti) — osm
+- ⚪ **Contro corrente** (Collesalvetti) — osm
+- ⚪ **Kalypso club** (Collesalvetti) — osm
+- ⚪ **The Cage** (Collesalvetti) — osm
+- ⚪ **Villa del Colle** (Collesalvetti) — osm
+- ⚪ **Auditorium Cesare Chiti** (Livorno) — osm
+- ⚪ **Pascià** (Piombino) — osm
+- ⚪ **Astragalo** (Rosignano Marittimo) — osm
+
+### Spazi per eventi: 2 da guardare
+- ⚪ **Sala Carlo Azeglio Ciampi** (Collesalvetti) — osm
+- ⚪ **Centro congressi** (San Vincenzo) — osm
+
+### Musei e gallerie (mostre): 65 da guardare
+- 🟠 **Area naturale protetta di interesse locale Parco archeominerario di San Silvestro** (Campiglia Marittima) — wikidata · https://www.parchivaldicornia.it
+- 🟠 **Mostra Museo Permanente Carlo Guarnieri** (Campiglia Marittima) — osm, wikidata · https://www.parchivaldicornia.it/musei/museo-della-rocca-di-campiglia/
+- 🟠 **Museo del Minerale di Campiglia Marittima** (Campiglia Marittima) — osm, wikidata
+- 🟠 **Museo della Civiltà e del Lavoro** (Campiglia Marittima) — osm, wikidata · http://www.comitatocittadinoventurina.li.it
+- 🟠 **Museo della rocca di Campiglia** (Campiglia Marittima) — wikidata · https://www.parchivaldicornia.it/musei/museo-della-rocca-di-campiglia/
+- 🟠 **Museo delle scienze geologiche ed archeologiche dell'isola di Pianosa** (Campo nell'Elba) — wikidata · http://www.islepark.it
+- 🟠 **Museo del Mare di Capoliveri** (Capoliveri) — osm, wikidata · https://www.isoladelba.toscana.it/musei-isoladelba/museodelmare-capoliveri-isoladelba
+- 🟠 **Museo della Vecchia Officina - Miniere di Calamita** (Capoliveri) — osm, wikidata · https://www.minieredicalamita.it/
+- 🟠 **Centro di Valorizzazione Casa Carducci** (Castagneto Carducci) — osm, wikidata · https://carducciecastagneto.wordpress.com/i-musei-2/museo-archivio-giosue-carducci/
+- 🟠 **Centro per la Conservazione dell'Arredo Sacro e del Costume Religioso** (Castagneto Carducci) — osm, wikidata
+- 🟠 **Museo della Vita e del Lavoro della Maremma Settentrionale** (Cecina) — osm, wikidata · https://www.museoarcheologicocecina.it
+- 🟠 **Casa natale di Amedeo Modigliani** (Collesalvetti) — osm, wikidata · https://casanatalemodigliani.it/
+- 🟠 **Galleria degli Ex Voto del Santuario di Montenero** (Collesalvetti) — osm, wikidata · http://www.santuariomontenero.org
+- 🟠 **Museo civico "Giovanni Fattori"** (Collesalvetti) — osm, wikidata · https://www.museofattori.livorno.it/
+- 🟠 **Museo della città di Livorno** (Collesalvetti) — osm, wikidata · https://www.museodellacittalivorno.it/
+- 🟠 **Museo diocesano "Leonello Barsotti"** (Collesalvetti) — osm, wikidata · http://www.diocesilivorno.it
+- 🟠 **Museo ebraico Yeshivà Marini** (Collesalvetti) — osm, wikidata · https://www.comune.livorno.it/arte-cultura/musei/museo-marini
+- 🟠 **Pinacoteca Comunale Carlo Servolini** (Collesalvetti) — osm, wikidata
+- 🟠 **Acquario comunale Diacinto Cestoni** (Livorno) — wikidata · https://www.acquariodilivorno.it/
+- 🟠 **Museo di Arte Sacra di Santa Giulia** (Livorno) — osm, wikidata · http://www.santagiulia.org
+- 🟠 **Museo di storia naturale del Mediterraneo** (Livorno) — osm, wikidata · http://musmed.provincia.livorno.it/
+- 🟠 **Acquario dell'Elba** (Marciana) — osm · https://www.acquarioelba.com/
+- 🟠 **Mum - Museo Mineralogico e Gemmologico Luigi Celleri di San Piero In Campo** (Marciana) — osm, wikidata · https://www.museomum.it/
+- 🟠 **Museo Civico Archeologico di Marciana** (Marciana) — osm, wikidata · http://www.comune.marciana.li.it
+- 🟠 **Museo dell'Arte Contadina di Marciana** (Marciana) — osm, wikidata · https://www.elbaworld.com/musei/p-693-museo-arte-contadina.html
+- 🟠 **Museo etnografico Casalino del Castagno** (Marciana) — wikidata · https://www.casalinodelcastagno.altervista.org
+- 🟠 **Collezione privata Gasparri** (Piombino) — wikidata · https://www.pastexperience.it/ilmuseo/
+- 🟠 **Museo archeologico del territorio di Populonia** (Piombino) — osm, wikidata · https://www.pastexperience.it/ilmuseo/
+- 🟠 **Museo del Castello e delle Ceramiche Medievali di Piombino** (Piombino) — osm, wikidata · http://www.museiartesacra.net/piombino.html
+- 🟠 **Museo di entomologia** (Piombino) — osm, wikidata
+- 🟠 **istituto di Biologia ed Ecologia Marina di Piombino** (Piombino) — osm, wikidata · http://www.biomare.it/
+- 🟠 **La piccola miniera** (Porto Azzurro) — osm · https://www.lapiccolaminiera.it/
+- 🟠 **Museo nazionale delle residenze Napoleoniche** (Porto Azzurro) — osm, wikidata · https://www.polomusealetoscana.beniculturali.it/index.php?it/217/portoferraio-li-museo-nazionale-delle-residenze-napoleoniche-palazzina-dei-mulini
+- 🟠 **Mostra Fotografica** (Portoferraio) — osm · https://www.islepark.it/centri-visita-e-siti-storico-archeologici/catacombe/
+- 🟠 **Museo Civico Archeologico della Linguella** (Portoferraio) — osm, wikidata
+- 🟠 **Museo Naturalistico della Riserva Naturale Isola di Montecristo** (Portoferraio) — osm, wikidata
+- 🟠 **Museo delle scienze geologiche ed archeologiche dell'Isola di Pianosa** (Portoferraio) — osm · https://www.islepark.it/centri-visita-e-siti-storico-archeologici/museo-di-scienze/
+- 🟠 **Museo nazionale delle residenze Napoleoniche Villa di San Martino** (Portoferraio) — osm, wikidata · https://www.polomusealetoscana.beniculturali.it/index.php?it/218/portoferraio-li-museo-nazionale-delle-residenze-napoleoniche-dellisola-delba-villa-di-san-martino
+- 🟠 **Open-Air Museum Italo Bolano** (Portoferraio) — osm, wikidata
+- 🟠 **villa romana delle Grotte** (Portoferraio) — wikidata · http://villaromanalegrotte.it/
+- … e altri 5 (nel file li.json)
+
+### Biblioteche (incontri e presentazioni): 20 da guardare
+- 🟠 **Centro macchia verde - Sezione della Biblioteca comunale** (Collesalvetti) — osm · https://www.comune.livorno.it/it/vivere/biblioteca-labronica-f-d-guerrazzi
+- 🟠 **Emeroteca e sezione bibliotecaria delle collezioni ottocentesche** (Collesalvetti) — osm · https://www.comune.livorno.it/it/vivere/753377
+- 🟠 **Biblioteca Labronica F. D. Guerrazzi - Centro di documentazione sull'antifascismo e la Resistenza** (Livorno) — osm · https://www.comune.livorno.it/it/vivere/biblioteca-dei-ragazzi
+- 🟠 **Biblioteca dell'Associazione archeologica piombinese** (Piombino) — osm, wikidata · https://www.comune.piombino.li.it/pagina18170_biblioteche.html
+- ⚪ **Biblioteca comunale** (Bibbona) — osm
+- ⚪ **Biblioteca Comunale Renato Fucini** (Campiglia Marittima) — osm
+- ⚪ **Biblioteca comunale Balestrini-Gentini** (Campo nell'Elba) — osm
+- ⚪ **Bibliotheca Comunale e Archivio Storico** (Capoliveri) — osm
+- ⚪ **Biblioteca di Capraia Isola** (Capraia Isola) — osm
+- ⚪ **Biblioteca comunale** (Castagneto Carducci) — osm
+- ⚪ **Biblioteca Casa cardinale Maffi** (Cecina) — osm
+- ⚪ **Biblioteca ed emeroteca della Camera di commercio di Livorno** (Livorno) — osm
+- ⚪ **Libroteca 0-6 Il grillo parlante** (Livorno) — osm
+- ⚪ **Biblioteca comunale** (Marciana) — osm
+- ⚪ **Biblioteca comunale Cesira Pocar De Rosa** (Marciana Marina) — osm
+- ⚪ **Biblioteca del Centro nazionale di studi napoleonici e di storia dell'Elba** (Porto Azzurro) — osm
+- ⚪ **Biblioteca comunale Luigi Berti** (Rio) — osm
+- ⚪ **Centro culturale «Le Creste»** (Rosignano Marittimo) — osm
+- ⚪ **Biblioteca comunale** (San Vincenzo) — osm
+- ⚪ **Biblioteca comunale** (Suvereto) — osm
+
 ## Milano (mi) — 2026-12-06
 
 Fonti: osm 527, wikidata 886, mymovies 60 · comuni 133 · luoghi 542, già nella guida 198
@@ -2660,6 +2937,189 @@ Comuni ISTAT 101 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca di Legnaro** (Legnaro) — osm
 - ⚪ **Biblioteca Comunale** (Limena) — osm
 
+## Pisa (pi) — 2026-12-09
+
+Fonti: comune esatto 114, osm 306, istat 37, wikidata 636, mymovies 8 · comuni 37 · luoghi 209, già nella guida 0
+Comuni ISTAT 37 — combaciano con OpenStreetMap
+
+### Cinema: 18 da guardare
+- 🔴 **Cinema Arno** (Pisa) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/pisa/6470/
+- 🔴 **Cinema Arsenale** (Pisa) — mymovies, osm, wikidata · film oggi 2 · http://www.arsenalecinema.it · https://www.mymovies.it/cinema/pisa/6225/
+- 🔴 **Cinema Multisala Isola Verde** (Pisa) — mymovies, osm · film oggi 6 · http://www.multisalaisolaverde.com/ · https://www.mymovies.it/cinema/pisa/5003/
+- 🔴 **Lanteri** (Pisa) — mymovies, osm · film oggi 3 · https://www.cinemalanteri.com/ · https://www.mymovies.it/cinema/pisa/6332/
+- 🔴 **Multisala Odeon** (Pisa) — mymovies, osm, wikidata · film oggi 10 · https://www.multisalaodeon.com/ · https://www.mymovies.it/cinema/pisa/5105/
+- 🔴 **Cineplex** (Pontedera) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/pisa/pontedera/6072/
+- 🔴 **Supercinema Lami** (Santa Croce sull'Arno) — mymovies, osm · film oggi 5 · https://www.staseraalcinema.it/lami/ · https://www.mymovies.it/cinema/pisa/santacrocesullarno/6204/
+- 🟠 **Cinema Teatro Aurora** (Montecatini Val di Cecina) — wikidata · http://www.comune.montecatini.pi.it
+- 🟠 **Cinema Estivo Roma** (Pisa) — osm, wikidata · http://www.multisalaodeon.com
+- 🟠 **Cinema Teatro Nuovo** (Pisa) — osm, wikidata
+- 🟠 **Cinema all'aperto** (Pisa) — wikidata · http://www.arsenalecinema.it
+- 🟠 **Cinema teatro Lux** (Pisa) — osm, wikidata · http://www.cinemateatrolux.it
+- 🟠 **Cinema Sotto Le Stelle** (Pontedera) — osm · https://www.ferrerocinemas.com/pontedera/
+- 🟠 **Cinema Teatro Roma** (Pontedera) — wikidata · http://www.pontederateatro.it
+- 🟠 **Circolo Cinematografico Agorà** (Pontedera) — osm · http://circolocinematograficoagora.blogspot.it/
+- 🟠 **Cinema Centrale Multisala** (Volterra) — osm · https://www.cinemacentrale.it/
+- ⚪ **Open Air Cinema** (Pisa) — osm
+- ⚪ **Cinema-Teatro Florentia** (Pomarance) — wikidata
+
+### Teatri e sale da concerto: 42 da guardare
+- 🟠 **Teatro Francesco di Bartolo** (Buti) — wikidata · http://www.teatrodibuti.it
+- 🟠 **Teatro comunale** (Capannoli) — wikidata · http://www.teatrodicapannoli.it
+- 🟠 **Teatro Giuseppe Verdi** (Casciana Terme Lari) — osm, wikidata
+- 🟠 **Città del Teatro** (Cascina) — osm, wikidata · http://www.lacittadelteatro.it
+- 🟠 **Teatro Bellotti-Bon** (Cascina) — osm, wikidata
+- 🟠 **Teatro comunale di Fauglia** (Fauglia) — osm, wikidata · https://www.teatrodifauglia.it
+- 🟠 **Teatro Marchionneschi** (Guardistallo) — osm, wikidata · http://www.comune.guardistallo.pi.it
+- 🟠 **Teatro Comunale** (Lajatico) — osm, wikidata
+- 🟠 **Teatro del Silenzio** (Lajatico) — osm, wikidata
+- 🟠 **Cantiere San Bernardo** (Pisa) — osm, wikidata
+- 🟠 **Chiesa di Sant'Andrea Forisportam** (Pisa) — osm, wikidata · https://www.teatrodipisa.pi.it/
+- 🟠 **Teatro Ernesto Rossi** (Pisa) — osm, wikidata · http://www.teatrorossiaperto.it/
+- 🟠 **Teatro Accademia dei Coraggiosi** (Pomarance) — osm, wikidata
+- 🟠 **Teatro De Larderel** (Pomarance) — osm, wikidata
+- 🟠 **Cinema teatro Odeon** (Ponsacco) — osm, wikidata · http://www.cinemaodeonponsacco.it/
+- 🟠 **Anfiteatro aperto** (Pontedera) — osm, wikidata · https://www.teatroera.it/
+- 🟠 **Centrum Sete Sois Sete Luas** (Pontedera) — osm, wikidata · https://www.festival7sois.eu/
+- 🟠 **Teatro Gioachino Rossini** (San Giuliano Terme) — osm, wikidata · https://www.teatrorossinipontasserchio.it/
+- 🟠 **Teatro di Quaranthana** (San Miniato) — osm, wikidata · http://www.teatrinodeifondi.it
+- 🟠 **Teatro Giuseppe Verdi** (Santa Croce sull'Arno) — osm, wikidata · http://www.comune.santacroce.pi.it
+- 🟠 **Teatro comunale di Santa Maria a Monte** (Santa Maria a Monte) — osm, wikidata · http://teatrodibo.it
+- 🟠 **Cinema Teatro Olimpia** (Vecchiano) — osm, wikidata · https://comune.vecchiano.pi.it/teatro-olimpia.html
+- 🟠 **Teatro di Via Verdi** (Vicopisano) — osm, wikidata
+- 🟠 **Teatro Persio Flacco** (Volterra) — osm, wikidata · http://www.teatropersioflacco.it/
+- 🟠 **teatro di San Pietro** (Volterra) — wikidata · http://www.volterrateatro.it
+- 🟠 **teatro di Santa Chiara** (Volterra) — wikidata · https://www.santa-chiara.it/
+- ⚪ **Cinema Teatro Valgraziosa** (Calci) — osm
+- ⚪ **Parco della Fornace** (Calcinaia) — osm
+- ⚪ **Teatro Comunale** (Casale Marittimo) — wikidata
+- ⚪ **Teatro Comunale** (Casciana Terme Lari) — osm
+- ⚪ **Teatro Della Compagnia** (Castelfranco di Sotto) — osm
+- ⚪ **Amphitheater** (Montescudaio) — osm
+- ⚪ **Cinema Teatro Don Enzo Terreni** (Montopoli in Val d'Arno) — osm
+- ⚪ **Teatro Don Vegni** (Palaia) — osm
+- ⚪ **Anfiteatro Fonte Mazzola** (Peccioli) — osm
+- ⚪ **Triangolo verde** (Peccioli) — osm
+- ⚪ **Piccolo Teatro della Soffitta** (Pisa) — wikidata
+- ⚪ **Stanzone de' Banchi** (Pisa) — wikidata
+- ⚪ **Teatro Verdi** (Pisa) — osm
+- ⚪ **Centro per l'Arte Otello Cirri** (Pontedera) — osm
+- ⚪ **Anfiteatro Cava di Nord-Est** (San Giuliano Terme) — osm
+- ⚪ **Area Spettacoli Carla Voltolina** (Vicopisano) — osm
+
+### Locali con musica: 19 da guardare
+- 🟠 **Boccaccio** (Calcinaia) — osm · https://www.boccaccio.it/
+- 🟠 **Borderline Club** (Pisa) — osm · https://www.borderlineclubpisa.it/
+- 🟠 **Castigo** (Pisa) — osm · https://www.exwide.com/
+- 🟠 **Cinema Lumiere** (Pisa) — osm, wikidata · https://www.lumierepisa.com/
+- 🟠 **Pappafico Beach & Club** (Pisa) — osm · https://www.ilpappafico.it/
+- 🟠 **Spazio Antagonista Newroz** (Pisa) — osm · https://newroz.noblogs.org/
+- 🟠 **Penelope Sexy Disco** (Pontedera) — osm · https://www.penelopesexydisco.it/
+- 🟠 **ASD Gaddidanza** (San Giuliano Terme) — osm · https://www.asdgaddidanza.eu/
+- 🟠 **Ciclone Latino** (San Giuliano Terme) — osm · https://www.ciclonelatino.com/
+- 🟠 **Deposito Pontecorvo** (San Giuliano Terme) — osm · http://www.depositopontecorvo.it/
+- 🟠 **Moonlight Dancing & Wellness** (San Giuliano Terme) — osm · https://www.moonlightdance.net/
+- ⚪ **Freedom** (Calcinaia) — osm
+- ⚪ **Complesso La Baita** (Castellina Marittima) — osm
+- ⚪ **Dancing Malandrone** (Castellina Marittima) — osm
+- ⚪ **Back & White** (Pisa) — osm
+- ⚪ **Imperiale** (Pisa) — osm
+- ⚪ **Jazz Road Lab** (Pisa) — osm
+- ⚪ **Pia Para Ti** (Pisa) — osm
+- ⚪ **Momento** (San Giuliano Terme) — osm
+
+### Spazi per eventi: 6 da guardare
+- 🟠 **Caracol** (Pisa) — osm · http://www.caracolpisa.it/
+- 🟠 **Officine Garibaldi** (Pisa) — osm · https://www.officinegaribaldi.it/
+- ⚪ **Spazio Sandro Pertini** (Casciana Terme Lari) — osm
+- ⚪ **Sala Consiliare "Don A. Carpita"** (Orciano Pisano) — osm
+- ⚪ **Galleria dei giganti** (Peccioli) — osm
+- ⚪ **Associazione Il Piastrone - Ex asilo di Colognole** (San Giuliano Terme) — osm
+
+### Musei e gallerie (mostre): 82 da guardare
+- 🟠 **Museo della Storia Antica del Comune di Bientina Vittorio Bernardi** (Bientina) — osm, wikidata
+- 🟠 **Biblioteca di Scienze naturali e ambientali - Sede del Museo di storia naturale e del territorio dell'Università di Pisa** (Calci) — osm, wikidata · https://www.msn.unipi.it/it/
+- 🟠 **Museo della Ceramica "Lodovico Coccapani"** (Calcinaia) — osm, wikidata · https://www.comune.calcinaia.pi.it/cultura/museo-della-ceramica/2920
+- 🟠 **Musei di Villa Baciocchi - Museo zoologico e centro di documentazione archeologica della Valdera** (Capannoli) — osm, wikidata · https://www.museivillabaciocchi.it/
+- 🟠 **Castello Dei Vicari e Museo Civico F. Baldinucci** (Casciana Terme Lari) — osm, wikidata · https://www.castellodilari.it/
+- 🟠 **Mostra Archeologica "Etruschi A Parlascio" e Scavi Archeologici di Parlascio** (Casciana Terme Lari) — osm, wikidata
+- 🟠 **Museo delle attività agricole di Usigliano di Lari** (Casciana Terme Lari) — osm, wikidata · http://www.battitoridigrano.it
+- 🟠 **Mostra Archeologica di Castelfranco di Sotto** (Castelfranco di Sotto) — osm, wikidata · https://www.valdarnomusei.it/museo-archeologico-castelfranco-di-sotto/
+- 🟠 **Museo archeologico di Orentano** (Castelfranco di Sotto) — osm, wikidata · https://cultura.gov.it/luogo/museo-archeologico-di-orentano
+- 🟠 **Ecomuseo dell'Alabastro - Punto Museale Centrale** (Castellina Marittima) — osm, wikidata
+- 🟠 **Antiquarium di Sasso Pisano** (Castelnuovo di Val di Cecina) — osm, wikidata · http://www.lafumarala.it
+- 🟠 **Museo della Civiltà Contadina di Montecastelli** (Castelnuovo di Val di Cecina) — osm, wikidata
+- 🟠 **Raccolta Carlo Pepi** (Crespina Lorenzana) — osm, wikidata · http://www.collezionecarlopepiarte.it
+- 🟠 **Museo Giorgio Kienerk** (Fauglia) — osm, wikidata · https://www.valderamusei.eu/museo-giorgio-kienerk-di-fauglia/
+- 🟠 **Museo delle miniere di Montecatini Val di Cecina** (Montecatini Val di Cecina) — osm, wikidata · http://www.museodelleminiere.it/
+- 🟠 **Antiquarium di Marti** (Montopoli in Val d'Arno) — wikidata · http://www.comune.montopoli.pi.it/turismo/museo-civico
+- 🟠 **Museo Civico di Palazzo Guicciardini** (Montopoli in Val d'Arno) — osm, wikidata · https://www.terrecottemontopoli.it/
+- 🟠 **Sistema Museale Montopolese** (Montopoli in Val d'Arno) — wikidata · https://www.valdarnomusei.it/
+- 🟠 **Museo della civiltà contadina di Montefoscoli** (Palaia) — osm, wikidata · https://www.museociviltacontadinamontefoscoli.it/
+- 🟠 **Museo Archeologico di Peccioli** (Peccioli) — osm, wikidata · http://www.fondarte.peccioli.net/polo_museale_archeologico.php
+- 🟠 **Museo di Arte Sacra di Peccioli** (Peccioli) — osm, wikidata · http://www.museoicone.it
+- 🟠 **Aorta Galleria d'arte sociale** (Pisa) — osm, wikidata · https://aortagallery.com/
+- 🟠 **Collezione Titta Ruffo** (Pisa) — wikidata · http://www.teatrodipisa.pi.it/fondo-titta-ruffo
+- 🟠 **Collezioni Paletnologiche e Paleontologiche dell'Università degli Studi di Pisa** (Pisa) — osm, wikidata · https://www.egitto.sma.unipi.it/
+- 🟠 **Complesso delle Mura di Pisa** (Pisa) — wikidata · https://www.muradipisa.it/
+- 🟠 **Gipsoteca di Arte Antica** (Pisa) — osm, wikidata · https://www.gipsoteca.sma.unipi.it/
+- 🟠 **Mostra delle tradizioni, della storia e dell'identità di Pisa** (Pisa) — osm, wikidata · https://palazzoblu.it/
+- 🟠 **Museo Anatomico Veterinario di Pisa** (Pisa) — osm, wikidata · https://www.mav.sma.unipi.it
+- 🟠 **Museo Nazionale di Palazzo Reale** (Pisa) — osm, wikidata · https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_palazzo_reale/
+- 🟠 **Museo Nazionale di San Matteo** (Pisa) — osm, wikidata · https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_san_matteo/
+- 🟠 **Museo degli Strumenti per il Calcolo** (Pisa) — osm, wikidata · https://www.msc.sma.unipi.it
+- 🟠 **Museo dell'Opera del Duomo** (Pisa) — osm, wikidata · https://www.opapisa.it/visita/museo-dellopera/
+- 🟠 **Museo dell'Orto botanico di Pisa** (Pisa) — osm, wikidata · http://www.domusgalilaeana.it/
+- 🟠 **Museo della Grafica** (Pisa) — osm, wikidata · https://museodellagrafica.sma.unipi.it/
+- 🟠 **Museo delle Sinopie** (Pisa) — osm, wikidata · https://www.opapisa.it/visita/museo-delle-sinopie/
+- 🟠 **Museo delle navi antiche di Pisa** (Pisa) — osm, wikidata · https://www.navidipisa.it/
+- 🟠 **Museo di anatomia umana del dipartimento di morfologia umana e biologia applicata** (Pisa) — osm, wikidata · https://www.ortomuseobot.sma.unipi.it/
+- 🟠 **Museo storico delle aviotruppe** (Pisa) — osm, wikidata · https://www.museoaviotruppe.it/
+- 🟠 **Opera della Primaziale Pisana** (Pisa) — wikidata · http://www.opapisa.it
+- 🟠 **Palazzo Blu** (Pisa) — wikidata · https://palazzoblu.it/
+- … e altri 22 (nel file pi.json)
+
+### Biblioteche (incontri e presentazioni): 42 da guardare
+- 🟠 **Biblioteca comunale di Calcinaia** (Calcinaia) — osm · https://bibliolandia.comperio.it/
+- 🟠 **Il Giardino degli Elefanti** (Casciana Terme Lari) — osm · https://www.ilgiardinodeglielefanti.org/
+- 🟠 **Biblioteca dell'Istituto comprensivo Borsellino di Navacchio** (Cascina) — osm · https://www.comune.cascina.pi.it/index.php?option=com_content&view=article&id=42&Itemid=589
+- 🟠 **Biblioteca comunale Castelfranco di Sotto** (Castelfranco di Sotto) — osm · https://anagrafe.iccu.sbn.it/it/ricerca/ricerca-semplice/dettaglio.html?monocampo=&regione=TOSCANA&provincia=PISA&comune=Castelfranco%20di%20Sotto&codice_isil=&ricerca_tipo=semplice&monocampo:tipo=AND&start=1
+- 🟠 **Biblioteca del Centro di documentazione, tutela e valorizzazione del patrimonio culturale e scientifico della sanità pubblica** (Pisa) — osm · http://www.sba.unipi.it/it/biblioteche/polo-3/scienze-naturali-e-ambientali
+- 🟠 **SMS Biblio** (Pisa) — osm · https://www.comune.pisa.it/it/ufficio/165/Biblioteca.html
+- 🟠 **Biblioteca del Centro studi sulla civiltà del tardo Medioevo** (San Miniato) — osm, wikidata · http://www.comune.san-miniato.pi.it/ospiti/scrittura/informazioni.htm
+- ⚪ **Biblioteca comunale** (Bientina) — osm
+- ⚪ **Biblioteca comunale** (Buti) — osm
+- ⚪ **Biblioteca e Archivio della Certosa di Calci** (Calci) — osm
+- ⚪ **Biblioteca comunale** (Capannoli) — osm
+- ⚪ **Biblioteca della Fondazione Mithriade di Lari** (Casciana Terme Lari) — osm
+- ⚪ **Punto Bibliocoop di Cascina** (Cascina) — osm
+- ⚪ **Biblioteca comunale** (Castellina Marittima) — osm
+- ⚪ **Biblioteca comunale Edmondo De Amicis** (Castelnuovo di Val di Cecina) — osm
+- ⚪ **Biblioteca comunale** (Chianni) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Mariti** (Crespina Lorenzana) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Mariti di Fauglia** (Fauglia) — osm
+- ⚪ **Biblioteca del Monastero Trappiste Valserena** (Guardistallo) — osm
+- ⚪ **Biblioteca comunale** (Lajatico) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Griselli di Montescudaio** (Montescudaio) — osm
+- ⚪ **Biblioteca comunale** (Monteverdi Marittimo) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Galilei di Montopoli** (Montopoli in Val d'Arno) — osm
+- ⚪ **Biblioteca Comunale di Forcoli** (Palaia) — osm
+- ⚪ **Biblioteca comunale** (Peccioli) — osm
+- ⚪ **Punto Bibliocoop di Pisa** (Pisa) — osm
+- ⚪ **Biblioteca Comunale** (Pomarance) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Niccolini** (Ponsacco) — osm
+- ⚪ **Biblioteca Lettori pazienti - Ospedale Lotti di Pontedera** (Pontedera) — osm
+- ⚪ **Centro di documentazione, ricerche educative, didattica innovativa Rodari** (Pontedera) — osm
+- ⚪ **Punto Bibliocoop di Pontedera** (Pontedera) — osm
+- ⚪ **Biblioteca comunale di Riparbella** (Riparbella) — osm
+- ⚪ **Biblioteca dell'Istituto comprensivo Gereschi di Pontasserchio** (San Giuliano Terme) — osm
+- ⚪ **Biblioteca comunale "Adrio Puccini"** (Santa Croce sull'Arno) — osm
+- ⚪ **Biblioteca Comunale Santa Luce** (Santa Luce) — osm
+- ⚪ **Biblioteca dei Ragazzi** (Santa Maria a Monte) — osm
+- ⚪ **Punto Bibliocoop di Santa Maria a Monte** (Santa Maria a Monte) — osm
+- ⚪ **Biblioteca comunale** (Terricciola) — osm
+- ⚪ **Biblioteca comunale** (Vecchiano) — osm
+- ⚪ **Archivio storico** (Vicopisano) — osm
+
 ## Parma (pr) — 2026-12-06
 
 Fonti: osm 182, istat 44, wikidata 577, mymovies 10 · comuni 44 · luoghi 160, già nella guida 0
@@ -3521,6 +3981,185 @@ Comuni ISTAT 27 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Giuseppe Tasini** (San Clemente) — osm
 - ⚪ **Biblioteca comunale** (San Giovanni in Marignano) — osm
 - ⚪ **Biblioteca comunale "Antonio Baldini"** (Santarcangelo di Romagna) — osm
+
+## Siena (si) — 2026-12-09
+
+Fonti: comune esatto 0, osm 302, istat 35, wikidata 946, mymovies 6 · comuni 35 · luoghi 226, già nella guida 0
+Comuni ISTAT 35 — combaciano con OpenStreetMap
+
+### Cinema: 13 da guardare
+- 🔴 **Clev Village** (Chiusi) — mymovies, osm · film oggi 8 · https://www.clevillage.it/ · https://www.mymovies.it/cinema/siena/chiusi/6091/
+- 🔴 **Cinema Garibaldi** (Poggibonsi) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/siena/poggibonsi/5108/
+- 🔴 **Cinema Metropolitan** (Siena) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/siena/6809/
+- 🔴 **Cinema Nuovo Pendola** (Siena) — mymovies, osm · film oggi 2 · https://www.cinemanuovopendola.it/ · https://www.mymovies.it/cinema/siena/5109/
+- 🔴 **Notorious Cinemas Sinalunga** (Sinalunga) — mymovies, osm · film oggi 19 · https://www.mymovies.it/cinema/siena/sinalunga/5890/
+- 🟠 **Cinema Teatro Amiata** (Abbadia San Salvatore) — osm, wikidata
+- 🟠 **CINEMA ITALIA** (Castellina in Chianti) — osm · https://www.mymovies.it/
+- 🟠 **Cineforum Alessandro VII** (Siena) — osm, wikidata · https://www.sienacinema.it/cinema-alessandro-vii/
+- 🟠 **Cinema Odeon** (Siena) — osm · https://www.sienacinema.it/cinema-odeon/
+- ⚪ **Cinema Teatro Sant'Agostino** (Colle di Val d'Elsa) — osm
+- ⚪ **Supercinema Monteroni** (Monteroni d'Arbia) — osm
+- ⚪ **Nuovo Cinema Misericordia** (Radda in Chianti) — osm
+- ⚪ **Ex Cinema** (Trequanda) — osm
+
+### Teatri e sale da concerto: 46 da guardare
+- 🟠 **Teatro Servadio** (Abbadia San Salvatore) — osm, wikidata
+- 🟠 **Teatro dei Risorti** (Buonconvento) — osm · https://teatrodeirisorti.it
+- 🟠 **Teatro Vittorio Alfieri** (Castelnuovo Berardenga) — osm, wikidata
+- 🟠 **Teatro Mascagni** (Chiusi) — osm, wikidata · http://www.fondazioneorizzonti.it
+- 🟠 **Sonar - La Casa della Musica** (Colle di Val d'Elsa) — osm · https://www.associazionemosaico.info/
+- 🟠 **Teatro dei Varii** (Colle di Val d'Elsa) — osm, wikidata · http://www.comune.collevaldelsa.it/
+- 🟠 **Teatro del Popolo** (Colle di Val d'Elsa) — osm, wikidata · http://www.teatrodelpopolo.it/
+- 🟠 **Teatro degli Astrusi** (Montalcino) — osm, wikidata
+- 🟠 **Teatro Poliziano** (Montepulciano) — osm, wikidata · https://www.fondazionecantiere.it/it/teatro-poliziano
+- 🟠 **Teatrino della Compagnia** (Pienza) — osm · https://teatropovero.it
+- 🟠 **Teatro Politeama** (Poggibonsi) — mymovies, osm, wikidata · film oggi 3 · http://www.politeama.info · https://www.mymovies.it/cinema/siena/poggibonsi/7241/
+- 🟠 **teatro Verdi** (Poggibonsi) — wikidata · http://www.timbreteatroverdi.it/
+- 🟠 **Teatro del Popolo** (Rapolano Terme) — osm, wikidata · https://teatrodirapolano.it/
+- 🟠 **Teatro dei Leggieri** (San Gimignano) — osm, wikidata
+- 🟠 **Teatro Comunale degli Arrischianti** (Sarteano) — osm, wikidata
+- 🟠 **Associazione Culturale Music Ensemble** (Siena) — osm · http://www.musicensemble.it/
+- 🟠 **Auditorium Santo Stefano alla Lizza** (Siena) — osm · https://www.italianoperasiena.com/?utm_medium=organic&utm_campaign=mybusiness
+- 🟠 **Biblioteca Centrale di Ingegneria dell'Università degli Studi di Siena** (Siena) — osm, wikidata · https://www.sba.unisi.it/bagp
+- 🟠 **Centro Culture Contemporanee Corte dei Miracoli** (Siena) — wikidata · http://www.lacortedeimiracoli.org
+- 🟠 **LaLut** (Siena) — osm · https://www.lalut.org/
+- 🟠 **MOTUS** (Siena) — osm · http://www.motusdanza.it/
+- 🟠 **Teatro Dei Rinnovati** (Siena) — osm, wikidata
+- 🟠 **Teatro Play** (Siena) — osm · https://www.straligut.it/play/index.php
+- 🟠 **Teatro dei Rozzi** (Siena) — wikidata · https://www.accademiadeirozzi.it/
+- 🟠 **Teatro del Costone** (Siena) — osm · https://www.costone.it/
+- 🟠 **Teatro comunale Ciro Pinsuti** (Sinalunga) — osm, wikidata · http://www.sinalunga.it/teatro
+- ⚪ **Circolo Società Filarmonica** (Castelnuovo Berardenga) — osm
+- ⚪ **Teatro di Verzura** (Castelnuovo Berardenga) — osm
+- ⚪ **Cinema Teatro Garden** (Chianciano Terme) — wikidata
+- ⚪ **Teatro Tenda** (Chianciano Terme) — wikidata
+- ⚪ **Teatro all'aperto** (Chianciano Terme) — osm
+- ⚪ **Circolo Arci** (Montalcino) — wikidata
+- ⚪ **Teatro della Grancia di Montisi** (Montalcino) — wikidata
+- ⚪ **teatro della Società dei Concordi** (Montepulciano) — wikidata
+- ⚪ **Circolo ARCI San Lorenzo a Merse** (Monticiano) — osm
+- ⚪ **Cinema Teatro Comunale** (Piancastagnaio) — wikidata
+- ⚪ **Accabì - Hospitalburresi** (Poggibonsi) — osm
+- ⚪ **Centro Ragazzi** (Poggibonsi) — osm
+- ⚪ **Teatro Costantino Costantini Musicista** (Radicofani) — osm
+- ⚪ **Teatro Comunale Risorti** (Radicondoli) — wikidata
+- ⚪ **Teatro Gori** (Rapolano Terme) — wikidata
+- ⚪ **Teatro dei Georgofili Accalorati** (San Casciano dei Bagni) — wikidata
+- ⚪ **Teatro della Società Filarmonica** (San Casciano dei Bagni) — wikidata
+- ⚪ **Piccolo Teatro** (Siena) — wikidata
+- ⚪ **Teatro Comunale degli Oscuri** (Torrita di Siena) — wikidata
+- ⚪ **Teatro della Grancia** (Trequanda) — osm
+
+### Locali con musica: 18 da guardare
+- 🟠 **Discoteca Papillon 78** (Monteroni d'Arbia) — osm · https://papillon78.it
+- 🟠 **Any Dance** (Siena) — osm · https://www.anydancesiena.it/
+- 🟠 **Ateneo della Danza** (Siena) — osm · https://www.ateneodelladanza.it/
+- 🟠 **Circolo Bridge Siena** (Siena) — osm · https://www.asdsienabridge.it/
+- 🟠 **Figaroe Club** (Siena) — osm · https://www.barimperosiena.com/navette
+- 🟠 **Pole Dance and Aerial Arts Siena** (Siena) — osm · https://www.tuttifruttidance.it/web/
+- 🟠 **Scuola di Ballo M.G. Siena** (Siena) — osm · https://scuoladiballomg.it
+- ⚪ **Musicol Club** (Abbadia San Salvatore) — osm
+- ⚪ **Piramidi Dancing** (Asciano) — osm
+- ⚪ **The Vibe Art Attitude** (Buonconvento) — osm
+- ⚪ **Bussola Inn** (Chianciano Terme) — osm
+- ⚪ **Madera** (Colle di Val d'Elsa) — osm
+- ⚪ **Vanilla Disco Club Siena** (Monteriggioni) — osm
+- ⚪ **Nightclub Capriccio** (Piancastagnaio) — osm
+- ⚪ **Danz'Arte** (Siena) — osm
+- ⚪ **SottoSopra Club** (Siena) — osm
+- ⚪ **Auditorium Santa Lucia** (Sinalunga) — osm
+- ⚪ **LA VISPA TERESA** (Sinalunga) — osm
+
+### Spazi per eventi: 4 da guardare
+- 🟠 **Granaio di Monteaperti** (Castelnuovo Berardenga) — osm · https://www.anticogranaiosiena.it/
+- 🟠 **Pulcianese** (Monteroni d'Arbia) — osm · https://pulcianese.it
+- ⚪ **Sala Polifunzionale** (Piancastagnaio) — osm
+- ⚪ **Villa Castelletto** (Sinalunga) — osm
+
+### Musei e gallerie (mostre): 104 da guardare
+- 🟠 **Museo d'Arte Sacra Don Roberto Corvini** (Abbadia San Salvatore) — osm, wikidata · http://www.abbaziasansalvatore.it
+- 🟠 **Parco Museo Minerario di Abbadia San Salvatore** (Abbadia San Salvatore) — osm, wikidata · http://www.museominerario.it/
+- 🟠 **Museo Cassioli. Pittura Senese dell'Ottocento** (Asciano) — osm, wikidata
+- 🟠 **Museo Civico Archeologico e d'Arte Sacra Palazzo Corboli** (Asciano) — osm, wikidata · https://www.visitcretesenesi.it/it/musei/museo-palazzo-corboli
+- 🟠 **Biblioteca dell'Abbazia di Monte Oliveto Maggiore** (Buonconvento) — osm, wikidata
+- 🟠 **La misericordia patrimonio e testimonianze** (Buonconvento) — osm, wikidata · https://www.museibuonconvento.com/
+- 🟠 **Museo Civico, Archeologico e della Collegiata** (Casole d'Elsa) — osm, wikidata · https://www.museisenesi.org/museo/museo-civico-archeologico-e-della-collegiata/
+- 🟠 **Museo archeologico del Chianti Senese** (Castellina in Chianti) — osm, wikidata · https://www.museoarcheologicochianti.it/
+- 🟠 **Museo del Paesaggio di Castelnuovo Berardenga** (Castelnuovo Berardenga) — osm, wikidata · http://www.comune.castelnuovo-berardenga.si.it/?q=museo-paesaggio
+- 🟠 **Parco Sculture del Chianti** (Castelnuovo Berardenga) — osm, wikidata · https://www.chiantisculpturepark.it/
+- 🟠 **Sala d'Arte di San Giovanni e Torre di Tentennano** (Castiglione d'Orcia) — osm, wikidata · https://www.museisenesi.org/museo/sala-darte-san-giovanni-e-rocca-di-tentennano/
+- 🟠 **Museo Civico Per La Preistoria del Monte Cetona** (Cetona) — osm, wikidata · https://preistoriacetona.it/
+- 🟠 **Le macchine del Vino** (Chianciano Terme) — osm · https://www.museisenesi.org/museo/le-macchine-del-vino/#info
+- 🟠 **Museo Civico Archeologico delle Acque di Chianciano Terme** (Chianciano Terme) — osm, wikidata · https://www.museoetrusco.it/
+- 🟠 **Museo d'Arte di Chianciano Terme** (Chianciano Terme) — osm, wikidata · http://museodarte.org/
+- 🟠 **Museo della Collegiata di Chianciano** (Chianciano Terme) — osm, wikidata · http://museocollegiatachianciano.com/
+- 🟠 **Museo Civico e Diocesano d"Arte Sacra di San Galgano** (Chiusdino) — osm, wikidata · http://www.prolocochiusdino.it/museo.html
+- 🟠 **Museo Civico La Città Sotterranea** (Chiusi) — osm · https://www.museisenesi.org/museo/museo-civico-la-citta-sotterranea
+- 🟠 **Museo diocesano della cattedrale e cunicoli etruschi di Chiusi** (Chiusi) — osm, wikidata · https://www.museodellacattedrale.it/
+- 🟠 **Centro documentazione Amedeo Modigliani** (Colle di Val d'Elsa) — osm, wikidata · https://www.visittuscany.com/it/attrazioni/museo-del-cristallo/
+- 🟠 **Museo Civico e Diocesano d'Arte Sacra** (Colle di Val d'Elsa) — osm, wikidata · https://www.collealtamusei.it/
+- 🟠 **Museo archeologico Ranuccio Bianchi Bandinelli** (Colle di Val d'Elsa) — osm, wikidata · http://www.museocolle.it
+- 🟠 **necropoli di Dometaia** (Colle di Val d'Elsa) — wikidata · http://www.museocolle.it
+- 🟠 **Castello di Brolio - Collezione Ricasoli** (Gaiole in Chianti) — osm, wikidata · http://arte.castellodiama.com/
+- 🟠 **Museo delle Origini del Chianti** (Gaiole in Chianti) — osm, wikidata · https://www.chiantiorigo.it/
+- 🟠 **Musei di Montalcino - Raccolta archeologica, medievale e moderna** (Montalcino) — osm, wikidata · https://www.museisenesi.org/museo/musei-di-montalcino-raccolta-archeologica-medievale-moderna-tempio-del-brunello/
+- 🟠 **Museo della comunità di Montalcino e del Brunello** (Montalcino) — osm, wikidata · https://www.orodimontalcino.it/
+- 🟠 **Museo storico del vetro e della bottiglia "J. F. Mariani"** (Montalcino) — osm, wikidata · http://www.castellobanti.com
+- 🟠 **Chinediferro di Pellegrini Giulio** (Montepulciano) — osm · https://www.torturemuseum.it/musei-permanenti/montepulciano/
+- 🟠 **Museo Civico e Pinacotaca Crociani** (Montepulciano) — osm, wikidata · https://www.museocivicomontepulciano.it/it/
+- 🟠 **Eremo di San Leonardo al Lago** (Monteriggioni) — osm, wikidata · http://www.polomusealetoscana.beniculturali.it/index.php?it/212/monteriggioni-si-eremo-di-san-leonardo-al-lago
+- 🟠 **MaM - Museo Archeologico Monteriggioni** (Monteriggioni) — osm, wikidata · ttps://www.monteriggioniturismo.it/it/museo-archeologico/https://www.monteriggioniturismo.it/en/what-to-see/abbadia-a-isola/mam-monteriggioni-archaeological-museum
+- 🟠 **Monteriggioni in Arme** (Monteriggioni) — osm, wikidata · http://www.monteriggioniturismo.it
+- 🟠 **Parco di Sculture Kurt Laurenz Metzler** (Monticiano) — osm, wikidata
+- 🟠 **Ex Palazzo Vescovile - Museo Etrusco "Antiquarium di Poggio Civitate"** (Murlo) — osm, wikidata · http://www.museisenesi.org/musei/antiquarium-di-poggio-civitate-museo-archeologico.html
+- 🟠 **Museo Archeologico e della Città di Pienza** (Pienza) — osm, wikidata · http://www.comunedipienza.it
+- 🟠 **Museo diocesano d'arte sacra (Pienza)** (Pienza) — osm, wikidata · http://palazzoborgia.it/
+- 🟠 **Tepotratos - Scene del Teatro Popolare Tradizionale Toscano** (Pienza) — osm, wikidata
+- 🟠 **Archeodromo di Poggibonsi** (Poggibonsi) — osm, wikidata · www.archeodromopoggibonsi.it
+- 🟠 **Museo di Paleontologia Francesco Costantino Marmocchi** (Poggibonsi) — osm · https://museopaleontologiapoggibonsi.wordpress.com/
+- … e altri 44 (nel file si.json)
+
+### Biblioteche (incontri e presentazioni): 41 da guardare
+- 🟠 **Biblioteca Comunale** (Monteroni d'Arbia) — osm · http://www.comune.monteronidarbia.siena.it/
+- 🟠 **Biblioteca Comunale** (San Quirico d'Orcia) — osm · https://comune.sanquiricodorcia.si.it
+- ⚪ **Biblioteca Comunale Popolare** (Abbadia San Salvatore) — osm
+- ⚪ **Biblioteca comunale** (Asciano) — osm
+- ⚪ **Biblioteca Comunale Popolare** (Buonconvento) — osm
+- ⚪ **Biblioteca comunale** (Casole d'Elsa) — osm
+- ⚪ **Biblioteca comunale** (Castellina in Chianti) — osm
+- ⚪ **Biblioteca comunale Ranuccio Bianchi Bandinelli** (Castelnuovo Berardenga) — osm
+- ⚪ **Biblioteca comunale** (Cetona) — osm
+- ⚪ **Biblioteca Comunale di Chianciano Terme** (Chianciano Terme) — osm
+- ⚪ **Biblioteca comunale Michele Squarci** (Chiusdino) — osm
+- ⚪ **Biblioteca comunale** (Chiusi) — osm
+- ⚪ **Biblioteca del Seminario Vescovile del Sacro Cuore** (Colle di Val d'Elsa) — osm
+- ⚪ **Biblioteca comunale** (Gaiole in Chianti) — osm
+- ⚪ **Biblioteca comunale San Giovanni d'Asso - Montalcino** (Montalcino) — osm
+- ⚪ **Biblioteca comunale archivio storico Piero Calamandrei** (Montepulciano) — osm
+- ⚪ **Biblioteca comunale** (Monteriggioni) — osm
+- ⚪ **Biblioteca comunale** (Monticiano) — osm
+- ⚪ **Biblioteca Comunale** (Murlo) — osm
+- ⚪ **Biblioteca comunale Angelo Ferrazzani** (Piancastagnaio) — osm
+- ⚪ **Biblioteca comunale Ernesto Balducci** (Pienza) — osm
+- ⚪ **Biblioteca dell'Istituto di Istruzione Superiore Roncalli** (Poggibonsi) — osm
+- ⚪ **Biblioteca comunale** (Radda in Chianti) — osm
+- ⚪ **Biblioteca Comunale** (Radicofani) — osm
+- ⚪ **Biblioteca comunale Dina Ferri** (Radicondoli) — osm
+- ⚪ **Biblioteca comunale** (Rapolano Terme) — osm
+- ⚪ **Biblioteca comunale** (San Casciano dei Bagni) — osm
+- ⚪ **Biblioteca comunale** (San Gimignano) — osm
+- ⚪ **Biblioteca Comunale** (Sarteano) — osm
+- ⚪ **Abracadabra** (Siena) — osm
+- ⚪ **Biblioteca dell'Istituto Superiore di Studi Musicali Rinaldo Franci** (Siena) — osm
+- ⚪ **Biblioteca della Soprintendenza per il Patrimonio Storico, Artistico e Demoetnoantropologico per le Provincie di Siena e Grosseto** (Siena) — osm
+- ⚪ **Centro Interdipartimentale di Studi Antropologici sulla Cultura Antica - AMA** (Siena) — osm
+- ⚪ **Centro di Coordinamento delle Attività di Ricerca Toronto-Siena - CST** (Siena) — osm
+- ⚪ **Novartis Vaccines & Diagnostics Srl - IRIS Library (IRI)** (Siena) — osm
+- ⚪ **Biblioteca Comunale di Sinalunga** (Sinalunga) — osm
+- ⚪ **Giunti al Punto Librerie** (Sinalunga) — osm
+- ⚪ **Biblioteca Comunale Idilio Dell'Era** (Sovicille) — osm
+- ⚪ **Comunale di San Rocco** (Sovicille) — osm
+- ⚪ **Biblioteca Comunale** (Torrita di Siena) — osm
 
 ## Trento (tn) — 2026-12-09
 
