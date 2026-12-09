@@ -17579,7 +17579,10 @@
 "S2|Corte Zappa, Dorsoduro|1617|Venezia": "2026-12-09",
 "Via del Bersagliere 1, Jesolo": "2026-12-09",
 "Via del Bersagliere, Jesolo": "2026-12-09",
-"S2|Via del Bersagliere|1|Jesolo": "2026-12-09"
+"S2|Via del Bersagliere|1|Jesolo": "2026-12-09",
+"P|Teatro Fara Nume, Roma": "2026-12-09",
+"P|Area archeologica Mercato Testaccio, Roma": "2026-12-09",
+"P|Appartamenti Segreti Doria Pamphilj, Roma": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -37979,6 +37982,147 @@
 "village": "Lugugnana",
 "city": "Portogruaro"
 }
+}
+],
+"P|Teatro Fara Nume, Roma": [],
+"P|Traffic live club, Roma": [
+{
+"lat": 41.8934347,
+"lon": 12.5880611,
+"tipo": "nightclub",
+"nome": "Traffic Live",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 42.0348884,
+"lon": 12.3104893,
+"tipo": "pub",
+"nome": "Cross Roads Live Club",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9042723,
+"lon": 12.4851098,
+"tipo": "restaurant",
+"nome": "Gregory's Live Jazz & Dinner Club",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"P|Gallerie Nazionali di Arte Antica: Palazzo Barberini e Palazzo Corsini, Roma": [
+{
+"lat": 41.8932889,
+"lon": 12.4666902,
+"tipo": "museum",
+"nome": "Galleria nazionale d'arte antica di palazzo Corsini",
+"classe": "tourism",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"P|Palazzo Barberini e Palazzo Corsini, Roma": [
+{
+"lat": 45.4059662,
+"lon": 10.9916661,
+"tipo": "apartments",
+"nome": "Centro diurno Gabriella Cristofori e RSA Berto Barbarani",
+"classe": "building",
+"comune": "Verona",
+"fonte": "photon"
+}
+],
+"P|Area archeologica Mercato Testaccio, Roma": [],
+"P|Appartamenti Segreti Doria Pamphilj, Roma": [],
+"P|Rosso20sette Arte Contemporanea, Roma": [
+{
+"lat": 41.9131637,
+"lon": 12.503059,
+"tipo": "museum",
+"nome": "MACRO - Museo d'Arte Contemporanea di Roma",
+"classe": "tourism",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9172359,
+"lon": 12.4825309,
+"tipo": "museum",
+"nome": "Galleria Nazionale d'Arte Moderna e Contemporanea",
+"classe": "tourism",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8500918,
+"lon": 12.4129511,
+"tipo": "arts_centre",
+"nome": "Il Mitreo - Arte contemporanea",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"P|Galleria dei Miracoli, Roma": [
+{
+"lat": 41.9097543,
+"lon": 12.4764709,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria dei Miracoli",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8998429,
+"lon": 12.5367412,
+"tipo": "yes",
+"nome": "Galleria Pittaluga",
+"classe": "tunnel",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.899918,
+"lon": 12.5367545,
+"tipo": "yes",
+"nome": "Galleria Pittaluga",
+"classe": "tunnel",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"P|Blocco 13 Roma, Roma": [
+{
+"lat": 44.6349661,
+"lon": 11.3875956,
+"tipo": "industrial",
+"nome": "Blocco 13.9",
+"classe": "building",
+"comune": "Bentivoglio",
+"fonte": "photon"
+},
+{
+"lat": 44.6361596,
+"lon": 11.3868064,
+"tipo": "industrial",
+"nome": "Blocco 13.2",
+"classe": "building",
+"comune": "Bentivoglio",
+"fonte": "photon"
+},
+{
+"lat": 44.6345513,
+"lon": 11.383765,
+"tipo": "industrial",
+"nome": "Blocco 13.5",
+"classe": "building",
+"comune": "Bentivoglio",
+"fonte": "photon"
 }
 ]
 }
