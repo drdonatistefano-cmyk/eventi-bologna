@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-09","mostre":[{"id":"m001","titolo":"L’immagine di Francesco - Dal Medioevo al Novecento","sede":"Galleria d’Arte Moderna e Contemporanea","citta":"Arezzo","inizio":"2026-10-03","fine":"2027-01-10","categoria":"Pittura","descrizione":"Mostra a Galleria d’Arte Moderna e Contemporanea.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/arezzo/mostra-l-immagine-di-francesco-dal-medioevo-al-novecento-104282","sito":"","biglietti":"","biglietti_tipo":""}]};

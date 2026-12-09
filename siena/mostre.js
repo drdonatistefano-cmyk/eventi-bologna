@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-09","mostre":[{"id":"m001","titolo":"Ritorno nel Chianti. Dipinti del XIV e XV secolo","sede":"Museo Archeologico del Chianti","citta":"Castellina in Chianti","inizio":"2026-07-31","fine":"2027-01-10","categoria":"Pittura","descrizione":"Mostra a Museo Archeologico del Chianti.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/siena/mostra-ritorno-nel-chianti-dipinti-del-xiv-e-xv-secolo-104101","sito":"","biglietti":"","biglietti_tipo":""}]};
