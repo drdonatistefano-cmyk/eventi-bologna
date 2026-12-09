@@ -55,6 +55,11 @@ STESSO_LUOGO = {
     "Gate": "Gate Milano", "Teatro dal Verme": "Teatro Dal Verme", "EcoTeatro": "Ecoteatro",
     "Teatro Nazionale": "Teatro Nazionale Italiana Assicurazioni",
 }
+def unici_ok_nuova_provincia(ora, prima):
+    """Un calo piccolo da pochi eventi (prima meno del doppio del minimo) non è una fonte rotta."""
+    return prima < 2 * MINIMO and ora >= prima // 2
+
+
 CAMPI = ["id","data","fino","ora","artista","chi","luogo","citta","genere","tipo","rassegna","descrizione","fonte","biglietti",
          "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date"]
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -285,8 +290,16 @@ def main():
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:")
         for x in errori: print("  errore:", x)
         sys.exit(1)
-    if len(unici) < MINIMO:
-        print(f"\nERRORE: meno di {MINIMO} eventi, probabilmente l'elenco è incompleto – niente è stato scritto."); sys.exit(1)
+    # 9/12/2026 (Stefano 19:06: nessun numero minimo): il minimo protegge solo da una fonte rotta, cioè da un crollo rispetto
+    # a quello che c'era (Bologna da 400 a 12). Una provincia nuova con pochi spettacoli veri (Siena: 4) si scrive.
+    try:
+        _prima = len(re.findall(r'"id":"e\d+"', open(out, encoding="utf-8").read())) if os.path.exists(out) else 0
+    except Exception:
+        _prima = 0
+    if len(unici) < MINIMO and _prima >= MINIMO and not unici_ok_nuova_provincia(len(unici), _prima):
+        print(f"\nERRORE: meno di {MINIMO} eventi (prima {_prima}), probabilmente l'elenco è incompleto – niente è stato scritto."); sys.exit(1)
+    if not unici and _prima:
+        print("\nERRORE: nessun evento (prima ce n'erano): fonte probabilmente rotta – niente è stato scritto."); sys.exit(1)
     blob = json.dumps({"aggiornato": oggi, "eventi": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     open(out, "w", encoding="utf-8").write("window.EVENTI_DATA=" + blob + ";\n")
     json.dump(unici, open("eventi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
