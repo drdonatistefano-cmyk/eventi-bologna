@@ -72,7 +72,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);borde
 header{background:rgba(246,239,228,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:0;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(60,40,20,.06)}
 #cittab{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:750;font-size:14px;border-radius:999px;padding:6px 12px 6px 9px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
 #cittab::before{content:"";width:14px;height:14px;background:var(--terra);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/%3E%3C/svg%3E") center/contain no-repeat}
-.sezioni{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;padding:2px 2px 4px;overflow:visible}
+.sezioni{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;padding:2px 2px 4px;overflow:visible}   
 .sezioni button{flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:clamp(9px,2.55vw,11px);letter-spacing:-.02em;line-height:1.15;text-align:center;font-weight:750;color:var(--mute);padding:6px 0 7px;min-width:0;border-radius:14px;background:none;position:relative}
 .sezioni .ic{position:relative;display:grid;place-items:center;width:44px;height:30px;border-radius:999px;transition:background .2s}
 .sezioni svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -94,7 +94,7 @@ header{background:rgba(246,239,228,.92);backdrop-filter:saturate(1.4) blur(14px)
 nav.basso{background:rgba(255,253,249,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
 nav.basso button.on svg{background:var(--terra-soft);border-radius:999px;padding:3px 10px;width:44px;height:30px;box-sizing:border-box}
 @media (min-width:700px){.sezioni{max-width:720px}.sezioni button{font-size:12.5px}.tempo{display:inline-flex;max-width:calc(100% - 20px)}}
-@media (min-width:1100px){.sezioni{padding-left:calc(var(--lato) + 8px);max-width:none;grid-template-columns:repeat(6,minmax(90px,120px))}.filtri.tempo{margin-left:calc(var(--lato) + 18px)}}
+@media (min-width:1100px){.sezioni{padding-left:calc(var(--lato) + 8px);max-width:none;grid-template-columns:none;grid-auto-columns:minmax(90px,120px)}.filtri.tempo{margin-left:calc(var(--lato) + 18px)}}
 #vista{position:fixed;left:0;right:0;top:var(--alto);bottom:calc(var(--basso) + env(safe-area-inset-bottom));transition:top .25s ease,bottom .25s ease}
 header{transition:transform .25s ease}
 .riga1,.sezioni{transition:opacity .2s ease}
@@ -619,7 +619,8 @@ body.menu-airbnb #cittab{display:none}
 .filtri .gw small{position:absolute;top:-5px;right:-8px;min-width:16px;padding:0 4px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
 .filtri.fc .gw small{top:-6px;right:-9px}
 .filtri .chip .gi{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.filtri.fa .chip .gi{width:17px;height:17px}.filtri.fc .chip .gi{width:15px;height:15px;stroke-width:2.1}
+.filtri.fa .chip .gi{width:17px;height:17px}
+@media (pointer:coarse){.filtri.fa .gw{width:38px;height:38px;border-radius:12px}.filtri.fa .chip .gi{width:21px;height:21px}.filtri.fa .chip:not(.filtrib){flex-basis:82px;width:82px}.filtri.fa .chip:not(.filtrib)>span{max-width:82px}}.filtri.fc .chip .gi{width:15px;height:15px;stroke-width:2.1}
 .filtri.fa .filtrib,.filtri.fc .filtrib{align-self:center;margin:0 0 5px}
 .filtrif.fx2{background:rgba(35,29,24,.42);align-items:flex-end!important;justify-content:center}
 .filtrif.fx2>div{background:rgba(246,239,228,.97)!important;max-width:540px;margin:0 10px 10px;border-radius:30px!important;box-shadow:0 20px 50px rgba(35,29,24,.35);font-family:var(--sans);max-height:calc(100dvh - 60px)!important}
