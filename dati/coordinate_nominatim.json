@@ -17542,7 +17542,10 @@
 "Cinema Teatro Don Zucchini, Cento": "2026-12-09",
 "Cercola, provincia di Napoli": "2026-12-09",
 "San Giorgio a Cremano, provincia di Napoli": "2026-12-09",
-"Casagiove, città metropolitana di Napoli": "2026-12-09"
+"Casagiove, città metropolitana di Napoli": "2026-12-09",
+"S2|Strada Torremassimo Chiurla||Bari": "2026-12-09",
+"Piazza San Francesco, Fiorenzuola d'Arda": "2026-12-09",
+"S2|Piazza San Francesco||Fiorenzuola d'Arda": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -34582,6 +34585,510 @@
 "suburb": "Aldifreda",
 "city": "Caserta"
 }
+}
+],
+"Via Rosolino Pilo 6, Torino": [
+{
+"lat": 45.0772509,
+"lon": 7.6503956,
+"tipo": "house",
+"nome": "6a",
+"classe": "place",
+"comune": "Torino"
+},
+{
+"lat": 45.0772784,
+"lon": 7.6501818,
+"tipo": "house",
+"nome": "6d",
+"classe": "place",
+"comune": "Torino"
+},
+{
+"lat": 45.0776126,
+"lon": 7.6472039,
+"tipo": "residential",
+"nome": "Via Rosolino Pilo",
+"classe": "highway",
+"comune": "Torino"
+}
+],
+"Allianz Stadium, Torino": [
+{
+"lat": 45.1095759,
+"lon": 7.6421338,
+"tipo": "stadium",
+"nome": "Allianz Stadium",
+"classe": "leisure",
+"comune": "Torino"
+}
+],
+"Palaghiaccio Tazzoli, Torino": [
+{
+"lat": 45.0318847,
+"lon": 7.6370829,
+"tipo": "stadium",
+"nome": "Palaghiaccio Tazzoli",
+"classe": "leisure",
+"comune": "Torino"
+}
+],
+"Stadio Olimpico Grande Torino, Torino": [
+{
+"lat": 45.0417432,
+"lon": 7.6500185,
+"tipo": "pitch",
+"nome": "Stadio Olimpico Grande Torino",
+"classe": "leisure",
+"comune": "Torino"
+}
+],
+"Largo Renato Dell'Andro, Bitritto": [
+{
+"lat": 41.0480547,
+"lon": 16.8250168,
+"tipo": "residential",
+"nome": "Largo On. Prof. Renato Dell'Andro",
+"classe": "highway",
+"comune": "Bitritto"
+}
+],
+"S2|Strada Torremassimo Chiurla||Bari": [],
+"Via Padre Massimiliano Kolbe 3, Bari": [
+{
+"lat": 41.1096589,
+"lon": 16.8932932,
+"tipo": "theatre",
+"nome": "Teatro Abeliano",
+"classe": "amenity",
+"comune": "Bari"
+}
+],
+"Corso Italia 112, Bari": [
+{
+"lat": 41.1180493,
+"lon": 16.8649785,
+"tipo": "fitness_centre",
+"nome": "Wellness'n Gym",
+"classe": "leisure",
+"comune": "Bari"
+}
+],
+"Strada San Giorgio Martire 22, Bari": [
+{
+"lat": 41.1095821,
+"lon": 16.8384357,
+"tipo": "house",
+"nome": "22f",
+"classe": "place",
+"comune": "Bari"
+},
+{
+"lat": 41.1172459,
+"lon": 16.852336,
+"tipo": "secondary",
+"nome": "Strada San Giorgio Martire",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 41.1070996,
+"lon": 16.8345568,
+"tipo": "unclassified",
+"nome": "Strada San Giorgio Martire",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Via Mario Giannini 9, Bari": [
+{
+"lat": 41.0907988,
+"lon": 16.8877846,
+"tipo": "cinema",
+"nome": "UCI Cinemas Showville",
+"classe": "amenity",
+"comune": "Bari"
+},
+{
+"lat": 41.0909536,
+"lon": 16.8875525,
+"tipo": "cafe",
+"nome": "9",
+"classe": "amenity",
+"comune": "Bari"
+}
+],
+"Piazza Vittorio Emanuele II 1, Acquaviva delle Fonti": [
+{
+"lat": 40.8966051,
+"lon": 16.8422431,
+"tipo": "unclassified",
+"nome": "Piazza Vittorio Emanuele",
+"classe": "highway",
+"comune": "Acquaviva delle Fonti"
+}
+],
+"Via delle Filatrici 32, Giovinazzo": [
+{
+"lat": 41.1840913,
+"lon": 16.6617148,
+"tipo": "residential",
+"nome": "Via delle Filatrici",
+"classe": "highway",
+"comune": "Giovinazzo"
+}
+],
+"Strada Vallisa 11, Bari": [
+{
+"lat": 41.1271214,
+"lon": 16.8714034,
+"tipo": "pedestrian",
+"nome": "Strada Vallisa",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Largo Teatro 17, Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"tipo": "residential",
+"nome": "Largo Teatro Umberto I",
+"classe": "highway",
+"comune": "Bitonto"
+}
+],
+"Largo Teatro, Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"tipo": "residential",
+"nome": "Largo Teatro Umberto I",
+"classe": "highway",
+"comune": "Bitonto"
+}
+],
+"S2|Largo Teatro|17|Bitonto": [
+{
+"lat": 41.106488,
+"lon": 16.6920803,
+"classe": "highway",
+"nome": "Largo Teatro Umberto I",
+"comuni": {
+"town": "Bitonto",
+"city": "Bitonto"
+}
+}
+],
+"Via dei Cedri 14, Modugno": [
+{
+"lat": 41.0713492,
+"lon": 16.823454,
+"tipo": "nightclub",
+"nome": "Demodè Club",
+"classe": "amenity",
+"comune": "Modugno"
+}
+],
+"Piazza della Repubblica 29, Conversano": [
+{
+"lat": 40.9660074,
+"lon": 17.116294,
+"tipo": "tertiary",
+"nome": "Piazza della Repubblica",
+"classe": "highway",
+"comune": "Conversano"
+},
+{
+"lat": 40.96594,
+"lon": 17.1160878,
+"tipo": "cycleway",
+"nome": "Piazza della Repubblica",
+"classe": "highway",
+"comune": "Conversano"
+},
+{
+"lat": 40.9661123,
+"lon": 17.1160604,
+"tipo": "service",
+"nome": "Piazza della Repubblica",
+"classe": "highway",
+"comune": "Conversano"
+}
+],
+"Via Carmelo Colamonico 74, Cassano delle Murge": [
+{
+"lat": 40.8857487,
+"lon": 16.7679724,
+"tipo": "secondary",
+"nome": "Via Carmelo Colamonico",
+"classe": "highway",
+"comune": "Cassano delle Murge"
+}
+],
+"Via San Vittore 1130, Cesena": [
+{
+"lat": 44.1095917,
+"lon": 12.2001855,
+"tipo": "nightclub",
+"nome": "Vidia Club",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Viale Roma 265, Forlì": [
+{
+"lat": 44.2042793,
+"lon": 12.0840354,
+"tipo": "house",
+"nome": "265",
+"classe": "place",
+"comune": "Forlì"
+}
+],
+"Via Cesenatico 918, Cesena": [
+{
+"lat": 44.1389083,
+"lon": 12.2790008,
+"tipo": "house",
+"nome": "918",
+"classe": "place",
+"comune": "Cesena"
+}
+],
+"Piazza del Popolo 35, Cesena": [
+{
+"lat": 44.1373321,
+"lon": 12.2421868,
+"tipo": "house",
+"nome": "35",
+"classe": "place",
+"comune": "Cesena"
+}
+],
+"Piazzale Paolo Tordi 99, Cesena": [
+{
+"lat": 44.1455293,
+"lon": 12.2273499,
+"tipo": "house",
+"nome": "99",
+"classe": "place",
+"comune": "Cesena"
+},
+{
+"lat": 44.1454826,
+"lon": 12.2282192,
+"tipo": "caravan_site",
+"nome": "99",
+"classe": "tourism",
+"comune": "Cesena"
+}
+],
+"Via Ravennate 4150, Cesena": [
+{
+"lat": 44.1573942,
+"lon": 12.2425479,
+"tipo": "secondary",
+"nome": "Via Ravennate",
+"classe": "highway",
+"comune": "Cesena"
+},
+{
+"lat": 44.1893991,
+"lon": 12.2426346,
+"tipo": "unclassified",
+"nome": "Via Ravennate",
+"classe": "highway",
+"comune": "Cesena"
+},
+{
+"lat": 44.1562762,
+"lon": 12.2425909,
+"tipo": "unclassified",
+"nome": "Via Ravennate",
+"classe": "highway",
+"comune": "Cesena"
+}
+],
+"Via di Roma 39, Ravenna": [
+{
+"lat": 44.41555,
+"lon": 12.2056342,
+"tipo": "cafe",
+"nome": "Altrobar",
+"classe": "amenity",
+"comune": "Ravenna"
+}
+],
+"Vicolo San Matteo 6, Piacenza": [
+{
+"lat": 45.0537421,
+"lon": 9.687374,
+"tipo": "house",
+"nome": "6",
+"classe": "place",
+"comune": "Piacenza"
+}
+],
+"Via San Siro 1, Piacenza": [
+{
+"lat": 45.0498563,
+"lon": 9.6904272,
+"tipo": "house",
+"nome": "1",
+"classe": "place",
+"comune": "Piacenza"
+}
+],
+"Via Scalabrini 19, Piacenza": [
+{
+"lat": 45.0489054,
+"lon": 9.6966514,
+"tipo": "house",
+"nome": "19",
+"classe": "place",
+"comune": "Piacenza"
+}
+],
+"Piazza San Francesco, Fiorenzuola d'Arda": [],
+"S2|Piazza San Francesco||Fiorenzuola d'Arda": [],
+"Via Manfredi 30, Piacenza": [
+{
+"lat": 45.0416829,
+"lon": 9.6839336,
+"tipo": "house",
+"nome": "30",
+"classe": "place",
+"comune": "Piacenza"
+},
+{
+"lat": 44.915326,
+"lon": 9.9011974,
+"tipo": "house",
+"nome": "30",
+"classe": "place",
+"comune": "Fiorenzuola d'Arda"
+}
+],
+"Piazzale Marconi 1, Novellara": [
+{
+"lat": 44.8447128,
+"lon": 10.7313352,
+"tipo": "house",
+"nome": "1",
+"classe": "place",
+"comune": "Novellara"
+}
+],
+"Piazza IV Novembre 29, Gualtieri": [
+{
+"lat": 44.9053491,
+"lon": 10.6311555,
+"tipo": "house",
+"nome": "29",
+"classe": "place",
+"comune": "Gualtieri"
+}
+],
+"Via Filippo Turati 42, Quattro Castella": [
+{
+"lat": 44.6309429,
+"lon": 10.5079362,
+"tipo": "house",
+"nome": "42",
+"classe": "place",
+"comune": "Roncolo"
+}
+],
+"Via Filippo Turati, Quattro Castella": [
+{
+"lat": 44.6322292,
+"lon": 10.5161819,
+"tipo": "primary",
+"nome": "Via Filippo Turati",
+"classe": "highway",
+"comune": "Roncolo"
+},
+{
+"lat": 44.6347757,
+"lon": 10.4978273,
+"tipo": "unclassified",
+"nome": "Via Filippo Turati",
+"classe": "highway",
+"comune": "Roncolo"
+},
+{
+"lat": 44.6334854,
+"lon": 10.5077707,
+"tipo": "residential",
+"nome": "Via Filippo Turati",
+"classe": "highway",
+"comune": "Roncolo"
+}
+],
+"S2|Via Filippo Turati|42|Quattro Castella": [
+{
+"lat": 44.6309429,
+"lon": 10.5079362,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Roncolo",
+"village": "Roncolo",
+"municipality": "Colline Matildiche"
+}
+}
+],
+"Via del Chionso 20, Reggio nell'Emilia": [
+{
+"lat": 44.709588,
+"lon": 10.6488172,
+"tipo": "it",
+"nome": "Iter Innovation",
+"classe": "office",
+"comune": "Reggio Emilia"
+}
+],
+"Via del Chionso, Reggio nell'Emilia": [
+{
+"lat": 44.7043122,
+"lon": 10.6585859,
+"tipo": "secondary",
+"nome": "Via del Chionso",
+"classe": "highway",
+"comune": "Reggio Emilia"
+}
+],
+"S2|Via del Chionso|20|Reggio nell'Emilia": [
+{
+"lat": 44.709588,
+"lon": 10.6488172,
+"classe": "office",
+"nome": "Iter Innovation",
+"comuni": {
+"suburb": "Mancasale",
+"city": "Reggio Emilia"
+}
+}
+],
+"Piazza Cittadella 3, Verona": [
+{
+"lat": 45.436868,
+"lon": 10.9924593,
+"tipo": "house",
+"nome": "3",
+"classe": "place",
+"comune": "Verona"
+}
+],
+"Piazza del Palio, Lecce": [
+{
+"lat": 40.3614824,
+"lon": 18.1936743,
+"tipo": "unclassified",
+"nome": "Piazza del Palio",
+"classe": "highway",
+"comune": "Lecce"
 }
 ]
 }
