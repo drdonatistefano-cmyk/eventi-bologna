@@ -34,6 +34,18 @@ from indirizzi_luoghi import norma, parole, somiglianza, leggi_overpass, riduci,
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATI = os.path.join(RADICE, "dati")
 RETE = "--senza-rete" not in sys.argv
+# 9/12/2026 (Stefano: «le mappe di events non funzionano, dalla scheda cinema di Roma non esce nulla»): il giro dell'8/12 è
+# durato più delle 2 ore e mezza concesse da GitHub ed è stato fermato prima di scrivere: Roma, Napoli, Bari, Verona, Genova,
+# Palermo, Lecce e Venezia sono rimaste senza nemmeno un punto. Ora c'è un tempo massimo (COORD_MINUTI): passato quello si
+# usano solo le risposte già salvate (il resto al giro dopo), si comincia dalle città con più luoghi senza punto, si scrive
+# dopo ogni città e i punti già trovati nei giri prima non si perdono.
+_INIZIO = time.time()
+MINUTI = float(os.environ.get("COORD_MINUTI") or 0)
+
+
+def rete():
+    """Si può ancora chiedere in rete: niente «--senza-rete» e il tempo massimo non è passato."""
+    return RETE and (not MINUTI or time.time() - _INIZIO < MINUTI * 60)
 CACHE_P = os.path.join(DATI, "coordinate_nominatim.json")
 UA = {"User-Agent": "achevents-mappa/1.0 (redazione@achplaces.com)"}
 FILE_DATI = ("eventi.js", "eventi-presto.js", "eventi-resto.js", "incontri.js", "visite.js", "mostre.js", "cinema.js", "sport.js",
@@ -110,7 +122,7 @@ def nominatim(q, **extra):
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     # 30/11/2026: le risposte salvate prima non avevano il nome del posto trovato: quelle non vuote si richiedono una volta
-    if not RETE:
+    if not rete():
         return _cache.get(q) or photon(q) or _cache.get(q)
     if q in _cache and ((_cache[q] and "nome" in _cache[q][0]) or (not _cache[q] and _vuota_valida(q))):
         return _cache[q] or photon(q)
@@ -144,7 +156,7 @@ def photon(q):
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     k = "P|" + q
-    if not RETE:
+    if not rete():
         return _cache.get(k) or []
     if k in _cache and (_cache[k] or _vuota_valida(k)):
         return _cache[k]
@@ -280,7 +292,7 @@ def nominatim_strutturato(via, civ, comune):
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
     k = f"S2|{via}|{civ}|{comune}"
-    if not RETE:
+    if not rete():
         return _cache.get(k)
     if k in _cache and (_cache[k] or _vuota_valida(k)):
         return _cache[k]
@@ -360,14 +372,20 @@ def main():
         for k_, v_ in im.items():
             if isinstance(v_, dict) and v_.get("via"):
                 indirizzi[k_] = {**v_, "lat": None, "lon": None}
+    out_p, conta_p = os.path.join(DATI, "coordinate_luoghi.json"), os.path.join(DATI, "coordinate_conta.json")
+    vecchio = json.load(open(out_p, encoding="utf-8")) if os.path.exists(out_p) else {}
+    conta_v = json.load(open(conta_p, encoding="utf-8")) if os.path.exists(conta_p) else {}
     tutto, conta = {}, {}
+    giro = []
     for k, cfg in _CC.TUTTE.items():
         capo, cart = cfg[0], (cfg[1] or ".")
         luoghi = luoghi_della_citta(cart, capo)
-        if not luoghi:
-            continue
+        if luoghi:
+            giro.append((sum((vecchio.get(f"{l}|{c}") or [0, 0, ""])[2] != "luogo" for l, c in luoghi), k, capo, cart, luoghi))
+    giro.sort(key=lambda x: -x[0])   # prima le città con più luoghi senza punto
+    for _manca, k, capo, cart, luoghi in giro:
         osm_p = os.path.join(DATI, f"osm_luoghi_{k}.json")
-        if not os.path.exists(osm_p) and RETE:
+        if not os.path.exists(osm_p) and rete():
             try:
                 osm = [o for o in (riduci(x) for x in leggi_overpass(PROVINCIA_OSM.get(k, capo))) if o["nome"]]
                 json.dump(osm, open(osm_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -428,6 +446,8 @@ def main():
                 p = piazza(luogo, comune, prov)                # una piazza o un viale: è una strada per OpenStreetMap
             if p is None and nome_esatto(luogo, comune):     # un parco, un'arena, un ippodromo: OSM li segna come aree
                 p = nome_esatto(luogo, comune)
+            if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo":
+                p = vecchio[chiave]                          # il punto preciso trovato in un giro di prima
             if p is None:
                 cc = centro(comune, prov)
                 if cc:
@@ -441,10 +461,14 @@ def main():
         conta[capo] = c
         js = "window.MAPPA_LUOGHI=" + json.dumps(uscita, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + ";\n"
         open(os.path.join(RADICE, cart, "mappa.js"), "w", encoding="utf-8").write(js)
-        print(f"{capo}: {len(luoghi)} luoghi, {c['luogo']} col punto preciso, {c['comune']} solo nel comune, {c['manca']} senza punto")
-    json.dump(dict(sorted(tutto.items())), open(os.path.join(DATI, "coordinate_luoghi.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=0)
-    json.dump(conta, open(os.path.join(DATI, "coordinate_conta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{capo}: {len(luoghi)} luoghi, {c['luogo']} col punto preciso, {c['comune']} solo nel comune, {c['manca']} senza punto"
+              + (" (tempo finito: solo risposte salvate)" if RETE and not rete() else ""), flush=True)
+        # si scrive dopo ogni città: se il giro viene fermato, quello che ha trovato resta
+        json.dump(dict(sorted({**vecchio, **tutto}.items())), open(out_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        json.dump({**conta_v, **conta}, open(conta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # giro finito: restano solo i luoghi di oggi
+    json.dump(dict(sorted(tutto.items())), open(out_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(conta, open(conta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={};

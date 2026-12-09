@@ -1639,9 +1639,13 @@ function trovaLuogo(f){
     V.appendChild(a);setTimeout(function(){a.remove()},9000)}
   var cc=centroCitta(),vb=[cc[1]-.75,cc[0]+.55,cc[1]+.75,cc[0]-.55].join(",");
   carta_.setView(cc,13);   // intanto la città giusta, mai un'altra
-  fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&bounded=1&viewbox="+vb+"&q="+encodeURIComponent(f.luogo.replace(/\s+\d+$/,"")+", "+(f.citta||stato.citta)))
-   .then(function(r){return r.json()}).then(function(d){if(d&&d[0]){var p=[+d[0].lat,+d[0].lon];cs[k]=p;try{localStorage.setItem("ach-coord",JSON.stringify(cs))}catch(e){}metti(p,true)}else niente()})
-   .catch(niente)}
+  /* 9/12/2026: «Cinema Augustus - Welcome To Rome» non si trova: se il nome intero non dà niente si riprova col nome corto
+     (prima di « - », « | » o di una parentesi) */
+  var n0=f.luogo.replace(/\s+\d+$/,""),nomi=[n0],corto=n0.split(/\s[-–|]\s|\s\(/)[0].trim();if(corto&&corto!==n0)nomi.push(corto);
+  (function prova(i){if(i>=nomi.length)return niente();
+  fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&bounded=1&viewbox="+vb+"&q="+encodeURIComponent(nomi[i]+", "+(f.citta||stato.citta)))
+   .then(function(r){return r.json()}).then(function(d){if(d&&d[0]){var p=[+d[0].lat,+d[0].lon];cs[k]=p;try{localStorage.setItem("ach-coord",JSON.stringify(cs))}catch(e){}metti(p,true)}else prova(i+1)})
+   .catch(niente)})(0)}
 function avvisoM(t){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}
 /* ---------- Cerca ---------- */
 function vistaCerca(){

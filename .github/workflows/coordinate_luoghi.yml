@@ -17,7 +17,9 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/coordinate_luoghi.py
+      # 9/12/2026: tempo massimo 115 minuti per le domande in rete, così il programma finisce e scrive prima che GitHub lo fermi
+      - run: python3 -u scripts/coordinate_luoghi.py
+        env: { COORD_MINUTI: 115 }
       - name: Salva
         if: always()
         run: |
