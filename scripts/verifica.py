@@ -300,7 +300,11 @@ def vista_pagine():
     pagine = [("Places", B["places"], "Ach"),
               # 9/12/2026 (Stefano, chat Places): la vecchia pagina Mappa della guida classica (filtri.html) sparisce e rimanda
               # alla Mappa di Scorri; qui basta che risponda con la pagina di Places (prima il canvas, dopo il rimando)
-              ("Places, pagina Mappa (filtri.html)", B["places"] + "filtri.html", "Ach's Places"),
+              ("Places, pagina Mappa (filtri.html) rimanda alla Mappa della guida", B["places"] + "filtri.html", "#mappa"),
+              # 9/12/2026 18:22 (Stefano «pubblica»): guida classica cancellata dal sito; Metodo e Fonti sono pagine; inglese in Scorri
+              ("Places, la vecchia /classica/ rimanda alla guida", B["places"] + "classica/", 'location.replace("/"'),
+              ("Places, Metodo e regole", B["places"] + "metodo/", "Metodo e regole"), ("Places, Archivio delle fonti", B["places"] + "fonti/", 'id="srcq"'),
+              ("Places, inglese nella guida", B["places"], "ACH_EN_PIU"), ("Places, Sostenitori nella guida", B["places"], 'class="sostT"'),
               ("Places, Chi siamo", B["places"] + "chi-siamo/", "Chi siamo"), ("Places, Privacy", B["places"] + "privacy/", "privacy"),
               ("Places, mappa del sito", B["places"] + "sitemap.xml", "<sitemap"), ("Places, robots", B["places"] + "robots.txt", "Sitemap"),
               # 15/11/2026: la guida come un'app (icona sulla schermata Home)
