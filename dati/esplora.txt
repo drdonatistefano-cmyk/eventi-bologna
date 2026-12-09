@@ -1,16 +1,210 @@
-# 8/12/2026 agende comunali e turistiche delle otto province (regola: fonti tipo vivipiacenza)
-rm|Turismo Roma – eventi|Roma|https://www.turismoroma.it/it/tipo-evento/eventi
-rm|Turismo Roma – mostre|Roma|https://www.turismoroma.it/it/tipo-evento/mostre
-rm|Turismo Roma – teatro|Roma|https://www.turismoroma.it/it/tipo-evento/teatro
-rm|Turismo Roma – musica|Roma|https://www.turismoroma.it/it/tipo-evento/musica
-na|Napolike eventi|Napoli|https://www.napolike.it/eventi
-na|DMO Napoli eventi|Napoli|https://dmo-napoli.inera.it/eventi/
-pa|Città metropolitana di Palermo – calendario|Palermo|https://turismo.cittametropolitana.pa.it/eventi/
-pa|Balarm eventi oggi|Palermo|https://www.balarm.it/eventi-da-non-perdere-a-palermo-e-provincia-di-oggi
-ve|Venezia Unica – calendario eventi|Venezia|https://www.veneziaunica.it/it/calendario-eventi
-ge|Visit Genoa eventi|Genova|https://www.visitgenoa.it/eventi
-vr|Visit Verona eventi|Verona|https://www.visitverona.it/it/eventi
-le|Milazzo.life Lecce|Lecce|https://milazzo.life/eventi-lecce/tutti/
-vr|Milazzo.life Verona|Verona|https://milazzo.life/eventi-verona/tutti/
-ge|Milazzo.life Genova|Genova|https://milazzo.life/eventi-genova/tutti/
-ba|Viaggiare in Puglia eventi|Bari|https://www.viaggiareinpuglia.it/eventi
+# 9/12/2026 calendari di visite dei luoghi di Places (visite_places «calendario»): come si leggono
+bo|Accademia Filarmonica – Sala Mozart – visite guidate|Bologna|https://accademiafilarmonica.it/
+bo|Archiginnasio e Teatro Anatomico – visite guidate|Bologna|https://www.bolognawelcome.com/it/luoghi/torri-edifici-storici/archiginnasio
+bo|Casa Carducci e Museo civico del Risorgimento – visite guidate|Bologna|https://www.casacarducci.it/
+bo|sma.unibo.it – visite guidate|Bologna|https://sma.unibo.it/it/agenda/visite-guidate-per-adulti-e-famiglie-ottobre-dicembre-2026
+bo|Galleria Modernissimo – visite guidate|Bologna|https://cinetecadibologna.it/
+bo|MAMbo e Museo Morandi – visite guidate|Bologna|https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/mambo---museo-darte-moderna-di-bologna
+bo|Collezione di Mineralogia «Museo Luigi Bombicci» – visite guidate|Bologna|https://sma.unibo.it/it/agenda
+bo|Museo Ottocento Bologna – visite guidate|Bologna|https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-ottocento-bologna
+bo|Palazzo Fava – Palazzo delle Esposizioni – visite guidate|Bologna|https://genusbononiae.it/palazzo-fava/
+bo|Palazzo Pallavicini – visite guidate|Bologna|https://www.palazzopallavicini.com/
+bo|Pinacoteca Nazionale di Bologna – visite guidate|Bologna|https://pinacotecabologna.cultura.gov.it/en/visita-e-orari
+bo|Complesso di Santo Stefano (Sette Chiese) – visite guidate|Bologna|https://www.santostefanobologna.it/it/visite-guidate-gratuite/
+bo|Torre dell'Orologio e Collezioni Comunali d'Arte – visite guidate|Bologna|https://www.bolognawelcome.com/it/esperienze/300685/Visita-alla-Torre-dell-Orologio-e-alle-Collezioni-Comunali-d-Arte
+bo|Museo di San Domenico – visite guidate|Imola|https://imolamusei.it/eventi-news/
+bo|Palazzo Tozzoni – visite guidate|Imola|https://imolamusei.it/eventi/giornata-internazionale-delle-persone-con-disabilita-2026/
+bo|Kainua, città etrusca, e Museo nazionale etrusco Pompeo Aria – visite guidate|Marzabotto|https://cultura.gov.it/luogo/museo-nazionale-etrusco-pompeo-aria
+bo|Grotta del Farneto – visite guidate|San Lazzaro di Savena|https://enteparchi.bo.it/index.php
+to|Precettoria di Sant'Antonio di Ranverso – visite guidate|Buttigliera Alta|https://www.ordinemauriziano.it/precettoria-di-sant-antonio-ranverso/
+to|munlabtorino.it – visite guidate|Cambiano|https://www.munlabtorino.it/eventi-2026/
+to|Castello e Parco di Masino – visite guidate|Caravino|https://fondoambiente.it/luoghi/castello-e-parco-di-masino/visita
+to|Palazzo Santa Chiara e Teatrino Civico – visite guidate|Chivasso|https://www.comune.chivasso.to.it/it/events
+to|Palazzina di Caccia di Stupinigi – visite guidate|Nichelino|https://www.ordinemauriziano.it/palazzina-di-caccia-di-stupinigi/visita-stupinigi/
+to|Resti del castello e Galleria di Maria Bricca – visite guidate|Pianezza|https://www.comune.pianezza.to.it/en-us/vivere-il-comune/eventi/oggi
+to|Vigneti dei Ramìe – visite guidate|Pomaretto|https://ecomuseominiere.it/riapertura-dellesposizione-gli-antichi-mestieri-pomaretto/
+to|Ecomuseo delle Miniere e della Valle Germanasca (ScopriMiniera e ScopriAlpi) – visite guidate|Prali|https://ecomuseominiere.it/gateway/
+to|Castello e Parco di Miradolo – visite guidate|San Secondo di Pinerolo|https://www.fondazionecosso.com/
+to|Castello Cavour e Memoriale Cavour – visite guidate|Santena|https://fondazionecavour.it/
+to|Basilica di Superga – visite guidate|Torino|https://www.basilicadisuperga.org/eventi-e-news/eventi.html
+to|italia.it – visite guidate|Torino|https://www.italia.it/en/piedmont/turin
+to|CAMERA – Centro Italiano per la Fotografia – visite guidate|Torino|https://camera.to/
+to|Centro Storico Fiat – visite guidate|Torino|https://centrostoricofiat.com/pianifica-la-tua-visita/
+to|Museo Egizio – visite guidate|Torino|https://www.museoegizio.it/it/
+to|Museo Regionale di Scienze Naturali – visite guidate|Torino|https://mrsntorino.it/it/
+to|Orto Botanico – visite guidate|Torino|https://www.ortobotanico.unito.it/it
+to|Palazzo Barolo – Appartamenti storici – visite guidate|Torino|https://www.operabarolo.it/palazzo-falletti-di-barolo/la-visita/
+to|Palazzo Madama – Museo Civico d'Arte Antica – visite guidate|Torino|https://www.palazzomadamatorino.it/it/
+to|Chiesa di San Martino e Priorato Mauriziano – visite guidate|Torre Pellice|https://comune.torrepellice.to.it/novita/eventi
+to|Santuario di Nostra Signora della Stella – visite guidate|Trana|https://www.comune.trana.to.it/Eventi
+rm|Santuario di Giunone Sospita – visite guidate|Lanuvio|https://comune.lanuvio.rm.it/vivere-il-comune/eventi
+rm|Museo di Geoscienze MUGEOS (Museo Geofisico) – visite guidate|Rocca di Papa|https://museoroccadipapa.ingv.it/
+rm|colosseo.it – visite guidate|Roma|https://colosseo.it/orari-e-biglietti/
+rm|Basilica di Santa Maria Maggiore – visite guidate|Roma|https://www.basilicasantamariamaggiore.va/it/eventi-e-novita/2026/bernini-un-percorso-condiviso-tra-santa-maria-maggiore-e-palazzo.html
+rm|Case Romane del Celio – visite guidate|Roma|https://www.tiqets.com/it/case-romane-del-celio-biglietti-l163268/?partner=awinit&sv1=affiliate&sv_campaign_id=3146807&awc=12427_1796747064_79decbead8702fadabc7cbb3fdff3d77&utm_source=Awin&utm_medium=affiliate&utm_campaign=Awin
+rm|Castel Sant'Angelo – visite guidate|Roma|https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/
+rm|parcoarcheologicoappiaantica.it – visite guidate|Roma|https://www.parcoarcheologicoappiaantica.it/news-eventi/
+rm|Galleria d'Arte Moderna di Roma Capitale – visite guidate|Roma|https://www.galleriaartemodernaroma.it
+rm|Galleria Nazionale d'Arte Moderna e Contemporanea – visite guidate|Roma|https://gnamc.cultura.gov.it/
+rm|Gallerie Nazionali di Arte Antica: Palazzo Barberini e Palazzo Corsini – visite guidate|Roma|https://barberinicorsini.org/
+rm|MAXXI - Museo nazionale delle arti del XXI secolo – visite guidate|Roma|https://www.maxxi.art/
+rm|Musei Capitolini – visite guidate|Roma|https://museicapitolini.org/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-diego-rivera-0
+rm|Musei Vaticani e Cappella Sistina – visite guidate|Roma|https://www.tiqets.com/it/biglietti-hop-on-hop-off-bus-tours-rome-l205422/
+rm|Museo del Teatro Argentina – visite guidate|Roma|https://www.sovraintendenzaroma.it/didattica/didattica_per_tutti
+rm|Museo dell'Ara Pacis – visite guidate|Roma|https://www.arapacis.it
+rm|Museo delle Civiltà – visite guidate|Roma|https://www.museodellecivilta.it/agenda-new-a-2/
+rm|Museo di Roma a Palazzo Braschi – visite guidate|Roma|https://www.museodiroma.it/it/didattica/visite-guidate-il-sabato-e-la-domenica-alla-mostra-keith-haring
+rm|Museo Napoleonico – visite guidate|Roma|https://www.museonapoleonico.it
+rm|Museo Nazionale di Palazzo Venezia – visite guidate|Roma|https://vive.cultura.gov.it/it/mostre-ed-eventi
+rm|Museo Nazionale Etrusco di Villa Giulia – visite guidate|Roma|https://www.museoetru.it/
+rm|Palazzo delle Esposizioni – visite guidate|Roma|https://www.palazzoesposizioniroma.it
+rm|Santa Maria della Concezione e Cripta dei Cappuccini – visite guidate|Roma|https://www.tiqets.com/it/attrazioni-roma-c71631/biglietti-per-roma-tour-guidato-delle-catacombe-e-della-cripta-dei-cappuccini-trasferimento-p1089187/
+rm|Villa di Livia a Prima Porta – visite guidate|Roma|https://cultura.gov.it/evento/arteterapia-e-yoga-per-bambini-visite-guidate
+rm|Biblioteca Statale del Monumento Nazionale di Santa Scolastica – visite guidate|Subiaco|https://biblioteche.cultura.gov.it/it/calendario-eventi/
+rm|Villa Gregoriana – visite guidate|Tivoli|https://fondoambiente.it/luoghi/parco-villa-gregoriana/visita
+rm|museogiocattolo.it – visite guidate|Zagarolo|https://www.museogiocattolo.it/eventi-mostre/
+pa|turismo.cittametropolitana.pa.it – visite guidate|Bagheria|https://turismo.cittametropolitana.pa.it/i-comuni-della-provincia/bagheria/da-visitare/?lang=en
+pa|Villa Palagonia (Villa dei Mostri) – visite guidate|Bagheria|https://villapalagonia.it/blog/notizie/visite-serali-con-terradamare-2025/1879229,1002867
+pa|Chiostro della Cattedrale – visite guidate|Monreale|https://www.tiqets.com/it/biglietti-tour-a-piedi-in-sicilia-l236130/
+vr|visitverona.it – visite guidate|Bosco Chiesanuova|https://www.visitverona.it/it/luoghi/museo-etnografico-luxino-bosco-chiesanuova
+vr|Fiera del riso e risotto al Vialone Nano – visite guidate|Isola della Scala|https://www.comune.isoladellascala.vr.it/Eventi
+vr|Castello Scaligero – visite guidate|Valeggio sul Mincio|https://www.veneto.eu/it/eventi/tutti-gli-eventi
+vr|Arena di Verona – visite guidate|Verona|https://www.tiqets.com/it/cose-da-fare-verona-c71506/biglietti-per-tour-della-citta-di-verona-p978153/
+vr|Museo Africano – visite guidate|Verona|https://www.museoafricano.org/category/eventi/
+mi|in-lombardia.it – visite guidate|Cernusco sul Naviglio|https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/cernusco-sul-naviglio
+mi|MUNAF - Museo Nazionale di Fotografia – visite guidate|Cinisello Balsamo|https://www.musei.regione.lombardia.it/wps/portal/site/musei-riconosciuti-in-lombardia/percorsi-e-attivita
+mi|Villa Clerici e il Naviglio Grande a Castelletto – visite guidate|Cuggiono|https://www.in-lombardia.it/en/villa-clerici
+mi|villalittalainate.it – visite guidate|Lainate|https://villalittalainate.it/eventi.php
+mi|Basilica di Sant'Eustorgio e Cappella Portinari – visite guidate|Milano|https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/church-of-sant-eustorgio
+mi|Belvedere di Palazzo Lombardia – visite guidate|Milano|https://www.in-lombardia.it/evento/visite-al-belvedere
+mi|ambrosiana.it – visite guidate|Milano|https://www.ambrosiana.it/events/la-meraviglia-del-natale-visite-guidate-con-i-dottori-dellambrosiana/
+mi|Fondazione Arnaldo Pomodoro – visite guidate|Milano|https://www.fondazionearnaldopomodoro.it/
+mi|Fondazione Luigi Rovati – Museo d'arte – visite guidate|Milano|https://www.fondazioneluigirovati.org/it/visita/
+mi|Gallerie d'Italia – visite guidate|Milano|https://gallerieditalia.com/it/milano/pianifica-la-tua-visita/
+mi|I Tesori della Ca' Granda – visite guidate|Milano|https://www.policlinico.mi.it/beniculturali/visita
+mi|MIC – Museo Interattivo del Cinema – visite guidate|Milano|https://www.cinetecamilano.it/
+mi|in-lombardia.it – visite guidate|Milano|https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/museums-milan/mudec
+mi|Museo Bagatti Valsecchi – visite guidate|Milano|https://www.museobagattivalsecchi.org/it
+mi|Museo Poldi Pezzoli – visite guidate|Milano|https://museopoldipezzoli.it/visita/info-utili/
+mi|Orto botanico Città Studi (ex Cascina Rosa) – visite guidate|Milano|https://ortibotanici.unimi.it/visita-lorto-di-citta-studi/
+mi|PAC – Padiglione d'Arte Contemporanea – visite guidate|Milano|https://www.pacmilano.it
+mi|pinacotecabrera.org – visite guidate|Milano|https://pinacotecabrera.org/educazione/visite-guidate/
+mi|Chiesa abbaziale di Santa Maria di Morimondo – visite guidate|Morimondo|https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/abbey-of-morimondo
+mi|Monastero e Museo dell'Abbazia – visite guidate|Morimondo|https://www.abbaziamorimondo.it/attivit%C3%A0/visite-guidate
+mi|Museo civico Angelo Comolli – visite guidate|Morimondo|https://www.abbaziamorimondo.it/musei/museo-comolli
+ge|tiqets.com – visite guidate|Genova|https://www.tiqets.com/it/biglietti-bus-tours-genoa-l205447/
+ge|Galleria Nazionale di Palazzo Spinola – visite guidate|Genova|https://palazzospinola.cultura.gov.it/visita/
+ge|Villa del Principe – visite guidate|Genova|https://www.doriapamphilj.it/roma/la-visita/
+ge|villadurazzo.it – visite guidate|Santa Margherita Ligure|https://villadurazzo.it/natale-al-museo-e-villa-durazzo-christmas-tour-2/
+na|Baia di Ieranto – visite guidate|Massa Lubrense|https://fondoambiente.it/luoghi/baia-di-ieranto/visita
+na|Certosa e Museo di San Martino – visite guidate|Napoli|https://cultura.gov.it/luogo/certosa-e-museo-di-san-martino
+na|Città della Scienza – visite guidate|Napoli|https://www.tiqets.com/it/napoli-tour-in-autobus-hop-on-hop-off-citta-della-scienza-napoli-b11137/
+na|Museo Civico Gaetano Filangieri – visite guidate|Napoli|https://filangierimuseo.it/eventi/
+na|Museo e Real Bosco di Capodimonte – visite guidate|Napoli|https://capodimonte.cultura.gov.it/attivita-ed-eventi/
+na|parconazionaledelvesuvio.it – visite guidate|Sant'Anastasia|https://www.parconazionaledelvesuvio.it/visita-il-parco/edifici-storici-e-ville/
+na|Villa delle Ginestre – visite guidate|Torre del Greco|https://www.villevesuviane.net/
+fi|destinationflorence.com – visite guidate|Bagno a Ripoli|https://www.destinationflorence.com/it/dalla-redazione/natale-2026-eventi-attivita-e-tradizioni
+fi|BeGo, Museo Benozzo Gozzoli – visite guidate|Castelfiorentino|https://www.museobenozzogozzoli.it/organizza-la-tua-visita/
+fi|museidifiesole.it – visite guidate|Fiesole|https://www.museidifiesole.it/allcategories-it-it/visita
+fi|Basilica di San Lorenzo – visite guidate|Firenze|https://sanlorenzofirenze.it/visite-guidate-gratuita-scuole/
+fi|Basilica di Santa Croce – visite guidate|Firenze|https://www.santacroceopera.it/organizza-la-visita/
+fi|Casa Buonarroti – visite guidate|Firenze|https://www.casabuonarroti.it/
+fi|uffizi.it – visite guidate|Firenze|https://www.uffizi.it/visite-speciali/un-avvento-ad-arte-iniziative-in-famiglia
+fi|Galleria dell'Accademia – visite guidate|Firenze|https://www.galleriaaccademiafirenze.it/eventi/eterno-contemporaneo-michelangelo-550/
+fi|Museo Archeologico Nazionale di Firenze – visite guidate|Firenze|https://museitoscana.cultura.gov.it/news/i-luoghi-della-cultura-della-direzione-regionale-musei-della-toscana-aperti-a-ingresso-gratuito-il-25-aprile-2024/
+fi|Museo dell'Opificio delle Pietre Dure – visite guidate|Firenze|https://opificiodellepietredure.cultura.gov.it/
+fi|Museo di San Marco – visite guidate|Firenze|https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/
+fi|Museo Galileo – visite guidate|Firenze|https://www.museogalileo.it/it/organizza-la-visita/orari-e-prezzi.html
+fi|Museo Horne – visite guidate|Firenze|https://www.museohorne.it
+fi|Museo La Specola – visite guidate|Firenze|https://www.sma.unifi.it/vp-937-visite-guidate.html
+fi|Museo Novecento – visite guidate|Firenze|https://musefirenze.it/en/museum/museo-novecento/
+fi|Museo Stibbert – visite guidate|Firenze|https://www.museostibbert.it/frontend/index.php?sez=page&isOrari=1
+fi|Orto botanico, Giardino dei Semplici – visite guidate|Firenze|https://www.sma.unifi.it/vp-244-orto-botanico.html
+fi|Palazzo Strozzi – visite guidate|Firenze|https://www.palazzostrozzi.org/
+fi|Villa medicea della Petraia – visite guidate|Firenze|https://web.archive.org/web/20260331145715/https://museitoscana.cultura.gov.it/luoghi_della_cultura/villa_medicea_della_petraia/
+fi|museomontelupo.it – visite guidate|Montelupo Fiorentino|https://museomontelupo.it/
+fi|Museo Ginori della Manifattura di Doccia – visite guidate|Sesto Fiorentino|https://museoginori.org/news/alchimia-ginori-un-incontro-di-studi-online
+fi|museoleonardiano.it – visite guidate|Vinci|https://museoleonardiano.it/
+ve|Oasi WWF di Valle Averto – visite guidate|Campagna Lupia|https://www.wwf.it/cosa-facciamo/eventi/
+ve|Area archeologica sotto la Cattedrale – visite guidate|Concordia Sagittaria|https://cultura.gov.it/luogo/concordia-sagittaria-area-archeologica-sotto-la-cattedrale
+ve|Museo nazionale concordiese – visite guidate|Portogruaro|https://museoportogruaro.cultura.gov.it/
+ve|tiqets.com – visite guidate|Venezia|https://www.tiqets.com/it/biglietti-tour-delle-isole-di-murano-e-burano-l205405/
+ve|Basilica di Santa Maria della Salute – visite guidate|Venezia|https://basilicasalutevenezia.it/orari-e-visite-turistiche/
+ve|Ca' Pesaro – Galleria Internazionale d'Arte Moderna e Museo d'Arte Orientale – visite guidate|Venezia|https://capesaro.visitmuve.it/informazioni-pratiche/
+ve|Ca' Rezzonico – Museo del Settecento Veneziano – visite guidate|Venezia|https://carezzonico.visitmuve.it/informazioni-pratiche/
+ve|Collezione Peggy Guggenheim – visite guidate|Venezia|https://www.tiqets.com/it/cose-da-fare-venezia-c71510/
+ve|Fondazione Querini Stampalia – visite guidate|Venezia|https://www.querinistampalia.org/it/giornata-in-querini/
+ve|Gallerie dell'Accademia – visite guidate|Venezia|https://www.gallerieaccademia.it/
+ve|Murano e Museo del Vetro – visite guidate|Venezia|https://museovetro.visitmuve.it/informazioni-pratiche/
+ve|Museo Correr e Museo Archeologico Nazionale – visite guidate|Venezia|https://correr.visitmuve.it/informazioni-pratiche/
+ve|Negozio Olivetti – visite guidate|Venezia|https://fondoambiente.it/luoghi/negozio-olivetti/visita
+ve|Palazzo Ducale e Ponte dei Sospiri – visite guidate|Venezia|https://palazzoducale.visitmuve.it/informazioni-pratiche/
+ve|Scuola Grande di San Giovanni Evangelista – visite guidate|Venezia|https://www.scuolasangiovanni.it/visita-guidata/
+mo|Galleria Estense – visite guidate|Modena|https://gallerie-estensi.beniculturali.it/galleria-estense-modena/
+mo|Museo Enzo Ferrari – visite guidate|Modena|https://www.visitmodena.it/it/scopri-modena/terra-di-motori/i-luoghi-dei-motori/motori-museo-enzo-ferrari-modena
+mo|Palazzo Ducale – visite guidate|Modena|https://www.visitmodena.it/it?set_language=it
+mo|Teatro Comunale Pavarotti-Freni – visite guidate|Modena|https://www.visitmodena.it/it/esperienze/pagani-factory-and-museum-tour
+mo|Rocca di Vignola – visite guidate|Vignola|https://www.roccadivignola.it/categorie/eventi/visite-teatrali/
+fc|comune.forli.fc.it – visite guidate|Forlì|https://www.comune.forli.fc.it/it/events
+pr|parmawelcome.it – visite guidate|Bardi|https://parmawelcome.it/scheda/bardi/
+pr|Santuario della Madonna di San Marco – visite guidate|Bedonia|https://parmawelcome.it/scheda/santuario-della-madonna-di-san-marco/
+pr|Museo Martino Jasoni – visite guidate|Berceto|https://parmawelcome.it/scheda/museo-martino-jasoni/
+pr|castellidelducato.it – visite guidate|Busseto|https://www.castellidelducato.it/castellidelducato/eventi.asp
+pr|Museo del Pomodoro – visite guidate|Collecchio|https://www.museidelcibo.it/info-pratiche/servizi-per-i-visitatori/
+pr|Museo della Pasta – visite guidate|Collecchio|https://pasta.museidelcibo.it/informazioni-e-contatti/informazioni/
+pr|Cappella ducale di San Liborio – visite guidate|Colorno|https://parmawelcome.it/scheda/in-bici-verso-colorno/
+pr|Reggia di Colorno – visite guidate|Colorno|https://reggiadicolorno.it/orari-di-apertura/
+pr|Museo Massonico Internazionale – visite guidate|Compiano|https://parmawelcome.it/scheda/compiano-localita/
+pr|salamedifelino.museidelcibo.it – visite guidate|Felino|https://salamedifelino.museidelcibo.it/informazioni-e-contatti/informazioni/
+pr|Rocca Sanvitale – visite guidate|Fontanellato|https://parmawelcome.it/scheda/rocca-sanvitale-di-fontanellato/
+pr|Teatro comunale Pompeo Piazza – visite guidate|Fontanellato|https://parmawelcome.it/scheda/teatro-comunale-di-fontanellato-pompeo-piazza/
+pr|Museo storico dei lucchetti – Collezione Vittorio Cavalli – visite guidate|Neviano degli Arduini|https://parmawelcome.it/scheda/museo-storico-dei-lucchetti-collezione-vittorio-cavalli/
+pr|Museo storico della Resistenza di Sasso – visite guidate|Neviano degli Arduini|https://parmawelcome.it/scheda/museo-storico-della-resistenza/
+pr|Castello della Musica – Museo della Liuteria e Museo del Disco – visite guidate|Noceto|https://parmawelcome.it/scheda/castello-della-musica/
+pr|Museo della tipografia Ferdinando Libassi – visite guidate|Noceto|https://parmawelcome.it/scheda/museo-della-tipografia-ferdinando-libassi/
+pr|Museo della Vasca votiva – visite guidate|Noceto|https://vascavotivadinoceto.it
+pr|complessopilotta.it – visite guidate|Parma|https://complessopilotta.it/
+pr|Battistero e Museo Diocesano – visite guidate|Parma|https://www.piazzaduomoparma.com/orari-e-permessi-di-visita/
+pr|Casa natale e Museo Arturo Toscanini – visite guidate|Parma|https://parmawelcome.it/scheda/casa-natale-e-museo-di-arturo-toscanini/
+pr|Chiesa di Santa Croce – visite guidate|Parma|https://parmawelcome.it/scheda/parma-a-pedali/
+pr|CSAC, Centro Studi e Archivio della Comunicazione – visite guidate|Parma|https://parmawelcome.it/scheda/museo-dello-csac/
+pr|Museo d'Arte Cinese ed Etnografico – visite guidate|Parma|https://museocineseparma.org/it/orari
+pr|Museo Glauco Lombardi – visite guidate|Parma|https://parmawelcome.it/scheda/museo-glauco-lombardi/
+pr|Museo Il Mondo piccolo – visite guidate|Roccabianca|https://parmawelcome.it/scheda/museo-il-mondo-piccolo/
+pr|Rocca (Castello) di Roccabianca – visite guidate|Roccabianca|https://parmawelcome.it/scheda/castello-di-roccabianca/
+pr|Pieve di San Genesio – visite guidate|San Secondo Parmense|https://parmawelcome.it/scheda/pieve-di-san-genesio-san-secondo-parmense/
+pr|Rocca dei Rossi – visite guidate|San Secondo Parmense|https://parmawelcome.it/scheda/rocca-dei-rossi/
+pr|Sinagoga e Museo ebraico «Fausto Levi» – visite guidate|Soragna|https://parmawelcome.it/scheda/sinagoga-e-museo-ebraico-fausto-levi/
+pr|parmawelcome.it – visite guidate|Traversetolo|https://parmawelcome.it/scheda/traversetolo/
+pr|Fondazione Magnani-Rocca – visite guidate|Traversetolo|https://www.magnanirocca.it/orari-e-biglietti/
+pr|parmawelcome.it – visite guidate|Valmozzola|https://parmawelcome.it/scheda/valmozzola/
+pc|Castello di Rivalta – visite guidate|Gazzola|https://www.castellodirivalta.it/castello-visite-guidate
+pc|comune.piacenza.it – visite guidate|Piacenza|https://www.comune.piacenza.it/it/eventi/621809
+pc|Galleria d'arte moderna Ricci Oddi – visite guidate|Piacenza|https://riccioddi.it/news.php
+pc|Kronos, Museo della Cattedrale e salita alla cupola – visite guidate|Piacenza|https://piacenzapace.it/eventi/list/
+pc|comune.piacenza.it – visite guidate|Piacenza|https://www.comune.piacenza.it/it/events
+pc|Castello di San Pietro in Cerro – visite guidate|San Pietro in Cerro|https://www.castellodisanpietro.it/
+pc|parcoarcheologicoditravo.it – visite guidate|Travo|https://parcoarcheologicoditravo.it/attivita/calendario-appuntamenti/
+rn|Grotte e Riserva naturale di Onferno – visite guidate|Gemmano|https://web.archive.org/web/20260609113917/https://riviera.rimini.it/it/offerta
+rn|Fellini Museum: Castel Sismondo e Palazzo del Fulgor – visite guidate|Rimini|https://fellinimuseum.it/
+rn|Museo civico archeologico villanoviano – visite guidate|Verucchio|https://riviera.rimini.it/en/events/eventi/10119
+ra|Museo Internazionale delle Ceramiche (MIC) – visite guidate|Faenza|https://www.micfaenza.org/
+ra|Palazzo Milzetti, Museo nazionale dell'età neoclassica – visite guidate|Faenza|https://palazzomilzetti.cultura.gov.it/events/mese/2026-01/
+ra|ravennamosaici.it – visite guidate|Ravenna|https://www.ravennamosaici.it/visite-guidate/
+ra|turismo.ra.it – visite guidate|Ravenna|https://www.turismo.ra.it/eventi?s=&post_type=events&date=&filtro-categorie_eventi%5B%5D=4219
+ra|MAR, Museo d'Arte della città – visite guidate|Ravenna|https://mar.ra.it/
+ra|Museo Nazionale di Ravenna – visite guidate|Ravenna|https://cultura.gov.it/evento/all-ora-del-te-sorseggiando-il-museo-una-collezione-alla-volta-museo-nazionale-di-ravenna
+fe|Civica Pinacoteca Il Guercino – visite guidate|Cento|https://www.civicapinacotecailguercino.it/
+fe|Teatro comunale Giuseppe Borgatti – visite guidate|Cento|https://www.comune.cento.fe.it/it/events
+fe|Museo Delta Antico – visite guidate|Comacchio|https://www.museodeltaantico.com/museo/visita/
+fe|MEIS, Museo Nazionale dell'Ebraismo Italiano e della Shoah – visite guidate|Ferrara|https://meis.museum/
+fe|Palazzo Barbantini-Koch – La Galleria BPER – visite guidate|Ferrara|https://www.lagalleriabper.it/prenota
+fe|Palazzo dei Diamanti – visite guidate|Ferrara|https://www.palazzodiamanti.it/contenuti-mostre/organizza-la-tua-visita/
+fe|Pinacoteca Nazionale di Ferrara – visite guidate|Ferrara|https://gallerie-estensi.beniculturali.it/pinacoteca-nazionale/
+ba|italia.it – visite guidate|Bari|https://www.italia.it/en/puglia/bari
+ba|Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» – visite guidate|Bitonto|https://cultura.gov.it/luogo/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna
+ba|Castello normanno-svevo e Museo archeologico nazionale – visite guidate|Gioia del Colle|https://cultura.gov.it/luogo/museo-archeologico-nazionale-e-castello
+ba|Fondazione Museo Pino Pascali – visite guidate|Polignano a Mare|https://www.fondazionepascali.it/it
+ba|borghipiubelliditalia.it – visite guidate|Sammichele di Bari|https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/
+le|Abbazia di Santa Maria di Cerrate – visite guidate|Lecce|https://fondoambiente.it/luoghi/abbazia-di-santa-maria-di-cerrate/visita
+le|cultura.gov.it – visite guidate|Lecce|https://cultura.gov.it/evento/venationes-gli-spettacoli-ai-tempi-dei-romani-visita-guidata-tematica-con-rievocatori-storici-ed-interprete-lis
