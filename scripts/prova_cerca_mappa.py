@@ -9,6 +9,11 @@ D = []
 if not M.stesso_nome("Teatro a LAvogaria", "Teatro a l'Avogaria"): D.append("apostrofo: stesso teatro non riconosciuto")
 if not M.stesso_nome("Revolver Club", "Revolver Club"): D.append("nome uguale non riconosciuto")
 if M.stesso_nome("Teatro Corso", "Bar Corso Italia"): D.append("nomi diversi presi per uguali")
+for a_, b_, c_ in [("Tuxedo", "Tuxedo Torino", "Torino"), ("Kora", "Kora - Contemporary Arts Center", "Lecce"),
+                   ("Cafè44", "Cafè 44", "Rimini"), ("Zampanó", "Zampanò | Bar Caffè e Bistrò a Cesena", "Cesena")]:
+    if not M.stesso_nome(a_, b_, c_): D.append(f"{a_} = {b_} non riconosciuti")
+for a_, b_ in [("Teatro Concordia", "Teatro Vittoria"), ("Rebel Pub & Garage", "Red Devil Pub"), ("Sala Verdi", "Risultati")]:
+    if M.stesso_nome(a_, b_): D.append(f"{a_} = {b_} presi per uguali")
 if M.stesso_nome("Cinema Duecento", ""): D.append("nome vuoto accettato")
 u = "https://www.google.com/maps/place/X/@45.4,12.3,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d45.43243!4d12.3214!16s"
 m = M.RE_PUNTO.search(u)

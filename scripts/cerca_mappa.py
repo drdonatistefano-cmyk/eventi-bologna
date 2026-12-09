@@ -72,9 +72,13 @@ def cerca(pg, luogo, comune):
         a = pg.locator('a[href*="/maps/place/"]').first
         if a.count():
             a.click(timeout=5000)
-            for _ in range(10):
+            for _ in range(14):
                 pg.wait_for_timeout(700)
-                if RE_PUNTO.search(pg.url):
+                try:
+                    h = pg.locator("h1").first.inner_text(timeout=500).strip()
+                except Exception:  # noqa: BLE001
+                    h = ""
+                if RE_PUNTO.search(pg.url) and h and h.lower() not in ("risultati", "results"):
                     break
             return leggi_scheda(pg)
     except Exception:  # noqa: BLE001
@@ -82,17 +86,44 @@ def cerca(pg, luogo, comune):
     return None
 
 
-def stesso_nome(a, b):
-    """Stesso luogo: simile() di coordinate_luoghi, oppure un nome dentro l'altro scritto senza spazi né apostrofi
-    («Teatro a LAvogaria» = «Teatro a l'Avogaria»), purché il più corto abbia almeno 8 lettere."""
+def stesso_nome(a, b, comune=""):
+    """Stesso luogo (9/12/2026 22:15, dopo il primo giro: «Tuxedo» = «Tuxedo Torino», «Kora» = «Kora - Contemporary Arts
+    Center», «Cafè44» = «Cafè 44», «Zampanó» = «Zampanò | Bar Caffè e Bistrò a Cesena»; «Teatro Concordia» ≠ «Teatro Vittoria»):
+      - simile() di coordinate_luoghi sul nome intero o sulla prima parte del nome della mappa (prima di « | », « - », «·»);
+      - le stesse parole togliendo il nome del comune;
+      - un nome dentro l'altro scritto senza spazi né apostrofi (il più corto di almeno 5 lettere);
+      - tutte le parole del nostro nome (una almeno di 4 lettere) nel nome della mappa, che ne ha al più 3 in più."""
     import coordinate_luoghi as CL
-    if not b:
+    if not b or b.strip().lower() in ("risultati", "results"):
         return False
-    if CL.simile(a, b) >= 1:
+    ra = set(CL.norma(a).split())
+    rb = set(CL.norma(re.split(r"\s+[|–—-]\s+|\s*·\s*", b)[0]).split())   # il nome, senza la descrizione dopo « | »
+    tipi = {"teatro", "cinema", "museo", "galleria", "chiesa", "auditorium", "arena", "parco", "villa", "palazzo", "biblioteca",
+            "castello", "rocca", "stadio", "palasport", "circolo", "club", "pub", "bar", "discoteca", "fondazione"}
+    commercio = {"bar", "caffe", "ristorante", "pizzeria", "trattoria", "osteria", "hotel", "albergo", "parcheggio", "farmacia",
+                 "negozio", "agriturismo", "residence", "apartments", "srl", "parking"}
+    com0 = set(CL.parole(comune)) if comune else set()
+    pa0 = set(CL.parole(a)) - com0
+    pb0 = set(CL.parole(re.split(r"\s+[|–—-]\s+|\s*·\s*", b)[0])) - com0
+    if len(pa0) >= 2 and pa0 <= pb0 and len(pb0 - pa0) <= 1:   # due parole che distinguono, uguali: basta
         return True
-    x, y = re.sub(r"[^a-z0-9]", "", CL.norma(a)), re.sub(r"[^a-z0-9]", "", CL.norma(b))
-    c, l = sorted((x, y), key=len)
-    return len(c) >= 8 and c in l and len(l) - len(c) <= 12
+    if (ra & tipi) and not (ra & tipi & rb) and (rb & (tipi | commercio)):   # un teatro non è un bar né un cinema
+        return False
+    pezzi = [b, re.split(r"\s+[|–—-]\s+|\s*·\s*", b)[0]]
+    com = set(CL.parole(comune)) if comune else set()
+    for y in pezzi:
+        if CL.simile(a, y) >= 1:
+            return True
+        pa, pb = set(CL.parole(a)) - com, set(CL.parole(y)) - com
+        if pa and pa == pb:
+            return True
+        x, z = re.sub(r"[^a-z0-9]", "", CL.norma(a)), re.sub(r"[^a-z0-9]", "", CL.norma(y))
+        c, l = sorted((x, z), key=len)
+        if len(c) >= 5 and c in l and len(l) - len(c) <= 15:
+            return True
+        if pa and pa <= pb and len(pb - pa) <= 3 and any(len(w) >= 4 for w in pa):
+            return True
+    return False
 
 
 def da_cercare(sigle):
@@ -110,8 +141,12 @@ def da_cercare(sigle):
             if v and v[2] == "luogo":
                 continue
             f = fatti.get(k)
-            if f and (f.get("lat") or (oggi - datetime.date.fromisoformat(f["quando"])).days < 30):
+            if f and f.get("lat"):
                 continue
+            if f and f.get("scartato") and (oggi - datetime.date.fromisoformat(f["quando"])).days < 30:
+                continue          # già visto e scartato con le regole di oggi: si riprova fra 30 giorni
+            if f and not f.get("visto") and (oggi - datetime.date.fromisoformat(f["quando"])).days < 30:
+                continue          # niente trovato: si riprova fra 30 giorni
             out.append((s, luogo, comune))
     return out
 
@@ -151,12 +186,13 @@ def main(argv):
                 print("errore", k, str(ex)[:80], flush=True)
                 r = None
             prov = CL.PROVINCIA_OSM.get(s, comune)
-            ok = bool(r and stesso_nome(luogo, r["nome"]) and CL.dentro((r["lat"], r["lon"]), comune, prov))
+            ok = bool(r and stesso_nome(luogo, r["nome"], comune) and CL.dentro((r["lat"], r["lon"]), comune, prov))
             if ok:
                 fatti[k] = {**r, "quando": datetime.date.today().isoformat()}
                 buoni += 1
-            else:
-                fatti[k] = {"quando": datetime.date.today().isoformat(), "visto": (r or {}).get("nome", "")}
+            else:   # si tiene quello che si è visto (senza punto buono): una regola nuova lo può rivedere senza rete
+                fatti[k] = {"quando": datetime.date.today().isoformat(), "visto": (r or {}).get("nome", ""),
+                            "scartato": [r["lat"], r["lon"], r.get("indirizzo", "")] if r else None}
                 no += 1
             if n % 20 == 19:
                 json.dump(dict(sorted(fatti.items())), open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
