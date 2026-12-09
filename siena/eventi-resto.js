@@ -1,1 +1,1 @@
-window.EVENTI_RESTO={"aggiornato":"","dal":"2026-12-09","eventi":[]};
+window.EVENTI_RESTO={"aggiornato":"","dal":"2026-12-10","eventi":[]};

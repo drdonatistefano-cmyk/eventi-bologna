@@ -1,6 +1,6 @@
 {
- "aggiornato": "",
- "giorno_orari": "",
+ "aggiornato": "2026-12-10",
+ "giorno_orari": "2026-12-10",
  "sale": [
   {
    "id": "c001",
@@ -23,7 +23,25 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/siena/poggibonsi/5108/",
    "mymovies": "https://www.mymovies.it/cinema/siena/poggibonsi/5108/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Shining - Extended Edition",
+     "orari": [
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Horror",
+     "regia": "Stanley Kubrick",
+     "interpreti": "Jack Nicholson, Shelley Duvall, Danny Lloyd e Scatman Crothers",
+     "durata": 144,
+     "anno": 1980,
+     "giorni": {
+      "2026-12-10": [
+       "20:45"
+      ]
+     }
+    }
+   ],
    "auto": true
   },
   {
@@ -47,7 +65,28 @@
    "sito": "https://www.cinemanuovopendola.it/",
    "fonte": "https://www.mymovies.it/cinema/siena/5109/",
    "mymovies": "https://www.mymovies.it/cinema/siena/5109/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-10": [
+       "18:30",
+       "20:30"
+      ]
+     },
+     "paese": "Francia"
+    }
+   ],
    "auto": true
   },
   {
@@ -62,5 +101,6 @@
    "film": [],
    "auto": true
   }
- ]
+ ],
+ "fonte_aggiornamento": "automatico (GitHub)"
 }

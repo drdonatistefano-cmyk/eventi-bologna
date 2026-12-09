@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-09",
- "giorno_orari": "2026-12-09",
+ "aggiornato": "2026-12-10",
+ "giorno_orari": "2026-12-10",
  "sale": [
   {
    "id": "c001",
@@ -1110,7 +1110,29 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/genova/rapallo/4879/",
    "mymovies": "https://www.mymovies.it/cinema/genova/rapallo/4879/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "17:00",
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "giorni": {
+      "2026-12-10": [
+       "17:00",
+       "21:15"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "censimento": "2026-12-08"
   },
@@ -1162,7 +1184,46 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/genova/sestrilevante/4877/",
    "mymovies": "https://www.mymovies.it/cinema/genova/sestrilevante/4877/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Behemoth! Una vita. Da ricomporre.",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Tony Gilroy",
+     "interpreti": "Pedro Pascal, Olivia Wilde, Eva Victor e Will Arnett",
+     "durata": 124,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre.",
+     "giorni": {
+      "2026-12-10": [
+       "21:00"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "giorni": {
+      "2026-12-10": [
+       "21:15"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "censimento": "2026-12-08"
   }
