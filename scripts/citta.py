@@ -167,6 +167,30 @@ CITTA = {
         "meta": "Varese e provincia",
         "url": "https://achevents.com/varese/",
     },
+    "pisa": {
+        "nome": "Pisa",
+        "area": "a Pisa e in tutta la provincia",
+        "meta": "Pisa e provincia",
+        "url": "https://achevents.com/pisa/",
+    },
+    "livorno": {
+        "nome": "Livorno",
+        "area": "a Livorno e in tutta la provincia",
+        "meta": "Livorno e provincia",
+        "url": "https://achevents.com/livorno/",
+    },
+    "siena": {
+        "nome": "Siena",
+        "area": "a Siena e in tutta la provincia",
+        "meta": "Siena e provincia",
+        "url": "https://achevents.com/siena/",
+    },
+    "arezzo": {
+        "nome": "Arezzo",
+        "area": "a Arezzo e in tutta la provincia",
+        "meta": "Arezzo e provincia",
+        "url": "https://achevents.com/arezzo/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

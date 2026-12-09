@@ -502,6 +502,68 @@ CITTA = {
         },
         "alias": {"varese (va)": "Varese"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-09: perimetro dal censimento (OpenStreetMap)
+    "pi": {
+        "cartella": "pisa", "nome": "Pisa", "minimo": 5,
+        "dice": "", "arte": "pisa", "tm": "Pisa", "movieplayer": "pisa", "mymovies": "pisa",
+        "zone": {
+            "Pisa": ["Pisa"],
+            "Provincia": ["Bientina", "Buti", "Calci", "Calcinaia", "Capannoli", "Casale Marittimo",
+                          "Casciana Terme Lari", "Cascina", "Castelfranco di Sotto", "Castellina Marittima",
+                          "Castelnuovo di Val di Cecina", "Chianni", "Crespina Lorenzana", "Fauglia", "Guardistallo",
+                          "Lajatico", "Montecatini Val di Cecina", "Montescudaio", "Monteverdi Marittimo",
+                          "Montopoli in Val d'Arno", "Orciano Pisano", "Palaia", "Peccioli", "Pomarance", "Ponsacco",
+                          "Pontedera", "Riparbella", "San Giuliano Terme", "San Miniato", "Santa Croce sull'Arno",
+                          "Santa Luce", "Santa Maria a Monte", "Terricciola", "Vecchiano", "Vicopisano", "Volterra"],
+        },
+        "alias": {"pisa (pi)": "Pisa"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-09: perimetro dal censimento (OpenStreetMap)
+    "li": {
+        "cartella": "livorno", "nome": "Livorno", "minimo": 5,
+        "dice": "", "arte": "livorno", "tm": "Livorno", "movieplayer": "livorno", "mymovies": "livorno",
+        "zone": {
+            "Livorno": ["Livorno"],
+            "Provincia": ["Bibbona", "Campiglia Marittima", "Campo nell'Elba", "Capoliveri", "Capraia Isola",
+                          "Castagneto Carducci", "Cecina", "Collesalvetti", "Marciana", "Marciana Marina",
+                          "Piombino", "Porto Azzurro", "Portoferraio", "Rio", "Rosignano Marittimo", "San Vincenzo",
+                          "Sassetta", "Suvereto"],
+        },
+        "alias": {"livorno (li)": "Livorno"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-09: perimetro dal censimento (OpenStreetMap)
+    "si": {
+        "cartella": "siena", "nome": "Siena", "minimo": 5,
+        "dice": "", "arte": "siena", "tm": "Siena", "movieplayer": "siena", "mymovies": "siena",
+        "zone": {
+            "Siena": ["Siena"],
+            "Provincia": ["Abbadia San Salvatore", "Asciano", "Buonconvento", "Casole d'Elsa",
+                          "Castellina in Chianti", "Castelnuovo Berardenga", "Castiglione d'Orcia", "Cetona",
+                          "Chianciano Terme", "Chiusdino", "Chiusi", "Colle di Val d'Elsa", "Gaiole in Chianti",
+                          "Montalcino", "Montepulciano", "Monteriggioni", "Monteroni d'Arbia", "Monticiano", "Murlo",
+                          "Piancastagnaio", "Pienza", "Poggibonsi", "Radda in Chianti", "Radicofani", "Radicondoli",
+                          "Rapolano Terme", "San Casciano dei Bagni", "San Gimignano", "San Quirico d'Orcia",
+                          "Sarteano", "Sinalunga", "Sovicille", "Torrita di Siena", "Trequanda"],
+        },
+        "alias": {"siena (si)": "Siena"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-09: perimetro dal censimento (OpenStreetMap)
+    "ar": {
+        "cartella": "arezzo", "nome": "Arezzo", "minimo": 5,
+        "dice": "", "arte": "arezzo", "tm": "Arezzo", "movieplayer": "arezzo", "mymovies": "arezzo",
+        "zone": {
+            "Arezzo": ["Arezzo"],
+            "Provincia": ["Anghiari", "Badia Tedalda", "Bibbiena", "Bucine", "Capolona", "Caprese Michelangelo",
+                          "Castel Focognano", "Castel San Niccolò", "Castelfranco Piandiscò", "Castiglion Fibocchi",
+                          "Castiglion Fiorentino", "Cavriglia", "Chitignano", "Chiusi della Verna",
+                          "Civitella in Val di Chiana", "Cortona", "Foiano della Chiana",
+                          "Laterina Pergine Valdarno", "Loro Ciuffenna", "Lucignano", "Marciano della Chiana",
+                          "Monte San Savino", "Montemignaio", "Monterchi", "Montevarchi", "Ortignano Raggiolo",
+                          "Pieve Santo Stefano", "Poppi", "Pratovecchio Stia", "San Giovanni Valdarno",
+                          "Sansepolcro", "Sestino", "Subbiano", "Talla", "Terranuova Bracciolini"],
+        },
+        "alias": {"arezzo (ar)": "Arezzo"},
+    },
 }
 
 

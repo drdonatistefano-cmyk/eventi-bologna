@@ -1001,6 +1001,75 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese) – programma](https://www.premiochiara.it/festival/calendario-2026/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro di Varese (Varese) – programma](https://www.teatrodivarese.com/eventi/categoria/stagione-teatrale/) | teatro | spettacoli | domenica e mercoledì |
 
+## Pisa
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Cinema teatro Lux (Pisa) – eventi dal vivo](https://cinemateatrolux.it/natale-auditorium-roma-2026/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Cinema Teatro Roma (Pontedera) – eventi dal vivo](https://www.teatrodellatoscana.it/it) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Complesso delle Mura di Pisa (Pisa) – mostre](https://www.muradipisa.it/events/) | museo | mostre | domenica e mercoledì |
+| [Gipsoteca di Arte Antica (Pisa) – mostre](https://www.gipsoteca.sma.unipi.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Mostra delle tradizioni, della storia e dell'identità di Pisa (Pisa) – mostre](https://palazzoblu.it/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Opera del Duomo (Pisa) – mostre](https://www.opapisa.it/eventi/mostre/edizioni-precedenti/) | museo | mostre | domenica e mercoledì |
+| [Museo della Grafica (Pisa) – mostre](https://museodellagrafica.sma.unipi.it/mostre-concluse/) | museo | mostre | domenica e mercoledì |
+| [Museo delle navi antiche di Pisa (Pisa) – mostre](https://www.navidipisa.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [CREC - Circolo Ricreativo e Culturale Piaggio (Pontedera) – mostre](https://www.museopiaggio.it/) | museo | mostre | domenica e mercoledì |
+| [PALP Palazzo Pretorio Pontedera (Pontedera) – mostre](https://www.palp-pontedera.it/archivio-mostre/) | museo | mostre | domenica e mercoledì |
+| [Fondazione Cerratelli (San Giuliano Terme) – mostre](https://fondazionecerratelli.it/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca e museo civico di Volterra (Volterra) – mostre](https://www.animadivolterra.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Boccaccio (Calcinaia) – programma](https://www.boccaccio.it/website/eventi.php) | locale | concerti | domenica e mercoledì |
+| [Castigo (Pisa) – programma](https://exwide.com/eventi/) | locale | concerti | domenica e mercoledì |
+| [Penelope Sexy Disco (Pontedera) – programma](https://www.penelopesexydisco.it/) | locale | concerti | domenica e mercoledì |
+| [Teatro Francesco di Bartolo (Buti) – programma](https://www.teatrodibuti.it/website/index.php) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro comunale (Capannoli) – programma](https://www.teatrodicapannoli.it/stagione-2018-2019/) | teatro | spettacoli | domenica e mercoledì |
+| [Città del Teatro (Cascina) – programma](https://cittadelteatro.com/) | teatro | spettacoli | domenica e mercoledì |
+| [Chiesa di Sant'Andrea Forisportam (Pisa) – programma](https://teatrodipisa.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro di Quaranthana (San Miniato) – programma](https://www.teatrinodeifondi.it/stagione-quaranthana-26-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro comunale di Santa Maria a Monte (Santa Maria a Monte) – programma](https://www.teatrodibo.it/campiinvernali) | teatro | spettacoli | domenica e mercoledì |
+
+## Livorno
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Centro macchia verde - Sezione della Biblioteca comunale (Collesalvetti) – incontri](https://www.comune.livorno.it/it/events) | biblioteca | incontri | domenica e mercoledì |
+| [Museo di storia naturale del Mediterraneo (Livorno) – mostre](https://musmed.provincia.livorno.it/portal/home) | museo | mostre | domenica e mercoledì |
+| [Mum - Museo Mineralogico e Gemmologico Luigi Celleri di San Piero In Campo (Marciana) – mostre](https://www.museomum.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico nazionale di Castiglioncello (Rosignano Marittimo) – mostre](https://www.comune.rosignano.livorno.it/) | museo | mostre | domenica e mercoledì |
+| [Teatro Carlo Goldoni (Collesalvetti) – programma](https://www.goldoniteatro.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
+
+## Siena
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [CINEMA ITALIA (Castellina in Chianti) – eventi dal vivo](https://www.mymovies.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo Civico, Archeologico e della Collegiata (Casole d'Elsa) – mostre](https://www.museisenesi.org/eventi-e-mostre/) | museo | mostre | domenica e mercoledì |
+| [Parco Sculture del Chianti (Castelnuovo Berardenga) – mostre](https://www.parcosculturechianti.it/il-parco/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Per La Preistoria del Monte Cetona (Cetona) – mostre](https://preistoriacetona.it/) | museo | mostre | domenica e mercoledì |
+| [Museo delle Origini del Chianti (Gaiole in Chianti) – mostre](https://www.chiantiorigo.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo di Paleontologia Francesco Costantino Marmocchi (Poggibonsi) – mostre](https://museopaleontologiapoggibonsi.wordpress.com/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico, Speziera di Santa Fina, Galleria d'arte moderna e contemporanea "Raffaele De Garda" (San Gimignano) – mostre](https://sangimignanomusei.it/) | museo | mostre | domenica e mercoledì |
+| [chiesa di San Lorenzo al Ponte (San Gimignano) – mostre](https://www.galleriacontinua.com) | museo | mostre | domenica e mercoledì |
+| [Complesso museale di Santa Maria della Scala (Siena) – mostre](https://www.santamariadellascala.com/eventi/santa-caterina-da-siena-estasi-e-ardore) | museo | mostre | domenica e mercoledì |
+| [Simus - Museo Anatomico Leonetto Comparini (Siena) – mostre](https://simus.unisi.it/category/eventi-e-news-it/) | museo | mostre | domenica e mercoledì |
+| [Teatro del Popolo (Colle di Val d'Elsa) – programma](https://teatrodelpopolo.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Poliziano (Montepulciano) – programma](https://www.fondazionecantiere.it/stagione-teatrale-2026-27/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatrino della Compagnia (Pienza) – programma](https://teatropovero.it/spettacoli-teatro-povero/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro del Popolo (Rapolano Terme) – programma](https://teatrodirapolano.it/stagione-teatrale-2025-2026/) | teatro | spettacoli | domenica e mercoledì |
+| [Centro Culture Contemporanee Corte dei Miracoli (Siena) – programma](https://www.lacortedeimiracoli.org/) | teatro | spettacoli | domenica e mercoledì |
+
+## Arezzo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Munacs - Museo Nazionale del Collezionismo Storico (Arezzo) – mostre](https://www.comune.arezzo.it/eventi-al-mumec-museo-dei-mezzi-di-comunicazione) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano d'arte sacra (Arezzo) (Arezzo) – mostre](https://diocesi.arezzo.it/category/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo del Casentino - Raccolta Rurale Casa Rossi (Bibbiena) – mostre](https://arcamuseocasentino.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [MAEC - Museo dell'Accademia Etrusca e della Città di Cortona (Cortona) – mostre](https://cortonamaec.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano di Cortona (Cortona) – mostre](https://www.cortonamia.com/en/museum-diocesano-cortona/) | museo | mostre | domenica e mercoledì |
+| [Oratorio della Misericordia e Mostra Religiosa della Carità (Lucignano) – mostre](https://comune.lucignano.ar.it/eventi/3691536/mostra-250-anni-nascita-giovanni-rosini-1776-2026) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Arte della Lana (Pratovecchio Stia) – mostre](https://www.museodellalana.it/mostre-al-museo) | museo | mostre | domenica e mercoledì |
+| [Teatro Dante (Sansepolcro) – programma](https://www.cinemateatrodante.net/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -1851,3 +1920,52 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Giuditta Pasta (Saronno) – programma**: dal censimento dei luoghi del 2026-12-09 (23 date nei prossimi sei mesi)
 - **Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese) – programma**: dal censimento dei luoghi del 2026-12-09 (13 date nei prossimi sei mesi)
 - **Teatro di Varese (Varese) – programma**: dal censimento dei luoghi del 2026-12-09 (12 date nei prossimi sei mesi)
+- **Cinema teatro Lux (Pisa) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Cinema Teatro Roma (Pontedera) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (27 date nei prossimi sei mesi)
+- **Complesso delle Mura di Pisa (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Gipsoteca di Arte Antica (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Mostra delle tradizioni, della storia e dell'identità di Pisa (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (17 date nei prossimi sei mesi)
+- **Museo dell'Opera del Duomo (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Museo della Grafica (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (52 date nei prossimi sei mesi)
+- **Museo delle navi antiche di Pisa (Pisa) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **CREC - Circolo Ricreativo e Culturale Piaggio (Pontedera) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **PALP Palazzo Pretorio Pontedera (Pontedera) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Fondazione Cerratelli (San Giuliano Terme) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Pinacoteca e museo civico di Volterra (Volterra) – mostre**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Boccaccio (Calcinaia) – programma**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Castigo (Pisa) – programma**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
+- **Penelope Sexy Disco (Pontedera) – programma**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
+- **Teatro Francesco di Bartolo (Buti) – programma**: dal censimento dei luoghi del 2026-12-09 (18 date nei prossimi sei mesi)
+- **Teatro comunale (Capannoli) – programma**: dal censimento dei luoghi del 2026-12-09 (25 date nei prossimi sei mesi)
+- **Città del Teatro (Cascina) – programma**: dal censimento dei luoghi del 2026-12-09 (40 date nei prossimi sei mesi)
+- **Chiesa di Sant'Andrea Forisportam (Pisa) – programma**: dal censimento dei luoghi del 2026-12-09 (23 date nei prossimi sei mesi)
+- **Teatro di Quaranthana (San Miniato) – programma**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Teatro comunale di Santa Maria a Monte (Santa Maria a Monte) – programma**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Centro macchia verde - Sezione della Biblioteca comunale (Collesalvetti) – incontri**: dal censimento dei luoghi del 2026-12-09 (14 date nei prossimi sei mesi)
+- **Museo di storia naturale del Mediterraneo (Livorno) – mostre**: dal censimento dei luoghi del 2026-12-09 (19 date nei prossimi sei mesi)
+- **Mum - Museo Mineralogico e Gemmologico Luigi Celleri di San Piero In Campo (Marciana) – mostre**: dal censimento dei luoghi del 2026-12-09 (14 date nei prossimi sei mesi)
+- **Museo archeologico nazionale di Castiglioncello (Rosignano Marittimo) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Teatro Carlo Goldoni (Collesalvetti) – programma**: dal censimento dei luoghi del 2026-12-09 (44 date nei prossimi sei mesi)
+- **CINEMA ITALIA (Castellina in Chianti) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (17 date nei prossimi sei mesi)
+- **Museo Civico, Archeologico e della Collegiata (Casole d'Elsa) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Parco Sculture del Chianti (Castelnuovo Berardenga) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Museo Civico Per La Preistoria del Monte Cetona (Cetona) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Museo delle Origini del Chianti (Gaiole in Chianti) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Museo di Paleontologia Francesco Costantino Marmocchi (Poggibonsi) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Museo archeologico, Speziera di Santa Fina, Galleria d'arte moderna e contemporanea "Raffaele De Garda" (San Gimignano) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **chiesa di San Lorenzo al Ponte (San Gimignano) – mostre**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
+- **Complesso museale di Santa Maria della Scala (Siena) – mostre**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
+- **Simus - Museo Anatomico Leonetto Comparini (Siena) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro del Popolo (Colle di Val d'Elsa) – programma**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Teatro Poliziano (Montepulciano) – programma**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Teatrino della Compagnia (Pienza) – programma**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Teatro del Popolo (Rapolano Terme) – programma**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Centro Culture Contemporanee Corte dei Miracoli (Siena) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Munacs - Museo Nazionale del Collezionismo Storico (Arezzo) – mostre**: dal censimento dei luoghi del 2026-12-09 (25 date nei prossimi sei mesi)
+- **Museo diocesano d'arte sacra (Arezzo) (Arezzo) – mostre**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Ecomuseo del Casentino - Raccolta Rurale Casa Rossi (Bibbiena) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **MAEC - Museo dell'Accademia Etrusca e della Città di Cortona (Cortona) – mostre**: dal censimento dei luoghi del 2026-12-09 (30 date nei prossimi sei mesi)
+- **Museo diocesano di Cortona (Cortona) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Oratorio della Misericordia e Mostra Religiosa della Carità (Lucignano) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Museo dell'Arte della Lana (Pratovecchio Stia) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro Dante (Sansepolcro) – programma**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)

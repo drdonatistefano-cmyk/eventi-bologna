@@ -50,6 +50,22 @@ jobs:
         id: fi
         run: python3 scripts/incontri_auto.py fi $PROVA
         continue-on-error: true
+      - name: Arezzo
+        id: ar
+        run: python3 scripts/incontri_auto.py ar $PROVA
+        continue-on-error: true
+      - name: Siena
+        id: si
+        run: python3 scripts/incontri_auto.py si $PROVA
+        continue-on-error: true
+      - name: Livorno
+        id: li
+        run: python3 scripts/incontri_auto.py li $PROVA
+        continue-on-error: true
+      - name: Pisa
+        id: pi
+        run: python3 scripts/incontri_auto.py pi $PROVA
+        continue-on-error: true
       - name: Varese
         id: va
         run: python3 scripts/incontri_auto.py va $PROVA
@@ -132,7 +148,7 @@ jobs:
         continue-on-error: true
       - name: Salva il risultato
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Incontri automatici $(date +%F)" incontri.js milano/incontri.js visite.js */visite.js dati/visite_auto_*.json dati/incontri_bo.json dati/incontri_mi.json dati/incontri_schede.json ferrara/incontri.js dati/incontri_fe.json dati/incontri_portale_fe.json ravenna/incontri.js dati/incontri_ra.json dati/incontri_portale_ra.json dati/incontri_portale_mo.json modena/incontri.js dati/incontri_mo.json forli-cesena/incontri.js dati/incontri_fc.json firenze/incontri.js varese/incontri.js trieste/incontri.js trento/incontri.js bolzano/incontri.js cagliari/incontri.js padova/incontri.js mantova/incontri.js palermo/incontri.js lecce/incontri.js bari/incontri.js genova/incontri.js venezia/incontri.js napoli/incontri.js verona/incontri.js roma/incontri.js piacenza/incontri.js reggio-emilia/incontri.js parma/incontri.js torino/incontri.js rimini/incontri.js dati/incontri_fi.json dati/incontri_va.json dati/incontri_ts.json dati/incontri_tn.json dati/incontri_bz.json dati/incontri_ca.json dati/incontri_pd.json dati/incontri_mn.json dati/incontri_pa.json dati/incontri_le.json dati/incontri_ba.json dati/incontri_ge.json dati/incontri_ve.json dati/incontri_na.json dati/incontri_vr.json dati/incontri_rm.json dati/incontri_pc.json dati/incontri_re.json dati/incontri_pr.json dati/incontri_to.json dati/incontri_rn.json
+        run: bash scripts/salva.sh "Incontri automatici $(date +%F)" incontri.js milano/incontri.js visite.js */visite.js dati/visite_auto_*.json dati/incontri_bo.json dati/incontri_mi.json dati/incontri_schede.json ferrara/incontri.js dati/incontri_fe.json dati/incontri_portale_fe.json ravenna/incontri.js dati/incontri_ra.json dati/incontri_portale_ra.json dati/incontri_portale_mo.json modena/incontri.js dati/incontri_mo.json forli-cesena/incontri.js dati/incontri_fc.json firenze/incontri.js arezzo/incontri.js siena/incontri.js livorno/incontri.js pisa/incontri.js varese/incontri.js trieste/incontri.js trento/incontri.js bolzano/incontri.js cagliari/incontri.js padova/incontri.js mantova/incontri.js palermo/incontri.js lecce/incontri.js bari/incontri.js genova/incontri.js venezia/incontri.js napoli/incontri.js verona/incontri.js roma/incontri.js piacenza/incontri.js reggio-emilia/incontri.js parma/incontri.js torino/incontri.js rimini/incontri.js dati/incontri_fi.json dati/incontri_ar.json dati/incontri_si.json dati/incontri_li.json dati/incontri_pi.json dati/incontri_va.json dati/incontri_ts.json dati/incontri_tn.json dati/incontri_bz.json dati/incontri_ca.json dati/incontri_pd.json dati/incontri_mn.json dati/incontri_pa.json dati/incontri_le.json dati/incontri_ba.json dati/incontri_ge.json dati/incontri_ve.json dati/incontri_na.json dati/incontri_vr.json dati/incontri_rm.json dati/incontri_pc.json dati/incontri_re.json dati/incontri_pr.json dati/incontri_to.json dati/incontri_rn.json
       - name: Segnala se qualcosa non è andato
         if: ${{ !inputs.prova && (steps.bo.outcome == 'failure' || steps.mi.outcome == 'failure') }}
         env: { GH_TOKEN: "${{ github.token }}" }
