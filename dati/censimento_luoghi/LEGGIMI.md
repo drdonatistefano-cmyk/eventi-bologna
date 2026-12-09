@@ -4118,6 +4118,206 @@ Comuni ISTAT 6 · non su OpenStreetMap: Duino Aurisina, Monrupino, Muggia, San D
 - ⚪ **Centro Studi Scout CNGEI** (Trieste) — osm
 - ⚪ **Knjižnica Borisa Pahorja** (Trieste) — osm
 
+## Varese (va) — 2026-12-09
+
+Fonti: comune esatto 117, osm 326, istat 136, wikidata 428, mymovies 12 · comuni 136 · luoghi 311, già nella guida 0
+Comuni ISTAT 136 — combaciano con OpenStreetMap
+
+### Cinema: 24 da guardare
+- 🔴 **Cinelandia** (Busto Arsizio) — mymovies, osm · film oggi 5 · https://www.mymovies.it/cinema/varese/bustoarsizio/24371/
+- 🔴 **Cinelandia Park** (Gallarate) — mymovies, osm · film oggi 11 · https://www.cinelandia.it/cinema-cinelandia-gallarate/ · https://www.mymovies.it/cinema/varese/gallarate/6073/
+- 🔴 **Garden** (Gavirate) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/varese/gavirate/5506/
+- 🔴 **Multisala Electric** (Gavirate) — mymovies, osm · film oggi 13 · https://www.multisalaelectric.it/ · https://www.mymovies.it/cinema/varese/gavirate/23216/
+- 🔴 **Cinema Silvio Pellico** (Saronno) — mymovies, osm · film oggi 1 · https://www.cinemasaronno.it/ · https://www.mymovies.it/cinema/varese/saronno/5510/
+- 🔴 **Prealpi** (Saronno) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/varese/saronno/5509/
+- 🔴 **Cine Teatro Paolo Grassi** (Tradate) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/varese/tradate/5282/
+- 🔴 **Multisala Impero Varese** (Varese) — mymovies, osm, wikidata · film oggi 16 · https://www.multisalaimpero.com · https://www.mymovies.it/cinema/varese/6623/
+- 🟠 **Cinema Teatro Castellani** (Azzate) — osm · https://www.cinemacastellani.it
+- 🟠 **Cinema Teatro delle Arti** (Gallarate) — osm · http://www.teatrodellearti.it/
+- 🟠 **Cinema Teatro Italia** (Germignaga) — osm, wikidata
+- 🟠 **Il Portico degli Amici** (Induno Olona) — osm · https://www.ilporticodegliamici.com/
+- 🟠 **MILS Museo delle Industrie e del Lavoro Saronnese** (Saronno) — osm, wikidata · https://www.multisalasaronnese.it/
+- 🟠 **Cinema Teatro Nuovo** (Tradate) — osm · https://www.cinemateatronuovo.it
+- 🟠 **Starplex** (Tradate) — osm · http://www.tradate.starplex.it/
+- 🟠 **Santamanzio** (Travedona Monate) — osm · https://www.santamanzio.it/
+- 🟠 **Cinema Teatro Nuovo** (Varese) — osm · https://www.filmstudio90.it/cinema-teatro-nuovo-varese/
+- 🟠 **Sala Filmstudio 90** (Varese) — osm · https://www.filmstudio90.it/sala-filmstudio90/
+- ⚪ **Cinema San Giorgio** (Bisuschio) — osm
+- ⚪ **Mignon** (Grantola) — osm
+- ⚪ **Cinema Nuovo** (Olgiate Olona) — osm
+- ⚪ **Cineteatro San Giuseppe** (Origgio) — osm
+- ⚪ **Cinema Italia** (Somma Lombardo) — osm
+- ⚪ **ex Cinema Vela** (Varese) — osm
+
+### Teatri e sale da concerto: 44 da guardare
+- 🟠 **Casa Paolo** (Brezzo di Bedero) — osm · https://www.facebook.com/Associazione-Casa-Paolo-445609652484266/
+- 🟠 **Centro Giovanile Stoà** (Busto Arsizio) — osm · https://www.stoabusto.it
+- 🟠 **Cinema Teatro Alessandro Manzoni** (Busto Arsizio) — mymovies, osm, wikidata · film oggi 1 · http://www.cinemateatromanzoni.it · https://www.mymovies.it/cinema/varese/bustoarsizio/5227/
+- 🟠 **Cinema Teatro Fratello Sole** (Busto Arsizio) — osm, wikidata · http://fratellosole.it
+- 🟠 **Cinema Teatro Lux** (Busto Arsizio) — mymovies, osm, wikidata · film oggi 1 · https://www.cineteatrolux.com · https://www.mymovies.it/cinema/varese/bustoarsizio/20144/
+- 🟠 **Teatro Sociale Delia Cajelli** (Busto Arsizio) — osm, wikidata · http://www.teatrosociale.it/
+- 🟠 **Teatro Blu** (Cadegliano-Viconago) — osm · https://www.teatroblu.it/
+- 🟠 **Auditorium Giovanni XXIII** (Cassano Magnago) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/varese/cassanomagnago/20627/
+- 🟠 **Teatro Comunale** (Cassano Valcuvia) — osm · https://teatroperiferico.it
+- 🟠 **Accademia di musica e arte "Tito Nicora"** (Castiglione Olona) — osm · http://www.corpofilarmonicocastiglione.com/
+- 🟠 **Teatro Condominio Vittorio Gassman** (Gallarate) — osm, wikidata · http://www.teatrocondominio.it/
+- 🟠 **Teatro Nuovo** (Gallarate) — osm · https://www.mariareginadellafamiglia.it/teatronuovo/
+- 🟠 **Teatro del Popolo** (Gallarate) — osm, wikidata · https://www.teatrodelpopologallarate.org/
+- 🟠 **Teatro San Filippo Neri** (Gerenzano) — osm, wikidata
+- 🟠 **Black Inside** (Lonate Ceppino) — osm · https://www.associazioneblackinside.org
+- 🟠 **Ex Dogana Austroungarica** (Lonate Pozzolo) — osm, wikidata · http://www.exdogana.it
+- 🟠 **Teatro Sociale Fo Rame** (Luino) — osm, wikidata · https://www.comune.luino.va.it/luoghi/3206992/teatro-sociale
+- 🟠 **Hesperia Associazione Culturale** (Origgio) — osm · http://www.aps-hesperia.it/
+- 🟠 **Teatro Giuditta Pasta** (Saronno) — osm · https://www.teatrogiudittapasta.it/
+- 🟠 **Cine-Teatro Sala della Comunità San Pio** (Uboldo) — osm · https://teatrosanpio.uboldo.info
+- 🟠 **Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto** (Varese) — osm · https://www.premiochiara.it/
+- 🟠 **Teatro di Varese** (Varese) — osm · https://www.teatrodivarese.com
+- ⚪ **Teatro Duse** (Besozzo) — osm
+- ⚪ **Bar** (Brebbia) — osm
+- ⚪ **Agorà** (Carnago) — osm
+- ⚪ **Teatro San Pietro** (Castelveccana) — osm
+- ⚪ **Nuova Scolastica** (Castiglione Olona) — wikidata
+- ⚪ **Angolo dell'Arte** (Cislago) — osm
+- ⚪ **Anfiteatro di Cuasso al Monte** (Cuasso al Monte) — osm
+- ⚪ **Teatro Nuovo di Cuasso al Monte** (Cuasso al Monte) — osm
+- ⚪ **Anfiteatro Comunale** (Cuvio) — osm
+- ⚪ **Cooperativa CUAC** (Gallarate) — osm
+- ⚪ **Teatro Soms Caldana** (Gemonio) — osm
+- ⚪ **Teatro della Meridiana** (Gorla Maggiore) — osm
+- ⚪ **Auditorium** (Jerago con Orago) — osm
+- ⚪ **Teatro Franciscum** (Laveno-Mombello) — osm
+- ⚪ **Luart** (Luvinate) — osm
+- ⚪ **Teatro Sociale** (Montegrino Valtravaglia) — osm
+- ⚪ **Caffè Teatro** (Samarate) — osm
+- ⚪ **auditorium aldomoro** (Saronno) — osm
+- ⚪ **Teatro Comunale** (Varano Borghi) — osm
+- ⚪ **Giovanni Santuccio** (Varese) — osm
+- ⚪ **Palace Hotel** (Varese) — wikidata
+- ⚪ **Ex Cinema Aurora** (Vedano Olona) — osm
+
+### Locali con musica: 14 da guardare
+- 🟠 **Shed Club** (Busto Arsizio) — osm · https://www.shedclub.it
+- 🟠 **Discoteca Picasso** (Vergiate) — osm · https://discotecapicasso.it/
+- ⚪ **La Capannina sul Lago** (Arcisate) — osm
+- ⚪ **Narabay** (Busto Arsizio) — osm
+- ⚪ **Cube** (Cassano Magnago) — osm
+- ⚪ **Ritual Club** (Castellanza) — osm
+- ⚪ **Emoji** (Cuveglio) — osm
+- ⚪ **Pista da Ballo** (Cuvio) — osm
+- ⚪ **Bulldog Pub** (Mornago) — osm
+- ⚪ **Zero Village** (Olgiate Olona) — osm
+- ⚪ **Tango Social Club** (Varese) — osm
+- ⚪ **Village Summer Disco** (Varese) — osm
+- ⚪ **L'arlecchino** (Vedano Olona) — osm
+- ⚪ **New Dancing** (Venegono Inferiore) — osm
+
+### Spazi per eventi: 19 da guardare
+- 🟠 **Spazio1 Eventi** (Busto Arsizio) — osm · https://spazio1.com/
+- 🟠 **Sala polivalente** (Castello Cabiaglio) — osm · https://www.comune.castellocabiaglio.va.it/vivere_il_comune/luoghi/luogo_16.html
+- 🟠 **Sala Civica Comunale** (Cuveglio) — osm · https://www.comune.cuveglio.va.it/vivere_il_comune/luoghi/luogo_14.html
+- 🟠 **Spazio23 Gallarate** (Gallarate) — osm · https://www.spazio23.it
+- 🟠 **Sala Civica M. Bergamaschi** (Induno Olona) — osm · https://comune.induno-olona.va.it/luoghi/3034378/sala-civica-m-bergamaschi
+- 🟠 **Auditorium di Maccagno** (Maccagno con Pino e Veddasca) — osm · https://www.auditoriummaccagno.it/
+- 🟠 **Location Camponovo** (Varese) — osm · https://www.facebook.com/sacromontecamponovo/
+- ⚪ **Centro Civico comunale "A. Pozzi"** (Brenta) — osm
+- ⚪ **Saletta Riunioni parrocchiale "Don Mariani"** (Casorate Sempione) — osm
+- ⚪ **Opera Hub** (Comerio) — osm
+- ⚪ **Sala Civica Comunale** (Gornate Olona) — osm
+- ⚪ **Sala Polivalente** (Mesenzana) — osm
+- ⚪ **Sala Polivalente** (Morazzone) — osm
+- ⚪ **Sala Orum** (Orino) — osm
+- ⚪ **Sala Civica** (Rancio Valcuvia) — osm
+- ⚪ **Centro convegni della Provincia di Varese** (Varese) — osm
+- ⚪ **Saletta Ettore Aimetti - SMS Masnago** (Varese) — osm
+- ⚪ **Salone Estense** (Varese) — osm
+- ⚪ **Villa paradeisos** (Varese) — osm
+
+### Musei e gallerie (mostre): 94 da guardare
+- 🟠 **Museo della Bambola e del Giocattolo** (Angera) — osm, wikidata · https://terreborromeo.it/museo-della-bambola-e-del-giocattolo
+- 🟠 **civico museo archeologico di Angera** (Angera) — osm, wikidata · https://www.angera.it/it/esplora/luoghi/civico-museo-archeologico
+- 🟠 **Museo civico archeologico di Arsago Seprio** (Arsago Seprio) — osm, wikidata · http://www.comune.arsagoseprio.va.it
+- 🟠 **Museo civico dei fossili di Besano** (Besano) — osm, wikidata · https://museodibesano.it/
+- 🟠 **Museo Civico Preistorico dell'Isolino Virginia** (Biandronno) — osm, wikidata · https://www.comune.varese.it/museo-civico-preistorico
+- 🟠 **Villa Cicogna Mozzoni** (Bisuschio) — wikidata · http://www.villacicognamozzoni.it
+- 🟠 **Museo della Pipa** (Brebbia) — osm, wikidata · https://www.brebbiapipe.it/it/museo
+- 🟠 **Museo della Cultura Rurale Prealpina** (Brinzio) — osm, wikidata · http://www.museo.brinzio.va.it
+- 🟠 **Civiche raccolte d'arte di palazzo Marliani-Cicogna** (Busto Arsizio) — osm, wikidata · https://comune.bustoarsizio.va.it/it/page/civiche-raccolte-d-arte-palazzo-marliani-cicogna
+- 🟠 **Museo del tessile e della tradizione industriale di Busto Arsizio** (Busto Arsizio) — osm, wikidata · https://www.comune.bustoarsizio.va.it/index.php/visita-busto/museo-del-tessile
+- 🟠 **Museo delle arti di palazzo Bandera** (Busto Arsizio) — osm, wikidata · http://www.fondazionebandera.it
+- 🟠 **Museo di Arte Sacra di San Michele Arcangelo** (Busto Arsizio) — osm, wikidata
+- 🟠 **Quadreria dell'ospedale di Busto Arsizio** (Busto Arsizio) — osm, wikidata · http://www.asst-valleolona.it/benefattori-ospedale/
+- 🟠 **Galleria all'aperto dell'affresco di Arcumeggia** (Casalzuigno) — osm, wikidata · https://www.sangalleria.com
+- 🟠 **Villa Della Porta Bozzolo** (Casalzuigno) — wikidata · https://www.fondoambiente.it/luoghi/villa-della-porta-bozzolo
+- 🟠 **Centro documentale Frontiera Nord "Linea Cadorna"** (Cassano Valcuvia) — osm, wikidata · https://www.centrodocumentale.it/
+- 🟠 **Museo d'arte moderna Pagani** (Castellanza) — osm, wikidata · https://www.museopagani.com
+- 🟠 **Museo didattico archeologico San Carlo** (Castellanza) — osm, wikidata
+- 🟠 **Antiquarium di Castelseprio** (Castelseprio) — osm, wikidata
+- 🟠 **Museo Arte Plastica** (Castiglione Olona) — wikidata · http://www.comune.castiglione-olona.va.it/c012046/zf/index.php/servizi-aggiuntivi/index/index/idtesto/19
+- 🟠 **Museo Civico Palazzo Branda Castiglioni** (Castiglione Olona) — osm, wikidata · http://www.castiglioneolona.it
+- 🟠 **Museo della Collegiata** (Castiglione Olona) — osm, wikidata · https://www.museocollegiata.it/
+- 🟠 **Civico Museo Insubrico di Storia Naturale** (Clivio) — osm, wikidata · https://comune.clivio.va.it/contenuti/53231/civico-museo-insubrico-storia-naturale-visitor
+- 🟠 **Museo civico del Sud-Ovest Americano "Lorenzo Vescia"** (Cuveglio) — osm, wikidata · http://www.museovescia.org/
+- 🟠 **Museo Arte Gallarate - MAGA** (Gallarate) — osm, wikidata · https://www.museomaga.it/
+- 🟠 **Museo della Società Gallaratese per gli Studi Patri** (Gallarate) — osm, wikidata · https://www.studipatri.it/
+- 🟠 **museo della pipa** (Gavirate) — wikidata · https://www.paronellipipe.com/it/content/category/2-museo-della-pipa
+- 🟠 **Istituto Superiore di Studi Religiosi Beato Paolo VI** (Gazzada Schianno) — osm, wikidata · https://villacagnola.com/la-collezione-darte/
+- 🟠 **Biblioteca del Museo Civico Floriano Bodini** (Gemonio) — osm, wikidata · https://www.museobodini.it/
+- 🟠 **Museo Innocente Salvini** (Gemonio) — osm, wikidata · https://www.mulinomuseosalvini.it
+- 🟠 **Centro museale GAM - Golasecca archeologia multimediale** (Golasecca) — osm, wikidata
+- 🟠 **Monastero di Torba** (Gornate Olona) — osm, wikidata · https://fondoambiente.it/luoghi/monastero-di-torba
+- 🟠 **Civico museo di storia naturale** (Jerago con Orago) — wikidata · https://www.comune.jeragoconorago.va.it
+- 🟠 **Museo internazionale design ceramico - Civica raccolta di Terraglia** (Laveno-Mombello) — osm, wikidata · https://midec.org/
+- 🟠 **Museum of Anthropocene Technology** (Laveno-Mombello) — osm · https://website.museumofanthropocenetechnology.org/
+- 🟠 **eremo di Santa Caterina del Sasso** (Leggiuno) — wikidata · https://www.eremosantacaterina.it/
+- 🟠 **Museo Ferroviario del Verbano** (Luino) — osm, wikidata · https://verbanoexpress.com/
+- 🟠 **Museo civico di Luino** (Luino) — wikidata · http://www.comune.luino.va.it
+- 🟠 **Civico Museo Parisi - Valle** (Maccagno con Pino e Veddasca) — osm, wikidata · https://www.museoparisivalle.it/
+- 🟠 **Museo civico di Scienze Naturali Mario Realini** (Malnate) — osm, wikidata · https://www.comune.malnate.va.it/
+- … e altri 34 (nel file va.json)
+
+### Biblioteche (incontri e presentazioni): 116 da guardare
+- 🟠 **Biblioteca comunale di Albizzate** (Albizzate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Albizzate/
+- 🟠 **Biblioteca comunale di Angera** (Angera) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Angera/
+- 🟠 **il Kapannone dei libri** (Angera) — osm · https://www.kasadeilibri.it
+- 🟠 **Biblioteca comunale di Arcisate** (Arcisate) — osm · https://comune.arcisate.va.it/luoghi/1837727/biblioteca-comunale
+- 🟠 **Biblioteca comunale "Carla Rossi In Porro"** (Arsago Seprio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Arsago-S-/
+- 🟠 **Biblioteca civica Don Achille Triacca** (Azzate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Azzate/
+- 🟠 **Biblioteca comunale di Barasso** (Barasso) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Barasso/
+- 🟠 **Biblioteca comunale di Besano** (Besano) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Besano/
+- 🟠 **Biblioteca comunale di Besnate** (Besnate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Besnate/
+- 🟠 **Biblioteca Popolare Ornella Contini** (Besozzo) — osm · https://comune.besozzo.va.it/contenuti/75829/sala-biblioteca-ornella-contini
+- 🟠 **Biblioteca Scolastica Istituto Superiore Valceresio** (Bisuschio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/istituto-valceresio/
+- 🟠 **Biblioteca comunale di Bodio Lomnago** (Bodio Lomnago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Bodio-Lomnago/
+- 🟠 **Biblioteca comunale di Brebbia** (Brebbia) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Brebbia/
+- 🟠 **Biblioteca comunale di Brenta** (Brenta) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Brenta/
+- 🟠 **Biblioteca comunale Antonio Ghiringhelli** (Brunello) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Brunello/
+- 🟠 **Biblioteca comunale di Brusimpiano** (Brusimpiano) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Brusimpiano/
+- 🟠 **Biblioteca capitolare di San Giovanni Battista** (Busto Arsizio) — mymovies, osm, wikidata · film oggi 1 · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Busto-Arsizio/ · https://www.mymovies.it/cinema/varese/bustoarsizio/20143/
+- 🟠 **Libera - Biblioteca comunale di Cairate** (Cairate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cairate/
+- 🟠 **Biblioteca comunale Carlo Cocquio** (Cantello) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cantello/
+- 🟠 **Biblioteca comunale di Caravate** (Caravate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Caravate/
+- 🟠 **Biblioteca Civica "Gianni Rodari"** (Cardano al Campo) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cardano-al-C-/
+- 🟠 **Biblioteca comunale "Cesare Pavese" - Bica** (Carnago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Carnago/
+- 🟠 **Biblioteca comunale "Giuditta Pellegrini"** (Caronno Pertusella) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Caronno-Pertusella/
+- 🟠 **Biblioteca comunale "Pensieri e Parole"** (Caronno Varesino) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Caronno-Varesino/
+- 🟠 **Biblioteca comunale di Casale Litta** (Casale Litta) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Casale-Litta/
+- 🟠 **Biblioteca comunale "Paola Ciotti"** (Casciago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Casciago/
+- 🟠 **Biblioteca comunale "Alda Merini"** (Casorate Sempione) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Casorate-Sempione/
+- 🟠 **Biblioteca comunale Collodi** (Cassano Magnago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cassano-Magnago/
+- 🟠 **Biblioteca comunale di Cassano Valcuvia** (Cassano Valcuvia) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cassano-Valcuvia/
+- 🟠 **Biblioteca civica di Castellanza** (Castellanza) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Castellanza/
+- 🟠 **Biblioteca comunale di Castello Cabiaglio** (Castello Cabiaglio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Castello-Cabiaglio/
+- 🟠 **Biblioteca comunale don Lorenzo Milani** (Castelseprio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Castelseprio/
+- 🟠 **Biblioteca comunale "Giuseppe Battaini"** (Castiglione Olona) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Castiglione-Olona/
+- 🟠 **Biblioteca comunale L. Orrigoni** (Castronno) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Castronno/
+- 🟠 **Biblioteca comunale di Cavaria con Premezzo** (Cavaria con Premezzo) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cavaria-c-P-/
+- 🟠 **Biblioteca comunale Luigi Stadera** (Cazzago Brabbia) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cazzago-Brabbia/
+- 🟠 **Biblioteca comunale di Cislago** (Cislago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cislago/
+- 🟠 **Biblioteca comunale di Cittiglio** (Cittiglio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cittiglio/
+- 🟠 **Biblioteca comunale di Clivio** (Clivio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Clivio/
+- 🟠 **Biblioteca comunale "E. Gallico"** (Cocquio Trevisago) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cocquio-Trevisago/
+- … e altri 56 (nel file va.json)
+
 ## Venezia (ve) — 2026-12-09
 
 Fonti: comune esatto 80, osm 300, istat 44, wikidata 591, mymovies 10 · comuni 44 · luoghi 258, già nella guida 73
