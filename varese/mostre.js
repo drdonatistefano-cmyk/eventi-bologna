@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-09","mostre":[{"id":"m001","titolo":"Jago. Corpi esposti","sede":"Museo MA*GA","citta":"Gallarate","inizio":"2026-11-15","fine":"2027-04-04","categoria":"Storia e archeologia","descrizione":"Mostra a Museo MA*GA.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/varese/mostra-jago-corpi-esposti-104739","sito":"","biglietti":"","biglietti_tipo":""}]};
