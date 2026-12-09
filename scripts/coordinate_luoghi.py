@@ -146,6 +146,9 @@ def nominatim(q, **extra):
     return _cache[q] or photon(q)
 
 
+_photon_ko = 0
+
+
 def photon(q):
     """3/12/2026 (Stefano: «urgentissimo trovare gli indirizzi»): seconda strada, gratuita e con gli stessi dati aperti di
     OpenStreetMap (Photon di Komoot, photon.komoot.io), quando Nominatim risponde vuoto. Dal 30/11 Nominatim risponde
@@ -155,14 +158,16 @@ def photon(q):
     global _cache
     if _cache is None:
         _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    global _photon_ko
     k = "P|" + q
-    if not rete():
+    if not rete() or _photon_ko >= 3:   # 9/12/2026: da GitHub Photon spesso non risponde (30 s a domanda): dopo 3 no di fila si salta
         return _cache.get(k) or []
     if k in _cache and (_cache[k] or _vuota_valida(k)):
         return _cache[k]
     try:
         url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 3})   # «lang=it» dà errore 400
-        r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
+        r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=8))
+        _photon_ko = 0
         out = []
         for f in r.get("features") or []:
             pr, co = f.get("properties") or {}, (f.get("geometry") or {}).get("coordinates") or []
@@ -177,6 +182,7 @@ def photon(q):
         _segna(k)
         json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     except Exception as e:  # noqa: BLE001
+        _photon_ko += 1
         print("Photon non letto per", q, e)
         time.sleep(1.1)
         return []
