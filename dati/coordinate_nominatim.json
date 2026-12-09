@@ -17573,7 +17573,13 @@
 "S2|Via Giuseppe Petroni|127|Bari": "2026-12-09",
 "Via Giuseppe Gioachino Belli 6, Parma": "2026-12-09",
 "Via Giuseppe Gioachino Belli, Parma": "2026-12-09",
-"S2|Via Giuseppe Gioachino Belli|6|Parma": "2026-12-09"
+"S2|Via Giuseppe Gioachino Belli|6|Parma": "2026-12-09",
+"Corte Zappa, Dorsoduro 1617, Venezia": "2026-12-09",
+"Corte Zappa, Dorsoduro, Venezia": "2026-12-09",
+"S2|Corte Zappa, Dorsoduro|1617|Venezia": "2026-12-09",
+"Via del Bersagliere 1, Jesolo": "2026-12-09",
+"Via del Bersagliere, Jesolo": "2026-12-09",
+"S2|Via del Bersagliere|1|Jesolo": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -37620,5 +37626,270 @@
 ],
 "Via Giuseppe Gioachino Belli 6, Parma": [],
 "Via Giuseppe Gioachino Belli, Parma": [],
-"S2|Via Giuseppe Gioachino Belli|6|Parma": []
+"S2|Via Giuseppe Gioachino Belli|6|Parma": [],
+"Corso del Popolo 30, Venezia": [
+{
+"lat": 45.8094206,
+"lon": 13.5345457,
+"tipo": "house",
+"nome": "30",
+"classe": "place",
+"comune": "Monfalcone"
+},
+{
+"lat": 45.487277,
+"lon": 12.2425554,
+"tipo": "tertiary",
+"nome": "Corso del Popolo",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Corso del Popolo, Venezia": [
+{
+"lat": 45.4831409,
+"lon": 12.2403725,
+"tipo": "tertiary",
+"nome": "Corso del Popolo",
+"classe": "highway",
+"comune": "Venezia"
+},
+{
+"lat": 45.4910538,
+"lon": 12.2449621,
+"tipo": "tertiary",
+"nome": "Corso del Popolo",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Piazza Brescia 11, Jesolo": [
+{
+"lat": 45.5024359,
+"lon": 12.63051,
+"tipo": "sports_centre",
+"nome": "Pala Invent",
+"classe": "leisure",
+"comune": "Jesolo"
+},
+{
+"lat": 45.5020343,
+"lon": 12.6308326,
+"tipo": "zoo",
+"nome": "Tropicarium Park",
+"classe": "tourism",
+"comune": "Jesolo"
+},
+{
+"lat": 45.5019932,
+"lon": 12.6307734,
+"tipo": "vending_machine",
+"nome": "11",
+"classe": "amenity",
+"comune": "Jesolo"
+}
+],
+"Piazzale Candiani 7, Venezia": [
+{
+"lat": 45.4942661,
+"lon": 12.239655,
+"tipo": "pedestrian",
+"nome": "Piazzale Luigi Candiani",
+"classe": "highway",
+"comune": "Venezia"
+},
+{
+"lat": 45.4942518,
+"lon": 12.2396653,
+"tipo": "footway",
+"nome": "Piazzale Luigi Candiani",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Piazzale Candiani, Venezia": [
+{
+"lat": 45.4942661,
+"lon": 12.239655,
+"tipo": "pedestrian",
+"nome": "Piazzale Luigi Candiani",
+"classe": "highway",
+"comune": "Venezia"
+},
+{
+"lat": 45.4942372,
+"lon": 12.239822,
+"tipo": "footway",
+"nome": "Piazzale Luigi Candiani",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"S2|Piazzale Candiani|7|Venezia": [
+{
+"lat": 45.4942661,
+"lon": 12.239655,
+"classe": "highway",
+"nome": "Piazzale Luigi Candiani",
+"comuni": {
+"suburb": "Quattro Cantoni",
+"town": "Mestre",
+"city": "Venezia"
+}
+},
+{
+"lat": 45.4943435,
+"lon": 12.2395338,
+"classe": "highway",
+"nome": "Piazzale Luigi Candiani",
+"comuni": {
+"suburb": "Quattro Cantoni",
+"town": "Mestre",
+"city": "Venezia"
+}
+}
+],
+"Corte Zappa, Dorsoduro 1617, Venezia": [],
+"Corte Zappa, Dorsoduro, Venezia": [],
+"S2|Corte Zappa, Dorsoduro|1617|Venezia": [],
+"Via delle Industrie 27/5, Venezia": [
+{
+"lat": 45.4773418,
+"lon": 12.2460353,
+"tipo": "unclassified",
+"nome": "Via delle Industrie",
+"classe": "highway",
+"comune": "Venezia"
+},
+{
+"lat": 45.4714955,
+"lon": 12.2530055,
+"tipo": "unclassified",
+"nome": "Via delle Industrie",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Via Kennedy 39, San Donà di Piave": [
+{
+"lat": 45.6260727,
+"lon": 12.5967288,
+"tipo": "nightclub",
+"nome": "Revolver",
+"classe": "amenity",
+"comune": "San Donà di Piave"
+},
+{
+"lat": 45.6261208,
+"lon": 12.5966554,
+"tipo": "house",
+"nome": "39",
+"classe": "place",
+"comune": "San Donà di Piave"
+}
+],
+"Campo Santo Stefano 2828a, Venezia": [
+{
+"lat": 45.4330944,
+"lon": 12.3304167,
+"tipo": "pedestrian",
+"nome": "Campo Santo Stefano",
+"classe": "highway",
+"comune": "Venezia"
+},
+{
+"lat": 45.4328097,
+"lon": 12.3300846,
+"tipo": "pedestrian",
+"nome": "Campo Santo Stefano",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Via Aldo Policek 7, Jesolo": [
+{
+"lat": 45.5062327,
+"lon": 12.6348727,
+"tipo": "house",
+"nome": "7",
+"classe": "place",
+"comune": "Jesolo"
+}
+],
+"Via Corfù 9, Venezia": [
+{
+"lat": 45.4175776,
+"lon": 12.3700125,
+"tipo": "house",
+"nome": "9",
+"classe": "place",
+"comune": "Venezia"
+}
+],
+"Via Palazzo 29, Venezia": [
+{
+"lat": 45.4955716,
+"lon": 12.2435681,
+"tipo": "pedestrian",
+"nome": "Via Palazzo",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Via Palazzo, Venezia": [
+{
+"lat": 45.4955716,
+"lon": 12.2435681,
+"tipo": "pedestrian",
+"nome": "Via Palazzo",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"S2|Via Palazzo|29|Venezia": [
+{
+"lat": 45.4955716,
+"lon": 12.2435681,
+"classe": "highway",
+"nome": "Via Palazzo",
+"comuni": {
+"suburb": "Quartiere San Paolo",
+"town": "Mestre",
+"city": "Venezia"
+}
+}
+],
+"Rio Terà dei Franceschi 4612, Venezia": [
+{
+"lat": 45.441298,
+"lon": 12.3369407,
+"tipo": "pedestrian",
+"nome": "Rio Terà dei Franceschi",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Salizada de la Chiesa o del Teatro 3997, Venezia": [
+{
+"lat": 45.4352051,
+"lon": 12.3328984,
+"tipo": "pedestrian",
+"nome": "Salizada de la Chiesa o del Teatro",
+"classe": "highway",
+"comune": "Venezia"
+}
+],
+"Via del Bersagliere 1, Jesolo": [],
+"Via del Bersagliere, Jesolo": [],
+"S2|Via del Bersagliere|1|Jesolo": [],
+"Via Enrico Mattei 1, Marcon": [
+{
+"lat": 45.5471709,
+"lon": 12.3052198,
+"tipo": "fast_food",
+"nome": "McDonald's",
+"classe": "amenity",
+"comune": "Marcon"
+}
+]
 }
