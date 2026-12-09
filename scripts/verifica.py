@@ -35,6 +35,34 @@ B = {"places": os.environ.get("VER_PLACES", "https://achplaces.com/"),
      "events": os.environ.get("VER_EVENTS", "https://achevents.com/")}
 SERVIZI = os.environ.get("VER_SERVIZI", "https://servizi.achplaces.com")
 LOCALE = any("localhost" in v for v in B.values())
+# 9/12/2026 (coordinamento, Stefano: «correggi alla radice»): Bot Fight Mode di Cloudflare (acceso sui quattro domini, Stefano 5/12
+# «Io non lo spegnerei») ferma il browser di GitHub con «Just a moment… Performing security verification»: le prove nel browser
+# andavano tutte in tempo scaduto dal 3/12. Il browser ora apre le COPIE dei siti (stesso contenuto che GitHub Pages pubblica,
+# ramo main dei repository pubblici) servite qui dentro: VER_COPIE = cartella con achplaces, achdinners.com, eventi-bologna
+# (le scarica il flusso, passo «Copie dei siti per il browser»). Senza VER_COPIE il browser apre i siti veri, come prima.
+COPIE = os.environ.get("VER_COPIE", "")
+CARTELLE_COPIE = {"places": "achplaces/_site", "dinners": "achdinners.com/_site", "events": "eventi-bologna"}   # _site: come pubblica.yml
+BROWSER = dict(B)
+
+
+def voci_modulo(html):
+    """Quante voci ha l'elenco dei luoghi (select id="sl") nella pagina del modulo delle correzioni."""
+    m = re.search(r'<select[^>]*id="sl"[^>]*>(.*?)</select>', html or "", re.S)
+    return len(re.findall(r"<option\b", m.group(1))) if m else 0
+
+
+def servi_copie():
+    """Serve le copie dei siti su indirizzi locali e mette i loro indirizzi in BROWSER (solo se VER_COPIE c'è)."""
+    if not COPIE or LOCALE:
+        return {}
+    from verifica_locale import servi
+    serviti = {}
+    for g, cart in CARTELLE_COPIE.items():
+        d = os.path.join(COPIE, cart)
+        if os.path.isfile(os.path.join(d, "index.html")):
+            serviti[g] = servi(d)
+            BROWSER[g] = serviti[g][1]
+    return serviti
 # 29/11/2026: VER_SOLO=dinners (o events, places, separati da virgola) fa solo i controlli dei dati di quelle guide:
 # serve a scripts/verifica_locale.py, che prova una copia appena generata prima del «pubblica» (REGOLE 10).
 SOLO = {g.strip() for g in os.environ.get("VER_SOLO", "").split(",") if g.strip()}
@@ -645,6 +673,9 @@ def vista_servizi():
         v.se("privacy" in r.text.lower(), "Il modulo rimanda all'informativa privacy", grave=False)
     r, _ = prendi(SERVIZI + "/correggi/?comune=modena-mo")
     v.se(r is not None and r.status_code == 200, "Modulo aperto su un comune")
+    # 9/12/2026 (coordinamento): l'elenco dei luoghi del comune è già nella pagina (select id="sl", scritto dal servizio)
+    voci = voci_modulo(r.text) if r is not None and r.status_code == 200 else 0
+    v.se(voci > 5, "Modulo delle correzioni: elenca i luoghi del comune", f"{voci} voci nell'elenco (Modena)")
     s = stato(SERVIZI + "/posta")
     v.se(s in (401, 403, 404), "La pagina riservata dei numeri non si apre senza chiave", f"risposta {s}")
     s = stato(SERVIZI + "/verifica")
@@ -778,24 +809,26 @@ def vista_automazioni():
 
 
 # ---------------------------------------------------------------- 6. funzioni (browser)
-PROVE = {
-    # 9/12/2026 (chat Places): dal 3/12 la pagina principale è Scorri, che non ha #grid né il riquadro nAm della guida
-    # classica (le prove si fermavano a 60 s). In Scorri si cerca nella vista Cerca (pulsante in basso, campo #q,
-    # risultati .risultato); «pronto» vale per tutte le sue viste (e per la classica finché resta online).
-    "places": {"url": B["places"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #vista .ctile, #q, #grid > *')",
-               "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
-               "schede": ".risultato", "cerca": "duomo", "riempi": "duomo"},
-    # 9/12/2026: la guida classica non c'è più; la guida nuova cerca nella vista Cerca (#cerca=…), i risultati sono .risultato
-    "dinners": {"url": B["dinners"] + "#cerca=osteria", "pronto": "document.querySelectorAll('#ris .risultato').length>1", "schede": "#ris .risultato", "cerca": "osteria", "riempi": "osteria"},
-    # 9/12/2026 (coordinamento): anche Events è Scorri (pagine_scorri.py), senza #list article.card: con la condizione vecchia
-    # la prova aspettava 60 s e cadeva anche col sito sano. Elenco #vista .voce; si cerca nella vista Cerca (#q, .risultato).
-    "events": {"url": B["events"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
-               "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
-               "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
-    "events-milano": {"url": B["events"] + "milano/", "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
-                      "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
-                      "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
-}
+def prove_browser():
+    """Le prove nel browser, con gli indirizzi di BROWSER (copie servite o siti veri)."""
+    return {
+        # 9/12/2026 (chat Places): dal 3/12 la pagina principale è Scorri, che non ha #grid né il riquadro nAm della guida
+        # classica (le prove si fermavano a 60 s). In Scorri si cerca nella vista Cerca (pulsante in basso, campo #q,
+        # risultati .risultato); «pronto» vale per tutte le sue viste (e per la classica finché resta online).
+        "places": {"url": BROWSER["places"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #vista .ctile, #q, #grid > *')",
+                   "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+                   "schede": ".risultato", "cerca": "duomo", "riempi": "duomo"},
+        # 9/12/2026: la guida classica non c'è più; la guida nuova cerca nella vista Cerca (#cerca=…), i risultati sono .risultato
+        "dinners": {"url": BROWSER["dinners"] + "#cerca=osteria", "pronto": "document.querySelectorAll('#ris .risultato').length>1", "schede": "#ris .risultato", "cerca": "osteria", "riempi": "osteria"},
+        # 9/12/2026 (coordinamento): anche Events è Scorri (pagine_scorri.py), senza #list article.card: con la condizione vecchia
+        # la prova aspettava 60 s e cadeva anche col sito sano. Elenco #vista .voce; si cerca nella vista Cerca (#q, .risultato).
+        "events": {"url": BROWSER["events"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
+                   "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+                   "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
+        "events-milano": {"url": BROWSER["events"] + "milano/", "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
+                          "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+                          "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
+    }
 
 
 def cosa_vede(pg):
@@ -812,6 +845,13 @@ def vista_funzioni():
     v = Vista("Funzioni delle guide", "Le guide aperte in un browser come su telefono, tablet e computer: si caricano, si cerca, si apre una scheda")
     from playwright.sync_api import sync_playwright
     larghezze = [(390, 844)] if LIV == 2 else [(390, 844), (820, 1180), (1440, 900)]
+    serviti = servi_copie()
+    if serviti:
+        v.ok("Il browser apre le copie dei siti (Cloudflare Bot Fight Mode ferma il browser di GitHub sui siti veri)",
+             ", ".join(f"{g}: {COPIE}/{CARTELLE_COPIE[g]}" for g in serviti))
+    elif not LOCALE:
+        v.avviso("Il browser apre i siti veri", "senza VER_COPIE: Cloudflare Bot Fight Mode ferma il browser di GitHub («Just a moment…»)")
+    PROVE = prove_browser()
     with sync_playwright() as p:
         b = p.chromium.launch()
         for nome, g in PROVE.items():
@@ -868,43 +908,37 @@ def vista_funzioni():
                 v.errore(nome, f"{type(e).__name__}: {str(e)[:120]}" + cosa_vede(pg))
 
         def cerca_link():
-            pg.goto(B["events"] + "?cerca=Teatro", timeout=60000)
+            pg.goto(BROWSER["events"] + "?cerca=Teatro", timeout=60000)
             pg.wait_for_function(PROVE["events"]["pronto"], timeout=60000)
             v.se(pg.input_value("#q") == "Teatro", "Events: il link «?cerca=» apre la guida già filtrata (usato nelle lettere ai locali)")
 
         def inglese():
-            pg.goto(B["places"] + "?lang=en", timeout=60000)
+            pg.goto(BROWSER["places"] + "?lang=en", timeout=60000)
             pg.wait_for_function(PROVE["places"]["pronto"], timeout=60000)
             pg.wait_for_timeout(1500)
             t = pg.evaluate("document.body.innerText.slice(0,3000)").lower()
             v.se(any(x in t for x in ("places", "search", "museum", "churches", "near")), "Places: la versione inglese si apre", grave=False)
 
         def comune():
-            pg.goto(B["places"] + "?lang=it#bologna-bo", timeout=60000)
+            pg.goto(BROWSER["places"] + "?lang=it#bologna-bo", timeout=60000)
             pg.wait_for_function(PROVE["places"]["pronto"], timeout=60000)
             pg.wait_for_timeout(1500)
             v.se("bologna" in pg.evaluate("document.body.innerText.slice(0,6000)").lower(), "Places: il link a un comune apre quel comune (usato nelle lettere)", grave=False)
 
         def mappa():
             # 9/12/2026 (chat Places): la mappa è la vista Mappa di Scorri (la pagina filtri.html della classica sparisce)
-            pg.goto(B["places"], timeout=60000)
+            pg.goto(BROWSER["places"], timeout=60000)
             pg.wait_for_function(PROVE["places"]["pronto"], timeout=60000)
             pg.click('nav.basso button[data-v="mappa"]', timeout=15000)
             pg.wait_for_function("!!document.querySelector('#carta') && window.SCORRI && SCORRI.stato.vista==='mappa'", timeout=60000)
             v.ok("Places: la mappa si apre")
 
-        def modulo():
-            pg.goto(SERVIZI + "/correggi/?comune=modena-mo", timeout=60000)
-            pg.wait_for_timeout(4000)
-            n = pg.locator("#sl option").count()   # 9/12/2026: solo l'elenco dei luoghi (prima contava anche «Chi siete?»)
-            v.se(n > 5, "Modulo delle correzioni: elenca i luoghi del comune", f"{n} voci nell'elenco" + ("" if n > 5 else cosa_vede(pg)))
-
         prova("Events: link «?cerca=»", cerca_link)
         prova("Places: inglese", inglese)
         prova("Places: link a un comune", comune)
         prova("Places: mappa", mappa)
-        if not LOCALE:
-            prova("Modulo delle correzioni", modulo)
+        # 9/12/2026: il modulo delle correzioni si controlla in «Servizi e posta» (l'elenco è nella pagina che arriva dal servizio):
+        # nel browser di GitHub lo fermava Bot Fight Mode e contava 0 voci.
         b.close()
 
 

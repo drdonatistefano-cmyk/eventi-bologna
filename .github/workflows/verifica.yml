@@ -94,12 +94,18 @@ jobs:
       - run: pip install -q requests
       - name: Prove del guardiano (16/11/2026, REGOLE §8 quater.2)
         # un guardiano che non prende più gli errori è peggio di nessun guardiano: se le prove falliscono non fa il giro
-        run: python3 scripts/prova_verifica.py
+        run: python3 scripts/prova_verifica.py && python3 scripts/prova_verifica_copie.py
         env:
           VER_GUARDIANO: "1"   # 4/12/2026 (Stefano): la regola dei nomi (dati) non ferma il giro; esce in rosso nella vista Dati
       - name: Browser (dal livello 2)
         if: needs.decide.outputs.livello != '1'
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      # 9/12/2026 (coordinamento, Stefano «correggi alla radice»): Bot Fight Mode di Cloudflare (acceso sui quattro domini,
+      # Stefano 5/12) ferma il browser di GitHub sui siti veri («Just a moment…»): le prove nel browser cadevano tutte dal 3/12.
+      # Il browser apre le copie dei siti, ricostruite con gli stessi passi di pubblica.yml (Places e Dinners) e servite qui.
+      - name: Copie dei siti per il browser (dal livello 2)
+        if: needs.decide.outputs.livello != '1'
+        run: bash scripts/copie_siti.sh /tmp/copie "${{ github.repository_owner }}"
       - name: Codice pubblico (livello 3)
         if: needs.decide.outputs.livello == '3'
         run: |
@@ -111,6 +117,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           VER_CODICE: ${{ needs.decide.outputs.livello == '3' && '/tmp/codice' || '' }}
+          VER_COPIE: ${{ needs.decide.outputs.livello != '1' && '/tmp/copie' || '' }}
         run: |
           mkdir -p /tmp/ver
           python3 scripts/verifica.py "${{ needs.decide.outputs.livello }}" /tmp/ver/verifica.json "${{ needs.decide.outputs.id }}"
