@@ -276,10 +276,11 @@ def vista_pagine():
               ("Dinners, app: manifesto", B["dinners"] + "app.webmanifest", "standalone"), ("Dinners, app: pagina per gli ospiti", B["dinners"] + "app/", "achInstalla"),
               ("Events, app: manifesto", B["events"] + "app.webmanifest", "standalone"), ("Events, app: pagina per gli ospiti", B["events"] + "app/", "achInstalla"),
               # 16/11/2026: tasto WhatsApp nella scheda (REGOLE 8 sexies); Places quando la chat Places lo pubblica
-              ("Dinners, tasto WhatsApp", B["dinners"] + "classica/", "function waDin("),
+              ("Dinners, tasto WhatsApp", B["dinners"], "wa.me/"),   # 9/12/2026: la guida classica non si pubblica più, WhatsApp è nella guida
               # 3/12/2026 (Stefano, chat Dinners): Scorri è la pagina principale di achdinners.com, la guida di prima in /classica/
               # (achdinners.com/scripts/radice.py, pubblicato da .github/workflows/pubblica.yml come Places)
-              ("Dinners, Scorri pagina principale", B["dinners"], "ACH-RADICE-SCORRI"), ("Dinners, guida classica archiviata", B["dinners"] + "classica/", "noindex"), ("Events, tasto WhatsApp", B["events"], "function waEv("),
+              ("Dinners, Scorri pagina principale", B["dinners"], "ACH-RADICE-SCORRI"), ("Dinners, la vecchia /classica/ rimanda alla guida", B["dinners"] + "classica/", 'location.replace("/"'),
+              ("Dinners, inglese: file della lingua", B["dinners"] + "en.json", "en.guida."), ("Dinners, inglese nelle altre pagine", B["dinners"] + "chi-siamo/", "/lingua.js"), ("Events, tasto WhatsApp", B["events"], "function waEv("),
               ("Events Milano, tasto WhatsApp", B["events"] + "milano/", "function waEv("),
               ("Events, pagina Collaborano con noi", B["events"] + "collaborano/", "Teatro Dal Verme"),
               ("Events, pulsante Collaborano con noi", B["events"], 'href="/collaborano/"'),
@@ -775,7 +776,8 @@ def vista_automazioni():
 # ---------------------------------------------------------------- 6. funzioni (browser)
 PROVE = {
     "places": {"url": B["places"], "pronto": "document.querySelectorAll('#grid > *').length>5", "schede": "#grid > *", "cerca": "duomo"},
-    "dinners": {"url": B["dinners"] + "classica/", "pronto": "document.querySelectorAll('button.card').length>5", "schede": "button.card", "cerca": "osteria"},   # 3/12: la guida di prima è in /classica/
+    # 9/12/2026: la guida classica non c'è più; la guida nuova cerca nella vista Cerca (#cerca=…), i risultati sono .risultato
+    "dinners": {"url": B["dinners"] + "#cerca=osteria", "pronto": "document.querySelectorAll('#ris .risultato').length>1", "schede": "#ris .risultato", "cerca": "osteria", "riempi": "osteria"},
     "events": {"url": B["events"], "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
     "events-milano": {"url": B["events"] + "milano/", "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
 }
@@ -814,7 +816,7 @@ def vista_funzioni():
                     pg.fill("#q", "zzqqxx")
                     pg.wait_for_timeout(1500)
                     v.se(pg.locator(g["schede"]).count() <= 1, f"{et}: una ricerca senza senso non trova nulla", grave=False)
-                    pg.fill("#q", "")
+                    pg.fill("#q", g.get("riempi", ""))   # 9/12/2026: Dinners mostra le schede solo con una ricerca
                     pg.wait_for_timeout(1500)
                     lung = pg.evaluate("document.body.innerText.length")
                     pg.locator(g["schede"]).nth(1).click(timeout=8000)
