@@ -17528,7 +17528,14 @@
 "Lecce – Museo MUST I Cosenza – Galleria Nazionale di Cosenza, Lecce": "2026-12-09",
 "Museo MUST I Cosenza, Lecce": "2026-12-09",
 "Galleria Nazionale di Cosenza, Lecce": "2026-12-09",
-"Palazzo delle Arti, Lecce": "2026-12-09"
+"Palazzo delle Arti, Lecce": "2026-12-09",
+"Teatro del Cerchio, Parma": "2026-12-09",
+"Auditorium Paganini Congressi, Parma": "2026-12-09",
+"Cinema The Space Cinema Barilla Center, Parma": "2026-12-09",
+"Cinema The Space Cinema Cinecity Campus, Parma": "2026-12-09",
+"Cinema San Martino, Noceto": "2026-12-09",
+"Borghi e chiese dei Municipi di Milano, Milano": "2026-12-09",
+"Aedes Muratoriana, Modena": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -33852,5 +33859,114 @@
 "classe": "amenity",
 "comune": "Tricase"
 }
-]
+],
+"Teatro del Cerchio, Parma": [],
+"Auditorium Paganini Congressi, Parma": [],
+"Parco Ducale di Parma, Parma": [
+{
+"lat": 44.8065584,
+"lon": 10.3191403,
+"tipo": "park",
+"nome": "Parco Ducale",
+"classe": "leisure",
+"comune": "Parma"
+},
+{
+"lat": 44.8069832,
+"lon": 10.3152257,
+"tipo": "board",
+"nome": "Parco Ducale",
+"classe": "information",
+"comune": "Parma"
+},
+{
+"lat": 44.8057313,
+"lon": 10.3239571,
+"tipo": "board",
+"nome": "Parco Ducale",
+"classe": "information",
+"comune": "Parma"
+}
+],
+"Quartiere Oltretorrente Parma, Parma": [
+{
+"lat": 44.8029813,
+"lon": 10.3204951,
+"tipo": "limited_traffic_zone",
+"nome": "ZTL Zona 3",
+"classe": "boundary",
+"comune": "Parma"
+},
+{
+"lat": 44.795737,
+"lon": 10.3169577,
+"tipo": "bar",
+"nome": "Bar Tranvie Parma",
+"classe": "amenity",
+"comune": "Parma"
+},
+{
+"lat": 44.7996927,
+"lon": 10.3204615,
+"tipo": "hairdresser",
+"nome": "Parma Parrucchieri Unisex",
+"classe": "shop",
+"comune": "Parma"
+}
+],
+"Teatro Moruzzi, Noceto": [
+{
+"lat": 44.809289,
+"lon": 10.1835966,
+"tipo": "theatre",
+"nome": "Teatro comunale Giuseppe Moruzzi",
+"classe": "amenity",
+"comune": "Noceto"
+}
+],
+"Reggia di Colorno, Colorno": [
+{
+"lat": 44.9303619,
+"lon": 10.3767324,
+"tipo": "yes",
+"nome": "Reggia di Colorno",
+"classe": "building",
+"comune": "Colorno"
+}
+],
+"Colorno, provincia di Parma": [
+{
+"lat": 44.9301622,
+"lon": 10.3754856,
+"tipo": "administrative",
+"nome": "Colorno",
+"classe": "boundary",
+"comune": "Colorno"
+}
+],
+"The Space Cinema Parma Centro, Parma": [
+{
+"lat": 44.7993322,
+"lon": 10.341811,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Parma"
+}
+],
+"Cinema The Space Cinema Barilla Center, Parma": [],
+"Cinema The Space Cinema Cinecity Campus, Parma": [],
+"Cinema The Space Cinema Parma Centro - La Galleria, Parma": [
+{
+"lat": 44.7993322,
+"lon": 10.341811,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Parma"
+}
+],
+"Cinema San Martino, Noceto": [],
+"Borghi e chiese dei Municipi di Milano, Milano": [],
+"Aedes Muratoriana, Modena": []
 }
