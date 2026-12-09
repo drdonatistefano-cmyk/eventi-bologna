@@ -1,14 +1,14 @@
 {
- "aggiunti": [
-  "mostra 2026-07-31→2027-01-10 Ritorno nel Chianti. Dipinti del XIV e XV secolo – Museo Archeologico del Chianti (arte.it)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 1,
-   "aggiunti": 1,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 1
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -47,7 +47,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -61,7 +61,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -86,11 +86,9 @@
    }
   }
  },
- "errori": [
-  "convalida: Eventi validi: 0 · tolti perché finiti: 0 · privati: 0 · doppioni uniti: 0\nEventi Fever/Candlelight lunghi senza elenco di date: 0\nDescrizioni copiate dallo stesso spettacolo in altre città: 0\nDescrizioni generiche: 0 su 0\nSchede senza descrizione (tutte le sezioni): 40 — DA COMPLETARE prima del «pubblica» (python3 scripts/schede_vuote.py)\nPer zona: \nComuni con eventi: 0/35\n\nERRORE: meno di 5 eventi, probabilmente l'elenco è incompleto – niente è stato scritto.\n"
- ],
+ "errori": [],
  "link_ticketone": 0,
- "data": "2026-12-09T22:51",
+ "data": "2026-12-09T23:34",
  "eventi_totali": 0,
  "mostre_totali": 1
 }
