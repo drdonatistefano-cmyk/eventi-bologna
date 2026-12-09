@@ -362,6 +362,8 @@ def dall_osm(luogo, comune, ind, prov):
         migliori.append(o)
     if not migliori:
         return None
+    # 9/12/2026: a parità, prima quello col nome uguale (Teatro Massimo → «Teatro Massimo Vittorio Emanuele», non «al Massimo»)
+    migliori.sort(key=lambda o: 0 if norma(luogo) in [norma(x) for x in [o["nome"]] + o.get("altri_nomi", [])] else 1)
     if any(abs(a["lat"] - migliori[0]["lat"]) + abs(a["lon"] - migliori[0]["lon"]) > 0.004 for a in migliori[1:]):
         return None                                               # due posti diversi con lo stesso nome: non si sceglie
     return migliori[0]
