@@ -92,6 +92,8 @@ def main():
         D.append("«Reggio Emilia» (OpenStreetMap) e «Reggio nell'Emilia» (dati) non sono riconosciuti come lo stesso comune")
     if stesso_comune("Trezzano sul Naviglio", "Milano"):
         D.append("Trezzano sul Naviglio confuso con Milano")
+    if "def wikidata(" not in s or "def overpass_nome(" not in s:
+        D.append("mancano le strade in più per i luoghi senza punto (Wikidata, nome dentro il comune in OpenStreetMap)")
     if "si scrive dopo ogni città" not in s:
         D.append("il programma delle coordinate scrive solo alla fine")
     accese = {C.TUTTE[k][0] for k in C.attive(R) if k in C.TUTTE}

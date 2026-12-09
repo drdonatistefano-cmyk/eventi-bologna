@@ -381,6 +381,97 @@ def dall_osm(luogo, comune, ind, prov):
     return migliori[0]
 
 
+# 9/12/2026 17:22 (Stefano: «se con un metodo non risolvi trovane un altro, e poi un altro, finché l'obiettivo è raggiunto»):
+# due strade in più prima del centro del comune, per i luoghi che OpenStreetMap non trova per nome con Nominatim.
+#  - Wikidata: cerca il nome, prende le coordinate (P625) se il posto cade nel comune e si chiama come il luogo
+#  - Overpass: cerca in OpenStreetMap, dentro il comune, un posto il cui nome contiene le parole che distinguono il luogo
+def _web_json(url, data=None, timeout=40):
+    req = urllib.request.Request(url, data=data, headers=UA)
+    return json.load(urllib.request.urlopen(req, timeout=timeout))
+
+
+def wikidata(luogo, comune, prov):
+    global _cache
+    if _cache is None:
+        _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    k = f"W|{luogo}|{comune}"
+    if k not in _cache:
+        if not rete():
+            return None
+        trovati = []
+        try:
+            r = _web_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+                {"action": "wbsearchentities", "search": luogo, "language": "it", "limit": 5, "format": "json"}))
+            ids = [x["id"] for x in r.get("search", []) if simile(luogo, x.get("label", "")) >= 1
+                   or any(simile(luogo, a) >= 1 for a in (x.get("aliases") or []))]
+            if ids:
+                e = _web_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+                    {"action": "wbgetentities", "ids": "|".join(ids), "props": "claims", "format": "json"}))
+                for i in ids:
+                    for c in (e.get("entities", {}).get(i, {}).get("claims", {}).get("P625") or []):
+                        v = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}
+                        if "latitude" in v:
+                            trovati.append([round(v["latitude"], 6), round(v["longitude"], 6)])
+        except Exception as ex:  # noqa: BLE001
+            print("Wikidata non letto per", luogo, ex)
+            return None
+        _cache[k] = trovati
+        time.sleep(0.5)
+        json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    buoni = [c for c in _cache[k] if dentro(tuple(c), comune, prov)]
+    if buoni and all(abs(a[0] - buoni[0][0]) + abs(a[1] - buoni[0][1]) < 0.004 for a in buoni):
+        return [buoni[0][0], buoni[0][1], "luogo"]
+    return None
+
+
+GENERICHE = {"cinema", "teatro", "museo", "galleria", "bar", "pub", "club", "caffe", "ristorante", "osteria", "trattoria",
+             "chiesa", "sala", "spazio", "centro", "auditorium", "parco", "villa", "palazzo", "piazza", "casa", "circolo"}
+
+
+def overpass_nome(luogo, comune, prov):
+    global _cache
+    if _cache is None:
+        _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+    k = f"O|{luogo}|{comune}"
+    if k not in _cache:
+        if not rete():
+            return None
+        dist = sorted((w for w in parole(luogo) if w not in GENERICHE and w not in parole(comune) and len(w) > 2),
+                      key=len, reverse=True)[:2]
+        if not dist:
+            _cache[k] = []
+            return None
+        rx = ".*".join(re.escape(w) for w in dist) if len(dist) == 1 else f"({re.escape(dist[0])}.*{re.escape(dist[1])}|{re.escape(dist[1])}.*{re.escape(dist[0])})"
+        q = (f'[out:json][timeout:40];area["name"="{comune}"]["admin_level"="8"]->.c;'
+             f'nwr["name"~"{rx}",i](area.c);out center tags 20;')
+        trovati = None
+        from indirizzi_luoghi import OVERPASS
+        for url in OVERPASS:
+            try:
+                r = _web_json(url, data=urllib.parse.urlencode({"data": q}).encode(), timeout=60)
+                trovati = []
+                for el in r.get("elements", []):
+                    t = el.get("tags", {})
+                    lat = el.get("lat") or (el.get("center") or {}).get("lat")
+                    lon = el.get("lon") or (el.get("center") or {}).get("lon")
+                    if lat and not t.get("highway"):
+                        trovati.append({"nome": t.get("name", ""), "lat": lat, "lon": lon})
+                break
+            except Exception as ex:  # noqa: BLE001
+                print("Overpass (nome) non letto per", luogo, ex)
+                time.sleep(3)
+        if trovati is None:
+            return None
+        _cache[k] = trovati
+        time.sleep(1)
+        json.dump(_cache, open(CACHE_P, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    buoni = [x for x in _cache[k] if (simile(luogo, x["nome"]) >= 1 or simile(re.sub(r"\s+-\s+.*$", "", luogo), x["nome"]) >= 1)
+             and dentro((x["lat"], x["lon"]), comune, prov)]
+    if buoni and all(abs(a["lat"] - buoni[0]["lat"]) + abs(a["lon"] - buoni[0]["lon"]) < 0.004 for a in buoni):
+        return [buoni[0]["lat"], buoni[0]["lon"], "luogo"]
+    return None
+
+
 def main():
     manuali_p = os.path.join(DATI, "coordinate_manuali.json")
     manuali = json.load(open(manuali_p, encoding="utf-8")) if os.path.exists(manuali_p) else {}
@@ -469,6 +560,10 @@ def main():
                 p = piazza(luogo, comune, prov)                # una piazza o un viale: è una strada per OpenStreetMap
             if p is None and nome_esatto(luogo, comune):     # un parco, un'arena, un ippodromo: OSM li segna come aree
                 p = nome_esatto(luogo, comune)
+            if p is None:
+                p = wikidata(luogo, comune, prov)            # 9/12/2026: altra strada, Wikidata
+            if p is None:
+                p = overpass_nome(luogo, comune, prov)       # 9/12/2026: altra strada, il nome dentro il comune
             if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo":
                 p = vecchio[chiave]                          # il punto preciso trovato in un giro di prima
             if p is None:
