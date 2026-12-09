@@ -17561,7 +17561,13 @@
 "Via Cesare Musso, Piacenza": "2026-12-09",
 "S2|Via Cesare Musso|5|Piacenza": "2026-12-09",
 "Piazzetta Giosuè Carducci, Lecce": "2026-12-09",
-"S2|Piazzetta Giosuè Carducci||Lecce": "2026-12-09"
+"S2|Piazzetta Giosuè Carducci||Lecce": "2026-12-09",
+"Via Gioacchino Rossini 1, Novafeltria": "2026-12-09",
+"Via Gioacchino Rossini, Novafeltria": "2026-12-09",
+"S2|Via Gioacchino Rossini|1|Novafeltria": "2026-12-09",
+"Via Torino 32, Riccione": "2026-12-09",
+"Via Torino, Riccione": "2026-12-09",
+"S2|Via Torino|32|Riccione": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -35589,6 +35595,159 @@
 "nome": "Viale della Repubblica",
 "classe": "highway",
 "comune": "Modugno"
+}
+],
+"Viale Ortigara 19, Rimini": [
+{
+"lat": 44.074568,
+"lon": 12.5653688,
+"tipo": "house",
+"nome": "19",
+"classe": "place",
+"comune": "Rimini"
+}
+],
+"Piazza della Repubblica 28, Cattolica": [
+{
+"lat": 43.961656,
+"lon": 12.7486867,
+"tipo": "square",
+"nome": "Piazza della Repubblica",
+"classe": "place",
+"comune": "Cattolica"
+}
+],
+"Via Antonio Battarra 17, Rimini": [
+{
+"lat": 44.0591043,
+"lon": 12.5697205,
+"tipo": "house",
+"nome": "17",
+"classe": "place",
+"comune": "Rimini"
+}
+],
+"Viale Arona 5, Riccione": [
+{
+"lat": 44.0181684,
+"lon": 12.6286579,
+"tipo": "restaurant",
+"nome": "Duc Andem",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"Via de Garattoni 4, Santarcangelo di Romagna": [
+{
+"lat": 44.0649555,
+"lon": 12.4474201,
+"tipo": "restaurant",
+"nome": "Boomerang",
+"classe": "amenity",
+"comune": "Santarcangelo di Romagna"
+}
+],
+"Via Gioacchino Rossini 1, Novafeltria": [],
+"Via Gioacchino Rossini, Novafeltria": [],
+"S2|Via Gioacchino Rossini|1|Novafeltria": [],
+"Via Torino 32, Riccione": [],
+"Via Torino, Riccione": [],
+"S2|Via Torino|32|Riccione": [],
+"Viale Biagio Accolti Gil 2, Bari": [
+{
+"lat": 41.119729,
+"lon": 16.8101948,
+"tipo": "unclassified",
+"nome": "Viale Biagio Accolti Gil",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Viale Luigi Einaudi 60, Bari": [
+{
+"lat": 41.0536157,
+"lon": 17.0819531,
+"tipo": "residential",
+"nome": "Viale Luigi Einaudi",
+"classe": "highway",
+"comune": "Mola di Bari"
+}
+],
+"Viale Luigi Einaudi, Bari": [
+{
+"lat": 41.0536157,
+"lon": 17.0819531,
+"tipo": "residential",
+"nome": "Viale Luigi Einaudi",
+"classe": "highway",
+"comune": "Mola di Bari"
+}
+],
+"S2|Viale Luigi Einaudi|60|Bari": [
+{
+"lat": 41.0536157,
+"lon": 17.0819531,
+"classe": "highway",
+"nome": "Viale Luigi Einaudi",
+"comuni": {
+"town": "Mola di Bari"
+}
+}
+],
+"Via Barisano da Trani 15, Bari": [
+{
+"lat": 41.1251603,
+"lon": 16.7940632,
+"tipo": "residential",
+"nome": "Via Barisano Da Trani",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 41.1469009,
+"lon": 16.4156566,
+"tipo": "residential",
+"nome": "Via Barisano da Trani",
+"classe": "highway",
+"comune": "Corato"
+}
+],
+"Via X Marzo 82, Modugno": [
+{
+"lat": 41.0842612,
+"lon": 16.7996592,
+"tipo": "secondary",
+"nome": "Via Dieci Marzo",
+"classe": "highway",
+"comune": "Modugno"
+}
+],
+"Corso Umberto I, Putignano": [
+{
+"lat": 40.8508744,
+"lon": 17.1205411,
+"tipo": "tertiary",
+"nome": "Corso Umberto I",
+"classe": "highway",
+"comune": "Putignano"
+},
+{
+"lat": 40.8490878,
+"lon": 17.1212083,
+"tipo": "tertiary",
+"nome": "Corso Umberto Primo",
+"classe": "highway",
+"comune": "Putignano"
+}
+],
+"Piazzetta Baglivi 4, Lecce": [
+{
+"lat": 40.3564572,
+"lon": 18.1701801,
+"tipo": "residential",
+"nome": "Piazzetta Giorgio Baglivi",
+"classe": "highway",
+"comune": "Lecce"
 }
 ]
 }
