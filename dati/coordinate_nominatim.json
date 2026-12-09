@@ -35653,12 +35653,114 @@
 "Via Torino 32, Riccione": [],
 "Via Torino, Riccione": [],
 "S2|Via Torino|32|Riccione": [],
+"Viale Puglia, Bari": [
+{
+"lat": 41.120906,
+"lon": 16.7964439,
+"tipo": "residential",
+"nome": "Viale Puglia",
+"classe": "highway",
+"comune": "Bari"
+}
+],
 "Viale Biagio Accolti Gil 2, Bari": [
 {
 "lat": 41.119729,
 "lon": 16.8101948,
 "tipo": "unclassified",
 "nome": "Viale Biagio Accolti Gil",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Via Carmine 11, Bari": [
+{
+"lat": 41.0820603,
+"lon": 16.7802889,
+"tipo": "pedestrian",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Modugno"
+},
+{
+"lat": 41.082534,
+"lon": 16.7820388,
+"tipo": "unclassified",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Modugno"
+},
+{
+"lat": 41.1538086,
+"lon": 16.4083242,
+"tipo": "residential",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Corato"
+}
+],
+"Via Carmine, Bari": [
+{
+"lat": 41.0820603,
+"lon": 16.7802889,
+"tipo": "pedestrian",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Modugno"
+},
+{
+"lat": 41.082534,
+"lon": 16.7820388,
+"tipo": "unclassified",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Modugno"
+},
+{
+"lat": 41.1538086,
+"lon": 16.4083242,
+"tipo": "residential",
+"nome": "Via Carmine",
+"classe": "highway",
+"comune": "Corato"
+}
+],
+"S2|Via Carmine|11|Bari": [
+{
+"lat": 41.0820603,
+"lon": 16.7802889,
+"classe": "highway",
+"nome": "Via Carmine",
+"comuni": {
+"suburb": "Centro storico",
+"town": "Modugno"
+}
+},
+{
+"lat": 41.082534,
+"lon": 16.7820388,
+"classe": "highway",
+"nome": "Via Carmine",
+"comuni": {
+"town": "Modugno"
+}
+},
+{
+"lat": 41.1538086,
+"lon": 16.4083242,
+"classe": "highway",
+"nome": "Via Carmine",
+"comuni": {
+"town": "Corato"
+}
+}
+],
+"Via Caduti del 28 Luglio 1943 5, Bari": [
+{
+"lat": 41.1164254,
+"lon": 16.8944567,
+"tipo": "residential",
+"nome": "Via Caduti del 28 Luglio 1943",
 "classe": "highway",
 "comune": "Bari"
 }
@@ -35738,6 +35840,16 @@
 "nome": "Corso Umberto Primo",
 "classe": "highway",
 "comune": "Putignano"
+}
+],
+"Largo Adua 5, Bari": [
+{
+"lat": 41.1238003,
+"lon": 16.8757347,
+"tipo": "house",
+"nome": "5",
+"classe": "place",
+"comune": "Bari"
 }
 ],
 "Piazzetta Baglivi 4, Lecce": [
