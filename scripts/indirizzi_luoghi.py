@@ -28,7 +28,8 @@ import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATI = os.path.join(RADICE, "dati")
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 # provincia (nome dell'area amministrativa di livello 6 in OpenStreetMap) e cartella dei dati di ogni città
 CITTA = {k: (n, c or ".") for k, (n, c) in _CC.TUTTE.items()}   # 28/11/2026: tutte le città di citta_cfg.py
 # OpenStreetMap chiama la provincia di Forlì-Cesena così
@@ -66,9 +67,13 @@ def somiglianza(a, b):
 
 
 def leggi_overpass(provincia):
-    q = (f'[out:json][timeout:90];area["name"="{provincia}"]["admin_level"="6"]->.a;'
+    # 9/12/2026 (mappe di Events): la provincia anche col nome lungo («Roma Capitale», «Città metropolitana di …»), e i musei
+    # e le gallerie (in OpenStreetMap sono «tourism», non «amenity»: senza, le mostre finivano al centro del comune)
+    pr = re.escape(provincia)
+    q = (f'[out:json][timeout:90];area["admin_level"="6"]["name"~"^((Città metropolitana|Provincia) di )?{pr}( Capitale)?$"]->.a;'
          f'area["name"="{provincia}"]["admin_level"="8"]->.c;'
          f'(nwr["amenity"~"^({TIPI})$"]["name"](area.a);nwr["leisure"~"^(stadium|sports_centre)$"]["name"](area.a);'
+         f'nwr["tourism"~"^(museum|gallery)$"]["name"](area.a);'
          f'nwr["amenity"~"^({TIPI_COMUNE})$"]["name"]["addr:street"](area.c););'
          'out center tags;')
     dati = urllib.parse.urlencode({"data": q}).encode()
@@ -81,7 +86,8 @@ def leggi_overpass(provincia):
                     return json.load(r).get("elements", [])
             except Exception as e:  # noqa: BLE001
                 ultimo = e
-                time.sleep(15)
+                time.sleep(10)
+            break   # 9/12/2026: un tentativo per server (prima 2 per 2 server da 100 s: fino a 8 minuti persi per città)
     raise RuntimeError(f"Overpass non risponde per {provincia}: {ultimo}")
 
 
@@ -91,7 +97,7 @@ def riduci(el):
     lon = el.get("lon") or (el.get("center") or {}).get("lon")
     return {"nome": t.get("name", ""), "altri_nomi": [t[k] for k in ("alt_name", "official_name", "short_name", "old_name") if t.get(k)],
             "via": t.get("addr:street", ""), "civico": t.get("addr:housenumber", ""), "cap": t.get("addr:postcode", ""),
-            "comune": t.get("addr:city", ""), "tipo": t.get("amenity") or t.get("leisure", ""),
+            "comune": t.get("addr:city", ""), "tipo": t.get("amenity") or t.get("leisure") or t.get("tourism", ""),
             "lat": lat, "lon": lon, "osm": f"{el.get('type')}/{el.get('id')}", "sito": t.get("website") or t.get("contact:website", "")}
 
 

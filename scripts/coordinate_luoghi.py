@@ -391,7 +391,10 @@ def main():
     giro.sort(key=lambda x: -x[0])   # prima le città con più luoghi senza punto
     for _manca, k, capo, cart, luoghi in giro:
         osm_p = os.path.join(DATI, f"osm_luoghi_{k}.json")
-        if not os.path.exists(osm_p) and rete():
+        # 9/12/2026: si rilegge anche un file di prima senza musei (le mostre restavano al centro del comune)
+        senza_musei = os.path.exists(osm_p) and not any(o.get("tipo") in ("museum", "gallery")
+                                                         for o in json.load(open(osm_p, encoding="utf-8")))
+        if (not os.path.exists(osm_p) or senza_musei) and rete():
             try:
                 osm = [o for o in (riduci(x) for x in leggi_overpass(PROVINCIA_OSM.get(k, capo))) if o["nome"]]
                 json.dump(osm, open(osm_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

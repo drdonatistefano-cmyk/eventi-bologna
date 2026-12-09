@@ -82,6 +82,11 @@ def main():
     s = open(os.path.join(R, "scripts", "coordinate_luoghi.py"), encoding="utf-8").read()
     if "COORD_MINUTI" not in s or "def rete()" not in s:
         D.append("il programma delle coordinate non ha il tempo massimo")
+    ind = open(os.path.join(R, "scripts", "indirizzi_luoghi.py"), encoding="utf-8").read()
+    if 'nwr["tourism"~"^(museum|gallery)$"]' not in ind:
+        D.append("la lettura di OpenStreetMap non prende musei e gallerie (le mostre finiscono al centro del comune)")
+    if "( Capitale)?$" not in ind:
+        D.append("la lettura di OpenStreetMap non riconosce le province col nome lungo (Roma Capitale)")
     if "si scrive dopo ogni città" not in s:
         D.append("il programma delle coordinate scrive solo alla fine")
     accese = {C.TUTTE[k][0] for k in C.attive(R) if k in C.TUTTE}
