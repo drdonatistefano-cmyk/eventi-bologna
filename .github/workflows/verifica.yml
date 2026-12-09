@@ -84,6 +84,11 @@ jobs:
             forli-cesena
             firenze
             scorri
+      # 9/12/2026 (chat Dinners, autorizzata da Stefano a correggere la verifica): le città accese dall'8/12 (Rimini, Torino, Roma,
+      # Bari…) non erano nell'elenco qui sopra e il controllo delle città cadeva («città accesa senza la sua pagina»): da allora la
+      # verifica non faceva più il giro. Ora si prendono le cartelle di tutte le città di scripts/citta_cfg.py.
+      - name: Cartelle di tutte le città
+        run: git sparse-checkout add $(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(' '.join(sorted({v['cartella'] for v in C.CITTA.values() if v.get('cartella')})))")
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
