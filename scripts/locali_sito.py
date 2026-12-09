@@ -477,6 +477,20 @@ def comune_perimetro(nome, sigla):
     return al.get(k, "")
 
 
+_ITALIA = []
+
+
+def comuni_italia():
+    """Tutti i comuni italiani (dati/comuni_italia.json, elenco ISTAT), in minuscolo."""
+    if not _ITALIA:
+        try:
+            p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comuni_italia.json")
+            _ITALIA.append({k.lower() for k in json.load(open(p, encoding="utf-8"))["comuni"]})
+        except Exception:
+            _ITALIA.append(set())
+    return _ITALIA[0]
+
+
 def luogo_comune(sede, c):
     """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
     parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
@@ -487,10 +501,15 @@ def luogo_comune(sede, c):
     for x in reversed(parti):
         k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
         if k in comuni: com = comuni[k]; break
+    if not com and c.get("citta"):   # 9/12/2026: frazione nota (Montale, Valverde, Montecchio) prima del controllo «fuori»
+        for x in reversed(parti[1:]):
+            com = comune_perimetro(x, c["citta"]) or None
+            if com: break
     if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
         altri = set()
         for k in list(getattr(_CC, "CITTA", {})) + ["bo", "mi"]:
             if k != c.get("citta"): altri |= {x.lower() for x in comuni_di(k)}
+        altri |= comuni_italia()   # 9/12/2026: anche le province non nostre (Treviso nella pagina Veneto del Tacco di Bacco)
         altri -= set(comuni)
         if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
             return None, "FUORI"
