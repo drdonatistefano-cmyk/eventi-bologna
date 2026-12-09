@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Galleria d’Arte Moderna e Contemporanea|Arezzo":[43.4629,11.87817,"comune"],"Lo Scorpione|Arezzo":[43.4629,11.87817,"comune"],"Teatro Mecenate Arezzo|Arezzo":[43.45146,11.86169,"luogo"],"Teatro Tenda|Arezzo":[43.47402,11.85991,"luogo"]};
