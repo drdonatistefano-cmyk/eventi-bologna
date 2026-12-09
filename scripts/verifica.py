@@ -304,7 +304,7 @@ def vista_pagine():
               # 9/12/2026 18:22 (Stefano «pubblica»): guida classica cancellata dal sito; Metodo e Fonti sono pagine; inglese in Scorri
               ("Places, la vecchia /classica/ rimanda alla guida", B["places"] + "classica/", 'location.replace("/"'),
               ("Places, Metodo e regole", B["places"] + "metodo/", "Metodo e regole"), ("Places, Archivio delle fonti", B["places"] + "fonti/", 'id="srcq"'),
-              ("Places, inglese nella guida", B["places"], "ACH_EN_PIU"), ("Places, Sostenitori nella guida", B["places"], 'class="sostT"'),
+              ("Places, inglese nella guida", B["places"], "ACH_EN_PIU"), ("Places, Sostenitori nella guida", B["places"], '/sostenitori/'),
               ("Places, Chi siamo", B["places"] + "chi-siamo/", "Chi siamo"), ("Places, Privacy", B["places"] + "privacy/", "privacy"),
               ("Places, mappa del sito", B["places"] + "sitemap.xml", "<sitemap"), ("Places, robots", B["places"] + "robots.txt", "Sitemap"),
               # 15/11/2026: la guida come un'app (icona sulla schermata Home)
