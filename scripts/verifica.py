@@ -267,8 +267,12 @@ def vista_pagine():
     v = Vista("Pagine e disponibilità", "Le pagine principali rispondono, in fretta e con il contenuto giusto")
     # 4/12/2026 (Cobra): dal 3/12 08:00 achevents.com è lo Scorri (Stefano 3/12 07:28 «togli la vecchia»): i segni della
     # guida di prima (ach-guide__coll, mopen, mcom, F.id="nAf") davano 5 avvisi falsi; ora i segni dello Scorri. Il tasto
-    # WhatsApp (function waEv) resta: nello Scorri manca davvero. Places: 'nAm' ora tra apostrofi (m.id="nAm" c'è sempre).
-    pagine = [("Places", B["places"], "Ach"), ("Places, mappa", B["places"] + "filtri.html", "canvas"),
+    # WhatsApp (function waEv) resta: nello Scorri manca davvero. Places: dal 9/12 il segno di Scorri (ACH-RADICE-SCORRI),
+    # non più il riquadro nAm della guida classica.
+    pagine = [("Places", B["places"], "Ach"),
+              # 9/12/2026 (Stefano, chat Places): la vecchia pagina Mappa della guida classica (filtri.html) sparisce e rimanda
+              # alla Mappa di Scorri; qui basta che risponda con la pagina di Places (prima il canvas, dopo il rimando)
+              ("Places, pagina Mappa (filtri.html)", B["places"] + "filtri.html", "Ach's Places"),
               ("Places, Chi siamo", B["places"] + "chi-siamo/", "Chi siamo"), ("Places, Privacy", B["places"] + "privacy/", "privacy"),
               ("Places, mappa del sito", B["places"] + "sitemap.xml", "<sitemap"), ("Places, robots", B["places"] + "robots.txt", "Sitemap"),
               # 15/11/2026: la guida come un'app (icona sulla schermata Home)
@@ -291,7 +295,7 @@ def vista_pagine():
               # 24/11/2026: quarta guida Ach's Dishes (ex AchRecipes) e il suo bottone fra le guide di Events
               ("Dishes", "https://achdishes.com/", "Ach's Dishes"), ("Events, bottone Dishes fra le guide", B["events"], "guide/vai-dishes"),
               ("Events Milano, bottone Dishes fra le guide", B["events"] + "milano/", "guide/vai-dishes"),
-              ("Events, filtri nuovi", B["events"], 'id="filtri"'), ("Places, riquadro dei filtri che segue", B["places"], 'id="nAm"'), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'id="filtri"'),
+              ("Events, filtri nuovi", B["events"], 'id="filtri"'), ("Places, Scorri pagina principale", B["places"], "ACH-RADICE-SCORRI"), ("Places, tasto WhatsApp", B["places"], "function waPl("), ("Events Milano, filtri nuovi", B["events"] + "milano/", 'id="filtri"'),
               ("Dinners", B["dinners"], "Dinners"), ("Dinners, Chi siamo", B["dinners"] + "chi-siamo/", "Chi siamo"),
               ("Dinners, Privacy", B["dinners"] + "privacy/", "privacy"),
               ("Events Bologna", B["events"], "Events"), ("Events Milano", B["events"] + "milano/", "Events"),
@@ -775,7 +779,12 @@ def vista_automazioni():
 
 # ---------------------------------------------------------------- 6. funzioni (browser)
 PROVE = {
-    "places": {"url": B["places"], "pronto": "document.querySelectorAll('#grid > *').length>5", "schede": "#grid > *", "cerca": "duomo"},
+    # 9/12/2026 (chat Places): dal 3/12 la pagina principale è Scorri, che non ha #grid né il riquadro nAm della guida
+    # classica (le prove si fermavano a 60 s). In Scorri si cerca nella vista Cerca (pulsante in basso, campo #q,
+    # risultati .risultato); «pronto» vale per tutte le sue viste (e per la classica finché resta online).
+    "places": {"url": B["places"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #vista .ctile, #q, #grid > *')",
+               "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+               "schede": ".risultato", "cerca": "duomo", "riempi": "duomo"},
     # 9/12/2026: la guida classica non c'è più; la guida nuova cerca nella vista Cerca (#cerca=…), i risultati sono .risultato
     "dinners": {"url": B["dinners"] + "#cerca=osteria", "pronto": "document.querySelectorAll('#ris .risultato').length>1", "schede": "#ris .risultato", "cerca": "osteria", "riempi": "osteria"},
     "events": {"url": B["events"], "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
@@ -801,6 +810,9 @@ def vista_funzioni():
                     pg.goto(g["url"], timeout=60000)
                     pg.wait_for_function(g["pronto"], timeout=60000)
                     pg.wait_for_timeout(1500)
+                    if g.get("prima"):   # 9/12/2026: Places apre la vista Cerca prima di cercare
+                        pg.evaluate(g["prima"])
+                        pg.wait_for_function("!!document.querySelector('#q')", timeout=30000)
                     v.ok(f"{et}: la guida si carica")
                     sw = pg.evaluate("[document.documentElement.scrollWidth, innerWidth]")
                     v.se(sw[0] <= sw[1] + 2, f"{et}: niente esce dallo schermo in larghezza", f"contenuto {sw[0]} px su {sw[1]}", grave=False)
@@ -858,8 +870,11 @@ def vista_funzioni():
             v.se("bologna" in pg.evaluate("document.body.innerText.slice(0,6000)").lower(), "Places: il link a un comune apre quel comune (usato nelle lettere)", grave=False)
 
         def mappa():
-            pg.goto(B["places"] + "filtri.html", timeout=60000)
-            pg.wait_for_function("!!document.querySelector('canvas')", timeout=60000)
+            # 9/12/2026 (chat Places): la mappa è la vista Mappa di Scorri (la pagina filtri.html della classica sparisce)
+            pg.goto(B["places"], timeout=60000)
+            pg.wait_for_function(PROVE["places"]["pronto"], timeout=60000)
+            pg.click('nav.basso button[data-v="mappa"]', timeout=15000)
+            pg.wait_for_function("!!document.querySelector('#carta') && window.SCORRI && SCORRI.stato.vista==='mappa'", timeout=60000)
             v.ok("Places: la mappa si apre")
 
         def modulo():
