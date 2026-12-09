@@ -743,11 +743,12 @@ if(grande)return false;                               // nei teatri, nelle arene
 return BALLO2.test(s);                                // party, disco, elettronica nei locali
 }
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
-var GV=null,CAPO={"Bologna":"Bologna","Milano":"Milano","Firenze":"Firenze","Ferrara":"Ferrara","Ravenna":"Ravenna","Modena":"Modena","Forlì-Cesena":"Forlì"};
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};
+function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("/scorri/guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
-function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[CAPO[stato.citta]];
-if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:CAPO[stato.citta]};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
-function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,CAPO[stato.citta]);a.href=l.u;
+function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[capo(stato.citta)];
+if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:capo(stato.citta)};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
+function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,capo(stato.citta));a.href=l.u;
 a.title=(a.dataset.g==="p"?"Ach's Places: cosa vedere":"Ach's Dinners: dove mangiare")+(l.n?" a "+l.n:"")})}
 var RAW={},VERS={},COMPLETO={};
 function versioni(cart){if(VERS[cart])return Promise.resolve(VERS[cart]);window.ACH_VERSIONI=null;
@@ -879,7 +880,7 @@ function testaSale(x,d,n,dove){return '<div class="saleT"><b>'+(dove||"Dove lo d
 function orariTesto(s,d,a,pr,max){var o=orariSala(s,d);if(a){var f=o.filter(function(h){return h>=a});if(f.length)o=f}
 var v=max&&o.length>max?o.slice(0,max):o;return o.length?v.map(function(h){return h===pr?"<b>"+esc(h)+"</b>":esc(h)}).join('<i>·</i>')+(v.length<o.length?'<i>·</i><span class="altri">+'+(o.length-v.length)+"</span>":""):'<span class="altri">orari sul sito</span>'}
 function rigaCompatta(s,i,d,a){var pr=prossimaOra(s,d);
-return '<div class="salaC"><button class="salaN" data-s="'+i+'"><b>'+esc(s.luogo)+'</b>'+(s.citta&&s.citta!==CAPO[stato.citta]?"<small>"+esc(s.citta)+"</small>":"")+"</button>"+
+return '<div class="salaC"><button class="salaN" data-s="'+i+'"><b>'+esc(s.luogo)+'</b>'+(s.citta&&s.citta!==capo(stato.citta)?"<small>"+esc(s.citta)+"</small>":"")+"</button>"+
 (s.link?'<a class="salaBigl mini" href="'+esc(s.link)+'" target="_blank" rel="noopener" aria-label="Biglietti per '+esc(s.luogo)+'">'+IC.biglietti+"</a>":"<span></span>")+
 '<div class="salaT">'+orariTesto(s,d,a,pr)+"</div></div>"}
 function saleAnteprima(x){var d=giornoDi(x),n=x.sale.length,a=d===oggi?oraAdesso():"",k=n>6?5:n;

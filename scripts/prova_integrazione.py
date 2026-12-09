@@ -89,7 +89,9 @@ def main():
                 err.append(f"«Nella guida» delle pagine degli spettacoli: trovati {trovati} su {len(camp)}")
             note.append(f"«Nella guida» delle pagine degli spettacoli: {trovati} su {len(camp)} trovati nella ricerca")
             # 3. dalla pagina del luogo verso Places e Dinners
-            for c, citta in (("", "Bologna"), ("milano/", "Milano"), ("ferrara/", "Ferrara")):
+            # 9/12/2026: tutte le città accese (prima solo Bologna, Milano e Ferrara: Roma, Napoli… non si vedevano)
+            sys.path.insert(0, os.path.join(RADICE, "scripts")); import citta_cfg as _CC
+            for c, citta in [((_CC.TUTTE[k][1] + "/") if _CC.TUTTE[k][1] else "", {"fc": "Forlì"}.get(k, _CC.TUTTE[k][0])) for k in _CC.attive(RADICE)]:
                 pg.goto(B + c)
                 pg.wait_for_selector(".voce .vl", timeout=8000)
                 for g, dom in (("p", "achplaces.com/comune/"), ("d", "achdinners.com/citta/")):
@@ -101,7 +103,7 @@ def main():
                 for a in pg.evaluate("[...document.querySelectorAll('.ldintorni a')].map(a=>a.href)"):
                     if not (a in {v.get('p') for v in gv.values()} | {v.get('d') for v in gv.values()} | {"https://achplaces.com/", "https://achdinners.com/"}):
                         err.append(f"{citta}: «Nei dintorni» porta a una pagina che non è nelle mappe del sito: {a}")
-            note.append("Pagina del luogo e tondini: link verso Places e Dinners controllati (Bologna, Milano, Ferrara)")
+            note.append("Pagina del luogo e tondini: link verso Places e Dinners controllati in tutte le città accese")
             if e:
                 err.append(f"errori JavaScript: {e[:3]}")
             b.close()

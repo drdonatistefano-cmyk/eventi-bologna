@@ -821,11 +821,12 @@ function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\
 /* 3/12 00:16 (Stefano: «tutti i link con Places e Dinners gestiti e corretti»): guide_vicine.json (scripts/guide_vicine.py)
    dice, comune per comune, se esiste la pagina vera su Places (/comune/…) e su Dinners (/citta/…). Link solo a pagine che esistono;
    se il comune non ce l'ha, quella del capoluogo; se manca anche quella, la pagina principale della guida. */
-var GV=null,CAPO={"Bologna":"Bologna","Milano":"Milano","Firenze":"Firenze","Ferrara":"Ferrara","Ravenna":"Ravenna","Modena":"Modena","Forlì-Cesena":"Forlì"};
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
+function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
-function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[CAPO[stato.citta]];
-  if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:CAPO[stato.citta]};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
-function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,CAPO[stato.citta]);a.href=l.u;
+function linkGuida(g,comune){var c=(GV||{})[comune],k=(GV||{})[capo(stato.citta)];
+  if(c&&c[g])return {u:c[g],n:comune};if(k&&k[g])return {u:k[g],n:capo(stato.citta)};return {u:g==="p"?"https://achplaces.com/":"https://achdinners.com/",n:""}}
+function tondiniGuide(){document.querySelectorAll(".tondo[data-g]").forEach(function(a){var l=linkGuida(a.dataset.g,capo(stato.citta));a.href=l.u;
   a.title=(a.dataset.g==="p"?"Ach's Places: cosa vedere":"Ach's Dinners: dove mangiare")+(l.n?" a "+l.n:"")})}
 /* 3/12/2026 09:08 (Stefano: «velocizza l'applicazione»):
    - i file dei dati si chiedono con la loro impronta (versioni.js: ?h=…): il telefono li tiene in memoria (sw.js) e alla
@@ -984,7 +985,7 @@ function testaSale(x,d,n,dove){return '<div class="saleT"><b>'+(dove||"Dove lo d
 function orariTesto(s,d,a,pr,max){var o=orariSala(s,d);if(a){var f=o.filter(function(h){return h>=a});if(f.length)o=f}
   var v=max&&o.length>max?o.slice(0,max):o;return o.length?v.map(function(h){return h===pr?"<b>"+esc(h)+"</b>":esc(h)}).join('<i>·</i>')+(v.length<o.length?'<i>·</i><span class="altri">+'+(o.length-v.length)+"</span>":""):'<span class="altri">orari sul sito</span>'}
 function rigaCompatta(s,i,d,a){var pr=prossimaOra(s,d);
-  return '<div class="salaC"><button class="salaN" data-s="'+i+'"><b>'+esc(s.luogo)+'</b>'+(s.citta&&s.citta!==CAPO[stato.citta]?"<small>"+esc(s.citta)+"</small>":"")+"</button>"+
+  return '<div class="salaC"><button class="salaN" data-s="'+i+'"><b>'+esc(s.luogo)+'</b>'+(s.citta&&s.citta!==capo(stato.citta)?"<small>"+esc(s.citta)+"</small>":"")+"</button>"+
     (s.link?'<a class="salaBigl mini" href="'+esc(s.link)+'" target="_blank" rel="noopener" aria-label="Biglietti per '+esc(s.luogo)+'">'+IC.biglietti+"</a>":"<span></span>")+
     '<div class="salaT">'+orariTesto(s,d,a,pr)+"</div></div>"}
 function saleAnteprima(x){var d=giornoDi(x),n=x.sale.length,a=d===oggi?oraAdesso():"",k=n>6?5:n;
