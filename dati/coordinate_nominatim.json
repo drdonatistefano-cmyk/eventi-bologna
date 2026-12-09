@@ -17570,7 +17570,10 @@
 "S2|Via Torino|32|Riccione": "2026-12-09",
 "Via Giuseppe Petroni 127, Bari": "2026-12-09",
 "Via Giuseppe Petroni, Bari": "2026-12-09",
-"S2|Via Giuseppe Petroni|127|Bari": "2026-12-09"
+"S2|Via Giuseppe Petroni|127|Bari": "2026-12-09",
+"Via Giuseppe Gioachino Belli 6, Parma": "2026-12-09",
+"Via Giuseppe Gioachino Belli, Parma": "2026-12-09",
+"S2|Via Giuseppe Gioachino Belli|6|Parma": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -37231,5 +37234,391 @@
 "W|Auditorium Pandurera|Ferrara": [],
 "W|Agriturismo Prato Pozzo Argenta|Argenta": [],
 "W|Centro Culturale Mercato|Argenta": [],
-"W|Centro Documentazione Donna via Terranuova 12/b|Ferrara": []
+"W|Centro Documentazione Donna via Terranuova 12/b|Ferrara": [],
+"Via Columbia 1, Roma": [
+{
+"lat": 41.8525221,
+"lon": 12.6208835,
+"tipo": "university",
+"nome": "Macroarea di Lettere e Filosofia – Università di Roma Tor Vergata",
+"classe": "amenity",
+"comune": "Roma"
+},
+{
+"lat": 41.8525786,
+"lon": 12.6207773,
+"tipo": "university",
+"nome": "Edificio A – Didattica",
+"classe": "amenity",
+"comune": "Roma"
+},
+{
+"lat": 41.8517602,
+"lon": 12.6214486,
+"tipo": "university",
+"nome": "Edificio B – Ricerca",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"Via Columbia, Roma": [
+{
+"lat": 41.8511717,
+"lon": 12.6219646,
+"tipo": "residential",
+"nome": "Via Columbia",
+"classe": "highway",
+"comune": "Roma"
+},
+{
+"lat": 41.8555848,
+"lon": 12.616971,
+"tipo": "residential",
+"nome": "Via Columbia",
+"classe": "highway",
+"comune": "Roma"
+}
+],
+"S2|Via Columbia|1|Roma": [
+{
+"lat": 41.8525221,
+"lon": 12.6208835,
+"classe": "amenity",
+"nome": "Macroarea di Lettere e Filosofia – Università di Roma Tor Vergata",
+"comuni": {
+"suburb": "Tor Vergata",
+"village": "Villaggio Breda",
+"city": "Roma"
+}
+},
+{
+"lat": 41.8525786,
+"lon": 12.6207773,
+"classe": "amenity",
+"nome": "Edificio A – Didattica",
+"comuni": {
+"suburb": "Tor Vergata",
+"village": "Villaggio Breda",
+"city": "Roma"
+}
+},
+{
+"lat": 41.8517602,
+"lon": 12.6214486,
+"classe": "amenity",
+"nome": "Edificio B – Ricerca",
+"comuni": {
+"suburb": "Tor Vergata",
+"village": "Villaggio Breda",
+"city": "Roma"
+}
+}
+],
+"Via Edmondo Fondi, Velletri": [
+{
+"lat": 41.6877761,
+"lon": 12.7779817,
+"tipo": "residential",
+"nome": "Via Edmondo Fondi",
+"classe": "highway",
+"comune": "Velletri"
+},
+{
+"lat": 41.6878644,
+"lon": 12.7776777,
+"tipo": "steps",
+"nome": "Via Edmondo Fondi",
+"classe": "highway",
+"comune": "Velletri"
+}
+],
+"Via Giorgio Scalia 53, Roma": [
+{
+"lat": 41.9070885,
+"lon": 12.4456701,
+"tipo": "residential",
+"nome": "Via Giorgio Scalia",
+"classe": "highway",
+"comune": "Roma"
+}
+],
+"Viale Asia, Roma": [
+{
+"lat": 41.8314668,
+"lon": 12.471926,
+"tipo": "residential",
+"nome": "Viale Asia",
+"classe": "highway",
+"comune": "Roma"
+}
+],
+"Via Prenestina 230, Roma": [
+{
+"lat": 41.8921748,
+"lon": 12.5391673,
+"tipo": "house",
+"nome": "230",
+"classe": "place",
+"comune": "Roma"
+}
+],
+"Via Nizza 280, Torino": [
+{
+"lat": 45.0304702,
+"lon": 7.6668303,
+"tipo": "bank",
+"nome": "Officine Formative di Intesa Sanpaolo",
+"classe": "amenity",
+"comune": "Torino"
+}
+],
+"Strada Mongina 9, Moncalieri": [
+{
+"lat": 44.9990291,
+"lon": 7.6679291,
+"tipo": "residential",
+"nome": "Strada Mongina",
+"classe": "highway",
+"comune": "Moncalieri"
+}
+],
+"Lungo Dora Firenze 131, Torino": [
+{
+"lat": 45.0748563,
+"lon": 7.6985104,
+"tipo": "cafe",
+"nome": "Bowie",
+"classe": "amenity",
+"comune": "Torino"
+}
+],
+"Via Vincenzo Monti 7, Verona": [
+{
+"lat": 45.4355818,
+"lon": 11.0412579,
+"tipo": "house",
+"nome": "7",
+"classe": "place",
+"comune": "Verona"
+}
+],
+"Via Abramo Massalongo 2, Verona": [
+{
+"lat": 45.4452569,
+"lon": 10.9989845,
+"tipo": "house",
+"nome": "2",
+"classe": "place",
+"comune": "Verona"
+}
+],
+"Via XXIV Maggio 60, San Giovanni Lupatoto": [
+{
+"lat": 45.3740414,
+"lon": 11.0411332,
+"tipo": "nightclub",
+"nome": "Damage Inc.",
+"classe": "amenity",
+"comune": "San Giovanni Lupatoto"
+},
+{
+"lat": 45.3740763,
+"lon": 11.0411084,
+"tipo": "house",
+"nome": "60",
+"classe": "place",
+"comune": "San Giovanni Lupatoto"
+}
+],
+"Piazza del Popolo 23, San Martino Buon Albergo": [
+{
+"lat": 45.4225186,
+"lon": 11.0931476,
+"tipo": "residential",
+"nome": "Piazza del Popolo",
+"classe": "highway",
+"comune": "San Martino Buon Albergo"
+}
+],
+"San Martino Buon Albergo, provincia di Verona": [
+{
+"lat": 45.4275708,
+"lon": 11.0958165,
+"tipo": "administrative",
+"nome": "San Martino Buon Albergo",
+"classe": "boundary",
+"comune": "San Martino Buon Albergo"
+},
+{
+"lat": 45.4233324,
+"lon": 11.093442,
+"tipo": "town",
+"nome": "San Martino Buon Albergo",
+"classe": "place",
+"comune": "San Martino Buon Albergo"
+}
+],
+"Via Giovanni Giussani, Nova Milanese": [
+{
+"lat": 45.5879127,
+"lon": 9.2010341,
+"tipo": "residential",
+"nome": "Via Giovanni Giussani",
+"classe": "highway",
+"comune": "Nova Milanese"
+},
+{
+"lat": 45.5888281,
+"lon": 9.2009598,
+"tipo": "footway",
+"nome": "Via Giovanni Giussani",
+"classe": "highway",
+"comune": "Nova Milanese"
+}
+],
+"Nova Milanese, provincia di Milano": [
+{
+"lat": 45.5767392,
+"lon": 9.2130074,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Cinisello Balsamo"
+},
+{
+"lat": 45.5799388,
+"lon": 9.1753673,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+},
+{
+"lat": 45.5790873,
+"lon": 9.1756139,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+}
+],
+"Nova Milanese, città metropolitana di Milano": [
+{
+"lat": 45.5766135,
+"lon": 9.2079947,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Cinisello Balsamo"
+},
+{
+"lat": 45.5799388,
+"lon": 9.1753673,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+},
+{
+"lat": 45.5790873,
+"lon": 9.1756139,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+}
+],
+"Nova Milanese, Milano": [
+{
+"lat": 45.5767392,
+"lon": 9.2130074,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Cinisello Balsamo"
+},
+{
+"lat": 45.5799388,
+"lon": 9.1753673,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+},
+{
+"lat": 45.5790873,
+"lon": 9.1756139,
+"tipo": "motorway_junction",
+"nome": "Nova Milanese",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+}
+],
+"Nova Milanese, Italia": [
+{
+"lat": 45.5892742,
+"lon": 9.2003917,
+"tipo": "administrative",
+"nome": "Nova Milanese",
+"classe": "boundary",
+"comune": "Nova Milanese"
+}
+],
+"Via Eustachio Degola 4, Genova": [
+{
+"lat": 44.4137188,
+"lon": 8.8865629,
+"tipo": "secondary",
+"nome": "Via Eustachio Degola",
+"classe": "highway",
+"comune": "Genova"
+},
+{
+"lat": 44.4138583,
+"lon": 8.8852426,
+"tipo": "residential",
+"nome": "Via Eustachio Degola",
+"classe": "highway",
+"comune": "Genova"
+}
+],
+"Corso Italia 7, Genova": [
+{
+"lat": 44.3171127,
+"lon": 9.3187564,
+"tipo": "house",
+"nome": "7",
+"classe": "place",
+"comune": "Chiavari"
+},
+{
+"lat": 44.3914268,
+"lon": 8.9560019,
+"tipo": "restaurant",
+"nome": "Il Veliero",
+"classe": "amenity",
+"comune": "Genova"
+}
+],
+"Via Pietro Giardini 255, Modena": [
+{
+"lat": 44.640381,
+"lon": 10.9112682,
+"tipo": "house",
+"nome": "255",
+"classe": "place",
+"comune": "Modena"
+},
+{
+"lat": 44.3071565,
+"lon": 10.7320272,
+"tipo": "house",
+"nome": "255",
+"classe": "place",
+"comune": "Vaglio"
+}
+],
+"Via Giuseppe Gioachino Belli 6, Parma": [],
+"Via Giuseppe Gioachino Belli, Parma": [],
+"S2|Via Giuseppe Gioachino Belli|6|Parma": []
 }
