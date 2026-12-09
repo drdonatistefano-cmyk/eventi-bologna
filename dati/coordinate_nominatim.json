@@ -17539,7 +17539,10 @@
 "Sinatra Club, Ferrara": "2026-12-09",
 "Cinema Teatro San Benedetto, Ferrara": "2026-12-09",
 "Teatro comunale Giuseppe Borgatti, Cento": "2026-12-09",
-"Cinema Teatro Don Zucchini, Cento": "2026-12-09"
+"Cinema Teatro Don Zucchini, Cento": "2026-12-09",
+"Cercola, provincia di Napoli": "2026-12-09",
+"San Giorgio a Cremano, provincia di Napoli": "2026-12-09",
+"Casagiove, città metropolitana di Napoli": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -34016,24 +34019,569 @@
 "comune": "Comacchio"
 }
 ],
-"Blah Blah, Torino": [
+"Via La Strada 6, Rimini": [
 {
-"lat": 45.0688347,
-"lon": 7.689471,
-"tipo": "bar",
-"nome": "Blah Blah",
+"lat": 44.0649029,
+"lon": 12.5846628,
+"tipo": "pub",
+"nome": "Bounty",
 "classe": "amenity",
-"comune": "Torino"
+"comune": "Rimini"
 }
 ],
-"Biblioteca Centrale di Torino, Torino": [
+"Via Ausa 99, Coriano": [
 {
-"lat": 45.0488678,
-"lon": 7.68178,
-"tipo": "library",
-"nome": "Biblioteca Centrale di Torino",
+"lat": 43.9886914,
+"lon": 12.5293565,
+"tipo": "house",
+"nome": "99",
+"classe": "place",
+"comune": "Cerasolo"
+}
+],
+"Via Ausa, Coriano": [
+{
+"lat": 43.9897158,
+"lon": 12.5182476,
+"tipo": "primary",
+"nome": "Via Ausa",
+"classe": "highway",
+"comune": "Cerasolo"
+},
+{
+"lat": 43.9908755,
+"lon": 12.5143507,
+"tipo": "primary",
+"nome": "Via Ausa",
+"classe": "highway",
+"comune": "Cerasolo"
+},
+{
+"lat": 43.9914165,
+"lon": 12.5134603,
+"tipo": "primary",
+"nome": "Via Ausa",
+"classe": "highway",
+"comune": "Rimini"
+}
+],
+"S2|Via Ausa|99|Coriano": [
+{
+"lat": 43.9886914,
+"lon": 12.5293565,
+"classe": "place",
+"nome": "",
+"comuni": {
+"hamlet": "Cerasolo Ausa",
+"village": "Cerasolo"
+}
+}
+],
+"Via Emilia 3009, Santarcangelo di Romagna": [
+{
+"lat": 44.0671266,
+"lon": 12.4396456,
+"tipo": "restaurant",
+"nome": "Biopizza",
 "classe": "amenity",
-"comune": "Torino"
+"comune": "Santarcangelo di Romagna"
+},
+{
+"lat": 44.0670195,
+"lon": 12.4393881,
+"tipo": "house",
+"nome": "3009",
+"classe": "place",
+"comune": "Santarcangelo di Romagna"
+}
+],
+"Piazzetta San Martino 8, Rimini": [
+{
+"lat": 44.0615898,
+"lon": 12.5651099,
+"tipo": "cafe",
+"nome": "Circus",
+"classe": "amenity",
+"comune": "Rimini"
+}
+],
+"Via Roma 30, Poggio Torriana": [
+{
+"lat": 44.0275803,
+"lon": 12.4073427,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Poggio Berni"
+},
+{
+"lat": 43.984031,
+"lon": 12.3866964,
+"tipo": "tertiary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Torriana"
+},
+{
+"lat": 43.9849763,
+"lon": 12.3855101,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Torriana"
+}
+],
+"Via Roma, Poggio Torriana": [
+{
+"lat": 44.0275803,
+"lon": 12.4073427,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Poggio Berni"
+},
+{
+"lat": 43.984031,
+"lon": 12.3866964,
+"tipo": "tertiary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Torriana"
+},
+{
+"lat": 43.9849763,
+"lon": 12.3855101,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Torriana"
+}
+],
+"S2|Via Roma|30|Poggio Torriana": [
+{
+"lat": 44.0275803,
+"lon": 12.4073427,
+"classe": "highway",
+"nome": "Via Roma",
+"comuni": {
+"village": "Poggio Berni",
+"municipality": "Poggio Torriana"
+}
+},
+{
+"lat": 43.984031,
+"lon": 12.3866964,
+"classe": "highway",
+"nome": "Via Roma",
+"comuni": {
+"suburb": "Torriana",
+"village": "Torriana",
+"municipality": "Poggio Torriana"
+}
+},
+{
+"lat": 43.9849763,
+"lon": 12.3855101,
+"classe": "highway",
+"nome": "Via Roma",
+"comuni": {
+"suburb": "Torriana",
+"village": "Torriana",
+"municipality": "Poggio Torriana"
+}
+}
+],
+"Via Bastioni Settentrionali 12, Rimini": [
+{
+"lat": 44.0637961,
+"lon": 12.5652212,
+"tipo": "tertiary",
+"nome": "Via Bastioni Settentrionali",
+"classe": "highway",
+"comune": "Rimini"
+},
+{
+"lat": 44.064166,
+"lon": 12.5679112,
+"tipo": "residential",
+"nome": "Via Bastioni Settentrionali",
+"classe": "highway",
+"comune": "Rimini"
+}
+],
+"Via Arsiano 9, Misano Adriatico": [
+{
+"lat": 43.9513427,
+"lon": 12.6461215,
+"tipo": "house",
+"nome": "9",
+"classe": "place",
+"comune": "Misano Adriatico"
+}
+],
+"Via Feleto 15, Rimini": [
+{
+"lat": 44.0141393,
+"lon": 12.5911694,
+"tipo": "house",
+"nome": "15",
+"classe": "place",
+"comune": "Rimini"
+}
+],
+"Piazzetta Teatini, Rimini": [
+{
+"lat": 44.0604104,
+"lon": 12.5698751,
+"tipo": "service",
+"nome": "Piazzetta Teatini",
+"classe": "highway",
+"comune": "Rimini"
+}
+],
+"Piazza Municipio 1, Napoli": [
+{
+"lat": 40.9148194,
+"lon": 14.3511247,
+"tipo": "townhall",
+"nome": "Casalnuovo di Napoli",
+"classe": "amenity",
+"comune": "Casalnuovo di Napoli"
+}
+],
+"Piazza Municipio, Napoli": [
+{
+"lat": 40.8396081,
+"lon": 14.2527749,
+"tipo": "pedestrian",
+"nome": "Piazza Municipio",
+"classe": "highway",
+"comune": "Napoli"
+},
+{
+"lat": 40.9285886,
+"lon": 14.2009507,
+"tipo": "square",
+"nome": "Piazza Municipio",
+"classe": "place",
+"comune": "Giugliano in Campania"
+},
+{
+"lat": 40.9070594,
+"lon": 14.392583,
+"tipo": "square",
+"nome": "Piazza Municipio",
+"classe": "place",
+"comune": "Pomigliano d'Arco"
+}
+],
+"Viale Giovanni Boccaccio 9, Cercola": [
+{
+"lat": 40.8537497,
+"lon": 14.3646508,
+"tipo": "yes",
+"nome": "Basic Club",
+"classe": "building",
+"comune": "Cercola"
+}
+],
+"Cercola, provincia di Napoli": [],
+"Cercola, città metropolitana di Napoli": [
+{
+"lat": 40.8600227,
+"lon": 14.3589664,
+"tipo": "administrative",
+"nome": "Cercola",
+"classe": "boundary",
+"comune": "Cercola"
+}
+],
+"Via Campana 233, Pozzuoli": [
+{
+"lat": 40.8554736,
+"lon": 14.1199995,
+"tipo": "tertiary",
+"nome": "Via Campana",
+"classe": "highway",
+"comune": "Pozzuoli"
+},
+{
+"lat": 40.8390039,
+"lon": 14.117762,
+"tipo": "residential",
+"nome": "Via Campana",
+"classe": "highway",
+"comune": "Pozzuoli"
+}
+],
+"Via Palmiro Togliatti 70, San Giorgio a Cremano": [
+{
+"lat": 40.8352828,
+"lon": 14.3486977,
+"tipo": "tertiary",
+"nome": "Via Palmiro Togliatti",
+"classe": "highway",
+"comune": "San Giorgio a Cremano"
+},
+{
+"lat": 40.8361193,
+"lon": 14.3550327,
+"tipo": "tertiary",
+"nome": "Via Palmiro Togliatti",
+"classe": "highway",
+"comune": "Ercolano"
+}
+],
+"San Giorgio a Cremano, provincia di Napoli": [],
+"San Giorgio a Cremano, città metropolitana di Napoli": [
+{
+"lat": 40.8292962,
+"lon": 14.3341677,
+"tipo": "administrative",
+"nome": "San Giorgio a Cremano",
+"classe": "boundary",
+"comune": "San Giorgio a Cremano"
+}
+],
+"Via Volturno, Casagiove": [
+{
+"lat": 41.0792506,
+"lon": 14.3136841,
+"tipo": "residential",
+"nome": "Via Volturno",
+"classe": "highway",
+"comune": "Casagiove"
+}
+],
+"Casagiove, provincia di Napoli": [
+{
+"lat": 41.0750189,
+"lon": 14.3110287,
+"tipo": "residential",
+"nome": "Via Napoli",
+"classe": "highway",
+"comune": "Casagiove"
+}
+],
+"Casagiove, città metropolitana di Napoli": [],
+"Casagiove, Napoli": [
+{
+"lat": 41.0750189,
+"lon": 14.3110287,
+"tipo": "residential",
+"nome": "Via Napoli",
+"classe": "highway",
+"comune": "Casagiove"
+}
+],
+"Casagiove, Italia": [
+{
+"lat": 41.074715,
+"lon": 14.307729,
+"tipo": "administrative",
+"nome": "Casagiove",
+"classe": "boundary",
+"comune": "Casagiove"
+}
+],
+"Via Roma 55, Portici": [
+{
+"lat": 40.8169653,
+"lon": 14.3348283,
+"tipo": "residential",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Portici"
+},
+{
+"lat": 45.971242,
+"lon": 9.6489221,
+"tipo": "secondary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Olmo al Brembo"
+},
+{
+"lat": 45.9693428,
+"lon": 9.6487515,
+"tipo": "secondary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Olmo al Brembo"
+}
+],
+"Piazza San Domenico Maggiore 3, Napoli": [
+{
+"lat": 40.8483321,
+"lon": 14.2545525,
+"tipo": "house",
+"nome": "3",
+"classe": "place",
+"comune": "Napoli"
+}
+],
+"Via Principe di Sannicandro 32, Napoli": [
+{
+"lat": 40.8289427,
+"lon": 14.3175049,
+"tipo": "residential",
+"nome": "Via Principe di Sannicandro",
+"classe": "highway",
+"comune": "Napoli"
+}
+],
+"Via Antiniana 2, Pozzuoli": [
+{
+"lat": 40.829114,
+"lon": 14.1569538,
+"tipo": "car",
+"nome": "Scala",
+"classe": "shop",
+"comune": "Pozzuoli"
+},
+{
+"lat": 40.8281289,
+"lon": 14.1535891,
+"tipo": "educational_institution",
+"nome": "CAMP Academy",
+"classe": "office",
+"comune": "Pozzuoli"
+},
+{
+"lat": 40.8285171,
+"lon": 14.1561213,
+"tipo": "car_repair",
+"nome": "Sport Car Service (Centro Porsche Napoli)",
+"classe": "shop",
+"comune": "Pozzuoli"
+}
+],
+"Via Eduardo Scarfoglio 7, Napoli": [
+{
+"lat": 40.8300933,
+"lon": 14.1619862,
+"tipo": "tertiary",
+"nome": "Via Eduardo Scarfoglio",
+"classe": "highway",
+"comune": "Napoli"
+}
+],
+"Via Giuseppe Mazzini 71, Caserta": [
+{
+"lat": 41.0745157,
+"lon": 14.3311247,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Caserta",
+"classe": "amenity",
+"comune": "Caserta"
+}
+],
+"Caserta, provincia di Napoli": [
+{
+"lat": 40.9929234,
+"lon": 14.4092698,
+"tipo": "motorway",
+"nome": "Autostrada Caserta-Salerno",
+"classe": "highway",
+"comune": "Acerra"
+},
+{
+"lat": 40.8147569,
+"lon": 14.5893653,
+"tipo": "motorway",
+"nome": "Autostrada A30 Caserta-Salerno",
+"classe": "highway",
+"comune": "Striano"
+},
+{
+"lat": 40.9820404,
+"lon": 14.4160132,
+"tipo": "motorway",
+"nome": "Autostrada Caserta-Salerno",
+"classe": "highway",
+"comune": "Acerra"
+}
+],
+"Caserta, città metropolitana di Napoli": [
+{
+"lat": 40.9409132,
+"lon": 14.1877536,
+"tipo": "motorway_junction",
+"nome": "Caserta",
+"classe": "highway",
+"comune": "Giugliano in Campania"
+},
+{
+"lat": 40.9417929,
+"lon": 14.1930826,
+"tipo": "motorway_junction",
+"nome": "Caserta",
+"classe": "highway",
+"comune": "Giugliano in Campania"
+},
+{
+"lat": 40.978812,
+"lon": 14.4207539,
+"tipo": "motorway",
+"nome": "Autostrada A30 Caserta-Salerno",
+"classe": "highway",
+"comune": "Acerra"
+}
+],
+"Caserta, Italia": [
+{
+"lat": 41.2035193,
+"lon": 14.1168624,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": ""
+},
+{
+"lat": 41.0720517,
+"lon": 14.3312907,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+}
+],
+"Via Giuseppe Mazzini, Caserta": [
+{
+"lat": 41.073599,
+"lon": 14.3313182,
+"tipo": "residential",
+"nome": "Via Giuseppe Mazzini",
+"classe": "highway",
+"comune": "Caserta"
+},
+{
+"lat": 41.0721546,
+"lon": 14.3312912,
+"tipo": "residential",
+"nome": "Via Giuseppe Mazzini",
+"classe": "highway",
+"comune": "Caserta"
+},
+{
+"lat": 40.9699157,
+"lon": 14.1944971,
+"tipo": "residential",
+"nome": "Via Giuseppe Mazzini",
+"classe": "highway",
+"comune": "Lusciano"
+}
+],
+"S2|Via Giuseppe Mazzini|71|Caserta": [
+{
+"lat": 41.0745157,
+"lon": 14.3311247,
+"classe": "amenity",
+"nome": "Teatro Comunale di Caserta",
+"comuni": {
+"suburb": "Aldifreda",
+"city": "Caserta"
+}
 }
 ]
 }
