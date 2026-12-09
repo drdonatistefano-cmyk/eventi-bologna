@@ -52,7 +52,8 @@ def main():
             pg.on("pageerror", lambda x: e.append(str(x)))
             # 1. «Eventi qui» di Places
             if os.path.isfile(eq):
-                voci = sorted({(c, n, "m" if a >= s else "s") for v in json.load(open(eq, encoding="utf-8")).values() for c, n, a, s in v})
+                # 9/12/2026: voce [cartella, luogo, mostre, altri, sezione principale] (visite guidate comprese); le vecchie voci a 4
+                voci = sorted({(x[0], x[1], "m" if x[2] >= x[3] else (x[4] if len(x) > 4 else "s")) for v in json.load(open(eq, encoding="utf-8")).values() for x in v})
                 luogo = ricerca = 0
                 for c, n, m in voci:
                     pg.goto(B + (c + "/" if c else "") + "?luogo=" + urllib.parse.quote(n) + "&modo=" + m)

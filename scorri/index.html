@@ -932,7 +932,7 @@ function unisciSale(raw){var m={},out=[];(raw||[]).forEach(function(s){var k=chi
 function normalizza(k,raw,citta){
   var l=[];
   if(k==="m")raw.forEach(function(m){var gr=/gratu|libero/i.test(m.ingresso||"");l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,
-    genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
+    genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",haBigl:!!m.biglietti,sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
     f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k),luogo:m.sede,ingresso:gr?"Ingresso gratuito":(m.ingresso?"A pagamento":"")}})});
   else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
     if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
@@ -946,7 +946,7 @@ function normalizza(k,raw,citta){
   else raw.forEach(function(e0){var dt=e0.date&&typeof e0.date==="object"?Object.keys(e0.date).sort():[];
     (dt.length?dt.map(function(g){return Object.assign({},e0,{data:g,fino:g,ora:e0.date[g]||e0.ora})}):[e0]).forEach(function(e){
     var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Serate"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
-    genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
+    genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",haBigl:!!e.biglietti,scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
     nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
     f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})})});
   return accorcia(l);
@@ -1323,7 +1323,7 @@ function carta(x){
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
    (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Info":"Biglietti")+'</span></a>':"")+
+   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+((x.sez==="m"||x.sez==="i"||x.sez==="v")&&!x.haBigl?"Info":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
@@ -1756,7 +1756,7 @@ prepara(stato.citta).then(function(){
   if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
   var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");
   function ceLuogo(){var c=D[stato.citta];return SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})})}
-  if(lq){if(mq==="m"||mq==="s"||mq==="k")stato.sez=mq;
+  if(lq){if(/^[skimvcp]$/.test(mq||""))stato.sez=mq;   /* 9/12/2026: anche visite (v), incontri (i), cinema (c), sport (p) dal pulsante «Eventi qui» di Places */
     if(ceLuogo()){tutto();altezzaTestata();apriLuogo(lq);return}
     if(!COMPLETO[stato.citta]){completo(stato.citta).then(function(){if(ceLuogo()){apriLuogo(lq)}else{stato.vista="cerca";stato.q=lq;tutto()}});tutto();altezzaTestata();return}
     cq=cq||lq}

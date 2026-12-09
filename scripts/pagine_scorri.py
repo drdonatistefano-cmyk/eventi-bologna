@@ -116,6 +116,14 @@ def main():
         if cartella and not os.path.isdir(os.path.join(RADICE, cartella)):
             continue
         scritte.append(pagina(modello, dict(c, nome=nome), cartella, k in accese, elenco))
+    # 9/12/2026 (Stefano: link con Places «per tutte le province»): l'elenco pubblico delle città accese con la loro cartella,
+    # letto da Ach's Places (sorgenti/eventi_qui.py) per il pulsante «Eventi qui»: una provincia accesa qui compare da sola là.
+    pub = {"nota": "Città accese di Ach's Events: sigla -> [nome, cartella] (\"\" = Bologna, la radice). Scritto da scripts/pagine_scorri.py.",
+           "citta": {k: [CC.TUTTE[k][0], CC.TUTTE[k][1]] for k in accese if k in CC.TUTTE}}
+    f = os.path.join(RADICE, "dati", "citta_pubbliche.json")
+    try: prima = json.load(open(f, encoding="utf-8"))
+    except (OSError, ValueError): prima = None
+    if prima != pub: json.dump(pub, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"pagine_scorri: {len(scritte)} pagine: " + ", ".join(os.path.relpath(p, RADICE) for p in scritte))
     return 0
 
