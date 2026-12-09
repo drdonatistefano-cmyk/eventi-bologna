@@ -4,11 +4,12 @@
  "iso": "IT-TN",
  "data": "2026-12-09",
  "fonti": {
-  "comune esatto": 120,
+  "comune esatto": 280,
   "osm": 427,
   "istat": 166,
-  "wikidata": 655,
-  "mymovies": 8
+  "wikidata": 684,
+  "mymovies": 0,
+  "a mano": 3
  },
  "errori": [],
  "localita": {
@@ -1580,7 +1581,10 @@
    "Lusérn - Luserna",
    "Palù del Fersina - Palai en Bersntol",
    "San Giovanni di Fassa - Sèn Jan"
-  ]
+  ],
+  "perimetro": 166,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
  },
  "comuni_osm": [
   "Ala",
@@ -1757,150 +1761,7 @@
   "Palù del Fersina - Palai en Bersntol": "Palù del Fersina",
   "San Giovanni di Fassa - Sèn Jan": "San Giovanni di Fassa"
  },
- "sonde": {
-  "mymovies": "trento",
-  "movieplayer": "trento",
-  "arte": "trento"
- },
  "luoghi": [
-  {
-   "nome": "Centro Scolastico",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Borgo Valsugana",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/trento/borgovalsugana/20339/",
-   "film_oggi": 1,
-   "indirizzo": "Via XXIV Maggio, 7 - Borgo Valsugana (Trento)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Teatro Cles",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Cles",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/trento/cles/6401/",
-   "film_oggi": 1,
-   "indirizzo": "Via del Lavatoio, 4 - Cles (Trento)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Auditorium Comunale",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Lavis",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/trento/lavis/20623/",
-   "film_oggi": 1,
-   "indirizzo": "Via Fabio Filzi, 21 - Lavis (Trento)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Comunale",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Tione di Trento",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/trento/tioneditrento/20344/",
-   "film_oggi": 1,
-   "indirizzo": "Via Roma, 4/b - Tione di Trento (Trento)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multisala Gustavo Modena",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/72225589",
-   "comune": "Trento",
-   "lat": 46.0667133,
-   "lon": 11.1255245,
-   "sito": "http://www.cineworld.info",
-   "mymovies": "https://www.mymovies.it/cinema/trento/5571/",
-   "film_oggi": 8,
-   "indirizzo": "Via San Francesco D'Assisi, 8/a - Trento",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Supercinema Vittoria",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/269184853",
-   "comune": "Trento",
-   "lat": 46.0698347,
-   "lon": 11.1240549,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/trento/5569/",
-   "film_oggi": 2,
-   "indirizzo": "Via Manci, 72 - Trento",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Teatro",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Trento",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/trento/villazzano/23243/",
-   "film_oggi": 1,
-   "indirizzo": "Via Umberto Giordano, 6 - Villazzano (Trento)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2517370249",
-   "comune": "Ala",
-   "lat": 45.7566501,
-   "lon": 11.005622,
-   "sito": "https://www.comune.ala.tn.it/Aree-tematiche/Biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
   {
    "nome": "Biblioteche della Paganella",
    "cat": "biblioteca",
@@ -1912,54 +1773,6 @@
    "lat": 46.1638389,
    "lon": 11.0032301,
    "sito": "https://www.bibliopaganella.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Sovracomunale \"L.A.C\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/697205441",
-   "comune": "Baselga di Piné",
-   "lat": 46.1332336,
-   "lon": 11.2507344,
-   "sito": "https://www.comune.baselgadipine.tn.it/Amministrazione/Uffici/Biblioteca-L.A.C.-Libri-Arte-Cultura",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1132431839",
-   "comune": "Calliano",
-   "lat": 45.9370574,
-   "lon": 11.0958456,
-   "sito": "https://www.comune.calliano.tn.it/Territorio/Informazioni-utili/Biblioteca-Pubblica-Comunale",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro parrocchiale Telve",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2627181602",
-   "comune": "Carzano",
-   "lat": 46.0710611,
-   "lon": 11.4791396,
-   "sito": "https://www.comune.telve.tn.it/Vivere-il-comune/Luoghi/Biblioteca-Comunale",
-   "altri_nomi": [
-    "Biblioteca Telve"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1980,84 +1793,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca di Dro",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/80330642",
-   "comune": "Dro",
-   "lat": 45.962929,
-   "lon": 10.9097017,
-   "sito": "https://www.cultura.trentino.it/Biblio/Biblioteche/Biblioteca-pubblica-comunale-di-Dro",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9954106393",
-   "comune": "Folgaria",
-   "lat": 45.916972,
-   "lon": 11.1682752,
-   "sito": "http://www.comune.folgaria.tn.it/Comune/Organizzazione-comunale/Servizi/Biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Parrocchiale di Mattarello",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1607714595",
-   "comune": "Garniga Terme",
-   "lat": 46.0060602,
-   "lon": 11.1278038,
-   "sito": "https://cinema.parrocchiamattarello.it/",
-   "altri_nomi": [
-    "Biblioteca Mattarello"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1818019957",
-   "comune": "Isera",
-   "lat": 45.8846761,
-   "lon": 11.0083972,
-   "sito": "https://www.cultura.trentino.it/Biblio/Biblioteche/Biblioteca-pubblica-comunale-V.-Cavalieri-di-Isera",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca intercomunale Lavis-Terre d'Adige",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/562715384",
-   "comune": "Lavis",
-   "lat": 46.1380454,
-   "lon": 11.1136468,
-   "sito": "https://www.comune.lavis.tn.it/Amministrazione/Uffici/Biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Punto Lettura di Calavino",
    "cat": "biblioteca",
    "fonti": [
@@ -2068,99 +1803,6 @@
    "lat": 46.044702,
    "lon": 10.9846008,
    "sito": "https://www.biblioteca.valledicavedine.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/414997609",
-   "comune": "Pellizzano",
-   "lat": 46.3520556,
-   "lon": 10.691758,
-   "sito": "https://www.comune.peio.tn.it/Vivere-il-comune/Luoghi/Sede-Ufficio-Biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4397123470",
-   "comune": "Pieve Tesino",
-   "lat": 46.0675262,
-   "lon": 11.6052936,
-   "sito": "https://www.comune.pievetesino.tn.it/Comune/Organizzazione-comunale/Servizi/Biblioteca-comunale",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Archivio storico comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1301679171",
-   "comune": "Riva del Garda",
-   "lat": 45.8852272,
-   "lon": 10.8414238,
-   "sito": "https://www.comune.rivadelgarda.tn.it/Aree-tematiche/Archivio-storico",
-   "altri_nomi": [
-    "Biblioteca Comunale"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "BUR - Biblioteca Universitaria Rovereto",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/8867627558",
-   "comune": "Rovereto",
-   "lat": 45.8941457,
-   "lon": 11.0437939,
-   "sito": "https://www.biblioteca.unitn.it/bur-biblioteca-universitaria-rovereto",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale di San Michele all'Adige",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/303850123",
-   "comune": "San Michele all'Adige",
-   "lat": 46.1923593,
-   "lon": 11.1339873,
-   "sito": "https://www.fmach.it/Servizi-Generali/Biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Storica \"Centro Studi per la Val di Sole\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/14460119788",
-   "comune": "Terzolas",
-   "lat": 46.361419,
-   "lon": 10.9260304,
-   "sito": "https://www.centrostudiperlavaldisole.it/biblioteca/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2181,73 +1823,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca della Fondazione - Museo Storico del Trentino",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/292004245",
-   "comune": "Trento",
-   "lat": 46.0769744,
-   "lon": 11.141749,
-   "sito": "https://bibcom.trento.it/Orari-e-sedi/Sedi-periferiche/Argentario",
-   "altri_nomi": [
-    "BUM - Biblioteca Universitaria Mesiano",
-    "Biblioteca Argentario",
-    "Biblioteca del Liceo classico Giovanni Prati"
-   ],
-   "wikidata": "Q3747202",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale Vallelaghi",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6537210750",
-   "comune": "Vallelaghi",
-   "lat": 46.0786464,
-   "lon": 11.0004706,
-   "sito": "https://www.comune.vallelaghi.tn.it/Comune/Organizzazione-comunale/Uffici/Biblioteca-comunale-Vallelaghi",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale di Vermiglio",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1841408727",
-   "comune": "Vermiglio",
-   "lat": 46.2975506,
-   "lon": 10.6952336,
-   "sito": "https://www.bibliotechevaldisole.it/it/biblioteche/vermiglio/presentazione",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4572848895",
-   "comune": "Ville di Fiemme",
-   "lat": 46.2889017,
-   "lon": 11.4620267,
-   "sito": "https://www.comune.cavalese.tn.it/vivere-il-comune/luoghi/sede-biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cinema Teatro Marmolada",
    "cat": "cinema",
    "fonti": [
@@ -2258,26 +1833,6 @@
    "lat": 46.4767652,
    "lon": 11.7691514,
    "sito": "https://www.cinemacanazei.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "centro arte contemporanea Cavalese",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/33889538",
-   "comune": "Cavalese",
-   "lat": 46.2895772,
-   "lon": 11.4641294,
-   "sito": "http://www.artecavalese.it",
-   "wikidata": "Q46502716",
-   "altri_nomi": [
-    "Cinema Teatro di Cavalese"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2362,36 +1917,6 @@
    "priorita": 1
   },
   {
-   "nome": "PalaLevico",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/65608485",
-   "comune": "Levico Terme",
-   "lat": 46.0111407,
-   "lon": 11.2908707,
-   "sito": "https://www.palalevico.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa della Musica",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13811119594",
-   "comune": "Madruzzo",
-   "lat": 46.0465044,
-   "lon": 10.9858333,
-   "sito": "https://www.comune.madruzzo.tn.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "PalaRotari",
    "cat": "evento",
    "fonti": [
@@ -2442,14 +1967,11 @@
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q112225434",
+   "wikidata": "Q112223400",
    "lat": null,
    "lon": null,
    "comune": "",
-   "sito": "http://www.istladin.net/web/index.asp?id=40",
-   "altri_nomi": [
-    "Museo Ladino di Fassa - la Caseificazione"
-   ],
+   "sito": "http://www.istladin.net",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2536,21 +2058,6 @@
    "priorita": 1
   },
   {
-   "nome": "Castel Beseno",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3662081",
-   "lat": 45.930976,
-   "lon": 11.109495,
-   "comune": "Besenello",
-   "sito": "http://www.buonconsiglio.it/index.php/it/castel-beseno",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo garibaldino di Besenello",
    "cat": "museo",
    "fonti": [
@@ -2576,23 +2083,6 @@
    "lat": 46.0180271,
    "lon": 10.8112284,
    "sito": "https://museodellascuola-rango.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "ARTE SELLA",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "relation/6634021",
-   "comune": "Borgo Valsugana",
-   "lat": 46.0014295,
-   "lon": 11.3680319,
-   "sito": "https://artesella.it/",
-   "wikidata": "Q3624083",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2632,21 +2122,48 @@
    "priorita": 1
   },
   {
-   "nome": "Mostra Permanente della Grande Guerra in Valsugana e sul Lagorai",
+   "nome": "Museo della Speranza",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/4147445526",
+   "osm": "node/12849691161",
    "comune": "Borgo Valsugana",
-   "lat": 46.0543777,
-   "lon": 11.4587901,
-   "sito": "http://www.artesella.it/percorsi_spazi.html",
-   "altri_nomi": [
-    "Spazi Livio Rossi"
+   "lat": 46.0570488,
+   "lon": 11.4643621,
+   "sito": "",
+   "wikidata": "Q116170811",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala Galvan",
+   "cat": "museo",
+   "fonti": [
+    "osm"
    ],
-   "wikidata": "Q17636731",
+   "osm": "node/4664024243",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0554009,
+   "lon": 11.4609639,
+   "sito": "http://www.egidiogalvan.it/sala-museo",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Canyon Rio Sass",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11210575884",
+   "comune": "Borgo d'Anaunia",
+   "lat": 46.4388544,
+   "lon": 11.1375221,
+   "sito": "https://www.visitvaldinon.it/it/poi/canyon-rio-sass",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2667,21 +2184,6 @@
    "altri_nomi": [
     "Giardino Botanico e Museo del Fossile"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Cannone Skoda 10.4",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9682005614",
-   "comune": "Caderzone Terme",
-   "lat": 46.1460856,
-   "lon": 10.7697475,
-   "sito": "https://www.campigliodolomiti.it/it/servizi/museo-della-guerra-skoda",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2719,21 +2221,6 @@
    "priorita": 1
   },
   {
-   "nome": "Castel Caldes",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q18785402",
-   "lat": 46.365791,
-   "lon": 10.945875,
-   "comune": "Caldes",
-   "sito": "http://www.buonconsiglio.it/index.php/it/castel-caldes",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "L Sto'nt / il Casino di Bersaglio - Museo Ladino di Fassa",
    "cat": "museo",
    "fonti": [
@@ -2748,41 +2235,6 @@
    "wikidata": "Q112223367",
    "altri_nomi": [
     "Museo Ladin de Fascia, Il Casino di Bersaglio"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa dell'Ecomuseo del Vanoi",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/432347408",
-   "comune": "Canal San Bovo",
-   "lat": 46.1550203,
-   "lon": 11.7332259,
-   "sito": "https://www.ecomuseo.vanoi.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Grande Guerra sul Lagorai",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/459215814",
-   "comune": "Canal San Bovo",
-   "lat": 46.1962961,
-   "lon": 11.6801959,
-   "sito": "http://www.alpinicaoria.it",
-   "wikidata": "Q3868040",
-   "altri_nomi": [
-    "Museo della Grande Guerra"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2819,26 +2271,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Grande Guerra a Passo Fedaia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/107176077",
-   "comune": "Canazei",
-   "lat": 46.4584379,
-   "lon": 11.8635573,
-   "sito": "http://www.cimeetrincee.it",
-   "wikidata": "Q3868038",
-   "altri_nomi": [
-    "Museo della Grande Guerra 1914-1918"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del Vetro",
    "cat": "museo",
    "fonti": [
@@ -2851,36 +2283,6 @@
    "lon": 10.747656,
    "sito": "https://www.anticavetreria.it/",
    "wikidata": "Q69340431",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Etnografico Collezione Tarcisio Trentin",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4072423932",
-   "comune": "Carzano",
-   "lat": 46.0729304,
-   "lon": 11.4730263,
-   "sito": "https://www.ecomuseolagorai.eu/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Sala Galvan",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4664024243",
-   "comune": "Carzano",
-   "lat": 46.0554009,
-   "lon": 11.4609639,
-   "sito": "http://www.egidiogalvan.it/sala-museo",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2920,38 +2322,6 @@
    "priorita": 1
   },
   {
-   "nome": "Ecomuseo della Valsugana dalle sorgenti di Rava al Brenta",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q17629221",
-   "lat": 46.066049,
-   "lon": 11.523116,
-   "comune": "Castel Ivano",
-   "sito": "http://www.ecovalsugana.net",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo storico e pinacoteca della Magnifica Comunità Cavalese",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/58779172",
-   "comune": "Cavalese",
-   "lat": 46.2916907,
-   "lon": 11.458985,
-   "sito": "https://www.palazzomagnifica.eu/",
-   "wikidata": "Q35272237",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del Moléta",
    "cat": "museo",
    "fonti": [
@@ -2969,36 +2339,6 @@
    "priorita": 1
   },
   {
-   "nome": "Ecomuseo Argentario",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q70871312",
-   "lat": 46.088617,
-   "lon": 11.181845,
-   "comune": "Civezzano",
-   "sito": "https://www.ecoargentario.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo Assessorile",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3889568",
-   "lat": 46.36521,
-   "lon": 11.03425,
-   "comune": "Cles",
-   "sito": "http://www.comune.cles.tn.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Mulino Museo dell'Ape",
    "cat": "museo",
    "fonti": [
@@ -3011,38 +2351,6 @@
    "lon": 10.9079726,
    "sito": "http://www.mmape.it/",
    "wikidata": "Q112223368",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Castel Drena",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q17993094",
-   "lat": 45.969803,
-   "lon": 10.939186,
-   "comune": "Drena",
-   "sito": "https://casteldrena.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Accesso Parco Archeo Natura (Palafitte di Fiavé)",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/85398203",
-   "comune": "Fiavé",
-   "lat": 45.9907191,
-   "lon": 10.8333185,
-   "sito": "https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Aree-archeologiche/Parco-Archeo-Natura-di-Fiave",
-   "wikidata": "Q3868152",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3099,18 +2407,16 @@
    "priorita": 1
   },
   {
-   "nome": "Museo del turismo trentino",
+   "nome": "Museo del Cannone Skoda 10.4",
    "cat": "museo",
    "fonti": [
-    "osm",
-    "wikidata"
+    "osm"
    ],
-   "osm": "node/4219149239",
-   "comune": "Fornace",
-   "lat": 46.0987072,
-   "lon": 11.2360522,
-   "sito": "https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Case/Albergo-alla-corona-Museo-del-turismo-trentino",
-   "wikidata": "Q24941576",
+   "osm": "node/9682005614",
+   "comune": "Giustino",
+   "lat": 46.1460856,
+   "lon": 10.7697475,
+   "sito": "https://www.campigliodolomiti.it/it/servizi/museo-della-guerra-skoda",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3187,43 +2493,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo delle Palafitte del Lago di Ledro",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/66764505",
-   "comune": "Ledro",
-   "lat": 45.8739839,
-   "lon": 10.7654118,
-   "sito": "https://www.palafitteledro.it/",
-   "wikidata": "Q3868157",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo garibaldino e della Grande Guerra",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11515156398",
-   "comune": "Ledro",
-   "lat": 45.8966208,
-   "lon": 10.7168383,
-   "sito": "http://www.trentinograndeguerra.it/context.jsp?area=100&ID_LINK=60&id_context=43",
-   "altri_nomi": [
-    "El Molì dei Blèc"
-   ],
-   "wikidata": "Q112223393",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "centro di documentazione Luserna - Dokumentationszentrum Lusern",
    "cat": "museo",
    "fonti": [
@@ -3244,6 +2513,23 @@
    "priorita": 1
   },
   {
+   "nome": "Museo della Civiltà Solandra",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/614841361",
+   "comune": "Malé",
+   "lat": 46.3542676,
+   "lon": 10.9139807,
+   "sito": "https://www.centrostudiperlavaldisole.it/museociviltasolandra/",
+   "wikidata": "Q3868087",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Museo enologico Villa de Varda",
    "cat": "museo",
    "fonti": [
@@ -3254,24 +2540,6 @@
    "lon": null,
    "comune": "Mezzolombardo",
    "sito": "http://www.villadevarda.com",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "La Gran Vera: museo prima guerra mondiale",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11123827583",
-   "comune": "Moena",
-   "lat": 46.3772191,
-   "lon": 11.6686278,
-   "sito": "https://www.granvera.it/",
-   "altri_nomi": [
-    "Museo \"La Grande Guerra\""
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3292,41 +2560,6 @@
    "priorita": 1
   },
   {
-   "nome": "Ecomuseo del Tesino terra di viaggiatori",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q17629218",
-   "lat": 46.067526,
-   "lon": 11.605294,
-   "comune": "Ospedaletto",
-   "sito": "http://www.ecomuseodeltesino.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Bersntoler Kulturinstitut - Istituto Culturale Mòcheno",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4040337618",
-   "comune": "Palù del Fersina",
-   "lat": 46.1294601,
-   "lon": 11.3531896,
-   "sito": "http://www.valledeimocheni.it/sperkmandlhaus",
-   "altri_nomi": [
-    "Sperkmandlhaus"
-   ],
-   "wikidata": "Q55802151",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Gruab va Hardimbl - Miniera dell'Erdemolo",
    "cat": "museo",
    "fonti": [
@@ -3339,46 +2572,6 @@
    "lon": 11.3785605,
    "sito": "https://www.umpalai.it/miniera-dellerdemolo/",
    "wikidata": "Q55353297",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Ecomuseo della Val di Peio \"Piccolo Mondo Alpino\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/168999294",
-   "comune": "Peio",
-   "lat": 46.3276041,
-   "lon": 10.7188469,
-   "sito": "https://www.ecomuseopeio.it/",
-   "wikidata": "Q1120002",
-   "altri_nomi": [
-    "EcoMuseo Val di Peio \"Piccolo Mondo Alpino\""
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Pejo 1914-1918. la Guerra sulla Porta",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/372517415",
-   "comune": "Peio",
-   "lat": 46.3624684,
-   "lon": 10.6716688,
-   "sito": "https://www.museopejo.it/",
-   "wikidata": "Q55677124",
-   "altri_nomi": [
-    "Museo Pejo 1914-1918"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3468,46 +2661,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Casa De Gasperi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4512507356",
-   "comune": "Pieve Tesino",
-   "lat": 46.0689701,
-   "lon": 11.6072466,
-   "sito": "https://www.museopervia.it/",
-   "altri_nomi": [
-    "Museo per Via"
-   ],
-   "wikidata": "Q16580527",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "museo della grande guerra in Valle del Chiese",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/750680709",
-   "comune": "Pieve di Bono-Prezzo",
-   "lat": 45.9452762,
-   "lon": 10.6320893,
-   "sito": "http://www.annuariotrentino.it/musei/",
-   "wikidata": "Q55352826",
-   "altri_nomi": [
-    "museo della Grande Guerra"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo delle guide",
    "cat": "museo",
    "fonti": [
@@ -3520,21 +2673,6 @@
    "lon": 10.8278422,
    "sito": "https://www.campigliodolomiti.it/it/storia-cultura/musei-masi-corti-palazzi/museo-delle-guide-e-delle-genti-di-campiglio",
    "wikidata": "Q67644601",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Centro Culturale Padre Kino",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112223402",
-   "lat": null,
-   "lon": null,
-   "comune": "Predaia",
-   "sito": "http://padrekino.org",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3572,21 +2710,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo storico della Guardia di finanza di Predazzo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55353390",
-   "lat": null,
-   "lon": null,
-   "comune": "Predazzo",
-   "sito": "http://gdf.gov.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Centro di documentazione della storia e della cultura del Primiero",
    "cat": "museo",
    "fonti": [
@@ -3617,26 +2740,6 @@
    "lat": 45.8833068,
    "lon": 10.8381048,
    "sito": "https://www.gruppodolomitienergia.it/visitare-gli-impianti/riva-del-garda.html",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Reptiland - Galleria di Scienze Naturali e Centro Erpetologico",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1301681384",
-   "comune": "Riva del Garda",
-   "lat": 45.8845157,
-   "lon": 10.8422391,
-   "sito": "https://www.museoaltogarda.it/it/",
-   "wikidata": "Q21236652",
-   "altri_nomi": [
-    "MAG Museo Alto Garda"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3699,46 +2802,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Storico Italiano della Guerra",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1992954489",
-   "comune": "Rovereto",
-   "lat": 45.8869604,
-   "lon": 11.0451702,
-   "sito": "https://www.mart.tn.it/visita/visita-la-casa-d-arte-futurista-depero-123036",
-   "altri_nomi": [
-    "Casa d'Arte Futurista Depero"
-   ],
-   "wikidata": "Q1491563",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo civico di Rovereto",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/63657949",
-   "comune": "Rovereto",
-   "lat": 45.8900271,
-   "lon": 11.038686,
-   "sito": "http://www.fondazionemcr.it",
-   "wikidata": "Q3867769",
-   "altri_nomi": [
-    "Museo Civico"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Città di Rovereto",
    "cat": "museo",
    "fonti": [
@@ -3784,21 +2847,6 @@
    "lon": 11.6796956,
    "sito": "https://www.istladin.net",
    "wikidata": "Q26923371",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Molin de pezol - Sezione territorio - Istituto culturale ladino",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55353382",
-   "lat": 46.43604,
-   "lon": 11.690989,
-   "comune": "San Giovanni di Fassa - Sèn Jan",
-   "sito": "http://www.istladin.net",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3856,21 +2904,6 @@
    "priorita": 1
   },
   {
-   "nome": "Casa de Gentili - Centro Culturale d'Anaunia",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112230033",
-   "lat": 46.365688888,
-   "lon": 11.074430555,
-   "comune": "Sanzeno",
-   "sito": "http://www.centroculturaledanaunia.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Retico",
    "cat": "museo",
    "fonti": [
@@ -3883,21 +2916,6 @@
    "lon": 11.0806914,
    "sito": "https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Aree-archeologiche/Museo-Retico",
    "wikidata": "Q3867635",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Canyon Rio Sass",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11210575884",
-   "comune": "Sarnonico",
-   "lat": 46.4388544,
-   "lon": 11.1375221,
-   "sito": "https://www.visitvaldinon.it/it/poi/canyon-rio-sass",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3918,63 +2936,16 @@
    "priorita": 1
   },
   {
-   "nome": "Centro glaciologico Julius Pajer",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/121814510",
-   "comune": "Spiazzo",
-   "lat": 46.2032072,
-   "lon": 10.5760317,
-   "sito": "https://www.sat.tn.it/il-centro-glaciologico-julius-payer/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Guerra Bianca Adamellina",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4655181880",
-   "comune": "Spiazzo",
-   "lat": 46.1029026,
-   "lon": 10.7378488,
-   "sito": "https://www.museograndeguerra.com/",
-   "wikidata": "Q106967894",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Casa del Parco Orso",
    "cat": "museo",
    "fonti": [
     "osm"
    ],
    "osm": "node/1857649832",
-   "comune": "Sporminore",
+   "comune": "Spormaggiore",
    "lat": 46.2196464,
    "lon": 11.0488742,
    "sito": "https://www.pnab.it/poi/casa-del-parco-orso/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Castel Stenico",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3662912",
-   "lat": 46.050629,
-   "lon": 10.852191,
-   "comune": "Stenico",
-   "sito": "http://www.buonconsiglio.it/index.php/it/castello-di-stenico",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3995,31 +2966,18 @@
    "priorita": 1
   },
   {
-   "nome": "Ecomuseo del Lagorai",
+   "nome": "Museo Etnografico Collezione Tarcisio Trentin",
    "cat": "museo",
    "fonti": [
+    "osm",
     "wikidata"
    ],
-   "wikidata": "Q17629214",
-   "lat": 46.073462,
-   "lon": 11.494754,
-   "comune": "Telve",
-   "sito": "http://www.ecomuseolagorai.eu",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Collezione Tarcisio Trentin Museo Etnografico",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112223403",
-   "lat": null,
-   "lon": null,
+   "osm": "node/4072423932",
    "comune": "Telve di Sopra",
-   "sito": "http://www.comune.telvedisopra.tn.it",
+   "lat": 46.0729304,
+   "lon": 11.4730263,
+   "sito": "https://www.ecomuseolagorai.eu/",
+   "wikidata": "Q112223403",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4058,23 +3016,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Civiltà Solandra",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/614841361",
-   "comune": "Terzolas",
-   "lat": 46.3542676,
-   "lon": 10.9139807,
-   "sito": "https://www.centrostudiperlavaldisole.it/museociviltasolandra/",
-   "wikidata": "Q3868087",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Centro di documentazione Stava",
    "cat": "museo",
    "fonti": [
@@ -4095,21 +3036,6 @@
    "priorita": 1
   },
   {
-   "nome": "Castel Thun",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q1048623",
-   "lat": 46.273403,
-   "lon": 11.09037,
-   "comune": "Ton",
-   "sito": "http://www.buonconsiglio.it/index.php/it/castel-thun",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Esposizione Storica del Libro Fondiario e del Catasto",
    "cat": "museo",
    "fonti": [
@@ -4120,46 +3046,6 @@
    "lon": null,
    "comune": "Trento",
    "sito": "http://www.regione.taa.it/museo/museo.htm",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Galleria civica di Trento",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/975288310",
-   "comune": "Trento",
-   "lat": 46.0684631,
-   "lon": 11.1212198,
-   "sito": "https://www.mart.tn.it/visita-galleria-civica",
-   "wikidata": "Q17631147",
-   "altri_nomi": [
-    "Galleria Civica"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Gallerie di Piedicastello",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/446773163",
-   "comune": "Trento",
-   "lat": 46.0717599,
-   "lon": 11.113531,
-   "sito": "https://museostorico.it/location/le-gallerie/",
-   "wikidata": "Q27031421",
-   "altri_nomi": [
-    "Le Gallerie"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4217,23 +3103,6 @@
    "priorita": 1
   },
   {
-   "nome": "Palazzo delle Albere",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/24875310",
-   "comune": "Trento",
-   "lat": 46.0631666,
-   "lon": 11.1137676,
-   "sito": "http://www.muse.it/",
-   "wikidata": "Q15057316",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Spazio Archeologico Sotterraneo del Sas",
    "cat": "museo",
    "fonti": [
@@ -4259,26 +3128,6 @@
    "lat": 46.1019507,
    "lon": 11.0952666,
    "sito": "https://www.ttram.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Vigilianum - Polo Culturale Diocesano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/267234391",
-   "comune": "Trento",
-   "lat": 46.0674841,
-   "lon": 11.1218796,
-   "sito": "https://www.museodiocesanotridentino.it/",
-   "altri_nomi": [
-    "Museo Diocesano Tridentino"
-   ],
-   "wikidata": "Q3868343",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4366,46 +3215,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Guerra Bianca di Vermiglio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4655195320",
-   "comune": "Vermiglio",
-   "lat": 46.2976448,
-   "lon": 10.6954658,
-   "sito": "https://www.museoguerrabianca.com/",
-   "wikidata": "Q37855787",
-   "altri_nomi": [
-    "Museo della Guerra di Vermiglio"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale 'Adalberto Libera'",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1962320594",
-   "comune": "Villa Lagarina",
-   "lat": 45.9163855,
-   "lon": 11.0300477,
-   "sito": "http://www.museodiocesanotridentino.it",
-   "altri_nomi": [
-    "Museo Diocesano \"Palazzo Libera\""
-   ],
-   "wikidata": "Q4012187",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "collezione di cimeli del Rifugio Cauriol",
    "cat": "museo",
    "fonti": [
@@ -4421,16 +3230,16 @@
    "priorita": 1
   },
   {
-   "nome": "Ideadanza",
+   "nome": "Buena Onda",
    "cat": "musica",
    "fonti": [
     "osm"
    ],
-   "osm": "node/8898483658",
-   "comune": "Cles",
-   "lat": 46.3469735,
-   "lon": 11.0264279,
-   "sito": "https://ideadanza.org/",
+   "osm": "node/4340307689",
+   "comune": "Levico Terme",
+   "lat": 46.010856,
+   "lon": 11.2864734,
+   "sito": "https://lidodilevico.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4446,21 +3255,6 @@
    "lat": 45.8990977,
    "lon": 10.8532796,
    "sito": "https://www.dance-emotion.eu/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Buena Onda",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4340307689",
-   "comune": "Tenna",
-   "lat": 46.010856,
-   "lon": 11.2864734,
-   "sito": "https://lidodilevico.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4502,10 +3296,27 @@
     "osm"
    ],
    "osm": "node/4707773694",
-   "comune": "Calliano",
+   "comune": "Besenello",
    "lat": 45.9333086,
    "lon": 11.113947,
    "sito": "https://www.comune.besenello.tn.it/Territorio/Eventi-sportivi/I-VENERDI-DELL-AULA-NEL-BOSCO",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Arte Sella",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10739101345",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0026776,
+   "lon": 11.368942,
+   "sito": "https://artesella.it/",
+   "wikidata": "Q3624083",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4521,36 +3332,6 @@
    "lat": 45.9603073,
    "lon": 10.9090579,
    "sito": "https://www.compagniadellenuvole.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Centro culturale di Locca",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/84653492",
-   "comune": "Ledro",
-   "lat": 45.9019903,
-   "lon": 10.7239748,
-   "sito": "https://www.comune.ledro.tn.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Arte Sella",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10739101345",
-   "comune": "Levico Terme",
-   "lat": 46.0026776,
-   "lon": 11.368942,
-   "sito": "https://artesella.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4588,25 +3369,6 @@
    "priorita": 1
   },
   {
-   "nome": "teatro comunale",
-   "cat": "teatro",
-   "fonti": [
-    "mymovies",
-    "wikidata"
-   ],
-   "wikidata": "Q33250673",
-   "lat": 46.06225,
-   "lon": 11.23928,
-   "comune": "Pergine Valsugana",
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/trento/perginevalsugana/21554/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza Garibaldi, 5/g - Pergine Valsugana (Trento)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "MetroArt",
    "cat": "teatro",
    "fonti": [
@@ -4617,44 +3379,6 @@
    "lat": 45.8966328,
    "lon": 10.8411804,
    "sito": "https://metroart.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo di arte moderna e contemporanea di Trento e Rovereto",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "relation/7968920",
-   "comune": "Rovereto",
-   "lat": 45.8939975,
-   "lon": 11.0447041,
-   "sito": "https://www.mart.tn.it/",
-   "wikidata": "Q642603",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro comunale Riccardo Zandonai",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/35629599",
-   "comune": "Rovereto",
-   "lat": 45.8930488,
-   "lon": 11.0433142,
-   "sito": "https://www.teatro-zandonai.it/",
-   "altri_nomi": [
-    "Auditorium Fausto Melotti",
-    "Teatro Riccardo Zandonai"
-   ],
-   "wikidata": "Q26857951",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4734,21 +3458,6 @@
    "priorita": 1
   },
   {
-   "nome": "Centro Musica Trento",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/270725943",
-   "comune": "Trento",
-   "lat": 46.0473443,
-   "lon": 11.132994,
-   "sito": "https://www.centromusicatrento.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "HarpoLab",
    "cat": "teatro",
    "fonti": [
@@ -4774,51 +3483,6 @@
    "lat": 46.0745632,
    "lon": 11.1229335,
    "sito": "https://www.spazio14.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Spazio PierA",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12806764267",
-   "comune": "Trento",
-   "lat": 46.0778582,
-   "lon": 11.1216362,
-   "sito": "https://spaziopiera.com",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Benvenuto Cuminetti",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1537286631",
-   "comune": "Trento",
-   "lat": 46.063605,
-   "lon": 11.1244113,
-   "sito": "https://www.centrosantachiara.it/spazi/teatri/teatro-benvenuto-cuminetti-trento",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Concordia",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1999372436",
-   "comune": "Trento",
-   "lat": 46.0644825,
-   "lon": 11.153852,
-   "sito": "https://spazicomuni.comune.trento.it/Comune/Organi-politici/Circoscrizioni/Circoscrizione-n.-07-Povo/Sale-della-circoscrizione/Teatro-parrocchiale-Concordia",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4886,86 +3550,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro di Meano",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/165174270",
-   "comune": "Trento",
-   "lat": 46.1268656,
-   "lon": 11.1162995,
-   "sito": "https://www.teatrodimeano.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Ecomuseo Valle dei Laghi",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/83837942",
-   "comune": "Vallelaghi",
-   "lat": 46.0733783,
-   "lon": 10.9973956,
-   "sito": "https://www.ecomuseovalledeilaghi.it/",
-   "wikidata": "Q118223377",
-   "altri_nomi": [
-    "Teatro Valle dei Laghi"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro Concordia",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1381659951",
-   "comune": "Volano",
-   "lat": 45.9191813,
-   "lon": 11.0626742,
-   "sito": "https://www.cinemavolano.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9545576906",
-   "comune": "Albiano",
-   "lat": 46.1432446,
-   "lon": 11.1949115,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6988194168",
-   "comune": "Aldeno",
-   "lat": 45.9777821,
-   "lon": 11.0905604,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Libreria Clandestina",
    "cat": "biblioteca",
    "fonti": [
@@ -4981,135 +3565,15 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca Comunale Altopiano Della Vigolana",
+   "nome": "Punto lettura",
    "cat": "biblioteca",
    "fonti": [
     "osm"
    ],
-   "osm": "node/4652192981",
-   "comune": "Altopiano della Vigolana",
-   "lat": 46.0054716,
-   "lon": 11.1997259,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Arco",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1024833672",
-   "comune": "Arco",
-   "lat": 45.9204027,
-   "lon": 10.8889358,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale \"Arnaldo Segarizzi\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4255968876",
-   "comune": "Avio",
-   "lat": 45.7356903,
-   "lon": 10.9415101,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Ex Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/404969235",
-   "comune": "Bedollo",
-   "lat": 46.1620826,
-   "lon": 11.3032299,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Condino",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2018373127",
-   "comune": "Borgo Chiese",
-   "lat": 45.8885457,
-   "lon": 10.5989734,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Borgo Valsugana",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3928764147",
-   "comune": "Borgo Valsugana",
-   "lat": 46.0537073,
-   "lon": 11.4613911,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/748783520",
-   "comune": "Brentonico",
-   "lat": 45.8175864,
-   "lon": 10.954011,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2393254562",
-   "comune": "Caldonazzo",
-   "lat": 45.9917694,
-   "lon": 11.2625965,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1809045113",
-   "comune": "Canal San Bovo",
-   "lat": 46.1561601,
-   "lon": 11.731898,
+   "osm": "node/13104485134",
+   "comune": "Bieno",
+   "lat": 46.0803109,
+   "lon": 11.5537258,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5131,186 +3595,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca intercomunale Albano Tomaselli",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/225028169",
-   "comune": "Castel Ivano",
-   "lat": 46.0658852,
-   "lon": 11.522034,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Punto lettura",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13104485134",
-   "comune": "Castel Ivano",
-   "lat": 46.0803109,
-   "lon": 11.5537258,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4146886716",
-   "comune": "Castello Tesino",
-   "lat": 46.0631384,
-   "lon": 11.6324378,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Cavedago",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1122693770",
-   "comune": "Cavedago",
-   "lat": 46.1832646,
-   "lon": 11.028131,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Valle di Cavedine",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/85311568",
-   "comune": "Cavedine",
-   "lat": 45.993933,
-   "lon": 10.9715546,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Palazzo Maffei",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/521381052",
-   "comune": "Cembra Lisignago",
-   "lat": 46.1754862,
-   "lon": 11.2212842,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale G.B. Borsieri",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1025647117",
-   "comune": "Civezzano",
-   "lat": 46.0886773,
-   "lon": 11.181846,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Punto di prestito Montevaccino",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7095449518",
-   "comune": "Civezzano",
-   "lat": 46.1081273,
-   "lon": 11.1442395,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Cles",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/843939507",
-   "comune": "Cles",
-   "lat": 46.3648347,
-   "lon": 11.0363104,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Valle",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/669986740",
-   "comune": "Comano Terme",
-   "lat": 46.035999,
-   "lon": 10.8735889,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Tuenno",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/242861446",
-   "comune": "Contà",
-   "lat": 46.3255948,
-   "lon": 11.0223855,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Dimaro",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/149010001",
-   "comune": "Croviana",
-   "lat": 46.3263407,
-   "lon": 10.8758412,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Libreria Tre Pini",
    "cat": "biblioteca",
    "fonti": [
@@ -5320,21 +3604,6 @@
    "comune": "Folgaria",
    "lat": 45.914881,
    "lon": 11.1742446,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1809162155",
-   "comune": "Fornace",
-   "lat": 46.1171564,
-   "lon": 11.2074635,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5356,81 +3625,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca Comunale O. Gasperini",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/246429959",
-   "comune": "Grigno",
-   "lat": 46.0152762,
-   "lon": 11.634604,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca \"Sigmund Freud\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/367891683",
-   "comune": "Lavarone",
-   "lat": 45.9406563,
-   "lon": 11.2704894,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Valle di Ledro",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/956284468",
-   "comune": "Ledro",
-   "lat": 45.8955893,
-   "lon": 10.7176067,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/343207407",
-   "comune": "Levico Terme",
-   "lat": 46.0109924,
-   "lon": 11.3025818,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Padergnonr",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/8687019910",
-   "comune": "Madruzzo",
-   "lat": 46.0618294,
-   "lon": 10.9880174,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Mezzana",
    "cat": "biblioteca",
    "fonti": [
@@ -5440,21 +3634,6 @@
    "comune": "Mezzana",
    "lat": 46.314737,
    "lon": 10.7962874,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca c/o Centro Civico di Mezzano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4411684296",
-   "comune": "Mezzano",
-   "lat": 46.1555035,
-   "lon": 11.8057467,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5476,186 +3655,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca di Molveno",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/427547575",
-   "comune": "Molveno",
-   "lat": 46.1426954,
-   "lon": 10.9641168,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2875736485",
-   "comune": "Mori",
-   "lat": 45.8516897,
-   "lon": 10.9750846,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Nago",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4220527389",
-   "comune": "Nago-Torbole",
-   "lat": 45.8779519,
-   "lon": 10.8869105,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Ossana",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7005868079",
-   "comune": "Ossana",
-   "lat": 46.3096567,
-   "lon": 10.7312379,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1177909520",
-   "comune": "Pergine Valsugana",
-   "lat": 46.0622581,
-   "lon": 11.2395478,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1865463398",
-   "comune": "Pieve di Bono-Prezzo",
-   "lat": 45.9409745,
-   "lon": 10.6389686,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Pinzolo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/87512342",
-   "comune": "Pinzolo",
-   "lat": 46.1559996,
-   "lon": 10.7671324,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Intercomunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/204042909",
-   "comune": "Predaia",
-   "lat": 46.3487439,
-   "lon": 11.0906794,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Intercomunale di Primiero",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/388888517",
-   "comune": "Primiero San Martino di Castrozza",
-   "lat": 46.1761638,
-   "lon": 11.8303202,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Don Fabio Fattor",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/695806024",
-   "comune": "Romeno",
-   "lat": 46.3952797,
-   "lon": 11.121074,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3383501283",
-   "comune": "Roncegno Terme",
-   "lat": 46.0508326,
-   "lon": 11.4098005,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1399177519",
-   "comune": "Roveré della Luna",
-   "lat": 46.2485123,
-   "lon": 11.1699249,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Punto Lettura",
    "cat": "biblioteca",
    "fonti": [
@@ -5671,21 +3670,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca Ladina \"Père Frumenzio Ghetta\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12150143886",
-   "comune": "San Giovanni di Fassa",
-   "lat": 46.4216741,
-   "lon": 11.6804111,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Punto di lettura di Spiazzo",
    "cat": "biblioteca",
    "fonti": [
@@ -5695,36 +3679,6 @@
    "comune": "Spiazzo",
    "lat": 46.1031538,
    "lon": 10.7391803,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale Nino Scaglia",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/513872502",
-   "comune": "Storo",
-   "lat": 45.8491507,
-   "lon": 10.5787783,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Tione di Trento",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/87032617",
-   "comune": "Tione di Trento",
-   "lat": 46.0332662,
-   "lon": 10.7254205,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5776,21 +3730,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca Comunale Sergio Raffaelli",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7148406910",
-   "comune": "Volano",
-   "lat": 45.9167126,
-   "lon": 11.0672609,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Teatro Fondo",
    "cat": "cinema",
    "fonti": [
@@ -5830,6 +3769,21 @@
    "lat": 45.990301698,
    "lon": 11.672736017,
    "comune": "Grigno",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Comunale",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1098424206",
+   "comune": "Malé",
+   "lat": 46.3530415,
+   "lon": 10.9139295,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5917,6 +3871,21 @@
    "priorita": 2
   },
   {
+   "nome": "Cinema Dolomiti",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2140551480",
+   "comune": "Predaia",
+   "lat": 46.3486626,
+   "lon": 11.0910096,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Bar Teatro",
    "cat": "cinema",
    "fonti": [
@@ -5935,51 +3904,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema Dolomiti",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2140551480",
-   "comune": "Sanzeno",
-   "lat": 46.3486626,
-   "lon": 11.0910096,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema oratorio Concordia",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1391725281",
-   "comune": "Storo",
-   "lat": 45.8482171,
-   "lon": 10.5817857,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Comunale",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1098424206",
-   "comune": "Terzolas",
-   "lat": 46.3530415,
-   "lon": 10.9139295,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema Teatro Comunale",
    "cat": "cinema",
    "fonti": [
@@ -5989,21 +3913,6 @@
    "comune": "Tesero",
    "lat": 46.2888527,
    "lon": 11.5141227,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema teatro comunale",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/87032579",
-   "comune": "Tione di Trento",
-   "lat": 46.0339333,
-   "lon": 10.7272175,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6040,6 +3949,21 @@
    "priorita": 2
   },
   {
+   "nome": "Palanaunia",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12265716482",
+   "comune": "Borgo d'Anaunia",
+   "lat": 46.4408697,
+   "lon": 11.1373043,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Sala della Cooperazione",
    "cat": "evento",
    "fonti": [
@@ -6064,6 +3988,36 @@
    "comune": "Cles",
    "lat": 46.3653384,
    "lon": 11.0295828,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala Borghesi Bertolla",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7985493678",
+   "comune": "Cles",
+   "lat": 46.3647829,
+   "lon": 11.0361655,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala polifunzionale Cassa Rurale Val di Non",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7829937814",
+   "comune": "Cles",
+   "lat": 46.3668737,
+   "lon": 11.036282,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6205,66 +4159,6 @@
    "priorita": 2
   },
   {
-   "nome": "Sala della comunità",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7900535461",
-   "comune": "Riva del Garda",
-   "lat": 45.8902141,
-   "lon": 10.8400863,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Sala Borghesi Bertolla",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7985493678",
-   "comune": "Sanzeno",
-   "lat": 46.3647829,
-   "lon": 11.0361655,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Sala polifunzionale Cassa Rurale Val di Non",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7829937814",
-   "comune": "Sanzeno",
-   "lat": 46.3668737,
-   "lon": 11.036282,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Palanaunia",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12265716482",
-   "comune": "Sarnonico",
-   "lat": 46.4408697,
-   "lon": 11.1373043,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Sala pubblica",
    "cat": "evento",
    "fonti": [
@@ -6325,30 +4219,15 @@
    "priorita": 2
   },
   {
-   "nome": "Ecomuseo della Valle del Chiese",
+   "nome": "Piccola esposizione attrezzi agricoli",
    "cat": "museo",
    "fonti": [
-    "wikidata"
+    "osm"
    ],
-   "wikidata": "Q73003246",
-   "lat": 45.888355,
-   "lon": 10.598334,
-   "comune": "Borgo Chiese",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo della speranza",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q116170811",
-   "lat": null,
-   "lon": null,
-   "comune": "Borgo Valsugana",
+   "osm": "node/8354966441",
+   "comune": "Arco",
+   "lat": 45.9544822,
+   "lon": 10.9288149,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6385,36 +4264,6 @@
    "priorita": 2
   },
   {
-   "nome": "Museo degli usi e delle tradizioni telvate",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12840668259",
-   "comune": "Carzano",
-   "lat": 46.0708319,
-   "lon": 11.4793993,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo della Speranza",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12849691161",
-   "comune": "Carzano",
-   "lat": 46.0570488,
-   "lon": 11.4643621,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Mulin de sora",
    "cat": "museo",
    "fonti": [
@@ -6445,36 +4294,6 @@
    "priorita": 2
   },
   {
-   "nome": "Ecomuseo della Judicaria",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q72693537",
-   "lat": 46.034351,
-   "lon": 10.870635,
-   "comune": "Comano Terme",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo Etnografico",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4251202608",
-   "comune": "Contà",
-   "lat": 46.3150354,
-   "lon": 11.0481268,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Dolomites Museum of Chocolate",
    "cat": "museo",
    "fonti": [
@@ -6484,21 +4303,6 @@
    "comune": "Dimaro Folgarida",
    "lat": 46.3299701,
    "lon": 10.8753505,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Piccola esposizione attrezzi agricoli",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/8354966441",
-   "comune": "Drena",
-   "lat": 45.9544822,
-   "lon": 10.9288149,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6610,12 +4414,12 @@
    "priorita": 2
   },
   {
-   "nome": "La dòna de 'sti ani",
+   "nome": "La dana de 'sti ani",
    "cat": "museo",
    "fonti": [
     "wikidata"
    ],
-   "wikidata": "Q125895136",
+   "wikidata": "Q124830955",
    "lat": 46.02426,
    "lon": 10.98355,
    "comune": "Madruzzo",
@@ -6715,6 +4519,21 @@
    "priorita": 2
   },
   {
+   "nome": "Musei di Ronzone",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/725562669",
+   "comune": "Ronzone",
+   "lat": 46.4230555,
+   "lon": 11.1469654,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Tonolli",
    "cat": "museo",
    "fonti": [
@@ -6745,21 +4564,6 @@
    "priorita": 2
   },
   {
-   "nome": "sacrario militare di Castel Dante",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3886727",
-   "lat": 45.871508,
-   "lon": 11.0344,
-   "comune": "Rovereto",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Kunst Grenzen",
    "cat": "museo",
    "fonti": [
@@ -6769,21 +4573,6 @@
    "comune": "Roveré della Luna",
    "lat": 46.2499697,
    "lon": 11.1712939,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Musei di Ronzone",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/725562669",
-   "comune": "Sarnonico",
-   "lat": 46.4230555,
-   "lon": 11.1469654,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -6844,6 +4633,21 @@
    "lat": null,
    "lon": null,
    "comune": "Telve",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo degli usi e delle tradizioni telvate",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12840668259",
+   "comune": "Telve",
+   "lat": 46.0708319,
+   "lon": 11.4793993,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7000,6 +4804,21 @@
    "priorita": 2
   },
   {
+   "nome": "Museo Etnografico",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4251202608",
+   "comune": "Ville d'Anaunia",
+   "lat": 46.3150354,
+   "lon": 11.0481268,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Casa museo di Antonio Longo",
    "cat": "museo",
    "fonti": [
@@ -7069,6 +4888,21 @@
    "comune": "Canazei",
    "lat": 46.475274,
    "lon": 11.7724557,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Manarin",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4572851881",
+   "comune": "Cavalese",
+   "lat": 46.2901477,
+   "lon": 11.4556884,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7150,6 +4984,21 @@
    "priorita": 2
   },
   {
+   "nome": "Artè Disco Dinner Show",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Trento",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Arté",
    "cat": "musica",
    "fonti": [
@@ -7160,6 +5009,21 @@
    "lat": 46.0917223,
    "lon": 11.1121574,
    "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Bookique",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Trento",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -7198,6 +5062,21 @@
    "priorita": 2
   },
   {
+   "nome": "Officina Gambrinus",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Trento",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Scuola di Ballo “La Movida”",
    "cat": "musica",
    "fonti": [
@@ -7211,36 +5090,6 @@
    "altri_nomi": [
     "Scuola di Ballo"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Manarin",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4572851881",
-   "comune": "Ville di Fiemme",
-   "lat": 46.2901477,
-   "lon": 11.4556884,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Non Solo Danza",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4585088771",
-   "comune": "Ville di Fiemme",
-   "lat": 46.2908668,
-   "lon": 11.4601407,
-   "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -7321,6 +5170,21 @@
    "priorita": 2
   },
   {
+   "nome": "Sala polifunzionale San Giorgio",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9819627688",
+   "comune": "Arco",
+   "lat": 45.8990379,
+   "lon": 10.8671995,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Teatro parrocchiale di Avio",
    "cat": "teatro",
    "fonti": [
@@ -7366,6 +5230,21 @@
    "priorita": 2
   },
   {
+   "nome": "Auditorium",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3840753852",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0547336,
+   "lon": 11.45988,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Teatro Oratorio San Domenico Savio",
    "cat": "teatro",
    "fonti": [
@@ -7396,6 +5275,21 @@
    "priorita": 2
   },
   {
+   "nome": "Teatro",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4757136840",
+   "comune": "Calliano",
+   "lat": 45.9348866,
+   "lon": 11.0942464,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Gran Tobia Teater",
    "cat": "teatro",
    "fonti": [
@@ -7411,15 +5305,30 @@
    "priorita": 2
   },
   {
-   "nome": "Auditorium",
+   "nome": "Teatro Comunale",
    "cat": "teatro",
    "fonti": [
     "osm"
    ],
-   "osm": "node/3840753852",
-   "comune": "Carzano",
-   "lat": 46.0547336,
-   "lon": 11.45988,
+   "osm": "node/5968621282",
+   "comune": "Carisolo",
+   "lat": 46.1697981,
+   "lon": 10.7620179,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema teatro San Giorgio",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3251226172",
+   "comune": "Castello Tesino",
+   "lat": 46.0629976,
+   "lon": 11.6327718,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7486,21 +5395,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema teatro San Giorgio",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3251226172",
-   "comune": "Cinte Tesino",
-   "lat": 46.0629976,
-   "lon": 11.6327718,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Teatro Comunale Luigi Pirandello",
    "cat": "teatro",
    "fonti": [
@@ -7510,6 +5404,21 @@
    "comune": "Civezzano",
    "lat": 46.0926561,
    "lon": 11.1797172,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium del Polo Scolastico",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7818079610",
+   "comune": "Cles",
+   "lat": 46.3686274,
+   "lon": 11.0332458,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7546,54 +5455,6 @@
    "priorita": 2
   },
   {
-   "nome": "Oratorio, Teatro, Cinema parrocchiale",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9119483016",
-   "comune": "Dro",
-   "lat": 45.9627228,
-   "lon": 10.9092327,
-   "sito": "",
-   "altri_nomi": [
-    "Centro Islamico Culturale di Dro"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Circolo San Vigilio",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7105562302",
-   "comune": "Garniga Terme",
-   "lat": 46.0059148,
-   "lon": 11.1282088,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Comunale",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5968621282",
-   "comune": "Giustino",
-   "lat": 46.1697981,
-   "lon": 10.7620179,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Teatro comunale \"Ermanno Fattore\"",
    "cat": "teatro",
    "fonti": [
@@ -7624,6 +5485,24 @@
    "priorita": 2
   },
   {
+   "nome": "Sede Gruppo Attività Ricreative Imèr (G.A.R.I.)",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4262800653",
+   "comune": "Imer",
+   "lat": 46.1506367,
+   "lon": 11.7977176,
+   "sito": "",
+   "altri_nomi": [
+    "Piccolo Teatro Blu"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Anfiteatro",
    "cat": "teatro",
    "fonti": [
@@ -7648,39 +5527,6 @@
    "comune": "Lavis",
    "lat": 46.138169,
    "lon": 11.1134627,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Punto di lettura Nave San Rocco",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/860693247",
-   "comune": "Lavis",
-   "lat": 46.1666971,
-   "lon": 11.1092026,
-   "sito": "",
-   "altri_nomi": [
-    "Teatro San Rocco"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Comunale di Zambana",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4558610966",
-   "comune": "Lavis",
-   "lat": 46.1512033,
-   "lon": 11.0962175,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7807,24 +5653,6 @@
    "priorita": 2
   },
   {
-   "nome": "Sede Gruppo Attività Ricreative Imèr (G.A.R.I.)",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4262800653",
-   "comune": "Mezzano",
-   "lat": 46.1506367,
-   "lon": 11.7977176,
-   "sito": "",
-   "altri_nomi": [
-    "Piccolo Teatro Blu"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "San Gottardo",
    "cat": "teatro",
    "fonti": [
@@ -7855,45 +5683,15 @@
    "priorita": 2
   },
   {
-   "nome": "Sala Filarmonica",
+   "nome": "casa sociale",
    "cat": "teatro",
    "fonti": [
     "osm"
    ],
-   "osm": "node/9823500979",
-   "comune": "Nogaredo",
-   "lat": 45.8906464,
-   "lon": 11.036569,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro parrocchiale “Carlo Baldessarini”",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10176208717",
-   "comune": "Nogaredo",
-   "lat": 45.9173388,
-   "lon": 11.0313615,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4757136840",
-   "comune": "Nomi",
-   "lat": 45.9348866,
-   "lon": 11.0942464,
+   "osm": "node/9819222116",
+   "comune": "Novella",
+   "lat": 46.3933003,
+   "lon": 11.0432898,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7930,6 +5728,21 @@
    "priorita": 2
   },
   {
+   "nome": "Teatro Comunale di Ischia",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9559206756",
+   "comune": "Pergine Valsugana",
+   "lat": 46.0328636,
+   "lon": 11.2474948,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Teatro Zivignago",
    "cat": "teatro",
    "fonti": [
@@ -7939,6 +5752,21 @@
    "comune": "Pergine Valsugana",
    "lat": 46.0682413,
    "lon": 11.2569519,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro comunale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q33250673",
+   "lat": 46.06225,
+   "lon": 11.23928,
+   "comune": "Pergine Valsugana",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -7990,21 +5818,6 @@
    "priorita": 2
   },
   {
-   "nome": "Sala polifunzionale San Giorgio",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9819627688",
-   "comune": "Riva del Garda",
-   "lat": 45.8990379,
-   "lon": 10.8671995,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Associazione Oratorio di Roncegno",
    "cat": "teatro",
    "fonti": [
@@ -8014,6 +5827,21 @@
    "comune": "Roncegno Terme",
    "lat": 46.0496541,
    "lon": 11.4058217,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala Filarmonica",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9823500979",
+   "comune": "Rovereto",
+   "lat": 45.8906464,
+   "lon": 11.036569,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -8059,51 +5887,6 @@
    "comune": "Rovereto",
    "lat": 45.8967348,
    "lon": 11.0300715,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Associazione Culturale Ricreativa FAIDA-TE",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9047820260",
-   "comune": "Sant'Orsola Terme",
-   "lat": 46.1095178,
-   "lon": 11.2518926,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Auditorium del Polo Scolastico",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7818079610",
-   "comune": "Sanzeno",
-   "lat": 46.3686274,
-   "lon": 11.0332458,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "casa sociale",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9819222116",
-   "comune": "Sanzeno",
-   "lat": 46.3933003,
-   "lon": 11.0432898,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -8200,6 +5983,21 @@
    "priorita": 2
   },
   {
+   "nome": "Teatro parrocchiale Telve",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2628566893",
+   "comune": "Telve",
+   "lat": 46.0704501,
+   "lon": 11.4793697,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Oratorio - Teatro Parrocchiale",
    "cat": "teatro",
    "fonti": [
@@ -8209,21 +6007,6 @@
    "comune": "Tenna",
    "lat": 46.0139348,
    "lon": 11.2668309,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Comunale di Ischia",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9559206756",
-   "comune": "Tenna",
-   "lat": 46.0328636,
-   "lon": 11.2474948,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -8245,15 +6028,33 @@
    "priorita": 2
   },
   {
-   "nome": "Casa della comunità Mondrone",
+   "nome": "Punto di lettura Nave San Rocco",
    "cat": "teatro",
    "fonti": [
     "osm"
    ],
-   "osm": "way/88219038",
-   "comune": "Tre Ville",
-   "lat": 46.0461626,
-   "lon": 10.7590183,
+   "osm": "node/860693247",
+   "comune": "Terre d'Adige",
+   "lat": 46.1666971,
+   "lon": 11.1092026,
+   "sito": "",
+   "altri_nomi": [
+    "Teatro San Rocco"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale di Zambana",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4558610966",
+   "comune": "Terre d'Adige",
+   "lat": 46.1512033,
+   "lon": 11.0962175,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -8269,6 +6070,21 @@
    "comune": "Trento",
    "lat": 46.065412,
    "lon": 11.1549656,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Circolo San Vigilio",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7105562302",
+   "comune": "Trento",
+   "lat": 46.0059148,
+   "lon": 11.1282088,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -8347,6 +6163,2105 @@
    "sito": "",
    "coperto": false,
    "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro parrocchiale “Carlo Baldessarini”",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10176208717",
+   "comune": "Villa Lagarina",
+   "lat": 45.9173388,
+   "lon": 11.0313615,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2517370249",
+   "comune": "Ala",
+   "lat": 45.7566501,
+   "lon": 11.005622,
+   "sito": "https://www.comune.ala.tn.it/Aree-tematiche/Biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Sovracomunale \"L.A.C\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/697205441",
+   "comune": "Baselga di Piné",
+   "lat": 46.1332336,
+   "lon": 11.2507344,
+   "sito": "https://www.comune.baselgadipine.tn.it/Amministrazione/Uffici/Biblioteca-L.A.C.-Libri-Arte-Cultura",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1132431839",
+   "comune": "Calliano",
+   "lat": 45.9370574,
+   "lon": 11.0958456,
+   "sito": "https://www.comune.calliano.tn.it/Territorio/Informazioni-utili/Biblioteca-Pubblica-Comunale",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4572848895",
+   "comune": "Cavalese",
+   "lat": 46.2889017,
+   "lon": 11.4620267,
+   "sito": "https://www.comune.cavalese.tn.it/vivere-il-comune/luoghi/sede-biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca di Dro",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/80330642",
+   "comune": "Dro",
+   "lat": 45.962929,
+   "lon": 10.9097017,
+   "sito": "https://www.cultura.trentino.it/Biblio/Biblioteche/Biblioteca-pubblica-comunale-di-Dro",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9954106393",
+   "comune": "Folgaria",
+   "lat": 45.916972,
+   "lon": 11.1682752,
+   "sito": "http://www.comune.folgaria.tn.it/Comune/Organizzazione-comunale/Servizi/Biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Parrocchiale di Mattarello",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1607714595",
+   "comune": "Garniga Terme",
+   "lat": 46.0060602,
+   "lon": 11.1278038,
+   "sito": "https://cinema.parrocchiamattarello.it/",
+   "altri_nomi": [
+    "Biblioteca Mattarello"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1818019957",
+   "comune": "Isera",
+   "lat": 45.8846761,
+   "lon": 11.0083972,
+   "sito": "https://www.cultura.trentino.it/Biblio/Biblioteche/Biblioteca-pubblica-comunale-V.-Cavalieri-di-Isera",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca intercomunale Lavis-Terre d'Adige",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/562715384",
+   "comune": "Lavis",
+   "lat": 46.1380454,
+   "lon": 11.1136468,
+   "sito": "https://www.comune.lavis.tn.it/Amministrazione/Uffici/Biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/414997609",
+   "comune": "Peio",
+   "lat": 46.3520556,
+   "lon": 10.691758,
+   "sito": "https://www.comune.peio.tn.it/Vivere-il-comune/Luoghi/Sede-Ufficio-Biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4397123470",
+   "comune": "Pieve Tesino",
+   "lat": 46.0675262,
+   "lon": 11.6052936,
+   "sito": "https://www.comune.pievetesino.tn.it/Comune/Organizzazione-comunale/Servizi/Biblioteca-comunale",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Archivio storico comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1301679171",
+   "comune": "Riva del Garda",
+   "lat": 45.8852272,
+   "lon": 10.8414238,
+   "sito": "https://www.comune.rivadelgarda.tn.it/Aree-tematiche/Archivio-storico",
+   "altri_nomi": [
+    "Biblioteca Comunale"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "BUR - Biblioteca Universitaria Rovereto",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8867627558",
+   "comune": "Rovereto",
+   "lat": 45.8941457,
+   "lon": 11.0437939,
+   "sito": "https://www.biblioteca.unitn.it/bur-biblioteca-universitaria-rovereto",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale di San Michele all'Adige",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/303850123",
+   "comune": "San Michele all'Adige",
+   "lat": 46.1923593,
+   "lon": 11.1339873,
+   "sito": "https://www.fmach.it/Servizi-Generali/Biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Telve",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2627181602",
+   "comune": "Telve",
+   "lat": 46.0710611,
+   "lon": 11.4791396,
+   "sito": "https://www.comune.telve.tn.it/Vivere-il-comune/Luoghi/Biblioteca-Comunale",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Storica \"Centro Studi per la Val di Sole\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14460119788",
+   "comune": "Terzolas",
+   "lat": 46.361419,
+   "lon": 10.9260304,
+   "sito": "https://www.centrostudiperlavaldisole.it/biblioteca/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca della Fondazione - Museo Storico del Trentino",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/292004245",
+   "comune": "Trento",
+   "lat": 46.0769744,
+   "lon": 11.141749,
+   "sito": "https://bibcom.trento.it/Orari-e-sedi/Sedi-periferiche/Argentario",
+   "altri_nomi": [
+    "BUM - Biblioteca Universitaria Mesiano",
+    "Biblioteca Argentario",
+    "Biblioteca del Liceo classico Giovanni Prati"
+   ],
+   "wikidata": "Q527433",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale Vallelaghi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6537210750",
+   "comune": "Vallelaghi",
+   "lat": 46.0786464,
+   "lon": 11.0004706,
+   "sito": "https://www.comune.vallelaghi.tn.it/Comune/Organizzazione-comunale/Uffici/Biblioteca-comunale-Vallelaghi",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale di Vermiglio",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1841408727",
+   "comune": "Vermiglio",
+   "lat": 46.2975506,
+   "lon": 10.6952336,
+   "sito": "https://www.bibliotechevaldisole.it/it/biblioteche/vermiglio/presentazione",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "centro arte contemporanea Cavalese",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/33889538",
+   "comune": "Cavalese",
+   "lat": 46.2895772,
+   "lon": 11.4641294,
+   "sito": "http://www.artecavalese.it",
+   "wikidata": "Q55352902",
+   "altri_nomi": [
+    "Cinema Teatro di Cavalese"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo Arte Contemporanea Cavalese",
+   "priorita": 1
+  },
+  {
+   "nome": "Multisala Gustavo Modena",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/72225589",
+   "comune": "Trento",
+   "lat": 46.0667133,
+   "lon": 11.1255245,
+   "sito": "http://www.cineworld.info",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Gustavo Modena",
+   "priorita": 1
+  },
+  {
+   "nome": "PalaLevico",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/65608485",
+   "comune": "Levico Terme",
+   "lat": 46.0111407,
+   "lon": 11.2908707,
+   "sito": "https://www.palalevico.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: PalaLevico (Levico Terme)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa della Musica",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13811119594",
+   "comune": "Madruzzo",
+   "lat": 46.0465044,
+   "lon": 10.9858333,
+   "sito": "https://www.comune.madruzzo.tn.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Casa della Musica (Madruzzo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del turismo trentino",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4219149239",
+   "comune": "Baselga di Piné",
+   "lat": 46.0987072,
+   "lon": 11.2360522,
+   "sito": "https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Case/Albergo-alla-corona-Museo-del-turismo-trentino",
+   "wikidata": "Q24941576",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel Beseno",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3662081",
+   "lat": 45.930976,
+   "lon": 11.109495,
+   "comune": "Besenello",
+   "sito": "http://www.buonconsiglio.it/index.php/it/castel-beseno",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra Permanente della Grande Guerra in Valsugana e sul Lagorai",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4147445526",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0543777,
+   "lon": 11.4587901,
+   "sito": "http://www.artesella.it/percorsi_spazi.html",
+   "altri_nomi": [
+    "Spazi Livio Rossi"
+   ],
+   "wikidata": "Q17636731",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel Caldes",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q18785402",
+   "lat": 46.365791,
+   "lon": 10.945875,
+   "comune": "Caldes",
+   "sito": "http://www.buonconsiglio.it/index.php/it/castel-caldes",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa dell'Ecomuseo del Vanoi",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/432347408",
+   "comune": "Canal San Bovo",
+   "lat": 46.1550203,
+   "lon": 11.7332259,
+   "sito": "https://www.ecomuseo.vanoi.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Grande Guerra sul Lagorai",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/459215814",
+   "comune": "Canal San Bovo",
+   "lat": 46.1962961,
+   "lon": 11.6801959,
+   "sito": "http://www.alpinicaoria.it",
+   "wikidata": "Q3868040",
+   "altri_nomi": [
+    "Museo della Grande Guerra"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Grande Guerra a Passo Fedaia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/107176077",
+   "comune": "Canazei",
+   "lat": 46.4584379,
+   "lon": 11.8635573,
+   "sito": "http://www.cimeetrincee.it",
+   "wikidata": "Q3868038",
+   "altri_nomi": [
+    "Museo della Grande Guerra 1914-1918"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo della Valsugana dalle sorgenti di Rava al Brenta",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q17629221",
+   "lat": 46.066049,
+   "lon": 11.523116,
+   "comune": "Castel Ivano",
+   "sito": "http://www.ecovalsugana.net",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico e pinacoteca della Magnifica Comunità Cavalese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/58779172",
+   "comune": "Cavalese",
+   "lat": 46.2916907,
+   "lon": 11.458985,
+   "sito": "https://www.palazzomagnifica.eu/",
+   "wikidata": "Q35272237",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo Argentario",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q70871312",
+   "lat": 46.088617,
+   "lon": 11.181845,
+   "comune": "Civezzano",
+   "sito": "https://www.ecoargentario.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Assessorile",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3889568",
+   "lat": 46.36521,
+   "lon": 11.03425,
+   "comune": "Cles",
+   "sito": "http://www.comune.cles.tn.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Palazzo Assessorile (Cles)",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel Drena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q17993094",
+   "lat": 45.969803,
+   "lon": 10.939186,
+   "comune": "Drena",
+   "sito": "https://casteldrena.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 1
+  },
+  {
+   "nome": "Accesso Parco Archeo Natura (Palafitte di Fiavé)",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/85398203",
+   "comune": "Fiavé",
+   "lat": 45.9907191,
+   "lon": 10.8333185,
+   "sito": "https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Aree-archeologiche/Parco-Archeo-Natura-di-Fiave",
+   "wikidata": "Q3868152",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Accesso Parco Archeo Natura (Palafitte di Fiavé) (Fiavé)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle Palafitte del Lago di Ledro",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/66764505",
+   "comune": "Ledro",
+   "lat": 45.8739839,
+   "lon": 10.7654118,
+   "sito": "https://www.palafitteledro.it/",
+   "wikidata": "Q3868157",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Accesso Parco Archeo Natura (Palafitte di Fiavé) (Fiavé)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo garibaldino e della Grande Guerra",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11515156398",
+   "comune": "Ledro",
+   "lat": 45.8966208,
+   "lon": 10.7168383,
+   "sito": "http://www.trentinograndeguerra.it/context.jsp?area=100&ID_LINK=60&id_context=43",
+   "altri_nomi": [
+    "El Molì dei Blèc"
+   ],
+   "wikidata": "Q112223393",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "La Gran Vera: museo prima guerra mondiale",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11123827583",
+   "comune": "Moena",
+   "lat": 46.3772191,
+   "lon": 11.6686278,
+   "sito": "https://www.granvera.it/",
+   "altri_nomi": [
+    "Museo \"La Grande Guerra\""
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo del Tesino terra di viaggiatori",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q17629218",
+   "lat": 46.067526,
+   "lon": 11.605294,
+   "comune": "Ospedaletto",
+   "sito": "http://www.ecomuseodeltesino.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Bersntoler Kulturinstitut - Istituto Culturale Mòcheno",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4040337618",
+   "comune": "Palù del Fersina",
+   "lat": 46.1294601,
+   "lon": 11.3531896,
+   "sito": "http://www.valledeimocheni.it/sperkmandlhaus",
+   "altri_nomi": [
+    "Sperkmandlhaus"
+   ],
+   "wikidata": "Q55802151",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo della Val di Peio \"Piccolo Mondo Alpino\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/168999294",
+   "comune": "Peio",
+   "lat": 46.3276041,
+   "lon": 10.7188469,
+   "sito": "https://www.ecomuseopeio.it/",
+   "wikidata": "Q1120002",
+   "altri_nomi": [
+    "EcoMuseo Val di Peio \"Piccolo Mondo Alpino\""
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Pejo 1914-1918. la Guerra sulla Porta",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/372517415",
+   "comune": "Peio",
+   "lat": 46.3624684,
+   "lon": 10.6716688,
+   "sito": "https://www.museopejo.it/",
+   "wikidata": "Q55677124",
+   "altri_nomi": [
+    "Museo Pejo 1914-1918"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Casa De Gasperi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4512507356",
+   "comune": "Pieve Tesino",
+   "lat": 46.0689701,
+   "lon": 11.6072466,
+   "sito": "https://www.museopervia.it/",
+   "altri_nomi": [
+    "Museo per Via"
+   ],
+   "wikidata": "Q16580527",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Casa De Gasperi (Pieve Tesino)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Culturale Padre Kino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112223402",
+   "lat": null,
+   "lon": null,
+   "comune": "Predaia",
+   "sito": "http://padrekino.org",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico della Guardia di finanza di Predazzo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55353390",
+   "lat": null,
+   "lon": null,
+   "comune": "Predazzo",
+   "sito": "http://gdf.gov.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Reptiland - Galleria di Scienze Naturali e Centro Erpetologico",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1301681384",
+   "comune": "Riva del Garda",
+   "lat": 45.8845157,
+   "lon": 10.8422391,
+   "sito": "https://www.museoaltogarda.it/it/",
+   "wikidata": "Q21236652",
+   "altri_nomi": [
+    "MAG Museo Alto Garda"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo Alto Garda",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Storico Italiano della Guerra",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1992954489",
+   "comune": "Rovereto",
+   "lat": 45.8869604,
+   "lon": 11.0451702,
+   "sito": "https://www.mart.tn.it/visita/visita-la-casa-d-arte-futurista-depero-123036",
+   "altri_nomi": [
+    "Casa d'Arte Futurista Depero"
+   ],
+   "wikidata": "Q1491563",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Rovereto",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/63657949",
+   "comune": "Rovereto",
+   "lat": 45.8900271,
+   "lon": 11.038686,
+   "sito": "http://www.fondazionemcr.it",
+   "wikidata": "Q3867769",
+   "altri_nomi": [
+    "Museo Civico"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico di Rovereto (Rovereto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Molin de pezol - Sezione territorio - Istituto culturale ladino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55353382",
+   "lat": 46.43604,
+   "lon": 11.690989,
+   "comune": "San Giovanni di Fassa - Sèn Jan",
+   "sito": "http://www.istladin.net",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa de Gentili - Centro Culturale d'Anaunia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112230033",
+   "lat": 46.365688888,
+   "lon": 11.074430555,
+   "comune": "Sanzeno",
+   "sito": "http://www.centroculturaledanaunia.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro glaciologico Julius Pajer",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/121814510",
+   "comune": "Spiazzo",
+   "lat": 46.2032072,
+   "lon": 10.5760317,
+   "sito": "https://www.sat.tn.it/il-centro-glaciologico-julius-payer/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro glaciologico Julius Pajer (Spiazzo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Guerra Bianca Adamellina",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4655181880",
+   "comune": "Spiazzo",
+   "lat": 46.1029026,
+   "lon": 10.7378488,
+   "sito": "https://www.museograndeguerra.com/",
+   "wikidata": "Q106967894",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel Stenico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3662912",
+   "lat": 46.050629,
+   "lon": 10.852191,
+   "comune": "Stenico",
+   "sito": "http://www.buonconsiglio.it/index.php/it/castello-di-stenico",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo del Lagorai",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q17629214",
+   "lat": 46.073462,
+   "lon": 11.494754,
+   "comune": "Telve",
+   "sito": "http://www.ecomuseolagorai.eu",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel Thun",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1048623",
+   "lat": 46.273403,
+   "lon": 11.09037,
+   "comune": "Ton",
+   "sito": "http://www.buonconsiglio.it/index.php/it/castel-thun",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria civica di Trento",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/975288310",
+   "comune": "Trento",
+   "lat": 46.0684631,
+   "lon": 11.1212198,
+   "sito": "https://www.mart.tn.it/visita-galleria-civica",
+   "wikidata": "Q17631147",
+   "altri_nomi": [
+    "Galleria Civica"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Galleria Civica Trento",
+   "priorita": 1
+  },
+  {
+   "nome": "Gallerie di Piedicastello",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/446773163",
+   "comune": "Trento",
+   "lat": 46.0717599,
+   "lon": 11.113531,
+   "sito": "https://museostorico.it/location/le-gallerie/",
+   "wikidata": "Q27031421",
+   "altri_nomi": [
+    "Le Gallerie"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Gallerie di Piedicastello (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo delle Albere",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/24875310",
+   "comune": "Trento",
+   "lat": 46.0631666,
+   "lon": 11.1137676,
+   "sito": "http://www.muse.it/",
+   "wikidata": "Q15057316",
+   "coperto": true,
+   "coperto_da": "mostre: Palazzo delle Albere",
+   "priorita": 1
+  },
+  {
+   "nome": "Vigilianum - Polo Culturale Diocesano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/267234391",
+   "comune": "Trento",
+   "lat": 46.0674841,
+   "lon": 11.1218796,
+   "sito": "https://www.museodiocesanotridentino.it/",
+   "altri_nomi": [
+    "Museo Diocesano Tridentino"
+   ],
+   "wikidata": "Q3868343",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "museo della grande guerra in Valle del Chiese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/750680709",
+   "comune": "Valdaone",
+   "lat": 45.9452762,
+   "lon": 10.6320893,
+   "sito": "http://www.annuariotrentino.it/musei/",
+   "wikidata": "Q55352826",
+   "altri_nomi": [
+    "museo della Grande Guerra"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Guerra Bianca di Vermiglio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4655195320",
+   "comune": "Vermiglio",
+   "lat": 46.2976448,
+   "lon": 10.6954658,
+   "sito": "https://www.museoguerrabianca.com/",
+   "wikidata": "Q37855787",
+   "altri_nomi": [
+    "Museo della Guerra di Vermiglio"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La Gran Vera: museo prima guerra mondiale (Moena)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale 'Adalberto Libera'",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1962320594",
+   "comune": "Villa Lagarina",
+   "lat": 45.9163855,
+   "lon": 11.0300477,
+   "sito": "http://www.museodiocesanotridentino.it",
+   "altri_nomi": [
+    "Museo Diocesano \"Palazzo Libera\""
+   ],
+   "wikidata": "Q4012187",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ideadanza",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8898483658",
+   "comune": "Cles",
+   "lat": 46.3469735,
+   "lon": 11.0264279,
+   "sito": "https://ideadanza.org/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ideadanza (Cles)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro culturale di Locca",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/84653492",
+   "comune": "Ledro",
+   "lat": 45.9019903,
+   "lon": 10.7239748,
+   "sito": "https://www.comune.ledro.tn.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di arte moderna e contemporanea di Trento e Rovereto",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/7968920",
+   "comune": "Rovereto",
+   "lat": 45.8939975,
+   "lon": 11.0447041,
+   "sito": "https://www.mart.tn.it/",
+   "wikidata": "Q642603",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro comunale Riccardo Zandonai",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/35629599",
+   "comune": "Rovereto",
+   "lat": 45.8930488,
+   "lon": 11.0433142,
+   "sito": "https://www.teatro-zandonai.it/",
+   "altri_nomi": [
+    "Auditorium Fausto Melotti",
+    "Teatro Riccardo Zandonai"
+   ],
+   "wikidata": "Q26857951",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Zandonai Rovereto",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Musica Trento",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/270725943",
+   "comune": "Trento",
+   "lat": 46.0473443,
+   "lon": 11.132994,
+   "sito": "https://www.centromusicatrento.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Casa della Musica (Madruzzo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Spazio PierA",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12806764267",
+   "comune": "Trento",
+   "lat": 46.0778582,
+   "lon": 11.1216362,
+   "sito": "https://spaziopiera.com",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Spazio PierA (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Benvenuto Cuminetti",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1537286631",
+   "comune": "Trento",
+   "lat": 46.063605,
+   "lon": 11.1244113,
+   "sito": "https://www.centrosantachiara.it/spazi/teatri/teatro-benvenuto-cuminetti-trento",
+   "coperto": true,
+   "coperto_da": "eventi: Centro Servizi Culturali Santa Chiara",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Concordia",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1999372436",
+   "comune": "Trento",
+   "lat": 46.0644825,
+   "lon": 11.153852,
+   "sito": "https://spazicomuni.comune.trento.it/Comune/Organi-politici/Circoscrizioni/Circoscrizione-n.-07-Povo/Sale-della-circoscrizione/Teatro-parrocchiale-Concordia",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Concordia (Volano)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro di Meano",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/165174270",
+   "comune": "Trento",
+   "lat": 46.1268656,
+   "lon": 11.1162995,
+   "sito": "https://www.teatrodimeano.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro di Meano (Trento)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo Valle dei Laghi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/83837942",
+   "comune": "Vallelaghi",
+   "lat": 46.0733783,
+   "lon": 10.9973956,
+   "sito": "https://www.ecomuseovalledeilaghi.it/",
+   "wikidata": "Q118223377",
+   "altri_nomi": [
+    "Teatro Valle dei Laghi"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Concordia",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1381659951",
+   "comune": "Volano",
+   "lat": 45.9191813,
+   "lon": 11.0626742,
+   "sito": "https://www.cinemavolano.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Concordia (Volano)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9545576906",
+   "comune": "Albiano",
+   "lat": 46.1432446,
+   "lon": 11.1949115,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6988194168",
+   "comune": "Aldeno",
+   "lat": 45.9777821,
+   "lon": 11.0905604,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Altopiano Della Vigolana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4652192981",
+   "comune": "Altopiano della Vigolana",
+   "lat": 46.0054716,
+   "lon": 11.1997259,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Arco",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1024833672",
+   "comune": "Arco",
+   "lat": 45.9204027,
+   "lon": 10.8889358,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale \"Arnaldo Segarizzi\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4255968876",
+   "comune": "Avio",
+   "lat": 45.7356903,
+   "lon": 10.9415101,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Ex Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/404969235",
+   "comune": "Bedollo",
+   "lat": 46.1620826,
+   "lon": 11.3032299,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9643512718",
+   "comune": "Besenello",
+   "lat": 45.941716,
+   "lon": 11.1097438,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Condino",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2018373127",
+   "comune": "Borgo Chiese",
+   "lat": 45.8885457,
+   "lon": 10.5989734,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Borgo Valsugana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3928764147",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0537073,
+   "lon": 11.4613911,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/748783520",
+   "comune": "Brentonico",
+   "lat": 45.8175864,
+   "lon": 10.954011,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2393254562",
+   "comune": "Caldonazzo",
+   "lat": 45.9917694,
+   "lon": 11.2625965,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1809045113",
+   "comune": "Canal San Bovo",
+   "lat": 46.1561601,
+   "lon": 11.731898,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca intercomunale Albano Tomaselli",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/225028169",
+   "comune": "Castel Ivano",
+   "lat": 46.0658852,
+   "lon": 11.522034,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4146886716",
+   "comune": "Castello Tesino",
+   "lat": 46.0631384,
+   "lon": 11.6324378,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Cavedago",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1122693770",
+   "comune": "Cavedago",
+   "lat": 46.1832646,
+   "lon": 11.028131,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Valle di Cavedine",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/85311568",
+   "comune": "Cavedine",
+   "lat": 45.993933,
+   "lon": 10.9715546,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Palazzo Maffei",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/521381052",
+   "comune": "Cembra Lisignago",
+   "lat": 46.1754862,
+   "lon": 11.2212842,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale G.B. Borsieri",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1025647117",
+   "comune": "Civezzano",
+   "lat": 46.0886773,
+   "lon": 11.181846,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Cles",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/843939507",
+   "comune": "Cles",
+   "lat": 46.3648347,
+   "lon": 11.0363104,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Valle",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/669986740",
+   "comune": "Comano Terme",
+   "lat": 46.035999,
+   "lon": 10.8735889,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Tuenno",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/242861446",
+   "comune": "Contà",
+   "lat": 46.3255948,
+   "lon": 11.0223855,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Dimaro",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/149010001",
+   "comune": "Croviana",
+   "lat": 46.3263407,
+   "lon": 10.8758412,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1809162155",
+   "comune": "Fornace",
+   "lat": 46.1171564,
+   "lon": 11.2074635,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale O. Gasperini",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/246429959",
+   "comune": "Grigno",
+   "lat": 46.0152762,
+   "lon": 11.634604,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca \"Sigmund Freud\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/367891683",
+   "comune": "Lavarone",
+   "lat": 45.9406563,
+   "lon": 11.2704894,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Valle di Ledro",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/956284468",
+   "comune": "Ledro",
+   "lat": 45.8955893,
+   "lon": 10.7176067,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/343207407",
+   "comune": "Levico Terme",
+   "lat": 46.0109924,
+   "lon": 11.3025818,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca c/o Centro Civico di Mezzano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4411684296",
+   "comune": "Mezzano",
+   "lat": 46.1555035,
+   "lon": 11.8057467,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Molveno",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/427547575",
+   "comune": "Molveno",
+   "lat": 46.1426954,
+   "lon": 10.9641168,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2875736485",
+   "comune": "Mori",
+   "lat": 45.8516897,
+   "lon": 10.9750846,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Nago",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4220527389",
+   "comune": "Nago-Torbole",
+   "lat": 45.8779519,
+   "lon": 10.8869105,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Ossana",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7005868079",
+   "comune": "Ossana",
+   "lat": 46.3096567,
+   "lon": 10.7312379,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1177909520",
+   "comune": "Pergine Valsugana",
+   "lat": 46.0622581,
+   "lon": 11.2395478,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1865463398",
+   "comune": "Pieve di Bono-Prezzo",
+   "lat": 45.9409745,
+   "lon": 10.6389686,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Pinzolo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/87512342",
+   "comune": "Pinzolo",
+   "lat": 46.1559996,
+   "lon": 10.7671324,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Intercomunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/204042909",
+   "comune": "Predaia",
+   "lat": 46.3487439,
+   "lon": 11.0906794,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Intercomunale di Primiero",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/388888517",
+   "comune": "Primiero San Martino di Castrozza",
+   "lat": 46.1761638,
+   "lon": 11.8303202,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Don Fabio Fattor",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/695806024",
+   "comune": "Romeno",
+   "lat": 46.3952797,
+   "lon": 11.121074,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3383501283",
+   "comune": "Roncegno Terme",
+   "lat": 46.0508326,
+   "lon": 11.4098005,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1399177519",
+   "comune": "Roveré della Luna",
+   "lat": 46.2485123,
+   "lon": 11.1699249,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Ladina \"Père Frumenzio Ghetta\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12150143886",
+   "comune": "San Giovanni di Fassa",
+   "lat": 46.4216741,
+   "lon": 11.6804111,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Nino Scaglia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/513872502",
+   "comune": "Storo",
+   "lat": 45.8491507,
+   "lon": 10.5787783,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Tione di Trento",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/87032617",
+   "comune": "Tione di Trento",
+   "lat": 46.0332662,
+   "lon": 10.7254205,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Sergio Raffaelli",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7148406910",
+   "comune": "Volano",
+   "lat": 45.9167126,
+   "lon": 11.0672609,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca della Fondazione - Museo Storico del Trentino (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "CineTeatro di Borgo Valsugana",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12498159409",
+   "comune": "Borgo Valsugana",
+   "lat": 46.0538973,
+   "lon": 11.460962,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Centro Scolastico",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema oratorio Concordia",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1391725281",
+   "comune": "Storo",
+   "lat": 45.8482171,
+   "lon": 10.5817857,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Concordia (Volano)",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema teatro comunale",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/87032579",
+   "comune": "Tione di Trento",
+   "lat": 46.0339333,
+   "lon": 10.7272175,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Comunale",
+   "priorita": 2
+  },
+  {
+   "nome": "Supercinema Vittoria",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/269184853",
+   "comune": "Trento",
+   "lat": 46.0698347,
+   "lon": 11.1240549,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Supercinema Vittoria",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala della comunità",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7900535461",
+   "comune": "Riva del Garda",
+   "lat": 45.8902141,
+   "lon": 10.8400863,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo storico e pinacoteca della Magnifica Comunità Cavalese (Cavalese)",
+   "priorita": 2
+  },
+  {
+   "nome": "Ecomuseo della Valle del Chiese",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q73003246",
+   "lat": 45.888355,
+   "lon": 10.598334,
+   "comune": "Borgo Chiese",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 2
+  },
+  {
+   "nome": "Ecomuseo della Judicaria",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q72693537",
+   "lat": 46.034351,
+   "lon": 10.870635,
+   "comune": "Comano Terme",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Ecomuseo del Tesino terra di viaggiatori (Ospedaletto)",
+   "priorita": 2
+  },
+  {
+   "nome": "sacrario militare di Castel Dante",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3886727",
+   "lat": 45.871508,
+   "lon": 11.0344,
+   "comune": "Rovereto",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Castel Caldes (Caldes)",
+   "priorita": 2
+  },
+  {
+   "nome": "Non Solo Danza",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4585088771",
+   "comune": "Cavalese",
+   "lat": 46.2908668,
+   "lon": 11.4601407,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mostre: Museo Arte Contemporanea Cavalese",
+   "priorita": 2
+  },
+  {
+   "nome": "Associazione Culturale Ricreativa FAIDA-TE",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9047820260",
+   "comune": "Baselga di Piné",
+   "lat": 46.1095178,
+   "lon": 11.2518926,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Oratorio, Teatro, Cinema parrocchiale",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9119483016",
+   "comune": "Dro",
+   "lat": 45.9627228,
+   "lon": 10.9092327,
+   "sito": "",
+   "altri_nomi": [
+    "Centro Islamico Culturale di Dro"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vigilianum - Polo Culturale Diocesano (Trento)",
+   "priorita": 2
+  },
+  {
+   "nome": "Casa della comunità Mondrone",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/88219038",
+   "comune": "Tre Ville",
+   "lat": 46.0461626,
+   "lon": 10.7590183,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo storico e pinacoteca della Magnifica Comunità Cavalese (Cavalese)",
    "priorita": 2
   }
  ]

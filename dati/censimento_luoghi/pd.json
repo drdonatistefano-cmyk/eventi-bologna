@@ -4,11 +4,12 @@
  "iso": "IT-PD",
  "data": "2026-12-09",
  "fonti": {
-  "comune esatto": 0,
+  "comune esatto": 123,
   "osm": 228,
   "istat": 101,
   "wikidata": 375,
-  "mymovies": 13
+  "mymovies": 13,
+  "a mano": 7
  },
  "errori": [],
  "localita": {
@@ -1041,7 +1042,10 @@
   "istat": 101,
   "osm": 101,
   "mancano_in_osm": [],
-  "in_osm_non_istat": []
+  "in_osm_non_istat": [],
+  "perimetro": 101,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
  },
  "comuni_osm": [
   "Abano Terme",
@@ -1146,464 +1150,7 @@
   "Villanova di Camposampiero",
   "Vo'"
  ],
- "sonde": {
-  "mymovies": "padova",
-  "movieplayer": "padova",
-  "arte": "padova"
- },
  "luoghi": [
-  {
-   "nome": "Cinecentrum Cittadella",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/4607219525",
-   "comune": "Cittadella",
-   "lat": 45.6637072,
-   "lon": 11.8064672,
-   "sito": "https://www.cinecentrum.it/cittadella/",
-   "mymovies": "https://www.mymovies.it/cinema/padova/cittadella/21841/",
-   "film_oggi": 3,
-   "indirizzo": "Viale dell'Artigianato, 4 - Cittadella (Padova)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Marconi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/350908396",
-   "comune": "Conselve",
-   "lat": 45.2323995,
-   "lon": 11.8722944,
-   "sito": "https://valesalmin.wixsite.com/marconiconselve",
-   "mymovies": "https://www.mymovies.it/cinema/padova/conselve/6259/",
-   "film_oggi": 3,
-   "indirizzo": "Via Vittorio Emanuele II, 23 - Conselve (Padova)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cineplex Moderno",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/4791898293",
-   "comune": "Due Carrare",
-   "lat": 45.3279202,
-   "lon": 11.8161434,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/padova/duecarrare/6001/",
-   "film_oggi": 14,
-   "indirizzo": "Via Antonio De Curtis, 14 - Due Carrare (Padova). Sito ufficiale ❯",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "The Space Cinema Limena",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/372995696",
-   "comune": "Limena",
-   "lat": 45.4634828,
-   "lon": 11.8480373,
-   "sito": "https://www.thespacecinema.it/",
-   "wikidata": "Q37155891",
-   "mymovies": "https://www.mymovies.it/cinema/padova/limena/7353/",
-   "film_oggi": 21,
-   "indirizzo": "Via Vincenzo Stefano Breda, 11 - Limena (Padova). Sito ufficiale ❯ Facebook ❯",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Corallo",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Monselice",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/padova/monselice/6134/",
-   "film_oggi": 1,
-   "indirizzo": "Via San Luigi, 18 - Monselice (Padova). Sito ufficiale ❯",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Teatro Bellini",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/162004560",
-   "comune": "Montagnana",
-   "lat": 45.2331315,
-   "lon": 11.4684557,
-   "sito": "http://www.bellinicinemateatro.it/",
-   "mymovies": "https://www.mymovies.it/cinema/padova/montagnana/6337/",
-   "film_oggi": 2,
-   "indirizzo": "Via Berghetta, 3 - Montagnana (Padova)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Lux",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/617417280",
-   "comune": "Padova",
-   "lat": 45.3909316,
-   "lon": 11.8705986,
-   "sito": "http://cinemaluxpadova.it",
-   "mymovies": "https://www.mymovies.it/cinema/padova/4960/",
-   "film_oggi": 2,
-   "indirizzo": "Via Felice Cavallotti, 9 - S. Croce - Padova",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Rex",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/2804058326",
-   "comune": "Padova",
-   "lat": 45.391194,
-   "lon": 11.8919322,
-   "sito": "https://www.cinemarex.it/",
-   "mymovies": "https://www.mymovies.it/cinema/padova/6270/",
-   "film_oggi": 1,
-   "indirizzo": "Via Sant' Osvaldo, 2 - Padova",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Esperia",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Padova",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/padova/5076/",
-   "film_oggi": 1,
-   "indirizzo": "Via Chiesanuova, 90 - Padova",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multiastra",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/250135708",
-   "comune": "Padova",
-   "lat": 45.4208343,
-   "lon": 11.8805344,
-   "sito": "https://www.multiastra.it/",
-   "mymovies": "https://www.mymovies.it/cinema/padova/5277/",
-   "film_oggi": 3,
-   "indirizzo": "Via Tiziana Aspetti, 21 - Padova",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Porto Astra",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Padova",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/padova/6092/",
-   "film_oggi": 12,
-   "indirizzo": "Via Santa Maria Assunta, 20 - Padova",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Biblioteca Civica \"Federico Talami\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/130023283",
-   "comune": "Abano Terme",
-   "lat": 45.3616831,
-   "lon": 11.7892826,
-   "sito": "https://www.comune.abanoterme.pd.it/home/dettaglio/amministrazione/biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Civica",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/890791813",
-   "comune": "Albignasego",
-   "lat": 45.3462482,
-   "lon": 11.8686139,
-   "sito": "https://opac.provincia.padova.it/library/Albignasego/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale \"G.B. Marinelli\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13742384730",
-   "comune": "Anguillara Veneta",
-   "lat": 45.1389634,
-   "lon": 11.8857425,
-   "sito": "https://www.comune.anguillaraveneta.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca di Arre",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3567229752",
-   "comune": "Arre",
-   "lat": 45.2159173,
-   "lon": 11.9320543,
-   "sito": "https://www.comune.arre.pd.it/home/dettaglio/servizionline-info/biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13534383105",
-   "comune": "Arzergrande",
-   "lat": 45.2730427,
-   "lon": 12.0468627,
-   "sito": "https://www.comune.codevigo.pd.it/home/vivere/luoghi/Luogo-2.html",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/14386912469",
-   "comune": "Boara Pisani",
-   "lat": 45.1074652,
-   "lon": 11.7837835,
-   "sito": "https://comune.boarapisani.pd.it/luoghi/3037052",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2157625099",
-   "comune": "Borgo Veneto",
-   "lat": 45.2254506,
-   "lon": 11.5348535,
-   "sito": "https://www.comune.borgoveneto.pd.it/vivere-il-comune/luoghi/biblioteca/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale di Borgoricco",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6522603385",
-   "comune": "Borgoricco",
-   "lat": 45.5340298,
-   "lon": 11.9694862,
-   "sito": "https://opac.provincia.padova.it/library/biblioteca-di-borgoricco/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11166007124",
-   "comune": "Bovolenta",
-   "lat": 45.2705309,
-   "lon": 11.9362214,
-   "sito": "https://www.comune.bovolenta.pd.it/it/luoghi/biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2395915005",
-   "comune": "Brugine",
-   "lat": 45.2980859,
-   "lon": 11.9928035,
-   "sito": "https://www.comune.brugine.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/351465236",
-   "comune": "Cartura",
-   "lat": 45.2681232,
-   "lon": 11.8620916,
-   "sito": "https://www.comune.cartura.pd.it/home/dettaglio/servizionline/biblioteca",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/14386971061",
-   "comune": "Casale di Scodosia",
-   "lat": 45.1888166,
-   "lon": 11.4679482,
-   "sito": "https://www.comune.casale-di-scodosia.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/350907397",
-   "comune": "Conselve",
-   "lat": 45.232181,
-   "lon": 11.87447,
-   "sito": "https://biblioteca.conselve.pd.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca del Gabinetto di lettura di Este",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1403165964",
-   "comune": "Este",
-   "lat": 45.2268975,
-   "lon": 11.6639566,
-   "sito": "https://www.comune.este.pd.it/home/dettaglio/vivere-info/biblioteca-civica-di-este",
-   "altri_nomi": [
-    "Biblioteca Centrale",
-    "Biblioteca del Museo Nazionale Atestino"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca didattica",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1403165965",
-   "comune": "Galzignano Terme",
-   "lat": 45.31139,
-   "lon": 11.6980888,
-   "sito": "https://www.parcocollieuganei.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale \"Professor Francesco Gambarin\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1738642486",
-   "comune": "Montagnana",
-   "lat": 45.2308779,
-   "lon": 11.4683882,
-   "sito": "http://www.castellimontagnana.it/",
-   "altri_nomi": [
-    "Centro di Studi sui Castelli di Montagnana"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
   {
    "nome": "Aula Studio Pollaio",
    "cat": "biblioteca",
@@ -1615,30 +1162,6 @@
    "lat": 45.4081987,
    "lon": 11.8922539,
    "sito": "https://www.pollaio.org",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca storica di medicina e botanica Vincenzo Pinali e Giovanni Marsili",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1451925186",
-   "comune": "Padova",
-   "lat": 45.403418,
-   "lon": 11.859664,
-   "sito": "http://www.bibliotecaantoniodottore.it/",
-   "altri_nomi": [
-    "Biblioteca Savonarola",
-    "Biblioteca del Seminario - Sezione Antica",
-    "Biblioteca dell'Istituto teologico S. Antonio Dottore",
-    "Biblioteca di Scienze Politiche \"Ettore Anchieri\"",
-    "Biblioteca statale Santa Giustina"
-   ],
-   "wikidata": "Q55385633",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1669,96 +1192,6 @@
    "lat": 45.258087,
    "lon": 11.7909465,
    "sito": "https://www.comune.pernumia.pd.it/amministrazione/unita_organizzativa/biblioteca-comunale/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale Ponte San Ncolò",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3300870687",
-   "comune": "Ponte San Nicolò",
-   "lat": 45.3658998,
-   "lon": 11.9277134,
-   "sito": "https://www.comune.pontesannicolo.pd.it/biblioteca.asp",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13252231518",
-   "comune": "Pontelongo",
-   "lat": 45.2504106,
-   "lon": 12.0193064,
-   "sito": "https://comune.pontelongo.pd.it/it/page/biblioteca-4",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca pubblica di Rubano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6961336330",
-   "comune": "Rubano",
-   "lat": 45.4231215,
-   "lon": 11.819159,
-   "sito": "https://www.rubano.it/biblioteca-0",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Civica Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/362444091",
-   "comune": "Sant'Angelo di Piove di Sacco",
-   "lat": 45.3480193,
-   "lon": 12.0059073,
-   "sito": "https://www.santangelopiove.net/Comune/Biblioteca.html",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale Sant'Urbano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9140366878",
-   "comune": "Sant'Urbano",
-   "lat": 45.1485366,
-   "lon": 11.6482253,
-   "sito": "https://www.comune.santurbano.pd.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale Marco Polo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7066085933",
-   "comune": "Saonara",
-   "lat": 45.369266,
-   "lon": 11.9850317,
-   "sito": "https://opac.provincia.padova.it/library/Saonara/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1799,39 +1232,6 @@
    "priorita": 1
   },
   {
-   "nome": "Sala comunale Fronte del Porto",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/746507331",
-   "comune": "Padova",
-   "lat": 45.383328,
-   "lon": 11.8656925,
-   "sito": "https://www.portoastra.it/",
-   "altri_nomi": [
-    "Cinema Multisala Portoastra"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Marconi",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/234858256",
-   "comune": "Piove di Sacco",
-   "lat": 45.2969694,
-   "lon": 12.0338217,
-   "sito": "https://www.cinemamarconi.com",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Casetta Giardino Cavalleggeri",
    "cat": "evento",
    "fonti": [
@@ -1847,21 +1247,6 @@
    "priorita": 1
   },
   {
-   "nome": "Fiera di Padova",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/42046719",
-   "comune": "Padova",
-   "lat": 45.4148436,
-   "lon": 11.8905956,
-   "sito": "https://padovahall.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Sala Caduti di Nassiriya",
    "cat": "evento",
    "fonti": [
@@ -1872,60 +1257,6 @@
    "lat": 45.4078132,
    "lon": 11.8727662,
    "sito": "https://www.padovanet.it/informazione/sale-e-locali-del-quartiere-1-centro",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Internazionale della Maschera \"Amleto e Donato Sartori\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1508652124",
-   "comune": "Abano Terme",
-   "lat": 45.3580553,
-   "lon": 11.7982313,
-   "sito": "http://www.sartorimaskmuseum.it/",
-   "wikidata": "Q72694064",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Veneto del Giocattolo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3194795259",
-   "comune": "Abano Terme",
-   "lat": 45.37014,
-   "lon": 11.830205,
-   "sito": "https://museovenetogiocattolo.oiconlus.it/chi-siamo/il-museo/",
-   "wikidata": "Q3868488",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Villa Bassi Rathgeb",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/130028322",
-   "comune": "Abano Terme",
-   "lat": 45.3622693,
-   "lon": 11.7847903,
-   "sito": "http://www.abanoterme.net",
-   "wikidata": "Q55359019",
-   "altri_nomi": [
-    "Villa Bassi Rathgeb"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2010,23 +1341,6 @@
    "lon": 11.9696013,
    "sito": "https://www.museodellacenturiazione.it/",
    "wikidata": "Q30890701",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del fiume Bacchiglione",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/59563595",
-   "comune": "Cervarese Santa Croce",
-   "lat": 45.4143418,
-   "lon": 11.7108124,
-   "sito": "https://www.comune.cervarese.pd.it/Luoghi?ID=618",
-   "wikidata": "Q54855369",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2133,21 +1447,6 @@
    "altri_nomi": [
     "Museo dei Colli Euganei"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Collezione di Modelli di Macchine e Attrezzature Agricole - Università degli Studi di Padova",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112174156",
-   "lat": null,
-   "lon": null,
-   "comune": "Legnaro",
-   "sito": "http://intra.tesaf.unipd.it/modellini/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2270,21 +1569,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo internazionale del vetro d’arte e delle terme",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55392016",
-   "lat": 45.32401,
-   "lon": 11.77355,
-   "comune": "Montegrotto Terme",
-   "sito": "http://www.museodelvetro.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cabina A",
    "cat": "museo",
    "fonti": [
@@ -2335,6 +1619,23 @@
    "priorita": 1
   },
   {
+   "nome": "Museo Archeologico Ambientale delle Acque del Padovano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12616877858",
+   "comune": "Padova",
+   "lat": 45.4509947,
+   "lon": 11.8814081,
+   "sito": "http://www.museomaaap.it",
+   "wikidata": "Q112192464",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Museo Storico della Terza Armata",
    "cat": "museo",
    "fonti": [
@@ -2352,18 +1653,18 @@
    "priorita": 1
   },
   {
-   "nome": "Museo del Pre Cinema",
+   "nome": "Museo Veneto del Giocattolo",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/12860368939",
+   "osm": "node/3194795259",
    "comune": "Padova",
-   "lat": 45.4001955,
-   "lon": 11.8759224,
-   "sito": "https://www.minicizotti.it/",
-   "wikidata": "Q1113291",
+   "lat": 45.37014,
+   "lon": 11.830205,
+   "sito": "https://museovenetogiocattolo.oiconlus.it/chi-siamo/il-museo/",
+   "wikidata": "Q3868488",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2439,23 +1740,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo di Scienze Archeologiche e d'Arte",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/9926316929",
-   "comune": "Padova",
-   "lat": 45.4080088,
-   "lon": 11.8714393,
-   "sito": "https://www.musei.unipd.it/it/archeologia",
-   "wikidata": "Q112174162",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo di Storia della Fisica dell'Università di Padova",
    "cat": "museo",
    "fonti": [
@@ -2470,26 +1754,6 @@
    "wikidata": "Q28047517",
    "altri_nomi": [
     "Museo della Fisica Giovanni Poleni"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo di arte medioevale e moderna agli Eremitani",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/75875952",
-   "comune": "Padova",
-   "lat": 45.4110114,
-   "lon": 11.8799864,
-   "sito": "http://padovamusei.it/it",
-   "wikidata": "Q3867519",
-   "altri_nomi": [
-    "Musei Civici agli Eremitani"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2548,26 +1812,6 @@
    "lon": 11.8921107,
    "sito": "https://m.musei.unipd.it/it/macchine",
    "wikidata": "Q112174159",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo diocesano di Padova",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/9926263198",
-   "comune": "Padova",
-   "lat": 45.4057628,
-   "lon": 11.8731299,
-   "sito": "http://www.museodiocesanopadova.it",
-   "wikidata": "Q3868332",
-   "altri_nomi": [
-    "Museo dell'Educazione"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2690,26 +1934,6 @@
    "priorita": 1
   },
   {
-   "nome": "museo del Risorgimento e dell'età contemporanea",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11264621818",
-   "comune": "Padova",
-   "lat": 45.4081476,
-   "lon": 11.8776999,
-   "sito": "http://m.padovacultura.padovanet.it/it/musei/museo-del-risorgimento",
-   "wikidata": "Q28669468",
-   "altri_nomi": [
-    "Galleria Cavour"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Villa Contarini",
    "cat": "museo",
    "fonti": [
@@ -2720,24 +1944,6 @@
    "lon": 11.78529,
    "comune": "Piazzola sul Brenta",
    "sito": "http://www.villacontarini.eu",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Cultura Contadina - Casone di Via Ramei",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/189727865",
-   "comune": "Piove di Sacco",
-   "lat": 45.3047679,
-   "lon": 12.0618572,
-   "sito": "http://musei.provincia.padova.it/portale/Scheda_Museo.aspx?cod_museo=15",
-   "altri_nomi": [
-    "Casone \"Rosso\" di Via Fiumicello"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2788,23 +1994,6 @@
    "lat": 45.1977081,
    "lon": 11.6250776,
    "sito": "https://www.abbaziadicarceri.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Esapolis",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/131801714",
-   "comune": "Selvazzano Dentro",
-   "lat": 45.3977181,
-   "lon": 11.8341629,
-   "sito": "https://www.esapolis.eu/",
-   "wikidata": "Q3732783",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2871,23 +2060,6 @@
    "lon": 11.4078725,
    "sito": "",
    "wikidata": "Q69325819",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Archeologico Ambientale delle Acque del Padovano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12616877858",
-   "comune": "Vigodarzere",
-   "lat": 45.4509947,
-   "lon": 11.8814081,
-   "sito": "http://www.museomaaap.it",
-   "wikidata": "Q112192464",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2970,9 +2142,26 @@
    "priorita": 1
   },
   {
-   "nome": "Factory",
+   "nome": "Circolo Nadir",
    "cat": "musica",
    "fonti": [
+    "a mano",
+    "osm"
+   ],
+   "osm": "node/13245433901",
+   "comune": "Padova",
+   "lat": 45.4140808,
+   "lon": 11.8794584,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Factory Club",
+   "cat": "musica",
+   "fonti": [
+    "a mano",
     "osm"
    ],
    "osm": "node/10772153019",
@@ -2980,6 +2169,44 @@
    "lat": 45.4194786,
    "lon": 11.8720187,
    "sito": "https://factoryclub.it/",
+   "altri_nomi": [
+    "Factory"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Fishmarket Disco pub",
+   "cat": "musica",
+   "fonti": [
+    "a mano",
+    "osm"
+   ],
+   "osm": "node/1421797331",
+   "comune": "Padova",
+   "lat": 45.4175489,
+   "lon": 11.8663158,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Loco Padova",
+   "cat": "musica",
+   "fonti": [
+    "a mano",
+    "osm"
+   ],
+   "osm": "node/11593068473",
+   "comune": "Padova",
+   "lat": 45.4098457,
+   "lon": 11.9150165,
+   "sito": "",
+   "altri_nomi": [
+    "Loco Club"
+   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3015,21 +2242,6 @@
    "altri_nomi": [
     "Pietro d'Abano"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Carlo Goldoni",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/350885072",
-   "comune": "Bagnoli di Sopra",
-   "lat": 45.185725,
-   "lon": 11.880182,
-   "sito": "https://www.feboteatro.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3084,86 +2296,6 @@
    "priorita": 1
   },
   {
-   "nome": "Associazione culturale Talèa Teatro",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7101169685",
-   "comune": "Noventa Padovana",
-   "lat": 45.387515,
-   "lon": 11.9405803,
-   "sito": "https://www.taleateatro.eu/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Centro Culturale Altinate/San Gaetano",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11238497926",
-   "comune": "Padova",
-   "lat": 45.4080922,
-   "lon": 11.8934724,
-   "sito": "https://carichisospesi.com/",
-   "altri_nomi": [
-    "Carichi Sospesi - Circolo Culturale"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Gran Teatro GEOX di Padova",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/61501277",
-   "comune": "Padova",
-   "lat": 45.4174875,
-   "lon": 11.856291,
-   "sito": "http://www.granteatrogeox.com",
-   "wikidata": "Q3774961",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Hall Padova",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11596189972",
-   "comune": "Padova",
-   "lat": 45.412785,
-   "lon": 11.9338833,
-   "sito": "https://www.hallpadova.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Istituto di Cultura Italo Tedesco",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2665571610",
-   "comune": "Padova",
-   "lat": 45.4107585,
-   "lon": 11.8747714,
-   "sito": "https://www.icit.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Piccolo Teatro Tom Benetollo",
    "cat": "teatro",
    "fonti": [
@@ -3178,23 +2310,6 @@
    "mymovies": "https://www.mymovies.it/cinema/padova/6348/",
    "film_oggi": 2,
    "indirizzo": "Via Asolo, 2 - zona Paltana - Padova",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Giuseppe Verdi",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/131966263",
-   "comune": "Padova",
-   "lat": 45.4092028,
-   "lon": 11.8713963,
-   "sito": "http://www.teatrostabileveneto.it/sedi/teatro-verdi/",
-   "wikidata": "Q3982189",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3229,21 +2344,6 @@
    "lon": 11.8768083,
    "sito": "",
    "wikidata": "Q3670318",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro ai Colli",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/59115622",
-   "comune": "Padova",
-   "lat": 45.3958115,
-   "lon": 11.8332114,
-   "sito": "https://www.teatroaicolli.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3294,25 +2394,8 @@
    "comune": "Piove di Sacco",
    "sito": "https://cinemapoliteama.wordpress.com/",
    "mymovies": "https://www.mymovies.it/cinema/padova/piovedisacco/5889/",
-   "film_oggi": 1,
+   "film_oggi": 0,
    "indirizzo": "Via Cavour, 19 - Piove di Sacco (Padova)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Filarmonico Comunale",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3857787216",
-   "comune": "Piove di Sacco",
-   "lat": 45.2962421,
-   "lon": 12.0353255,
-   "sito": "https://www.teatrofilarmonico.it/",
-   "wikidata": "Q46496913",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3365,276 +2448,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13671882292",
-   "comune": "Agna",
-   "lat": 45.1700797,
-   "lon": 11.956792,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13667466039",
-   "comune": "Bagnoli di Sopra",
-   "lat": 45.1851908,
-   "lon": 11.8818609,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale \"Concetto Marchesi\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/375280673",
-   "comune": "Battaglia Terme",
-   "lat": 45.2900748,
-   "lon": 11.7833336,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca San Carlo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11896589894",
-   "comune": "Cadoneghe",
-   "lat": 45.4357392,
-   "lon": 11.8905252,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9740255717",
-   "comune": "Campodoro",
-   "lat": 45.4934862,
-   "lon": 11.7515617,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1244895332",
-   "comune": "Camposampiero",
-   "lat": 45.5700339,
-   "lon": 11.9338441,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13671921383",
-   "comune": "Candiana",
-   "lat": 45.2210375,
-   "lon": 11.98619,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Carmignano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1456017180",
-   "comune": "Carmignano di Brenta",
-   "lat": 45.6282016,
-   "lon": 11.6989487,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale Villa Ferri",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13348464319",
-   "comune": "Casalserugo",
-   "lat": 45.3167094,
-   "lon": 11.9097264,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Civica di Cittadella",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/888308008",
-   "comune": "Cittadella",
-   "lat": 45.6498697,
-   "lon": 11.7875501,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/351728221",
-   "comune": "Due Carrare",
-   "lat": 45.2858064,
-   "lon": 11.8256837,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10197474710",
-   "comune": "Galliera Veneta",
-   "lat": 45.6623721,
-   "lon": 11.8316615,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Legnaro",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13269605468",
-   "comune": "Legnaro",
-   "lat": 45.342127,
-   "lon": 11.963194,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1532883682",
-   "comune": "Limena",
-   "lat": 45.4725504,
-   "lon": 11.8415455,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11536717780",
-   "comune": "Maserà di Padova",
-   "lat": 45.3200635,
-   "lon": 11.8636354,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Mestrino",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13675230390",
-   "comune": "Mestrino",
-   "lat": 45.4434236,
-   "lon": 11.7580555,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca pubblica \"Alda Merini\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/375086912",
-   "comune": "Montegrotto Terme",
-   "lat": 45.3304746,
-   "lon": 11.7920538,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca di Quartiere",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2677791402",
-   "comune": "Noventa Padovana",
-   "lat": 45.4250727,
-   "lon": 11.9470247,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Emeroteca S. Croce - S. Osvaldo",
    "cat": "biblioteca",
    "fonti": [
@@ -3650,120 +2463,15 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca \"Edith Stein\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10702781628",
-   "comune": "Piombino Dese",
-   "lat": 45.6074358,
-   "lon": 12.0010339,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale Diego Valeri",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/189940326",
-   "comune": "Piove di Sacco",
-   "lat": 45.2955864,
-   "lon": 12.0335562,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13251505373",
-   "comune": "Polverara",
-   "lat": 45.308588,
-   "lon": 11.9564959,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Montà Legge",
    "cat": "biblioteca",
    "fonti": [
     "osm"
    ],
    "osm": "node/6549324009",
-   "comune": "Rubano",
+   "comune": "Padova",
    "lat": 45.4257828,
    "lon": 11.8445842,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4143529527",
-   "comune": "San Pietro in Gu",
-   "lat": 45.613048,
-   "lon": 11.6699212,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale \"Melchiore Cesarotti\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10130547115",
-   "comune": "Selvazzano Dentro",
-   "lat": 45.3945545,
-   "lon": 11.7812132,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Teolo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2139207339",
-   "comune": "Teolo",
-   "lat": 45.3667386,
-   "lon": 11.7089989,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13252097559",
-   "comune": "Terrassa Padovana",
-   "lat": 45.2459787,
-   "lon": 11.9039872,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3779,81 +2487,6 @@
    "comune": "Veggiano",
    "lat": 45.4453957,
    "lon": 11.7186057,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/9666062050",
-   "comune": "Villa Estense",
-   "lat": 45.1698817,
-   "lon": 11.6673687,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1385287468",
-   "comune": "Villa del Conte",
-   "lat": 45.5865053,
-   "lon": 11.8589157,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13875474869",
-   "comune": "Villafranca Padovana",
-   "lat": 45.4950961,
-   "lon": 11.7969324,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale di Villanova di Camposampiero",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13114714201",
-   "comune": "Villanova di Camposampiero",
-   "lat": 45.4896327,
-   "lon": 11.9727639,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Teatro \"Marconi\"",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/130025626",
-   "comune": "Abano Terme",
-   "lat": 45.360761,
-   "lon": 11.7905529,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4175,36 +2808,6 @@
    "priorita": 2
   },
   {
-   "nome": "Circolo Nadir",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13245433901",
-   "comune": "Padova",
-   "lat": 45.4140808,
-   "lon": 11.8794584,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Fishmarket Disco pub",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1421797331",
-   "comune": "Padova",
-   "lat": 45.4175489,
-   "lon": 11.8663158,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Flexo Club",
    "cat": "musica",
    "fonti": [
@@ -4220,31 +2823,16 @@
    "priorita": 2
   },
   {
-   "nome": "Loco Club",
+   "nome": "Grind House Club",
    "cat": "musica",
    "fonti": [
-    "osm"
+    "a mano"
    ],
-   "osm": "node/11593068473",
    "comune": "Padova",
-   "lat": 45.4098457,
-   "lon": 11.9150165,
+   "lat": null,
+   "lon": null,
    "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Parco della Musica",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4135501118",
-   "comune": "Padova",
-   "lat": 45.4115472,
-   "lon": 11.8990018,
-   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -4340,21 +2928,6 @@
    "priorita": 2
   },
   {
-   "nome": "Teatro Piccolo Don Bosco",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/131801344",
-   "comune": "Albignasego",
-   "lat": 45.382723,
-   "lon": 11.8520666,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Anfiteatro",
    "cat": "teatro",
    "fonti": [
@@ -4400,30 +2973,30 @@
    "priorita": 2
   },
   {
-   "nome": "Anfiteatro del Venda",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4427442727",
-   "comune": "Cinto Euganeo",
-   "lat": 45.3104873,
-   "lon": 11.6943242,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Nuovo Palladio",
    "cat": "teatro",
    "fonti": [
     "osm"
    ],
    "osm": "node/1791443148",
-   "comune": "Cittadella",
+   "comune": "Fontaniva",
    "lat": 45.6369683,
    "lon": 11.754278,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Anfiteatro del Venda",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4427442727",
+   "comune": "Galzignano Terme",
+   "lat": 45.3104873,
+   "lon": 11.6943242,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4460,6 +3033,21 @@
    "priorita": 2
   },
   {
+   "nome": "Oasi della meraviglia",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11635723491",
+   "comune": "Padova",
+   "lat": 45.4367043,
+   "lon": 11.8452787,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Teatro di Prato della Valle",
    "cat": "teatro",
    "fonti": [
@@ -4484,36 +3072,6 @@
    "comune": "Ponte San Nicolò",
    "lat": 45.3772761,
    "lon": 11.9133431,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "ASSOCIAZIONE ARTISTICA CULTURALE MICRO MACRO",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/7417929268",
-   "comune": "Rovolon",
-   "lat": 45.370214,
-   "lon": 11.6640396,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Oasi della meraviglia",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11635723491",
-   "comune": "Rubano",
-   "lat": 45.4367043,
-   "lon": 11.8452787,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4592,6 +3150,1489 @@
    "sito": "",
    "coperto": false,
    "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinecentrum Cittadella",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4607219525",
+   "comune": "Cittadella",
+   "lat": 45.6637072,
+   "lon": 11.8064672,
+   "sito": "https://www.cinecentrum.it/cittadella/",
+   "mymovies": "https://www.mymovies.it/cinema/padova/cittadella/21841/",
+   "film_oggi": 3,
+   "indirizzo": "Viale dell'Artigianato, 4 - Cittadella (Padova)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinecentrum Cittadella",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/350908396",
+   "comune": "Conselve",
+   "lat": 45.2323995,
+   "lon": 11.8722944,
+   "sito": "https://valesalmin.wixsite.com/marconiconselve",
+   "mymovies": "https://www.mymovies.it/cinema/padova/conselve/6259/",
+   "film_oggi": 3,
+   "indirizzo": "Via Vittorio Emanuele II, 23 - Conselve (Padova)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Marconi",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Lux",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/617417280",
+   "comune": "Padova",
+   "lat": 45.3909316,
+   "lon": 11.8705986,
+   "sito": "http://cinemaluxpadova.it",
+   "mymovies": "https://www.mymovies.it/cinema/padova/4960/",
+   "film_oggi": 2,
+   "indirizzo": "Via Felice Cavallotti, 9 - S. Croce - Padova",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Lux",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Rex",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/2804058326",
+   "comune": "Padova",
+   "lat": 45.391194,
+   "lon": 11.8919322,
+   "sito": "https://www.cinemarex.it/",
+   "mymovies": "https://www.mymovies.it/cinema/padova/6270/",
+   "film_oggi": 1,
+   "indirizzo": "Via Sant' Osvaldo, 2 - Padova",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Rex",
+   "priorita": 0
+  },
+  {
+   "nome": "Esperia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Padova",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/padova/5076/",
+   "film_oggi": 1,
+   "indirizzo": "Via Chiesanuova, 90 - Padova",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Esperia",
+   "priorita": 0
+  },
+  {
+   "nome": "Multiastra",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/250135708",
+   "comune": "Padova",
+   "lat": 45.4208343,
+   "lon": 11.8805344,
+   "sito": "https://www.multiastra.it/",
+   "mymovies": "https://www.mymovies.it/cinema/padova/5277/",
+   "film_oggi": 3,
+   "indirizzo": "Via Tiziana Aspetti, 21 - Padova",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multiastra",
+   "priorita": 0
+  },
+  {
+   "nome": "Porto Astra",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Padova",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/padova/6092/",
+   "film_oggi": 12,
+   "indirizzo": "Via Santa Maria Assunta, 20 - Padova",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Porto Astra",
+   "priorita": 0
+  },
+  {
+   "nome": "Biblioteca Civica \"Federico Talami\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/130023283",
+   "comune": "Abano Terme",
+   "lat": 45.3616831,
+   "lon": 11.7892826,
+   "sito": "https://www.comune.abanoterme.pd.it/home/dettaglio/amministrazione/biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Civica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/890791813",
+   "comune": "Albignasego",
+   "lat": 45.3462482,
+   "lon": 11.8686139,
+   "sito": "https://opac.provincia.padova.it/library/Albignasego/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale \"G.B. Marinelli\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13742384730",
+   "comune": "Anguillara Veneta",
+   "lat": 45.1389634,
+   "lon": 11.8857425,
+   "sito": "https://www.comune.anguillaraveneta.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca di Arre",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3567229752",
+   "comune": "Arre",
+   "lat": 45.2159173,
+   "lon": 11.9320543,
+   "sito": "https://www.comune.arre.pd.it/home/dettaglio/servizionline-info/biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14386912469",
+   "comune": "Boara Pisani",
+   "lat": 45.1074652,
+   "lon": 11.7837835,
+   "sito": "https://comune.boarapisani.pd.it/luoghi/3037052",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2157625099",
+   "comune": "Borgo Veneto",
+   "lat": 45.2254506,
+   "lon": 11.5348535,
+   "sito": "https://www.comune.borgoveneto.pd.it/vivere-il-comune/luoghi/biblioteca/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale di Borgoricco",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6522603385",
+   "comune": "Borgoricco",
+   "lat": 45.5340298,
+   "lon": 11.9694862,
+   "sito": "https://opac.provincia.padova.it/library/biblioteca-di-borgoricco/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11166007124",
+   "comune": "Bovolenta",
+   "lat": 45.2705309,
+   "lon": 11.9362214,
+   "sito": "https://www.comune.bovolenta.pd.it/it/luoghi/biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2395915005",
+   "comune": "Brugine",
+   "lat": 45.2980859,
+   "lon": 11.9928035,
+   "sito": "https://www.comune.brugine.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/351465236",
+   "comune": "Cartura",
+   "lat": 45.2681232,
+   "lon": 11.8620916,
+   "sito": "https://www.comune.cartura.pd.it/home/dettaglio/servizionline/biblioteca",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14386971061",
+   "comune": "Casale di Scodosia",
+   "lat": 45.1888166,
+   "lon": 11.4679482,
+   "sito": "https://www.comune.casale-di-scodosia.pd.it/vivere-il-comune/luoghi/biblioteca-comunale/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13671929910",
+   "comune": "Codevigo",
+   "lat": 45.265877,
+   "lon": 12.0970675,
+   "sito": "https://www.comune.codevigo.pd.it/home/vivere/luoghi/Luogo-2.html",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/350907397",
+   "comune": "Conselve",
+   "lat": 45.232181,
+   "lon": 11.87447,
+   "sito": "https://biblioteca.conselve.pd.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Gabinetto di lettura di Este",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1403165964",
+   "comune": "Este",
+   "lat": 45.2268975,
+   "lon": 11.6639566,
+   "sito": "https://www.comune.este.pd.it/home/dettaglio/vivere-info/biblioteca-civica-di-este",
+   "altri_nomi": [
+    "Biblioteca Centrale",
+    "Biblioteca del Museo Nazionale Atestino"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca didattica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1403165965",
+   "comune": "Galzignano Terme",
+   "lat": 45.31139,
+   "lon": 11.6980888,
+   "sito": "https://www.parcocollieuganei.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale \"Professor Francesco Gambarin\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1738642486",
+   "comune": "Montagnana",
+   "lat": 45.2308779,
+   "lon": 11.4683882,
+   "sito": "http://www.castellimontagnana.it/",
+   "altri_nomi": [
+    "Centro di Studi sui Castelli di Montagnana"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca storica di medicina e botanica Vincenzo Pinali e Giovanni Marsili",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1451925186",
+   "comune": "Padova",
+   "lat": 45.403418,
+   "lon": 11.859664,
+   "sito": "http://www.bibliotecaantoniodottore.it/",
+   "altri_nomi": [
+    "Biblioteca Savonarola",
+    "Biblioteca del Seminario - Sezione Antica",
+    "Biblioteca dell'Istituto teologico S. Antonio Dottore",
+    "Biblioteca di Quartiere",
+    "Biblioteca di Scienze Politiche \"Ettore Anchieri\"",
+    "Biblioteca statale Santa Giustina"
+   ],
+   "wikidata": "Q55385633",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale Ponte San Ncolò",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3300870687",
+   "comune": "Ponte San Nicolò",
+   "lat": 45.3658998,
+   "lon": 11.9277134,
+   "sito": "https://www.comune.pontesannicolo.pd.it/biblioteca.asp",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13252231518",
+   "comune": "Pontelongo",
+   "lat": 45.2504106,
+   "lon": 12.0193064,
+   "sito": "https://comune.pontelongo.pd.it/it/page/biblioteca-4",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca pubblica di Rubano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6961336330",
+   "comune": "Rubano",
+   "lat": 45.4231215,
+   "lon": 11.819159,
+   "sito": "https://www.rubano.it/biblioteca-0",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Civica Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/362444091",
+   "comune": "Sant'Angelo di Piove di Sacco",
+   "lat": 45.3480193,
+   "lon": 12.0059073,
+   "sito": "https://www.santangelopiove.net/Comune/Biblioteca.html",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale Sant'Urbano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9140366878",
+   "comune": "Sant'Urbano",
+   "lat": 45.1485366,
+   "lon": 11.6482253,
+   "sito": "https://www.comune.santurbano.pd.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale Marco Polo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7066085933",
+   "comune": "Saonara",
+   "lat": 45.369266,
+   "lon": 11.9850317,
+   "sito": "https://opac.provincia.padova.it/library/Saonara/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cineplex Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/4791898293",
+   "comune": "Due Carrare",
+   "lat": 45.3279202,
+   "lon": 11.8161434,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/padova/duecarrare/6001/",
+   "film_oggi": 0,
+   "indirizzo": "Via Antonio De Curtis, 14 - Due Carrare (Padova). Sito ufficiale ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cineplex Moderno",
+   "priorita": 1
+  },
+  {
+   "nome": "The Space Cinema Limena",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/372995696",
+   "comune": "Limena",
+   "lat": 45.4634828,
+   "lon": 11.8480373,
+   "sito": "https://www.thespacecinema.it/",
+   "wikidata": "Q37155891",
+   "mymovies": "https://www.mymovies.it/cinema/padova/limena/7353/",
+   "film_oggi": 0,
+   "indirizzo": "Via Vincenzo Stefano Breda, 11 - Limena (Padova). Sito ufficiale ❯ Facebook ❯",
+   "coperto": true,
+   "coperto_da": "sala del cinema: The Space Cinema Limena",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Bellini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/162004560",
+   "comune": "Montagnana",
+   "lat": 45.2331315,
+   "lon": 11.4684557,
+   "sito": "http://www.bellinicinemateatro.it/",
+   "mymovies": "https://www.mymovies.it/cinema/padova/montagnana/6337/",
+   "film_oggi": 0,
+   "indirizzo": "Via Berghetta, 3 - Montagnana (Padova)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Bellini",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala comunale Fronte del Porto",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/746507331",
+   "comune": "Padova",
+   "lat": 45.383328,
+   "lon": 11.8656925,
+   "sito": "https://www.portoastra.it/",
+   "altri_nomi": [
+    "Cinema Multisala Portoastra"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Porto Astra",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Marconi",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/234858256",
+   "comune": "Piove di Sacco",
+   "lat": 45.2969694,
+   "lon": 12.0338217,
+   "sito": "https://www.cinemamarconi.com",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Marconi (Piove di Sacco)",
+   "priorita": 1
+  },
+  {
+   "nome": "Fiera di Padova",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/42046719",
+   "comune": "Padova",
+   "lat": 45.4148436,
+   "lon": 11.8905956,
+   "sito": "https://padovahall.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Fiera di Padova (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Internazionale della Maschera \"Amleto e Donato Sartori\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1508652124",
+   "comune": "Abano Terme",
+   "lat": 45.3580553,
+   "lon": 11.7982313,
+   "sito": "http://www.sartorimaskmuseum.it/",
+   "wikidata": "Q72694064",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Internazionale della Maschera \"Amleto e Donato Sartori\" (Abano Terme)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Villa Bassi Rathgeb",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/130028322",
+   "comune": "Abano Terme",
+   "lat": 45.3622693,
+   "lon": 11.7847903,
+   "sito": "http://www.abanoterme.net",
+   "wikidata": "Q55359019",
+   "altri_nomi": [
+    "Villa Bassi Rathgeb"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo Villa Bassi Rathgeb",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del fiume Bacchiglione",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/59563595",
+   "comune": "Cervarese Santa Croce",
+   "lat": 45.4143418,
+   "lon": 11.7108124,
+   "sito": "https://www.comune.cervarese.pd.it/Luoghi?ID=618",
+   "wikidata": "Q54855369",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del fiume Bacchiglione (Cervarese Santa Croce)",
+   "priorita": 1
+  },
+  {
+   "nome": "Collezione di Modelli di Macchine e Attrezzature Agricole - Università degli Studi di Padova",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112174156",
+   "lat": null,
+   "lon": null,
+   "comune": "Legnaro",
+   "sito": "http://intra.tesaf.unipd.it/modellini/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Fiera di Padova (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo internazionale del vetro d’arte e delle terme",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55392016",
+   "lat": 45.32401,
+   "lon": 11.77355,
+   "comune": "Montegrotto Terme",
+   "sito": "http://www.museodelvetro.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Internazionale della Maschera \"Amleto e Donato Sartori\" (Abano Terme)",
+   "priorita": 1
+  },
+  {
+   "nome": "Esapolis",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/131801714",
+   "comune": "Padova",
+   "lat": 45.3977181,
+   "lon": 11.8341629,
+   "sito": "https://www.esapolis.eu/",
+   "wikidata": "Q3732783",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Esapolis (Selvazzano Dentro)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Pre Cinema",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12860368939",
+   "comune": "Padova",
+   "lat": 45.4001955,
+   "lon": 11.8759224,
+   "sito": "https://www.minicizotti.it/",
+   "wikidata": "Q1113291",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del Pre Cinema (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Scienze Archeologiche e d'Arte",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9926316929",
+   "comune": "Padova",
+   "lat": 45.4080088,
+   "lon": 11.8714393,
+   "sito": "https://www.musei.unipd.it/it/archeologia",
+   "wikidata": "Q112174162",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo di Scienze Archeologiche e d'Arte (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di arte medioevale e moderna agli Eremitani",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/75875952",
+   "comune": "Padova",
+   "lat": 45.4110114,
+   "lon": 11.8799864,
+   "sito": "http://padovamusei.it/it",
+   "wikidata": "Q3867519",
+   "altri_nomi": [
+    "Musei Civici agli Eremitani"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Museo Eremitani",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano di Padova",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9926263198",
+   "comune": "Padova",
+   "lat": 45.4057628,
+   "lon": 11.8731299,
+   "sito": "http://www.museodiocesanopadova.it",
+   "wikidata": "Q3868332",
+   "altri_nomi": [
+    "Museo dell'Educazione"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo diocesano di Padova (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "museo del Risorgimento e dell'età contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11264621818",
+   "comune": "Padova",
+   "lat": 45.4081476,
+   "lon": 11.8776999,
+   "sito": "http://m.padovacultura.padovanet.it/it/musei/museo-del-risorgimento",
+   "wikidata": "Q28669468",
+   "altri_nomi": [
+    "Galleria Cavour"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: museo del Risorgimento e dell'età contemporanea (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Cultura Contadina - Casone di Via Ramei",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/189727865",
+   "comune": "Piove di Sacco",
+   "lat": 45.3047679,
+   "lon": 12.0618572,
+   "sito": "http://musei.provincia.padova.it/portale/Scheda_Museo.aspx?cod_museo=15",
+   "altri_nomi": [
+    "Casone \"Rosso\" di Via Fiumicello"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Istituto di Cultura Italo Tedesco (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Carlo Goldoni",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/350885072",
+   "comune": "Bagnoli di Sopra",
+   "lat": 45.185725,
+   "lon": 11.880182,
+   "sito": "https://www.feboteatro.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Carlo Goldoni (Bagnoli di Sopra)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Culturale Altinate/San Gaetano",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7101169685",
+   "comune": "Padova",
+   "lat": 45.387515,
+   "lon": 11.9405803,
+   "sito": "https://www.taleateatro.eu/",
+   "altri_nomi": [
+    "Associazione culturale Talèa Teatro"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro Culturale Altinate/San Gaetano (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Gran Teatro GEOX di Padova",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/61501277",
+   "comune": "Padova",
+   "lat": 45.4174875,
+   "lon": 11.856291,
+   "sito": "http://www.granteatrogeox.com",
+   "wikidata": "Q3774961",
+   "coperto": true,
+   "coperto_da": "eventi: Gran Teatro Geox",
+   "priorita": 1
+  },
+  {
+   "nome": "Hall Padova",
+   "cat": "teatro",
+   "fonti": [
+    "a mano",
+    "osm"
+   ],
+   "osm": "node/11596189972",
+   "comune": "Padova",
+   "lat": 45.412785,
+   "lon": 11.9338833,
+   "sito": "https://www.hallpadova.it/",
+   "coperto": true,
+   "coperto_da": "eventi: Hall",
+   "priorita": 1
+  },
+  {
+   "nome": "Istituto di Cultura Italo Tedesco",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2665571610",
+   "comune": "Padova",
+   "lat": 45.4107585,
+   "lon": 11.8747714,
+   "sito": "https://www.icit.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Istituto di Cultura Italo Tedesco (Padova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Giuseppe Verdi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/131966263",
+   "comune": "Padova",
+   "lat": 45.4092028,
+   "lon": 11.8713963,
+   "sito": "http://www.teatrostabileveneto.it/sedi/teatro-verdi/",
+   "wikidata": "Q3982189",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Verdi",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro ai Colli",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/59115622",
+   "comune": "Padova",
+   "lat": 45.3958115,
+   "lon": 11.8332114,
+   "sito": "https://www.teatroaicolli.it/",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Ai Colli",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Filarmonico Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3857787216",
+   "comune": "Piove di Sacco",
+   "lat": 45.2962421,
+   "lon": 12.0353255,
+   "sito": "https://www.teatrofilarmonico.it/",
+   "wikidata": "Q46496913",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Filarmonico Comunale (Piove di Sacco)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13671882292",
+   "comune": "Agna",
+   "lat": 45.1700797,
+   "lon": 11.956792,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13534383105",
+   "comune": "Arzergrande",
+   "lat": 45.2730427,
+   "lon": 12.0468627,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13667466039",
+   "comune": "Bagnoli di Sopra",
+   "lat": 45.1851908,
+   "lon": 11.8818609,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale \"Concetto Marchesi\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/375280673",
+   "comune": "Battaglia Terme",
+   "lat": 45.2900748,
+   "lon": 11.7833336,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Civica",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12644403262",
+   "comune": "Cadoneghe",
+   "lat": 45.4488294,
+   "lon": 11.9080478,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9740255717",
+   "comune": "Campodoro",
+   "lat": 45.4934862,
+   "lon": 11.7515617,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1244895332",
+   "comune": "Camposampiero",
+   "lat": 45.5700339,
+   "lon": 11.9338441,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13671921383",
+   "comune": "Candiana",
+   "lat": 45.2210375,
+   "lon": 11.98619,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Carmignano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1456017180",
+   "comune": "Carmignano di Brenta",
+   "lat": 45.6282016,
+   "lon": 11.6989487,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Villa Ferri",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13348464319",
+   "comune": "Casalserugo",
+   "lat": 45.3167094,
+   "lon": 11.9097264,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Civica di Cittadella",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/888308008",
+   "comune": "Cittadella",
+   "lat": 45.6498697,
+   "lon": 11.7875501,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13671907175",
+   "comune": "Correzzola",
+   "lat": 45.2372089,
+   "lon": 12.0671279,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/351728221",
+   "comune": "Due Carrare",
+   "lat": 45.2858064,
+   "lon": 11.8256837,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10197474710",
+   "comune": "Galliera Veneta",
+   "lat": 45.6623721,
+   "lon": 11.8316615,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca di Legnaro",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13269605468",
+   "comune": "Legnaro",
+   "lat": 45.342127,
+   "lon": 11.963194,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1532883682",
+   "comune": "Limena",
+   "lat": 45.4725504,
+   "lon": 11.8415455,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11536717780",
+   "comune": "Maserà di Padova",
+   "lat": 45.3200635,
+   "lon": 11.8636354,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Mestrino",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13675230390",
+   "comune": "Mestrino",
+   "lat": 45.4434236,
+   "lon": 11.7580555,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca pubblica \"Alda Merini\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/375086912",
+   "comune": "Montegrotto Terme",
+   "lat": 45.3304746,
+   "lon": 11.7920538,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca A. Canali",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/373629968",
+   "comune": "Noventa Padovana",
+   "lat": 45.4154362,
+   "lon": 11.9517785,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca \"Edith Stein\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10702781628",
+   "comune": "Piombino Dese",
+   "lat": 45.6074358,
+   "lon": 12.0010339,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Diego Valeri",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/189940326",
+   "comune": "Piove di Sacco",
+   "lat": 45.2955864,
+   "lon": 12.0335562,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13251505373",
+   "comune": "Polverara",
+   "lat": 45.308588,
+   "lon": 11.9564959,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4143529527",
+   "comune": "San Pietro in Gu",
+   "lat": 45.613048,
+   "lon": 11.6699212,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale \"Melchiore Cesarotti\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10130547115",
+   "comune": "Selvazzano Dentro",
+   "lat": 45.3945545,
+   "lon": 11.7812132,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Teolo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2139207339",
+   "comune": "Teolo",
+   "lat": 45.3667386,
+   "lon": 11.7089989,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13252097559",
+   "comune": "Terrassa Padovana",
+   "lat": 45.2459787,
+   "lon": 11.9039872,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9666062050",
+   "comune": "Villa Estense",
+   "lat": 45.1698817,
+   "lon": 11.6673687,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1385287468",
+   "comune": "Villa del Conte",
+   "lat": 45.5865053,
+   "lon": 11.8589157,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13875474869",
+   "comune": "Villafranca Padovana",
+   "lat": 45.4950961,
+   "lon": 11.7969324,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di Villanova di Camposampiero",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13114714201",
+   "comune": "Villanova di Camposampiero",
+   "lat": 45.4896327,
+   "lon": 11.9727639,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale (Bovolenta)",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Teatro \"Marconi\"",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/130025626",
+   "comune": "Abano Terme",
+   "lat": 45.360761,
+   "lon": 11.7905529,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Marconi (Piove di Sacco)",
+   "priorita": 2
+  },
+  {
+   "nome": "Corallo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Monselice",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/padova/monselice/6134/",
+   "film_oggi": 0,
+   "indirizzo": "Via San Luigi, 18 - Monselice (Padova). Sito ufficiale ❯",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Corallo",
+   "priorita": 2
+  },
+  {
+   "nome": "Parco della Musica",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4135501118",
+   "comune": "Padova",
+   "lat": 45.4115472,
+   "lon": 11.8990018,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Parco della Musica",
+   "priorita": 2
+  },
+  {
+   "nome": "Q-Bar",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Padova",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
+   "coperto": true,
+   "coperto_da": "eventi: Q Bar Padova",
+   "priorita": 2
+  },
+  {
+   "nome": "ASSOCIAZIONE ARTISTICA CULTURALE MICRO MACRO",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7417929268",
+   "comune": "Rovolon",
+   "lat": 45.370214,
+   "lon": 11.6640396,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro Culturale Altinate/San Gaetano (Padova)",
    "priorita": 2
   }
  ]

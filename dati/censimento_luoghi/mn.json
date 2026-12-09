@@ -4,11 +4,12 @@
  "iso": "IT-MN",
  "data": "2026-12-09",
  "fonti": {
-  "comune esatto": 52,
+  "comune esatto": 0,
   "osm": 95,
   "istat": 64,
   "wikidata": 353,
-  "mymovies": 5
+  "mymovies": 1,
+  "a mano": 3
  },
  "errori": [],
  "localita": {
@@ -534,7 +535,10 @@
   "istat": 64,
   "osm": 64,
   "mancano_in_osm": [],
-  "in_osm_non_istat": []
+  "in_osm_non_istat": [],
+  "perimetro": 64,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
  },
  "comuni_osm": [
   "Acquanegra sul Chiese",
@@ -602,85 +606,20 @@
   "Villimpenta",
   "Volta Mantovana"
  ],
- "sonde": {
-  "mymovies": "mantova",
-  "movieplayer": "mantova",
-  "arte": "mantova"
- },
  "luoghi": [
   {
-   "nome": "SuperCinema",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/351701008",
-   "comune": "Castiglione delle Stiviere",
-   "lat": 45.3921428,
-   "lon": 10.4868969,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/mantova/castiglionedellestiviere/6133/",
-   "film_oggi": 1,
-   "indirizzo": "Piazzale Duomo, 3 - Castiglione delle Stiviere (Mantova)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Starplex",
+   "nome": "Carbone",
    "cat": "cinema",
    "fonti": [
     "mymovies"
    ],
-   "comune": "Curtatone",
+   "comune": "Mantova",
    "lat": null,
    "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/mantova/curtatone/20063/",
-   "film_oggi": 13,
-   "indirizzo": "Via Montanelli, 31 (Centro Commerciale “QUATTRO VENTI”) - Curtatone (Mantova)",
+   "mymovies": "https://www.mymovies.it/cinema/mantova/20077/",
+   "film_oggi": 1,
+   "indirizzo": "Via Guglielmo Oberdan, 11 - Mantova",
    "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Arena estiva Mignon",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/237713585",
-   "comune": "Mantova",
-   "lat": 45.1521468,
-   "lon": 10.7969649,
-   "sito": "https://www.cinemamignon.com/",
-   "altri_nomi": [
-    "Cinema Mignon"
-   ],
-   "mymovies": "https://www.mymovies.it/cinema/mantova/5549/",
-   "film_oggi": 2,
-   "indirizzo": "Via Gaetano Benzoni, 22 - Mantova",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multisala Cinecity Mantova",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/2820177751",
-   "comune": "Mantova",
-   "lat": 45.1686381,
-   "lon": 10.8253162,
-   "sito": "https://www.cineview.it/index.php?id_menu=79",
-   "mymovies": "https://www.mymovies.it/cinema/mantova/5550/",
-   "film_oggi": 12,
-   "indirizzo": "Piazzale Beccaria, 5 - loc. Favorita CC Boma - Mantova",
    "coperto": false,
    "coperto_da": "",
    "priorita": 0
@@ -696,86 +635,6 @@
    "lat": 45.3941643,
    "lon": 10.4882532,
    "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Castiglione-delle-Stiviere/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale di quartiere Lunetta",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4379303991",
-   "comune": "Mantova",
-   "lat": 45.1484863,
-   "lon": 10.795898,
-   "sito": "https://www.bibliotecabaratta.it/",
-   "altri_nomi": [
-    "Biblioteca Mediateca Gino Baratta"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale di Roverbella",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/293105624",
-   "comune": "Roverbella",
-   "lat": 45.2662841,
-   "lon": 10.7672193,
-   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Roverbella/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale \"Luigi Parazzi\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3872026964",
-   "comune": "Viadana",
-   "lat": 44.9272187,
-   "lon": 10.5207182,
-   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/biblioteca-comunale-luigi-parazzi-viadana/",
-   "wikidata": "Q55385940",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/2412100380",
-   "comune": "Volta Mantovana",
-   "lat": 45.3210012,
-   "lon": 10.658446,
-   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Volta-Mantovana/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "San Carlo",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1477405279",
-   "comune": "Asola",
-   "lat": 45.2215478,
-   "lon": 10.4134672,
-   "sito": "https://www.cinemasancarlo.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -801,41 +660,6 @@
    "priorita": 1
   },
   {
-   "nome": "parco archeologico del Forcello",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q24932822",
-   "lat": 45.11,
-   "lon": 10.835,
-   "comune": "Bagnolo San Vito",
-   "sito": "http://www.parcoarcheologicoforcello.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Po di Revere",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4095056546",
-   "comune": "Borgo Mantovano",
-   "lat": 45.0578807,
-   "lon": 11.1274928,
-   "sito": "http://www.comunerevere.it",
-   "wikidata": "Q55376760",
-   "altri_nomi": [
-    "Museo del Po"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo virgiliano",
    "cat": "museo",
    "fonti": [
@@ -846,21 +670,6 @@
    "lon": 10.818059,
    "comune": "Borgo Virgilio",
    "sito": "http://www.comune.virgilio.mn.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Parco Museo Virgilio",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q125824875",
-   "lat": 45.128503,
-   "lon": 10.816782,
-   "comune": "Borgo Virgilio",
-   "sito": "https://www.parcomuseovirgilio.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -931,16 +740,18 @@
    "priorita": 1
   },
   {
-   "nome": "Ecomuseo delle risaie, dei fiumi, del paesaggio rurale mantovano",
+   "nome": "Museo dei Madonnari",
    "cat": "museo",
    "fonti": [
+    "osm",
     "wikidata"
    ],
-   "wikidata": "Q3718663",
-   "lat": 45.1925,
-   "lon": 10.974444444,
-   "comune": "Castel d'Ario",
-   "sito": "http://www.ecomuseomantova.it/",
+   "osm": "node/11893026940",
+   "comune": "Castellucchio",
+   "lat": 45.1557795,
+   "lon": 10.694509,
+   "sito": "https://www.comune.curtatone.mn.it/it/vivere/757611",
+   "wikidata": "Q108075757",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -973,55 +784,6 @@
    "lon": 10.487694,
    "comune": "Castiglione delle Stiviere",
    "sito": "http://www.fondazione-bondonipastorio.eu/Museo.htm",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Archeologico dell'Alto Mantovano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1297851113",
-   "comune": "Cavriana",
-   "lat": 45.3515608,
-   "lon": 10.5996677,
-   "sito": "https://www.museocavriana.it/it/index/",
-   "wikidata": "Q3867676",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo dei Madonnari",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11893026940",
-   "comune": "Curtatone",
-   "lat": 45.1557795,
-   "lon": 10.694509,
-   "sito": "https://www.comune.curtatone.mn.it/it/vivere/757611",
-   "wikidata": "Q108075757",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo d'Arte Moderna e Contemporanea dell'Alto Mantovano",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q16336451",
-   "lat": 45.199444,
-   "lon": 10.580404,
-   "comune": "Gazoldo degli Ippoliti",
-   "sito": "http://www.comune.gazoldo.mn.it/index.php?option=com_content&view=category&layout=blog&id=91&Itemid=445",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1087,23 +849,6 @@
    "priorita": 1
   },
   {
-   "nome": "Andreas Hofer Mantova Mito Memoria",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/8251115387",
-   "comune": "Mantova",
-   "lat": 45.1726755,
-   "lon": 10.7879924,
-   "sito": "https://www.andreashofermantova.it/",
-   "wikidata": "Q120887056",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Casa del Mantegna",
    "cat": "museo",
    "fonti": [
@@ -1114,26 +859,6 @@
    "lat": 45.1513541,
    "lon": 10.7879131,
    "sito": "http://www.casadelmantegna.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Casa museo della Beata Osanna Andreasi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11891461421",
-   "comune": "Mantova",
-   "lat": 45.153587,
-   "lon": 10.7939054,
-   "sito": "http://www.valentigonzaga.com",
-   "altri_nomi": [
-    "Palazzo Valenti Gonzaga"
-   ],
-   "wikidata": "Q3891033",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1169,57 +894,6 @@
    "altri_nomi": [
     "Galleria Storica Vigili del Fuoco"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Palazzo d'Arco",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2470518754",
-   "comune": "Mantova",
-   "lat": 45.1608081,
-   "lon": 10.7890862,
-   "sito": "https://www.museodarcomantova.it/",
-   "wikidata": "Q3891147",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Tazio Nuvolari",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6448384445",
-   "comune": "Mantova",
-   "lat": 45.1526524,
-   "lon": 10.7906147,
-   "sito": "https://www.tazionuvolari.it/it/",
-   "wikidata": "Q55376741",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico nazionale di Mantova",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3662261227",
-   "comune": "Mantova",
-   "lat": 45.1610549,
-   "lon": 10.7985379,
-   "sito": "https://www.mantovaducale.beniculturali.it/it/museo-archeologico",
-   "wikidata": "Q112318098",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1280,61 +954,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo diocesano di arte sacra Francesco Gonzaga",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "relation/3247368",
-   "comune": "Mantova",
-   "lat": 45.1610026,
-   "lon": 10.7945558,
-   "sito": "http://www.museofrancescogonzaga.it",
-   "wikidata": "Q3868335",
-   "altri_nomi": [
-    "Museo Diocesano \"Francesco Gonzaga\""
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo Te",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3731480842",
-   "comune": "Mantova",
-   "lat": 45.1477991,
-   "lon": 10.7866313,
-   "sito": "http://www.palazzote.it/index.php/it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Sonnabend Collection Mantova",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12400659926",
-   "comune": "Mantova",
-   "lat": 45.1586278,
-   "lon": 10.7955367,
-   "sito": "https://www.museovirgilio.it/",
-   "altri_nomi": [
-    "Museo Virgilio"
-   ],
-   "wikidata": "Q137942795",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Civica raccolta d'arte",
    "cat": "museo",
    "fonti": [
@@ -1352,31 +971,21 @@
    "priorita": 1
   },
   {
-   "nome": "Museo civico archeologico di Ostiglia",
+   "nome": "Museo del Po di Revere",
    "cat": "museo",
    "fonti": [
+    "osm",
     "wikidata"
    ],
-   "wikidata": "Q55376749",
-   "lat": 45.06633,
-   "lon": 11.132557,
+   "osm": "node/4095056546",
    "comune": "Ostiglia",
-   "sito": "http://www.comune.ostiglia.mn.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo civico archeologico di Pegognaga",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
+   "lat": 45.0578807,
+   "lon": 11.1274928,
+   "sito": "http://www.comunerevere.it",
+   "wikidata": "Q55376760",
+   "altri_nomi": [
+    "Museo del Po"
    ],
-   "wikidata": "Q55387077",
-   "lat": 44.99627,
-   "lon": 10.860338,
-   "comune": "Pegognaga",
-   "sito": "http://www.comune.pegognaga.mn.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1392,21 +1001,6 @@
    "lon": 10.535277777,
    "comune": "Piubega",
    "sito": "http://ecomuseopostumia.wixsite.com/agrocenturiato",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo sacrario reggimento \"Giovani Fascisti\" Africa settentrionale 1940/1943",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55376752",
-   "lat": 45.409542,
-   "lon": 10.679102,
-   "comune": "Ponti sul Mincio",
-   "sito": "http://www.piccolacaprera.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1452,23 +1046,6 @@
    "lon": 10.980227,
    "comune": "Quistello",
    "sito": "https://www.comune.quistello.mn.it/servizi/Menu/dinamica.aspx?idSezione=356&idArea=359&idCat=372&ID=372&TipoElemento=categoria",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Etnografico dei Mestieri del Fiume",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/129849151",
-   "comune": "Rodigo",
-   "lat": 45.1799896,
-   "lon": 10.6817112,
-   "sito": "https://museorivaltasulmincio.it/",
-   "wikidata": "Q27992884",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1590,21 +1167,36 @@
    "priorita": 1
   },
   {
-   "nome": "teatro sociale di Asola",
-   "cat": "teatro",
+   "nome": "Club Chiringuito",
+   "cat": "musica",
    "fonti": [
-    "osm",
-    "wikidata"
+    "a mano",
+    "osm"
    ],
-   "osm": "way/495700281",
-   "comune": "Asola",
-   "lat": 45.2218274,
-   "lon": 10.4116409,
+   "osm": "way/415224170",
+   "comune": "Mantova",
+   "lat": 45.1325562,
+   "lon": 10.7910705,
    "sito": "",
-   "wikidata": "Q28001212",
    "altri_nomi": [
-    "Teatro Sociale"
+    "Chiringuito"
    ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mascara",
+   "cat": "musica",
+   "fonti": [
+    "a mano",
+    "osm"
+   ],
+   "osm": "way/416109081",
+   "comune": "Mantova",
+   "lat": 45.1777453,
+   "lon": 10.8050864,
+   "sito": "",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1630,7 +1222,6 @@
    "nome": "Cinema Teatro Ariston",
    "cat": "teatro",
    "fonti": [
-    "mymovies",
     "osm"
    ],
    "osm": "way/238237259",
@@ -1638,9 +1229,6 @@
    "lat": 45.155159,
    "lon": 10.7913632,
    "sito": "https://www.cineview.it/",
-   "mymovies": "https://www.mymovies.it/cinema/mantova/6191/",
-   "film_oggi": 4,
-   "indirizzo": "Via Principe Amedeo, 20 - Mantova",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1698,40 +1286,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Sociale",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/129490048",
-   "comune": "Mantova",
-   "lat": 45.1578552,
-   "lon": 10.7904373,
-   "sito": "https://www.teatrosocialemantova.it/",
-   "wikidata": "Q3982158",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Comunale",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2416131227",
-   "comune": "Marmirolo",
-   "lat": 45.2206828,
-   "lon": 10.7567719,
-   "sito": "",
-   "wikidata": "Q112143189",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro nuovo \"Mario Monicelli\"",
    "cat": "teatro",
    "fonti": [
@@ -1769,6 +1323,23 @@
    "priorita": 1
   },
   {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2416131227",
+   "comune": "Porto Mantovano",
+   "lat": 45.2206828,
+   "lon": 10.7567719,
+   "sito": "",
+   "wikidata": "Q112143189",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
    "nome": "Teatro all'Antica",
    "cat": "teatro",
    "fonti": [
@@ -1786,51 +1357,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1893465935",
-   "comune": "Cavriana",
-   "lat": 45.3514365,
-   "lon": 10.5999826,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Franco Messora",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "relation/7583962",
-   "comune": "Gonzaga",
-   "lat": 44.9473337,
-   "lon": 10.8201971,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3714139409",
-   "comune": "Guidizzolo",
-   "lat": 45.3187076,
-   "lon": 10.5821739,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Archivio di Stato di Mantova",
    "cat": "biblioteca",
    "fonti": [
@@ -1846,36 +1372,6 @@
    "priorita": 2
   },
   {
-   "nome": "Biblioteca comunale di Marmirolo",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1227157964",
-   "comune": "Marmirolo",
-   "lat": 45.2205213,
-   "lon": 10.756914,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6839741123",
-   "comune": "Monzambano",
-   "lat": 45.3875516,
-   "lon": 10.6940419,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Centro Culturale Livia Bottardi Milani",
    "cat": "biblioteca",
    "fonti": [
@@ -1885,96 +1381,6 @@
    "comune": "Pegognaga",
    "lat": 44.9967516,
    "lon": 10.8604634,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "biblioteca comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/5046527680",
-   "comune": "Ponti sul Mincio",
-   "lat": 45.4109082,
-   "lon": 10.6872418,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/452946794",
-   "comune": "Quistello",
-   "lat": 45.0071439,
-   "lon": 10.9804008,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale \"Dr. Pietro Morelli\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1424146116",
-   "comune": "Rodigo",
-   "lat": 45.1799419,
-   "lon": 10.6816022,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale San Giorgio Bigarello - Sede centro Culturale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1566945953",
-   "comune": "San Giorgio Bigarello",
-   "lat": 45.1729302,
-   "lon": 10.8386511,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca Comunale Arianna Fornari",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11925928815",
-   "comune": "Sustinente",
-   "lat": 45.0685345,
-   "lon": 11.0219515,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale Gianni Rodari",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/704402288",
-   "comune": "Villimpenta",
-   "lat": 45.1452662,
-   "lon": 11.0307127,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -2206,15 +1612,15 @@
    "priorita": 2
   },
   {
-   "nome": "Polo Museale Vespasiano Gonzaga - Museo del Ducato",
+   "nome": "MuVi",
    "cat": "museo",
    "fonti": [
-    "wikidata"
+    "osm"
    ],
-   "wikidata": "Q112944237",
-   "lat": null,
-   "lon": null,
-   "comune": "Sabbioneta",
+   "osm": "way/345663003",
+   "comune": "Pomponesco",
+   "lat": 44.9274359,
+   "lon": 10.5206843,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -2266,36 +1672,6 @@
    "priorita": 2
   },
   {
-   "nome": "MuVi",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/345663003",
-   "comune": "Viadana",
-   "lat": 44.9274359,
-   "lon": 10.5206843,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo Francioli Nuvolari",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q87828124",
-   "lat": 45.145555555,
-   "lon": 11.030555555,
-   "comune": "Villimpenta",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Charlys Night Club",
    "cat": "musica",
    "fonti": [
@@ -2305,21 +1681,6 @@
    "comune": "Canneto sull'Oglio",
    "lat": 45.1463669,
    "lon": 10.3722198,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Chiringuito",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/415224170",
-   "comune": "Mantova",
-   "lat": 45.1325562,
-   "lon": 10.7910705,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -2356,16 +1717,16 @@
    "priorita": 2
   },
   {
-   "nome": "Mascara",
+   "nome": "Palabam",
    "cat": "musica",
    "fonti": [
-    "osm"
+    "a mano"
    ],
-   "osm": "way/416109081",
    "comune": "Mantova",
-   "lat": 45.1777453,
-   "lon": 10.8050864,
+   "lat": null,
+   "lon": null,
    "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -2410,21 +1771,6 @@
    "lat": 45.034215,
    "lon": 11.107548,
    "comune": "Borgo Mantovano",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Sociale",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q46504692",
-   "lat": 45.107088,
-   "lon": 10.482007,
-   "comune": "Bozzolo",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -2476,21 +1822,6 @@
    "priorita": 2
   },
   {
-   "nome": "Teatro Sociale",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3982153",
-   "lat": 45.391734,
-   "lon": 10.491513,
-   "comune": "Castiglione delle Stiviere",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Teatro comunale",
    "cat": "teatro",
    "fonti": [
@@ -2530,21 +1861,6 @@
    "lat": null,
    "lon": null,
    "comune": "Curtatone",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Sociale",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112140250",
-   "lat": 44.979816,
-   "lon": 10.643454,
-   "comune": "Dosolo",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -2788,6 +2104,693 @@
    "sito": "",
    "coperto": false,
    "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale di quartiere Lunetta",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4379303991",
+   "comune": "Mantova",
+   "lat": 45.1484863,
+   "lon": 10.795898,
+   "sito": "https://www.bibliotecabaratta.it/",
+   "altri_nomi": [
+    "Biblioteca Mediateca Gino Baratta"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale di Roverbella",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/293105624",
+   "comune": "Roverbella",
+   "lat": 45.2662841,
+   "lon": 10.7672193,
+   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Roverbella/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale \"Luigi Parazzi\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3872026964",
+   "comune": "Viadana",
+   "lat": 44.9272187,
+   "lon": 10.5207182,
+   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/biblioteca-comunale-luigi-parazzi-viadana/",
+   "wikidata": "Q55385940",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2412100380",
+   "comune": "Volta Mantovana",
+   "lat": 45.3210012,
+   "lon": 10.658446,
+   "sito": "https://www.biblioteche.mn.it/la-rete-delle-biblioteche/Volta-Mantovana/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "San Carlo",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1477405279",
+   "comune": "Asola",
+   "lat": 45.2215478,
+   "lon": 10.4134672,
+   "sito": "https://www.cinemasancarlo.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: San Carlo (Asola)",
+   "priorita": 1
+  },
+  {
+   "nome": "Arena estiva Mignon",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/237713585",
+   "comune": "Mantova",
+   "lat": 45.1521468,
+   "lon": 10.7969649,
+   "sito": "https://www.cinemamignon.com/",
+   "altri_nomi": [
+    "Cinema Mignon"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Arena estiva Mignon",
+   "priorita": 1
+  },
+  {
+   "nome": "Multisala Cinecity Mantova",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2820177751",
+   "comune": "Mantova",
+   "lat": 45.1686381,
+   "lon": 10.8253162,
+   "sito": "https://www.cineview.it/index.php?id_menu=79",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Cinecity Mantova",
+   "priorita": 1
+  },
+  {
+   "nome": "parco archeologico del Forcello",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24932822",
+   "lat": 45.11,
+   "lon": 10.835,
+   "comune": "Bagnolo San Vito",
+   "sito": "http://www.parcoarcheologicoforcello.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Parco Museo Virgilio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125824875",
+   "lat": 45.128503,
+   "lon": 10.816782,
+   "comune": "Borgo Virgilio",
+   "sito": "https://www.parcomuseovirgilio.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Parco Museo Virgilio (Borgo Virgilio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo delle risaie, dei fiumi, del paesaggio rurale mantovano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3718663",
+   "lat": 45.1925,
+   "lon": 10.974444444,
+   "comune": "Castel d'Ario",
+   "sito": "http://www.ecomuseomantova.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico dell'Alto Mantovano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1297851113",
+   "comune": "Cavriana",
+   "lat": 45.3515608,
+   "lon": 10.5996677,
+   "sito": "https://www.museocavriana.it/it/index/",
+   "wikidata": "Q3867676",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'Arte Moderna e Contemporanea dell'Alto Mantovano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16336451",
+   "lat": 45.199444,
+   "lon": 10.580404,
+   "comune": "Gazoldo degli Ippoliti",
+   "sito": "http://www.comune.gazoldo.mn.it/index.php?option=com_content&view=category&layout=blog&id=91&Itemid=445",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa museo della Beata Osanna Andreasi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11891461421",
+   "comune": "Mantova",
+   "lat": 45.153587,
+   "lon": 10.7939054,
+   "sito": "http://www.valentigonzaga.com",
+   "altri_nomi": [
+    "Palazzo Valenti Gonzaga"
+   ],
+   "wikidata": "Q3891033",
+   "coperto": true,
+   "coperto_da": "eventi: Museo Diocesano F. Gonzaga Mantova",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Palazzo d'Arco",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2470518754",
+   "comune": "Mantova",
+   "lat": 45.1608081,
+   "lon": 10.7890862,
+   "sito": "https://www.museodarcomantova.it/",
+   "wikidata": "Q3891147",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Palazzo d'Arco (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Tazio Nuvolari",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6448384445",
+   "comune": "Mantova",
+   "lat": 45.1526524,
+   "lon": 10.7906147,
+   "sito": "https://www.tazionuvolari.it/it/",
+   "wikidata": "Q55376741",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Tazio Nuvolari (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico nazionale di Mantova",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3662261227",
+   "comune": "Mantova",
+   "lat": 45.1610549,
+   "lon": 10.7985379,
+   "sito": "https://www.mantovaducale.beniculturali.it/it/museo-archeologico",
+   "wikidata": "Q112318098",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano di arte sacra Francesco Gonzaga",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/3247368",
+   "comune": "Mantova",
+   "lat": 45.1610026,
+   "lon": 10.7945558,
+   "sito": "http://www.museofrancescogonzaga.it",
+   "wikidata": "Q3868335",
+   "altri_nomi": [
+    "Museo Diocesano \"Francesco Gonzaga\""
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Museo Diocesano F. Gonzaga Mantova",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Te",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3731480842",
+   "comune": "Mantova",
+   "lat": 45.1477991,
+   "lon": 10.7866313,
+   "sito": "http://www.palazzote.it/index.php/it/",
+   "coperto": true,
+   "coperto_da": "mostre: Palazzo Te",
+   "priorita": 1
+  },
+  {
+   "nome": "Sonnabend Collection Mantova",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12400659926",
+   "comune": "Mantova",
+   "lat": 45.1586278,
+   "lon": 10.7955367,
+   "sito": "https://www.museovirgilio.it/",
+   "altri_nomi": [
+    "Museo Virgilio"
+   ],
+   "wikidata": "Q137942795",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Parco Museo Virgilio (Borgo Virgilio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico di Ostiglia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55376749",
+   "lat": 45.06633,
+   "lon": 11.132557,
+   "comune": "Ostiglia",
+   "sito": "http://www.comune.ostiglia.mn.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico di Pegognaga",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55387077",
+   "lat": 44.99627,
+   "lon": 10.860338,
+   "comune": "Pegognaga",
+   "sito": "http://www.comune.pegognaga.mn.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Archeologico dell'Alto Mantovano (Cavriana)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo sacrario reggimento \"Giovani Fascisti\" Africa settentrionale 1940/1943",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55376752",
+   "lat": 45.409542,
+   "lon": 10.679102,
+   "comune": "Ponti sul Mincio",
+   "sito": "http://www.piccolacaprera.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo sacrario reggimento \"Giovani Fascisti\" Africa settentrionale 1940/1943 (Ponti sul Mincio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Andreas Hofer Mantova Mito Memoria",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/8251115387",
+   "comune": "Porto Mantovano",
+   "lat": 45.1726755,
+   "lon": 10.7879924,
+   "sito": "https://www.andreashofermantova.it/",
+   "wikidata": "Q120887056",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Etnografico dei Mestieri del Fiume",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/129849151",
+   "comune": "Rodigo",
+   "lat": 45.1799896,
+   "lon": 10.6817112,
+   "sito": "https://museorivaltasulmincio.it/",
+   "wikidata": "Q27992884",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Etnografico dei Mestieri del Fiume (Rodigo)",
+   "priorita": 1
+  },
+  {
+   "nome": "teatro sociale di Asola",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/495700281",
+   "comune": "Asola",
+   "lat": 45.2218274,
+   "lon": 10.4116409,
+   "sito": "",
+   "wikidata": "Q28001212",
+   "altri_nomi": [
+    "Teatro Sociale"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale (Mantova)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/129490048",
+   "comune": "Mantova",
+   "lat": 45.1578552,
+   "lon": 10.7904373,
+   "sito": "https://www.teatrosocialemantova.it/",
+   "wikidata": "Q3982158",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Sociale",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1893465935",
+   "comune": "Cavriana",
+   "lat": 45.3514365,
+   "lon": 10.5999826,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Franco Messora",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/7583962",
+   "comune": "Gonzaga",
+   "lat": 44.9473337,
+   "lon": 10.8201971,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3714139409",
+   "comune": "Guidizzolo",
+   "lat": 45.3187076,
+   "lon": 10.5821739,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6839741123",
+   "comune": "Monzambano",
+   "lat": 45.3875516,
+   "lon": 10.6940419,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "biblioteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5046527680",
+   "comune": "Ponti sul Mincio",
+   "lat": 45.4109082,
+   "lon": 10.6872418,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale di Marmirolo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1227157964",
+   "comune": "Porto Mantovano",
+   "lat": 45.2205213,
+   "lon": 10.756914,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/452946794",
+   "comune": "Quistello",
+   "lat": 45.0071439,
+   "lon": 10.9804008,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale \"Dr. Pietro Morelli\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1424146116",
+   "comune": "Rodigo",
+   "lat": 45.1799419,
+   "lon": 10.6816022,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale San Giorgio Bigarello - Sede centro Culturale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1566945953",
+   "comune": "San Giorgio Bigarello",
+   "lat": 45.1729302,
+   "lon": 10.8386511,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Arianna Fornari",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11925928815",
+   "comune": "Sustinente",
+   "lat": 45.0685345,
+   "lon": 11.0219515,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca comunale Gianni Rodari",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/704402288",
+   "comune": "Villimpenta",
+   "lat": 45.1452662,
+   "lon": 11.0307127,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Biblioteca Comunale di quartiere Lunetta (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "SuperCinema",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/351701008",
+   "comune": "Castiglione delle Stiviere",
+   "lat": 45.3921428,
+   "lon": 10.4868969,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: SuperCinema",
+   "priorita": 2
+  },
+  {
+   "nome": "Polo Museale Vespasiano Gonzaga - Museo del Ducato",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112944237",
+   "lat": null,
+   "lon": null,
+   "comune": "Sabbioneta",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo diocesano di arte sacra Francesco Gonzaga (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Francioli Nuvolari",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q87828124",
+   "lat": 45.145555555,
+   "lon": 11.030555555,
+   "comune": "Villimpenta",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Tazio Nuvolari (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46504692",
+   "lat": 45.107088,
+   "lon": 10.482007,
+   "comune": "Bozzolo",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982153",
+   "lat": 45.391734,
+   "lon": 10.491513,
+   "comune": "Castiglione delle Stiviere",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale (Mantova)",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112140250",
+   "lat": 44.979816,
+   "lon": 10.643454,
+   "comune": "Dosolo",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale (Mantova)",
    "priorita": 2
   }
  ]

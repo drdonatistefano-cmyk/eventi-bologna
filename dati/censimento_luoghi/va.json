@@ -8,7 +8,8 @@
   "osm": 326,
   "istat": 136,
   "wikidata": 428,
-  "mymovies": 12
+  "mymovies": 1,
+  "a mano": 5
  },
  "errori": [],
  "localita": {
@@ -887,7 +888,10 @@
   "istat": 136,
   "osm": 136,
   "mancano_in_osm": [],
-  "in_osm_non_istat": []
+  "in_osm_non_istat": [],
+  "perimetro": 136,
+  "mancano_nel_perimetro": [],
+  "nel_perimetro_non_istat": []
  },
  "comuni_osm": [
   "Agra",
@@ -1027,164 +1031,7 @@
   "Viggiù",
   "Vizzola Ticino"
  ],
- "sonde": {
-  "mymovies": "varese",
-  "movieplayer": "varese",
-  "arte": "varese"
- },
  "luoghi": [
-  {
-   "nome": "Cinelandia",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/10246518086",
-   "comune": "Busto Arsizio",
-   "lat": 45.6356884,
-   "lon": 8.8339168,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/varese/bustoarsizio/24371/",
-   "film_oggi": 5,
-   "indirizzo": "Corso Sempione, 194 - Busto Arsizio (Varese). Sito ufficiale ❯ Facebook ❯",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinelandia Park",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/223917911",
-   "comune": "Gallarate",
-   "lat": 45.6588942,
-   "lon": 8.8097682,
-   "sito": "https://www.cinelandia.it/cinema-cinelandia-gallarate/",
-   "mymovies": "https://www.mymovies.it/cinema/varese/gallarate/6073/",
-   "film_oggi": 11,
-   "indirizzo": "Viale Lombardia, 51 - Gallarate (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Garden",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/3846864772",
-   "comune": "Gavirate",
-   "lat": 45.843376,
-   "lon": 8.7142649,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/varese/gavirate/5506/",
-   "film_oggi": 1,
-   "indirizzo": "Via IV Novembre, 17 - Gavirate (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multisala Electric",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "way/1500666134",
-   "comune": "Gavirate",
-   "lat": 45.8388075,
-   "lon": 8.7042289,
-   "sito": "https://www.multisalaelectric.it/",
-   "mymovies": "https://www.mymovies.it/cinema/varese/gavirate/23216/",
-   "film_oggi": 13,
-   "indirizzo": "Viale Ticino, 82 c/o Centro Commerciale Campo dei Fiori - 5° piano - Gavirate (Varese). Sito ufficiale ❯",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cinema Silvio Pellico",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/13953256014",
-   "comune": "Saronno",
-   "lat": 45.6283846,
-   "lon": 9.0394065,
-   "sito": "https://www.cinemasaronno.it/",
-   "mymovies": "https://www.mymovies.it/cinema/varese/saronno/5510/",
-   "film_oggi": 1,
-   "indirizzo": "Via Silvio Pellico, 4 - Saronno (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Prealpi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies"
-   ],
-   "comune": "Saronno",
-   "lat": null,
-   "lon": null,
-   "mymovies": "https://www.mymovies.it/cinema/varese/saronno/5509/",
-   "film_oggi": 2,
-   "indirizzo": "Via Prealpi, 1 - Saronno (Varese)",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Cine Teatro Paolo Grassi",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/4945648841",
-   "comune": "Tradate",
-   "lat": 45.713703,
-   "lon": 8.9026514,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/varese/tradate/5282/",
-   "film_oggi": 1,
-   "indirizzo": "Via Bianchi, 1 - Tradate (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
-  {
-   "nome": "Multisala Impero Varese",
-   "cat": "cinema",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/58797311",
-   "comune": "Varese",
-   "lat": 45.8166641,
-   "lon": 8.8266393,
-   "sito": "https://www.multisalaimpero.com",
-   "wikidata": "Q121840292",
-   "mymovies": "https://www.mymovies.it/cinema/varese/6623/",
-   "film_oggi": 16,
-   "indirizzo": "Via Giuseppe Bernascone, 13 - Varese",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 0
-  },
   {
    "nome": "Biblioteca comunale di Albizzate",
    "cat": "biblioteca",
@@ -1211,21 +1058,6 @@
    "lat": 45.7741803,
    "lon": 8.576416,
    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Angera/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "il Kapannone dei libri",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12892561677",
-   "comune": "Angera",
-   "lat": 45.7712033,
-   "lon": 8.6011895,
-   "sito": "https://www.kasadeilibri.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1426,31 +1258,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca capitolare di San Giovanni Battista",
-   "cat": "biblioteca",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1115697254",
-   "comune": "Busto Arsizio",
-   "lat": 45.6138225,
-   "lon": 8.8512593,
-   "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Busto-Arsizio/",
-   "altri_nomi": [
-    "Biblioteca comunale Gian Battista Roggia",
-    "Biblioteca d'Arte di palazzo Marliani-Cicogna"
-   ],
-   "wikidata": "Q60064147",
-   "mymovies": "https://www.mymovies.it/cinema/varese/bustoarsizio/20143/",
-   "film_oggi": 1,
-   "indirizzo": "via Bergamo, 12 - Busto Arsizio (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Libera - Biblioteca comunale di Cairate",
    "cat": "biblioteca",
    "fonti": [
@@ -1521,21 +1328,6 @@
    "lat": 45.7230038,
    "lon": 8.8354119,
    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Carnago/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca comunale \"Giuditta Pellegrini\"",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11799270799",
-   "comune": "Caronno Pertusella",
-   "lat": 45.5962792,
-   "lon": 9.0485102,
-   "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Caronno-Pertusella/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2717,25 +2509,6 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca di Medicina e Scienze",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/722875356",
-   "comune": "Varese",
-   "lat": 45.8186511,
-   "lon": 8.8232568,
-   "sito": "https://bibliotecavarese.it/biblioteca-civica/",
-   "altri_nomi": [
-    "Biblioteca civica",
-    "Biblioteca di Economia"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Biblioteca comunale di Vedano Olona",
    "cat": "biblioteca",
    "fonti": [
@@ -2826,36 +2599,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cinema Teatro Castellani",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11802317521",
-   "comune": "Azzate",
-   "lat": 45.7783916,
-   "lon": 8.7949225,
-   "sito": "https://www.cinemacastellani.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro delle Arti",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/238944927",
-   "comune": "Gallarate",
-   "lat": 45.6585752,
-   "lon": 8.7922687,
-   "sito": "http://www.teatrodellearti.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cinema Teatro Italia",
    "cat": "cinema",
    "fonti": [
@@ -2868,21 +2611,6 @@
    "lon": 8.7264808,
    "sito": "",
    "wikidata": "Q76760928",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Il Portico degli Amici",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13943349114",
-   "comune": "Induno Olona",
-   "lat": 45.8523962,
-   "lon": 8.8404767,
-   "sito": "https://www.ilporticodegliamici.com/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3043,21 +2771,6 @@
    "priorita": 1
   },
   {
-   "nome": "Sala Civica M. Bergamaschi",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/14383506966",
-   "comune": "Induno Olona",
-   "lat": 45.8522877,
-   "lon": 8.8396659,
-   "sito": "https://comune.induno-olona.va.it/luoghi/3034378/sala-civica-m-bergamaschi",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Auditorium di Maccagno",
    "cat": "evento",
    "fonti": [
@@ -3105,46 +2818,6 @@
    "priorita": 1
   },
   {
-   "nome": "civico museo archeologico di Angera",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6441209608",
-   "comune": "Angera",
-   "lat": 45.7732651,
-   "lon": 8.5765654,
-   "sito": "https://www.angera.it/it/esplora/luoghi/civico-museo-archeologico",
-   "wikidata": "Q55376900",
-   "altri_nomi": [
-    "Museo Civico Archeologico"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo civico archeologico di Arsago Seprio",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2398269112",
-   "comune": "Arsago Seprio",
-   "lat": 45.6869107,
-   "lon": 8.7339941,
-   "sito": "http://www.comune.arsagoseprio.va.it",
-   "wikidata": "Q55376903",
-   "altri_nomi": [
-    "Civico Museo Archeologico"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo civico dei fossili di Besano",
    "cat": "museo",
    "fonti": [
@@ -3174,21 +2847,6 @@
    "lon": 8.7183676,
    "sito": "https://www.comune.varese.it/museo-civico-preistorico",
    "wikidata": "Q55376907",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Villa Cicogna Mozzoni",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q4011896",
-   "lat": 45.87602,
-   "lon": 8.87037,
-   "comune": "Bisuschio",
-   "sito": "http://www.villacicognamozzoni.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3228,23 +2886,6 @@
    "priorita": 1
   },
   {
-   "nome": "Civiche raccolte d'arte di palazzo Marliani-Cicogna",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3083605084",
-   "comune": "Busto Arsizio",
-   "lat": 45.6135692,
-   "lon": 8.8517126,
-   "sito": "https://comune.bustoarsizio.va.it/it/page/civiche-raccolte-d-arte-palazzo-marliani-cicogna",
-   "wikidata": "Q3678766",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo del tessile e della tradizione industriale di Busto Arsizio",
    "cat": "museo",
    "fonti": [
@@ -3261,24 +2902,7 @@
     "Museo del tessile e della tradizione industriale bustese",
     "Museo storico del ciclismo bustese"
    ],
-   "wikidata": "Q3867987",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo delle arti di palazzo Bandera",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2287019902",
-   "comune": "Busto Arsizio",
-   "lat": 45.61074,
-   "lon": 8.8701834,
-   "sito": "http://www.fondazionebandera.it",
-   "wikidata": "Q3868128",
+   "wikidata": "Q21076223",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3339,21 +2963,6 @@
    "priorita": 1
   },
   {
-   "nome": "Villa Della Porta Bozzolo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q4011939",
-   "lat": 45.906832,
-   "lon": 8.712161,
-   "comune": "Casalzuigno",
-   "sito": "https://www.fondoambiente.it/luoghi/villa-della-porta-bozzolo",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Centro documentale Frontiera Nord \"Linea Cadorna\"",
    "cat": "museo",
    "fonti": [
@@ -3386,23 +2995,6 @@
    "altri_nomi": [
     "Parco Museo Pagani"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo didattico archeologico San Carlo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4901640737",
-   "comune": "Castellanza",
-   "lat": 45.6113604,
-   "lon": 8.9049338,
-   "sito": "",
-   "wikidata": "Q30148192",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3460,23 +3052,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo della Collegiata",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4271193714",
-   "comune": "Castiglione Olona",
-   "lat": 45.757949,
-   "lon": 8.8646689,
-   "sito": "https://www.museocollegiata.it/",
-   "wikidata": "Q61450471",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Civico Museo Insubrico di Storia Naturale",
    "cat": "museo",
    "fonti": [
@@ -3506,40 +3081,6 @@
    "lon": 8.7559411,
    "sito": "http://www.museovescia.org/",
    "wikidata": "Q55376928",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Arte Gallarate - MAGA",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/711171842",
-   "comune": "Gallarate",
-   "lat": 45.6542822,
-   "lon": 8.7978851,
-   "sito": "https://www.museomaga.it/",
-   "wikidata": "Q3867743",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Società Gallaratese per gli Studi Patri",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2571246694",
-   "comune": "Gallarate",
-   "lat": 45.6634217,
-   "lon": 8.7927511,
-   "sito": "https://www.studipatri.it/",
-   "wikidata": "Q55376936",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3633,23 +3174,6 @@
    "altri_nomi": [
     "Museo GAM – Golasecca Archeologia Multimediale"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Monastero di Torba",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/305827267",
-   "comune": "Gornate Olona",
-   "lat": 45.7294964,
-   "lon": 8.8636231,
-   "sito": "https://fondoambiente.it/luoghi/monastero-di-torba",
-   "wikidata": "Q3860567",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3753,60 +3277,6 @@
    "priorita": 1
   },
   {
-   "nome": "Civico Museo Parisi - Valle",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/125095154",
-   "comune": "Maccagno con Pino e Veddasca",
-   "lat": 46.0399736,
-   "lon": 8.7338635,
-   "sito": "https://www.museoparisivalle.it/",
-   "wikidata": "Q55376958",
-   "altri_nomi": [
-    "Civico museo Parisi Valle"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo civico di Scienze Naturali Mario Realini",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12150602269",
-   "comune": "Malnate",
-   "lat": 45.7957254,
-   "lon": 8.8831651,
-   "sito": "https://www.comune.malnate.va.it/",
-   "wikidata": "Q55376960",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Gipsoteca Spazio Scultura Pellini Bozzolo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12122418226",
-   "comune": "Marchirolo",
-   "lat": 45.9492043,
-   "lon": 8.831127,
-   "sito": "https://www.comune.marchirolo.varese.it/Luoghi?ID=1227",
-   "wikidata": "Q55376962",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Pöm Pepin La cantina dul Burghet di ratt",
    "cat": "museo",
    "fonti": [
@@ -3859,26 +3329,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Giuseppe Gianetti collezione di ceramiche - Fondazione Centro Orientamento Educativo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/109733832",
-   "comune": "Saronno",
-   "lat": 45.6250119,
-   "lon": 9.0327087,
-   "sito": "http://www.museogianetti.it/",
-   "wikidata": "Q4012046",
-   "altri_nomi": [
-    "Museo della Ceramica G. Gianetti"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Storico Padre Monti",
    "cat": "museo",
    "fonti": [
@@ -3889,21 +3339,6 @@
    "lon": null,
    "comune": "Saronno",
    "sito": "http://www.padremonti.eu",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "collezione Francesco De Rocchi",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55376970",
-   "lat": 45.62526,
-   "lon": 9.040219,
-   "comune": "Saronno",
-   "sito": "http://www.ilchiostroarte.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -3939,26 +3374,6 @@
    "priorita": 1
   },
   {
-   "nome": "Civico museo archeologico di Sesto Calende",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6440296816",
-   "comune": "Sesto Calende",
-   "lat": 45.7238426,
-   "lon": 8.6320323,
-   "sito": "https://www.comune.sesto-calende.va.it/gli-spazi/museo-archeologico-sesto-calende/",
-   "wikidata": "Q55376979",
-   "altri_nomi": [
-    "Museo Civico Archeologico"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Castello Visconti di San Vito",
    "cat": "museo",
    "fonti": [
@@ -3986,40 +3401,6 @@
    "lon": 8.6806932,
    "sito": "http://www.panperduto.it/museo/",
    "wikidata": "Q57387289",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Volandia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/139146135",
-   "comune": "Somma Lombardo",
-   "lat": 45.6304649,
-   "lon": 8.7071497,
-   "sito": "https://www.volandia.it/",
-   "wikidata": "Q4016080",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Fisogni",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/6445359162",
-   "comune": "Tradate",
-   "lat": 45.7129763,
-   "lon": 8.9009508,
-   "sito": "https://www.museo-fisogni.org/",
-   "wikidata": "Q21328979",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4110,23 +3491,6 @@
    "priorita": 1
   },
   {
-   "nome": "Civici Musei di Villa Mirabello, Archeologico e Risorgimentale",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/731323722",
-   "comune": "Varese",
-   "lat": 45.8157742,
-   "lon": 8.8228025,
-   "sito": "https://cultura.gov.it/luogo/civico-museo-archeologico-di-villa-mirabello",
-   "wikidata": "Q16335817",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Fondazione Marcello Morandini",
    "cat": "museo",
    "fonti": [
@@ -4196,26 +3560,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo di arte moderna e contemporanea di Varese",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2525792612",
-   "comune": "Varese",
-   "lat": 45.8288944,
-   "lon": 8.8027347,
-   "sito": "https://varesecultura.it/index.php/luoghi/16-musei/musei-civici/museo-d-arte-moderna-e-contemporanea",
-   "wikidata": "Q55376981",
-   "altri_nomi": [
-    "Museo d'arte moderna e contemporanea"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Sala Veratti",
    "cat": "museo",
    "fonti": [
@@ -4265,25 +3609,6 @@
    "priorita": 1
   },
   {
-   "nome": "Gipsoteca S.O.M.S (Società Operativa di Mutuo Soccorso)",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112944258",
-   "lat": 45.872496263,
-   "lon": 8.908661693,
-   "comune": "Viggiù",
-   "sito": "http://www.museiciviciviggiutesi.com/?page_id=111",
-   "altri_nomi": [
-    "Museo dei Picasass",
-    "Museo della scultura viggiutese dell'800"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo degli artisti viggiutesi del '900",
    "cat": "museo",
    "fonti": [
@@ -4307,6 +3632,7 @@
    "nome": "Shed Club",
    "cat": "musica",
    "fonti": [
+    "a mano",
     "osm"
    ],
    "osm": "node/3761632334",
@@ -4367,7 +3693,6 @@
    "nome": "Cinema Teatro Alessandro Manzoni",
    "cat": "teatro",
    "fonti": [
-    "mymovies",
     "osm",
     "wikidata"
    ],
@@ -4377,9 +3702,6 @@
    "lon": 8.8448303,
    "sito": "http://www.cinemateatromanzoni.it",
    "wikidata": "Q60063851",
-   "mymovies": "https://www.mymovies.it/cinema/varese/bustoarsizio/5227/",
-   "film_oggi": 1,
-   "indirizzo": "Via Calatafimi, 5 - Busto Arsizio (Varese)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4402,44 +3724,6 @@
    "priorita": 1
   },
   {
-   "nome": "Cinema Teatro Lux",
-   "cat": "teatro",
-   "fonti": [
-    "mymovies",
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3371097145",
-   "comune": "Busto Arsizio",
-   "lat": 45.5979471,
-   "lon": 8.8413028,
-   "sito": "https://www.cineteatrolux.com",
-   "wikidata": "Q60063941",
-   "mymovies": "https://www.mymovies.it/cinema/varese/bustoarsizio/20144/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza San Donato, 5 - Sacconago - Busto Arsizio (Varese)",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Sociale Delia Cajelli",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/120745865",
-   "comune": "Busto Arsizio",
-   "lat": 45.6072037,
-   "lon": 8.8498736,
-   "sito": "http://www.teatrosociale.it/",
-   "wikidata": "Q3982150",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro Blu",
    "cat": "teatro",
    "fonti": [
@@ -4450,25 +3734,6 @@
    "lat": 45.9611835,
    "lon": 8.8416507,
    "sito": "https://www.teatroblu.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Auditorium Giovanni XXIII",
-   "cat": "teatro",
-   "fonti": [
-    "mymovies",
-    "osm"
-   ],
-   "osm": "node/13028493643",
-   "comune": "Cassano Magnago",
-   "lat": 45.6757593,
-   "lon": 8.8269557,
-   "sito": "",
-   "mymovies": "https://www.mymovies.it/cinema/varese/cassanomagnago/20627/",
-   "film_oggi": 1,
-   "indirizzo": "Piazza San Giulio, 17 - Cassano Magnago (Varese)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4499,23 +3764,6 @@
    "lat": 45.7538479,
    "lon": 8.8661608,
    "sito": "http://www.corpofilarmonicocastiglione.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Condominio Vittorio Gassman",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/238945546",
-   "comune": "Gallarate",
-   "lat": 45.6614432,
-   "lon": 8.7925992,
-   "sito": "http://www.teatrocondominio.it/",
-   "wikidata": "Q46013608",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4570,21 +3818,6 @@
    "priorita": 1
   },
   {
-   "nome": "Black Inside",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10757982588",
-   "comune": "Lonate Ceppino",
-   "lat": 45.7037628,
-   "lon": 8.8746107,
-   "sito": "https://www.associazioneblackinside.org",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Ex Dogana Austroungarica",
    "cat": "teatro",
    "fonti": [
@@ -4597,23 +3830,6 @@
    "lon": 8.7100836,
    "sito": "http://www.exdogana.it",
    "wikidata": "Q63792736",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Sociale Fo Rame",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/609810011",
-   "comune": "Luino",
-   "lat": 45.9997642,
-   "lon": 8.7439289,
-   "sito": "https://www.comune.luino.va.it/luoghi/3206992/teatro-sociale",
-   "wikidata": "Q46497721",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -4634,21 +3850,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Giuditta Pasta",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1907266778",
-   "comune": "Saronno",
-   "lat": 45.6255985,
-   "lon": 9.026704,
-   "sito": "https://www.teatrogiudittapasta.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Cine-Teatro Sala della Comunità San Pio",
    "cat": "teatro",
    "fonti": [
@@ -4659,36 +3860,6 @@
    "lat": 45.6125355,
    "lon": 9.007737,
    "sito": "https://teatrosanpio.uboldo.info",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6089999802",
-   "comune": "Varese",
-   "lat": 45.8201731,
-   "lon": 8.8410533,
-   "sito": "https://www.premiochiara.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro di Varese",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/58775894",
-   "comune": "Varese",
-   "lat": 45.8153461,
-   "lon": 8.8271346,
-   "sito": "https://www.teatrodivarese.com",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -5165,21 +4336,6 @@
    "priorita": 2
   },
   {
-   "nome": "Monastero di Cairate",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "relation/2319973",
-   "comune": "Cairate",
-   "lat": 45.6919843,
-   "lon": 8.873494,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Museo dei Vigili del fuoco",
    "cat": "museo",
    "fonti": [
@@ -5480,6 +4636,21 @@
    "priorita": 2
   },
   {
+   "nome": "Nautilus",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Cardano al Campo",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Cube",
    "cat": "musica",
    "fonti": [
@@ -5540,6 +4711,21 @@
    "priorita": 2
   },
   {
+   "nome": "Kines Disco Club",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Galliate Lombardo",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Bulldog Pub",
    "cat": "musica",
    "fonti": [
@@ -5555,16 +4741,16 @@
    "priorita": 2
   },
   {
-   "nome": "Zero Village",
+   "nome": "Moon Club",
    "cat": "musica",
    "fonti": [
-    "osm"
+    "a mano"
    ],
-   "osm": "node/2289388374",
-   "comune": "Olgiate Olona",
-   "lat": 45.6340525,
-   "lon": 8.8669755,
+   "comune": "Varese",
+   "lat": null,
+   "lon": null,
    "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -5580,6 +4766,21 @@
    "lat": 45.8185652,
    "lon": 8.8232697,
    "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Twiggy Cafè",
+   "cat": "musica",
+   "fonti": [
+    "a mano"
+   ],
+   "comune": "Varese",
+   "lat": null,
+   "lon": null,
+   "sito": "",
+   "nota": "club cercato il 9/12/2026 (Stefano 22:15 «sistema tutto»: province senza serate)",
    "coperto": false,
    "coperto_da": "",
    "priorita": 2
@@ -5669,6 +4870,21 @@
    "comune": "Carnago",
    "lat": 45.7220498,
    "lon": 8.8364777,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium Giovanni XXIII",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13028493643",
+   "comune": "Cassano Magnago",
+   "lat": 45.6757593,
+   "lon": 8.8269557,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -5855,21 +5071,6 @@
    "priorita": 2
   },
   {
-   "nome": "Teatro Sociale",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3872764617",
-   "comune": "Montegrino Valtravaglia",
-   "lat": 45.9709432,
-   "lon": 8.7704317,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Caffè Teatro",
    "cat": "teatro",
    "fonti": [
@@ -5957,6 +5158,807 @@
    "sito": "",
    "coperto": false,
    "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "il Kapannone dei libri",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12892561677",
+   "comune": "Angera",
+   "lat": 45.7712033,
+   "lon": 8.6011895,
+   "sito": "https://www.kasadeilibri.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: il Kapannone dei libri (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca capitolare di San Giovanni Battista",
+   "cat": "biblioteca",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1115697254",
+   "comune": "Busto Arsizio",
+   "lat": 45.6138225,
+   "lon": 8.8512593,
+   "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Busto-Arsizio/",
+   "altri_nomi": [
+    "Biblioteca comunale Gian Battista Roggia",
+    "Biblioteca d'Arte di palazzo Marliani-Cicogna"
+   ],
+   "wikidata": "Q60064147",
+   "mymovies": "https://www.mymovies.it/cinema/varese/bustoarsizio/20143/",
+   "film_oggi": 1,
+   "indirizzo": "via Bergamo, 12 - Busto Arsizio (Varese)",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Civiche raccolte d'arte di palazzo Marliani-Cicogna (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca comunale \"Giuditta Pellegrini\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11799270799",
+   "comune": "Caronno Pertusella",
+   "lat": 45.5962792,
+   "lon": 9.0485102,
+   "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Caronno-Pertusella/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Giuditta Pasta (Saronno)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca di Medicina e Scienze",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/722875356",
+   "comune": "Varese",
+   "lat": 45.8186511,
+   "lon": 8.8232568,
+   "sito": "https://bibliotecavarese.it/biblioteca-civica/",
+   "altri_nomi": [
+    "Biblioteca civica",
+    "Biblioteca di Economia"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico di Scienze Naturali Mario Realini (Malnate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Castellani",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11802317521",
+   "comune": "Azzate",
+   "lat": 45.7783916,
+   "lon": 8.7949225,
+   "sito": "https://www.cinemacastellani.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Castellani (Azzate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinelandia Park",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/223917911",
+   "comune": "Gallarate",
+   "lat": 45.6588942,
+   "lon": 8.8097682,
+   "sito": "https://www.cinelandia.it/cinema-cinelandia-gallarate/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinelandia Park",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro delle Arti",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/238944927",
+   "comune": "Gallarate",
+   "lat": 45.6585752,
+   "lon": 8.7922687,
+   "sito": "http://www.teatrodellearti.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo delle arti di palazzo Bandera (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Multisala Electric",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1500666134",
+   "comune": "Gavirate",
+   "lat": 45.8388075,
+   "lon": 8.7042289,
+   "sito": "https://www.multisalaelectric.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Electric",
+   "priorita": 1
+  },
+  {
+   "nome": "Il Portico degli Amici",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13943349114",
+   "comune": "Induno Olona",
+   "lat": 45.8523962,
+   "lon": 8.8404767,
+   "sito": "https://www.ilporticodegliamici.com/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Il Portico degli Amici (Induno Olona)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Silvio Pellico",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13953256014",
+   "comune": "Saronno",
+   "lat": 45.6283846,
+   "lon": 9.0394065,
+   "sito": "https://www.cinemasaronno.it/",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Silvio Pellico",
+   "priorita": 1
+  },
+  {
+   "nome": "Multisala Impero Varese",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/58797311",
+   "comune": "Varese",
+   "lat": 45.8166641,
+   "lon": 8.8266393,
+   "sito": "https://www.multisalaimpero.com",
+   "wikidata": "Q121840292",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Impero Varese",
+   "priorita": 1
+  },
+  {
+   "nome": "Sala Civica M. Bergamaschi",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14383506966",
+   "comune": "Induno Olona",
+   "lat": 45.8522877,
+   "lon": 8.8396659,
+   "sito": "https://comune.induno-olona.va.it/luoghi/3034378/sala-civica-m-bergamaschi",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Sala Civica M. Bergamaschi (Induno Olona)",
+   "priorita": 1
+  },
+  {
+   "nome": "civico museo archeologico di Angera",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6441209608",
+   "comune": "Angera",
+   "lat": 45.7732651,
+   "lon": 8.5765654,
+   "sito": "https://www.angera.it/it/esplora/luoghi/civico-museo-archeologico",
+   "wikidata": "Q55376900",
+   "altri_nomi": [
+    "Museo Civico Archeologico"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: civico museo archeologico di Angera (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico di Arsago Seprio",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2398269112",
+   "comune": "Arsago Seprio",
+   "lat": 45.6869107,
+   "lon": 8.7339941,
+   "sito": "http://www.comune.arsagoseprio.va.it",
+   "wikidata": "Q55376903",
+   "altri_nomi": [
+    "Civico Museo Archeologico"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: civico museo archeologico di Angera (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Cicogna Mozzoni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4011896",
+   "lat": 45.87602,
+   "lon": 8.87037,
+   "comune": "Bisuschio",
+   "sito": "http://www.villacicognamozzoni.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Civiche raccolte d'arte di palazzo Marliani-Cicogna (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Civiche raccolte d'arte di palazzo Marliani-Cicogna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3083605084",
+   "comune": "Busto Arsizio",
+   "lat": 45.6135692,
+   "lon": 8.8517126,
+   "sito": "https://comune.bustoarsizio.va.it/it/page/civiche-raccolte-d-arte-palazzo-marliani-cicogna",
+   "wikidata": "Q3678766",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Civiche raccolte d'arte di palazzo Marliani-Cicogna (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle arti di palazzo Bandera",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2287019902",
+   "comune": "Busto Arsizio",
+   "lat": 45.61074,
+   "lon": 8.8701834,
+   "sito": "http://www.fondazionebandera.it",
+   "wikidata": "Q3868128",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo delle arti di palazzo Bandera (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Della Porta Bozzolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q4011939",
+   "lat": 45.906832,
+   "lon": 8.712161,
+   "comune": "Casalzuigno",
+   "sito": "https://www.fondoambiente.it/luoghi/villa-della-porta-bozzolo",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Villa Della Porta Bozzolo (Casalzuigno)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo didattico archeologico San Carlo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4901640737",
+   "comune": "Castellanza",
+   "lat": 45.6113604,
+   "lon": 8.9049338,
+   "sito": "",
+   "wikidata": "Q30148192",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: civico museo archeologico di Angera (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Collegiata",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4271193714",
+   "comune": "Castiglione Olona",
+   "lat": 45.757949,
+   "lon": 8.8646689,
+   "sito": "https://www.museocollegiata.it/",
+   "wikidata": "Q61450471",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della Collegiata (Castiglione Olona)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Arte Gallarate - MAGA",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/711171842",
+   "comune": "Gallarate",
+   "lat": 45.6542822,
+   "lon": 8.7978851,
+   "sito": "https://www.museomaga.it/",
+   "wikidata": "Q3867743",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Arte Gallarate - MAGA (Gallarate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Società Gallaratese per gli Studi Patri",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2571246694",
+   "comune": "Gallarate",
+   "lat": 45.6634217,
+   "lon": 8.7927511,
+   "sito": "https://www.studipatri.it/",
+   "wikidata": "Q55376936",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della Società Gallaratese per gli Studi Patri (Gallarate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Monastero di Torba",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/305827267",
+   "comune": "Gornate Olona",
+   "lat": 45.7294964,
+   "lon": 8.8636231,
+   "sito": "https://fondoambiente.it/luoghi/monastero-di-torba",
+   "wikidata": "Q3860567",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Monastero di Torba (Gornate Olona)",
+   "priorita": 1
+  },
+  {
+   "nome": "Civico Museo Parisi - Valle",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/125095154",
+   "comune": "Maccagno con Pino e Veddasca",
+   "lat": 46.0399736,
+   "lon": 8.7338635,
+   "sito": "https://www.museoparisivalle.it/",
+   "wikidata": "Q55376958",
+   "altri_nomi": [
+    "Civico museo Parisi Valle"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Civico Museo Parisi - Valle (Maccagno con Pino e Veddasca)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Scienze Naturali Mario Realini",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12150602269",
+   "comune": "Malnate",
+   "lat": 45.7957254,
+   "lon": 8.8831651,
+   "sito": "https://www.comune.malnate.va.it/",
+   "wikidata": "Q55376960",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo civico di Scienze Naturali Mario Realini (Malnate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Gipsoteca Spazio Scultura Pellini Bozzolo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12122418226",
+   "comune": "Marchirolo",
+   "lat": 45.9492043,
+   "lon": 8.831127,
+   "sito": "https://www.comune.marchirolo.varese.it/Luoghi?ID=1227",
+   "wikidata": "Q55376962",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Villa Della Porta Bozzolo (Casalzuigno)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Giuseppe Gianetti collezione di ceramiche - Fondazione Centro Orientamento Educativo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/109733832",
+   "comune": "Saronno",
+   "lat": 45.6250119,
+   "lon": 9.0327087,
+   "sito": "http://www.museogianetti.it/",
+   "wikidata": "Q55376974",
+   "altri_nomi": [
+    "Museo della Ceramica G. Gianetti"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: collezione Francesco De Rocchi (Saronno)",
+   "priorita": 1
+  },
+  {
+   "nome": "collezione Francesco De Rocchi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55376970",
+   "lat": 45.62526,
+   "lon": 9.040219,
+   "comune": "Saronno",
+   "sito": "http://www.ilchiostroarte.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: collezione Francesco De Rocchi (Saronno)",
+   "priorita": 1
+  },
+  {
+   "nome": "Civico museo archeologico di Sesto Calende",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6440296816",
+   "comune": "Sesto Calende",
+   "lat": 45.7238426,
+   "lon": 8.6320323,
+   "sito": "https://www.comune.sesto-calende.va.it/gli-spazi/museo-archeologico-sesto-calende/",
+   "wikidata": "Q55376979",
+   "altri_nomi": [
+    "Museo Civico Archeologico"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: civico museo archeologico di Angera (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Volandia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/139146135",
+   "comune": "Somma Lombardo",
+   "lat": 45.6304649,
+   "lon": 8.7071497,
+   "sito": "https://www.volandia.it/",
+   "wikidata": "Q4016080",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Volandia (Somma Lombardo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Fisogni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6445359162",
+   "comune": "Tradate",
+   "lat": 45.7129763,
+   "lon": 8.9009508,
+   "sito": "https://www.museo-fisogni.org/",
+   "wikidata": "Q21328979",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Fisogni (Tradate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Civici Musei di Villa Mirabello, Archeologico e Risorgimentale",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/731323722",
+   "comune": "Varese",
+   "lat": 45.8157742,
+   "lon": 8.8228025,
+   "sito": "https://cultura.gov.it/luogo/civico-museo-archeologico-di-villa-mirabello",
+   "wikidata": "Q16335817",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: civico museo archeologico di Angera (Angera)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di arte moderna e contemporanea di Varese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2525792612",
+   "comune": "Varese",
+   "lat": 45.8288944,
+   "lon": 8.8027347,
+   "sito": "https://varesecultura.it/index.php/luoghi/16-musei/musei-civici/museo-d-arte-moderna-e-contemporanea",
+   "wikidata": "Q25052530",
+   "altri_nomi": [
+    "Museo d'arte moderna e contemporanea"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro di Varese (Varese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Gipsoteca S.O.M.S (Società Operativa di Mutuo Soccorso)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112944259",
+   "lat": 45.872072257,
+   "lon": 8.908424433,
+   "comune": "Viggiù",
+   "sito": "http://www.museiciviciviggiutesi.com/?page_id=109",
+   "altri_nomi": [
+    "Museo della scultura viggiutese dell'800"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo della Società Gallaratese per gli Studi Patri (Gallarate)",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Lux",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3371097145",
+   "comune": "Busto Arsizio",
+   "lat": 45.5979471,
+   "lon": 8.8413028,
+   "sito": "https://www.cineteatrolux.com",
+   "wikidata": "Q60063941",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Cinema Teatro Lux (Busto Arsizio)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Sociale Delia Cajelli",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/120745865",
+   "comune": "Busto Arsizio",
+   "lat": 45.6072037,
+   "lon": 8.8498736,
+   "sito": "http://www.teatrosociale.it/",
+   "wikidata": "Q3982150",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Sociale",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Condominio Vittorio Gassman",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/238945546",
+   "comune": "Gallarate",
+   "lat": 45.6614432,
+   "lon": 8.7925992,
+   "sito": "http://www.teatrocondominio.it/",
+   "wikidata": "Q46013608",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Condominio Vittorio Gassman",
+   "priorita": 1
+  },
+  {
+   "nome": "Black Inside",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10757982588",
+   "comune": "Lonate Ceppino",
+   "lat": 45.7037628,
+   "lon": 8.8746107,
+   "sito": "https://www.associazioneblackinside.org",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Black Inside (Lonate Ceppino)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Sociale Fo Rame",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/609810011",
+   "comune": "Luino",
+   "lat": 45.9997642,
+   "lon": 8.7439289,
+   "sito": "https://www.comune.luino.va.it/luoghi/3206992/teatro-sociale",
+   "wikidata": "Q46497721",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale Fo Rame (Luino)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Giuditta Pasta",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1907266778",
+   "comune": "Saronno",
+   "lat": 45.6255985,
+   "lon": 9.026704,
+   "sito": "https://www.teatrogiudittapasta.it/",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Giuditta Pasta",
+   "priorita": 1
+  },
+  {
+   "nome": "Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6089999802",
+   "comune": "Varese",
+   "lat": 45.8201731,
+   "lon": 8.8410533,
+   "sito": "https://www.premiochiara.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro di Varese",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/58775894",
+   "comune": "Varese",
+   "lat": 45.8153461,
+   "lon": 8.8271346,
+   "sito": "https://www.teatrodivarese.com",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Intred",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinelandia",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10246518086",
+   "comune": "Busto Arsizio",
+   "lat": 45.6356884,
+   "lon": 8.8339168,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinelandia",
+   "priorita": 2
+  },
+  {
+   "nome": "Garden",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3846864772",
+   "comune": "Gavirate",
+   "lat": 45.843376,
+   "lon": 8.7142649,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Garden",
+   "priorita": 2
+  },
+  {
+   "nome": "Cine Teatro Paolo Grassi",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4945648841",
+   "comune": "Tradate",
+   "lat": 45.713703,
+   "lon": 8.9026514,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cine Teatro Paolo Grassi",
+   "priorita": 2
+  },
+  {
+   "nome": "Monastero di Cairate",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/2319973",
+   "comune": "Cairate",
+   "lat": 45.6919843,
+   "lon": 8.873494,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Monastero di Torba (Gornate Olona)",
+   "priorita": 2
+  },
+  {
+   "nome": "Zero Village",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2289388374",
+   "comune": "Olgiate Olona",
+   "lat": 45.6340525,
+   "lon": 8.8669755,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Idea Village Olgiate Olona",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Sociale",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/3872764617",
+   "comune": "Montegrino Valtravaglia",
+   "lat": 45.9709432,
+   "lon": 8.7704317,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Sociale Fo Rame (Luino)",
    "priorita": 2
   }
  ]

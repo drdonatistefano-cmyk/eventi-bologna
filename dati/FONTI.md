@@ -1000,6 +1000,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Teatro Giuditta Pasta (Saronno) – programma](https://www.teatrogiudittapasta.it/) | teatro | spettacoli | domenica e mercoledì |
 | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto (Varese) – programma](https://www.premiochiara.it/festival/calendario-2026/) | teatro | spettacoli | domenica e mercoledì |
 | [Teatro di Varese (Varese) – programma](https://www.teatrodivarese.com/eventi/categoria/stagione-teatrale/) | teatro | spettacoli | domenica e mercoledì |
+| [Museo internazionale design ceramico - Civica raccolta di Terraglia (Laveno-Mombello) – mostre](https://midec.org/mostre/) | museo | mostre | domenica e mercoledì |
 
 ## Pisa
 
@@ -1969,3 +1970,4 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Oratorio della Misericordia e Mostra Religiosa della Carità (Lucignano) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
 - **Museo dell'Arte della Lana (Pratovecchio Stia) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
 - **Teatro Dante (Sansepolcro) – programma**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
+- **Museo internazionale design ceramico - Civica raccolta di Terraglia (Laveno-Mombello) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
