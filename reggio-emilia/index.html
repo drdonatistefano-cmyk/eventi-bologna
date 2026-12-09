@@ -182,6 +182,11 @@ body.compatto #vista:has(>.pagina:not(.luogo-pag))>.avvia{transform:none}
 .elenco-pag{padding:8px 10px 96px}
 .testa{font-size:13px;color:var(--mute);margin:2px 4px 2px}
 .testa b{color:var(--terra-ink)}
+.testa{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.testa .collab{flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--terra-ink);
+background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 10px;text-decoration:none;
+box-shadow:0 1px 4px rgba(60,40,20,.06)}
+.testa .collab:active{transform:scale(.97)}
 .giorno{font-family:var(--serif);font-size:20px;color:var(--terra-ink);margin:12px 0 0;position:sticky;top:-8px;background:var(--bg);padding:8px 4px 6px;z-index:2}
 .voce{display:flex;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;margin-top:10px;box-shadow:0 1px 2px rgba(60,40,20,.06),0 4px 14px rgba(60,40,20,.06);cursor:pointer}
 .voce:active{transform:scale(.99)}
@@ -1315,7 +1320,7 @@ if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(
 (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
 var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
 var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-if(!salvatiPag)h+='<div class="testa"><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</div>";
+if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+'</span><a class="collab" href="/collaborano/">🤝 Collaborano con noi<span aria-hidden="true">›</span></a></div>';
 var corr="",PEZZO=40;
 function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
 if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
