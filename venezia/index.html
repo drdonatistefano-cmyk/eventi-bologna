@@ -99,7 +99,8 @@ nav.basso button.on svg{background:var(--terra-soft);border-radius:999px;padding
 header{transition:transform .25s ease}
 .riga1,.sezioni{transition:opacity .2s ease}
 body.compatto header{transform:translateY(calc(-1 * var(--su,0px)))}
-body.compatto .riga1,body.compatto .sezioni{opacity:0;pointer-events:none}
+body.compatto .riga1,body.compatto .sezioni,body.compatto .abDove{opacity:0;pointer-events:none}
+.abDove{transition:opacity .2s ease}
 body.compatto #vista{top:calc(var(--alto) - var(--su,0px))}
 nav.basso{transition:transform .25s ease}
 @media (max-width:1099px){body.compatto nav.basso{transform:translateY(100%)}body.compatto #vista{bottom:env(safe-area-inset-bottom)}}
@@ -1552,7 +1553,9 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!foglio.hid
 document.addEventListener("keydown",function(e){if(e.key==="Escape")chiudiScorri()});
 document.addEventListener("keydown",function(e){var F=document.getElementById("flusso");if(!F)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();F.scrollBy({top:(e.key==="ArrowDown"?1:-1)*F.clientHeight,behavior:"smooth"})}});
 function altezzaTestata(){document.documentElement.style.setProperty("--alto",document.querySelector("header").offsetHeight+"px");
-document.documentElement.style.setProperty("--su",(document.querySelector(".riga1").offsetHeight+document.getElementById("sezioni").offsetHeight)+"px")}
+var H=document.querySelector("header"),T=document.querySelector("header .tempo"),pt=parseFloat(getComputedStyle(H).paddingTop)||0;
+var su=T?T.offsetTop-pt-6:document.querySelector(".riga1").offsetHeight+document.getElementById("sezioni").offsetHeight;
+document.documentElement.style.setProperty("--su",Math.max(0,su)+"px")}
 var ultimoSc=0,scEl=null;
 function compatta(si){si=!!si;if(document.body.classList.contains("compatto")!==si)document.body.classList.toggle("compatto",si)}
 document.addEventListener("scroll",function(e){var el=e.target;if(!el||!el.closest||!el.closest("#vista")||document.body.classList.contains("inluogo")||stato.vista==="mappa")return;
