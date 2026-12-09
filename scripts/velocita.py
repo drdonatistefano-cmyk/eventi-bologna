@@ -45,20 +45,25 @@ RETI = {
 FOTO3 = "[...document.querySelectorAll('{sel}')].slice(0,8).filter(i=>i.complete&&i.naturalWidth>0).length>=3"
 
 GUIDE = {
+    # 9/12/2026 (coordinamento, Stefano «correggi, fai in modo che non si verifichino più»): dal 3/12 la pagina principale di
+    # Places e di Dinners è la guida nuova (Scorri): le condizioni di prima (#grid, filtri.html, button.card) non arrivavano
+    # mai e la velocità restava grigia. Elenco = #vista .voce; la mappa è la vista Mappa (Leaflet in #carta).
     "places": {
         "nome": "Places", "base": "https://achplaces.com/",
         "pagine": {
-            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('#grid > *').length>5",
-                      "foto": FOTO3.format(sel="#grid img.cph"), "dati": r"/dati\.[0-9a-f]+\.json"},
-            "mappa": {"url": "filtri.html", "contenuto": "!!(window.__mappa&&document.querySelector('canvas'))",
-                      "foto": None, "visibile": "(()=>{const c=document.getElementById('cv');if(!c||!c.width)return false;const d=c.getContext('2d').getImageData(c.width/2|0,c.height/2|0,1,1).data;return d[3]>0})()", "dati": r"/mappan?\.[0-9a-f]+\.json"},
+            "guida": {"url": "", "contenuto": "document.querySelectorAll('#vista .voce').length>5",
+                      "foto": FOTO3.format(sel="#vista .voce img"), "dati": r"/datis\.[0-9a-f]+\.json"},
+            # la mappa si apre dalla guida (pulsante «Mappa» in basso): il tempo conta anche l'arrivo della guida
+            "mappa": {"url": "", "prima": "#vista .voce", "tocca": 'nav.basso button[data-v="mappa"]',
+                      "contenuto": "document.querySelectorAll('#carta .leaflet-marker-icon, #carta .leaflet-interactive').length>3",
+                      "foto": None, "dati": r"/coord\.json"},
         },
     },
     "dinners": {
         "nome": "Dinners", "base": "https://achdinners.com/",
         "pagine": {
-            "guida": {"url": "index.html", "contenuto": "document.querySelectorAll('button.card').length>5",
-                      "foto": None, "dati": r"/idx\.[0-9a-f]+\.json"},
+            "guida": {"url": "", "contenuto": "document.querySelectorAll('#vista .voce').length>5",
+                      "foto": None, "dati": r"/ix1\.[0-9a-f]+\.json"},
         },
     },
     "events": {
@@ -72,7 +77,9 @@ GUIDE = {
     "dishes": {
         "nome": "Dishes", "base": "https://achdishes.com/",
         "pagine": {
-            "guida": {"url": "", "contenuto": "document.querySelectorAll('article.card').length>5",
+            # 9/12/2026: la pagina principale è la guida nuova (.voce, pulsanti in basso); le schede article.card della guida
+            # di prima ci sono ancora ma nascoste: contavano il contenuto prima che si vedesse
+            "guida": {"url": "", "contenuto": "[...document.querySelectorAll('.voce')].filter(e=>e.offsetParent).length>5",
                       "foto": None, "dati": None},
         },
     },
@@ -115,6 +122,9 @@ def apri(pg, s, url, p, timeout=90000):
     s.on("Network.loadingFinished", finito)
     t0 = time.time()
     pg.goto(url, wait_until="commit")
+    if p.get("tocca"):   # 9/12/2026: una vista che si apre da un pulsante (la Mappa delle guide nuove)
+        pg.wait_for_selector(p["prima"], timeout=timeout)
+        pg.click(p["tocca"], timeout=timeout)   # click: vale anche per la misura da computer, che non ha il tocco
     visibile = None
     if p.get("visibile"):
         pg.wait_for_function(p["visibile"], polling=20, timeout=timeout)
@@ -188,58 +198,37 @@ def misura(pg, nome, fn, res):
     res[nome] = {"risposta": max([d for _, d in ev], default=0), "blocco_max": max([d for _, d in lt], default=0)}
 
 
-def tocchi_places_guida(pg):
+def tocchi_guida_nuova(pg, parola):
+    """9/12/2026: le guide nuove (Places, Dinners): scorrere l'elenco, aprire una scheda, cercare, aprire la mappa."""
     r = {}
-    if pg.is_visible("#ftog"):
-        misura(pg, "apri filtri", lambda: pg.tap("#ftog"), r)
-    cat = pg.locator("#g-cat button, #g-cat .chip").nth(1)
-    misura(pg, "scegli categoria", lambda: cat.tap(), r)
-    misura(pg, "togli categoria", lambda: cat.tap(), r)
-    # 18/11/2026: sul telefono i filtri sono un foglio che copre ricerca e schede: si chiude come farebbe una
-    # persona («Mostra i luoghi»). Prima ricerca e apertura della scheda scadevano ogni giorno senza misura.
-    if pg.is_visible("#fshow"):
-        misura(pg, "chiudi filtri", lambda: pg.tap("#fshow"), r)
-    q = pg.locator("#q")
-    if q.is_visible():
-        misura(pg, "cerca «torre»", lambda: (q.tap(), pg.keyboard.type("torre", delay=80)), r)
-        q.fill("")
     misura(pg, "scorri", lambda: [(pg.mouse.wheel(0, 1500), pg.wait_for_timeout(200)) for _ in range(8)], r)
     pg.mouse.wheel(0, -20000)
     pg.wait_for_timeout(500)
-    misura(pg, "apri scheda", lambda: pg.locator("#grid > *").nth(2).tap(), r)
+    misura(pg, "apri scheda", lambda: pg.locator(".voce:visible").nth(2).tap(), r)
+    pg.keyboard.press("Escape")
+    pg.wait_for_timeout(500)
+    cerca = pg.locator('nav.basso button[data-v="cerca"]')
+    misura(pg, f"cerca «{parola}»", lambda: (cerca.tap(), pg.wait_for_timeout(200), pg.keyboard.type(parola, delay=80)), r)
+    if pg.locator('nav.basso button[data-v="mappa"]').count():   # Dishes non ha la mappa
+        misura(pg, "apri la mappa", lambda: pg.locator('nav.basso button[data-v="mappa"]').tap(), r)
     return r
+
+
+def tocchi_places_guida(pg):
+    return tocchi_guida_nuova(pg, "torre")
 
 
 def tocchi_places_mappa(pg):
     r = {}
-    misura(pg, "zoom +", lambda: pg.tap("#zin"), r)
-    misura(pg, "trascina", lambda: (pg.mouse.move(200, 300), pg.mouse.down(),
-                                    [pg.mouse.move(200 + i * 8, 300 + i * 5) for i in range(20)], pg.mouse.up()), r)
-    misura(pg, "posizione", lambda: (pg.tap("#gps"), pg.wait_for_timeout(800)), r)
-    it = pg.locator("#list .it, #items .row").first
-    if it.count():
-        misura(pg, "apri luogo", lambda: it.tap(), r)
-    misura(pg, "torna all'Italia", lambda: (pg.keyboard.press("Escape"), pg.tap("#home")), r)
+    misura(pg, "zoom (doppio tocco)", lambda: pg.mouse.dblclick(195, 420), r)   # 9/12: la mappa nuova non ha i tasti +/-
+    misura(pg, "trascina", lambda: (pg.mouse.move(200, 400), pg.mouse.down(),
+                                    [pg.mouse.move(200 + i * 8, 400 + i * 5) for i in range(20)], pg.mouse.up()), r)
+    misura(pg, "torna all'elenco", lambda: pg.tap('nav.basso button[data-v="elenco"]'), r)
     return r
 
 
 def tocchi_dinners(pg):
-    r = {}
-    q = pg.locator("#q")
-    if q.is_visible():
-        misura(pg, "cerca «osteria»", lambda: (q.tap(), pg.keyboard.type("osteria", delay=80)), r)
-        q.fill("")
-        pg.wait_for_timeout(600)
-    if pg.is_visible("#mfil"):
-        misura(pg, "apri filtri", lambda: pg.tap("#mfil"), r)
-        pg.keyboard.press("Escape")
-        if pg.is_visible("#fchiudi"):
-            pg.tap("#fchiudi")
-    misura(pg, "scorri", lambda: [(pg.mouse.wheel(0, 1500), pg.wait_for_timeout(200)) for _ in range(8)], r)
-    pg.mouse.wheel(0, -20000)
-    pg.wait_for_timeout(500)
-    misura(pg, "apri scheda", lambda: pg.locator("button.card").nth(2).tap(), r)
-    return r
+    return tocchi_guida_nuova(pg, "osteria")
 
 
 def tocchi_events(pg):
@@ -278,22 +267,8 @@ def tocchi_events(pg):
 
 
 def tocchi_dishes(pg):
-    """23/11/2026: Ach's Dishes, come per le altre guide: una portata, una ricerca, lo scorrimento, una scheda."""
-    r = {}
-    bt = pg.locator("button:visible", has_text="Primi")   # 29/11/2026: il primo «Primi» della pagina è nascosto (pannello chiuso): si tocca quello che si vede
-    if bt.count():
-        misura(pg, "portata «Primi»", lambda: bt.first.tap(), r)
-        misura(pg, "togli «Primi»", lambda: bt.first.tap(), r)
-    q = pg.locator("input[type=search], input#q, input#cerca").first
-    if q.count() and q.is_visible():
-        misura(pg, "cerca «ragù»", lambda: (q.tap(), pg.keyboard.type("ragù", delay=80)), r)
-        q.fill("")
-        pg.wait_for_timeout(600)
-    misura(pg, "scorri", lambda: [(pg.mouse.wheel(0, 1500), pg.wait_for_timeout(200)) for _ in range(8)], r)
-    pg.mouse.wheel(0, -20000)
-    pg.wait_for_timeout(500)
-    misura(pg, "apri scheda", lambda: pg.locator("article.card a.clink").nth(2).tap(), r)
-    return r
+    """9/12/2026: Dishes ha la guida nuova come pagina principale (come Places e Dinners)."""
+    return tocchi_guida_nuova(pg, "ragù")
 
 
 TOCCHI = {("places", "guida"): tocchi_places_guida, ("places", "mappa"): tocchi_places_mappa,
@@ -308,6 +283,9 @@ def uso(b, chiave, g, nome_p, p):
     prepara(c, pg, None, 4)
     try:
         pg.goto(g["base"] + p["url"])
+        if p.get("tocca"):
+            pg.wait_for_selector(p["prima"], timeout=90000)
+            pg.click(p["tocca"], timeout=90000)
         pg.wait_for_function(p["contenuto"], timeout=90000)
         pg.wait_for_timeout(4000)
         r = TOCCHI[(chiave, nome_p)](pg)
@@ -348,12 +326,23 @@ def main():
         R = json.load(open(uscita))
     except Exception:
         R = {"guide": {}}
+    # 9/12/2026 (coordinamento): Bot Fight Mode di Cloudflare (acceso sui quattro domini, Stefano 5/12) ferma il browser di GitHub
+    # sui siti veri («Just a moment…»): la misura era ferma e la Verifica la mostrava grigia. Con VEL_COPIE si misurano le copie
+    # scaricate da scripts/copie_siti.sh (stesso contenuto pubblicato), servite compresse come GitHub Pages (servi_copie.py).
+    serviti = {}
+    if os.environ.get("VEL_COPIE"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from servi_copie import servi, copie
+        serviti = {k: servi(d) for k, d in copie(os.environ["VEL_COPIE"]).items()}
     with sync_playwright() as pw:
         b = pw.chromium.launch()
         for chiave in scelte:
             g = GUIDE[chiave]
-            g["base"] = os.environ.get("VEL_BASE_" + chiave.upper(), g["base"])
-            out = {"nome": g["nome"], "sito": g["base"], "pagine": {}}
+            vero = g["base"]
+            g["base"] = serviti[chiave][1] if chiave in serviti else os.environ.get("VEL_BASE_" + chiave.upper(), g["base"])
+            out = {"nome": g["nome"], "sito": vero, "pagine": {}}
+            if chiave in serviti:
+                out["misurata_su"] = "copia del sito pubblicato servita come GitHub Pages (Cloudflare Bot Fight Mode ferma il browser di GitHub)"
             for nome_p, p in g["pagine"].items():
                 print(f"{g['nome']} · {nome_p}")
                 v = {"prima visita 4G": apertura(b, g, nome_p, p, "4G", 4)}

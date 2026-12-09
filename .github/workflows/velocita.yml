@@ -29,6 +29,10 @@ jobs:
         with: { python-version: "3.12" }
       - name: Browser
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      # 9/12/2026 (coordinamento): Bot Fight Mode di Cloudflare ferma il browser di GitHub sui siti veri (misura ferma dal 4/12,
+      # velocità grigia nella Verifica): si misurano le copie dei siti pubblicati, servite compresse come GitHub Pages.
+      - name: Copie dei siti
+        run: bash scripts/copie_siti.sh /tmp/copie "${{ github.repository_owner }}"
       - name: Risultati precedenti
         run: |
           mkdir -p /tmp/vel
@@ -36,9 +40,12 @@ jobs:
             git show FETCH_HEAD:velocita.json > /tmp/vel/velocita.json 2>/dev/null || true
             git show FETCH_HEAD:velocita_storico.csv > /tmp/vel/velocita_storico.csv 2>/dev/null || true
           fi
+      - name: Prova della misura sulle copie (9/12/2026)
+        run: python3 scripts/prova_velocita_copie.py
       - name: Misura
         env:
           VEL_GIRI: "3"
+          VEL_COPIE: /tmp/copie
           PYTHONUNBUFFERED: "1"   # 4/12/2026 (Cobra): righe subito nel registro; i giri del 4/12 annullati a 40 minuti non dicevano dove si fermavano
         run: python3 scripts/velocita.py /tmp/vel/velocita.json "${{ github.event.inputs.guide || 'places,dinners,events,dishes' }}"
       - uses: actions/upload-artifact@v4

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copie dei tre siti per le prove nel browser della Verifica (9/12/2026): senza foto e senza le pagine di ogni scheda.
+# Copie dei quattro siti per le prove nel browser della Verifica (9/12/2026): senza foto e senza le pagine di ogni scheda.
 set -e
 DEST=$1; OWNER=$2; mkdir -p "$DEST"
 copia() { r=$1; shift
@@ -12,6 +12,7 @@ copia() { r=$1; shift
 copia achplaces '!/f/' '!/luogo/' '!/comune/' '!/en/luogo/' '!/en/comune/' '!/wiki/'
 copia achdinners.com '!/locale/'
 copia eventi-bologna '!/evento/' '!/*/evento/'
+copia achdishes   # Dishes si pubblica dal ramo così com'è (nessun pubblica.yml)
 # Places e Dinners non pubblicano il repository così com'è: lo ricostruiscono (pubblica.yml). Stessi passi, nella cartella _site.
 sito() { r=$1; shift; d="$DEST/$r"; rm -rf "$d/_site"; mkdir "$d/_site"
   for f in "$d"/* "$d"/.nojekyll; do b=$(basename "$f"); case "$b" in sorgenti|README.md|_site) ;; *) [ -e "$f" ] && cp -r "$f" "$d/_site/" ;; esac; done

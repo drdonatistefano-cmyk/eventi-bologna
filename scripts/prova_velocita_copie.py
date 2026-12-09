@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Prova della misura della velocità sulle copie dei siti (9/12/2026, coordinamento).
+
+Senza rete: (1) servi_copie.py manda html/js/json compressi con gzip, come GitHub Pages, e le foto così come sono;
+(2) copie() trova solo le cartelle che ci sono; (3) le condizioni della misura non aspettano più le guide di prima
+(#grid, filtri.html, button.card, article.card), che dal 3/12 non sono la pagina principale: la velocità restava grigia.
+"""
+import os
+import sys
+import tempfile
+import urllib.request
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, QUI)
+from servi_copie import servi, copie  # noqa: E402
+
+errori = []
+
+
+def ok(c, cosa):
+    print(("ok   " if c else "NO   ") + cosa)
+    if not c:
+        errori.append(cosa)
+
+
+with tempfile.TemporaryDirectory() as d:
+    os.makedirs(os.path.join(d, "achplaces", "_site"))
+    open(os.path.join(d, "achplaces", "_site", "index.html"), "w").write("<!doctype html>" + "x" * 5000)
+    open(os.path.join(d, "achplaces", "_site", "f.webp"), "wb").write(b"RIFF" + b"\0" * 100)
+    ok(set(copie(d)) == {"places"}, "copie(): solo le cartelle che ci sono")
+    srv, url = servi(os.path.join(d, "achplaces", "_site"))
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={"Accept-Encoding": "gzip"}))
+    ok(r.headers.get("Content-Encoding") == "gzip" and int(r.headers["Content-Length"]) < 1000, "la pagina arriva compressa")
+    r = urllib.request.urlopen(urllib.request.Request(url + "f.webp", headers={"Accept-Encoding": "gzip"}))
+    ok(r.headers.get("Content-Encoding") is None, "le foto arrivano così come sono")
+    srv.shutdown()
+
+src = open(os.path.join(QUI, "velocita.py"), encoding="utf-8").read()
+guide = "\n".join(l for l in src[src.index("GUIDE = {"):src.index("def contesto(")].split("\n") if not l.strip().startswith("#"))   # senza i commenti
+for vecchio in ("#grid", "filtri.html", "button.card", "article.card').length"):
+    ok(vecchio not in guide, f"la misura non aspetta più «{vecchio}» della guida di prima")
+ok("VEL_COPIE" in src and "servi_copie" in src, "con VEL_COPIE la misura apre le copie")
+print("TUTTO OK" if not errori else f"{len(errori)} prove fallite")
+sys.exit(1 if errori else 0)
