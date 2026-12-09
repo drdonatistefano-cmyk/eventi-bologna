@@ -705,6 +705,13 @@ for f in (dice, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiart
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 
+# 9/12/2026 (Stefano: «tutti i luoghi di Events che hanno biglietti siano linkati con le affiliazioni»): gli spettacoli entrati
+# oggi prendono subito il link TicketOne (Awin) se sono in vendita lì, senza aspettare il giro della domenica
+try:
+    import ticketone_ponte as _TP, citta_cfg as _CCt
+    R["link_ticketone"] = _TP.applica(ev, CITTA, _CCt.TUTTE[CITTA][0])
+except Exception as ex: R["errori"].append(f"ticketone_ponte: {type(ex).__name__}: {ex}")
+
 # ---------- convalida e scrittura ----------
 os.makedirs(os.path.join(RADICE, "dati"), exist_ok=True)
 tmp_e, tmp_m = f"/tmp/auto_{CITTA}_eventi.json", f"/tmp/auto_{CITTA}_mostre.json"

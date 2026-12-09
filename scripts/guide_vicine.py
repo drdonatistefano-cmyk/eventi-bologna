@@ -18,12 +18,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagine_eventi import leggi_js  # noqa: E402
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CARTELLE = ["", "milano", "firenze", "ferrara", "ravenna", "modena", "forli-cesena"]
+# 9/12/2026 (Stefano: «hai controllato tutti i link con Places … per tutte le province?»): l'elenco era scritto a mano con
+# le prime 7 città e Roma, Napoli, Torino… non avevano i link verso Places e Dinners. Ora le città vengono da
+# scripts/citta_cfg.py, l'unico elenco: una provincia nuova entra da sola (prova_guide_vicine.py lo controlla).
+import citta_cfg as _CC  # noqa: E402
+CARTELLE = [c for _n, c in _CC.TUTTE.values()]
 FILE = [("eventi.js", "eventi", "citta"), ("serate.js", "serate", "citta"), ("incontri.js", "incontri", "citta"), ("visite.js", "visite", "citta"),
         ("mostre.js", "mostre", "citta"), ("sport.js", "eventi", "citta"), ("cinema.js", "sale", "citta")]
-PROV_EVENTS = ["bo", "mi", "fi", "fe", "ra", "mo", "fc"]
-CAPO = {"": "Bologna", "milano": "Milano", "firenze": "Firenze", "ferrara": "Ferrara", "ravenna": "Ravenna", "modena": "Modena",
-        "forli-cesena": "Forlì"}
+PROV_EVENTS = list(_CC.TUTTE)
+CAPO = {c: ("Forlì" if c == "forli-cesena" else n) for n, c in _CC.TUTTE.values()}
 
 
 def slug(s):

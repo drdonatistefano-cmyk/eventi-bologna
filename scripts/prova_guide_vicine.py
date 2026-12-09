@@ -12,8 +12,13 @@ def sitemap(base, parte, nomi):
 
 
 def main():
+    # 9/12/2026: tutte le città di citta_cfg.TUTTE (Roma, Napoli, Palermo…), non un elenco scritto a mano con le prime 7
+    sys.path.insert(0, os.path.join(RADICE, "scripts"))
+    import citta_cfg, guide_vicine
+    ok.append(("tutte le città di Events hanno i link verso Places e Dinners",
+               set(guide_vicine.CARTELLE) == {c for _n, c in citta_cfg.TUTTE.values()}))
     d = tempfile.mkdtemp()
-    for x in ("scripts", "milano", "firenze", "ferrara", "ravenna", "modena", "forli-cesena"):
+    for x in ["scripts", "dati"] + [c for _n, c in citta_cfg.TUTTE.values() if c]:
         if os.path.isdir(os.path.join(RADICE, x)):
             shutil.copytree(os.path.join(RADICE, x), os.path.join(d, x), ignore=shutil.ignore_patterns("*.html", "__pycache__"))
     for f in ("eventi.js", "serate.js", "incontri.js", "mostre.js", "sport.js", "cinema.js", "index.html"):
