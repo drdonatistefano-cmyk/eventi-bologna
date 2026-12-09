@@ -2,13 +2,13 @@
  "sigla": "ve",
  "nome": "Venezia",
  "iso": "IT-VE",
- "data": "2026-12-07",
+ "data": "2026-12-09",
  "fonti": {
-  "comune esatto": 48,
+  "comune esatto": 80,
   "osm": 300,
   "istat": 44,
   "wikidata": 591,
-  "mymovies": 0
+  "mymovies": 10
  },
  "errori": [],
  "localita": {
@@ -686,52 +686,8 @@
   "osm": 44,
   "mancano_in_osm": [],
   "in_osm_non_istat": [],
-  "perimetro": 1,
-  "mancano_nel_perimetro": [
-   "Annone Veneto",
-   "Campagna Lupia",
-   "Campolongo Maggiore",
-   "Camponogara",
-   "Caorle",
-   "Cavallino-Treporti",
-   "Cavarzere",
-   "Ceggia",
-   "Chioggia",
-   "Cinto Caomaggiore",
-   "Cona",
-   "Concordia Sagittaria",
-   "Dolo",
-   "Eraclea",
-   "Fiesso d'Artico",
-   "Fossalta di Piave",
-   "Fossalta di Portogruaro",
-   "Fossò",
-   "Gruaro",
-   "Jesolo",
-   "Marcon",
-   "Martellago",
-   "Meolo",
-   "Mira",
-   "Mirano",
-   "Musile di Piave",
-   "Noale",
-   "Noventa di Piave",
-   "Pianiga",
-   "Portogruaro",
-   "Pramaggiore",
-   "Quarto d'Altino",
-   "Salzano",
-   "San Donà di Piave",
-   "San Michele al Tagliamento",
-   "San Stino di Livenza",
-   "Santa Maria di Sala",
-   "Scorzè",
-   "Spinea",
-   "Stra",
-   "Teglio Veneto",
-   "Torre di Mosto",
-   "Vigonovo"
-  ],
+  "perimetro": 44,
+  "mancano_nel_perimetro": [],
   "nel_perimetro_non_istat": []
  },
  "comuni_osm": [
@@ -782,19 +738,59 @@
  ],
  "luoghi": [
   {
-   "nome": "Biblioteca di Burano",
-   "cat": "biblioteca",
+   "nome": "Teatro",
+   "cat": "cinema",
    "fonti": [
-    "osm"
+    "mymovies"
    ],
-   "osm": "node/4853863911",
-   "comune": "Cavallino-Treporti",
-   "lat": 45.487113,
-   "lon": 12.4154368,
-   "sito": "https://www.comune.venezia.it/it/content/burano",
+   "comune": "Mirano",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/venezia/mirano/20318/",
+   "film_oggi": 4,
+   "indirizzo": "Via della Vittoria, 75 - Mirano (Venezia)",
+   "sito": "",
    "coperto": false,
    "coperto_da": "",
-   "priorita": 1
+   "priorita": 0
+  },
+  {
+   "nome": "Dante",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Spinea",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/venezia/mestre/5605/",
+   "film_oggi": 2,
+   "indirizzo": "Via Sernaglia, 12 - Mestre (Venezia)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "IMG Piazza Candiani",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3883895942",
+   "comune": "Spinea",
+   "lat": 45.4946854,
+   "lon": 12.2402098,
+   "sito": "",
+   "wikidata": "Q37001244",
+   "mymovies": "https://www.mymovies.it/cinema/venezia/mestre/21571/",
+   "film_oggi": 14,
+   "indirizzo": "Piazza Luigi Candiani, 7 - mestre (Venezia)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
   },
   {
    "nome": "Biblioteca Comunale di Dolo",
@@ -875,7 +871,7 @@
    "priorita": 1
   },
   {
-   "nome": "Biblioteca del Centro studi storici di Mestre",
+   "nome": "Biblioteca Comunale Città di Spinea",
    "cat": "biblioteca",
    "fonti": [
     "osm"
@@ -888,21 +884,6 @@
    "altri_nomi": [
     "Biblioteca civica di Mestre VEZ"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Biblioteca Nazionale Marciana",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/206333242",
-   "comune": "Venezia",
-   "lat": 45.4334786,
-   "lon": 12.339234,
-   "sito": "https://marciana.venezia.sbn.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -940,174 +921,6 @@
    "priorita": 1
   },
   {
-   "nome": "Fondazione Eni Enrico Mattei",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/765801527",
-   "comune": "Venezia",
-   "lat": 45.4289582,
-   "lon": 12.344918,
-   "sito": "https://www.feem.it/",
-   "wikidata": "Q3747209",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo delle attivitā umane tradizionali dell'entroterra veneziano",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/676820131",
-   "comune": "Venezia",
-   "lat": 45.4369406,
-   "lon": 12.3457956,
-   "sito": "https://www.comune.venezia.it/it/content/venezia-castello",
-   "altri_nomi": [
-    "Biblioteca comunale Cagnaccio di San Pietro",
-    "Biblioteca del Comitato veneziano della Società Dante Alighieri",
-    "Biblioteca di Castello"
-   ],
-   "wikidata": "Q12130506",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Teatro Don Bosco",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11274707896",
-   "comune": "Chioggia",
-   "lat": 45.2158596,
-   "lon": 12.2786788,
-   "sito": "https://www.salesianichioggia.it",
-   "wikidata": "Q46013520",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "UCI Luxe",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/38535301",
-   "comune": "Marcon",
-   "lat": 45.548765,
-   "lon": 12.3054732,
-   "sito": "https://www.ucicinemas.it/cinema/veneto/venezia/uci-cinemas-venezia-marcon/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "IMG Piazza Candiani",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3883895942",
-   "comune": "Spinea",
-   "lat": 45.4946854,
-   "lon": 12.2402098,
-   "sito": "",
-   "wikidata": "Q37001244",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Cinema Dante d'Essai",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/979777082",
-   "comune": "Venezia",
-   "lat": 45.4847494,
-   "lon": 12.2352242,
-   "sito": "https://www.comune.venezia.it/it/luoghi-eventi/cinema-dante-dessai",
-   "wikidata": "Q37001145",
-   "altri_nomi": [
-    "Cinema Dante"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Giorgione Movie d'essai",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1627214317",
-   "comune": "Venezia",
-   "lat": 45.4412809,
-   "lon": 12.3373851,
-   "sito": "",
-   "wikidata": "Q37001230",
-   "altri_nomi": [
-    "Giorgione"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo del Cinema di Venezia",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4952628121",
-   "comune": "Venezia",
-   "lat": 45.4058832,
-   "lon": 12.3670825,
-   "sito": "",
-   "wikidata": "Q3361189",
-   "altri_nomi": [
-    "Palazzo del Cinema"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro San Benedetto",
-   "cat": "cinema",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3354644723",
-   "comune": "Venezia",
-   "lat": 45.4352373,
-   "lon": 12.3331236,
-   "sito": "https://www.mymovies.it/cinema/venezia/21454/",
-   "wikidata": "Q523565",
-   "altri_nomi": [
-    "Rossini"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Villa Giulia",
    "cat": "evento",
    "fonti": [
@@ -1118,38 +931,6 @@
    "lat": 45.5422937,
    "lon": 12.6381239,
    "sito": "https://villagiuliajesolo.com/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Palazzo Rocca Contarini Corfu",
-   "cat": "evento",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13946115429",
-   "comune": "Venezia",
-   "lat": 45.432139,
-   "lon": 12.3274452,
-   "sito": "https://www.palazzorocca.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Archeologico di Santa Maria di Lugo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12293593480",
-   "comune": "Campagna Lupia",
-   "lat": 45.3671133,
-   "lon": 12.1335179,
-   "sito": "http://www.comune.campagnalupia.ve.it",
-   "wikidata": "Q55359337",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1202,26 +983,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo civico della Laguna Sud \"San Francesco fuori le mura\"",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/185839801",
-   "comune": "Chioggia",
-   "lat": 45.2152765,
-   "lon": 12.2776637,
-   "sito": "https://museo.chioggia.org",
-   "wikidata": "Q3867808",
-   "altri_nomi": [
-    "Museo Civico della Laguna Sud"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo di zoologia adriatica Giuseppe Olivi",
    "cat": "museo",
    "fonti": [
@@ -1262,26 +1023,6 @@
    "priorita": 1
   },
   {
-   "nome": "pinacoteca della santissima Trinità",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11274918324",
-   "comune": "Chioggia",
-   "lat": 45.2195913,
-   "lon": 12.2794204,
-   "sito": "https://poloculturale.diocesidichioggia.it/chiesa-pinacoteca-della-ss-ma-trinita/",
-   "wikidata": "Q112174186",
-   "altri_nomi": [
-    "Pinacoteca"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Sale Museali del Palazzo Municipale di Concordia Sagittaria",
    "cat": "museo",
    "fonti": [
@@ -1292,36 +1033,6 @@
    "lon": null,
    "comune": "Concordia Sagittaria",
    "sito": "http://www.comune.concordiasagittaria.ve.it/myportal/c_c950/home",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Letterario Ippolito Nievo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112174188",
-   "lat": null,
-   "lon": null,
-   "comune": "Fossalta di Portogruaro",
-   "sito": "http://www.cortinofratta.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "La fabbrica della Scienza",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/178471926",
-   "comune": "Jesolo",
-   "lat": 45.5016177,
-   "lon": 12.6313145,
-   "sito": "https://www.lafabbricadellascienza.it/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1339,26 +1050,6 @@
    "lon": 12.6413921,
    "sito": "https://museomilitarevidotto.it/",
    "wikidata": "Q138667125",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo di storia naturale di Jesolo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/1007450460",
-   "comune": "Jesolo",
-   "lat": 45.5061696,
-   "lon": 12.6350569,
-   "sito": "https://jmuseo.it/",
-   "wikidata": "Q3868245",
-   "altri_nomi": [
-    "J. Museo"
-   ],
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1412,62 +1103,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Storia Naturale e Scienze Naturali di Noventa di Piave",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112174192",
-   "lat": null,
-   "lon": null,
-   "comune": "Noventa di Piave",
-   "sito": "http://www.ilpendolino.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Area Archeologica di Concordia Sagittaria",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/10095160523",
-   "comune": "Portogruaro",
-   "lat": 45.7557289,
-   "lon": 12.8462487,
-   "sito": "",
-   "altri_nomi": [
-    "Area archeologica",
-    "Museo Civico"
-   ],
-   "wikidata": "Q112174053",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico nazionale concordiese",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/197218125",
-   "comune": "Portogruaro",
-   "lat": 45.7753501,
-   "lon": 12.8355057,
-   "sito": "https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-concordiense",
-   "wikidata": "Q23926876",
-   "altri_nomi": [
-    "Museo Nazionale Concordiese"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Città Torre Sant'Agnese",
    "cat": "museo",
    "fonti": [
@@ -1502,53 +1137,18 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Archeologico Nazionale di Altino",
+   "nome": "Museo Casa Andrich",
    "cat": "museo",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "way/187303652",
+   "osm": "way/176655267",
    "comune": "Quarto d'Altino",
-   "lat": 45.5406749,
-   "lon": 12.3981042,
-   "sito": "https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-e-area-archeologica-di-altino",
-   "wikidata": "Q1735001",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Nazionale e Area Archeologica di Altino",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112174054",
-   "lat": null,
-   "lon": null,
-   "comune": "Quarto d'Altino",
-   "sito": "http://www.polomusealeveneto.it",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo provinciale di Torcello",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/11049973942",
-   "comune": "Quarto d'Altino",
-   "lat": 45.4984369,
-   "lon": 12.4182292,
-   "sito": "https://museoditorcello.cittametropolitana.ve.it/",
-   "wikidata": "Q17199095",
-   "altri_nomi": [
-    "Palazzo del Consiglio"
-   ],
+   "lat": 45.4983983,
+   "lon": 12.4116249,
+   "sito": "https://www.museoandrich.com/",
+   "wikidata": "Q125127062",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1656,21 +1256,6 @@
    "priorita": 1
   },
   {
-   "nome": "MUVEC - Centro delle Contemporaneità",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/13962005882",
-   "comune": "Spinea",
-   "lat": 45.4946148,
-   "lon": 12.2395729,
-   "sito": "https://muvemestre.visitmuve.it/muvec/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo della Calzatura di Villa Foscarini Rossi",
    "cat": "museo",
    "fonti": [
@@ -1686,36 +1271,6 @@
    "altri_nomi": [
     "Museo Rossimoda della Calzatura"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Villa Pisani",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q2060988",
-   "lat": 45.408305555,
-   "lon": 12.012583333,
-   "comune": "Stra",
-   "sito": "http://villapisani.beniculturali.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del paesaggio di Torre di Mosto",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55677710",
-   "lat": 45.649868,
-   "lon": 12.747595,
-   "comune": "Torre di Mosto",
-   "sito": "http://museodelpaesaggio.ve.it",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1790,45 +1345,6 @@
    "priorita": 1
   },
   {
-   "nome": "Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/3158707594",
-   "comune": "Venezia",
-   "lat": 45.4416653,
-   "lon": 12.3285362,
-   "sito": "https://msn.visitmuve.it/",
-   "wikidata": "Q182708",
-   "altri_nomi": [
-    "Galleria internazionale d'arte moderna",
-    "Museo di Storia Naturale di Venezia",
-    "Museo di storia naturale di Venezia Giancarlo Ligabue"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Collezione Peggy Guggenheim",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/5366368715",
-   "comune": "Venezia",
-   "lat": 45.4308025,
-   "lon": 12.3315406,
-   "sito": "https://www.guggenheim-venice.it/",
-   "wikidata": "Q1049033",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Galleria di Palazzo Cini",
    "cat": "museo",
    "fonti": [
@@ -1844,43 +1360,6 @@
    "altri_nomi": [
     "Palazzo Loredan Cini"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Galleria internazionale di arte moderna",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4372320704",
-   "comune": "Venezia",
-   "lat": 45.4412042,
-   "lon": 12.3316183,
-   "sito": "https://orientalevenezia.beniculturali.it/en/",
-   "altri_nomi": [
-    "Museo d'Arte Orientale"
-   ],
-   "wikidata": "Q1403370",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Gallerie dell'Accademia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/895805118",
-   "comune": "Venezia",
-   "lat": 45.4313662,
-   "lon": 12.3280919,
-   "sito": "https://www.gallerieaccademia.it/en",
-   "wikidata": "Q338330",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -1966,45 +1445,6 @@
    "priorita": 1
   },
   {
-   "nome": "Museo Casa Andrich",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/176655267",
-   "comune": "Venezia",
-   "lat": 45.4983983,
-   "lon": 12.4116249,
-   "sito": "https://www.museoandrich.com/",
-   "wikidata": "Q112184548",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Ebraico di Venezia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/250421435",
-   "comune": "Venezia",
-   "lat": 45.4451347,
-   "lon": 12.3271807,
-   "sito": "https://www.ghettovenezia.com/",
-   "altri_nomi": [
-    "Galeria Visioni Altra",
-    "Melori & Rosenberg",
-    "Museo Ebraico"
-   ],
-   "wikidata": "Q12051106",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Museo Giacomo Casanova",
    "cat": "museo",
    "fonti": [
@@ -2020,49 +1460,6 @@
    "altri_nomi": [
     "Casanova Museum"
    ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo Storico Militare di Forte Marghera",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/138802715",
-   "comune": "Venezia",
-   "lat": 45.4327301,
-   "lon": 12.3502022,
-   "sito": "http://www.visitmuve.it/it/musei/museo-storico-navale-di-venezia/",
-   "altri_nomi": [
-    "Museo Storico Navale",
-    "Museo storico militare",
-    "Museo storico navale di Venezia"
-   ],
-   "wikidata": "Q55359382",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo archeologico della Laguna di Venezia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2310921372",
-   "comune": "Venezia",
-   "lat": 45.3724294,
-   "lon": 12.3376951,
-   "sito": "https://archeologicovenezia.cultura.gov.it/",
-   "altri_nomi": [
-    "Museo archeologico",
-    "Museo archeologico nazionale di Venezia"
-   ],
-   "wikidata": "Q15961396",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2097,85 +1494,6 @@
    "wikidata": "Q112174199",
    "altri_nomi": [
     "Museo del Manicomio"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo del Merletto di Burano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2173397106",
-   "comune": "Venezia",
-   "lat": 45.484734,
-   "lon": 12.4187194,
-   "sito": "https://museomerletto.visitmuve.it/",
-   "wikidata": "Q4998117",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo dell'Opera del Palazzo Ducale di Venezia",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/2205844954",
-   "comune": "Venezia",
-   "lat": 45.4346734,
-   "lon": 12.3408125,
-   "sito": "http://palazzoducale.visitmuve.it/",
-   "wikidata": "Q189883",
-   "altri_nomi": [
-    "Museo Diocesano",
-    "Museo diocesano d'arte sacra Sant'Apollonia"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo della Scuola grande di San Giovanni Evangelista",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4330799289",
-   "comune": "Venezia",
-   "lat": 45.4361701,
-   "lon": 12.3283184,
-   "sito": "https://carlogoldoni.visitmuve.it/",
-   "altri_nomi": [
-    "Casa di Carlo Goldoni",
-    "S. Polo 2102 Art Gallery"
-   ],
-   "wikidata": "Q856400",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Museo di San Marco - Basilica - Loggia dei cavalli - Pala d'oro",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/162227289",
-   "comune": "Venezia",
-   "lat": 45.4408837,
-   "lon": 12.3339125,
-   "sito": "https://polomusealeveneto.beniculturali.it/musei/galleria-giorgio-franchetti-alla-ca-doro",
-   "wikidata": "Q124830974",
-   "altri_nomi": [
-    "Ca' d'Oro"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2246,26 +1564,6 @@
    "priorita": 1
   },
   {
-   "nome": "Palazzo Contarini del Bovolo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/12326878676",
-   "comune": "Venezia",
-   "lat": 45.4353098,
-   "lon": 12.3336631,
-   "sito": "https://fortuny.visitmuve.it/",
-   "wikidata": "Q1585745",
-   "altri_nomi": [
-    "Palazzo Pisani Revedin"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Palazzo Grimani di Santa Maria Formosa",
    "cat": "museo",
    "fonti": [
@@ -2283,23 +1581,6 @@
    "priorita": 1
   },
   {
-   "nome": "Palazzo Mocenigo",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4479285990",
-   "comune": "Venezia",
-   "lat": 45.440704,
-   "lon": 12.3298341,
-   "sito": "https://mocenigo.visitmuve.it/en/home/",
-   "wikidata": "Q3890502",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Palazzo Soranzo Van Axel",
    "cat": "museo",
    "fonti": [
@@ -2310,72 +1591,6 @@
    "lat": 45.4394631,
    "lon": 12.3395572,
    "sito": "https://www.labiennale.org/en/noticeboard/275",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Pinacoteca e museo dell’isola di San Lazzaro degli Armeni",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4798279235",
-   "comune": "Venezia",
-   "lat": 45.4397895,
-   "lon": 12.3414791,
-   "sito": "http://www.scuolagrandecarmini.it",
-   "altri_nomi": [
-    "Galleria Giorgio Franchetti alla Ca' d'Oro",
-    "Scuola Grande di San Marco",
-    "Scuola di San Giorgio degli Schiavoni",
-    "Teatro Verde dell'isola di san Giorgio Maggiore"
-   ],
-   "wikidata": "Q1290662",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Pinacoteca e museo dell’isola di San Lazzaro degli Armeni",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "relation/2317795",
-   "comune": "Venezia",
-   "lat": 45.4307177,
-   "lon": 12.3362709,
-   "sito": "http://www.palazzograssi.it/fr/about/les-lieux/punta-della-dogana/",
-   "wikidata": "Q2931413",
-   "altri_nomi": [
-    "Pinacoteca Manfrediniana",
-    "Punta della Dogana"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "SMAC San Marco Art Center",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4121738102",
-   "comune": "Venezia",
-   "lat": 45.4335995,
-   "lon": 12.3371838,
-   "sito": "https://fondoambiente.it/luoghi/negozio-olivetti",
-   "altri_nomi": [
-    "Museo Correr",
-    "Negozio Olivetti",
-    "Opera Bevilacqua La Masa"
-   ],
-   "wikidata": "Q1470912",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2401,24 +1616,6 @@
    "priorita": 1
   },
   {
-   "nome": "Scuola Grande di San Fantin",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q1641449",
-   "lat": 45.433635,
-   "lon": 12.322377,
-   "comune": "Venezia",
-   "sito": "http://www.scuolagrandecarmini.it",
-   "altri_nomi": [
-    "Scuola Grande dei Carmini"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "TIM Future Center",
    "cat": "museo",
    "fonti": [
@@ -2431,68 +1628,6 @@
    "sito": "https://www.palazzobembo.org/",
    "altri_nomi": [
     "Palazzo Bembo"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatrino di Palazzo Grassi",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/173619525",
-   "comune": "Venezia",
-   "lat": 45.4337698,
-   "lon": 12.3279399,
-   "sito": "http://www.palazzograssi.it",
-   "altri_nomi": [
-    "Palazzo Grassi"
-   ],
-   "wikidata": "Q3905087",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/4475042527",
-   "comune": "Venezia",
-   "lat": 45.4368723,
-   "lon": 12.32559,
-   "sito": "https://www.davincimuseum.it/",
-   "altri_nomi": [
-    "Chiesa dell'Abbazia della Misericordia",
-    "Ex  Chiesa di San Leonardo",
-    "Leonardo da Vinci"
-   ],
-   "wikidata": "Q1270723",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "museo del vetro di Murano",
-   "cat": "museo",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/895801921",
-   "comune": "Venezia",
-   "lat": 45.4566191,
-   "lon": 12.3568893,
-   "sito": "https://museovetro.visitmuve.it/",
-   "wikidata": "Q3867986",
-   "altri_nomi": [
-    "Museo del Vetro"
    ],
    "coperto": false,
    "coperto_da": "",
@@ -2544,21 +1679,6 @@
    "priorita": 1
   },
   {
-   "nome": "Capannina Beach",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1097469970",
-   "comune": "Jesolo",
-   "lat": 45.4951376,
-   "lon": 12.6196243,
-   "sito": "https://capanninabeach.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "King's Club",
    "cat": "musica",
    "fonti": [
@@ -2569,21 +1689,6 @@
    "lat": 45.5121682,
    "lon": 12.627699,
    "sito": "https://www.kingsclubjesolo.it/",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "il Muretto",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/178460312",
-   "comune": "Jesolo",
-   "lat": 45.4942597,
-   "lon": 12.5902544,
-   "sito": "https://www.ilmuretto.org/",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2649,23 +1754,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Luigi Russolo",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1867583374",
-   "comune": "Portogruaro",
-   "lat": 45.777651,
-   "lon": 12.8391984,
-   "sito": "http://www.teatrorussolo.it/",
-   "wikidata": "Q16612496",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro Metropolitano Astra",
    "cat": "teatro",
    "fonti": [
@@ -2683,18 +1771,18 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Arnaldo Momo",
+   "nome": "Teatro Toniolo",
    "cat": "teatro",
    "fonti": [
     "osm",
     "wikidata"
    ],
-   "osm": "node/1025016096",
+   "osm": "way/220661736",
    "comune": "Spinea",
-   "lat": 45.4847061,
-   "lon": 12.2360055,
-   "sito": "https://www.comune.venezia.it/content/teatro-momo",
-   "wikidata": "Q123501840",
+   "lat": 45.4934825,
+   "lon": 12.2394844,
+   "sito": "http://www.culturaspettacolovenezia.it/toniolo",
+   "wikidata": "Q16612529",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2725,79 +1813,6 @@
    "lat": 45.4412636,
    "lon": 12.3261269,
    "sito": "https://www.doppiofondofondo.org",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Fortuny Showroom and Factory",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/138843156",
-   "comune": "Venezia",
-   "lat": 45.4276063,
-   "lon": 12.3206093,
-   "sito": "http://fortuny.visitmuve.it/",
-   "wikidata": "Q616676",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Giudecca Art District (GAD)",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/6860812810",
-   "comune": "Venezia",
-   "lat": 45.4255501,
-   "lon": 12.3304942,
-   "sito": "https://www.facebook.com/giudeccaartdistrict",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Gran Teatro La Fenice",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/251501878",
-   "comune": "Venezia",
-   "lat": 45.4337096,
-   "lon": 12.3338572,
-   "sito": "https://www.teatrolafenice.it/",
-   "wikidata": "Q223942",
-   "altri_nomi": [
-    "Teatro La Fenice"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Istituto Ellenico di Studi Bizantini e Postbizantini",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/1627037963",
-   "comune": "Venezia",
-   "lat": 45.436346,
-   "lon": 12.3352192,
-   "sito": "https://www.teatrostabileveneto.it/",
-   "altri_nomi": [
-    "Istituto Veneto di Scienze Lettere ed Arti",
-    "Teatro stabile del Veneto Carlo Goldoni"
-   ],
-   "wikidata": "Q4148754",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2836,26 +1851,6 @@
    "priorita": 1
   },
   {
-   "nome": "Teatro Malibran",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/138800352",
-   "comune": "Venezia",
-   "lat": 45.4389615,
-   "lon": 12.3381296,
-   "sito": "http://www.comune.venezia.it/flex/cm/pages/ServeBLOB.php/L/EN/IDPagina/189",
-   "wikidata": "Q3982047",
-   "altri_nomi": [
-    "Malibran"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
    "nome": "Teatro Marinoni Bene Comune",
    "cat": "teatro",
    "fonti": [
@@ -2883,40 +1878,6 @@
    "lon": 12.336868,
    "comune": "Venezia",
    "sito": "http://www.teatrosangallo.net/Venezia/Welcome.html",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro Toniolo",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "way/220661736",
-   "comune": "Venezia",
-   "lat": 45.4934825,
-   "lon": 12.2394844,
-   "sito": "http://www.culturaspettacolovenezia.it/toniolo",
-   "wikidata": "Q16612529",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 1
-  },
-  {
-   "nome": "Teatro a l'Avogaria",
-   "cat": "teatro",
-   "fonti": [
-    "osm",
-    "wikidata"
-   ],
-   "osm": "node/14204061916",
-   "comune": "Venezia",
-   "lat": 45.4326018,
-   "lon": 12.3213699,
-   "sito": "https://www.teatro-avogaria.it/",
-   "wikidata": "Q106649802",
    "coperto": false,
    "coperto_da": "",
    "priorita": 1
@@ -2954,6 +1915,21 @@
    "priorita": 1
   },
   {
+   "nome": "Biblioteca comunale di Campagna Lupia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11286035279",
+   "comune": "Campagna Lupia",
+   "lat": 45.3535734,
+   "lon": 12.096735,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Biblioteca comunale 'Luigi Meneghello'",
    "cat": "biblioteca",
    "fonti": [
@@ -2963,21 +1939,6 @@
    "comune": "Campolongo Maggiore",
    "lat": 45.3389758,
    "lon": 12.0732899,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca comunale di Campagna Lupia",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11286035279",
-   "comune": "Camponogara",
-   "lat": 45.3535734,
-   "lon": 12.096735,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3023,21 +1984,6 @@
    "comune": "Ceggia",
    "lat": 45.6848127,
    "lon": 12.6368419,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Biblioteca",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/197239300",
-   "comune": "Concordia Sagittaria",
-   "lat": 45.7546468,
-   "lon": 12.8454244,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3119,6 +2065,21 @@
    "priorita": 2
   },
   {
+   "nome": "Centro Culturale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12228031471",
+   "comune": "Musile di Piave",
+   "lat": 45.6216673,
+   "lon": 12.5625418,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Biblioteca comunale di Pianiga",
    "cat": "biblioteca",
    "fonti": [
@@ -3164,6 +2125,21 @@
    "priorita": 2
   },
   {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11178418189",
+   "comune": "Quarto d'Altino",
+   "lat": 45.5809726,
+   "lon": 12.3702954,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Biblioteca Salzano",
    "cat": "biblioteca",
    "fonti": [
@@ -3194,21 +2170,6 @@
    "priorita": 2
   },
   {
-   "nome": "Centro Culturale",
-   "cat": "biblioteca",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12228031471",
-   "comune": "San Donà di Piave",
-   "lat": 45.6216673,
-   "lon": 12.5625418,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Biblioteca Comunale",
    "cat": "biblioteca",
    "fonti": [
@@ -3230,7 +2191,7 @@
     "osm"
    ],
    "osm": "node/14423483971",
-   "comune": "Spinea",
+   "comune": "Venezia",
    "lat": 45.5047405,
    "lon": 12.249943,
    "sito": "",
@@ -3269,51 +2230,6 @@
    "priorita": 2
   },
   {
-   "nome": "Cinema Verdi",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1499655901",
-   "comune": "Cavarzere",
-   "lat": 45.1366357,
-   "lon": 12.083331,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Italia Dolo",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/189936015",
-   "comune": "Dolo",
-   "lat": 45.4273314,
-   "lon": 12.0740456,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "cinema di mirano",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/1419633123",
-   "comune": "Mirano",
-   "lat": 45.4910347,
-   "lon": 12.1150008,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Cinema San Mauro",
    "cat": "cinema",
    "fonti": [
@@ -3338,21 +2254,6 @@
    "comune": "Portogruaro",
    "lat": 45.7343687,
    "lon": 12.9555939,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Don Bosco",
-   "cat": "cinema",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/3268128171",
-   "comune": "San Donà di Piave",
-   "lat": 45.6303354,
-   "lon": 12.571607,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3412,21 +2313,6 @@
    "wikidata": "Q37001161",
    "lat": 45.4873678,
    "lon": 12.234704,
-   "comune": "Venezia",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Cinema Teatro Corso and Corsino",
-   "cat": "cinema",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q37001183",
-   "lat": 45.4855836,
-   "lon": 12.2417062,
    "comune": "Venezia",
    "sito": "",
    "coperto": false,
@@ -3509,36 +2395,6 @@
    "priorita": 2
   },
   {
-   "nome": "Museo del territorio, delle valli e della laguna di Venezia",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55386360",
-   "lat": 45.366043,
-   "lon": 12.137997,
-   "comune": "Campagna Lupia",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Mostra didattico archeologica \"Gianna Ravagnan\"",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55359344",
-   "lat": 45.33868,
-   "lon": 12.072535,
-   "comune": "Campolongo Maggiore",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Museo Torre dell'Orologio",
    "cat": "museo",
    "fonti": [
@@ -3569,21 +2425,6 @@
    "priorita": 2
   },
   {
-   "nome": "Museo archeologico Lino Vanuzzo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q55359350",
-   "lat": 45.42618,
-   "lon": 12.074455,
-   "comune": "Dolo",
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Ca' D'Arte Museum",
    "cat": "museo",
    "fonti": [
@@ -3593,21 +2434,6 @@
    "comune": "Jesolo",
    "lat": 45.5157665,
    "lon": 12.6368708,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "JMuseo - Museo civico di Jesolo",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q118994161",
-   "lat": null,
-   "lon": null,
-   "comune": "Jesolo",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3644,21 +2470,6 @@
    "priorita": 2
   },
   {
-   "nome": "Galleria d'arte Orler",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/4288446628",
-   "comune": "Marcon",
-   "lat": 45.5171172,
-   "lon": 12.2752244,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Centro Pavanello",
    "cat": "museo",
    "fonti": [
@@ -3668,36 +2479,6 @@
    "comune": "Meolo",
    "lat": 45.5920074,
    "lon": 12.4548217,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Collezione Moto Guzzi",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12650633336",
-   "comune": "Mirano",
-   "lat": 45.4904996,
-   "lon": 12.1084062,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Museo Civico e Pinacoteca E. Lancerotto",
-   "cat": "museo",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q112174191",
-   "lat": null,
-   "lon": null,
-   "comune": "Noale",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3734,21 +2515,6 @@
    "priorita": 2
   },
   {
-   "nome": "Space",
-   "cat": "museo",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/239096119",
-   "comune": "Portogruaro",
-   "lat": 45.7328945,
-   "lon": 12.9561097,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "parco della Scultura in Architettura",
    "cat": "museo",
    "fonti": [
@@ -3758,6 +2524,21 @@
    "lat": 45.63566111,
    "lon": 12.54632222,
    "comune": "San Donà di Piave",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Space",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/239096119",
+   "comune": "San Michele al Tagliamento",
+   "lat": 45.7328945,
+   "lon": 12.9561097,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -3779,15 +2560,45 @@
    "priorita": 2
   },
   {
-   "nome": "Museo Letterario Ippolito Nievo",
+   "nome": "Museo delle attivitā umane tradizionali dell'entroterra veneziano",
    "cat": "museo",
    "fonti": [
     "osm"
    ],
-   "osm": "way/136132789",
-   "comune": "Teglio Veneto",
-   "lat": 45.7998723,
-   "lon": 12.892915,
+   "osm": "way/156932631",
+   "comune": "Spinea",
+   "lat": 45.499086,
+   "lon": 12.2105099,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo storico militare",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/404201292",
+   "comune": "Spinea",
+   "lat": 45.4756464,
+   "lon": 12.2596196,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Casa Museo Andrich",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112184548",
+   "lat": null,
+   "lon": null,
+   "comune": "Venezia",
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4007,6 +2818,21 @@
    "priorita": 2
   },
   {
+   "nome": "Ari's Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10042554276",
+   "comune": "Caorle",
+   "lat": 45.6511244,
+   "lon": 12.797248,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Piñacolada Disco Club",
    "cat": "musica",
    "fonti": [
@@ -4082,36 +2908,6 @@
    "priorita": 2
   },
   {
-   "nome": "Terminal Venezia",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/11127403211",
-   "comune": "Marcon",
-   "lat": 45.504291,
-   "lon": 12.3272491,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Area City",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12054065947",
-   "comune": "Martellago",
-   "lat": 45.5106466,
-   "lon": 12.2304193,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Ateneo Del Balletto",
    "cat": "musica",
    "fonti": [
@@ -4172,21 +2968,6 @@
    "priorita": 2
   },
   {
-   "nome": "Tnt Kamasutra",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/509868352",
-   "comune": "Portogruaro",
-   "lat": 45.7266545,
-   "lon": 12.9543413,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Discoteca Hollywood",
    "cat": "musica",
    "fonti": [
@@ -4202,30 +2983,15 @@
    "priorita": 2
   },
   {
-   "nome": "Revolver",
+   "nome": "Tnt Kamasutra",
    "cat": "musica",
    "fonti": [
     "osm"
    ],
-   "osm": "node/4776443932",
-   "comune": "San Donà di Piave",
-   "lat": 45.6260727,
-   "lon": 12.5967288,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Ari's Club",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/10042554276",
-   "comune": "San Stino di Livenza",
-   "lat": 45.6511244,
-   "lon": 12.797248,
+   "osm": "way/509868352",
+   "comune": "San Michele al Tagliamento",
+   "lat": 45.7266545,
+   "lon": 12.9543413,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4238,24 +3004,9 @@
     "osm"
    ],
    "osm": "node/12752723502",
-   "comune": "Spinea",
+   "comune": "Venezia",
    "lat": 45.4714102,
    "lon": 12.2536129,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Studio25",
-   "cat": "musica",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12315778639",
-   "comune": "Spinea",
-   "lat": 45.4902601,
-   "lon": 12.2393561,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4271,6 +3022,36 @@
    "comune": "Venezia",
    "lat": 45.4382926,
    "lon": 12.3441827,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Studio25",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12315778639",
+   "comune": "Venezia",
+   "lat": 45.4902601,
+   "lon": 12.2393561,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Terminal Venezia",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11127403211",
+   "comune": "Venezia",
+   "lat": 45.504291,
+   "lon": 12.3272491,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4367,21 +3148,6 @@
    "priorita": 2
   },
   {
-   "nome": "Mini-Club",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/185167515",
-   "comune": "Caorle",
-   "lat": 45.5727782,
-   "lon": 12.8139177,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Teatro A. Bafile",
    "cat": "teatro",
    "fonti": [
@@ -4391,6 +3157,21 @@
    "comune": "Caorle",
    "lat": 45.598444,
    "lon": 12.8857334,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Theatre open air",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/296064358",
+   "comune": "Caorle",
+   "lat": 45.6273985,
+   "lon": 12.9926269,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4502,6 +3283,21 @@
    "priorita": 2
   },
   {
+   "nome": "Villa dei Leoni",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/189969503",
+   "comune": "Dolo",
+   "lat": 45.4343445,
+   "lon": 12.1284083,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Centro di Educazione Ambientale \"Perla Verde\"",
    "cat": "teatro",
    "fonti": [
@@ -4517,6 +3313,21 @@
    "priorita": 2
   },
   {
+   "nome": "Mini-Club",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/185167515",
+   "comune": "Eraclea",
+   "lat": 45.5727782,
+   "lon": 12.8139177,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
    "nome": "Arena Show",
    "cat": "teatro",
    "fonti": [
@@ -4526,21 +3337,6 @@
    "comune": "Jesolo",
    "lat": 45.4946373,
    "lon": 12.6003764,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Antonio Vivaldi",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/1573277990",
-   "comune": "Jesolo",
-   "lat": 45.5032057,
-   "lon": 12.6285046,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4574,21 +3370,6 @@
    "comune": "Jesolo",
    "lat": 45.5027244,
    "lon": 12.6207729,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Villa dei Leoni",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/189969503",
-   "comune": "Mira",
-   "lat": 45.4343445,
-   "lon": 12.1284083,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4655,36 +3436,6 @@
    "priorita": 2
   },
   {
-   "nome": "Theatre open air",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "way/296064358",
-   "comune": "San Michele al Tagliamento",
-   "lat": 45.6273985,
-   "lon": 12.9926269,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
-   "nome": "Teatro Aurora",
-   "cat": "teatro",
-   "fonti": [
-    "osm"
-   ],
-   "osm": "node/12394079565",
-   "comune": "Spinea",
-   "lat": 45.4791107,
-   "lon": 12.226322,
-   "sito": "",
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Auditorium Santa Margherita",
    "cat": "teatro",
    "fonti": [
@@ -4724,6 +3475,21 @@
    "comune": "Venezia",
    "lat": 45.4425912,
    "lon": 12.3360682,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Aurora",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12394079565",
+   "comune": "Venezia",
+   "lat": 45.4791107,
+   "lon": 12.226322,
    "sito": "",
    "coperto": false,
    "coperto_da": "",
@@ -4820,24 +3586,6 @@
    "priorita": 2
   },
   {
-   "nome": "Teatro Santi Giovanni e Paolo",
-   "cat": "teatro",
-   "fonti": [
-    "wikidata"
-   ],
-   "wikidata": "Q3982075",
-   "lat": 45.439109,
-   "lon": 12.341477,
-   "comune": "Venezia",
-   "sito": "",
-   "altri_nomi": [
-    "Teatro Novissimo"
-   ],
-   "coperto": false,
-   "coperto_da": "",
-   "priorita": 2
-  },
-  {
    "nome": "Teatro Verde",
    "cat": "teatro",
    "fonti": [
@@ -4880,6 +3628,1312 @@
    "sito": "",
    "coperto": false,
    "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Verdi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/1499655901",
+   "comune": "Cavarzere",
+   "lat": 45.1366357,
+   "lon": 12.083331,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/venezia/cavarzere/5405/",
+   "film_oggi": 1,
+   "indirizzo": "Piazzetta Mainardi, 6 - Cavarzere (Venezia)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Multisala Verdi",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Italia Dolo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/189936015",
+   "comune": "Dolo",
+   "lat": 45.4273314,
+   "lon": 12.0740456,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/venezia/dolo/6538/",
+   "film_oggi": 1,
+   "indirizzo": "Via Comunetto, 12 - Dolo (Venezia)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Italia",
+   "priorita": 0
+  },
+  {
+   "nome": "UCI Luxe",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/38535301",
+   "comune": "Marcon",
+   "lat": 45.548765,
+   "lon": 12.3054732,
+   "sito": "https://www.ucicinemas.it/cinema/veneto/venezia/uci-cinemas-venezia-marcon/",
+   "mymovies": "https://www.mymovies.it/cinema/venezia/marcon/5626/",
+   "film_oggi": 15,
+   "indirizzo": "Via Enrico Mattei, snc - Marcon (Venezia)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: UCI Luxe Marcon",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Don Bosco",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/3268128171",
+   "comune": "San Donà di Piave",
+   "lat": 45.6303354,
+   "lon": 12.571607,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/venezia/sandonadipiave/6181/",
+   "film_oggi": 2,
+   "indirizzo": "Via XIII Martiri, 86 - San Donà di Piave (Venezia)",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro Don Bosco",
+   "priorita": 0
+  },
+  {
+   "nome": "Giorgione Movie d'essai",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1627214317",
+   "comune": "Venezia",
+   "lat": 45.4412809,
+   "lon": 12.3373851,
+   "sito": "",
+   "wikidata": "Q37001230",
+   "altri_nomi": [
+    "Giorgione"
+   ],
+   "mymovies": "https://www.mymovies.it/cinema/venezia/5411/",
+   "film_oggi": 2,
+   "indirizzo": "Cannaregio, 4612 - Venezia",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Giorgione Movie d'Essai",
+   "priorita": 0
+  },
+  {
+   "nome": "IMG Cinemas Palazzo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Venezia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/venezia/5408/",
+   "film_oggi": 5,
+   "indirizzo": "Via Palazzo, 29 - Venezia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: IMG Cinemas Candiani",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Rossini",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Venezia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/venezia/21454/",
+   "film_oggi": 5,
+   "indirizzo": "Salizzada de la Chiesa o del Teatro - Venezia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Rossini",
+   "priorita": 0
+  },
+  {
+   "nome": "Biblioteca di Burano",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4853863911",
+   "comune": "Cavallino-Treporti",
+   "lat": 45.487113,
+   "lon": 12.4154368,
+   "sito": "https://www.comune.venezia.it/it/content/burano",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del Merletto di Burano (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca del Comitato veneziano della Società Dante Alighieri",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/676820131",
+   "comune": "Venezia",
+   "lat": 45.4369406,
+   "lon": 12.3457956,
+   "sito": "https://www.comune.venezia.it/it/content/venezia-castello",
+   "altri_nomi": [
+    "Biblioteca comunale Cagnaccio di San Pietro",
+    "Biblioteca di Castello"
+   ],
+   "wikidata": "Q12130506",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Dante",
+   "priorita": 1
+  },
+  {
+   "nome": "Fondazione Eni Enrico Mattei",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/765801527",
+   "comune": "Venezia",
+   "lat": 45.4289582,
+   "lon": 12.344918,
+   "sito": "https://www.feem.it/",
+   "wikidata": "Q3747209",
+   "coperto": true,
+   "coperto_da": "mostre: Fondazione Bevilacqua La Masa",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema Teatro Don Bosco",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11274707896",
+   "comune": "Chioggia",
+   "lat": 45.2158596,
+   "lon": 12.2786788,
+   "sito": "https://www.salesianichioggia.it",
+   "wikidata": "Q46013520",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Don Bosco",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo del Cinema di Venezia",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4952628121",
+   "comune": "Venezia",
+   "lat": 45.4058832,
+   "lon": 12.3670825,
+   "sito": "",
+   "wikidata": "Q3361189",
+   "altri_nomi": [
+    "Palazzo del Cinema"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Arena di Venezia",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro San Benedetto",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3354644723",
+   "comune": "Venezia",
+   "lat": 45.4352373,
+   "lon": 12.3331236,
+   "sito": "https://www.mymovies.it/cinema/venezia/21454/",
+   "wikidata": "Q523565",
+   "altri_nomi": [
+    "Rossini"
+   ],
+   "coperto": true,
+   "coperto_da": "sala del cinema: Multisala Rossini",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Rocca Contarini Corfu",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13946115429",
+   "comune": "Venezia",
+   "lat": 45.432139,
+   "lon": 12.3274452,
+   "sito": "https://www.palazzorocca.it/",
+   "coperto": true,
+   "coperto_da": "mostre: Scala Contarini del Bovolo",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico di Santa Maria di Lugo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12293593480",
+   "comune": "Campagna Lupia",
+   "lat": 45.3671133,
+   "lon": 12.1335179,
+   "sito": "http://www.comune.campagnalupia.ve.it",
+   "wikidata": "Q55359337",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Correr e Museo Archeologico Nazionale (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico della Laguna Sud \"San Francesco fuori le mura\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/185839801",
+   "comune": "Chioggia",
+   "lat": 45.2152765,
+   "lon": 12.2776637,
+   "sito": "https://museo.chioggia.org",
+   "wikidata": "Q3867808",
+   "altri_nomi": [
+    "Museo Civico della Laguna Sud"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Laguna di Caorle e i casoni (Caorle)",
+   "priorita": 1
+  },
+  {
+   "nome": "pinacoteca della santissima Trinità",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11274918324",
+   "comune": "Chioggia",
+   "lat": 45.2195913,
+   "lon": 12.2794204,
+   "sito": "https://poloculturale.diocesidichioggia.it/chiesa-pinacoteca-della-ss-ma-trinita/",
+   "wikidata": "Q112174186",
+   "altri_nomi": [
+    "Pinacoteca"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Area Archeologica di Concordia Sagittaria",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10095160523",
+   "comune": "Concordia Sagittaria",
+   "lat": 45.7557289,
+   "lon": 12.8462487,
+   "sito": "",
+   "altri_nomi": [
+    "Area archeologica",
+    "Museo Civico"
+   ],
+   "wikidata": "Q112174053",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Area archeologica sotto la Cattedrale (Concordia Sagittaria)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Letterario Ippolito Nievo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/136132789",
+   "comune": "Fossalta di Portogruaro",
+   "lat": 45.7998723,
+   "lon": 12.892915,
+   "sito": "http://www.cortinofratta.it/",
+   "wikidata": "Q112174188",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Letterario Ippolito Nievo (Fossalta di Portogruaro)",
+   "priorita": 1
+  },
+  {
+   "nome": "La fabbrica della Scienza",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/178471926",
+   "comune": "Jesolo",
+   "lat": 45.5016177,
+   "lon": 12.6313145,
+   "sito": "https://www.lafabbricadellascienza.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: La fabbrica della Scienza (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di storia naturale di Jesolo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1007450460",
+   "comune": "Jesolo",
+   "lat": 45.5061696,
+   "lon": 12.6350569,
+   "sito": "https://jmuseo.it/",
+   "wikidata": "Q3868245",
+   "altri_nomi": [
+    "J. Museo"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo di storia naturale di Jesolo (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Storia Naturale e Scienze Naturali di Noventa di Piave",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112174192",
+   "lat": null,
+   "lon": null,
+   "comune": "Noventa di Piave",
+   "sito": "http://www.ilpendolino.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo di storia naturale di Jesolo (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico nazionale concordiese",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/197218125",
+   "comune": "Portogruaro",
+   "lat": 45.7753501,
+   "lon": 12.8355057,
+   "sito": "https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-concordiense",
+   "wikidata": "Q23926876",
+   "altri_nomi": [
+    "Museo Nazionale Concordiese"
+   ],
+   "coperto": true,
+   "coperto_da": "visite: Museo nazionale concordiese",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Nazionale di Altino",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/187303652",
+   "comune": "Quarto d'Altino",
+   "lat": 45.5406749,
+   "lon": 12.3981042,
+   "sito": "https://polomusealeveneto.beniculturali.it/musei/museo-archeologico-nazionale-e-area-archeologica-di-altino",
+   "wikidata": "Q1735001",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Correr e Museo Archeologico Nazionale (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Nazionale e Area Archeologica di Altino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112174054",
+   "lat": null,
+   "lon": null,
+   "comune": "Quarto d'Altino",
+   "sito": "http://www.polomusealeveneto.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Area archeologica sotto la Cattedrale (Concordia Sagittaria)",
+   "priorita": 1
+  },
+  {
+   "nome": "MUVEC - Centro delle Contemporaneità",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13962005882",
+   "comune": "Spinea",
+   "lat": 45.4946148,
+   "lon": 12.2395729,
+   "sito": "https://muvemestre.visitmuve.it/muvec/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: MUVEC - Centro delle Contemporaneità (Spinea)",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Pisani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2060988",
+   "lat": 45.408305555,
+   "lon": 12.012583333,
+   "comune": "Stra",
+   "sito": "http://villapisani.beniculturali.it/",
+   "coperto": true,
+   "coperto_da": "mostre: Villa Pisani",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del paesaggio di Torre di Mosto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55677710",
+   "lat": 45.649868,
+   "lon": 12.747595,
+   "comune": "Torre di Mosto",
+   "sito": "http://museodelpaesaggio.ve.it",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo del paesaggio di Torre di Mosto (Torre di Mosto)",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3158707594",
+   "comune": "Venezia",
+   "lat": 45.4416653,
+   "lon": 12.3285362,
+   "sito": "https://msn.visitmuve.it/",
+   "wikidata": "Q182708",
+   "altri_nomi": [
+    "Museo di Storia Naturale di Venezia",
+    "Museo di storia naturale di Venezia Giancarlo Ligabue"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo di storia naturale di Jesolo (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Collezione Peggy Guggenheim",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5366368715",
+   "comune": "Venezia",
+   "lat": 45.4308025,
+   "lon": 12.3315406,
+   "sito": "https://www.guggenheim-venice.it/",
+   "wikidata": "Q1049033",
+   "coperto": true,
+   "coperto_da": "mostre: Collezione Peggy Guggenheim",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria internazionale di arte moderna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4372320704",
+   "comune": "Venezia",
+   "lat": 45.4412042,
+   "lon": 12.3316183,
+   "sito": "https://orientalevenezia.beniculturali.it/en/",
+   "altri_nomi": [
+    "Museo d'Arte Orientale"
+   ],
+   "wikidata": "Q1403370",
+   "coperto": true,
+   "coperto_da": "mostre: Ca’ Pesaro – Galleria Internazionale d’Arte Moderna",
+   "priorita": 1
+  },
+  {
+   "nome": "Gallerie dell'Accademia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/895805118",
+   "comune": "Venezia",
+   "lat": 45.4313662,
+   "lon": 12.3280919,
+   "sito": "https://www.gallerieaccademia.it/en",
+   "wikidata": "Q338330",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Gallerie dell'Accademia (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Ebraico di Venezia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/250421435",
+   "comune": "Venezia",
+   "lat": 45.4451347,
+   "lon": 12.3271807,
+   "sito": "https://www.ghettovenezia.com/",
+   "altri_nomi": [
+    "Galeria Visioni Altra",
+    "Melori & Rosenberg",
+    "Museo Ebraico"
+   ],
+   "wikidata": "Q12051106",
+   "coperto": true,
+   "coperto_da": "visite: Ghetto di Venezia",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Storico Militare di Forte Marghera",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/138802715",
+   "comune": "Venezia",
+   "lat": 45.4327301,
+   "lon": 12.3502022,
+   "sito": "http://www.visitmuve.it/it/musei/museo-storico-navale-di-venezia/",
+   "wikidata": "Q55359382",
+   "altri_nomi": [
+    "Museo Storico Navale",
+    "Museo storico navale di Venezia"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Galleria di Piazza San Marco e Palazzetto Tito I Casermetta 9, Forte Marghera",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico della Laguna di Venezia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2310921372",
+   "comune": "Venezia",
+   "lat": 45.3724294,
+   "lon": 12.3376951,
+   "sito": "https://archeologicovenezia.cultura.gov.it/",
+   "altri_nomi": [
+    "Museo archeologico",
+    "Museo archeologico nazionale di Venezia"
+   ],
+   "wikidata": "Q15961396",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Laguna di Caorle e i casoni (Caorle)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Merletto di Burano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2173397106",
+   "comune": "Venezia",
+   "lat": 45.484734,
+   "lon": 12.4187194,
+   "sito": "https://museomerletto.visitmuve.it/",
+   "wikidata": "Q4998117",
+   "coperto": true,
+   "coperto_da": "mostre: Museo del Merletto di Burano",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell'Opera del Palazzo Ducale di Venezia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2205844954",
+   "comune": "Venezia",
+   "lat": 45.4346734,
+   "lon": 12.3408125,
+   "sito": "http://palazzoducale.visitmuve.it/",
+   "wikidata": "Q189883",
+   "altri_nomi": [
+    "Museo Diocesano",
+    "Museo diocesano d'arte sacra Sant'Apollonia"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo dell'Opera del Palazzo Ducale di Venezia (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Scuola grande di San Giovanni Evangelista",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4330799289",
+   "comune": "Venezia",
+   "lat": 45.4361701,
+   "lon": 12.3283184,
+   "sito": "https://carlogoldoni.visitmuve.it/",
+   "altri_nomi": [
+    "Casa di Carlo Goldoni",
+    "S. Polo 2102 Art Gallery"
+   ],
+   "wikidata": "Q856400",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Goldoni",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di San Marco - Basilica - Loggia dei cavalli - Pala d'oro",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/162227289",
+   "comune": "Venezia",
+   "lat": 45.4408837,
+   "lon": 12.3339125,
+   "sito": "https://polomusealeveneto.beniculturali.it/musei/galleria-giorgio-franchetti-alla-ca-doro",
+   "wikidata": "Q124830974",
+   "altri_nomi": [
+    "Ca' d'Oro"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Basilica di San Marco (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo provinciale di Torcello",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11049973942",
+   "comune": "Venezia",
+   "lat": 45.4984369,
+   "lon": 12.4182292,
+   "sito": "https://museoditorcello.cittametropolitana.ve.it/",
+   "wikidata": "Q17199095",
+   "altri_nomi": [
+    "Palazzo del Consiglio"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo provinciale di Torcello (Quarto d'Altino)",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Contarini del Bovolo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/12326878676",
+   "comune": "Venezia",
+   "lat": 45.4353098,
+   "lon": 12.3336631,
+   "sito": "https://fortuny.visitmuve.it/",
+   "wikidata": "Q1585745",
+   "altri_nomi": [
+    "Palazzo Pisani Revedin"
+   ],
+   "coperto": true,
+   "coperto_da": "mostre: Palazzo Pisani Revedin",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Mocenigo",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4479285990",
+   "comune": "Venezia",
+   "lat": 45.440704,
+   "lon": 12.3298341,
+   "sito": "https://mocenigo.visitmuve.it/en/home/",
+   "wikidata": "Q3890502",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Centro Studi di Storia del Tessuto, del Costume e del Profumo di Palazzo Mocenigo (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca e museo dell’isola di San Lazzaro degli Armeni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4798279235",
+   "comune": "Venezia",
+   "lat": 45.4397895,
+   "lon": 12.3414791,
+   "sito": "http://www.scuolagrandecarmini.it",
+   "altri_nomi": [
+    "Galleria Giorgio Franchetti alla Ca' d'Oro",
+    "Scuola Grande di San Marco",
+    "Scuola di San Giorgio degli Schiavoni",
+    "Teatro Verde dell'isola di san Giorgio Maggiore"
+   ],
+   "wikidata": "Q1290662",
+   "coperto": true,
+   "coperto_da": "mostre: Scuola Grande di San Marco",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca e museo dell’isola di San Lazzaro degli Armeni",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/2317795",
+   "comune": "Venezia",
+   "lat": 45.4307177,
+   "lon": 12.3362709,
+   "sito": "http://www.palazzograssi.it/fr/about/les-lieux/punta-della-dogana/",
+   "wikidata": "Q2931413",
+   "altri_nomi": [
+    "Pinacoteca Manfrediniana",
+    "Punta della Dogana"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "SMAC San Marco Art Center",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4121738102",
+   "comune": "Venezia",
+   "lat": 45.4335995,
+   "lon": 12.3371838,
+   "sito": "https://fondoambiente.it/luoghi/negozio-olivetti",
+   "altri_nomi": [
+    "Museo Correr",
+    "Negozio Olivetti",
+    "Opera Bevilacqua La Masa"
+   ],
+   "wikidata": "Q1470912",
+   "coperto": true,
+   "coperto_da": "mostre: Fondazione Bevilacqua La Masa",
+   "priorita": 1
+  },
+  {
+   "nome": "Scuola Grande di San Fantin",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q2261765",
+   "lat": 45.434015,
+   "lon": 12.333952,
+   "comune": "Venezia",
+   "sito": "http://www.ateneoveneto.org/",
+   "coperto": true,
+   "coperto_da": "mostre: Scuola Grande di San Marco",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatrino di Palazzo Grassi",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/173619525",
+   "comune": "Venezia",
+   "lat": 45.4337698,
+   "lon": 12.3279399,
+   "sito": "http://www.palazzograssi.it",
+   "altri_nomi": [
+    "Palazzo Grassi"
+   ],
+   "wikidata": "Q3905087",
+   "coperto": true,
+   "coperto_da": "mostre: Pinault Collection (Palazzo Grassi)",
+   "priorita": 1
+  },
+  {
+   "nome": "Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4475042527",
+   "comune": "Venezia",
+   "lat": 45.4368723,
+   "lon": 12.32559,
+   "sito": "https://www.davincimuseum.it/",
+   "altri_nomi": [
+    "Chiesa dell'Abbazia della Misericordia",
+    "Ex  Chiesa di San Leonardo",
+    "Leonardo da Vinci"
+   ],
+   "wikidata": "Q1270723",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Vi. Ve. Vivaldi Venezia - Percorso Museale della Chiesa della Pietà (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "museo del vetro di Murano",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/895801921",
+   "comune": "Venezia",
+   "lat": 45.4566191,
+   "lon": 12.3568893,
+   "sito": "https://museovetro.visitmuve.it/",
+   "wikidata": "Q3867986",
+   "altri_nomi": [
+    "Museo del Vetro"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: museo del vetro di Murano (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "Capannina Beach",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1097469970",
+   "comune": "Jesolo",
+   "lat": 45.4951376,
+   "lon": 12.6196243,
+   "sito": "https://capanninabeach.it/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Capannina Beach (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "il Muretto",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/178460312",
+   "comune": "Jesolo",
+   "lat": 45.4942597,
+   "lon": 12.5902544,
+   "sito": "https://www.ilmuretto.org/",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: il Muretto (Jesolo)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Luigi Russolo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1867583374",
+   "comune": "Portogruaro",
+   "lat": 45.777651,
+   "lon": 12.8391984,
+   "sito": "http://www.teatrorussolo.it/",
+   "wikidata": "Q16612496",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Luigi Russolo (Portogruaro)",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Arnaldo Momo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1025016096",
+   "comune": "Spinea",
+   "lat": 45.4847061,
+   "lon": 12.2360055,
+   "sito": "https://www.comune.venezia.it/content/teatro-momo",
+   "wikidata": "Q123501840",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro Arnaldo Momo (Spinea)",
+   "priorita": 1
+  },
+  {
+   "nome": "Fortuny Showroom and Factory",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/138843156",
+   "comune": "Venezia",
+   "lat": 45.4276063,
+   "lon": 12.3206093,
+   "sito": "http://fortuny.visitmuve.it/",
+   "wikidata": "Q616676",
+   "coperto": true,
+   "coperto_da": "mostre: Palazzo Fortuny",
+   "priorita": 1
+  },
+  {
+   "nome": "Giudecca Art District (GAD)",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6860812810",
+   "comune": "Venezia",
+   "lat": 45.4255501,
+   "lon": 12.3304942,
+   "sito": "https://www.facebook.com/giudeccaartdistrict",
+   "coperto": true,
+   "coperto_da": "mostre: Isola della Giudecca",
+   "priorita": 1
+  },
+  {
+   "nome": "Gran Teatro La Fenice",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/251501878",
+   "comune": "Venezia",
+   "lat": 45.4337096,
+   "lon": 12.3338572,
+   "sito": "https://www.teatrolafenice.it/",
+   "wikidata": "Q223942",
+   "altri_nomi": [
+    "Teatro La Fenice"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Gran Teatro La Fenice",
+   "priorita": 1
+  },
+  {
+   "nome": "Istituto Ellenico di Studi Bizantini e Postbizantini",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1627037963",
+   "comune": "Venezia",
+   "lat": 45.436346,
+   "lon": 12.3352192,
+   "sito": "https://www.teatrostabileveneto.it/",
+   "altri_nomi": [
+    "Istituto Veneto di Scienze Lettere ed Arti",
+    "Teatro stabile del Veneto Carlo Goldoni"
+   ],
+   "wikidata": "Q4148754",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Goldoni",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Malibran",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/138800352",
+   "comune": "Venezia",
+   "lat": 45.4389615,
+   "lon": 12.3381296,
+   "sito": "http://www.comune.venezia.it/flex/cm/pages/ServeBLOB.php/L/EN/IDPagina/189",
+   "wikidata": "Q3982047",
+   "altri_nomi": [
+    "Malibran"
+   ],
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Malibran",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro a l'Avogaria",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/14204061916",
+   "comune": "Venezia",
+   "lat": 45.4326018,
+   "lon": 12.3213699,
+   "sito": "https://www.teatro-avogaria.it/",
+   "wikidata": "Q106649802",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro a l'Avogaria (Venezia)",
+   "priorita": 1
+  },
+  {
+   "nome": "cinema di mirano",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1419633123",
+   "comune": "Mirano",
+   "lat": 45.4910347,
+   "lon": 12.1150008,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Teatro di Mirano",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Dante d'Essai",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37001145",
+   "lat": 45.4847407,
+   "lon": 12.2354637,
+   "comune": "Venezia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Dante d'Essai",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Teatro Corso and Corsino",
+   "cat": "cinema",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q37001183",
+   "lat": 45.4855836,
+   "lon": 12.2417062,
+   "comune": "Venezia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Teatro Corso",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del territorio, delle valli e della laguna di Venezia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386360",
+   "lat": 45.366043,
+   "lon": 12.137997,
+   "comune": "Campagna Lupia",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Teatro San Benedetto (Venezia)",
+   "priorita": 2
+  },
+  {
+   "nome": "Mostra didattico archeologica \"Gianna Ravagnan\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359344",
+   "lat": 45.33868,
+   "lon": 12.072535,
+   "comune": "Campolongo Maggiore",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Area archeologica sotto la Cattedrale (Concordia Sagittaria)",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo archeologico Lino Vanuzzo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55359350",
+   "lat": 45.42618,
+   "lon": 12.074455,
+   "comune": "Dolo",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Museo Correr e Museo Archeologico Nazionale (Venezia)",
+   "priorita": 2
+  },
+  {
+   "nome": "JMuseo - Museo civico di Jesolo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q118994161",
+   "lat": null,
+   "lon": null,
+   "comune": "Jesolo",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mostre: JMuseo",
+   "priorita": 2
+  },
+  {
+   "nome": "Galleria d'arte Orler",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4288446628",
+   "comune": "Marcon",
+   "lat": 45.5171172,
+   "lon": 12.2752244,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mostre: Artenetwork Orler",
+   "priorita": 2
+  },
+  {
+   "nome": "Collezione Moto Guzzi",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12650633336",
+   "comune": "Mirano",
+   "lat": 45.4904996,
+   "lon": 12.1084062,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Collezione Peggy Guggenheim (Venezia)",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico e Pinacoteca E. Lancerotto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112174191",
+   "lat": null,
+   "lon": null,
+   "comune": "Noale",
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Pinacoteca e museo dell’isola di San Lazzaro degli Armeni (Venezia)",
+   "priorita": 2
+  },
+  {
+   "nome": "Revolver",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4776443932",
+   "comune": "San Donà di Piave",
+   "lat": 45.6260727,
+   "lon": 12.5967288,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Revolver Club",
+   "priorita": 2
+  },
+  {
+   "nome": "Area City",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12054065947",
+   "comune": "Venezia",
+   "lat": 45.5106466,
+   "lon": 12.2304193,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "eventi: Area City",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Antonio Vivaldi",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/1573277990",
+   "comune": "Jesolo",
+   "lat": 45.5032057,
+   "lon": 12.6285046,
+   "sito": "",
+   "coperto": true,
+   "coperto_da": "sala del cinema: Cinema Vivaldi",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Santi Giovanni e Paolo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982075",
+   "lat": 45.439109,
+   "lon": 12.341477,
+   "comune": "Venezia",
+   "sito": "",
+   "altri_nomi": [
+    "Teatro Novissimo"
+   ],
+   "coperto": true,
+   "coperto_da": "mappa delle fonti: Scuola Grande di San Giovanni Evangelista (Venezia)",
    "priorita": 2
   }
  ]
