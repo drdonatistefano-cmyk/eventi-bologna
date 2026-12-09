@@ -1113,7 +1113,7 @@ function disegnaSezioni(){
 /* 8/12/2026 PROTOTIPO filtri con icone (?filtri=airbnb | compatto): un'icona a linee per ogni genere o categoria */
 /* 9/12/2026 17:54 (Stefano: «Collaborano con noi, provalo in stile TikTok o in stile Airbnb»): prototipi ?collab=tiktok e
    ?collab=airbnb; senza il parametro resta la pillola chiara */
-var MODO_COLLAB=(new URLSearchParams(location.search).get("collab")||"").toLowerCase();
+var MODO_COLLAB=(new URLSearchParams(location.search).get("collab")||"airbnb").toLowerCase();   // 9/12 18:02 Stefano: «pubblica quello di Airbnb»
 var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
  [/drammatic/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 15c1.5-1.5 4.5-1.5 6 0M9 9h.01M15 9h.01'],
