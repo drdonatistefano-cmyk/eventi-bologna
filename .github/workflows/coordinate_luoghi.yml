@@ -4,6 +4,7 @@ name: Coordinate dei luoghi
 on:
   schedule:
     - cron: '47 8 * * 1'
+    - cron: '17 4 * * *'   # 9/12/2026: ogni giorno, così i luoghi nuovi e le province nuove hanno subito il punto (le risposte già avute non si richiedono)
   workflow_dispatch:
   push:
     branches: ['main', 'claude/**']   # indirizzi nuovi → coordinate ricalcolate da sole, anche sui rami di prova

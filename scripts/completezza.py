@@ -6,6 +6,8 @@ Una provincia è completa solo se TUTTE le sezioni hanno contenuto:
   - cinema: almeno 3 sale con film
   - club/serate: almeno 3 serate
   - sale principali (dati/sale_principali.json): ogni sala elencata ha una fonte sorvegliata in dati/fonti.json
+  - mappa (9/12/2026, Stefano: «quando aggiungiamo una provincia non accada più»): almeno il 97% delle schede ha il punto
+    sulla carta e almeno l'85% quello del luogo vero (prova_mappe_punti.py)
 Uso:
   python3 scripts/completezza.py            controlla le province accese, esce con 1 se una è incompleta
   python3 scripts/completezza.py --tutte    controlla anche quelle spente (prima di accenderle)
@@ -89,6 +91,8 @@ def controlla(s, cart, sp=None, fonti=None):
     for sala in sp.get(s, []):
         if sala.lower() not in fonti:
             out.append(f"sala principale senza fonte sorvegliata: {sala}")
+    from prova_mappe_punti import problemi_mappa
+    out += problemi_mappa(s)
     return out
 
 

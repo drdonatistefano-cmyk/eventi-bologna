@@ -2,7 +2,8 @@
 fai una verifica puntuale di tutti i link delle mappe»). Per ogni provincia e ogni sezione conta le schede il cui bottone
 «Mappa» trova il punto in dati/coordinate_luoghi.json con le stesse regole della pagina (puntoDi in scorri/index.html:
 «luogo|comune», «luogo|capoluogo», poi lo stesso nome senza «Cinema» e senza il numero della sala nello stesso comune).
-Fallisce se in una provincia accesa (dati/citta_attive.json) meno del 97% delle schede ha il punto; con --elenco scrive i luoghi senza punto.
+Fallisce se in una provincia accesa (dati/citta_attive.json) meno del 97% delle schede ha il punto o meno dell'85% ha il
+punto del luogo vero (non il centro del comune); lo stesso controllo è in completezza.py (anche prima di accendere); con --elenco scrive i luoghi senza punto.
 Controlla anche che il programma delle coordinate abbia il tempo massimo e scriva dopo ogni città (il giro dell'8/12 era
 stato fermato da GitHub prima di scrivere e otto province erano rimaste senza punti)."""
 import json, os, re, sys, unicodedata
@@ -25,14 +26,20 @@ def senza_sala(t):
     return re.sub(r"\s*[-–·,]?\s*(sala|screen)?\s*\d+\s*$", "", t).strip()
 
 
-def conta():
+SOGLIA_PRECISI = 0.85   # schede col punto del luogo vero (non il centro del comune)
+
+
+def conta(sigle=None):
+    """{capoluogo: {sezione: [schede, senza punto, {luoghi senza punto}, al centro del comune]}}"""
     coord = json.load(open(os.path.join(R, "dati", "coordinate_luoghi.json"), encoding="utf-8"))
     per_nome = {}
-    for k in coord:
+    for k, v in coord.items():
         a, b = k.split("|", 1)
-        per_nome.setdefault(senza_sala(a), set()).add(piano(b))
+        per_nome.setdefault(senza_sala(a), {})[piano(b)] = v
     out = {}
     for _k, cfg in C.TUTTE.items():
+        if sigle and _k not in sigle:
+            continue
         capo, cart = cfg[0], (cfg[1] or ".")
         for f, s in SEZ.items():
             d = leggi_js(os.path.join(R, cart, f))
@@ -45,12 +52,28 @@ def conta():
                 if not luogo:
                     continue
                 com = (e.get("citta") or capo).strip()
-                ok = f"{luogo}|{com}" in coord or f"{luogo}|{capo}" in coord or piano(com) in per_nome.get(senza_sala(luogo), ())
-                v = out.setdefault(capo, {}).setdefault(s, [0, 0, set()])
+                p = coord.get(f"{luogo}|{com}") or coord.get(f"{luogo}|{capo}") or per_nome.get(senza_sala(luogo), {}).get(piano(com))
+                v = out.setdefault(capo, {}).setdefault(s, [0, 0, set(), 0])
                 v[0] += 1
-                if not ok:
+                if p and len(p) > 2 and p[2] == "comune":
+                    v[3] += 1
+                if not p:
                     v[1] += 1
                     v[2].add(f"{luogo}|{com}")
+    return out
+
+
+def problemi_mappa(sigla):
+    """Per completezza.py: i problemi della mappa di una provincia (vuoto = ogni bottone Mappa porta al suo punto)."""
+    out = []
+    for capo, sez in conta({sigla}).items():
+        n = sum(v[0] for v in sez.values())
+        m = sum(v[1] for v in sez.values())
+        c = sum(v[3] for v in sez.values())
+        if n and (n - m) / n < SOGLIA:
+            out.append(f"mappa: {m} schede su {n} senza punto (" + ", ".join(f"{k} {v[1]}" for k, v in sorted(sez.items()) if v[1]) + ")")
+        elif n and (n - m - c) / n < SOGLIA_PRECISI:
+            out.append(f"mappa: {c} schede su {n} col punto al centro del comune invece che sul luogo")
     return out
 
 
@@ -68,6 +91,9 @@ def main():
         if n and (n - m) / n < SOGLIA and capo in accese:
             D.append(f"{capo}: {m} schede su {n} senza punto sulla mappa (" +
                      ", ".join(f"{k} {v[1]}" for k, v in sorted(sez.items()) if v[1]) + ")")
+        c = sum(v[3] for v in sez.values())
+        if n and (n - m) / n >= SOGLIA and (n - m - c) / n < SOGLIA_PRECISI and capo in accese:
+            D.append(f"{capo}: {c} schede su {n} col punto al centro del comune invece che sul luogo")
         if "--elenco" in sys.argv:
             for k, v in sorted(sez.items()):
                 for x in sorted(v[2]):
