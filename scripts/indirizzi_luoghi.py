@@ -68,27 +68,33 @@ def somiglianza(a, b):
 
 def leggi_overpass(provincia):
     # 9/12/2026 (mappe di Events): la provincia anche col nome lungo («Roma Capitale», «Città metropolitana di …»), e i musei
-    # e le gallerie (in OpenStreetMap sono «tourism», non «amenity»: senza, le mostre finivano al centro del comune)
+    # e le gallerie (in OpenStreetMap sono «tourism», non «amenity»: senza, le mostre finivano al centro del comune).
+    # Una domanda sola per tutta la provincia andava in «504» per le città grandi (Roma, Torino, Napoli…): ora quattro domande
+    # piccole, una per genere di luogo; se una non risponde si tengono le altre.
     pr = re.escape(provincia)
-    q = (f'[out:json][timeout:90];area["admin_level"="6"]["name"~"^((Città metropolitana|Provincia) di )?{pr}( Capitale)?$"]->.a;'
-         f'area["name"="{provincia}"]["admin_level"="8"]->.c;'
-         f'(nwr["amenity"~"^({TIPI})$"]["name"](area.a);nwr["leisure"~"^(stadium|sports_centre)$"]["name"](area.a);'
-         f'nwr["tourism"~"^(museum|gallery)$"]["name"](area.a);'
-         f'nwr["amenity"~"^({TIPI_COMUNE})$"]["name"]["addr:street"](area.c););'
-         'out center tags;')
-    dati = urllib.parse.urlencode({"data": q}).encode()
-    ultimo = None
-    for url in OVERPASS:
-        for tentativo in range(2):
+    aree = (f'area["admin_level"="6"]["name"~"^((Città metropolitana|Provincia) di )?{pr}( Capitale)?$"]->.a;'
+            f'area["name"="{provincia}"]["admin_level"="8"]->.c;')
+    pezzi = [f'nwr["amenity"~"^({TIPI})$"]["name"](area.a);', 'nwr["leisure"~"^(stadium|sports_centre)$"]["name"](area.a);',
+             'nwr["tourism"~"^(museum|gallery)$"]["name"](area.a);', f'nwr["amenity"~"^({TIPI_COMUNE})$"]["name"]["addr:street"](area.c);']
+    tutti, ko, ultimo = [], 0, None
+    for pz in pezzi:
+        dati = urllib.parse.urlencode({"data": f"[out:json][timeout:170];{aree}({pz});out center tags;"}).encode()
+        for url in OVERPASS:
             try:
                 req = urllib.request.Request(url, data=dati, headers={"User-Agent": "achevents-indirizzi/1.0 (+https://achevents.com)"})
-                with urllib.request.urlopen(req, timeout=100) as r:
-                    return json.load(r).get("elements", [])
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    tutti += json.load(r).get("elements", [])
+                break
             except Exception as e:  # noqa: BLE001
                 ultimo = e
-                time.sleep(10)
-            break   # 9/12/2026: un tentativo per server (prima 2 per 2 server da 100 s: fino a 8 minuti persi per città)
-    raise RuntimeError(f"Overpass non risponde per {provincia}: {ultimo}")
+                time.sleep(5)
+        else:
+            ko += 1
+    if ko == len(pezzi):
+        raise RuntimeError(f"Overpass non risponde per {provincia}: {ultimo}")
+    if ko:
+        print(f"Overpass: {ko} domande su {len(pezzi)} senza risposta per {provincia} ({ultimo})", flush=True)
+    return tutti
 
 
 def riduci(el):
