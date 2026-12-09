@@ -627,6 +627,15 @@ def main():
     try:
         import film_a_mano
         log.append(f"film a mano: {film_a_mano.applica(d)} campi completati")
+        # 8/12/2026 22:58 (Stefano: «se le hai riempite nelle altre province…»): lo stesso film già completo nelle altre
+        # città (i loro cinema.js) dà i campi che qui mancano
+        import glob as _g
+        altri = []
+        for _p in _g.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "*", "cinema.js")) + \
+                  [os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cinema.js")]:
+            try: altri.append(film_a_mano._leggi_js(_p)[2])
+            except Exception: pass
+        log.append(f"film gemelli delle altre città: {film_a_mano.gemelli([d] + altri)} campi completati")
     except Exception as e:
         log.append(f"film a mano non applicati: {e}")
     # 5/12/2026: un film di rassegna che resta senza genere e regia dice almeno di quale rassegna fa parte

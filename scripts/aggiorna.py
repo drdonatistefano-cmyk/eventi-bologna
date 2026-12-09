@@ -113,6 +113,10 @@ def mostre(src, oggi, out):
         if not (valida_data(m.get("inizio")) and valida_data(m.get("fine"))): errori.append(f"{rif}: date non valide"); continue
         if m["fine"] < m["inizio"]: errori.append(f"{rif}: la fine precede l'inizio")
         if m["fine"] < oggi: finite += 1; continue
+        # 8/12/2026 21:23 (controllo di tutte le schede: a Bari «Presentazione libro…» stava fra le mostre): una presentazione
+        # di libro, un concerto o uno spettacolo non sono mostre
+        if re.search(r"(?i)^\s*presentazione (?:del )?(?:libro|volume|romanzo)|\bin concerto\b|\bspettacolo teatrale\b", m.get("titolo") or ""):
+            avvisi.append(f"{rif}: non è una mostra, tolta"); continue
         c = ALIAS.get((m.get("citta") or "Bologna").lower(), m.get("citta") or "Bologna")
         if c not in COMUNE: errori.append(f"{rif}: comune sconosciuto '{c}'")
         m["citta"] = c
@@ -146,6 +150,8 @@ def mostre(src, oggi, out):
     # 28/11/2026: --minimo N per le province nuove con poche mostre vere (Forlì-Cesena ne ha 3): si scrive solo a mano, mai nei flussi
     min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 5
     if len(unici) < min_m: print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
+    import descrizioni_gemelle as _GMm   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le mostre
+    print(f"Mostre completate a mano: {_GMm.applica_sezione(unici, 'Mostre', 'titolo')}")
     blob = json.dumps({"aggiornato": oggi, "mostre": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     open(out, "w", encoding="utf-8").write("window.MOSTRE_DATA=" + blob + ";\n")
     json.dump(unici, open("mostre.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -178,6 +184,9 @@ def main():
         if e["fino"] < oggi: passati += 1; continue
         # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
         if re.match(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", e.get("artista") or "", re.I): privati += 1; continue
+        # 8/12/2026 21:23 (controllo di tutte le schede: «I mercatini di Curiosando a Castell'Arquato» fra gli Spettacoli):
+        # un mercatino o una sagra non sono spettacoli
+        if re.match(r"^\s*(?:i |il |la |le )?(?:mercatin[oi]|sagra|fiera)\b", e.get("artista") or "", re.I): privati += 1; continue
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)

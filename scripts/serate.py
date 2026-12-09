@@ -203,6 +203,8 @@ def scrivi(chiave, righe):
     pref = "s" + chiave
     for i, r in enumerate(out, 1): r["id"] = f"{pref}{i:03d}"
     a_mano(out)
+    import descrizioni_gemelle as _GM   # 8/12/2026: anche le descrizioni a mano per titolo (dati/spettacoli_a_mano.json)
+    _GM.applica_sezione(out, "Club", "artista")
     d = {"aggiornato": oggi, "fonte": "technoairlines.com, clubbel.com", "serate": out}
     open(file, "w", encoding="utf-8").write("window.SERATE_DATA=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
     luoghi = len({r["luogo"] for r in out})

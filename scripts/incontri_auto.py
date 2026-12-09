@@ -471,6 +471,8 @@ def main():
     visite.scrivi(CITTA, visite_trovate)
     if not ok:
         print("nessun incontro: file lasciato com'era"); sys.exit(1)
+    import descrizioni_gemelle as _GM   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per gli incontri
+    _GM.applica_sezione(ok, "Incontri", "artista")
     import protagonisti
     for v in ok:
         c = protagonisti.chi(v)

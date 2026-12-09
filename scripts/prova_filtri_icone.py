@@ -12,6 +12,9 @@ for f in glob.glob(os.path.join(R, "*.js")) + glob.glob(os.path.join(R, "*", "*.
     t = open(f, encoding="utf-8").read()
     for k in ("genere", "categoria"):
         valori.update(re.findall(r'"%s":"([^"]+)"' % k, t))
+for f in glob.glob(os.path.join(R, "cinema.js")) + glob.glob(os.path.join(R, "*", "cinema.js")):   # 8/12/2026: anche i generi dei film
+    for g in re.findall(r'"genere":"([^"]+)"', open(f, encoding="utf-8").read()):
+        valori.update(x.strip() for x in g.split(",") if x.strip())
 js = ("var MODO_FILTRI='airbnb';function esc(x){return x}" + codice.replace("var FILTRI_PAR=", "var _M=") +
       "var V=" + json.dumps(sorted(valori)) + ";var R='M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z';"
       "console.log(JSON.stringify({senza:V.filter(function(v){return iconaFiltro(v)===R}),html:conIcona('Rock',3)}));"

@@ -40,6 +40,7 @@ casi = [
     dict(base, id="", data="2026-11-01", fino="2026-11-02", artista="Concerto già finito ZZ"),        # finito: va tolto
     dict(base, id="e999999"),                                                                          # doppione di base
     dict(base, id="", data="2027-03-03", fino="", artista="Prova senza id ZZ", ora="21:00"),          # senza id
+    dict(base, id="", data="2027-03-04", fino="", artista="I mercatini di Natale ZZ", ora="10:00"),    # 8/12/2026: non è uno spettacolo
 ]
 with tempfile.TemporaryDirectory() as t:
     src, out = os.path.join(t, "in.json"), os.path.join(t, "eventi.js")
@@ -55,6 +56,7 @@ with tempfile.TemporaryDirectory() as t:
         prova("aggiorna: l'evento finito apposta è tolto", not any(e["artista"] == "Concerto già finito ZZ" for e in ev))
         prova("aggiorna: il doppione è unito (una scheda sola)",
               sum(1 for e in ev if (e["data"], e["artista"], e["luogo"]) == (base["data"], base["artista"], base["luogo"])) == 1)
+        prova("aggiorna: un mercatino non entra fra gli spettacoli", not any(e["artista"] == "I mercatini di Natale ZZ" for e in ev))
         nuovo = [e for e in ev if e["artista"] == "Prova senza id ZZ"]
         prova("aggiorna: chi non ha l'id ne riceve uno nuovo", len(nuovo) == 1 and nuovo[0]["id"].startswith("e"))
         prova("aggiorna: gli id sono tutti diversi", len({e["id"] for e in ev}) == len(ev))

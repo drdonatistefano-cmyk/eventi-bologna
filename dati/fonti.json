@@ -8177,6 +8177,94 @@
    ],
    "sorveglia": true,
    "note": "visite guidate dei luoghi statali, lette da scripts/visite_mic.py"
+  },
+  {
+   "citta": "rm",
+   "nome": "Turismo Roma – Roma Live",
+   "url": "https://www.turismoroma.it/it/romalive",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/cultura/visite-guidate-a-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/eventi",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/weekend-a-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "na",
+   "nome": "Napolike – visite guidate a Napoli",
+   "url": "https://www.napolike.it/calendario-eventi-napoli",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/eventi",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/arte-e-cultura",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
+  },
+  {
+   "citta": "rn",
+   "nome": "Riviera di Rimini – eventi (Comune di Rimini)",
+   "url": "https://riviera.rimini.it/it/itinerari",
+   "tipo": "portale",
+   "copre": [
+    "visite"
+   ],
+   "sorveglia": true,
+   "note": "visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)"
   }
  ],
  "flussi": [

@@ -360,6 +360,9 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Rimini – itinerari](https://www.mentelocale.it/rimini/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 | [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/eventi) | portale | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/arte-e-cultura) | portale | visite | domenica e mercoledì |
+| [Riviera di Rimini – eventi (Comune di Rimini)](https://riviera.rimini.it/it/itinerari) | portale | visite | domenica e mercoledì |
 
 ## Torino
 
@@ -660,6 +663,7 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Roma – itinerari](https://www.mentelocale.it/roma/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 | [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
+| [Turismo Roma – Roma Live](https://www.turismoroma.it/it/romalive) | portale | visite | domenica e mercoledì |
 
 ## Verona
 
@@ -714,6 +718,10 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/itinerari/) | portale | visite | domenica e mercoledì |
 | [Mentelocale Napoli – itinerari](https://www.mentelocale.it/napoli/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 | [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
+| [Napolike – visite guidate a Napoli](https://www.napolike.it/cultura/visite-guidate-a-napoli) | portale | visite | domenica e mercoledì |
+| [Napolike – visite guidate a Napoli](https://www.napolike.it/eventi) | portale | visite | domenica e mercoledì |
+| [Napolike – visite guidate a Napoli](https://www.napolike.it/weekend-a-napoli) | portale | visite | domenica e mercoledì |
+| [Napolike – visite guidate a Napoli](https://www.napolike.it/calendario-eventi-napoli) | portale | visite | domenica e mercoledì |
 
 ## Venezia
 
@@ -1564,3 +1572,11 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
 - **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
 - **Ministero della Cultura – eventi**: visite guidate dei luoghi statali, lette da scripts/visite_mic.py
+- **Turismo Roma – Roma Live**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Napolike – visite guidate a Napoli**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Napolike – visite guidate a Napoli**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Napolike – visite guidate a Napoli**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Napolike – visite guidate a Napoli**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)

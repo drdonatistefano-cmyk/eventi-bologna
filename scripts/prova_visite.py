@@ -32,5 +32,10 @@ casi = [({"artista": "Giuse The Lizia in concerto: Mdma Tour", "luogo": "Estrago
         ({"artista": "Caccia al tartufo e Fattoria", "luogo": "Fattoria"}, False, False)]
 for v, fid, atteso in casi:
     if V.e_visita(v, sp, fid) != atteso: print("FALLITA e_visita per", v["artista"], "atteso", atteso); ok = False
+# 8/12/2026 21:23: «Visite guidate» fra gli Spettacoli passa nelle Visite; la pagina usa la stessa regola
+_pag = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scorri", "index.html"), encoding="utf-8").read()
+if not (V.VISITA_IN_SPETTACOLI.search("Visite Guidate") and V.VISITA_IN_SPETTACOLI.search("Visita guidata al teatro")
+        and not V.VISITA_IN_SPETTACOLI.search("Concerto e visita guidata") and "var VISITA_SP=/^\\s*visit[ae] guidat/i;" in _pag):
+    ok = False; print("FALLITA le visite fra gli Spettacoli non passano nelle Visite")
 print("prova_visite: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

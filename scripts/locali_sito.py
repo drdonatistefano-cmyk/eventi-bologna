@@ -38,11 +38,18 @@ EVLINK = r"/(?:event|events|evento|eventi|spettacolo|spettacoli|concerto|concert
 _ult, _rp = {}, {}
 
 
+import threading  # noqa: E402
+_CHIAVI = {}
+
+
 def get(u, n=1_500_000):
     host = urllib.parse.urlparse(u).netloc
-    att = 1.5 - (time.time() - _ult.get(host, 0))
-    if att > 0: time.sleep(att)
-    _ult[host] = time.time()
+    # 8/12/2026: con più fonti lette insieme (anche di città diverse sullo stesso sito, es. Mentelocale) la pausa di 1,5 s
+    # per sito resta vera: il turno si prende sotto chiave, una richiesta per volta per ogni sito
+    with _CHIAVI.setdefault(host, threading.Lock()):
+        att = 1.5 - (time.time() - _ult.get(host, 0))
+        if att > 0: time.sleep(att)
+        _ult[host] = time.time()
     try:
         r = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
         with urllib.request.urlopen(r, timeout=20) as x:

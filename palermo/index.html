@@ -604,16 +604,16 @@ body.menu-airbnb #cittab{display:none}
 .abPiede a,.abPiede button.x{font:650 16px var(--sans);color:#222;text-decoration:underline}
 .abPiede .vai{background:var(--terra);color:#fff;font:750 16px var(--sans);border-radius:12px;padding:14px 22px}
 .filtri.fa,.filtri.fc{border-bottom:1px solid var(--line);margin-bottom:6px}
-.filtri.fa{gap:6px;padding-top:4px;align-items:flex-end}
+.filtri.fa{gap:2px;padding-top:6px;align-items:flex-end}
 .filtri.fa .chip:not(.filtrib),.filtri.fc .chip:not(.filtrib){border:0;background:none;box-shadow:none;border-radius:0;border-bottom:2px solid transparent;color:var(--mute)}
-.filtri.fa .chip:not(.filtrib){flex:0 0 54px;width:54px;flex-direction:column;gap:3px;padding:2px 0 5px;font-size:10.5px;font-weight:800;letter-spacing:-.01em}
+.filtri.fa .chip:not(.filtrib){flex:0 0 78px;width:78px;flex-direction:column;gap:4px;padding:2px 0 6px;font-size:11.5px;font-weight:800;letter-spacing:-.01em}
 .filtri.fa .chip:not(.filtrib)>span,.filtri.fc .chip:not(.filtrib)>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.filtri.fa .chip:not(.filtrib)>span{max-width:54px}
+.filtri.fa .chip:not(.filtrib)>span{max-width:78px}
 .filtri.fc{gap:4px}.filtri.fc .chip:not(.filtrib){flex:0 0 108px;width:108px;gap:7px;padding:4px 2px 6px;font-size:12.5px;font-weight:800}
 .filtri.fc .chip:not(.filtrib)>span{flex:1;min-width:0;text-align:left}
 .filtri.fa .chip.on:not(.filtrib),.filtri.fc .chip.on:not(.filtrib){background:none;color:var(--ink);border-bottom-color:var(--ink)}
 .filtri .gw{position:relative;display:flex;align-items:center;justify-content:center;flex:none;font-style:normal;transition:background .15s,color .15s}
-.filtri.fa .gw{width:30px;height:30px;border-radius:10px}.filtri.fc .gw{width:26px;height:26px;border-radius:8px}
+.filtri.fa .gw{width:32px;height:32px;border-radius:10px}.filtri.fc .gw{width:26px;height:26px;border-radius:8px}
 .filtri .chip.on .gw{background:var(--c)!important;color:#fff!important;box-shadow:0 3px 8px rgba(0,0,0,.18)}
 .filtri .gw small{position:absolute;top:-5px;right:-8px;min-width:16px;padding:0 4px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:9.5px;font-weight:800;line-height:14px;text-align:center}
 .filtri.fc .gw small{top:-6px;right:-9px}
@@ -652,6 +652,8 @@ body.menu-airbnb #cittab{display:none}
 .fx2 .x2piede{display:flex;gap:8px;padding:8px 14px calc(14px + env(safe-area-inset-bottom))}
 .fx2 .x2piede .fazz{width:54px;height:54px;flex:none;border:0;border-radius:18px;background:var(--paper);display:flex;align-items:center;justify-content:center}
 .fx2 .x2piede .fvedi{flex:1;height:54px;border:0;border-radius:18px;background:var(--terra);color:#fff;font-size:16px;font-weight:800}
+@media(max-width:699px){.sezioni{display:flex!important;gap:14px;overflow-x:auto;scrollbar-width:none;padding:8px 14px 6px}
+.sezioni button{flex:0 0 auto!important;min-width:80px;padding:6px 10px 7px;font-size:12.5px!important;letter-spacing:0;white-space:nowrap}}
 .provafiltri{position:fixed;right:10px;bottom:84px;z-index:60;display:flex;gap:2px;padding:3px;background:var(--ink);border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .provafiltri a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px}.provafiltri a.on{background:#fff;color:var(--ink)}
 </style>
@@ -731,9 +733,10 @@ if(/palazzo|villa|museo|biblioteca|triennale|mast|fabbrica del vapore|superstudi
 return "Altri luoghi"};
 var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano/i;
 var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco ?(music|party|night|dance|inferno)|serata disco|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
+var SPET_T=/musical|orchestra|\bcoro\b|choir|gospel|liric[oa]|cabaret|\bspettacolo\b|commedia|balletto|recital/i;
 function isClub(e){
 if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
-if(e.genere==="Serate e club")return true;
+if(e.genere==="Serate e club")return !(SPET_T.test(e.artista||"")&&!BALLO.test(e.artista||"")&&!/capodann|party|dancing|discotec|balera/i.test((e.artista||"")+" "+(e.luogo||"")));
 var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||""),lt=ltS(e),grande=/^(Palazzetti|Stadi|Teatri|Auditorium|Palazzi e musei|Chiese)$/.test(lt);
 if(BALLO.test(s))return true;                         // da ballare: ovunque
 if(grande)return false;                               // nei teatri, nelle arene e negli auditorium il resto è spettacolo
@@ -751,12 +754,14 @@ function versioni(cart){if(VERS[cart])return Promise.resolve(VERS[cart]);window.
 return carica(cart+"/versioni.js?t="+Math.floor(Date.now()/6e4)).then(function(){VERS[cart]=window.ACH_VERSIONI||{};return VERS[cart]})}
 function conImpronta(cart,file,v){var n=file.replace(/\.js$/,"");return cart+"/"+file+(v[n]?"?h="+v[n]:"")}
 var MARGINE=new Date(Date.now()-3*864e5).toISOString().slice(0,10);
+var VISITA_SP=/^\s*visit[ae] guidat/i;
 function costruisci(citta){
 var R=RAW[citta],d={},ISO=/^\d{4}-\d{2}-\d{2}$/;
 var ev0=(R.eventi||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
 ev0.forEach(function(e){if((e.fino||e.data)>=MARGINE)e._scheda="https://achevents.com/evento/"+SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista)+"/"});
 var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
 var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
+tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")});
 var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
 SEZ.forEach(function(s){var raw=s.k==="s"?spet:s.k==="k"?club:(R[s.k]||[]);d[s.k]=normalizza(s.k,raw,citta)});
 if(SV&&citta===stato.citta)d.k.unshift(SV);
@@ -969,6 +974,21 @@ b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"
 }
 var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
+[/drammatic/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 15c1.5-1.5 4.5-1.5 6 0M9 9h.01M15 9h.01'],
+[/animazion|cartoon/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
+[/commedia/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 14c1 1.5 2.5 2 4 2s3-.5 4-2M9 9h.01M15 9h.01'],
+[/azione/i,'M13 2L4 14h7l-1 8 9-12h-7z'],
+[/avventur/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z'],
+[/fantasy|fantastic|fiabesc|fiaba/i,'M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z'],
+[/thriller|giallo|noir|crim|polizi/i,'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5'],
+[/horror|paura/i,'M12 3a7 7 0 0 0-7 7v11l2.5-2 2.5 2 2-2 2 2 2.5-2 2.5 2V10a7 7 0 0 0-7-7zM9 10h.01M15 10h.01'],
+[/documentar/i,'M3 7h13v10H3zM16 10l5-3v10l-5-3'],
+[/fantascienz/i,'M12 2c3 3 4 7 4 11l-4 3-4-3c0-4 1-8 4-11zM8 13l-3 4h4M16 13l3 4h-4M12 9h.01'],
+[/storic|guerra/i,'M4 21h16M6 18V9M10 18V9M14 18V9M18 18V9M3 9l9-5 9 5z'],
+[/biografic/i,'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0'],
+[/romantic|sentimental/i,'M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z'],
+[/western/i,'M3 14h18M6 14c0-4 2-7 6-7s6 3 6 7M9 7l1-3h4l1 3'],
+[/altri film|cofanett|evento/i,'M3 5h18v14H3zM7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4'],
 [/musical/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
 [/club|serat|dj|elettron|disco/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'],
 [/rock|punk|metal/i,'M13 2L4 14h7l-1 8 9-12h-7z'],
@@ -1384,10 +1404,13 @@ disegna();
 V.querySelectorAll(".ltipi button").forEach(function(b){b.onclick=function(){luoghiF.tipo=b.dataset.t;V.querySelectorAll(".ltipi button").forEach(function(c){c.classList.toggle("on",c===b)});disegna()}});
 var I=document.getElementById("lq"),tm;I.oninput=function(){clearTimeout(tm);tm=setTimeout(function(){luoghiF.q=I.value;disegna()},120)};
 }
-var COORD=null,carta_=null;
+var COORD=null,carta_=null; var CENTRI={"Bologna":[44.4949,11.3426],"Ferrara":[44.8381,11.6198],"Ravenna":[44.4184,12.2035],"Modena":[44.6471,10.9252],"Forlì-Cesena":[44.2227,12.0407],"Firenze":[43.7696,11.2558],"Rimini":[44.0678,12.5695],"Torino":[45.0703,7.6869],"Parma":[44.8015,10.3279],"Reggio Emilia":[44.6983,10.6312],"Piacenza":[45.0526,9.6930],"Verona":[45.4384,10.9916],"Genova":[44.4056,8.9463],"Bari":[41.1171,16.8719],"Palermo":[38.1157,13.3615],"Roma":[41.9028,12.4964],"Napoli":[40.8518,14.2681],"Lecce":[40.3515,18.1750],"Venezia":[45.4408,12.3155],"Milano":[45.4642,9.1900]};
+function centroCitta(c){return CENTRI[c||stato.citta]||CENTRI.Bologna}
 function coordinate(){if(COORD)return Promise.resolve(COORD);return fetch("/dati/coordinate_luoghi.json").then(function(r){return r.json()}).then(function(d){COORD=d;return d}).catch(function(){COORD={};return COORD})}
+function senzaSala(t){return pianoT(t).replace(/^(cinema|cine|multisala|cineteatro)\s+/,"").replace(/\s*[-–·,]?\s*(sala|screen)?\s*\d+\s*$/,"").trim()}
+function vicino(p){var c=centroCitta();return p&&Math.abs(p[0]-c[0])<.55&&Math.abs(p[1]-c[1])<.75}
 function puntoDi(x){if(x._lat&&x._lon)return [x._lat,x._lon];if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
-if(!p){var n=pianoT(x.luogo);for(var kk in COORD){if(pianoT(kk.split("|")[0])===n){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
+if(!p){var n=senzaSala(x.luogo),cc=pianoT(x.citta||stato.citta);for(var kk in COORD){var q=kk.split("|");if(senzaSala(q[0])===n&&(pianoT(q[1])===cc||vicino(COORD[kk]))){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
 var fuoco=null;
 function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
 var MT_DUR=150,MT_PRIMA=120,mappaCitta=null,strato=null;
@@ -1417,7 +1440,8 @@ V.innerHTML='<div id="carta"></div><div class="mseg" id="mseg"></div><button cla
 caricaMappa().then(function(){
 if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
 return coordinate().then(function(){
-carta_=L.map("carta",{zoomControl:false}).setView([44.4949,11.3426],13);mappaCitta=stato.citta;
+carta_=L.map("carta",{zoomControl:false}).setView(centroCitta(),13);   // 8/12/2026 (Stefano: «a Piacenza sono finito a Bologna»): si parte dalla città scelta
+mappaCitta=stato.citta;
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
 strato=L.layerGroup().addTo(carta_);
 carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){apriLuogo(b.dataset.l)}});
@@ -1458,7 +1482,9 @@ if(cs[k])return metti(cs[k],true);
 function niente(){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";
 a.innerHTML="Non abbiamo ancora la posizione di «"+esc(f.luogo)+"». <a href=\"https://www.openstreetmap.org/search?query="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta))+"\" target=\"_blank\" rel=\"noopener\">Cercalo su OpenStreetMap ›</a>";
 V.appendChild(a);setTimeout(function(){a.remove()},9000)}
-fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&q="+encodeURIComponent(f.luogo+", "+(f.citta||stato.citta)))
+var cc=centroCitta(),vb=[cc[1]-.75,cc[0]+.55,cc[1]+.75,cc[0]-.55].join(",");
+carta_.setView(cc,13);   // intanto la città giusta, mai un'altra
+fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=it&accept-language=it&bounded=1&viewbox="+vb+"&q="+encodeURIComponent(f.luogo.replace(/\s+\d+$/,"")+", "+(f.citta||stato.citta)))
 .then(function(r){return r.json()}).then(function(d){if(d&&d[0]){var p=[+d[0].lat,+d[0].lon];cs[k]=p;try{localStorage.setItem("ach-coord",JSON.stringify(cs))}catch(e){}metti(p,true)}else niente()})
 .catch(niente)}
 function avvisoM(t){var V=document.getElementById("vista"),a=document.createElement("div");a.className="avviso";a.textContent=t;V.appendChild(a);setTimeout(function(){a.remove()},3500)}

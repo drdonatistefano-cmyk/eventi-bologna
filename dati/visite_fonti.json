@@ -15,14 +15,18 @@
    "solo_visite": false
   },
   {
-   "nome": "Mentelocale Bologna – itinerari",
+   "nome": "Mentelocale Bologna – agenda (visite anche fra le mostre)",
    "comune": "Bologna",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/bologna/",
+    "https://www.mentelocale.it/bologna/eventi/oggi/",
+    "https://www.mentelocale.it/bologna/eventi/weekend/",
+    "https://www.mentelocale.it/bologna/mostre/",
     "https://www.mentelocale.it/bologna/itinerari/",
     "https://www.mentelocale.it/bologna/argomenti/itinerari/"
    ],
-   "link": "/bologna/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/bologna/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -213,14 +217,18 @@
    "solo_visite": false
   },
   {
-   "nome": "Mentelocale Torino – itinerari",
+   "nome": "Mentelocale Torino – agenda (visite anche fra le mostre)",
    "comune": "Torino",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/torino/",
+    "https://www.mentelocale.it/torino/eventi/oggi/",
+    "https://www.mentelocale.it/torino/eventi/weekend/",
+    "https://www.mentelocale.it/torino/mostre/",
     "https://www.mentelocale.it/torino/itinerari/",
     "https://www.mentelocale.it/torino/argomenti/itinerari/"
    ],
-   "link": "/torino/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/torino/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -438,6 +446,16 @@
  ],
  "rm": [
   {
+   "nome": "Turismo Roma – Roma Live",
+   "comune": "Roma",
+   "metodo": "elenco",
+   "url": "https://www.turismoroma.it/it/romalive",
+   "link": "/it/eventi/[a-z0-9-]+",
+   "max": 40,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
    "nome": "Turismo Roma – visite guidate",
    "comune": "Roma",
    "metodo": "elenco",
@@ -451,14 +469,18 @@
    "solo_visite": false
   },
   {
-   "nome": "Mentelocale Roma – itinerari",
+   "nome": "Mentelocale Roma – agenda (visite anche fra le mostre)",
    "comune": "Roma",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/roma/",
+    "https://www.mentelocale.it/roma/eventi/oggi/",
+    "https://www.mentelocale.it/roma/eventi/weekend/",
+    "https://www.mentelocale.it/roma/mostre/",
     "https://www.mentelocale.it/roma/itinerari/",
     "https://www.mentelocale.it/roma/argomenti/itinerari/"
    ],
-   "link": "/roma/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/roma/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -739,14 +761,18 @@
    "solo_visite": true
   },
   {
-   "nome": "Mentelocale Palermo – itinerari",
+   "nome": "Mentelocale Palermo – agenda (visite anche fra le mostre)",
    "comune": "Palermo",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/palermo/",
+    "https://www.mentelocale.it/palermo/eventi/oggi/",
+    "https://www.mentelocale.it/palermo/eventi/weekend/",
+    "https://www.mentelocale.it/palermo/mostre/",
     "https://www.mentelocale.it/palermo/itinerari/",
     "https://www.mentelocale.it/palermo/argomenti/itinerari/"
    ],
-   "link": "/palermo/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/palermo/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -797,14 +823,18 @@
    "solo_visite": true
   },
   {
-   "nome": "Mentelocale Verona – itinerari",
+   "nome": "Mentelocale Verona – agenda (visite anche fra le mostre)",
    "comune": "Verona",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/verona/",
+    "https://www.mentelocale.it/verona/eventi/oggi/",
+    "https://www.mentelocale.it/verona/eventi/weekend/",
+    "https://www.mentelocale.it/verona/mostre/",
     "https://www.mentelocale.it/verona/itinerari/",
     "https://www.mentelocale.it/verona/argomenti/itinerari/"
    ],
-   "link": "/verona/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/verona/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -862,14 +892,18 @@
  ],
  "mi": [
   {
-   "nome": "Mentelocale Milano – itinerari",
+   "nome": "Mentelocale Milano – agenda (visite anche fra le mostre)",
    "comune": "Milano",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/milano/",
+    "https://www.mentelocale.it/milano/eventi/oggi/",
+    "https://www.mentelocale.it/milano/eventi/weekend/",
+    "https://www.mentelocale.it/milano/mostre/",
     "https://www.mentelocale.it/milano/itinerari/",
     "https://www.mentelocale.it/milano/argomenti/itinerari/"
    ],
-   "link": "/milano/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/milano/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1087,14 +1121,18 @@
  ],
  "ge": [
   {
-   "nome": "Mentelocale Genova – itinerari",
+   "nome": "Mentelocale Genova – agenda (visite anche fra le mostre)",
    "comune": "Genova",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/genova/",
+    "https://www.mentelocale.it/genova/eventi/oggi/",
+    "https://www.mentelocale.it/genova/eventi/weekend/",
+    "https://www.mentelocale.it/genova/mostre/",
     "https://www.mentelocale.it/genova/itinerari/",
     "https://www.mentelocale.it/genova/argomenti/itinerari/"
    ],
-   "link": "/genova/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/genova/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1142,14 +1180,33 @@
  ],
  "na": [
   {
-   "nome": "Mentelocale Napoli – itinerari",
+   "nome": "Napolike – visite guidate a Napoli",
    "comune": "Napoli",
    "metodo": "elenco",
    "url": [
+    "https://www.napolike.it/cultura/visite-guidate-a-napoli",
+    "https://www.napolike.it/eventi",
+    "https://www.napolike.it/weekend-a-napoli",
+    "https://www.napolike.it/calendario-eventi-napoli"
+   ],
+   "link": "^/[a-z0-9]+(-[a-z0-9]+){3,}/?$",
+   "max": 150,
+   "luogo_da_evento": true,
+   "solo_visite": true
+  },
+  {
+   "nome": "Mentelocale Napoli – agenda (visite anche fra le mostre)",
+   "comune": "Napoli",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/napoli/",
+    "https://www.mentelocale.it/napoli/eventi/oggi/",
+    "https://www.mentelocale.it/napoli/eventi/weekend/",
+    "https://www.mentelocale.it/napoli/mostre/",
     "https://www.mentelocale.it/napoli/itinerari/",
     "https://www.mentelocale.it/napoli/argomenti/itinerari/"
    ],
-   "link": "/napoli/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/napoli/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1227,14 +1284,18 @@
  ],
  "fi": [
   {
-   "nome": "Mentelocale Firenze – itinerari",
+   "nome": "Mentelocale Firenze – agenda (visite anche fra le mostre)",
    "comune": "Firenze",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/firenze/",
+    "https://www.mentelocale.it/firenze/eventi/oggi/",
+    "https://www.mentelocale.it/firenze/eventi/weekend/",
+    "https://www.mentelocale.it/firenze/mostre/",
     "https://www.mentelocale.it/firenze/itinerari/",
     "https://www.mentelocale.it/firenze/argomenti/itinerari/"
    ],
-   "link": "/firenze/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/firenze/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1462,14 +1523,18 @@
  ],
  "ve": [
   {
-   "nome": "Mentelocale Venezia – itinerari",
+   "nome": "Mentelocale Venezia – agenda (visite anche fra le mostre)",
    "comune": "Venezia",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/venezia/",
+    "https://www.mentelocale.it/venezia/eventi/oggi/",
+    "https://www.mentelocale.it/venezia/eventi/weekend/",
+    "https://www.mentelocale.it/venezia/mostre/",
     "https://www.mentelocale.it/venezia/itinerari/",
     "https://www.mentelocale.it/venezia/argomenti/itinerari/"
    ],
-   "link": "/venezia/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/venezia/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1637,14 +1702,18 @@
  ],
  "mo": [
   {
-   "nome": "Mentelocale Modena – itinerari",
+   "nome": "Mentelocale Modena – agenda (visite anche fra le mostre)",
    "comune": "Modena",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/modena/",
+    "https://www.mentelocale.it/modena/eventi/oggi/",
+    "https://www.mentelocale.it/modena/eventi/weekend/",
+    "https://www.mentelocale.it/modena/mostre/",
     "https://www.mentelocale.it/modena/itinerari/",
     "https://www.mentelocale.it/modena/argomenti/itinerari/"
    ],
-   "link": "/modena/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/modena/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1702,14 +1771,18 @@
  ],
  "fc": [
   {
-   "nome": "Mentelocale Forlì-Cesena – itinerari",
+   "nome": "Mentelocale Forlì-Cesena – agenda (visite anche fra le mostre)",
    "comune": "Forlì-Cesena",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/forli-cesena/",
+    "https://www.mentelocale.it/forli-cesena/eventi/oggi/",
+    "https://www.mentelocale.it/forli-cesena/eventi/weekend/",
+    "https://www.mentelocale.it/forli-cesena/mostre/",
     "https://www.mentelocale.it/forli-cesena/itinerari/",
     "https://www.mentelocale.it/forli-cesena/argomenti/itinerari/"
    ],
-   "link": "/forli-cesena/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/forli-cesena/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -1727,14 +1800,18 @@
  ],
  "pr": [
   {
-   "nome": "Mentelocale Parma – itinerari",
+   "nome": "Mentelocale Parma – agenda (visite anche fra le mostre)",
    "comune": "Parma",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/parma/",
+    "https://www.mentelocale.it/parma/eventi/oggi/",
+    "https://www.mentelocale.it/parma/eventi/weekend/",
+    "https://www.mentelocale.it/parma/mostre/",
     "https://www.mentelocale.it/parma/itinerari/",
     "https://www.mentelocale.it/parma/argomenti/itinerari/"
    ],
-   "link": "/parma/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/parma/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2062,14 +2139,18 @@
  ],
  "re": [
   {
-   "nome": "Mentelocale Reggio Emilia – itinerari",
+   "nome": "Mentelocale Reggio Emilia – agenda (visite anche fra le mostre)",
    "comune": "Reggio Emilia",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/reggio-emilia/",
+    "https://www.mentelocale.it/reggio-emilia/eventi/oggi/",
+    "https://www.mentelocale.it/reggio-emilia/eventi/weekend/",
+    "https://www.mentelocale.it/reggio-emilia/mostre/",
     "https://www.mentelocale.it/reggio-emilia/itinerari/",
     "https://www.mentelocale.it/reggio-emilia/argomenti/itinerari/"
    ],
-   "link": "/reggio-emilia/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/reggio-emilia/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2077,14 +2158,18 @@
  ],
  "pc": [
   {
-   "nome": "Mentelocale Piacenza – itinerari",
+   "nome": "Mentelocale Piacenza – agenda (visite anche fra le mostre)",
    "comune": "Piacenza",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/piacenza/",
+    "https://www.mentelocale.it/piacenza/eventi/oggi/",
+    "https://www.mentelocale.it/piacenza/eventi/weekend/",
+    "https://www.mentelocale.it/piacenza/mostre/",
     "https://www.mentelocale.it/piacenza/itinerari/",
     "https://www.mentelocale.it/piacenza/argomenti/itinerari/"
    ],
-   "link": "/piacenza/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/piacenza/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2176,14 +2261,18 @@
    "solo_visite": true
   },
   {
-   "nome": "Mentelocale Rimini – itinerari",
+   "nome": "Mentelocale Rimini – agenda (visite anche fra le mostre)",
    "comune": "Rimini",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/rimini/",
+    "https://www.mentelocale.it/rimini/eventi/oggi/",
+    "https://www.mentelocale.it/rimini/eventi/weekend/",
+    "https://www.mentelocale.it/rimini/mostre/",
     "https://www.mentelocale.it/rimini/itinerari/",
     "https://www.mentelocale.it/rimini/argomenti/itinerari/"
    ],
-   "link": "/rimini/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/rimini/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2221,14 +2310,18 @@
  ],
  "ra": [
   {
-   "nome": "Mentelocale Ravenna – itinerari",
+   "nome": "Mentelocale Ravenna – agenda (visite anche fra le mostre)",
    "comune": "Ravenna",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/ravenna/",
+    "https://www.mentelocale.it/ravenna/eventi/oggi/",
+    "https://www.mentelocale.it/ravenna/eventi/weekend/",
+    "https://www.mentelocale.it/ravenna/mostre/",
     "https://www.mentelocale.it/ravenna/itinerari/",
     "https://www.mentelocale.it/ravenna/argomenti/itinerari/"
    ],
-   "link": "/ravenna/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/ravenna/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2296,14 +2389,18 @@
  ],
  "fe": [
   {
-   "nome": "Mentelocale Ferrara – itinerari",
+   "nome": "Mentelocale Ferrara – agenda (visite anche fra le mostre)",
    "comune": "Ferrara",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/ferrara/",
+    "https://www.mentelocale.it/ferrara/eventi/oggi/",
+    "https://www.mentelocale.it/ferrara/eventi/weekend/",
+    "https://www.mentelocale.it/ferrara/mostre/",
     "https://www.mentelocale.it/ferrara/itinerari/",
     "https://www.mentelocale.it/ferrara/argomenti/itinerari/"
    ],
-   "link": "/ferrara/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/ferrara/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2381,14 +2478,18 @@
  ],
  "ba": [
   {
-   "nome": "Mentelocale Bari – itinerari",
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
    "comune": "Bari",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/bari/",
+    "https://www.mentelocale.it/bari/eventi/oggi/",
+    "https://www.mentelocale.it/bari/eventi/weekend/",
+    "https://www.mentelocale.it/bari/mostre/",
     "https://www.mentelocale.it/bari/itinerari/",
     "https://www.mentelocale.it/bari/argomenti/itinerari/"
    ],
-   "link": "/bari/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/bari/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true
@@ -2446,14 +2547,18 @@
  ],
  "le": [
   {
-   "nome": "Mentelocale Lecce – itinerari",
+   "nome": "Mentelocale Lecce – agenda (visite anche fra le mostre)",
    "comune": "Lecce",
    "metodo": "elenco",
    "url": [
+    "https://www.mentelocale.it/lecce/",
+    "https://www.mentelocale.it/lecce/eventi/oggi/",
+    "https://www.mentelocale.it/lecce/eventi/weekend/",
+    "https://www.mentelocale.it/lecce/mostre/",
     "https://www.mentelocale.it/lecce/itinerari/",
     "https://www.mentelocale.it/lecce/argomenti/itinerari/"
    ],
-   "link": "/lecce/\\d+-[a-z0-9-]+\\.htm",
+   "link": "/lecce/\\d+-[a-z0-9-]*(?:visit|tour|passeggiat|itinerar|escursion|percors|trekking|scoperta|sotterrane|cammin)[a-z0-9-]*\\.htm",
    "max": 60,
    "luogo_da_evento": true,
    "solo_visite": true

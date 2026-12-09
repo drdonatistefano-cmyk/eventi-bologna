@@ -10,6 +10,10 @@ on:
         description: "Solo prova: legge le fonti ma non salva"
         type: boolean
         default: false
+      citta:
+        description: "Solo queste città (sigle separate da spazi, es. «rm na»); vuoto = tutte"
+        type: string
+        default: ""
   push:   # i giri di prova partono dal ramo di lavoro quando cambiano le fonti
     branches: ["claude/events-schede-rm-na-ve-le"]
     paths: ["dati/visite_fonti.json", "scripts/visite_siti.py", "scripts/visite_mic.py", ".github/workflows/visite_siti.yml"]
@@ -27,7 +31,10 @@ jobs:
       - name: Visite guidate
         env:
           PROVA: ${{ inputs.prova && '--prova' || '' }}
-        run: python3 scripts/visite_siti.py --tutte $PROVA
+          CITTA: ${{ inputs.citta }}
+        run: |
+          if [ -n "$CITTA" ]; then python3 -u scripts/visite_siti.py $(for c in $CITTA; do echo --citta $c; done) $PROVA
+          else python3 -u scripts/visite_siti.py --tutte $PROVA; fi
       - name: Visite guidate del Ministero della Cultura (tutti i luoghi statali, anche nei comuni piccoli)
         env:
           PROVA: ${{ inputs.prova && '--prova' || '' }}
