@@ -8,7 +8,13 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from playwright.sync_api import sync_playwright
 PORTA = 8797
 srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=R, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-time.sleep(1)
+import urllib.request as _ur   # 9/12/2026 (Cobra): si aspetta che il server risponda, non un secondo fisso (prove_server_pronto)
+for _ in range(100):
+    try:
+        _ur.urlopen(f"http://localhost:{PORTA}/", timeout=2).close()
+        break
+    except Exception:
+        time.sleep(0.1)
 male = []
 MISURE = [("PC", 1440, 900, False), ("PC piccolo", 1280, 720, False), ("iPad orizzontale", 1180, 820, True),
           ("iPad 10,2 orizzontale", 1080, 810, True), ("iPad verticale", 820, 1180, True), ("iPhone", 390, 844, True)]
