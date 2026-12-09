@@ -215,6 +215,12 @@ def main():
         if e.get("biglietti_tipo") not in BIG: e["biglietti_tipo"] = "Info" if e.get("biglietti") else ""
         if not e.get("biglietti"): e["biglietti_tipo"] = ""
         e["descrizione"] = _TX.chiudi(e.get("descrizione"))   # 8/12/2026: mai a metà frase, niente dati grezzi (scripts/testi.py)
+        try:   # 9/12/2026: il testo di un altro teatro (Ale e Franz a Cagliari, Mantova, Trento col Teatro Cavour di Imperia)
+            import locali_sito as _LS
+            if e.get("descrizione") and _LS.testo_di_altro_posto(e["descrizione"], _CK):
+                avvisi.append(f"{rif}: descrizione di un altro posto tolta"); e["descrizione"] = ""
+        except ImportError:
+            pass
         if not e.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
@@ -256,6 +262,13 @@ def main():
     for e in _dc[:30]: print(f"  date da controllare: {e.get('id', 'nuovo')} {e.get('data')} → {e.get('fino')} {e.get('artista')} | {e.get('luogo')}")
     import descrizioni_gemelle as _GM   # 8/12/2026: stesso spettacolo, descrizione buona in un'altra città → si copia
     print(f"Descrizioni copiate dallo stesso spettacolo in altre città: {_GM.applica(unici)}")
+    try:   # 9/12/2026: anche una descrizione copiata da un'altra città non deve parlare di un teatro di un altro comune
+        import locali_sito as _LS
+        for e in unici:
+            if e.get("descrizione") and _LS.testo_di_altro_posto(e["descrizione"], _CK):
+                e["descrizione"] = ""
+    except ImportError:
+        pass
     import descrizioni as _DS   # 29/11/2026: le schede con descrizione generica si vedono a ogni giro
     _gen = _DS.generiche(unici)
     print(f"Descrizioni generiche: {len(_gen)} su {len(unici)}" + (" — DA SCRIVERE prima del «pubblica» (python3 scripts/descrizioni.py)" if _gen else ""))
