@@ -17567,7 +17567,10 @@
 "S2|Via Gioacchino Rossini|1|Novafeltria": "2026-12-09",
 "Via Torino 32, Riccione": "2026-12-09",
 "Via Torino, Riccione": "2026-12-09",
-"S2|Via Torino|32|Riccione": "2026-12-09"
+"S2|Via Torino|32|Riccione": "2026-12-09",
+"Via Giuseppe Petroni 127, Bari": "2026-12-09",
+"Via Giuseppe Petroni, Bari": "2026-12-09",
+"S2|Via Giuseppe Petroni|127|Bari": "2026-12-09"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -35860,6 +35863,55 @@
 "nome": "Piazzetta Giorgio Baglivi",
 "classe": "highway",
 "comune": "Lecce"
+}
+],
+"Viale Torino 32, Riccione": [
+{
+"lat": 43.9921465,
+"lon": 12.6768865,
+"tipo": "house",
+"nome": "32",
+"classe": "place",
+"comune": "Riccione"
+}
+],
+"Via Principe Amedeo 162, Bari": [
+{
+"lat": 41.1218801,
+"lon": 16.8559906,
+"tipo": "residential",
+"nome": "Via Principe Amedeo",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 41.1222943,
+"lon": 16.8627234,
+"tipo": "residential",
+"nome": "Via Principe Amedeo",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 41.1227503,
+"lon": 16.870607,
+"tipo": "residential",
+"nome": "Via Principe Amedeo",
+"classe": "highway",
+"comune": "Bari"
+}
+],
+"Via Giuseppe Petroni 127, Bari": [],
+"Via Giuseppe Petroni, Bari": [],
+"S2|Via Giuseppe Petroni|127|Bari": [],
+"Via Eugenio Montale, Altamura": [
+{
+"lat": 40.8263105,
+"lon": 16.5668353,
+"tipo": "residential",
+"nome": "Via Eugenio Montale",
+"classe": "highway",
+"comune": "Altamura"
 }
 ]
 }
