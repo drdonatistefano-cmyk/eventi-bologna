@@ -421,7 +421,8 @@ json.dump(_m, open(os.path.join(_d, "mostre.json"), "w"))
 _ag = os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py")
 _r1 = _sp2.run([sys.executable, _ag, "mostre.json", "--mostre", "--citta", "fc", "--oggi", "2026-11-28"], cwd=_d, capture_output=True)
 _r2 = _sp2.run([sys.executable, _ag, "mostre.json", "--mostre", "--citta", "fc", "--oggi", "2026-11-28", "--minimo", "3"], cwd=_d, capture_output=True)
-prova("mostre: 3 mostre senza --minimo non si scrivono, con --minimo 3 sì", _r1.returncode == 1 and _r2.returncode == 0)
+# 9/12/2026 (Stefano 19:06: nessun numero minimo): 3 mostre vere si scrivono anche senza --minimo
+prova("mostre: 3 mostre si scrivono (nessun minimo di 5), anche con --minimo 3", _r1.returncode == 0 and _r2.returncode == 0)
 
 # ---------------------------------------------------------------- sport delle province nuove (28/11/2026)
 _r = _sp2.run([sys.executable, "-c", """

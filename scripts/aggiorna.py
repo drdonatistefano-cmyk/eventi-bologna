@@ -148,7 +148,8 @@ def mostre(src, oggi, out):
     if errori:
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:"); [print("  errore:", x) for x in errori]; sys.exit(1)
     # 28/11/2026: --minimo N per le province nuove con poche mostre vere (Forlì-Cesena ne ha 3): si scrive solo a mano, mai nei flussi
-    min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 5
+    # 9/12/2026 (Stefano 19:06: «nessun numero minimo, cerca quelli che ci sono»): basta una mostra valida per scrivere
+    min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 1
     if len(unici) < min_m: print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
     import descrizioni_gemelle as _GMm   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le mostre
     print(f"Mostre completate a mano: {_GMm.applica_sezione(unici, 'Mostre', 'titolo')}")

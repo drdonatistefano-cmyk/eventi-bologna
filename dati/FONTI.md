@@ -848,6 +848,129 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Mentelocale Palermo – itinerari](https://www.mentelocale.it/palermo/argomenti/itinerari/) | portale | visite | domenica e mercoledì |
 | [Ministero della Cultura – eventi](https://cultura.gov.it/eventi/cerca-evento) | portale | visite | domenica e mercoledì |
 
+## Mantova
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale di quartiere Lunetta (Mantova) – incontri](https://www.bibliotecabaratta.it/index.php/it/) | biblioteca | incontri | domenica e mercoledì |
+| [San Carlo (Asola) – eventi dal vivo](https://www.cinemasancarlo.it/eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Parco Museo Virgilio (Borgo Virgilio) – mostre](https://www.parcomuseovirgilio.com/) | museo | mostre | domenica e mercoledì |
+| [Museo Archeologico dell'Alto Mantovano (Cavriana) – mostre](https://www.museocavriana.it/it/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo Palazzo d'Arco (Mantova) – mostre](https://www.museodarcomantova.it/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo Tazio Nuvolari (Mantova) – mostre](https://www.tazionuvolari.it/it/news-attivita.php) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Palazzo Te (Mantova) – mostre](https://www.comune.mantova.it/it) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano di arte sacra Francesco Gonzaga (Mantova) – mostre](https://www.museofrancescogonzaga.it:443/it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Te (Mantova) – mostre](https://www.centropalazzote.it/) | museo | mostre | domenica e mercoledì |
+| [Museo sacrario reggimento "Giovani Fascisti" Africa settentrionale 1940/1943 (Ponti sul Mincio) – mostre](https://piccolacaprera.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Etnografico dei Mestieri del Fiume (Rodigo) – mostre](https://museorivaltasulmincio.it/portfolio-items/conferenzastampa/) | museo | mostre | domenica e mercoledì |
+| [Teatro Sociale (Mantova) – programma](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | teatro | spettacoli | domenica e mercoledì |
+
+## Padova
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Cinema Teatro Bellini (Montagnana) – eventi dal vivo](https://www.bellinicinemateatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Biblioteca Comunale (Bovolenta) – incontri](https://www.comune.bovolenta.pd.it/it/vivere/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Comunale (Conselve) – incontri](https://biblioteca.conselve.pd.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca didattica (Galzignano Terme) – incontri](https://www.parcocollieuganei.com/news.php) | biblioteca | incontri | domenica e mercoledì |
+| [Cinema Marconi (Piove di Sacco) – eventi dal vivo](https://www.cinemamarconi.com) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Fiera di Padova (Padova) – programma](https://padovahall.com/calendario-eventi/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo Internazionale della Maschera "Amleto e Donato Sartori" (Abano Terme) – mostre](https://www.sartorimaskmuseum.it/mostra-delle-maschere-ecologiche/) | museo | mostre | domenica e mercoledì |
+| [Museo del fiume Bacchiglione (Cervarese Santa Croce) – mostre](https://www.comune.cervarese.pd.it/Eventi) | museo | mostre | domenica e mercoledì |
+| [Museo del Pre Cinema (Padova) – mostre](https://www.minicizotti.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo di Scienze Archeologiche e d'Arte (Padova) – mostre](https://archeologia.musei.unipd.it/) | museo | mostre | domenica e mercoledì |
+| [Museo di arte medioevale e moderna agli Eremitani (Padova) – mostre](https://padovamusei.it/it) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano di Padova (Padova) – mostre](https://www.museodiocesanopadova.it/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [museo del Risorgimento e dell'età contemporanea (Padova) – mostre](https://m.padovacultura.padovanet.it/it/musei/museo-del-risorgimento) | museo | mostre | domenica e mercoledì |
+| [Esapolis (Selvazzano Dentro) – mostre](https://www.esapolis.eu/eventi/) | museo | mostre | domenica e mercoledì |
+| [Teatro Carlo Goldoni (Bagnoli di Sopra) – programma](https://www.feboteatro.it) | teatro | spettacoli | domenica e mercoledì |
+| [Centro Culturale Altinate/San Gaetano (Padova) – programma](https://carichisospesi.com/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Hall Padova (Padova) – programma](https://www.hallpadova.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Istituto di Cultura Italo Tedesco (Padova) – programma](https://www.icit.it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Giuseppe Verdi (Padova) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Filarmonico Comunale (Piove di Sacco) – programma](https://www.teatrofilarmonico.it/rassegna-prosa) | teatro | spettacoli | domenica e mercoledì |
+
+## Cagliari
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca del Distretto biomedico-scientifico - Sezione Beniamino Orrù (Monserrato) – incontri](https://www.sardegnabiblioteche.it/agenda/notizie/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Comunale di Settimo San Pietro (Settimo San Pietro) – incontri](https://www.muasinnai.com/events/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo del Duomo di Cagliari (Cagliari) – mostre](https://sistemamuseale.museicivicicagliari.it/palazzo-di-citta/) | museo | mostre | domenica e mercoledì |
+| [Saline Conti Vecchi (Elmas) – mostre](https://fondoambiente.it/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai) | museo | mostre | domenica e mercoledì |
+| [Museo del Cavallino della Giara (Nuragus) – mostre](https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/) | museo | mostre | domenica e mercoledì |
+| [Paleo Archeo Centro di Genoni (Nuragus) – mostre](https://parcgenoni.com/) | museo | mostre | domenica e mercoledì |
+| [Teatro delle Saline () – programma](https://www.teatrodellesaline.it/stagione-del-teatro-contemporaneo-2/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Lirico di Cagliari (Cagliari) – programma](https://www.liricocagliari.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Massimo (Cagliari) – programma](https://teatromassimocagliari.it/programma/) | teatro | spettacoli | domenica e mercoledì |
+
+## Bolzano
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [CineplexX Bozen (Bolzano) – eventi dal vivo](https://www.cineplexx.bz.it) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Bibliothek im Ballhaus (Egna) – incontri](https://www.comune.egna.bz.it/it/Vivere_il_comune/Eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Don Bosco (Laives) – incontri](https://www.bibliolaives.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Municipal Museum - Stadtmuseum (Bolzano) – mostre](https://www.bolzano.net/it/museo-civico.html) | museo | mostre | domenica e mercoledì |
+| [Museion (Bolzano) – mostre](https://www.museion.it/it/mostre/12731-comese) | museo | mostre | domenica e mercoledì |
+| [Verband der Künstler der autonomen Provinz Bozen (Bolzano) – mostre](https://foto-forum.it/category/now/esposizione/) | museo | mostre | domenica e mercoledì |
+| [Heimat Museeum Steinegg - Museo di Collepietra (Cornedo all'Isarco) – mostre](https://eggental.com/it/info/mostra-allaperto-al-pstosser-bhl_2211) | museo | mostre | domenica e mercoledì |
+| [Frauenmuseum - Museum delle Donne (Merano) – mostre](https://www.museia.it/it/) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Merano (Merano) – mostre](https://www.palaismamming.it/) | museo | mostre | domenica e mercoledì |
+| [Rohrerhaus (Sarentino) – mostre](https://www.rohrerhaus.it/it/eventi/avvento-alpino-2025) | museo | mostre | domenica e mercoledì |
+| [Gampen Bunker - Bunker di Passo Palade (Senale-San Felice) – mostre](https://www.merano-suedtirol.it/it/alta-val-di-non/natura-cultura/luoghi-d-interesse/bunker-del-passo-palade/mostra-di-minerali.html) | museo | mostre | domenica e mercoledì |
+| [abbazia di Novacella (Varna) – mostre](https://www.kloster-neustift.it/it/museo/esposizioni-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Mineralien Museum - Museo Mineralogico (Velturno) – mostre](https://www.mineralienmuseum-teis.it/it/mostra-speciale.html) | museo | mostre | domenica e mercoledì |
+| [Teatro Cristallo (Bolzano) – programma](https://teatrocristallo.it/spettacoli) | teatro | spettacoli | domenica e mercoledì |
+| [Gruppe Dekadenz (Bressanone) – programma](https://www.dekadenz.it/de/aktuelle-spielzeit.html) | teatro | spettacoli | domenica e mercoledì |
+| [Grüner Saal - Sala Verde (Dobbiaco) – programma](https://www.kulturzentrum-toblach.eu/de/kulturprogramm/veranstaltungen-957.html) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro delle Muse (Laives) – programma](https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html) | teatro | spettacoli | domenica e mercoledì |
+| [Altstadttheater (Merano) – programma](https://www.tida.it/it/programma) | teatro | spettacoli | domenica e mercoledì |
+| [Kulturhaus Karl Schönherr - Casa Culturale (Silandro) – programma](https://www.schlanders.it/kulturhaus) | teatro | spettacoli | domenica e mercoledì |
+
+## Trento
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca della Fondazione - Museo Storico del Trentino (Trento) – incontri](https://bibcom.trento.it/Orari-e-sedi/Sedi-periferiche/Argentario) | biblioteca | incontri | domenica e mercoledì |
+| [PalaLevico (Levico Terme) – programma](https://www.palalevico.com/eventi-valsugana-trentino-2025.htm) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Casa della Musica (Madruzzo) – programma](https://www.comune.madruzzo.tn.it/Novita/Avvisi/Attivita-di-brillamento-delle-volate-presso-cava-di-Ponte-Oliveti5) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Castel Caldes (Caldes) – mostre](https://www.buonconsiglio.it/castel-caldes/) | museo | mostre | domenica e mercoledì |
+| [Museo storico e pinacoteca della Magnifica Comunità Cavalese (Cavalese) – mostre](https://palazzomagnifica.eu/) | museo | mostre | domenica e mercoledì |
+| [Palazzo Assessorile (Cles) – mostre](https://www.comune.cles.tn.it/Novita/Comunicati/Spettacoli-mostre-concerti-laboratori-un-Natale-ricco-di-appuntamenti-a-Cles) | museo | mostre | domenica e mercoledì |
+| [Accesso Parco Archeo Natura (Palafitte di Fiavé) (Fiavé) – mostre](https://www.cultura.trentino.it/Luoghi/Tutti-i-luoghi-della-cultura/Aree-archeologiche/Parco-Archeo-Natura-di-Fiave) | museo | mostre | domenica e mercoledì |
+| [La Gran Vera: museo prima guerra mondiale (Moena) – mostre](https://www.granvera.it/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo del Tesino terra di viaggiatori (Ospedaletto) – mostre](https://ecomuseodeltesino.it/news-ed-eventi-dal-tesino/giornata-degli-ecomusei-2026/) | museo | mostre | domenica e mercoledì |
+| [Museo Casa De Gasperi (Pieve Tesino) – mostre](https://www.museopervia.it/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Reptiland - Galleria di Scienze Naturali e Centro Erpetologico (Riva del Garda) – mostre](https://www.museoaltogarda.it/it/mostre/temporanee/exhibits/exhibit/i_giorni_di_santa_lucia_il_terremoto_e_le_trasformazioni_di_riva_del_garda) | museo | mostre | domenica e mercoledì |
+| [Museo Storico Italiano della Guerra (Rovereto) – mostre](https://www.mart.tn.it/mostre-eventi) | museo | mostre | domenica e mercoledì |
+| [Museo civico di Rovereto (Rovereto) – mostre](https://www.fondazionemcr.it/mostra-paolo-orsi) | museo | mostre | domenica e mercoledì |
+| [Centro glaciologico Julius Pajer (Spiazzo) – mostre](https://www.sat.tn.it/biblioteca-della-montagna/progetti-copy/) | museo | mostre | domenica e mercoledì |
+| [Gallerie di Piedicastello (Trento) – mostre](https://museostorico.it/exhibition/fuoriclasse-mostre-diffuse_/) | museo | mostre | domenica e mercoledì |
+| [Palazzo delle Albere (Trento) – mostre](https://www.muse.it/) | museo | mostre | domenica e mercoledì |
+| [Vigilianum - Polo Culturale Diocesano (Trento) – mostre](https://www.museodiocesanotridentino.it/) | museo | mostre | domenica e mercoledì |
+| [Ideadanza (Cles) – programma](https://ideadanza.org/) | locale | concerti | domenica e mercoledì |
+| [Centro culturale di Locca (Ledro) – programma](https://www.comune.ledro.tn.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro comunale Riccardo Zandonai (Rovereto) – programma](https://www.teatro-zandonai.it/Programmazione) | teatro | spettacoli | domenica e mercoledì |
+| [Spazio PierA (Trento) – programma](https://spaziopiera.com/home/mostre/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Benvenuto Cuminetti (Trento) – programma](https://www.centrosantachiara.it/spettacoli/calendariospettacoli) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro di Meano (Trento) – programma](https://www.teatrodimeano.it/events/month/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Teatro Concordia (Volano) – programma](https://www.cinemavolano.com/) | teatro | spettacoli | domenica e mercoledì |
+
+## Trieste
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Mediateca La Cappella Underground (Trieste) – incontri](https://www.lacappellaunderground.org/) | biblioteca | incontri | domenica e mercoledì |
+| [Civico Museo d'Antichità J. J. Winckelmann (Trieste) – mostre](https://museoantichitawinckelmann.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Petrarchesco Piccolomineo (Trieste) – mostre](https://museopetrarchesco.it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [Ribiški muzej tržaškega primorja / Museo della Pesca del Litorale Triestino (Trieste) – mostre](https://museodelmaretrieste.it/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Hangar teatri (Trieste) – programma](https://www.hangarteatri.com/eventi/mese/) | teatro | spettacoli | domenica e mercoledì |
+| [Stazione Ernesto Nathan Rogers (Trieste) – programma](https://www.stazionerogers.org/attivita/archivio-eventi.html) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Lirico Giuseppe Verdi (Trieste) – programma](https://www.teatroverdi-trieste.com/it/calendario-spettacoli/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Miela Bonawentura (Trieste) – programma](https://www.miela.it/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Rojan (Trieste) – programma](https://www.parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -1580,3 +1703,96 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
 - **Riviera di Rimini – eventi (Comune di Rimini)**: visite guidate, lette da scripts/visite_siti.py (dati/visite_fonti.json)
+- **Biblioteca Comunale di quartiere Lunetta (Mantova) – incontri**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **San Carlo (Asola) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Parco Museo Virgilio (Borgo Virgilio) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo Archeologico dell'Alto Mantovano (Cavriana) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo Palazzo d'Arco (Mantova) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Museo Tazio Nuvolari (Mantova) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo civico di Palazzo Te (Mantova) – mostre**: dal censimento dei luoghi del 2026-12-09 (23 date nei prossimi sei mesi)
+- **Museo diocesano di arte sacra Francesco Gonzaga (Mantova) – mostre**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
+- **Palazzo Te (Mantova) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Museo sacrario reggimento "Giovani Fascisti" Africa settentrionale 1940/1943 (Ponti sul Mincio) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Museo Etnografico dei Mestieri del Fiume (Rodigo) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Teatro Sociale (Mantova) – programma**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Cinema Teatro Bellini (Montagnana) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Bovolenta) – incontri**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Conselve) – incontri**: dal censimento dei luoghi del 2026-12-09 (25 date nei prossimi sei mesi)
+- **Biblioteca didattica (Galzignano Terme) – incontri**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Cinema Marconi (Piove di Sacco) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (50 date nei prossimi sei mesi)
+- **Fiera di Padova (Padova) – programma**: dal censimento dei luoghi del 2026-12-09 (22 date nei prossimi sei mesi)
+- **Museo Internazionale della Maschera "Amleto e Donato Sartori" (Abano Terme) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo del fiume Bacchiglione (Cervarese Santa Croce) – mostre**: dal censimento dei luoghi del 2026-12-09 (8 date nei prossimi sei mesi)
+- **Museo del Pre Cinema (Padova) – mostre**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
+- **Museo di Scienze Archeologiche e d'Arte (Padova) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Museo di arte medioevale e moderna agli Eremitani (Padova) – mostre**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Museo diocesano di Padova (Padova) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **museo del Risorgimento e dell'età contemporanea (Padova) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Esapolis (Selvazzano Dentro) – mostre**: dal censimento dei luoghi del 2026-12-09 (54 date nei prossimi sei mesi)
+- **Teatro Carlo Goldoni (Bagnoli di Sopra) – programma**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Centro Culturale Altinate/San Gaetano (Padova) – programma**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Hall Padova (Padova) – programma**: dal censimento dei luoghi del 2026-12-09 (26 date nei prossimi sei mesi)
+- **Istituto di Cultura Italo Tedesco (Padova) – programma**: dal censimento dei luoghi del 2026-12-09 (10 date nei prossimi sei mesi)
+- **Teatro Giuseppe Verdi (Padova) – programma**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Teatro Filarmonico Comunale (Piove di Sacco) – programma**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Biblioteca del Distretto biomedico-scientifico - Sezione Beniamino Orrù (Monserrato) – incontri**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Biblioteca Comunale di Settimo San Pietro (Settimo San Pietro) – incontri**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Museo del Duomo di Cagliari (Cagliari) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Saline Conti Vecchi (Elmas) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo del Cavallino della Giara (Nuragus) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Paleo Archeo Centro di Genoni (Nuragus) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro delle Saline () – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro Lirico di Cagliari (Cagliari) – programma**: dal censimento dei luoghi del 2026-12-09 (11 date nei prossimi sei mesi)
+- **Teatro Massimo (Cagliari) – programma**: dal censimento dei luoghi del 2026-12-09 (15 date nei prossimi sei mesi)
+- **CineplexX Bozen (Bolzano) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Bibliothek im Ballhaus (Egna) – incontri**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Don Bosco (Laives) – incontri**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Municipal Museum - Stadtmuseum (Bolzano) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Museion (Bolzano) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Verband der Künstler der autonomen Provinz Bozen (Bolzano) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Heimat Museeum Steinegg - Museo di Collepietra (Cornedo all'Isarco) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Frauenmuseum - Museum delle Donne (Merano) – mostre**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Museo civico di Merano (Merano) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Rohrerhaus (Sarentino) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Gampen Bunker - Bunker di Passo Palade (Senale-San Felice) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **abbazia di Novacella (Varna) – mostre**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
+- **Mineralien Museum - Museo Mineralogico (Velturno) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro Cristallo (Bolzano) – programma**: dal censimento dei luoghi del 2026-12-09 (46 date nei prossimi sei mesi)
+- **Gruppe Dekadenz (Bressanone) – programma**: dal censimento dei luoghi del 2026-12-09 (30 date nei prossimi sei mesi)
+- **Grüner Saal - Sala Verde (Dobbiaco) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro delle Muse (Laives) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Altstadttheater (Merano) – programma**: dal censimento dei luoghi del 2026-12-09 (22 date nei prossimi sei mesi)
+- **Kulturhaus Karl Schönherr - Casa Culturale (Silandro) – programma**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Biblioteca della Fondazione - Museo Storico del Trentino (Trento) – incontri**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **PalaLevico (Levico Terme) – programma**: dal censimento dei luoghi del 2026-12-09 (6 date nei prossimi sei mesi)
+- **Casa della Musica (Madruzzo) – programma**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Castel Caldes (Caldes) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Museo storico e pinacoteca della Magnifica Comunità Cavalese (Cavalese) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Palazzo Assessorile (Cles) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Accesso Parco Archeo Natura (Palafitte di Fiavé) (Fiavé) – mostre**: dal censimento dei luoghi del 2026-12-09 (8 date nei prossimi sei mesi)
+- **La Gran Vera: museo prima guerra mondiale (Moena) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Ecomuseo del Tesino terra di viaggiatori (Ospedaletto) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Museo Casa De Gasperi (Pieve Tesino) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Reptiland - Galleria di Scienze Naturali e Centro Erpetologico (Riva del Garda) – mostre**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Museo Storico Italiano della Guerra (Rovereto) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Museo civico di Rovereto (Rovereto) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Centro glaciologico Julius Pajer (Spiazzo) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Gallerie di Piedicastello (Trento) – mostre**: dal censimento dei luoghi del 2026-12-09 (8 date nei prossimi sei mesi)
+- **Palazzo delle Albere (Trento) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Vigilianum - Polo Culturale Diocesano (Trento) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Ideadanza (Cles) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Centro culturale di Locca (Ledro) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro comunale Riccardo Zandonai (Rovereto) – programma**: dal censimento dei luoghi del 2026-12-09 (21 date nei prossimi sei mesi)
+- **Spazio PierA (Trento) – programma**: dal censimento dei luoghi del 2026-12-09 (19 date nei prossimi sei mesi)
+- **Teatro Benvenuto Cuminetti (Trento) – programma**: dal censimento dei luoghi del 2026-12-09 (14 date nei prossimi sei mesi)
+- **Teatro di Meano (Trento) – programma**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Cinema Teatro Concordia (Volano) – programma**: dal censimento dei luoghi del 2026-12-09 (5 date nei prossimi sei mesi)
+- **Mediateca La Cappella Underground (Trieste) – incontri**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Civico Museo d'Antichità J. J. Winckelmann (Trieste) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Museo Petrarchesco Piccolomineo (Trieste) – mostre**: dal censimento dei luoghi del 2026-12-09 (2 date nei prossimi sei mesi)
+- **Ribiški muzej tržaškega primorja / Museo della Pesca del Litorale Triestino (Trieste) – mostre**: dal censimento dei luoghi del 2026-12-09 (4 date nei prossimi sei mesi)
+- **Hangar teatri (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (7 date nei prossimi sei mesi)
+- **Stazione Ernesto Nathan Rogers (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
+- **Teatro Lirico Giuseppe Verdi (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (16 date nei prossimi sei mesi)
+- **Teatro Miela Bonawentura (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (26 date nei prossimi sei mesi)
+- **Teatro Rojan (Trieste) – programma**: dal censimento dei luoghi del 2026-12-09 (22 date nei prossimi sei mesi)
