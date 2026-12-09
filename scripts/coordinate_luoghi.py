@@ -477,6 +477,23 @@ def overpass_nome(luogo, comune, prov):
     return None
 
 
+# 9/12/2026 20:46 (Stefano: «colloca tutto sulla mappa»): un'altra strada ancora, Overture Maps (elenco aperto e gratuito
+# dei luoghi, diverso da OpenStreetMap). I candidati li scarica scripts/overture_luoghi.py in dati/overture_<sigla>.json.
+_OVT = {}
+
+
+def overture(luogo, comune, prov, sigla):
+    if sigla not in _OVT:
+        p = os.path.join(DATI, f"overture_{sigla}.json")
+        _OVT[sigla] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    buoni = [x for x in _OVT[sigla] if simile(luogo, x["nome"]) >= 1
+             and (stesso_comune(x["comune"], comune) if x.get("comune") else True)
+             and dentro((x["lat"], x["lon"]), comune, prov)]
+    if buoni and all(abs(a["lat"] - buoni[0]["lat"]) + abs(a["lon"] - buoni[0]["lon"]) < 0.004 for a in buoni):
+        return [buoni[0]["lat"], buoni[0]["lon"], "luogo"]
+    return None
+
+
 def main():
     manuali_p = os.path.join(DATI, "coordinate_manuali.json")
     manuali = json.load(open(manuali_p, encoding="utf-8")) if os.path.exists(manuali_p) else {}
@@ -569,6 +586,8 @@ def main():
                 p = wikidata(luogo, comune, prov)            # 9/12/2026: altra strada, Wikidata
             if p is None:
                 p = overpass_nome(luogo, comune, prov)       # 9/12/2026: altra strada, il nome dentro il comune
+            if p is None:
+                p = overture(luogo, comune, prov, k)         # 9/12/2026: altra strada, Overture Maps
             if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo":
                 p = vecchio[chiave]                          # il punto preciso trovato in un giro di prima
             if p is None:

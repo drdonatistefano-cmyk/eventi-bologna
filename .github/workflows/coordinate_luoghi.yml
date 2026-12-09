@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['main', 'claude/**']   # indirizzi nuovi → coordinate ricalcolate da sole, anche sui rami di prova
-    paths: ['dati/indirizzi_manuali.json', 'scripts/coordinate_luoghi.py']
+    paths: ['dati/indirizzi_manuali.json', 'dati/coordinate_manuali.json', 'scripts/coordinate_luoghi.py', 'scripts/overture_luoghi.py']
 permissions:
   contents: write
 concurrency: { group: coordinate, cancel-in-progress: false }
@@ -20,13 +20,20 @@ jobs:
       - uses: actions/checkout@v4
       # 9/12/2026 (Stefano: mappe vuote a Roma): tempo massimo 115 minuti per le domande in rete, e salvataggio ogni 8 minuti
       # mentre il programma gira (scrive dopo ogni città, prima quelle senza punti): una città finita va online subito
+      # 9/12/2026 20:46 (Stefano: «colloca tutto sulla mappa»): candidati da Overture Maps per i luoghi senza punto preciso
+      - name: Luoghi da Overture Maps
+        continue-on-error: true
+        timeout-minutes: 40
+        run: |
+          pip install -q overturemaps
+          python3 -u scripts/overture_luoghi.py
       - name: Calcola e salva a pezzi
         env: { COORD_MINUTI: 115 }
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           salva() {
-            git add dati/coordinate_*.json dati/osm_luoghi_*.json mappa.js */mappa.js 2>/dev/null || true
+            git add dati/coordinate_*.json dati/osm_luoghi_*.json dati/overture_*.json mappa.js */mappa.js 2>/dev/null || true
             git diff --cached --quiet && { echo "nessuna modifica"; return 0; }
             git commit -q -m "Coordinate dei luoghi per la mappa: $(date +%d/%m/%Y) $1"
             for i in 1 2 3 4 5; do git pull -q --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && return 0; sleep 7; done
