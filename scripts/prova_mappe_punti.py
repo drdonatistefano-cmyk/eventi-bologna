@@ -2,7 +2,7 @@
 fai una verifica puntuale di tutti i link delle mappe»). Per ogni provincia e ogni sezione conta le schede il cui bottone
 «Mappa» trova il punto in dati/coordinate_luoghi.json con le stesse regole della pagina (puntoDi in scorri/index.html:
 «luogo|comune», «luogo|capoluogo», poi lo stesso nome senza «Cinema» e senza il numero della sala nello stesso comune).
-Fallisce se in una provincia accesa meno del 97% delle schede ha il punto; con --elenco scrive i luoghi senza punto.
+Fallisce se in una provincia accesa (dati/citta_attive.json) meno del 97% delle schede ha il punto; con --elenco scrive i luoghi senza punto.
 Controlla anche che il programma delle coordinate abbia il tempo massimo e scriva dopo ogni città (il giro dell'8/12 era
 stato fermato da GitHub prima di scrivere e otto province erano rimaste senza punti)."""
 import json, os, re, sys, unicodedata
@@ -61,11 +61,11 @@ def main():
         D.append("il programma delle coordinate non ha il tempo massimo")
     if "si scrive dopo ogni città" not in s:
         D.append("il programma delle coordinate scrive solo alla fine")
-    spente = set(getattr(C, "SPENTE", ()) or ())
+    accese = {C.TUTTE[k][0] for k in C.attive(R) if k in C.TUTTE}
     for capo, sez in sorted(conta().items()):
         n = sum(v[0] for v in sez.values())
         m = sum(v[1] for v in sez.values())
-        if n and (n - m) / n < SOGLIA and capo not in spente:
+        if n and (n - m) / n < SOGLIA and capo in accese:
             D.append(f"{capo}: {m} schede su {n} senza punto sulla mappa (" +
                      ", ".join(f"{k} {v[1]}" for k, v in sorted(sez.items()) if v[1]) + ")")
         if "--elenco" in sys.argv:
