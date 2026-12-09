@@ -787,8 +787,14 @@ PROVE = {
                "schede": ".risultato", "cerca": "duomo", "riempi": "duomo"},
     # 9/12/2026: la guida classica non c'è più; la guida nuova cerca nella vista Cerca (#cerca=…), i risultati sono .risultato
     "dinners": {"url": B["dinners"] + "#cerca=osteria", "pronto": "document.querySelectorAll('#ris .risultato').length>1", "schede": "#ris .risultato", "cerca": "osteria", "riempi": "osteria"},
-    "events": {"url": B["events"], "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
-    "events-milano": {"url": B["events"] + "milano/", "pronto": "document.querySelectorAll('#list article.card').length>3", "schede": "#list article.card", "cerca": "teatro"},
+    # 9/12/2026 (coordinamento): anche Events è Scorri (pagine_scorri.py), senza #list article.card: con la condizione vecchia
+    # la prova aspettava 60 s e cadeva anche col sito sano. Elenco #vista .voce; si cerca nella vista Cerca (#q, .risultato).
+    "events": {"url": B["events"], "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
+               "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+               "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
+    "events-milano": {"url": B["events"] + "milano/", "pronto": "!!document.querySelector('#vista .voce, #vista .risultato, #q')",
+                      "prima": "document.querySelector('nav.basso button[data-v=\"cerca\"]').click()",
+                      "schede": ".risultato", "cerca": "teatro", "riempi": "teatro"},
 }
 
 
@@ -890,8 +896,8 @@ def vista_funzioni():
         def modulo():
             pg.goto(SERVIZI + "/correggi/?comune=modena-mo", timeout=60000)
             pg.wait_for_timeout(4000)
-            n = pg.locator("select option").count()
-            v.se(n > 5, "Modulo delle correzioni: elenca i luoghi del comune", f"{n} voci nell'elenco")
+            n = pg.locator("#sl option").count()   # 9/12/2026: solo l'elenco dei luoghi (prima contava anche «Chi siete?»)
+            v.se(n > 5, "Modulo delle correzioni: elenca i luoghi del comune", f"{n} voci nell'elenco" + ("" if n > 5 else cosa_vede(pg)))
 
         prova("Events: link «?cerca=»", cerca_link)
         prova("Places: inglese", inglese)
