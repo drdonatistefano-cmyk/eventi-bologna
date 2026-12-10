@@ -17871,7 +17871,25 @@
 "Teatro Astra, Sassari": "2026-12-10",
 "Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
 "P|Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
-"Moderno Cityplex, Sassari": "2026-12-10"
+"Moderno Cityplex, Sassari": "2026-12-10",
+"Auditorium R. Gervasio, Matera": "2026-12-10",
+"CineTeatro Comunale \"G. Guerrieri\", Matera": "2026-12-10",
+"Da definire Matera, Matera": "2026-12-10",
+"Complesso de \"Le Monacelle\", Matera": "2026-12-10",
+"Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"P|Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"Auditorium Accettura, Accettura": "2026-12-10",
+"Cineteatro Andrisani, Montescaglioso": "2026-12-10",
+"Rinascente, Pisticci": "2026-12-10",
+"P|Rinascente, Pisticci": "2026-12-10",
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": "2026-12-10",
+"Teatro Fumagalli, Cantù": "2026-12-10",
+"Como Fun, Erba": "2026-12-10",
+"Distretto Lago di Como, Como": "2026-12-10",
+"Cinelario, Menaggio": "2026-12-10",
+"P|Cinelario, Menaggio": "2026-12-10",
+"Teatro Comunale di Sori, Sori": "2026-12-10",
+"Chiesa di San Massimo Rapallo, Rapallo": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -52262,5 +52280,630 @@
 "comune": "Tàttari/Sassari"
 }
 ],
-"W|Moderno Cityplex|Sassari": []
+"W|Moderno Cityplex|Sassari": [],
+"Auditorium R. Gervasio, Matera": [],
+"P|Auditorium R. Gervasio, Matera": [
+{
+"lat": 40.6653245,
+"lon": 16.6096256,
+"tipo": "music_venue",
+"nome": "Auditorium del Conservatorio",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 43.4016603,
+"lon": 13.5511756,
+"tipo": "yes",
+"nome": "Auditorium l'Infinito",
+"classe": "building",
+"comune": "Recanati",
+"fonte": "photon"
+}
+],
+"W|Auditorium R. Gervasio|Matera": [],
+"Matera, provincia di Matera": [
+{
+"lat": 40.667029,
+"lon": 16.6063265,
+"tipo": "administrative",
+"nome": "Matera",
+"classe": "boundary",
+"comune": "Matera"
+}
+],
+"CineTeatro Comunale \"G. Guerrieri\", Matera": [],
+"P|CineTeatro Comunale \"G. Guerrieri\", Matera": [
+{
+"lat": 40.6669575,
+"lon": 16.6059013,
+"tipo": "cinema",
+"nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"Castello del Malconsiglio, Miglionico": [
+{
+"lat": 40.5677023,
+"lon": 16.4995927,
+"tipo": "castle",
+"nome": "Castello del Malconsiglio",
+"classe": "historic",
+"comune": "Miglionico"
+}
+],
+"Miglionico, provincia di Matera": [
+{
+"lat": 40.5693922,
+"lon": 16.5009658,
+"tipo": "administrative",
+"nome": "Miglionico",
+"classe": "boundary",
+"comune": "Miglionico"
+}
+],
+"Da definire Matera, Matera": [],
+"P|Da definire Matera, Matera": [
+{
+"lat": 40.6675891,
+"lon": 16.5931471,
+"tipo": "unclassified",
+"nome": "Viale San Giovanni da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.6760334,
+"lon": 16.597283,
+"tipo": "unclassified",
+"nome": "Via Alano da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.653984,
+"lon": 16.5633375,
+"tipo": "station",
+"nome": "Matera La Martella",
+"classe": "railway",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"W|Da definire Matera|Matera": [],
+"P|Complesso de \"Le Monacelle\", Matera": [
+{
+"lat": 45.4081269,
+"lon": 11.8867183,
+"tipo": "university",
+"nome": "Complesso Paolotti - Dipartimento di Metodi e Modelli Matematici per le Scienze Applicate",
+"classe": "amenity",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"Complesso de \"Le Monacelle\", Matera": [],
+"W|Complesso de \"Le Monacelle\"|Matera": [],
+"Casa Cava, Matera": [
+{
+"lat": 40.6685145,
+"lon": 16.6092471,
+"tipo": "attraction",
+"nome": "Casa Cava",
+"classe": "tourism",
+"comune": "Matera"
+}
+],
+"Auditorium Convento R Gervasio, Matera": [],
+"P|Auditorium Convento R Gervasio, Matera": [],
+"W|Auditorium Convento R Gervasio|Matera": [],
+"Cinema Comunale, Matera": [
+{
+"lat": 40.6669575,
+"lon": 16.6059013,
+"tipo": "cinema",
+"nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
+"classe": "amenity",
+"comune": "Matera"
+}
+],
+"W|Cinema Comunale|Matera": [
+[
+45.523511,
+9.329449
+]
+],
+"Auditorium Accettura, Accettura": [],
+"P|Auditorium Accettura, Accettura": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura",
+"fonte": "photon"
+},
+{
+"lat": 40.4973847,
+"lon": 16.160854,
+"tipo": "secondary",
+"nome": "Strada Provinciale Accettura-Gallipoli",
+"classe": "highway",
+"comune": "Accettura",
+"fonte": "photon"
+}
+],
+"Via Matteo Miraglia, 5 - Accettura (Matera)": [
+{
+"lat": 40.4926653,
+"lon": 16.1576543,
+"tipo": "residential",
+"nome": "Via Matteo Miraglia",
+"classe": "highway",
+"comune": "Accettura"
+}
+],
+"Accettura, provincia di Matera": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "Accettura"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura"
+}
+],
+"CineTeatro Comunale \"Gerardo Guerrieri\", Matera": [
+{
+"lat": 40.6669575,
+"lon": 16.6059013,
+"tipo": "cinema",
+"nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
+"classe": "amenity",
+"comune": "Matera"
+}
+],
+"Il Piccolo, Matera": [
+{
+"lat": 40.6669541,
+"lon": 16.6026635,
+"tipo": "bakery",
+"nome": "Il Piccolo Forno",
+"classe": "shop",
+"comune": "Matera"
+}
+],
+"Via XX Settembre, 14 - Matera": [
+{
+"lat": 40.667919,
+"lon": 16.6062209,
+"tipo": "house",
+"nome": "14",
+"classe": "place",
+"comune": "Matera"
+}
+],
+"Red Carpet, Matera": [
+{
+"lat": 40.6878626,
+"lon": 16.5465131,
+"tipo": "commercial",
+"nome": "RED CARPET MATERA",
+"classe": "building",
+"comune": "Matera"
+}
+],
+"Cineteatro Andrisani, Montescaglioso": [],
+"P|Cineteatro Andrisani, Montescaglioso": [
+{
+"lat": 40.5546053,
+"lon": 16.6648318,
+"tipo": "quarter",
+"nome": "Borgo Andrisani",
+"classe": "place",
+"comune": "Montescaglioso",
+"fonte": "photon"
+},
+{
+"lat": 40.5542649,
+"lon": 16.6651625,
+"tipo": "residential",
+"nome": "Via Nicola Andrisani",
+"classe": "highway",
+"comune": "Montescaglioso",
+"fonte": "photon"
+}
+],
+"Via Bellini, 6 - Montescaglioso (Matera)": [
+{
+"lat": 40.5538928,
+"lon": 16.6642656,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Montescaglioso"
+}
+],
+"Montescaglioso, provincia di Matera": [
+{
+"lat": 40.552221,
+"lon": 16.666887,
+"tipo": "administrative",
+"nome": "Montescaglioso",
+"classe": "boundary",
+"comune": "Montescaglioso"
+}
+],
+"Rinascente, Pisticci": [],
+"P|Rinascente, Pisticci": [],
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": [],
+"P|Piazza Elettra Frazione Marconia - Pisticci (Matera)": [
+{
+"lat": 40.3627966,
+"lon": 16.6876872,
+"tipo": "pedestrian",
+"nome": "Piazza Elettra",
+"classe": "highway",
+"comune": "Pisticci",
+"fonte": "photon"
+}
+],
+"Pisticci, provincia di Matera": [
+{
+"lat": 40.3905273,
+"lon": 16.5567323,
+"tipo": "administrative",
+"nome": "Pisticci",
+"classe": "boundary",
+"comune": "Pisticci"
+}
+],
+"W|Rinascente|Pisticci": [
+[
+42.08737,
+12.18691
+]
+],
+"Cinema Hollywood, Policoro": [
+{
+"lat": 40.1965476,
+"lon": 16.70357,
+"tipo": "cinema",
+"nome": "Cinema Hollywood",
+"classe": "amenity",
+"comune": "Policoro"
+}
+],
+"Policoro, provincia di Matera": [
+{
+"lat": 40.2104595,
+"lon": 16.6763759,
+"tipo": "administrative",
+"nome": "Policoro",
+"classe": "boundary",
+"comune": "Policoro"
+}
+],
+"Teatro Sociale di Como Como, Como": [
+{
+"lat": 45.8115179,
+"lon": 9.0848764,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Como"
+},
+{
+"lat": 45.8492129,
+"lon": 9.2728258,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Canzo"
+}
+],
+"Como, provincia di Como": [
+{
+"lat": 45.8115623,
+"lon": 9.0830353,
+"tipo": "administrative",
+"nome": "Como",
+"classe": "boundary",
+"comune": "Como"
+}
+],
+"Teatro Fumagalli, Cantù": [],
+"P|Teatro Fumagalli, Cantù": [
+{
+"lat": 46.1707962,
+"lon": 9.8714623,
+"tipo": "shoes",
+"nome": "Fumagalli",
+"classe": "shop",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 46.1717753,
+"lon": 9.8652117,
+"tipo": "residential",
+"nome": "Via Fumagalli",
+"classe": "highway",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 43.8797415,
+"lon": 11.0994773,
+"tipo": "theatre",
+"nome": "Teatro Metastasio",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"W|Teatro Fumagalli|Cantù": [],
+"Cantù, provincia di Como": [
+{
+"lat": 45.7395347,
+"lon": 9.129103,
+"tipo": "administrative",
+"nome": "Cantù",
+"classe": "boundary",
+"comune": "Cantù"
+}
+],
+"Como Fun, Erba": [],
+"P|Como Fun, Erba": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8375886,
+"lon": 9.2308703,
+"tipo": "village",
+"nome": "Caslino d'Erba",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio",
+"fonte": "photon"
+}
+],
+"W|Como Fun|Erba": [],
+"Erba, provincia di Como": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "Erba"
+},
+{
+"lat": 45.8097196,
+"lon": 9.2166985,
+"tipo": "town",
+"nome": "Erba",
+"classe": "place",
+"comune": "Erba"
+}
+],
+"Villa Erba, Cernobbio": [
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio"
+}
+],
+"Cernobbio, provincia di Como": [
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "administrative",
+"nome": "Cernobbio",
+"classe": "boundary",
+"comune": "Cernobbio"
+},
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "village",
+"nome": "Cernobbio",
+"classe": "place",
+"comune": "Cernobbio"
+}
+],
+"Distretto Lago di Como, Como": [],
+"P|Distretto Lago di Como, Como": [
+{
+"lat": 45.9917589,
+"lon": 9.264881,
+"tipo": "lake",
+"nome": "Lago di Como",
+"classe": "water",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8015651,
+"lon": 9.2700397,
+"tipo": "lake",
+"nome": "Lago di Pusiano",
+"classe": "water",
+"comune": "Eupilio",
+"fonte": "photon"
+},
+{
+"lat": 45.7853818,
+"lon": 9.2132205,
+"tipo": "lake",
+"nome": "Lago di Alserio",
+"classe": "water",
+"comune": "Monguzzo",
+"fonte": "photon"
+}
+],
+"W|Distretto Lago di Como|Como": [],
+"Arosio, provincia di Como": [
+{
+"lat": 45.716977,
+"lon": 9.208043,
+"tipo": "administrative",
+"nome": "Arosio",
+"classe": "boundary",
+"comune": "Arosio"
+}
+],
+"Teatro Nuovo, Como": [
+{
+"lat": 45.7899559,
+"lon": 9.0755871,
+"tipo": "theatre",
+"nome": "CineTeatro Nuovo",
+"classe": "amenity",
+"comune": "Como"
+}
+],
+"Cinelario, Menaggio": [],
+"P|Cinelario, Menaggio": [],
+"Via Lusardi 53 - Menaggio (Como)": [
+{
+"lat": 46.0211814,
+"lon": 9.2386999,
+"tipo": "tertiary",
+"nome": "Via Annetta e Celestino Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+},
+{
+"lat": 46.0215227,
+"lon": 9.2383779,
+"tipo": "residential",
+"nome": "Via Annetta Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+}
+],
+"W|Cinelario|Menaggio": [],
+"Menaggio, provincia di Como": [
+{
+"lat": 46.0197842,
+"lon": 9.2389513,
+"tipo": "administrative",
+"nome": "Menaggio",
+"classe": "boundary",
+"comune": "Menaggio"
+}
+],
+"Montano Lucino, provincia di Como": [
+{
+"lat": 45.7903314,
+"lon": 9.0275206,
+"tipo": "administrative",
+"nome": "Montano Lucino",
+"classe": "boundary",
+"comune": "Montano Lucino"
+}
+],
+"Teatro Comunale di Sori, Sori": [],
+"P|Teatro Comunale di Sori, Sori": [
+{
+"lat": 44.3717688,
+"lon": 9.0999946,
+"tipo": "cemetery",
+"nome": "Cimitero Comunale di Sori",
+"classe": "landuse",
+"comune": "Sori",
+"fonte": "photon"
+},
+{
+"lat": 44.3738101,
+"lon": 9.1053933,
+"tipo": "swimming_pool",
+"nome": "Piscina Comunale di Sori",
+"classe": "leisure",
+"comune": "Sori",
+"fonte": "photon"
+},
+{
+"lat": 44.6505732,
+"lon": 8.0271694,
+"tipo": "wine",
+"nome": "Enoteca Comunale Söri di Diano d'Alba",
+"classe": "shop",
+"comune": "Diano D'Alba",
+"fonte": "photon"
+}
+],
+"Chiesa di San Massimo Rapallo, Rapallo": [],
+"P|Chiesa di San Massimo Rapallo, Rapallo": [
+{
+"lat": 44.349436,
+"lon": 9.1905079,
+"tipo": "cemetery",
+"nome": "Cimitero di San Massimo",
+"classe": "landuse",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 44.3379178,
+"lon": 9.2240583,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Michele",
+"classe": "amenity",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 44.3555787,
+"lon": 9.2020064,
+"tipo": "place_of_worship",
+"nome": "Monastero di Valle Christi",
+"classe": "amenity",
+"comune": "Rapallo",
+"fonte": "photon"
+}
+],
+"W|Chiesa di San Massimo Rapallo|Rapallo": []
 }
