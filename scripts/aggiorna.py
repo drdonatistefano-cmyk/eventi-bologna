@@ -178,6 +178,11 @@ def main():
     oggi = a[a.index("--oggi") + 1] if "--oggi" in a else datetime.date.today().isoformat()
     out = a[a.index("--out") + 1] if "--out" in a else "eventi.js"
     ev = leggi(src)
+    try:   # 10/12/2026 (Stefano: aggiornamenti dei locali arrivati per posta, in automatico): dati/dalla_posta.json
+        import dalla_posta as _POSTA
+        ev = _POSTA.applica(ev, out)
+    except Exception as _e:
+        print(f"  avviso: aggiornamenti dalla posta non applicati ({type(_e).__name__})")
     errori, avvisi = [], []
     puliti, passati, privati = [], 0, 0
     for i, e in enumerate(ev):
