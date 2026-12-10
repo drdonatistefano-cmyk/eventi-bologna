@@ -545,7 +545,7 @@ CITTA = {
                           "Rapolano Terme", "San Casciano dei Bagni", "San Gimignano", "San Quirico d'Orcia",
                           "Sarteano", "Sinalunga", "Sovicille", "Torrita di Siena", "Trequanda"],
         },
-        "alias": {"siena (si)": "Siena"},
+        "alias": {"siena (si)": "Siena", "colle val d'elsa": "Colle di Val d'Elsa", "colle val d’elsa": "Colle di Val d'Elsa"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-09: perimetro dal censimento (OpenStreetMap)
     "ar": {

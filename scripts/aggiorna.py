@@ -200,6 +200,12 @@ def main():
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)
+        # 10/12/2026: TicketOne scrive i comuni bilingui «Bozen/bolzano», «Sterzing/vipiteno»: vale la parte che si riconosce
+        if "/" in c and c not in COMUNE:
+            for _p in c.split("/"):
+                _p = ALIAS.get(_p.strip().lower(), _p.strip())
+                _m = [x for x in COMUNE if norm(x) == norm(_p)]
+                if _m: c = _m[0]; break
         # 10/12/2026: luoghi col comune giusto o fuori provincia (dati/comune_dei_luoghi.json)
         _lu = (e.get("luogo") or "").strip()
         if _lu in _CDL.get("fuori", ()): avvisi.append(f"{rif}: luogo fuori provincia ({_lu}), tolto"); continue
