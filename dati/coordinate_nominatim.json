@@ -17868,7 +17868,42 @@
 "Palazzo Graziani-Baglioni Torgiano, Torgiano": "2026-12-10",
 "P|Palazzo Graziani-Baglioni Torgiano, Torgiano": "2026-12-10",
 "Sonora Club, Perugia": "2026-12-10",
-"Teatro Politeama Clarici, Foligno": "2026-12-10"
+"Teatro Politeama Clarici, Foligno": "2026-12-10",
+"Piazzale Rocca Maggiore, Assisi": "2026-12-10",
+"Mostra diffusa, Spoleto": "2026-12-10",
+"P|Mostra diffusa, Spoleto": "2026-12-10",
+"Rocca Albornoz, Spoleto": "2026-12-10",
+"Via Pierluigi Nervi SS Corcianese Ellera - Corciano (Perugia). Sito ufficiale ❯ Facebook ❯": "2026-12-10",
+"P|Via Pierluigi Nervi SS Corcianese Ellera - Corciano (Perugia). Sito ufficiale ❯ Facebook ❯": "2026-12-10",
+"Nuovo Cinema Carpine, Magione": "2026-12-10",
+"Piazza Giacomo Matteotti - Magione (Perugia). Sito ufficiale ❯": "2026-12-10",
+"Auditorium R. Gervasio, Matera": "2026-12-10",
+"Da definire Matera, Matera": "2026-12-10",
+"Complesso de \"Le Monacelle\", Matera": "2026-12-10",
+"Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"P|Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"Auditorium Accettura, Accettura": "2026-12-10",
+"Cineteatro Andrisani, Montescaglioso": "2026-12-10",
+"Rinascente, Pisticci": "2026-12-10",
+"P|Rinascente, Pisticci": "2026-12-10",
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": "2026-12-10",
+"Audiodrome Alive Club, Moncalieri": "2026-12-10",
+"P|Audiodrome Alive Club, Moncalieri": "2026-12-10",
+"REC Club, Pozzuoli": "2026-12-10",
+"Teatro Fumagalli, Cantù": "2026-12-10",
+"Como Fun, Erba": "2026-12-10",
+"Distretto Lago di Como, Como": "2026-12-10",
+"Cinelario, Menaggio": "2026-12-10",
+"P|Cinelario, Menaggio": "2026-12-10",
+"Teatro Tenda-Melograni Martino Monteroni di Lecce, Monteroni di Lecce": "2026-12-10",
+"Tenuta di Roncolo Venturini Baldini, Quattro Castella": "2026-12-10",
+"P|Tenuta di Roncolo Venturini Baldini, Quattro Castella": "2026-12-10",
+"Teatro Peroni, San Martino Buon Albergo": "2026-12-10",
+"Cinema Teatro Astra, San Giovanni Lupatoto": "2026-12-10",
+"P|Cinema Teatro Astra, San Giovanni Lupatoto": "2026-12-10",
+"Teatro Comunale di Sori, Sori": "2026-12-10",
+"Chiesa di San Massimo Rapallo, Rapallo": "2026-12-10",
+"UNA HOTELS REGINA BARI, Noicattaro": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -52115,6 +52150,1264 @@
 "nome": "Teatro Bertolt Brecht",
 "classe": "amenity",
 "comune": "Perugia"
+}
+],
+"Teatro Bertolt Brecht, Perugia": [
+{
+"lat": 43.0848649,
+"lon": 12.3456439,
+"tipo": "theatre",
+"nome": "Teatro Bertolt Brecht",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Auditorium San Domenico, Foligno": [
+{
+"lat": 42.9541285,
+"lon": 12.6998501,
+"tipo": "theatre",
+"nome": "Auditorium San Domenico",
+"classe": "amenity",
+"comune": "Foligno"
+}
+],
+"Piazza Duomo, Spoleto": [
+{
+"lat": 42.7350722,
+"lon": 12.7397332,
+"tipo": "square",
+"nome": "Piazza del Duomo",
+"classe": "place",
+"comune": "Spoleto"
+},
+{
+"lat": 42.7348688,
+"lon": 12.7397512,
+"tipo": "fountain",
+"nome": "Fontana di Piazza del Duomo",
+"classe": "amenity",
+"comune": "Spoleto"
+}
+],
+"Piazzale Rocca Maggiore, Assisi": [],
+"P|Piazzale Rocca Maggiore, Assisi": [
+{
+"lat": 43.0734296,
+"lon": 12.6151181,
+"tipo": "castle",
+"nome": "Rocca Maggiore",
+"classe": "historic",
+"comune": "Assisi",
+"fonte": "photon"
+},
+{
+"lat": 42.2370632,
+"lon": 13.4889498,
+"tipo": "residential",
+"nome": "Piazzale Maggiore B. Lolli",
+"classe": "highway",
+"comune": "Rocca di Cambio",
+"fonte": "photon"
+},
+{
+"lat": 42.2369159,
+"lon": 13.489174,
+"tipo": "pedestrian",
+"nome": "Piazzale Maggiore Benedetto Lolli",
+"classe": "highway",
+"comune": "Rocca di Cambio",
+"fonte": "photon"
+}
+],
+"Mostra diffusa, Spoleto": [],
+"P|Mostra diffusa, Spoleto": [],
+"W|Mostra diffusa|Spoleto": [],
+"Rocca Albornoz, Spoleto": [],
+"P|Rocca Albornoz, Spoleto": [
+{
+"lat": 42.7342064,
+"lon": 12.7423744,
+"tipo": "attraction",
+"nome": "Rocca Albornoziana",
+"classe": "tourism",
+"comune": "Spoleto",
+"fonte": "photon"
+},
+{
+"lat": 42.733943,
+"lon": 12.7401394,
+"tipo": "board",
+"nome": "Rocca albornoziana",
+"classe": "information",
+"comune": "Spoleto",
+"fonte": "photon"
+}
+],
+"W|Rocca Albornoz|Spoleto": [
+[
+42.513607,
+12.519663
+],
+[
+42.514066,
+12.520792
+],
+[
+42.421904,
+12.10453
+],
+[
+43.4357,
+12.85726
+]
+],
+"Cinema Teatro Cesare Caporali, Castiglione del Lago": [
+{
+"lat": 43.1267154,
+"lon": 12.0526383,
+"tipo": "cinema",
+"nome": "Cinema Teatro Cesare Caporali",
+"classe": "amenity",
+"comune": "Castiglione del Lago"
+}
+],
+"Castiglione del Lago, provincia di Perugia": [
+{
+"lat": 43.127155,
+"lon": 12.0452096,
+"tipo": "administrative",
+"nome": "Castiglione del Lago",
+"classe": "boundary",
+"comune": "Castiglione del Lago"
+}
+],
+"Nuovo Cinema Castello, Città di Castello": [
+{
+"lat": 43.4580816,
+"lon": 12.2414675,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Castello",
+"classe": "amenity",
+"comune": "Città di Castello"
+}
+],
+"Città di Castello, provincia di Perugia": [
+{
+"lat": 43.4574214,
+"lon": 12.2403118,
+"tipo": "administrative",
+"nome": "Città di Castello",
+"classe": "boundary",
+"comune": "Città di Castello"
+}
+],
+"The Space Cinema, Corciano": [
+{
+"lat": 43.0985969,
+"lon": 12.3143491,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Chiugiana"
+}
+],
+"Via Pierluigi Nervi SS Corcianese Ellera - Corciano (Perugia). Sito ufficiale ❯ Facebook ❯": [],
+"P|Via Pierluigi Nervi SS Corcianese Ellera - Corciano (Perugia). Sito ufficiale ❯ Facebook ❯": [],
+"W|The Space Cinema|Corciano": [
+[
+44.517213,
+11.392143
+]
+],
+"Corciano, provincia di Perugia": [
+{
+"lat": 43.1290269,
+"lon": 12.287718,
+"tipo": "administrative",
+"nome": "Corciano",
+"classe": "boundary",
+"comune": "Corciano"
+}
+],
+"Multisala Supercinema Clarici, Foligno": [
+{
+"lat": 42.9539747,
+"lon": 12.7058513,
+"tipo": "cinema",
+"nome": "Multisala Supercinema Clarici",
+"classe": "amenity",
+"comune": "Foligno"
+}
+],
+"Nuovo Cinema Carpine, Magione": [],
+"P|Nuovo Cinema Carpine, Magione": [
+{
+"lat": 44.3970164,
+"lon": 11.5891531,
+"tipo": "cinema",
+"nome": "Cinema-Teatro Jolly",
+"classe": "amenity",
+"comune": "Castel San Pietro Terme",
+"fonte": "photon"
+}
+],
+"Piazza Giacomo Matteotti - Magione (Perugia). Sito ufficiale ❯": [],
+"P|Piazza Giacomo Matteotti - Magione (Perugia). Sito ufficiale ❯": [
+{
+"lat": 43.1428967,
+"lon": 12.2036758,
+"tipo": "residential",
+"nome": "Piazza Giacomo Matteotti",
+"classe": "highway",
+"comune": "Magione",
+"fonte": "photon"
+},
+{
+"lat": 43.142599,
+"lon": 12.2041187,
+"tipo": "linux",
+"nome": "GNU/Lug Perugia",
+"classe": "club",
+"comune": "Magione",
+"fonte": "photon"
+},
+{
+"lat": 43.14291,
+"lon": 12.2038241,
+"tipo": "restaurant",
+"nome": "I Cento Passi Officina di Pizza",
+"classe": "amenity",
+"comune": "Magione",
+"fonte": "photon"
+}
+],
+"Magione, provincia di Perugia": [
+{
+"lat": 43.1427366,
+"lon": 12.2034965,
+"tipo": "administrative",
+"nome": "Magione",
+"classe": "boundary",
+"comune": "Magione"
+}
+],
+"Teatro della Concordia, Marsciano": [
+{
+"lat": 42.9095735,
+"lon": 12.3371891,
+"tipo": "theatre",
+"nome": "Teatro della Concordia",
+"classe": "amenity",
+"comune": "Marsciano"
+}
+],
+"Marsciano, provincia di Perugia": [
+{
+"lat": 42.9105115,
+"lon": 12.3377232,
+"tipo": "administrative",
+"nome": "Marsciano",
+"classe": "boundary",
+"comune": "Marsciano"
+}
+],
+"PostModernissimo, Perugia": [
+{
+"lat": 43.112821,
+"lon": 12.3933117,
+"tipo": "cinema",
+"nome": "PostModernissimo",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"UCI Cinemas, Perugia": [
+{
+"lat": 43.0965704,
+"lon": 12.3551064,
+"tipo": "cinema",
+"nome": "UCI Cinemas",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Zenith, Perugia": [
+{
+"lat": 43.1042132,
+"lon": 12.3940266,
+"tipo": "cinema",
+"nome": "Zenith",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Sala Pegasus, Spoleto": [
+{
+"lat": 42.7346316,
+"lon": 12.735021,
+"tipo": "cinema",
+"nome": "Sala Pegasus",
+"classe": "amenity",
+"comune": "Spoleto"
+}
+],
+"Nido dell'Aquila, Todi": [
+{
+"lat": 42.7832652,
+"lon": 12.4045452,
+"tipo": "building",
+"nome": "Terrazza Nido dell'Aquila",
+"classe": "historic",
+"comune": "Todi"
+}
+],
+"Todi, provincia di Perugia": [
+{
+"lat": 42.7824434,
+"lon": 12.4062554,
+"tipo": "administrative",
+"nome": "Todi",
+"classe": "boundary",
+"comune": "Todi"
+}
+],
+"Auditorium R. Gervasio, Matera": [],
+"P|Auditorium R. Gervasio, Matera": [
+{
+"lat": 40.6653245,
+"lon": 16.6096256,
+"tipo": "music_venue",
+"nome": "Auditorium del Conservatorio",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 43.4016603,
+"lon": 13.5511756,
+"tipo": "yes",
+"nome": "Auditorium l'Infinito",
+"classe": "building",
+"comune": "Recanati",
+"fonte": "photon"
+}
+],
+"W|Auditorium R. Gervasio|Matera": [],
+"Matera, provincia di Matera": [
+{
+"lat": 40.667029,
+"lon": 16.6063265,
+"tipo": "administrative",
+"nome": "Matera",
+"classe": "boundary",
+"comune": "Matera"
+}
+],
+"Castello del Malconsiglio, Miglionico": [
+{
+"lat": 40.5677023,
+"lon": 16.4995927,
+"tipo": "castle",
+"nome": "Castello del Malconsiglio",
+"classe": "historic",
+"comune": "Miglionico"
+}
+],
+"Miglionico, provincia di Matera": [
+{
+"lat": 40.5693922,
+"lon": 16.5009658,
+"tipo": "administrative",
+"nome": "Miglionico",
+"classe": "boundary",
+"comune": "Miglionico"
+}
+],
+"Da definire Matera, Matera": [],
+"P|Da definire Matera, Matera": [
+{
+"lat": 40.6675891,
+"lon": 16.5931471,
+"tipo": "unclassified",
+"nome": "Viale San Giovanni da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.6760334,
+"lon": 16.597283,
+"tipo": "unclassified",
+"nome": "Via Alano da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.653984,
+"lon": 16.5633375,
+"tipo": "station",
+"nome": "Matera La Martella",
+"classe": "railway",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"W|Da definire Matera|Matera": [],
+"Complesso de \"Le Monacelle\", Matera": [],
+"P|Complesso de \"Le Monacelle\", Matera": [
+{
+"lat": 45.4081269,
+"lon": 11.8867183,
+"tipo": "university",
+"nome": "Complesso Paolotti - Dipartimento di Metodi e Modelli Matematici per le Scienze Applicate",
+"classe": "amenity",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"W|Complesso de \"Le Monacelle\"|Matera": [],
+"Casa Cava, Matera": [
+{
+"lat": 40.6685145,
+"lon": 16.6092471,
+"tipo": "attraction",
+"nome": "Casa Cava",
+"classe": "tourism",
+"comune": "Matera"
+}
+],
+"Auditorium Convento R Gervasio, Matera": [],
+"P|Auditorium Convento R Gervasio, Matera": [],
+"W|Auditorium Convento R Gervasio|Matera": [],
+"Cinema Comunale, Matera": [
+{
+"lat": 40.6669575,
+"lon": 16.6059013,
+"tipo": "cinema",
+"nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
+"classe": "amenity",
+"comune": "Matera"
+}
+],
+"W|Cinema Comunale|Matera": [
+[
+45.523511,
+9.329449
+]
+],
+"Auditorium Accettura, Accettura": [],
+"P|Auditorium Accettura, Accettura": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura",
+"fonte": "photon"
+},
+{
+"lat": 40.4973847,
+"lon": 16.160854,
+"tipo": "secondary",
+"nome": "Strada Provinciale Accettura-Gallipoli",
+"classe": "highway",
+"comune": "Accettura",
+"fonte": "photon"
+}
+],
+"Via Matteo Miraglia, 5 - Accettura (Matera)": [
+{
+"lat": 40.4926653,
+"lon": 16.1576543,
+"tipo": "residential",
+"nome": "Via Matteo Miraglia",
+"classe": "highway",
+"comune": "Accettura"
+}
+],
+"Accettura, provincia di Matera": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "Accettura"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura"
+}
+],
+"Il Piccolo, Matera": [
+{
+"lat": 40.6669541,
+"lon": 16.6026635,
+"tipo": "bakery",
+"nome": "Il Piccolo Forno",
+"classe": "shop",
+"comune": "Matera"
+}
+],
+"Via XX Settembre, 14 - Matera": [
+{
+"lat": 40.667919,
+"lon": 16.6062209,
+"tipo": "house",
+"nome": "14",
+"classe": "place",
+"comune": "Matera"
+}
+],
+"Red Carpet, Matera": [
+{
+"lat": 40.6878626,
+"lon": 16.5465131,
+"tipo": "commercial",
+"nome": "RED CARPET MATERA",
+"classe": "building",
+"comune": "Matera"
+}
+],
+"Cineteatro Andrisani, Montescaglioso": [],
+"P|Cineteatro Andrisani, Montescaglioso": [
+{
+"lat": 40.5546053,
+"lon": 16.6648318,
+"tipo": "quarter",
+"nome": "Borgo Andrisani",
+"classe": "place",
+"comune": "Montescaglioso",
+"fonte": "photon"
+},
+{
+"lat": 40.5542649,
+"lon": 16.6651625,
+"tipo": "residential",
+"nome": "Via Nicola Andrisani",
+"classe": "highway",
+"comune": "Montescaglioso",
+"fonte": "photon"
+}
+],
+"Via Bellini, 6 - Montescaglioso (Matera)": [
+{
+"lat": 40.5538928,
+"lon": 16.6642656,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Montescaglioso"
+}
+],
+"Montescaglioso, provincia di Matera": [
+{
+"lat": 40.552221,
+"lon": 16.666887,
+"tipo": "administrative",
+"nome": "Montescaglioso",
+"classe": "boundary",
+"comune": "Montescaglioso"
+}
+],
+"Rinascente, Pisticci": [],
+"P|Rinascente, Pisticci": [],
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": [],
+"P|Piazza Elettra Frazione Marconia - Pisticci (Matera)": [
+{
+"lat": 40.3627966,
+"lon": 16.6876872,
+"tipo": "pedestrian",
+"nome": "Piazza Elettra",
+"classe": "highway",
+"comune": "Pisticci",
+"fonte": "photon"
+}
+],
+"Pisticci, provincia di Matera": [
+{
+"lat": 40.3905273,
+"lon": 16.5567323,
+"tipo": "administrative",
+"nome": "Pisticci",
+"classe": "boundary",
+"comune": "Pisticci"
+}
+],
+"W|Rinascente|Pisticci": [
+[
+42.08737,
+12.18691
+]
+],
+"Policoro, provincia di Matera": [
+{
+"lat": 40.2104595,
+"lon": 16.6763759,
+"tipo": "administrative",
+"nome": "Policoro",
+"classe": "boundary",
+"comune": "Policoro"
+}
+],
+"Audiodrome Alive Club, Moncalieri": [],
+"P|Audiodrome Alive Club, Moncalieri": [],
+"W|Audiodrome Alive Club|Moncalieri": [],
+"Basic Club, Cercola": [
+{
+"lat": 40.8537497,
+"lon": 14.3646508,
+"tipo": "yes",
+"nome": "Basic Club",
+"classe": "building",
+"comune": "Cercola"
+}
+],
+"REC Club, Pozzuoli": [],
+"P|REC Club, Pozzuoli": [
+{
+"lat": 40.8749333,
+"lon": 14.091379,
+"tipo": "sports_centre",
+"nome": "Tennis Club Pozzuoli",
+"classe": "leisure",
+"comune": "Pozzuoli",
+"fonte": "photon"
+},
+{
+"lat": 40.8805965,
+"lon": 14.1336448,
+"tipo": "ngo",
+"nome": "Vespa Club Pozzuoli",
+"classe": "office",
+"comune": "Quarto",
+"fonte": "photon"
+},
+{
+"lat": 40.8749754,
+"lon": 14.0913948,
+"tipo": "sport",
+"nome": "Tennis Club Pozzuoli",
+"classe": "club",
+"comune": "Pozzuoli",
+"fonte": "photon"
+}
+],
+"W|REC Club|Pozzuoli": [],
+"Anfiteatro Scavi di Pompei, Pompei": [
+{
+"lat": 40.7497718,
+"lon": 14.4953119,
+"tipo": "ticket",
+"nome": "Scavi Archeologici di Pompei - Bigliettaria Piazza Anfiteatro",
+"classe": "shop",
+"comune": "Pompei"
+}
+],
+"W|Anfiteatro Scavi di Pompei|Pompei": [],
+"Teatro Sociale di Como Como, Como": [
+{
+"lat": 45.8115179,
+"lon": 9.0848764,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Como"
+},
+{
+"lat": 45.8492129,
+"lon": 9.2728258,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Canzo"
+}
+],
+"Como, provincia di Como": [
+{
+"lat": 45.8115623,
+"lon": 9.0830353,
+"tipo": "administrative",
+"nome": "Como",
+"classe": "boundary",
+"comune": "Como"
+}
+],
+"Teatro Fumagalli, Cantù": [],
+"P|Teatro Fumagalli, Cantù": [
+{
+"lat": 46.1707962,
+"lon": 9.8714623,
+"tipo": "shoes",
+"nome": "Fumagalli",
+"classe": "shop",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 46.1717753,
+"lon": 9.8652117,
+"tipo": "residential",
+"nome": "Via Fumagalli",
+"classe": "highway",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 43.8797415,
+"lon": 11.0994773,
+"tipo": "theatre",
+"nome": "Teatro Metastasio",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"W|Teatro Fumagalli|Cantù": [],
+"Cantù, provincia di Como": [
+{
+"lat": 45.7395347,
+"lon": 9.129103,
+"tipo": "administrative",
+"nome": "Cantù",
+"classe": "boundary",
+"comune": "Cantù"
+}
+],
+"Como Fun, Erba": [],
+"P|Como Fun, Erba": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8375886,
+"lon": 9.2308703,
+"tipo": "village",
+"nome": "Caslino d'Erba",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio",
+"fonte": "photon"
+}
+],
+"W|Como Fun|Erba": [],
+"Erba, provincia di Como": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "Erba"
+},
+{
+"lat": 45.8097196,
+"lon": 9.2166985,
+"tipo": "town",
+"nome": "Erba",
+"classe": "place",
+"comune": "Erba"
+}
+],
+"Villa Erba, Cernobbio": [
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio"
+}
+],
+"Cernobbio, provincia di Como": [
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "administrative",
+"nome": "Cernobbio",
+"classe": "boundary",
+"comune": "Cernobbio"
+},
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "village",
+"nome": "Cernobbio",
+"classe": "place",
+"comune": "Cernobbio"
+}
+],
+"Distretto Lago di Como, Como": [],
+"P|Distretto Lago di Como, Como": [
+{
+"lat": 45.9917589,
+"lon": 9.264881,
+"tipo": "lake",
+"nome": "Lago di Como",
+"classe": "water",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8015651,
+"lon": 9.2700397,
+"tipo": "lake",
+"nome": "Lago di Pusiano",
+"classe": "water",
+"comune": "Eupilio",
+"fonte": "photon"
+},
+{
+"lat": 45.7853818,
+"lon": 9.2132205,
+"tipo": "lake",
+"nome": "Lago di Alserio",
+"classe": "water",
+"comune": "Monguzzo",
+"fonte": "photon"
+}
+],
+"W|Distretto Lago di Como|Como": [],
+"Arosio, provincia di Como": [
+{
+"lat": 45.716977,
+"lon": 9.208043,
+"tipo": "administrative",
+"nome": "Arosio",
+"classe": "boundary",
+"comune": "Arosio"
+}
+],
+"Teatro Nuovo, Como": [
+{
+"lat": 45.7899559,
+"lon": 9.0755871,
+"tipo": "theatre",
+"nome": "CineTeatro Nuovo",
+"classe": "amenity",
+"comune": "Como"
+}
+],
+"Cinelario, Menaggio": [],
+"P|Cinelario, Menaggio": [],
+"Via Lusardi 53 - Menaggio (Como)": [
+{
+"lat": 46.0211814,
+"lon": 9.2386999,
+"tipo": "tertiary",
+"nome": "Via Annetta e Celestino Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+},
+{
+"lat": 46.0215227,
+"lon": 9.2383779,
+"tipo": "residential",
+"nome": "Via Annetta Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+}
+],
+"W|Cinelario|Menaggio": [],
+"Menaggio, provincia di Como": [
+{
+"lat": 46.0197842,
+"lon": 9.2389513,
+"tipo": "administrative",
+"nome": "Menaggio",
+"classe": "boundary",
+"comune": "Menaggio"
+}
+],
+"Montano Lucino, provincia di Como": [
+{
+"lat": 45.7903314,
+"lon": 9.0275206,
+"tipo": "administrative",
+"nome": "Montano Lucino",
+"classe": "boundary",
+"comune": "Montano Lucino"
+}
+],
+"Via del Ghirlandaio 12, Trieste": [
+{
+"lat": 45.6419685,
+"lon": 13.7871257,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Trieste"
+}
+],
+"Via del Ghirlandaio, Trieste": [
+{
+"lat": 45.6411648,
+"lon": 13.7883468,
+"tipo": "residential",
+"nome": "Via del Ghirlandaio",
+"classe": "highway",
+"comune": "Trieste"
+}
+],
+"S2|Via del Ghirlandaio|12|Trieste": [
+{
+"lat": 45.6419685,
+"lon": 13.7871257,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "San Giacomo / Sveti Jakob",
+"city": "Trieste"
+}
+}
+],
+"Via Petronio 4, Trieste": [
+{
+"lat": 45.6441198,
+"lon": 13.7853188,
+"tipo": "theatre",
+"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
+"classe": "amenity",
+"comune": "Trieste"
+},
+{
+"lat": 45.6439041,
+"lon": 13.7853557,
+"tipo": "house",
+"nome": "4",
+"classe": "place",
+"comune": "Trieste"
+},
+{
+"lat": 45.6440567,
+"lon": 13.785214,
+"tipo": "library",
+"nome": "Biblioteca nazionale slovena. Sezione storica",
+"classe": "amenity",
+"comune": "Trieste"
+}
+],
+"Via Petronio, Trieste": [
+{
+"lat": 45.6438941,
+"lon": 13.7874253,
+"tipo": "residential",
+"nome": "Via Petronio",
+"classe": "highway",
+"comune": "Trieste"
+},
+{
+"lat": 45.6435564,
+"lon": 13.7885914,
+"tipo": "pedestrian",
+"nome": "Via Petronio",
+"classe": "highway",
+"comune": "Trieste"
+}
+],
+"S2|Via Petronio|4|Trieste": [
+{
+"lat": 45.6441198,
+"lon": 13.7853188,
+"classe": "amenity",
+"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
+"comuni": {
+"suburb": "Barriera Vecchia",
+"city": "Trieste"
+}
+},
+{
+"lat": 45.6440567,
+"lon": 13.785214,
+"classe": "amenity",
+"nome": "Biblioteca nazionale slovena. Sezione storica",
+"comuni": {
+"suburb": "Barriera Vecchia",
+"city": "Trieste"
+}
+},
+{
+"lat": 45.6439041,
+"lon": 13.7853557,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Barriera Vecchia",
+"city": "Trieste"
+}
+}
+],
+"Teatro Tenda-Melograni Martino Monteroni di Lecce, Monteroni di Lecce": [],
+"P|Teatro Tenda-Melograni Martino Monteroni di Lecce, Monteroni di Lecce": [
+{
+"lat": 40.334707,
+"lon": 18.1010914,
+"tipo": "farm",
+"nome": "Melograni Martino",
+"classe": "shop",
+"comune": "Monteroni di Lecce",
+"fonte": "photon"
+}
+],
+"W|Teatro Tenda-Melograni Martino Monteroni di Lecce|Monteroni di Lecce": [],
+"LAB Après-ski, Tre Ville": [
+{
+"lat": 46.2368724,
+"lon": 10.8366923,
+"tipo": "bar",
+"nome": "LAB Après-Ski",
+"classe": "amenity",
+"comune": "Tre Ville"
+}
+],
+"Tre Ville, provincia di Trento": [
+{
+"lat": 46.0743238,
+"lon": 10.7710996,
+"tipo": "administrative",
+"nome": "Tre Ville",
+"classe": "boundary",
+"comune": "Tre Ville"
+}
+],
+"Via Dante Alighieri 5, Castellanza": [
+{
+"lat": 45.6102476,
+"lon": 8.8984957,
+"tipo": "residential",
+"nome": "Via Dante Alighieri",
+"classe": "highway",
+"comune": "Castellanza"
+}
+],
+"Via del Vecchio Lazzeretto 20, Livorno": [
+{
+"lat": 43.5246079,
+"lon": 10.3579294,
+"tipo": "residential",
+"nome": "Via del Vecchio Lazzeretto",
+"classe": "highway",
+"comune": "Livorno"
+},
+{
+"lat": 43.5242805,
+"lon": 10.3483034,
+"tipo": "residential",
+"nome": "Via del Vecchio Lazzeretto",
+"classe": "highway",
+"comune": "Livorno"
+}
+],
+"Piazza Berlinguer 1, Cavriglia": [
+{
+"lat": 43.5211951,
+"lon": 11.4889014,
+"tipo": "pedestrian",
+"nome": "Piazza Enrico Berlinguer",
+"classe": "highway",
+"comune": "Cavriglia"
+},
+{
+"lat": 43.5213623,
+"lon": 11.4891335,
+"tipo": "unclassified",
+"nome": "Piazza Enrico Berlinguer",
+"classe": "highway",
+"comune": "Cavriglia"
+}
+],
+"Teatro Garibaldi Figline Valdarno, Figline e Incisa Valdarno": [
+{
+"lat": 43.6191613,
+"lon": 11.4694408,
+"tipo": "theatre",
+"nome": "Teatro Garibaldi",
+"classe": "amenity",
+"comune": "Figline Valdarno"
+}
+],
+"W|Teatro Garibaldi Figline Valdarno|Figline e Incisa Valdarno": [],
+"Tenuta di Roncolo Venturini Baldini, Quattro Castella": [],
+"P|Tenuta di Roncolo Venturini Baldini, Quattro Castella": [],
+"W|Tenuta di Roncolo Venturini Baldini|Quattro Castella": [],
+"Teatro Peroni, San Martino Buon Albergo": [],
+"P|Teatro Peroni, San Martino Buon Albergo": [
+{
+"lat": 45.4218473,
+"lon": 11.0938143,
+"tipo": "residential",
+"nome": "Vicolo Monsignor Egidio Peroni",
+"classe": "highway",
+"comune": "San Martino Buon Albergo",
+"fonte": "photon"
+}
+],
+"W|Teatro Peroni|San Martino Buon Albergo": [],
+"Cinema Teatro Astra, San Giovanni Lupatoto": [],
+"P|Cinema Teatro Astra, San Giovanni Lupatoto": [],
+"W|Cinema Teatro Astra|San Giovanni Lupatoto": [],
+"Teatro Comunale di Sori, Sori": [],
+"P|Teatro Comunale di Sori, Sori": [
+{
+"lat": 44.3717688,
+"lon": 9.0999946,
+"tipo": "cemetery",
+"nome": "Cimitero Comunale di Sori",
+"classe": "landuse",
+"comune": "Sori",
+"fonte": "photon"
+},
+{
+"lat": 44.3738101,
+"lon": 9.1053933,
+"tipo": "swimming_pool",
+"nome": "Piscina Comunale di Sori",
+"classe": "leisure",
+"comune": "Sori",
+"fonte": "photon"
+},
+{
+"lat": 44.6505732,
+"lon": 8.0271694,
+"tipo": "wine",
+"nome": "Enoteca Comunale Söri di Diano d'Alba",
+"classe": "shop",
+"comune": "Diano D'Alba",
+"fonte": "photon"
+}
+],
+"Chiesa di San Massimo Rapallo, Rapallo": [],
+"P|Chiesa di San Massimo Rapallo, Rapallo": [
+{
+"lat": 44.349436,
+"lon": 9.1905079,
+"tipo": "cemetery",
+"nome": "Cimitero di San Massimo",
+"classe": "landuse",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 44.3379178,
+"lon": 9.2240583,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Michele",
+"classe": "amenity",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 44.3555787,
+"lon": 9.2020064,
+"tipo": "place_of_worship",
+"nome": "Monastero di Valle Christi",
+"classe": "amenity",
+"comune": "Rapallo",
+"fonte": "photon"
+}
+],
+"W|Chiesa di San Massimo Rapallo|Rapallo": [],
+"UNA HOTELS REGINA BARI, Noicattaro": [],
+"P|UNA HOTELS REGINA BARI, Noicattaro": [
+{
+"lat": 41.0739182,
+"lon": 16.9885755,
+"tipo": "hotel",
+"nome": "Una Hotel regina",
+"classe": "tourism",
+"comune": "Noicattaro",
+"fonte": "photon"
+}
+],
+"W|UNA HOTELS REGINA BARI|Noicattaro": [],
+"Piazza Sordello, Mantova": [
+{
+"lat": 45.1599495,
+"lon": 10.7968476,
+"tipo": "pedestrian",
+"nome": "Piazza Sordello",
+"classe": "highway",
+"comune": "Mantova"
+},
+{
+"lat": 45.2547137,
+"lon": 10.6735691,
+"tipo": "square",
+"nome": "Piazza Sordello",
+"classe": "place",
+"comune": "Goito"
+},
+{
+"lat": 45.16064,
+"lon": 10.7979631,
+"tipo": "residential",
+"nome": "Piazza Sordello",
+"classe": "highway",
+"comune": "Mantova"
+}
+],
+"Sarmeola, Rubano": [
+{
+"lat": 45.4205479,
+"lon": 11.8148866,
+"tipo": "village",
+"nome": "Sarmeola",
+"classe": "place",
+"comune": "Rubano"
+}
+],
+"W|Sarmeola|Rubano": [
+[
+45.424,
+11.81674
+]
+],
+"Rubano, provincia di Padova": [
+{
+"lat": 45.4356253,
+"lon": 11.8028123,
+"tipo": "administrative",
+"nome": "Rubano",
+"classe": "boundary",
+"comune": "Rubano"
+},
+{
+"lat": 45.4287288,
+"lon": 11.7882736,
+"tipo": "town",
+"nome": "Rubano",
+"classe": "place",
+"comune": "Rubano"
 }
 ]
 }
