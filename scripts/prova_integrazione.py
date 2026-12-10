@@ -102,7 +102,7 @@ def main():
                 pg.wait_for_selector(".ldintorni", timeout=5000)
                 for a in pg.evaluate("[...document.querySelectorAll('.ldintorni a')].map(a=>a.href)"):
                     # 10/12/2026 10:19: due sigilli, sul comune del luogo (Places #<comune>-<pv>, Dinners #cerca=<comune>)
-                    if not re.match(r"https://(achplaces\.com/#[a-z0-9-]+-[a-z]{2}|achdinners\.com/#[a-z0-9-]+-[a-z]{2})$", a):
+                    if not re.match(r"https://(achplaces\.com/#[a-z0-9-]+-[a-z]{2}|achdinners\.com/#([a-z0-9-]+-[a-z]{2}|vicino=-?[0-9.]+,-?[0-9.]+,10,.+))$", a):
                         err.append(f"{citta}: «Nei dintorni» porta a una pagina che non è nelle mappe del sito: {a}")
             note.append("Pagina del luogo e tondini: link verso Places e Dinners controllati in tutte le città accese")
             if e:

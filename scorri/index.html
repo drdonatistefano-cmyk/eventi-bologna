@@ -1504,7 +1504,7 @@ function vistaElenco(lista,salvatiPag){
 var prima=null;
 function apriLuogo(nome){if(stato.vista!=="luogo")prima={vista:stato.vista,f:JSON.parse(JSON.stringify(stato.f)),quando:stato.quando};stato.luogoAperto=nome;stato.vista="luogo";tutto()}
 function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stato.vista=p.vista;stato.f=p.f;stato.quando=p.quando;prima=null;tutto()}
-function dintorni(comune){
+function dintorni(comune,x0){
   /* 10/12/2026 10:04 (Stefano: «Metti il sigillo tondo ordinato»): i sigilli delle guide, gli stessi della testata.
      10:19 (Stefano: «Togli il sigillo di dishes da scheda luoghi … i due rimanenti siano filtrati sul comune del luogo»):
      solo Dinners e Places, sempre sul comune del luogo, mai sul capoluogo. Places apre il comune nella guida nuova
@@ -1514,8 +1514,13 @@ function dintorni(comune){
   var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
            ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
   vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
-    h+='<a class="dtondo" href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
+    h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':'')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
       (t?t.outerHTML:"")+'<b>'+v[1]+'</b><small>a '+esc(comune)+'</small></a>'});
+  /* 10:54 (Stefano: «solo ristoranti del comune, meglio distanti max 10 km»): se il luogo ha il suo punto preciso, Dinners
+     apre i locali entro 10 km da lì, in ordine di distanza (achdinners.com/#vicino=lat,lon,10,nome); se no, il comune */
+  if(x0&&g.d)setTimeout(function(){coordinate().then(function(){var a=document.getElementById("ddin"),q=puntoLuogo(x0);
+    if(!a||!q)return;a.href="https://achdinners.com/#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",10,"+encodeURIComponent(x0.luogo);
+    a.querySelector("small").textContent="entro 10 km";a.setAttribute("aria-label","Dove mangiare entro 10 km da "+x0.luogo)}).catch(function(){})},0);
   return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
   var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
@@ -1531,7 +1536,7 @@ function vistaLuogo(){
     '<div class="lcopertina" style="background:'+sfondo(c)+'">'+ARCHI+'<div class="ltipo">'+esc(tipo)+'</div><h2>'+esc(nome)+'</h2>'+
       '<div class="ldove">📍 '+esc(ind||x0.citta||stato.citta)+'</div>'+
       '<div class="lnum">'+SEZ.filter(function(s){return per[s.k]}).map(function(s){return '<span><b>'+per[s.k]+"</b> "+s.nome.toLowerCase()+"</span>"}).join("")+'</div>'+
-      '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div>'+dintorni(x0.citta||stato.citta)+'</div>'+
+      '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div>'+dintorni(x0.citta||stato.citta,x0)+'</div>'+
     '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+"</h3>";
   if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
   var ordine=mostre.concat(altri),corr="";
@@ -1597,6 +1602,10 @@ function senzaSala(t){return pianoT(t).replace(/^(cinema|cine|multisala|cineteat
 function vicino(p){var c=centroCitta();return p&&Math.abs(p[0]-c[0])<.55&&Math.abs(p[1]-c[1])<.75}
 function puntoDi(x){if(x._lat&&x._lon)return [x._lat,x._lon];if(!COORD)return null;var k=x.luogo+"|"+x.citta,p=COORD[k]||COORD[x.luogo+"|"+stato.citta];
   if(!p){var n=senzaSala(x.luogo),cc=pianoT(x.citta||stato.citta);for(var kk in COORD){var q=kk.split("|");if(senzaSala(q[0])===n&&(pianoT(q[1])===cc||vicino(COORD[kk]))){p=COORD[kk];break}}}return p&&p[0]?[p[0],p[1]]:null}
+function puntoLuogo(x){if(x._lat&&x._lon)return [x._lat,x._lon];if(!COORD)return null;
+  var p=COORD[x.luogo+"|"+(x.citta||stato.citta)]||COORD[x.luogo+"|"+stato.citta];
+  if(!p){var q=puntoDi(x);if(!q)return null;for(var k in COORD){var v=COORD[k];if(v&&v[0]===q[0]&&v[1]===q[1]){p=v;break}}}
+  return p&&p[0]&&p[2]!=="comune"?[p[0],p[1]]:null}
 var fuoco=null;
 function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
 /* Mappa come sul sito: Tutti / Oggi / In corso / In arrivo. In corso = cominciato da meno di 2 ore e mezza (i dati hanno
