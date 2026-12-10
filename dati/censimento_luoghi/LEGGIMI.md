@@ -490,6 +490,108 @@ Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nell
 - 🟠 **Museo Cesare Mattei – Sezione Elettromeopatia** (Castel di Casio) — osm, wikidata · https://www.gruppostudicesaremattei.com/museo-cesare-mattei/
 - … e altri 59 (nel file bo.json)
 
+## Brindisi (br) — 2026-12-10
+
+Fonti: comune esatto 53, osm 79, istat 20, wikidata 135, mymovies 6 · comuni 20 · luoghi 85, già nella guida 0
+Comuni ISTAT 20 — combaciano con OpenStreetMap
+
+### Cinema: 11 da guardare
+- 🔴 **Multisala Andromeda** (Brindisi) — mymovies, osm · film oggi 20 · https://www.mymovies.it/cinema/brindisi/20725/
+- 🔴 **Nuovo Cinema Paradiso** (Erchie) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/brindisi/erchie/21570/
+- 🔴 **Cinema Teatro Italia Srl** (Francavilla Fontana) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/brindisi/francavillafontana/6019/
+- 🔴 **Cinema Teatro Roma** (Ostuni) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/brindisi/ostuni/5378/
+- 🔴 **Massimo** (San Pietro Vernotico) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/brindisi/sanpietrovernotico/6482/
+- 🟠 **Teatro Comunale** (Mesagne) — wikidata · https://teatrocomunalemesagne.blogspot.com
+- ⚪ **Arena Eden** (Brindisi) — osm
+- ⚪ **Cinema Fioriti** (Fasano) — osm
+- ⚪ **Cine-teatro Olmi** (Latiano) — osm
+- ⚪ **Slow Cinema** (Ostuni) — osm
+- ⚪ **anfiteatro** (Ostuni) — osm
+
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **0831** (Brindisi) — osm · https://www.0831space.com/
+- 🟠 **Nuovo teatro Giuseppe Verdi** (Brindisi) — osm, wikidata · https://www.nuovoteatroverdi.com/
+- 🟠 **Teatro Kopò** (Brindisi) — osm · https://www.brindisi.teatrokopo.it/
+- 🟠 **Teatro Comunale** (Ceglie Messapica) — osm, wikidata
+- 🟠 **Teatro Paolo Grassi** (Cisternino) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/brindisi/cisternino/21358/
+- 🟠 **Pinacoteca comunale** (Mesagne) — osm, wikidata · https://teatrocomunalemesagne.blogspot.com
+- ⚪ **Cinema Teatro Impero** (Brindisi) — osm
+- ⚪ **MAC 900** (Ceglie Messapica) — osm
+- ⚪ **Palazzo del Seggio - Centro Studi (sec. XVII-XVIII)** (Fasano) — osm
+- ⚪ **Teatro Sociale** (Fasano) — wikidata
+- ⚪ **Centro Culturale la Luna nel Pozzo** (Ostuni) — osm
+- ⚪ **Parco Archeologico e Naturalistico di Santa Maria di Agnano** (Ostuni) — osm
+- ⚪ **Forum Eventi** (San Pancrazio Salentino) — osm
+- ⚪ **Circolo mandolinistico** (San Vito dei Normanni) — osm
+- ⚪ **Teatro all'aperto** (Villa Castelli) — osm
+
+### Locali con musica: 7 da guardare
+- 🟠 **Fico ricco Cuban cult club** (San Pietro Vernotico) — osm · http://www.ficoricco.it/site/
+- ⚪ **A.S.D. Dancing star** (Brindisi) — osm
+- ⚪ **Dopolavoro** (Brindisi) — osm
+- ⚪ **MASHAD disco beach** (Carovigno) — osm
+- ⚪ **AZUL - The Club** (Cellino San Marco) — osm
+- ⚪ **Happyland** (San Michele Salentino) — osm
+- ⚪ **LatinGold Disco Club** (San Vito dei Normanni) — osm
+
+### Spazi per eventi: 8 da guardare
+- 🟠 **Borgo Ducale** (Brindisi) — osm · https://www.borgoducale.it/
+- 🟠 **Relais La Fontanina** (Ceglie Messapica) — osm · https://www.lafontanina.it/
+- 🟠 **Masseria Palombara** (Oria) — osm · https://www.masseriapalombara.com/
+- ⚪ **Agorà** (Brindisi) — osm
+- ⚪ **Spazio Libero** (Ceglie Messapica) — osm
+- ⚪ **Tenuta Cantagallo** (Francavilla Fontana) — osm
+- ⚪ **Masseria Le Torri** (Torre Santa Susanna) — osm
+- ⚪ **Villa Pinciana** (Torre Santa Susanna) — osm
+
+### Musei e gallerie (mostre): 29 da guardare
+- 🟠 **Museo Archeologico Provinciale F. Ribezzo** (Brindisi) — osm · https://cartapulia.it/dettaglio?id=129434
+- 🟠 **Museo archeologico comunale Salvatore Faldetta di Brindisi** (Brindisi) — osm, wikidata · http://www.comune.brindisi.it/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/21
+- 🟠 **Museo etnico della civiltà salentina** (Brindisi) — wikidata · https://culturalimentare.beniculturali.it/sources/museo-etnico-della-civilta-salentina-agrilandia-museum
+- 🟠 **Pinacoteca Comunale “Armando Scivales”** (Brindisi) — osm, wikidata · http://www.museotarantini.it
+- 🟠 **Pinacoteca comunale "Emilio Notte" di Ceglie Messapica** (Ceglie Messapica) — osm, wikidata
+- 🟠 **Palazzo Lagravinese** (Cisternino) — osm · https://donazionecarmi.it/?fbclid=IwY2xjawFUCUNleHRuA2FlbQIxMAABHRMbixy9kTXUP5nwVpob_ShdgvMlv7wy1pQAoKN-o1wH05WeZGWL-lIBHA_aem_jJcl9-UE5GhzCVHaTRuOBw
+- 🟠 **Museo Archeologico Nazionale di Egnazia** (Fasano) — osm, wikidata · https://museipuglia.cultura.gov.it/musei/museo-archeologico-nazionale-e-parco-archeologico-di-egnazia/
+- 🟠 **Museo della Casa alla Fasanese** (Fasano) — osm, wikidata
+- 🟠 **Museo del sottosuolo** (Latiano) — wikidata · http://isbios.webjump.com
+- 🟠 **centro di documentazione archeologica di Latiano** (Latiano) — osm, wikidata · http://www.museinrete.it
+- 🟠 **MATER - Museo del territorio "Ugo Granafei"** (Mesagne) — osm, wikidata · http://www.comune.mesagne.br.it
+- 🟠 **Centro di documentazione messapica** (Oria) — wikidata · http://www.archeopuglia.beniculturali.it/index.php?it/123/servizio-catalogo
+- 🟠 **Museo archeologico "Francesco Milizia" di Oria** (Oria) — wikidata · https://www.comune.oria.br.it
+- 🟠 **Museo di civiltà preclassiche della Murgia meridionale e Parco archeologico e naturale di Santa Maria di Agnano di Ostuni** (Ostuni) — osm, wikidata · https://www.ostunimuseo.it/museo-civico/
+- 🟠 **Pinacoteca Salvatore Cavallo di San Michele Salentino** (San Michele Salentino) — wikidata · http://www.comune.sanmichelesal.br.it
+- 🟠 **Museo Diffuso "Castello d'Alceste"** (San Vito dei Normanni) — osm · https://www.castellodialceste.it/
+- 🟠 **Museo della civiltà rurale di San Vito dei Normanni** (San Vito dei Normanni) — wikidata · http://www.sanvitobr.it
+- 🟠 **Museo civico "Mostra archeologica" di Villa Castelli** (Villa Castelli) — osm, wikidata · https://comune.villacastelli.br.it/vivere-il-comune/luoghi/museo-archeologico/
+- ⚪ **area archeologica "S. Pietro degli Schiavoni"** (Brindisi) — wikidata
+- ⚪ **castello svevo** (Brindisi) — wikidata
+- ⚪ **MAAC Centro Documentazione Archeologica e Museo d'Arte Contemporanea** (Ceglie Messapica) — osm
+- ⚪ **Museo Archeologico Francavilla Fontana** (Francavilla Fontana) — wikidata
+- ⚪ **Museo della Storia della Farmacia** (Latiano) — wikidata
+- ⚪ **Polo Museale Città di Latiano** (Latiano) — wikidata
+- ⚪ **Museo di Arte Sacra Cavaliere-Argentiero** (Mesagne) — wikidata
+- ⚪ **Castello di Oria** (Oria) — wikidata
+- ⚪ **Museo etnografico regionale pugliese 1600/1900 di Oria** (Oria) — wikidata
+- ⚪ **House of Lucie** (Ostuni) — osm
+- ⚪ **RU - Arte Contemporanea** (Ostuni) — osm
+
+### Biblioteche (incontri e presentazioni): 15 da guardare
+- 🟠 **Biblioteca Pubblica Arcivescovile "Annibale De Leo"** (Brindisi) — osm · https://www.bibliotecadeleo.it
+- 🟠 **History Digital Library (Casa del Turista)** (Brindisi) — osm · https://www.hdlibrary.it/
+- 🟠 **Tank coworking space** (Brindisi) — osm · https://www.tankcoworking.it/
+- 🟠 **Biblioteca Michele Ciracì** (Ceglie Messapica) — osm · https://anagrafe.iccu.sbn.it/opencms/opencms/ricerche/dettaglio.html?codice_isil=IT-BR0045
+- ⚪ **Biblioteca Tommaso Fiore** (Cisternino) — osm
+- ⚪ **Biblioteca di Comunità Ignazio Ciaia - I PORTICI** (Fasano) — osm
+- ⚪ **Biblioteca Comunale "Giovanni Calò"** (Francavilla Fontana) — osm
+- ⚪ **Libreria Athena Sas** (Francavilla Fontana) — osm
+- ⚪ **Biblioteca civica "Gilberto De Nitto"** (Latiano) — osm
+- ⚪ **Biblioteca comunale Ugo Granafei** (Mesagne) — osm
+- ⚪ **Biblioteca della Diocesi di Oria** (Oria) — osm
+- ⚪ **Biblioteca Comunale** (Ostuni) — osm
+- ⚪ **Biblioteca Comunale Giovanni XXIII** (San Vito dei Normanni) — osm
+- ⚪ **UNITRE** (San Vito dei Normanni) — osm
+- ⚪ **Biblioteca Comunale** (Torchiarolo) — osm
+
 ## Bolzano (bz) — 2026-12-09
 
 Fonti: comune esatto 176, osm 377, istat 116, wikidata 1022, mymovies 7 · comuni 116 · luoghi 410, già nella guida 0
@@ -4076,6 +4178,134 @@ Comuni ISTAT 35 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale Idilio Dell'Era** (Sovicille) — osm
 - ⚪ **Comunale di San Rocco** (Sovicille) — osm
 - ⚪ **Biblioteca Comunale** (Torrita di Siena) — osm
+
+## Sassari (ss) — 2026-12-10
+
+Fonti: comune esatto 0, osm 173, istat 92, wikidata 213, mymovies 1 · comuni 92 · luoghi 170, già nella guida 0
+Comuni ISTAT 92 · non su OpenStreetMap: Aggius, Aglientu, Alghero, Alà dei Sardi, Ardara, Arzachena, Badesi, Banari, Berchidda, Bonnanaro, Bonorva, Bortigiadas, Borutta, Buddusò, Budoni, Bultei, Bulzi, Burgos, Calangianus, Cargeghe, Castelsardo, Cheremule, Chiaramonti, Codrongianos, Esporlatu, Florinas, Golfo Aranci, Ittireddu, Ittiri, La Maddalena, Loiri Porto San Paolo, Luogosanto, Luras, Monteleone Rocca Doria, Monti, Nughedu San Nicolò, Nulvi, Olbia, Olmedo, Oschiri, Osilo, Ozieri, Padria, Padru, Palau, Pattada, Perfugas, Ploaghe, Porto Torres, Pozzomaggiore, Putifigari, Romana, San Teodoro, Sant'Antonio di Gallura, Santa Maria Coghinas, Santa Teresa Gallura, Sassari, Sedini, Semestene, Sennori, Siligo, Sorso, Stintino, Telti, Tempio Pausania, Tergu, Torralba, Trinità d'Agultu e Vignola, Usini, Valledoria, Viddalba, Villanova Monteleone · su OpenStreetMap ma non ISTAT: Biddanoa Monteleone/Villanova Monteleone, Bonolva/Bonorva, Boruta/Borutta, Bultzi/Bulzi, Bunnànnaru/Bonnanaro, Bànari/Banari, Carzeghe/Cargeghe, Castheddu/Castelsardo, Cherèmule/Cheremule, Codaruina/Valledoria, Codronzanu/Codrongianos, Cuzina/Santa Maria Coghinas, Fiolinas/Florinas, Isporlatu/Esporlatu, Isthintini/Stintino, Itireddu/Ittireddu, Monteleone/Monteleone Rocca Doria, Nughedu Santu Nigola/Nughedu San Nicolò, Nujvi/Nulvi, Otieri/Ozieri, Patada/Pattada, Piaghe/Ploaghe, Posthudorra/Porto Torres, Potuvigari/Putifigari, Putumajore/Pozzomaggiore, Pàdria/Padria, Pèifugas/Perfugas, Rumana/Romana, S'Ulumedu/Olmedo, Semèstene/Semestene, Su Burgu/Burgos, Sènnaru/Sennori, Séddini/Sedini, Sìligo/Siligo, Sòssu/Sorso, Turalva/Torralba, Tzaramonte/Chiaramonti, Tàttari/Sassari, Urtei/Bultei, Viddha Eccia/Viddalba, Zelgu/Tergu, l'Alguer/Alghero, Àldara/Ardara, Ìtiri Cannedu/Ittiri, Òsile/Osilo, Ùsini/Usini
+
+### Cinema: 4 da guardare
+- 🔴 **Moderno Cityplex** (Sassari) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/sassari/5165/
+- 🟠 **Cineteatro Oriana Fallaci** (Nughedu San Nicolò) — osm · https://cineteatro-orianna-fallaci.business.site/
+- ⚪ **Miramare** (Alghero) — osm
+- ⚪ **Cinema Moderno** (Muros) — osm
+
+### Teatri e sale da concerto: 16 da guardare
+- 🟠 **Teatro Comunale** (Muros) — osm, wikidata
+- 🟠 **Teatro Verdi** (Muros) — osm, wikidata
+- ⚪ **Anfiteatro Ivan Graziani** (Alghero) — osm
+- ⚪ **Teatro civico** (Alghero) — osm
+- ⚪ **Teatro Comunale GIampaolo Nuvoli** (Ardara) — osm
+- ⚪ **Teatro Rex** (Bono) — osm
+- ⚪ **Anfiteatro** (Bonorva) — osm
+- ⚪ **Anfiteatro** (Codrongianos) — osm
+- ⚪ **Ex-Ma.Ter** (Muros) — osm
+- ⚪ **Teatro Civico** (Muros) — osm
+- ⚪ **Teatro Il Ferroviario** (Muros) — osm
+- ⚪ **Teatro Smeraldo** (Muros) — osm
+- ⚪ **Centro Diffusione Prodotto Artigianale** (Nule) — osm
+- ⚪ **Salone Canonico Liperi** (Osilo) — osm
+- ⚪ **Andrea Parodi** (Sassari) — osm
+- ⚪ **La Cava (Anfiteatro)** (Sennori) — osm
+
+### Locali con musica: 7 da guardare
+- 🟠 **cova beach club** (Sorso) — osm · https://covabeachclub.it/
+- ⚪ **Blue del Mar** (Alghero) — osm
+- ⚪ **Il Ruscello** (Alghero) — osm
+- ⚪ **Atrium** (Muros) — osm
+- ⚪ **Touch** (Muros) — osm
+- ⚪ **Maden Events** (Putifigari) — osm
+- ⚪ **DolceVita** (Tissi) — osm
+
+### Spazi per eventi: 3 da guardare
+- ⚪ **Su Comunale** (Ittireddu) — osm
+- ⚪ **Aula Magna** (Muros) — osm
+- ⚪ **Le Querce** (Muros) — osm
+
+### Musei e gallerie (mostre): 88 da guardare
+- 🟠 **ARS Museo d'arte** (?) — wikidata · https://ars.fondazionedisardegna.it/artista/57/garau
+- 🟠 **Ecomuseo del Mare e dell'Acqua** (?) — wikidata · http://www.ecomuseomareacqua.it
+- 🟠 **Museo Ampuriense** (?) — wikidata · http://www.museumtempioampurias.it
+- 🟠 **Ecomuseo Egea** (Alghero) — osm · https://ecomuseoegea.org/museo/
+- 🟠 **MASE -  Museo Antoine de Saint-Exupéry** (Alghero) — osm · https://www.algheroparks.it
+- 🟠 **Museo del Corallo** (Alghero) — osm · https://museialghero.it/museo-del-corallo/
+- 🟠 **Museo diocesano** (Alghero) — osm · https://comune.alghero.ss.it/it/vivere-il-comune/luoghi/luogo/Museo-Casa-Manno/
+- 🟠 **Museo d’arte moderna Fondazione Logudoro Meilogu** (Bessude) — osm, wikidata · http://www.fondazionelogudoro.com
+- 🟠 **nuraghe Appiu** (Biddanoa Monteleone/Villanova Monteleone) — wikidata · http://www.laborintus.info
+- 🟠 **Museo civico archeologico di Bonorva** (Bonorva) — osm, wikidata
+- 🟠 **Museo della Valle dei Nuraghi del Logudoro-meilogu** (Borutta) — osm, wikidata · http://www.nuraghesantuantine.it
+- 🟠 **collezione permanente Aligi Sassu** (Borutta) — osm, wikidata · http://www.rosifontana.it
+- 🟠 **Museo diocesano - Sacristia "S. Maria degli Angeli"** (Bultzi/Bulzi) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.sardegnacultura.it
+- 🟠 **Museo EtnoAntropologico dell'Anglona** (Bulzi) — osm, wikidata
+- 🟠 **MIM - Museo dell'Intreccio Mediterraneo** (Castelsardo) — osm, wikidata · https://www.mimcastelsardo.it/
+- 🟠 **Museo di Arte Sacra e Shoah** (Cossoine) — wikidata · http://www.prolococossoine.com
+- 🟠 **Museo del Castello di Burgos** (Esporlatu) — osm, wikidata · http://www.sardegnacultura.it/j/v/253?s=19512&v=2&c=2487&c1=2126&t=1
+- 🟠 **Castello del Goceano** (Isporlatu/Esporlatu) — wikidata · http://www.sareggia.it
+- 🟠 **MUT Museo della tonnara** (Isthintini/Stintino) — wikidata · http://www.mutstintino.com/;http://www.facebook.com/mutstintino/
+- 🟠 **Museo S. Pantaleo (Martis)** (Laerru) — osm, wikidata · http://www.museumtempioampurias.it
+- 🟠 **necropoli a domus de janas di Puttu Codinu** (Monteleone/Monteleone Rocca Doria) — wikidata · http://www.laborintus.info
+- 🟠 **Museo - Palazzo della Frumentaria** (Muros) — osm, wikidata
+- 🟠 **Museo Archeologico Nazionale Giovanni Antonio Sanna** (Muros) — osm · https://museosanna.cultura.gov.it/
+- 🟠 **Museo Palazzo di Città** (Muros) — osm, wikidata
+- 🟠 **Museo d'arte contemporanea Masedu** (Muros) — osm, wikidata
+- 🟠 **Museo dei candelieri** (Muros) — osm · https://www.santamariadibetlemsassari.it/index.php/polo-museale.html
+- 🟠 **Museo dell'arte del novecento e del contemporaneo** (Muros) — osm, wikidata
+- 🟠 **Museo nazionale archeologico ed etnografico G. A. Sanna** (Muros) — osm, wikidata · https://www.museobande.it/
+- 🟠 **Pinacoteca nazionale di Sassari** (Muros) — osm, wikidata · https://musei.sardegna.beniculturali.it/musei/pinacoteca-nazionale-di-sassari/
+- 🟠 **collezione Sironi** (Muros) — wikidata · http://www.bancosardegna.it
+- 🟠 **Museo Taverna dell'Aquila** (Nughedu San Nicolò) — osm, wikidata · http://www.sardegnacultura.it/j/v/253?s=22586&v=2&c=2487&c1=2126
+- 🟠 **Museo del Molino Galleu** (Nughedu San Nicolò) — osm, wikidata · http://www.galleu.it/
+- 🟠 **Museo diocesano di arte sacra di Ozieri** (Nughedu San Nicolò) — osm, wikidata · http://www.diocesiozieri.org
+- 🟠 **grotte di San Michele** (Nughedu Santu Nigola/Nughedu San Nicolò) — wikidata · http://www.sardegnacultura.it/j/v/253?s=21284&v=2&c=2488&c1=1983&t=1
+- 🟠 **Civico Museo Archeologico di Ozieri** (Ozieri) — osm, wikidata · http://museo.comune.ozieri.ss.it/
+- 🟠 **Museo del Coltello Internazionale Culter** (Patada/Pattada) — wikidata · http://www.culterpattada.it
+- 🟠 **Culter - museo internazionale del coltello** (Pattada) — osm · https://www.culterpattada.com/
+- 🟠 **MAP - Museo Archeologico e Paleobotanico di Perfugas** (Perfugas) — osm · https://www.sarundine.com/
+- 🟠 **Biblioteca Comunale Giovanni Spano** (Ploaghe) — osm, wikidata
+- 🟠 **Museo civico archeologico di Padria** (Pozzomaggiore) — osm, wikidata · http://dati.beniculturali.it/mibact/luoghi/www.padriantica.it
+- … e altri 28 (nel file ss.json)
+
+### Biblioteche (incontri e presentazioni): 52 da guardare
+- 🟠 **Biblioteca di Architettura Fernando Clemente** (Alghero) — osm · https://www.obracultural.cat/biblioteca-catalana/
+- 🟠 **Biblioteca Comunale di Perfugas** (Bulzi) — osm · http://www.sardegnabiblioteche.it/index.php?xsl=839&s=2&v=9&c=5670&codice=IT-SS0017
+- 🟠 **Biblioteca del monastero di Santa Maria di Betlem** (Muros) — osm · https://www.santamariadibetlemsassari.it/index.php/bblioteca/informazioni.html
+- 🟠 **Centro di Documentazione della Letteratura Sarda** (Ozieri) — osm · https://www.bibliotechelogudoro.org/
+- 🟠 **Biblioteca Comunale di Stintino** (Stintino) — osm · http://sardegnabiblioteche.it
+- ⚪ **Biblioteca Comunale di Anela** (Anela) — osm
+- ⚪ **Biblioteca Comunale di Ardara** (Ardara) — osm
+- ⚪ **Biblioteca Comunale di Benetutti** (Benetutti) — osm
+- ⚪ **Biblioteca Comunale Barore Sassu** (Bessude) — osm
+- ⚪ **Biblioteca Comunale di Bonnanaro** (Bonnanaro) — osm
+- ⚪ **Biblioteca comunale di Bono** (Bono) — osm
+- ⚪ **Biblioteca Comunale Cavalier Angelo Dettori** (Bonorva) — osm
+- ⚪ **Biblioteca Comunale Vincenzo Demartini** (Borutta) — osm
+- ⚪ **Casa Museo** (Borutta) — osm
+- ⚪ **Biblioteca Comunale Elia Coro** (Bottidda) — osm
+- ⚪ **Biblioteca Comunale di Bultei** (Bultei) — osm
+- ⚪ **Biblioteca Castellana** (Castelsardo) — osm
+- ⚪ **Biblioteca Comunale Giovanni Gavino Tolis** (Chiaramonti) — osm
+- ⚪ **Biblioteca Comunale Andrea Loriga** (Codrongianos) — osm
+- ⚪ **Biblioteca Comunale Don Piero Marras** (Erula) — osm
+- ⚪ **Biblioteca Comunale Maria Bonaria Durgali** (Esporlatu) — osm
+- ⚪ **Biblioteca Comunale Antonio Gramsci** (Giave) — osm
+- ⚪ **Biblioteca Comunale di Illorai** (Illorai) — osm
+- ⚪ **Biblioteca Comunale Antonio Segni** (Ittireddu) — osm
+- ⚪ **Biblioteca Comunale di Ittiri** (Ittiri) — osm
+- ⚪ **Biblioteca Comunale Maria Piera Mossa** (Laerru) — osm
+- ⚪ **Biblioteca Comunale Grazia Deledda** (Mara) — osm
+- ⚪ **Biblioteca Comunale di Martis** (Martis) — osm
+- ⚪ **Biblioteca Comunale Gianni Rodari** (Mores) — osm
+- ⚪ **Biblioteca Comunale di Nughedu San Nicolò** (Nughedu San Nicolò) — osm
+- ⚪ **Biblioteca Comunale Candida Mara** (Nulvi) — osm
+- ⚪ **Biblioteca Centro di documentazione multimediale Grazia Deledda** (Olmedo) — osm
+- ⚪ **Biblioteca comunale Luigi Piras** (Osilo) — osm
+- ⚪ **Biblioteca Comunale Emilio Lussu** (Ossi) — osm
+- ⚪ **Biblioteca Comunale di Pattada** (Pattada) — osm
+- ⚪ **Biblioteca Comunale Professor Pietrino Castagna** (Pozzomaggiore) — osm
+- ⚪ **Biblioteca Comunale Francesco Pirina** (Putifigari) — osm
+- ⚪ **Biblioteca Comunale Paolo Dettori** (Romana) — osm
+- ⚪ **Biblioteca Comunale di Santa Maria Coghinas** (Santa Maria Coghinas) — osm
+- ⚪ **Biblioteca Comunale Antonio Pigliaru** (Sassari) — osm
 
 ## Trento (tn) — 2026-12-09
 
