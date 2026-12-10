@@ -19,7 +19,7 @@ APRI_CINEMA = """()=>{const b=[...document.querySelectorAll('button')].find(b=>/
   const t=[...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='7 giorni');t&&t.click();return !!b}"""
 ELENCO = """()=>{const r={doppi:[],gruppi:[]};let g='';const visti={};
   document.querySelectorAll('.elenco-pag > *').forEach(e=>{if(e.matches('h3.giorno'))g=e.textContent;
-    if(e.matches('.voce')){const t=e.querySelector('h4').textContent.trim().toLowerCase(),k=g+'|'+t;if(visti[k])r.doppi.push(k);visti[k]=1;
+    if(e.matches('.voce')){const t=e.querySelector('h4').textContent.trim().toLowerCase(),k=g+'|'+t+'|'+((e.querySelector('.vcom')||{}).textContent||'');if(visti[k])r.doppi.push(k);visti[k]=1;
       const v=e.querySelector('.vsale');if(v)r.gruppi.push({i:+e.dataset.i,t:t,n:+v.querySelector('b').textContent.replace(/\\D/g,'')})}});
   r.testa=(document.querySelector('.testa')||{}).textContent||'';return r}"""
 def sale_dai_dati(cartella, titolo):
