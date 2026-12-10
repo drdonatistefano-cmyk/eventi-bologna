@@ -1,11 +1,12 @@
 {
- "_leggimi": "10/12/2026 (Stefano: «colloca tutto correttamente», controllo dei luoghi senza punto): alcune agende (Xceed, Il Tacco di Bacco) non scrivono il comune del locale e la scheda finiva nel capoluogo, o nella provincia sbagliata. «comune»: il luogo è in quel comune della provincia (la scheda si sposta lì). «fuori»: il luogo è in un'altra provincia (la scheda si toglie e non torna). Lo applica scripts/aggiorna.py a ogni scrittura. Indirizzi presi dalla scheda del luogo.",
+ "_leggimi": "10/12/2026 (Stefano: «colloca tutto correttamente», controllo dei luoghi senza punto): alcune agende (Xceed, Il Tacco di Bacco) non scrivono il comune del locale e la scheda finiva nel capoluogo, o nella provincia sbagliata. «comune»: il luogo è in quel comune della provincia (la scheda si sposta lì). «fuori»: il luogo è in un'altra provincia (la scheda si toglie e non torna). Lo applica scripts/aggiorna.py a ogni scrittura. Indirizzi presi dalla scheda del luogo. 10/12/2026 17:15 (Stefano 16:53 «voglio che tutti i locali events siano a posto»): aggiunti i luoghi il cui punto cade in un altro comune (confini ISTAT, openpolis); sotto mezzo km dal confine resta il comune scritto dalla fonte.",
  "bz": {
   "comune": {
    "LALUNA I Quellenhof": "San Martino in Passiria",
    "Haus Voitsberg": "Varna",
    "Kronplatz": "Marebbe",
-   "Loox Obereggen": "Nova Ponente"
+   "Loox Obereggen": "Nova Ponente",
+   "JUMP OUT FESTIVAL": "Appiano sulla strada del vino"
   }
  },
  "ar": {
@@ -27,12 +28,23 @@
    "Museo di Santa Caterina",
    "Villa Guidini Zero Branco",
    "Venezia e Oderzo"
-  ]
+  ],
+  "comune": {
+   "Revolver Club": "San Donà di Piave"
+  }
  },
  "mi": {
   "fuori": [
-   "MOVIE CLUB DESIO (MI)"
-  ]
+   "MOVIE CLUB DESIO (MI)",
+   "Sala Argentia",
+   "Sala Argentia Cinema Teatro",
+   "Teatro Binario Nova"
+  ],
+  "comune": {
+   "Auditorium": "Milano",
+   "Fiera Milano Live": "Rho",
+   "Teatro Repower": "Assago"
+  }
  },
  "fe": {
   "comune": {
@@ -51,7 +63,11 @@
  "vr": {
   "comune": {
    "Al Pian": "Mezzane di Sotto",
-   "Sala della Valpolicella": "San Pietro in Cariano"
+   "Sala della Valpolicella": "San Pietro in Cariano",
+   "Cinema Teatro Astra": "San Giovanni Lupatoto",
+   "Damage Inc": "San Giovanni Lupatoto",
+   "Damage Inc Live Club": "San Giovanni Lupatoto",
+   "Teatro Peroni": "San Martino Buon Albergo"
   },
   "fuori": [
    "Castello di Arco"
@@ -67,29 +83,40 @@
    "Hotel dei Cavalieri Caserta",
    "Tenuta D'amore",
    "Hype Discoteca",
-   "Teatro Ariston"
+   "Teatro Ariston",
+   "Teatro Civico 14"
   ],
   "comune": {
    "REC Napoli": "Pozzuoli",
-   "FREQUENZA 79": "Terzigno"
+   "FREQUENZA 79": "Terzigno",
+   "Anfiteatro Scavi di Pompei": "Pompei",
+   "Basic Club": "Cercola",
+   "REC Club": "Pozzuoli"
   }
  },
  "ge": {
   "comune": {
    "Teatro Auditorium delle Clarisse Rapallo": "Rapallo",
    "Basilica dei SS. Gervasio e Protasio Rapallo": "Rapallo",
-   "Badia di Tiglieto": "Tiglieto"
+   "Badia di Tiglieto": "Tiglieto",
+   "Chiesa di San Massimo Rapallo": "Rapallo",
+   "Teatro Comunale di Sori": "Sori"
   }
  },
  "le": {
   "comune": {
-   "Kora": "Castrignano de' Greci"
+   "Kora": "Castrignano de' Greci",
+   "Teatro Tenda-Melograni Martino Monteroni di Lecce": "Monteroni di Lecce"
   }
  },
  "fi": {
   "fuori": [
    "Teatro Politeama"
-  ]
+  ],
+  "comune": {
+   "Teatro Garibaldi Figline Valdarno": "Figline e Incisa Valdarno",
+   "Teatro La Perla": "Empoli"
+  }
  },
  "rn": {
   "fuori": [
@@ -100,7 +127,40 @@
  "to": {
   "comune": {
    "Ranverso": "Buttigliera Alta",
-   "Pinerolo (TO)": "Pinerolo"
+   "Pinerolo (TO)": "Pinerolo",
+   "Audiodrome Alive Club": "Moncalieri"
+  }
+ },
+ "ba": {
+  "comune": {
+   "Grotte di Castellana": "Castellana Grotte",
+   "Palatour Frecciarossa": "Bitritto",
+   "UNA HOTELS REGINA BARI": "Noicattaro"
+  }
+ },
+ "bo": {
+  "comune": {
+   "Unipol Arena": "Casalecchio di Reno"
+  }
+ },
+ "ca": {
+  "comune": {
+   "CuevaRock Live": "Quartucciu"
+  }
+ },
+ "pd": {
+  "comune": {
+   "Sarmeola": "Rubano"
+  }
+ },
+ "re": {
+  "comune": {
+   "Tenuta di Roncolo Venturini Baldini": "Quattro Castella"
+  }
+ },
+ "tn": {
+  "comune": {
+   "LAB Après-ski": "Tre Ville"
   }
  }
 }
