@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Teatro 4 Mori Livorno|Livorno":[43.55101,10.30502,"luogo"],"Teatro Goldoni|Livorno":[43.54592,10.31389,"luogo"],"Tenuta Eleonora di Toledo|Livorno":[43.55073,10.30913,"comune"]};

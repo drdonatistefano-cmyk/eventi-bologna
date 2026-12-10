@@ -17782,7 +17782,10 @@
 "P|Circolo La Rimbomba - Bertinoro, Bertinoro": "2026-12-09",
 "Vicolo Mercato, Savignano sul Rubicone": "2026-12-09",
 "Falegnameria - Castello di Longiano, Longiano": "2026-12-09",
-"Galleria d’Arte Moderna e Contemporanea, Arezzo": "2026-12-09"
+"Galleria d’Arte Moderna e Contemporanea, Arezzo": "2026-12-09",
+"Tenuta Eleonora di Toledo, Livorno": "2026-12-10",
+"P|Tenuta Eleonora di Toledo, Livorno": "2026-12-10",
+"Teatro 4 Mori Livorno, Livorno": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -48913,5 +48916,48 @@
 45.4429,
 10.99746
 ]
+],
+"Livorno, provincia di Livorno": [
+{
+"lat": 43.5507317,
+"lon": 10.3091256,
+"tipo": "administrative",
+"nome": "Livorno",
+"classe": "boundary",
+"comune": "Livorno"
+}
+],
+"Tenuta Eleonora di Toledo, Livorno": [],
+"P|Tenuta Eleonora di Toledo, Livorno": [],
+"W|Tenuta Eleonora di Toledo|Livorno": [],
+"Teatro 4 Mori Livorno, Livorno": [],
+"P|Teatro 4 Mori Livorno, Livorno": [
+{
+"lat": 43.5510128,
+"lon": 10.3050167,
+"tipo": "cinema",
+"nome": "Cinema Teatro Quattro Mori",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5239157,
+"lon": 10.3488252,
+"tipo": "theatre",
+"nome": "Teatro Mascagni",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5559284,
+"lon": 10.3098305,
+"tipo": "house",
+"nome": "Scali del Teatro 4",
+"classe": "place",
+"comune": "Livorno",
+"fonte": "photon"
+}
 ]
 }
