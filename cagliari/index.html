@@ -1363,11 +1363,13 @@ var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().repl
 var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
 ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
 vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
-h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':'')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
+h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
 (t?t.outerHTML:"")+'<b>'+v[1]+'</b><small>a '+esc(comune)+'</small></a>'});
-if(x0&&g.d)setTimeout(function(){coordinate().then(function(){var a=document.getElementById("ddin"),q=puntoLuogo(x0);
-if(!a||!q)return;a.href="https://achdinners.com/#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",10,"+encodeURIComponent(x0.luogo);
-a.querySelector("small").textContent="entro 10 km";a.setAttribute("aria-label","Dove mangiare entro 10 km da "+x0.luogo)}).catch(function(){})},0);
+if(x0)setTimeout(function(){coordinate().then(function(){var q=puntoLuogo(x0);if(!q)return;
+var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",3,"+encodeURIComponent(x0.luogo);
+[["ddin","https://achdinners.com/","Dove mangiare"],["dpla","https://achplaces.com/","Cosa vedere"]].forEach(function(v){
+var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro 3 km";
+a.setAttribute("aria-label",v[2]+" entro 3 km da "+x0.luogo)})}).catch(function(){})},0);
 return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
 var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
