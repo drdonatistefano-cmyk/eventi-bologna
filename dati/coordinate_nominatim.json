@@ -17819,7 +17819,29 @@
 "Palaunical Teatro, Mantova": "2026-12-10",
 "Cinema Carbone, Mantova": "2026-12-10",
 "CuevaRock Live, Cagliari": "2026-12-10",
-"Piazza XX Settembre, Rutigliano": "2026-12-10"
+"Piazza XX Settembre, Rutigliano": "2026-12-10",
+"Kursaal Meran, Merano": "2026-12-10",
+"NOBIS Bruneck - Saal Bruno, Brunico": "2026-12-10",
+"P|NOBIS Bruneck - Saal Bruno, Brunico": "2026-12-10",
+"NOBIS Bruneck, Brunico": "2026-12-10",
+"Saal Bruno, Brunico": "2026-12-10",
+"Thalguterhaus, Lagundo": "2026-12-10",
+"P|Thalguterhaus, Lagundo": "2026-12-10",
+"Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": "2026-12-10",
+"P|Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": "2026-12-10",
+"Sala InCooperazione, Trento": "2026-12-10",
+"Sala Conferenze PalaRotari, San Michele all'Adige": "2026-12-10",
+"Teatro Sociale - Castiglione delle Stiviere, Castiglione delle Stiviere": "2026-12-10",
+"Palazzo della Ragione (Sonnabend Collection Mantova), Mantova": "2026-12-10",
+"Sala dei Giganti - Palazzo Liviano, Padova": "2026-12-10",
+"P|Sala dei Giganti - Palazzo Liviano, Padova": "2026-12-10",
+"Parco Villa Contarini, Piazzola sul Brenta": "2026-12-10",
+"The Cage Theatre, Livorno": "2026-12-10",
+"Teatro Comunale, Cavriglia": "2026-12-10",
+"Auditorium Le Fornaci, Terranuova Bracciolini": "2026-12-10",
+"P|Auditorium Le Fornaci, Terranuova Bracciolini": "2026-12-10",
+"Teatro di Via Dante, Castellanza": "2026-12-10",
+"Teatro Stabile - Bobbio, Trieste": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -50170,5 +50192,866 @@
 "municipality": "Unione della Romagna Faentina"
 }
 }
+],
+"Kursaal Meran, Merano": [],
+"P|Kursaal Meran, Merano": [
+{
+"lat": 46.6713536,
+"lon": 11.1646348,
+"tipo": "town",
+"nome": "Merano - Meran",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.6731959,
+"lon": 11.1492029,
+"tipo": "station",
+"nome": "Merano - Meran",
+"classe": "railway",
+"comune": "Merano - Meran",
+"fonte": "photon"
+},
+{
+"lat": 46.6563463,
+"lon": 11.1481729,
+"tipo": "station",
+"nome": "Merano Maia Bassa - Meran Untermais",
+"classe": "railway",
+"comune": "Merano - Meran",
+"fonte": "photon"
+}
+],
+"W|Kursaal Meran|Merano": [],
+"NOBIS Bruneck - Saal Bruno, Brunico": [],
+"P|NOBIS Bruneck - Saal Bruno, Brunico": [],
+"NOBIS Bruneck, Brunico": [],
+"P|NOBIS Bruneck, Brunico": [
+{
+"lat": 46.7963194,
+"lon": 11.9355121,
+"tipo": "town",
+"nome": "Bruneck - Brunico",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.794706,
+"lon": 11.9297925,
+"tipo": "station",
+"nome": "Bruneck - Brunico",
+"classe": "railway",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+},
+{
+"lat": 46.7932941,
+"lon": 11.940564,
+"tipo": "administrative",
+"nome": "Bruneck - Brunico",
+"classe": "boundary",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+}
+],
+"Saal Bruno, Brunico": [],
+"P|Saal Bruno, Brunico": [
+{
+"lat": 46.7963194,
+"lon": 11.9355121,
+"tipo": "town",
+"nome": "Bruneck - Brunico",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.794398,
+"lon": 11.9396134,
+"tipo": "castle",
+"nome": "Schloss Bruneck - Castello di Brunico",
+"classe": "historic",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+},
+{
+"lat": 46.794706,
+"lon": 11.9297925,
+"tipo": "station",
+"nome": "Bruneck - Brunico",
+"classe": "railway",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+}
+],
+"W|NOBIS Bruneck - Saal Bruno|Brunico": [],
+"Waltherhaus, Bolzano": [
+{
+"lat": 46.4984046,
+"lon": 11.3580508,
+"tipo": "theatre",
+"nome": "Waltherhaus",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+}
+],
+"Palasport, Bolzano": [
+{
+"lat": 46.4916461,
+"lon": 11.3184751,
+"tipo": "parking",
+"nome": "Palasport",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.4905572,
+"lon": 11.3163572,
+"tipo": "bus_stop",
+"nome": "Palasport - Stadthalle",
+"classe": "highway",
+"comune": "Bolzano - Bozen"
+}
+],
+"Stadttheater/Teatro Puccini, Merano": [
+{
+"lat": 46.6705657,
+"lon": 11.1598006,
+"tipo": "theatre",
+"nome": "Stadttheater - Teatro Civico",
+"classe": "amenity",
+"comune": "Meran - Merano"
+}
+],
+"W|Stadttheater/Teatro Puccini|Merano": [],
+"Stadttheater/Teatro Comunale, Vipiteno": [
+{
+"lat": 46.8970093,
+"lon": 11.4342774,
+"tipo": "bus_stop",
+"nome": "Sterzing, Stadttheater - Vipiteno, Teatro Comunale",
+"classe": "highway",
+"comune": "Sterzing - Vipiteno"
+},
+{
+"lat": 46.8975018,
+"lon": 11.4340849,
+"tipo": "theatre",
+"nome": "Stadttheater",
+"classe": "amenity",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"W|Stadttheater/Teatro Comunale|Vipiteno": [],
+"Vipiteno, provincia di Bolzano": [
+{
+"lat": 46.8963235,
+"lon": 11.4319398,
+"tipo": "administrative",
+"nome": "Sterzing - Vipiteno",
+"classe": "boundary",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"Thalguterhaus, Lagundo": [],
+"P|Thalguterhaus, Lagundo": [],
+"W|Thalguterhaus|Lagundo": [],
+"Teatro Gries, Bolzano": [
+{
+"lat": 46.5016594,
+"lon": 11.3355437,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Gries - Grieser Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+}
+],
+"W|Teatro Gries|Bolzano": [],
+"Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": [],
+"P|Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": [],
+"Stadttheater/Teatro Comunale, Bolzano": [
+{
+"lat": 46.4956004,
+"lon": 11.3537465,
+"tipo": "theatre",
+"nome": "Teatro Comunale - Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.5016594,
+"lon": 11.3355437,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Gries - Grieser Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.8970093,
+"lon": 11.4342774,
+"tipo": "bus_stop",
+"nome": "Sterzing, Stadttheater - Vipiteno, Teatro Comunale",
+"classe": "highway",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"Pergine Valsugana, provincia di Trento": [
+{
+"lat": 46.0605291,
+"lon": 11.2406747,
+"tipo": "administrative",
+"nome": "Pergine Valsugana",
+"classe": "boundary",
+"comune": "Pergine Valsugana"
+}
+],
+"Piazza Fiera, Trento": [
+{
+"lat": 46.0651365,
+"lon": 11.1239513,
+"tipo": "square",
+"nome": "Piazza di Fiera",
+"classe": "place",
+"comune": "Trento"
+},
+{
+"lat": 46.3682701,
+"lon": 11.0345527,
+"tipo": "square",
+"nome": "Piazza Fiera",
+"classe": "place",
+"comune": "Cles"
+},
+{
+"lat": 46.2181791,
+"lon": 11.0483487,
+"tipo": "residential",
+"nome": "Piazza Fiera",
+"classe": "highway",
+"comune": "Spormaggiore"
+}
+],
+"W|Piazza Fiera|Trento": [
+[
+46.06509,
+11.12403
+]
+],
+"Teatro San Marco, Trento": [
+{
+"lat": 46.0637641,
+"lon": 11.1287302,
+"tipo": "theatre",
+"nome": "Teatro San Marco",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Sala InCooperazione, Trento": [],
+"P|Sala InCooperazione, Trento": [
+{
+"lat": 46.0620252,
+"lon": 11.1165605,
+"tipo": "funeral_hall",
+"nome": "Sala del commiato",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 46.0384171,
+"lon": 11.1077631,
+"tipo": "community_centre",
+"nome": "Sala Polivalente \"Claudio Demattè\"",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 46.0057617,
+"lon": 11.127703,
+"tipo": "community_centre",
+"nome": "Sala polivalente \"A. Perini\"",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+}
+],
+"W|Sala InCooperazione|Trento": [],
+"Sala Conferenze PalaRotari, San Michele all'Adige": [],
+"P|Sala Conferenze PalaRotari, San Michele all'Adige": [
+{
+"lat": 45.8841394,
+"lon": 10.8422389,
+"tipo": "events_venue",
+"nome": "Sala Conferenze Rocca",
+"classe": "amenity",
+"comune": "Riva del Garda",
+"fonte": "photon"
+},
+{
+"lat": 46.1944559,
+"lon": 11.1329993,
+"tipo": "house",
+"nome": "Sala Mezzena",
+"classe": "place",
+"comune": "San Michele all'Adige",
+"fonte": "photon"
+},
+{
+"lat": 46.1923175,
+"lon": 11.1628398,
+"tipo": "community_centre",
+"nome": "Sala Civica",
+"classe": "amenity",
+"comune": "Faedo",
+"fonte": "photon"
+}
+],
+"W|Sala Conferenze PalaRotari|San Michele all'Adige": [],
+"San Michele all'Adige, provincia di Trento": [
+{
+"lat": 46.192907,
+"lon": 11.133577,
+"tipo": "administrative",
+"nome": "San Michele all'Adige",
+"classe": "boundary",
+"comune": "San Michele all'Adige"
+}
+],
+"Teatro Sociale, Trento": [
+{
+"lat": 46.0693545,
+"lon": 11.1229754,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Trento"
+},
+{
+"lat": 46.0694089,
+"lon": 11.1225227,
+"tipo": "board",
+"nome": "Teatro Sociale",
+"classe": "information",
+"comune": "Trento"
+}
+],
+"Teatro Sociale - Castiglione delle Stiviere, Castiglione delle Stiviere": [],
+"P|Teatro Sociale - Castiglione delle Stiviere, Castiglione delle Stiviere": [
+{
+"lat": 45.3896766,
+"lon": 10.4888745,
+"tipo": "town",
+"nome": "Castiglione delle Stiviere",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.3920288,
+"lon": 10.4872575,
+"tipo": "place_of_worship",
+"nome": "Duomo di Castiglione delle Stiviere - Santi Nazario e Celso",
+"classe": "amenity",
+"comune": "Castiglione delle Stiviere",
+"fonte": "photon"
+},
+{
+"lat": 45.375963,
+"lon": 10.5084788,
+"tipo": "track",
+"nome": "Castiglione delle Stiviere",
+"classe": "highway",
+"comune": "Castiglione delle Stiviere",
+"fonte": "photon"
+}
+],
+"Castiglione delle Stiviere, Castiglione delle Stiviere": [
+{
+"lat": 45.375963,
+"lon": 10.5084788,
+"tipo": "track",
+"nome": "Castiglione delle Stiviere",
+"classe": "highway",
+"comune": "Castiglione delle Stiviere"
+}
+],
+"W|Teatro Sociale - Castiglione delle Stiviere|Castiglione delle Stiviere": [],
+"P|Piazza Sordello, Mantova": [
+{
+"lat": 45.1599495,
+"lon": 10.7968476,
+"tipo": "pedestrian",
+"nome": "Piazza Sordello",
+"classe": "highway",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1606424,
+"lon": 10.79716,
+"tipo": "residential",
+"nome": "Piazza Sordello",
+"classe": "highway",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1610554,
+"lon": 10.798224,
+"tipo": "parking",
+"nome": "Piazza Sordello",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+}
+],
+"Palazzo della Ragione (Sonnabend Collection Mantova), Mantova": [],
+"P|Palazzo della Ragione (Sonnabend Collection Mantova), Mantova": [
+{
+"lat": 45.1583849,
+"lon": 10.7951836,
+"tipo": "attraction",
+"nome": "Palazzo della Ragione",
+"classe": "tourism",
+"comune": "Mantova",
+"fonte": "photon"
+}
+],
+"Palazzo della Ragione, Mantova": [
+{
+"lat": 45.1583849,
+"lon": 10.7951836,
+"tipo": "attraction",
+"nome": "Palazzo della Ragione",
+"classe": "tourism",
+"comune": "Mantova"
+}
+],
+"Palazzo Ducale, Mantova": [
+{
+"lat": 45.1599905,
+"lon": 10.7980359,
+"tipo": "yes",
+"nome": "Palazzo Ducale",
+"classe": "building",
+"comune": "Mantova"
+},
+{
+"lat": 45.0578009,
+"lon": 11.1275089,
+"tipo": "attraction",
+"nome": "Palazzo Ducale",
+"classe": "tourism",
+"comune": "Revere"
+},
+{
+"lat": 44.9995916,
+"lon": 10.4894958,
+"tipo": "public",
+"nome": "Palazzo Ducale",
+"classe": "building",
+"comune": "Mezzana Sant'Antonio"
+}
+],
+"Castello Carrarese, Este": [
+{
+"lat": 45.2296284,
+"lon": 11.6577721,
+"tipo": "castle",
+"nome": "Castello Carrarese",
+"classe": "historic",
+"comune": "Este"
+}
+],
+"Sala dei Giganti - Palazzo Liviano, Padova": [],
+"P|Sala dei Giganti - Palazzo Liviano, Padova": [],
+"Palazzo Liviano, Padova": [
+{
+"lat": 45.407986,
+"lon": 11.8714491,
+"tipo": "university",
+"nome": "Palazzo Liviano",
+"classe": "amenity",
+"comune": "Padova"
+}
+],
+"San Martino di Lupari, provincia di Padova": [
+{
+"lat": 45.6449043,
+"lon": 11.8659893,
+"tipo": "administrative",
+"nome": "San Martino di Lupari",
+"classe": "boundary",
+"comune": "San Martino di Lupari"
+},
+{
+"lat": 45.6486593,
+"lon": 11.8569804,
+"tipo": "town",
+"nome": "San Martino di Lupari",
+"classe": "place",
+"comune": "San Martino di Lupari"
+}
+],
+"Campodarsego, provincia di Padova": [
+{
+"lat": 45.4990693,
+"lon": 11.9235281,
+"tipo": "administrative",
+"nome": "Campodarsego",
+"classe": "boundary",
+"comune": "Campodarsego"
+},
+{
+"lat": 45.502855,
+"lon": 11.9074958,
+"tipo": "town",
+"nome": "Campodarsego",
+"classe": "place",
+"comune": "Campodarsego"
+}
+],
+"Parco Villa Contarini, Piazzola sul Brenta": [],
+"P|Parco Villa Contarini, Piazzola sul Brenta": [
+{
+"lat": 45.5440167,
+"lon": 11.7850175,
+"tipo": "attraction",
+"nome": "Villa Contarini",
+"classe": "tourism",
+"comune": "Piazzola sul Brenta",
+"fonte": "photon"
+},
+{
+"lat": 45.5344438,
+"lon": 11.7870402,
+"tipo": "cycleway",
+"nome": "deviazione per villa Contarini",
+"classe": "highway",
+"comune": "Piazzola sul Brenta",
+"fonte": "photon"
+},
+{
+"lat": 45.5680565,
+"lon": 11.745331,
+"tipo": "yes",
+"nome": "Villa Contarini, Paccagnella (La Palladiana)",
+"classe": "building",
+"comune": "Piazzola sul Brenta",
+"fonte": "photon"
+}
+],
+"Piazzola sul Brenta, provincia di Padova": [
+{
+"lat": 45.5427217,
+"lon": 11.7689499,
+"tipo": "administrative",
+"nome": "Piazzola sul Brenta",
+"classe": "boundary",
+"comune": "Piazzola sul Brenta"
+},
+{
+"lat": 45.541496,
+"lon": 11.784404,
+"tipo": "village",
+"nome": "Piazzola sul Brenta",
+"classe": "place",
+"comune": "Piazzola sul Brenta"
+}
+],
+"Palazzo della Carovana, Pisa": [
+{
+"lat": 43.7196862,
+"lon": 10.400398,
+"tipo": "attraction",
+"nome": "Palazzo della Carovana",
+"classe": "tourism",
+"comune": "Pisa"
+}
+],
+"Leningrad Cafe, Pisa": [
+{
+"lat": 43.7133644,
+"lon": 10.4054849,
+"tipo": "cafe",
+"nome": "Leningrad Café",
+"classe": "amenity",
+"comune": "Pisa"
+}
+],
+"Teatro dei Concordi, Campiglia Marittima": [
+{
+"lat": 43.0608114,
+"lon": 10.6163444,
+"tipo": "theatre",
+"nome": "Teatro Comunale dei Concordi",
+"classe": "amenity",
+"comune": "Campiglia Marittima"
+}
+],
+"The Cage Theatre, Livorno": [],
+"P|The Cage Theatre, Livorno": [
+{
+"lat": 43.5239393,
+"lon": 10.3489535,
+"tipo": "nightclub",
+"nome": "The Cage",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+}
+],
+"W|The Cage Theatre|Livorno": [],
+"Teatro Comunale, Cavriglia": [],
+"P|Teatro Comunale, Cavriglia": [
+{
+"lat": 44.4964896,
+"lon": 11.35059,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 37.0588706,
+"lon": 15.2950245,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Siracusa",
+"fonte": "photon"
+},
+{
+"lat": 40.7298873,
+"lon": 8.5656377,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Tàttari/Sassari",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale|Cavriglia": [
+[
+44.496353,
+11.350529
+],
+[
+44.496367,
+11.350729
+],
+[
+44.496552,
+11.351384
+],
+[
+44.496352,
+11.350529
+],
+[
+45.6509,
+13.7687
+],
+[
+43.775,
+11.239
+],
+[
+44.83686,
+11.61985
+],
+[
+44.837531,
+11.620342
+],
+[
+44.837632,
+11.620392
+]
+],
+"Cavriglia, provincia di Arezzo": [
+{
+"lat": 43.5218737,
+"lon": 11.4889722,
+"tipo": "administrative",
+"nome": "Cavriglia",
+"classe": "boundary",
+"comune": "Cavriglia"
+}
+],
+"Auditorium Le Fornaci, Terranuova Bracciolini": [],
+"P|Auditorium Le Fornaci, Terranuova Bracciolini": [],
+"W|Auditorium Le Fornaci|Terranuova Bracciolini": [],
+"Terranuova Bracciolini, provincia di Arezzo": [
+{
+"lat": 43.5588759,
+"lon": 11.6086495,
+"tipo": "administrative",
+"nome": "Terranuova Bracciolini",
+"classe": "boundary",
+"comune": "Terranuova Bracciolini"
+},
+{
+"lat": 43.5512433,
+"lon": 11.5858059,
+"tipo": "town",
+"nome": "Terranuova Bracciolini",
+"classe": "place",
+"comune": "Terranuova Bracciolini"
+}
+],
+"Teatro Dante, Sansepolcro": [
+{
+"lat": 43.570078,
+"lon": 12.1433711,
+"tipo": "theatre",
+"nome": "Cinema teatro Dante",
+"classe": "amenity",
+"comune": "Sansepolcro"
+}
+],
+"Teatro di Via Dante, Castellanza": [],
+"P|Teatro di Via Dante, Castellanza": [
+{
+"lat": 38.3013913,
+"lon": 16.3328726,
+"tipo": "archaeological_site",
+"nome": "Teatro greco-romano",
+"classe": "historic",
+"comune": "Marina di Gioiosa Ionica",
+"fonte": "photon"
+},
+{
+"lat": 45.7341971,
+"lon": 10.9394182,
+"tipo": "theatre",
+"nome": "Teatro parrocchiale di Avio",
+"classe": "amenity",
+"comune": "Avio",
+"fonte": "photon"
+},
+{
+"lat": 46.1512033,
+"lon": 11.0962175,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Zambana",
+"classe": "amenity",
+"comune": "Terre d'Adige",
+"fonte": "photon"
+}
+],
+"W|Teatro di Via Dante|Castellanza": [],
+"Castellanza, provincia di Varese": [
+{
+"lat": 45.6115567,
+"lon": 8.8996853,
+"tipo": "administrative",
+"nome": "Castellanza",
+"classe": "boundary",
+"comune": "Castellanza"
+}
+],
+"Teatro Santuccio, Varese": [
+{
+"lat": 45.8192756,
+"lon": 8.8237417,
+"tipo": "theatre",
+"nome": "Giovanni Santuccio",
+"classe": "amenity",
+"comune": "Varese"
+}
+],
+"Teatro Nuovo Tradate, Tradate": [
+{
+"lat": 45.7035671,
+"lon": 8.9216145,
+"tipo": "cinema",
+"nome": "Cinema Teatro Nuovo",
+"classe": "amenity",
+"comune": "Tradate"
+}
+],
+"Tradate, provincia di Varese": [
+{
+"lat": 45.7142931,
+"lon": 8.9041464,
+"tipo": "administrative",
+"nome": "Tradate",
+"classe": "boundary",
+"comune": "Tradate"
+}
+],
+"Teatro Manzoni, Busto Arsizio": [
+{
+"lat": 45.6155851,
+"lon": 8.8448234,
+"tipo": "theatre",
+"nome": "Cinema Teatro Alessandro Manzoni",
+"classe": "amenity",
+"comune": "Busto Arsizio"
+}
+],
+"Teatro Stabile - Bobbio, Trieste": [],
+"P|Teatro Stabile - Bobbio, Trieste": [
+{
+"lat": 45.6441198,
+"lon": 13.7853188,
+"tipo": "theatre",
+"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+},
+{
+"lat": 45.6420404,
+"lon": 13.7870171,
+"tipo": "theatre",
+"nome": "Teatro Orazio Bobbio",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+}
+],
+"W|Teatro Stabile - Bobbio|Trieste": [],
+"Teatro Stabile Sloveno, Trieste": [
+{
+"lat": 45.6441198,
+"lon": 13.7853188,
+"tipo": "theatre",
+"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
+"classe": "amenity",
+"comune": "Trieste"
+}
+],
+"W|Teatro Stabile Sloveno|Trieste": [
+[
+45.644028,
+13.785306
+],
+[
+45.644028,
+13.785306
+]
+],
+"Teatro dei Rozzi, Siena": [
+{
+"lat": 43.319024,
+"lon": 11.3303194,
+"tipo": "theatre",
+"nome": "Teatro dell'Accademia dei Rozzi",
+"classe": "amenity",
+"comune": "Siena"
+}
+],
+"W|Teatro dei Rozzi|Siena": [
+[
+43.319083,
+11.330333
+]
 ]
 }
