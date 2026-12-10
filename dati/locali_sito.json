@@ -2364,6 +2364,33 @@
    "misto": true,
    "scopri": true,
    "note": "8/12/2026: la pagina-sala del Tacco («teatro-toniolo») mescola eventi di Treviso e titoli col nome del comune: non si usa"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30387-italy-venice",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "elenco",
+   "url": "https://allevents.in/venezia/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "ge": [
@@ -3023,6 +3050,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/35242-italy-mantova",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "elenco",
+   "url": "https://allevents.in/mantova/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "pd": [
@@ -3136,6 +3190,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/57241-italy-padua",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "elenco",
+   "url": "https://allevents.in/padova/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "ca": [
@@ -3249,6 +3330,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30290-italy-cagliari",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "elenco",
+   "url": "https://allevents.in/cagliari/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "bz": [
@@ -3362,6 +3470,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "bz",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30286-italy-bolzano",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "bz",
+   "metodo": "elenco",
+   "url": "https://allevents.in/bolzano/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "tn": [
@@ -3475,6 +3610,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "tn",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30380-italy-trento",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "tn",
+   "metodo": "elenco",
+   "url": "https://allevents.in/trento/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "ts": [
@@ -3588,6 +3750,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30382-italy-trieste",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "elenco",
+   "url": "https://allevents.in/trieste/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "va": [
@@ -3701,6 +3890,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "va",
+   "metodo": "elenco",
+   "url": "https://allevents.in/varese/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "pi": [
@@ -3814,6 +4018,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30355-italy-pisa",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "elenco",
+   "url": "https://allevents.in/pisa/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "li": [
@@ -3927,6 +4158,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "li",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/30355-italy-pisa",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "li",
+   "metodo": "elenco",
+   "url": "https://allevents.in/livorno/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "si": [
@@ -4040,6 +4298,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "si",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/57257-italy-siena",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "si",
+   "metodo": "elenco",
+   "url": "https://allevents.in/siena/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ],
  "ar": [
@@ -4153,6 +4438,33 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Songkick – concerti",
+   "comune": "",
+   "citta": "ar",
+   "metodo": "jsonld",
+   "url": "https://www.songkick.com/metro-areas/57257-italy-siena",
+   "luogo_da_evento": true,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "max": 80,
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "AllEvents – serate",
+   "comune": "",
+   "citta": "ar",
+   "metodo": "elenco",
+   "url": "https://allevents.in/arezzo/parties",
+   "link": "^/[a-z0-9-]+/[a-z0-9-]+/\\d{9,}$",
+   "max": 60,
+   "luogo_da_evento": true,
+   "standard": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)brunch|aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di|bambin|kids|tombola",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): serate e feste della provincia; i comuni di altre province si scartano"
   }
  ]
 }
