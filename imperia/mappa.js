@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Cinema Teatro Centrale|Sanremo":[43.8165,7.77505,"luogo"],"Museo di arte contemporanea di Imperia|Imperia":[43.88905,8.04138,"luogo"],"Teatro Ariston|Sanremo":[43.81749,7.77793,"luogo"],"Teatro Cavour|Imperia":[43.87626,8.01449,"luogo"]};
