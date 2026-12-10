@@ -1360,7 +1360,7 @@ function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stat
 function dintorni(comune){
 var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
 var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-var vie=[["d","Dove mangiare",g.d?"https://achdinners.com/#cerca="+encodeURIComponent(comune):""],
+var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
 ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
 vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
 h+='<a class="dtondo" href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+

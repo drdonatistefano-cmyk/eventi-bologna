@@ -1508,10 +1508,10 @@ function dintorni(comune){
   /* 10/12/2026 10:04 (Stefano: «Metti il sigillo tondo ordinato»): i sigilli delle guide, gli stessi della testata.
      10:19 (Stefano: «Togli il sigillo di dishes da scheda luoghi … i due rimanenti siano filtrati sul comune del luogo»):
      solo Dinners e Places, sempre sul comune del luogo, mai sul capoluogo. Places apre il comune nella guida nuova
-     (achplaces.com/#<comune>-<pv>); Dinners non ha ancora un indirizzo per comune: apre la sua ricerca su quel comune. */
+     (achplaces.com/#<comune>-<pv>); Dinners apre il comune allo stesso modo (achdinners.com/#<comune>-<pv>, dalle 10:42 del 10/12). */
   var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
   var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-  var vie=[["d","Dove mangiare",g.d?"https://achdinners.com/#cerca="+encodeURIComponent(comune):""],
+  var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
            ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
   vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
     h+='<a class="dtondo" href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
