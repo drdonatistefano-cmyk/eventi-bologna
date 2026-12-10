@@ -699,7 +699,7 @@ body.menu-airbnb #cittab{display:none}
 </nav>
 <div class="foglio filtrif" id="filtrifoglio" hidden><div></div></div>
 <div class="foglio" id="foglio" hidden><div role="dialog" aria-modal="true" aria-labelledby="titoloCitta"><span class="maniglia" aria-hidden="true"></span><h4 id="titoloCitta">Scegli la città <small id="nCitta"></small></h4><label class="cercaCitta" id="cercaCittaBox" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cercaCitta" type="search" placeholder="Cerca una città" autocomplete="off" aria-label="Cerca una città"></label><div id="elencoCitta"></div></div></div>
-<script>window.ACH_PAGINA={"citta":"Perugia"};window.ACH_CITTA=[["Bologna", "..", "Emilia-Romagna"], ["Milano", "/milano", "Lombardia"], ["Ravenna", "/ravenna", "Emilia-Romagna"], ["Ferrara", "/ferrara", "Emilia-Romagna"], ["Modena", "/modena", "Emilia-Romagna"], ["Forlì-Cesena", "/forli-cesena", "Emilia-Romagna"], ["Firenze", "/firenze", "Toscana"], ["Rimini", "/rimini", "Emilia-Romagna"], ["Torino", "/torino", "Piemonte"], ["Parma", "/parma", "Emilia-Romagna"], ["Reggio Emilia", "/reggio-emilia", "Emilia-Romagna"], ["Piacenza", "/piacenza", "Emilia-Romagna"], ["Verona", "/verona", "Veneto"], ["Genova", "/genova", "Liguria"], ["Bari", "/bari", "Puglia"], ["Palermo", "/palermo", "Sicilia"], ["Roma", "/roma", "Lazio"], ["Napoli", "/napoli", "Campania"], ["Lecce", "/lecce", "Puglia"]];</script>
+<script>window.ACH_PAGINA={"citta":"Perugia"};window.ACH_CITTA=[["Bologna", "..", "Emilia-Romagna"], ["Milano", "/milano", "Lombardia"], ["Ravenna", "/ravenna", "Emilia-Romagna"], ["Ferrara", "/ferrara", "Emilia-Romagna"], ["Modena", "/modena", "Emilia-Romagna"], ["Forlì-Cesena", "/forli-cesena", "Emilia-Romagna"], ["Firenze", "/firenze", "Toscana"], ["Rimini", "/rimini", "Emilia-Romagna"], ["Torino", "/torino", "Piemonte"], ["Parma", "/parma", "Emilia-Romagna"], ["Reggio Emilia", "/reggio-emilia", "Emilia-Romagna"], ["Piacenza", "/piacenza", "Emilia-Romagna"], ["Verona", "/verona", "Veneto"], ["Genova", "/genova", "Liguria"], ["Bari", "/bari", "Puglia"], ["Palermo", "/palermo", "Sicilia"], ["Roma", "/roma", "Lazio"], ["Napoli", "/napoli", "Campania"], ["Lecce", "/lecce", "Puglia"], ["Arezzo", "/arezzo", "Toscana"], ["Pisa", "/pisa", "Toscana"], ["Livorno", "/livorno", "Toscana"], ["Mantova", "/mantova", "Lombardia"], ["Cagliari", "/cagliari", "Sardegna"], ["Trieste", "/trieste", "Friuli-Venezia Giulia"], ["Trento", "/trento", "Trentino-Alto Adige"], ["Varese", "/varese", "Lombardia"], ["Padova", "/padova", "Veneto"], ["Venezia", "/venezia", "Veneto"]];</script>
 <script>
 (function(){
 "use strict";
@@ -1363,11 +1363,13 @@ var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().repl
 var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
 ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
 vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
-h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':'')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
+h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
 (t?t.outerHTML:"")+'<b>'+v[1]+'</b><small>a '+esc(comune)+'</small></a>'});
-if(x0&&g.d)setTimeout(function(){coordinate().then(function(){var a=document.getElementById("ddin"),q=puntoLuogo(x0);
-if(!a||!q)return;a.href="https://achdinners.com/#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",10,"+encodeURIComponent(x0.luogo);
-a.querySelector("small").textContent="entro 10 km";a.setAttribute("aria-label","Dove mangiare entro 10 km da "+x0.luogo)}).catch(function(){})},0);
+if(x0)setTimeout(function(){coordinate().then(function(){var q=puntoLuogo(x0);if(!q)return;
+var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",3,"+encodeURIComponent(x0.luogo);
+[["ddin","https://achdinners.com/","Dove mangiare"],["dpla","https://achplaces.com/","Cosa vedere"]].forEach(function(v){
+var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro 3 km";
+a.setAttribute("aria-label",v[2]+" entro 3 km da "+x0.luogo)})}).catch(function(){})},0);
 return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
 var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];

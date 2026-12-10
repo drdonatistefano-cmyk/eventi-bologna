@@ -1,5 +1,5 @@
 {
- "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40). 8/12/2026 20:19 (Stefano: «pubblica»): accese Roma, Napoli e Lecce (completezza ok); Venezia resta spenta finché non arriva a 150 spettacoli.",
+ "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40). 8/12/2026 20:19 (Stefano: «pubblica»): accese Roma, Napoli e Lecce (completezza ok); Venezia resta spenta finché non arriva a 150 spettacoli. 10/12/2026 17:20 (Stefano: «Pubblica tutte le province che hai ancora spento»): accese Arezzo, Pisa, Livorno, Mantova, Cagliari, Trieste, Trento, Varese, Padova e Venezia (completezza ok); Bolzano, Siena e le sei nuove (Perugia, Como, Imperia, Matera, Sassari, Brindisi) dopo aver chiuso i vuoti di completezza.",
  "attive": [
   "bo",
   "mi",
@@ -19,6 +19,16 @@
   "pa",
   "rm",
   "na",
-  "le"
+  "le",
+  "ar",
+  "pi",
+  "li",
+  "mn",
+  "ca",
+  "ts",
+  "tn",
+  "va",
+  "pd",
+  "ve"
  ]
 }

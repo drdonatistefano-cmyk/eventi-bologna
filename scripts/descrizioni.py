@@ -26,6 +26,9 @@ GENERICHE = [
     r"(?i)\bh\.$",
     r"(?i)^torna nei teatri italiani uno degli spettacoli più amati",
     r"(?i)^annunciati nuovi (concerti|appuntamenti)",
+    # 10/12/2026 (foto di Padova: «Mario Biondi at Gran Teatro Geox at 2026-12-10T21:00…»): il testo inglese di Songkick
+    r"(?i)\bat .{1,90}\bat \d{4}-\d{2}-\d{2}",
+    r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}",
 ]
 SOGLIA_ERRORE = 0.02
 

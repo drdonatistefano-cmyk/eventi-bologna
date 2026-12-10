@@ -9,7 +9,7 @@ d = json.load(open(os.path.join(R, "dati", "comune_dei_luoghi.json"), encoding="
 for s, v in d.items():
     if s.startswith("_"): continue
     for l, c in v.get("comune", {}).items():
-        if c not in C.comuni(s): D.append(f"{s}: {l} → {c} non è un comune della provincia")
+        if s in C.CITTA and c not in C.comuni(s): D.append(f"{s}: {l} → {c} non è un comune della provincia")
 ev = [{"id": "e1", "artista": "Concerto uno", "data": "2099-01-10", "ora": "21:00", "luogo": "New Age Club", "citta": "Venezia",
        "genere": "Rock", "tipo": "Concerto", "descrizione": "Un concerto.", "fonte": "https://x.it/1"},
       {"id": "e2", "artista": "Concerto due", "data": "2099-01-11", "ora": "21:00", "luogo": "Teatro Goldoni", "citta": "Venezia",

@@ -63,7 +63,7 @@ prova("evento senza data non conta come passato", V.passati_prima([{}], "2026-11
 # ---------------------------------------------------------------- Events: descrizioni generiche (29/11/2026)
 # Stefano 29/11 sera: circa 250 schede dicevano solo «X dal vivo: luogo» e nessun controllo le contava.
 import descrizioni as DS  # noqa: E402
-for t in ["Checco Curci dal vivo: Bravo Caffè.", "Concerto dal vivo.", "Concerto rock all'Arci Bellezza.", "",
+for t in ["Checco Curci dal vivo: Bravo Caffè.", "Mario Biondi at Gran Teatro Geox at 2026-12-10T21:00:00+0100…", "Concerto dal vivo.", "Concerto rock all'Arci Bellezza.", "",
           "Serata nel club Gate Milano.", "Comicità all'Ostello Bello Milano Duomo.", "Concerto dal vivo al Covo Club."]:
     prova(f"«{t}» è contata come generica", DS.generica(t))
 for t in ["Il cantautore pugliese porta dal vivo il nuovo album.", "La band veneziana di rock psichedelico.",

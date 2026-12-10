@@ -18,6 +18,9 @@ tipi = {t for t, g, i, x in Q.controlla(finti, {"https://t.it/k": {"chi": "Anna 
 # Ultimo è il cantante, non il comune di Bolzano (10/12/2026)
 if any(i == "u" for t, g, i, x in Q.controlla([{"id": "u", "artista": "Ultimo", "data": "2026-12-11", "luogo": "Unipol Arena", "descrizione": "Concerto."}])):
     D.append("«Ultimo» (il cantante) scambiato per il nome di una città")
+# Bono è il duo krautrock (Bono/Burattini) al Biko di Milano, non il comune sardo (10/12/2026)
+if any(i == "b" for t, g, i, x in Q.controlla([{"id": "b", "artista": "Bono", "data": "2027-01-15", "luogo": "Biko", "descrizione": "Serata krautrock al Biko."}])):
+    D.append("«Bono» (il duo) scambiato per il nome di una città")
 for atteso in ("descrizione a metà frase", "dati grezzi nel testo", "data rotta", "entità o tag HTML", "doppione", "riquadro dai crediti non verificato", "titolo = nome di una città"):
     if atteso not in tipi: D.append(f"il controllo non vede «{atteso}»")
 res = Q.tutte()

@@ -29,7 +29,7 @@ def leggi(p):
     return json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))
 
 
-ARTISTI_COME_COMUNI = {"ultimo"}
+ARTISTI_COME_COMUNI = {"ultimo", "bono"}   # Ultimo il cantante; Bono il duo krautrock (Bono/Burattini), non il comune sardo
 
 
 def _nomi_citta():
