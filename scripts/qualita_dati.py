@@ -29,6 +29,9 @@ def leggi(p):
     return json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))
 
 
+ARTISTI_COME_COMUNI = {"ultimo"}
+
+
 def _nomi_citta():
     try:
         import citta_cfg as C
@@ -37,7 +40,8 @@ def _nomi_citta():
             out.add(C.TUTTE[k][0].lower())
             try: out |= {c.lower() for c in C.comuni(k)}
             except Exception: pass
-        return out | {"mestre", "marghera", "lido", "ostia"}
+        # comuni che sono anche nomi d'arte: Ultimo (BZ) è il cantante, entrato con la provincia di Bolzano (10/12/2026)
+        return (out | {"mestre", "marghera", "lido", "ostia"}) - ARTISTI_COME_COMUNI
     except Exception:
         return set()
 CITTA_NOMI = _nomi_citta()
