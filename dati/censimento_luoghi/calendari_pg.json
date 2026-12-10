@@ -1,0 +1,1392 @@
+{
+ "sigla": "pg",
+ "data": "2026-12-10",
+ "luoghi": [
+  {
+   "nome": "Cinema Teatro Cesare Caporali",
+   "comune": "Castiglione del Lago",
+   "cat": "cinema",
+   "sito": "https://www.cinemacaporali.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Multisala Supercinema Clarici",
+   "comune": "Foligno",
+   "cat": "cinema",
+   "sito": "https://www.cinemaclarici.it",
+   "pagina": "https://www.cinemaclarici.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "PostModernissimo",
+   "comune": "Perugia",
+   "cat": "cinema",
+   "sito": "https://postmodernissimo.com",
+   "pagina": "https://www.postmodernissimo.com/eventi",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca e Centro per l'orientamento bibliografico e per la documentazione",
+   "comune": "Perugia",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.perugia.it/approfondimenti/augusta",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Centro studi americanistici Circolo Amerindiano",
+   "comune": "Perugia",
+   "cat": "biblioteca",
+   "sito": "https://csb.unipg.it/organizzazione/strutture-bibliotecarie/struttura-lettere-e-scienze-della-formazione/biblioteca-umanistica",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale Giosuè Carducci",
+   "comune": "Spoleto",
+   "cat": "biblioteca",
+   "sito": "http://www.comunespoleto.gov.it/turismoecultura/la-citta/biblioteche/biblioteca-comunale-giosue-carducci/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Nuovo Cinema Méliès",
+   "comune": "Perugia",
+   "cat": "cinema",
+   "sito": "https://www.cinegatti.it/sale/cinema-melies-en-plein-air/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Sala Frau",
+   "comune": "Spoleto",
+   "cat": "cinema",
+   "sito": "https://www.liveticket.it/cinemasalafrau",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Colcaprile",
+   "comune": "Assisi",
+   "cat": "evento",
+   "sito": "https://www.colcaprile.com",
+   "pagina": "https://www.colcaprile.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro servizi Galeazzo Alessi",
+   "comune": "Perugia",
+   "cat": "evento",
+   "sito": "https://www.umbria.camcom.it/la-camera/sale-camerali/centro-servizi-galeazzo-alessi-perugia",
+   "pagina": "https://www.umbria.camcom.it/la-camera/sale-camerali/centro-servizi-galeazzo-alessi-perugia",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Taticchi",
+   "comune": "Perugia",
+   "cat": "evento",
+   "sito": "https://www.villataticchi.it/",
+   "pagina": "https://www.villataticchi.it/i-nostri-eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Associazione Culturale Subterranea",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://www.narnisotterranea.it",
+   "pagina": "https://www.narnisotterranea.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico di Lugnano in Teverina",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://lugnanomuseocivico.blogspot.com/",
+   "pagina": "http://lugnanomuseocivico.blogspot.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Chiesa Santa Maria delle Rose",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.iluoghidelsilenzio.it/chiesa-di-santa-maria-delle-rose-assisi-pg/",
+   "pagina": "https://www.iluoghidelsilenzio.it/chiesa-di-santa-maria-delle-rose-assisi-pg/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria d'arte contemporanea della Pro Civitate Christiana",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "http://procivitate.assisi.museum/web/home.aspx",
+   "pagina": "https://procivitate.assisi.museum/it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Nazionale del Pugilato",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "http://www.museodelpugilato.fpi.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Pericle Fazzini",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "http://www.museo.periclefazzini.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico e Foro romano di Assisi",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.assisimuseodellamemoria.it/",
+   "pagina": "https://www.assisimuseodellamemoria.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Tesoro della Basilica di San Francesco e Collezione Perkins",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.sanfrancescoassisi.org/",
+   "pagina": "https://basilica.sanfrancesco.org/eventi",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della Porziuncola",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.porziuncola.org/il-museo.html",
+   "pagina": "https://www.porziuncola.org/il-museo.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di San Pietro e cripta di San Vittorino",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.assisimuseodiocesano.it/visitaci/",
+   "pagina": "https://www.assisimuseodiocesano.it/eventi-e-mostre/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo missionario multimediale d'Europa",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "https://www.visit-assisi.it/monumenti-e-luoghi-dinteresse-2/musei/pinacoteca-comunale/",
+   "pagina": "https://www.visit-assisi.it/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "laboratorio ecologico di Geo-Paleontologia",
+   "comune": "Assisi",
+   "cat": "museo",
+   "sito": "http://www.gumpassisi.it",
+   "pagina": "https://gumpassisi.it/gumpW/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Santa Maria degli Angeli",
+   "comune": "Bastia Umbra",
+   "cat": "museo",
+   "sito": "https://www.porziuncola.org/",
+   "pagina": "https://www.porziuncola.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pinacoteca e Museo archeologico",
+   "comune": "Bettona",
+   "cat": "museo",
+   "sito": "http://www.comune.bettona.pg.it/c054003/zf/index.php/servizi-aggiuntivi/index/index/idtesto/7",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (ConnectionResetError)"
+  },
+  {
+   "nome": "mosaico delle terme romane",
+   "comune": "Bevagna",
+   "cat": "museo",
+   "sito": "http://www.comune.bevagna.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Tempietto del Clitunno",
+   "comune": "Campello sul Clitunno",
+   "cat": "museo",
+   "sito": "http://polomusealeumbria.beniculturali.it/?page_id=3676",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "antiquarium comunale Urvinum Hortense",
+   "comune": "Cannara",
+   "cat": "museo",
+   "sito": "http://www.comune.cannara.pg.it",
+   "pagina": "https://www.comune.cannara.pg.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Palazzo Santi (Museo Municipale)",
+   "comune": "Cascia",
+   "cat": "museo",
+   "sito": "http://www.comune.cascia.pg.it/Museo_Palazzo_Santi.asp",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "circuito museale aperto: Palazzo della Corgna e fortezza medievale",
+   "comune": "Castiglione del Lago",
+   "cat": "museo",
+   "sito": "http://www.comune.castiglione-del-lago.pg.it",
+   "pagina": "https://www.comune.castiglione-del-lago.pg.it/it",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Ciarlatano",
+   "comune": "Cerreto di Spoleto",
+   "cat": "museo",
+   "sito": "https://www.cedrav.net/ecomuseo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Il Giardino dei Lauri",
+   "comune": "Città della Pieve",
+   "cat": "museo",
+   "sito": "http://www.ilgiardinodeilauri.it",
+   "pagina": "http://www.ilgiardinodeilauri.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Botteghe Artigiane in Miniatura",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "http://www.antichimestieriepresepi.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Centro di documentazione delle arti grafiche \"Grifani-Donati\" 1799",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "http://www.grifanidonati.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Fondazione Palazzo Albizzini \"Collezione Burri\"",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "http://fondazioneburri.org",
+   "pagina": "https://fondazioneburri.org/mostre/burri-tempere-1947-1990/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Capitolo del Duomo di Città di Castello",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "http://www.museoduomocdc.it",
+   "pagina": "https://museoduomocdc.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle Tradizioni Popolari",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "https://www.malakos.it/",
+   "pagina": "https://www.malakos.it",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo malacologico Malakos",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "https://www.malakos.it/",
+   "pagina": "https://www.malakos.it",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Pinacoteca comunale di Città di Castello",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "https://www.cittadicastelloturismo.it/percorso/pinacoteca-comunale/",
+   "pagina": "https://www.cittadicastelloturismo.it/mostra-raffaello-giovane-a-citta-di-castello-e-il-suo-sguardo/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "raccolta fermodellistica Gioacchino Capelletti",
+   "comune": "Città di Castello",
+   "cat": "museo",
+   "sito": "http://www.cdcnet.net",
+   "pagina": "https://www.comune.cittadicastello.pg.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Casa del cioccolato Perugina",
+   "comune": "Corciano",
+   "cat": "museo",
+   "sito": "https://www.perugina.com/it/casa-del-cioccolato/Welcome-to-the-Casa-del-Cioccolato",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo della Pievania \"Giuseppe Laudati\"",
+   "comune": "Corciano",
+   "cat": "museo",
+   "sito": "https://www.comune.corciano.pg.it/index.php/component/k2/200-antiquarium",
+   "pagina": "https://www.comune.corciano.pg.it/index.php/component/k2/index.php",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della casa contadina",
+   "comune": "Corciano",
+   "cat": "museo",
+   "sito": "https://turismo.comune.perugia.it/poi/museo-della-pievania-giuseppe-laudati",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Fondazione ceramica contemporanea d'autore \"Alviero Moretti\"",
+   "comune": "Deruta",
+   "cat": "museo",
+   "sito": "https://www.museoceramicadideruta.it/it/",
+   "pagina": "https://www.museoceramicadideruta.it/it/eventi-museo-ceramica_7.html",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Galleria di storia naturale dell’Università degli Studi di Perugia",
+   "comune": "Deruta",
+   "cat": "museo",
+   "sito": "http://www.unipg.it",
+   "pagina": "https://www.unipg.it/eventi",
+   "date_future": 14,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo di fabbrica \"Ubaldo Grazia Maioliche\"",
+   "comune": "Deruta",
+   "cat": "museo",
+   "sito": "http://www.ubaldograzia.com",
+   "pagina": "http://www.ubaldograzia.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro italiano d'arte contemporanea (CIAC)",
+   "comune": "Foligno",
+   "cat": "museo",
+   "sito": "http://www.centroitalianoartecontemporanea.com",
+   "pagina": "https://onlinecasinostranieri.com/casino-arti-contemporanee/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Naturalistico del Parco di Colfiorito",
+   "comune": "Foligno",
+   "cat": "museo",
+   "sito": "http://www.museifoligno.it/i-musei/museo-archeologico-colfiorito-mac",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo capitolare diocesano di Foligno",
+   "comune": "Foligno",
+   "cat": "museo",
+   "sito": "http://www.diocesidifoligno.it",
+   "pagina": "https://www.diocesidifoligno.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Antiquarium",
+   "comune": "Giano dell'Umbria",
+   "cat": "museo",
+   "sito": "https://www.visitgianoumbria.it/storia/musei-riferimenti-storici/",
+   "pagina": "https://www.visitgianoumbria.it/storia/musei-riferimenti-storici/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Archeologico Antichi Umbri e della Ceramica",
+   "comune": "Gualdo Tadino",
+   "cat": "museo",
+   "sito": "http://polomusealegualdotadino.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Opificio Rubboli",
+   "comune": "Gualdo Tadino",
+   "cat": "museo",
+   "sito": "http://www.rubboliarte.it/museo-rubboli-gualdotadino",
+   "pagina": "https://www.rubboliarte.it/museo-rubboli-gualdotadino/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico - Rocca Flea",
+   "comune": "Gualdo Tadino",
+   "cat": "museo",
+   "sito": "http://www.roccaflea.com/main.php?pag=collezioni/collezioni",
+   "pagina": "https://www.roccaflea.com/main.php?pag=collezioni/collezioni",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Somaro - Centro per l'arte contemporanea",
+   "comune": "Gualdo Tadino",
+   "cat": "museo",
+   "sito": "https://polomusealegualdotadino.it/museo-del-somaro/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo regionale emigrazione \"Pietro Conti\"",
+   "comune": "Gualdo Tadino",
+   "cat": "museo",
+   "sito": "http://www.emigrazione.it",
+   "pagina": "https://www.emigrazione.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Antiquarium",
+   "comune": "Gubbio",
+   "cat": "museo",
+   "sito": "https://musei.beniculturali.it/musei?mid=4673&nome=teatro-romano-e-antiquarium-di-gubbio",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa di Sant'Ubaldo",
+   "comune": "Gubbio",
+   "cat": "museo",
+   "sito": "https://www.palazzodeiconsoli.it/",
+   "pagina": "https://www.palazzodeiconsoli.it/news-eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo diocesano di Gubbio",
+   "comune": "Gubbio",
+   "cat": "museo",
+   "sito": "https://www.palazzodeiconsoli.it/",
+   "pagina": "https://www.palazzodeiconsoli.it/news-eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "raccolta delle Memorie Ubaldiane",
+   "comune": "Gubbio",
+   "cat": "museo",
+   "sito": "https://www.dinosauricarneossa.it/gubbio.php",
+   "pagina": "https://www.dinosauricarneossa.it/p/gubbio",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Pesca del Lago Trasimeno",
+   "comune": "Magione",
+   "cat": "museo",
+   "sito": "http://magionecultura.it/default2.asp?active_page_id=4",
+   "pagina": "http://magionecultura.it/default2.asp?active_page_id=4",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo dinamico del laterizio e delle terrecotte",
+   "comune": "Marsciano",
+   "cat": "museo",
+   "sito": "http://www.supermuseolaterizio.it",
+   "pagina": "https://www.supermuseolaterizio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Palazzo Museo Bourbon del Monte",
+   "comune": "Monte Santa Maria Tiberina",
+   "cat": "museo",
+   "sito": "http://www.montesantamariatiberina.org",
+   "pagina": "https://comune.montesantamariatiberina.pg.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "complesso museale di San Francesco (Montefalco)",
+   "comune": "Montefalco",
+   "cat": "museo",
+   "sito": "https://www.museomontefalco.it/",
+   "pagina": "https://www.museomontefalco.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico comunale-ecomuseo della dorsale appenninica umbra",
+   "comune": "Monteleone di Spoleto",
+   "cat": "museo",
+   "sito": "http://www.comune.monteleonedispoleto.pg.it",
+   "pagina": "https://comune.monteleonedispoleto.pg.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Etnografico \"Il tamburo parlante\"",
+   "comune": "Montone",
+   "cat": "museo",
+   "sito": "http://www.comunemontone.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico di Nocera Umbra",
+   "comune": "Nocera Umbra",
+   "cat": "museo",
+   "sito": "https://noceraumbraturismo.it/contenuti/1419987/chiesa-san-francesco-pinacoteca",
+   "pagina": "https://noceraumbraturismo.it/contenuti/1419987/chiesa-san-francesco-pinacoteca",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Mostra archeologica permanente presso il Criptoportico romano di Porta Ascolana",
+   "comune": "Norcia",
+   "cat": "museo",
+   "sito": "http://www.artenorcia.net",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico e diocesano La Castellina",
+   "comune": "Norcia",
+   "cat": "museo",
+   "sito": "http://www.artenorcia.net",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo dei mulini e delle marcite",
+   "comune": "Norcia",
+   "cat": "museo",
+   "sito": "http://www.comunitamontanavalnerina.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Banca della Memoria del Trasimeno",
+   "comune": "Paciano",
+   "cat": "museo",
+   "sito": "http://www.trasimemo.it",
+   "pagina": "https://trasimemo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Madonna della Sbarra",
+   "comune": "Panicale",
+   "cat": "museo",
+   "sito": "http://www.comune.panicale.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Pinacoteca Mariottini",
+   "comune": "Panicale",
+   "cat": "museo",
+   "sito": "http://www.comune.panicale.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Cappella di San Severo",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.comune.perugia.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Casa Museo Palazzo degli Oddi",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://fondazionemacsa.org/palazzo-degli-oddi/",
+   "pagina": "https://fondazionemacsa.org/palazzo-degli-oddi/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Collezione Etnografica Sulle Americhe \"Gerardo Bamonte\"",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.amerindiano.org",
+   "pagina": "https://www.amerindiano.org/mostra-itinerante-teocuicatl/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Fuseum",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.fuseum.eu",
+   "pagina": "https://www.fuseum.eu/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Gipsoteca",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://www.cams.unipg.it/orti-musei/gipsoteca",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Ipogeo dei Volumni e necropoli del Palazzone",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://musei.beniculturali.it/musei?mid=5032&nome=ipogeo-dei-volumni-e-necropoli-del-palazzone",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Archeologico Nazionale dell'Umbria",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://musei.beniculturali.it/musei?mid=5351&nome=museo-archeologico-nazionale-dellumbria",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico di Palazzo della Penna-Centro di Cultura Contemporanea",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://turismo.comune.perugia.it/poi/palazzo-della-penna-centro-per-le-arti-contemporanee",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo del Capitolo della cattedrale di San Lorenzo",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://musei.beniculturali.it/musei?mid=287&nome=galleria-nazionale-dellumbria",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo del gioco e del giocattolo di Perugia",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://turismo.comune.perugia.it/poi/museo-del-giocattolo",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo dell'Opera del Duomo di Perugia",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://meseiecclesiastici.it/umbria",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle acque",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.perugiacittamuseo.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle porte e delle mura urbiche",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.perugiacittamuseo.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo dell’accademia di belle arti",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.abaperugia.org/",
+   "pagina": "https://www.abaperugia.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Palazzo Baldeschi al Corso",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "https://www.collegiodelcambio.it/",
+   "pagina": "https://www.collegiodelcambio.it/news/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Perugia Officina per la Scienza e la Tecnologia",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.perugiapost.it/",
+   "pagina": "http://www.perugiapost.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Studio Moretti Caselli - Museo-Laboratorio di Vetrate Artistiche",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.studiomoretticaselli.it",
+   "pagina": "https://www.studiomoretticaselli.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa del Colle del Cardinale",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://polomusealeumbria.beniculturali.it/?page_id=3685",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "laboratorio di tessitura artistica a mano Giuditta Brozzetti",
+   "comune": "Perugia",
+   "cat": "museo",
+   "sito": "http://www.brozzetti.com",
+   "pagina": "https://www.brozzetti.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Vetro (Glass)",
+   "comune": "Piegaro",
+   "cat": "museo",
+   "sito": "https://www.museodelvetropiegaro.it/",
+   "pagina": "https://www.museodelvetropiegaro.it/category/eventi-al-museo/",
+   "date_future": 24,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo paleontologico \"Luigi Boldrini\" di Pietrafitta",
+   "comune": "Piegaro",
+   "cat": "museo",
+   "sito": "https://www.promuseoboldrini.it/",
+   "pagina": "https://www.promuseoboldrini.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della scuola chirurgica preciana",
+   "comune": "Preci",
+   "cat": "museo",
+   "sito": "http://www.musei.regioneumbria.eu",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Castello Bufalini",
+   "comune": "San Giustino",
+   "cat": "museo",
+   "sito": "http://polomusealeumbria.beniculturali.it/?page_id=3682",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo storico e scientifico del tabacco",
+   "comune": "San Giustino",
+   "cat": "museo",
+   "sito": "http://www.museotabacco.org",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della canapa di Sant'Anatolia di Narco",
+   "comune": "Sant'Anatolia di Narco",
+   "cat": "museo",
+   "sito": "http://www.museodellacanapa.it",
+   "pagina": "https://www.museodellacanapa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Tartufo Paolo Urbani",
+   "comune": "Scheggino",
+   "cat": "museo",
+   "sito": "https://urbanitartufi.it/museo-del-tartufo/",
+   "pagina": "https://urbanitartufi.it/museo-del-tartufo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle mummie",
+   "comune": "Scheggino",
+   "cat": "museo",
+   "sito": "http://www.mummiediferentillo.it/",
+   "pagina": "https://www.mummiediferentillo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pinacoteca civica di Spello",
+   "comune": "Spello",
+   "cat": "museo",
+   "sito": "https://vivispello.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "collezione permanente Emilio Greco",
+   "comune": "Spello",
+   "cat": "museo",
+   "sito": "http://www.comune.spello.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Anfiteatro Fausto",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.comune.terni.it/anfiteatro-romano",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Centro di documentazione dell’Area naturale protetta del Parco Fluviale del Nel Nera",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://carsulae.site/centrovisita-documentazione-uciotti/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Carandente, Palazzo Collicola - Arti visive",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.comune.spoleto.pg.it/turismoecultura/the-city/museums/museo-del-tessuto-e-del-costume/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Eroli",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://www.museoeroli.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle Scienze e del Territorio",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://mustspoleto.com/",
+   "pagina": "https://mustspoleto.com/eventi/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo delle armi",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://www.museodellearmi.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle miniere di Morgnano",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.comune.spoleto.pg.it/turismoecultura/la-citta/musei/museo-delle-miniere-di-morgnano/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell’opera di Guido Calori",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://www.museocalori.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo diocesano e capitolare di Terni",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://www.diocesitna.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo d’arte moderna e contemporanea \"Aurelio De Felice\" - CAOS (Centro Arti Opificio Siri)",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://caos.museum/musei/museo-archeologico-claudia-giontella/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo nazionale del Ducato di Spoleto",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.comune.spoleto.pg.it/turismoecultura/the-city/monumenti/casa-romana/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo nazionale del Ducato di Spoleto",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://polomusealeumbria.beniculturali.it/?page_id=3609",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Nuovo Gian Carlo Menotti",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.casamenotti.it/",
+   "pagina": "https://www.casamenotti.it/event-page/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "antiquarium comunale di Otricoli",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "http://www.comuneotricoli.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "ex museo civico",
+   "comune": "Spoleto",
+   "cat": "museo",
+   "sito": "https://www.comune.spoleto.pg.it/turismoecultura/2019/07/24/il-museo-civico-di-spoleto/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cisterne romane di Amelia",
+   "comune": "Todi",
+   "cat": "museo",
+   "sito": "http://www.comune.todi.pg.it/uffici_e_servizi_2/museo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Scuderia Traguardo",
+   "comune": "Todi",
+   "cat": "museo",
+   "sito": "https://www.retemuseiumbrialazio.it/museo-scuderia-traguardo/",
+   "pagina": "https://www.retemuseiumbrialazio.it/museo-scuderia-traguardo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico della villa romana di Poggio Gramignano",
+   "comune": "Todi",
+   "cat": "museo",
+   "sito": "https://www.umbriaterremusei.it/it/musei_5/post/museo-civico-archeologico-e-pinacoteca-amelia_13/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo della civiltà contadina di Todi",
+   "comune": "Todi",
+   "cat": "museo",
+   "sito": "https://www.visitodi.eu/it/scopri/art/poi.html?id=37766:civilta-contadina-museum",
+   "pagina": "https://visitodi.eu/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Arte Ceramica Contemporanea",
+   "comune": "Torgiano",
+   "cat": "museo",
+   "sito": "http://www.macctorgiano.it/home.php",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell'olivo e dell'olio",
+   "comune": "Torgiano",
+   "cat": "museo",
+   "sito": "https://www.lungarotti.it/fondazione",
+   "pagina": "https://www.lungarotti.it/fondazione/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "collezione Nino Caruso e vaselle d’autore",
+   "comune": "Torgiano",
+   "cat": "museo",
+   "sito": "http://www.versandotorgiano.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Complesso museale di San Francesco",
+   "comune": "Trevi",
+   "cat": "museo",
+   "sito": "http://www.treviturismo.it/",
+   "pagina": "http://www.treviturismo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro di documentazione permanente su Annibale e la battaglia del Trasimeno",
+   "comune": "Tuoro sul Trasimeno",
+   "cat": "museo",
+   "sito": "https://livingtuoro.it/luoghi-di-interesse/museo-di-annibale/",
+   "pagina": "https://livingtuoro.it/luoghi-di-interesse/museo-di-annibale/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo all'aperto \"Campo del Sole\"",
+   "comune": "Tuoro sul Trasimeno",
+   "cat": "museo",
+   "sito": "http://www.prolocotuorosultrasimeno.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (RemoteDisconnected)"
+  },
+  {
+   "nome": "Museo Comunale di Santa Croce",
+   "comune": "Umbertide",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-civico-di-santa-croce",
+   "pagina": "https://cultura.gov.it/luogo/museo-civico-di-santa-croce",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "centro per l'arte contemporanea La Rocca di Umbertide",
+   "comune": "Umbertide",
+   "cat": "museo",
+   "sito": "http://www.comune.umbertide.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (RemoteDisconnected)"
+  },
+  {
+   "nome": "La casa dei racconti",
+   "comune": "Vallo di Nera",
+   "cat": "museo",
+   "sito": "http://www.comunevallodinera.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo del ricamo e del tessile",
+   "comune": "Valtopina",
+   "cat": "museo",
+   "sito": "http://www.scuoladiricamo.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Altrove Danza",
+   "comune": "Magione",
+   "cat": "musica",
+   "sito": "https://www.altrovedanza.org/",
+   "pagina": "https://www.altrovedanza.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pattol Club",
+   "comune": "Perugia",
+   "cat": "musica",
+   "sito": "https://pattolclub.it/",
+   "pagina": "https://pattolclub.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Piccolo Teatro degli Instabili",
+   "comune": "Assisi",
+   "cat": "teatro",
+   "sito": "http://www.teatroinstabili.com/",
+   "pagina": "https://www.teatroinstabili.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Excelsior",
+   "comune": "Bettona",
+   "cat": "teatro",
+   "sito": "https://www.teatroexcelsiorbettona.it/",
+   "pagina": "https://www.teatroexcelsiorbettona.it/ita/2/stagione/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Francesco Torti",
+   "comune": "Bevagna",
+   "cat": "teatro",
+   "sito": "http://www.comune.bevagna.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Chiesa di San Pancrazio",
+   "comune": "Castel Ritaldi",
+   "cat": "teatro",
+   "sito": "https://www.iluoghidelsilenzio.it/chiesa-di-san-pancrazio-colle-del-marchese-di-castel-ritaldi-pg/",
+   "pagina": "https://www.iluoghidelsilenzio.it/chiesa-di-san-pancrazio-colle-del-marchese-di-castel-ritaldi-pg/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Bontempelli",
+   "comune": "Citerna",
+   "cat": "teatro",
+   "sito": "http://www.citerna.net",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (ConnectionResetError)"
+  },
+  {
+   "nome": "Centro Culturale Islamico",
+   "comune": "Città di Castello",
+   "cat": "teatro",
+   "sito": "http://www.cdcnet.net",
+   "pagina": "https://www.comune.cittadicastello.pg.it/index.php",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Luca Ronconi",
+   "comune": "Gubbio",
+   "cat": "teatro",
+   "sito": "http://www.comune.gubbio.pg.it",
+   "pagina": "https://www.comune.gubbio.pg.it/it",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro romano di Gubbio",
+   "comune": "Gubbio",
+   "cat": "teatro",
+   "sito": "http://polomusealeumbria.beniculturali.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro della Concordia",
+   "comune": "Monte Castello di Vibio",
+   "cat": "teatro",
+   "sito": "https://www.teatropiccolo.it/",
+   "pagina": "https://www.teatropiccolo.it/concordia/spettacoli/",
+   "date_future": 2,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro comunale di Monteleone di Spoleto",
+   "comune": "Monteleone di Spoleto",
+   "cat": "teatro",
+   "sito": "http://www.comunemonteleone-dispoleto.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Civico",
+   "comune": "Norcia",
+   "cat": "teatro",
+   "sito": "http://www.comune.norcia.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (ConnectionResetError)"
+  },
+  {
+   "nome": "Teatro Cesare Caporali",
+   "comune": "Paciano",
+   "cat": "teatro",
+   "sito": "http://www.comune.panicale.pg.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Morlacchi",
+   "comune": "Perugia",
+   "cat": "teatro",
+   "sito": "http://www.teatrostabile.umbria.it",
+   "pagina": "https://www.teatrostabile.umbria.it/",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro del Pavone",
+   "comune": "Perugia",
+   "cat": "teatro",
+   "sito": "https://turismo.comune.perugia.it/poi/teatro-del-pavone",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro della Sapienza",
+   "comune": "Perugia",
+   "cat": "teatro",
+   "sito": "https://www.comune.perugia.it/luogo/teatro-della-sapienza/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Teatro Subasio",
+   "comune": "Spello",
+   "cat": "teatro",
+   "sito": "https://www.comune.spello.pg.it/luogo/teatro-subasio/",
+   "pagina": "https://www.comune.spello.pg.it/luogo/teatro-subasio/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Complesso monumentale di San Nicolò",
+   "comune": "Spoleto",
+   "cat": "teatro",
+   "sito": "http://www.comunespoleto.gov.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Sergio Secci",
+   "comune": "Spoleto",
+   "cat": "teatro",
+   "sito": "https://www.caos.museum/teatri/teatro-secci/",
+   "pagina": "https://www.caos.museum/teatri/teatro-secci/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro delle 6 Luca Ronconi",
+   "comune": "Spoleto",
+   "cat": "teatro",
+   "sito": "https://teatrostabile.umbria.it/teatro/teatro-caio-melisso-spoleto/",
+   "pagina": "https://teatrostabile.umbria.it/teatro/caio-melisso-spazio-carla-fendi/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "teatro comunale Giuseppe Manini",
+   "comune": "Spoleto",
+   "cat": "teatro",
+   "sito": "http://www.comune.narni.tr.it",
+   "pagina": "https://www.comune.narni.tr.it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Comunale",
+   "comune": "Todi",
+   "cat": "teatro",
+   "sito": "http://www.comune.todi.pg.it",
+   "pagina": "https://www.comune.todi.pg.it/it/news/todi-un-natale-da-cinema-il-programma-degli-eventi-per-le-festivita-2026-2027",
+   "date_future": 20,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Sociale",
+   "comune": "Todi",
+   "cat": "teatro",
+   "sito": "http://www.teatrostabile.umbria.it/pagine/amelia-teatro-sociale",
+   "pagina": "https://teatrostabile.umbria.it/calendario/",
+   "date_future": 16,
+   "esito": "ok"
+  }
+ ]
+}
