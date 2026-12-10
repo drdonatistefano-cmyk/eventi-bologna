@@ -1784,7 +1784,7 @@ function vistaMappa(){
   var V=document.getElementById("vista");
   if(carta_&&document.getElementById("carta")&&mappaCitta===stato.citta&&!fuoco)return disegnaPunti(false);   // resta ferma
   if(carta_){try{carta_.remove()}catch(e){}carta_=null}
-  REND=null;
+  REND=null;ultimaFirma="";
   V.innerHTML='<div id="carta"></div><div class="mseg" id="mseg"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
   caricaMappa().then(function(){
   if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
@@ -1799,6 +1799,7 @@ mappaCitta=stato.citta;
       carta_.createPane("regioni");carta_.getPane("regioni").style.zIndex=150;
       PM_REG.forEach(function(r){L.polygon(r.p.map(function(pp){return pp.map(function(q){return [q[1],q[0]]})}),{pane:"regioni",color:"#fffdf9",weight:1.5,fillColor:"#f3ecdf",fillOpacity:1,interactive:false}).addTo(carta_)})});
     strato=L.layerGroup().addTo(carta_);
+    try{new ResizeObserver(function(){if(carta_)carta_.invalidateSize(false)}).observe(document.getElementById("carta"))}catch(e){}   // la testata che si chiude cambia l'altezza
     carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){apriLuogo(b.dataset.l)}});
     document.getElementById("vicino").onclick=function(){   // la posizione resta sul telefono: non va da nessuna parte
       if(!navigator.geolocation)return avvisoM("Questo dispositivo non dà la posizione.");
@@ -1808,6 +1809,15 @@ mappaCitta=stato.citta;
     disegnaPunti(true);
   });
 })}
+var ultimaFirma="";
+function inquadra(punti,f){
+  var c=document.getElementById("carta"),s=document.getElementById("mseg"),v=document.getElementById("vicino");if(!c||!carta_)return;
+  carta_.invalidateSize(false);
+  var cr=c.getBoundingClientRect(),alto=s?Math.max(0,s.getBoundingClientRect().bottom-cr.top):0,basso=v?Math.max(0,cr.bottom-v.getBoundingClientRect().top):0;
+  var stretta=cr.width<700;   // sul telefono il tasto «Vicino a me» copre il fondo; su PC sta in un angolo
+  var opz={paddingTopLeft:[28,alto+24],paddingBottomRight:[28,(stretta?basso:0)+24],maxZoom:punti.length===1?17:16};
+  if(punti.length===1)carta_.setView(punti[0],f?17:16);else carta_.fitBounds(punti,opz);
+  if(punti.length===1&&basso&&stretta)carta_.panBy([0,Math.round((basso-alto)/2)],{animate:false})}
 var REND=null;function rendPunti(){if(stato.citta!=="Italia")return undefined;if(!REND)REND=L.canvas({padding:.3});return REND}   // 10/12/2026: Italia, tanti punti: canvas
 function disegnaPunti(centra){
   if(!carta_||!strato)return;var f=fuoco,P=perMappa(),per={},punti=[];fuoco=null;
@@ -1824,7 +1834,13 @@ function disegnaPunti(centra){
     m.bindPopup("<b>"+esc(x.luogo)+"</b><br>"+g.l.length+(g.l.length===1?" appuntamento":" appuntamenti")+"<br>"+
       g.l.slice(0,3).map(function(y){var s=P.st[y.id];return (s?'<span class="mst '+s+'">'+(s==="ora"?"In corso":"Alle")+" "+esc(y._h||"")+"</span> ":"")+esc(y.titolo)}).join("<br>")+
       '<br><button data-l="'+esc(x.luogo)+'">Entra nel luogo ›</button>');punti.push(g.p)});
-  if((centra||f)&&punti.length)carta_.fitBounds(punti,{padding:[40,40],maxZoom:f?16:14});
+  /* 10/12/2026 20:57 (Stefano: «la mappa deve zoomare in modo corretto, centrata sui locali, che sia 1, 2, 5, 7, ma che li
+     possa sempre contenere tutti di misura»): si inquadrano tutti i punti lasciando libere la barra in alto (Tutti, Oggi…) e il
+     tasto «Vicino a me»; si rifà l'inquadratura ogni volta che cambiano i punti (un filtro, un comune), non solo all'apertura;
+     un punto solo si vede da vicino. */
+  var firma=punti.map(function(q){return q.join(",")}).sort().join(";");
+  if(punti.length&&(centra||f||firma!==ultimaFirma))inquadra(punti,f);
+  ultimaFirma=firma;
   if(f&&punti.length)setTimeout(function(){strato.eachLayer(function(l){if(l.openPopup)l.openPopup()})},300);
   if(!punti.length)avvisoM(stato.mt==="ora"?"In questo momento non c'è niente in corso.":stato.mt==="breve"?"Nelle prossime due ore non c'è niente in arrivo.":stato.mt==="oggi"?"Oggi non c'è niente con questi filtri.":"Nessun luogo sulla mappa con questi filtri.");
 }
