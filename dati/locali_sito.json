@@ -2376,6 +2376,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "ge": [
@@ -3047,6 +3060,41 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Vanità Club",
+   "url": "https://rivieradisco.it/tickets/vanita-club/",
+   "metodo": "jsonld",
+   "comune": "Mantova",
+   "citta": "mn",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
+   "genere": "Serate e club",
+   "tipo": "Serata"
+  },
+  {
+   "nome": "Priscilla Club",
+   "url": "https://rivieradisco.it/tickets/priscilla-club-disco/",
+   "metodo": "jsonld",
+   "comune": "Poggio Rusco",
+   "citta": "mn",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
+   "genere": "Serate e club",
+   "tipo": "Serata"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "pd": [
@@ -3172,6 +3220,41 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Hall",
+   "url": "https://rivieradisco.it/tickets/hall-disco/",
+   "metodo": "jsonld",
+   "comune": "Padova",
+   "citta": "pd",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
+   "genere": "Serate e club",
+   "tipo": "Serata"
+  },
+  {
+   "nome": "Big Club",
+   "url": "https://www.big-club.com/calendario",
+   "metodo": "elenco",
+   "comune": "Padova",
+   "citta": "pd",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
+   "genere": "Serate e club",
+   "tipo": "Serata"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "ca": [
@@ -3297,6 +3380,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "bz": [
@@ -3422,6 +3518,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "bz",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "tn": [
@@ -3547,6 +3656,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "tn",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "ts": [
@@ -3672,6 +3794,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "va": [
@@ -3785,6 +3920,30 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Cube Club",
+   "url": "https://rivieradisco.it/tickets/cube-club/",
+   "metodo": "jsonld",
+   "comune": "Cassano Magnago",
+   "citta": "va",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
+   "genere": "Serate e club",
+   "tipo": "Serata"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "va",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "pi": [
@@ -3910,6 +4069,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "li": [
@@ -4035,6 +4207,28 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "The Cage",
+   "url": "https://www.thecagetheatre.it/calendario",
+   "metodo": "elenco",
+   "comune": "Livorno",
+   "citta": "li",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "li",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "si": [
@@ -4160,6 +4354,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "si",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ],
  "ar": [
@@ -4285,6 +4492,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Riviera Disco – serate",
+   "comune": "",
+   "citta": "ar",
+   "metodo": "jsonld",
+   "url": "https://rivieradisco.it/tickets/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "tipo": "Serata",
+   "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
+   "note": "10/12/2026: serate dei club di tutta Italia; si tengono solo quelle con un comune della provincia scritto"
   }
  ]
 }

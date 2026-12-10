@@ -418,6 +418,9 @@ def leggi(c):
                     com = comune_perimetro(citta_barra, c["citta"])
                     if not com: continue
                 else: com = comune_perimetro(e["sede"].split(",")[-1], c["citta"]) or None
+            # 10/12/2026 (AllEvents: serate di Pittsburgh e di Firenze finite a Venezia e a Siena): per le agende di tutta
+            # Italia o del mondo il comune deve essere scritto e della provincia, mai preso per buono il capoluogo
+            if c.get("comune_obbligatorio") and not com: continue
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
