@@ -1,0 +1,978 @@
+{
+ "sigla": "pi",
+ "data": "2026-12-09",
+ "luoghi": [
+  {
+   "nome": "Cinema Arsenale",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "http://www.arsenalecinema.it",
+   "pagina": "http://www.arsenalecinema.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Multisala Isola Verde",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "http://www.multisalaisolaverde.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Lanteri",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "https://www.cinemalanteri.com/",
+   "pagina": "https://www.cinemalanteri.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Multisala Odeon",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "https://www.multisalaodeon.com/",
+   "pagina": "https://www.multisalaodeon.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Supercinema Lami",
+   "comune": "Santa Croce sull'Arno",
+   "cat": "cinema",
+   "sito": "https://www.staseraalcinema.it/lami/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale di Calcinaia",
+   "comune": "Calcinaia",
+   "cat": "biblioteca",
+   "sito": "https://bibliolandia.comperio.it/",
+   "pagina": "https://bibliolandia.comperio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Il Giardino degli Elefanti",
+   "comune": "Casciana Terme Lari",
+   "cat": "biblioteca",
+   "sito": "https://www.ilgiardinodeglielefanti.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca dell'Istituto comprensivo Borsellino di Navacchio",
+   "comune": "Cascina",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.cascina.pi.it/index.php?option=com_content&view=article&id=42&Itemid=589",
+   "pagina": "https://www.comune.cascina.pi.it/index.php/it",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale Castelfranco di Sotto",
+   "comune": "Castelfranco di Sotto",
+   "cat": "biblioteca",
+   "sito": "https://anagrafe.iccu.sbn.it/it/ricerca/ricerca-semplice/dettaglio.html?monocampo=&regione=TOSCANA&provincia=PISA&comune=Castelfranco%20di%20Sotto&codice_isil=&ricerca_tipo=semplice&monocampo:tipo=AND&start=1",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca del Centro di documentazione, tutela e valorizzazione del patrimonio culturale e scientifico della sanità pubblica",
+   "comune": "Pisa",
+   "cat": "biblioteca",
+   "sito": "http://www.sba.unipi.it/it/biblioteche/polo-3/scienze-naturali-e-ambientali",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (ConnectionResetError)"
+  },
+  {
+   "nome": "SMS Biblio",
+   "comune": "Pisa",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.pisa.it/it/ufficio/165/Biblioteca.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca del Centro studi sulla civiltà del tardo Medioevo",
+   "comune": "San Miniato",
+   "cat": "biblioteca",
+   "sito": "http://www.comune.san-miniato.pi.it/ospiti/scrittura/informazioni.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Teatro Aurora",
+   "comune": "Montecatini Val di Cecina",
+   "cat": "cinema",
+   "sito": "http://www.comune.montecatini.pi.it",
+   "pagina": "https://www.comune.montecatini.pi.it/it-it/home",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Estivo Roma",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "http://www.multisalaodeon.com",
+   "pagina": "https://www.multisalaodeon.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema all'aperto",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "http://www.arsenalecinema.it",
+   "pagina": "http://www.arsenalecinema.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema teatro Lux",
+   "comune": "Pisa",
+   "cat": "cinema",
+   "sito": "http://www.cinemateatrolux.it",
+   "pagina": "https://cinemateatrolux.it/natale-auditorium-roma-2026/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cinema Sotto Le Stelle",
+   "comune": "Pontedera",
+   "cat": "cinema",
+   "sito": "https://www.ferrerocinemas.com/pontedera/",
+   "pagina": "https://www.ferrerocinemas.com/pontedera/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Teatro Roma",
+   "comune": "Pontedera",
+   "cat": "cinema",
+   "sito": "http://www.pontederateatro.it",
+   "pagina": "https://www.teatrodellatoscana.it/it",
+   "date_future": 27,
+   "esito": "ok"
+  },
+  {
+   "nome": "Circolo Cinematografico Agorà",
+   "comune": "Pontedera",
+   "cat": "cinema",
+   "sito": "http://circolocinematograficoagora.blogspot.it/",
+   "pagina": "http://circolocinematograficoagora.blogspot.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Centrale Multisala",
+   "comune": "Volterra",
+   "cat": "cinema",
+   "sito": "https://www.cinemacentrale.it/",
+   "pagina": "https://www.cinemacentrale.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Caracol",
+   "comune": "Pisa",
+   "cat": "evento",
+   "sito": "http://www.caracolpisa.it/",
+   "pagina": "https://www.caracolpisa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Officine Garibaldi",
+   "comune": "Pisa",
+   "cat": "evento",
+   "sito": "https://www.officinegaribaldi.it/",
+   "pagina": "https://www.officinegaribaldi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca di Scienze naturali e ambientali - Sede del Museo di storia naturale e del territorio dell'Università di Pisa",
+   "comune": "Calci",
+   "cat": "museo",
+   "sito": "https://www.msn.unipi.it/it/",
+   "pagina": "https://www.msn.unipi.it/it/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della Ceramica \"Lodovico Coccapani\"",
+   "comune": "Calcinaia",
+   "cat": "museo",
+   "sito": "https://www.comune.calcinaia.pi.it/cultura/museo-della-ceramica/2920",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Musei di Villa Baciocchi - Museo zoologico e centro di documentazione archeologica della Valdera",
+   "comune": "Capannoli",
+   "cat": "museo",
+   "sito": "https://www.museivillabaciocchi.it/",
+   "pagina": "https://www.museivillabaciocchi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Castello Dei Vicari e Museo Civico F. Baldinucci",
+   "comune": "Casciana Terme Lari",
+   "cat": "museo",
+   "sito": "https://www.castellodilari.it/",
+   "pagina": "https://www.castellodilari.it/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle attività agricole di Usigliano di Lari",
+   "comune": "Casciana Terme Lari",
+   "cat": "museo",
+   "sito": "http://www.battitoridigrano.it",
+   "pagina": "https://battitoridigrano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Mostra Archeologica di Castelfranco di Sotto",
+   "comune": "Castelfranco di Sotto",
+   "cat": "museo",
+   "sito": "https://www.valdarnomusei.it/museo-archeologico-castelfranco-di-sotto/",
+   "pagina": "https://www.valdarnomusei.it/museo-archeologico-castelfranco-di-sotto/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico di Orentano",
+   "comune": "Castelfranco di Sotto",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-archeologico-di-orentano",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Antiquarium di Sasso Pisano",
+   "comune": "Castelnuovo di Val di Cecina",
+   "cat": "museo",
+   "sito": "http://www.lafumarala.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Raccolta Carlo Pepi",
+   "comune": "Crespina Lorenzana",
+   "cat": "museo",
+   "sito": "http://www.collezionecarlopepiarte.it",
+   "pagina": "http://www.collezionecarlopepiarte.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Giorgio Kienerk",
+   "comune": "Fauglia",
+   "cat": "museo",
+   "sito": "https://www.valderamusei.eu/museo-giorgio-kienerk-di-fauglia/",
+   "pagina": "https://www.valderamusei.eu/museo-giorgio-kienerk-di-fauglia/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle miniere di Montecatini Val di Cecina",
+   "comune": "Montecatini Val di Cecina",
+   "cat": "museo",
+   "sito": "http://www.museodelleminiere.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Antiquarium di Marti",
+   "comune": "Montopoli in Val d'Arno",
+   "cat": "museo",
+   "sito": "http://www.comune.montopoli.pi.it/turismo/museo-civico",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Civico di Palazzo Guicciardini",
+   "comune": "Montopoli in Val d'Arno",
+   "cat": "museo",
+   "sito": "https://www.terrecottemontopoli.it/",
+   "pagina": "https://www.terrecottemontopoli.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Sistema Museale Montopolese",
+   "comune": "Montopoli in Val d'Arno",
+   "cat": "museo",
+   "sito": "https://www.valdarnomusei.it/",
+   "pagina": "https://www.valdarnomusei.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della civiltà contadina di Montefoscoli",
+   "comune": "Palaia",
+   "cat": "museo",
+   "sito": "https://www.museociviltacontadinamontefoscoli.it/",
+   "pagina": "https://www.museociviltacontadinamontefoscoli.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Archeologico di Peccioli",
+   "comune": "Peccioli",
+   "cat": "museo",
+   "sito": "http://www.fondarte.peccioli.net/polo_museale_archeologico.php",
+   "pagina": "https://www.fondarte.peccioli.net/polo_museale_archeologico.php",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Arte Sacra di Peccioli",
+   "comune": "Peccioli",
+   "cat": "museo",
+   "sito": "http://www.museoicone.it",
+   "pagina": "http://www.museoicone.it/webmail/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Aorta Galleria d'arte sociale",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://aortagallery.com/",
+   "pagina": "https://aortagallery.com/home",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Collezione Titta Ruffo",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "http://www.teatrodipisa.pi.it/fondo-titta-ruffo",
+   "pagina": "https://teatrodipisa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Collezioni Paletnologiche e Paleontologiche dell'Università degli Studi di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.egitto.sma.unipi.it/",
+   "pagina": "https://www.egitto.sma.unipi.it/categoria/evento/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Complesso delle Mura di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.muradipisa.it/",
+   "pagina": "https://www.muradipisa.it/events/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Gipsoteca di Arte Antica",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.gipsoteca.sma.unipi.it/",
+   "pagina": "https://www.gipsoteca.sma.unipi.it/mostre/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Mostra delle tradizioni, della storia e dell'identità di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://palazzoblu.it/",
+   "pagina": "https://palazzoblu.it/",
+   "date_future": 17,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Anatomico Veterinario di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.mav.sma.unipi.it",
+   "pagina": "https://mav.sma.unipi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Nazionale di Palazzo Reale",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_palazzo_reale/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Nazionale di San Matteo",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_san_matteo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo degli Strumenti per il Calcolo",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.msc.sma.unipi.it",
+   "pagina": "https://www.msc.sma.unipi.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'Opera del Duomo",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.opapisa.it/visita/museo-dellopera/",
+   "pagina": "https://www.opapisa.it/eventi/mostre/edizioni-precedenti/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo dell'Orto botanico di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "http://www.domusgalilaeana.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della Grafica",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://museodellagrafica.sma.unipi.it/",
+   "pagina": "https://museodellagrafica.sma.unipi.it/mostre-concluse/",
+   "date_future": 52,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo delle Sinopie",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.opapisa.it/visita/museo-delle-sinopie/",
+   "pagina": "https://www.opapisa.it/eventi/mostre/edizioni-precedenti/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo delle navi antiche di Pisa",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.navidipisa.it/",
+   "pagina": "https://www.navidipisa.it/eventi/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo di anatomia umana del dipartimento di morfologia umana e biologia applicata",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.ortomuseobot.sma.unipi.it/",
+   "pagina": "https://www.ortomuseobot.sma.unipi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo storico delle aviotruppe",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.museoaviotruppe.it/",
+   "pagina": "https://www.museoaviotruppe.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Opera della Primaziale Pisana",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "http://www.opapisa.it",
+   "pagina": "https://www.opapisa.it/eventi/mostre/edizioni-precedenti/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Palazzo Blu",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://palazzoblu.it/",
+   "pagina": "https://palazzoblu.it/",
+   "date_future": 17,
+   "esito": "ok"
+  },
+  {
+   "nome": "Torre Guelfa della Cittadella Vecchia",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.comune.pisa.it/Vivere-il-comune/Luoghi/Torre-Guelfa",
+   "pagina": "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Torre-Guelfa",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "basilica di San Pietro Apostolo",
+   "comune": "Pisa",
+   "cat": "museo",
+   "sito": "https://www.sanpieroagrado.it",
+   "pagina": "https://www.sanpieroagrado.it/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della geotermia e Enel di Larderello",
+   "comune": "Pomarance",
+   "cat": "museo",
+   "sito": "https://www.enelgreenpower.com/it/paesi/europa/italia/luoghi-energia/museo-geotermia",
+   "pagina": "https://www.enelgreenpower.com/it/paesi/europa/italia/luoghi-energia/museo-geotermia",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "CREC - Circolo Ricreativo e Culturale Piaggio",
+   "comune": "Pontedera",
+   "cat": "museo",
+   "sito": "https://www.museopiaggio.it/",
+   "pagina": "https://www.museopiaggio.it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "PALP Palazzo Pretorio Pontedera",
+   "comune": "Pontedera",
+   "cat": "museo",
+   "sito": "https://www.palp-pontedera.it/",
+   "pagina": "https://www.palp-pontedera.it/archivio-mostre/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Fondazione Cerratelli",
+   "comune": "San Giuliano Terme",
+   "cat": "museo",
+   "sito": "https://www.fondazionecerratelli.it/",
+   "pagina": "https://fondazionecerratelli.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Radico",
+   "comune": "San Giuliano Terme",
+   "cat": "museo",
+   "sito": "https://www.radico.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Accademia degli Euteleti",
+   "comune": "San Miniato",
+   "cat": "museo",
+   "sito": "http://www.comune.san-miniato.pi.it/cultura-e-musei/il-sistema-museale/41-uffici-e-servizi/settore-4-servizi-alla-persona-e-politiche-di-solidarieta/turismo-e-gemellaggi/1319-l-accademia-degli-euteleti.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Mume - Museo della Memoria",
+   "comune": "San Miniato",
+   "cat": "museo",
+   "sito": "http://www.comune.san-miniato.pi.it/ospiti/smsm/home.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo di Santa Chiara",
+   "comune": "San Miniato",
+   "cat": "museo",
+   "sito": "http://www.comune.san-miniato.pi.it/ospiti/smsm/htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Rocca di Federico II",
+   "comune": "San Miniato",
+   "cat": "museo",
+   "sito": "http://www.comune.san-miniato.pi.it/ospiti/smsm/home.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Venerabile Arciconfraternita della Misericordia di Lastra a Signa",
+   "comune": "San Miniato",
+   "cat": "museo",
+   "sito": "http://www.comune.san-miniato.pi.it/ospiti/smsm/home.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Ecomuseo dell'Alabastro - Sezione di Santa Luce",
+   "comune": "Santa Luce",
+   "cat": "museo",
+   "sito": "http://www.comune.volterra.pi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/281",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Civico \"Beata Diana Giuntini\" e Area Archeologica \"La Rocca\" di Santa Maria A Monte",
+   "comune": "Santa Maria a Monte",
+   "cat": "museo",
+   "sito": "https://museo-civico-beata-diana-giuntini.business.site/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Complesso Monumentale di Vicopisano: Rocca del Brunelleschi e Palazzo Pretorio",
+   "comune": "Vicopisano",
+   "cat": "museo",
+   "sito": "http://www.viconet.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale \"Guarnacci\"",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "https://www.comune.volterra.pi.it/musei/museo-etrusco-guarnacci",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Ecomuseo dell'alabastro",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "https://www.palazzoviti.it",
+   "pagina": "https://palazzoviti.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Saline di Volterra",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "https://www.locatellisaline.it/",
+   "pagina": "https://www.locatellisaline.it/it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo diocesano d'arte sacra (Volterra)",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "https://www.comune.volterra.pi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/78",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Pinacoteca e museo civico di Volterra",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "https://www.animadivolterra.it/",
+   "pagina": "https://www.animadivolterra.it/eventi/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "aree archeologiche di Volterra",
+   "comune": "Volterra",
+   "cat": "museo",
+   "sito": "http://www.comune.volterra.pi.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Boccaccio",
+   "comune": "Calcinaia",
+   "cat": "musica",
+   "sito": "https://www.boccaccio.it/",
+   "pagina": "https://www.boccaccio.it/website/eventi.php",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Borderline Club",
+   "comune": "Pisa",
+   "cat": "musica",
+   "sito": "https://www.borderlineclubpisa.it/",
+   "pagina": "https://www.borderlineclubpisa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Castigo",
+   "comune": "Pisa",
+   "cat": "musica",
+   "sito": "https://www.exwide.com/",
+   "pagina": "https://exwide.com/eventi/",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cinema Lumiere",
+   "comune": "Pisa",
+   "cat": "musica",
+   "sito": "https://www.lumierepisa.com/",
+   "pagina": "https://www.lumierepisa.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pappafico Beach & Club",
+   "comune": "Pisa",
+   "cat": "musica",
+   "sito": "https://www.ilpappafico.it/",
+   "pagina": "https://www.ilpappafico.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Spazio Antagonista Newroz",
+   "comune": "Pisa",
+   "cat": "musica",
+   "sito": "https://newroz.noblogs.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Penelope Sexy Disco",
+   "comune": "Pontedera",
+   "cat": "musica",
+   "sito": "https://www.penelopesexydisco.it/",
+   "pagina": "https://www.penelopesexydisco.it/",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "ASD Gaddidanza",
+   "comune": "San Giuliano Terme",
+   "cat": "musica",
+   "sito": "https://www.asdgaddidanza.eu/",
+   "pagina": "https://www.asdgaddidanza.eu/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ciclone Latino",
+   "comune": "San Giuliano Terme",
+   "cat": "musica",
+   "sito": "https://www.ciclonelatino.com/",
+   "pagina": "https://www.ciclonelatino.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Deposito Pontecorvo",
+   "comune": "San Giuliano Terme",
+   "cat": "musica",
+   "sito": "http://www.depositopontecorvo.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Moonlight Dancing & Wellness",
+   "comune": "San Giuliano Terme",
+   "cat": "musica",
+   "sito": "https://www.moonlightdance.net/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Francesco di Bartolo",
+   "comune": "Buti",
+   "cat": "teatro",
+   "sito": "http://www.teatrodibuti.it",
+   "pagina": "https://www.teatrodibuti.it/website/index.php",
+   "date_future": 18,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro comunale",
+   "comune": "Capannoli",
+   "cat": "teatro",
+   "sito": "http://www.teatrodicapannoli.it",
+   "pagina": "https://www.teatrodicapannoli.it/stagione-2018-2019/",
+   "date_future": 25,
+   "esito": "ok"
+  },
+  {
+   "nome": "Città del Teatro",
+   "comune": "Cascina",
+   "cat": "teatro",
+   "sito": "http://www.lacittadelteatro.it",
+   "pagina": "https://cittadelteatro.com/",
+   "date_future": 40,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro comunale di Fauglia",
+   "comune": "Fauglia",
+   "cat": "teatro",
+   "sito": "https://www.teatrodifauglia.it",
+   "pagina": "https://www.teatrodifauglia.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Marchionneschi",
+   "comune": "Guardistallo",
+   "cat": "teatro",
+   "sito": "http://www.comune.guardistallo.pi.it",
+   "pagina": "https://www.comune.guardistallo.pi.it/it",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Chiesa di Sant'Andrea Forisportam",
+   "comune": "Pisa",
+   "cat": "teatro",
+   "sito": "https://www.teatrodipisa.pi.it/",
+   "pagina": "https://teatrodipisa.it/",
+   "date_future": 23,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Ernesto Rossi",
+   "comune": "Pisa",
+   "cat": "teatro",
+   "sito": "http://www.teatrorossiaperto.it/",
+   "pagina": "http://www.teatrorossiaperto.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema teatro Odeon",
+   "comune": "Ponsacco",
+   "cat": "teatro",
+   "sito": "http://www.cinemaodeonponsacco.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Anfiteatro aperto",
+   "comune": "Pontedera",
+   "cat": "teatro",
+   "sito": "https://www.teatroera.it/",
+   "pagina": "https://www.teatrodellatoscana.it/it/teatri/teatro-era",
+   "date_future": 15,
+   "esito": "ok"
+  },
+  {
+   "nome": "Centrum Sete Sois Sete Luas",
+   "comune": "Pontedera",
+   "cat": "teatro",
+   "sito": "https://www.festival7sois.eu/",
+   "pagina": "https://festival7sois.eu/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Gioachino Rossini",
+   "comune": "San Giuliano Terme",
+   "cat": "teatro",
+   "sito": "https://www.teatrorossinipontasserchio.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro di Quaranthana",
+   "comune": "San Miniato",
+   "cat": "teatro",
+   "sito": "http://www.teatrinodeifondi.it",
+   "pagina": "https://www.teatrinodeifondi.it/stagione-quaranthana-26-27/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Giuseppe Verdi",
+   "comune": "Santa Croce sull'Arno",
+   "cat": "teatro",
+   "sito": "http://www.comune.santacroce.pi.it",
+   "pagina": "http://comune.santacroce.pi.it/vivere-il-comune/eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro comunale di Santa Maria a Monte",
+   "comune": "Santa Maria a Monte",
+   "cat": "teatro",
+   "sito": "http://teatrodibo.it",
+   "pagina": "https://www.teatrodibo.it/campiinvernali",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cinema Teatro Olimpia",
+   "comune": "Vecchiano",
+   "cat": "teatro",
+   "sito": "https://comune.vecchiano.pi.it/teatro-olimpia.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Persio Flacco",
+   "comune": "Volterra",
+   "cat": "teatro",
+   "sito": "http://www.teatropersioflacco.it/",
+   "pagina": "http://teatropersioflacco.it/",
+   "date_future": 12,
+   "esito": "ok"
+  },
+  {
+   "nome": "teatro di San Pietro",
+   "comune": "Volterra",
+   "cat": "teatro",
+   "sito": "http://www.volterrateatro.it",
+   "pagina": "https://www.volterrateatro.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "teatro di Santa Chiara",
+   "comune": "Volterra",
+   "cat": "teatro",
+   "sito": "https://www.santa-chiara.it/",
+   "pagina": "https://www.santa-chiara.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}

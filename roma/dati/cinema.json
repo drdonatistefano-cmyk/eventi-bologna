@@ -1367,7 +1367,45 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/roma/5313/",
    "mymovies": "https://www.mymovies.it/cinema/roma/5313/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Tre regole infallibili",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Marco Gianfreda",
+     "interpreti": "Cristiana Dell'Anna, Matteo Olivetti, Guglielmo Aquaro e Emmanuele Aita",
+     "durata": 101,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-10": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Radio Praga - Le onde della libertà",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Jirí Mádl",
+     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
+     "durata": 131,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0",
+     "giorni": {
+      "2026-12-10": [
+       "18:30"
+      ]
+     },
+     "paese": "Repubblica Ceca"
+    }
+   ],
    "auto": true,
    "censimento": "2026-12-07"
   },
@@ -2892,16 +2930,17 @@
       "11:15"
      ],
      "versione": "",
-     "genere": "Cofanetto",
+     "genere": "Documentario",
      "regia": "Werner Herzog",
      "interpreti": "Peter Brogle, Wolfgang Reichmann, Athina Zacharopoulou e Wolfgang Von Ungern-Sternberg",
-     "durata": null,
+     "durata": 102,
      "anno": 2005,
      "giorni": {
       "2026-12-08": [
        "11:15"
       ]
-     }
+     },
+     "paese": "Germania"
     }
    ],
    "auto": true,
@@ -8598,7 +8637,8 @@
       "2026-12-08": [
        "21:30"
       ]
-     }
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true,

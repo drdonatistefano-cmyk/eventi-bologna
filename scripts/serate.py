@@ -247,8 +247,15 @@ def programmi(ch):
 # Le serate da ballare vanno nei Clubs; i concerti (band dal vivo, «concerto», «live») restano con genere musicale: la pagina li
 # mette fra gli spettacoli se il luogo non è un club.
 CLUBBEL = {"ra": "ravenna", "fc": "forli-cesena", "rn": "rimini"}
+# 9/12/2026 (Mantova, Padova, Trento senza serate): Clubbel si prova per ogni provincia col suo nome
+# (clubbel.com/eventi/<provincia>); una pagina che non esiste dà zero serate e basta.
+if _CC:
+    import unicodedata as _ud
+    for _k, _v in _CC.CITTA.items():
+        _s = re.sub(r"[^a-z0-9]+", "-", _ud.normalize("NFKD", _v["nome"]).encode("ascii", "ignore").decode().lower()).strip("-")
+        CLUBBEL.setdefault(_k, _s)
 if _CC:   # le province di Clubbel senza pagina technoairlines (Forlì-Cesena) hanno le serate solo da Clubbel
-    for _k in CLUBBEL:
+    for _k in list(CLUBBEL):
         if _k not in CITTA and _k in _CC.CITTA:
             CITTA[_k] = ("", _CC.CITTA[_k]["nome"], f"{_CC.CITTA[_k]['cartella']}/serate.js")
 INVISIBILI = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")   # Clubbel mette caratteri invisibili nei testi: si tolgono
@@ -366,7 +373,7 @@ def main():
             time.sleep(2)
         try: completa_nomi(righe, scarica)   # 8/12/2026: lineup dalla pagina della serata quando il calendario non la dà
         except Exception as ex: print("lineup", ch, ex)
-        try: righe += clubbel(ch)   # 7/12/2026: le discoteche e le sale da ballo della Romagna
+        try: righe += clubbel(ch, 450 if ch in ("ra", "fc", "rn") else 120)   # 7/12/2026: Romagna; 9/12: le altre fino a 120
         except Exception as ex: print("clubbel", ch, ex)
         if lette == 0 and not righe:
             print(f"{capo}: nessuna pagina letta, lascio il file com'è"); continue

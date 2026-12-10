@@ -1,0 +1,86 @@
+{
+ "_leggimi": "10/12/2026 (Stefano: «colloca tutto correttamente», controllo dei luoghi senza punto): alcune agende (Xceed, Il Tacco di Bacco) non scrivono il comune del locale e la scheda finiva nel capoluogo, o nella provincia sbagliata. «comune»: il luogo è in quel comune della provincia (la scheda si sposta lì). «fuori»: il luogo è in un'altra provincia (la scheda si toglie e non torna). Lo applica scripts/aggiorna.py a ogni scrittura. Indirizzi presi dalla scheda del luogo.",
+ "bz": {
+  "comune": {
+   "LALUNA I Quellenhof": "San Martino in Passiria",
+   "Haus Voitsberg": "Varna",
+   "Kronplatz": "Marebbe",
+   "Loox Obereggen": "Nova Ponente"
+  }
+ },
+ "ar": {
+  "comune": {
+   "Lo Scorpione": "Sansepolcro"
+  }
+ },
+ "li": {
+  "comune": {
+   "Tenuta Eleonora di Toledo": "Campiglia Marittima"
+  }
+ },
+ "ve": {
+  "fuori": [
+   "Alcuni Teatro Sant’Anna",
+   "New Age Club",
+   "New Age Club Roncade",
+   "Teatro comunale Mario Del Monaco",
+   "Museo di Santa Caterina",
+   "Villa Guidini Zero Branco",
+   "Venezia e Oderzo"
+  ]
+ },
+ "mi": {
+  "fuori": [
+   "MOVIE CLUB DESIO (MI)"
+  ]
+ },
+ "fe": {
+  "comune": {
+   "Auditorium Pandurera": "Cento"
+  }
+ },
+ "rm": {
+  "comune": {
+   "Orion": "Ciampino",
+   "Uci Cinemas Parco Leonardo": "Fiumicino"
+  }
+ },
+ "vr": {
+  "comune": {
+   "Al Pian": "Mezzane di Sotto",
+   "Sala della Valpolicella": "San Pietro in Cariano"
+  },
+  "fuori": [
+   "Castello di Arco"
+  ]
+ },
+ "na": {
+  "fuori": [
+   "Palazzo Ducale Via Alberto Altieri  Castel Morrone",
+   "Reggia di Caserta",
+   "Duomo di Casertavecchia  Caserta Vecchia",
+   "Teatro Comunale Costantino Parravano",
+   "Centro Storico Caserta",
+   "Hotel dei Cavalieri Caserta",
+   "Tenuta D'amore",
+   "Hype Discoteca",
+   "Teatro Ariston"
+  ],
+  "comune": {
+   "REC Napoli": "Pozzuoli",
+   "FREQUENZA 79": "Terzigno"
+  }
+ },
+ "ge": {
+  "comune": {
+   "Teatro Auditorium delle Clarisse Rapallo": "Rapallo",
+   "Basilica dei SS. Gervasio e Protasio Rapallo": "Rapallo",
+   "Badia di Tiglieto": "Tiglieto"
+  }
+ },
+ "le": {
+  "comune": {
+   "Kora": "Castrignano de' Greci"
+  }
+ }
+}

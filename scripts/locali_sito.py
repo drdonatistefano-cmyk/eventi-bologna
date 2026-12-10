@@ -402,6 +402,8 @@ def leggi(c):
         # precedenti a quello dell'evento la pagina è vecchia; e un titolo «Cancellato», «Posticipato» non è uno spettacolo
         if data_vecchia(d, e["data"]): continue
         if re.match(r"(?i)(cancellat|annullat|posticipat|rinviat)[oa]?\b", e["titolo"].strip()): continue
+        if d and c.get("citta") and testo_di_altro_posto(d, c["citta"]):
+            d = ""   # 9/12/2026 (Cagliari, Ale e Franz al Teatro Massimo col testo del Teatro Cavour di Imperia): niente testo
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""
         frase = " ".join(frase.split()[:25]).rstrip(",;:") if 25 <= len(frase) else ""
         luogo, com = (None, None)
@@ -416,6 +418,9 @@ def leggi(c):
                     com = comune_perimetro(citta_barra, c["citta"])
                     if not com: continue
                 else: com = comune_perimetro(e["sede"].split(",")[-1], c["citta"]) or None
+            # 10/12/2026 (AllEvents: serate di Pittsburgh e di Firenze finite a Venezia e a Siena): per le agende di tutta
+            # Italia o del mondo il comune deve essere scritto e della provincia, mai preso per buono il capoluogo
+            if c.get("comune_obbligatorio") and not com: continue
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
@@ -477,6 +482,31 @@ def comune_perimetro(nome, sigla):
     return al.get(k, "")
 
 
+def testo_di_altro_posto(d, sigla):
+    """Vero se la descrizione parla di un teatro, una stagione o un festival di un comune fuori provincia
+    («La Stagione del Teatro Cavour di Imperia…» per uno spettacolo a Cagliari): la fonte ha incollato il testo di un'altra data."""
+    nostri = {x.lower() for x in comuni_di(sigla)}
+    for m in re.finditer(r"(?i)\b(?:teatro|stagione|festival|rassegna|auditorium|palazzetto|cartellone)\b[^.]{0,60}?\b(?:di|a)\s+([A-ZÀ-Ý][\w'’-]+(?:\s[A-ZÀ-Ý][\w'’-]+)?)", d):
+        nome = m.group(1).strip().lower()
+        if nome in comuni_italia() and nome not in nostri:
+            return True
+    return False
+
+
+_ITALIA = []
+
+
+def comuni_italia():
+    """Tutti i comuni italiani (dati/comuni_italia.json, elenco ISTAT), in minuscolo."""
+    if not _ITALIA:
+        try:
+            p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comuni_italia.json")
+            _ITALIA.append({k.lower() for k in json.load(open(p, encoding="utf-8"))["comuni"]})
+        except Exception:
+            _ITALIA.append(set())
+    return _ITALIA[0]
+
+
 def luogo_comune(sede, c):
     """«Teatro Politeama, Via Manfredi 41, Piacenza» → («Teatro Politeama», «Piacenza»); il comune solo se è della provincia."""
     parti = [x.strip() for x in re.split(r"\s*[,·|]\s*|\s+[-–]\s+", sede) if x.strip()]
@@ -487,10 +517,15 @@ def luogo_comune(sede, c):
     for x in reversed(parti):
         k = re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower()
         if k in comuni: com = comuni[k]; break
+    if not com and c.get("citta"):   # 9/12/2026: frazione nota (Montale, Valverde, Montecchio) prima del controllo «fuori»
+        for x in reversed(parti[1:]):
+            com = comune_perimetro(x, c["citta"]) or None
+            if com: break
     if not com:   # 7/12/2026: un comune di un'altra provincia (Ravenna nella pagina di Cesena del Tacco di Bacco) → fuori
         altri = set()
         for k in list(getattr(_CC, "CITTA", {})) + ["bo", "mi"]:
             if k != c.get("citta"): altri |= {x.lower() for x in comuni_di(k)}
+        altri |= comuni_italia()   # 9/12/2026: anche le province non nostre (Treviso nella pagina Veneto del Tacco di Bacco)
         altri -= set(comuni)
         if any(re.sub(r"^\d{5}\s*|\s*\(\w\w\)$", "", x).strip().lower() in altri for x in parti[1:] or parti):
             return None, "FUORI"

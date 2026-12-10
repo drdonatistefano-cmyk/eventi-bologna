@@ -1,0 +1,474 @@
+{
+ "sigla": "ca",
+ "data": "2026-12-09",
+ "luoghi": [
+  {
+   "nome": "Cinema Greenwich d'essai",
+   "comune": "Cagliari",
+   "cat": "cinema",
+   "sito": "http://www.greenwichdessai.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Cinema Odissea",
+   "comune": "Cagliari",
+   "cat": "cinema",
+   "sito": "https://www.cinemaodissea.it/",
+   "pagina": "https://www.cinemaodissea.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Notorious Cinemas Cagliari",
+   "comune": "Cagliari",
+   "cat": "cinema",
+   "sito": "https://www.notoriouscinemas.it/cagliari/index.php",
+   "pagina": "https://www.notoriouscinemas.it/generic/rassegne.php",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale di quartiere Giovanni Battista Tuveri",
+   "comune": "Cagliari",
+   "cat": "biblioteca",
+   "sito": "https://m.me/alberodelricciocagliari",
+   "pagina": "https://www.messenger.com/login/?next=http%3A%2F%2Fwww.messenger.com%2Ft%2Falberodelricciocagliari",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Mediateca del Mediterraneo",
+   "comune": "Cagliari",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/mem__mediateca_del_mediterraneo/",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/mem__mediateca_del_mediterraneo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca del Distretto biomedico-scientifico - Sezione Beniamino Orrù",
+   "comune": "Monserrato",
+   "cat": "biblioteca",
+   "sito": "https://www.sardegnabiblioteche.it/index.php?xsl=839&s=2&v=9&c=5670&codice=PR-OV0010",
+   "pagina": "https://www.sardegnabiblioteche.it/agenda/notizie/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Comunale Agostino Saba",
+   "comune": "Serdiana",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.serdiana.ca.it/citta-e-territorio/spazi-culturali/biblioteca.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Settimo San Pietro",
+   "comune": "Settimo San Pietro",
+   "cat": "biblioteca",
+   "sito": "https://www.muasinnai.com",
+   "pagina": "https://www.muasinnai.com/events/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "The Space Cinema",
+   "comune": "Monserrato",
+   "cat": "cinema",
+   "sito": "https://www.thespacecinema.it/al-cinema/quartucciu",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Centro Comunale d'Arte e Cultura Exmà",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://www.camuweb.it",
+   "pagina": "http://www.camuweb.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Herbarium Cag",
+   "comune": "",
+   "cat": "museo",
+   "sito": "https://dipartimenti.unica.it/scienzedellavitaedellambiente/ricerca/sezioni/botanica/",
+   "pagina": "https://web.unica.it/unica/it/dip_scienzevitaamb.page",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo etnografico",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://www.isresardegna.it/index.php?xsl=565&s=16&v=9&c=9043&nodesc=1",
+   "pagina": "http://www.isresardegna.it/index.php?xsl=565&s=16&v=9&c=9043&nodesc=1",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "ExMà",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/exma",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/exma",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria Comunale d'Arte",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://www.museicivicicagliari.it/it/musei-civici/galleria-comunale-d-arte",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "MUACC Museo universitario delle arti e delle culture contemporanee",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/il_ghetto",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/il_ghetto",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo \"Raccolta delle cere anatomiche di Clemente Susini\" dell'Università di Cagliari",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "http://www.isresardegna.it",
+   "pagina": "http://www.isresardegna.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Duomo di Cagliari",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://sistemamuseale.museicivicicagliari.it/palazzo-di-citta/",
+   "pagina": "https://sistemamuseale.museicivicicagliari.it/palazzo-di-citta/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Mattoncino Karalisbrick",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://www.karalisbrick.com/",
+   "pagina": "https://www.karalisbrick.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del tesoro e Area archeologica di Sant'Eulalia",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "http://www.mutseu.org",
+   "pagina": "https://www.mutseu.org/it/index.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'arciconfraternita dei Genovesi",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "http://web.tiscali.it/arcicogenovesica/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo di Bonaria",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "http://www.bonaria.eu/storia-di-bonaria/museo/museo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo etnografico regionale Collezione Luigi Cocco",
+   "comune": "Cagliari",
+   "cat": "museo",
+   "sito": "https://sistemamuseale.museicivicicagliari.it/museo-darte-siamese/",
+   "pagina": "https://sistemamuseale.museicivicicagliari.it/museo-darte-siamese/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Collezione sarda Luigi Piloni",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/torre_dellelefante",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/torre_dellelefante",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria rifugio di Don Bosco",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.anfiteatroromano.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Villa di Tigellio",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/villa_di_tigellio",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/villa_di_tigellio",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "anfiteatro romano di Cagliari",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/anfiteatro_romano",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/anfiteatro_romano",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "chiesa di Santa Restituta",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/cripta_di_santa_restituta",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/cripta_di_santa_restituta",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "grotta della Vipera",
+   "comune": "Casteddu/Cagliari",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/grotta_della_vipera",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/grotta_della_vipera",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del territorio di Castadias",
+   "comune": "Castiadas",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.comune.castiadas.ca.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Archeologico di Villasimius",
+   "comune": "Crabonaxa/Villasimius",
+   "cat": "museo",
+   "sito": "https://www.villasimiusweb.com/",
+   "pagina": "https://www.villasimiusweb.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Saline Conti Vecchi",
+   "comune": "Elmas",
+   "cat": "museo",
+   "sito": "https://fondoambiente.it/luoghi/saline-conti-vecchi",
+   "pagina": "https://fondoambiente.it/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "casa-museo Is Lollas de is Aiaiusu",
+   "comune": "Mandas",
+   "cat": "museo",
+   "sito": "https://www.mahmu.it/it/#",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle ferrovie della Sardegna",
+   "comune": "Monserrato",
+   "cat": "museo",
+   "sito": "http://www.treninoverde.com/il%20museo%20delle%20ferrovie.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo sardo di Antropologia ed Etnografia",
+   "comune": "Monserrato",
+   "cat": "museo",
+   "sito": "http://unica2.unica.it/~museoae/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo del Cavallino della Giara",
+   "comune": "Nuragus",
+   "cat": "museo",
+   "sito": "https://museocavallinodellagiara.it",
+   "pagina": "https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Paleo Archeo Centro di Genoni",
+   "comune": "Nuragus",
+   "cat": "museo",
+   "sito": "http://www.parcgenoni.it",
+   "pagina": "https://parcgenoni.com/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo di fisica di Sardegna",
+   "comune": "Paùli/Monserrato",
+   "cat": "museo",
+   "sito": "http://www.museodifisica.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "castello di San Michele",
+   "comune": "Paùli/Monserrato",
+   "cat": "museo",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/castello_di_san_michele",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/castello_di_san_michele",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico comunale \"Giovanni Patroni\"",
+   "comune": "Pula",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.comune.pula.ca.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "area archeologica di Nora",
+   "comune": "Pula",
+   "cat": "museo",
+   "sito": "http://www.coptur.net",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Mif Museo dell'Imprenditoria Femminile - Sezione etnografica Casa dei Candelai",
+   "comune": "Santu Idu/San Vito",
+   "cat": "museo",
+   "sito": "http://www.visitmuravera.it/museo-la-casa-dei-candelai/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Archeologico Domu Nosta",
+   "comune": "Senorbì",
+   "cat": "museo",
+   "sito": "https://www.madn.it/",
+   "pagina": "https://www.madn.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico di Sinnai",
+   "comune": "Sètimu/Settimo San Pietro",
+   "cat": "museo",
+   "sito": "http://www.muasinnai.com",
+   "pagina": "https://www.muasinnai.com/mostre-temporanee/",
+   "date_future": 13,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo per l'Arte del rame e del tessuto",
+   "comune": "Ìsili/Isili",
+   "cat": "museo",
+   "sito": "http://www.marate.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Bflat",
+   "comune": "Cagliari",
+   "cat": "musica",
+   "sito": "http://www.bflat.it/",
+   "pagina": "http://www.bflat.it/index.asp",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro delle Saline",
+   "comune": "",
+   "cat": "teatro",
+   "sito": "https://www.teatrodellesaline.it/",
+   "pagina": "https://www.teatrodellesaline.it/stagione-del-teatro-contemporaneo-2/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Centro della Cultura contadina",
+   "comune": "Cagliari",
+   "cat": "teatro",
+   "sito": "http://www.conservatoriocagliari.it/auditorium/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Lazzaretto di Cagliari",
+   "comune": "Cagliari",
+   "cat": "teatro",
+   "sito": "http://www.lazzarettodicagliari.it/",
+   "pagina": "https://www.lazzarettodicagliari.it/",
+   "date_future": 2,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Civico all'Aperto",
+   "comune": "Cagliari",
+   "cat": "teatro",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/teatro_civico_di_castello",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/teatro_civico_di_castello",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Lirico di Cagliari",
+   "comune": "Cagliari",
+   "cat": "teatro",
+   "sito": "https://www.teatroliricodicagliari.it/",
+   "pagina": "https://www.liricocagliari.it/",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Massimo",
+   "comune": "Cagliari",
+   "cat": "teatro",
+   "sito": "https://www.teatromassimocagliari.it",
+   "pagina": "https://teatromassimocagliari.it/programma/",
+   "date_future": 15,
+   "esito": "ok"
+  },
+  {
+   "nome": "Parco della Musica",
+   "comune": "Casteddu/Cagliari",
+   "cat": "teatro",
+   "sito": "https://www.comune.cagliari.it/portale/page/it/parco_della_musica",
+   "pagina": "https://www.comune.cagliari.it/portale/page/it/richiesta_per_svolgere_eventi_o_manifestazioni_nei_parchi_comunali",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}

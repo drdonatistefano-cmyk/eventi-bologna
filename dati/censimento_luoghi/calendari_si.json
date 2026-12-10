@@ -1,0 +1,969 @@
+{
+ "sigla": "si",
+ "data": "2026-12-09",
+ "luoghi": [
+  {
+   "nome": "Clev Village",
+   "comune": "Chiusi",
+   "cat": "cinema",
+   "sito": "https://www.clevillage.it/",
+   "pagina": "https://www.clevillage.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Nuovo Pendola",
+   "comune": "Siena",
+   "cat": "cinema",
+   "sito": "https://www.cinemanuovopendola.it/",
+   "pagina": "https://www.cinemanuovopendola.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "Monteroni d'Arbia",
+   "cat": "biblioteca",
+   "sito": "http://www.comune.monteronidarbia.siena.it/",
+   "pagina": "https://www.comune.monteronidarbia.si.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "San Quirico d'Orcia",
+   "cat": "biblioteca",
+   "sito": "https://comune.sanquiricodorcia.si.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "CINEMA ITALIA",
+   "comune": "Castellina in Chianti",
+   "cat": "cinema",
+   "sito": "https://www.mymovies.it/",
+   "pagina": "https://www.mymovies.it/",
+   "date_future": 17,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cineforum Alessandro VII",
+   "comune": "Siena",
+   "cat": "cinema",
+   "sito": "https://www.sienacinema.it/cinema-alessandro-vii/",
+   "pagina": "https://www.sienacinema.it/cinema-alessandro-vii/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Odeon",
+   "comune": "Siena",
+   "cat": "cinema",
+   "sito": "https://www.sienacinema.it/cinema-odeon/",
+   "pagina": "https://www.sienacinema.it/cinema-odeon/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Granaio di Monteaperti",
+   "comune": "Castelnuovo Berardenga",
+   "cat": "evento",
+   "sito": "https://www.anticogranaiosiena.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Pulcianese",
+   "comune": "Monteroni d'Arbia",
+   "cat": "evento",
+   "sito": "https://pulcianese.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo d'Arte Sacra Don Roberto Corvini",
+   "comune": "Abbadia San Salvatore",
+   "cat": "museo",
+   "sito": "http://www.abbaziasansalvatore.it",
+   "pagina": "https://www.abbaziasansalvatore.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parco Museo Minerario di Abbadia San Salvatore",
+   "comune": "Abbadia San Salvatore",
+   "cat": "museo",
+   "sito": "http://www.museominerario.it/",
+   "pagina": "https://www.museominerario.it/2018/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Archeologico e d'Arte Sacra Palazzo Corboli",
+   "comune": "Asciano",
+   "cat": "museo",
+   "sito": "https://www.visitcretesenesi.it/it/musei/museo-palazzo-corboli",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "La misericordia patrimonio e testimonianze",
+   "comune": "Buonconvento",
+   "cat": "museo",
+   "sito": "https://www.museibuonconvento.com/",
+   "pagina": "https://www.museibuonconvento.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico, Archeologico e della Collegiata",
+   "comune": "Casole d'Elsa",
+   "cat": "museo",
+   "sito": "https://www.museisenesi.org/museo/museo-civico-archeologico-e-della-collegiata/",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo archeologico del Chianti Senese",
+   "comune": "Castellina in Chianti",
+   "cat": "museo",
+   "sito": "https://www.museoarcheologicochianti.it/",
+   "pagina": "https://www.museoarcheologicochianti.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Paesaggio di Castelnuovo Berardenga",
+   "comune": "Castelnuovo Berardenga",
+   "cat": "museo",
+   "sito": "http://www.comune.castelnuovo-berardenga.si.it/?q=museo-paesaggio",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Parco Sculture del Chianti",
+   "comune": "Castelnuovo Berardenga",
+   "cat": "museo",
+   "sito": "https://www.chiantisculpturepark.it/",
+   "pagina": "https://www.parcosculturechianti.it/il-parco/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Sala d'Arte di San Giovanni e Torre di Tentennano",
+   "comune": "Castiglione d'Orcia",
+   "cat": "museo",
+   "sito": "https://www.museisenesi.org/museo/sala-darte-san-giovanni-e-rocca-di-tentennano/",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Civico Per La Preistoria del Monte Cetona",
+   "comune": "Cetona",
+   "cat": "museo",
+   "sito": "https://preistoriacetona.it/",
+   "pagina": "https://preistoriacetona.it/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Le macchine del Vino",
+   "comune": "Chianciano Terme",
+   "cat": "museo",
+   "sito": "https://www.museisenesi.org/museo/le-macchine-del-vino/#info",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Civico Archeologico delle Acque di Chianciano Terme",
+   "comune": "Chianciano Terme",
+   "cat": "museo",
+   "sito": "https://www.museoetrusco.it/",
+   "pagina": "https://www.museoetrusco.it/it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'Arte di Chianciano Terme",
+   "comune": "Chianciano Terme",
+   "cat": "museo",
+   "sito": "http://museodarte.org/",
+   "pagina": "http://museodarte.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Collegiata di Chianciano",
+   "comune": "Chianciano Terme",
+   "cat": "museo",
+   "sito": "http://museocollegiatachianciano.com/",
+   "pagina": "http://museocollegiatachianciano.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico e Diocesano d\"Arte Sacra di San Galgano",
+   "comune": "Chiusdino",
+   "cat": "museo",
+   "sito": "http://www.prolocochiusdino.it/museo.html",
+   "pagina": "https://www.prolocochiusdino.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico La Città Sotterranea",
+   "comune": "Chiusi",
+   "cat": "museo",
+   "sito": "https://www.museisenesi.org/museo/museo-civico-la-citta-sotterranea",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo diocesano della cattedrale e cunicoli etruschi di Chiusi",
+   "comune": "Chiusi",
+   "cat": "museo",
+   "sito": "https://www.museodellacattedrale.it/",
+   "pagina": "https://www.museodellacattedrale.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro documentazione Amedeo Modigliani",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "museo",
+   "sito": "https://www.visittuscany.com/it/attrazioni/museo-del-cristallo/",
+   "pagina": "https://www.visittuscany.com/it/attrazioni/museo-del-cristallo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico e Diocesano d'Arte Sacra",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "museo",
+   "sito": "https://www.collealtamusei.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico Ranuccio Bianchi Bandinelli",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "museo",
+   "sito": "http://www.museocolle.it",
+   "pagina": "https://www.museocolle.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "necropoli di Dometaia",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "museo",
+   "sito": "http://www.museocolle.it",
+   "pagina": "https://www.museocolle.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Castello di Brolio - Collezione Ricasoli",
+   "comune": "Gaiole in Chianti",
+   "cat": "museo",
+   "sito": "http://arte.castellodiama.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle Origini del Chianti",
+   "comune": "Gaiole in Chianti",
+   "cat": "museo",
+   "sito": "https://www.chiantiorigo.it/",
+   "pagina": "https://www.chiantiorigo.it/eventi/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Musei di Montalcino - Raccolta archeologica, medievale e moderna",
+   "comune": "Montalcino",
+   "cat": "museo",
+   "sito": "https://www.museisenesi.org/museo/musei-di-montalcino-raccolta-archeologica-medievale-moderna-tempio-del-brunello/",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della comunità di Montalcino e del Brunello",
+   "comune": "Montalcino",
+   "cat": "museo",
+   "sito": "https://www.orodimontalcino.it/",
+   "pagina": "https://www.orodimontalcino.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo storico del vetro e della bottiglia \"J. F. Mariani\"",
+   "comune": "Montalcino",
+   "cat": "museo",
+   "sito": "http://www.castellobanti.com",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Chinediferro di Pellegrini Giulio",
+   "comune": "Montepulciano",
+   "cat": "museo",
+   "sito": "https://www.torturemuseum.it/musei-permanenti/montepulciano/",
+   "pagina": "https://www.torturemuseum.it/musei-permanenti/montepulciano/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico e Pinacotaca Crociani",
+   "comune": "Montepulciano",
+   "cat": "museo",
+   "sito": "https://www.museocivicomontepulciano.it/it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Eremo di San Leonardo al Lago",
+   "comune": "Monteriggioni",
+   "cat": "museo",
+   "sito": "http://www.polomusealetoscana.beniculturali.it/index.php?it/212/monteriggioni-si-eremo-di-san-leonardo-al-lago",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "MaM - Museo Archeologico Monteriggioni",
+   "comune": "Monteriggioni",
+   "cat": "museo",
+   "sito": "ttps://www.monteriggioniturismo.it/it/museo-archeologico/https://www.monteriggioniturismo.it/en/what-to-see/abbadia-a-isola/mam-monteriggioni-archaeological-museum",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Monteriggioni in Arme",
+   "comune": "Monteriggioni",
+   "cat": "museo",
+   "sito": "http://www.monteriggioniturismo.it",
+   "pagina": "https://www.monteriggioniturismo.it/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ex Palazzo Vescovile - Museo Etrusco \"Antiquarium di Poggio Civitate\"",
+   "comune": "Murlo",
+   "cat": "museo",
+   "sito": "http://www.museisenesi.org/musei/antiquarium-di-poggio-civitate-museo-archeologico.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Archeologico e della Città di Pienza",
+   "comune": "Pienza",
+   "cat": "museo",
+   "sito": "http://www.comunedipienza.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo diocesano d'arte sacra (Pienza)",
+   "comune": "Pienza",
+   "cat": "museo",
+   "sito": "http://palazzoborgia.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Archeodromo di Poggibonsi",
+   "comune": "Poggibonsi",
+   "cat": "museo",
+   "sito": "www.archeodromopoggibonsi.it",
+   "pagina": "https://www.archeodromopoggibonsi.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Paleontologia Francesco Costantino Marmocchi",
+   "comune": "Poggibonsi",
+   "cat": "museo",
+   "sito": "https://museopaleontologiapoggibonsi.wordpress.com/",
+   "pagina": "https://museopaleontologiapoggibonsi.wordpress.com/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "parco archeologico e tecnologico di Poggio Imperiale",
+   "comune": "Poggibonsi",
+   "cat": "museo",
+   "sito": "http://www.parco-poggibonsi.org",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "parco archeologico di Poggio La Croce",
+   "comune": "Radda in Chianti",
+   "cat": "museo",
+   "sito": "http://www.poggiolacroce.it",
+   "pagina": "http://www.poggiolacroce.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Cassero",
+   "comune": "Radicofani",
+   "cat": "museo",
+   "sito": "http://www.fortezzadiradicofani.it",
+   "pagina": "https://www.fortezzadiradicofani.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "fortezza e museo di Radicofani",
+   "comune": "Radicofani",
+   "cat": "museo",
+   "sito": "http://www.comune.radicofani.siena.it/",
+   "pagina": "https://www.comune.radicofani.si.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo \"Le Energie del Territorio\"",
+   "comune": "Radicondoli",
+   "cat": "museo",
+   "sito": "http://www.comune.radicondoli.siena.it",
+   "pagina": "http://www.comune.radicondoli.siena.it/home",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'Antica Grancia e dell'Olio",
+   "comune": "Rapolano Terme",
+   "cat": "museo",
+   "sito": "http://www.museisenesi.org",
+   "pagina": "https://www.museisenesi.org/eventi-e-mostre/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Della Tortura",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "https://www.torturemuseum.it/en/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico, Speziera di Santa Fina, Galleria d'arte moderna e contemporanea \"Raffaele De Garda\"",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "https://www.sangimignanomusei.it/",
+   "pagina": "https://sangimignanomusei.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo civico di San Gimignano",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "http://www.sangimignanomusei.it/comune.htm",
+   "pagina": "https://sangimignanomusei.it/contatti/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo ornitologico (Chiesa del Quercecchio)",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "http://www.sangimignano1300.com",
+   "pagina": "http://www.sangimignano1300.com/eventi_speciali.html",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Palazzo comunale, Pinacoteca, Torre Grossa",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "http://www.sangimignano1300.com/",
+   "pagina": "http://www.sangimignano1300.com/eventi_speciali.html",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parrocchia di Santa Maria Assunta",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "http://www.duomosangimignano.it",
+   "pagina": "https://www.duomosangimignano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "chiesa di San Lorenzo al Ponte",
+   "comune": "San Gimignano",
+   "cat": "museo",
+   "sito": "https://www.galleriacontinua.com",
+   "pagina": "https://www.galleriacontinua.com",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Civico Archeologico di Sarteano",
+   "comune": "Sarteano",
+   "cat": "museo",
+   "sito": "http://www.museoetruscosarteano.it/",
+   "pagina": "http://www.museoetruscosarteano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Beaux Arts",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.artsiena.com/en/",
+   "pagina": "https://www.artsiena.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Complesso museale di Santa Maria della Scala",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.santamariadellascala.com/",
+   "pagina": "https://www.santamariadellascala.com/eventi/santa-caterina-da-siena-estasi-e-ardore",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Cripta e Scale di San Giovanni",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://daliasiena.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "MOND - Museo della Contrada Capitana dell'Onda",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.gallerianovecento.it/",
+   "pagina": "https://www.gallerianovecento.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'Acqua",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://museoacqua.comune.siena.it/",
+   "pagina": "https://museoacqua.comune.siena.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Contrada Capitana dell'Onda (\"''mOND''\")",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.gordonbreckenridge.it/",
+   "pagina": "https://gordonbreckenridge.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Contrada Imperiale della Giraffa",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.contradadellacivetta.it/",
+   "pagina": "https://contradaprioradellacivetta.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di storia naturale dell'Accademia dei Fisiocritici",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.fisiocritici.it/it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo e Mostra Documentaria delle Tavolette di Biccherna",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.torturemuseum.it/",
+   "pagina": "https://www.torturemuseum.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Oratorio di San Bernardino e Museo Diocesano d'Arte Sacra",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "http://www.museisenesi.org/musei/oratorio-di-san-bernardino-e-museo-diocesano-darte.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Palazzo Chigi Piccolomini alla Postierla",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/palazzo-chigi-piccolomini-alla-postierla",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Simus - Collezione Degli Strumenti di Fisica e Osservatorio Astronomico di Ateneo",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "http://www.musei.it/toscana/siena/museo---bologna-buonsignori--.asp",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Simus - Museo Anatomico Leonetto Comparini",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://simus.unisi.it/musei/anatomico/",
+   "pagina": "https://simus.unisi.it/category/eventi-e-news-it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Simus - Museo nazionale Antartide Felice Ippolito",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.simus.unisi.it/musei/mst",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Stanze della Memoria",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.mpsart.it",
+   "pagina": "https://www.gruppomps.it/mpsart/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Brandi",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.polomusealetoscana.beniculturali.it/index.php?it/233/siena-villa-brandi",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "chiesa di Santa Maria In Portico Fontegiusta",
+   "comune": "Siena",
+   "cat": "museo",
+   "sito": "https://www.sensiarte.it/",
+   "pagina": "https://www.sensiarte.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Tunnel Sotterraneo e Vertical Farm",
+   "comune": "Torrita di Siena",
+   "cat": "museo",
+   "sito": "https://www.torritanascosta.it",
+   "pagina": "https://www.torritanascosta.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'Arte Sacra della Confraternita della Santissima Trinità e di San Bernardino",
+   "comune": "Trequanda",
+   "cat": "museo",
+   "sito": "https://www.comune.trequanda.si.it/turismo-cultura-e-tradizioni/la-cultura/confraternita-di-castelmuzio",
+   "pagina": "https://www.comune.trequanda.si.it/vivere-il-comune/luoghi/confraternita-di-castelmuzio/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Terracotta",
+   "comune": "Trequanda",
+   "cat": "museo",
+   "sito": "http://www.museoterracotta.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo e Centro didattico del tartufo e delle erbe spontanee",
+   "comune": "Trequanda",
+   "cat": "museo",
+   "sito": "http://museotartufo.museisenesi.org/",
+   "pagina": "http://museotartufo.museisenesi.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Discoteca Papillon 78",
+   "comune": "Monteroni d'Arbia",
+   "cat": "musica",
+   "sito": "https://papillon78.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Any Dance",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://www.anydancesiena.it/",
+   "pagina": "https://anydancesiena.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ateneo della Danza",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://www.ateneodelladanza.it/",
+   "pagina": "https://www.ateneodelladanza.it/eventi-nuova/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Circolo Bridge Siena",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://www.asdsienabridge.it/",
+   "pagina": "https://www.asdsienabridge.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Figaroe Club",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://www.barimperosiena.com/navette",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Pole Dance and Aerial Arts Siena",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://www.tuttifruttidance.it/web/",
+   "pagina": "https://www.tuttifruttidance.it/web/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Scuola di Ballo M.G. Siena",
+   "comune": "Siena",
+   "cat": "musica",
+   "sito": "https://scuoladiballomg.it",
+   "pagina": "https://scuoladiballomg.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro dei Risorti",
+   "comune": "Buonconvento",
+   "cat": "teatro",
+   "sito": "https://teatrodeirisorti.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Mascagni",
+   "comune": "Chiusi",
+   "cat": "teatro",
+   "sito": "http://www.fondazioneorizzonti.it",
+   "pagina": "http://www.fondazioneorizzonti.it/stagione-teatrale/",
+   "date_future": 2,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Sonar - La Casa della Musica",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "teatro",
+   "sito": "https://www.associazionemosaico.info/",
+   "pagina": "https://www.associazionemosaico.info/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro dei Varii",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "teatro",
+   "sito": "http://www.comune.collevaldelsa.it/",
+   "pagina": "https://www.comune.collevaldelsa.it/it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro del Popolo",
+   "comune": "Colle di Val d'Elsa",
+   "cat": "teatro",
+   "sito": "http://www.teatrodelpopolo.it/",
+   "pagina": "https://teatrodelpopolo.it/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Poliziano",
+   "comune": "Montepulciano",
+   "cat": "teatro",
+   "sito": "https://www.fondazionecantiere.it/it/teatro-poliziano",
+   "pagina": "https://www.fondazionecantiere.it/stagione-teatrale-2026-27/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatrino della Compagnia",
+   "comune": "Pienza",
+   "cat": "teatro",
+   "sito": "https://teatropovero.it",
+   "pagina": "https://teatropovero.it/spettacoli-teatro-povero/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Politeama",
+   "comune": "Poggibonsi",
+   "cat": "teatro",
+   "sito": "http://www.politeama.info",
+   "pagina": "http://www.politeama.info",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "teatro Verdi",
+   "comune": "Poggibonsi",
+   "cat": "teatro",
+   "sito": "http://www.timbreteatroverdi.it/",
+   "pagina": "https://www.coldbox.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro del Popolo",
+   "comune": "Rapolano Terme",
+   "cat": "teatro",
+   "sito": "https://teatrodirapolano.it/",
+   "pagina": "https://teatrodirapolano.it/stagione-teatrale-2025-2026/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Associazione Culturale Music Ensemble",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "http://www.musicensemble.it/",
+   "pagina": "http://www.musicensemble.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Auditorium Santo Stefano alla Lizza",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.italianoperasiena.com/?utm_medium=organic&utm_campaign=mybusiness",
+   "pagina": "https://www.italianoperasiena.com/?utm_medium=organic&utm_campaign=mybusiness",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Centrale di Ingegneria dell'Università degli Studi di Siena",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.sba.unisi.it/bagp",
+   "pagina": "https://www.sba.unisi.it/bagp",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro Culture Contemporanee Corte dei Miracoli",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "http://www.lacortedeimiracoli.org",
+   "pagina": "https://www.lacortedeimiracoli.org/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "LaLut",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.lalut.org/",
+   "pagina": "https://www.lalut.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "MOTUS",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "http://www.motusdanza.it/",
+   "pagina": "http://www.motusdanza.it/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Play",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.straligut.it/play/index.php",
+   "pagina": "https://www.straligut.it/play/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro dei Rozzi",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.accademiadeirozzi.it/",
+   "pagina": "https://accademiadeirozzi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro del Costone",
+   "comune": "Siena",
+   "cat": "teatro",
+   "sito": "https://www.costone.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro comunale Ciro Pinsuti",
+   "comune": "Sinalunga",
+   "cat": "teatro",
+   "sito": "http://www.sinalunga.it/teatro",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  }
+ ]
+}

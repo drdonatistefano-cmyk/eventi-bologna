@@ -44,6 +44,10 @@ import citta_cfg as _CC
 if _CK in _CC.CITTA:   # Ravenna e Ferrara dal 15/11/2026, ogni città nuova dal 28/11/2026: perimetro in scripts/citta_cfg.py
     ZONE = _CC.CITTA[_CK]["zone"]; MINIMO = _CC.CITTA[_CK]["minimo"]
 COMUNE = {c: z for z, cs in ZONE.items() for c in cs}
+try:   # 10/12/2026: comune giusto dei luoghi che le agende non dicono, e luoghi di un'altra provincia
+    _CDL = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comune_dei_luoghi.json"), encoding="utf-8")).get(_CK, {})
+except (OSError, ValueError):
+    _CDL = {}
 ALIAS = {"porretta terme": "Alto Reno Terme", "casalecchio": "Casalecchio di Reno", "san lazzaro": "San Lazzaro di Savena",
          "zola": "Zola Predosa", "persiceto": "San Giovanni in Persiceto", "castel san pietro": "Castel San Pietro Terme",
          "bazzano": "Valsamoggia", "crespellano": "Valsamoggia", "funo": "Argelato", "san marino di bentivoglio": "Bentivoglio"}
@@ -55,6 +59,11 @@ STESSO_LUOGO = {
     "Gate": "Gate Milano", "Teatro dal Verme": "Teatro Dal Verme", "EcoTeatro": "Ecoteatro",
     "Teatro Nazionale": "Teatro Nazionale Italiana Assicurazioni",
 }
+def unici_ok_nuova_provincia(ora, prima):
+    """Un calo piccolo da pochi eventi (prima meno del doppio del minimo) non è una fonte rotta."""
+    return prima < 2 * MINIMO and ora >= prima // 2
+
+
 CAMPI = ["id","data","fino","ora","artista","chi","luogo","citta","genere","tipo","rassegna","descrizione","fonte","biglietti",
          "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date"]
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -148,7 +157,8 @@ def mostre(src, oggi, out):
     if errori:
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:"); [print("  errore:", x) for x in errori]; sys.exit(1)
     # 28/11/2026: --minimo N per le province nuove con poche mostre vere (Forlì-Cesena ne ha 3): si scrive solo a mano, mai nei flussi
-    min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 5
+    # 9/12/2026 (Stefano 19:06: «nessun numero minimo, cerca quelli che ci sono»): basta una mostra valida per scrivere
+    min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 1
     if len(unici) < min_m: print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
     import descrizioni_gemelle as _GMm   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le mostre
     print(f"Mostre completate a mano: {_GMm.applica_sezione(unici, 'Mostre', 'titolo')}")
@@ -190,6 +200,10 @@ def main():
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)
+        # 10/12/2026: luoghi col comune giusto o fuori provincia (dati/comune_dei_luoghi.json)
+        _lu = (e.get("luogo") or "").strip()
+        if _lu in _CDL.get("fuori", ()): avvisi.append(f"{rif}: luogo fuori provincia ({_lu}), tolto"); continue
+        c = _CDL.get("comune", {}).get(_lu, c)
         if c not in COMUNE:
             m = [x for x in COMUNE if norm(x) == norm(c)]
             if m: c = m[0]
@@ -214,6 +228,12 @@ def main():
         if e.get("biglietti_tipo") not in BIG: e["biglietti_tipo"] = "Info" if e.get("biglietti") else ""
         if not e.get("biglietti"): e["biglietti_tipo"] = ""
         e["descrizione"] = _TX.chiudi(e.get("descrizione"))   # 8/12/2026: mai a metà frase, niente dati grezzi (scripts/testi.py)
+        try:   # 9/12/2026: il testo di un altro teatro (Ale e Franz a Cagliari, Mantova, Trento col Teatro Cavour di Imperia)
+            import locali_sito as _LS
+            if e.get("descrizione") and _LS.testo_di_altro_posto(e["descrizione"], _CK):
+                avvisi.append(f"{rif}: descrizione di un altro posto tolta"); e["descrizione"] = ""
+        except ImportError:
+            pass
         if not e.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
@@ -255,6 +275,13 @@ def main():
     for e in _dc[:30]: print(f"  date da controllare: {e.get('id', 'nuovo')} {e.get('data')} → {e.get('fino')} {e.get('artista')} | {e.get('luogo')}")
     import descrizioni_gemelle as _GM   # 8/12/2026: stesso spettacolo, descrizione buona in un'altra città → si copia
     print(f"Descrizioni copiate dallo stesso spettacolo in altre città: {_GM.applica(unici)}")
+    try:   # 9/12/2026: anche una descrizione copiata da un'altra città non deve parlare di un teatro di un altro comune
+        import locali_sito as _LS
+        for e in unici:
+            if e.get("descrizione") and _LS.testo_di_altro_posto(e["descrizione"], _CK):
+                e["descrizione"] = ""
+    except ImportError:
+        pass
     import descrizioni as _DS   # 29/11/2026: le schede con descrizione generica si vedono a ogni giro
     _gen = _DS.generiche(unici)
     print(f"Descrizioni generiche: {len(_gen)} su {len(unici)}" + (" — DA SCRIVERE prima del «pubblica» (python3 scripts/descrizioni.py)" if _gen else ""))
@@ -271,8 +298,16 @@ def main():
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:")
         for x in errori: print("  errore:", x)
         sys.exit(1)
-    if len(unici) < MINIMO:
-        print(f"\nERRORE: meno di {MINIMO} eventi, probabilmente l'elenco è incompleto – niente è stato scritto."); sys.exit(1)
+    # 9/12/2026 (Stefano 19:06: nessun numero minimo): il minimo protegge solo da una fonte rotta, cioè da un crollo rispetto
+    # a quello che c'era (Bologna da 400 a 12). Una provincia nuova con pochi spettacoli veri (Siena: 4) si scrive.
+    try:
+        _prima = len(re.findall(r'"id":"e\d+"', open(out, encoding="utf-8").read())) if os.path.exists(out) else 0
+    except Exception:
+        _prima = 0
+    if len(unici) < MINIMO and _prima >= MINIMO and not unici_ok_nuova_provincia(len(unici), _prima):
+        print(f"\nERRORE: meno di {MINIMO} eventi (prima {_prima}), probabilmente l'elenco è incompleto – niente è stato scritto."); sys.exit(1)
+    if not unici and _prima:
+        print("\nERRORE: nessun evento (prima ce n'erano): fonte probabilmente rotta – niente è stato scritto."); sys.exit(1)
     blob = json.dumps({"aggiornato": oggi, "eventi": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     open(out, "w", encoding="utf-8").write("window.EVENTI_DATA=" + blob + ";\n")
     json.dump(unici, open("eventi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

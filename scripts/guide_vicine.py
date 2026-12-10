@@ -61,6 +61,18 @@ def scegli(per_prov):
     return next(iter(per_prov.values())) if len(per_prov) == 1 else ""
 
 
+def provincia_events():
+    """{comune: sigla} per i comuni dentro il perimetro delle province di Events (scripts/citta_cfg.py)"""
+    r = {}
+    for k in PROV_EVENTS:
+        try:
+            for c in _CC.comuni(k):
+                r.setdefault(c, k)
+        except Exception:  # noqa: BLE001
+            pass
+    return r
+
+
 def comuni_events():
     nomi = set(CAPO.values())
     for c in CARTELLE:
@@ -92,12 +104,17 @@ def main(argv):
         print(f"guide_vicine: mappe del sito troppo corte (Places {len(P)}, Dinners {len(D)}): non scrivo niente")
         return 1
     out, senza, tutti = {}, [], comuni_events()
+    pv_di = provincia_events()
     for n in tutti:
         s = slug(n)
         p, d = scegli(P.get(s, {})), scegli(D.get(s, {}))
-        if p or d:
-            out[n] = {k: v for k, v in (("p", p), ("d", d)) if v}
-        else:
+        pv = pv_di.get(n) or next((re.search(r"-([a-z]{2})/$", u).group(1) for u in (p, d) if u), "")
+        # 10/12/2026 (Stefano: «mi raccomando poi i collegamenti con places, dinners e dishes»): Ach's Dishes apre la
+        # provincia con achdishes.com/#provincia-<sigla> (le ricette e i prodotti di quel territorio), per ogni provincia
+        r = f"https://achdishes.com/#provincia-{pv}" if pv else ""
+        if p or d or r:
+            out[n] = {k: v for k, v in (("p", p), ("d", d), ("s", r)) if v}
+        if not (p or d):
             senza.append(n)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     # se collegamenti e comuni visti sono gli stessi il file non si tocca (niente commit per la sola data)
@@ -116,7 +133,7 @@ def main(argv):
     json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": di}, "comuni": out, "visti": tutti},
               open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"guide_vicine: {len(out)} comuni con un link (Places {sum('p' in v for v in out.values())}, "
-          f"Dinners {sum('d' in v for v in out.values())}); senza pagina: {len(senza)} {senza[:8]}")
+          f"Dinners {sum('d' in v for v in out.values())}, Dishes {sum('s' in v for v in out.values())}); senza pagina: {len(senza)} {senza[:8]}")
     return 0
 
 

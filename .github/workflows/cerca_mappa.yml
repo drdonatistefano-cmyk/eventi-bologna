@@ -1,0 +1,40 @@
+name: Cerca mappa
+# 9/12/2026 21:02 (Stefano: «creati uno strumento per andare a cercare agevolmente su Google Maps»): per i luoghi rimasti al
+# centro del comune, scripts/cerca_mappa.py apre la mappa in un browser vero, con calma, e legge nome, indirizzo e punto
+# (solo quelli). Il risultato va in dati/punti_cercati.json; poi si ricalcolano le coordinate. Ogni notte e a mano.
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+    inputs:
+      sigle: { description: 'Province (vuoto = tutte)', required: false, default: '' }
+  push:
+    branches: ['claude/**']
+    paths: ['scripts/cerca_mappa.py', '.github/workflows/cerca_mappa.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: cerca-mappa, cancel-in-progress: false }
+jobs:
+  cerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+      - name: Browser
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
+      - name: Prova
+        run: python3 scripts/prova_cerca_mappa.py
+      - name: Cerca e salva
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 -u scripts/cerca_mappa.py --minuti 110 ${{ github.event.inputs.sigle }} || true
+          git add dati/punti_cercati.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Cerca mappa: punti dei luoghi $(date +%d/%m/%Y)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
+          gh workflow run coordinate_luoghi.yml --ref "${GITHUB_REF_NAME}" || true

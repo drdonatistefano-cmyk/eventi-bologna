@@ -421,7 +421,18 @@ json.dump(_m, open(os.path.join(_d, "mostre.json"), "w"))
 _ag = os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py")
 _r1 = _sp2.run([sys.executable, _ag, "mostre.json", "--mostre", "--citta", "fc", "--oggi", "2026-11-28"], cwd=_d, capture_output=True)
 _r2 = _sp2.run([sys.executable, _ag, "mostre.json", "--mostre", "--citta", "fc", "--oggi", "2026-11-28", "--minimo", "3"], cwd=_d, capture_output=True)
-prova("mostre: 3 mostre senza --minimo non si scrivono, con --minimo 3 sì", _r1.returncode == 1 and _r2.returncode == 0)
+# 9/12/2026 (Stefano 19:06: nessun numero minimo): 3 mostre vere si scrivono anche senza --minimo
+prova("mostre: 3 mostre si scrivono (nessun minimo di 5), anche con --minimo 3", _r1.returncode == 0 and _r2.returncode == 0)
+
+# 9/12/2026 (Stefano 19:06: nessun minimo): 3 spettacoli veri in una provincia nuova si scrivono; da 400 a 3 no (fonte rotta)
+_e = [dict(id="", data="2099-01-0%d" % (i + 1), fino="", ora="21:00", artista=f"Spettacolo {i}", luogo="Teatro dei Rinnovati",
+           citta="Siena", genere="Teatro", tipo="Prosa", rassegna="", descrizione="Uno spettacolo di prosa al teatro.",
+           fonte="https://example.org/" + str(i), biglietti="", biglietti_tipo="") for i in range(3)]
+_d2 = _tf2.mkdtemp(); json.dump(_e, open(os.path.join(_d2, "ev.json"), "w"))
+_r3 = _sp2.run([sys.executable, _ag, "ev.json", "--citta", "si", "--out", os.path.join(_d2, "nuovo.js"), "--oggi", "2026-12-09"], cwd=_d2, capture_output=True)
+open(os.path.join(_d2, "pieno.js"), "w").write("window.EVENTI_DATA=" + json.dumps({"eventi": [{"id": "e%03d" % i} for i in range(400)]}, separators=(",", ":")) + ";")
+_r4 = _sp2.run([sys.executable, _ag, "ev.json", "--citta", "si", "--out", os.path.join(_d2, "pieno.js"), "--oggi", "2026-12-09"], cwd=_d2, capture_output=True)
+prova("eventi: 3 spettacoli di una provincia nuova si scrivono, un crollo da 400 a 3 no", _r3.returncode == 0 and _r4.returncode == 1)
 
 # ---------------------------------------------------------------- sport delle province nuove (28/11/2026)
 _r = _sp2.run([sys.executable, "-c", """

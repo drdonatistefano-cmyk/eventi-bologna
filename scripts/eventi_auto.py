@@ -256,34 +256,91 @@ def dice():
         for x in (viste.get(cat) or {}).get("events") or []:
             if x["id"] in visti: continue
             visti.add(x["id"])
-            v = (x.get("venues") or [{}])[0]
-            c = comune((v.get("city") or {}).get("name", ""), v.get("address", ""))
-            if not c: continue
-            dt = x["dates"]["event_start_date"]; d = dt[:10]
-            fe = (x["dates"].get("event_end_date") or dt)[:10]
-            if d < OGGI or d > LIMITE: continue
-            fino = fe if x["dates"].get("is_multi_days_event") and fe >= d else d
-            ora = dt[11:16]
-            luogo = luogo_guida(v.get("name") or "")
-            if not luogo: continue
-            if cat in ("music:party", "music:dj"): g, t = "Serate e club", "Serata"
-            elif cat == "culture:comedy": g, t = "Teatro", "Comicità"
-            elif cat == "culture:theatre": g, t = "Teatro", "Spettacolo"
-            elif cat == "music:gig":
-                g = genere_mb(x["name"]) or "Pop e altra musica"; t = TIPO_G[g]
-            else: continue
-            st = (x.get("status") or "").lower()
-            disp = "sold out" if "sold" in st else "disponibile" if st == "on-sale" else "da verificare"
-            url = "https://dice.fm/event/" + x["id"]
-            ev_n = nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url)
-            dn = descr_nomi(nomi_dice(x), x["name"], g)   # 8/12/2026: chi suona, invece della frase generica
-            if not dn:
-                import descrizioni as DE
-                ge = gia(ev_n)
-                if not ge or DE.generica(ge.get("descrizione", "")): dn = dettagli_dice(url, x["name"], luogo, g)
-            if dn: ev_n["descrizione"] = dn
-            n += aggiungi(ev_n, "DICE")
+            n += dice_evento(x, cat)
     R["fonti"]["DICE"] = {"letti": len(visti), "aggiunti": n}
+
+
+def dice_evento(x, cat):
+    """Un evento DICE (stessa forma in /browse e nelle pagine dei locali) → in guida. Restituisce 1 se aggiunto."""
+    v = (x.get("venues") or [{}])[0]
+    c = comune((v.get("city") or {}).get("name", ""), v.get("address", ""))
+    if not c: return 0
+    dt = (x.get("dates") or {}).get("event_start_date") or ""
+    if len(dt) < 10: return 0
+    d = dt[:10]
+    fe = (x["dates"].get("event_end_date") or dt)[:10]
+    if d < OGGI or d > LIMITE: return 0
+    fino = fe if x["dates"].get("is_multi_days_event") and fe >= d else d
+    ora = dt[11:16]
+    luogo = luogo_guida(v.get("name") or "")
+    if not luogo: return 0
+    if cat in ("music:party", "music:dj"): g, t = "Serate e club", "Serata"
+    elif cat == "culture:comedy": g, t = "Teatro", "Comicità"
+    elif cat == "culture:theatre": g, t = "Teatro", "Spettacolo"
+    elif cat == "music:gig":
+        g = genere_mb(x["name"]) or "Pop e altra musica"; t = TIPO_G[g]
+    else: return 0
+    st = (x.get("status") or "").lower()
+    disp = "sold out" if "sold" in st else "disponibile" if st == "on-sale" else "da verificare"
+    url = "https://dice.fm/event/" + x["id"]
+    ev_n = nuovo(x["name"].strip(), d, fino, ora, luogo, c, g, t, url, disp, url)
+    dn = descr_nomi(nomi_dice(x), x["name"], g)   # 8/12/2026: chi suona, invece della frase generica
+    if not dn:
+        import descrizioni as DE
+        ge = gia(ev_n)
+        if not ge or DE.generica(ge.get("descrizione", "")): dn = dettagli_dice(url, x["name"], luogo, g)
+    if dn: ev_n["descrizione"] = dn
+    return aggiungi(ev_n, "DICE")
+
+
+# ---------- DICE, pagine dei singoli locali (10/12/2026, Stefano: «cerca club, bar, concertini, cerca») ----------
+# DICE ha la pagina città (/browse) solo per le città grandi; ogni locale però ha dice.fm/venue/<codice> con i suoi eventi,
+# nella stessa forma. I locali: dati/dice_locali.json {"<sigla>": ["codice", ...]} più quelli dell'elenco dice.fm/venues
+# il cui indirizzo è in un comune della provincia. Il genere viene dalle etichette DICE dell'evento (party/dj → club,
+# comedy → comicità, theatre → teatro, il resto concerti).
+def dice_trova(o, prendi):
+    """tutti i dizionari dentro o per cui prendi(d) è vero"""
+    out, pila = [], [o]
+    while pila:
+        a = pila.pop()
+        if isinstance(a, dict):
+            if prendi(a): out.append(a)
+            pila.extend(a.values())
+        elif isinstance(a, list): pila.extend(a)
+    return out
+
+
+def dice_cat(x):
+    s = json.dumps(x, ensure_ascii=False).lower()
+    if re.search(r'"music:(party|dj)"|"party"', s): return "music:party"
+    if re.search(r'"culture:comedy"|stand.?up|comedy', s): return "culture:comedy"
+    if re.search(r'"culture:theatre"', s): return "culture:theatre"
+    return "music:gig"
+
+
+def dice_locali():
+    try: el = json.load(open(os.path.join(RADICE, "dati", "dice_locali.json"), encoding="utf-8")).get(CITTA, [])
+    except FileNotFoundError: el = []
+    codici = list(dict.fromkeys(el))
+    def nd(s):
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', s or "", re.S)
+        return json.loads(m.group(1)) if m else {}
+    try:   # elenco dei locali di DICE: quelli con l'indirizzo in un comune della provincia
+        for v in dice_trova(nd(get("https://dice.fm/venues")), lambda d: d.get("address") and (d.get("perm_name") or d.get("permalink") or d.get("slug"))):
+            cod = str(v.get("perm_name") or v.get("permalink") or v.get("slug")).rstrip("/").split("/")[-1]
+            if comune("", v.get("address", "")) and cod not in codici: codici.append(cod)
+    except Exception as ex: R["errori"].append(f"DICE elenco locali: {type(ex).__name__}: {ex}")
+    visti, n, letti = set(), 0, 0
+    for cod in codici:
+        time.sleep(1.5)
+        pag = get("https://dice.fm/venue/" + cod)
+        if not pag: continue
+        letti += 1
+        for x in dice_trova(nd(pag), lambda d: isinstance(d.get("dates"), dict) and d.get("id") and d.get("name") and d["dates"].get("event_start_date")):
+            if x["id"] in visti: continue
+            visti.add(x["id"])
+            n += dice_evento(x, dice_cat(x))
+    R["fonti"]["DICE locali"] = {"locali": len(codici), "pagine lette": letti, "eventi letti": len(visti), "aggiunti": n}
 
 
 # ---------- Ticketmaster (solo con chiave) ----------
@@ -701,7 +758,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

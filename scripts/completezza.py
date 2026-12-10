@@ -1,10 +1,8 @@
 """Completezza di ogni provincia accesa (8/12/2026, Stefano: «non deve accadere che una provincia esca incompleta»).
 
 Una provincia è completa solo se TUTTE le sezioni hanno contenuto:
-  - spettacoli/eventi: almeno la soglia della sua taglia (grande, media, piccola)
-  - mostre: almeno 5
-  - cinema: almeno 3 sale con film
-  - club/serate: almeno 3 serate
+  - spettacoli, mostre, cinema, club: nessuna sezione vuota. NESSUN numero minimo (9/12/2026, Stefano: «chi l'ha detto
+    che ne servono almeno 150? Cerca quelli che ci sono»): la completezza si misura sulle fonti, non sul conteggio.
   - sale principali (dati/sale_principali.json): ogni sala elencata ha una fonte sorvegliata in dati/fonti.json
   - mappa (9/12/2026, Stefano: «quando aggiungiamo una provincia non accada più»): almeno il 97% delle schede ha il punto
     sulla carta e almeno l'85% quello del luogo vero (prova_mappe_punti.py)
@@ -20,9 +18,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
 import citta_cfg as C
 
-GRANDI = {"bo", "mi", "fi", "to", "rm", "na", "ge", "pa", "ba", "ve", "vr"}   # città con più di 250 mila abitanti
-SOGLIE = {"grande": 150, "media": 60, "piccola": 40}
-MOSTRE, SALE, SERATE = 5, 3, 3
+MINIMO = 1   # solo «non vuota»: niente soglie inventate (Stefano 9/12/2026 19:06)
 
 
 def leggi(path, chiave):
@@ -36,7 +32,7 @@ def leggi(path, chiave):
 
 
 def taglia(s):
-    return "grande" if s in GRANDI else ("piccola" if C.CITTA.get(s, {}).get("minimo", 99) <= 5 else "media")
+    return ""
 
 
 def sale_principali():
@@ -82,10 +78,10 @@ def controlla(s, cart, sp=None, fonti=None):
     ci = [x for x in leggi(os.path.join(b, "cinema.js"), "sale") if x.get("film") or x.get("spettacoli") or x.get("orari")]
     se = [x for x in leggi(os.path.join(b, "serate.js"), "serate") if (x.get("fino") or x.get("data") or "9999") >= oggi] + [e for e in tutti if e_club(e)]
     t = taglia(s); out = []
-    if len(ev) < SOGLIE[t]: out.append(f"spettacoli {len(ev)} (servono almeno {SOGLIE[t]} per una città {t})")
-    if len(mo) < MOSTRE: out.append(f"mostre {len(mo)} (servono almeno {MOSTRE})")
-    if len(ci) < SALE: out.append(f"cinema {len(ci)} sale con film (servono almeno {SALE})")
-    if len(se) < SERATE: out.append(f"club {len(se)} serate (servono almeno {SERATE})")
+    if len(ev) < MINIMO: out.append("spettacoli: sezione vuota")
+    if len(mo) < MINIMO: out.append("mostre: sezione vuota")
+    if len(ci) < MINIMO: out.append("cinema: nessuna sala con film")
+    if len(se) < MINIMO: out.append("club: nessuna serata")
     sp = sale_principali() if sp is None else sp
     fonti = fonti_sorvegliate() if fonti is None else fonti
     for sala in sp.get(s, []):
