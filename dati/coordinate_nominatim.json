@@ -17849,7 +17849,33 @@
 "Teatro Astra, Sassari": "2026-12-10",
 "Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
 "P|Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
-"Moderno Cityplex, Sassari": "2026-12-10"
+"Moderno Cityplex, Sassari": "2026-12-10",
+"Auditorium R. Gervasio, Matera": "2026-12-10",
+"Da definire Matera, Matera": "2026-12-10",
+"Complesso de \"Le Monacelle\", Matera": "2026-12-10",
+"Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"P|Auditorium Convento R Gervasio, Matera": "2026-12-10",
+"Auditorium Accettura, Accettura": "2026-12-10",
+"Cineteatro Andrisani, Montescaglioso": "2026-12-10",
+"Rinascente, Pisticci": "2026-12-10",
+"P|Rinascente, Pisticci": "2026-12-10",
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": "2026-12-10",
+"Teatro Fumagalli, Cantù": "2026-12-10",
+"Como Fun, Erba": "2026-12-10",
+"Distretto Lago di Como, Como": "2026-12-10",
+"Cinelario, Menaggio": "2026-12-10",
+"P|Cinelario, Menaggio": "2026-12-10",
+"Kursaal Meran, Merano": "2026-12-10",
+"NOBIS Bruneck - Saal Bruno, Brunico": "2026-12-10",
+"P|NOBIS Bruneck - Saal Bruno, Brunico": "2026-12-10",
+"NOBIS Bruneck, Brunico": "2026-12-10",
+"Saal Bruno, Brunico": "2026-12-10",
+"Thalguterhaus, Lagundo": "2026-12-10",
+"P|Thalguterhaus, Lagundo": "2026-12-10",
+"Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": "2026-12-10",
+"P|Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": "2026-12-10",
+"Sala InCooperazione, Trento": "2026-12-10",
+"Sala Conferenze PalaRotari, San Michele all'Adige": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -51322,5 +51348,825 @@
 "comune": "Tàttari/Sassari"
 }
 ],
-"W|Moderno Cityplex|Sassari": []
+"W|Moderno Cityplex|Sassari": [],
+"Auditorium R. Gervasio, Matera": [],
+"P|Auditorium R. Gervasio, Matera": [
+{
+"lat": 40.6653245,
+"lon": 16.6096256,
+"tipo": "music_venue",
+"nome": "Auditorium del Conservatorio",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 43.4016603,
+"lon": 13.5511756,
+"tipo": "yes",
+"nome": "Auditorium l'Infinito",
+"classe": "building",
+"comune": "Recanati",
+"fonte": "photon"
+}
+],
+"W|Auditorium R. Gervasio|Matera": [],
+"Matera, provincia di Matera": [
+{
+"lat": 40.667029,
+"lon": 16.6063265,
+"tipo": "administrative",
+"nome": "Matera",
+"classe": "boundary",
+"comune": "Matera"
+}
+],
+"Castello del Malconsiglio, Miglionico": [
+{
+"lat": 40.5677023,
+"lon": 16.4995927,
+"tipo": "castle",
+"nome": "Castello del Malconsiglio",
+"classe": "historic",
+"comune": "Miglionico"
+}
+],
+"Miglionico, provincia di Matera": [
+{
+"lat": 40.5693922,
+"lon": 16.5009658,
+"tipo": "administrative",
+"nome": "Miglionico",
+"classe": "boundary",
+"comune": "Miglionico"
+}
+],
+"Da definire Matera, Matera": [],
+"P|Da definire Matera, Matera": [
+{
+"lat": 40.6675891,
+"lon": 16.5931471,
+"tipo": "unclassified",
+"nome": "Viale San Giovanni da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.6760334,
+"lon": 16.597283,
+"tipo": "unclassified",
+"nome": "Via Alano da Matera",
+"classe": "highway",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.653984,
+"lon": 16.5633375,
+"tipo": "station",
+"nome": "Matera La Martella",
+"classe": "railway",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"W|Da definire Matera|Matera": [],
+"Complesso de \"Le Monacelle\", Matera": [],
+"P|Complesso de \"Le Monacelle\", Matera": [
+{
+"lat": 45.4081269,
+"lon": 11.8867183,
+"tipo": "university",
+"nome": "Complesso Paolotti - Dipartimento di Metodi e Modelli Matematici per le Scienze Applicate",
+"classe": "amenity",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"W|Complesso de \"Le Monacelle\"|Matera": [],
+"Casa Cava, Matera": [
+{
+"lat": 40.6685145,
+"lon": 16.6092471,
+"tipo": "yes",
+"nome": "Casa Cava",
+"classe": "building",
+"comune": "Matera"
+}
+],
+"Auditorium Convento R Gervasio, Matera": [],
+"P|Auditorium Convento R Gervasio, Matera": [],
+"W|Auditorium Convento R Gervasio|Matera": [],
+"Cinema Comunale, Matera": [
+{
+"lat": 40.6669575,
+"lon": 16.6059013,
+"tipo": "cinema",
+"nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
+"classe": "amenity",
+"comune": "Matera"
+}
+],
+"W|Cinema Comunale|Matera": [
+[
+45.523511,
+9.329449
+]
+],
+"Auditorium Accettura, Accettura": [],
+"P|Auditorium Accettura, Accettura": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura",
+"fonte": "photon"
+},
+{
+"lat": 40.4973847,
+"lon": 16.160854,
+"tipo": "secondary",
+"nome": "Strada Provinciale Accettura-Gallipoli",
+"classe": "highway",
+"comune": "Accettura",
+"fonte": "photon"
+}
+],
+"Via Matteo Miraglia, 5 - Accettura (Matera)": [
+{
+"lat": 40.4926653,
+"lon": 16.1576543,
+"tipo": "residential",
+"nome": "Via Matteo Miraglia",
+"classe": "highway",
+"comune": "Accettura"
+}
+],
+"Accettura, provincia di Matera": [
+{
+"lat": 40.4956543,
+"lon": 16.1471829,
+"tipo": "administrative",
+"nome": "Accettura",
+"classe": "boundary",
+"comune": "Accettura"
+},
+{
+"lat": 40.491016,
+"lon": 16.157977,
+"tipo": "village",
+"nome": "Accettura",
+"classe": "place",
+"comune": "Accettura"
+}
+],
+"Il Piccolo, Matera": [
+{
+"lat": 40.6669541,
+"lon": 16.6026635,
+"tipo": "bakery",
+"nome": "Il Piccolo Forno",
+"classe": "shop",
+"comune": "Matera"
+}
+],
+"Via XX Settembre, 14 - Matera": [
+{
+"lat": 40.667919,
+"lon": 16.6062209,
+"tipo": "house",
+"nome": "14",
+"classe": "place",
+"comune": "Matera"
+}
+],
+"Red Carpet, Matera": [
+{
+"lat": 40.6878626,
+"lon": 16.5465131,
+"tipo": "commercial",
+"nome": "RED CARPET MATERA",
+"classe": "building",
+"comune": "Matera"
+}
+],
+"Cineteatro Andrisani, Montescaglioso": [],
+"P|Cineteatro Andrisani, Montescaglioso": [
+{
+"lat": 40.5546053,
+"lon": 16.6648318,
+"tipo": "quarter",
+"nome": "Borgo Andrisani",
+"classe": "place",
+"comune": "Montescaglioso",
+"fonte": "photon"
+},
+{
+"lat": 40.5542649,
+"lon": 16.6651625,
+"tipo": "residential",
+"nome": "Via Nicola Andrisani",
+"classe": "highway",
+"comune": "Montescaglioso",
+"fonte": "photon"
+}
+],
+"Via Bellini, 6 - Montescaglioso (Matera)": [
+{
+"lat": 40.5538928,
+"lon": 16.6642656,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Montescaglioso"
+}
+],
+"Montescaglioso, provincia di Matera": [
+{
+"lat": 40.552221,
+"lon": 16.666887,
+"tipo": "administrative",
+"nome": "Montescaglioso",
+"classe": "boundary",
+"comune": "Montescaglioso"
+}
+],
+"Rinascente, Pisticci": [],
+"P|Rinascente, Pisticci": [],
+"Piazza Elettra Frazione Marconia - Pisticci (Matera)": [],
+"P|Piazza Elettra Frazione Marconia - Pisticci (Matera)": [
+{
+"lat": 40.3627966,
+"lon": 16.6876872,
+"tipo": "pedestrian",
+"nome": "Piazza Elettra",
+"classe": "highway",
+"comune": "Pisticci",
+"fonte": "photon"
+}
+],
+"Pisticci, provincia di Matera": [
+{
+"lat": 40.3905273,
+"lon": 16.5567323,
+"tipo": "administrative",
+"nome": "Pisticci",
+"classe": "boundary",
+"comune": "Pisticci"
+}
+],
+"W|Rinascente|Pisticci": [
+[
+42.08737,
+12.18691
+]
+],
+"Policoro, provincia di Matera": [
+{
+"lat": 40.2104595,
+"lon": 16.6763759,
+"tipo": "administrative",
+"nome": "Policoro",
+"classe": "boundary",
+"comune": "Policoro"
+}
+],
+"Teatro Sociale di Como Como, Como": [
+{
+"lat": 45.8115179,
+"lon": 9.0848764,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Como"
+},
+{
+"lat": 45.8492129,
+"lon": 9.2728258,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Canzo"
+}
+],
+"Como, provincia di Como": [
+{
+"lat": 45.8115623,
+"lon": 9.0830353,
+"tipo": "administrative",
+"nome": "Como",
+"classe": "boundary",
+"comune": "Como"
+}
+],
+"Teatro Fumagalli, Cantù": [],
+"P|Teatro Fumagalli, Cantù": [
+{
+"lat": 46.1707962,
+"lon": 9.8714623,
+"tipo": "shoes",
+"nome": "Fumagalli",
+"classe": "shop",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 46.1717753,
+"lon": 9.8652117,
+"tipo": "residential",
+"nome": "Via Fumagalli",
+"classe": "highway",
+"comune": "Sondrio",
+"fonte": "photon"
+},
+{
+"lat": 43.8797415,
+"lon": 11.0994773,
+"tipo": "theatre",
+"nome": "Teatro Metastasio",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"W|Teatro Fumagalli|Cantù": [],
+"Cantù, provincia di Como": [
+{
+"lat": 45.7395347,
+"lon": 9.129103,
+"tipo": "administrative",
+"nome": "Cantù",
+"classe": "boundary",
+"comune": "Cantù"
+}
+],
+"Como Fun, Erba": [],
+"P|Como Fun, Erba": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8375886,
+"lon": 9.2308703,
+"tipo": "village",
+"nome": "Caslino d'Erba",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio",
+"fonte": "photon"
+}
+],
+"W|Como Fun|Erba": [],
+"Erba, provincia di Como": [
+{
+"lat": 45.8162193,
+"lon": 9.2202533,
+"tipo": "administrative",
+"nome": "Erba",
+"classe": "boundary",
+"comune": "Erba"
+},
+{
+"lat": 45.8097196,
+"lon": 9.2166985,
+"tipo": "town",
+"nome": "Erba",
+"classe": "place",
+"comune": "Erba"
+}
+],
+"Villa Erba, Cernobbio": [
+{
+"lat": 45.8380537,
+"lon": 9.0771768,
+"tipo": "villa",
+"nome": "Villa Erba",
+"classe": "building",
+"comune": "Cernobbio"
+}
+],
+"Cernobbio, provincia di Como": [
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "administrative",
+"nome": "Cernobbio",
+"classe": "boundary",
+"comune": "Cernobbio"
+},
+{
+"lat": 45.8413945,
+"lon": 9.0759048,
+"tipo": "village",
+"nome": "Cernobbio",
+"classe": "place",
+"comune": "Cernobbio"
+}
+],
+"Distretto Lago di Como, Como": [],
+"P|Distretto Lago di Como, Como": [
+{
+"lat": 45.9917589,
+"lon": 9.264881,
+"tipo": "lake",
+"nome": "Lago di Como",
+"classe": "water",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.8015651,
+"lon": 9.2700397,
+"tipo": "lake",
+"nome": "Lago di Pusiano",
+"classe": "water",
+"comune": "Eupilio",
+"fonte": "photon"
+},
+{
+"lat": 45.7853818,
+"lon": 9.2132205,
+"tipo": "lake",
+"nome": "Lago di Alserio",
+"classe": "water",
+"comune": "Monguzzo",
+"fonte": "photon"
+}
+],
+"W|Distretto Lago di Como|Como": [],
+"Arosio, provincia di Como": [
+{
+"lat": 45.716977,
+"lon": 9.208043,
+"tipo": "administrative",
+"nome": "Arosio",
+"classe": "boundary",
+"comune": "Arosio"
+}
+],
+"Teatro Nuovo, Como": [
+{
+"lat": 45.7899559,
+"lon": 9.0755871,
+"tipo": "theatre",
+"nome": "CineTeatro Nuovo",
+"classe": "amenity",
+"comune": "Como"
+}
+],
+"Cinelario, Menaggio": [],
+"P|Cinelario, Menaggio": [],
+"Via Lusardi 53 - Menaggio (Como)": [
+{
+"lat": 46.0211814,
+"lon": 9.2386999,
+"tipo": "tertiary",
+"nome": "Via Annetta e Celestino Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+},
+{
+"lat": 46.0215227,
+"lon": 9.2383779,
+"tipo": "residential",
+"nome": "Via Annetta Lusardi",
+"classe": "highway",
+"comune": "Loveno"
+}
+],
+"W|Cinelario|Menaggio": [],
+"Menaggio, provincia di Como": [
+{
+"lat": 46.0197842,
+"lon": 9.2389513,
+"tipo": "administrative",
+"nome": "Menaggio",
+"classe": "boundary",
+"comune": "Menaggio"
+}
+],
+"Montano Lucino, provincia di Como": [
+{
+"lat": 45.7903314,
+"lon": 9.0275206,
+"tipo": "administrative",
+"nome": "Montano Lucino",
+"classe": "boundary",
+"comune": "Montano Lucino"
+}
+],
+"Kursaal Meran, Merano": [],
+"P|Kursaal Meran, Merano": [
+{
+"lat": 46.6713536,
+"lon": 11.1646348,
+"tipo": "town",
+"nome": "Merano - Meran",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.6731959,
+"lon": 11.1492029,
+"tipo": "station",
+"nome": "Merano - Meran",
+"classe": "railway",
+"comune": "Merano - Meran",
+"fonte": "photon"
+},
+{
+"lat": 46.6563463,
+"lon": 11.1481729,
+"tipo": "station",
+"nome": "Merano Maia Bassa - Meran Untermais",
+"classe": "railway",
+"comune": "Merano - Meran",
+"fonte": "photon"
+}
+],
+"W|Kursaal Meran|Merano": [],
+"NOBIS Bruneck - Saal Bruno, Brunico": [],
+"P|NOBIS Bruneck - Saal Bruno, Brunico": [],
+"NOBIS Bruneck, Brunico": [],
+"P|NOBIS Bruneck, Brunico": [
+{
+"lat": 46.7963194,
+"lon": 11.9355121,
+"tipo": "town",
+"nome": "Bruneck - Brunico",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.794706,
+"lon": 11.9297925,
+"tipo": "station",
+"nome": "Bruneck - Brunico",
+"classe": "railway",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+},
+{
+"lat": 46.7932941,
+"lon": 11.940564,
+"tipo": "administrative",
+"nome": "Bruneck - Brunico",
+"classe": "boundary",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+}
+],
+"Saal Bruno, Brunico": [],
+"P|Saal Bruno, Brunico": [
+{
+"lat": 46.7963194,
+"lon": 11.9355121,
+"tipo": "town",
+"nome": "Bruneck - Brunico",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.794398,
+"lon": 11.9396134,
+"tipo": "castle",
+"nome": "Schloss Bruneck - Castello di Brunico",
+"classe": "historic",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+},
+{
+"lat": 46.794706,
+"lon": 11.9297925,
+"tipo": "station",
+"nome": "Bruneck - Brunico",
+"classe": "railway",
+"comune": "Bruneck - Brunico",
+"fonte": "photon"
+}
+],
+"W|NOBIS Bruneck - Saal Bruno|Brunico": [],
+"Waltherhaus, Bolzano": [
+{
+"lat": 46.4984046,
+"lon": 11.3580508,
+"tipo": "theatre",
+"nome": "Waltherhaus",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+}
+],
+"Palasport, Bolzano": [
+{
+"lat": 46.4916461,
+"lon": 11.3184751,
+"tipo": "parking",
+"nome": "Palasport",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.4910886,
+"lon": 11.3161444,
+"tipo": "bus_stop",
+"nome": "Palasport - Stadthalle",
+"classe": "highway",
+"comune": "Bolzano - Bozen"
+}
+],
+"Stadttheater/Teatro Puccini, Merano": [
+{
+"lat": 46.6705657,
+"lon": 11.1598006,
+"tipo": "theatre",
+"nome": "Stadttheater - Teatro Civico",
+"classe": "amenity",
+"comune": "Meran - Merano"
+}
+],
+"W|Stadttheater/Teatro Puccini|Merano": [],
+"Stadttheater/Teatro Comunale, Vipiteno": [
+{
+"lat": 46.8970093,
+"lon": 11.4342774,
+"tipo": "bus_stop",
+"nome": "Sterzing, Stadttheater - Vipiteno, Teatro Comunale",
+"classe": "highway",
+"comune": "Sterzing - Vipiteno"
+},
+{
+"lat": 46.8975018,
+"lon": 11.4340849,
+"tipo": "theatre",
+"nome": "Stadttheater",
+"classe": "amenity",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"W|Stadttheater/Teatro Comunale|Vipiteno": [],
+"Vipiteno, provincia di Bolzano": [
+{
+"lat": 46.8963235,
+"lon": 11.4319398,
+"tipo": "administrative",
+"nome": "Sterzing - Vipiteno",
+"classe": "boundary",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"Thalguterhaus, Lagundo": [],
+"P|Thalguterhaus, Lagundo": [],
+"W|Thalguterhaus|Lagundo": [],
+"Teatro Gries, Bolzano": [
+{
+"lat": 46.5016594,
+"lon": 11.3355437,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Gries - Grieser Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+}
+],
+"W|Teatro Gries|Bolzano": [],
+"Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": [],
+"P|Stadttheater/Teatro Comunale - Grosses Haus/Sala Grande, Bolzano": [],
+"Stadttheater/Teatro Comunale, Bolzano": [
+{
+"lat": 46.4956004,
+"lon": 11.3537465,
+"tipo": "theatre",
+"nome": "Teatro Comunale - Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.5016594,
+"lon": 11.3355437,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Gries - Grieser Stadttheater",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.8970093,
+"lon": 11.4342774,
+"tipo": "bus_stop",
+"nome": "Sterzing, Stadttheater - Vipiteno, Teatro Comunale",
+"classe": "highway",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"Pergine Valsugana, provincia di Trento": [
+{
+"lat": 46.0605291,
+"lon": 11.2406747,
+"tipo": "administrative",
+"nome": "Pergine Valsugana",
+"classe": "boundary",
+"comune": "Pergine Valsugana"
+}
+],
+"Piazza Fiera, Trento": [
+{
+"lat": 46.0651365,
+"lon": 11.1239513,
+"tipo": "square",
+"nome": "Piazza di Fiera",
+"classe": "place",
+"comune": "Trento"
+},
+{
+"lat": 46.3682701,
+"lon": 11.0345527,
+"tipo": "square",
+"nome": "Piazza Fiera",
+"classe": "place",
+"comune": "Cles"
+},
+{
+"lat": 46.2181791,
+"lon": 11.0483487,
+"tipo": "residential",
+"nome": "Piazza Fiera",
+"classe": "highway",
+"comune": "Spormaggiore"
+}
+],
+"W|Piazza Fiera|Trento": [
+[
+46.06509,
+11.12403
+]
+],
+"Teatro San Marco, Trento": [
+{
+"lat": 46.0637641,
+"lon": 11.1287302,
+"tipo": "theatre",
+"nome": "Teatro San Marco",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Sala InCooperazione, Trento": [],
+"P|Sala InCooperazione, Trento": [
+{
+"lat": 46.0620252,
+"lon": 11.1165605,
+"tipo": "funeral_hall",
+"nome": "Sala del commiato",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 46.0384171,
+"lon": 11.1077631,
+"tipo": "community_centre",
+"nome": "Sala Polivalente \"Claudio Demattè\"",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 46.0057617,
+"lon": 11.127703,
+"tipo": "community_centre",
+"nome": "Sala polivalente \"A. Perini\"",
+"classe": "amenity",
+"comune": "Trento",
+"fonte": "photon"
+}
+],
+"W|Sala InCooperazione|Trento": [],
+"Sala Conferenze PalaRotari, San Michele all'Adige": []
 }
