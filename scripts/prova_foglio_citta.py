@@ -80,7 +80,7 @@ try:
         if len(regioni) > 1 and h5 != regioni:
             D.append(f"titoli delle regioni {h5} invece di {regioni}")
         hr = pg.eval_on_selector_all("#elencoCitta a.schedaCitta", "e=>e.map(a=>a.getAttribute('href'))")
-        if len(hr) != len(el) or any(not h.endswith("/") for h in hr):
+        if len(hr) != len(el) or any(not (h.endswith("/") or h == "/?citta=bo") for h in hr):   # 10/12/2026: Bologna è /?citta=bo («/» apre Tutta Italia)
             D.append(f"le schede non portano alle pagine delle città: {hr}")
         box = pg.eval_on_selector("#foglio>div", "e=>e.getBoundingClientRect().top")
         if box < 0:

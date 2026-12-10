@@ -52,7 +52,7 @@ def giro(pg, base, nome):
     if not r["gruppi"]: return
     VISTI.append(nome)
     g = max(r["gruppi"], key=lambda x: x["n"])
-    nomi = sale_dai_dati(base.split(str(PORTA) + "/")[1], g["t"])
+    nomi = sale_dai_dati(base.split(str(PORTA) + "/")[1].split("?")[0], g["t"])
     pg.evaluate("(i)=>{const v=document.querySelector('.voce[data-i=\"'+i+'\"]');v.scrollIntoView();v.querySelector('h4').click()}", g["i"])
     pg.wait_for_timeout(1300)
     s = pg.evaluate(SCHEDA)
@@ -118,7 +118,7 @@ def main():
                              ("PC", dict(viewport={"width": 1440, "height": 900}))]:
                 pg = b.new_page(**kw); err = []
                 pg.on("pageerror", lambda e: err.append(str(e)))
-                for c in ["", "milano/", "forli-cesena/"]:   # 6/12: a Forlì-Cesena la stessa sala c'era due volte (due fonti)
+                for c in ["?citta=bo", "milano/", "forli-cesena/"]:   # 6/12: a Forlì-Cesena la stessa sala c'era due volte (due fonti); 10/12: «/» apre Tutta Italia, Bologna è /?citta=bo
                     giro(pg, f"http://localhost:{PORTA}/{c}", f"{disp} /{c}")
                 for e in err[:3]: DIFETTI.append(f"{disp}: errore nella pagina: {e[:120]}")
                 pg.close()

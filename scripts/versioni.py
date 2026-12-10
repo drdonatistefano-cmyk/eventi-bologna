@@ -20,7 +20,7 @@ import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 FILE = ["eventi", "eventi-presto", "eventi-resto", "serate", "mostre", "cinema", "incontri", "visite", "sport"]
 PRIMA = ["eventi", "eventi-presto", "serate", "mostre"]
 GIORNI_PRESTO = 14   # 18/11/2026: all'apertura arrivano solo i prossimi 14 giorni (eventi-presto.js), il resto dopo   # dal 14/11/2026 le loro impronte stanno anche in index.html (marcatore /*V0*/…/*V0*/)
-CARTELLE = [c or "." for n, c in _CC.TUTTE.values()]   # 28/11/2026: tutte le città
+CARTELLE = [c or "." for n, c in _CC.TUTTE.values()] + ["italia"]   # 28/11/2026: tutte le città; 10/12/2026: e «Tutta Italia» (italia.py)
 
 
 def impronta(percorso):
@@ -80,6 +80,8 @@ def dividi_eventi(d):
 
 def main():
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    import italia as _IT   # 10/12/2026 (Stefano: «pubblica la nuova versione»): prima Italia, unione delle province accese
+    _IT.scrivi(base)
     for c in CARTELLE:
         d = os.path.join(base, c)
         if not os.path.isdir(d):

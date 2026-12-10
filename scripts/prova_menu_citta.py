@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prova del PROTOTIPO dei menu delle città (7/12/2026 11:19, Stefano: «menu selezione delle città modello TikTok o
+"""10/12/2026: il menu ora è quello delle province con «Tutta Italia» (parte 2). Prima: prova del PROTOTIPO dei menu delle città (7/12/2026 11:19, Stefano: «menu selezione delle città modello TikTok o
 modello Airbnb», con tasti e icone più grandi). 11:41 Stefano: «pubblica … il menu città modello Airbnb» → è il menu fisso; ?menu=vecchio rimette quello di prima.
 Sul telefono (390x844), pagina di Bologna:
 - la barra «Dove?» apre il foglio a tutto schermo, la ricerca filtra, i tasti delle regioni filtrano,
@@ -70,35 +70,53 @@ try:
         errori += ["menu vecchio: " + e for e in err]
         pg.close()
 
-        # 2. Airbnb
-        pg, err = pagina("")
-        if "Bologna" not in pg.inner_text(".abDove"):
-            errori.append("Airbnb: la barra «Dove?» non dice la città")
-        pg.click(".abDove")
-        pg.wait_for_timeout(500)
-        if not pg.evaluate("document.querySelector('.abFoglio').classList.contains('aperto')"):
-            errori.append("Airbnb: il foglio non si apre")
-        pg.fill(".abCerca input", "tor")
-        pg.wait_for_timeout(200)
-        nomi = pg.eval_on_selector_all(".abLista .abRiga b", "l=>l.map(x=>x.textContent)")
+        # 2. 10/12/2026 (Stefano: «pubblica la nuova versione di Events»): il menu delle province con «Tutta Italia».
+        # La pagina principale apre Tutta Italia con l'ordine «vicino a me» (qui la posizione è finta, a Modena): prima
+        # gli eventi della provincia dove sei. Il foglio: Italia in testa, le regioni con le iconcine, la ricerca, la mappa;
+        # toccando una provincia si va alla sua pagina.
+        ctx = b.new_context(viewport={"width": 390, "height": 844}, geolocation={"latitude": 44.647, "longitude": 10.925}, permissions=["geolocation"])
+        pg = ctx.new_page(); err = []
+        pg.on("pageerror", lambda x: err.append(str(x)))
+        pg.goto(U)
+        pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
+        pg.wait_for_timeout(2500)
+        if "Tutta Italia" not in pg.inner_text(".pm1"):
+            errori.append("la pagina principale non apre Tutta Italia")
+        if not pg.is_visible(".pmOrd") or "Vicino a me" not in pg.inner_text(".pmOrd"):
+            errori.append(f"l'ordine «vicino a me» non è già attivo: {pg.inner_text('.pmOrd') if pg.locator('.pmOrd').count() else 'manca'}")
+        luoghi = pg.eval_on_selector_all(".voce .vl", "e=>e.slice(0,2).map(x=>x.textContent)")
+        if not luoghi or not all("Modena" in x for x in luoghi):
+            errori.append(f"con la posizione a Modena i primi eventi non sono di Modena: {luoghi}")
+        if pg.evaluate("[...document.querySelectorAll('.tempo .chip.on,.filtri .chip.on')].some(e=>getComputedStyle(e).backgroundColor==='rgb(35, 29, 24)')"):
+            errori.append("resta il nero sui tasti scelti")
+        pg.click(".pm1 > :first-child"); pg.wait_for_timeout(500)
+        if not pg.is_visible(".pmF"):
+            errori.append("il foglio delle province non si apre")
+        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
+        if not nomi or nomi[0] != "Tutta Italia" or len(nomi) < 30:
+            errori.append(f"il foglio non ha Tutta Italia in testa e le province: {nomi[:3]} ({len(nomi)})")
+        pg.fill(".pmF input", "tor"); pg.wait_for_timeout(200)
+        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
         if nomi != ["Torino"]:
-            errori.append(f"Airbnb: la ricerca «tor» trova {nomi}")
-        pg.fill(".abCerca input", "")
-        pg.locator(".abRegioni button", has_text="Toscana").click()
-        nomi = pg.eval_on_selector_all(".abLista .abRiga b", "l=>l.map(x=>x.textContent)")
-        if nomi != ["Firenze"]:
-            errori.append(f"Airbnb: il tasto Toscana mostra {nomi}")
-        pg.locator(".abLista .abRiga", has_text="Firenze").click()
-        pg.click(".abPiede .vai")
-        pg.wait_for_timeout(1500)
-        if pg.evaluate("document.querySelector('.abFoglio').classList.contains('aperto')"):
-            errori.append("Airbnb: dopo «Vedi gli eventi» il foglio resta aperto")
-        if pg.locator("#cittab").is_visible():
-            errori.append("Airbnb: il vecchio pulsante si vede ancora")
-        if "Firenze" not in pg.inner_text(".abDove") and "firenze" not in pg.url:
-            errori.append(f"Airbnb: la pagina non è passata a Firenze ({citta(pg)})")
-        errori += ["Airbnb: " + e for e in err]
-        pg.close()
+            errori.append(f"la ricerca «tor» trova {nomi}")
+        pg.fill(".pmF input", "")
+        pg.locator(".pmF .reg button", has_text="Basilicata").click(); pg.wait_for_timeout(200)
+        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
+        if nomi != ["Matera"]:
+            errori.append(f"il tasto Basilicata mostra {nomi}")
+        pg.locator(".pmF .reg button", has_text="Tutte").click()
+        pg.click(".pmF .vista button[data-v=m]"); pg.wait_for_timeout(300)
+        if not pg.locator(".pmF svg g.b").count():
+            errori.append("la mappa del foglio non ha le bolle delle province")
+        pg.click(".pmF .vista button[data-v=g]")
+        pg.locator(".pmF .griglia button", has_text="Firenze").click()
+        pg.wait_for_timeout(2000)
+        if "firenze" not in pg.url or "Firenze" not in pg.inner_text(".pm1"):
+            errori.append(f"toccando Firenze non si va alla sua pagina ({pg.url})")
+        if pg.is_visible(".pmOrd"):
+            errori.append("su una provincia l'ordine (che serve per Tutta Italia) si vede")
+        errori += ["menu: " + e for e in err]
+        ctx.close()
         b.close()
 finally:
     srv.terminate()

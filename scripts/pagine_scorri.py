@@ -20,6 +20,7 @@ import citta as CI  # noqa: E402
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODELLO = os.path.join(RADICE, "scorri", "index.html")
 BOLOGNA = {"nome": "Bologna", "meta": "Bologna e nella Città metropolitana", "url": "https://achevents.com/"}
+ITALIA = {"nome": "Italia", "prep": "in", "meta": "tutta Italia, provincia per provincia", "url": "https://achevents.com/italia/"}
 ICONA = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' "
          "fill='%233d5f7d'/%3E%3Cpath d='M14 50V26a18 18 0 0 1 36 0v24' fill='none' stroke='%23f6efe4' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E")
 
@@ -30,9 +31,10 @@ def esc(s):
 
 def testa(c):
     """i tag per Google, WhatsApp e app della città (come la guida di prima, testi più giusti per le province)"""
-    tit = f"Ach's Events Guide – concerti, club, teatro, mostre e cinema a {c['nome']}"
-    des = f"Ach's Events Guide: concerti, club, teatro, mostre e cinema a {c['meta']}, con date, orari, luoghi e link ai biglietti."
-    ogd = f"Concerti, club, teatro e grandi eventi a {c['meta']} nei prossimi 12 mesi."
+    a = c.get("prep", "a")   # 10/12/2026: «in Italia» per la pagina di Tutta Italia
+    tit = f"Ach's Events Guide – concerti, club, teatro, mostre e cinema {a} {c['nome']}"
+    des = f"Ach's Events Guide: concerti, club, teatro, mostre e cinema {a} {c['meta']}, con date, orari, luoghi e link ai biglietti."
+    ogd = f"Concerti, club, teatro e grandi eventi {a} {c['meta']} nei prossimi 12 mesi."
     return "\n".join([
         f"<title>{tit.replace('<', '&lt;')}</title>", f'<meta name="description" content="{esc(des)}">',
         '<meta property="og:type" content="website">', f'<meta property="og:url" content="{c["url"]}">',
@@ -90,7 +92,7 @@ def pagina(modello, c, cartella, accesa, elenco):
     s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Pagina generata da scripts/pagine_scorri.py dal modello scorri/index.html: si corregge il modello, non questa pagina. -->", 1)
     # 8/12/2026 (Stefano: «velocizza il sito»): versioni.js della città si chiede appena arriva l'intestazione, con lo
     # stesso indirizzo che userà il codice (al minuto): i dati partono senza aspettare che tutto il codice sia eseguito.
-    vurl = ("/" + cartella if cartella else "") + "/versioni.js?t="
+    vurl = ("/" + cartella if cartella else "/italia") + "/versioni.js?t="   # 10/12/2026: la pagina principale apre Tutta Italia
     s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n<script>(function(){var l=document.createElement("link");'
                   f'l.rel="preload";l.as="script";l.href="{vurl}"+Math.floor(Date.now()/6e4);document.head.appendChild(l)}})()</script>', 1)
     s = snella(s)
@@ -108,6 +110,8 @@ def main():
     # l'elenco del pulsante della città: le accese, nell'ordine di citta_attive.json, come nel modello ([nome, "/cartella"])
     # 6/12/2026: col terzo elemento, la regione (il foglio delle città le raggruppa)
     elenco = [[CC.TUTTE[k][0], "/" + CC.TUTTE[k][1] if CC.TUTTE[k][1] else "..", CC.regione(k)] for k in accese if k in CC.TUTTE]
+    # 10/12/2026 20:06 (Stefano: «pubblica la nuova versione di Events»): in testa «Tutta Italia», i dati uniti da italia.py
+    elenco = [["Italia", "/italia", "Italia"]] + elenco
     scritte = []
     for k, (nome, cartella) in CC.TUTTE.items():
         c = testi.get(cartella)
@@ -116,6 +120,8 @@ def main():
         if cartella and not os.path.isdir(os.path.join(RADICE, cartella)):
             continue
         scritte.append(pagina(modello, dict(c, nome=nome), cartella, k in accese, elenco))
+    if os.path.isdir(os.path.join(RADICE, "italia")):   # la pagina di Tutta Italia (achevents.com/italia/)
+        scritte.append(pagina(modello, dict(ITALIA), "italia", True, elenco))
     # 9/12/2026 (Stefano: link con Places «per tutte le province»): l'elenco pubblico delle città accese con la loro cartella,
     # letto da Ach's Places (sorgenti/eventi_qui.py) per il pulsante «Eventi qui»: una provincia accesa qui compare da sola là.
     pub = {"nota": "Città accese di Ach's Events: sigla -> [nome, cartella] (\"\" = Bologna, la radice). Scritto da scripts/pagine_scorri.py.",
