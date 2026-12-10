@@ -295,7 +295,7 @@ border:1px solid var(--line);box-shadow:0 6px 16px rgba(0,0,0,.08);text-decorati
 .voce{content-visibility:auto;contain-intrinsic-size:auto 190px}
 .ldintorni{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
 .ldintorni span{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.85;width:100%}
-.dtondi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}.dtondo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;text-decoration:none;color:#fff;padding:4px 2px;border-radius:14px}.dtondo:hover{background:rgba(255,255,255,.08)}.dtondo svg{width:52px;height:52px;display:block;margin-bottom:5px;filter:drop-shadow(0 2px 5px rgba(0,0,0,.3));transition:transform .15s}.dtondo:hover svg{transform:scale(1.06)}.dtondo b{font-size:13.5px;font-weight:800;line-height:1.2}.dtondo small{font-size:11px;font-weight:600;opacity:.8;line-height:1.25}@media (min-width:700px){.dtondi{display:flex;gap:28px;justify-content:flex-start}.dtondo{min-width:110px}.dtondo svg{width:56px;height:56px}}
+.dtondi{display:grid;grid-template-columns:repeat(2,1fr);max-width:340px;gap:8px;width:100%}.dtondo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;text-decoration:none;color:#fff;padding:4px 2px;border-radius:14px}.dtondo:hover{background:rgba(255,255,255,.08)}.dtondo svg{width:52px;height:52px;display:block;margin-bottom:5px;filter:drop-shadow(0 2px 5px rgba(0,0,0,.3));transition:transform .15s}.dtondo:hover svg{transform:scale(1.06)}.dtondo b{font-size:13.5px;font-weight:800;line-height:1.2}.dtondo small{font-size:11px;font-weight:600;opacity:.8;line-height:1.25}@media (min-width:700px){.dtondi{display:flex;gap:28px;justify-content:flex-start}.dtondo{min-width:110px}.dtondo svg{width:56px;height:56px}}
 body.inluogo #sezioni,body.inluogo #tempo,body.inluogo #filtri{display:none}
 .luogo-pag{padding:0 10px 96px}
 .lbarra{display:flex;align-items:center;gap:10px;padding:10px 2px}
@@ -1358,12 +1358,14 @@ var prima=null;
 function apriLuogo(nome){if(stato.vista!=="luogo")prima={vista:stato.vista,f:JSON.parse(JSON.stringify(stato.f)),quando:stato.quando};stato.luogoAperto=nome;stato.vista="luogo";tutto()}
 function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stato.vista=p.vista;stato.f=p.f;stato.quando=p.quando;prima=null;tutto()}
 function dintorni(comune){
-var voci={d:["Dove mangiare","Dinners"],p:["Cosa vedere","Places"],s:["Cosa cucinare","Dishes"]},h="";
-["d","p","s"].forEach(function(g){var l=linkGuida(g,comune),t=document.querySelector('.guide .tondo[data-g="'+g+'"] svg');
-var dove=g==="s"?(l.n?"in provincia":""):(g==="p"&&l.n?"a "+l.n:"");
-h+='<a class="dtondo" href="'+esc(l.u)+'" target="_blank" rel="noopener" aria-label="'+esc(voci[g][0]+(dove?" "+dove:"")+" su Ach\'s "+voci[g][1])+'">'+
-(t?t.outerHTML:"")+'<b>'+voci[g][0]+'</b>'+(dove?'<small>'+esc(dove)+'</small>':'')+'</a>'});
-return '<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>'}
+var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
+var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+var vie=[["d","Dove mangiare",g.d?"https://achdinners.com/#cerca="+encodeURIComponent(comune):""],
+["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
+vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
+h+='<a class="dtondo" href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
+(t?t.outerHTML:"")+'<b>'+v[1]+'</b><small>a '+esc(comune)+'</small></a>'});
+return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
 var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
 SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.luogo===nome&&x.fine>=oggi&&(x.sez!=="c"||Object.keys(x.giorni||{}).some(function(g){return g>=oggi})||(x.orariOggi||[]).length))tutti.push(x)})});
