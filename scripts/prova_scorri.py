@@ -77,9 +77,9 @@ def main(pagina=False):
     else:
         com = json.load(open(gv, encoding="utf-8")).get("comuni") or {}
         for n, v in com.items():
-            if v.get("p") and not re.match(r"https://achplaces\.com/comune/[a-z0-9-]+-[a-z]{2}/$", v["p"]):
+            if v.get("p") and not re.match(r"https://achplaces\.com/#[a-z0-9-]+-[a-z]{2}$", v["p"]):
                 errori.append(f"Places, link strano per {n}: {v['p']}")
-            if v.get("d") and not re.match(r"https://achdinners\.com/citta/[a-z0-9-]+-[a-z]{2}/$", v["d"]):
+            if v.get("d") and v["d"] != "https://achdinners.com/":
                 errori.append(f"Dinners, link strano per {n}: {v['d']}")
         for capo in ("Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì"):
             if not (com.get(capo) or {}).get("p"):

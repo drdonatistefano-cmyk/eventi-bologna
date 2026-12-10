@@ -101,7 +101,7 @@ def main():
                 pg.locator(".voce .vl").first.click()
                 pg.wait_for_selector(".ldintorni", timeout=5000)
                 for a in pg.evaluate("[...document.querySelectorAll('.ldintorni a')].map(a=>a.href)"):
-                    if not (a in {v.get('p') for v in gv.values()} | {v.get('d') for v in gv.values()} | {"https://achplaces.com/", "https://achdinners.com/"}):
+                    if not (a in {v.get('p') for v in gv.values()} | {v.get('d') for v in gv.values()} | {v.get('s') for v in gv.values()} | {"https://achplaces.com/", "https://achdinners.com/", "https://achdishes.com/"}):
                         err.append(f"{citta}: «Nei dintorni» porta a una pagina che non è nelle mappe del sito: {a}")
             note.append("Pagina del luogo e tondini: link verso Places e Dinners controllati in tutte le città accese")
             if e:

@@ -61,6 +61,14 @@ def scegli(per_prov):
     return next(iter(per_prov.values())) if len(per_prov) == 1 else ""
 
 
+def guida_nuova(p, d):
+    """dalle vecchie pagine per Google alla guida nuova (10/12/2026)"""
+    m = re.search(r"/comune/([a-z0-9-]+-[a-z]{2})/?$", p or "")
+    p = f"https://achplaces.com/#{m.group(1)}" if m else p
+    d = "https://achdinners.com/" if d else d
+    return p, d
+
+
 def provincia_events():
     """{comune: sigla} per i comuni dentro il perimetro delle province di Events (scripts/citta_cfg.py)"""
     r = {}
@@ -112,6 +120,10 @@ def main(argv):
         # 10/12/2026 (Stefano: «mi raccomando poi i collegamenti con places, dinners e dishes»): Ach's Dishes apre la
         # provincia con achdishes.com/#provincia-<sigla> (le ricette e i prodotti di quel territorio), per ogni provincia
         r = f"https://achdishes.com/#provincia-{pv}" if pv else ""
+        # 10/12/2026 10:03 (Stefano: «I collegamenti rimandano a stralci dei vecchi siti non ai nuovi»): le pagine
+        # /comune/ e /citta/ sono le vecchie pagine per Google. Places apre il comune nella guida nuova con
+        # achplaces.com/#<comune>-<pv>; la guida nuova di Dinners non ha ancora un indirizzo per comune: si apre la guida.
+        p, d = guida_nuova(p, d)
         if p or d or r:
             out[n] = {k: v for k, v in (("p", p), ("d", d), ("s", r)) if v}
         if not (p or d):
