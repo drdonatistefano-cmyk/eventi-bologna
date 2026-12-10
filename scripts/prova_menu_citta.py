@@ -77,11 +77,18 @@ try:
         ctx = b.new_context(viewport={"width": 390, "height": 844}, geolocation={"latitude": 44.647, "longitude": 10.925}, permissions=["geolocation"])
         pg = ctx.new_page(); err = []
         pg.on("pageerror", lambda x: err.append(str(x)))
+        # 20:53 (Stefano): la pagina principale, se sei vicino a una provincia della guida, passa a quella (anche nel menu in alto)
         pg.goto(U)
         pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
         pg.wait_for_timeout(2500)
+        if "Modena" not in pg.inner_text(".pm1"):
+            errori.append(f"con la posizione a Modena la pagina principale non passa a Modena: {pg.inner_text('.pm1')!r}")
+        # Tutta Italia scelta (/italia/): l'ordine «vicino a me» già attivo, prima la provincia dove sei
+        pg.goto(U + "italia/")
+        pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
+        pg.wait_for_timeout(2500)
         if "Tutta Italia" not in pg.inner_text(".pm1"):
-            errori.append("la pagina principale non apre Tutta Italia")
+            errori.append("/italia/ non apre Tutta Italia")
         if not pg.is_visible(".pmOrd") or "Vicino a me" not in pg.inner_text(".pmOrd"):
             errori.append(f"l'ordine «vicino a me» non è già attivo: {pg.inner_text('.pmOrd') if pg.locator('.pmOrd').count() else 'manca'}")
         luoghi = pg.eval_on_selector_all(".voce .vl", "e=>e.slice(0,2).map(x=>x.textContent)")

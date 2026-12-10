@@ -24,7 +24,7 @@ try:
         for tess in (True, False):
             c = b.new_context(viewport={"width": 390, "height": 844}, geolocation={"latitude": 44.494, "longitude": 11.343}, permissions=["geolocation"])
             c.route("https://tile.openstreetmap.org/**", (lambda r: r.fulfill(status=200, content_type="image/png", body=PNG)) if tess else (lambda r: r.abort()))
-            for q, nome in [("", "Italia"), ("?citta=bo", "Bologna"), ("milano/", "Milano"), ("bolzano/", "Bolzano")]:
+            for q, nome in [("italia/", "Italia"), ("?citta=bo", "Bologna"), ("milano/", "Milano"), ("bolzano/", "Bolzano")]:
                 pg = c.new_page(); err = []
                 pg.on("pageerror", lambda e: err.append(str(e)))
                 pg.goto(f"http://localhost:{PORTA}/{q}", wait_until="networkidle"); pg.wait_for_timeout(1200)

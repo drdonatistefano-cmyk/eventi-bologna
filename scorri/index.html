@@ -1943,7 +1943,7 @@ if(PAG){
      vede per prima la città in cui si trova. Chi aveva scelto un'altra provincia ci torna come prima; Bologna è /?citta=bo. */
   if(PAG.citta==="Bologna"&&!location.search&&!location.hash){
     if(memC&&memC!=="Bologna"&&memC!=="Italia"&&SU_WEB&&!(document.referrer&&new URL(document.referrer).host===location.host)){location.replace(urlCitta(memC));return}
-    if(CITTA.some(function(c){return c[0]==="Italia"}))stato.citta="Italia"}
+    if(CITTA.some(function(c){return c[0]==="Italia"})){stato.citta="Italia";window.ACH_AUTO_QUI=true}}   // 20:53: poi «vicino a me» sceglie la provincia
   ricorda();
   document.getElementById("cittab").onclick=function(){apriFoglioCitta(true)};
 }
@@ -2154,8 +2154,8 @@ new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
         return '<button role="tab" data-o="'+k+'" aria-selected="'+(k===o)+'"'+(k===o?' class="on"':'')+'>'+IC[k]+'<span>'+corto(k)+'</span></button>'}).join("")+'</div>';
       O.querySelectorAll("button").forEach(function(b){b.onclick=function(){scegli(b.dataset.o)}});return}
     O.innerHTML=V==="tiktok"?
-      '<button class="trig"><i>'+IC[o]+'</i><span>'+titolo(o)+(o==="vicino"&&QUI?' <em>· '+QUI+'</em>':'')+'</span>'+IC.giu+'</button>':
-      '<button class="trig"><small>Ordina</small><span>'+IC[o]+titolo(o)+(o==="vicino"&&QUI?' · '+QUI:'')+'</span>'+IC.giu+'</button>';
+      '<button class="trig"><i>'+IC[o]+'</i><span>'+titolo(o)+'</span>'+IC.giu+'</button>':
+      '<button class="trig"><small>Ordina</small><span>'+IC[o]+titolo(o)+'</span>'+IC.giu+'</button>';
     O.querySelector(".trig").onclick=apriM}
   function apriM(){var o=ora();
     M.innerHTML='<div class="fondo"></div><div class="pmC" role="dialog" aria-label="Ordina">'+(V==="tiktok"?'<b class="maniglia"></b><h4>Ordina gli eventi</h4>':'<h4>Ordina per</h4>')+
@@ -2175,6 +2175,12 @@ new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
   function posizione(avvisa){
     if(!navigator.geolocation){stato.ordine="data";disegna();if(avvisa)avvisoM("Questo dispositivo non dà la posizione.");return}
     navigator.geolocation.getCurrentPosition(function(p){MIA=[p.coords.latitude,p.coords.longitude];trovaQui();
+        /* 10/12/2026 20:53 (Stefano: «se vicino a me ti filtra per Bologna, devi filtrare anche sopra, non lasciare tutta Italia, se
+           no si fa casino»): all'apertura della pagina principale, se sei vicino a una provincia della guida, si passa a quella
+           provincia (anche nel menu in alto); se no resta Tutta Italia, dalla più vicina. Chi sceglie Tutta Italia dal menu ci resta. */
+        if(window.ACH_AUTO_QUI&&!avvisa&&QUI&&stato.citta==="Italia"){window.ACH_AUTO_QUI=false;stato.citta=QUI;stato.f={};
+          return prepara(QUI).then(function(){tutto()})}
+        window.ACH_AUTO_QUI=false;
         coordinate().then(function(){stato.ordine="vicino";tutto()})},
       function(){stato.ordine="data";disegna();if(avvisa)avvisoM("Posizione non disponibile: consenti la posizione al browser e riprova.");else tutto()},
       {enableHighAccuracy:false,timeout:10000,maximumAge:600000})}
