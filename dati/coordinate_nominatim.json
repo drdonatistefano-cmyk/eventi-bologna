@@ -17785,7 +17785,17 @@
 "Galleria d’Arte Moderna e Contemporanea, Arezzo": "2026-12-09",
 "Tenuta Eleonora di Toledo, Livorno": "2026-12-10",
 "P|Tenuta Eleonora di Toledo, Livorno": "2026-12-10",
-"Teatro 4 Mori Livorno, Livorno": "2026-12-10"
+"Teatro 4 Mori Livorno, Livorno": "2026-12-10",
+"LALUNA I Quellenhof, San Martino in Passiria": "2026-12-10",
+"Haus Voitsberg, Varna": "2026-12-10",
+"Museion Passage, Bolzano": "2026-12-10",
+"Casa Masaccio – Centro per l'arte contemporanea, San Giovanni Valdarno": "2026-12-10",
+"P|Casa Masaccio – Centro per l'arte contemporanea, San Giovanni Valdarno": "2026-12-10",
+"Centro per l'arte contemporanea, San Giovanni Valdarno": "2026-12-10",
+"Palazzo della Provincia – Atrio d'onore, Arezzo": "2026-12-10",
+"MAEC – Museo dell'Accademia Etrusca, Cortona": "2026-12-10",
+"Villa e Collezione Panza, Varese": "2026-12-10",
+"P|Villa e Collezione Panza, Varese": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -48960,14 +48970,314 @@
 "fonte": "photon"
 }
 ],
-"Stazione Leopolda, Pisa": [
+"LALUNA I Quellenhof, San Martino in Passiria": [],
+"P|LALUNA I Quellenhof, San Martino in Passiria": [
 {
-"lat": 43.708589,
-"lon": 10.4056663,
-"tipo": "conference_room",
-"nome": "Stazione Leopolda",
-"classe": "amenity",
-"comune": "Pisa"
+"lat": 46.7450744,
+"lon": 11.2043762,
+"tipo": "village",
+"nome": "Quellenhof - Sorgente",
+"classe": "place",
+"comune": "St. Martin in Passeier - San Martino in Passiria",
+"fonte": "photon"
+},
+{
+"lat": 46.7443931,
+"lon": 11.2058311,
+"tipo": "golf_course",
+"nome": "Hotel Quellenhof Short Course",
+"classe": "leisure",
+"comune": "St. Martin in Passeier - San Martino in Passiria",
+"fonte": "photon"
+},
+{
+"lat": 46.7480184,
+"lon": 11.2063186,
+"tipo": "hotel",
+"nome": "Quellenhof Guesthouse (V&P)",
+"classe": "tourism",
+"comune": "St. Martin in Passeier - San Martino in Passiria",
+"fonte": "photon"
 }
+],
+"W|LALUNA I Quellenhof|San Martino in Passiria": [],
+"San Martino in Passiria, provincia di Bolzano": [
+{
+"lat": 46.7739449,
+"lon": 11.184344,
+"tipo": "administrative",
+"nome": "St. Martin in Passeier - San Martino in Passiria",
+"classe": "boundary",
+"comune": "St. Martin in Passeier - San Martino in Passiria"
+},
+{
+"lat": 46.7839388,
+"lon": 11.2267986,
+"tipo": "village",
+"nome": "St. Martin in Passeier - San Martino in Passiria",
+"classe": "place",
+"comune": "St. Martin in Passeier - San Martino in Passiria"
+}
+],
+"Haus Voitsberg, Varna": [],
+"P|Haus Voitsberg, Varna": [
+{
+"lat": 46.7405843,
+"lon": 11.6362456,
+"tipo": "residential",
+"nome": "Voitsbergstraße - Via Voitsberg",
+"classe": "highway",
+"comune": "Vahrn - Varna",
+"fonte": "photon"
+},
+{
+"lat": 46.7402866,
+"lon": 11.6361896,
+"tipo": "bar",
+"nome": "Voitsberg",
+"classe": "amenity",
+"comune": "Vahrn - Varna",
+"fonte": "photon"
+},
+{
+"lat": 46.7476784,
+"lon": 11.6257993,
+"tipo": "farm",
+"nome": "Voitsberg",
+"classe": "place",
+"comune": "Vahrn",
+"fonte": "photon"
+}
+],
+"W|Haus Voitsberg|Varna": [],
+"Varna, provincia di Bolzano": [
+{
+"lat": 46.7440332,
+"lon": 11.5811331,
+"tipo": "administrative",
+"nome": "Vahrn - Varna",
+"classe": "boundary",
+"comune": "Vahrn - Varna"
+},
+{
+"lat": 46.7403856,
+"lon": 11.6345693,
+"tipo": "village",
+"nome": "Vahrn - Varna",
+"classe": "place",
+"comune": "Vahrn - Varna"
+}
+],
+"Kronplatz, Marebbe": [
+{
+"lat": 46.7387791,
+"lon": 11.958311,
+"tipo": "peak",
+"nome": "Kronplatz - Plan de Corones",
+"classe": "natural",
+"comune": "Marèo - Enneberg - Marebbe"
+}
+],
+"W|Kronplatz|Marebbe": [
+[
+46.738056,
+11.96
+]
+],
+"Marebbe, provincia di Bolzano": [
+{
+"lat": 46.6488791,
+"lon": 12.0270407,
+"tipo": "administrative",
+"nome": "Marèo - Enneberg - Marebbe",
+"classe": "boundary",
+"comune": "Marèo - Enneberg - Marebbe"
+},
+{
+"lat": 46.7068535,
+"lon": 11.9205403,
+"tipo": "valley",
+"nome": "Val de Mareo - Enneberger Tal - Val di Marebbe",
+"classe": "natural",
+"comune": "Marèo - Enneberg - Marebbe"
+}
+],
+"Kunsthaus Merano, Merano": [
+{
+"lat": 46.6716304,
+"lon": 11.1623247,
+"tipo": "museum",
+"nome": "Kunsthaus Meran",
+"classe": "tourism",
+"comune": "Meran - Merano"
+}
+],
+"W|Kunsthaus Merano|Merano": [],
+"Museion Passage, Bolzano": [],
+"P|Museion Passage, Bolzano": [
+{
+"lat": 46.497282,
+"lon": 11.3483548,
+"tipo": "museum",
+"nome": "Museion",
+"classe": "tourism",
+"comune": "Bolzano - Bozen",
+"fonte": "photon"
+},
+{
+"lat": 46.4976036,
+"lon": 11.3497611,
+"tipo": "bus_stop",
+"nome": "Museion",
+"classe": "highway",
+"comune": "Bolzano - Bozen",
+"fonte": "photon"
+},
+{
+"lat": 46.4973958,
+"lon": 11.34815,
+"tipo": "restaurant",
+"nome": "Café Museion",
+"classe": "amenity",
+"comune": "Bolzano - Bozen",
+"fonte": "photon"
+}
+],
+"W|Museion Passage|Bolzano": [],
+"Museion, Bolzano": [
+{
+"lat": 46.497282,
+"lon": 11.3483548,
+"tipo": "museum",
+"nome": "Museion",
+"classe": "tourism",
+"comune": "Bolzano - Bozen"
+},
+{
+"lat": 46.4976036,
+"lon": 11.3497611,
+"tipo": "bus_stop",
+"nome": "Museion",
+"classe": "highway",
+"comune": "Bolzano - Bozen"
+}
+],
+"Lo Scorpione, Sansepolcro": [
+{
+"lat": 43.5722515,
+"lon": 12.1375749,
+"tipo": "bar",
+"nome": "Lo Scorpione discoteca",
+"classe": "amenity",
+"comune": "Sansepolcro"
+}
+],
+"W|Lo Scorpione|Sansepolcro": [],
+"Sansepolcro, provincia di Arezzo": [
+{
+"lat": 43.5700776,
+"lon": 12.1403766,
+"tipo": "administrative",
+"nome": "Sansepolcro",
+"classe": "boundary",
+"comune": "Sansepolcro"
+}
+],
+"Casa Masaccio – Centro per l'arte contemporanea, San Giovanni Valdarno": [],
+"P|Casa Masaccio – Centro per l'arte contemporanea, San Giovanni Valdarno": [],
+"Casa Masaccio, San Giovanni Valdarno": [
+{
+"lat": 43.5640839,
+"lon": 11.5310417,
+"tipo": "museum",
+"nome": "Casa Masaccio - Galleria Comunale d'Arte Contemporanea",
+"classe": "tourism",
+"comune": "San Giovanni Valdarno"
+}
+],
+"Centro per l'arte contemporanea, San Giovanni Valdarno": [],
+"P|Centro per l'arte contemporanea, San Giovanni Valdarno": [
+{
+"lat": 43.0511975,
+"lon": 10.8930415,
+"tipo": "museum",
+"nome": "Museo d'Arte Sacra e Centro per l'Arte Contemporanea",
+"classe": "tourism",
+"comune": "Massa Marittima",
+"fonte": "photon"
+}
+],
+"W|Casa Masaccio – Centro per l'arte contemporanea|San Giovanni Valdarno": [],
+"San Giovanni Valdarno, provincia di Arezzo": [
+{
+"lat": 43.5649304,
+"lon": 11.5305954,
+"tipo": "administrative",
+"nome": "San Giovanni Valdarno",
+"classe": "boundary",
+"comune": "San Giovanni Valdarno"
+}
+],
+"Palazzo della Provincia – Atrio d'onore, Arezzo": [],
+"P|Palazzo della Provincia – Atrio d'onore, Arezzo": [
+{
+"lat": 43.4665516,
+"lon": 11.8827709,
+"tipo": "yes",
+"nome": "Palazzo della Provincia",
+"classe": "building",
+"comune": "Arezzo",
+"fonte": "photon"
+}
+],
+"Palazzo della Provincia, Arezzo": [
+{
+"lat": 43.4665516,
+"lon": 11.8827709,
+"tipo": "yes",
+"nome": "Palazzo della Provincia",
+"classe": "building",
+"comune": "Arezzo"
+}
+],
+"MAEC – Museo dell'Accademia Etrusca, Cortona": [],
+"P|MAEC – Museo dell'Accademia Etrusca, Cortona": [
+{
+"lat": 43.2754292,
+"lon": 11.9848265,
+"tipo": "museum",
+"nome": "MAEC - Museo dell'Accademia Etrusca e della Città di Cortona",
+"classe": "tourism",
+"comune": "Cortona",
+"fonte": "photon"
+}
+],
+"Cortona, provincia di Arezzo": [
+{
+"lat": 43.2752976,
+"lon": 11.9850623,
+"tipo": "administrative",
+"nome": "Cortona",
+"classe": "boundary",
+"comune": "Cortona"
+}
+],
+"Varese, provincia di Varese": [
+{
+"lat": 45.817549,
+"lon": 8.8263532,
+"tipo": "administrative",
+"nome": "Varese",
+"classe": "boundary",
+"comune": "Varese"
+}
+],
+"Villa e Collezione Panza, Varese": [],
+"P|Villa e Collezione Panza, Varese": [],
+"W|Villa e Collezione Panza|Varese": [
+[
+45.824858,
+8.828886
+]
 ]
 }
