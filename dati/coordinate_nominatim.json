@@ -53516,42 +53516,189 @@
 "Palazzo Graziani-Baglioni, Torgiano": [],
 "P|Palazzo Graziani-Baglioni, Torgiano": [],
 "W|Palazzo Graziani-Baglioni|Torgiano": [],
-"Piazza del Sedile, Matera": [
+"Piazza Santa Caterina 4, Sassari": [
 {
-"lat": 40.6655731,
-"lon": 16.609778,
-"tipo": "pedestrian",
-"nome": "Piazza del Sedile",
-"classe": "highway",
-"comune": "Matera"
+"lat": 40.7272758,
+"lon": 8.5594489,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Tàttari/Sassari"
 },
 {
-"lat": 40.6654067,
-"lon": 16.6097157,
-"tipo": "pedestrian",
-"nome": "Piazza del Sedile",
-"classe": "highway",
-"comune": "Matera"
+"lat": 40.4519059,
+"lon": 8.7527107,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Giave"
 },
 {
-"lat": 40.6656572,
-"lon": 16.6097492,
-"tipo": "pedestrian",
-"nome": "Piazza del Sedile",
-"classe": "highway",
-"comune": "Matera"
+"lat": 40.4115252,
+"lon": 9.0276519,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Bono"
 }
 ],
-"Via Riscatto 9, Matera": [
+"Piazza Santa Caterina, Sassari": [
 {
-"lat": 40.6669661,
-"lon": 16.6112605,
-"tipo": "footway",
-"nome": "Via Riscatto",
-"classe": "highway",
-"comune": "Matera"
+"lat": 40.7272758,
+"lon": 8.5594489,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.4519059,
+"lon": 8.7527107,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Giave"
+},
+{
+"lat": 40.4115252,
+"lon": 9.0276519,
+"tipo": "square",
+"nome": "Piazza Santa Caterina",
+"classe": "place",
+"comune": "Bono"
 }
 ],
+"S2|Piazza Santa Caterina|4|Sassari": [
+{
+"lat": 40.7274052,
+"lon": 8.5595529,
+"classe": "highway",
+"nome": "Piazza Santa Caterina",
+"comuni": {
+"suburb": "Sacro Cuore",
+"city": "Tàttari/Sassari"
+}
+},
+{
+"lat": 40.4115906,
+"lon": 9.0275621,
+"classe": "highway",
+"nome": "Piazza Santa Caterina",
+"comuni": {
+"village": "Bono"
+}
+}
+],
+"Pinacoteca nazionale di Sassari, Sassari": [
+{
+"lat": 40.7271196,
+"lon": 8.5597691,
+"tipo": "museum",
+"nome": "Pinacoteca nazionale di Sassari",
+"classe": "tourism",
+"comune": "Tàttari/Sassari"
+}
+],
+"W|Pinacoteca nazionale di Sassari|Sassari": [
+[
+40.727272,
+8.559505
+]
+],
+"Via Roma 51, Sassari": [
+{
+"lat": 40.7230155,
+"lon": 8.5657476,
+"tipo": "house",
+"nome": "51",
+"classe": "place",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.5587729,
+"lon": 8.3138919,
+"tipo": "house",
+"nome": "51",
+"classe": "place",
+"comune": "l'Alguer/Alghero"
+},
+{
+"lat": 40.9146432,
+"lon": 8.7099522,
+"tipo": "house",
+"nome": "51",
+"classe": "place",
+"comune": "Castheddu/Castelsardo"
+}
+],
+"Via Roma, Sassari": [
+{
+"lat": 40.7202937,
+"lon": 8.5691252,
+"tipo": "tertiary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7236158,
+"lon": 8.5656184,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7222881,
+"lon": 8.5670237,
+"tipo": "tertiary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"S2|Via Roma|51|Sassari": [
+{
+"lat": 40.7230155,
+"lon": 8.5657476,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Cappuccini",
+"city": "Tàttari/Sassari"
+}
+},
+{
+"lat": 40.5587729,
+"lon": 8.3138919,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Centro storico",
+"town": "l'Alguer/Alghero"
+}
+},
+{
+"lat": 40.9146432,
+"lon": 8.7099522,
+"classe": "place",
+"nome": "",
+"comuni": {
+"village": "Castheddu/Castelsardo"
+}
+}
+],
+"Ex casa circondariale di Sassari, Sassari": [
+{
+"lat": 40.7226989,
+"lon": 8.5657028,
+"tipo": "attraction",
+"nome": "Ex Carcere San Sebastiano",
+"classe": "tourism",
+"comune": "Tàttari/Sassari"
+}
+],
+"W|Ex casa circondariale di Sassari|Sassari": [],
 "Via Europa 9, Brunico": [
 {
 "lat": 46.7963806,
@@ -53713,160 +53860,6 @@
 "nome": "13",
 "classe": "place",
 "comune": "Bolzano - Bozen"
-}
-],
-"Via del Ghirlandaio 12, Trieste": [
-{
-"lat": 45.6419685,
-"lon": 13.7871257,
-"tipo": "house",
-"nome": "12",
-"classe": "place",
-"comune": "Trieste"
-}
-],
-"Via del Ghirlandaio, Trieste": [
-{
-"lat": 45.6411648,
-"lon": 13.7883468,
-"tipo": "residential",
-"nome": "Via del Ghirlandaio",
-"classe": "highway",
-"comune": "Trieste"
-}
-],
-"S2|Via del Ghirlandaio|12|Trieste": [
-{
-"lat": 45.6419685,
-"lon": 13.7871257,
-"classe": "place",
-"nome": "",
-"comuni": {
-"suburb": "San Giacomo / Sveti Jakob",
-"city": "Trieste"
-}
-}
-],
-"Via Petronio 4, Trieste": [
-{
-"lat": 45.6441198,
-"lon": 13.7853188,
-"tipo": "theatre",
-"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
-"classe": "amenity",
-"comune": "Trieste"
-},
-{
-"lat": 45.6440567,
-"lon": 13.785214,
-"tipo": "library",
-"nome": "Biblioteca nazionale slovena. Sezione storica",
-"classe": "amenity",
-"comune": "Trieste"
-},
-{
-"lat": 45.6439041,
-"lon": 13.7853557,
-"tipo": "house",
-"nome": "4",
-"classe": "place",
-"comune": "Trieste"
-}
-],
-"Via Petronio, Trieste": [
-{
-"lat": 45.6438941,
-"lon": 13.7874253,
-"tipo": "residential",
-"nome": "Via Petronio",
-"classe": "highway",
-"comune": "Trieste"
-},
-{
-"lat": 45.6435564,
-"lon": 13.7885914,
-"tipo": "pedestrian",
-"nome": "Via Petronio",
-"classe": "highway",
-"comune": "Trieste"
-}
-],
-"S2|Via Petronio|4|Trieste": [
-{
-"lat": 45.6441198,
-"lon": 13.7853188,
-"classe": "amenity",
-"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
-"comuni": {
-"suburb": "Barriera Vecchia",
-"city": "Trieste"
-}
-},
-{
-"lat": 45.6439041,
-"lon": 13.7853557,
-"classe": "place",
-"nome": "",
-"comuni": {
-"suburb": "Barriera Vecchia",
-"city": "Trieste"
-}
-},
-{
-"lat": 45.6440567,
-"lon": 13.785214,
-"classe": "amenity",
-"nome": "Biblioteca nazionale slovena. Sezione storica",
-"comuni": {
-"suburb": "Barriera Vecchia",
-"city": "Trieste"
-}
-}
-],
-"Via Dante Alighieri 5, Castellanza": [
-{
-"lat": 45.6119267,
-"lon": 8.8979412,
-"tipo": "residential",
-"nome": "Via Dante Alighieri",
-"classe": "highway",
-"comune": "Castellanza"
-}
-],
-"Via del Vecchio Lazzeretto 20, Livorno": [
-{
-"lat": 43.5246079,
-"lon": 10.3579294,
-"tipo": "residential",
-"nome": "Via del Vecchio Lazzeretto",
-"classe": "highway",
-"comune": "Livorno"
-},
-{
-"lat": 43.5242805,
-"lon": 10.3483034,
-"tipo": "residential",
-"nome": "Via del Vecchio Lazzeretto",
-"classe": "highway",
-"comune": "Livorno"
-}
-],
-"Piazza Berlinguer 1, Cavriglia": [
-{
-"lat": 43.5211951,
-"lon": 11.4889014,
-"tipo": "pedestrian",
-"nome": "Piazza Enrico Berlinguer",
-"classe": "highway",
-"comune": "Cavriglia"
-},
-{
-"lat": 43.5213623,
-"lon": 11.4891335,
-"tipo": "unclassified",
-"nome": "Piazza Enrico Berlinguer",
-"classe": "highway",
-"comune": "Cavriglia"
 }
 ]
 }
