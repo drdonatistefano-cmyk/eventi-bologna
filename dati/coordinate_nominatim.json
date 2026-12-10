@@ -17818,7 +17818,8 @@
 "Palaunical Teatro (ex Grana Padano Theatre), Mantova": "2026-12-10",
 "Palaunical Teatro, Mantova": "2026-12-10",
 "Cinema Carbone, Mantova": "2026-12-10",
-"CuevaRock Live, Cagliari": "2026-12-10"
+"CuevaRock Live, Cagliari": "2026-12-10",
+"Piazza XX Settembre, Rutigliano": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -49960,6 +49961,214 @@
 "nome": "Via Calabritto",
 "classe": "highway",
 "comune": "Napoli"
+}
+],
+"Via Bernardino Martirano 17, Napoli": [
+{
+"lat": 40.8287701,
+"lon": 14.3145017,
+"tipo": "residential",
+"nome": "Via Bernardino Martirano",
+"classe": "highway",
+"comune": "Napoli"
+}
+],
+"Via del Viminale 51, Roma": [
+{
+"lat": 41.8997687,
+"lon": 12.4948139,
+"tipo": "house",
+"nome": "51",
+"classe": "place",
+"comune": "Roma"
+},
+{
+"lat": 41.8997893,
+"lon": 12.4948154,
+"tipo": "theatre",
+"nome": "Teatro Nazionale",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"Via Prenestina 738, Roma": [
+{
+"lat": 41.8938245,
+"lon": 12.5882024,
+"tipo": "bank",
+"nome": "UniCredit",
+"classe": "amenity",
+"comune": "Roma"
+},
+{
+"lat": 41.8938191,
+"lon": 12.5881488,
+"tipo": "atm",
+"nome": "UniCredit Bank",
+"classe": "amenity",
+"comune": "Roma"
+},
+{
+"lat": 41.8934347,
+"lon": 12.5880611,
+"tipo": "nightclub",
+"nome": "Traffic Live",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"Via delle Quattro Fontane 13, Roma": [
+{
+"lat": 41.9033252,
+"lon": 12.4898746,
+"tipo": "museum",
+"nome": "Galleria Nazionale d'Arte Antica",
+"classe": "tourism",
+"comune": "Roma"
+}
+],
+"Piazzetta San Martino 14, Rimini": [
+{
+"lat": 44.0615092,
+"lon": 12.5654283,
+"tipo": "house",
+"nome": "14",
+"classe": "place",
+"comune": "Rimini"
+}
+],
+"Viale Europa 612, Cesena": [
+{
+"lat": 44.1452391,
+"lon": 12.2419153,
+"tipo": "house",
+"nome": "612",
+"classe": "place",
+"comune": "Cesena"
+}
+],
+"Piazza XX Settembre, Rutigliano": [],
+"P|Piazza XX Settembre, Rutigliano": [
+{
+"lat": 41.0114187,
+"lon": 17.0066084,
+"tipo": "residential",
+"nome": "Piazza Venti Settembre",
+"classe": "highway",
+"comune": "Rutigliano",
+"fonte": "photon"
+},
+{
+"lat": 43.8157679,
+"lon": 11.0584403,
+"tipo": "square",
+"nome": "Piazza XX Settembre",
+"classe": "place",
+"comune": "Poggio a Caiano",
+"fonte": "photon"
+},
+{
+"lat": 43.3409739,
+"lon": 13.0072535,
+"tipo": "square",
+"nome": "Piazza XX Settembre",
+"classe": "place",
+"comune": "Fabriano",
+"fonte": "photon"
+}
+],
+"Via degli Ammirati 11, Lecce": [
+{
+"lat": 40.3518623,
+"lon": 18.1706563,
+"tipo": "residential",
+"nome": "Via degli Ammirati",
+"classe": "highway",
+"comune": "Lecce"
+}
+],
+"Via Modigliana 20, Ravenna": [
+{
+"lat": 44.2628563,
+"lon": 11.8788337,
+"tipo": "unclassified",
+"nome": "Via Modigliana",
+"classe": "highway",
+"comune": "Faenza"
+},
+{
+"lat": 44.2665265,
+"lon": 11.8734531,
+"tipo": "secondary",
+"nome": "Via Modigliana",
+"classe": "highway",
+"comune": "Faenza"
+}
+],
+"Via Modigliana, Ravenna": [
+{
+"lat": 44.2541903,
+"lon": 11.880652,
+"tipo": "secondary",
+"nome": "Via Modigliana",
+"classe": "highway",
+"comune": "Faenza"
+},
+{
+"lat": 44.2282722,
+"lon": 11.8679859,
+"tipo": "secondary",
+"nome": "Via Modigliana",
+"classe": "highway",
+"comune": "Faenza"
+},
+{
+"lat": 44.2628563,
+"lon": 11.8788337,
+"tipo": "unclassified",
+"nome": "Via Modigliana",
+"classe": "highway",
+"comune": "Faenza"
+}
+],
+"S2|Via Modigliana|20|Ravenna": [
+{
+"lat": 44.2541903,
+"lon": 11.880652,
+"classe": "highway",
+"nome": "Via Modigliana",
+"comuni": {
+"hamlet": "Modigliana",
+"suburb": "Quartiere Centro Sud",
+"village": "Borgo Tuliero",
+"town": "Faenza",
+"municipality": "Unione della Romagna Faentina"
+}
+},
+{
+"lat": 44.2282722,
+"lon": 11.8679859,
+"classe": "highway",
+"nome": "Via Modigliana",
+"comuni": {
+"suburb": "Quartiere Centro Sud",
+"village": "Marzeno",
+"town": "Faenza",
+"municipality": "Unione della Romagna Faentina"
+}
+},
+{
+"lat": 44.2628563,
+"lon": 11.8788337,
+"classe": "highway",
+"nome": "Via Modigliana",
+"comuni": {
+"hamlet": "Modigliana",
+"suburb": "Quartiere Centro Sud",
+"village": "Borgo Tuliero",
+"town": "Faenza",
+"municipality": "Unione della Romagna Faentina"
+}
 }
 ]
 }
