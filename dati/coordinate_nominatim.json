@@ -17817,7 +17817,8 @@
 "Auditorium Centro Culturale Candiani, Venezia": "2026-12-10",
 "Palaunical Teatro (ex Grana Padano Theatre), Mantova": "2026-12-10",
 "Palaunical Teatro, Mantova": "2026-12-10",
-"Cinema Carbone, Mantova": "2026-12-10"
+"Cinema Carbone, Mantova": "2026-12-10",
+"CuevaRock Live, Cagliari": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -49882,5 +49883,73 @@
 "comune": "Asola"
 }
 ],
-"W|Cinema Carbone|Mantova": []
+"W|Cinema Carbone|Mantova": [],
+"Auditorium Del Conservatorio, Cagliari": [
+{
+"lat": 39.2252916,
+"lon": 9.12122,
+"tipo": "theatre",
+"nome": "Auditorium del Conservatorio",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+}
+],
+"W|Auditorium Del Conservatorio|Cagliari": [
+[
+39.225,
+9.12111
+]
+],
+"CuevaRock Live, Cagliari": [],
+"P|CuevaRock Live, Cagliari": [
+{
+"lat": 39.3029581,
+"lon": 9.0651772,
+"tipo": "clothes",
+"nome": "Live978",
+"classe": "shop",
+"comune": "Sestu",
+"fonte": "photon"
+},
+{
+"lat": 39.014661,
+"lon": 9.001695,
+"tipo": "bus_stop",
+"nome": "arst line - Pula - Cagliari",
+"classe": "highway",
+"comune": "Pula",
+"fonte": "photon"
+}
+],
+"W|CuevaRock Live|Cagliari": [],
+"Polo Didattico Porta Nuova, Pisa": [
+{
+"lat": 43.7258861,
+"lon": 10.3914735,
+"tipo": "university",
+"nome": "Polo didattico \"Porta Nuova\"",
+"classe": "amenity",
+"comune": "Pisa"
+}
+],
+"Montevarchi, provincia di Arezzo": [
+{
+"lat": 43.5234999,
+"lon": 11.5675911,
+"tipo": "administrative",
+"nome": "Montevarchi",
+"classe": "boundary",
+"comune": "Montevarchi"
+}
+],
+"Cassano Magnago, provincia di Varese": [
+{
+"lat": 45.6752214,
+"lon": 8.8255843,
+"tipo": "administrative",
+"nome": "Cassano Magnago",
+"classe": "boundary",
+"comune": "Cassano Magnago"
+}
+]
 }
