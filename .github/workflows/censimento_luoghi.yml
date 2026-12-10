@@ -4,7 +4,7 @@ name: Censimento dei luoghi
 # Risultato: dati/censimento_luoghi/ (LEGGIMI.md coi buchi). Repository pubblico: minuti gratuiti.
 on:
   schedule:
-    - cron: "17 4 1 * *"
+    - cron: "53 4 1 * *"   # 10/12/2026: spostato da 4:17 (si sovrapponeva a coordinate_luoghi)
   workflow_dispatch:
     inputs:
       citta:

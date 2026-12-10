@@ -5,7 +5,7 @@ name: Visite guidate dai luoghi di Places
 # calendario di visite entrano nella mappa delle fonti (copre «visite»). Repository pubblici: minuti gratuiti.
 on:
   schedule:
-    - cron: "41 3 2 * *"   # ogni mese, il 2 alle 4:41 ora italiana
+    - cron: "59 3 2 * *"   # ogni mese, il 2 alle 4:59 ora italiana (10/12/2026: prima 4:41 insieme a pulizia-rami)
   workflow_dispatch:
     inputs:
       citta:

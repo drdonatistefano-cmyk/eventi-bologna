@@ -3,7 +3,7 @@ name: Visite guidate dai siti
 # di ogni città (con le visite dei portali e quelle scritte a mano). Repository pubblico: minuti gratuiti.
 on:
   schedule:
-    - cron: "23 5 * * 1,4"   # lunedì e giovedì, dopo gli incontri
+    - cron: "3 6 * * 1,4"   # lunedì e giovedì, dopo gli incontri e dopo le serate (10/12/2026: prima 5:23 insieme a serate)
   workflow_dispatch:
     inputs:
       prova:
