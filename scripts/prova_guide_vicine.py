@@ -35,8 +35,11 @@ def main():
     dest = os.path.join(d, "scorri", "guide_vicine.json")
     r = run()
     j = json.load(open(dest))["comuni"]
-    ok.append(("prima volta: Bologna con Places e Dinners", j.get("Bologna") == {"p": "https://achplaces.com/comune/bologna-bo/", "d": "https://achdinners.com/citta/bologna-bo/"}))
-    ok.append(("Firenze senza pagina Dinners: solo Places", j.get("Firenze") == {"p": "https://achplaces.com/comune/firenze-fi/"}))
+    ok.append(("prima volta: Bologna con Places e Dinners", j.get("Bologna") == {"p": "https://achplaces.com/comune/bologna-bo/", "d": "https://achdinners.com/citta/bologna-bo/",
+                                                                                "s": "https://achdishes.com/#provincia-bo"}))
+    ok.append(("Firenze senza pagina Dinners: solo Places", j.get("Firenze") == {"p": "https://achplaces.com/comune/firenze-fi/", "s": "https://achdishes.com/#provincia-fi"}))
+    # 10/12/2026: Ach's Dishes per ogni comune delle province di Events, anche senza pagina su Places e Dinners
+    ok.append(("Dishes: Padova apre la provincia di Padova", j.get("Padova", {}).get("s") == "https://achdishes.com/#provincia-pd"))
     m1 = os.path.getmtime(dest)
     t1 = open(dest).read()
     r = run()
