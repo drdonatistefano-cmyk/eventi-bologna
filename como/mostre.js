@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-10","mostre":[{"id":"m001","titolo":"Lake Como Creativity Week 2026","sede":"Distretto Lago di Como","citta":"Como","inizio":"2026-09-28","fine":"2027-10-04","categoria":"Pittura","descrizione":"Mostra a Distretto Lago di Como.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/como/mostra-lake-como-creativity-week-2026-104270","sito":"","biglietti":"","biglietti_tipo":""}]};
