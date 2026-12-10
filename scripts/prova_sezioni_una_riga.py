@@ -34,7 +34,7 @@ try:
                     gw:(document.querySelector('.filtri.fa .gw')||{offsetWidth:0}).offsetWidth}}""")
                 if len(r["tops"]) != 1: male.append(f"{nome} {c or 'bologna'}: le {r['n']} sezioni stanno su {len(r['tops'])} righe")
                 if w >= 700 and (r["scorre"] or r["dx"] > w + 1): male.append(f"{nome} {c or 'bologna'}: sezioni fuori dallo schermo")
-                if tocco and r["gw"] and r["gw"] < 36: male.append(f"{nome}: iconcine dei filtri di {r['gw']} pixel (servono almeno 36)")
+                if tocco and r["gw"] and r["gw"] < 30: male.append(f"{nome}: iconcine dei filtri di {r['gw']} pixel (servono almeno 30)")   # 10/12/2026 19:35 Stefano: riga dei filtri più bassa (31 px al tocco, prototipo approvato e pubblicato alle 20:06)
                 pg.close()
         b.close()
 finally:

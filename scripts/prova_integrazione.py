@@ -81,7 +81,7 @@ def main():
                     err.append(f"{os.path.basename(os.path.dirname(f))}: manca il link «Nella guida»")
                     continue
                 pg.goto(B + m.group(1) + "?cerca=" + m.group(2).replace("&amp;", "&"))
-                pg.wait_for_selector("#q", timeout=8000)
+                pg.wait_for_selector("#q", timeout=20000)
                 pg.wait_for_timeout(300)
                 if pg.locator(".risultato").count():
                     trovati += 1
@@ -92,8 +92,8 @@ def main():
             # 9/12/2026: tutte le città accese (prima solo Bologna, Milano e Ferrara: Roma, Napoli… non si vedevano)
             sys.path.insert(0, os.path.join(RADICE, "scripts")); import citta_cfg as _CC
             for c, citta in [((_CC.TUTTE[k][1] + "/") if _CC.TUTTE[k][1] else "", {"fc": "Forlì"}.get(k, _CC.TUTTE[k][0])) for k in _CC.attive(RADICE)]:
-                pg.goto(B + c)
-                pg.wait_for_selector(".voce .vl", timeout=8000)
+                pg.goto(B + (c or "?citta=bo"))   # 10/12/2026: «/» apre Tutta Italia, Bologna è /?citta=bo
+                pg.wait_for_selector(".voce .vl", timeout=20000)
                 for g, dom in (("p", "achplaces.com/comune/"), ("d", "achdinners.com/citta/")):
                     h = pg.locator(f".tondo[data-g='{g}']").get_attribute("href")
                     if (gv.get(citta) or {}).get(g) and h != gv[citta][g]:

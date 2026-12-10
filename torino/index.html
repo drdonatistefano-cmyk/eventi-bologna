@@ -803,6 +803,23 @@ background:rgba(255,255,255,.95);border:1px solid var(--line);box-shadow:0 4px 1
 #carta.leaflet-container,.leaflet-container{background:#dfeaf2!important}
 </style>
 <script src="/regioni.js" defer></script>
+<style>
+.sx{flex:0 0 100px;display:flex;flex-direction:column;gap:7px;align-self:flex-start;min-width:0}.sx .cop{flex:none;width:100%}
+.vcom{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 4px;border-radius:10px;text-align:center;
+border:1.5px solid color-mix(in srgb,var(--c,#3d5f7d) 55%,#fff);background:color-mix(in srgb,var(--c,#3d5f7d) 9%,#fff);color:color-mix(in srgb,var(--c,#3d5f7d) 85%,#000)}
+.vcom b{font:800 12.5px/1.15 var(--sans);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vcom small{font:800 10px/1 var(--sans);letter-spacing:.1em;opacity:.75}
+.elenco-pag .voce{height:238px;contain-intrinsic-size:auto 238px}
+.elenco-pag .voce .corpo{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.elenco-pag .voce h4{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none}
+.elenco-pag .voce .vd{-webkit-line-clamp:2;min-height:0;flex:0 1 auto}
+.elenco-pag .voce .vl,.elenco-pag .voce .vm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none}
+.elenco-pag .voce .vazioni{margin-top:auto;padding-top:8px;flex:none}
+.elenco-pag .voce .durM{margin:4px 0 3px;flex:none}.elenco-pag .voce .durN{display:none}.elenco-pag .voce .pills{flex:none;overflow:hidden;max-height:22px}.elenco-pag .voce:has(.durM) h4{-webkit-line-clamp:1}
+@media (min-width:700px){.sx{flex-basis:112px}.elenco-pag .voce{height:250px}}
+@media (min-width:1100px){.pm1{margin-left:calc(var(--lato) + 8px)!important}.filtri.tempo{margin-left:calc(var(--lato) + 8px)!important}
+.sezioni{grid-auto-columns:max-content!important;column-gap:34px!important}.sezioni button{padding-left:0!important;padding-right:0!important}}
+</style>
 </head>
 <body>
 <header>
@@ -1443,12 +1460,13 @@ if(x.sez==="m")gb.g="fino al";
 var quando=x.sez==="m"?(x.inizio<=oggi?"Aperta oggi":"Dal "+giorno(x.inizio))+" · fino al "+giorno(x.fine):
 (d===oggi?"Oggi":d===domani?"Domani":giorno(d))+(x.sez!=="c"&&x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?" · "+esc(x.ora):"")+(x.sez!=="c"&&x.fine>d?" · fino al "+giorno(x.fine):"");
 var m=metaDi(x);
+var pv=stato.citta==="Italia"?(window.PM_PROVDI?PM_PROVDI(x):""):stato.citta,sg=(window.PM_SIG||{})[pv]||"",cbx=x.citta&&!x.sale;
 return '<article class="voce" data-i="'+i+'">'+
-copertina(x,c,gb,o,d)+
+'<div class="sx" style="--c:'+c+'">'+copertina(x,c,gb,o,d)+(cbx?'<div class="vcom"><b>'+esc(x.citta)+'</b>'+(sg?"<small>"+sg+"</small>":"")+'</div>':"")+"</div>"+
 '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4>'+
 (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
 (x.sale?'<div class="vl vsale">📍 In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
-'<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
+'<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
 (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
 '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
 '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
@@ -1816,7 +1834,7 @@ var LL={"Bologna":[44.494,11.343],"Milano":[45.464,9.19],"Ravenna":[44.418,12.20
 "Pisa":[43.716,10.402],"Livorno":[43.548,10.311],"Mantova":[45.156,10.791],"Cagliari":[39.224,9.122],"Trieste":[45.65,13.777],
 "Trento":[46.07,11.121],"Varese":[45.82,8.825],"Padova":[45.406,11.877],"Venezia":[45.44,12.316],"Perugia":[43.11,12.389],
 "Bolzano":[46.498,11.354],"Siena":[43.318,11.331],"Como":[45.808,9.085],"Imperia":[43.889,8.039],"Matera":[40.666,16.604],"Sassari":[40.727,8.56],"Brindisi":[40.632,17.937]};
-window.PM_LL=LL;
+window.PM_LL=LL;window.PM_SIG=SIG;
 var COL=["#3d5f7d","#b5523b","#4f7d5c","#8a5a9e","#c28a2c","#2f7f8f","#a14868","#5b6bb0","#7a6a3a","#3f8a6e","#b0663a","#6a4f8a"];
 var IR={
 "Emilia-Romagna":'<path d="M8 21V5h3v16M13 21V8h3v13M6 21h12"/>',
@@ -1904,7 +1922,7 @@ aggiorna();
 var MIA=null;   // la posizione resta nel telefono
 function km(a,b){var R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,s=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)*Math.sin(dg/2);return 2*R*Math.asin(Math.sqrt(s))}
 var QUI=null,SLUG={};CITTA.forEach(function(c){SLUG[c[1]===".."?"bologna":c[1].replace(/^[.\/]+/,"")]=c[0]});   // il prefisso degli id di Italia (italia.py)
-function provDi(x){var m=/^([a-z-]+)-[a-z]?\d/.exec(x.id||"");return m?SLUG[m[1]]:null}
+function provDi(x){var m=/^([a-z-]+)-[a-z]?\d/.exec(x.id||"");return m?SLUG[m[1]]:null}window.PM_PROVDI=provDi;
 function trovaQui(){var LL=window.PM_LL||{},best=null,bd=1e9;for(var n in LL){var d=km(MIA,LL[n]);if(d<bd){bd=d;best=n}}QUI=bd<90?best:null}
 var vistaElenco0=vistaElenco;
 vistaElenco=function(lista,salvatiPag){

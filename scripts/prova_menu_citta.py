@@ -91,7 +91,7 @@ try:
             errori.append("/italia/ non apre Tutta Italia")
         if not pg.is_visible(".pmOrd") or "Vicino a me" not in pg.inner_text(".pmOrd"):
             errori.append(f"l'ordine «vicino a me» non è già attivo: {pg.inner_text('.pmOrd') if pg.locator('.pmOrd').count() else 'manca'}")
-        luoghi = pg.eval_on_selector_all(".voce .vl", "e=>e.slice(0,2).map(x=>x.textContent)")
+        luoghi = pg.eval_on_selector_all(".voce", "e=>e.slice(0,2).map(x=>((x.querySelector('.vcom')||{}).textContent||'')+' '+x.querySelector('.vl').textContent)")   # 21:18: il comune sta sotto la data
         if not luoghi or not all("Modena" in x for x in luoghi):
             errori.append(f"con la posizione a Modena i primi eventi non sono di Modena: {luoghi}")
         if pg.evaluate("[...document.querySelectorAll('.tempo .chip.on,.filtri .chip.on')].some(e=>getComputedStyle(e).backgroundColor==='rgb(35, 29, 24)')"):
