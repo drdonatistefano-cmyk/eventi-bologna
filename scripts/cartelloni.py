@@ -45,7 +45,7 @@ CITTA = {
     "co": {"nome": "Como", "eventi": "como/eventi.js", "eventim": None, "cerca": ["Como", "Erba", "Menaggio", "Tremezzina", "Arosio", "Cantù"], "provincia": "CO", "songkick": None},
     "pg": {"nome": "Perugia", "eventi": "perugia/eventi.js", "eventim": None, "cerca": ["Perugia", "Spoleto", "Città di Castello", "Assisi", "Gubbio", "Todi"], "provincia": "PG", "songkick": None},
     "br": {"nome": "Brindisi", "eventi": "brindisi/eventi.js", "eventim": None, "cerca": ["Brindisi", "Ostuni", "Ceglie Messapica", "Oria", "Fasano", "Latiano"], "provincia": "BR", "songkick": None},
-    "ss": {"nome": "Sassari", "eventi": "sassari/eventi.js", "eventim": None, "cerca": ["Sassari", "Muros", "Alghero", "Borutta", "Nughedu San Nicolò", "Ossi"], "provincia": "SS", "songkick": None},
+    "ss": {"nome": "Sassari", "eventi": "sassari/eventi.js", "eventim": None, "cerca": ["Sassari", "Olbia", "Alghero", "Arzachena", "Porto Torres", "Tempio Pausania"], "provincia": "SS", "songkick": None},
     "ar": {"nome": "Arezzo", "eventi": "arezzo/eventi.js", "eventim": None, "cerca": ["Arezzo", "Sansepolcro", "Castiglion Fiorentino", "Cortona", "Pratovecchio Stia", "Poppi"], "provincia": "AR", "songkick": None},
     "si": {"nome": "Siena", "eventi": "siena/eventi.js", "eventim": None, "cerca": ["Siena", "Poggibonsi", "Chianciano Terme", "Colle di Val d'Elsa", "Montalcino", "San Gimignano"], "provincia": "SI", "songkick": None},
     "li": {"nome": "Livorno", "eventi": "livorno/eventi.js", "eventim": None, "cerca": ["Livorno", "Collesalvetti", "Portoferraio", "Cecina", "Rosignano Marittimo", "Castagneto Carducci"], "provincia": "LI", "songkick": None},
