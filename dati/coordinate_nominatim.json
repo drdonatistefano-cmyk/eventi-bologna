@@ -17906,7 +17906,8 @@
 "UNA HOTELS REGINA BARI, Noicattaro": "2026-12-10",
 "CuevaRock Live, Quartucciu": "2026-12-10",
 "P|CuevaRock Live, Quartucciu": "2026-12-10",
-"Museo di arte contemporanea di Imperia, Imperia": "2026-12-10"
+"Palazzo Graziani-Baglioni, Torgiano": "2026-12-10",
+"P|Palazzo Graziani-Baglioni, Torgiano": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -53416,64 +53417,328 @@
 "CuevaRock Live, Quartucciu": [],
 "P|CuevaRock Live, Quartucciu": [],
 "W|CuevaRock Live|Quartucciu": [],
-"Sanremo, provincia di Imperia": [
+"Viale Trieste 5, Sassari": [
 {
-"lat": 43.8170397,
-"lon": 7.7750646,
-"tipo": "administrative",
-"nome": "Sanremo",
-"classe": "boundary",
-"comune": "Sanremo"
-}
-],
-"Imperia, provincia di Imperia": [
-{
-"lat": 43.8862204,
-"lon": 8.0286203,
-"tipo": "administrative",
-"nome": "Imperia",
-"classe": "boundary",
-"comune": "Imperia"
-}
-],
-"Museo di arte contemporanea di Imperia, Imperia": [],
-"P|Museo di arte contemporanea di Imperia, Imperia": [
-{
-"lat": 45.8940032,
-"lon": 11.0450226,
-"tipo": "museum",
-"nome": "Museo di arte moderna e contemporanea di Trento e Rovereto",
-"classe": "tourism",
-"comune": "Rovereto",
-"fonte": "photon"
-},
-{
-"lat": 45.8940032,
-"lon": 11.0450226,
-"tipo": "arts_centre",
-"nome": "Museo di arte moderna e contemporanea di Trento e Rovereto",
-"classe": "amenity",
-"comune": "Rovereto",
-"fonte": "photon"
-},
-{
-"lat": 41.9131637,
-"lon": 12.503059,
-"tipo": "museum",
-"nome": "MACRO - Museo d'Arte Contemporanea di Roma",
-"classe": "tourism",
-"comune": "Roma",
-"fonte": "photon"
-}
-],
-"Via Unione, 9 - Imperia": [
-{
-"lat": 43.8890482,
-"lon": 8.0413849,
+"lat": 40.7302626,
+"lon": 8.5652841,
 "tipo": "house",
-"nome": "9",
+"nome": "5",
 "classe": "place",
-"comune": "Imperia"
+"comune": "Tàttari/Sassari"
 }
-]
+],
+"Viale Trieste, Sassari": [
+{
+"lat": 40.7296439,
+"lon": 8.5640726,
+"tipo": "unclassified",
+"nome": "Viale Trieste",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7779939,
+"lon": 8.8085155,
+"tipo": "residential",
+"nome": "Viale Trieste",
+"classe": "highway",
+"comune": "Martis"
+}
+],
+"S2|Viale Trieste|5|Sassari": [
+{
+"lat": 40.7302626,
+"lon": 8.5652841,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Cappuccini",
+"city": "Tàttari/Sassari"
+}
+}
+],
+"Via Palmaera 12, Sassari": [
+{
+"lat": 40.731802,
+"lon": 8.5624047,
+"tipo": "house",
+"nome": "12",
+"classe": "place",
+"comune": "Tàttari/Sassari"
+}
+],
+"Via Palmaera, Sassari": [
+{
+"lat": 40.7313675,
+"lon": 8.5621321,
+"tipo": "residential",
+"nome": "Via Palmaera",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7313564,
+"lon": 8.5610898,
+"tipo": "residential",
+"nome": "Via Palmaera",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"S2|Via Palmaera|12|Sassari": [
+{
+"lat": 40.731802,
+"lon": 8.5624047,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Cappuccini",
+"city": "Tàttari/Sassari"
+}
+}
+],
+"Viale I Maggio, Alghero": [
+{
+"lat": 40.5832089,
+"lon": 8.3110591,
+"tipo": "tertiary",
+"nome": "Viale Primo Maggio",
+"classe": "highway",
+"comune": "l'Alguer/Alghero"
+},
+{
+"lat": 40.5850311,
+"lon": 8.3096884,
+"tipo": "tertiary",
+"nome": "Viale Primo Maggio",
+"classe": "highway",
+"comune": "l'Alguer/Alghero"
+}
+],
+"S2|Viale I Maggio||Alghero": [
+{
+"lat": 40.5832089,
+"lon": 8.3110591,
+"classe": "highway",
+"nome": "Viale Primo Maggio",
+"comuni": {
+"suburb": "Maria Pia",
+"town": "l'Alguer/Alghero"
+}
+}
+],
+"Corso Vittorio Emanuele II 35, Sassari": [
+{
+"lat": 40.7280072,
+"lon": 8.5598077,
+"tipo": "house",
+"nome": "35",
+"classe": "place",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7982003,
+"lon": 8.5780266,
+"tipo": "house",
+"nome": "35",
+"classe": "place",
+"comune": "Sòssu/Sorso"
+},
+{
+"lat": 40.8374968,
+"lon": 8.4013145,
+"tipo": "house",
+"nome": "35",
+"classe": "place",
+"comune": "Posthudorra/Porto Torres"
+}
+],
+"Corso Vittorio Emanuele II, Sassari": [
+{
+"lat": 40.7288761,
+"lon": 8.5580805,
+"tipo": "unclassified",
+"nome": "Corso Vittorio Emanuele Secondo",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7278188,
+"lon": 8.5600967,
+"tipo": "residential",
+"nome": "Corso Vittorio Emanuele Secondo",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.727495,
+"lon": 8.5606942,
+"tipo": "residential",
+"nome": "Corso Vittorio Emanuele Secondo",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"S2|Corso Vittorio Emanuele II|35|Sassari": [
+{
+"lat": 40.7280072,
+"lon": 8.5598077,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Sacro Cuore",
+"city": "Tàttari/Sassari"
+}
+},
+{
+"lat": 40.7982003,
+"lon": 8.5780266,
+"classe": "place",
+"nome": "",
+"comuni": {
+"town": "Sòssu/Sorso",
+"city": "Sòssu/Sorso"
+}
+},
+{
+"lat": 40.8374968,
+"lon": 8.4013145,
+"classe": "place",
+"nome": "",
+"comuni": {
+"town": "Posthudorra/Porto Torres"
+}
+}
+],
+"Corso Francesco Cossiga 5, Sassari": [
+{
+"lat": 40.7219182,
+"lon": 8.5632117,
+"tipo": "secondary",
+"nome": "Corso Francesco Cossiga",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7209713,
+"lon": 8.5644905,
+"tipo": "secondary",
+"nome": "Corso Francesco Cossiga",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"Corso Francesco Cossiga, Sassari": [
+{
+"lat": 40.7219182,
+"lon": 8.5632117,
+"tipo": "secondary",
+"nome": "Corso Francesco Cossiga",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7209713,
+"lon": 8.5644905,
+"tipo": "secondary",
+"nome": "Corso Francesco Cossiga",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"S2|Corso Francesco Cossiga|5|Sassari": [
+{
+"lat": 40.7219182,
+"lon": 8.5632117,
+"classe": "highway",
+"nome": "Corso Francesco Cossiga",
+"comuni": {
+"suburb": "Cappuccini",
+"city": "Tàttari/Sassari"
+}
+},
+{
+"lat": 40.7209713,
+"lon": 8.5644905,
+"classe": "highway",
+"nome": "Corso Francesco Cossiga",
+"comuni": {
+"suburb": "Rizzeddu",
+"city": "Tàttari/Sassari"
+}
+}
+],
+"Piazza del Teatro 6, Alghero": [
+{
+"lat": 40.5582345,
+"lon": 8.3130582,
+"tipo": "house",
+"nome": "6",
+"classe": "place",
+"comune": "l'Alguer/Alghero"
+}
+],
+"Piazza del Teatro, Alghero": [
+{
+"lat": 40.5581212,
+"lon": 8.313109,
+"tipo": "pedestrian",
+"nome": "Piazza Teatro",
+"classe": "highway",
+"comune": "l'Alguer/Alghero"
+}
+],
+"S2|Piazza del Teatro|6|Alghero": [
+{
+"lat": 40.5582345,
+"lon": 8.3130582,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Centro storico",
+"town": "l'Alguer/Alghero"
+}
+}
+],
+"Via Brindisi 126, San Vito dei Normanni": [
+{
+"lat": 40.6579606,
+"lon": 17.7127951,
+"tipo": "secondary",
+"nome": "Via Brindisi",
+"classe": "highway",
+"comune": "San Vito dei Normanni"
+},
+{
+"lat": 40.6577336,
+"lon": 17.7165078,
+"tipo": "secondary",
+"nome": "Via Brindisi",
+"classe": "highway",
+"comune": "San Vito dei Normanni"
+}
+],
+"Via Giovanni Tarantini 35, Brindisi": [
+{
+"lat": 40.6398133,
+"lon": 17.943744,
+"tipo": "house",
+"nome": "35",
+"classe": "place",
+"comune": "Brindisi"
+}
+],
+"Via Santa Chiara 2, Brindisi": [
+{
+"lat": 40.640752,
+"lon": 17.94508,
+"tipo": "house",
+"nome": "2",
+"classe": "place",
+"comune": "Brindisi"
+}
+],
+"Palazzo Graziani-Baglioni, Torgiano": [],
+"P|Palazzo Graziani-Baglioni, Torgiano": [],
+"W|Palazzo Graziani-Baglioni|Torgiano": []
 }
