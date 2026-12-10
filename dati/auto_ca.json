@@ -1,5 +1,21 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-28 The Show Must Go On – Teatro Massimo (Songkick – concerti)",
+  "2027-01-23 Mario Biondi – Teatro Massimo (Songkick – concerti)",
+  "2027-04-01 P.F.M. – Auditorium Del Conservatorio (Songkick – concerti)",
+  "2027-04-10 Tre Allegri Ragazzi Morti – CuevaRock Live (Songkick – concerti)",
+  "2027-11-19 Eduardo De Crescenzo – Teatro Massimo (Songkick – concerti)",
+  "2026-12-10 Il re delle zucche scopre il Natale – Centro Commerciale La Plaia (AllEvents – serate)",
+  "2026-12-10 The Original USA Gospel Singers & Band (Bruneck/Brunico) – NOBIS Bruneck.Brunico (AllEvents – serate)",
+  "2026-12-12 Tour Cagliari Sotterranea – Croce Rossa Italiana (AllEvents – serate)",
+  "2026-12-12 Magnifico pres. Giuliano Lomonte – INOUT Musiclub (AllEvents – serate)",
+  "2026-12-12 Teddy Daniels \"Everything Fades Away\" album release party + Atomikah live – FABRIK (AllEvents – serate)",
+  "2026-12-13 Cagliari Misteriosa – Stampace (AllEvents – serate)",
+  "2026-12-14 Alessia Gazzola a Cagliari presenta Miss Bee e L'inganno in Prima Classe – Sa Manifattura (AllEvents – serate)",
+  "2026-12-19 Libri, biscotti e cioccolata calda – Cat Cafè di Chry (AllEvents – serate)",
+  "2026-12-19 Il Fumematografo – Fondazione \"Giuseppe Siotto\" (AllEvents – serate)",
+  "2026-12-27 Istentales Live Bflat – BFLAT (AllEvents – serate)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -24,7 +40,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -53,7 +69,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -89,17 +105,29 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 7
+   },
+   "Songkick – concerti": {
+    "sul_sito": 9,
+    "in_guida": 0,
+    "aggiunti": 5,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "AllEvents – serate": {
+    "sul_sito": 10,
+    "in_guida": 0,
+    "aggiunti": 10,
+    "esito": "ok",
+    "secondi": 41
    }
   }
  },
  "errori": [
   "arte.it: 2 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 2})",
-  "https://www.visitromagna.it/eventi/29859/milano-marittima-internaional-jazz-festival: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "https://www.visitromagna.it/eventi/59190/milano-marittima-tattoo-convention: <urlopen error timed out>",
-  "https://www.visitromagna.it/eventi/59199/milano-marittima-cervia-pro-am-the-event: <urlopen error timed out>"
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
- "link_ticketone": 0,
- "data": "2026-12-10T07:06",
- "eventi_totali": 23,
+ "link_ticketone": 2,
+ "data": "2026-12-10T07:13",
+ "eventi_totali": 38,
  "mostre_totali": 3
 }

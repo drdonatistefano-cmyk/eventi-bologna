@@ -1,5 +1,22 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-01-04 Damante – LAB Après-ski (Songkick – concerti)",
+  "2027-01-08 Ensemble Symphony Orchestra – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-01-30 Bryan Adams – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-02-05 Abba – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-02-06 Rareș – SanbàPolis (Songkick – concerti)",
+  "2027-02-06 Tango Buenos Aires – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-02-26 Amedeo Minghi – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-03-12 Nathan East – Teatro Cuminetti (Songkick – concerti)",
+  "2027-03-20 The Watch – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-05-26 Fiorella Mannoia – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2027-12-07 Ensemble Symphony Orchestra – Teatro Auditorium Santa Chiara (Songkick – concerti)",
+  "2026-12-10 Games & Goblins – Magman (AllEvents – serate)",
+  "2026-12-11 Presentazione libro Antidoto di Lilia Ianeva Satta con performance musicali – Fondazione Cassa di Risparmio di Trento e Rovereto (AllEvents – serate)",
+  "2026-12-12 CoderDojo speciale natalizio – Biblioteca Comunale di Trento (AllEvents – serate)",
+  "2026-12-16 FIS Snowboard Weltcup 2026 – Pra di Tori 2052m (AllEvents – serate)",
+  "2027-04-19 Di sana e robusta Costituzione – Auditorium Santa Chiara (AllEvents – serate)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -24,7 +41,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -60,7 +77,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 6
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 2,
@@ -74,7 +91,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 9
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
@@ -89,16 +106,28 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Songkick – concerti": {
+    "sul_sito": 16,
+    "in_guida": 0,
+    "aggiunti": 11,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "AllEvents – serate": {
+    "sul_sito": 6,
+    "in_guida": 0,
+    "aggiunti": 5,
+    "esito": "ok",
+    "secondi": 38
    }
   }
  },
  "errori": [
-  "https://www.visitromagna.it/eventi/29859/milano-marittima-internaional-jazz-festival: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "https://www.visitromagna.it/eventi/59190/milano-marittima-tattoo-convention: <urlopen error timed out>",
-  "https://www.visitromagna.it/eventi/59199/milano-marittima-cervia-pro-am-the-event: <urlopen error timed out>"
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
- "link_ticketone": 0,
- "data": "2026-12-10T07:06",
- "eventi_totali": 27,
+ "link_ticketone": 9,
+ "data": "2026-12-10T07:13",
+ "eventi_totali": 43,
  "mostre_totali": 6
 }

@@ -1,5 +1,14 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-10 Agri – Centro Affari Arezzo (AllEvents – serate)",
+  "2026-12-11 Magnificat – Chiesa di Santa Maria della Pieve (AllEvents – serate)",
+  "2026-12-12 Natale nel Castello – Montemaggiore al Metauro (AllEvents – serate)",
+  "2026-12-20 Festa del Solstizio D'inverno – Teatro Nunc (AllEvents – serate)",
+  "2026-12-31 Noleggio sala per Capodanno – Podere Degli Olmi (AllEvents – serate)",
+  "2026-12-31 CAPODANNO 2027 Cenone, Show Comico & Live Dance Music – Primo Piano (AllEvents – serate)",
+  "2026-12-31 New Year's Eve 2027 in Hard Rock! – HARD ROCK CAFE FLORENCE (AllEvents – serate)",
+  "2027-02-20 Arezzo – Teatro Tenda Arezzo (AllEvents – serate)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -39,7 +48,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -67,7 +76,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 9
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -81,22 +90,36 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
+   },
+   "Songkick – concerti": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "AllEvents – serate": {
+    "sul_sito": 8,
+    "in_guida": 0,
+    "aggiunti": 8,
+    "esito": "ok",
+    "secondi": 38
    }
   }
  },
  "errori": [
-  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
  "link_ticketone": 0,
- "data": "2026-12-10T07:02",
- "eventi_totali": 8,
+ "data": "2026-12-10T07:13",
+ "eventi_totali": 16,
  "mostre_totali": 5
 }

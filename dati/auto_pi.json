@@ -1,6 +1,8 @@
 {
  "aggiunti": [
-  "2027-03-05 Lello Analfino – Lumiere Pisa (DICE)"
+  "2026-12-11 Pisa Rock Festival 2026 – Polo Didattico Porta Nuova (Songkick – concerti)",
+  "2026-12-13 Chuck Ragan – Teatro Lumiere (Songkick – concerti)",
+  "2027-04-02 Lovesick – Teatro Lumiere (Songkick – concerti)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -8,7 +10,7 @@
    "locali": 2,
    "pagine lette": 2,
    "eventi letti": 1,
-   "aggiunti": 1
+   "aggiunti": 0
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
@@ -41,7 +43,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -83,22 +85,36 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Xceed – serate e club": {
     "sul_sito": 14,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 26
+   },
+   "Songkick – concerti": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "AllEvents – serate": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
    }
   }
  },
  "errori": [
-  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
- "link_ticketone": 0,
- "data": "2026-12-10T07:02",
- "eventi_totali": 19,
+ "link_ticketone": 2,
+ "data": "2026-12-10T07:13",
+ "eventi_totali": 22,
  "mostre_totali": 3
 }
