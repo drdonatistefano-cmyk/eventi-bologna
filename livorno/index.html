@@ -1031,7 +1031,7 @@ function orariSala(s,d){return (s.giorni&&s.giorni[d])||(d===oggi?s.orariOggi:[]
 function oraAdesso(){var n=new Date();return String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")}
 function prossimaOra(s,d){var o=orariSala(s,d);if(d!==oggi)return o[0]||"";var a=oraAdesso();for(var i=0;i<o.length;i++)if(o[i]>=a)return o[i];return ""}
 function perFilm(l){var gr={},ord=[];
-l.forEach(function(x){if(x.sez!=="c"){ord.push({x:x});return}var k=pianoT(x.titolo).replace(/[^a-z0-9]+/g," ").trim()+"|"+giornoDi(x);
+l.forEach(function(x){if(x.sez!=="c"){ord.push({x:x});return}var k=pianoT(x.titolo).replace(/[^a-z0-9]+/g," ").trim()+"|"+giornoDi(x)+"|"+pianoT(x.citta||"");   // 10/12/2026 22:12 (Stefano: «fai più schede per ogni comune»): un film, una scheda per comune
 if(!gr[k]){gr[k]={k:k,l:[]};ord.push(gr[k])}gr[k].l.push(x)});
 return ord.map(function(o){if(o.x)return o.x;
 var vl={};o.l=o.l.filter(function(y){var k=y.luogo+"|"+y.citta,d=giornoDi(y),n=orariSala(y,d).length;if(vl[k]&&orariSala(vl[k],d).length>=n)return false;vl[k]=y;return true});
