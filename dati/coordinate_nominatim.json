@@ -17961,7 +17961,12 @@
 "Innuendo, Verona": "2026-12-10",
 "P|Innuendo, Verona": "2026-12-10",
 "GLOBO, Firenze": "2026-12-10",
-"Libreria e Teatro Niccolini, Firenze": "2026-12-10"
+"Libreria e Teatro Niccolini, Firenze": "2026-12-10",
+"Foglium, Bolzano": "2026-12-10",
+"Paggeria Arte Sassuolo, Sassuolo": "2026-12-10",
+"Madonna del Voltone Sassuolo, Sassuolo": "2026-12-10",
+"SOMS La Fratellanza Genova, Genova": "2026-12-10",
+"Cinema Teatro Dei Fluttuanti, Argenta": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -55641,6 +55646,144 @@
 "classe": "shop",
 "comune": "Firenze",
 "fonte": "photon"
+}
+],
+"Foglium, Bolzano": [],
+"P|Foglium, Bolzano": [
+{
+"lat": 46.3457033,
+"lon": 11.3545351,
+"tipo": "stream",
+"nome": "Bletterbach - Rio delle Foglie",
+"classe": "waterway",
+"comune": "Aldein - Aldino",
+"fonte": "photon"
+}
+],
+"W|Foglium|Bolzano": [],
+"Paggeria Arte Sassuolo, Sassuolo": [],
+"P|Paggeria Arte Sassuolo, Sassuolo": [
+{
+"lat": 44.5421703,
+"lon": 10.7810142,
+"tipo": "restaurant",
+"nome": "La Paggeria",
+"classe": "amenity",
+"comune": "Sassuolo",
+"fonte": "photon"
+},
+{
+"lat": 41.6161086,
+"lon": 12.5263916,
+"tipo": "residential",
+"nome": "Via Sassuolo",
+"classe": "highway",
+"comune": "Ardea",
+"fonte": "photon"
+},
+{
+"lat": 44.5422206,
+"lon": 10.7952529,
+"tipo": "yes",
+"nome": "Ufficio Aree Pubbliche",
+"classe": "office",
+"comune": "Sassuolo",
+"fonte": "photon"
+}
+],
+"W|Paggeria Arte Sassuolo|Sassuolo": [],
+"Madonna del Voltone Sassuolo, Sassuolo": [],
+"P|Madonna del Voltone Sassuolo, Sassuolo": [
+{
+"lat": 44.568302,
+"lon": 10.7972276,
+"tipo": "industrial",
+"nome": "Z.I. Ponte Fossa Sassuolo Nord",
+"classe": "landuse",
+"comune": "Sassuolo",
+"fonte": "photon"
+},
+{
+"lat": 44.5648364,
+"lon": 10.8064579,
+"tipo": "industrial",
+"nome": "Pneucentro Sassuolo",
+"classe": "building",
+"comune": "Sassuolo",
+"fonte": "photon"
+},
+{
+"lat": 44.5613693,
+"lon": 10.7970923,
+"tipo": "administrative",
+"nome": "Madonna di Sotto-Quattro Ponti",
+"classe": "boundary",
+"comune": "Sassuolo",
+"fonte": "photon"
+}
+],
+"W|Madonna del Voltone Sassuolo|Sassuolo": [],
+"SOMS La Fratellanza Genova, Genova": [],
+"P|SOMS La Fratellanza Genova, Genova": [
+{
+"lat": 44.4200984,
+"lon": 8.9204702,
+"tipo": "social",
+"nome": "Fratellanza Artigiana Genovese",
+"classe": "club",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 44.4934609,
+"lon": 8.902897,
+"tipo": "community_centre",
+"nome": "La Fratellanza",
+"classe": "amenity",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 44.4929923,
+"lon": 8.9033184,
+"tipo": "sports_centre",
+"nome": "Centro sportivo La Fratellanza",
+"classe": "leisure",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|SOMS La Fratellanza Genova|Genova": [],
+"Ostello Bello, Genova": [
+{
+"lat": 44.4162376,
+"lon": 8.9235314,
+"tipo": "hostel",
+"nome": "Ostello Bello",
+"classe": "tourism",
+"comune": "Genova"
+}
+],
+"Cinema Teatro Dei Fluttuanti, Argenta": [],
+"P|Cinema Teatro Dei Fluttuanti, Argenta": [
+{
+"lat": 44.6160446,
+"lon": 11.8352038,
+"tipo": "theatre",
+"nome": "Teatro dei Fluttuanti",
+"classe": "amenity",
+"comune": "Argenta",
+"fonte": "photon"
+}
+],
+"Frankie Pub Livorno, Livorno": [
+{
+"lat": 43.5526829,
+"lon": 10.3152267,
+"tipo": "pub",
+"nome": "Frankie Pub",
+"classe": "amenity",
+"comune": "Livorno"
 }
 ]
 }
