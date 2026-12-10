@@ -1,7 +1,15 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-03-05 Lello Analfino – Lumiere Pisa (DICE)"
+ ],
  "link_biglietti": 0,
  "fonti": {
+  "DICE locali": {
+   "locali": 2,
+   "pagine lette": 2,
+   "eventi letti": 1,
+   "aggiunti": 1
+  },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 2,
@@ -18,7 +26,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -82,13 +90,15 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 28
+    "secondi": 27
    }
   }
  },
- "errori": [],
- "link_ticketone": 5,
- "data": "2026-12-09T23:35",
- "eventi_totali": 18,
- "mostre_totali": 2
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ],
+ "link_ticketone": 0,
+ "data": "2026-12-10T07:02",
+ "eventi_totali": 19,
+ "mostre_totali": 3
 }

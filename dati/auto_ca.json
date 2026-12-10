@@ -2,6 +2,12 @@
  "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
+  "DICE locali": {
+   "locali": 1,
+   "pagine lette": 1,
+   "eventi letti": 0,
+   "aggiunti": 0
+  },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 2,
@@ -26,14 +32,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -47,7 +53,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -82,16 +88,18 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    }
   }
  },
  "errori": [
   "arte.it: 2 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 2})",
-  "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
+  "https://www.visitromagna.it/eventi/29859/milano-marittima-internaional-jazz-festival: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "https://www.visitromagna.it/eventi/59190/milano-marittima-tattoo-convention: <urlopen error timed out>",
+  "https://www.visitromagna.it/eventi/59199/milano-marittima-cervia-pro-am-the-event: <urlopen error timed out>"
  ],
- "link_ticketone": 9,
- "data": "2026-12-09T21:25",
+ "link_ticketone": 0,
+ "data": "2026-12-10T07:06",
  "eventi_totali": 23,
- "mostre_totali": 0
+ "mostre_totali": 3
 }

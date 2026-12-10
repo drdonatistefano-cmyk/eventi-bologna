@@ -1,7 +1,21 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-03-10 Francesco Fanucchi: Tutto Sbagliato (Padova) – Hall (DICE)",
+  "2027-02-12 Stefano Rapone: Comico Dai Ruoli Mai Principali (Padova) – Hall (DICE)",
+  "2027-02-11 Stefano Rapone: Comico Dai Ruoli Mai Principali (Padova) – Hall (DICE)",
+  "2027-02-06 COSMO – Hall (DICE)",
+  "2027-02-05 COSMO – Hall (DICE)",
+  "2027-01-27 Steve Mozz - Padova – Hall (DICE)",
+  "2026-12-11 Mai Dire Goku: L'ora della merenda – Hall (DICE)"
+ ],
  "link_biglietti": 0,
  "fonti": {
+  "DICE locali": {
+   "locali": 1,
+   "pagine lette": 1,
+   "eventi letti": 7,
+   "aggiunti": 7
+  },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 3,
@@ -18,7 +32,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -26,7 +40,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 17,
@@ -75,20 +89,22 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ],
  "link_ticketone": 0,
- "data": "2026-12-09T21:26",
- "eventi_totali": 37,
+ "data": "2026-12-10T07:02",
+ "eventi_totali": 44,
  "mostre_totali": 3
 }
