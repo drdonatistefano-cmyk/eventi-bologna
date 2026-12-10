@@ -40,6 +40,8 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "br": {"nome": "Brindisi", "eventi": "brindisi/eventi.js", "eventim": None, "cerca": ["Brindisi", "Ostuni", "Ceglie Messapica", "Oria", "Fasano", "Latiano"], "provincia": "BR", "songkick": None},
+    "ss": {"nome": "Sassari", "eventi": "sassari/eventi.js", "eventim": None, "cerca": ["Sassari", "Muros", "Alghero", "Borutta", "Nughedu San Nicolò", "Ossi"], "provincia": "SS", "songkick": None},
     "ar": {"nome": "Arezzo", "eventi": "arezzo/eventi.js", "eventim": None, "cerca": ["Arezzo", "Sansepolcro", "Castiglion Fiorentino", "Cortona", "Pratovecchio Stia", "Poppi"], "provincia": "AR", "songkick": None},
     "si": {"nome": "Siena", "eventi": "siena/eventi.js", "eventim": None, "cerca": ["Siena", "Poggibonsi", "Chianciano Terme", "Colle di Val d'Elsa", "Montalcino", "San Gimignano"], "provincia": "SI", "songkick": None},
     "li": {"nome": "Livorno", "eventi": "livorno/eventi.js", "eventim": None, "cerca": ["Livorno", "Collesalvetti", "Portoferraio", "Cecina", "Rosignano Marittimo", "Castagneto Carducci"], "provincia": "LI", "songkick": None},

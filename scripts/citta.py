@@ -191,6 +191,18 @@ CITTA = {
         "meta": "Arezzo e provincia",
         "url": "https://achevents.com/arezzo/",
     },
+    "sassari": {
+        "nome": "Sassari",
+        "area": "a Sassari e in tutta la provincia",
+        "meta": "Sassari e provincia",
+        "url": "https://achevents.com/sassari/",
+    },
+    "brindisi": {
+        "nome": "Brindisi",
+        "area": "a Brindisi e in tutta la provincia",
+        "meta": "Brindisi e provincia",
+        "url": "https://achevents.com/brindisi/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

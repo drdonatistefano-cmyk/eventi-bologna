@@ -564,6 +564,42 @@ CITTA = {
         },
         "alias": {"arezzo (ar)": "Arezzo"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-10: perimetro dal censimento (OpenStreetMap)
+    "ss": {
+        "cartella": "sassari", "nome": "Sassari", "minimo": 5,
+        "dice": "", "arte": "sassari", "tm": "Sassari", "movieplayer": "sassari", "mymovies": "sassari",
+        "zone": {
+            "Sassari": ["Sassari"],
+            "Provincia": ["Aggius", "Aglientu", "Alà dei Sardi", "Alghero", "Anela", "Ardara", "Arzachena", "Badesi",
+                          "Banari", "Benetutti", "Berchidda", "Bessude", "Bonnanaro", "Bono", "Bonorva",
+                          "Bortigiadas", "Borutta", "Bottidda", "Buddusò", "Budoni", "Bultei", "Bulzi", "Burgos",
+                          "Calangianus", "Cargeghe", "Castelsardo", "Cheremule", "Chiaramonti", "Codrongianos",
+                          "Cossoine", "Erula", "Esporlatu", "Florinas", "Giave", "Golfo Aranci", "Illorai",
+                          "Ittireddu", "Ittiri", "La Maddalena", "Laerru", "Loiri Porto San Paolo", "Luogosanto",
+                          "Luras", "Mara", "Martis", "Monteleone Rocca Doria", "Monti", "Mores", "Muros",
+                          "Nughedu San Nicolò", "Nule", "Nulvi", "Olbia", "Olmedo", "Oschiri", "Osilo", "Ossi",
+                          "Ozieri", "Padria", "Padru", "Palau", "Pattada", "Perfugas", "Ploaghe", "Porto Torres",
+                          "Pozzomaggiore", "Putifigari", "Romana", "San Teodoro", "Sant'Antonio di Gallura",
+                          "Santa Maria Coghinas", "Santa Teresa Gallura", "Sedini", "Semestene", "Sennori", "Siligo",
+                          "Sorso", "Stintino", "Telti", "Tempio Pausania", "Tergu", "Thiesi", "Tissi", "Torralba",
+                          "Trinità d'Agultu e Vignola", "Tula", "Uri", "Usini", "Valledoria", "Viddalba",
+                          "Villanova Monteleone"],
+        },
+        "alias": {"sassari (ss)": "Sassari"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-10: perimetro dal censimento (OpenStreetMap)
+    "br": {
+        "cartella": "brindisi", "nome": "Brindisi", "minimo": 5,
+        "dice": "", "arte": "brindisi", "tm": "Brindisi", "movieplayer": "brindisi", "mymovies": "brindisi",
+        "zone": {
+            "Brindisi": ["Brindisi"],
+            "Provincia": ["Carovigno", "Ceglie Messapica", "Cellino San Marco", "Cisternino", "Erchie", "Fasano",
+                          "Francavilla Fontana", "Latiano", "Mesagne", "Oria", "Ostuni", "San Donaci",
+                          "San Michele Salentino", "San Pancrazio Salentino", "San Pietro Vernotico",
+                          "San Vito dei Normanni", "Torchiarolo", "Torre Santa Susanna", "Villa Castelli"],
+        },
+        "alias": {"brindisi (br)": "Brindisi"},
+    },
 }
 
 
