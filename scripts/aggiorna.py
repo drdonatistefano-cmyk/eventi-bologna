@@ -44,6 +44,10 @@ import citta_cfg as _CC
 if _CK in _CC.CITTA:   # Ravenna e Ferrara dal 15/11/2026, ogni città nuova dal 28/11/2026: perimetro in scripts/citta_cfg.py
     ZONE = _CC.CITTA[_CK]["zone"]; MINIMO = _CC.CITTA[_CK]["minimo"]
 COMUNE = {c: z for z, cs in ZONE.items() for c in cs}
+try:   # 10/12/2026: comune giusto dei luoghi che le agende non dicono, e luoghi di un'altra provincia
+    _CDL = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comune_dei_luoghi.json"), encoding="utf-8")).get(_CK, {})
+except (OSError, ValueError):
+    _CDL = {}
 ALIAS = {"porretta terme": "Alto Reno Terme", "casalecchio": "Casalecchio di Reno", "san lazzaro": "San Lazzaro di Savena",
          "zola": "Zola Predosa", "persiceto": "San Giovanni in Persiceto", "castel san pietro": "Castel San Pietro Terme",
          "bazzano": "Valsamoggia", "crespellano": "Valsamoggia", "funo": "Argelato", "san marino di bentivoglio": "Bentivoglio"}
@@ -196,6 +200,10 @@ def main():
         if not re.match(r"^\d{1,2}[:.]\d{2}", e.get("ora") or ""): e["ora"] = "n.d."
         c = e.get("citta") or "Bologna"
         c = ALIAS.get(c.lower(), c)
+        # 10/12/2026: luoghi col comune giusto o fuori provincia (dati/comune_dei_luoghi.json)
+        _lu = (e.get("luogo") or "").strip()
+        if _lu in _CDL.get("fuori", ()): avvisi.append(f"{rif}: luogo fuori provincia ({_lu}), tolto"); continue
+        c = _CDL.get("comune", {}).get(_lu, c)
         if c not in COMUNE:
             m = [x for x in COMUNE if norm(x) == norm(c)]
             if m: c = m[0]
