@@ -191,6 +191,42 @@ CITTA = {
         "meta": "Arezzo e provincia",
         "url": "https://achevents.com/arezzo/",
     },
+    "sassari": {
+        "nome": "Sassari",
+        "area": "a Sassari e in tutta la provincia",
+        "meta": "Sassari e provincia",
+        "url": "https://achevents.com/sassari/",
+    },
+    "brindisi": {
+        "nome": "Brindisi",
+        "area": "a Brindisi e in tutta la provincia",
+        "meta": "Brindisi e provincia",
+        "url": "https://achevents.com/brindisi/",
+    },
+    "perugia": {
+        "nome": "Perugia",
+        "area": "a Perugia e in tutta la provincia",
+        "meta": "Perugia e provincia",
+        "url": "https://achevents.com/perugia/",
+    },
+    "como": {
+        "nome": "Como",
+        "area": "a Como e in tutta la provincia",
+        "meta": "Como e provincia",
+        "url": "https://achevents.com/como/",
+    },
+    "imperia": {
+        "nome": "Imperia",
+        "area": "a Imperia e in tutta la provincia",
+        "meta": "Imperia e provincia",
+        "url": "https://achevents.com/imperia/",
+    },
+    "matera": {
+        "nome": "Matera",
+        "area": "a Matera e in tutta la provincia",
+        "meta": "Matera e provincia",
+        "url": "https://achevents.com/matera/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

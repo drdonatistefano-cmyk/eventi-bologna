@@ -490,6 +490,108 @@ Fonti: osm 328, wikidata 1008, mymovies 41 · comuni 55 · luoghi 356, già nell
 - 🟠 **Museo Cesare Mattei – Sezione Elettromeopatia** (Castel di Casio) — osm, wikidata · https://www.gruppostudicesaremattei.com/museo-cesare-mattei/
 - … e altri 59 (nel file bo.json)
 
+## Brindisi (br) — 2026-12-10
+
+Fonti: comune esatto 53, osm 79, istat 20, wikidata 135, mymovies 6 · comuni 20 · luoghi 85, già nella guida 0
+Comuni ISTAT 20 — combaciano con OpenStreetMap
+
+### Cinema: 11 da guardare
+- 🔴 **Multisala Andromeda** (Brindisi) — mymovies, osm · film oggi 20 · https://www.mymovies.it/cinema/brindisi/20725/
+- 🔴 **Nuovo Cinema Paradiso** (Erchie) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/brindisi/erchie/21570/
+- 🔴 **Cinema Teatro Italia Srl** (Francavilla Fontana) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/brindisi/francavillafontana/6019/
+- 🔴 **Cinema Teatro Roma** (Ostuni) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/brindisi/ostuni/5378/
+- 🔴 **Massimo** (San Pietro Vernotico) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/brindisi/sanpietrovernotico/6482/
+- 🟠 **Teatro Comunale** (Mesagne) — wikidata · https://teatrocomunalemesagne.blogspot.com
+- ⚪ **Arena Eden** (Brindisi) — osm
+- ⚪ **Cinema Fioriti** (Fasano) — osm
+- ⚪ **Cine-teatro Olmi** (Latiano) — osm
+- ⚪ **Slow Cinema** (Ostuni) — osm
+- ⚪ **anfiteatro** (Ostuni) — osm
+
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **0831** (Brindisi) — osm · https://www.0831space.com/
+- 🟠 **Nuovo teatro Giuseppe Verdi** (Brindisi) — osm, wikidata · https://www.nuovoteatroverdi.com/
+- 🟠 **Teatro Kopò** (Brindisi) — osm · https://www.brindisi.teatrokopo.it/
+- 🟠 **Teatro Comunale** (Ceglie Messapica) — osm, wikidata
+- 🟠 **Teatro Paolo Grassi** (Cisternino) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/brindisi/cisternino/21358/
+- 🟠 **Pinacoteca comunale** (Mesagne) — osm, wikidata · https://teatrocomunalemesagne.blogspot.com
+- ⚪ **Cinema Teatro Impero** (Brindisi) — osm
+- ⚪ **MAC 900** (Ceglie Messapica) — osm
+- ⚪ **Palazzo del Seggio - Centro Studi (sec. XVII-XVIII)** (Fasano) — osm
+- ⚪ **Teatro Sociale** (Fasano) — wikidata
+- ⚪ **Centro Culturale la Luna nel Pozzo** (Ostuni) — osm
+- ⚪ **Parco Archeologico e Naturalistico di Santa Maria di Agnano** (Ostuni) — osm
+- ⚪ **Forum Eventi** (San Pancrazio Salentino) — osm
+- ⚪ **Circolo mandolinistico** (San Vito dei Normanni) — osm
+- ⚪ **Teatro all'aperto** (Villa Castelli) — osm
+
+### Locali con musica: 7 da guardare
+- 🟠 **Fico ricco Cuban cult club** (San Pietro Vernotico) — osm · http://www.ficoricco.it/site/
+- ⚪ **A.S.D. Dancing star** (Brindisi) — osm
+- ⚪ **Dopolavoro** (Brindisi) — osm
+- ⚪ **MASHAD disco beach** (Carovigno) — osm
+- ⚪ **AZUL - The Club** (Cellino San Marco) — osm
+- ⚪ **Happyland** (San Michele Salentino) — osm
+- ⚪ **LatinGold Disco Club** (San Vito dei Normanni) — osm
+
+### Spazi per eventi: 8 da guardare
+- 🟠 **Borgo Ducale** (Brindisi) — osm · https://www.borgoducale.it/
+- 🟠 **Relais La Fontanina** (Ceglie Messapica) — osm · https://www.lafontanina.it/
+- 🟠 **Masseria Palombara** (Oria) — osm · https://www.masseriapalombara.com/
+- ⚪ **Agorà** (Brindisi) — osm
+- ⚪ **Spazio Libero** (Ceglie Messapica) — osm
+- ⚪ **Tenuta Cantagallo** (Francavilla Fontana) — osm
+- ⚪ **Masseria Le Torri** (Torre Santa Susanna) — osm
+- ⚪ **Villa Pinciana** (Torre Santa Susanna) — osm
+
+### Musei e gallerie (mostre): 29 da guardare
+- 🟠 **Museo Archeologico Provinciale F. Ribezzo** (Brindisi) — osm · https://cartapulia.it/dettaglio?id=129434
+- 🟠 **Museo archeologico comunale Salvatore Faldetta di Brindisi** (Brindisi) — osm, wikidata · http://www.comune.brindisi.it/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/21
+- 🟠 **Museo etnico della civiltà salentina** (Brindisi) — wikidata · https://culturalimentare.beniculturali.it/sources/museo-etnico-della-civilta-salentina-agrilandia-museum
+- 🟠 **Pinacoteca Comunale “Armando Scivales”** (Brindisi) — osm, wikidata · http://www.museotarantini.it
+- 🟠 **Pinacoteca comunale "Emilio Notte" di Ceglie Messapica** (Ceglie Messapica) — osm, wikidata
+- 🟠 **Palazzo Lagravinese** (Cisternino) — osm · https://donazionecarmi.it/?fbclid=IwY2xjawFUCUNleHRuA2FlbQIxMAABHRMbixy9kTXUP5nwVpob_ShdgvMlv7wy1pQAoKN-o1wH05WeZGWL-lIBHA_aem_jJcl9-UE5GhzCVHaTRuOBw
+- 🟠 **Museo Archeologico Nazionale di Egnazia** (Fasano) — osm, wikidata · https://museipuglia.cultura.gov.it/musei/museo-archeologico-nazionale-e-parco-archeologico-di-egnazia/
+- 🟠 **Museo della Casa alla Fasanese** (Fasano) — osm, wikidata
+- 🟠 **Museo del sottosuolo** (Latiano) — wikidata · http://isbios.webjump.com
+- 🟠 **centro di documentazione archeologica di Latiano** (Latiano) — osm, wikidata · http://www.museinrete.it
+- 🟠 **MATER - Museo del territorio "Ugo Granafei"** (Mesagne) — osm, wikidata · http://www.comune.mesagne.br.it
+- 🟠 **Centro di documentazione messapica** (Oria) — wikidata · http://www.archeopuglia.beniculturali.it/index.php?it/123/servizio-catalogo
+- 🟠 **Museo archeologico "Francesco Milizia" di Oria** (Oria) — wikidata · https://www.comune.oria.br.it
+- 🟠 **Museo di civiltà preclassiche della Murgia meridionale e Parco archeologico e naturale di Santa Maria di Agnano di Ostuni** (Ostuni) — osm, wikidata · https://www.ostunimuseo.it/museo-civico/
+- 🟠 **Pinacoteca Salvatore Cavallo di San Michele Salentino** (San Michele Salentino) — wikidata · http://www.comune.sanmichelesal.br.it
+- 🟠 **Museo Diffuso "Castello d'Alceste"** (San Vito dei Normanni) — osm · https://www.castellodialceste.it/
+- 🟠 **Museo della civiltà rurale di San Vito dei Normanni** (San Vito dei Normanni) — wikidata · http://www.sanvitobr.it
+- 🟠 **Museo civico "Mostra archeologica" di Villa Castelli** (Villa Castelli) — osm, wikidata · https://comune.villacastelli.br.it/vivere-il-comune/luoghi/museo-archeologico/
+- ⚪ **area archeologica "S. Pietro degli Schiavoni"** (Brindisi) — wikidata
+- ⚪ **castello svevo** (Brindisi) — wikidata
+- ⚪ **MAAC Centro Documentazione Archeologica e Museo d'Arte Contemporanea** (Ceglie Messapica) — osm
+- ⚪ **Museo Archeologico Francavilla Fontana** (Francavilla Fontana) — wikidata
+- ⚪ **Museo della Storia della Farmacia** (Latiano) — wikidata
+- ⚪ **Polo Museale Città di Latiano** (Latiano) — wikidata
+- ⚪ **Museo di Arte Sacra Cavaliere-Argentiero** (Mesagne) — wikidata
+- ⚪ **Castello di Oria** (Oria) — wikidata
+- ⚪ **Museo etnografico regionale pugliese 1600/1900 di Oria** (Oria) — wikidata
+- ⚪ **House of Lucie** (Ostuni) — osm
+- ⚪ **RU - Arte Contemporanea** (Ostuni) — osm
+
+### Biblioteche (incontri e presentazioni): 15 da guardare
+- 🟠 **Biblioteca Pubblica Arcivescovile "Annibale De Leo"** (Brindisi) — osm · https://www.bibliotecadeleo.it
+- 🟠 **History Digital Library (Casa del Turista)** (Brindisi) — osm · https://www.hdlibrary.it/
+- 🟠 **Tank coworking space** (Brindisi) — osm · https://www.tankcoworking.it/
+- 🟠 **Biblioteca Michele Ciracì** (Ceglie Messapica) — osm · https://anagrafe.iccu.sbn.it/opencms/opencms/ricerche/dettaglio.html?codice_isil=IT-BR0045
+- ⚪ **Biblioteca Tommaso Fiore** (Cisternino) — osm
+- ⚪ **Biblioteca di Comunità Ignazio Ciaia - I PORTICI** (Fasano) — osm
+- ⚪ **Biblioteca Comunale "Giovanni Calò"** (Francavilla Fontana) — osm
+- ⚪ **Libreria Athena Sas** (Francavilla Fontana) — osm
+- ⚪ **Biblioteca civica "Gilberto De Nitto"** (Latiano) — osm
+- ⚪ **Biblioteca comunale Ugo Granafei** (Mesagne) — osm
+- ⚪ **Biblioteca della Diocesi di Oria** (Oria) — osm
+- ⚪ **Biblioteca Comunale** (Ostuni) — osm
+- ⚪ **Biblioteca Comunale Giovanni XXIII** (San Vito dei Normanni) — osm
+- ⚪ **UNITRE** (San Vito dei Normanni) — osm
+- ⚪ **Biblioteca Comunale** (Torchiarolo) — osm
+
 ## Bolzano (bz) — 2026-12-09
 
 Fonti: comune esatto 176, osm 377, istat 116, wikidata 1022, mymovies 7 · comuni 116 · luoghi 410, già nella guida 0
@@ -857,6 +959,165 @@ Comuni ISTAT 17 · non su OpenStreetMap: Assemini, Cagliari, Capoterra, Decimoma
 - ⚪ **Biblioteca di Quartu sede decentrata di Flumini** (Quartu Sant'Elena) — osm
 - ⚪ **Biblioteca comunale Francesca Sanna Sulis** (Quartucciu) — osm
 - … e altri 1 (nel file ca.json)
+
+## Como (co) — 2026-12-10
+
+Fonti: comune esatto 7, osm 166, istat 147, wikidata 156, mymovies 5 · comuni 147 · luoghi 174, già nella guida 0
+Comuni ISTAT 147 — combaciano con OpenStreetMap
+
+### Cinema: 12 da guardare
+- 🔴 **Cinelandia** (Arosio) — mymovies, osm · film oggi 11 · https://www.cinelandia.it/ · https://www.mymovies.it/cinema/como/arosio/22345/
+- 🔴 **Cinelandia** (Como) — mymovies, osm · film oggi 12 · https://www.mymovies.it/cinema/como/7278/
+- 🔴 **Teatro Nuovo** (Como) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/como/24783/
+- 🔴 **Cinelario** (Menaggio) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/como/menaggio/20740/
+- 🔴 **The Screen Cinemas** (Montano Lucino) — mymovies, osm · film oggi 10 · https://www.thescreen.it · https://www.mymovies.it/cinema/como/montanolucino/7246/
+- 🟠 **Cinema Gloria** (Como) — osm · https://www.spaziogloria.com/
+- ⚪ **Cineteatro "San Francesco"** (Appiano Gentile) — osm
+- ⚪ **Cinema LUX** (Cantù) — osm
+- ⚪ **Astra** (Como) — osm
+- ⚪ **Cinema Italia** (Como) — wikidata
+- ⚪ **Cinema Ambra** (Erba) — osm
+- ⚪ **Cinema Teatro Excelsior** (Erba) — osm
+
+### Teatri e sale da concerto: 32 da guardare
+- 🟠 **Teatro di S. Teodoro (ex)** (Cantù) — wikidata · http://www.teatrosanteodoro.it
+- 🟠 **Teatro Sociale** (Canzo) — osm, wikidata · https://www.comune.canzo.co.it/c013042/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20029
+- 🟠 **Forum Franciscanum** (Caslino d'Erba) — osm · https://www.fondazionegennari.com/home.asp
+- 🟠 **Joshua Blues Club** (Como) — osm · https://www.joshuabc.it/
+- 🟠 **Must - Museo Studio del Tessuto** (Como) — osm, wikidata · https://www.ernestosolari.com/
+- 🟠 **Teatro Sociale** (Como) — osm, wikidata · https://teatrosocialecomo.it/
+- 🟠 **Teatro all'aperto "Licinium"** (Erba) — osm, wikidata
+- ⚪ **Oratorio San Luigi** (Arosio) — osm
+- ⚪ **Teatro Angelicum** (Bregnano) — osm
+- ⚪ **Sala Teatro Don Maurizio Mariani** (Brenna) — osm
+- ⚪ **Cittadella della Cultura** (Cabiate) — osm
+- ⚪ **Sala Karol Wojtyla** (Cabiate) — osm
+- ⚪ **Arena** (Caglio) — osm
+- ⚪ **Auditoriom "Padre Arcangelo Zucchi"** (Cermenate) — osm
+- ⚪ **Teatro della Villa d'Este** (Cernobbio) — wikidata
+- ⚪ **Cineteatro San Giovanni Bosco** (Cirimido) — osm
+- ⚪ **CineTeatro Cristallo** (Como) — osm
+- ⚪ **La Lucernetta** (Como) — osm
+- ⚪ **Teatrino di villa Olmo** (Como) — wikidata
+- ⚪ **Teatro Politeama** (Como) — wikidata
+- ⚪ **Auditorium di Fenegrò** (Fenegrò) — osm
+- ⚪ **Cine-Teatro Il Mulino** (Fino Mornasco) — osm
+- ⚪ **Teatro Comunale** (Griante) — osm
+- ⚪ **Piccolo Auditorium Santa Maria** (Inverigo) — osm
+- ⚪ **Sala Polifunzionale Oratorio Lora** (Lipomo) — osm
+- ⚪ **Cineteatro Pax** (Lurate Caccivio) — osm
+- ⚪ **CineTeatro Grigna** (Magreglio) — osm
+- ⚪ **Teatro San Giuseppe** (Rovello Porro) — osm
+- ⚪ **Piazzetta della Musica** (Sorico) — osm
+- ⚪ **Cineteatro San Luigi** (Valbrona) — osm
+- ⚪ **Casa della comunità parrocchiale Don Antonio Mantica** (Vertemate con Minoprio) — osm
+- ⚪ **Centro Associazione Incontro Aps** (Villa Guardia) — osm
+
+### Locali con musica: 11 da guardare
+- 🟠 **Lido di Bellagio** (Bellagio) — osm · https://www.lidodibellagio.com/
+- 🟠 **Shabba club** (Cantù) — osm · https://it-it.facebook.com/Shabbaclub/
+- 🟠 **Club Modà** (Erba) — osm · https://clubmoda.it
+- 🟠 **Tartaruga Live Music Pub** (Villa Guardia) — osm · http://www.tartaruga.com
+- ⚪ **Roncaccio - Tiempio Latino** (Bizzarone) — osm
+- ⚪ **Spazio danza A&S** (Canzo) — osm
+- ⚪ **Venus** (Como) — osm
+- ⚪ **MC group dancing school** (Mariano Comense) — osm
+- ⚪ **K-Klass** (Montorfano) — osm
+- ⚪ **Mds Club** (Mozzate) — osm
+- ⚪ **Albert Club** (Vertemate con Minoprio) — osm
+
+### Spazi per eventi: 6 da guardare
+- 🟠 **Castello di Casiglio** (Erba) — osm · https://hotelcastellodicasiglio.it/
+- 🟠 **Centro Lario Fiere** (Erba) — osm · https://www.lariofiere.it
+- ⚪ **Festa POP** (Capiago Intimiano) — osm
+- ⚪ **Spazio Eventi Castello** (Monguzzo) — osm
+- ⚪ **Sala civica** (Montorfano) — osm
+- ⚪ **La Limonera** (Rovellasca) — osm
+
+### Musei e gallerie (mostre): 51 da guardare
+- 🟠 **Museo parrocchiale di Campione d'Italia** (?) — wikidata · http://www.campioneitalia.com/wordpress/monumenti-e-luoghi-dinteresse/museo-parrocchiale/
+- 🟠 **Museo dei fossili dei Monti Intelvesi** (Alta Valle Intelvi) — osm, wikidata · http://www.weagoo.com/it/card/11005/museo-diocesano-di-arte-sacra
+- 🟠 **raccolta museale avifauna lombarda** (Arosio) — wikidata · http://www.nibbio.org
+- 🟠 **Museo degli Strumenti per la Navigazione** (Bellagio) — osm · https://www.bellagiomuseo.com/
+- 🟠 **Original Watercolours** (Bellagio) — osm · https://www.fresia.com
+- 🟠 **Galleria Civica Don Sandro Vitalini** (Campione d'Italia) — osm, wikidata · https://www.comune.campione-d-italia.co.it/vivere_il_comune/luoghi/luogo_6.html
+- 🟠 **Museo della Valle di Cavargna** (Cavargna) — osm, wikidata · https://www.valcavargna.com/?q=mdv
+- 🟠 **Piccolo Museo Storico del Bisbino** (Cernobbio) — osm, wikidata
+- 🟠 **Museo Piero Gauli** (Claino con Osteno) — osm, wikidata · https://valleintelviturismo.it/museo-piero-gauli/
+- 🟠 **Fondazione Antonio Ratti** (Como) — wikidata · http://www.fondazioneratti.org/
+- 🟠 **Museo della Seta** (Como) — osm, wikidata · https://www.museosetacomo.com/
+- 🟠 **Museo delle scienze Casartelli** (Como) — wikidata · http://www.visitcomo.eu/it/scoprire/musei/altri-musei/museo_scienze_casartelli/index.html
+- 🟠 **Museo storico Giuseppe Garibaldi** (Como) — osm, wikidata · https://www.visitcomo.eu/it/scoprire/musei/museo-archeologico/index.html
+- 🟠 **Pinacoteca Civica di palazzo Volpi** (Como) — osm, wikidata · https://www.visitcomo.eu/it/scoprire/musei/pinacoteca-civica/index.html
+- 🟠 **Tempio Voltiano** (Como) — osm, wikidata · https://www.oggiacomo.it/scoprire/musei/tempio-voltiano/
+- 🟠 **museo Eli Riva** (Como) — wikidata · http://www.eliriva.it/museoriva/museo.html
+- 🟠 **Museo della Fine della Guerra** (Dongo) — osm, wikidata · http://www.museofineguerradongo.it
+- 🟠 **Civico Museo di Erba** (Erba) — osm, wikidata · http://www.comune.erba.co.it/html/monumenti/citta/monumenti/museo.html
+- 🟠 **Museo del cavallo giocattolo** (Grandate) — wikidata · http://museodelcavallogiocattolo.it
+- 🟠 **Ecomuseo della Val Sanagra** (Grandola ed Uniti) — wikidata · https://ecomuseo.valsanagra.it/
+- 🟠 **Museo Ludovico Gallarati Scotti** (Griante) — osm, wikidata · http://www.giardinidivillamelzi.it/
+- 🟠 **Museo del Ciclismo Madonna Del Ghisallo** (Magreglio) — osm, wikidata · https://www.museodelghisallo.it/it/
+- 🟠 **Museo di Villa Bernasconi** (Maslianico) — osm, wikidata · https://www.villabernasconi.eu/
+- 🟠 **Museo Etnografico e Naturalistico Val Sanagra** (Menaggio) — osm, wikidata · https://www.museovalsanagra.it
+- 🟠 **Museo La Fornace Galli** (Menaggio) — osm, wikidata
+- 🟠 **Villa Mylius-Vigoni** (Menaggio) — wikidata · https://www.villavigoni.eu/en/
+- 🟠 **Museo Antico Mulino (Baggero)** (Merone) — wikidata · https://www.corazziere.it/
+- 🟠 **Museo Barca Lariana** (Pianello del Lario) — osm, wikidata · http://www.museobarcalariana.it/
+- 🟠 **Museo del cotone e del cotonificio di Ponte Lambro** (Ponte Lambro) — osm, wikidata · https://www.villaguaita.it/
+- 🟠 **museo Casa Rurale di Carcente** (San Siro) — osm, wikidata
+- 🟠 **osservatorio astronomico di Sormano** (Sormano) — wikidata · http://www.brera.mi.astro.it/sormano/
+- 🟠 **Museo Antiquarium "Luigi Belloni e Mariuccia Zecchinelli"** (Tremezzina) — osm, wikidata · https://isola-comacina.it/
+- 🟠 **Museo dei Presepi** (Tremezzina) — osm, wikidata
+- 🟠 **Villa Carlotta** (Tremezzina) — osm, wikidata · https://www.villacarlotta.it/
+- 🟠 **Villa del Balbianello** (Tremezzina) — wikidata · https://www.fondoambiente.it/luoghi/villa-del-balbianello
+- 🟠 **Villa Fogazzaro Roi** (Valsolda) — osm · https://www.fondoambiente.it/luoghi/villa-fogazzaro-roi
+- ⚪ **Tempio sacrario degli sports nautici** (Brunate) — osm
+- ⚪ **Galleria San Zenone** (Campione d'Italia) — osm
+- ⚪ **Centro visitatori Riserva Naturale Sasso Malascarpa** (Canzo) — osm
+- ⚪ **Riserva Naturale Lago di Piano** (Carlazzo) — osm
+
+### Biblioteche (incontri e presentazioni): 62 da guardare
+- 🟠 **Biblioteca comunale Ivano Ferrarini** (Asso) — osm · https://www.brianzacomascabiblioteche.it/index.php/asso
+- 🟠 **Biblioteca Comunità Montana Lario Intelvese** (Blessagno) — osm · https://opac.provincia.como.it/library/s-fedele-cmli/
+- 🟠 **Biblioteca Anna Frank** (Bulgarograsso) — osm · https://www.comune.bulgarograsso.co.it/zf/index.php/servizi-aggiuntivi/index/index/idtesto/55
+- 🟠 **Biblioteca comunale di Cantù "Ugo Bernasconi"** (Cantù) — osm · https://brianzacomascabiblioteche.it/index.php/cantu
+- 🟠 **Biblioteca comunale di Canzo** (Canzo) — osm · https://www.halleyweb.com/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20112
+- 🟠 **Biblioteca comunale di Intimiano "Ettore Bianchi"** (Capiago Intimiano) — osm · https://www.brianzacomascabiblioteche.it/index.php/capiago-intimiano
+- 🟠 **Biblioteca comunale di Carbonate** (Carbonate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Carbonate/
+- 🟠 **Biblioteca comunale di Casnate con Bernate** (Casnate con Bernate) — osm · https://ovestcomobiblioteche.it/uffici/52673/biblioteca-casnate-bernate
+- 🟠 **Biblioteca di Drezzo "Oriana Fallaci"** (Colverde) — osm · https://ovestcomobiblioteche.it/uffici/52682/biblioteca-sede-drezzo
+- 🟠 **Biblioteca dell'Istituto di Storia Contemporanea "Pier Amato Perretta"** (Como) — osm · https://www.isc-como.org
+- 🟠 **Biblioteca Comunale di Figino Serenza** (Figino Serenza) — osm · https://www.brianzacomascabiblioteche.it/index.php/figino-serenza;https://www.comune.figinoserenza.co.it/it/page/19803
+- 🟠 **Biblioteca comunale "Angelo Casati"** (Inverigo) — osm · https://brianzabiblioteche.it/library/inverigo/
+- 🟠 **Biblioteca comunale di Locate Varesino** (Locate Varesino) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Locate-Varesino/
+- 🟠 **Biblioteca di Lomazzo** (Lomazzo) — osm · https://www.ovestcomobiblioteche.it/
+- 🟠 **Biblioteca comunale di Luisago** (Luisago) — osm · https://ovestcomobiblioteche.it/uffici/52759/biblioteca-luisago
+- 🟠 **Biblioteca comunale di Montano Lucino** (Montano Lucino) — osm · https://ovestcomobiblioteche.it/uffici/52766/biblioteca-montano-lucino
+- 🟠 **Biblioteca comunale di Rovellasca** (Rovellasca) — osm · https://ovestcomobiblioteche.it/uffici/53658/biblioteca-rovellasca
+- 🟠 **Biblioteca comunale Maestro Lino Quaglia** (Rovello Porro) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Rovello-Porro/
+- 🟠 **Biblioteca comunale di Turate** (Turate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Turate/
+- ⚪ **Biblioteca comunale Luigi Maria Gaffuri** (Albavilla) — osm
+- ⚪ **Centro Civico e Biblioteca comunale** (Albese con Cassano) — osm
+- ⚪ **Biblioteca Lanzo** (Alta Valle Intelvi) — osm
+- ⚪ **Biblioteca Comunale** (Appiano Gentile) — osm
+- ⚪ **Biblioteca Comunale di Arosio** (Arosio) — osm
+- ⚪ **Binago - Biblioteca Comunale** (Binago) — osm
+- ⚪ **Biblioteca Comunale di Blevio** (Blevio) — osm
+- ⚪ **Biblioteca di Bregnano** (Bregnano) — osm
+- ⚪ **Biblioteca Comunale di Brunate** (Brunate) — osm
+- ⚪ **Biblioteca Comunale** (Cabiate) — osm
+- ⚪ **Biblioteca comunale** (Cadorago) — osm
+- ⚪ **Biblioteca Comunale** (Campione d'Italia) — osm
+- ⚪ **Biblioteca di Carimate** (Carimate) — osm
+- ⚪ **Biblioteca di Carugo** (Carugo) — osm
+- ⚪ **Biblioteca comunale** (Caslino d'Erba) — osm
+- ⚪ **Biblioteca Comunale** (Cermenate) — osm
+- ⚪ **Biblioteca di Cucciago** (Cucciago) — osm
+- ⚪ **Biblioteca comunale Giuseppe Pontiggia** (Erba) — osm
+- ⚪ **Biblioteca di Veronica** (Faggeto Lario) — osm
+- ⚪ **Biblioteca Comunale di Fenegrò** (Fenegrò) — osm
+- ⚪ **Biblioteca di Fino Mornasco** (Fino Mornasco) — osm
+- … e altri 2 (nel file co.json)
 
 ## Forlì-Cesena (fc) — 2026-12-06
 
@@ -1411,6 +1672,122 @@ Comuni ISTAT 67 · **mancano nel perimetro della guida**: Arenzano, Avegno, Barg
 - ⚪ **Biblioteca Comunale** (Sori) — osm
 - ⚪ **Biblioteca Popolare di Torriglia** (Torriglia) — osm
 - ⚪ **Biblioteca per Bambini e Ragazzi Musica di Libri** (Tribogna) — osm
+
+## Imperia (im) — 2026-12-10
+
+Fonti: comune esatto 80, osm 148, istat 66, wikidata 232, mymovies 3 · comuni 66 · luoghi 137, già nella guida 0
+Comuni ISTAT 66 · non su OpenStreetMap: Cosio d'Arroscia, Vallecrosia · su OpenStreetMap ma non ISTAT: Cosio di Arroscia, Vallecrosia al Mare
+
+### Cinema: 12 da guardare
+- 🔴 **Museo di arte contemporanea di Imperia** (Imperia) — mymovies, osm, wikidata · film oggi 1 · https://cinemaimperia.com/ · https://www.mymovies.it/cinema/imperia/4922/
+- 🔴 **Cinema Teatro Centrale** (Sanremo) — mymovies, osm, wikidata · film oggi 2 · https://www.mymovies.it/cinema/imperia/sanremo/5915/
+- 🔴 **Teatro Ariston** (Sanremo) — mymovies, osm, wikidata · film oggi 9 · http://www.aristonsanremo.com · https://www.mymovies.it/cinema/imperia/sanremo/5914/
+- 🟠 **Cinema Multisala Zeni** (Bordighera) — osm, wikidata · https://www.bordighera.it/ricettivita/cinema_olimpia_e_multisala_zeni
+- 🟠 **Visionarium** (Dolceacqua) — osm · https://visionarium-3d.com/
+- 🟠 **Cinema Centrale** (Imperia) — osm · https://cinemacentrale.com/
+- 🟠 **Cinema Teatro Don Giovanni Bosco** (Vallecrosia) — osm, wikidata
+- 🟠 **Cinema Teatro Comunale** (Ventimiglia) — osm, wikidata · https://aristonsanremo.com/
+- ⚪ **Olimpia** (Bordighera) — osm
+- ⚪ **Cinema Teatro Politeama Dianese** (Diano Marina) — osm
+- ⚪ **Cristallo** (Dolceacqua) — osm
+- ⚪ **Smeraldo** (San Bartolomeo al Mare) — osm
+
+### Teatri e sale da concerto: 20 da guardare
+- 🟠 **Il salotto di Taddeo** (Imperia) — osm · http://www.spaziovuoto.com/
+- 🟠 **Ridotto Teatro Cavour** (Imperia) — osm, wikidata · https://www.teatrocavour.it/
+- 🟠 **Teatro Salvini** (Pieve di Teco) — osm, wikidata · https://teatrosalvini.com/
+- 🟠 **Sala Teatro Samuel Beckett** (San Lorenzo al Mare) — osm · https://www.ilteatrodellalbero.it/
+- 🟠 **Auditorium Franco Alfano** (Sanremo) — osm, wikidata
+- 🟠 **Casinò di Sanremo** (Sanremo) — wikidata · http://www.casinosanremo.it/
+- 🟠 **Club Tenco** (Sanremo) — osm · https://clubtenco.it
+- ⚪ **Teatro all'aperto** (Badalucco) — osm
+- ⚪ **Maresciallo Capo dei Carabinieri Daniele Ghione** (Bordighera) — osm
+- ⚪ **Palazzo del Parco** (Bordighera) — osm
+- ⚪ **Amphitheatre** (Camporosso) — osm
+- ⚪ **Anfiteatro Torre Gallinara** (Cipressa) — osm
+- ⚪ **Teatro Concordia** (Diano Castello) — osm
+- ⚪ **Anfiteatro** (Diano Marina) — osm
+- ⚪ **Teatro Sandro Palmieri** (Diano Marina) — wikidata
+- ⚪ **Abracadabra APS** (Imperia) — osm
+- ⚪ **Teatro dell'Attrito** (Imperia) — osm
+- ⚪ **Arci La Cave Sanremo** (Sanremo) — osm
+- ⚪ **Centro culturale polivalente La Strega** (Triora) — osm
+- ⚪ **Teatro Comunale** (Ventimiglia) — wikidata
+
+### Locali con musica: 13 da guardare
+- 🟠 **Dancing project** (Imperia) — osm · https://dancingproject.it/
+- 🟠 **Paradise privè Night club** (Sanremo) — osm · http://www.paradiseprive.it
+- ⚪ **Kursaal** (Bordighera) — osm
+- ⚪ **Moulin Rouge** (Bordighera) — osm
+- ⚪ **Vibe** (Diano Castello) — osm
+- ⚪ **Koko Beach** (Diano Marina) — osm
+- ⚪ **Centro Studi Danza Mov’Art** (Imperia) — osm
+- ⚪ **New Movanimart** (Imperia) — osm
+- ⚪ **Sporting dance** (Imperia) — osm
+- ⚪ **A piccoli passi** (Riva Ligure) — osm
+- ⚪ **Centro Studio Danza** (Ventimiglia) — osm
+- ⚪ **Moscabianca** (Ventimiglia) — osm
+- ⚪ **Scuola di Danza Borgo Antico** (Ventimiglia) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Sala Polifunzionale Don Piana** (Diano Marina) — osm
+
+### Musei e gallerie (mostre): 79 da guardare
+- 🟠 **Museo del Castello della Lucertola** (Apricale) — osm, wikidata
+- 🟠 **Mostra permanente Pompeo Mariani** (Bordighera) — osm, wikidata · http://www.fondazionepompeomariani.com
+- 🟠 **Museo Fondazione Terruzzi - Villa Regina Margherita** (Bordighera) — osm, wikidata · http://www.museobicknell.com/
+- 🟠 **Museo etnografico permanente del Ponente ligure "Franco Ferrero"** (Cervo) — osm, wikidata
+- 🟠 **Museo Suor Leonarda Ranixe** (Diano Castello) — osm · https://www.visitdianocastello.it/convento-delle-clarisse/
+- 🟠 **museo civico e archeologico di Diano Marina** (Diano Marina) — osm, wikidata · http://www.palazzodelparco.it
+- 🟠 **E dubarìe** (Dolceacqua) — osm · https://www.dubarie.it
+- 🟠 **pinacoteca Giovanni Morscio** (Dolceacqua) — wikidata · https://www.culturadolceacqua.it/pinacoteca/
+- 🟠 **Museo Asilo Infantile** (Dolcedo) — osm · https://www.rivieratime.news/bellissimi-la-storia-dellasilo-infantile-importante-riferimento-per-tutta-la-popolazione/
+- 🟠 **Museo Navale Internazionale del Ponente Ligure** (Imperia) — osm, wikidata · https://navale.imperiamusei.it/
+- 🟠 **Museo del presepe di Maragliano e pinacoteca civica** (Imperia) — osm, wikidata
+- 🟠 **Museo dell'Olivo "Carlo Carli"** (Imperia) — osm, wikidata · http://www.museodellolivo.com/
+- 🟠 **Museo delle Confraternite** (Imperia) — osm, wikidata · https://www.museodelleconfraternite.it/
+- 🟠 **Studio e Biblioteca di Edmondo De Amicis** (Imperia) — osm, wikidata · https://www.galleriadelcastelloimperia.com/
+- 🟠 **Villa Faravelli** (Imperia) — osm · https://www.imperiaexperience.it/it/cultura/poi.html?id=24285:villa-faravelli-m-a-c-i
+- 🟠 **Villa Grock** (Imperia) — wikidata · http://www.museodelclown.it/
+- 🟠 **Voci nell'etere** (Imperia) — osm · https://www.imperiaexperience.it/it/cultura/poi.html?id=24458:museo-della-comunicazione-voci-nell%E2%80%99etere
+- 🟠 **Museo Naturalistico - Fauna delle Alpi Liguri** (Mendatica) — wikidata · https://comune.mendatica.im.it/
+- 🟠 **Museo del Territorio: L'Alta Valle tra contese di frontiera e quotidianità della vita nelle Malghe** (Mendatica) — osm, wikidata · http://www.comune.mendatica.im.it
+- 🟠 **Museo Regionale Etnografico e della Stregoneria** (Molini di Triora) — osm, wikidata · https://www.museotriora.it/
+- 🟠 **Museo della Resistenza** (Montalto Carpasio) — osm, wikidata · https://www.anpi.it/luoghi-di-memoria/26/museo-della-resistenza-di-carpasio
+- 🟠 **Museo G.D. Cassini** (Perinaldo) — wikidata · http://www.astroperinaldo.it
+- 🟠 **Museo etnografico "Guasco Giuseppina"** (Pietrabruna) — wikidata · http://comunedipietrabruna.it
+- 🟠 **Museo diocesano di arte sacra "Alta Valle Arroscia"** (Pieve di Teco) — osm, wikidata · https://www.formaelucis.com/museo-diocesano/onde-barocche-biglietti-orari-albenga-pieve-di-tec
+- 🟠 **complesso della Madonna della Ripa** (Pieve di Teco) — wikidata · http://www.comune.pievediteco.im.it
+- 🟠 **Museo del Cibo dell’Alta Val Nervia** (Pigna) — osm, wikidata
+- 🟠 **Museo etnografico "Torre dei Panei"** (Pompeiana) — wikidata · http://www.comunedipompeiana.net
+- 🟠 **Mostra museo delle cose dimenticate** (Prelà) — osm, wikidata
+- 🟠 **GDR Museo dei Guido da Ranzo** (Ranzo) — wikidata · http://www.comune.ranzo.im.it
+- 🟠 **Museo del Territorio: I Maestri della Pietra** (Rezzo) — osm, wikidata · http://comune.rezzo.im.it
+- 🟠 **Artista Daniela Gabelo** (Sanremo) — osm · https://www.mirellaperego.it
+- 🟠 **Museo della Canzone Italiana** (Sanremo) — osm, wikidata · https://www.comunedisanremo.it/pagina54_museo-civico.html
+- 🟠 **Museo della Musica** (Sanremo) — osm · https://www.giuliettacalzini.com/index1.htm
+- 🟠 **Museo nobeliano (Sanremo)** (Sanremo) — osm, wikidata · https://villanobel.it/il-museo/
+- 🟠 **Pinacoteca Rambaldi** (Sanremo) — osm, wikidata · http://pinacotecarambaldi.it/
+- 🟠 **Tutto Mat** (Sanremo) — osm · https://tuttomat.it
+- 🟠 **forte di Santa Tecla** (Sanremo) — wikidata · http://www.fortesantatecla.it/
+- 🟠 **Esposizione strumenti musicali antichi** (Seborga) — osm, wikidata · https://www.comune.seborga.im.it/Guidaalpaese?IDDettaglio=59096
+- 🟠 **Museo Ferroviario Ligure di Arma di Taggia** (Taggia) — osm, wikidata · http://www.museoferroviarioligure.it
+- 🟠 **Museo di interesse diocesano presso l'oratorio di San Giovanni Battista in Triora** (Triora) — osm, wikidata
+- … e altri 19 (nel file im.json)
+
+### Biblioteche (incontri e presentazioni): 12 da guardare
+- 🟠 **Museo Clarence Bicknell** (Bordighera) — osm · http://www.museobicknell.com/
+- 🟠 **Biblioteca comunale "Il geco sapiente"** (Costarainera) — osm · https://sites.google.com/site/bibliotecacomunalecostarainera/
+- 🟠 **Biblioteca dell'Istituto Storico della Resistenza e dell'Età Contemporanea** (Imperia) — osm · https://imperia.sebina.it/opac/.do
+- 🟠 **Biblioteca Civica Aprosiana** (Ventimiglia) — osm · https://www.comune.ventimiglia.im.it/it-it/amministrazione/uffici/cultura-e-biblioteca-7264-1-85c04f6544557330f463bdb40f649ada
+- ⚪ **Biblioteca Civica** (Bordighera) — osm
+- ⚪ **Biblioteca di Castellaro** (Castellaro) — osm
+- ⚪ **Biblioteca Civica A.S. Novaro** (Diano Marina) — osm
+- ⚪ **Parrocchia S. Tommaso** (Dolcedo) — osm
+- ⚪ **Biblioteca comunale** (Perinaldo) — osm
+- ⚪ **Biblioteca civica Ugo Pirero** (San Lorenzo al Mare) — osm
+- ⚪ **Biblioteca dell'Istituto Sperimentale per la Floricoltura** (Sanremo) — osm
+- ⚪ **Biblioteca Parrochiale Caterina Conio** (Santo Stefano al Mare) — osm
 
 ## Lecce (le) — 2026-12-07
 
@@ -2176,6 +2553,93 @@ Comuni ISTAT 47 — combaciano con OpenStreetMap e col perimetro
 - 🟠 **Memo** (Modena) — osm · https://www.comune.modena.it/memo
 - ⚪ **Mabic** (Maranello) — osm
 
+## Matera (mt) — 2026-12-10
+
+Fonti: comune esatto 46, osm 72, istat 31, wikidata 99, mymovies 7 · comuni 31 · luoghi 70, già nella guida 0
+Comuni ISTAT 31 — combaciano con OpenStreetMap
+
+### Cinema: 8 da guardare
+- 🔴 **Auditorium Accettura** (Accettura) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/matera/accettura/24677/
+- 🔴 **CineTeatro Comunale "Gerardo Guerrieri"** (Matera) — mymovies, osm, wikidata · film oggi 2 · https://www.comingsoon.it/cinema/matera/cinema-comunale-guerrieri/2635/ · https://www.mymovies.it/cinema/matera/5355/
+- 🔴 **Il Piccolo** (Matera) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/matera/20762/
+- 🔴 **Red Carpet** (Matera) — mymovies · film oggi 12 · https://www.mymovies.it/cinema/matera/22326/
+- 🔴 **Cineteatro Andrisani** (Montescaglioso) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/matera/montescaglioso/5392/
+- 🔴 **Rinascente** (Pisticci) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/matera/pisticci/23205/
+- 🔴 **Cinema Hollywood** (Policoro) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/matera/policoro/6301/
+- 🟠 **Cinema Kennedy** (Matera) — osm · http://www.cinemamatera.it/kennedy/index.asp
+
+### Teatri e sale da concerto: 11 da guardare
+- 🟠 **Casa Netural - coworking** (Matera) — osm · https://www.benetural.com/
+- 🟠 **Centro Tilt** (Pisticci) — osm · http://www.centrotilt.it/
+- 🟠 **Teatro dei calanchi** (Pisticci) — osm · http://www.teatrodeicalanchi.com/
+- ⚪ **Anfiteatro di Aliano** (Aliano) — osm
+- ⚪ **Ancient Greek theatre (Metapontion)** (Bernalda) — wikidata
+- ⚪ **Lighthouse** (Bernalda) — osm
+- ⚪ **Opera Arte e Arti** (Matera) — osm
+- ⚪ **Teatro Duni** (Matera) — wikidata
+- ⚪ **Anfiteatro Totò** (Nova Siri) — osm
+- ⚪ **Anfiteatro La Salsa** (Pisticci) — osm
+- ⚪ **Anfiteatro dell'Addolorata** (Pomarico) — osm
+
+### Locali con musica: 2 da guardare
+- 🟠 **Conservatorio Egidio Romualdo Duni** (Matera) — osm, wikidata · http://www.conservatoriomatera.it/
+- ⚪ **Rosetta Jazz Club** (Matera) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **La Finestra** (Matera) — osm
+
+### Musei e gallerie (mostre): 39 da guardare
+- 🟠 **Museo della civiltà contadina** (Aliano) — wikidata · http://www.aliano.it
+- 🟠 **casa-museo multimediale della casa di confino di Carlo Levi** (Aliano) — osm, wikidata · https://www.museialiano.it/
+- 🟠 **Museo Archeologico Nazionale di Metaponto** (Bernalda) — osm, wikidata · https://musei.beniculturali.it/musei?mid=68&nome=museo-archeologico-nazionale-di-metaponto
+- 🟠 **Pinacoteca d'arte moderna** (Bernalda) — wikidata · http://www.comune.bernalda.mt.it/
+- 🟠 **Tempio delle Tavole Palatine** (Bernalda) — wikidata · http://museometaponto.beniculturali.it/tempio-delle-tavole-palatine/
+- 🟠 **Museo civico "Michele Janora" - Museo archeologico del territorio lucano** (Irsina) — wikidata · http://www.irsina-arte.com
+- 🟠 **CANTINA AFFRESCATA DEL SOLE** (Matera) — osm · https://www.tripadvisor.it/Attraction_Review-g187772-d33183078-Reviews-Cantina_Affrescata_Del_Sole-Matera_Province_of_Matera_Basilicata.html
+- 🟠 **Cripta del Peccato Originale** (Matera) — wikidata · http://www.criptadelpeccatooriginale.it/index.php?lang=it
+- 🟠 **La Casa di Ortega - museo d'arti applicate** (Matera) — osm, wikidata · http://www.zetema.org/attivita/89-attivita/142-la-casa-di-ortega-la-bottega-delle-arti-applicate
+- 🟠 **Museo Archeologico Nazionale Domenico Ridola** (Matera) — osm, wikidata · https://musei.beniculturali.it/musei?mid=69&nome=museo-archeologico-nazionale-domenico-ridola
+- 🟠 **Museo Laboratorio della Civiltà Contadina** (Matera) — osm, wikidata · https://museolaboratorio.it
+- 🟠 **Museo Nazionale d'arte medievale e moderna della Basilicata** (Matera) — osm, wikidata · https://www.museodelpanematera.com/
+- 🟠 **Museo diocesano di Matera** (Matera) — wikidata · https://www.chiesadimaterairsina.it/ufficio/museo-diocesano/
+- 🟠 **Museo storico "Generale Ignazio Pisciotta"** (Matera) — wikidata · http://www.biblioteca.matera.it
+- 🟠 **Palazzo dell'Arcivescovado** (Matera) — osm, wikidata · https://www.musma.it/
+- 🟠 **TAM - Tower Art Museum** (Matera) — osm · https://www.museotam.com
+- 🟠 **chiesa del Cristo flagellato ed ex ospedale di San Rocco** (Matera) — osm, wikidata · https://www.wikimatera.it/cosa-vedere-a-matera/matera-sotterranea-gioielli-nelle-viscere-della-terra/materasum-citta-sotterranea/
+- 🟠 **Centro visite - Museo naturalistico riserva naturale orientata Oasi San Giuliano** (Miglionico) — osm, wikidata
+- 🟠 **Museo archeologico nazionale della Siritide** (Policoro) — osm, wikidata · https://musei.beniculturali.it/musei?mid=71&nome=museo-archeologico-nazionale-della-siritide
+- 🟠 **Essenza Lucano - Museo sull'Amaro Lucano** (Pomarico) — osm · https://www.essenzalucano.it
+- 🟠 **Museo Viaggio in Basilicata** (San Mauro Forte) — osm · https://www.inviaggioinbasilicata.it
+- 🟠 **Angolo della Memoria - Museo di Storia e Civiltà Contadina** (Stigliano) — osm · https://www.angolodellamemoria.eu/
+- 🟠 **Museo Demo Antropologico - CEA Stigliano** (Stigliano) — osm · http://www.ceastigliano.org
+- 🟠 **Museo diocesano di Tricarico** (Tricarico) — wikidata · http://www.virtual.diocesiditricarico.it
+- 🟠 **sede espositiva in Palazzo Ducale** (Tricarico) — osm, wikidata · https://musei.beniculturali.it/musei?mid=1352&nome=palazzo-ducale
+- 🟠 **Casa Museo del Poeta Albino Pierro** (Tursi) — osm, wikidata · https://www.albinopierro.it/
+- 🟠 **Mostra documentaria Benedetto Croce: da Napoli a Valsinni sulle orme di Isabella Morra** (Valsinni) — wikidata · http://www.parcomorra.it
+- ⚪ **Museo dei culti arborei** (Accettura) — wikidata
+- ⚪ **Museo comunale - Civiltà contadina e mestieri antichi** (Ferrandina) — osm
+- ⚪ **Casa Grotta del Casalnuovo** (Matera) — wikidata
+- ⚪ **MUdeSCA - Museo dello Scavo** (Matera) — osm
+- ⚪ **Museo Nazionale di Matera** (Matera) — wikidata
+- ⚪ **Spazio Permanente d'arte ''Melchiorre da Montalbano'** (Montalbano Jonico) — osm
+- ⚪ **Museo Civico** (Pisticci) — osm
+- ⚪ **Museo della civiltà contadina pisticcese e lucana** (Pisticci) — wikidata
+- ⚪ **Museo Naturalistico Provinciale** (Policoro) — osm
+- ⚪ **Museo - Mulino de Sortis** (Stigliano) — osm
+- ⚪ **Museo Diocesano di Tursi Lagonegro** (Tursi) — wikidata
+- ⚪ **Museo dell'Olio** (Tursi) — osm
+
+### Biblioteche (incontri e presentazioni): 9 da guardare
+- 🟠 **Biblioteca Comunale** (Ferrandina) — osm · http://www.comune.ferrandina.mt.it/sez1095781322/pag1104336121
+- 🟠 **Biblioteca Comunale “Pia Vivarelli”** (Montescaglioso) — osm · https://www.comune.montescaglioso.mt.it/
+- ⚪ **Biblioteca Comunale** (Colobraro) — osm
+- ⚪ **Palazzo dell'Annunziata** (Matera) — osm
+- ⚪ **Sinno Libreria Cartoleria** (Matera) — osm
+- ⚪ **Pinacoteca e Biblioteca Civica** (Montalbano Jonico) — osm
+- ⚪ **Biblioteca Comunale Marrese** (Pisticci) — osm
+- ⚪ **Biblioteca Comunale Massimo Rinaldi** (Policoro) — osm
+- ⚪ **Biblioteca comunale** (Salandra) — osm
+
 ## Napoli (na) — 2026-12-07
 
 Fonti: comune esatto 181, osm 381, istat 92, wikidata 933, mymovies 18 · comuni 92 · luoghi 390, già nella guida 0
@@ -2852,6 +3316,216 @@ Comuni ISTAT 101 — combaciano con OpenStreetMap e col perimetro
 - ⚪ **Emeroteca S. Croce - S. Osvaldo** (Padova) — osm
 - ⚪ **Montà Legge** (Padova) — osm
 - ⚪ **Biblioo** (Veggiano) — osm
+
+## Perugia (pg) — 2026-12-10
+
+Fonti: comune esatto 162, osm 352, istat 59, wikidata 1155, mymovies 13 · comuni 59 · luoghi 354, già nella guida 0
+Comuni ISTAT 59 — combaciano con OpenStreetMap
+
+### Cinema: 20 da guardare
+- 🔴 **Cinema Teatro Cesare Caporali** (Castiglione del Lago) — mymovies, osm · film oggi 3 · https://www.cinemacaporali.it/ · https://www.mymovies.it/cinema/perugia/castiglionedellago/6081/
+- 🔴 **Nuovo Cinema Castello** (Città di Castello) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/perugia/cittadicastello/22428/
+- 🔴 **The Space Cinema** (Corciano) — mymovies, osm · film oggi 16 · https://www.mymovies.it/cinema/perugia/corciano/5707/
+- 🔴 **Multisala Supercinema Clarici** (Foligno) — mymovies, osm, wikidata · film oggi 5 · https://www.cinemaclarici.it · https://www.mymovies.it/cinema/perugia/foligno/4926/
+- 🔴 **Nuovo Cinema Carpine** (Magione) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/perugia/magione/24509/
+- 🔴 **Teatro della Concordia** (Marsciano) — mymovies, osm, wikidata · film oggi 1 · https://www.mymovies.it/cinema/perugia/marsciano/6265/
+- 🔴 **PostModernissimo** (Perugia) — mymovies, osm · film oggi 6 · https://postmodernissimo.com · https://www.mymovies.it/cinema/perugia/21844/
+- 🔴 **UCI Cinemas** (Perugia) — mymovies, osm · film oggi 17 · https://www.mymovies.it/cinema/perugia/20863/
+- 🔴 **Zenith** (Perugia) — mymovies, osm · film oggi 5 · https://www.mymovies.it/cinema/perugia/4927/
+- 🔴 **Sala Pegasus** (Spoleto) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/perugia/spoleto/21845/
+- 🔴 **Nido dell'Aquila** (Todi) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/perugia/todi/23512/
+- 🟠 **Nuovo Cinema Méliès** (Perugia) — osm · https://www.cinegatti.it/sale/cinema-melies-en-plein-air/
+- 🟠 **Sala Frau** (Spoleto) — osm, wikidata · https://www.liveticket.it/cinemasalafrau
+- ⚪ **Sala multimediale** (Cascia) — osm
+- ⚪ **Cinema Eden** (Città di Castello) — osm
+- ⚪ **Cinema Astra** (Gubbio) — osm
+- ⚪ **Cinema Ed Lewis** (Montone) — osm
+- ⚪ **Sant'Angelo Cinematografo Teatro** (Perugia) — osm
+- ⚪ **Cinema Teatro Astra** (San Giustino) — osm
+- ⚪ **Metropolis cinema** (Umbertide) — osm
+
+### Teatri e sale da concerto: 76 da guardare
+- 🟠 **Piccolo Teatro degli Instabili** (Assisi) — osm, wikidata · http://www.teatroinstabili.com/
+- 🟠 **Teatro Cinema Comunale Esperia** (Bastia Umbra) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/perugia/bastiaumbra/4932/
+- 🟠 **Teatro Excelsior** (Bettona) — osm · https://www.teatroexcelsiorbettona.it/
+- 🟠 **Teatro Francesco Torti** (Bevagna) — osm, wikidata · http://www.comune.bevagna.pg.it
+- 🟠 **Ettore Thesorieri teatro** (Cannara) — osm, wikidata
+- 🟠 **Chiesa di San Pancrazio** (Castel Ritaldi) — osm · https://www.iluoghidelsilenzio.it/chiesa-di-san-pancrazio-colle-del-marchese-di-castel-ritaldi-pg/
+- 🟠 **Teatro Bontempelli** (Citerna) — osm, wikidata · http://www.citerna.net
+- 🟠 **Teatro degli Avvaloranti** (Città della Pieve) — osm, wikidata
+- 🟠 **Centro Culturale Islamico** (Città di Castello) — osm, wikidata · http://www.cdcnet.net
+- 🟠 **Teatro Brunello Cucinelli** (Corciano) — osm, wikidata
+- 🟠 **Teatro della Filarmonica** (Corciano) — osm, wikidata
+- 🟠 **Teatro Luca Ronconi** (Gubbio) — osm, wikidata · http://www.comune.gubbio.pg.it
+- 🟠 **Teatro romano di Gubbio** (Gubbio) — osm, wikidata · http://polomusealeumbria.beniculturali.it/
+- 🟠 **Teatro Mengoni** (Magione) — osm, wikidata
+- 🟠 **Teatro della Concordia** (Monte Castello di Vibio) — osm, wikidata · https://www.teatropiccolo.it/
+- 🟠 **Teatro comunale di Monteleone di Spoleto** (Monteleone di Spoleto) — wikidata · http://www.comunemonteleone-dispoleto.pg.it
+- 🟠 **Teatro Civico** (Norcia) — osm, wikidata · http://www.comune.norcia.pg.it
+- 🟠 **Teatro Cesare Caporali** (Paciano) — osm, wikidata · http://www.comune.panicale.pg.it
+- 🟠 **Teatro Morlacchi** (Perugia) — osm, wikidata · http://www.teatrostabile.umbria.it
+- 🟠 **Teatro del Pavone** (Perugia) — osm, wikidata · https://turismo.comune.perugia.it/poi/teatro-del-pavone
+- 🟠 **Teatro della Sapienza** (Perugia) — osm, wikidata · https://www.comune.perugia.it/luogo/teatro-della-sapienza/
+- 🟠 **Teatro di figura del Borgobello** (Perugia) — osm, wikidata
+- 🟠 **Turreno Teatro** (Perugia) — osm, wikidata
+- 🟠 **Teatro Subasio** (Spello) — osm, wikidata · https://www.comune.spello.pg.it/luogo/teatro-subasio/
+- 🟠 **Complesso monumentale di San Nicolò** (Spoleto) — wikidata · http://www.comunespoleto.gov.it
+- 🟠 **Teatro Sergio Secci** (Spoleto) — wikidata · https://www.caos.museum/teatri/teatro-secci/
+- 🟠 **Teatro delle 6 Luca Ronconi** (Spoleto) — osm, wikidata · https://teatrostabile.umbria.it/teatro/teatro-caio-melisso-spoleto/
+- 🟠 **chiesa dei Santi Simone e Giuda** (Spoleto) — osm, wikidata
+- 🟠 **chiesa di Santa Maria della Concezione** (Spoleto) — osm, wikidata
+- 🟠 **teatro comunale Giuseppe Manini** (Spoleto) — wikidata · http://www.comune.narni.tr.it
+- 🟠 **Teatro Comunale** (Todi) — osm, wikidata · http://www.comune.todi.pg.it
+- 🟠 **Teatro Sociale** (Todi) — wikidata · http://www.teatrostabile.umbria.it/pagine/amelia-teatro-sociale
+- 🟠 **Teatro Clitunno** (Trevi) — osm, wikidata
+- 🟠 **Teatro dei Riuniti** (Umbertide) — osm, wikidata
+- ⚪ **Proloco Viole** (Assisi) — osm
+- ⚪ **Teatro Lyrick** (Assisi) — osm
+- ⚪ **Teatro Metastasio** (Assisi) — osm
+- ⚪ **ex Chiesa di Santa Caterina** (Assisi) — osm
+- ⚪ **Circolo culturale ricreativo** (Bastia Umbra) — osm
+- ⚪ **Auditorium Cav. Alberto Pacifici** (Campello sul Clitunno) — osm
+- ⚪ **Auditorium comunale San Sebastiano** (Cannara) — osm
+- ⚪ **Teatro Sociale** (Castiglione del Lago) — wikidata
+- ⚪ **Auditorium Sant'Antonio** (Città di Castello) — osm
+- ⚪ **Politheater - Burattini e co.** (Città di Castello) — osm
+- ⚪ **Teatro San Donato** (Città di Castello) — osm
+- ⚪ **Casa della Cultura e dell'Associanismo** (Deruta) — osm
+- ⚪ **Anfiteatro Parco Hoffman** (Foligno) — osm
+- ⚪ **Ex lanificio Accorimboni** (Foligno) — osm
+- ⚪ **Teatro Piermarini** (Foligno) — wikidata
+- ⚪ **Teatro Don Bosco** (Gualdo Tadino) — osm
+- ⚪ **Teatro Talia** (Gualdo Tadino) — wikidata
+- ⚪ **Teatro comunale Consortium** (Massa Martana) — osm
+- ⚪ **Teatro comunale** (Montefalco) — osm
+- ⚪ **Auditorium Comunale** (Montone) — osm
+- ⚪ **Anfiteatro Beverly Pepper** (Paciano) — osm
+- ⚪ **Anfiteatro** (Perugia) — osm
+- ⚪ **Associazione Ferromodellisti Perugia** (Perugia) — osm
+- ⚪ **Domus Pauperum** (Perugia) — osm
+- ⚪ **Don Nello Palloni Centro Culturale** (Perugia) — osm
+- ⚪ **Oratorio Santa Cecilia** (Perugia) — osm
+- … e altri 16 (nel file pg.json)
+
+### Locali con musica: 39 da guardare
+- 🟠 **Altrove Danza** (Magione) — osm · https://www.altrovedanza.org/
+- 🟠 **Pattol Club** (Perugia) — osm · https://pattolclub.it/
+- ⚪ **Pocoloco** (Assisi) — osm
+- ⚪ **Country Club disco** (Bastia Umbra) — osm
+- ⚪ **Dancing Il Boschetto** (Bastia Umbra) — osm
+- ⚪ **Fashion Lap Dance** (Bastia Umbra) — osm
+- ⚪ **Studio 75** (Bastia Umbra) — osm
+- ⚪ **909** (Castiglione del Lago) — osm
+- ⚪ **La Darsena** (Castiglione del Lago) — osm
+- ⚪ **La Merangola** (Castiglione del Lago) — osm
+- ⚪ **Dancessence** (Città della Pieve) — osm
+- ⚪ **Dancing Gattopardo** (Città di Castello) — osm
+- ⚪ **La Fontana del Boschetto** (Città di Castello) — osm
+- ⚪ **Egizia Disco Dancing** (Deruta) — osm
+- ⚪ **Hangar Club** (Foligno) — osm
+- ⚪ **SRNDPT CLUB** (Foligno) — osm
+- ⚪ **Lab Disco** (Fossato di Vico) — osm
+- ⚪ **Cattleya Disco Club** (Gualdo Tadino) — osm
+- ⚪ **Ex pista da ballo** (Gubbio) — osm
+- ⚪ **Il Borghetto** (Gubbio) — osm
+- ⚪ **Narciso Club** (Gubbio) — osm
+- ⚪ **Tortuga Dance Garden** (Gubbio) — osm
+- ⚪ **Coccinella NightClub** (Magione) — osm
+- ⚪ **Dancing Faliero** (Panicale) — osm
+- ⚪ **Afterlife Live Club** (Perugia) — osm
+- ⚪ **Cantiere 21** (Perugia) — osm
+- ⚪ **Discoteca Gradisca** (Perugia) — osm
+- ⚪ **Lido Tevere** (Perugia) — osm
+- ⚪ **Red Zone** (Perugia) — osm
+- ⚪ **Urban Live Music Club** (Perugia) — osm
+- ⚪ **Duma Discoclub** (San Giustino) — osm
+- ⚪ **La Belle Epoque NightClub** (San Giustino) — osm
+- ⚪ **Scuola Di Danza** (San Giustino) — osm
+- ⚪ **La Trottola** (Scheggino) — osm
+- ⚪ **Eleven Lounge** (Spello) — osm
+- ⚪ **Dancinge Tre valli** (Spoleto) — osm
+- ⚪ **Dancing Tiberina** (Todi) — osm
+- ⚪ **Ciao Ciao** (Tuoro sul Trasimeno) — osm
+- ⚪ **Disco dancing La Pergola** (Umbertide) — osm
+
+### Spazi per eventi: 8 da guardare
+- 🟠 **Colcaprile** (Assisi) — osm · https://www.colcaprile.com
+- 🟠 **Centro servizi Galeazzo Alessi** (Perugia) — osm · https://www.umbria.camcom.it/la-camera/sale-camerali/centro-servizi-galeazzo-alessi-perugia
+- 🟠 **Villa Taticchi** (Perugia) — osm · https://www.villataticchi.it/
+- ⚪ **Auditorium Sant'Angelo** (Bastia Umbra) — osm
+- ⚪ **Il Lavandeto di Assisi** (Cannara) — osm
+- ⚪ **Sala Polivalente don Bruno Cappanna** (Montone) — osm
+- ⚪ **Sala del Dottorato** (Perugia) — osm
+- ⚪ **Oratorio di Sant'Antonio** (Torgiano) — osm
+
+### Musei e gallerie (mostre): 187 da guardare
+- 🟠 **Associazione Culturale Subterranea** (?) — wikidata · http://www.narnisotterranea.it
+- 🟠 **Museo civico di Lugnano in Teverina** (?) — wikidata · http://lugnanomuseocivico.blogspot.com/
+- 🟠 **Chiesa Santa Maria delle Rose** (Assisi) — osm · https://www.iluoghidelsilenzio.it/chiesa-di-santa-maria-delle-rose-assisi-pg/
+- 🟠 **Galleria d'arte contemporanea della Pro Civitate Christiana** (Assisi) — osm, wikidata · http://procivitate.assisi.museum/web/home.aspx
+- 🟠 **Museo Nazionale del Pugilato** (Assisi) — osm, wikidata · http://www.museodelpugilato.fpi.it
+- 🟠 **Museo Pericle Fazzini** (Assisi) — wikidata · http://www.museo.periclefazzini.it
+- 🟠 **Museo civico e Foro romano di Assisi** (Assisi) — osm, wikidata · https://www.assisimuseodellamemoria.it/
+- 🟠 **Museo del Tesoro della Basilica di San Francesco e Collezione Perkins** (Assisi) — osm, wikidata · https://www.sanfrancescoassisi.org/
+- 🟠 **Museo della Porziuncola** (Assisi) — wikidata · https://www.porziuncola.org/il-museo.html
+- 🟠 **Museo della Scuola** (Assisi) — osm, wikidata
+- 🟠 **Museo di San Pietro e cripta di San Vittorino** (Assisi) — osm, wikidata · https://www.assisimuseodiocesano.it/visitaci/
+- 🟠 **Museo missionario multimediale d'Europa** (Assisi) — osm, wikidata · https://www.visit-assisi.it/monumenti-e-luoghi-dinteresse-2/musei/pinacoteca-comunale/
+- 🟠 **laboratorio ecologico di Geo-Paleontologia** (Assisi) — wikidata · http://www.gumpassisi.it
+- 🟠 **Museo di Santa Maria degli Angeli** (Bastia Umbra) — osm, wikidata · https://www.porziuncola.org/
+- 🟠 **Pinacoteca e Museo archeologico** (Bettona) — osm, wikidata · http://www.comune.bettona.pg.it/c054003/zf/index.php/servizi-aggiuntivi/index/index/idtesto/7
+- 🟠 **mosaico delle terme romane** (Bevagna) — osm, wikidata · http://www.comune.bevagna.pg.it
+- 🟠 **Tempietto del Clitunno** (Campello sul Clitunno) — wikidata · http://polomusealeumbria.beniculturali.it/?page_id=3676
+- 🟠 **Museo della città e del territorio** (Cannara) — osm, wikidata
+- 🟠 **antiquarium comunale Urvinum Hortense** (Cannara) — osm, wikidata · http://www.comune.cannara.pg.it
+- 🟠 **Palazzo Santi (Museo Municipale)** (Cascia) — osm, wikidata · http://www.comune.cascia.pg.it/Museo_Palazzo_Santi.asp
+- 🟠 **circuito museale aperto: Palazzo della Corgna e fortezza medievale** (Castiglione del Lago) — osm, wikidata · http://www.comune.castiglione-del-lago.pg.it
+- 🟠 **Museo del Ciarlatano** (Cerreto di Spoleto) — osm, wikidata · https://www.cedrav.net/ecomuseo/
+- 🟠 **Il Giardino dei Lauri** (Città della Pieve) — wikidata · http://www.ilgiardinodeilauri.it
+- 🟠 **Museo civico - diocesano ex Chiesa di Santa Maria dei Servi** (Città della Pieve) — osm, wikidata
+- 🟠 **Museo di storia naturale e del territorio "A.Verri" - Palazzo della Corgna** (Città della Pieve) — osm, wikidata
+- 🟠 **Botteghe Artigiane in Miniatura** (Città di Castello) — wikidata · http://www.antichimestieriepresepi.it
+- 🟠 **Centro di documentazione delle arti grafiche "Grifani-Donati" 1799** (Città di Castello) — osm, wikidata · http://www.grifanidonati.it
+- 🟠 **Fondazione Palazzo Albizzini "Collezione Burri"** (Città di Castello) — osm, wikidata · http://fondazioneburri.org
+- 🟠 **Museo del Capitolo del Duomo di Città di Castello** (Città di Castello) — osm, wikidata · http://www.museoduomocdc.it
+- 🟠 **Museo delle Tradizioni Popolari** (Città di Castello) — osm, wikidata · https://www.malakos.it/
+- 🟠 **Museo malacologico Malakos** (Città di Castello) — wikidata · https://www.malakos.it/
+- 🟠 **Pinacoteca comunale di Città di Castello** (Città di Castello) — osm, wikidata · https://www.cittadicastelloturismo.it/percorso/pinacoteca-comunale/
+- 🟠 **raccolta fermodellistica Gioacchino Capelletti** (Città di Castello) — wikidata · http://www.cdcnet.net
+- 🟠 **Casa del cioccolato Perugina** (Corciano) — osm · https://www.perugina.com/it/casa-del-cioccolato/Welcome-to-the-Casa-del-Cioccolato
+- 🟠 **Chiesa-Museo di San Francesco** (Corciano) — osm, wikidata
+- 🟠 **Museo della Pievania "Giuseppe Laudati"** (Corciano) — osm, wikidata · https://www.comune.corciano.pg.it/index.php/component/k2/200-antiquarium
+- 🟠 **Museo della casa contadina** (Corciano) — osm, wikidata · https://turismo.comune.perugia.it/poi/museo-della-pievania-giuseppe-laudati
+- 🟠 **Museo laboratorio del parco del Monte Cucco Giuseppe Morelli** (Costacciaro) — osm, wikidata
+- 🟠 **Fondazione ceramica contemporanea d'autore "Alviero Moretti"** (Deruta) — osm, wikidata · https://www.museoceramicadideruta.it/it/
+- 🟠 **Galleria di storia naturale dell’Università degli Studi di Perugia** (Deruta) — wikidata · http://www.unipg.it
+- … e altri 127 (nel file pg.json)
+
+### Biblioteche (incontri e presentazioni): 24 da guardare
+- 🟠 **Biblioteca e Centro per l'orientamento bibliografico e per la documentazione** (Perugia) — osm · https://www.comune.perugia.it/approfondimenti/augusta
+- 🟠 **Centro studi americanistici Circolo Amerindiano** (Perugia) — osm · https://csb.unipg.it/organizzazione/strutture-bibliotecarie/struttura-lettere-e-scienze-della-formazione/biblioteca-umanistica
+- 🟠 **Biblioteca comunale Giosuè Carducci** (Spoleto) — osm · http://www.comunespoleto.gov.it/turismoecultura/la-citta/biblioteche/biblioteca-comunale-giosue-carducci/
+- ⚪ **Biblioteca del Sacro Convento** (Assisi) — osm
+- ⚪ **Biblioteca Comunale** (Bastia Umbra) — osm
+- ⚪ **Flora Volpini** (Citerna) — osm
+- ⚪ **Biblioteca comunale** (Città della Pieve) — osm
+- ⚪ **Biblioteca Carducci** (Città di Castello) — osm
+- ⚪ **Eurocart cartolibreria** (Città di Castello) — osm
+- ⚪ **Biblioteca Comunale Gianni Rodari** (Corciano) — osm
+- ⚪ **Archivio Storico** (Gubbio) — osm
+- ⚪ **Biblioteca comunale Sperelliana** (Gubbio) — osm
+- ⚪ **Biblioteca Comunale "Luigi Salvatorelli"** (Marsciano) — osm
+- ⚪ **Biblioteca Comunale** (Montone) — osm
+- ⚪ **Biblioteca Comunale E. Tribbioli** (Passignano sul Trasimeno) — osm
+- ⚪ **Centro di Documentazione** (Sigillo) — osm
+- ⚪ **Biblioteca Lodovico Jacobilli** (Spello) — osm
+- ⚪ **G. Prampolini** (Spello) — osm
+- ⚪ **Archivio di Stato** (Spoleto) — osm
+- ⚪ **Montagne di libri** (Spoleto) — osm
+- ⚪ **Opera biblio** (Spoleto) — osm
+- ⚪ **Biblioteca Comunale** (Trevi) — osm
+- ⚪ **Biblioteca Comunale s.Francesco** (Umbertide) — osm
+- ⚪ **LiberPucci** (Umbertide) — osm
 
 ## Pisa (pi) — 2026-12-09
 
@@ -4076,6 +4750,134 @@ Comuni ISTAT 35 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale Idilio Dell'Era** (Sovicille) — osm
 - ⚪ **Comunale di San Rocco** (Sovicille) — osm
 - ⚪ **Biblioteca Comunale** (Torrita di Siena) — osm
+
+## Sassari (ss) — 2026-12-10
+
+Fonti: comune esatto 0, osm 173, istat 92, wikidata 213, mymovies 1 · comuni 92 · luoghi 170, già nella guida 0
+Comuni ISTAT 92 · non su OpenStreetMap: Aggius, Aglientu, Alghero, Alà dei Sardi, Ardara, Arzachena, Badesi, Banari, Berchidda, Bonnanaro, Bonorva, Bortigiadas, Borutta, Buddusò, Budoni, Bultei, Bulzi, Burgos, Calangianus, Cargeghe, Castelsardo, Cheremule, Chiaramonti, Codrongianos, Esporlatu, Florinas, Golfo Aranci, Ittireddu, Ittiri, La Maddalena, Loiri Porto San Paolo, Luogosanto, Luras, Monteleone Rocca Doria, Monti, Nughedu San Nicolò, Nulvi, Olbia, Olmedo, Oschiri, Osilo, Ozieri, Padria, Padru, Palau, Pattada, Perfugas, Ploaghe, Porto Torres, Pozzomaggiore, Putifigari, Romana, San Teodoro, Sant'Antonio di Gallura, Santa Maria Coghinas, Santa Teresa Gallura, Sassari, Sedini, Semestene, Sennori, Siligo, Sorso, Stintino, Telti, Tempio Pausania, Tergu, Torralba, Trinità d'Agultu e Vignola, Usini, Valledoria, Viddalba, Villanova Monteleone · su OpenStreetMap ma non ISTAT: Biddanoa Monteleone/Villanova Monteleone, Bonolva/Bonorva, Boruta/Borutta, Bultzi/Bulzi, Bunnànnaru/Bonnanaro, Bànari/Banari, Carzeghe/Cargeghe, Castheddu/Castelsardo, Cherèmule/Cheremule, Codaruina/Valledoria, Codronzanu/Codrongianos, Cuzina/Santa Maria Coghinas, Fiolinas/Florinas, Isporlatu/Esporlatu, Isthintini/Stintino, Itireddu/Ittireddu, Monteleone/Monteleone Rocca Doria, Nughedu Santu Nigola/Nughedu San Nicolò, Nujvi/Nulvi, Otieri/Ozieri, Patada/Pattada, Piaghe/Ploaghe, Posthudorra/Porto Torres, Potuvigari/Putifigari, Putumajore/Pozzomaggiore, Pàdria/Padria, Pèifugas/Perfugas, Rumana/Romana, S'Ulumedu/Olmedo, Semèstene/Semestene, Su Burgu/Burgos, Sènnaru/Sennori, Séddini/Sedini, Sìligo/Siligo, Sòssu/Sorso, Turalva/Torralba, Tzaramonte/Chiaramonti, Tàttari/Sassari, Urtei/Bultei, Viddha Eccia/Viddalba, Zelgu/Tergu, l'Alguer/Alghero, Àldara/Ardara, Ìtiri Cannedu/Ittiri, Òsile/Osilo, Ùsini/Usini
+
+### Cinema: 4 da guardare
+- 🔴 **Moderno Cityplex** (Sassari) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/sassari/5165/
+- 🟠 **Cineteatro Oriana Fallaci** (Nughedu San Nicolò) — osm · https://cineteatro-orianna-fallaci.business.site/
+- ⚪ **Miramare** (Alghero) — osm
+- ⚪ **Cinema Moderno** (Muros) — osm
+
+### Teatri e sale da concerto: 16 da guardare
+- 🟠 **Teatro Comunale** (Muros) — osm, wikidata
+- 🟠 **Teatro Verdi** (Muros) — osm, wikidata
+- ⚪ **Anfiteatro Ivan Graziani** (Alghero) — osm
+- ⚪ **Teatro civico** (Alghero) — osm
+- ⚪ **Teatro Comunale GIampaolo Nuvoli** (Ardara) — osm
+- ⚪ **Teatro Rex** (Bono) — osm
+- ⚪ **Anfiteatro** (Bonorva) — osm
+- ⚪ **Anfiteatro** (Codrongianos) — osm
+- ⚪ **Ex-Ma.Ter** (Muros) — osm
+- ⚪ **Teatro Civico** (Muros) — osm
+- ⚪ **Teatro Il Ferroviario** (Muros) — osm
+- ⚪ **Teatro Smeraldo** (Muros) — osm
+- ⚪ **Centro Diffusione Prodotto Artigianale** (Nule) — osm
+- ⚪ **Salone Canonico Liperi** (Osilo) — osm
+- ⚪ **Andrea Parodi** (Sassari) — osm
+- ⚪ **La Cava (Anfiteatro)** (Sennori) — osm
+
+### Locali con musica: 7 da guardare
+- 🟠 **cova beach club** (Sorso) — osm · https://covabeachclub.it/
+- ⚪ **Blue del Mar** (Alghero) — osm
+- ⚪ **Il Ruscello** (Alghero) — osm
+- ⚪ **Atrium** (Muros) — osm
+- ⚪ **Touch** (Muros) — osm
+- ⚪ **Maden Events** (Putifigari) — osm
+- ⚪ **DolceVita** (Tissi) — osm
+
+### Spazi per eventi: 3 da guardare
+- ⚪ **Su Comunale** (Ittireddu) — osm
+- ⚪ **Aula Magna** (Muros) — osm
+- ⚪ **Le Querce** (Muros) — osm
+
+### Musei e gallerie (mostre): 88 da guardare
+- 🟠 **ARS Museo d'arte** (?) — wikidata · https://ars.fondazionedisardegna.it/artista/57/garau
+- 🟠 **Ecomuseo del Mare e dell'Acqua** (?) — wikidata · http://www.ecomuseomareacqua.it
+- 🟠 **Museo Ampuriense** (?) — wikidata · http://www.museumtempioampurias.it
+- 🟠 **Ecomuseo Egea** (Alghero) — osm · https://ecomuseoegea.org/museo/
+- 🟠 **MASE -  Museo Antoine de Saint-Exupéry** (Alghero) — osm · https://www.algheroparks.it
+- 🟠 **Museo del Corallo** (Alghero) — osm · https://museialghero.it/museo-del-corallo/
+- 🟠 **Museo diocesano** (Alghero) — osm · https://comune.alghero.ss.it/it/vivere-il-comune/luoghi/luogo/Museo-Casa-Manno/
+- 🟠 **Museo d’arte moderna Fondazione Logudoro Meilogu** (Bessude) — osm, wikidata · http://www.fondazionelogudoro.com
+- 🟠 **nuraghe Appiu** (Biddanoa Monteleone/Villanova Monteleone) — wikidata · http://www.laborintus.info
+- 🟠 **Museo civico archeologico di Bonorva** (Bonorva) — osm, wikidata
+- 🟠 **Museo della Valle dei Nuraghi del Logudoro-meilogu** (Borutta) — osm, wikidata · http://www.nuraghesantuantine.it
+- 🟠 **collezione permanente Aligi Sassu** (Borutta) — osm, wikidata · http://www.rosifontana.it
+- 🟠 **Museo diocesano - Sacristia "S. Maria degli Angeli"** (Bultzi/Bulzi) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.sardegnacultura.it
+- 🟠 **Museo EtnoAntropologico dell'Anglona** (Bulzi) — osm, wikidata
+- 🟠 **MIM - Museo dell'Intreccio Mediterraneo** (Castelsardo) — osm, wikidata · https://www.mimcastelsardo.it/
+- 🟠 **Museo di Arte Sacra e Shoah** (Cossoine) — wikidata · http://www.prolococossoine.com
+- 🟠 **Museo del Castello di Burgos** (Esporlatu) — osm, wikidata · http://www.sardegnacultura.it/j/v/253?s=19512&v=2&c=2487&c1=2126&t=1
+- 🟠 **Castello del Goceano** (Isporlatu/Esporlatu) — wikidata · http://www.sareggia.it
+- 🟠 **MUT Museo della tonnara** (Isthintini/Stintino) — wikidata · http://www.mutstintino.com/;http://www.facebook.com/mutstintino/
+- 🟠 **Museo S. Pantaleo (Martis)** (Laerru) — osm, wikidata · http://www.museumtempioampurias.it
+- 🟠 **necropoli a domus de janas di Puttu Codinu** (Monteleone/Monteleone Rocca Doria) — wikidata · http://www.laborintus.info
+- 🟠 **Museo - Palazzo della Frumentaria** (Muros) — osm, wikidata
+- 🟠 **Museo Archeologico Nazionale Giovanni Antonio Sanna** (Muros) — osm · https://museosanna.cultura.gov.it/
+- 🟠 **Museo Palazzo di Città** (Muros) — osm, wikidata
+- 🟠 **Museo d'arte contemporanea Masedu** (Muros) — osm, wikidata
+- 🟠 **Museo dei candelieri** (Muros) — osm · https://www.santamariadibetlemsassari.it/index.php/polo-museale.html
+- 🟠 **Museo dell'arte del novecento e del contemporaneo** (Muros) — osm, wikidata
+- 🟠 **Museo nazionale archeologico ed etnografico G. A. Sanna** (Muros) — osm, wikidata · https://www.museobande.it/
+- 🟠 **Pinacoteca nazionale di Sassari** (Muros) — osm, wikidata · https://musei.sardegna.beniculturali.it/musei/pinacoteca-nazionale-di-sassari/
+- 🟠 **collezione Sironi** (Muros) — wikidata · http://www.bancosardegna.it
+- 🟠 **Museo Taverna dell'Aquila** (Nughedu San Nicolò) — osm, wikidata · http://www.sardegnacultura.it/j/v/253?s=22586&v=2&c=2487&c1=2126
+- 🟠 **Museo del Molino Galleu** (Nughedu San Nicolò) — osm, wikidata · http://www.galleu.it/
+- 🟠 **Museo diocesano di arte sacra di Ozieri** (Nughedu San Nicolò) — osm, wikidata · http://www.diocesiozieri.org
+- 🟠 **grotte di San Michele** (Nughedu Santu Nigola/Nughedu San Nicolò) — wikidata · http://www.sardegnacultura.it/j/v/253?s=21284&v=2&c=2488&c1=1983&t=1
+- 🟠 **Civico Museo Archeologico di Ozieri** (Ozieri) — osm, wikidata · http://museo.comune.ozieri.ss.it/
+- 🟠 **Museo del Coltello Internazionale Culter** (Patada/Pattada) — wikidata · http://www.culterpattada.it
+- 🟠 **Culter - museo internazionale del coltello** (Pattada) — osm · https://www.culterpattada.com/
+- 🟠 **MAP - Museo Archeologico e Paleobotanico di Perfugas** (Perfugas) — osm · https://www.sarundine.com/
+- 🟠 **Biblioteca Comunale Giovanni Spano** (Ploaghe) — osm, wikidata
+- 🟠 **Museo civico archeologico di Padria** (Pozzomaggiore) — osm, wikidata · http://dati.beniculturali.it/mibact/luoghi/www.padriantica.it
+- … e altri 28 (nel file ss.json)
+
+### Biblioteche (incontri e presentazioni): 52 da guardare
+- 🟠 **Biblioteca di Architettura Fernando Clemente** (Alghero) — osm · https://www.obracultural.cat/biblioteca-catalana/
+- 🟠 **Biblioteca Comunale di Perfugas** (Bulzi) — osm · http://www.sardegnabiblioteche.it/index.php?xsl=839&s=2&v=9&c=5670&codice=IT-SS0017
+- 🟠 **Biblioteca del monastero di Santa Maria di Betlem** (Muros) — osm · https://www.santamariadibetlemsassari.it/index.php/bblioteca/informazioni.html
+- 🟠 **Centro di Documentazione della Letteratura Sarda** (Ozieri) — osm · https://www.bibliotechelogudoro.org/
+- 🟠 **Biblioteca Comunale di Stintino** (Stintino) — osm · http://sardegnabiblioteche.it
+- ⚪ **Biblioteca Comunale di Anela** (Anela) — osm
+- ⚪ **Biblioteca Comunale di Ardara** (Ardara) — osm
+- ⚪ **Biblioteca Comunale di Benetutti** (Benetutti) — osm
+- ⚪ **Biblioteca Comunale Barore Sassu** (Bessude) — osm
+- ⚪ **Biblioteca Comunale di Bonnanaro** (Bonnanaro) — osm
+- ⚪ **Biblioteca comunale di Bono** (Bono) — osm
+- ⚪ **Biblioteca Comunale Cavalier Angelo Dettori** (Bonorva) — osm
+- ⚪ **Biblioteca Comunale Vincenzo Demartini** (Borutta) — osm
+- ⚪ **Casa Museo** (Borutta) — osm
+- ⚪ **Biblioteca Comunale Elia Coro** (Bottidda) — osm
+- ⚪ **Biblioteca Comunale di Bultei** (Bultei) — osm
+- ⚪ **Biblioteca Castellana** (Castelsardo) — osm
+- ⚪ **Biblioteca Comunale Giovanni Gavino Tolis** (Chiaramonti) — osm
+- ⚪ **Biblioteca Comunale Andrea Loriga** (Codrongianos) — osm
+- ⚪ **Biblioteca Comunale Don Piero Marras** (Erula) — osm
+- ⚪ **Biblioteca Comunale Maria Bonaria Durgali** (Esporlatu) — osm
+- ⚪ **Biblioteca Comunale Antonio Gramsci** (Giave) — osm
+- ⚪ **Biblioteca Comunale di Illorai** (Illorai) — osm
+- ⚪ **Biblioteca Comunale Antonio Segni** (Ittireddu) — osm
+- ⚪ **Biblioteca Comunale di Ittiri** (Ittiri) — osm
+- ⚪ **Biblioteca Comunale Maria Piera Mossa** (Laerru) — osm
+- ⚪ **Biblioteca Comunale Grazia Deledda** (Mara) — osm
+- ⚪ **Biblioteca Comunale di Martis** (Martis) — osm
+- ⚪ **Biblioteca Comunale Gianni Rodari** (Mores) — osm
+- ⚪ **Biblioteca Comunale di Nughedu San Nicolò** (Nughedu San Nicolò) — osm
+- ⚪ **Biblioteca Comunale Candida Mara** (Nulvi) — osm
+- ⚪ **Biblioteca Centro di documentazione multimediale Grazia Deledda** (Olmedo) — osm
+- ⚪ **Biblioteca comunale Luigi Piras** (Osilo) — osm
+- ⚪ **Biblioteca Comunale Emilio Lussu** (Ossi) — osm
+- ⚪ **Biblioteca Comunale di Pattada** (Pattada) — osm
+- ⚪ **Biblioteca Comunale Professor Pietrino Castagna** (Pozzomaggiore) — osm
+- ⚪ **Biblioteca Comunale Francesco Pirina** (Putifigari) — osm
+- ⚪ **Biblioteca Comunale Paolo Dettori** (Romana) — osm
+- ⚪ **Biblioteca Comunale di Santa Maria Coghinas** (Santa Maria Coghinas) — osm
+- ⚪ **Biblioteca Comunale Antonio Pigliaru** (Sassari) — osm
 
 ## Trento (tn) — 2026-12-09
 
