@@ -1,1 +1,1 @@
-window.MAPPA_LUOGHI={"Teatro 4 Mori Livorno|Livorno":[43.55101,10.30502,"luogo"],"Teatro Goldoni|Livorno":[43.54592,10.31389,"luogo"],"Tenuta Eleonora di Toledo|Livorno":[43.55073,10.30913,"comune"]};
+window.MAPPA_LUOGHI={"Palazzo Taddeoli|Livorno":[43.55073,10.30913,"comune"],"Pinacoteca Comunale Carlo Servolini|Collesalvetti":[43.58713,10.484,"luogo"],"Teatro 4 Mori Livorno|Livorno":[43.55101,10.30502,"luogo"],"Teatro Goldoni|Livorno":[43.54592,10.31389,"luogo"],"Tenuta Eleonora di Toledo|Campiglia Marittima":[43.0168,10.62632,"luogo"]};

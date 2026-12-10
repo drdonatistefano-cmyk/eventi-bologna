@@ -17795,7 +17795,14 @@
 "Palazzo della Provincia – Atrio d'onore, Arezzo": "2026-12-10",
 "MAEC – Museo dell'Accademia Etrusca, Cortona": "2026-12-10",
 "Villa e Collezione Panza, Varese": "2026-12-10",
-"P|Villa e Collezione Panza, Varese": "2026-12-10"
+"P|Villa e Collezione Panza, Varese": "2026-12-10",
+"Centro Comunale d'Arte e Cultura Il Ghetto, Cagliari": "2026-12-10",
+"P|Centro Comunale d'Arte e Cultura Il Ghetto, Cagliari": "2026-12-10",
+"Tenuta Eleonora di Toledo, Campiglia Marittima": "2026-12-10",
+"P|Tenuta Eleonora di Toledo, Campiglia Marittima": "2026-12-10",
+"Palazzo Taddeoli, Livorno": "2026-12-10",
+"Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": "2026-12-10",
+"P|Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -49279,5 +49286,186 @@
 45.824858,
 8.828886
 ]
+],
+"Galleria Comunale d'Arte, Cagliari": [
+{
+"lat": 39.2259937,
+"lon": 9.1158673,
+"tipo": "museum",
+"nome": "Galleria Comunale d'Arte",
+"classe": "tourism",
+"comune": "Casteddu/Cagliari"
+}
+],
+"W|Galleria Comunale d'Arte|Cagliari": [
+[
+39.226007,
+9.115895
+],
+[
+44.5025,
+11.3369
+]
+],
+"Centro Comunale d'Arte e Cultura Il Ghetto, Cagliari": [],
+"P|Centro Comunale d'Arte e Cultura Il Ghetto, Cagliari": [],
+"W|Centro Comunale d'Arte e Cultura Il Ghetto|Cagliari": [],
+"Fiera di Cagliari, Cagliari": [
+{
+"lat": 39.2038341,
+"lon": 9.1309266,
+"tipo": "commercial",
+"nome": "Fiera campionaria della Sardegna",
+"classe": "landuse",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2041483,
+"lon": 9.1267489,
+"tipo": "tertiary",
+"nome": "Calata Fiera",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2036057,
+"lon": 9.1262068,
+"tipo": "tertiary",
+"nome": "Calata Fiera",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+}
+],
+"W|Fiera di Cagliari|Cagliari": [
+[
+39.2051,
+9.1305
+]
+],
+"Tenuta Eleonora di Toledo, Campiglia Marittima": [],
+"P|Tenuta Eleonora di Toledo, Campiglia Marittima": [],
+"W|Tenuta Eleonora di Toledo|Campiglia Marittima": [],
+"Campiglia Marittima, provincia di Livorno": [
+{
+"lat": 43.0401668,
+"lon": 10.603649,
+"tipo": "administrative",
+"nome": "Campiglia Marittima",
+"classe": "boundary",
+"comune": "Campiglia Marittima"
+},
+{
+"lat": 43.0606283,
+"lon": 10.6154958,
+"tipo": "town",
+"nome": "Campiglia Marittima",
+"classe": "place",
+"comune": "Campiglia Marittima"
+}
+],
+"Palazzo Taddeoli, Livorno": [],
+"P|Palazzo Taddeoli, Livorno": [
+{
+"lat": 43.5519649,
+"lon": 10.3044858,
+"tipo": "civic",
+"nome": "Palazzo Mediceo",
+"classe": "building",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5541413,
+"lon": 10.3095108,
+"tipo": "yes",
+"nome": "Palazzo di Giustizia",
+"classe": "building",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5525829,
+"lon": 10.3179451,
+"tipo": "yes",
+"nome": "Palazzo de Larderel",
+"classe": "building",
+"comune": "Livorno",
+"fonte": "photon"
+}
+],
+"W|Palazzo Taddeoli|Livorno": [],
+"Collesalvetti, provincia di Livorno": [
+{
+"lat": 43.588912,
+"lon": 10.476264,
+"tipo": "administrative",
+"nome": "Collesalvetti",
+"classe": "boundary",
+"comune": "Collesalvetti"
+}
+],
+"Santa Maria della Scala, Siena": [
+{
+"lat": 43.3171886,
+"lon": 11.3279706,
+"tipo": "museum",
+"nome": "Complesso Museale Santa Maria della Scala",
+"classe": "tourism",
+"comune": "Siena"
+}
+],
+"W|Santa Maria della Scala|Siena": [
+[
+43.316937,
+11.328891
+],
+[
+44.594889,
+7.482867
+],
+[
+45.441111,
+10.996389
+]
+],
+"Siena, provincia di Siena": [
+{
+"lat": 43.317028,
+"lon": 11.3292728,
+"tipo": "government",
+"nome": "Provincia di Siena",
+"classe": "office",
+"comune": "Siena"
+},
+{
+"lat": 43.3185536,
+"lon": 11.3316533,
+"tipo": "administrative",
+"nome": "Siena",
+"classe": "boundary",
+"comune": "Siena"
+}
+],
+"Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": [],
+"P|Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": [],
+"Palazzo Pubblico, Siena": [
+{
+"lat": 43.317997,
+"lon": 11.332013,
+"tipo": "castle",
+"nome": "Palazzo Pubblico",
+"classe": "historic",
+"comune": "Siena"
+}
+],
+"Stazione Leopolda, Pisa": [
+{
+"lat": 43.708589,
+"lon": 10.4056663,
+"tipo": "conference_room",
+"nome": "Stazione Leopolda",
+"classe": "amenity",
+"comune": "Pisa"
+}
 ]
 }
