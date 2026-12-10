@@ -23,5 +23,11 @@ with tempfile.TemporaryDirectory() as t:
     if any("spettacoli" in x for x in K.controlla("ve", "zz", sp={}, fonti="")): D.append("12 spettacoli segnalati per una soglia numerica (Stefano 9/12: niente soglie)")
     scrivi("eventi.js", "eventi", 0)
     if not any("spettacoli" in x for x in K.controlla("ve", "zz", sp={}, fonti="")): D.append("spettacoli a zero non segnalati")
+    # 10/12/2026: le deroghe di Stefano valgono solo per le province scritte in "deroghe"
+    os.makedirs(os.path.join(t, "dati"), exist_ok=True)
+    json.dump({"attive": ["rm"], "deroghe": {"rm": "prova"}}, open(os.path.join(t, "dati", "citta_attive.json"), "w"))
+    if K.deroghe() != {"rm": "prova"}: D.append("deroghe non lette da dati/citta_attive.json")
+    json.dump({"attive": ["rm"]}, open(os.path.join(t, "dati", "citta_attive.json"), "w"))
+    if K.deroghe(): D.append("deroghe inventate quando non ce ne sono")
 print("prova_completezza: " + ("riuscita" if not D else "FALLITA: " + "; ".join(D)))
 sys.exit(1 if D else 0)

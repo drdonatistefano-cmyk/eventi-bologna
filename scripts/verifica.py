@@ -377,6 +377,15 @@ def vista_pagine():
 
 
 # ---------------------------------------------------------------- 2. dati
+def _nomi_in_deroga():
+    """Nomi delle province accese in deroga (dati/citta_attive.json, «deroghe»): per loro niente numero minimo di eventi."""
+    try:
+        import completezza as _K
+        return {_K.C.TUTTE[s][0] for s in _K.deroghe() if s in _K.C.TUTTE}
+    except Exception:
+        return set()
+
+
 def vista_dati():
     v = Vista("Dati", "I file dei dati esistono, si leggono, sono completi e aggiornati")
     oggi = datetime.date.today()
@@ -390,6 +399,7 @@ def vista_dati():
                 continue
             d = js_dati(r.text)
             ev = d.get("eventi", [])
+            if citta in _nomi_in_deroga(): minimo = 1   # 10/12/2026 19:40, Stefano: «pubblica tutte e 8» (province in deroga: niente soglia)
             v.se(len(ev) >= minimo, f"Events {citta}: numero di eventi", f"{len(ev)} (attesi almeno {minimo})")
             eta = (oggi - datetime.date.fromisoformat(d["aggiornato"])).days
             es, gr = eta_aggiornamento(eta)

@@ -1,5 +1,5 @@
 {
- "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40). 8/12/2026 20:19 (Stefano: «pubblica»): accese Roma, Napoli e Lecce (completezza ok); Venezia resta spenta finché non arriva a 150 spettacoli. 10/12/2026 17:20 (Stefano: «Pubblica tutte le province che hai ancora spento»): accese Arezzo, Pisa, Livorno, Mantova, Cagliari, Trieste, Trento, Varese, Padova e Venezia (completezza ok); Bolzano, Siena e le sei nuove (Perugia, Como, Imperia, Matera, Sassari, Brindisi) dopo aver chiuso i vuoti di completezza. 10/12/2026 18:40 (Stefano 17:20: «Pubblica tutte le province che hai ancora spento»): accesa Perugia, completezza ok.",
+ "nota": "Città di Events accese (3/12/2026: prima stavano in CITTA_ATTIVE dentro la guida di prima). Una città si accende aggiungendo la sua sigla qui; le pagine le fa scripts/pagine_scorri.py, i controlli scripts/controlla_citta.py. 7/12/2026 10:57 (Stefano: «pubblica tutte le province che sono spente»): accese rn to pr re pc, anche sotto i 40 eventi. 8/12/2026 14:34 (Stefano: «Sì»): accese Verona, Genova, Bari e Palermo; Roma, Napoli, Venezia e Lecce dopo aver completato le schede vuote (scelta di Stefano 14:40). 8/12/2026 20:19 (Stefano: «pubblica»): accese Roma, Napoli e Lecce (completezza ok); Venezia resta spenta finché non arriva a 150 spettacoli. 10/12/2026 17:20 (Stefano: «Pubblica tutte le province che hai ancora spento»): accese Arezzo, Pisa, Livorno, Mantova, Cagliari, Trieste, Trento, Varese, Padova e Venezia (completezza ok); Bolzano, Siena e le sei nuove (Perugia, Como, Imperia, Matera, Sassari, Brindisi) dopo aver chiuso i vuoti di completezza. 10/12/2026 18:40 (Stefano 17:20: «Pubblica tutte le province che hai ancora spento»): accesa Perugia, completezza ok. 10/12/2026 19:40 (Stefano: «Fai un'ultima ricerca sulle 8, dopodiché, a prescindere da quello che trovi, in via eccezionale, pubblica tutte e 8, le voglio tutte»): accese Bolzano, Siena, Como, Imperia, Matera, Sassari e Brindisi; quelle ancora incomplete sono in «deroghe» col motivo.",
  "attive": [
   "bo",
   "mi",
@@ -30,6 +30,22 @@
   "va",
   "pd",
   "ve",
-  "pg"
- ]
+  "pg",
+  "bz",
+  "si",
+  "co",
+  "im",
+  "mt",
+  "ss",
+  "br"
+ ],
+ "deroghe": {
+  "si": "club: nessuna serata invernale trovata (ricerca del 10/12/2026)",
+  "co": "club: nessuna serata invernale trovata (ricerca del 10/12/2026)",
+  "im": "club: nessuna serata con data trovata a Sanremo (ricerca del 10/12/2026)",
+  "br": "club: solo serate estive (ricerca del 10/12/2026); punti in arrivo dal giro delle coordinate",
+  "mt": "mostre: nessuna mostra aperta trovata (ricerca del 10/12/2026); punti in arrivo dal giro delle coordinate",
+  "ss": "punti in arrivo dal giro delle coordinate",
+  "bz": "punti in arrivo dal giro delle coordinate"
+ }
 }

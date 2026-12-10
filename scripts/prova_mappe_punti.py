@@ -97,6 +97,14 @@ def main():
     if "si scrive dopo ogni città" not in s:
         D.append("il programma delle coordinate scrive solo alla fine")
     accese = {C.TUTTE[k][0] for k in C.attive(R) if k in C.TUTTE}
+    try:   # 10/12/2026 19:40 (Stefano: «pubblica tutte e 8»): le province accese in deroga sono segnalate ma non fanno fallire la prova
+        import completezza as _K
+        in_deroga = {C.TUTTE[k][0] for k in _K.deroghe() if k in C.TUTTE}
+    except Exception:
+        in_deroga = set()
+    for nome in sorted(accese & in_deroga):
+        print("in deroga (avviso):", nome)
+    accese -= in_deroga
     for capo, sez in sorted(conta().items()):
         n = sum(v[0] for v in sez.values())
         m = sum(v[1] for v in sez.values())

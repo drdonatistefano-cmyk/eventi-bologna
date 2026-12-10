@@ -65,11 +65,11 @@ def controlla(guida, cartella):
                 esiti.append(("errore" if g else "ok", f"Events {citta}: qualità dei testi",
                               f"{len(g)} errori (es. {'; '.join(f'{i} {t}' for t, _g, i, _x in g[:3])}); elenco: python3 scripts/qualita_dati.py" if g else "frasi intere, niente dati grezzi, date sane, nessun doppione"))
             import completezza as K   # 8/12/2026 (Stefano: «non deve accadere che una provincia esca incompleta»)
-            acc = K.attive(); sp = K.sale_principali(); fo = K.fonti_sorvegliate()
+            acc = K.attive(); sp = K.sale_principali(); fo = K.fonti_sorvegliate(); der = K.deroghe()
             for s, (nome, cart) in K.C.TUTTE.items():
                 if s not in acc: continue
                 p = K.controlla(s, cart, sp, fo)
-                esiti.append(("errore" if p else "ok", f"Events {nome}: provincia completa",
+                esiti.append(("avviso" if p and s in der else "errore" if p else "ok", f"Events {nome}: provincia completa" + (" (in deroga)" if p and s in der else ""),
                               "; ".join(p) + "; elenco: python3 scripts/completezza.py" if p else "spettacoli, mostre, cinema, club e sale principali"))
         return esiti
     finally:

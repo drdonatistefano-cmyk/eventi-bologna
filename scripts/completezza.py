@@ -100,16 +100,28 @@ def attive():
         return set(C.TUTTE)
 
 
+def deroghe():
+    """10/12/2026 19:40 (Stefano: «in via eccezionale, pubblica tutte e 8, le voglio tutte»): province accese anche se
+    incomplete, scritte in dati/citta_attive.json sotto "deroghe" (sigla -> motivo). Restano segnalate, ma come avviso."""
+    try:
+        a = json.load(open(os.path.join(R, "dati", "citta_attive.json"), encoding="utf-8"))
+        return dict(a.get("deroghe", {})) if isinstance(a, dict) else {}
+    except Exception:
+        return {}
+
+
 def main(argv):
     scelte = [x for x in argv if not x.startswith("--")]
     acc = attive()
-    sp, fonti = sale_principali(), fonti_sorvegliate(); male = 0
+    sp, fonti = sale_principali(), fonti_sorvegliate(); male = 0; der = deroghe()
     for s, (nome, cart) in C.TUTTE.items():
         if scelte and s not in scelte: continue
         if not scelte and "--tutte" not in argv and s not in acc: continue
         p = controlla(s, cart, sp, fonti)
         stato = "accesa" if s in acc else "spenta"
-        if p:
+        if p and s in acc and s in der:
+            print(f"DEROGA {nome} ({stato}, {der[s]}): " + "; ".join(p))
+        elif p:
             male += 1
             print(f"INCOMPLETA {nome} ({stato}): " + "; ".join(p))
         else:
