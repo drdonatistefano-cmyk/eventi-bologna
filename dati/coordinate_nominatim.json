@@ -17848,7 +17848,27 @@
 "Teatro Astra, Sassari": "2026-12-10",
 "Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
 "P|Teatro Civico Gavino Ballero, Alghero": "2026-12-10",
-"Moderno Cityplex, Sassari": "2026-12-10"
+"Moderno Cityplex, Sassari": "2026-12-10",
+"TEX, San Vito dei Normanni": "2026-12-10",
+"ExFadda, San Vito dei Normanni": "2026-12-10",
+"Santa Spazio Culturale (Yeahjasi), Brindisi": "2026-12-10",
+"P|Santa Spazio Culturale (Yeahjasi), Brindisi": "2026-12-10",
+"Santa Spazio Culturale, Brindisi": "2026-12-10",
+"P|Santa Spazio Culturale, Brindisi": "2026-12-10",
+"Teatro Don Bosco, Brindisi": "2026-12-10",
+"P|Teatro Don Bosco, Brindisi": "2026-12-10",
+"LuVinaria, Torre Santa Susanna": "2026-12-10",
+"Cinema Massimo, San Pietro Vernotico": "2026-12-10",
+"P|Cinema Massimo, San Pietro Vernotico": "2026-12-10",
+"Nuovo Cinema Paradiso, Erchie": "2026-12-10",
+"Massimo, San Pietro Vernotico": "2026-12-10",
+"JUMP OUT FESTIVAL, Appiano sulla strada del vino": "2026-12-10",
+"Auditorium di San Francesco Al Prato, Perugia": "2026-12-10",
+"MUVIT Museo del Vino Torgiano, Torgiano": "2026-12-10",
+"Palazzo Graziani-Baglioni Torgiano, Torgiano": "2026-12-10",
+"P|Palazzo Graziani-Baglioni Torgiano, Torgiano": "2026-12-10",
+"Sonora Club, Perugia": "2026-12-10",
+"Teatro Politeama Clarici, Foligno": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -51502,5 +51522,599 @@
 "comune": "Tàttari/Sassari"
 }
 ],
-"W|Moderno Cityplex|Sassari": []
+"W|Moderno Cityplex|Sassari": [],
+"Teatro Verdi, Brindisi": [
+{
+"lat": 40.6389616,
+"lon": 17.9443411,
+"tipo": "theatre",
+"nome": "Nuovo Teatro Verdi",
+"classe": "amenity",
+"comune": "Brindisi"
+}
+],
+"Brindisi, provincia di Brindisi": [
+{
+"lat": 40.6375408,
+"lon": 17.9454957,
+"tipo": "administrative",
+"nome": "Brindisi",
+"classe": "boundary",
+"comune": "Brindisi"
+}
+],
+"TEX, San Vito dei Normanni": [],
+"P|TEX, San Vito dei Normanni": [
+{
+"lat": 40.6562478,
+"lon": 17.7037516,
+"tipo": "town",
+"nome": "San Vito dei Normanni",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.656648,
+"lon": 17.7041067,
+"tipo": "yes",
+"nome": "Castello Dentice di Frasso di San Vito dei Normanni",
+"classe": "building",
+"comune": "San Vito dei Normanni",
+"fonte": "photon"
+}
+],
+"W|TEX|San Vito dei Normanni": [],
+"San Vito dei Normanni, provincia di Brindisi": [
+{
+"lat": 40.6562478,
+"lon": 17.7037516,
+"tipo": "administrative",
+"nome": "San Vito dei Normanni",
+"classe": "boundary",
+"comune": "San Vito dei Normanni"
+}
+],
+"Teatro Impero, Brindisi": [
+{
+"lat": 40.6384286,
+"lon": 17.9465633,
+"tipo": "theatre",
+"nome": "Cinema Teatro Impero",
+"classe": "amenity",
+"comune": "Brindisi"
+}
+],
+"Mesagne, provincia di Brindisi": [
+{
+"lat": 40.5597541,
+"lon": 17.8085464,
+"tipo": "administrative",
+"nome": "Mesagne",
+"classe": "boundary",
+"comune": "Mesagne"
+}
+],
+"Accademia degli Erranti, Brindisi": [
+{
+"lat": 40.6396962,
+"lon": 17.9437779,
+"tipo": "office",
+"nome": "Accademia degli Erranti - Statio Peregrinorum",
+"classe": "information",
+"comune": "Brindisi"
+}
+],
+"W|Accademia degli Erranti|Brindisi": [],
+"ExFadda, San Vito dei Normanni": [],
+"P|ExFadda, San Vito dei Normanni": [
+{
+"lat": 40.6562478,
+"lon": 17.7037516,
+"tipo": "town",
+"nome": "San Vito dei Normanni",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.656648,
+"lon": 17.7041067,
+"tipo": "yes",
+"nome": "Castello Dentice di Frasso di San Vito dei Normanni",
+"classe": "building",
+"comune": "San Vito dei Normanni",
+"fonte": "photon"
+}
+],
+"W|ExFadda|San Vito dei Normanni": [],
+"Santa Spazio Culturale (Yeahjasi), Brindisi": [],
+"P|Santa Spazio Culturale (Yeahjasi), Brindisi": [],
+"Santa Spazio Culturale, Brindisi": [],
+"P|Santa Spazio Culturale, Brindisi": [],
+"W|Santa Spazio Culturale (Yeahjasi)|Brindisi": [],
+"Teatro Don Bosco, Brindisi": [],
+"P|Teatro Don Bosco, Brindisi": [],
+"W|Teatro Don Bosco|Brindisi": [],
+"LuVinaria, Torre Santa Susanna": [],
+"P|LuVinaria, Torre Santa Susanna": [
+{
+"lat": 40.465627,
+"lon": 17.735612,
+"tipo": "town",
+"nome": "Torre Santa Susanna",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.4132484,
+"lon": 17.7443132,
+"tipo": "station",
+"nome": "Erchie-Torre Santa Susanna",
+"classe": "railway",
+"comune": "Erchie",
+"fonte": "photon"
+},
+{
+"lat": 40.4664267,
+"lon": 17.7474103,
+"tipo": "cemetery",
+"nome": "Cimitero di Torre Santa Susanna",
+"classe": "landuse",
+"comune": "Torre Santa Susanna",
+"fonte": "photon"
+}
+],
+"W|LuVinaria|Torre Santa Susanna": [],
+"Torre Santa Susanna, provincia di Brindisi": [
+{
+"lat": 40.465627,
+"lon": 17.735612,
+"tipo": "administrative",
+"nome": "Torre Santa Susanna",
+"classe": "boundary",
+"comune": "Torre Santa Susanna"
+}
+],
+"Parco Archeologico Egnazia, Fasano": [
+{
+"lat": 40.8872162,
+"lon": 17.3906683,
+"tipo": "archaeological_site",
+"nome": "Parco Archeologico Di Egnazia",
+"classe": "historic",
+"comune": "Fasano"
+}
+],
+"Fasano, provincia di Brindisi": [
+{
+"lat": 40.834432,
+"lon": 17.358399,
+"tipo": "administrative",
+"nome": "Fasano",
+"classe": "boundary",
+"comune": "Fasano"
+}
+],
+"Cinema Massimo, San Pietro Vernotico": [],
+"P|Cinema Massimo, San Pietro Vernotico": [],
+"W|Cinema Massimo|San Pietro Vernotico": [
+[
+45.06833,
+7.692507
+],
+[
+45.449297,
+9.179648
+],
+[
+40.35144,
+18.1742
+]
+],
+"San Pietro Vernotico, provincia di Brindisi": [
+{
+"lat": 40.491529,
+"lon": 17.998918,
+"tipo": "administrative",
+"nome": "San Pietro Vernotico",
+"classe": "boundary",
+"comune": "San Pietro Vernotico"
+}
+],
+"Nuovo Cinema Paradiso, Erchie": [],
+"P|Nuovo Cinema Paradiso, Erchie": [
+{
+"lat": 37.679784,
+"lon": 13.380179,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso- Alfredo",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+},
+{
+"lat": 37.6817817,
+"lon": 13.3818499,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Totò e i suoi amico",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+},
+{
+"lat": 37.6822266,
+"lon": 13.3827152,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Mama che chiama",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+}
+],
+"Via Oria, 55 - Erchie (Brindisi)": [
+{
+"lat": 40.4371479,
+"lon": 17.7290982,
+"tipo": "unclassified",
+"nome": "Via Oria",
+"classe": "highway",
+"comune": "Erchie"
+}
+],
+"Erchie, provincia di Brindisi": [
+{
+"lat": 40.4360421,
+"lon": 17.7346286,
+"tipo": "administrative",
+"nome": "Erchie",
+"classe": "boundary",
+"comune": "Erchie"
+}
+],
+"Ostuni, provincia di Brindisi": [
+{
+"lat": 40.7277814,
+"lon": 17.5796779,
+"tipo": "administrative",
+"nome": "Ostuni",
+"classe": "boundary",
+"comune": "Ostuni"
+}
+],
+"Massimo, San Pietro Vernotico": [],
+"P|Massimo, San Pietro Vernotico": [
+{
+"lat": 40.491529,
+"lon": 17.998918,
+"tipo": "town",
+"nome": "San Pietro Vernotico",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.4889898,
+"lon": 18.0007142,
+"tipo": "halt",
+"nome": "San Pietro Vernotico",
+"classe": "railway",
+"comune": "San Pietro Vernotico",
+"fonte": "photon"
+},
+{
+"lat": 40.4882207,
+"lon": 18.0072048,
+"tipo": "cemetery",
+"nome": "Cimitero San Pietro Vernotico",
+"classe": "landuse",
+"comune": "San Pietro Vernotico",
+"fonte": "photon"
+}
+],
+"Via Cairoli, 14 - San Pietro Vernotico (Brindisi)": [
+{
+"lat": 40.4835213,
+"lon": 17.9916759,
+"tipo": "residential",
+"nome": "Via Cairoli",
+"classe": "highway",
+"comune": "San Pietro Vernotico"
+}
+],
+"JUMP OUT FESTIVAL, Appiano sulla strada del vino": [],
+"P|JUMP OUT FESTIVAL, Appiano sulla strada del vino": [
+{
+"lat": 46.4566613,
+"lon": 11.257805,
+"tipo": "community_centre",
+"nome": "Jugendtreff JUMP",
+"classe": "amenity",
+"comune": "St. Michael - San Michele",
+"fonte": "photon"
+}
+],
+"W|JUMP OUT FESTIVAL|Appiano sulla strada del vino": [],
+"Teatro Lyrick - Assisi, Assisi": [
+{
+"lat": 43.0558799,
+"lon": 12.5893227,
+"tipo": "theatre",
+"nome": "Teatro Lyrick",
+"classe": "amenity",
+"comune": "Assisi"
+}
+],
+"Assisi, provincia di Perugia": [
+{
+"lat": 43.0711952,
+"lon": 12.6146669,
+"tipo": "administrative",
+"nome": "Assisi",
+"classe": "boundary",
+"comune": "Assisi"
+}
+],
+"Teatro Nuovo Gian Carlo Menotti, Spoleto": [
+{
+"lat": 42.7357787,
+"lon": 12.7352806,
+"tipo": "theatre",
+"nome": "Teatro Nuovo Gian Carlo Menotti",
+"classe": "amenity",
+"comune": "Spoleto"
+}
+],
+"Spoleto, provincia di Perugia": [
+{
+"lat": 42.7342971,
+"lon": 12.7382035,
+"tipo": "administrative",
+"nome": "Spoleto",
+"classe": "boundary",
+"comune": "Spoleto"
+}
+],
+"Teatro Lyrick, Assisi": [
+{
+"lat": 43.0558799,
+"lon": 12.5893227,
+"tipo": "theatre",
+"nome": "Teatro Lyrick",
+"classe": "amenity",
+"comune": "Assisi"
+}
+],
+"Auditorium San Francesco al prato, Perugia": [
+{
+"lat": 43.1139428,
+"lon": 12.3832924,
+"tipo": "conference_centre",
+"nome": "Auditorium San Francesco al Prato",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Perugia, provincia di Perugia": [
+{
+"lat": 43.1119613,
+"lon": 12.3890104,
+"tipo": "administrative",
+"nome": "Perugia",
+"classe": "boundary",
+"comune": "Perugia"
+}
+],
+"Arena Santa Giuliana, Perugia": [
+{
+"lat": 43.104012,
+"lon": 12.3872807,
+"tipo": "grass",
+"nome": "Arena Santa Giuliana",
+"classe": "landuse",
+"comune": "Perugia"
+}
+],
+"Auditorium di San Francesco Al Prato, Perugia": [],
+"P|Auditorium di San Francesco Al Prato, Perugia": [
+{
+"lat": 43.1139428,
+"lon": 12.3832924,
+"tipo": "conference_centre",
+"nome": "Auditorium San Francesco al Prato",
+"classe": "amenity",
+"comune": "Perugia",
+"fonte": "photon"
+},
+{
+"lat": 43.1137103,
+"lon": 12.3827159,
+"tipo": "college",
+"nome": "Accademia di Belle Arti “Pietro Vannucci”",
+"classe": "amenity",
+"comune": "Perugia",
+"fonte": "photon"
+},
+{
+"lat": 42.83127,
+"lon": 12.773786,
+"tipo": "place_of_worship",
+"nome": "San Francesco",
+"classe": "amenity",
+"comune": "Villa di Campello sul Clitunno",
+"fonte": "photon"
+}
+],
+"Teatro Morlacchi, Perugia": [
+{
+"lat": 43.1134663,
+"lon": 12.3868432,
+"tipo": "theatre",
+"nome": "Teatro Morlacchi",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Chiesa di San Bartolomeo Torgiano, Torgiano": [
+{
+"lat": 43.0254487,
+"lon": 12.4351636,
+"tipo": "church",
+"nome": "Chiesa di San Bartolomeo",
+"classe": "building",
+"comune": "Fornaci"
+}
+],
+"W|Chiesa di San Bartolomeo Torgiano|Torgiano": [],
+"Urban Club, Perugia": [
+{
+"lat": 43.0753111,
+"lon": 12.3426126,
+"tipo": "nightclub",
+"nome": "Urban Live Music Club",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"W|Urban Club|Perugia": [],
+"Teatro del Pavone, Perugia": [
+{
+"lat": 43.1102476,
+"lon": 12.3880897,
+"tipo": "theatre",
+"nome": "Teatro del Pavone",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"MUVIT Museo del Vino Torgiano, Torgiano": [],
+"P|MUVIT Museo del Vino Torgiano, Torgiano": [
+{
+"lat": 43.02567,
+"lon": 12.4334946,
+"tipo": "museum",
+"nome": "Museo del vino",
+"classe": "tourism",
+"comune": "Torgiano",
+"fonte": "photon"
+}
+],
+"W|MUVIT Museo del Vino Torgiano|Torgiano": [],
+"Torgiano, provincia di Perugia": [
+{
+"lat": 43.028542,
+"lon": 12.44136,
+"tipo": "administrative",
+"nome": "Torgiano",
+"classe": "boundary",
+"comune": "Torgiano"
+}
+],
+"Palazzo Graziani-Baglioni Torgiano, Torgiano": [],
+"P|Palazzo Graziani-Baglioni Torgiano, Torgiano": [],
+"W|Palazzo Graziani-Baglioni Torgiano|Torgiano": [],
+"Teatro Francesco Torti, Bevagna": [
+{
+"lat": 42.9326561,
+"lon": 12.6082502,
+"tipo": "theatre",
+"nome": "Teatro Francesco Torti",
+"classe": "amenity",
+"comune": "Bevagna"
+}
+],
+"Bevagna, provincia di Perugia": [
+{
+"lat": 42.9340752,
+"lon": 12.6091209,
+"tipo": "administrative",
+"nome": "Bevagna",
+"classe": "boundary",
+"comune": "Bevagna"
+}
+],
+"Teatro Comunale di Gubbio, Gubbio": [
+{
+"lat": 43.3553552,
+"lon": 12.5746868,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Gubbio"
+}
+],
+"Gubbio, provincia di Perugia": [
+{
+"lat": 43.3517605,
+"lon": 12.5772959,
+"tipo": "administrative",
+"nome": "Gubbio",
+"classe": "boundary",
+"comune": "Gubbio"
+}
+],
+"Sonora Club, Perugia": [],
+"P|Sonora Club, Perugia": [
+{
+"lat": 43.1118333,
+"lon": 12.3881995,
+"tipo": "association",
+"nome": "Club Alpino Italiano",
+"classe": "office",
+"comune": "Perugia",
+"fonte": "photon"
+},
+{
+"lat": 43.0843158,
+"lon": 12.3176779,
+"tipo": "golf_course",
+"nome": "Golf Club Perugia",
+"classe": "leisure",
+"comune": "Perugia",
+"fonte": "photon"
+},
+{
+"lat": 43.1033749,
+"lon": 12.3963795,
+"tipo": "sports_centre",
+"nome": "Tennis Club Perugia",
+"classe": "leisure",
+"comune": "Perugia",
+"fonte": "photon"
+}
+],
+"W|Sonora Club|Perugia": [],
+"Teatro Politeama Clarici, Foligno": [],
+"P|Teatro Politeama Clarici, Foligno": [
+{
+"lat": 42.9578498,
+"lon": 12.7078009,
+"tipo": "cinema",
+"nome": "Multisala Politeama Clarici",
+"classe": "amenity",
+"comune": "Foligno",
+"fonte": "photon"
+}
+],
+"Foligno, provincia di Perugia": [
+{
+"lat": 42.9559744,
+"lon": 12.7034782,
+"tipo": "administrative",
+"nome": "Foligno",
+"classe": "boundary",
+"comune": "Foligno"
+}
+],
+"Teatro Brecht, Perugia": [
+{
+"lat": 43.0848649,
+"lon": 12.3456439,
+"tipo": "theatre",
+"nome": "Teatro Bertolt Brecht",
+"classe": "amenity",
+"comune": "Perugia"
+}
+]
 }
