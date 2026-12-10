@@ -17802,7 +17802,22 @@
 "P|Tenuta Eleonora di Toledo, Campiglia Marittima": "2026-12-10",
 "Palazzo Taddeoli, Livorno": "2026-12-10",
 "Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": "2026-12-10",
-"P|Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": "2026-12-10"
+"P|Palazzo Pubblico – Museo Civico e Magazzini del Sale, Siena": "2026-12-10",
+"Sudwerk, Bolzano": "2026-12-10",
+"JUMP OUT FESTIVAL, Bolzano": "2026-12-10",
+"P|JUMP OUT FESTIVAL, Bolzano": "2026-12-10",
+"PIPPO.food.chill.stage, Bolzano": "2026-12-10",
+"P|PIPPO.food.chill.stage, Bolzano": "2026-12-10",
+"Biancaneve Family Hotel, Selva di Val Gardena": "2026-12-10",
+"Fondazione Cassa Di Risparmio, Bolzano": "2026-12-10",
+"Big Club, Padova": "2026-12-10",
+"Arena Spettacoli, Padova": "2026-12-10",
+"Sale Apollinee Del Teatro La Fenice, Venezia": "2026-12-10",
+"P|Sale Apollinee Del Teatro La Fenice, Venezia": "2026-12-10",
+"Auditorium Centro Culturale Candiani, Venezia": "2026-12-10",
+"Palaunical Teatro (ex Grana Padano Theatre), Mantova": "2026-12-10",
+"Palaunical Teatro, Mantova": "2026-12-10",
+"Cinema Carbone, Mantova": "2026-12-10"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -49467,5 +49482,405 @@
 "classe": "amenity",
 "comune": "Pisa"
 }
+],
+"Sudwerk, Bolzano": [],
+"P|Sudwerk, Bolzano": [
+{
+"lat": 46.6065514,
+"lon": 11.7647179,
+"tipo": "path",
+"nome": "Sas Rigais Südwestanstieg - Sas Rigais Sud-Ovest",
+"classe": "highway",
+"comune": "Santa Cristina - Santa Cristina - Sankt Christina",
+"fonte": "photon"
+},
+{
+"lat": 46.6081952,
+"lon": 11.7678623,
+"tipo": "via_ferrata",
+"nome": "Sas Rigais Südwestanstieg - Sas Rigais Sud-Ovest",
+"classe": "highway",
+"comune": "Santa Cristina - Santa Cristina - Sankt Christina",
+"fonte": "photon"
+}
+],
+"W|Sudwerk|Bolzano": [],
+"Teatro Waltherhaus, Bolzano": [
+{
+"lat": 46.4984046,
+"lon": 11.3580508,
+"tipo": "theatre",
+"nome": "Waltherhaus",
+"classe": "amenity",
+"comune": "Bolzano - Bozen"
+}
+],
+"JUMP OUT FESTIVAL, Bolzano": [],
+"P|JUMP OUT FESTIVAL, Bolzano": [],
+"W|JUMP OUT FESTIVAL|Bolzano": [],
+"PIPPO.food.chill.stage, Bolzano": [],
+"P|PIPPO.food.chill.stage, Bolzano": [],
+"W|PIPPO.food.chill.stage|Bolzano": [],
+"Biancaneve Family Hotel, Selva di Val Gardena": [],
+"P|Biancaneve Family Hotel, Selva di Val Gardena": [
+{
+"lat": 46.5575316,
+"lon": 11.7635552,
+"tipo": "station",
+"nome": "Biancaneve",
+"classe": "aerialway",
+"comune": "Sëlva - Wolkenstein in Gröden - Selva di Val Gardena",
+"fonte": "photon"
+},
+{
+"lat": 46.5564076,
+"lon": 11.7632629,
+"tipo": "hotel",
+"nome": "Biancaneve",
+"classe": "tourism",
+"comune": "Sëlva - Wolkenstein in Gröden - Selva di Val Gardena",
+"fonte": "photon"
+},
+{
+"lat": 46.5563006,
+"lon": 11.7670506,
+"tipo": "station",
+"nome": "Biancaneve",
+"classe": "aerialway",
+"comune": "Sëlva - Wolkenstein in Gröden - Selva di Val Gardena",
+"fonte": "photon"
+}
+],
+"W|Biancaneve Family Hotel|Selva di Val Gardena": [],
+"Selva di Val Gardena, provincia di Bolzano": [
+{
+"lat": 46.5551877,
+"lon": 11.7600992,
+"tipo": "administrative",
+"nome": "Sëlva - Wolkenstein - Selva di Val Gardena",
+"classe": "boundary",
+"comune": "Sëlva - Wolkenstein - Selva di Val Gardena"
+}
+],
+"Loox Obereggen, Bolzano": [
+{
+"lat": 46.3832525,
+"lon": 11.5262944,
+"tipo": "nightclub",
+"nome": "LOOX - The Alpine Club",
+"classe": "amenity",
+"comune": "Deutschnofen - Nova Ponente"
+}
+],
+"W|Loox Obereggen|Bolzano": [],
+"Fondazione Cassa Di Risparmio, Bolzano": [],
+"P|Fondazione Cassa Di Risparmio, Bolzano": [
+{
+"lat": 44.8871351,
+"lon": 11.0639509,
+"tipo": "park",
+"nome": "Parco dell'ex Fondazione della Cassa di Risparmio di Mirandola",
+"classe": "leisure",
+"comune": "Mirandola",
+"fonte": "photon"
+},
+{
+"lat": 43.7736965,
+"lon": 11.2589378,
+"tipo": "library",
+"nome": "Fondazione Biblioteche della Cassa di Risparmio",
+"classe": "amenity",
+"comune": "Firenze",
+"fonte": "photon"
+},
+{
+"lat": 44.2225819,
+"lon": 12.0384333,
+"tipo": "foundation",
+"nome": "Fondazione Cassa di Risparmio di Forlì",
+"classe": "office",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"W|Fondazione Cassa Di Risparmio|Bolzano": [
+[
+43.715772,
+10.399627
+],
+[
+44.647813,
+10.923729
 ]
+],
+"Moderno, Cecina": [
+{
+"lat": 43.3105251,
+"lon": 10.5160597,
+"tipo": "cinema",
+"nome": "Cinema Moderno",
+"classe": "amenity",
+"comune": "Cecina"
+},
+{
+"lat": 43.3106526,
+"lon": 10.5160179,
+"tipo": "cinema",
+"nome": "Cinema Moderno",
+"classe": "amenity",
+"comune": "Cecina"
+}
+],
+"Cecina, provincia di Livorno": [
+{
+"lat": 43.3113449,
+"lon": 10.5173443,
+"tipo": "administrative",
+"nome": "Cecina",
+"classe": "boundary",
+"comune": "Cecina"
+},
+{
+"lat": 43.3497825,
+"lon": 10.8092026,
+"tipo": "river",
+"nome": "Cecina",
+"classe": "waterway",
+"comune": ""
+}
+],
+"Portoferraio, provincia di Livorno": [
+{
+"lat": 42.7978119,
+"lon": 10.2992572,
+"tipo": "administrative",
+"nome": "Portoferraio",
+"classe": "boundary",
+"comune": "Portoferraio"
+},
+{
+"lat": 42.814147,
+"lon": 10.3310261,
+"tipo": "town",
+"nome": "Portoferraio",
+"classe": "place",
+"comune": "Portoferraio"
+}
+],
+"Big Club, Padova": [],
+"P|Big Club, Padova": [
+{
+"lat": 45.3942227,
+"lon": 11.8535112,
+"tipo": "service",
+"nome": "Tennis Club Padova",
+"classe": "building",
+"comune": "Padova",
+"fonte": "photon"
+},
+{
+"lat": 45.4091306,
+"lon": 11.8955745,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Padova",
+"classe": "office",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"W|Big Club|Padova": [],
+"Versi RIbelli, Padova": [
+{
+"lat": 45.4208567,
+"lon": 11.880594,
+"tipo": "bar",
+"nome": "Versi riBelli",
+"classe": "amenity",
+"comune": "Padova"
+}
+],
+"Sarmeola, Padova": [
+{
+"lat": 45.4205479,
+"lon": 11.8148866,
+"tipo": "village",
+"nome": "Sarmeola",
+"classe": "place",
+"comune": "Rubano"
+}
+],
+"W|Sarmeola|Padova": [
+[
+45.424,
+11.81674
+]
+],
+"Arena Spettacoli, Padova": [],
+"P|Arena Spettacoli, Padova": [
+{
+"lat": 44.7055962,
+"lon": 10.4429646,
+"tipo": "park",
+"nome": "Arena Spettacoli",
+"classe": "leisure",
+"comune": "Montecchio Emilia",
+"fonte": "photon"
+},
+{
+"lat": 42.924531,
+"lon": 10.7666064,
+"tipo": "recreation_ground",
+"nome": "arena spettacoli \"Katyna Ranieri\"",
+"classe": "landuse",
+"comune": "Follonica",
+"fonte": "photon"
+},
+{
+"lat": 45.4180195,
+"lon": 11.9226993,
+"tipo": "stadium",
+"nome": "Kioene arena",
+"classe": "leisure",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"W|Arena Spettacoli|Padova": [],
+"Sale Apollinee Del Teatro La Fenice, Venezia": [],
+"P|Sale Apollinee Del Teatro La Fenice, Venezia": [],
+"W|Sale Apollinee Del Teatro La Fenice|Venezia": [],
+"Auditorium Centro Culturale Candiani, Venezia": [],
+"P|Auditorium Centro Culturale Candiani, Venezia": [
+{
+"lat": 45.4945574,
+"lon": 12.2399762,
+"tipo": "civic",
+"nome": "Centro Culturale Candiani",
+"classe": "building",
+"comune": "Venezia",
+"fonte": "photon"
+}
+],
+"W|Auditorium Centro Culturale Candiani|Venezia": [],
+"Teatro Toniolo, Venezia": [
+{
+"lat": 45.4934781,
+"lon": 12.2394821,
+"tipo": "theatre",
+"nome": "Teatro Toniolo",
+"classe": "amenity",
+"comune": "Venezia"
+}
+],
+"LAB Après-ski, Trento": [
+{
+"lat": 46.2368724,
+"lon": 10.8366923,
+"tipo": "bar",
+"nome": "LAB Après-Ski",
+"classe": "amenity",
+"comune": "Tre Ville"
+}
+],
+"W|LAB Après-ski|Trento": [],
+"Palaunical Teatro (ex Grana Padano Theatre), Mantova": [],
+"P|Palaunical Teatro (ex Grana Padano Theatre), Mantova": [
+{
+"lat": 45.1673887,
+"lon": 10.826202,
+"tipo": "stadium",
+"nome": "PalaUnical (ex Grana Padano Arena, ex PalaBam)",
+"classe": "leisure",
+"comune": "Mantova",
+"fonte": "photon"
+}
+],
+"Palaunical Teatro, Mantova": [],
+"P|Palaunical Teatro, Mantova": [
+{
+"lat": 45.1673887,
+"lon": 10.826202,
+"tipo": "stadium",
+"nome": "PalaUnical (ex Grana Padano Arena, ex PalaBam)",
+"classe": "leisure",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1578711,
+"lon": 10.7981169,
+"tipo": "theatre",
+"nome": "Teatro Bibiena",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1578548,
+"lon": 10.7904196,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+}
+],
+"W|Palaunical Teatro (ex Grana Padano Theatre)|Mantova": [],
+"Cinema Carbone, Mantova": [],
+"P|Cinema Carbone, Mantova": [
+{
+"lat": 44.8326787,
+"lon": 11.6195356,
+"tipo": "cinema",
+"nome": "Cinema Multisala Apollo Cinepark",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+},
+{
+"lat": 45.157874,
+"lon": 10.7937282,
+"tipo": "pedestrian",
+"nome": "Vicolo Carbone",
+"classe": "highway",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.2026685,
+"lon": 10.7501892,
+"tipo": "grassland",
+"nome": "Piazza Carbone",
+"classe": "natural",
+"comune": "Marmirolo",
+"fonte": "photon"
+}
+],
+"Via Guglielmo Oberdan, 11 - Mantova": [
+{
+"lat": 44.9993522,
+"lon": 10.4883315,
+"tipo": "residential",
+"nome": "Via Guglielmo Oberdan",
+"classe": "highway",
+"comune": "Mezzana Sant'Antonio"
+},
+{
+"lat": 45.2948347,
+"lon": 10.4781802,
+"tipo": "residential",
+"nome": "Via Guglielmo Oberdan",
+"classe": "highway",
+"comune": "Castel Goffredo"
+},
+{
+"lat": 45.2215622,
+"lon": 10.4143206,
+"tipo": "residential",
+"nome": "Via Guglielmo Oberdan",
+"classe": "highway",
+"comune": "Asola"
+}
+],
+"W|Cinema Carbone|Mantova": []
 }
