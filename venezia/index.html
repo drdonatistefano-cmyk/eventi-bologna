@@ -1600,14 +1600,17 @@ function vistaMappa(){
 var V=document.getElementById("vista");
 if(carta_&&document.getElementById("carta")&&mappaCitta===stato.citta&&!fuoco)return disegnaPunti(false);   // resta ferma
 if(carta_){try{carta_.remove()}catch(e){}carta_=null}
+REND=null;
 V.innerHTML='<div id="carta"></div><div class="mseg" id="mseg"></div><button class="vicino" id="vicino">📍 Vicino a me</button>';
 caricaMappa().then(function(){
 if(!window.L){V.innerHTML='<div class="pagina"><p>La mappa non si è caricata.</p></div>';return}
 return coordinate().then(function(){
 carta_=L.map("carta",{zoomControl:false}).setView(centroCitta(),13);   // 8/12/2026 (Stefano: «a Piacenza sono finito a Bologna»): si parte dalla città scelta
 mappaCitta=stato.citta;
-(window.PM_REG||[]).forEach(function(r){L.polygon(r.p.map(function(pp){return pp.map(function(q){return [q[1],q[0]]})}),{color:"#fffdf9",weight:1.5,fillColor:"#f3ecdf",fillOpacity:1,interactive:false}).addTo(carta_)});   // 10/12/2026: le regioni sotto le tessere, la carta si legge anche prima che arrivino
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_);
+var tess=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(carta_),riserva=false;
+tess.on("tileerror",function(){if(riserva||!window.PM_REG)return;riserva=true;
+carta_.createPane("regioni");carta_.getPane("regioni").style.zIndex=150;
+PM_REG.forEach(function(r){L.polygon(r.p.map(function(pp){return pp.map(function(q){return [q[1],q[0]]})}),{pane:"regioni",color:"#fffdf9",weight:1.5,fillColor:"#f3ecdf",fillOpacity:1,interactive:false}).addTo(carta_)})});
 strato=L.layerGroup().addTo(carta_);
 carta_.on("popupopen",function(e){var b=e.popup.getElement().querySelector("button[data-l]");if(b)b.onclick=function(){apriLuogo(b.dataset.l)}});
 document.getElementById("vicino").onclick=function(){   // la posizione resta sul telefono: non va da nessuna parte
@@ -1618,6 +1621,7 @@ function(){avvisoM("Posizione non disponibile.")},{enableHighAccuracy:true,timeo
 disegnaPunti(true);
 });
 })}
+var REND=null;function rendPunti(){if(stato.citta!=="Italia")return undefined;if(!REND)REND=L.canvas({padding:.3});return REND}   // 10/12/2026: Italia, tanti punti: canvas
 function disegnaPunti(centra){
 if(!carta_||!strato)return;var f=fuoco,P=perMappa(),per={},punti=[];fuoco=null;
 if(f){P.l=[f];if(!puntoDi(f)){trovaLuogo(f);return}}   // 8/12/2026: dal bottone «Mappa» si vede sempre e solo quel luogo
@@ -1629,7 +1633,7 @@ if(!conOra&&(stato.mt==="ora"||stato.mt==="breve")){stato.mt="";return disegnaPu
 strato.clearLayers();
 P.l.forEach(function(x){var p=puntoDi(x);if(!p)return;var k=p.join(",");(per[k]=per[k]||{p:p,l:[]}).l.push(x)});
 Object.keys(per).forEach(function(k){var g=per[k],x=g.l[0],viva=g.l.some(function(y){return P.st[y.id]==="ora"});
-var m=L.circleMarker(g.p,{radius:viva?11:9,weight:viva?3:2,color:viva?"#e0245e":"#fff",fillColor:(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),fillOpacity:.95,className:viva?"vivo":""}).addTo(strato);
+var m=L.circleMarker(g.p,{renderer:rendPunti(),radius:viva?11:9,weight:viva?3:2,color:viva?"#e0245e":"#fff",fillColor:(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),fillOpacity:.95,className:viva?"vivo":""}).addTo(strato);
 m.bindPopup("<b>"+esc(x.luogo)+"</b><br>"+g.l.length+(g.l.length===1?" appuntamento":" appuntamenti")+"<br>"+
 g.l.slice(0,3).map(function(y){var s=P.st[y.id];return (s?'<span class="mst '+s+'">'+(s==="ora"?"In corso":"Alle")+" "+esc(y._h||"")+"</span> ":"")+esc(y.titolo)}).join("<br>")+
 '<br><button data-l="'+esc(x.luogo)+'">Entra nel luogo ›</button>');punti.push(g.p)});

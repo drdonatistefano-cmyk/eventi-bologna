@@ -23,7 +23,7 @@ def statiche():
     attive = json.load(open(os.path.join(RADICE, "dati", "citta_attive.json"), encoding="utf-8"))["attive"]
     sys.path.insert(0, os.path.join(RADICE, "scripts"))
     import citta_cfg as CC
-    attese = [CC.TUTTE[k][0] for k in attive]
+    attese = ["Italia"] + [CC.TUTTE[k][0] for k in attive]   # 10/12/2026: in testa «Tutta Italia» (italia.py)
     for nome, c in CITTA:
         p = os.path.join(RADICE, c, "index.html")
         t = open(p, encoding="utf-8").read()
@@ -78,20 +78,20 @@ def browser():
                 pg = b.new_page(viewport={"width": 390, "height": 844})
                 e = []
                 pg.on("pageerror", lambda x: e.append(str(x)))
-                pg.goto(B + (c + "/" if c else ""))
+                pg.goto(B + (c + "/" if c else "?citta=bo"))   # 10/12/2026: «/» apre Tutta Italia, Bologna è /?citta=bo
                 pg.wait_for_timeout(2500)
                 if nome not in pg.inner_text("#cittab"):
                     err.append(f"{nome}: la pagina mostra la città {pg.inner_text('#cittab')!r}")
                 if pg.locator(".voce").count() == 0 and pg.locator(".vuoto").count() == 0:
                     err.append(f"{nome}: elenco vuoto senza spiegazione")
-                # 7/12/2026: il menu delle città è la barra «Dove?» (modello Airbnb); ogni città è un link alla sua pagina
-                if nome not in pg.inner_text(".abDove"):
-                    err.append(f"{nome}: la barra «Dove?» non dice la città")
-                pg.click(".abDove")
+                # 10/12/2026: il menu è quello delle province (pastiglia in alto, foglio con «Tutta Italia» e le province accese)
+                if nome not in pg.inner_text(".pm1"):
+                    err.append(f"{nome}: il menu delle province non dice la città ({pg.inner_text('.pm1')!r})")
+                pg.click(".pm1 > :first-child")
                 pg.wait_for_timeout(400)
-                hr = pg.evaluate("[...new Set([...document.querySelectorAll('.abLista a.abRiga')].map(a=>a.getAttribute('href')))]")
-                if "/milano/" not in hr or "/" not in hr or len(hr) != len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):   # 7/12: tante quante le città accese
-                    err.append(f"{nome}: il pulsante della città non porta alle pagine delle città ({hr})")
+                nb = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
+                if not nb or nb[0] != "Tutta Italia" or len(nb) != 1 + len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):
+                    err.append(f"{nome}: il foglio delle province non ha Tutta Italia e tutte le accese ({len(nb)})")
                 if e:
                     err.append(f"{nome}: errori nella pagina: {e[:2]}")
                 pg.close()
