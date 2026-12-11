@@ -1,10 +1,22 @@
 {
  "aggiunti": [
-  "mostra 2026-11-25→2026-12-13 COSMO 2026. Content – Sedi varie (arte.it)",
-  "2027-01-09 Freddie – Cinema Planet Vasquez (Il Tacco di Bacco – concerti)",
-  "2027-03-19 Materazi Future Club in concerto a Siracusa – Sonica Siracusa (Il Tacco di Bacco – concerti)",
-  "2027-07-22 Claudio Baglioni – Palazzo Greco (Il Tacco di Bacco – concerti)",
-  "2027-03-13 Casa Abis – Cinema Planet Vasquez (Il Tacco di Bacco – spettacoli)"
+  "2026-12-12 Melilli Citta' dei Presepi – Pirrera Sant'Antonio (Mentelocale – agenda della provincia)",
+  "2026-12-18 Non Si Sa Come – TEATRO MASSIMO COMUNALE (Mentelocale – agenda della provincia)",
+  "2026-12-20 Belliner Brass Ensemble – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-01-13 Lo Scambio – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-01-14 Il Commissario Montalbano – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-01-15 Hospitality Suite – TEATRO MASSIMO COMUNALE (Mentelocale – agenda della provincia)",
+  "2027-01-19 Indovina chi viene a cena, commedia con Cesare Bocci e Vittoria Belvedere – Teatro Tina Di Lorenzo (Mentelocale – agenda della provincia)",
+  "2027-01-31 Kohlhaas – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-02-21 Un Bes – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-02-25 Gli Innamorati – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-03-10 Qualcosa e' Andato Storto – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-03-18 L'Alba del Terzo Millennio – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-03-21 E Anche Noi Prendiamo Fuoco – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-04-11 Bandiera – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-04-13 Fiat Voluntas dei – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-05-09 Le Fumatrici di Pecore – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)",
+  "2027-05-18 La Governante – Teatro TINA DI LORENZO (Mentelocale – agenda della provincia)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -17,8 +29,10 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 1,
-   "aggiunti": 1,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 1
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -34,16 +48,16 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -71,7 +85,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -85,7 +99,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
@@ -93,12 +107,19 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Mentelocale – agenda della provincia": {
+    "sul_sito": 17,
+    "in_guida": 0,
+    "aggiunti": 17,
+    "esito": "ok",
+    "secondi": 60
    }
   }
  },
  "errori": [],
- "link_ticketone": 0,
- "data": "2026-12-11T19:58",
- "eventi_totali": 4,
+ "link_ticketone": 3,
+ "data": "2026-12-11T21:27",
+ "eventi_totali": 35,
  "mostre_totali": 1
 }
