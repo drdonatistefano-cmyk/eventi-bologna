@@ -1,6 +1,6 @@
 {
- "aggiornato": "",
- "giorno_orari": "",
+ "aggiornato": "2026-12-11",
+ "giorno_orari": "2026-12-11",
  "sale": [
   {
    "id": "c001",
@@ -11,8 +11,93 @@
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/vibovalentia/6015/",
    "mymovies": "https://www.mymovies.it/cinema/vibovalentia/6015/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "16:45",
+      "19:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "giorni": {
+      "2026-12-11": [
+       "16:45",
+       "19:00",
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli Spiriti del Natale",
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "durata": 116,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "giorni": {
+      "2026-12-11": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "Il Re dei Re - La più grande storia mai raccontata",
+     "orari": [
+      "16:45",
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seongho Jang",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "durata": 103,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-11": [
+       "16:45",
+       "18:30"
+      ]
+     },
+     "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:45"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "giorni": {
+      "2026-12-11": [
+       "16:45"
+      ]
+     },
+     "paese": "USA"
+    }
+   ],
    "auto": true
   }
- ]
+ ],
+ "fonte_aggiornamento": "automatico (GitHub)"
 }
