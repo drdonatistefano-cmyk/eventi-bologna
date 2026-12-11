@@ -1,1 +1,1 @@
-window.MAPPA_LUOGHI={"ARATRO|Campobasso":[41.55395,14.66656,"luogo"],"Cinema Oddo|Termoli":[41.9996,14.99683,"luogo"],"Multisala Maestoso|Campobasso":[41.58868,14.66196,"luogo"]};
+window.MAPPA_LUOGHI={"ARATRO|Campobasso":[41.55395,14.66656,"luogo"],"Campobasso|Campobasso":[41.561,14.6684,"luogo"],"Cinema Oddo|Termoli":[41.9996,14.99683,"luogo"],"Larino|Campobasso":[41.55979,14.66027,"comune"],"Multisala Maestoso|Campobasso":[41.58868,14.66196,"luogo"],"Termoli|Campobasso":[41.5632,14.65173,"luogo"]};
