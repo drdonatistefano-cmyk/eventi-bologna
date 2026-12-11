@@ -18011,7 +18011,23 @@
 "Etrusco, Tarquinia": "2026-12-11",
 "Excelsior, Villa San Giovanni in Tuscia": "2026-12-11",
 "Cine Tuscia Village, Vitorchiano": "2026-12-11",
-"P|Cine Tuscia Village, Vitorchiano": "2026-12-11"
+"P|Cine Tuscia Village, Vitorchiano": "2026-12-11",
+"Codroipo, provincia di Udine": "2026-12-11",
+"Codroipo, città metropolitana di Udine": "2026-12-11",
+"P|Codroipo, città metropolitana di Udine": "2026-12-11",
+"Cervignano del Friuli, provincia di Udine": "2026-12-11",
+"Cervignano del Friuli, città metropolitana di Udine": "2026-12-11",
+"LoStudiolo, Udine": "2026-12-11",
+"P|LoStudiolo, Udine": "2026-12-11",
+"Palazzo Meizlik, Aquileia": "2026-12-11",
+"Aquileia, provincia di Udine": "2026-12-11",
+"Aquileia, città metropolitana di Udine": "2026-12-11",
+"P|Aquileia, città metropolitana di Udine": "2026-12-11",
+"Gemona del Friuli, provincia di Udine": "2026-12-11",
+"Gemona del Friuli, città metropolitana di Udine": "2026-12-11",
+"Pradamano, provincia di Udine": "2026-12-11",
+"Pradamano, città metropolitana di Udine": "2026-12-11",
+"P|Pradamano, città metropolitana di Udine": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -57488,6 +57504,409 @@
 "nome": "Vitorchiano",
 "classe": "boundary",
 "comune": "Vitorchiano"
+}
+],
+"Udine, provincia di Udine": [
+{
+"lat": 45.4912604,
+"lon": 9.2373786,
+"tipo": "taxi",
+"nome": "Udine",
+"classe": "amenity",
+"comune": "Milano"
+},
+{
+"lat": 45.4913952,
+"lon": 9.2372752,
+"tipo": "subway_entrance",
+"nome": "Udine",
+"classe": "railway",
+"comune": "Milano"
+},
+{
+"lat": 45.930776,
+"lon": 12.8719376,
+"tipo": "primary",
+"nome": "Viale Udine",
+"classe": "highway",
+"comune": "San Vito al Tagliamento"
+}
+],
+"Udine, città metropolitana di Udine": [
+{
+"lat": 45.4913809,
+"lon": 9.2372473,
+"tipo": "subway_entrance",
+"nome": "Udine",
+"classe": "railway",
+"comune": "Milano"
+},
+{
+"lat": 45.4912604,
+"lon": 9.2373786,
+"tipo": "taxi",
+"nome": "Udine",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"Udine, Udine": [
+{
+"lat": 46.0634632,
+"lon": 13.2358377,
+"tipo": "administrative",
+"nome": "Udine",
+"classe": "boundary",
+"comune": "Udine"
+}
+],
+"Villa Manin, Codroipo": [
+{
+"lat": 45.9486975,
+"lon": 13.0096039,
+"tipo": "attraction",
+"nome": "Villa Manin",
+"classe": "tourism",
+"comune": "Codroipo"
+}
+],
+"Codroipo, provincia di Udine": [],
+"P|Codroipo, provincia di Udine": [
+{
+"lat": 45.959894,
+"lon": 12.9684842,
+"tipo": "cemetery",
+"nome": "Cimitero di Codroipo",
+"classe": "landuse",
+"comune": "Codroipo",
+"fonte": "photon"
+},
+{
+"lat": 45.9645092,
+"lon": 12.9623074,
+"tipo": "chemist",
+"nome": "il Tulipano di Codroipo",
+"classe": "shop",
+"comune": "Codroipo",
+"fonte": "photon"
+},
+{
+"lat": 45.9648929,
+"lon": 12.9795067,
+"tipo": "building",
+"nome": "Ex cantina sociale di Codroipo",
+"classe": "historic",
+"comune": "Codroipo",
+"fonte": "photon"
+}
+],
+"Codroipo, città metropolitana di Udine": [],
+"P|Codroipo, città metropolitana di Udine": [],
+"Codroipo, Udine": [
+{
+"lat": 45.9545896,
+"lon": 12.996359,
+"tipo": "administrative",
+"nome": "Codroipo",
+"classe": "boundary",
+"comune": "Codroipo"
+},
+{
+"lat": 45.9611171,
+"lon": 12.9789516,
+"tipo": "town",
+"nome": "Codroipo",
+"classe": "place",
+"comune": "Codroipo"
+}
+],
+"Cervignano del Friuli, provincia di Udine": [],
+"P|Cervignano del Friuli, provincia di Udine": [
+{
+"lat": 45.8279357,
+"lon": 13.3390742,
+"tipo": "forestry",
+"nome": "Stazione Forestale di Cervignano del Friuli",
+"classe": "office",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+},
+{
+"lat": 45.8217795,
+"lon": 13.3367433,
+"tipo": "place_of_worship",
+"nome": "Duomo Madonna di Fatima",
+"classe": "amenity",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+},
+{
+"lat": 45.8134119,
+"lon": 13.3498954,
+"tipo": "pharmacy",
+"nome": "Farmacia Comunale Città di Cervignano",
+"classe": "amenity",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+}
+],
+"Cervignano del Friuli, città metropolitana di Udine": [],
+"P|Cervignano del Friuli, città metropolitana di Udine": [
+{
+"lat": 45.8134119,
+"lon": 13.3498954,
+"tipo": "pharmacy",
+"nome": "Farmacia Comunale Città di Cervignano",
+"classe": "amenity",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+},
+{
+"lat": 45.8279357,
+"lon": 13.3390742,
+"tipo": "forestry",
+"nome": "Stazione Forestale di Cervignano del Friuli",
+"classe": "office",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+},
+{
+"lat": 45.8217795,
+"lon": 13.3367433,
+"tipo": "place_of_worship",
+"nome": "Duomo Madonna di Fatima",
+"classe": "amenity",
+"comune": "Cervignano del Friuli",
+"fonte": "photon"
+}
+],
+"Cervignano del Friuli, Udine": [
+{
+"lat": 45.8300735,
+"lon": 13.3324202,
+"tipo": "administrative",
+"nome": "Cervignano del Friuli",
+"classe": "boundary",
+"comune": "Cervignano del Friuli"
+},
+{
+"lat": 45.8228339,
+"lon": 13.336382,
+"tipo": "town",
+"nome": "Cervignano del Friuli",
+"classe": "place",
+"comune": "Cervignano del Friuli"
+}
+],
+"Auditorium Zanon, Udine": [
+{
+"lat": 46.0676537,
+"lon": 13.2245561,
+"tipo": "theatre",
+"nome": "Auditorium Antonio Zanon",
+"classe": "amenity",
+"comune": "Udine"
+}
+],
+"LoStudiolo, Udine": [],
+"P|LoStudiolo, Udine": [],
+"W|LoStudiolo|Udine": [],
+"Castello di Udine, Udine": [
+{
+"lat": 46.0644093,
+"lon": 13.2360703,
+"tipo": "yes",
+"nome": "Castello di Udine",
+"classe": "building",
+"comune": "Udine"
+},
+{
+"lat": 46.063814,
+"lon": 13.2356894,
+"tipo": "board",
+"nome": "Castello di Udine",
+"classe": "information",
+"comune": "Udine"
+},
+{
+"lat": 46.0648986,
+"lon": 13.2360546,
+"tipo": "bus_stop",
+"nome": "Castello di Udine",
+"classe": "highway",
+"comune": "Udine"
+}
+],
+"Palazzo Meizlik, Aquileia": [],
+"P|Palazzo Meizlik, Aquileia": [
+{
+"lat": 45.7703382,
+"lon": 13.3701058,
+"tipo": "archaeological_site",
+"nome": "Domus e Palazzo Episcopale",
+"classe": "historic",
+"comune": "Aquileia",
+"fonte": "photon"
+},
+{
+"lat": 46.0636937,
+"lon": 13.2400588,
+"tipo": "yes",
+"nome": "Palazzo Patriarcale (o Arcivescovile)",
+"classe": "building",
+"comune": "Udine",
+"fonte": "photon"
+},
+{
+"lat": 45.8002779,
+"lon": 13.3464321,
+"tipo": "townhall",
+"nome": "Palazzo Vianelli",
+"classe": "amenity",
+"comune": "Terzo d'Aquileia",
+"fonte": "photon"
+}
+],
+"W|Palazzo Meizlik|Aquileia": [
+[
+45.769424,
+13.368873
+]
+],
+"Aquileia, provincia di Udine": [],
+"P|Aquileia, provincia di Udine": [
+{
+"lat": 46.0613869,
+"lon": 13.2447145,
+"tipo": "ngo",
+"nome": "Unicef - Comitato provinciale di Udine",
+"classe": "office",
+"comune": "Udine",
+"fonte": "photon"
+},
+{
+"lat": 45.7583331,
+"lon": 13.2518898,
+"tipo": "marina",
+"nome": "Marina di Salmastro",
+"classe": "leisure",
+"comune": "Terzo d'Aquileia",
+"fonte": "photon"
+},
+{
+"lat": 45.7161274,
+"lon": 13.2516209,
+"tipo": "yes",
+"nome": "Ex caserma di Porto Buso",
+"classe": "building",
+"comune": "Terzo d'Aquileia",
+"fonte": "photon"
+}
+],
+"Aquileia, città metropolitana di Udine": [],
+"P|Aquileia, città metropolitana di Udine": [],
+"Aquileia, Udine": [
+{
+"lat": 45.7696144,
+"lon": 13.3697982,
+"tipo": "administrative",
+"nome": "Aquileia",
+"classe": "boundary",
+"comune": "Aquileia"
+}
+],
+"Gemona del Friuli, provincia di Udine": [],
+"P|Gemona del Friuli, provincia di Udine": [
+{
+"lat": 46.069842,
+"lon": 13.234207,
+"tipo": "library",
+"nome": "Biblioteca dell'Istituto comunale e provinciale di Toppo-Wassermann",
+"classe": "amenity",
+"comune": "Udine",
+"fonte": "photon"
+}
+],
+"Gemona del Friuli, città metropolitana di Udine": [],
+"P|Gemona del Friuli, città metropolitana di Udine": [
+{
+"lat": 46.2803328,
+"lon": 13.1198752,
+"tipo": "forestry",
+"nome": "Stazione forestale di Gemona del Friuli",
+"classe": "office",
+"comune": "Gemona del Friuli",
+"fonte": "photon"
+},
+{
+"lat": 46.0697887,
+"lon": 13.2341173,
+"tipo": "university",
+"nome": "Scuola Superiore dell'Università degli Studi di Udine",
+"classe": "amenity",
+"comune": "Udine",
+"fonte": "photon"
+},
+{
+"lat": 46.2792927,
+"lon": 13.1401043,
+"tipo": "university",
+"nome": "Università degli Studi di Udine - Sede di Gemona",
+"classe": "amenity",
+"comune": "Gemona del Friuli",
+"fonte": "photon"
+}
+],
+"Gemona del Friuli, Udine": [
+{
+"lat": 46.2770072,
+"lon": 13.1401049,
+"tipo": "administrative",
+"nome": "Gemona del Friuli",
+"classe": "boundary",
+"comune": "Gemona del Friuli"
+}
+],
+"Pradamano, provincia di Udine": [],
+"P|Pradamano, provincia di Udine": [
+{
+"lat": 46.0628209,
+"lon": 13.2829313,
+"tipo": "stream",
+"nome": "Roiello di Pradamano",
+"classe": "waterway",
+"comune": "Udine",
+"fonte": "photon"
+},
+{
+"lat": 46.0758378,
+"lon": 13.277392,
+"tipo": "stream",
+"nome": "Roiello di Pradamano",
+"classe": "waterway",
+"comune": "Udine",
+"fonte": "photon"
+},
+{
+"lat": 46.0791158,
+"lon": 13.275635,
+"tipo": "stream",
+"nome": "Roiello di Pradamano",
+"classe": "waterway",
+"comune": "Udine",
+"fonte": "photon"
+}
+],
+"Pradamano, città metropolitana di Udine": [],
+"P|Pradamano, città metropolitana di Udine": [],
+"Pradamano, Udine": [
+{
+"lat": 46.033822,
+"lon": 13.30263,
+"tipo": "administrative",
+"nome": "Pradamano",
+"classe": "boundary",
+"comune": "Pradamano"
 }
 ]
 }
