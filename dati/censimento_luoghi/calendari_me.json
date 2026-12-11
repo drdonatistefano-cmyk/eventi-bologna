@@ -1,0 +1,492 @@
+{
+ "sigla": "me",
+ "data": "2026-12-11",
+ "luoghi": [
+  {
+   "nome": "The Screen Cinemas",
+   "comune": "Milazzo",
+   "cat": "cinema",
+   "sito": "http://www.thescreen.it/milazzo/",
+   "pagina": "http://www.thescreen.it/milazzo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Aimée Carmoz",
+   "comune": "Lipari",
+   "cat": "biblioteca",
+   "sito": "http://www.scuolainmezzoalmare.org/biblioteca-in-mezzo-al-mare/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Divus Thomas del Seminario Vescovile",
+   "comune": "Patti",
+   "cat": "biblioteca",
+   "sito": "https://www.diocesipatti.it/it/archivio-storico-diocesano/",
+   "pagina": "https://www.diocesipatti.it/archivio-storico-diocesano/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cineteatro Rosso Di San Secondo",
+   "comune": "Capo d'Orlando",
+   "cat": "cinema",
+   "sito": "https://www.cinemamultimedia.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Multisala Iris",
+   "comune": "Messina",
+   "cat": "cinema",
+   "sito": "https://www.multisalairis.it/",
+   "pagina": "https://multisalairis.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Uci Cinemas",
+   "comune": "Messina",
+   "cat": "cinema",
+   "sito": "https://www.ucicinemas.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Tyndaris",
+   "comune": "Patti",
+   "cat": "cinema",
+   "sito": "https://www.cinematyndaris.it/",
+   "pagina": "https://cinematyndaris.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'arte sacra di Alcara Li Fusi",
+   "comune": "Alcara li Fusi",
+   "cat": "museo",
+   "sito": "http://www.diocesipatti.it/musei03.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Epicentro",
+   "comune": "Barcellona Pozzo di Gotto",
+   "cat": "museo",
+   "sito": "http://www.museoepicentro.com/",
+   "pagina": "http://www.museoepicentro.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Piccolo",
+   "comune": "Capo d'Orlando",
+   "cat": "museo",
+   "sito": "http://fondazionepiccolo.it",
+   "pagina": "https://www.fondazionepiccolo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "area archeologica di Capo d’Orlando",
+   "comune": "Capo d'Orlando",
+   "cat": "museo",
+   "sito": "http://www.regione.sicilia.it",
+   "pagina": "https://www.regione.sicilia.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Fiumara d'arte",
+   "comune": "Castel di Lucio",
+   "cat": "museo",
+   "sito": "https://www.fondazioneantoniopresti.org/progetto/fiumara-darte/",
+   "pagina": "https://www.fondazioneantoniopresti.org/progetto/fiumara-darte/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pinacoteca di Santa Maria degli Angeli",
+   "comune": "Castroreale",
+   "cat": "museo",
+   "sito": "http://www.castroreale.it",
+   "pagina": "http://www.castroreale.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico regionale eoliano \"Luigi Bernabò Brea\"",
+   "comune": "Lipari",
+   "cat": "museo",
+   "sito": "https://www.regione.sicilia.it/beniculturali/museolipari",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo eoliano dell'emigrazione",
+   "comune": "Malfa",
+   "cat": "museo",
+   "sito": "http://www.emigrazione.it/iniziative/interventi/msaiya.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "pinacoteca e biblioteca comunale",
+   "comune": "Malfa",
+   "cat": "museo",
+   "sito": "http://www.emigrazione.it/iniziative/interventi/msaiya.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo \"Cultura e musica popolare dei Peloritani\"",
+   "comune": "Messina",
+   "cat": "museo",
+   "sito": "https://www.museomusicapeloritani.it/",
+   "pagina": "https://www.museomusicapeloritani.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Interdisciplinare Regionale di Messina Villa De Pasquale",
+   "comune": "Messina",
+   "cat": "museo",
+   "sito": "https://museo.messina.it",
+   "pagina": "https://museo.messina.it/category/mostra/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Tesoro del Duomo di Messina",
+   "comune": "Messina",
+   "cat": "museo",
+   "sito": "http://www.basilicaantoniana.it/contatti.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo zoologico Cambrìa",
+   "comune": "Messina",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.messenium.altervista.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della tonnara e del mare",
+   "comune": "Milazzo",
+   "cat": "museo",
+   "sito": "https://www.mumamilazzo.com/",
+   "pagina": "https://www.mumamilazzo.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della tonnara e del mare",
+   "comune": "Milazzo",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-della-tonnara-e-del-mare",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo enologico \"Grasso\"",
+   "comune": "Milazzo",
+   "cat": "museo",
+   "sito": "http://www.compagniadeivini.it",
+   "pagina": "https://feudosolaria.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo etnoantropologico e naturalistico Domenico Ryolo",
+   "comune": "Milazzo",
+   "cat": "museo",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=191&IdSito=152",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Regionale delle Tradizioni silvo-pastorali \"Giuseppe Cocchiara\"",
+   "comune": "Mistretta",
+   "cat": "museo",
+   "sito": "https://www.regione.sicilia.it/beniculturali/museomistretta",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo d'Arte Sacra",
+   "comune": "Naso",
+   "cat": "museo",
+   "sito": "https://www.comune.naso.me.it/index.php?option=com_content&view=article&id=52&Itemid=89",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Galleria d'Arte Moderna e Contemporanea Corrado Cagli",
+   "comune": "Nizza di Sicilia",
+   "cat": "museo",
+   "sito": "https://www.comune.nizzadisicilia.me.it/jo/biblioteca-comunale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo del Risorgimento",
+   "comune": "Nizza di Sicilia",
+   "cat": "museo",
+   "sito": "https://www.comune.nizzadisicilia.me.it/jo/museo-del-risorgimento",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Antiquarium della Villa Romana di Patti Marina",
+   "comune": "Patti",
+   "cat": "museo",
+   "sito": "https://pti.regione.sicilia.it/portal/page/portal/PIR_PORTALE/PIR_LaStrutturaRegionale/PIR_AssBeniCulturali/PIR_BeniCulturaliAmbientali/PIR_Struttura/PIR_Organizzazioneecompetenze/PIR_Parchi/PIR_ParcoArchIsoleEolieME/PIR_VillaRomanadiPatti",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo diocesano di Patti",
+   "comune": "Patti",
+   "cat": "museo",
+   "sito": "https://it.cathopedia.org/wiki/Museo_Diocesano_di_Patti",
+   "pagina": "https://it.cathopedia.org/wiki/Museo_Diocesano_di_Patti",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo etnografico di Sorrentini",
+   "comune": "Patti",
+   "cat": "museo",
+   "sito": "http://www.museosorrentini.altervista.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "area archeologica di Tindari",
+   "comune": "Patti",
+   "cat": "museo",
+   "sito": "http://www.regione.sicilia.it",
+   "pagina": "https://www.regione.sicilia.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Parco Letterario Salvatore Quasimodo",
+   "comune": "Roccalumera",
+   "cat": "museo",
+   "sito": "https://www.parcoquasimodo.it/",
+   "pagina": "https://www.parcoquasimodo.it/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Farmacia cinquecentesca",
+   "comune": "Roccavaldina",
+   "cat": "museo",
+   "sito": "http://comune.roccavaldina.me.it",
+   "pagina": "https://comune.roccavaldina.me.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "IDEA - Museo della Scienza e della Tecnologia",
+   "comune": "San Marco d'Alunzio",
+   "cat": "museo",
+   "sito": "http://www.comune.sanmarcodalunzio.me.it/index.php?option=com_content&view=article&id=54:museo-parrocchiale-di-arte-sacra&catid=8:i-musei",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo della Cultura e delle Arti Figurative Bizantine e Normanne",
+   "comune": "San Marco d'Alunzio",
+   "cat": "museo",
+   "sito": "http://www.comune.sanmarcodalunzio.me.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo civico delle ceramiche",
+   "comune": "Santo Stefano di Camastra",
+   "cat": "museo",
+   "sito": "http://www.santostefanodicamastra.net/index.php/1-6-it-14-0-1-0-0-Museo_della_ceramica.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo comunale città di Savoca storico-etno-antropologico",
+   "comune": "Savoca",
+   "cat": "museo",
+   "sito": "http://www.comunedisavoca.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo storico artistico castello comunale \"Rufo Ruffo\"",
+   "comune": "Scaletta Zanclea",
+   "cat": "museo",
+   "sito": "http://www.comunescalettazanclea.it",
+   "pagina": "https://comune.scalettazanclea.me.it/tipi_notizia/notizie/modifica-al-calendario-raccolta-differenziata-dal-7-al-12-dicembre-2026/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Castello Samonà",
+   "comune": "Spadafora",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/castello-di-spadafora",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa Cuseni",
+   "comune": "Taormina",
+   "cat": "museo",
+   "sito": "http://www.casacuseni.it/",
+   "pagina": "https://www.casacuseni.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo naturalistico regionale di Isolabella e Villa Caronia",
+   "comune": "Taormina",
+   "cat": "museo",
+   "sito": "http://www.regione.sicilia.it",
+   "pagina": "https://www.regione.sicilia.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro antico di Taormina",
+   "comune": "Taormina",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.regione.sicilia.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo archeologico \"Santi Furnari\"",
+   "comune": "Tripi",
+   "cat": "museo",
+   "sito": "http://www.museosantifurnari.it/",
+   "pagina": "http://www.museosantifurnari.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Antiquarium Badia",
+   "comune": "Tusa",
+   "cat": "museo",
+   "sito": "http://www.museionline.info/musei/antiquarium-badia",
+   "pagina": "https://www.museionline.info/musei/antiquarium-badia",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "scavi di Halaesa Arconidea - Museo archeologico",
+   "comune": "Tusa",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.regione.sicilia.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della medicina e degli strumenti medicali di Ottavio Badessa",
+   "comune": "Villafranca Tirrena",
+   "cat": "museo",
+   "sito": "http://www.prolocovillafrancatirrena.com/museo-della-medicina",
+   "pagina": "http://www.prolocovillafrancatirrena.com/museo-della-medicina",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Naxos Arena",
+   "comune": "Giardini-Naxos",
+   "cat": "musica",
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=25&IdSito=120",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "La Pineta",
+   "comune": "Gioiosa Marea",
+   "cat": "musica",
+   "sito": "https://www.discotecalapineta.it/",
+   "pagina": "https://www.discotecalapineta.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "OMA - di Ramona Ferraro",
+   "comune": "Pace del Mela",
+   "cat": "musica",
+   "sito": "https://www.facebook.com/opificiodelmovimentoedellearti",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Teatro Placido Mandanici",
+   "comune": "Barcellona Pozzo di Gotto",
+   "cat": "teatro",
+   "sito": "http://www.teatroplacidomandanici.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Annibale di Francia",
+   "comune": "Messina",
+   "cat": "teatro",
+   "sito": "http://www.basilicaantoniana.it",
+   "pagina": "https://www.basilicaantoniana.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Vittorio Emanuele II",
+   "comune": "Messina",
+   "cat": "teatro",
+   "sito": "http://www.teatrovittorioemanuele.it/",
+   "pagina": "https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-rassegna-jazz-sala-laudamo/",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro antico di Taormina",
+   "comune": "Taormina",
+   "cat": "teatro",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.regione.sicilia.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  }
+ ]
+}
