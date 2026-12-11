@@ -3222,6 +3222,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+  },
+  {
+   "nome": "Balarm – eventi della provincia",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "elenco",
+   "url": [
+    "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana",
+    "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-domani"
+   ],
+   "link": "/eventi/[a-z0-9-]+-\\d+",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "mn": [

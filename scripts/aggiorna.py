@@ -15,7 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import protagonisti as _P
 import testi as _TX   # 8/12/2026: descrizioni chiuse a fine frase e controllo della lingua
 import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «date»)
-import regole_auto as _RA   # 11/12/2026: solo link di chi vende (tipo_link_biglietti)
+import regole_auto as _RA
+import locali_sito as _LSe   # 12/12/2026: senza_entita per i nomi dei luoghi   # 11/12/2026: solo link di chi vende (tipo_link_biglietti)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
 DISP = {"disponibile", "pochi posti", "sold out", "non disponibile", "non ancora in vendita", "da verificare"}
@@ -229,6 +230,8 @@ def main():
         e["citta"] = c
         if e.get("genere") not in GENERI: errori.append(f"{rif}: genere '{e.get('genere')}' non ammesso {sorted(GENERI)}")
         if not e.get("luogo"): errori.append(f"{rif}: manca il luogo")
+        for _k in ("luogo", "artista", "descrizione", "chi"):   # 12/12/2026: «Teatro&amp;#x20;Pirandello» (Balarm, Mentelocale)
+            if e.get(_k): e[_k] = _LSe.senza_entita(e[_k])
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
         e["disp"] = (e.get("disp") or "da verificare").lower()
         if e["disp"] not in DISP: avvisi.append(f"{rif}: disponibilità '{e['disp']}' → da verificare"); e["disp"] = "da verificare"
