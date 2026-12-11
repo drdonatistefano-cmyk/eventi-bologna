@@ -9,7 +9,9 @@ Da dove vengono:
   1. le visite guidate che incontri_auto.py trova nei portali (genere «Visite guidate»): incontri_auto le passa qui e non
      le mette più negli Incontri;
   2. i siti di dati/visite_fonti.json, letti da scripts/visite_siti.py (dati/visite_siti_<sigla>.json);
-  3. dati/visite_a_mano.json: visite cercate e verificate a mano (chiave = sigla della città, lista di schede).
+  3. dati/visite_a_mano.json: visite cercate e verificate a mano (chiave = sigla della città, lista di schede);
+  4. visite guidate e biglietti dei musei dei partner affiliati: GetYourGuide, Tiqets, TicketOne (scripts/visite_partner.py,
+     dati/visite_partner.json), col nostro link (11/12/2026).
 Non entrano le visite a una mostra che è già nella sezione Mostre della stessa città (la mostra c'è già: «solo laddove
 non ci sono già mostre»), né le visite passate.
 
@@ -22,6 +24,7 @@ QUI = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(QUI)
 sys.path.insert(0, QUI)
 import citta_cfg as CC  # noqa: E402
+import visite_partner as VG  # noqa: E402   # 11/12/2026: visite e musei dei partner affiliati (GetYourGuide, Tiqets, TicketOne)
 
 A_MANO = os.path.join(R, "dati", "visite_a_mano.json")
 AUTO = os.path.join(R, "dati", "visite_auto_{}.json")   # ultime visite dai portali, per rifare visite.js senza rileggerli
@@ -161,10 +164,11 @@ def prepara(sigla, auto, oggi=None, mostre=None):
     out, visti, tolte = [], set(), 0
     spett = luoghi_di_spettacolo(sigla) if sigla in CC.TUTTE else set()
     SCARTATE[sigla] = []
-    for v in list(auto) + siti(sigla) + (da_spettacoli(sigla) if sigla in CC.TUTTE else []) + [dict(x, _f="a mano") for x in a_mano(sigla)]:
+    for v in list(auto) + siti(sigla) + (da_spettacoli(sigla) if sigla in CC.TUTTE else []) + [dict(x, _f="a mano") for x in a_mano(sigla)] + VG.schede(sigla, oggi):
         fidata = v.get("_f") in ("a mano", "Ministero della Cultura")
+        partner = v.get("_f") in ("GetYourGuide", "Tiqets", "TicketOne")   # già scelte da visite_partner.py («tour» lì non è un concerto)
         v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k != "_f"}
-        if not e_visita(v, spett, fidata): SCARTATE.setdefault(sigla, []).append(v.get("artista")); continue
+        if not partner and not e_visita(v, spett, fidata): SCARTATE.setdefault(sigla, []).append(v.get("artista")); continue
         v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
         if isinstance(v.get("date"), dict):
             v["date"] = {g: o for g, o in v["date"].items() if g >= oggi}

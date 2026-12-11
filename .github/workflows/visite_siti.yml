@@ -28,6 +28,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Visite e musei dei partner affiliati (GetYourGuide e Tiqets da Places, TicketOne dai cartelloni)
+        # 11/12/2026 (Stefano: «Siamo affiliati a Get Your Guide … fai la stessa cosa anche con Tickets …»)
+        run: |
+          set +e
+          P=https://raw.githubusercontent.com/drdonatistefano-cmyk/achplaces/main/sorgenti
+          curl -sfL $P/gyg/prodotti.json -o /tmp/gyg.json && curl -sfL $P/tiqets/prodotti.json -o /tmp/tiqets.json
+          git fetch -q --depth 1 origin cartelloni && mkdir -p /tmp/cart && for s in $(git ls-tree --name-only FETCH_HEAD); do
+            mkdir -p /tmp/cart/$s; git show FETCH_HEAD:$s/ticketone.json > /tmp/cart/$s/ticketone.json 2>/dev/null; done
+          if [ -s /tmp/gyg.json ] && [ -s /tmp/tiqets.json ]; then
+            python3 -u scripts/visite_partner.py --gyg /tmp/gyg.json --tiqets /tmp/tiqets.json --cartelloni /tmp/cart
+          else echo "elenchi di Places non scaricati: resta dati/visite_partner.json di prima"; fi
       - name: Visite guidate
         env:
           PROVA: ${{ inputs.prova && '--prova' || '' }}
@@ -41,4 +52,4 @@ jobs:
         run: python3 -u scripts/visite_mic.py $PROVA || echo "lettura del Ministero non riuscita"
       - name: Salva
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Visite guidate dai siti $(date +%F)" visite.js */visite.js dati/visite_siti_*.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json dati/fonti.json
+        run: bash scripts/salva.sh "Visite guidate dai siti $(date +%F)" visite.js */visite.js dati/visite_siti_*.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json dati/fonti.json dati/visite_partner.json
