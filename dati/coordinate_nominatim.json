@@ -18244,7 +18244,20 @@
 "Pozzallo, città metropolitana di Ragusa": "2026-12-11",
 "P|Pozzallo, città metropolitana di Ragusa": "2026-12-11",
 "Diana, Pozzallo": "2026-12-11",
-"Vittoria, provincia di Ragusa": "2026-12-11"
+"Vittoria, provincia di Ragusa": "2026-12-11",
+"Agrigento, città metropolitana di Agrigento": "2026-12-11",
+"Castrofilippo, provincia di Agrigento": "2026-12-11",
+"Castrofilippo, città metropolitana di Agrigento": "2026-12-11",
+"P|Castrofilippo, città metropolitana di Agrigento": "2026-12-11",
+"Fly Cinema, Licata": "2026-12-11",
+"Licata, provincia di Agrigento": "2026-12-11",
+"Licata, città metropolitana di Agrigento": "2026-12-11",
+"Lupo, Ribera": "2026-12-11",
+"Ribera, provincia di Agrigento": "2026-12-11",
+"Ribera, città metropolitana di Agrigento": "2026-12-11",
+"P|Ribera, città metropolitana di Agrigento": "2026-12-11",
+"Vittoria, San Giovanni Gemini": "2026-12-11",
+"San Giovanni Gemini, provincia di Agrigento": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -69414,6 +69427,469 @@
 "nome": "Vittoria",
 "classe": "boundary",
 "comune": "Vittoria"
+}
+],
+"Agrigento, Agrigento": [
+{
+"lat": 37.3122991,
+"lon": 13.57465,
+"tipo": "administrative",
+"nome": "Agrigento",
+"classe": "boundary",
+"comune": "Agrigento"
+}
+],
+"W|Agrigento|Agrigento": [
+[
+37.312299,
+13.57465
+],
+[
+37.32084,
+13.58876
+],
+[
+37.31065,
+13.57661
+],
+[
+37.292327,
+13.593571
+]
+],
+"Agrigento, provincia di Agrigento": [
+{
+"lat": 40.0613762,
+"lon": 18.0015031,
+"tipo": "halt",
+"nome": "Gallipoli via Agrigento",
+"classe": "railway",
+"comune": "Gallipoli"
+},
+{
+"lat": 40.3635436,
+"lon": 18.1943073,
+"tipo": "bus_stop",
+"nome": "Via Agrigento",
+"classe": "highway",
+"comune": "Lecce"
+}
+],
+"Agrigento, città metropolitana di Agrigento": [],
+"P|Agrigento, città metropolitana di Agrigento": [
+{
+"lat": 37.5769738,
+"lon": 13.7494162,
+"tipo": "residential",
+"nome": "Via Agrigento",
+"classe": "highway",
+"comune": "Mussomeli",
+"fonte": "photon"
+},
+{
+"lat": 37.3111064,
+"lon": 13.5765649,
+"tipo": "bus_stop",
+"nome": "Piazza Municipio - Palazzo di Città",
+"classe": "highway",
+"comune": "Agrigento",
+"fonte": "photon"
+},
+{
+"lat": 37.1014285,
+"lon": 13.9374259,
+"tipo": "civic",
+"nome": "Palazzo di Città",
+"classe": "building",
+"comune": "Licata",
+"fonte": "photon"
+}
+],
+"Grotte, Agrigento": [
+{
+"lat": 37.4028533,
+"lon": 13.7006695,
+"tipo": "administrative",
+"nome": "Grotte",
+"classe": "boundary",
+"comune": "Grotte"
+}
+],
+"W|Grotte|Agrigento": [
+[
+37.405833,
+13.701111
+],
+[
+40.73015,
+14.77105
+],
+[
+37.96558,
+15.36215
+]
+],
+"Sciacca, Agrigento": [
+{
+"lat": 37.5068142,
+"lon": 13.0819408,
+"tipo": "administrative",
+"nome": "Sciacca",
+"classe": "boundary",
+"comune": "Sciacca"
+}
+],
+"W|Sciacca|Agrigento": [
+[
+37.509167,
+13.088889
+]
+],
+"Naro, Agrigento": [
+{
+"lat": 37.29622,
+"lon": 13.7915674,
+"tipo": "administrative",
+"nome": "Naro",
+"classe": "boundary",
+"comune": "Naro"
+}
+],
+"W|Naro|Agrigento": [
+[
+37.29248,
+13.79337
+],
+[
+43.60183,
+12.5885
+],
+[
+37.29248,
+13.79337
+]
+],
+"Sambuca di Sicilia, Agrigento": [
+{
+"lat": 37.6477395,
+"lon": 13.1110313,
+"tipo": "administrative",
+"nome": "Sambuca di Sicilia",
+"classe": "boundary",
+"comune": "Sambuca di Sicilia"
+}
+],
+"W|Sambuca di Sicilia|Agrigento": [
+[
+37.647778,
+13.111111
+],
+[
+37.65294,
+13.11462
+]
+],
+"Castrofilippo, provincia di Agrigento": [],
+"P|Castrofilippo, provincia di Agrigento": [
+{
+"lat": 37.3490659,
+"lon": 13.755499,
+"tipo": "cemetery",
+"nome": "Cimitero di Castrofilippo",
+"classe": "landuse",
+"comune": "Castrofilippo",
+"fonte": "photon"
+},
+{
+"lat": 37.3636394,
+"lon": 13.780872,
+"tipo": "train_station",
+"nome": "Stazione di Castrofilippo",
+"classe": "building",
+"comune": "Canicattì",
+"fonte": "photon"
+},
+{
+"lat": 37.3484915,
+"lon": 13.7501202,
+"tipo": "townhall",
+"nome": "Municipio di Castrofilippo",
+"classe": "amenity",
+"comune": "Castrofilippo",
+"fonte": "photon"
+}
+],
+"Castrofilippo, città metropolitana di Agrigento": [],
+"P|Castrofilippo, città metropolitana di Agrigento": [],
+"Castrofilippo, Agrigento": [
+{
+"lat": 37.3485851,
+"lon": 13.7500957,
+"tipo": "administrative",
+"nome": "Castrofilippo",
+"classe": "boundary",
+"comune": "Castrofilippo"
+}
+],
+"Fly Cinema, Licata": [],
+"P|Fly Cinema, Licata": [
+{
+"lat": 36.9207324,
+"lon": 14.7269444,
+"tipo": "cinema",
+"nome": "Cinema La Licata",
+"classe": "amenity",
+"comune": "Ragusa",
+"fonte": "photon"
+},
+{
+"lat": 43.7758278,
+"lon": 11.2568716,
+"tipo": "cinema",
+"nome": "Cinema Teatro La Compagnia",
+"classe": "amenity",
+"comune": "Firenze",
+"fonte": "photon"
+}
+],
+"Corso Roma, 24 - Licata (Agrigento)": [
+{
+"lat": 37.1035573,
+"lon": 13.936477,
+"tipo": "secondary",
+"nome": "Corso Roma",
+"classe": "highway",
+"comune": "Licata"
+},
+{
+"lat": 37.1048932,
+"lon": 13.9353045,
+"tipo": "secondary",
+"nome": "Corso Roma",
+"classe": "highway",
+"comune": "Licata"
+}
+],
+"Licata, provincia di Agrigento": [],
+"P|Licata, provincia di Agrigento": [
+{
+"lat": 37.2618856,
+"lon": 13.9083527,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 63-C",
+"classe": "highway",
+"comune": "Campobello di Licata",
+"fonte": "photon"
+},
+{
+"lat": 37.2513471,
+"lon": 13.8927671,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 63-B",
+"classe": "highway",
+"comune": "Campobello di Licata",
+"fonte": "photon"
+},
+{
+"lat": 37.2284432,
+"lon": 13.9323818,
+"tipo": "secondary",
+"nome": "Strada Provinciale 10",
+"classe": "highway",
+"comune": "Campobello di Licata",
+"fonte": "photon"
+}
+],
+"Licata, città metropolitana di Agrigento": [],
+"P|Licata, città metropolitana di Agrigento": [
+{
+"lat": 37.1014285,
+"lon": 13.9374259,
+"tipo": "civic",
+"nome": "Palazzo di Città",
+"classe": "building",
+"comune": "Licata",
+"fonte": "photon"
+},
+{
+"lat": 37.2626271,
+"lon": 13.9190394,
+"tipo": "residential",
+"nome": "Via Sindaco Ciotta",
+"classe": "highway",
+"comune": "Campobello di Licata",
+"fonte": "photon"
+},
+{
+"lat": 37.2611592,
+"lon": 13.9211439,
+"tipo": "residential",
+"nome": "Via Salvatore Ciotta",
+"classe": "highway",
+"comune": "Campobello di Licata",
+"fonte": "photon"
+}
+],
+"Licata, Agrigento": [
+{
+"lat": 37.1016426,
+"lon": 13.9376618,
+"tipo": "administrative",
+"nome": "Licata",
+"classe": "boundary",
+"comune": "Licata"
+}
+],
+"Lupo, Ribera": [],
+"P|Lupo, Ribera": [
+{
+"lat": 37.504163,
+"lon": 13.2692918,
+"tipo": "residential",
+"nome": "Via Lupa",
+"classe": "highway",
+"comune": "Ribera",
+"fonte": "photon"
+}
+],
+"Piazza Castello, 2 - Ribera (Agrigento)": [
+{
+"lat": 37.5027306,
+"lon": 13.2644137,
+"tipo": "square",
+"nome": "Piazza Castello",
+"classe": "place",
+"comune": "Ribera"
+}
+],
+"Ribera, provincia di Agrigento": [],
+"P|Ribera, provincia di Agrigento": [
+{
+"lat": 37.5214285,
+"lon": 13.3320111,
+"tipo": "farm",
+"nome": "Casa Gulfa di Sopra",
+"classe": "building",
+"comune": "Bivona",
+"fonte": "photon"
+}
+],
+"Ribera, città metropolitana di Agrigento": [],
+"P|Ribera, città metropolitana di Agrigento": [],
+"Ribera, Agrigento": [
+{
+"lat": 37.5027873,
+"lon": 13.2661885,
+"tipo": "administrative",
+"nome": "Ribera",
+"classe": "boundary",
+"comune": "Ribera"
+}
+],
+"Vittoria, San Giovanni Gemini": [],
+"P|Vittoria, San Giovanni Gemini": [
+{
+"lat": 37.6299364,
+"lon": 13.6413747,
+"tipo": "village",
+"nome": "San Giovanni Gemini",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 37.6302169,
+"lon": 13.638702,
+"tipo": "post_office",
+"nome": "San Giovanni Gemini",
+"classe": "amenity",
+"comune": "San Giovanni Gemini",
+"fonte": "photon"
+},
+{
+"lat": 37.6536714,
+"lon": 13.674023,
+"tipo": "station",
+"nome": "Cammarata-San Giovanni Gemini",
+"classe": "railway",
+"comune": "Cammarata",
+"fonte": "photon"
+}
+],
+"Viale Dionisio Alessi, 17 - San Giovanni Gemini (Agrigento)": [
+{
+"lat": 37.6303033,
+"lon": 13.6383894,
+"tipo": "secondary",
+"nome": "Viale Dionisio Alessi",
+"classe": "highway",
+"comune": "San Giovanni Gemini"
+}
+],
+"San Giovanni Gemini, provincia di Agrigento": [],
+"P|San Giovanni Gemini, provincia di Agrigento": [
+{
+"lat": 37.6323252,
+"lon": 13.6455645,
+"tipo": "cemetery",
+"nome": "Cimitero di San Giovanni Gemini e Cammarata",
+"classe": "landuse",
+"comune": "San Giovanni Gemini",
+"fonte": "photon"
+},
+{
+"lat": 37.6302015,
+"lon": 13.6414442,
+"tipo": "townhall",
+"nome": "Municipio di San Giovanni Gemini",
+"classe": "amenity",
+"comune": "San Giovanni Gemini",
+"fonte": "photon"
+},
+{
+"lat": 37.6536619,
+"lon": 13.6737357,
+"tipo": "train_station",
+"nome": "Stazione di Cammarata-San Giovanni Gemini",
+"classe": "building",
+"comune": "Cammarata",
+"fonte": "photon"
+}
+],
+"San Giovanni Gemini, città metropolitana di Agrigento": [
+{
+"lat": 37.6536714,
+"lon": 13.674023,
+"tipo": "station",
+"nome": "Cammarata-San Giovanni Gemini",
+"classe": "railway",
+"comune": "Cammarata"
+},
+{
+"lat": 37.6536619,
+"lon": 13.6737357,
+"tipo": "train_station",
+"nome": "Stazione di Cammarata-San Giovanni Gemini",
+"classe": "building",
+"comune": "Cammarata"
+},
+{
+"lat": 37.6537431,
+"lon": 13.673778,
+"tipo": "stop",
+"nome": "Cammarata-San Giovanni Gemini",
+"classe": "railway",
+"comune": "Cammarata"
+}
+],
+"San Giovanni Gemini, Agrigento": [
+{
+"lat": 37.6299364,
+"lon": 13.6413747,
+"tipo": "administrative",
+"nome": "San Giovanni Gemini",
+"classe": "boundary",
+"comune": "San Giovanni Gemini"
 }
 ]
 }
