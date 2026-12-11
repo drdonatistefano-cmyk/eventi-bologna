@@ -18048,7 +18048,15 @@
 "Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-11",
 "P|Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-11",
 "P|Fiume Veneto, città metropolitana di Pordenone": "2026-12-11",
-"Cinema San Vito, San Vito al Tagliamento": "2026-12-11"
+"Cinema San Vito, San Vito al Tagliamento": "2026-12-11",
+"Teatro Comunale Vittorio Emanuele, Benevento": "2026-12-11",
+"Torrecuso Village, Torrecuso": "2026-12-11",
+"Zona industriale - Loc. Torrepalazzo - Torrecuso (Benevento)": "2026-12-11",
+"Sede Sabap Met-Bo - Palazzo Dall'Armi Marescalchi, Bologna": "2026-12-11",
+"P|Sede Sabap Met-Bo - Palazzo Dall'Armi Marescalchi, Bologna": "2026-12-11",
+"Sede Sabap Met-Bo, Bologna": "2026-12-11",
+"Palazzo Dall'Armi Marescalchi, Bologna": "2026-12-11",
+"P|Palazzo Dall'Armi Marescalchi, Bologna": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -58501,5 +58509,204 @@
 "classe": "place",
 "comune": "San Vito al Tagliamento"
 }
+],
+"Teatro Comunale Vittorio Emanuele, Benevento": [],
+"P|Teatro Comunale Vittorio Emanuele, Benevento": [
+{
+"lat": 45.2524745,
+"lon": 8.7344664,
+"tipo": "theatre",
+"nome": "Teatro comunale Vittorio Emanuele II",
+"classe": "amenity",
+"comune": "Mortara",
+"fonte": "photon"
+},
+{
+"lat": 41.13058,
+"lon": 14.7805633,
+"tipo": "theatre",
+"nome": "Teatro Comunale Vittorio Emmanuele",
+"classe": "amenity",
+"comune": "Benevento",
+"fonte": "photon"
+},
+{
+"lat": 46.1395491,
+"lon": 12.21764,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Belluno",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Vittorio Emanuele|Benevento": [
+[
+41.13058,
+14.78056
+],
+[
+44.060593,
+12.565931
+],
+[
+44.060384,
+12.565299
+],
+[
+44.060383,
+12.565237
+],
+[
+45.25246,
+8.73448
 ]
+],
+"Benevento, provincia di Benevento": [
+{
+"lat": 41.1295587,
+"lon": 14.7824639,
+"tipo": "administrative",
+"nome": "Benevento",
+"classe": "boundary",
+"comune": "Benevento"
+}
+],
+"Mulino Pacifico, Benevento": [
+{
+"lat": 41.1318801,
+"lon": 14.7659231,
+"tipo": "yes",
+"nome": "ex Mulino Pacifico",
+"classe": "building",
+"comune": "Benevento"
+}
+],
+"Teatro Comunale  Benevento, Benevento": [
+{
+"lat": 41.2354246,
+"lon": 14.5469803,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Castelvenere"
+}
+],
+"W|Teatro Comunale  Benevento|Benevento": [],
+"Teatro De La Salle Benevento, Benevento": [
+{
+"lat": 41.131462,
+"lon": 14.7821689,
+"tipo": "theatre",
+"nome": "Teatro comunale de La Salle",
+"classe": "amenity",
+"comune": "Benevento"
+}
+],
+"Archivio di Stato di Benevento Benevento, Benevento": [
+{
+"lat": 41.1318984,
+"lon": 14.7770322,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Benevento"
+}
+],
+"Torrecuso Village, Torrecuso": [],
+"P|Torrecuso Village, Torrecuso": [
+{
+"lat": 41.18974,
+"lon": 14.6800554,
+"tipo": "village",
+"nome": "Torrecuso",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 41.1830667,
+"lon": 14.687017,
+"tipo": "tertiary",
+"nome": "Via Ruggero da Torrecuso",
+"classe": "highway",
+"comune": "Torrecuso",
+"fonte": "photon"
+},
+{
+"lat": 41.2087979,
+"lon": 14.6967826,
+"tipo": "trunk_link",
+"nome": "Ponte-Torrecuso",
+"classe": "highway",
+"comune": "Torrecuso",
+"fonte": "photon"
+}
+],
+"Zona industriale - Loc. Torrepalazzo - Torrecuso (Benevento)": [],
+"P|Zona industriale - Loc. Torrepalazzo - Torrecuso (Benevento)": [
+{
+"lat": 41.194149,
+"lon": 14.7367691,
+"tipo": "industrial",
+"nome": "Zona Industriale Torrepalazzo",
+"classe": "landuse",
+"comune": "Torrecuso",
+"fonte": "photon"
+},
+{
+"lat": 41.1933637,
+"lon": 14.7394487,
+"tipo": "motorway_junction",
+"nome": "Zona Industriale Torrepalazzo",
+"classe": "highway",
+"comune": "Torrecuso",
+"fonte": "photon"
+}
+],
+"Torrecuso, provincia di Benevento": [
+{
+"lat": 41.18974,
+"lon": 14.6800554,
+"tipo": "administrative",
+"nome": "Torrecuso",
+"classe": "boundary",
+"comune": "Torrecuso"
+}
+],
+"Sede Sabap Met-Bo - Palazzo Dall'Armi Marescalchi, Bologna": [],
+"P|Sede Sabap Met-Bo - Palazzo Dall'Armi Marescalchi, Bologna": [],
+"Sede Sabap Met-Bo, Bologna": [],
+"P|Sede Sabap Met-Bo, Bologna": [
+{
+"lat": 44.4998954,
+"lon": 11.3460968,
+"tipo": "government",
+"nome": "Ministero Lavori Pubblici",
+"classe": "office",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.5461855,
+"lon": 11.2865102,
+"tipo": "attraction",
+"nome": "PMP meccanica srl sede2",
+"classe": "tourism",
+"comune": "Calderara di Reno",
+"fonte": "photon"
+},
+{
+"lat": 44.540833,
+"lon": 11.3026405,
+"tipo": "attraction",
+"nome": "PMP meccanica srl sede1",
+"classe": "tourism",
+"comune": "Calderara di Reno",
+"fonte": "photon"
+}
+],
+"Palazzo Dall'Armi Marescalchi, Bologna": [],
+"P|Palazzo Dall'Armi Marescalchi, Bologna": [],
+"W|Sede Sabap Met-Bo - Palazzo Dall'Armi Marescalchi|Bologna": []
 }
