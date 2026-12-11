@@ -102,6 +102,11 @@ def pagina(modello, c, cartella, accesa, elenco):
 
 
 def main():
+    try:   # 11/12/2026: le parole di dove sta ogni luogo, per la ricerca (frazioni come Piangipane)
+        import luoghi_dove
+        luoghi_dove.scrivi()
+    except Exception as e:
+        print('luoghi_dove:', e)
     modello = open(MODELLO, encoding="utf-8").read()
     if "<script>\n(function(){" not in modello or "window.ACH_PAGINA" not in modello or "window.ACH_CITTA" not in modello:
         raise SystemExit("pagine_scorri: il modello non ha l'avvio atteso")

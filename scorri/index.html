@@ -1259,7 +1259,7 @@ function nelPeriodo(x,q){
 function passa(x,salta,periodo){   // tutti i filtri tranne, se chiesto, quelli di un gruppo (per contare le scelte di quel gruppo)
   if(!nelPeriodo(x,periodo||stato.quando))return false;
   for(var c in stato.f){if(c===salta||!stato.f[c].length)continue;var v=valori(x,c);if(!stato.f[c].some(function(s){return v.indexOf(s)>=0}))return false}
-  if(stato.q){var q=pianoT(stato.q);if(pianoT(x.titolo+" "+x.luogo+" "+x.descr+" "+x.genere+" "+(x.regia||"")+" "+(x.interpreti||"")).indexOf(q)<0)return false}
+  if(stato.q&&!corrispondeQ(stato.q,x.titolo+" "+x.luogo+" "+x.citta+" "+(x.frazione||"")+" "+doveDi(x)+" "+x.descr+" "+x.genere+" "+(x.regia||"")+" "+(x.interpreti||"")))return false;
   return true;
 }
 function elenco(sez){
@@ -1629,6 +1629,19 @@ function copertina(x,c,gb,o,d){var dx=(x.id||x.titolo||"").length%3,ic=ICS[x.sez
     '<span class="ct"><span class="cg">'+esc(gb.g)+"</span>"+badge+"</span>"+
     '<span class="cn">'+gb.n+'</span><span class="cm">'+esc(gb.m)+"</span>"+
     (o?'<span class="ch">'+esc(o)+"</span>":'<span class="ch vuota"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>')+"</div>"}
+/* 11/12/2026 10:29 (Stefano: «Sociale di Piangipane a Ravenna non l'hai trovato?»: c'era, scritto «Teatro Socjale», e le schede
+   non dicevano Piangipane): la ricerca accetta ogni parola anche con una lettera sbagliata, in più o in meno (Sociale → Socjale,
+   Verdì → Verdi), cerca anche nel comune e nella frazione del luogo (dall'indirizzo noto), e vuole tutte le parole, in qualsiasi
+   ordine. */
+var LUOGO_DOVE={};
+function caricaDove(){if(!caricaDove.p)caricaDove.p=fetch("../dati/luoghi_dove.json").then(function(r){return r.json()}).then(function(d){LUOGO_DOVE=d||{}}).catch(function(){});return caricaDove.p}
+function doveDi(x){return LUOGO_DOVE[x.luogo+"|"+x.citta]||""}
+function distanza1(a,b){if(a===b)return true;var la=a.length,lb=b.length;if(Math.abs(la-lb)>1)return false;var i=0,j=0,d=0;
+  while(i<la&&j<lb){if(a[i]===b[j]){i++;j++;continue}if(++d>1)return false;if(la>lb)i++;else if(lb>la)j++;else{if(a[i+1]===b[j]&&a[i]===b[j+1]&&a.slice(i+2)===b.slice(j+2))return true;i++;j++}}
+  return d+(la-i)+(lb-j)<=1}
+function corrispondeQ(q,testo){var t=pianoT(testo),parole=t.split(/[^a-z0-9]+/);
+  return pianoT(q).split(/[^a-z0-9]+/).filter(Boolean).every(function(w){if(t.indexOf(w)>=0)return true;if(w.length<4)return false;
+    return parole.some(function(p){return p.length>=4&&(distanza1(w,p)||(w.length>=5&&p.indexOf(w.slice(0,-1))===0))})})}
 /* 10/12/2026 21:58 (Stefano, foto: «perché provincia e comune c'è solo in qualcuno e non in tutti?»): anche i film in più sale
    e le schede senza comune hanno il riquadro: il comune se è uno solo, altrimenti il più frequente con «+N»; senza comune, la
    provincia */
@@ -1918,10 +1931,10 @@ function vistaCerca(){
   V.innerHTML='<div class="pagina"><label class="cerca">🔎<input id="q" type="search" placeholder="Artista, spettacolo, luogo…" value="'+esc(stato.q)+'" autocomplete="off"></label><div id="ris"></div></div>';
   var I=document.getElementById("q");I.focus();
   function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
-    var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&pianoT(x.titolo+" "+x.luogo+" "+x.genere).indexOf(t)>=0)r.push(x)})});
+    var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&corrispondeQ(I.value,x.titolo+" "+x.luogo+" "+x.citta+" "+doveDi(x)+" "+x.genere+" "+(x.interpreti||"")))r.push(x)})});
     R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b><i class="rpal" style="background:'+col(x.genere,x.sez)+'"></i>'+esc(x.titolo)+'</b><span>'+esc(s.nome)+" · "+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
     R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="elenco";tutto()}})}
-  I.oninput=cerca;cerca();
+  I.oninput=cerca;cerca();caricaDove().then(function(){if(document.getElementById("q")===I)cerca()});
 }
 /* ---------- tutto insieme ---------- */
 function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista||(stato.vista==="luogo"&&b.dataset.v==="luoghi"))})}
