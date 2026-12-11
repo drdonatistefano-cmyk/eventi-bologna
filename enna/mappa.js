@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Andrea Camilleri|Troina":[37.785,14.59897,"luogo"],"Cinevolution|Leonforte":[37.63921,14.39243,"comune"],"Enna|Enna":[37.56667,14.26667,"luogo"],"Nicosia|Enna":[37.56676,14.28075,"comune"],"Piazza Armerina|Enna":[37.56676,14.28075,"comune"]};
