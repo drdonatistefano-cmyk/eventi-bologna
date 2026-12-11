@@ -1154,6 +1154,160 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 |---|---|---|---|
 | [Arterìa (Matera) – concerti a Le Monacelle e all'Auditorium Gervasio](https://www.arteriamatera.it) | locale | concerti, classica | domenica e mercoledì |
 
+## Brescia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Multisala OZ (Brescia) – eventi dal vivo](https://www.ilregnodelcinema.com/multisalaoz/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Biblioteca Comunale G.B. Zotti di Berlingo (Berlingo) – incontri](https://www.biblioberlingo.it/presentazione-del-libro-p-o-w-no-48664-prisoner-of-war-di-fabrizio-senici/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca di Concesio (Concesio) – incontri](https://www.biblioteca.concesio.bs.it/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Giacinto Ubaldo Lanfranchi (Palazzolo sull'Oglio) – incontri](https://www.bibliotecapalazzolo.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Cinema Sereno (Brescia) – eventi dal vivo](https://www.cinemasereno.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Raccolta Etnografica Casa Museo "Habitar in sta terra" (Bagolino) – mostre](https://sistemamuseale.cmvs.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Mulino museo e Museo di vita contadina (Bienno) – mostre](https://www.bienno.info/it/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo del Marmo (Botticino) – mostre](https://www.museodelmarmo.it/eventi/archivio-eventi) | museo | mostre | domenica e mercoledì |
+| [C.AR.ME. Centro Arti Multiculturali Etnosociali (Brescia) – mostre](https://www.carmebrescia.it/calendario-programmazione/p/2026) | museo | mostre | domenica e mercoledì |
+| [Galleria dell'incisione (Brescia) – mostre](https://www.incisione.com/mostre/) | museo | mostre | domenica e mercoledì |
+| [LR Arte - Mostra permanente di pittura, scultura, fotografia (Brescia) – mostre](https://www.museobrescia.net/it/) | museo | mostre | domenica e mercoledì |
+| [Musei del castello - Civico museo del Risorgimento (Brescia) – mostre](https://www.bresciamusei.com/) | museo | mostre | domenica e mercoledì |
+| [Museo Diocesano Brescia (Brescia) – mostre](https://museodiocesano.brescia.it/mostre-ed-eventi/attivita-intorno-alla-mostra-adoremus/) | museo | mostre | domenica e mercoledì |
+| [Museo del ferro - La fucina di San Bartolomeo (Brescia) – mostre](https://www.musilbrescia.it/it/sedi/musil-san-bartolomeo/) | museo | mostre | domenica e mercoledì |
+| [Museo strumenti musicali liuteria bresciana (Brescia) – mostre](https://www.e3artecontemporanea.com/categoria/esposizioni/) | museo | mostre | domenica e mercoledì |
+| [Mutty Gallery (Brescia) – mostre](https://www.mutty.it/mostre/) | museo | mostre | domenica e mercoledì |
+| [MarteS Museo d'arte Sorlini (Calvagese della Riviera) – mostre](https://museomartes.com/mostra/il-ritorno-di-unicona/) | museo | mostre | domenica e mercoledì |
+| [Museo didattico di arte e vita preistorica della Val Camonica (Capo di Ponte) – mostre](https://museilombardia.cultura.gov.it/musei/mupre-museo-nazionale-della-preistoria-della-valle-camonica/) | museo | mostre | domenica e mercoledì |
+| [Museo Ugo Adriano Graziotti (Carpenedolo) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
+| [Casa Museo Paolo e Carolina Zani (Cellatica) – mostre](https://www.fondazionezani.com/news-eventi/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo didattico della riserva - Riserva naturale incisioni rupestri di Ceto, Cimbergo e Paspardo (Ceto) – mostre](https://arterupestre.it/la-riserva-propone/eventi-e-appuntamenti/) | museo | mostre | domenica e mercoledì |
+| [Museo della Resistenza di Valsaviore (Cevo) – mostre](https://www.museoresistenza.it/archives/category/eventi/mostre) | museo | mostre | domenica e mercoledì |
+| [Museo del Presepio Paolo VI (Concesio) – mostre](https://www.presepiopaolosesto.it/AltreEsposizioni.htm) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Archeologico Giovanni Rambotti (Desenzano del Garda) – mostre](https://www.museorambotti.it/attivita/eventi/256-universita-del-garda-anno-accademico-2026-2027) | museo | mostre | domenica e mercoledì |
+| [Museo "L'automobile è femmina" (Gardone Riviera) – mostre](https://www.vittoriale.it/mostre/mostre-in-corso/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Giuseppe Segalla (Limone sul Garda) – mostre](https://www.visitlimonesulgarda.com/it/eventi-limone-garda.htm) | museo | mostre | domenica e mercoledì |
+| [Museo di Salò (Salò) – mostre](https://museodisalo.it/calendario/category/mostra/) | museo | mostre | domenica e mercoledì |
+| [Museo della Guerra Bianca in Adamello (Temù) – mostre](https://www.museoguerrabianca.it/index.php/eventi-trascorsi) | museo | mostre | domenica e mercoledì |
+| [Spettro (Brescia) – programma](https://spettro.info/) | locale | concerti | domenica e mercoledì |
+| [Coco Beach (Lonato del Garda) – programma](https://cocobeachclub.com/coco-beach-desenzano-del-garda/) | locale | concerti | domenica e mercoledì |
+| [Der Mast (Brescia) – programma](https://www.dermast.it/events) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Sociale (Brescia) – programma](https://teatrogrande.it/it/stagione) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Stabile di Brescia (Brescia) – programma](https://www.centroteatralebresciano.it/spettacoli/categoria/stagione-di-prosa) | teatro | spettacoli | domenica e mercoledì |
+| [Unione Cattolica Artisti Italiani (Brescia) – programma](https://www.ucainazionale.eu/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro comunale Odeon (Lumezzane) – programma](https://www.teatro-odeon.it/la-stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Politeama (Manerbio) – programma](https://politeamamanerbio.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale (Pontevico) – programma](https://teatropontevico.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
+
+## Bergamo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca centrale Antonio Tiraboschi (Bergamo) – incontri](https://www.bibliotecamai.org/category/iniziative/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca comunale di Calvenzano (Calvenzano) – incontri](https://comune.calvenzano.bg.it/vivere-il-comune/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [ChorusLife Arena (Bergamo) – programma](https://arena.choruslife.com/it/events/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Villa Acquaroli (Carvico) – programma](https://www.acquaroli.it/news-ed-eventi) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Antico benessere (Fara Gera d'Adda) – programma](https://www.anticobenessere.it/eventi/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Chiesa di San MIchele Arcangelo (Alzano Lombardo) – mostre](https://www.museosanmartino.org/mostre-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Accademia Carrara (Bergamo) – mostre](https://lacarrara.it/) | museo | mostre | domenica e mercoledì |
+| [Galleria d’Arte Moderna e Contemporanea (Bergamo) – mostre](https://www.gamec.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Adriano Bernareggi (Bergamo) – mostre](https://fondazionebernareggi.it/) | museo | mostre | domenica e mercoledì |
+| [Museo civico di scienze naturali Enrico Caffi (Bergamo) – mostre](https://www.museoscienzebergamo.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Burattino di Bergamo (Bergamo) – mostre](https://fondazioneravasio.it/museo/mostre-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Affresco (Bergamo) – mostre](https://museodellestorie.bergamo.it/attivita/) | museo | mostre | domenica e mercoledì |
+| [La torre del Sole (Brembate di Sopra) – mostre](https://www.latorredelsole.it) | museo | mostre | domenica e mercoledì |
+| [Museo dei Tasso e della storia postale (Camerata Cornello) – mostre](https://www.museodeitasso.com/it/) | museo | mostre | domenica e mercoledì |
+| [Museo navale Ottorino Zibetti (Caravaggio) – mostre](https://www.comune.caravaggio.bg.it/it/events) | museo | mostre | domenica e mercoledì |
+| [MAT - Museo Arte e Tempo (Clusone) – mostre](https://museoartetempo.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della basilica di Gandino (Gandino) – mostre](https://www.museobasilica.com/2026/12/10/nuova-mostra-al-museo-dei-presepi/) | museo | mostre | domenica e mercoledì |
+| [Museo delle armi bianche e delle pergamene (Gromo) – mostre](https://www.gromo.eu/arte-cultura-musei/) | museo | mostre | domenica e mercoledì |
+| [Museo D'arte Contemporanea - Donazione Meli (Luzzana) – mostre](https://museoluzzana.it/eventi/2461459/2024) | museo | mostre | domenica e mercoledì |
+| [MACS Museo d'arte e cultura sacra (Romano di Lombardia) – mostre](https://www.arteculturasacra.com/eventi/) | museo | mostre | domenica e mercoledì |
+| [Malga Lunga - Museo della Resistenza (Sovere) – mostre](https://www.sentierocaslini.it/eventi-in-programma) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Ernesto e Teresa Dalla Torre - Museo Scientifico Explorazione (Treviglio) – mostre](https://www.comune.treviglio.bg.it/index.php/it) | museo | mostre | domenica e mercoledì |
+| [Bolgia (Osio Sopra) – programma](https://www.bolgia.it/eventi/) | locale | concerti | domenica e mercoledì |
+| [Casa natale di Gaetano Donizetti (Bergamo) – programma](https://www.teatrodonizetti.it/programmazione/stagione-di-prosa/) | teatro | spettacoli | domenica e mercoledì |
+| [gres art 671 (Bergamo) – programma](https://gresart671.org/calendario/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Fondazione "Opere Pie Rubini" (Romano di Lombardia) – programma](https://cultura.gov.it/eventi/cerca-evento) | teatro | spettacoli | domenica e mercoledì |
+| [TNT - Teatro Nuovo Treviglio (Treviglio) – programma](https://teatronuovotreviglio.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Treviso
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale (Castelfranco Veneto) – incontri](https://www.comune.castelfrancoveneto.tv.it/vivere-il-comune/luoghi/biblioteca-comunale/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Comunale (Montebelluna) – incontri](https://www.bibliotecamontebelluna.it/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo civico di Asolo (Asolo) – mostre](https://www.museoasolo.it/) | museo | mostre | domenica e mercoledì |
+| [Memoriale Veneto Grande Guerra (Montebelluna) – mostre](https://www.memorialegrandeguerra.it/events/categoria/meve/) | museo | mostre | domenica e mercoledì |
+| [Museo di Storia Naturale e Archeologia (Montebelluna) – mostre](https://www.museomontebelluna.it/) | museo | mostre | domenica e mercoledì |
+| [Gipsoteca canoviana (Possagno) – mostre](https://www.museocanova.it/) | museo | mostre | domenica e mercoledì |
+| [casa natale e museo di San Pio X (Riese Pio X) – mostre](https://www.fondazionegiuseppesarto.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico Luigi Bailo - Galleria del Novecento (Treviso) – mostre](https://www.museicivicitreviso.it/mostre-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Galleria civica d'arte medievale moderna e contemporanea di Vittorio Veneto (Vittorio Veneto) – mostre](https://www.museivittorioveneto.it/galleria_civica.html) | museo | mostre | domenica e mercoledì |
+| [New Age Club (Roncade) – programma](https://www.newageclub.it) | locale | concerti | domenica e mercoledì |
+| [El Garufa Deep in Tango (Villorba) – programma](https://www.deepintango.com/it/tutti-i-corsi/calendario-corsi/) | locale | concerti | domenica e mercoledì |
+| [Teatro Accademia (Conegliano) – programma](https://teatroaccademia.it/events/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale Mario Del Monaco (Treviso) – programma](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | teatro | spettacoli | domenica e mercoledì |
+
+## Pordenone
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca civica (Meduno) – incontri](https://www.peraulis.net/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca dell'Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della provincia di Pordenone (Pordenone) – incontri](https://www.architettipordenone.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Mulino di Ampiano (Pinzano al Tagliamento) – mostre](https://www.ecomuseolisaganis.it/it/f/16mt14c/eventi.html) | museo | mostre | domenica e mercoledì |
+| [Palazzo del fumetto (Pordenone) – mostre](https://palazzodelfumetto.it/esposizioni/) | museo | mostre | domenica e mercoledì |
+
+## Udine
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Visionario (Udine) – eventi dal vivo](https://visionario.movie/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Biblioteca comunale Giulio Andrea Pirona (Dignano) – incontri](https://www.sbhu.it/eventi-in-corso/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca comunale (Tarcento) – incontri](https://www.comune.tarcento.ud.it/it) | biblioteca | incontri | domenica e mercoledì |
+| [Museo Storico Piero di Brazzà Savorgnan (Moruzzo) – mostre](https://www.castellodibrazza.com/eventi-2023) | museo | mostre | domenica e mercoledì |
+| [Casa-Museo della Civiltà contadina (Sappada) – mostre](https://www.plodn.info/calendario-carnevale/) | museo | mostre | domenica e mercoledì |
+| [Museo Carnico delle Arti Popolari "Michele Gortani" (Tolmezzo) – mostre](https://museocarnico.it/it/) | museo | mostre | domenica e mercoledì |
+| [Ciasa Dei Fornes (Forni di Sopra) – programma](https://ertfvg.it/teatri/forni-di-sopra/) | teatro | spettacoli | domenica e mercoledì |
+| [Arena Alpe Adria (Lignano Sabbiadoro) – programma](https://lignanosabbiadoro.it/it/eventi/) | teatro | spettacoli | domenica e mercoledì |
+| [Palamostre (Udine) – programma](https://www.udinetoday.it/eventi/concerti/penderecki-string-quartet-udine-16-ottobre-2026.html) | teatro | spettacoli | domenica e mercoledì |
+
+## Viterbo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca comunale "Domenico Mantovani" (Blera) – incontri](https://www.bleracultura.it/eventi.php) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca comunale (Soriano nel Cimino) – incontri](https://www.bibliotecasorianonelcimino.it/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca Comunale degli Ardenti (Viterbo) – incontri](https://www.bibliotecaviterbo.it/category/incontri-conferenze/) | biblioteca | incontri | domenica e mercoledì |
+| [Il Granarone (Calcata) – programma](https://www.ilgranarone.com/programmi.html) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo del Fiore (Acquapendente) – mostre](https://museodelfiore.it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [Villa Giustiniani Odescalchi (Bassano Romano) – mostre](https://villemonumentalituscia.cultura.gov.it/) | museo | mostre | domenica e mercoledì |
+| [Opera Bosco Museo di Arte nella Natura (Calcata) – mostre](https://www.operabosco.eu/) | museo | mostre | domenica e mercoledì |
+| [Palazzo dei Priori (Viterbo) – mostre](https://www.archeoares.it/musei/viterbo/palazzo-dei-priori/) | museo | mostre | domenica e mercoledì |
+| [Cinema Teatro Boni (Acquapendente) – programma](https://www.teatroboni.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Campobasso
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Galleria Civica di Arte Moderna e Contemporanea (Campobasso) – mostre](https://www.misterietradizioni.com/) | museo | mostre | domenica e mercoledì |
+
+## Benevento
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Le Case Gialle (Melizzano) – programma](https://www.lecasegiallemelizzano.com/eventi-1) | locale | spettacoli, concerti | domenica e mercoledì |
+| [MUSA - Polo museale della tecnica e del lavoro in agricoltura (Benevento) – mostre](https://retemuseale.provincia.benevento.it/musa) | museo | mostre | domenica e mercoledì |
+
+## Reggio calabria
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo e parco archeologico Archeoderi (Bova Marina) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
+| [parco museo Santa Barbara (Mammola) – mostre](https://www.musaba.org/) | museo | mostre | domenica e mercoledì |
+| [Museo didattico della civiltà contadina e artigiana (Oppido Mamertina) – mostre](https://www.museooppidopalmi.it) | museo | mostre | domenica e mercoledì |
+| [Biblioteca Comunale Domenico Topa (Palmi) – mostre](https://www.comune.palmi.rc.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Archeologico Nazionale di Reggio Calabria (Reggio di Calabria) – mostre](https://museoarcheologicoreggiocalabria.cultura.gov.it/) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano monsignor Aurelio Sorrentino (Reggio di Calabria) – mostre](https://www.museodiocesanoreggiocalabria.it/) | museo | mostre | domenica e mercoledì |
+| [Cinema Teatro Nuovo (Siderno) – programma](https://cinemateatronuovosiderno.com/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -2107,3 +2261,112 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Preistorico Nazionale dei Balzi Rossi - Museo vecchio (Ventimiglia) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
 - **Ridotto Teatro Cavour (Imperia) – programma**: dal censimento dei luoghi del 2026-12-10 (11 date nei prossimi sei mesi)
 - **Arterìa (Matera) – concerti a Le Monacelle e all'Auditorium Gervasio**: 10/12/2026: rassegne di Arterìa alla Fondazione Le Monacelle e all'Auditorium Gervasio (il Tacco di Bacco le indica come fonte)
+- **Multisala OZ (Brescia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Biblioteca Comunale G.B. Zotti di Berlingo (Berlingo) – incontri**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Biblioteca di Concesio (Concesio) – incontri**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Biblioteca Giacinto Ubaldo Lanfranchi (Palazzolo sull'Oglio) – incontri**: dal censimento dei luoghi del 2026-12-11 (8 date nei prossimi sei mesi)
+- **Cinema Sereno (Brescia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-11 (125 date nei prossimi sei mesi)
+- **Raccolta Etnografica Casa Museo "Habitar in sta terra" (Bagolino) – mostre**: dal censimento dei luoghi del 2026-12-11 (9 date nei prossimi sei mesi)
+- **Mulino museo e Museo di vita contadina (Bienno) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo del Marmo (Botticino) – mostre**: dal censimento dei luoghi del 2026-12-11 (11 date nei prossimi sei mesi)
+- **C.AR.ME. Centro Arti Multiculturali Etnosociali (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (15 date nei prossimi sei mesi)
+- **Galleria dell'incisione (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (14 date nei prossimi sei mesi)
+- **LR Arte - Mostra permanente di pittura, scultura, fotografia (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Musei del castello - Civico museo del Risorgimento (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Museo Diocesano Brescia (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo del ferro - La fucina di San Bartolomeo (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Museo strumenti musicali liuteria bresciana (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Mutty Gallery (Brescia) – mostre**: dal censimento dei luoghi del 2026-12-11 (13 date nei prossimi sei mesi)
+- **MarteS Museo d'arte Sorlini (Calvagese della Riviera) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo didattico di arte e vita preistorica della Val Camonica (Capo di Ponte) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo Ugo Adriano Graziotti (Carpenedolo) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Casa Museo Paolo e Carolina Zani (Cellatica) – mostre**: dal censimento dei luoghi del 2026-12-11 (11 date nei prossimi sei mesi)
+- **Museo didattico della riserva - Riserva naturale incisioni rupestri di Ceto, Cimbergo e Paspardo (Ceto) – mostre**: dal censimento dei luoghi del 2026-12-11 (33 date nei prossimi sei mesi)
+- **Museo della Resistenza di Valsaviore (Cevo) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo del Presepio Paolo VI (Concesio) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo Civico Archeologico Giovanni Rambotti (Desenzano del Garda) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo "L'automobile è femmina" (Gardone Riviera) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo Civico Giuseppe Segalla (Limone sul Garda) – mostre**: dal censimento dei luoghi del 2026-12-11 (16 date nei prossimi sei mesi)
+- **Museo di Salò (Salò) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo della Guerra Bianca in Adamello (Temù) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Spettro (Brescia) – programma**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Coco Beach (Lonato del Garda) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Der Mast (Brescia) – programma**: dal censimento dei luoghi del 2026-12-11 (30 date nei prossimi sei mesi)
+- **Teatro Sociale (Brescia) – programma**: dal censimento dei luoghi del 2026-12-11 (34 date nei prossimi sei mesi)
+- **Teatro Stabile di Brescia (Brescia) – programma**: dal censimento dei luoghi del 2026-12-11 (29 date nei prossimi sei mesi)
+- **Unione Cattolica Artisti Italiani (Brescia) – programma**: dal censimento dei luoghi del 2026-12-11 (12 date nei prossimi sei mesi)
+- **Teatro comunale Odeon (Lumezzane) – programma**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **Teatro Politeama (Manerbio) – programma**: dal censimento dei luoghi del 2026-12-11 (12 date nei prossimi sei mesi)
+- **Teatro Comunale (Pontevico) – programma**: dal censimento dei luoghi del 2026-12-11 (9 date nei prossimi sei mesi)
+- **Biblioteca centrale Antonio Tiraboschi (Bergamo) – incontri**: dal censimento dei luoghi del 2026-12-11 (8 date nei prossimi sei mesi)
+- **Biblioteca comunale di Calvenzano (Calvenzano) – incontri**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **ChorusLife Arena (Bergamo) – programma**: dal censimento dei luoghi del 2026-12-11 (22 date nei prossimi sei mesi)
+- **Villa Acquaroli (Carvico) – programma**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Antico benessere (Fara Gera d'Adda) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Chiesa di San MIchele Arcangelo (Alzano Lombardo) – mostre**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Accademia Carrara (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (12 date nei prossimi sei mesi)
+- **Galleria d’Arte Moderna e Contemporanea (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (38 date nei prossimi sei mesi)
+- **Museo Adriano Bernareggi (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (14 date nei prossimi sei mesi)
+- **Museo civico di scienze naturali Enrico Caffi (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo del Burattino di Bergamo (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Museo dell'Affresco (Bergamo) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **La torre del Sole (Brembate di Sopra) – mostre**: dal censimento dei luoghi del 2026-12-11 (22 date nei prossimi sei mesi)
+- **Museo dei Tasso e della storia postale (Camerata Cornello) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo navale Ottorino Zibetti (Caravaggio) – mostre**: dal censimento dei luoghi del 2026-12-11 (9 date nei prossimi sei mesi)
+- **MAT - Museo Arte e Tempo (Clusone) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo della basilica di Gandino (Gandino) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo delle armi bianche e delle pergamene (Gromo) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo D'arte Contemporanea - Donazione Meli (Luzzana) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **MACS Museo d'arte e cultura sacra (Romano di Lombardia) – mostre**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Malga Lunga - Museo della Resistenza (Sovere) – mostre**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Museo Civico Ernesto e Teresa Dalla Torre - Museo Scientifico Explorazione (Treviglio) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **Bolgia (Osio Sopra) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Casa natale di Gaetano Donizetti (Bergamo) – programma**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **gres art 671 (Bergamo) – programma**: dal censimento dei luoghi del 2026-12-11 (8 date nei prossimi sei mesi)
+- **Teatro Fondazione "Opere Pie Rubini" (Romano di Lombardia) – programma**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **TNT - Teatro Nuovo Treviglio (Treviglio) – programma**: dal censimento dei luoghi del 2026-12-11 (13 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Castelfranco Veneto) – incontri**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Biblioteca Comunale (Montebelluna) – incontri**: dal censimento dei luoghi del 2026-12-11 (28 date nei prossimi sei mesi)
+- **Museo civico di Asolo (Asolo) – mostre**: dal censimento dei luoghi del 2026-12-11 (11 date nei prossimi sei mesi)
+- **Memoriale Veneto Grande Guerra (Montebelluna) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **Museo di Storia Naturale e Archeologia (Montebelluna) – mostre**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Gipsoteca canoviana (Possagno) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **casa natale e museo di San Pio X (Riese Pio X) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo Civico Luigi Bailo - Galleria del Novecento (Treviso) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Galleria civica d'arte medievale moderna e contemporanea di Vittorio Veneto (Vittorio Veneto) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **New Age Club (Roncade) – programma**: dal censimento dei luoghi del 2026-12-11 (26 date nei prossimi sei mesi)
+- **El Garufa Deep in Tango (Villorba) – programma**: dal censimento dei luoghi del 2026-12-11 (10 date nei prossimi sei mesi)
+- **Teatro Accademia (Conegliano) – programma**: dal censimento dei luoghi del 2026-12-11 (17 date nei prossimi sei mesi)
+- **Teatro Comunale Mario Del Monaco (Treviso) – programma**: dal censimento dei luoghi del 2026-12-11 (16 date nei prossimi sei mesi)
+- **Biblioteca civica (Meduno) – incontri**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Biblioteca dell'Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della provincia di Pordenone (Pordenone) – incontri**: dal censimento dei luoghi del 2026-12-11 (8 date nei prossimi sei mesi)
+- **Mulino di Ampiano (Pinzano al Tagliamento) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Palazzo del fumetto (Pordenone) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Visionario (Udine) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Biblioteca comunale Giulio Andrea Pirona (Dignano) – incontri**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Biblioteca comunale (Tarcento) – incontri**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Museo Storico Piero di Brazzà Savorgnan (Moruzzo) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Casa-Museo della Civiltà contadina (Sappada) – mostre**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Museo Carnico delle Arti Popolari "Michele Gortani" (Tolmezzo) – mostre**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Ciasa Dei Fornes (Forni di Sopra) – programma**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Arena Alpe Adria (Lignano Sabbiadoro) – programma**: dal censimento dei luoghi del 2026-12-11 (14 date nei prossimi sei mesi)
+- **Palamostre (Udine) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Biblioteca comunale "Domenico Mantovani" (Blera) – incontri**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Biblioteca comunale (Soriano nel Cimino) – incontri**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Biblioteca Comunale degli Ardenti (Viterbo) – incontri**: dal censimento dei luoghi del 2026-12-11 (53 date nei prossimi sei mesi)
+- **Il Granarone (Calcata) – programma**: dal censimento dei luoghi del 2026-12-11 (39 date nei prossimi sei mesi)
+- **Museo del Fiore (Acquapendente) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Villa Giustiniani Odescalchi (Bassano Romano) – mostre**: dal censimento dei luoghi del 2026-12-11 (6 date nei prossimi sei mesi)
+- **Opera Bosco Museo di Arte nella Natura (Calcata) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Palazzo dei Priori (Viterbo) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **Cinema Teatro Boni (Acquapendente) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Galleria Civica di Arte Moderna e Contemporanea (Campobasso) – mostre**: dal censimento dei luoghi del 2026-12-11 (9 date nei prossimi sei mesi)
+- **Le Case Gialle (Melizzano) – programma**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **MUSA - Polo museale della tecnica e del lavoro in agricoltura (Benevento) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo e parco archeologico Archeoderi (Bova Marina) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **parco museo Santa Barbara (Mammola) – mostre**: dal censimento dei luoghi del 2026-12-11 (2 date nei prossimi sei mesi)
+- **Museo didattico della civiltà contadina e artigiana (Oppido Mamertina) – mostre**: dal censimento dei luoghi del 2026-12-11 (5 date nei prossimi sei mesi)
+- **Biblioteca Comunale Domenico Topa (Palmi) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Museo Archeologico Nazionale di Reggio Calabria (Reggio di Calabria) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
+- **Museo diocesano monsignor Aurelio Sorrentino (Reggio di Calabria) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
+- **Cinema Teatro Nuovo (Siderno) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)

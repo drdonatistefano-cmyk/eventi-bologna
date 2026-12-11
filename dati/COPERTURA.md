@@ -6,17 +6,17 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 |---|---|---|---|---|---|
 | Bologna | 🟢 186 | 🟢 37 | 🟢 61 | 🟢 18 | 🟢 40 |
 | Milano | 🟢 314 | 🟢 74 | 🟢 10 | 🟢 119 | 🟢 47 |
-| Ravenna | 🟠 32 | 🟢 16 | 🟠 8 | 🟢 125 | 🟢 15 |
+| Ravenna | 🟠 32 | 🟢 16 | 🟠 8 | 🟢 130 | 🟢 15 |
 | Ferrara | 🟠 36 | 🟢 17 | 🟢 15 | 🔴 0 | 🟢 11 |
 | Modena | 🟢 43 | 🟢 19 | 🔴 0 | 🔴 0 | 🟢 29 |
-| Forlì-Cesena | 🟠 26 | 🟠 5 | 🔴 0 | 🟢 150 | 🟢 18 |
+| Forlì-Cesena | 🟠 26 | 🟠 5 | 🔴 0 | 🟢 157 | 🟢 18 |
 | Firenze | 🟢 97 | 🟢 30 | 🔴 0 | 🟢 7 | 🟢 47 |
-| Rimini | 🟠 10 | 🟠 6 | 🔴 0 | 🟢 260 | 🟢 16 |
+| Rimini | 🟠 10 | 🟠 6 | 🔴 0 | 🟢 268 | 🟢 16 |
 | Torino | 🟢 129 | 🟢 28 | 🔴 0 | 🟢 23 | 🟢 72 |
 | Parma | 🟠 24 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 15 |
 | Reggio Emilia | 🟠 21 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 29 |
 | Piacenza | 🟠 33 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 8 |
-| Roma | 🟢 217 | 🟢 90 | 🔴 0 | 🟢 22 | 🟢 44 |
+| Roma | 🟢 221 | 🟢 90 | 🔴 0 | 🟢 22 | 🟢 44 |
 | Verona | 🟢 84 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 12 |
 | Napoli | 🟢 110 | 🟢 23 | 🔴 0 | 🟢 37 | 🟢 18 |
 | Venezia | 🟠 19 | 🟢 22 | 🔴 0 | 🔴 0 | 🟢 24 |
@@ -30,7 +30,7 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 | Bolzano | 🟠 13 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 7 |
 | Trento | 🟠 17 | 🟠 6 | 🔴 0 | 🔴 0 | 🟠 7 |
 | Trieste | 🟠 18 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 5 |
-| Varese | 🟢 40 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 8 |
+| Varese | 🟢 41 | 🟠 4 | 🔴 0 | 🔴 0 | 🟠 8 |
 | Pisa | 🟠 20 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 7 |
 | Livorno | 🟠 28 | 🟠 2 | 🔴 0 | 🔴 0 | 🟠 6 |
 | Siena | 🟠 10 | 🟠 4 | 🔴 0 | 🔴 0 | 🟠 5 |
@@ -132,7 +132,7 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 - 🔴 **Trieste · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 6 luoghi del censimento fuori dalla guida
 - 🔴 **Trieste · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida
 - 🟠 **Trieste · cinema** (5 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 6 luoghi del censimento fuori dalla guida
-- 🟠 **Varese · mostre** (3 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 48 luoghi del censimento fuori dalla guida
+- 🟠 **Varese · mostre** (4 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 48 luoghi del censimento fuori dalla guida
 - 🔴 **Varese · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 104 luoghi del censimento fuori dalla guida
 - 🔴 **Varese · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 2 luoghi del censimento fuori dalla guida
 - 🟠 **Varese · cinema** (8 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida

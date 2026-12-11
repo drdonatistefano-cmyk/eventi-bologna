@@ -3,6 +3,114 @@
 Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 1° del mese e a mano). Fonti aperte: OpenStreetMap, Wikidata, MyMovies. «Da guardare» = c'è nelle fonti ma non nella guida (né sale del cinema, né luoghi di eventi/mostre/incontri/serate, né mappa delle fonti).
 🔴 cinema con film oggi (da aggiungere subito) · 🟠 con sito ufficiale o in due fonti · ⚪ da verificare (può essere chiuso).
 
+## Agrigento (ag) — 2026-12-11
+
+Fonti: comune esatto 0, osm 92, istat 43, wikidata 121, mymovies 6 · comuni 43 · luoghi 98, già nella guida 0
+Comuni ISTAT 43 — combaciano con OpenStreetMap
+
+### Cinema: 13 da guardare
+- 🔴 **Cinema Concordia** (Agrigento) — mymovies, osm, wikidata · film oggi 1 · https://www.mymovies.it/cinema/agrigento/5862/
+- 🔴 **Cinema multisala Ciak** (Agrigento) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/agrigento/20881/
+- 🔴 **Eplanet Le Vigne CC** (Castrofilippo) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/agrigento/castrofilippo/21223/
+- 🔴 **Fly Cinema** (Licata) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/agrigento/licata/21392/
+- 🔴 **Lupo** (Ribera) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/agrigento/ribera/6276/
+- 🔴 **Vittoria** (San Giovanni Gemini) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/agrigento/sangiovannigemini/7269/
+- 🟠 **Cinema Astor** (Agrigento) — osm, wikidata
+- 🟠 **Cine Teatro Odeon** (Canicattì) — osm, wikidata
+- 🟠 **Eplanet Le Vigne** (Racalmuto) — osm · https://www.eplanetcinemas.it/
+- ⚪ **Ex Cinema Cav. Raimondo Salamone** (Aragona) — osm
+- ⚪ **Cinema Nuovo Cineteatro Chiaramonte** (Palma di Montechiaro) — osm
+- ⚪ **Cinema multisala Mezzano** (Porto Empedocle) — osm
+- ⚪ **Badia Grande Multisala** (Sciacca) — osm
+
+### Teatri e sale da concerto: 17 da guardare
+- 🟠 **Teatro Sociale** (Canicattì) — osm, wikidata
+- 🟠 **Teatro Re Grillo** (Licata) — osm, wikidata
+- 🟠 **Teatro Regina Margherita** (Racalmuto) — osm, wikidata · http://www.comune.racalmuto.ag.it/amministrazione-trasparente/at-ornganizzazione/fondazione-teatro-regina-margherita/storia/
+- 🟠 **Teatro Comunale L'Idea** (Sambuca di Sicilia) — osm, wikidata · http://www.teatrolidea.com
+- 🟠 **Teatro di Andromeda** (Santo Stefano Quisquina) — osm, wikidata · https://www.teatroandromeda.it/
+- 🟠 **Teatro popolare Samonà** (Sciacca) — osm, wikidata
+- ⚪ **Anfiteatro Icori** (Agrigento) — osm
+- ⚪ **Circolo Empedocleo** (Agrigento) — osm
+- ⚪ **Teatro Villa Comunale** (Cianciana) — osm
+- ⚪ **Teatro San Francesco** (Favara) — osm
+- ⚪ **Teatro del Mare all'aperto** (Menfi) — osm
+- ⚪ **Anfiteatro Comunale** (Montevago) — osm
+- ⚪ **Anfiteatro** (Naro) — osm
+- ⚪ **Teatro all'aperto** (Racalmuto) — osm
+- ⚪ **Auditorium Karol Wojtila** (Ravanusa) — osm
+- ⚪ **Teatro Costa Bianca** (Realmonte) — osm
+- ⚪ **Teatro Sant'Alessandro** (Santa Margherita di Belice) — wikidata
+
+### Locali con musica: 2 da guardare
+- ⚪ **La Terza** (Agrigento) — osm
+- ⚪ **Koveed Disco Club** (Racalmuto) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Live Arena** (Favara) — osm
+
+### Musei e gallerie (mostre): 47 da guardare
+- 🟠 **Casa natale di Luigi Pirandello e museo** (Agrigento) — osm, wikidata · http://teatroluigipirandello.it
+- 🟠 **Museo Archeologico Regionale Pietro Griffo** (Agrigento) — osm, wikidata · https://www.parcovalledeitempli.it/tempio/20_il-museo-archeologico-regionale-pietro-griffo/
+- 🟠 **Valle dei Templi** (Agrigento) — wikidata · https://www.parcovalledeitempli.it/
+- 🟠 **Casa museo Carmelo Cammarata** (Bivona) — wikidata · https://cammarata.it/
+- 🟠 **Museo della Ceramica di Burgio** (Burgio) — osm · http://www.muceb.it/
+- 🟠 **Museo etno-antropologico di Ribera Alta** (Calamonaci) — osm, wikidata · http://www.comune.ribera.ag.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3713
+- 🟠 **Casa Museo Giudice Livatino** (Canicattì) — osm, wikidata · https://www.casagiudicelivatino.it/
+- 🟠 **antiquarium di Eraclea Minoa** (Cattolica Eraclea) — wikidata · https://www.coopculture.it/it/poi/area-archeologica-e-antiquarium-eraclea-minoa/
+- 🟠 **Farm Cultural Park** (Favara) — osm, wikidata · https://www.farmculturalpark.com/
+- 🟠 **Museo della fiducia e del dialogo per il Mediterraneo** (Lampedusa e Linosa) — wikidata · https://www.comitatotreottobre.it/museo-della-fiducia-e-del-dialogo-per-il-mediterraneo/
+- 🟠 **Museo archeologico regionale della Badia e area archeologica di Monte Sant'Angelo e Castel Sant'Angelo** (Licata) — osm, wikidata · http://www.regione.sicilia.it
+- 🟠 **Museo Malacologico Di Menfi** (Menfi) — osm, wikidata
+- 🟠 **Museo civico della città di Naro** (Naro) — osm, wikidata
+- 🟠 **Museo archeologico “Salvatore Lauricella”** (Ravanusa) — osm, wikidata · http://museoarcheologicoravanusa.weebly.com/
+- 🟠 **Museo Etno Antropologico della terra di Zabut "Dott. Vito Gandolfo"** (Sambuca di Sicilia) — osm, wikidata · http://www.museoarcheologicopalazzopanitteri.it/
+- 🟠 **Museo delle Sculture Tessili di Sylvie Clavel** (Sambuca di Sicilia) — osm, wikidata · http://www.gianbecchina.it
+- 🟠 **antiquarium documentario di Monte Adranone e sito archeologico** (Sambuca di Sicilia) — osm, wikidata · http://www.comunesambucadisicilia.it
+- 🟠 **Museo Archeologico di Sant’Angelo Muxaro** (Sant'Angelo Muxaro) — wikidata · https://parchiarcheologici.regione.sicilia.it/valle-templi/siti-archeologici/area-archeologica-e-museo-santangelo-muxaro/
+- 🟠 **Museo della Memoria a Santa Margherita di Belice AG** (Santa Margherita di Belice) — osm, wikidata
+- 🟠 **Area archeologica demaniale Contrada Tranchina** (Sciacca) — wikidata · http://www.parcovalledeitempli.it/
+- 🟠 **Casa Museo Francesco Scaglione** (Sciacca) — osm, wikidata · http://www.sciaccamusei.it/index.php?option=com_k2&view=item&id=7:project-2-name&Itemid=120
+- 🟠 **Casa museo del Sapone** (Sciacca) — osm, wikidata · http://www.sciaccamusei.it/index.php?option=com_k2&view=item&layout=item&id=4&Itemid=138
+- 🟠 **Museo del Carnevale di Sciacca** (Sciacca) — osm, wikidata · https://www.comune.sciacca.ag.it/museo-del-carnevale-di-sciacca/
+- 🟠 **Museo del Giocattolo** (Sciacca) — osm · http://www.sciaccamusei.it/index.php?option=com_k2&view=item&layout=item&id=2&Itemid=137
+- ⚪ **La figheria (lab, gallery, pwr)** (Agrigento) — osm
+- ⚪ **Laboratorio artistico** (Agrigento) — osm
+- ⚪ **Museo civico Santo Spirito** (Agrigento) — wikidata
+- ⚪ **Raffaele La Scala Maestro Carradore** (Agrigento) — osm
+- ⚪ **chiesa di Santa Maria dei Greci** (Agrigento) — wikidata
+- ⚪ **Museo delle Mummie** (Burgio) — osm
+- ⚪ **Museo Archeologico Caltabellotta** (Caltabellotta) — osm
+- ⚪ **Parco Archeologico e Paesaggistico della Valle dei Templi - Zona Archeologica Vito Soldano** (Canicattì) — wikidata
+- ⚪ **Museo Solfara Cozzo Disi** (Casteltermini) — osm
+- ⚪ **Parco Archeologico e Paesaggistico della Valle dei Templi - Antiquarium di Pisa-Guardi** (Casteltermini) — wikidata
+- ⚪ **Parco Archeologico e Paesaggistico della Valle dei Templi - Antiquarium Casa Teresa** (Lampedusa e Linosa) — wikidata
+- ⚪ **Antiquarium di Eraclea Minoa** (Montallegro) — osm
+- ⚪ **Zona archeologica Canale** (Naro) — wikidata
+- ⚪ **Fondazione Leonardo Sciascia** (Racalmuto) — osm
+- ⚪ **#MeTe - museo della Memoria e del Territorio** (Realmonte) — osm
+- ⚪ **villa romana di Realmonte** (Realmonte) — wikidata
+
+### Biblioteche (incontri e presentazioni): 18 da guardare
+- 🟠 **Archivio Storico Diocesano di Agrigento** (Agrigento) — osm, wikidata · http://museodiocesanoag.it/
+- 🟠 **Biblioteca del Polo territoriale universitario di Agrigento** (Agrigento) — osm · https://www.unipa.it/biblioteche/frequenta-biblioteca/Poli-didattici-bibliotecari/Biblioteca-del-Polo-Didattico-di-Agrigento/
+- 🟠 **Fondazione Giovanni Guarino Amella** (Canicattì) — osm · https://www.fondazioneguarinoamella.org/
+- 🟠 **Biblioteca comunale Piersanti Mattarella** (Lucca Sicula) — osm · http://www.comune.luccasicula.ag.it/comune/biblioteca.htm
+- ⚪ **Biblioteca Comunale** (Alessandria della Rocca) — osm
+- ⚪ **Biblioteca Comunale - (Ex Chiesa del Purgatorio)** (Aragona) — osm
+- ⚪ **Bilioteca Comunale** (Camastra) — osm
+- ⚪ **Centro Polivalente - Bibloteca** (Campobello di Licata) — osm
+- ⚪ **Biblioteca Comunale** (Canicattì) — osm
+- ⚪ **Biblioteca Comunanle** (Cianciana) — osm
+- ⚪ **Biblioteca Comunale Angelo Cutaia** (Comitini) — osm
+- ⚪ **Biblioteca Barone Antonio Mendola** (Favara) — osm
+- ⚪ **Biblioteca comunale** (Licata) — osm
+- ⚪ **Biblioteca Comunale** (Montevago) — osm
+- ⚪ **Biblioteca comunale Giuseppe Zagarrio** (Ravanusa) — osm
+- ⚪ **Biblioteca Comunale** (Realmonte) — osm
+- ⚪ **Biblioteca Comunale** (Santa Elisabetta) — osm
+- ⚪ **Biblioteca Comunale "Elsa Morante"** (Santa Margherita di Belice) — osm
+
 ## Arezzo (ar) — 2026-12-09
 
 Fonti: comune esatto 0, osm 221, istat 36, wikidata 651, mymovies 2 · comuni 36 · luoghi 157, già nella guida 0
@@ -1593,6 +1701,75 @@ Comuni ISTAT 84 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale Perrotta** (Termoli) — osm
 - ⚪ **Biblioteca Comunale** (Ururi) — osm
 
+## Caltanissetta (cl) — 2026-12-11
+
+Fonti: comune esatto 40, osm 43, istat 22, wikidata 68, mymovies 2 · comuni 22 · luoghi 52, già nella guida 0
+Comuni ISTAT 22 — combaciano con OpenStreetMap
+
+### Cinema: 4 da guardare
+- 🔴 **Multisala palazzo Moncada** (Caltanissetta) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/caltanissetta/21111/
+- 🔴 **Eplanet Hollywood** (Gela) — mymovies, osm · film oggi 5 · https://www.eplanetcinemas.it/ · https://www.mymovies.it/cinema/caltanissetta/gela/21580/
+- 🟠 **Cine Teatro Antidoto** (Gela) — osm · http://cineteatroantidoto.it/
+- ⚪ **Multisala Teatro Rosso di San Secondo** (Caltanissetta) — osm
+
+### Teatri e sale da concerto: 11 da guardare
+- 🟠 **Teatro Regina Margherita** (Caltanissetta) — osm, wikidata
+- 🟠 **Teatro comunale Eschilo** (Gela) — osm, wikidata · http://teatroeschilogela.com/
+- ⚪ **Teatro Don Giulio Scuvera** (Butera) — osm
+- ⚪ **Teatro di pietra Palmintelli** (Caltanissetta) — osm
+- ⚪ **Teatro Villa Greca** (Gela) — osm
+- ⚪ **Anfiteatro** (Mazzarino) — osm
+- ⚪ **Cine-Teatro Bartolotta** (Mazzarino) — osm
+- ⚪ **Anfiteatro** (Montedoro) — osm
+- ⚪ **Teatro Comunale Lina Caico** (Montedoro) — osm
+- ⚪ **Salone Polivalente "P. Oertli Sr."** (Riesi) — osm
+- ⚪ **Teatro all'aperto** (Riesi) — osm
+
+### Locali con musica: 3 da guardare
+- ⚪ **Il Cigno** (Gela) — osm
+- ⚪ **Paranà** (Gela) — osm
+- ⚪ **Tanguera Village Club** (Gela) — osm
+
+### Spazi per eventi: 1 da guardare
+- 🟠 **Villa Giocolano** (Gela) — osm · http://villagiocolano.it
+
+### Musei e gallerie (mostre): 25 da guardare
+- 🟠 **Archivio di Comunicazione Visiva e Libri d’Artista** (Caltanissetta) — wikidata · https://www.archiviolibridartista.org/wordpress/?page_id=2
+- 🟠 **Museo Mineralogico, Paleontologico e della Zolfara Sebastiano Mottura** (Caltanissetta) — osm, wikidata · https://www.beniculturali.it/luogo/museo-mineralogico-di-caltanissetta
+- 🟠 **Museo diocesano di Caltanissetta** (Caltanissetta) — wikidata · http://www.diocesicaltanissetta.it/la-diocesi/istituti-diocesani/museo-diocesano.html
+- 🟠 **Museo regionale interdisciplinare di Caltanissetta** (Caltanissetta) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/sitepda/pagina_musei.asp?ID=18&IdSito=16&IdC=&IdS=&IdAS=&Prov=E
+- 🟠 **Antiquarium Iconografico di Capo Soprano** (Gela) — osm, wikidata
+- 🟠 **Museo Archeologico Regionale di Gela** (Gela) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=19&IdSito=19
+- 🟠 **Museo dei relitti greci** (Gela) — wikidata · https://parchiarcheologici.regione.sicilia.it/gela/siti-archeologici/museo-dei-relitti-greci-di-gela/
+- 🟠 **Parco Archeologico Regionale di Gela - Museo Archeologico Regionale di Marianopoli** (Marianopoli) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/parcoarcheologicogela
+- 🟠 **Museo Civico di Niscemi** (Niscemi) — osm, wikidata · https://www.comune.niscemi.cl.it/Servizi/Museo-Civico-di-Niscemi
+- 🟠 **Museo delle solfare di Trabia Tallarita** (Riesi) — osm, wikidata · http://www.regione.sicilia.it
+- 🟠 **Servizio Cristiano - Museo** (Riesi) — osm · https://serviziocristiano.org/
+- 🟠 **sito archeologico di Vassallaggi** (San Cataldo) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=164&IdSito=25
+- 🟠 **Museo comunale di storia naturale ed arte mineraria** (Sommatino) — osm, wikidata · https://sommatinomuseozolfo.wordpress.com/
+- 🟠 **Museo Etno-antropologico di Sutera** (Sutera) — osm, wikidata · https://www.comune.sutera.cl.it/vivere-il-comune/luoghi/museo-etnoantropologico/
+- 🟠 **Museo della civiltà contadina** (Villalba) — osm, wikidata
+- ⚪ **Museo dell'emigrazione** (Acquaviva Platani) — osm
+- ⚪ **Centro Espositivo di Arte Contemporanea di Caltanissetta** (Caltanissetta) — wikidata
+- ⚪ **Gibil Gabib** (Caltanissetta) — wikidata
+- ⚪ **Museo Tripisciano** (Caltanissetta) — wikidata
+- ⚪ **Sabucina** (Caltanissetta) — wikidata
+- ⚪ **Foresteria** (Gela) — osm
+- ⚪ **Museo Antiquarium "Arturo Petix"** (Milena) — osm
+- ⚪ **Museo della Zolfara Angelo Petix** (Montedoro) — osm
+- ⚪ **Museo Archeologico** (Mussomeli) — osm
+- ⚪ **Museo della Civiltà Contadina** (Niscemi) — wikidata
+
+### Biblioteche (incontri e presentazioni): 8 da guardare
+- ⚪ **Biblioteca Scarabelli** (Caltanissetta) — osm
+- ⚪ **Biblioteca Comunale "Euclide"** (Gela) — osm
+- ⚪ **Biblioteca Comunale "Leonardo Sciascia** (Milena) — osm
+- ⚪ **Biblioteca Comunale** (Mussomeli) — osm
+- ⚪ **Biblioteca Comunale Mario Gori** (Niscemi) — osm
+- ⚪ **Biblioteca Comunale P. Panvini** (Santa Caterina Villarmosa) — osm
+- ⚪ **biblioteca comunale** (Vallelunga Pratameno) — osm
+- ⚪ **Biblioteca Comunale** (Villalba) — osm
+
 ## Como (co) — 2026-12-10
 
 Fonti: comune esatto 7, osm 166, istat 147, wikidata 156, mymovies 5 · comuni 147 · luoghi 174, già nella guida 0
@@ -1751,6 +1928,70 @@ Comuni ISTAT 147 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale di Fenegrò** (Fenegrò) — osm
 - ⚪ **Biblioteca di Fino Mornasco** (Fino Mornasco) — osm
 - … e altri 2 (nel file co.json)
+
+## Enna (en) — 2026-12-11
+
+Fonti: comune esatto 0, osm 40, istat 20, wikidata 79, mymovies 3 · comuni 20 · luoghi 47, già nella guida 0
+Comuni ISTAT 20 — combaciano con OpenStreetMap
+
+### Cinema: 4 da guardare
+- 🔴 **Cinevolution** (Leonforte) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/enna/leonforte/20703/
+- 🔴 **Andrea Camilleri** (Troina) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/enna/troina/24174/
+- 🟠 **Cine Teatro Grivi** (Enna) — osm, wikidata · https://www.cinemagrivi.it/
+- ⚪ **Cinema Evolution** (Leonforte) — osm
+
+### Teatri e sale da concerto: 7 da guardare
+- 🟠 **Teatro di Morgantina** (Aidone) — wikidata · https://parchiarcheologici.regione.sicilia.it/parco-archeologico-di-morgantina/
+- 🟠 **Garage Arts Platform Enna** (Enna) — osm · https://garageartsplatform.tumblr.com/
+- 🟠 **Teatro Comunale Giuseppe Garibaldi** (Enna) — osm, wikidata
+- 🟠 **Teatro Giuseppe Garibaldi** (Piazza Armerina) — mymovies, osm, wikidata · film oggi 2 · https://www.mymovies.it/cinema/enna/piazzaarmerina/20104/
+- 🟠 **Teatro Comunale Regina Margherita** (Pietraperzia) — osm, wikidata
+- ⚪ **Teatro greco di Agira** (Agira) — wikidata
+- ⚪ **Auditorium Nuccio Sciacchitano** (Troina) — osm
+
+### Locali con musica: 1 da guardare
+- ⚪ **Discoteca Point** (Barrafranca) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Palazzo Militello** (Enna) — osm
+
+### Musei e gallerie (mostre): 27 da guardare
+- 🟠 **Museo Archeologico di Aidone** (Aidone) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=22&IdSito=40
+- 🟠 **Museo Bellico "Belli Instrumentum"** (Barrafranca) — osm, wikidata · https://www.ancbarrafranca.it/ente/content/category/9-il-museo-bellico
+- 🟠 **Museo Archeologico Regionale di Centuripe** (Centuripe) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=317&IdSito=154
+- 🟠 **Museo Archeologico Regionale di Enna** (Enna) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=21&IdSito=39&IdC=&IdS=&IdAS=
+- 🟠 **Museo del Mito** (Enna) — osm, wikidata
+- 🟠 **Museo della montagna siciliana** (Nicosia) — osm · http://www.museodellamontagna.it/
+- 🟠 **Mostra Permanente della Civiltà Mineraria** (Piazza Armerina) — osm, wikidata · https://cultura.gov.it/luogo/mostra-permanente-della-civilta-mineraria
+- 🟠 **Museo di Palazzo Trigona della Floresta** (Piazza Armerina) — osm, wikidata
+- 🟠 **Museo regionale e Area archeologica della Villa romana del Casale** (Piazza Armerina) — wikidata · http://www.villaromanadelcasale.it/
+- 🟠 **parco minerario di Floristella-Grottacalda** (Piazza Armerina) — wikidata · http://www.enteparcofloristella.it
+- 🟠 **Castello di Sperlinga** (Sperlinga) — wikidata · http://www.castellodisperlinga.it
+- 🟠 **Antiquarium ex Carcere** (Valguarnera Caropepe) — osm · https://www.comune.valguarnera.en.it/vivere-valguarnera-caropepe/musei/antiquarium-ex-carcere.html
+- 🟠 **Casa Museo Caripa** (Valguarnera Caropepe) — osm · https://www.casamuseocaripa.jimdo.com
+- 🟠 **Museo Etno Antropologico e dell'Emigrazione Valguarnerese** (Valguarnera Caropepe) — osm · https://museopalazzoprato.jimdofree.com/
+- 🟠 **Treno Museo** (Villarosa) — osm · https://www.trenomuseovillarosa.com/
+- ⚪ **Casa Museo d'Arte Contadina** (Agira) — osm
+- ⚪ **Museo di Cultura Materiale Padre Silvestro Nasca** (Agira) — osm
+- ⚪ **Museo Alessi** (Enna) — wikidata
+- ⚪ **Museo Musical Art 3M** (Enna) — wikidata
+- ⚪ **Museo della Cattedrale** (Enna) — wikidata
+- ⚪ **Ecomuseo Branciforti** (Leonforte) — osm
+- ⚪ **museo diocesano di arte sacra** (Nicosia) — wikidata
+- ⚪ **Grotte di Sperlinga** (Sperlinga) — wikidata
+- ⚪ **Museo Civico** (Troina) — osm
+- ⚪ **Museo della fotografia di Robert Capa** (Troina) — osm
+- ⚪ **Casa Museo di Villapriore - Casa del Lavoratore a Giornata** (Villarosa) — osm
+- ⚪ **Museo della memoria - Usi e costumi del centro Sicilia** (Villarosa) — wikidata
+
+### Biblioteche (incontri e presentazioni): 7 da guardare
+- 🟠 **Fondazione Marida Correnti** (Aidone) — osm · https://fondazionemaridacorrenti.it
+- ⚪ **Biblioteca Comunale** (Enna) — osm
+- ⚪ **Plesso B** (Enna) — osm
+- ⚪ **Biblioteca Comunale Pietro Mineo** (Gagliano Castelferrato) — osm
+- ⚪ **Biblioteca Comunale** (Leonforte) — osm
+- ⚪ **Biblioteca Comunale** (Nissoria) — osm
+- ⚪ **Biblioteca Comunale** (Troina) — osm
 
 ## Forlì-Cesena (fc) — 2026-12-06
 
@@ -6216,6 +6457,130 @@ Comuni ISTAT 312 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Foglizzo) — osm
 - ⚪ **Biblioteca Comunale** (Front) — osm
 - … e altri 25 (nel file to.json)
+
+## Trapani (tp) — 2026-12-11
+
+Fonti: comune esatto 92, osm 155, istat 25, wikidata 186, mymovies 10 · comuni 25 · luoghi 143, già nella guida 0
+Comuni ISTAT 25 — combaciano con OpenStreetMap
+
+### Cinema: 14 da guardare
+- 🔴 **Starplace Multisala** (Alcamo) — mymovies, osm · film oggi 6 · https://www.mymovies.it/cinema/trapani/alcamo/23747/
+- 🔴 **cinema marconi** (Castelvetrano) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/trapani/castelvetrano/6012/
+- 🔴 **Auditorium Cine Teatro Don Bosco** (Marsala) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/trapani/marsala/6089/
+- 🔴 **Golden** (Marsala) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/trapani/marsala/6249/
+- 🔴 **Eden** (Mazara del Vallo) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/trapani/mazaradelvallo/6293/
+- 🔴 **Grillo** (Mazara del Vallo) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/trapani/mazaradelvallo/5629/
+- 🔴 **Empire Cinemas Le Saline** (Paceco) — mymovies · film oggi 11 · https://www.mymovies.it/cinema/trapani/paceco/24510/
+- 🔴 **Ariston** (Trapani) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/trapani/5691/
+- 🔴 **Cinema Nuovo Cinema Diana** (Trapani) — mymovies, osm, wikidata · film oggi 3 · https://www.mymovies.it/cinema/trapani/5689/
+- 🔴 **Royal** (Trapani) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/trapani/5690/
+- 🟠 **Cineteatro San Gaetano** (Pantelleria) — osm · https://www.cinemapantelleria.it/
+- 🟠 **Cinema King** (Trapani) — osm, wikidata
+- ⚪ **Cinema Esperia** (Alcamo) — osm
+- ⚪ **Cinema Centrale** (Marsala) — osm
+
+### Teatri e sale da concerto: 25 da guardare
+- 🟠 **Teatro dei pupi siciliani "Gaspare Canino"** (Alcamo) — osm, wikidata
+- 🟠 **Teatro di Segesta** (Calatafimi Segesta) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=57&IdSito=91
+- 🟠 **Teatro Selinus** (Castelvetrano) — osm, wikidata
+- 🟠 **Teatro Comunale Maestro Eliodoro Sollima** (Marsala) — osm, wikidata
+- 🟠 **Teatro Impero** (Marsala) — osm, wikidata
+- 🟠 **Teatro Garibaldi** (Mazara del Vallo) — osm, wikidata
+- ⚪ **Centro Congressi Marconi** (Alcamo) — osm
+- ⚪ **La Cittadella dei Giovani** (Alcamo) — osm
+- ⚪ **Teatro Ferrigno** (Alcamo) — wikidata
+- ⚪ **Arena delle Rose** (Castellammare del Golfo) — osm
+- ⚪ **Teatro Apollo** (Castellammare del Golfo) — wikidata
+- ⚪ **Teatro Franco Franchi e Ciccio Ingrassia** (Castelvetrano) — osm
+- ⚪ **Centro culturale espositivo del marmo** (Custonaci) — osm
+- ⚪ **Centro diurno per Anziani** (Custonaci) — osm
+- ⚪ **Auditorium Provinciale di Trapani Tito Marrone** (Erice) — osm
+- ⚪ **Teatro Gebel Hamed** (Erice) — wikidata
+- ⚪ **Teatro di Pietro Consagra** (Gibellina) — osm
+- ⚪ **Teatro Finestre sul mondo** (Marsala) — osm
+- ⚪ **Casa Tunisia** (Mazara del Vallo) — osm
+- ⚪ **Teatro Provinciale** (Partanna) — osm
+- ⚪ **Teatro Comunale (Ruderi)** (Poggioreale) — osm
+- ⚪ **Teatro comunale Franchi - Ingrassia** (Poggioreale) — osm
+- ⚪ **Vecchio Teatro** (Poggioreale) — wikidata
+- ⚪ **Auditorium Nick La Rocca** (Salaparuta) — osm
+- ⚪ **Teatro San Barnaba** (Valderice) — osm
+
+### Locali con musica: 5 da guardare
+- 🟠 **Dance Works** (Mazara del Vallo) — osm · http://www.danceworks.it/
+- ⚪ **Cocos** (Custonaci) — osm
+- ⚪ **Costa Ovest Club** (Mazara del Vallo) — osm
+- ⚪ **Shakabrà** (Mazara del Vallo) — osm
+- ⚪ **Oxidiana Disco** (Pantelleria) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Orestia** (Gibellina) — osm
+
+### Musei e gallerie (mostre): 77 da guardare
+- 🟠 **Museo Etnico, Agricolo, Pastorale e Artigianale** (Alcamo) — osm, wikidata
+- 🟠 **Museo d'arte contemporanea di Alcamo** (Alcamo) — wikidata · https://www.comune.alcamo.tp.it/it/page/maca-homepage
+- 🟠 **Museo d'arte sacra Basilica Santa Maria Assunta** (Alcamo) — osm, wikidata · http://www.chiesamadrealcamo.it
+- 🟠 **Parco Archeologico Segesta** (Calatafimi Segesta) — osm · https://www.segestawelcome.com/main/
+- 🟠 **Museo della civiltà contadina di Campobello di Mazara** (Campobello di Mazara) — osm, wikidata
+- 🟠 **Museo Etno-Antropologico Annalisa Buccellato** (Castellammare del Golfo) — osm, wikidata · http://www.annalisabuccellato.it/
+- 🟠 **Museo del Mare** (Castellammare del Golfo) — osm, wikidata
+- 🟠 **Museo Civico Selinuntino** (Castelvetrano) — osm, wikidata · http://www.selinunte.net/museo_cv.htm
+- 🟠 **Mems - Museo di Erice La montagna del signore** (Erice) — wikidata · http://ericelemontagnedelsignore.it
+- 🟠 **Museo Paul Adrien Maurice Dirac** (Erice) — osm, wikidata · https://trapaniedintorni.altervista.org/tag/museo-daniel-chalonge-erice/
+- 🟠 **Ex stabilimento Florio delle tonnare di Favignana e Formica** (Favignana) — osm, wikidata · http://www.visitsicily.info/ex-stabilimento-florio-tonnara-favignana/
+- 🟠 **Giardino dell'impossibile** (Favignana) — osm · https://www.giardinodellimpossibile.it/
+- 🟠 **Grotta del Genovese** (Favignana) — wikidata · https://www.grottadelgenovese.it/
+- 🟠 **Belice/Epicentro della Memoria Viva** (Gibellina) — osm, wikidata · https://www.epicentrobelice.net/
+- 🟠 **Museo Arte Contemporanea "Ludovico Corrao"** (Gibellina) — osm, wikidata · http://www.gibellina.siciliana.it/pages/museum.html
+- 🟠 **Museo delle Trame Mediterranee** (Gibellina) — wikidata · http://www.orestiadi.it
+- 🟠 **Ente mostra nazionale di pittura contemporanea città di Marsala** (Marsala) — osm, wikidata · https://www.museodelvinomarsala.it/
+- 🟠 **Museo Giuseppe Whitaker** (Marsala) — osm, wikidata · https://www.museodimozia.it/
+- 🟠 **Museo civico di Marsala** (Marsala) — wikidata · http://www2.comune.marsala.tp.it/marsala_tour/it/sc_complesso.html
+- 🟠 **Museo degli arazzi fiamminghi** (Marsala) — osm, wikidata · https://www.museionline.info/musei/museo-degli-arazzi-fiamminghi
+- 🟠 **Museo del sale** (Marsala) — osm · https://www.museodelsale.it
+- 🟠 **Museo della civiltà contadina - Istituto femminile Antonietta Genna Spanò** (Marsala) — wikidata · http://www.istitutogennaspano.it
+- 🟠 **Museo risorgimentale garibaldino Giacomo Giustolisi** (Marsala) — osm, wikidata · http://www2.comune.marsala.tp.it/marsala_tour/it/sc_complesso.html
+- 🟠 **Museo civico di Mazara del Vallo** (Mazara del Vallo) — osm, wikidata · https://parchiarcheologici.regione.sicilia.it/selinunte-cave-cusa-pantelleria/en/siti-archeologici/museo-del-satiro-chiesa-di-santegidio-mazara-del-vallo/
+- 🟠 **Museo diocesano Vito Ballatore** (Mazara del Vallo) — osm, wikidata · http://www.comune.mazara-del-vallo.tp.it/turismo/musei/Museo%20Ornitologico.htm
+- 🟠 **Mostra Permanente di Antropologia e Preistoria** (Paceco) — wikidata · http://ww.comune.paceco.tp.it
+- 🟠 **Museo del Sale** (Paceco) — osm, wikidata · https://www.salineculcasi.it
+- 🟠 **Museo della Civiltà Preistorica** (Paceco) — osm, wikidata
+- 🟠 **Museo Geonaturalistico di Punta Spadillo** (Pantelleria) — osm, wikidata
+- 🟠 **Museo del Cappero** (Pantelleria) — osm · https://www.museodelcappero.it/
+- 🟠 **Castello Grifeo Museo Archeologico** (Partanna) — osm, wikidata · http://www.distrettoturisticoselinuntino.it/a.cfm?id=389
+- 🟠 **Mostra di Cimeli del Risorgimento** (Salemi) — osm, wikidata · http://www.xaipe.it/musei.html
+- 🟠 **Museo del Santuario** (San Vito Lo Capo) — osm, wikidata · http://www.santuariodisanvitolocapo.it/museo/museo.html
+- 🟠 **Museo Nino Cordio** (Santa Ninfa) — osm, wikidata
+- 🟠 **La Salerniana Museo d'Arte Contemporanea** (Trapani) — osm, wikidata · https://lasalerniana.it/
+- 🟠 **Museo Regionale Conte Agostino Pepoli Pepoli e Chiostro** (Trapani) — osm, wikidata · https://comune.trapani.it/turismo/chiesa-santagostino/
+- 🟠 **Museo di Preistoria e del Mare - Torre di Ligny** (Trapani) — osm, wikidata
+- 🟠 **Museum of Optical Illusions Trapani** (Trapani) — osm, wikidata
+- 🟠 **Typographiae Museo della Stampa** (Trapani) — osm · https://www.regione.sicilia.it/beniculturali/soprintp/
+- 🟠 **Museo della Tonnara di Bonagia** (Valderice) — osm · https://www.museionline.info/musei/museo-della-tonnara-di-bonagia
+- … e altri 17 (nel file tp.json)
+
+### Biblioteche (incontri e presentazioni): 21 da guardare
+- 🟠 **Biblioteca comunale Sebastiano Bagolino** (Alcamo) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca comunale** (Buseto Palizzolo) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca comunale Calatafimi Segesta** (Calatafimi Segesta) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca Comunale** (Campobello di Mazara) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca Comunale Multimediale “Barbara Rizzo, Giuseppe e Salvatore Asta” di Castellammare del Golfo** (Castellammare del Golfo) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca del Parco archeologico di Selinunte, Cave di Cusa e Pantelleria "Vincenzo Tusa - Aldina Cutroni"** (Castelvetrano) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca Comunale** (Custonaci) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca diocesana Giovanni Biagio Amico** (Erice) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca comunale "Gesualdo Bufalino"** (Gibellina) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca "Maria Luisa Famà" - Parco archeologico Lilibeo** (Marsala) — osm, wikidata · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca dei Bambini "L'isola che non c'è"** (Mazara del Vallo) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca comunale di Paceco** (Paceco) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca Comunale "Francesco Saladino"** (Partanna) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca Comunale** (Poggioreale) — osm · https://bibliotp.it/
+- 🟠 **Biblioteca Comunale di Salaparuta** (Salaparuta) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca "Padre Maurizio Damiani" del Convento dei Padri Cappuccini** (Salemi) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca Comunale** (Santa Ninfa) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca "Carla Accardi" - Soprintendenza per i beni culturali e ambientali di Trapani** (Trapani) — osm · https://bibliotp.regione.sicilia.it/
+- 🟠 **Biblioteca dell'Ordine degli Architetti di Trapani "Michele Argentino"** (Trapani) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca comunale** (Valderice) — osm · https://bibliotp.regione.sicilia.it
+- 🟠 **Biblioteca Comunale** (Vita) — osm · https://bibliotp.regione.sicilia.it
 
 ## Trieste (ts) — 2026-12-09
 

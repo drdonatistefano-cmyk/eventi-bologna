@@ -1,0 +1,877 @@
+{
+ "sigla": "en",
+ "nome": "Enna",
+ "iso": "IT-EN",
+ "data": "2026-12-11",
+ "fonti": {
+  "comune esatto": 0,
+  "osm": 40,
+  "istat": 20,
+  "wikidata": 79,
+  "mymovies": 3
+ },
+ "errori": [],
+ "localita": {
+  "borgo baccarato": "Aidone",
+  "borgo cascino": "Enna",
+  "cacchiamo": "Calascibetta",
+  "milletari": "Calascibetta",
+  "villadoro": "Calascibetta",
+  "villapriolo": "Calascibetta",
+  "pergusa": "Enna",
+  "carcaci": "Centuripe",
+  "san giorgio": "Nissoria",
+  "banno": "Nissoria",
+  "gatta": "Piazza Armerina",
+  "enna bassa": "Enna",
+  "santa venera": "Sperlinga",
+  "buglio": "Valguarnera Caropepe",
+  "cuticchi": "Assoro",
+  "sant anna": "Nissoria",
+  "isola di niente": "Catenanuova",
+  "piano della corte": "Leonforte",
+  "san basile": "Nicosia",
+  "casuto": "Leonforte",
+  "san vincenzo paglialunga": "Leonforte",
+  "crociate": "Nicosia",
+  "villaggio villanova": "Villarosa",
+  "borgo": "Troina",
+  "san michele": "Troina",
+  "castile": "Troina",
+  "mulino a vento": "Troina",
+  "corso": "Troina",
+  "scalforio": "Troina",
+  "san basilio": "Troina",
+  "santa lucia": "Troina",
+  "crocifisso": "Piazza Armerina",
+  "monte": "Enna",
+  "castellina": "Piazza Armerina",
+  "casalotto": "Piazza Armerina",
+  "canali": "Piazza Armerina",
+  "san giuseppe": "Aidone",
+  "san leone": "Aidone",
+  "san lorenzo": "Aidone",
+  "cappuccini": "Aidone",
+  "terruccia": "Pietraperzia",
+  "spirito santo": "Enna",
+  "fundrisi": "Enna",
+  "valverde": "Enna",
+  "lombardia": "Enna",
+  "rocche": "Agira",
+  "santa maria": "Agira",
+  "san pietro": "Agira",
+  "angeli": "Agira",
+  "santa chiara": "Agira",
+  "sant antonio": "Agira",
+  "santissimo salvatore": "Agira",
+  "madonna batia": "Barrafranca",
+  "canale": "Barrafranca",
+  "poggio guglielmo": "Barrafranca",
+  "zotta": "Barrafranca",
+  "canalicchio": "Barrafranca",
+  "villaggio unrra": "Barrafranca",
+  "grazia": "Barrafranca",
+  "faraci": "Barrafranca",
+  "gurretta": "Barrafranca",
+  "itria": "Barrafranca",
+  "costa": "Barrafranca"
+ },
+ "comuni": [
+  "Agira",
+  "Aidone",
+  "Assoro",
+  "Barrafranca",
+  "Calascibetta",
+  "Catenanuova",
+  "Centuripe",
+  "Cerami",
+  "Enna",
+  "Gagliano Castelferrato",
+  "Leonforte",
+  "Nicosia",
+  "Nissoria",
+  "Piazza Armerina",
+  "Pietraperzia",
+  "Regalbuto",
+  "Sperlinga",
+  "Troina",
+  "Valguarnera Caropepe",
+  "Villarosa"
+ ],
+ "controllo_comuni": {
+  "istat": 20,
+  "osm": 20,
+  "mancano_in_osm": [],
+  "in_osm_non_istat": []
+ },
+ "comuni_osm": [
+  "Agira",
+  "Aidone",
+  "Assoro",
+  "Barrafranca",
+  "Calascibetta",
+  "Catenanuova",
+  "Centuripe",
+  "Cerami",
+  "Enna",
+  "Gagliano Castelferrato",
+  "Leonforte",
+  "Nicosia",
+  "Nissoria",
+  "Piazza Armerina",
+  "Pietraperzia",
+  "Regalbuto",
+  "Sperlinga",
+  "Troina",
+  "Valguarnera Caropepe",
+  "Villarosa"
+ ],
+ "sonde": {
+  "mymovies": "enna",
+  "movieplayer": "enna",
+  "arte": "enna"
+ },
+ "luoghi": [
+  {
+   "nome": "Cinevolution",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Leonforte",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/enna/leonforte/20703/",
+   "film_oggi": 1,
+   "indirizzo": "Via Leonardo Sciascia snc (ex teatro Tenda) - Leonforte (Enna)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Andrea Camilleri",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Troina",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/enna/troina/24174/",
+   "film_oggi": 1,
+   "indirizzo": "Via S. Domenico, 11 - Troina (Enna).",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Fondazione Marida Correnti",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10605561160",
+   "comune": "Aidone",
+   "lat": 37.4150973,
+   "lon": 14.4473589,
+   "sito": "https://fondazionemaridacorrenti.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cine Teatro Grivi",
+   "cat": "cinema",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/749463921",
+   "comune": "Enna",
+   "lat": 37.5668128,
+   "lon": 14.2777533,
+   "sito": "https://www.cinemagrivi.it/",
+   "wikidata": "Q133466243",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico di Aidone",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1725186678",
+   "comune": "Aidone",
+   "lat": 37.4136037,
+   "lon": 14.4473316,
+   "sito": "https://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=22&IdSito=40",
+   "wikidata": "Q3867682",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Bellico \"Belli Instrumentum\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/11540657126",
+   "comune": "Barrafranca",
+   "lat": 37.3726597,
+   "lon": 14.1988045,
+   "sito": "https://www.ancbarrafranca.it/ente/content/category/9-il-museo-bellico",
+   "wikidata": "Q3867746",
+   "altri_nomi": [
+    "Museo bellico Belli Instrumentum"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Regionale di Centuripe",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/141389852",
+   "comune": "Centuripe",
+   "lat": 37.6220996,
+   "lon": 14.7416757,
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=317&IdSito=154",
+   "wikidata": "Q3867758",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Regionale di Enna",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7008905706",
+   "comune": "Enna",
+   "lat": 37.5664292,
+   "lon": 14.2829458,
+   "sito": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=21&IdSito=39&IdC=&IdS=&IdAS=",
+   "wikidata": "Q3867733",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Mito",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9738547665",
+   "comune": "Enna",
+   "lat": 37.5690482,
+   "lon": 14.2896023,
+   "sito": "",
+   "wikidata": "Q108321146",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della montagna siciliana",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5060702497",
+   "comune": "Nicosia",
+   "lat": 37.8147075,
+   "lon": 14.4105786,
+   "sito": "http://www.museodellamontagna.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra Permanente della Civiltà Mineraria",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10579905079",
+   "comune": "Piazza Armerina",
+   "lat": 37.3848996,
+   "lon": 14.3674271,
+   "sito": "https://cultura.gov.it/luogo/mostra-permanente-della-civilta-mineraria",
+   "wikidata": "Q54087497",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di Palazzo Trigona della Floresta",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9002092368",
+   "comune": "Piazza Armerina",
+   "lat": 37.3843446,
+   "lon": 14.3639278,
+   "sito": "",
+   "wikidata": "Q55379222",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo regionale e Area archeologica della Villa romana del Casale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q505617",
+   "lat": 37.364723,
+   "lon": 14.334553,
+   "comune": "Piazza Armerina",
+   "sito": "http://www.villaromanadelcasale.it/",
+   "altri_nomi": [
+    "Villa romana del Casale"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "parco minerario di Floristella-Grottacalda",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3895621",
+   "lat": 37.488804,
+   "lon": 14.351535,
+   "comune": "Piazza Armerina",
+   "sito": "http://www.enteparcofloristella.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Castello di Sperlinga",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3662907",
+   "lat": 37.765749,
+   "lon": 14.353745,
+   "comune": "Sperlinga",
+   "sito": "http://www.castellodisperlinga.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Antiquarium ex Carcere",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10721977004",
+   "comune": "Valguarnera Caropepe",
+   "lat": 37.4931587,
+   "lon": 14.3850858,
+   "sito": "https://www.comune.valguarnera.en.it/vivere-valguarnera-caropepe/musei/antiquarium-ex-carcere.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casa Museo Caripa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10721977002",
+   "comune": "Valguarnera Caropepe",
+   "lat": 37.4942149,
+   "lon": 14.3864271,
+   "sito": "https://www.casamuseocaripa.jimdo.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Etno Antropologico e dell'Emigrazione Valguarnerese",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10721977001",
+   "comune": "Valguarnera Caropepe",
+   "lat": 37.4958031,
+   "lon": 14.3900397,
+   "sito": "https://museopalazzoprato.jimdofree.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Treno Museo",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10093126378",
+   "comune": "Villarosa",
+   "lat": 37.5674094,
+   "lon": 14.1996353,
+   "sito": "https://www.trenomuseovillarosa.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro di Morgantina",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q15980592",
+   "lat": 37.4300709,
+   "lon": 14.4793789,
+   "comune": "Aidone",
+   "sito": "https://parchiarcheologici.regione.sicilia.it/parco-archeologico-di-morgantina/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Garage Arts Platform Enna",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11527605239",
+   "comune": "Enna",
+   "lat": 37.5623906,
+   "lon": 14.2972841,
+   "sito": "https://garageartsplatform.tumblr.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Giuseppe Garibaldi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/331686922",
+   "comune": "Enna",
+   "lat": 37.5675838,
+   "lon": 14.2784083,
+   "sito": "",
+   "wikidata": "Q46500648",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Giuseppe Garibaldi",
+   "cat": "teatro",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1135502193",
+   "comune": "Piazza Armerina",
+   "lat": 37.3858293,
+   "lon": 14.3700668,
+   "sito": "",
+   "wikidata": "Q3981997",
+   "mymovies": "https://www.mymovies.it/cinema/enna/piazzaarmerina/20104/",
+   "film_oggi": 2,
+   "indirizzo": "Piazza Umberto I - Piazza Armerina (Enna)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Comunale Regina Margherita",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1168467738",
+   "comune": "Pietraperzia",
+   "lat": 37.4189834,
+   "lon": 14.1365351,
+   "sito": "",
+   "wikidata": "Q56284598",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12048856227",
+   "comune": "Enna",
+   "lat": 37.5690194,
+   "lon": 14.2758949,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Plesso B",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1181022880",
+   "comune": "Enna",
+   "lat": 37.5595251,
+   "lon": 14.293968,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Pietro Mineo",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/176337352",
+   "comune": "Gagliano Castelferrato",
+   "lat": 37.6588583,
+   "lon": 14.5197827,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1153199644",
+   "comune": "Leonforte",
+   "lat": 37.6436688,
+   "lon": 14.4025457,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10873880137",
+   "comune": "Nissoria",
+   "lat": 37.6540691,
+   "lon": 14.4479817,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10230865883",
+   "comune": "Troina",
+   "lat": 37.7841217,
+   "lon": 14.5986803,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cinema Evolution",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/551322582",
+   "comune": "Leonforte",
+   "lat": 37.6473605,
+   "lon": 14.3968886,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Palazzo Militello",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/7008813125",
+   "comune": "Enna",
+   "lat": 37.5683311,
+   "lon": 14.2767826,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Casa Museo d'Arte Contadina",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11010519359",
+   "comune": "Agira",
+   "lat": 37.6538106,
+   "lon": 14.5227409,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Cultura Materiale Padre Silvestro Nasca",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11009060385",
+   "comune": "Agira",
+   "lat": 37.6549217,
+   "lon": 14.532423,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Alessi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867571",
+   "lat": 37.567028,
+   "lon": 14.281558,
+   "comune": "Enna",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Musical Art 3M",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867624",
+   "lat": 37.56658,
+   "lon": 14.2844,
+   "comune": "Enna",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Cattedrale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55139855",
+   "lat": null,
+   "lon": null,
+   "comune": "Enna",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ecomuseo Branciforti",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1154517742",
+   "comune": "Leonforte",
+   "lat": 37.6336349,
+   "lon": 14.3881597,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo diocesano di arte sacra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q68944889",
+   "lat": 37.7465975,
+   "lon": 14.3966429,
+   "comune": "Nicosia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Grotte di Sperlinga",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55388793",
+   "lat": 37.769356,
+   "lon": 14.348557,
+   "comune": "Sperlinga",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10226053464",
+   "comune": "Troina",
+   "lat": 37.7844182,
+   "lon": 14.5994388,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della fotografia di Robert Capa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10232502022",
+   "comune": "Troina",
+   "lat": 37.7850559,
+   "lon": 14.6005524,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Casa Museo di Villapriore - Casa del Lavoratore a Giornata",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/10880325469",
+   "comune": "Villarosa",
+   "lat": 37.6301948,
+   "lon": 14.1941649,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della memoria - Usi e costumi del centro Sicilia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55390361",
+   "lat": 37.586723,
+   "lon": 14.173325,
+   "comune": "Villarosa",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Discoteca Point",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12064941098",
+   "comune": "Barrafranca",
+   "lat": 37.4281737,
+   "lon": 14.2291122,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro greco di Agira",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q29654222",
+   "lat": 37.654246,
+   "lon": 14.523125,
+   "comune": "Agira",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium Nuccio Sciacchitano",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1118145367",
+   "comune": "Troina",
+   "lat": 37.7884446,
+   "lon": 14.5849398,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}
