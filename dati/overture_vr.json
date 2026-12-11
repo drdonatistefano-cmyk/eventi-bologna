@@ -1,5 +1,33 @@
 [
 {
+"nome": "Garda",
+"lon": -87.858623,
+"lat": 41.850864,
+"comune": "Broadview",
+"via": "2100 W 21st St"
+},
+{
+"nome": "La Dolce",
+"lon": -87.680945,
+"lat": 41.64836,
+"comune": "Blue Island",
+"via": "13442 Olde Western Ave"
+},
+{
+"nome": "Dolce",
+"lon": -87.708066,
+"lat": 41.956512,
+"comune": "Chicago",
+"via": "4114 N Kedzie Ave"
+},
+{
+"nome": "The Verona",
+"lon": -83.069059,
+"lat": 42.360898,
+"comune": "Detroit",
+"via": "96 Ferry St W"
+},
+{
 "nome": "Innuendo",
 "lon": -73.688455,
 "lat": 40.830759,
@@ -7,10 +35,647 @@
 "via": "75 Main St"
 },
 {
+"nome": "Il Dolce",
+"lon": -74.156047,
+"lat": 40.961271,
+"comune": "Hawthorne",
+"via": "674 Lafayette Ave #4"
+},
+{
+"nome": "Dolce",
+"lon": -73.989488,
+"lat": 41.139566,
+"comune": "New City",
+"via": "218 S Main St"
+},
+{
+"nome": "Dolce",
+"lon": -73.983605,
+"lat": 41.918894,
+"comune": "Kingston",
+"via": "27 Broadway"
+},
+{
+"nome": "dolce dolce",
+"lon": -71.412994,
+"lat": 42.15205,
+"comune": "Medway",
+"via": "74 Main St"
+},
+{
+"nome": "Verona",
+"lon": -70.902998,
+"lat": 42.160909,
+"comune": "Rockland",
+"via": "912 Hingham St"
+},
+{
+"nome": "Dolce",
+"lon": -71.0546,
+"lat": 42.363804,
+"comune": "Boston",
+"via": "272 Hanover St"
+},
+{
+"nome": "La Dolce",
+"lon": -8.421638,
+"lat": 43.361536,
+"comune": "A Coruña",
+"via": "Rda. de Outeiro, 258"
+},
+{
+"nome": "Verona",
+"lon": -6.808898,
+"lat": 42.603657,
+"comune": "Villafranca del Bierzo",
+"via": "C. Cotelo, 1"
+},
+{
+"nome": "Verona",
+"lon": -5.849675,
+"lat": 43.364961,
+"comune": "Oviedo",
+"via": "Calle San Bernabé 11"
+},
+{
+"nome": "La Dolce",
+"lon": -0.909201,
+"lat": 41.640773,
+"comune": "Utebo",
+"via": "Calle Teruel, 21"
+},
+{
+"nome": "Le Dolce",
+"lon": -1.200402,
+"lat": 45.00131,
+"comune": "Lacanau",
+"via": "14 allée Pierre Ortal"
+},
+{
+"nome": "Le Dolce",
+"lon": 0.080719,
+"lat": 44.650523,
+"comune": "Monségur",
+"via": "36 Pl. Robert Darniche"
+},
+{
+"nome": "La Garda",
+"lon": 2.157291,
+"lat": 41.403389,
+"comune": "Barcelona",
+"via": "Carrer Verdi, 15"
+},
+{
+"nome": "Le Dolce",
+"lon": 1.453274,
+"lat": 43.605085,
+"comune": "Toulouse",
+"via": "17 Rue Maury"
+},
+{
+"nome": "Le Dolce",
+"lon": 2.556407,
+"lat": 44.358441,
+"comune": "Rodez",
+"via": "2 Av. de Saint-Pierre"
+},
+{
+"nome": "La Dolce",
+"lon": 3.665643,
+"lat": 43.393999,
+"comune": "Sète",
+"via": "64 bis Cor de Neuburg"
+},
+{
+"nome": "Verona B.",
+"lon": 9.403441,
+"lat": 42.014419,
+"comune": "Ghisonaccia",
+"via": "Av. du 9 Septembre"
+},
+{
+"nome": "Dolce",
+"lon": 7.6454,
+"lat": 45.066917,
+"comune": "Torino",
+"via": "Corso Racconigi, 87"
+},
+{
+"nome": "Il Dolce",
+"lon": 7.646291,
+"lat": 45.176326,
+"comune": "CASELLE TORINESE",
+"via": "VIA GENERALE LUIGI GUIBERT 24"
+},
+{
+"nome": "Dolce",
+"lon": 9.149242,
+"lat": 45.186749,
+"comune": "Pavia",
+"via": "Corso Camillo Benso Cavour, 41"
+},
+{
+"nome": "Dolce",
+"lon": 9.149268,
+"lat": 45.186738,
+"comune": "Pavia",
+"via": "41 Corso Camillo Benso Cavour"
+},
+{
+"nome": "Dolce",
+"lon": 9.221669,
+"lat": 45.462453,
+"comune": "MILANO",
+"via": "PIAZZA GIUSEPPE GRANDI 19"
+},
+{
+"nome": "Dolce",
+"lon": 4.832889,
+"lat": 45.760342,
+"comune": "Lyon",
+"via": "6 place des Jacobins"
+},
+{
+"nome": "Verona",
+"lon": 5.911507,
+"lat": 45.692811,
+"comune": "Aix-Les-Bains",
+"via": "401 rue de Genève"
+},
+{
+"nome": "Dolce",
+"lon": 11.105923,
+"lat": 43.964772,
+"comune": "VAIANO",
+"via": "VIA EMILIO BERTINI 25"
+},
+{
+"nome": "Verona",
+"lon": 11.254762,
+"lat": 43.953323,
+"comune": "Barberino di Mugello",
+"via": ""
+},
+{
+"nome": "Verona.",
+"lon": 10.735178,
+"lat": 45.339949,
+"comune": "ZONA ARTIGIANALE FORONI",
+"via": "VIA DELL'ARTIGIANATO 72"
+},
+{
+"nome": "Ospedale Valeggio Sul Mincio",
+"lon": 10.733875,
+"lat": 45.352345,
+"comune": "VALEGGIO SUL MINCIO",
+"via": "VIA SANTA MARIA 2"
+},
+{
+"nome": "Comune di Valeggio sul Mincio",
+"lon": 10.734605,
+"lat": 45.354111,
+"comune": "Valeggio sul Mincio",
+"via": "Piazza Carlo Alberto 48"
+},
+{
+"nome": "Valeggio sul Mincio",
+"lon": 10.734543,
+"lat": 45.353646,
+"comune": "Valeggio sul Mincio",
+"via": "Piazza Carlo Alberto, 44"
+},
+{
+"nome": "Castello Di Valeggio Sul Mincio",
+"lon": 10.730296,
+"lat": 45.353091,
+"comune": "Valeggio sul Mincio",
+"via": "Via degli Scaligeri"
+},
+{
+"nome": "Stazione di Valeggio sul Mincio",
+"lon": 10.726142,
+"lat": 45.352567,
+"comune": "Valeggio sul Mincio",
+"via": ""
+},
+{
+"nome": "Valeggio Sul Mincio",
+"lon": 10.736617,
+"lat": 45.360564,
+"comune": "VALEGGIO SUL MINCIO",
+"via": "VIA DEI POETI 28"
+},
+{
+"nome": "Porto di Peschiera del Garda",
+"lon": 10.738692,
+"lat": 45.360856,
+"comune": "Valeggio sul Mincio",
+"via": ""
+},
+{
+"nome": "Ospedale Valeggio Sul Mincio",
+"lon": 10.74064,
+"lat": 45.355989,
+"comune": "VALEGGIO SUL MINCIO",
+"via": "VIA SANTA MARIA CROCIFISSA DI ROSA 1"
+},
+{
+"nome": "Verona",
+"lon": 11.065703,
+"lat": 45.176133,
+"comune": "Nogara",
+"via": ""
+},
+{
+"nome": "M.a.i. Verona S.r.l.",
+"lon": 10.867518,
+"lat": 45.365254,
+"comune": "VILLAFRANCA DI VERONA",
+"via": "VIALE DEL LAVORO 10"
+},
+{
+"nome": "Borgetto Valeggio Sul Mincio",
+"lon": 10.85114,
+"lat": 45.352822,
+"comune": "Villafranca di Verona",
+"via": ""
+},
+{
+"nome": "Verona东方会计事务所",
+"lon": 10.962673,
+"lat": 45.4086,
+"comune": "VERONA",
+"via": "VIA ROVEGGIA 136"
+},
+{
+"nome": "Verona",
+"lon": 10.973851,
+"lat": 45.411071,
+"comune": "VERONA",
+"via": "VIA FRANCIA 7"
+},
+{
+"nome": "Verona",
+"lon": 10.89647,
+"lat": 45.297359,
+"comune": "Nogarole Rocca",
+"via": ""
+},
+{
+"nome": "O.p. Del Garda S.c.a.p A.",
+"lon": 10.976471,
+"lat": 45.40026,
+"comune": "VERONA",
+"via": "VIA F. MALFER 15"
+},
+{
+"nome": "Peschiera del Garda",
+"lon": 10.983946,
+"lat": 45.411552,
+"comune": "Verona",
+"via": ""
+},
+{
+"nome": "B&b Verona",
+"lon": 10.995051,
+"lat": 45.384737,
+"comune": "VERONA",
+"via": "VIA BELFIORE 11"
+},
+{
+"nome": "B&b Verona",
+"lon": 11.235627,
+"lat": 45.190412,
+"comune": "CEREA",
+"via": "VIA DELL'ARTIGIANATO 19"
+},
+{
 "nome": "Teatro Salieri",
 "lon": 11.307616,
 "lat": 45.191344,
 "comune": "Legnago",
 "via": "Via XX Settembre, 26"
+},
+{
+"nome": "Verona",
+"lon": 11.289787,
+"lat": 45.398915,
+"comune": "Verona",
+"via": "Via Prove, 1"
+},
+{
+"nome": "Peschiera Del Garda",
+"lon": 10.388341,
+"lat": 45.484302,
+"comune": "Bedizzole",
+"via": ""
+},
+{
+"nome": "Peschiera del Garda",
+"lon": 10.619572,
+"lat": 45.433458,
+"comune": "Desenzano del Garda",
+"via": ""
+},
+{
+"nome": "Peschiera del Garda",
+"lon": 10.626921,
+"lat": 45.433078,
+"comune": "Desenzano del Garda",
+"via": ""
+},
+{
+"nome": "Simply - Peschiera del Garda",
+"lon": 10.68246,
+"lat": 45.433178,
+"comune": "Peschiera del Garda",
+"via": "Via Tangenziale"
+},
+{
+"nome": "Peschiera del Garda",
+"lon": 10.756832,
+"lat": 45.426594,
+"comune": "Castelnuovo del Garda",
+"via": "Autostrada Della Serenissima"
+},
+{
+"nome": "Ospedale di Peschiera del Garda",
+"lon": 10.702827,
+"lat": 45.438662,
+"comune": "Peschiera del Garda",
+"via": ""
+},
+{
+"nome": "IONITY Peschiera del Garda",
+"lon": 10.699325,
+"lat": 45.437402,
+"comune": "",
+"via": ""
+},
+{
+"nome": "Esso Peschiera Del Garda",
+"lon": 10.70081,
+"lat": 45.440969,
+"comune": "Peschiera Del Garda",
+"via": "Viale Venezia, 23"
+},
+{
+"nome": "Pizzaexpress Peschiera Del Garda | Peschiera Del Garda",
+"lon": 10.700863,
+"lat": 45.439881,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIALE STAZIONE 37"
+},
+{
+"nome": "Allianz Peschiera Del Garda",
+"lon": 10.705133,
+"lat": 45.442039,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIA VENEZIA 74"
+},
+{
+"nome": "Casadora - Peschiera Del Garda ",
+"lon": 10.70292,
+"lat": 45.443105,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIA MONTE PASTELLO 9"
+},
+{
+"nome": "Figurella Peschiera del Garda",
+"lon": 10.664846,
+"lat": 45.449539,
+"comune": "Peschiera del Garda",
+"via": "Via Bell'Italia, 47/C"
+},
+{
+"nome": "Peschiera del Garda ASD",
+"lon": 10.662984,
+"lat": 45.447318,
+"comune": "Peschiera del Garda",
+"via": "Via Francesco Cossiga, 12"
+},
+{
+"nome": "Lungolago Peschiera Del Garda",
+"lon": 10.672017,
+"lat": 45.449315,
+"comune": "Peschiera del Garda",
+"via": ""
+},
+{
+"nome": "Residenza Peschiera Del Garda",
+"lon": 10.683376,
+"lat": 45.443051,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIA ARRIGO BOITO 2"
+},
+{
+"nome": "Peschiera Del Garda",
+"lon": 10.688839,
+"lat": 45.440267,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIA RISORGIMENTO 2"
+},
+{
+"nome": "Windtre - Peschiera Del Garda",
+"lon": 10.685727,
+"lat": 45.440613,
+"comune": "Peschiera del Garda",
+"via": "Viale Risorgimento, 5"
+},
+{
+"nome": "Hydromaverich Peschiera Del Garda",
+"lon": 10.687042,
+"lat": 45.441889,
+"comune": "PESCHIERA DEL GARDA",
+"via": "LUNGOLAGO MAZZINI 11"
+},
+{
+"nome": "peschiera del garda",
+"lon": 10.6898,
+"lat": 45.44014,
+"comune": "Peschiera del Garda",
+"via": "Viale Risorgimento, 2"
+},
+{
+"nome": "Porto di Peschiera del Garda",
+"lon": 10.69416,
+"lat": 45.43886,
+"comune": "Peschiera del Garda",
+"via": "Viale Cordigero"
+},
+{
+"nome": "Municipio di Peschiera del Garda",
+"lon": 10.69193,
+"lat": 45.4387,
+"comune": "Peschiera del Garda",
+"via": "Piazzale Betteloni, 17"
+},
+{
+"nome": "Comune di Peschiera Del Garda",
+"lon": 10.689768,
+"lat": 45.438536,
+"comune": "Peschiera del Garda",
+"via": "Via Milano 2"
+},
+{
+"nome": "Casina Peschiera Del Garda",
+"lon": 10.682474,
+"lat": 45.438923,
+"comune": "PESCHIERA DEL GARDA",
+"via": "VIALE DEGLI ALPINI 12"
+},
+{
+"nome": "Garda",
+"lon": 10.611348,
+"lat": 45.461386,
+"comune": "SIRMIONE",
+"via": "VIA SAN VITO 4"
+},
+{
+"nome": "LAZISE",
+"lon": 10.763354,
+"lat": 45.47787,
+"comune": "LAZISE (VR)",
+"via": "SR450 KM 4.800 DIR. SUD"
+},
+{
+"nome": "Bussolengo 2.0",
+"lon": 10.85045,
+"lat": 45.4637,
+"comune": "Bussolengo",
+"via": "Via Molinara, 17"
+},
+{
+"nome": "The Club Verona",
+"lon": 10.95685,
+"lat": 45.445286,
+"comune": "Verona",
+"via": "Corso Milano, 203"
+},
+{
+"nome": "M.S.P. Verona",
+"lon": 10.965035,
+"lat": 45.436978,
+"comune": "Verona",
+"via": "Piazzale Atleti Azzurri d'Italia, 1, 37138 Verona VR, Italia"
+},
+{
+"nome": "M.S.P. Verona",
+"lon": 10.965015,
+"lat": 45.437176,
+"comune": "Verona",
+"via": "Piazzale Atleti Azzurri d'Italia, 1, 37138 Verona VR, Italia"
+},
+{
+"nome": "Peschiera del garda",
+"lon": 10.94078,
+"lat": 45.44038,
+"comune": "Verona",
+"via": "Via Lucio III, 9"
+},
+{
+"nome": "VERONA",
+"lon": 10.895779,
+"lat": 45.446303,
+"comune": "",
+"via": ""
+},
+{
+"nome": "Verona 4",
+"lon": 10.90082,
+"lat": 45.411836,
+"comune": "Sommacampagna",
+"via": "Caselle 37066"
+},
+{
+"nome": "D&B Verona",
+"lon": 10.971911,
+"lat": 45.413558,
+"comune": "Verona",
+"via": "Via Olanda, 15"
+},
+{
+"nome": "Lazise",
+"lon": 10.73218,
+"lat": 45.51283,
+"comune": "Lazise",
+"via": ""
+},
+{
+"nome": "Verona",
+"lon": 10.986869,
+"lat": 45.433925,
+"comune": "Verona",
+"via": "Via Guglielmo Marconi, 20"
+},
+{
+"nome": "Verona",
+"lon": 10.980792,
+"lat": 45.429541,
+"comune": "Verona",
+"via": "Piazzale XXV Aprile, 4a"
+},
+{
+"nome": "Verona Centro",
+"lon": 10.990183,
+"lat": 45.455512,
+"comune": "VERONA",
+"via": "VIA MONTE NOVEGNO 13"
+},
+{
+"nome": "Verona",
+"lon": 10.990817,
+"lat": 45.44351,
+"comune": "VERONA",
+"via": "LUNGADIGE GIACOMO MATTEOTTI 15"
+},
+{
+"nome": "Centro Verona",
+"lon": 10.997405,
+"lat": 45.442553,
+"comune": "Verona",
+"via": "Verona"
+},
+{
+"nome": "Verona",
+"lon": 10.997233,
+"lat": 45.443077,
+"comune": "Verona",
+"via": "Piazza Erbe"
+},
+{
+"nome": "Verona Centro B&B",
+"lon": 11.002735,
+"lat": 45.446786,
+"comune": "Verona",
+"via": "Piazza Martiri della Libertà, 4"
+},
+{
+"nome": "F.I.S.M. Verona",
+"lon": 11.000736,
+"lat": 45.439948,
+"comune": "Verona",
+"via": "Lungadige Rubele 46"
+},
+{
+"nome": "F.a.i. C.i.s.l. Di Verona",
+"lon": 10.997774,
+"lat": 45.429198,
+"comune": "VERONA",
+"via": "LUNGADIGE GALTAROSSA 22"
+},
+{
+"nome": "I-sushi Peschiera del Garda",
+"lon": 11.34462,
+"lat": 45.517959,
+"comune": "Arzignano",
+"via": "Via Sega 21"
+},
+{
+"nome": "Peschiera Del Garda",
+"lon": 10.719567,
+"lat": 45.546861,
+"comune": "Bardolino",
+"via": ""
 }
 ]
