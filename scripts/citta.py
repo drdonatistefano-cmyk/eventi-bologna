@@ -227,6 +227,60 @@ CITTA = {
         "meta": "Matera e provincia",
         "url": "https://achevents.com/matera/",
     },
+    "brescia": {
+        "nome": "Brescia",
+        "area": "a Brescia e in tutta la provincia",
+        "meta": "Brescia e provincia",
+        "url": "https://achevents.com/brescia/",
+    },
+    "bergamo": {
+        "nome": "Bergamo",
+        "area": "a Bergamo e in tutta la provincia",
+        "meta": "Bergamo e provincia",
+        "url": "https://achevents.com/bergamo/",
+    },
+    "treviso": {
+        "nome": "Treviso",
+        "area": "a Treviso e in tutta la provincia",
+        "meta": "Treviso e provincia",
+        "url": "https://achevents.com/treviso/",
+    },
+    "pordenone": {
+        "nome": "Pordenone",
+        "area": "a Pordenone e in tutta la provincia",
+        "meta": "Pordenone e provincia",
+        "url": "https://achevents.com/pordenone/",
+    },
+    "udine": {
+        "nome": "Udine",
+        "area": "a Udine e in tutta la provincia",
+        "meta": "Udine e provincia",
+        "url": "https://achevents.com/udine/",
+    },
+    "viterbo": {
+        "nome": "Viterbo",
+        "area": "a Viterbo e in tutta la provincia",
+        "meta": "Viterbo e provincia",
+        "url": "https://achevents.com/viterbo/",
+    },
+    "campobasso": {
+        "nome": "Campobasso",
+        "area": "a Campobasso e in tutta la provincia",
+        "meta": "Campobasso e provincia",
+        "url": "https://achevents.com/campobasso/",
+    },
+    "benevento": {
+        "nome": "Benevento",
+        "area": "a Benevento e in tutta la provincia",
+        "meta": "Benevento e provincia",
+        "url": "https://achevents.com/benevento/",
+    },
+    "reggio-calabria": {
+        "nome": "Reggio Calabria",
+        "area": "a Reggio di Calabria e in tutta la provincia",
+        "meta": "Reggio Calabria e provincia",
+        "url": "https://achevents.com/reggio-calabria/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
