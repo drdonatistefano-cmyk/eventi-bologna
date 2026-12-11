@@ -71,6 +71,16 @@ def testo(h):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
 
 
+def senza_entita(t):
+    """Entità HTML scritte due volte («Teatro&amp;#x20;Pirandello», Balarm e Mentelocale, 12/12/2026) tolte fino in fondo."""
+    t = t or ""
+    for _ in range(4):
+        u = html.unescape(t)
+        if u == t: break
+        t = u
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
@@ -409,6 +419,7 @@ def leggi(c):
         luogo, com = (None, None)
         if c.get("luogo_da_evento") and not e.get("sede"): continue
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
+            e["sede"] = senza_entita(e["sede"])   # 12/12/2026: Balarm e Mentelocale scrivono «Teatro&amp;#x20;Pirandello»
             luogo, com = luogo_comune(e["sede"], c)
             if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
             if not com and c.get("citta"):
