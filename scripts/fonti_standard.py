@@ -51,7 +51,7 @@ def voci(sigla, cfg):
                     "url": [f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-della-prossima-settimana",
                             f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-di-domani"],
                     "link": "/eventi/[a-z0-9-]+-\\d+", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": ESC + "|itinerar|candlelight"})
+                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"})
     return out
 
 

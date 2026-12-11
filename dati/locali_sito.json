@@ -6181,7 +6181,7 @@
    "link": "/catania/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6197,7 +6197,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "me": [
@@ -6324,7 +6324,7 @@
    "link": "/messina/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6340,7 +6340,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "sr": [
@@ -6467,7 +6467,7 @@
    "link": "/siracusa/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6483,7 +6483,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "rg": [
@@ -6610,7 +6610,7 @@
    "link": "/ragusa/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6626,7 +6626,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "tp": [
@@ -6753,7 +6753,7 @@
    "link": "/trapani/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6769,7 +6769,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ag": [
@@ -6896,7 +6896,7 @@
    "link": "/agrigento/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -6912,7 +6912,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "cl": [
@@ -7039,7 +7039,7 @@
    "link": "/caltanissetta/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -7055,7 +7055,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "en": [
@@ -7182,7 +7182,7 @@
    "link": "/enna/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   },
   {
@@ -7198,7 +7198,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "fg": [
@@ -7325,7 +7325,7 @@
    "link": "/foggia/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -7453,7 +7453,7 @@
    "link": "/barletta-andria-trani/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -7581,7 +7581,7 @@
    "link": "/taranto/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -7709,7 +7709,7 @@
    "link": "/cosenza/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -7837,7 +7837,7 @@
    "link": "/catanzaro/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -7965,7 +7965,7 @@
    "link": "/crotone/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
@@ -8093,7 +8093,7 @@
    "link": "/vibo-valentia/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
    "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ]
