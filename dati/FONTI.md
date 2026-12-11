@@ -1072,6 +1072,88 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo dell'Arte della Lana (Pratovecchio Stia) – mostre](https://www.museodellalana.it/mostre-al-museo) | museo | mostre | domenica e mercoledì |
 | [Teatro Dante (Sansepolcro) – programma](https://www.cinemateatrodante.net/) | teatro | spettacoli | domenica e mercoledì |
 
+## Sassari
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca del monastero di Santa Maria di Betlem (Muros) – incontri](https://www.santamariadibetlemsassari.it/index.php/bblioteca/eventi-e-news.html) | biblioteca | incontri | domenica e mercoledì |
+| [Ecomuseo Egea (Alghero) – mostre](https://ecomuseoegea.org/museo/) | museo | mostre | domenica e mercoledì |
+| [MASE -  Museo Antoine de Saint-Exupéry (Alghero) – mostre](https://www.algheroparks.it) | museo | mostre | domenica e mercoledì |
+| [Museo della Tonnara (Stintino) – mostre](https://www.mutstintino.com/mostre/) | museo | mostre | domenica e mercoledì |
+
+## Brindisi
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro Comunale (Mesagne) – eventi dal vivo](https://teatrocomunalemesagne.blogspot.com) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [MATER - Museo del territorio "Ugo Granafei" (Mesagne) – mostre](https://www.comune.mesagne.br.it/novita/avviso-pubblico-e-regolamento-il-presepe-che-scalda-il-cuore-mostra-concorso-dellarte-presepiale/) | museo | mostre | domenica e mercoledì |
+| [Nuovo teatro Giuseppe Verdi (Brindisi) – programma](https://www.nuovoteatroverdi.com/programma-stagione-artistica-2026-2027/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Kopò (Brindisi) – programma](https://www.brindisi.teatrokopo.it/spettacoli/) | teatro | spettacoli | domenica e mercoledì |
+
+## Perugia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [PostModernissimo (Perugia) – eventi dal vivo](https://www.postmodernissimo.com/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Villa Taticchi (Perugia) – programma](https://www.villataticchi.it/i-nostri-eventi/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo del Tesoro della Basilica di San Francesco e Collezione Perkins (Assisi) – mostre](https://basilica.sanfrancesco.org/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo di San Pietro e cripta di San Vittorino (Assisi) – mostre](https://www.assisimuseodiocesano.it/eventi-e-mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo missionario multimediale d'Europa (Assisi) – mostre](https://www.visit-assisi.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [circuito museale aperto: Palazzo della Corgna e fortezza medievale (Castiglione del Lago) – mostre](https://www.comune.castiglione-del-lago.pg.it/it) | museo | mostre | domenica e mercoledì |
+| [Museo delle Tradizioni Popolari (Città di Castello) – mostre](https://www.malakos.it) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca comunale di Città di Castello (Città di Castello) – mostre](https://www.cittadicastelloturismo.it/mostra-raffaello-giovane-a-citta-di-castello-e-il-suo-sguardo/) | museo | mostre | domenica e mercoledì |
+| [raccolta fermodellistica Gioacchino Capelletti (Città di Castello) – mostre](https://www.comune.cittadicastello.pg.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della Pievania "Giuseppe Laudati" (Corciano) – mostre](https://www.comune.corciano.pg.it/index.php/component/k2/index.php) | museo | mostre | domenica e mercoledì |
+| [Fondazione ceramica contemporanea d'autore "Alviero Moretti" (Deruta) – mostre](https://www.museoceramicadideruta.it/it/eventi-museo-ceramica_7.html) | museo | mostre | domenica e mercoledì |
+| [Casa di Sant'Ubaldo (Gubbio) – mostre](https://www.palazzodeiconsoli.it/news-eventi/) | museo | mostre | domenica e mercoledì |
+| [Collezione Etnografica Sulle Americhe "Gerardo Bamonte" (Perugia) – mostre](https://www.amerindiano.org/mostra-itinerante-teocuicatl/) | museo | mostre | domenica e mercoledì |
+| [Museo del Vetro (Glass) (Piegaro) – mostre](https://www.museodelvetropiegaro.it/category/eventi-al-museo/) | museo | mostre | domenica e mercoledì |
+| [Museo delle Scienze e del Territorio (Spoleto) – mostre](https://mustspoleto.com/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo Comunale di Santa Croce (Umbertide) – mostre](https://cultura.gov.it/luogo/museo-civico-di-santa-croce) | museo | mostre | domenica e mercoledì |
+| [Teatro Excelsior (Bettona) – programma](https://www.teatroexcelsiorbettona.it/ita/2/stagione/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Luca Ronconi (Gubbio) – programma](https://www.comune.gubbio.pg.it/it) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Morlacchi (Perugia) – programma](https://www.teatrostabile.umbria.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Subasio (Spello) – programma](https://www.comune.spello.pg.it/luogo/teatro-subasio/) | teatro | spettacoli | domenica e mercoledì |
+| [teatro comunale Giuseppe Manini (Spoleto) – programma](https://www.comune.narni.tr.it/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale (Todi) – programma](https://www.comune.todi.pg.it/it/news/todi-un-natale-da-cinema-il-programma-degli-eventi-per-le-festivita-2026-2027) | teatro | spettacoli | domenica e mercoledì |
+
+## Como
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca comunale di Casnate con Bernate (Casnate con Bernate) – incontri](https://ovestcomobiblioteche.it/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Biblioteca dell'Istituto di Storia Contemporanea "Pier Amato Perretta" (Como) – incontri](https://www.isc-como.org/news/) | biblioteca | incontri | domenica e mercoledì |
+| [Castello di Casiglio (Erba) – programma](https://www.hotelcastellodicasiglio.it/location-per-eventi-erba-como) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Centro Lario Fiere (Erba) – programma](https://www.lariofiere.it) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo parrocchiale di Campione d'Italia () – mostre](https://www.campioneitalia.com/) | museo | mostre | domenica e mercoledì |
+| [Fondazione Antonio Ratti (Como) – mostre](https://fondazioneratti.org/it) | museo | mostre | domenica e mercoledì |
+| [Museo della Seta (Como) – mostre](https://www.museosetacomo.com/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo delle scienze Casartelli (Como) – mostre](https://www.oggiacomo.it/prossimi-eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo del cavallo giocattolo (Grandate) – mostre](https://www.museodelcavallogiocattolo.it/news-eventi-mostre/) | museo | mostre | domenica e mercoledì |
+| [Museo di Villa Bernasconi (Maslianico) – mostre](https://www.villabernasconi.eu/) | museo | mostre | domenica e mercoledì |
+| [Villa Carlotta (Tremezzina) – mostre](https://www.villacarlotta.it/it/mostre/archive/) | museo | mostre | domenica e mercoledì |
+| [Villa del Balbianello (Tremezzina) – mostre](https://fondoambiente.it:443/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai) | museo | mostre | domenica e mercoledì |
+| [Club Modà (Erba) – programma](https://clubmoda.it/eventi/argento-venerdi-11-12-26/) | locale | concerti | domenica e mercoledì |
+| [Teatro di S. Teodoro (ex) (Cantù) – programma](https://www.teatrosanteodoro.it/anno/stagione-2026-27/) | teatro | spettacoli | domenica e mercoledì |
+
+## Imperia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Teatro Ariston (Sanremo) – eventi dal vivo](https://aristonsanremo.com/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Biblioteca Civica Aprosiana (Ventimiglia) – incontri](https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Cinema Multisala Zeni (Bordighera) – eventi dal vivo](https://www.visitbordighera.it/eventi/capodanno-2027-a-bordighera) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo della Resistenza (Montalto Carpasio) – mostre](https://www.anpi.it/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo diocesano di arte sacra "Alta Valle Arroscia" (Pieve di Teco) – mostre](https://www.formaelucis.com/museo-diocesano/onde-barocche-biglietti-orari-albenga-pieve-di-tec) | museo | mostre | domenica e mercoledì |
+| [Museo Preistorico Nazionale dei Balzi Rossi - Museo vecchio (Ventimiglia) – mostre](https://cultura.gov.it/eventi/cerca-evento) | museo | mostre | domenica e mercoledì |
+| [Ridotto Teatro Cavour (Imperia) – programma](https://www.teatrocavour.it/rassegne) | teatro | spettacoli | domenica e mercoledì |
+
+## Matera
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Arterìa (Matera) – concerti a Le Monacelle e all'Auditorium Gervasio](https://www.arteriamatera.it) | locale | concerti, classica | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -1973,3 +2055,55 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Teatro Dante (Sansepolcro) – programma**: dal censimento dei luoghi del 2026-12-09 (9 date nei prossimi sei mesi)
 - **Museo internazionale design ceramico - Civica raccolta di Terraglia (Laveno-Mombello) – mostre**: dal censimento dei luoghi del 2026-12-09 (3 date nei prossimi sei mesi)
 - **Teatri di Siena (Rinnovati e Rozzi) – programma**: 10/12/2026: la home elenca gli spettacoli in arrivo con il link alla scheda (sala, date, orari). Stagione Sipario Rosso ai Rinnovati, Sipario Blu ed Extra Sipario ai Rozzi.
+- **Biblioteca del monastero di Santa Maria di Betlem (Muros) – incontri**: dal censimento dei luoghi del 2026-12-10 (8 date nei prossimi sei mesi)
+- **Ecomuseo Egea (Alghero) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **MASE -  Museo Antoine de Saint-Exupéry (Alghero) – mostre**: dal censimento dei luoghi del 2026-12-10 (22 date nei prossimi sei mesi)
+- **Museo della Tonnara (Stintino) – mostre**: dal censimento dei luoghi del 2026-12-10 (5 date nei prossimi sei mesi)
+- **Teatro Comunale (Mesagne) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-10 (10 date nei prossimi sei mesi)
+- **MATER - Museo del territorio "Ugo Granafei" (Mesagne) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Nuovo teatro Giuseppe Verdi (Brindisi) – programma**: dal censimento dei luoghi del 2026-12-10 (10 date nei prossimi sei mesi)
+- **Teatro Kopò (Brindisi) – programma**: dal censimento dei luoghi del 2026-12-10 (8 date nei prossimi sei mesi)
+- **PostModernissimo (Perugia) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Villa Taticchi (Perugia) – programma**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Museo del Tesoro della Basilica di San Francesco e Collezione Perkins (Assisi) – mostre**: dal censimento dei luoghi del 2026-12-10 (5 date nei prossimi sei mesi)
+- **Museo di San Pietro e cripta di San Vittorino (Assisi) – mostre**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **Museo missionario multimediale d'Europa (Assisi) – mostre**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **circuito museale aperto: Palazzo della Corgna e fortezza medievale (Castiglione del Lago) – mostre**: dal censimento dei luoghi del 2026-12-10 (11 date nei prossimi sei mesi)
+- **Museo delle Tradizioni Popolari (Città di Castello) – mostre**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Pinacoteca comunale di Città di Castello (Città di Castello) – mostre**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **raccolta fermodellistica Gioacchino Capelletti (Città di Castello) – mostre**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **Museo della Pievania "Giuseppe Laudati" (Corciano) – mostre**: dal censimento dei luoghi del 2026-12-10 (7 date nei prossimi sei mesi)
+- **Fondazione ceramica contemporanea d'autore "Alviero Moretti" (Deruta) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Casa di Sant'Ubaldo (Gubbio) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Collezione Etnografica Sulle Americhe "Gerardo Bamonte" (Perugia) – mostre**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Museo del Vetro (Glass) (Piegaro) – mostre**: dal censimento dei luoghi del 2026-12-10 (24 date nei prossimi sei mesi)
+- **Museo delle Scienze e del Territorio (Spoleto) – mostre**: dal censimento dei luoghi del 2026-12-10 (7 date nei prossimi sei mesi)
+- **Museo Comunale di Santa Croce (Umbertide) – mostre**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Teatro Excelsior (Bettona) – programma**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Teatro Luca Ronconi (Gubbio) – programma**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Teatro Morlacchi (Perugia) – programma**: dal censimento dei luoghi del 2026-12-10 (9 date nei prossimi sei mesi)
+- **Teatro Subasio (Spello) – programma**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **teatro comunale Giuseppe Manini (Spoleto) – programma**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Teatro Comunale (Todi) – programma**: dal censimento dei luoghi del 2026-12-10 (20 date nei prossimi sei mesi)
+- **Biblioteca comunale di Casnate con Bernate (Casnate con Bernate) – incontri**: dal censimento dei luoghi del 2026-12-10 (6 date nei prossimi sei mesi)
+- **Biblioteca dell'Istituto di Storia Contemporanea "Pier Amato Perretta" (Como) – incontri**: dal censimento dei luoghi del 2026-12-10 (16 date nei prossimi sei mesi)
+- **Castello di Casiglio (Erba) – programma**: dal censimento dei luoghi del 2026-12-10 (6 date nei prossimi sei mesi)
+- **Centro Lario Fiere (Erba) – programma**: dal censimento dei luoghi del 2026-12-10 (6 date nei prossimi sei mesi)
+- **Museo parrocchiale di Campione d'Italia () – mostre**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **Fondazione Antonio Ratti (Como) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Museo della Seta (Como) – mostre**: dal censimento dei luoghi del 2026-12-10 (10 date nei prossimi sei mesi)
+- **Museo delle scienze Casartelli (Como) – mostre**: dal censimento dei luoghi del 2026-12-10 (21 date nei prossimi sei mesi)
+- **Museo del cavallo giocattolo (Grandate) – mostre**: dal censimento dei luoghi del 2026-12-10 (9 date nei prossimi sei mesi)
+- **Museo di Villa Bernasconi (Maslianico) – mostre**: dal censimento dei luoghi del 2026-12-10 (13 date nei prossimi sei mesi)
+- **Villa Carlotta (Tremezzina) – mostre**: dal censimento dei luoghi del 2026-12-10 (11 date nei prossimi sei mesi)
+- **Villa del Balbianello (Tremezzina) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Club Modà (Erba) – programma**: dal censimento dei luoghi del 2026-12-10 (4 date nei prossimi sei mesi)
+- **Teatro di S. Teodoro (ex) (Cantù) – programma**: dal censimento dei luoghi del 2026-12-10 (24 date nei prossimi sei mesi)
+- **Teatro Ariston (Sanremo) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-10 (12 date nei prossimi sei mesi)
+- **Biblioteca Civica Aprosiana (Ventimiglia) – incontri**: dal censimento dei luoghi del 2026-12-10 (5 date nei prossimi sei mesi)
+- **Cinema Multisala Zeni (Bordighera) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **Museo della Resistenza (Montalto Carpasio) – mostre**: dal censimento dei luoghi del 2026-12-10 (6 date nei prossimi sei mesi)
+- **Museo diocesano di arte sacra "Alta Valle Arroscia" (Pieve di Teco) – mostre**: dal censimento dei luoghi del 2026-12-10 (2 date nei prossimi sei mesi)
+- **Museo Preistorico Nazionale dei Balzi Rossi - Museo vecchio (Ventimiglia) – mostre**: dal censimento dei luoghi del 2026-12-10 (3 date nei prossimi sei mesi)
+- **Ridotto Teatro Cavour (Imperia) – programma**: dal censimento dei luoghi del 2026-12-10 (11 date nei prossimi sei mesi)
+- **Arterìa (Matera) – concerti a Le Monacelle e all'Auditorium Gervasio**: 10/12/2026: rassegne di Arterìa alla Fondazione Le Monacelle e all'Auditorium Gervasio (il Tacco di Bacco le indica come fonte)

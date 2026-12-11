@@ -1,0 +1,726 @@
+{
+ "sigla": "tv",
+ "data": "2026-12-11",
+ "luoghi": [
+  {
+   "nome": "Cinergia",
+   "comune": "Conegliano",
+   "cat": "cinema",
+   "sito": "http://www.melies.it/",
+   "pagina": "https://www.webtic.it/app/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Italia Eden",
+   "comune": "Montebelluna",
+   "cat": "cinema",
+   "sito": "https://www.cinemamontebelluna.com/",
+   "pagina": "https://www.cinemamontebelluna.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Teatro Cristallo",
+   "comune": "Oderzo",
+   "cat": "cinema",
+   "sito": "http://www.cinemacristallo.com/wp/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Multisala Manzoni",
+   "comune": "Paese",
+   "cat": "cinema",
+   "sito": "http://www.cinemamanzoni.it/",
+   "pagina": "http://www.cinemamanzoni.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Borso del Grappa",
+   "comune": "Borso del Grappa",
+   "cat": "biblioteca",
+   "sito": "https://tvb.bibliotechetrevigiane.it/SebinaOpac/.do?pb=VIABG",
+   "pagina": "https://tvb.bibliotechetrevigiane.it/SebinaOpac/.do?pb=VIABG",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Casale sul Sile",
+   "comune": "Casale sul Sile",
+   "cat": "biblioteca",
+   "sito": "https://www.comunecasale.tv.it/sa/sa_p_testo.php?idservizio=274&idtesto=71&idfoto=&node=&l=it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "Castelfranco Veneto",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.castelfrancoveneto.tv.it/vivere-il-comune/luoghi/biblioteca-comunale/",
+   "pagina": "https://www.comune.castelfrancoveneto.tv.it/vivere-il-comune/luoghi/biblioteca-comunale/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Castello di Godego",
+   "cat": "biblioteca",
+   "sito": "https://www.bibliotecacastellodigodego.it/",
+   "pagina": "https://www.libripiuvenduti.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "Montebelluna",
+   "cat": "biblioteca",
+   "sito": "https://www.bibliotecamontebelluna.it/",
+   "pagina": "https://www.bibliotecamontebelluna.it/eventi/",
+   "date_future": 28,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca parrocchiale di Piavon",
+   "comune": "Oderzo",
+   "cat": "biblioteca",
+   "sito": "https://www.beweb.chiesacattolica.it/istituticulturali/istituto/3629/Biblioteca+parrocchiale+di+Piavon",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Susegana",
+   "comune": "Susegana",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.susegana.tv.it/",
+   "pagina": "https://www.comune.susegana.tv.it/home",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca di Città Giardino 'A. Zanzotto'",
+   "comune": "Treviso",
+   "cat": "biblioteca",
+   "sito": "https://www.bibliotecatreviso.it/bibliotecacittagiardino/",
+   "pagina": "https://www.bibliotecatreviso.it/myportal/C_L407_BIBLIO/bibliotecacittagiardino/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Civica Città di Vittorio Veneto",
+   "comune": "Vittorio Veneto",
+   "cat": "biblioteca",
+   "sito": "https://www.libertandem.it/",
+   "pagina": "https://www.comune.vittorio-veneto.tv.it/home/vivere/eventi.html",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Turroni",
+   "comune": "Oderzo",
+   "cat": "cinema",
+   "sito": "https://www.enricopizzuti.it/circolo-cinema-oderzo/",
+   "pagina": "https://www.enricopizzuti.it/circolo-cinema-oderzo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Multisala Verdi",
+   "comune": "Vittorio Veneto",
+   "cat": "cinema",
+   "sito": "https://multisalaverdi.it/",
+   "pagina": "https://multisalaverdi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Sala Abbaziale - Oratorio di Castello di Godego",
+   "comune": "Castello di Godego",
+   "cat": "evento",
+   "sito": "https://parrocchiagodego.it",
+   "pagina": "https://www.parrocchiagodego.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Aula Magna \"Nicola Ing. Paro\"",
+   "comune": "Salgareda",
+   "cat": "evento",
+   "sito": "https://www.facebook.com/Aula-Magna-N-Paro-1513210865647300/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Opendream",
+   "comune": "Treviso",
+   "cat": "evento",
+   "sito": "https://openbikefest.it",
+   "pagina": "https://openbikefest.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Albuzio",
+   "comune": "Zero Branco",
+   "cat": "evento",
+   "sito": "https://villaalbuzio.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico di Asolo",
+   "comune": "Asolo",
+   "cat": "museo",
+   "sito": "http://www.museoasolo.it/",
+   "pagina": "https://www.museoasolo.it/",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Ingresso Torre Civica",
+   "comune": "Castelfranco Veneto",
+   "cat": "museo",
+   "sito": "https://www.museocasagiorgione.it",
+   "pagina": "https://www.museocasagiorgione.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico di Castelfranco Veneto",
+   "comune": "Castelfranco Veneto",
+   "cat": "museo",
+   "sito": "http://www.museocastelfrancoveneto.tv.it/",
+   "pagina": "http://www.museocastelfrancoveneto.tv.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico Villa Priuli",
+   "comune": "Castello di Godego",
+   "cat": "museo",
+   "sito": "http://www.bibliotecacastellodigodego.it/antiquarium/presentazione.php",
+   "pagina": "https://www.libripiuvenduti.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Arte Porta Leone",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "https://www.arteportaleone.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Casa Museo \"G.B. Cima da Conegliano\"",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "https://www.comune.conegliano.tv.it/",
+   "pagina": "https://www.comune.conegliano.tv.it/home",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria d’arte di Palazzo Sarcinelli",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "https://www.visitconegliano.it/",
+   "pagina": "https://www.visitconegliano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico del Castello di Conegliano",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "https://www.visitconegliano.it",
+   "pagina": "https://www.visitconegliano.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Luigi Manzoni",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "https://www.visitconegliano.it/conegliano/luoghi-da-visitare/scuola-enologica-di-conegliano-e-museo-manzoni/www.cerletti.gov.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo degli Alpini",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "http://www.anaconegliano.it/museo-degli-alpini/index.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo del Caffè",
+   "comune": "Conegliano",
+   "cat": "museo",
+   "sito": "http://www.dersut.it",
+   "pagina": "https://www.dersut.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Tipoteca italiana Fondazione - Museo della Stampa e del Design Tipografico",
+   "comune": "Cornuda",
+   "cat": "museo",
+   "sito": "http://www.tipoteca.it/",
+   "pagina": "http://www.tipoteca.it/partecipa/",
+   "date_future": 14,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Civico di Storia Naturale La Terra e l'Uomo",
+   "comune": "Crocetta del Montello",
+   "cat": "museo",
+   "sito": "http://museocivicodicrocettadelmontello.ecomuseoglobale.it/",
+   "pagina": "https://museocivicodicrocettadelmontello.ecomuseoglobale.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del '900 e della Grande Guerra",
+   "comune": "Crocetta del Montello",
+   "cat": "museo",
+   "sito": "https://www.comune.crocetta.tv.it/myportal/c_c670/home",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Ecomuseo Maglio dei Thonet",
+   "comune": "Gaiarine",
+   "cat": "museo",
+   "sito": "http://www.museomagliodeitonet.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Villa Lattes",
+   "comune": "Istrana",
+   "cat": "museo",
+   "sito": "http://www.museovillalattes.it",
+   "pagina": "https://museovillalattes.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Maserada",
+   "comune": "Maserada sul Piave",
+   "cat": "museo",
+   "sito": "http://www.museodimaserada.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Terre Artigiane",
+   "comune": "Mogliano Veneto",
+   "cat": "museo",
+   "sito": "http://http://www.terreartigiane.it/home.php",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Memoriale Veneto Grande Guerra",
+   "comune": "Montebelluna",
+   "cat": "museo",
+   "sito": "http://www.memorialegrandeguerra.it",
+   "pagina": "https://www.memorialegrandeguerra.it/events/categoria/meve/",
+   "date_future": 7,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo dello scarpone e della calzatura sportiva",
+   "comune": "Montebelluna",
+   "cat": "museo",
+   "sito": "https://fondazionesportsystem.com/esposizione-permanente/",
+   "pagina": "https://fondazionesportsystem.com/esposizione-permanente/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Storia Naturale e Archeologia",
+   "comune": "Montebelluna",
+   "cat": "museo",
+   "sito": "http://www.museomontebelluna.it",
+   "pagina": "https://www.museomontebelluna.it/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo \"Battaglia del Solstizio\"",
+   "comune": "Nervesa della Battaglia",
+   "cat": "museo",
+   "sito": "http://www.battagliadelsolstizio.it",
+   "pagina": "https://www.battagliadelsolstizio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca civica di Oderzo - Fondazione Oderzo Cultura ONLUS",
+   "comune": "Oderzo",
+   "cat": "museo",
+   "sito": "https://www.brandolinirota.it/",
+   "pagina": "https://www.brandolinirota.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico archeologico Eno Bellis",
+   "comune": "Oderzo",
+   "cat": "museo",
+   "sito": "https://www.oderzocultura.it/",
+   "pagina": "https://www.oderzocultura.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di apicoltura Guido Fregonese",
+   "comune": "Oderzo",
+   "cat": "museo",
+   "sito": "http://www.museoapicoltura.it",
+   "pagina": "https://www.museoapicoltura.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "pinacoteca Alberto Martini",
+   "comune": "Oderzo",
+   "cat": "museo",
+   "sito": "http://www.oderzocultura.it/index.php?topic=pinacoteca",
+   "pagina": "https://www.oderzocultura.it/?topic=pinacoteca",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Casa di Cultura Goffredo Parise",
+   "comune": "Ponte di Piave",
+   "cat": "museo",
+   "sito": "http://www.goffredoparise.it",
+   "pagina": "http://www.goffredoparise.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Gipsoteca canoviana",
+   "comune": "Possagno",
+   "cat": "museo",
+   "sito": "http://www.museocanova.it",
+   "pagina": "https://www.museocanova.it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Gypsoteca Canova",
+   "comune": "Possagno",
+   "cat": "museo",
+   "sito": "https://www.museocanova.it",
+   "pagina": "https://www.museocanova.it",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "casa natale e museo di San Pio X",
+   "comune": "Riese Pio X",
+   "cat": "museo",
+   "sito": "http://www.fondazionegiuseppesarto.it",
+   "pagina": "https://www.fondazionegiuseppesarto.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Sacrario Militare di Fagarè",
+   "comune": "San Biagio di Callalta",
+   "cat": "museo",
+   "sito": "http://www.difesa.it/il_ministro/onorcaduti/eventi_news/pagine/default.aspx",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Multimediale dell'Antica Pieve",
+   "comune": "San Zenone degli Ezzelini",
+   "cat": "museo",
+   "sito": "https://www.museoanticapieve.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Stepan Zavrel",
+   "comune": "Sarmede",
+   "cat": "museo",
+   "sito": "http://www.sarmedemostra.it",
+   "pagina": "http://www.sarmedemostra.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Grande Guerra di Fontigo",
+   "comune": "Sernaglia della Battaglia",
+   "cat": "museo",
+   "sito": "http://www.comune.sernaglia.tv.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Casa dei Carraresi",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "https://www.casadeicarraresi.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Fondazione Benetton Studi Ricerche",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "http://www.fbsr.it/",
+   "pagina": "https://fbsr.it/eventi/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Gallerie delle Prigioni",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "http://imagomundiart.com/gallerie/",
+   "pagina": "https://imagomundicollection.org/gallerie/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Musei del Seminario vescovile di Treviso",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "http://www.seminariotreviso.it/pls/treviso/V3_S2EW_CONSULTAZIONE.mostra_pagina?id_pagina=6392",
+   "pagina": "https://www.diocesitv.it/seminariotreviso/?id_pagina=6392",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Luigi Bailo - Galleria del Novecento",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "https://www.museicivicitreviso.it/it/le-collezioni/museo/il-museo-luigi-bailo",
+   "pagina": "https://www.museicivicitreviso.it/mostre-ed-eventi/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Etnografico Case Piavone",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "http://www.provincia.treviso.it/index.php/temi/cultura/museo-etnografico",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo diocesano di arte sacra",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "https://galleriedelleprigioni.org/",
+   "pagina": "https://galleriedelleprigioni.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo nazionale Collezione Salce - Complesso di Santa Margherita",
+   "comune": "Treviso",
+   "cat": "museo",
+   "sito": "http://www.collezionesalce.beniculturali.it",
+   "pagina": "http://www.collezionesalce.beniculturali.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Villa Emo",
+   "comune": "Vedelago",
+   "cat": "museo",
+   "sito": "http://www.villaemo.org",
+   "pagina": "https://villaemo.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Galleria civica d'arte medievale moderna e contemporanea di Vittorio Veneto",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "https://www.museivittorioveneto.it/galleria_civica.html",
+   "pagina": "https://www.museivittorioveneto.it/galleria_civica.html",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Baco da Seta",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "http://www.museobaco.it",
+   "pagina": "https://www.museivittorioveneto.it/museo_del_baco_da_seta/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'Industria Bacologica",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "https://www.industriabacologica.it/",
+   "pagina": "https://www.industriabacologica.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo diocesano di scienze naturali Antonio De Nardi",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "http://www.museoscienzedenardi.it",
+   "pagina": "https://www.museoscienzedenardi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo fondazione Minuccio Minucci",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "http://www.palazzominuccidecarlo.it/",
+   "pagina": "http://www.palazzominuccidecarlo.it/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Palazzo del Comune di Serravalle",
+   "comune": "Vittorio Veneto",
+   "cat": "museo",
+   "sito": "https://www.museivittorioveneto.it/museo_del_cenedese.html",
+   "pagina": "https://www.museivittorioveneto.it/museo_del_cenedese.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "New Age Club",
+   "comune": "Roncade",
+   "cat": "musica",
+   "sito": "https://www.newageclub.it",
+   "pagina": "https://www.newageclub.it",
+   "date_future": 26,
+   "esito": "ok"
+  },
+  {
+   "nome": "El Garufa Deep in Tango",
+   "comune": "Villorba",
+   "cat": "musica",
+   "sito": "https://www.deepintango.com/",
+   "pagina": "https://www.deepintango.com/it/tutti-i-corsi/calendario-corsi/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Scuola di Ballo Rh Positivo Salsa",
+   "comune": "Villorba",
+   "cat": "musica",
+   "sito": "https://www.rhpositivosalsa.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Civico Eleonora Duse",
+   "comune": "Asolo",
+   "cat": "teatro",
+   "sito": "http://www.osservatoriospettacoloveneto.it/schede_profilo.asp?tipo=teatro&user=180",
+   "pagina": "http://www.osservatoriospettacoloveneto.it/schede_profilo.asp?tipo=teatro&user=180",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Circolo Arte Libera",
+   "comune": "Castelfranco Veneto",
+   "cat": "teatro",
+   "sito": "https://www.circoloartelibera.it/",
+   "pagina": "https://www.circoloartelibera.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Accademia",
+   "comune": "Conegliano",
+   "cat": "teatro",
+   "sito": "http://www.teatroaccademia.it",
+   "pagina": "https://teatroaccademia.it/events/",
+   "date_future": 17,
+   "esito": "ok"
+  },
+  {
+   "nome": "Associazione culturale Museo Toni Benetton",
+   "comune": "Mogliano Veneto",
+   "cat": "teatro",
+   "sito": "http://www.museotonibenetton.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Casa di Cultura Goffredo Parise",
+   "comune": "Salgareda",
+   "cat": "teatro",
+   "sito": "https://www.goffredoparise.it/index.php?area=65&menu=248&page=446&lingua=4",
+   "pagina": "https://www.goffredoparise.it/index.php?area=65&menu=248&page=446&lingua=4",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Skholè",
+   "comune": "San Biagio di Callalta",
+   "cat": "teatro",
+   "sito": "https://www.facebook.com/skholesanbiagio",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Teatro Comunale Mario Del Monaco",
+   "comune": "Treviso",
+   "cat": "teatro",
+   "sito": "https://www.teatrostabileveneto.it",
+   "pagina": "https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Eden",
+   "comune": "Treviso",
+   "cat": "teatro",
+   "sito": "http://www.teatrispa.it/",
+   "pagina": "http://www.teatrispa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Gigglemugs - Teatro Del Pane",
+   "comune": "Villorba",
+   "cat": "teatro",
+   "sito": "https://www.teatrodelpane.it",
+   "pagina": "https://www.teatrodelpane.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}
