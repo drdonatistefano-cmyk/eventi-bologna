@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "41 6 * * 1,4"
   workflow_dispatch:
+  push:   # il primo giro parte dal ramo di lavoro
+    branches: ["claude/events-visite-partner"]
+    paths: [".github/workflows/traduci_visite.yml", "scripts/traduci_visite.py"]
 permissions:
   contents: write
 concurrency: { group: eventi-auto, cancel-in-progress: false }
