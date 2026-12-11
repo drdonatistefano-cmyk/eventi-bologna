@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ELENCO = os.path.join(RADICE, "dati", "sentinella.json")
 STATO = os.path.join(RADICE, "dati", "sentinella_stato.json")
+GOOGLE_MAPPE = re.compile(r"(maps\.google|google\.[a-z.]+/maps|maps\.app\.goo\.gl|goo\.gl/maps)", re.I)
 UA = "Mozilla/5.0 (compatible; AchEventsBot/1.0; +https://achevents.com/)"
 
 
@@ -43,7 +44,8 @@ def impronta(h):
         t = html.unescape(re.sub(r"<[^>]+>", " ", t))
         t = re.sub(r"\d+", "", t)                       # niente numeri: date e orari cambiano da soli
         t = re.sub(r"\s+", " ", t).strip().lower()
-        if 6 <= len(t) <= 160:
+        # 11/12/2026: i link a Google Maps scritti sulle pagine lette non si tengono (repository pubblico, REGOLE 2.1)
+        if 6 <= len(t) <= 160 and not GOOGLE_MAPPE.search(t):
             testi.add(t)
     return hashlib.sha1("\n".join(sorted(testi)).encode()).hexdigest(), sorted(testi)
 

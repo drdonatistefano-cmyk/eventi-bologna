@@ -73,10 +73,22 @@ with tempfile.TemporaryDirectory() as t:
     prova("aggiorna: con un errore esce con 1 e non scrive niente", r2.returncode == 1 and not os.path.exists(out2))
     prova("aggiorna: l'errore si legge", "data non valida" in r2.stdout)
     # troppo pochi eventi (elenco incompleto) → niente scritto
+    # 11/12/2026: dal 9/12 (Stefano 19:06, «nessun numero minimo») il freno vale solo per un CROLLO rispetto alla guida che
+    # c'è già (Bologna da 400 a 12); prima la prova scriveva in un file che non esisteva e cadeva da due giorni. Ora la
+    # guida c'è (la copia dell'elenco vero) e deve restare uguale.
+    import shutil
+    out3 = os.path.join(t, "guida.js")
+    shutil.copy(out if os.path.exists(out) else os.path.join(RAD, "eventi.js"), out3)
+    prima3 = open(out3, encoding="utf-8").read()
     json.dump({"eventi": futuri[:3]}, open(src, "w"), ensure_ascii=False)
-    r3 = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py"), src, "--oggi", OGGI, "--out", out2],
+    r3 = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py"), src, "--oggi", OGGI, "--out", out3],
                         cwd=t, capture_output=True, text=True, timeout=300)
-    prova("aggiorna: un elenco troppo corto non sovrascrive la guida", r3.returncode == 1 and not os.path.exists(out2))
+    prova("aggiorna: un elenco troppo corto non sovrascrive la guida", r3.returncode == 1
+          and open(out3, encoding="utf-8").read() == prima3)
+    r4 = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py"), src, "--oggi", OGGI, "--out", out2],
+                        cwd=t, capture_output=True, text=True, timeout=300)
+    prova("aggiorna: una provincia nuova con pochi eventi veri si scrive (Stefano 9/12: nessun numero minimo)",
+          r4.returncode == 0 and os.path.exists(out2))
 
 
 # ---------------------------------------------------------------- eventi_auto.py (solo le funzioni, nessuna lettura di siti)

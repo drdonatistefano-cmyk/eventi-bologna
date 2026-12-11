@@ -107,11 +107,27 @@ try:
 except (OSError, ValueError):
     CREDITI = {}
 
+# 11/12/2026 (chat Cobra; Stefano: «fai in modo che non si verifichino più»): quando il titolo è un nome d'arte, la persona
+# in scena è quella del nome vero («LENS, nome d'arte di Francesco Pelliccioni», «Ursula Winterauer, conosciuta anche come
+# Gischt»). Prima la prova delle regole dei nomi cadeva e servivano righe a mano in dati/protagonisti_a_mano.txt.
+NOME_ARTE = [re.compile(rf"nome d['’]arte di ({NOME})"), re.compile(rf"({NOME}),?\s+(?:conosciut[oa]|not[oa]|in arte)\s+(?:anche\s+)?(?:come\s+)?")]
+
+
+def _nome_arte(d):
+    for r in NOME_ARTE:
+        m = r.search(d)
+        if m and m.group(1).split()[0] in PROPRI:
+            return m.group(1).strip()
+    return ""
+
+
 def chi(e):
     if (e.get("chi") or "").strip(): return e["chi"].strip()
     c = _chi_regole(e)
     if c: return c
     d = unicodedata.normalize("NFC", e.get("descrizione") or "")
+    c = _nome_arte(d)
+    if c: return c
     for nome, testo in A_MANO:
         if nome and nome in d: return testo
     k = CREDITI.get(e.get("fonte") or "")

@@ -40,6 +40,11 @@ jobs:
             echo "non salvato"; return 1
           }
           python3 -u scripts/coordinate_luoghi.py & P=$!
-          while kill -0 $P 2>/dev/null; do sleep 480; kill -0 $P 2>/dev/null && { salva "(a metà)" || git rebase --abort 2>/dev/null || true; }; done
+          # 11/12/2026: prima dormiva 8 minuti alla volta e il passo durava sempre 16 minuti anche se il programma finiva prima;
+          # ora guarda ogni 10 secondi se ha finito e salva a metà ogni 8 minuti come prima
+          t=0
+          while kill -0 $P 2>/dev/null; do sleep 10; t=$((t+10))
+            if [ $t -ge 480 ] && kill -0 $P 2>/dev/null; then t=0; salva "(a metà)" || git rebase --abort 2>/dev/null || true; fi
+          done
           R=0; wait $P || R=$?
           salva "(fine)"; exit $R

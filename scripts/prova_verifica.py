@@ -289,6 +289,9 @@ for desc, atteso in [
     ("Lezione-concerto su Hindemith con il pianista Andrea Carcano.", "Andrea Carcano"),
     ("Il medico ed epidemiologo Franco Berrino parla di alimentazione.", "Franco Berrino"),
     ("La band di Manuel Agnelli rilegge l'album.", "Manuel Agnelli"),
+    # 11/12/2026: il titolo è un nome d'arte → in scena c'è la persona del nome vero
+    ("LENS , nome d’arte di Francesco Pelliccioni, è un cantautore indipendente classe 2000.", "Francesco Pelliccioni"),
+    ("Il Museo ospita la live performance di Ursula Winterauer, conosciuta anche come Gischt.", "Ursula Winterauer"),
     # … e «di» che indica l'autore o il soggetto: il nome resta fuori
     ("La commedia di Oscar Wilde con la Compagnia La Ragnatela.", ""), ("Dal film di Fausto Brizzi.", ""),
     ("Sulle canzoni di Umberto Tozzi.", ""), ("Il balletto di Pierre Lacotte.", ""),
