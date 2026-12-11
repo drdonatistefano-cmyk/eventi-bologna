@@ -24,5 +24,9 @@ casi.forEach(function(c){console.log((corrispondeQ(c[0],c[1])===c[2]?"ok ":"FALL
 r = subprocess.run(["node", "-e", js], capture_output=True, text=True)
 for riga in (r.stdout + r.stderr).strip().splitlines():
     prova("ricerca: " + riga.split(" ", 1)[1] if riga.startswith(("ok", "FALLITA")) else riga, riga.startswith("ok"))
+# 11/12/2026 10:35 (Stefano: «i teatri stanno negli spettacoli»): isClub dice «no» per ogni luogo che è un teatro
+i = h.index("function isClub(e){")
+prova("i teatri stanno negli spettacoli (isClub)", 'if(/\\bteatr/i.test(e.luogo||""))return false' in h[i:i+200])
+prova("doppioni spettacoli/serate con nomi più lunghi (doppio)", "function doppio(e)" in h)
 print("prova_luoghi_dove:", "riuscita" if not E_ else f"{len(E_)} prove fallite")
 sys.exit(1 if E_ else 0)

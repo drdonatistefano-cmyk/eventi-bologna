@@ -906,6 +906,7 @@ var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b
 var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco ?(music|party|night|dance|inferno)|serata disco|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
 var SPET_T=/musical|orchestra|\bcoro\b|choir|gospel|liric[oa]|cabaret|\bspettacolo\b|commedia|balletto|recital/i;
 function isClub(e){
+if(/\bteatr/i.test(e.luogo||""))return false;   // 11/12/2026 10:35 (Stefano: «i teatri stanno negli spettacoli»): tutto ciò che è in un teatro
 if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
 if(e.genere==="Serate e club")return !(SPET_T.test(e.artista||"")&&!BALLO.test(e.artista||"")&&!/capodann|party|dancing|discotec|balera/i.test((e.artista||"")+" "+(e.luogo||"")));
 var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||""),lt=ltS(e),grande=/^(Palazzetti|Stadi|Teatri|Auditorium|Palazzi e musei|Chiese)$/.test(lt);
@@ -933,8 +934,9 @@ function costruisci(citta){
 var R=RAW[citta],d={},ISO=/^\d{4}-\d{2}-\d{2}$/;
 var ev0=(R.eventi||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista});
 ev0.forEach(function(e){if((e.fino||e.data)>=MARGINE)e._scheda="https://achevents.com/evento/"+SIGLA[citta]+"-"+slugE(e.id,12)+"-"+slugE(e.artista)+"/"});
-var gia={};ev0.forEach(function(e){gia[e.data+"|"+vkey(e.luogo)]=1});
-var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!gia[e.data+"|"+vkey(e.luogo)]}));
+var gia={};ev0.forEach(function(e){(gia[e.data]=gia[e.data]||[]).push(vkey(e.luogo))});
+function doppio(e){var v=vkey(e.luogo);return (gia[e.data]||[]).some(function(k){return k===v||(k.length>=4&&v.length>=4&&(k.indexOf(v)===0||v.indexOf(k)===0))})}
+var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!doppio(e)}));
 tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")});
 var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
 SEZ.forEach(function(s){var raw=s.k==="s"?spet:s.k==="k"?club:(R[s.k]||[]);d[s.k]=normalizza(s.k,raw,citta)});
