@@ -22,6 +22,22 @@ if CL.overture("Momo Bar", "Venezia", "Venezia", "zz"): D.append("nome diverso a
 f = {"type": "Feature", "geometry": {"type": "Point", "coordinates": [12.5, 45.6]},
      "properties": {"names": {"primary": "Argo16"}, "addresses": [{"locality": "Marghera", "freeform": "Via delle Industrie 27"}]}}
 if OL.riduci(f) != {"nome": "Argo16", "lon": 12.5, "lat": 45.6, "comune": "Marghera", "via": "Via delle Industrie 27"}: D.append("riduci")
+# 11/12/2026: una provincia con gli stessi luoghi cercati del giro prima non riscarica Overture (per 7 giorni)
+import datetime, tempfile
+_oggi = datetime.date(2026, 12, 11)
+_v = [("Revolver Club", "San Donà di Piave")]
+_imp = OL.impronta(_v, (12.0, 45.0, 13.0, 46.0))
+if _imp != OL.impronta(list(reversed(_v)), (12.0, 45.0, 13.0, 46.0)): D.append("impronta non stabile")
+if _imp == OL.impronta(_v + [("Teatro Momo", "Venezia")], (12.0, 45.0, 13.0, 46.0)): D.append("impronta uguale con luoghi diversi")
+_vecchia = OL.DATI
+with tempfile.TemporaryDirectory() as _t:
+    OL.DATI = _t
+    open(os.path.join(_t, "overture_zz.json"), "w").write("[]")
+    if not OL.gia_letto({"zz": {"impronta": _imp, "data": "2026-12-10"}}, "zz", _imp, _oggi): D.append("giro recente uguale riletto")
+    if OL.gia_letto({"zz": {"impronta": _imp, "data": "2026-12-01"}}, "zz", _imp, _oggi): D.append("giro vecchio non riletto")
+    if OL.gia_letto({"zz": {"impronta": "altro", "data": "2026-12-10"}}, "zz", _imp, _oggi): D.append("luoghi cambiati non riletti")
+    if OL.gia_letto({"yy": {"impronta": _imp, "data": "2026-12-10"}}, "yy", _imp, _oggi): D.append("file mancante non riletto")
+OL.DATI = _vecchia
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "coordinate_luoghi.py"), encoding="utf-8").read()
 if "p = overture(luogo, comune, prov, k)" not in src: D.append("overture() non è nella catena")
 wf = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github", "workflows", "coordinate_luoghi.yml"), encoding="utf-8").read()

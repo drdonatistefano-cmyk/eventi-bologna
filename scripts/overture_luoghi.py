@@ -12,6 +12,8 @@ dati/overture_<sigla>.json = [{"nome", "lat", "lon", "comune", "via"}]. Lo legge
 
 Uso (nel flusso «Coordinate dei luoghi», prima del calcolo): python3 scripts/overture_luoghi.py [sigle…]
 """
+import datetime
+import hashlib
 import json, os, re, subprocess, sys, tempfile
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -73,16 +75,47 @@ def leggi(bbox):
                     yield x
 
 
+GIRI = os.path.join(DATI, "overture_giri.json")
+GIORNI_VALIDO = 7   # Overture esce una volta al mese: dopo una settimana si rilegge comunque
+
+
+def impronta(voluti, bbox):
+    """Stessi luoghi cercati e stessa scatola = stessa risposta di Overture."""
+    testo = json.dumps([sorted(map(list, voluti)), [round(x, 4) for x in bbox]], ensure_ascii=False)
+    return hashlib.sha1(testo.encode("utf-8")).hexdigest()[:16]
+
+
+def gia_letto(giri, sigla, imp, oggi):
+    """11/12/2026: ogni giro riscaricava Overture per tutte le province (da 3 a 10 minuti) anche quando i luoghi cercati
+    erano gli stessi del giro prima: ora si salta la provincia se impronta uguale, file presente e lettura di meno di 7 giorni."""
+    g = giri.get(sigla) or {}
+    if g.get("impronta") != imp or not os.path.exists(os.path.join(DATI, f"overture_{sigla}.json")):
+        return False
+    try:
+        return (oggi - datetime.date.fromisoformat(g.get("data", ""))).days < GIORNI_VALIDO
+    except ValueError:
+        return False
+
+
 def main(argv):
     import citta_cfg as C
     import coordinate_luoghi as CL
     sigle = argv or list(C.TUTTE)
+    oggi = datetime.date.today()
+    try:
+        giri = json.load(open(GIRI, encoding="utf-8"))
+    except (OSError, ValueError):
+        giri = {}
     for s in sigle:
         capo = C.TUTTE[s][0]
         voluti = cercati(s, capo)
         b = scatola(s)
         if not voluti or not b:
             print(f"{capo}: niente da cercare" if not voluti else f"{capo}: scatola della provincia non nota", flush=True)
+            continue
+        imp = impronta(voluti, b)
+        if gia_letto(giri, s, imp, oggi):
+            print(f"{capo}: stessi {len(voluti)} luoghi del giro del {giri[s]['data']}, Overture non riletto", flush=True)
             continue
         parole = {w for l, _ in voluti for w in CL.parole(l) if w not in CL.GENERICHE and len(w) > 2}
         tenuti = []
@@ -95,6 +128,8 @@ def main(argv):
             continue
         json.dump(tenuti, open(os.path.join(DATI, f"overture_{s}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print(f"{capo}: {len(voluti)} luoghi cercati, {len(tenuti)} candidati da Overture", flush=True)
+        giri[s] = {"impronta": imp, "data": oggi.isoformat()}
+        json.dump(giri, open(GIRI, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 
 
 if __name__ == "__main__":
