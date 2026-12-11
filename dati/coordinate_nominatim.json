@@ -18068,7 +18068,10 @@
 "Primo Bacio, Rimini": "2026-12-11",
 "Il senza Nome 2.0 - Lugo, Lugo": "2026-12-11",
 "Il senza Nome 2.0, Lugo": "2026-12-11",
-"P|Il senza Nome 2.0, Lugo": "2026-12-11"
+"P|Il senza Nome 2.0, Lugo": "2026-12-11",
+"Teatro San Leonardo, Viterbo": "2026-12-11",
+"Via Orvietana, 37 - Castiglione in Teverina (Viterbo)": "2026-12-11",
+"VIA F. Cananzi (ex Via 3 Settembre) n° 30 - Reggio Calabria": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -58934,5 +58937,65 @@
 ],
 "Il senza Nome 2.0, Lugo": [],
 "P|Il senza Nome 2.0, Lugo": [],
-"W|Il senza Nome 2.0 - Lugo|Lugo": []
+"W|Il senza Nome 2.0 - Lugo|Lugo": [],
+"Fiume Veneto, provincia di Pordenone": [
+{
+"lat": 45.9226627,
+"lon": 12.7391714,
+"tipo": "administrative",
+"nome": "Fiume Veneto",
+"classe": "boundary",
+"comune": "Fiume Veneto"
+},
+{
+"lat": 45.9279427,
+"lon": 12.7321755,
+"tipo": "town",
+"nome": "Fiume Veneto",
+"classe": "place",
+"comune": "Fiume Veneto"
+}
+],
+"Teatro San Leonardo, Viterbo": [],
+"P|Teatro San Leonardo, Viterbo": [
+{
+"lat": 45.1643742,
+"lon": 10.793166,
+"tipo": "theatre",
+"nome": "Teatro San Leonardo",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 42.4163593,
+"lon": 12.1050996,
+"tipo": "cafe",
+"nome": "San Leonardo",
+"classe": "amenity",
+"comune": "Viterbo",
+"fonte": "photon"
+},
+{
+"lat": 42.414086,
+"lon": 12.1212102,
+"tipo": "religious",
+"nome": "Oratorio san Leonardo Murialdo",
+"classe": "landuse",
+"comune": "Viterbo",
+"fonte": "photon"
+}
+],
+"Via Orvietana, 37 - Castiglione in Teverina (Viterbo)": [],
+"Reggio di Calabria, città metropolitana di Reggio Calabria": [
+{
+"lat": 38.1035389,
+"lon": 15.6397556,
+"tipo": "administrative",
+"nome": "Reggio di Calabria",
+"classe": "boundary",
+"comune": "Reggio di Calabria"
+}
+],
+"VIA F. Cananzi (ex Via 3 Settembre) n° 30 - Reggio Calabria": []
 }
