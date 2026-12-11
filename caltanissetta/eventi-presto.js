@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"","parziale":true,"fino_a":"2026-12-24","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-11","parziale":true,"fino_a":"2026-12-24","eventi":[{"id":"e001","data":"2026-12-13","fino":"2026-12-13","ora":"n.d.","artista":"Freddie","luogo":"Teatro Regina Margherita","citta":"Caltanissetta","genere":"Jazz","tipo":"Concerto jazz","descrizione":"Concerto jazz dal vivo al Teatro Regina Margherita.","fonte":"https://iltaccodibacco.it/sicilia/eventi/340442.html","disp":"da verificare"}]};

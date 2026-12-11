@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-11","eventi":[{"id":"e001","data":"2027-07-24","fino":"2027-07-25","ora":"n.d.","artista":"Claudio Baglioni","luogo":"Live Arena Agrigento","citta":"Agrigento","genere":"Pop e altra musica","tipo":"Concerto","rassegna":"","descrizione":"Concerto del 'GrandTour LA VITA È ADESSO' a Agrigento.","fonte":"https://iltaccodibacco.it/sicilia/eventi/338362.html","biglietti":"","biglietti_tipo":"","disp":"da verificare","disp_nota":"","disp_verificata":"","sito_luogo":""}]};

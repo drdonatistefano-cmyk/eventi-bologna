@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-11","mostre":[{"id":"m001","titolo":"COSMO 2026. Content","sede":"Sedi varie","citta":"Siracusa","inizio":"2026-11-25","fine":"2026-12-13","categoria":"Pittura","descrizione":"Mostra a Sedi varie.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/siracusa/mostra-cosmo-2026-content-104963","sito":"","biglietti":"","biglietti_tipo":""}]};
