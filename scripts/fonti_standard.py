@@ -4,7 +4,8 @@ siano omogenee, plug and play ogni volta che si aggiunge una provincia»).
 Ogni provincia ha le stesse fonti di base in dati/locali_sito.json:
   - Il Tacco di Bacco: concerti, spettacoli, classica, vita notturna, jazz, cabaret, danza, musical (le mostre del Tacco le
     legge tacco_mostre in scripts/eventi_auto.py per ogni città che ha il Tacco);
-  - Xceed: serate e club (pagine degli eventi, JSON-LD).
+  - Xceed: serate e club (pagine degli eventi, JSON-LD);
+  - Mentelocale: agenda della provincia (11/12/2026), spettacoli e concerti nei luoghi più piccoli.
 Il nome della città negli indirizzi è il capoluogo in minuscolo (eccezioni e fonti assenti in dati/fonti_standard.json).
 Le voci esistenti non si toccano; si aggiungono solo quelle che mancano. Lo chiama scripts/nuova_provincia.py.
 uso: python3 scripts/fonti_standard.py [sigle…] [--prova]   (senza sigle: tutte le province di scripts/citta_cfg.py)"""
@@ -45,6 +46,12 @@ def voci(sigla, cfg):
         out.append({"nome": "Xceed – serate e club", "comune": "", "citta": sigla, "metodo": "elenco", "url": f"https://xceed.me/it/{x}/events",
                     "link": f"/it/{x}/event/", "max": 80, "luogo_da_evento": True, "standard": True,
                     "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"})
+    if "mentelocale" not in senza:   # 11/12/2026 (Stefano 22:21 e 22:31: gli schemi di ricerca per tutte le province)
+        m = slug(sigla, "mentelocale", cfg)
+        out.append({"nome": "Mentelocale – agenda della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
+                    "url": [f"https://www.mentelocale.it/{m}/", f"https://www.mentelocale.it/{m}/eventi/weekend/"],
+                    "link": f"/{m}/\\d+-[a-z0-9-]+\\.htm", "max": 80, "luogo_da_evento": True, "standard": True,
+                    "escludi": ESC + "|itinerar|candlelight"})
     return out
 
 

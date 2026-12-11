@@ -141,3 +141,45 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+RAW_C = "https://raw.githubusercontent.com/drdonatistefano-cmyk/eventi-bologna/cartelloni/{}/candidati.json"
+
+
+def pronti(sigla, eventi, da_git=False):
+    """11/12/2026 (Stefano 22:31: «usa la procedura anche per le precedenti province, datti una regola»): gli spettacoli che il
+    giro dei cartelloni ha già preparato (candidati con «evento_pronto», quasi tutti di TicketOne) entrano in guida a ogni giro
+    di eventi_auto, in tutte le province, non più a mano solo per quelle nuove. L'11/12 ne aspettavano circa 2.000 (Firenze 215,
+    Napoli 140, Varese 131, Palermo 113…). Restituisce gli eventi nuovi (non li aggiunge): quelli con lo stesso biglietto o
+    con lo stesso titolo nello stesso giorno sono già in guida e si saltano."""
+    try:
+        if da_git:
+            t = subprocess.run(["git", "-C", RADICE, "show", f"origin/cartelloni:{sigla}/candidati.json"],
+                               capture_output=True, text=True, check=True).stdout
+        else:
+            with urllib.request.urlopen(RAW_C.format(sigla), timeout=60) as r:
+                t = r.read().decode("utf-8")
+        d = json.loads(t)
+    except Exception as e:
+        print(f"ticketone_ponte {sigla}: candidati dei cartelloni non letti ({type(e).__name__})")
+        return []
+    gia_b = {re.sub(r"[?#].*$", "", e.get("biglietti") or "").rstrip("/") for e in eventi if e.get("biglietti")}
+    gia_t = {(e.get("data"), frozenset(_parole(e.get("artista")))) for e in eventi}
+    perimetro = set()
+    try:
+        import citta_cfg as _CC
+        if sigla in _CC.CITTA:
+            perimetro = {x.lower() for x in _CC.comuni(sigla)} | {k.lower() for k in _CC.CITTA[sigla].get("alias", {})}
+    except Exception as e: print(f"ticketone_ponte {sigla}: perimetro non letto ({type(e).__name__})")
+    nuovi = []
+    for c in d.get("candidati", []) if isinstance(d, dict) else []:
+        p = c.get("evento_pronto") if isinstance(c, dict) else None
+        if not p or not p.get("data") or (p.get("fino") or p["data"]) < OGGI: continue
+        if perimetro and (p.get("citta") or "").lower() not in perimetro: continue   # Verona nell'elenco di Venezia
+        b = re.sub(r"[?#].*$", "", p.get("biglietti") or "").rstrip("/")
+        if b and b in gia_b: continue
+        if any(d0 == p["data"] and len(t0 & _parole(p.get("artista"))) * 2 >= max(1, min(len(t0), len(_parole(p.get("artista"))))) and t0
+               for d0, t0 in gia_t): continue
+        nuovi.append(dict(p, id=""))
+        gia_b.add(b); gia_t.add((p["data"], frozenset(_parole(p.get("artista")))))
+    return nuovi
