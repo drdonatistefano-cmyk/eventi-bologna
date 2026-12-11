@@ -42,6 +42,28 @@ with tempfile.TemporaryDirectory() as d:
     bo = [{"id": "e194", "data": "2026-12-12", "ora": "n.d.", "artista": "Altro", "luogo": "Cantina Bentivoglio"}]
     D.applica(bo, os.path.join(D.CASA, "eventi.js"), f)
     ok(bo[0]["ora"] == "n.d." and len(bo) == 1, "le correzioni di Ferrara non toccano Bologna")
+# 11/12/2026: rimozioni (evento non del locale) e mostre arrivate per posta
+with tempfile.TemporaryDirectory() as d:
+    f = os.path.join(d, "dalla_posta.json")
+    D.salva({"rimozioni": [{"cartella": "roma", "id": "e022", "luogo": "OFF/OFF Theatre", "data": "2026-12-19",
+                            "titolo": "Il mondo è ancora qui"}],
+             "mostre": [{"cartella": "varese", "mostra": {"titolo": "Presepi in mostra", "sede": "Chiesa di Sant'Alessandro",
+                                                          "citta": "Angera", "inizio": "2026-12-12", "fine": "2027-01-06",
+                                                          "categoria": "Storia e archeologia"}}]}, f)
+    rm = [{"id": "e022", "data": "2026-12-19", "artista": "Il mondo è ancora qui", "luogo": "OFF/OFF Theatre"},
+          {"id": "e023", "data": "2026-12-20", "artista": "Ocean Terminal", "luogo": "OFF/OFF Theatre"}]
+    D.applica(rm, os.path.join(D.CASA, "roma", "eventi.js"), f)
+    ok([e["id"] for e in rm] == ["e023"], "rimozione: l'evento che il locale dice non suo esce, gli altri restano")
+    rm2 = [{"id": "e510", "data": "2026-12-19", "artista": "Il mondo è ancora qui", "luogo": "OFF/OFF Theatre"}]
+    D.applica(rm2, os.path.join(D.CASA, "roma", "eventi.js"), f)
+    ok(rm2 == [], "rimozione: resta tolto anche se torna dalle fonti con un altro id")
+    ms = []
+    D.applica_mostre(ms, os.path.join(D.CASA, "varese", "mostre.js"), f)
+    D.applica_mostre(ms, os.path.join(D.CASA, "varese", "mostre.js"), f)
+    ok(len(ms) == 1 and ms[0]["titolo"] == "Presepi in mostra", "mostra dalla posta aggiunta una volta sola")
+    D.applica_mostre(ms2 := [], os.path.join(D.CASA, "milano", "mostre.js"), f)
+    ok(ms2 == [], "la mostra di Varese non entra a Milano")
+ok("applica_mostre" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica le mostre dalla posta")
 ok(D.cartella_di(os.path.join(D.CASA, "eventi.js")) == "bologna", "Bologna sta nella radice")
 ok("dalla_posta" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica gli aggiornamenti a ogni giro")
 print("TUTTO OK" if not errori else f"{len(errori)} prove fallite")

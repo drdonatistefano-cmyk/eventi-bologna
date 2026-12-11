@@ -9,7 +9,12 @@ correggeva eventi.js a mano e il giro dopo poteva rimettere «n.d.»).
 dati/dalla_posta.json:
   {"correzioni": [{"cartella": "ferrara", "id": "e194", "luogo": "Jazz Club Ferrara", "data": "2026-12-12",
                    "titolo": "Root 70", "campi": {"ora": "21:30"}, "da": "press@jazzclubferrara.com", "quando": "..."}],
-   "aggiunte":   [{"cartella": "milano", "evento": {...campi di eventi.js...}, "da": "...", "quando": "..."}]}
+   "aggiunte":   [{"cartella": "milano", "evento": {...campi di eventi.js...}, "da": "...", "quando": "..."}],
+   "rimozioni":  [{"cartella": "roma", "id": "e022", "luogo": "OFF/OFF Theatre", "data": "2026-12-19", "titolo": "...",
+                   "perche": "non è nel calendario del teatro", "da": "...", "quando": "..."}],
+   "mostre":     [{"cartella": "varese", "mostra": {...campi di mostre.js...}, "da": "...", "quando": "..."}]}
+11/12/2026 (Stefano: «organizzati per leggere ed aggiornare in automatico programmi che arrivano via mail con programma
+nel testo o in allegato»): anche le rimozioni (un evento che il locale dice non suo) e le mostre (mostre.js).
 Una correzione trova l'evento per id; se l'id non c'è più, per luogo + data + una parola del titolo. Le correzioni e le
 aggiunte di eventi passati si ignorano da sole (aggiorna.py toglie i passati).
 
@@ -17,6 +22,8 @@ Uso da aggiorna.py: ev = applica(ev, out)   (out = percorso di eventi.js: «even
 Uso a mano (o dal giro automatico della posta):
   python3 scripts/dalla_posta.py correggi CARTELLA ID campo=valore ... --da EMAIL
   python3 scripts/dalla_posta.py aggiungi CARTELLA '{"data":..., "artista":..., "luogo":..., ...}' --da EMAIL
+  python3 scripts/dalla_posta.py togli CARTELLA ID --perche "…" --da EMAIL
+  python3 scripts/dalla_posta.py aggiungi-mostra CARTELLA '{"titolo":..., "sede":..., "inizio":..., "fine":..., ...}' --da EMAIL
   python3 scripts/dalla_posta.py applica CARTELLA      # riscrive subito eventi.js della città (senza aspettare il giro)
 Prova: scripts/prova_dalla_posta.py
 """
@@ -39,6 +46,8 @@ def carica(f=FILE):
     d.setdefault("_nota", "Aggiornamenti degli eventi arrivati per posta (scripts/dalla_posta.py, Stefano 10/12/2026).")
     d.setdefault("correzioni", [])
     d.setdefault("aggiunte", [])
+    d.setdefault("rimozioni", [])
+    d.setdefault("mostre", [])
     return d
 
 
@@ -88,7 +97,29 @@ def applica(ev, out="eventi.js", f=FILE):
         n = a["evento"]
         if trova(ev, {"luogo": n.get("luogo"), "data": n.get("data"), "titolo": n.get("artista")}) is None:
             ev.append(dict(n))
+    for r in d["rimozioni"]:   # 11/12/2026: un evento che il locale dice non suo (o annullato) esce e non torna
+        if r.get("cartella", "bologna") != cart:
+            continue
+        e = trova(ev, r)
+        while e is not None:
+            ev.remove(e)
+            e = trova(ev, {k: v for k, v in r.items() if k != "id"})
     return ev
+
+
+def applica_mostre(ms, out="mostre.js", f=FILE):
+    """11/12/2026: mostre arrivate per posta (es. i Presepi in mostra di Angera) aggiunte a mostre.js della loro città."""
+    d = carica(f)
+    cart = cartella_di(out)
+    for a in d["mostre"]:
+        n = a.get("mostra")
+        if a.get("cartella", "bologna") != cart or not isinstance(n, dict):
+            continue
+        pt = _parole(n.get("titolo"))
+        if not any(isinstance(m, dict) and (m.get("sede") or "").lower() == (n.get("sede") or "").lower()
+                   and pt & _parole(m.get("titolo")) for m in ms):
+            ms.append(dict(n))
+    return ms
 
 
 def _sigla(cart):
@@ -130,6 +161,27 @@ def main(argv):
                 print(f"manca «{k}»")
                 return 1
         d["aggiunte"].append({"cartella": cart, "evento": n, "da": da, "quando": quando})
+    elif cosa == "togli":
+        f = _file_citta(cart)
+        t = open(f, encoding="utf-8").read()
+        ev = json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))["eventi"]
+        e = trova(ev, {"id": argv[3]})
+        if e is None:
+            print(f"{argv[3]} non c'è in {f}")
+            return 1
+        perche = argv[argv.index("--perche") + 1] if "--perche" in argv else ""
+        d["rimozioni"].append({"cartella": cart, "id": argv[3], "luogo": e.get("luogo"), "data": e.get("data"),
+                               "titolo": e.get("artista"), "perche": perche, "da": da, "quando": quando})
+    elif cosa == "aggiungi-mostra":
+        n = json.loads(argv[3])
+        for k in ("titolo", "sede", "citta", "inizio", "fine", "categoria"):
+            if not n.get(k):
+                print(f"manca «{k}»")
+                return 1
+        d["mostre"].append({"cartella": cart, "mostra": n, "da": da, "quando": quando})
+        salva(d)
+        print("mostra salvata: entra in mostre.js al prossimo giro della città")
+        return 0
     elif cosa != "applica":
         print(__doc__)
         return 2

@@ -114,6 +114,11 @@ def leggi_mostre(path):
 
 def mostre(src, oggi, out):
     ev = leggi_mostre(src); errori, avvisi, ok, finite = [], [], [], 0
+    try:   # 11/12/2026: mostre arrivate per posta (dati/dalla_posta.json, «mostre»)
+        import dalla_posta as _POSTA
+        ev = _POSTA.applica_mostre(ev, out)
+    except Exception as _e:
+        print(f"  avviso: mostre dalla posta non applicate ({type(_e).__name__})")
     for i, m in enumerate(ev):
         m = {k: (v.strip() if isinstance(v, str) else v) for k, v in m.items() if k in CAMPI_M}
         rif = f"{m.get('id') or '#'+str(i)} «{m.get('titolo','?')}»"
