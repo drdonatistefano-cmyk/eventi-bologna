@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Arena Saracena|Cirò Marina":[39.36909,17.13286,"comune"],"Crotone|Crotone":[39.08062,17.1272,"comune"],"Santa Severina|Crotone":[39.08062,17.1272,"comune"],"Teatro Scaramuzza Crotone|Crotone":[39.07904,17.12784,"luogo"]};

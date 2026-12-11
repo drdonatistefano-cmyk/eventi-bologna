@@ -18285,7 +18285,8 @@
 "Leonforte, provincia di Enna": "2026-12-11",
 "Leonforte, città metropolitana di Enna": "2026-12-11",
 "P|Leonforte, città metropolitana di Enna": "2026-12-11",
-"Andrea Camilleri, Troina": "2026-12-11"
+"Andrea Camilleri, Troina": "2026-12-11",
+"Arena Saracena, Cirò Marina": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -70780,5 +70781,129 @@
 "classe": "boundary",
 "comune": "Troina"
 }
+],
+"Teatro Scaramuzza Crotone, Crotone": [
+{
+"lat": 39.0790449,
+"lon": 17.1278373,
+"tipo": "theatre",
+"nome": "Teatro Comunale \"Scaramuzza\"",
+"classe": "amenity",
+"comune": "Crotone"
+}
+],
+"Crotone, provincia di Crotone": [
+{
+"lat": 39.0806223,
+"lon": 17.127196,
+"tipo": "administrative",
+"nome": "Crotone",
+"classe": "boundary",
+"comune": "Crotone"
+}
+],
+"Arena Saracena, Cirò Marina": [],
+"P|Arena Saracena, Cirò Marina": [
+{
+"lat": 39.4023783,
+"lon": 17.1265802,
+"tipo": "archaeological_site",
+"nome": "Mercati Saraceni",
+"classe": "historic",
+"comune": "Cirò Marina",
+"fonte": "photon"
+},
+{
+"lat": 38.1512636,
+"lon": 13.3713657,
+"tipo": "boat_storage",
+"nome": "Marina Arenella",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Arena Saracena|Cirò Marina": [],
+"Cirò Marina, provincia di Crotone": [
+{
+"lat": 39.3690917,
+"lon": 17.1328568,
+"tipo": "administrative",
+"nome": "Cirò Marina",
+"classe": "boundary",
+"comune": "Cirò Marina"
+}
+],
+"Santa Severina, Crotone": [
+{
+"lat": 39.1479012,
+"lon": 16.9127762,
+"tipo": "administrative",
+"nome": "Santa Severina",
+"classe": "boundary",
+"comune": "Santa Severina"
+}
+],
+"W|Santa Severina|Crotone": [
+[
+39.15,
+16.916667
+],
+[
+39.1477,
+16.91112
+],
+[
+39.146787,
+16.914461
+]
+],
+"Crotone, Crotone": [
+{
+"lat": 39.0806223,
+"lon": 17.127196,
+"tipo": "administrative",
+"nome": "Crotone",
+"classe": "boundary",
+"comune": "Crotone"
+}
+],
+"W|Crotone|Crotone": [
+[
+39.083333,
+17.116667
+],
+[
+39.081167,
+17.127966
+],
+[
+39.080763,
+17.12708
+]
+],
+"Bolgia, Bergamo": [
+{
+"lat": 45.6333574,
+"lon": 9.6032357,
+"tipo": "nightclub",
+"nome": "Bolgia",
+"classe": "amenity",
+"comune": "Osio Sopra"
+},
+{
+"lat": 45.9775475,
+"lon": 9.5071616,
+"tipo": "meadow",
+"nome": "Oasi del Bolgià",
+"classe": "landuse",
+"comune": "Forno Nuovo"
+}
+],
+"W|Bolgia|Bergamo": [
+[
+46.14257,
+9.49779
+]
 ]
 }
