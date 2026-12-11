@@ -226,8 +226,8 @@ def pagina(k, ev, ind, altri, url):
     az = []
     if bt and ev.get("disp") != "esaurito":
         dom = (urllib.parse.urlparse(ev["biglietti"]).hostname or "").replace("www.", "")
-        az.append(f'<a class="btn" href="{e(bt)}" rel="{"sponsored noopener" if partner else "noopener"}" target="_blank">{ICONE["biglietti"]}Biglietti</a>')
-        nota = f'Biglietti su {e(dom)}' + (" · partner: la guida riceve una piccola commissione, il prezzo per te non cambia" if partner else "") + (f" · {e(ev['disp_nota'])}" if ev.get("disp_nota") else "")
+        az.append(f'<a class="btn" href="{e(bt)}" rel="{"sponsored noopener" if partner else "noopener"}" target="_blank">{ICONE["biglietti"]}{"Biglietteria" if ev.get("biglietti_tipo") == "Biglietteria" else "Biglietti"}</a>')   # 11/12/2026
+        nota = f'{"Biglietteria" if ev.get("biglietti_tipo") == "Biglietteria" else "Biglietti"} su {e(dom)}' + (" · partner: la guida riceve una piccola commissione, il prezzo per te non cambia" if partner else "") + (f" · {e(ev['disp_nota'])}" if ev.get("disp_nota") else "")
     else:
         nota = "<b>Esaurito.</b>" if ev.get("disp") == "esaurito" else ""
     az.append(f'<button type="button" class="btn sec" id="agenda">{ICONE["agenda"]}Agenda</button>'

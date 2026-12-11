@@ -11,7 +11,7 @@ Uso: import ticketone_ponte as T; n = T.applica(eventi, sigla, nome_capoluogo)  
      python3 scripts/ticketone_ponte.py [--git]   applica a tutte le città accese (con --git legge il ramo
                                                   origin/cartelloni della copia locale invece che da GitHub)
 Prova: scripts/prova_ticketone_ponte.py."""
-import json, os, subprocess, sys, tempfile, urllib.request
+import json, os, re, subprocess, sys, tempfile, urllib.request
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 RADICE = os.path.dirname(QUI)
@@ -34,11 +34,67 @@ def gruppi(sigla, da_git=False):
         return []
 
 
+def controlla_date(eventi, G):
+    """11/12/2026 (verifica di tutti i link dei biglietti, Stefano 19:48): un link TicketOne a una data (…/event/…-<id>/)
+    deve portare a una data dentro quella della scheda. Il 11/12 a Roma 14 link portavano a un altro spettacolo o a
+    un'altra data (Brancaccio: «Viaggio al centro della fisica» → Schettini; Opera: Don Chisciotte → 4/6/2027).
+    Se nello stesso gruppo c'è la data giusta il link passa a quella, altrimenti si toglie (e l'abbinamento ci riprova).
+    Restituisce (cambiati, tolti). I prodotti che l'elenco non contiene non si toccano."""
+    prod, del_gruppo = {}, {}
+    for g in G or []:
+        for p in g.get("products", []):
+            d = (((p.get("typeAttributes") or {}).get("liveEntertainment") or {}).get("startDate") or "")[:10]
+            prod[str(p.get("productId"))] = (d, g.get("productGroupId"), p)
+            del_gruppo.setdefault(g.get("productGroupId"), []).append((d, p))
+    cambiati = tolti = date_corrette = 0
+    for e in eventi:
+        u = e.get("biglietti") or ""
+        m = re.search(r"ticketone\.it/(?:[a-z]{2}/)?event/[^#?]*-(\d+)/?(?:[?#].*)?$", u)
+        if not m or m.group(1) not in prod: continue
+        d, gid, _ = prod[m.group(1)]
+        da, fino = e.get("data") or "", e.get("fino") or e.get("data") or ""
+        if not d or not da or da <= d <= fino: continue
+        giusto = next((p for dd, p in sorted(del_gruppo.get(gid, []), key=lambda x: x[0]) if da <= dd <= fino), None)
+        p0 = prod[m.group(1)][2]
+        nome_p = p0.get("name") or ""; luogo_p = (((p0.get("typeAttributes") or {}).get("liveEntertainment") or {}).get("location") or {}).get("name") or ""
+        if giusto:
+            e["biglietti"] = giusto["url"]["domain"] + giusto["url"]["path"]; cambiati += 1; esito = "cambiato"
+        elif stesso_titolo(e.get("artista"), nome_p) and stesso_titolo(e.get("luogo"), luogo_p) and d >= OGGI \
+                and (not e.get("chi") or _parole(e["chi"]) & _parole(nome_p)):   # Brancaccio: stesso titolo, altri interpreti
+            # stesso spettacolo nello stesso teatro: la data giusta è quella di chi vende (Opera di Roma, 11/12/2026:
+            # le schede dicevano 17/12-31/12 per tutta la stagione)
+            e["data"] = e["fino"] = d; e.pop("date", None); date_corrette += 1; esito = "data corretta"
+        else:
+            e["biglietti"], e["biglietti_tipo"] = "", ""; tolti += 1; esito = "tolto"
+        print(f"ticketone_ponte: {e.get('id')} {e.get('artista', '')[:40]} ({da}) portava al {d}: {esito}")
+    controlla_date.date_corrette = date_corrette
+    return cambiati, tolti
+
+
+OGGI = __import__("datetime").date.today().isoformat()
+_VUOTE = set("e and the di il la lo i gli le de del della dei in a al teatro live tour di roma".split())
+
+
+def _parole(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", (t or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c)).replace("'", "")
+    return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 1 and w not in _VUOTE}
+
+
+def stesso_titolo(a, b):
+    """Almeno metà delle parole del più corto dei due titoli sta anche nell'altro («Don Chisciotte» e
+    «DON CHISCIOTTE A Teatro dellOpera di Roma»; «Teatro dell'Opera di Roma» e «Teatro dellOpera di Roma»)."""
+    x, y = _parole(a), _parole(b)
+    return bool(x and y) and len(x & y) * 2 >= min(len(x), len(y))
+
+
 def applica(eventi, sigla, nome, G=None, da_git=False):
     """Mette il link TicketOne agli spettacoli in vendita che non l'hanno. Cambia `eventi` sul posto; restituisce quanti."""
     G = gruppi(sigla, da_git) if G is None else G
     if not G or not eventi:
         return 0
+    controlla_date(eventi, G)   # 11/12/2026: prima si tolgono i link a un'altra data, poi si abbina
     with tempfile.TemporaryDirectory() as d:
         json.dump(eventi, open(os.path.join(d, "eventi.json"), "w"), ensure_ascii=False)
         json.dump(G, open(os.path.join(d, "g.json"), "w"), ensure_ascii=False)

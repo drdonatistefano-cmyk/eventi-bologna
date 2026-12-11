@@ -192,7 +192,7 @@ def link_biglietti(h, sito):
     for u in re.findall(r'href="(https?://[^"]+)"', h):
         u = html.unescape(u)
         if urllib.parse.urlparse(u).netloc.endswith(sito.replace("www.", "")) and not re.search(r"/(?:biglietti|tickets?|shop)/", u): continue
-        if re.search(r"awin1\.com|facebook|instagram|twitter|whatsapp|mailto|tesser|preadesione|newsletter", u): continue
+        if re.search(r"awin1\.com|facebook|instagram|twitter|whatsapp|mailto|tesser|preadesione|newsletter|tiktok\.com|calendar\.google|google\.[a-z]+/|youtube|linkedin", u): continue   # 11/12/2026: tiktok di Xceed, calendario Google di Verona
         if re.search(r"search\?|/b2b\.htm|^https?://(www\.)?(dice\.fm|happyticket\.it|vivaticket\.com|ticketone\.it|webtic\.it)/?(#.*)?$|/biglietti/?$", u, re.I): continue
         if re.search(BIGL, u, re.I):
             return re.sub(r"[?&](fbclid|utm_[a-z]+|gclid)=[^&]*", "", u).rstrip("?&")
