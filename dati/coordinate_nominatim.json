@@ -18329,7 +18329,35 @@
 "Teatro Vittoria, Diamante": "2026-12-11",
 "La Torre dell'Orologio, Castrolibero": "2026-12-11",
 "Grande Arena Rende, Rende": "2026-12-11",
-"P|Grande Arena Rende, Rende": "2026-12-11"
+"P|Grande Arena Rende, Rende": "2026-12-11",
+"Vari luoghi della città, Scicli": "2026-12-11",
+"P|Vari luoghi della città, Scicli": "2026-12-11",
+"Scicli, provincia di Ragusa": "2026-12-11",
+"Scicli, città metropolitana di Ragusa": "2026-12-11",
+"P|Scicli, città metropolitana di Ragusa": "2026-12-11",
+"Sacca gallery - Contenitore di sicilianità, Modica": "2026-12-11",
+"P|Sacca gallery - Contenitore di sicilianità, Modica": "2026-12-11",
+"Sacca gallery, Modica": "2026-12-11",
+"Contenitore di sicilianità, Modica": "2026-12-11",
+"P|Contenitore di sicilianità, Modica": "2026-12-11",
+"Vari luoghi della Sicilia, Ragusa": "2026-12-11",
+"Spazio Naselli, Comiso": "2026-12-11",
+"Comiso, provincia di Ragusa": "2026-12-11",
+"Comiso, città metropolitana di Ragusa": "2026-12-11",
+"P|Comiso, città metropolitana di Ragusa": "2026-12-11",
+"Garage Fontana, Modica": "2026-12-11",
+"SACCA, Modica": "2026-12-11",
+"Clou, Ragusa": "2026-12-11",
+"P|Clou, Ragusa": "2026-12-11",
+"Lo Magno arte contemporanea, Modica": "2026-12-11",
+"P|Lo Magno arte contemporanea, Modica": "2026-12-11",
+"Siculiana, provincia di Agrigento": "2026-12-11",
+"Siculiana, città metropolitana di Agrigento": "2026-12-11",
+"P|Siculiana, città metropolitana di Agrigento": "2026-12-11",
+"Nomad Art Collective, Agrigento": "2026-12-11",
+"P|Nomad Art Collective, Agrigento": "2026-12-11",
+"TeatrAnimaHub, Agrigento": "2026-12-11",
+"P|TeatrAnimaHub, Agrigento": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -72106,5 +72134,381 @@
 "classe": "boundary",
 "comune": "Santa Maria del Cedro"
 }
+],
+"Teatro Saverio Mercadante, Foggia": [
+{
+"lat": 41.2661506,
+"lon": 15.8981509,
+"tipo": "theatre",
+"nome": "Teatro Saverio Mercadante",
+"classe": "amenity",
+"comune": "Cerignola"
+}
+],
+"W|Teatro Saverio Mercadante|Foggia": [
+[
+41.26608,
+15.89816
 ]
+],
+"Teatro Comunale Lucio Dalla, Foggia": [
+{
+"lat": 41.6248633,
+"lon": 15.9079794,
+"tipo": "theatre",
+"nome": "Teatro comunale Lucio Dalla",
+"classe": "amenity",
+"comune": "Manfredonia"
+}
+],
+"W|Teatro Comunale Lucio Dalla|Foggia": [],
+"Teatro Verdi (San Severo), Foggia": [
+{
+"lat": 41.6879233,
+"lon": 15.3806137,
+"tipo": "theatre",
+"nome": "Teatro Comunale Giuseppe Verdi",
+"classe": "amenity",
+"comune": "San Severo"
+}
+],
+"Teatro Verdi, Foggia": [
+{
+"lat": 41.6879233,
+"lon": 15.3806137,
+"tipo": "theatre",
+"nome": "Teatro Comunale Giuseppe Verdi",
+"classe": "amenity",
+"comune": "San Severo"
+}
+],
+"W|Teatro Verdi (San Severo)|Foggia": [],
+"W|Teatro Verdi|Foggia": [
+[
+45.6509,
+13.7687
+],
+[
+45.40925,
+11.87125
+],
+[
+43.77,
+11.261
+],
+[
+43.71654,
+10.40445
+],
+[
+45.317213,
+9.499472
+]
+],
+"Teatro Garibaldi, Modica": [
+{
+"lat": 36.8623067,
+"lon": 14.7595023,
+"tipo": "theatre",
+"nome": "Teatro Garibaldi",
+"classe": "amenity",
+"comune": "Modica"
+}
+],
+"Vari luoghi della città, Scicli": [],
+"P|Vari luoghi della città, Scicli": [],
+"W|Vari luoghi della città|Scicli": [],
+"Scicli, provincia di Ragusa": [],
+"P|Scicli, provincia di Ragusa": [
+{
+"lat": 36.7769077,
+"lon": 14.6131222,
+"tipo": "secondary",
+"nome": "Strada provinciale Intercomunale Marina di Ragusa-Donnalucata",
+"classe": "highway",
+"comune": "Scicli",
+"fonte": "photon"
+},
+{
+"lat": 36.7838784,
+"lon": 14.6030702,
+"tipo": "tertiary",
+"nome": "Strada provinciale Marina di Ragusa-Donnalucata (interna)",
+"classe": "highway",
+"comune": "Scicli",
+"fonte": "photon"
+},
+{
+"lat": 36.7763125,
+"lon": 14.6062909,
+"tipo": "secondary",
+"nome": "Strada provinciale Marina di Ragusa-Donnalucata (interna)",
+"classe": "highway",
+"comune": "Scicli",
+"fonte": "photon"
+}
+],
+"Scicli, città metropolitana di Ragusa": [],
+"P|Scicli, città metropolitana di Ragusa": [],
+"Sacca gallery - Contenitore di sicilianità, Modica": [],
+"P|Sacca gallery - Contenitore di sicilianità, Modica": [],
+"Sacca gallery, Modica": [],
+"P|Sacca gallery, Modica": [
+{
+"lat": 36.7672923,
+"lon": 14.8609334,
+"tipo": "motorway",
+"nome": "Galleria Mandravecchia",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.8329,
+"lon": 14.7732881,
+"tipo": "bus_stop",
+"nome": "Via Sorda Sampieri-Galleria Solaria",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.8329816,
+"lon": 14.7734007,
+"tipo": "bus_stop",
+"nome": "Via Sorda Sampieri fronte Galleria Solaria",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+}
+],
+"Contenitore di sicilianità, Modica": [],
+"P|Contenitore di sicilianità, Modica": [],
+"W|Sacca gallery - Contenitore di sicilianità|Modica": [],
+"Vari luoghi della Sicilia, Ragusa": [],
+"P|Vari luoghi della Sicilia, Ragusa": [
+{
+"lat": 36.8354142,
+"lon": 14.7753326,
+"tipo": "secondary",
+"nome": "Via della Costituzione",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.8368009,
+"lon": 14.7770401,
+"tipo": "secondary",
+"nome": "Via della Costituzione",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+}
+],
+"W|Vari luoghi della Sicilia|Ragusa": [],
+"Teatro Donnafugata, Ragusa": [
+{
+"lat": 36.9262872,
+"lon": 14.7444563,
+"tipo": "theatre",
+"nome": "Teatro Donnafugata",
+"classe": "amenity",
+"comune": "Ragusa"
+}
+],
+"Spazio Naselli, Comiso": [],
+"P|Spazio Naselli, Comiso": [
+{
+"lat": 36.9473888,
+"lon": 14.6033837,
+"tipo": "yes",
+"nome": "Castello dei Naselli d'Aragona",
+"classe": "building",
+"comune": "Comiso",
+"fonte": "photon"
+},
+{
+"lat": 36.9473913,
+"lon": 14.607645,
+"tipo": "residential",
+"nome": "Via Alberto Naselli",
+"classe": "highway",
+"comune": "Comiso",
+"fonte": "photon"
+},
+{
+"lat": 36.9473342,
+"lon": 14.6032514,
+"tipo": "theatre",
+"nome": "Teatro Comunale Naselli",
+"classe": "amenity",
+"comune": "Comiso",
+"fonte": "photon"
+}
+],
+"Comiso, provincia di Ragusa": [],
+"P|Comiso, provincia di Ragusa": [
+{
+"lat": 36.9942796,
+"lon": 14.6071552,
+"tipo": "aerodrome",
+"nome": "Aeroporto di Comiso Pio La Torre",
+"classe": "aeroway",
+"comune": "Comiso",
+"fonte": "photon"
+},
+{
+"lat": 37.0011735,
+"lon": 14.595999,
+"tipo": "primary",
+"nome": "Strada provinciale Collegamento SS115-Aeroporto di Comiso-SS514",
+"classe": "highway",
+"comune": "Comiso",
+"fonte": "photon"
+},
+{
+"lat": 37.0079256,
+"lon": 14.6184465,
+"tipo": "primary",
+"nome": "Strada provinciale Collegamento SS115-Aeroporto di Comiso-SS514",
+"classe": "highway",
+"comune": "Chiaramonte Gulfi",
+"fonte": "photon"
+}
+],
+"Comiso, città metropolitana di Ragusa": [],
+"P|Comiso, città metropolitana di Ragusa": [],
+"Comiso, Ragusa": [
+{
+"lat": 36.9507336,
+"lon": 14.6074553,
+"tipo": "administrative",
+"nome": "Comiso",
+"classe": "boundary",
+"comune": "Comiso"
+}
+],
+"Garage Fontana, Modica": [],
+"P|Garage Fontana, Modica": [
+{
+"lat": 36.8689851,
+"lon": 14.765169,
+"tipo": "tertiary",
+"nome": "Via Fontana",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.8692241,
+"lon": 14.7665084,
+"tipo": "unclassified",
+"nome": "Via Comunale Fontana Grande Passo Gatta",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.863229,
+"lon": 14.7671343,
+"tipo": "tertiary",
+"nome": "Via Fontana",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+}
+],
+"W|Garage Fontana|Modica": [],
+"SACCA, Modica": [],
+"P|SACCA, Modica": [
+{
+"lat": 36.8627781,
+"lon": 14.7626367,
+"tipo": "residential",
+"nome": "Vico Sacramento",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.8592855,
+"lon": 14.7583403,
+"tipo": "place_of_worship",
+"nome": "Congregazione Benedettine dell'Adorazione Perpetua del Santissimo Sacramento",
+"classe": "amenity",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.9275328,
+"lon": 14.8385584,
+"tipo": "place_of_worship",
+"nome": "Chiesa della Sacra Famiglia",
+"classe": "amenity",
+"comune": "Modica",
+"fonte": "photon"
+}
+],
+"W|SACCA|Modica": [
+[
+45.901111,
+10.222222
+],
+[
+45.89953,
+10.22008
+]
+],
+"Clou, Ragusa": [],
+"P|Clou, Ragusa": [],
+"W|Clou|Ragusa": [
+[
+55.683519,
+12.585361
+]
+],
+"Lo Magno arte contemporanea, Modica": [],
+"P|Lo Magno arte contemporanea, Modica": [],
+"W|Lo Magno arte contemporanea|Modica": [],
+"Palacongressi, Agrigento": [
+{
+"lat": 37.2724578,
+"lon": 13.6186028,
+"tipo": "yes",
+"nome": "Palacongressi",
+"classe": "building",
+"comune": "Agrigento"
+}
+],
+"Siculiana, provincia di Agrigento": [],
+"P|Siculiana, provincia di Agrigento": [
+{
+"lat": 37.3595153,
+"lon": 13.3713162,
+"tipo": "attraction",
+"nome": "WWF oasi di Torre Salsa",
+"classe": "tourism",
+"comune": "Siculiana",
+"fonte": "photon"
+}
+],
+"Siculiana, città metropolitana di Agrigento": [],
+"P|Siculiana, città metropolitana di Agrigento": [],
+"Siculiana, Agrigento": [
+{
+"lat": 37.3380858,
+"lon": 13.4219962,
+"tipo": "administrative",
+"nome": "Siculiana",
+"classe": "boundary",
+"comune": "Siculiana"
+}
+],
+"Nomad Art Collective, Agrigento": [],
+"P|Nomad Art Collective, Agrigento": [],
+"W|Nomad Art Collective|Agrigento": [],
+"TeatrAnimaHub, Agrigento": [],
+"P|TeatrAnimaHub, Agrigento": [],
+"W|TeatrAnimaHub|Agrigento": []
 }
