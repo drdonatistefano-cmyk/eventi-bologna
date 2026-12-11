@@ -26,6 +26,15 @@ FLUSSI_DATI = {"eventi_auto.yml": "eventi e mostre automatici", "incontri.yml": 
 MINIMO = 5   # eventi sotto i quali una città accesa è da considerare vuota (come «minimo» in citta_cfg.py)
 
 
+
+def spettacoli_in_deroga(rad, sigla):
+    """Vero se Stefano ha accettato la provincia senza spettacoli (dati/citta_attive.json, «deroghe»)."""
+    try:
+        d = json.load(open(os.path.join(rad, "dati", "citta_attive.json"), encoding="utf-8")).get("deroghe") or {}
+    except (OSError, ValueError):
+        return False
+    return "spettacoli" in (d.get(sigla) or "")
+
 def _leggi(rad, *p):
     f = os.path.join(rad, *p)
     return open(f, encoding="utf-8").read() if os.path.exists(f) else ""
@@ -121,7 +130,8 @@ def controlla(rad="."):
             try:
                 n = len(json.loads(ev[ev.index("=") + 1:].rstrip().rstrip(";")).get("eventi", []))
                 if n < MINIMO:
-                    err(f"{c}/eventi.js ha {n} eventi: la città è accesa ma vuota")
+                    # 11/12/2026 (Stefano: «Accendile tutte»): con la deroga sugli spettacoli è un avviso, non un errore
+                    (avv if spettacoli_in_deroga(rad, k) else err)(f"{c}/eventi.js ha {n} eventi: la città è accesa ma vuota")
             except ValueError:
                 err(f"{c}/eventi.js non si legge")
         if not re.search(r'"' + nome + r'"', verifica) and "EV_CITTA" not in verifica:   # dal 28/11 verifica.py le prende da sola
