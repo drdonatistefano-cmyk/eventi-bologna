@@ -16,6 +16,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as CC  # noqa: E402
 import citta as CI  # noqa: E402
+SIGLE = {v[0]: k for k, v in CC.TUTTE.items()}   # 11/12/2026: nome → sigla per i link alle pagine degli eventi (window.ACH_SIGLA)
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODELLO = os.path.join(RADICE, "scorri", "index.html")
@@ -87,7 +88,7 @@ def pagina(modello, c, cartella, accesa, elenco):
     if '"../' in s or "guide_vicine.json\")" in s.replace("/scorri/guide_vicine.json", ""):
         raise SystemExit("pagine_scorri: restano indirizzi relativi nel modello")
     i = s.index("<script>\n(function(){")
-    s = s[:i] + f'<script>window.ACH_PAGINA={{"citta":"{nome}"}};window.ACH_CITTA={json.dumps(elenco, ensure_ascii=False)};</script>\n' + s[i:]
+    s = s[:i] + f'<script>window.ACH_PAGINA={{"citta":"{nome}"}};window.ACH_SIGLA={json.dumps(SIGLE, ensure_ascii=False)};window.ACH_CITTA={json.dumps(elenco, ensure_ascii=False)};</script>\n' + s[i:]
     s = s.replace("</body>", '<script src="/installa.js" data-colore="#3d5f7d" data-icona="/icona-192.png" data-sw="/sw.js" defer></script>\n</body>', 1)
     s = s.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Pagina generata da scripts/pagine_scorri.py dal modello scorri/index.html: si corregge il modello, non questa pagina. -->", 1)
     # 8/12/2026 (Stefano: «velocizza il sito»): versioni.js della città si chiede appena arriva l'intestazione, con lo

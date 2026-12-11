@@ -91,9 +91,13 @@ def main():
             # 3. dalla pagina del luogo verso Places e Dinners
             # 9/12/2026: tutte le città accese (prima solo Bologna, Milano e Ferrara: Roma, Napoli… non si vedevano)
             sys.path.insert(0, os.path.join(RADICE, "scripts")); import citta_cfg as _CC
-            for c, citta in [((_CC.TUTTE[k][1] + "/") if _CC.TUTTE[k][1] else "", {"fc": "Forlì"}.get(k, _CC.TUTTE[k][0])) for k in _CC.attive(RADICE)]:
+            import controlla_citta as _KC   # 11/12/2026: senza spettacoli per deroga (Campobasso) non c'è una scheda da aprire
+            for c, citta in [((_CC.TUTTE[k][1] + "/") if _CC.TUTTE[k][1] else "", {"fc": "Forlì"}.get(k, _CC.TUTTE[k][0])) for k in _CC.attive(RADICE)
+                             if not _KC.spettacoli_in_deroga(RADICE, k)]:
                 pg.goto(B + (c or "?citta=bo"))   # 10/12/2026: «/» apre Tutta Italia, Bologna è /?citta=bo
-                pg.wait_for_selector(".voce .vl", timeout=20000)
+                try: pg.wait_for_selector(".voce .vl", timeout=20000)
+                except Exception:   # 11/12/2026: Imperia senza spettacoli nei prossimi giorni: «Mostra tutto il periodo»
+                    pg.get_by_text("Mostra tutto il periodo").first.click(); pg.wait_for_selector(".voce .vl", timeout=20000)
                 for g, dom in (("p", "achplaces.com/comune/"), ("d", "achdinners.com/citta/")):
                     h = pg.locator(f".tondo[data-g='{g}']").get_attribute("href")
                     if (gv.get(citta) or {}).get(g) and h != gv[citta][g]:
