@@ -329,6 +329,48 @@ CITTA = {
         "meta": "Enna e provincia",
         "url": "https://achevents.com/enna/",
     },
+    "foggia": {
+        "nome": "Foggia",
+        "area": "a Foggia e in tutta la provincia",
+        "meta": "Foggia e provincia",
+        "url": "https://achevents.com/foggia/",
+    },
+    "barletta-andria-trani": {
+        "nome": "Barletta-Andria-Trani",
+        "area": "a Barletta e in tutta la provincia",
+        "meta": "Barletta-Andria-Trani e provincia",
+        "url": "https://achevents.com/barletta-andria-trani/",
+    },
+    "taranto": {
+        "nome": "Taranto",
+        "area": "a Taranto e in tutta la provincia",
+        "meta": "Taranto e provincia",
+        "url": "https://achevents.com/taranto/",
+    },
+    "cosenza": {
+        "nome": "Cosenza",
+        "area": "a Cosenza e in tutta la provincia",
+        "meta": "Cosenza e provincia",
+        "url": "https://achevents.com/cosenza/",
+    },
+    "catanzaro": {
+        "nome": "Catanzaro",
+        "area": "a Catanzaro e in tutta la provincia",
+        "meta": "Catanzaro e provincia",
+        "url": "https://achevents.com/catanzaro/",
+    },
+    "crotone": {
+        "nome": "Crotone",
+        "area": "a Crotone e in tutta la provincia",
+        "meta": "Crotone e provincia",
+        "url": "https://achevents.com/crotone/",
+    },
+    "vibo-valentia": {
+        "nome": "Vibo Valentia",
+        "area": "a Vibo Valentia e in tutta la provincia",
+        "meta": "Vibo Valentia e provincia",
+        "url": "https://achevents.com/vibo-valentia/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
