@@ -18357,7 +18357,12 @@
 "Nomad Art Collective, Agrigento": "2026-12-11",
 "P|Nomad Art Collective, Agrigento": "2026-12-11",
 "TeatrAnimaHub, Agrigento": "2026-12-11",
-"P|TeatrAnimaHub, Agrigento": "2026-12-11"
+"P|TeatrAnimaHub, Agrigento": "2026-12-11",
+"Vari luoghi della Sicilia, Enna": "2026-12-11",
+"Centro culturale \"Michele Abbate\", Caltanissetta": "2026-12-11",
+"Street Factory Eclettica, Caltanissetta": "2026-12-11",
+"P|Street Factory Eclettica, Caltanissetta": "2026-12-11",
+"AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -72510,5 +72515,161 @@
 "W|Nomad Art Collective|Agrigento": [],
 "TeatrAnimaHub, Agrigento": [],
 "P|TeatrAnimaHub, Agrigento": [],
-"W|TeatrAnimaHub|Agrigento": []
+"W|TeatrAnimaHub|Agrigento": [],
+"Vari luoghi della Sicilia, Enna": [],
+"P|Vari luoghi della Sicilia, Enna": [
+{
+"lat": 37.5633301,
+"lon": 14.4655913,
+"tipo": "construction",
+"nome": "Variante LS PA-CT",
+"classe": "railway",
+"comune": "Enna",
+"fonte": "photon"
+},
+{
+"lat": 37.5641316,
+"lon": 14.4635043,
+"tipo": "construction",
+"nome": "Variante LS PA-CT",
+"classe": "railway",
+"comune": "Assoro",
+"fonte": "photon"
+}
+],
+"W|Vari luoghi della Sicilia|Enna": [],
+"Teatro Garibaldi, Enna": [
+{
+"lat": 37.567582,
+"lon": 14.2784071,
+"tipo": "theatre",
+"nome": "Teatro Comunale Giuseppe Garibaldi",
+"classe": "amenity",
+"comune": "Enna"
+},
+{
+"lat": 37.385859,
+"lon": 14.3700703,
+"tipo": "theatre",
+"nome": "Teatro Giuseppe Garibaldi",
+"classe": "amenity",
+"comune": "Piazza Armerina"
+}
+],
+"W|Teatro Garibaldi|Enna": [
+[
+38.114575,
+13.368642
+],
+[
+37.385793,
+14.370123
+],
+[
+43.61921,
+11.46943
+],
+[
+37.651611,
+12.587287
+],
+[
+41.079946,
+14.255922
+]
+],
+"Teatro Politeama di Catanzaro, Catanzaro": [
+{
+"lat": 38.9059508,
+"lon": 16.5944671,
+"tipo": "theatre",
+"nome": "Teatro Politeama",
+"classe": "amenity",
+"comune": "Catanzaro"
+},
+{
+"lat": 38.9671184,
+"lon": 16.2834818,
+"tipo": "theatre",
+"nome": "Teatro Politeama",
+"classe": "amenity",
+"comune": "Lamezia Terme"
+}
+],
+"Teatro Comunale, Catanzaro": [
+{
+"lat": 38.6847657,
+"lon": 16.5510032,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Soverato"
+}
+],
+"W|Teatro Comunale|Catanzaro": [
+[
+44.496353,
+11.350529
+],
+[
+44.496367,
+11.350729
+],
+[
+44.496552,
+11.351384
+],
+[
+44.496352,
+11.350529
+],
+[
+45.6509,
+13.7687
+],
+[
+43.775,
+11.239
+],
+[
+44.83686,
+11.61985
+],
+[
+44.837531,
+11.620342
+],
+[
+44.837632,
+11.620392
+]
+],
+"Centro culturale \"Michele Abbate\", Caltanissetta": [],
+"P|Centro culturale \"Michele Abbate\", Caltanissetta": [
+{
+"lat": 37.4784736,
+"lon": 14.0588476,
+"tipo": "community_centre",
+"nome": "Centro culturale polivalente Michele Abbate",
+"classe": "amenity",
+"comune": "Caltanissetta",
+"fonte": "photon"
+}
+],
+"Street Factory Eclettica, Caltanissetta": [],
+"P|Street Factory Eclettica, Caltanissetta": [],
+"W|Street Factory Eclettica|Caltanissetta": [],
+"AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": [],
+"P|AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": [
+{
+"lat": 38.5980032,
+"lon": 16.0029097,
+"tipo": "conference_centre",
+"nome": "Auditorium Comunale",
+"classe": "amenity",
+"comune": "Rombiolo",
+"fonte": "photon"
+}
+],
+"W|AUDITORIUM COMUNALE FILADELFIA|Vibo Valentia": []
 }
