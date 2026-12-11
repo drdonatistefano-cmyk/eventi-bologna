@@ -18,7 +18,8 @@ import visite_partner as VP  # noqa: E402
 def da_tradurre():
     d = json.load(open(VP.FILE, encoding="utf-8"))
     mem = VP.memoria_it()
-    return sorted({r[2] for v in d.values() for r in v if r[3] == "GetYourGuide" and r[2] not in mem}), mem
+    # il modello riceve il titolo coi nomi dei luoghi in maiuscolo («Sassi of Matera»): così non li traduce («madre»)
+    return sorted({(r[2], VP.pulisci(r[2], r[1])) for v in d.values() for r in v if r[3] == "GetYourGuide" and r[2] not in mem}), mem
 
 
 def main():
@@ -32,9 +33,9 @@ def main():
     B = 48
     for a in range(0, len(testi), B):
         blocco = testi[a:a + B]
-        toks = [tok.convert_ids_to_tokens(tok.encode(x)) for x in blocco]
+        toks = [tok.convert_ids_to_tokens(tok.encode(x[1])) for x in blocco]
         out = tr.translate_batch(toks, beam_size=4, max_decoding_length=200)
-        for en, o in zip(blocco, out):
+        for (en, _m), o in zip(blocco, out):
             it = tok.decode(tok.convert_tokens_to_ids(o.hypotheses[0]), skip_special_tokens=True).strip()
             if it: mem[en] = it
         if a % 480 == 0: print(f"  {a + len(blocco)}/{len(testi)}", flush=True)

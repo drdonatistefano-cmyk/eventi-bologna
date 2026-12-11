@@ -51,7 +51,7 @@ NO = re.compile(r"(cooking|class|dinner|lunch|tasting|wine|food|gastronom|aperit
                 r"photo|shoot|rafting|kayak|transfer|horseback|riding|4x4|snorkel|swim|dinghy|day-trip|from-|"
                 r"exclusive-full-day|tourpass|e-?bike|bike|segway|tuk-tuk|boat|cruise|massage|spa-|yoga|pet-friendly|"
                 r"degustaz|cucina|cena|pranzo|vino|crociera|barca|bici|trasferiment|hotel|parcheggio|parking|"
-                r"gita|pub-crawl|terme|voucher|zipline|gardaland|acquapark|water-park|parco-divertimenti|-da-napoli|-da-roma|-da-firenze|-da-milano|-da-sorrento|ferrata|"
+                r"gita|pub-crawl|city-pass|-pass-|-pass$|golf-cart|suite|stay|soggiorno|scooter|shopping|treasure-hunt|caccia-al-tesoro|terme|voucher|zipline|gardaland|acquapark|water-park|parco-divertimenti|-da-napoli|-da-roma|-da-firenze|-da-milano|-da-sorrento|ferrata|"
                 r"sim-card|esim|airport|aeroporto|bus-hop|hop-on|bus-turistico|treno|train)")
 
 
@@ -91,14 +91,26 @@ def memoria_it():
     except (OSError, ValueError): return {}
 
 
+def _nomi():
+    """Per ogni comune, i nomi dei comuni della stessa provincia (per rimettere la maiuscola: «stilo» → «Stilo»)."""
+    try: d = json.load(open(os.path.join(R, "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"]
+    except (OSError, ValueError): return {}
+    per = {}
+    for c, s in d.items():
+        if len(c) >= 4: per.setdefault(s, set()).add(c)
+    return {c: per[s] for c, s in d.items()}
+
+
+NOMI = _nomi()
 APOSTROFO = re.compile(r"\b(d|l|dell|all|nell|sull|dall|un|quell|sant|c)\s+(?=[aeiouhàèéìòù])", re.I)
 
 
 def pulisci(t, comune=""):
     """Titolo leggibile: apostrofi («d ingresso» → «d'ingresso»), comune con la maiuscola, prima lettera maiuscola."""
     t = APOSTROFO.sub(lambda x: x.group(1) + "'", t)
-    for c in {comune, "Sassi", "Matera", "Roma", "Firenze", "Venezia", "Napoli", "Milano", "Unesco"} - {""}:
-        t = re.sub(r"(?i)\b" + re.escape(c) + r"\b", c.upper() if c == "Unesco" else c, t)
+    for c in ({comune, "Sassi", "Murgia", "Unesco", "Reggio"} | {x.title() for x in REGIONI} | NOMI.get(comune, set())) - {""}:
+        if c: t = re.sub(r"(?i)\b" + re.escape(c) + r"\b", c.upper() if c == "Unesco" else c, t)
+    t = re.sub(r"(?i)\b(\w+) \1\b", r"\1", t)          # «Museo Museo»
     t = re.sub(r"\s+", " ", t).strip()
     return t[:1].upper() + t[1:]
 
