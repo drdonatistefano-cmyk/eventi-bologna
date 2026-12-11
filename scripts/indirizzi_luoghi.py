@@ -104,7 +104,16 @@ def riduci(el):
     return {"nome": t.get("name", ""), "altri_nomi": [t[k] for k in ("alt_name", "official_name", "short_name", "old_name") if t.get(k)],
             "via": t.get("addr:street", ""), "civico": t.get("addr:housenumber", ""), "cap": t.get("addr:postcode", ""),
             "comune": t.get("addr:city", ""), "tipo": t.get("amenity") or t.get("leisure") or t.get("tourism", ""),
-            "lat": lat, "lon": lon, "osm": f"{el.get('type')}/{el.get('id')}", "sito": t.get("website") or t.get("contact:website", "")}
+            "lat": lat, "lon": lon, "osm": f"{el.get('type')}/{el.get('id')}", "sito": sito_aperto(t.get("website") or t.get("contact:website", ""))}
+
+
+# 11/12/2026 (coerenza del privato: «dati Google nei repository pubblici»): su OpenStreetMap qualcuno scrive come sito un
+# indirizzo di Google Maps; in un repository pubblico non si tiene (REGOLE 2.1): il sito resta vuoto.
+GOOGLE_MAPPE = re.compile(r"(maps\.google|google\.[a-z.]+/maps|maps\.app\.goo\.gl|goo\.gl/maps)", re.I)
+
+
+def sito_aperto(s):
+    return "" if GOOGLE_MAPPE.search(s or "") else (s or "")
 
 
 def luoghi_di_events(cart):
