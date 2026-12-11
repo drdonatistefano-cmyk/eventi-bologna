@@ -4,23 +4,23 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 
 | Provincia | Spettacoli | Mostre | Incontri | Club | Cinema (sale con film) |
 |---|---|---|---|---|---|
-| Bologna | 🟢 186 | 🟢 37 | 🟢 58 | 🟢 18 | 🟢 33 |
-| Milano | 🟢 314 | 🟢 74 | 🟠 9 | 🟢 119 | 🟢 46 |
+| Bologna | 🟢 186 | 🟢 37 | 🟢 61 | 🟢 18 | 🟢 40 |
+| Milano | 🟢 314 | 🟢 74 | 🟢 10 | 🟢 119 | 🟢 47 |
 | Ravenna | 🟠 32 | 🟢 16 | 🟠 8 | 🟢 125 | 🟢 15 |
-| Ferrara | 🟠 36 | 🟢 17 | 🟢 15 | 🔴 0 | 🟢 10 |
-| Modena | 🟢 43 | 🟢 19 | 🔴 0 | 🔴 0 | 🟢 27 |
-| Forlì-Cesena | 🟠 26 | 🟠 5 | 🔴 0 | 🟢 150 | 🟢 19 |
-| Firenze | 🟢 97 | 🟢 30 | 🔴 0 | 🟢 7 | 🟢 45 |
-| Rimini | 🟠 10 | 🟠 6 | 🔴 0 | 🟢 260 | 🟢 15 |
-| Torino | 🟢 129 | 🟢 28 | 🔴 0 | 🟢 23 | 🟢 66 |
-| Parma | 🟠 24 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 14 |
-| Reggio Emilia | 🟠 21 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 27 |
-| Piacenza | 🟠 33 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 6 |
+| Ferrara | 🟠 36 | 🟢 17 | 🟢 15 | 🔴 0 | 🟢 11 |
+| Modena | 🟢 43 | 🟢 19 | 🔴 0 | 🔴 0 | 🟢 29 |
+| Forlì-Cesena | 🟠 26 | 🟠 5 | 🔴 0 | 🟢 150 | 🟢 18 |
+| Firenze | 🟢 97 | 🟢 30 | 🔴 0 | 🟢 7 | 🟢 47 |
+| Rimini | 🟠 10 | 🟠 6 | 🔴 0 | 🟢 260 | 🟢 16 |
+| Torino | 🟢 129 | 🟢 28 | 🔴 0 | 🟢 23 | 🟢 72 |
+| Parma | 🟠 24 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 15 |
+| Reggio Emilia | 🟠 21 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 29 |
+| Piacenza | 🟠 33 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 8 |
 | Roma | 🟢 217 | 🟢 90 | 🔴 0 | 🟢 22 | 🟢 44 |
 | Verona | 🟢 84 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 12 |
 | Napoli | 🟢 110 | 🟢 23 | 🔴 0 | 🟢 37 | 🟢 18 |
-| Venezia | 🟠 19 | 🟢 22 | 🔴 0 | 🔴 0 | 🟢 22 |
-| Genova | 🟢 59 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 14 |
+| Venezia | 🟠 19 | 🟢 22 | 🔴 0 | 🔴 0 | 🟢 24 |
+| Genova | 🟢 59 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 15 |
 | Bari | 🟢 143 | 🟢 15 | 🔴 0 | 🔴 0 | 🟠 6 |
 | Lecce | 🟠 30 | 🟢 12 | 🔴 0 | 🔴 0 | 🟠 4 |
 | Palermo | 🟠 36 | 🟠 6 | 🔴 0 | 🟠 2 | 🟠 7 |
@@ -34,17 +34,25 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 | Pisa | 🟠 20 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 7 |
 | Livorno | 🟠 28 | 🟠 2 | 🔴 0 | 🔴 0 | 🟠 6 |
 | Siena | 🟠 10 | 🟠 4 | 🔴 0 | 🔴 0 | 🟠 5 |
-| Arezzo | 🟠 8 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 1 |
+| Arezzo | 🟠 8 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 2 |
 | Sassari | 🟠 8 | 🟠 2 | 🔴 0 | 🔴 0 | 🟠 1 |
 | Brindisi | 🟠 20 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 5 |
 | Perugia | 🟠 15 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 11 |
 | Como | 🟠 6 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 5 |
 | Imperia | 🔴 0 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 3 |
 | Matera | 🟠 13 | 🔴 0 | 🔴 0 | 🔴 0 | 🟠 7 |
+| Brescia | 🟠 7 | 🟠 7 | 🔴 0 | 🔴 0 | 🟢 14 |
+| Bergamo | 🟠 7 | 🟠 4 | 🔴 0 | 🔴 0 | 🟢 17 |
+| Treviso | 🟠 5 | 🟠 5 | 🔴 0 | 🔴 0 | 🟠 9 |
+| Pordenone | 🟠 2 | 🟠 3 | 🔴 0 | 🔴 0 | 🟠 3 |
+| Udine | 🟠 2 | 🟠 4 | 🔴 0 | 🔴 0 | 🟠 4 |
+| Viterbo | 🟠 10 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 6 |
+| Campobasso | 🔴 0 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 2 |
+| Benevento | 🟠 4 | 🟠 1 | 🔴 0 | 🔴 0 | 🟠 2 |
+| Reggio Calabria | 🟠 4 | 🔴 0 | 🔴 0 | 🔴 0 | 🟠 6 |
 
 ## Caselle da riempire
 
-- 🟠 **Milano · incontri** (9 voci): famiglie accese (sentinella, calendari, milano_incontri) ma con poca resa
 - 🟠 **Ravenna · spettacoli** (32 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 12 luoghi del censimento fuori dalla guida
 - 🟠 **Ravenna · incontri** (8 voci): famiglie accese (sentinella, calendari, turismo_ra) ma con poca resa
 - 🟠 **Ferrara · spettacoli** (36 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 5 luoghi del censimento fuori dalla guida
@@ -71,7 +79,7 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 - 🟠 **Piacenza · mostre** (5 voci): famiglie accese (sentinella, calendari, arte, visitromagna, visitemilia) ma con poca resa; 32 luoghi del censimento fuori dalla guida
 - 🔴 **Piacenza · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 5 luoghi del censimento fuori dalla guida
 - 🔴 **Piacenza · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🟠 **Piacenza · cinema** (6 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🟠 **Piacenza · cinema** (8 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida
 - 🔴 **Roma · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 28 luoghi del censimento fuori dalla guida
 - 🟠 **Verona · mostre** (5 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 46 luoghi del censimento fuori dalla guida
 - 🔴 **Verona · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 8 luoghi del censimento fuori dalla guida
@@ -147,7 +155,7 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 - 🟠 **Arezzo · mostre** (5 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 60 luoghi del censimento fuori dalla guida
 - 🔴 **Arezzo · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
 - 🔴 **Arezzo · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
-- 🟠 **Arezzo · cinema** (1 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 2 luoghi del censimento fuori dalla guida
+- 🟠 **Arezzo · cinema** (2 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 2 luoghi del censimento fuori dalla guida
 - 🟠 **Sassari · spettacoli** (8 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 2 luoghi del censimento fuori dalla guida
 - 🟠 **Sassari · mostre** (2 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 49 luoghi del censimento fuori dalla guida
 - 🔴 **Sassari · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 5 luoghi del censimento fuori dalla guida
@@ -177,3 +185,46 @@ Scritto da `scripts/copertura.py` il 2026-12-11 (voci dei prossimi 30 giorni; ci
 - 🔴 **Matera · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 2 luoghi del censimento fuori dalla guida
 - 🔴 **Matera · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida
 - 🟠 **Matera · cinema** (7 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 8 luoghi del censimento fuori dalla guida
+- 🟠 **Brescia · spettacoli** (7 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 32 luoghi del censimento fuori dalla guida
+- 🟠 **Brescia · mostre** (7 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 119 luoghi del censimento fuori dalla guida
+- 🔴 **Brescia · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 62 luoghi del censimento fuori dalla guida
+- 🔴 **Brescia · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 12 luoghi del censimento fuori dalla guida
+- 🟠 **Bergamo · spettacoli** (7 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 10 luoghi del censimento fuori dalla guida
+- 🟠 **Bergamo · mostre** (4 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 63 luoghi del censimento fuori dalla guida
+- 🔴 **Bergamo · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 21 luoghi del censimento fuori dalla guida
+- 🔴 **Bergamo · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 3 luoghi del censimento fuori dalla guida
+- 🟠 **Treviso · spettacoli** (5 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 11 luoghi del censimento fuori dalla guida
+- 🟠 **Treviso · mostre** (5 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 52 luoghi del censimento fuori dalla guida
+- 🔴 **Treviso · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 9 luoghi del censimento fuori dalla guida
+- 🔴 **Treviso · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 3 luoghi del censimento fuori dalla guida
+- 🟠 **Treviso · cinema** (9 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 11 luoghi del censimento fuori dalla guida
+- 🟠 **Pordenone · spettacoli** (2 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 2 luoghi del censimento fuori dalla guida
+- 🟠 **Pordenone · mostre** (3 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 6 luoghi del censimento fuori dalla guida
+- 🔴 **Pordenone · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 15 luoghi del censimento fuori dalla guida
+- 🔴 **Pordenone · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
+- 🟠 **Pordenone · cinema** (3 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 4 luoghi del censimento fuori dalla guida
+- 🟠 **Udine · spettacoli** (2 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🟠 **Udine · mostre** (4 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 20 luoghi del censimento fuori dalla guida
+- 🔴 **Udine · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 37 luoghi del censimento fuori dalla guida
+- 🔴 **Udine · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 2 luoghi del censimento fuori dalla guida
+- 🟠 **Udine · cinema** (4 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 6 luoghi del censimento fuori dalla guida
+- 🟠 **Viterbo · spettacoli** (10 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 6 luoghi del censimento fuori dalla guida
+- 🟠 **Viterbo · mostre** (1 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 60 luoghi del censimento fuori dalla guida
+- 🔴 **Viterbo · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🔴 **Viterbo · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa; 1 luoghi del censimento fuori dalla guida
+- 🟠 **Viterbo · cinema** (6 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🔴 **Campobasso · spettacoli** (0 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 3 luoghi del censimento fuori dalla guida
+- 🟠 **Campobasso · mostre** (1 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 24 luoghi del censimento fuori dalla guida
+- 🔴 **Campobasso · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
+- 🔴 **Campobasso · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
+- 🟠 **Campobasso · cinema** (2 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 2 luoghi del censimento fuori dalla guida
+- 🟠 **Benevento · spettacoli** (4 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 5 luoghi del censimento fuori dalla guida
+- 🟠 **Benevento · mostre** (1 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 19 luoghi del censimento fuori dalla guida
+- 🔴 **Benevento · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa
+- 🔴 **Benevento · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
+- 🟠 **Benevento · cinema** (2 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 3 luoghi del censimento fuori dalla guida
+- 🟠 **Reggio Calabria · spettacoli** (4 voci): famiglie accese (ticketmaster, cartelloni, sentinella, calendari, cinema_live) ma con poca resa; 7 luoghi del censimento fuori dalla guida
+- 🔴 **Reggio Calabria · mostre** (0 voci): famiglie accese (sentinella, calendari, arte, visitromagna) ma con poca resa; 44 luoghi del censimento fuori dalla guida
+- 🔴 **Reggio Calabria · incontri** (0 voci): famiglie accese (sentinella, calendari) ma con poca resa; 3 luoghi del censimento fuori dalla guida
+- 🔴 **Reggio Calabria · club** (0 voci): famiglie accese (sentinella, calendari, technoairlines) ma con poca resa
+- 🟠 **Reggio Calabria · cinema** (6 voci): famiglie accese (movieplayer, cinemap, mymovies) ma con poca resa; 7 luoghi del censimento fuori dalla guida
