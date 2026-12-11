@@ -195,7 +195,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "mi": [
@@ -440,7 +440,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ra": [
@@ -577,7 +577,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "fe": [
@@ -745,7 +745,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "to": [
@@ -940,7 +940,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pr": [
@@ -1084,7 +1084,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pc": [
@@ -1234,7 +1234,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "rn": [
@@ -1367,7 +1367,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "re": [
@@ -1521,7 +1521,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "mo": [
@@ -1644,7 +1644,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "fc": [
@@ -1756,7 +1756,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "fi": [
@@ -1884,7 +1884,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "rm": [
@@ -2064,7 +2064,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "vr": [
@@ -2289,7 +2289,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "na": [
@@ -2440,7 +2440,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ve": [
@@ -2615,7 +2615,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ge": [
@@ -2772,7 +2772,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ba": [
@@ -2921,7 +2921,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "le": [
@@ -3064,7 +3064,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pa": [
@@ -3221,7 +3221,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -3236,7 +3236,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "mn": [
@@ -3398,7 +3398,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pd": [
@@ -3560,7 +3560,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ca": [
@@ -3700,7 +3700,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "bz": [
@@ -3840,7 +3840,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "tn": [
@@ -3980,7 +3980,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ts": [
@@ -4120,7 +4120,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "va": [
@@ -4259,7 +4259,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pi": [
@@ -4399,7 +4399,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "li": [
@@ -4548,7 +4548,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "si": [
@@ -4699,7 +4699,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ar": [
@@ -4839,7 +4839,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ss": [
@@ -4967,7 +4967,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "br": [
@@ -5095,7 +5095,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pg": [
@@ -5223,7 +5223,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "co": [
@@ -5351,7 +5351,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "im": [
@@ -5479,7 +5479,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "mt": [
@@ -5607,7 +5607,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "bs": [
@@ -5735,7 +5735,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "bg": [
@@ -5863,7 +5863,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "tv": [
@@ -5991,7 +5991,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "pn": [
@@ -6119,7 +6119,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "ud": [
@@ -6247,7 +6247,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "vt": [
@@ -6375,7 +6375,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "cb": [
@@ -6503,7 +6503,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "bn": [
@@ -6631,7 +6631,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ],
  "rc": [
@@ -6759,7 +6759,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
   }
  ]
 }

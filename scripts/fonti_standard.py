@@ -51,14 +51,14 @@ def voci(sigla, cfg):
         out.append({"nome": "Mentelocale – agenda della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.mentelocale.it/{m}/", f"https://www.mentelocale.it/{m}/eventi/weekend/"],
                     "link": f"/{m}/\\d+-[a-z0-9-]+\\.htm", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": ESC + "|itinerar|candlelight"})
+                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"})
     if sigla in SICILIA and "balarm" not in senza:   # 12/12/2026: agenda siciliana, pagine per provincia (sonda dell'11/12)
         b = slug(sigla, "balarm", cfg); a = "ad" if b[:1] in "aeiou" else "a"
         out.append({"nome": "Balarm – eventi della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-della-prossima-settimana",
                             f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-di-domani"],
                     "link": "/eventi/[a-z0-9-]+-\\d+", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": ESC + "|itinerar|candlelight"})
+                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"})
     return out
 
 
