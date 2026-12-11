@@ -18225,7 +18225,26 @@
 "Palazzolo Acreide, città metropolitana di Siracusa": "2026-12-11",
 "Cine Teatro Città della Notte, Siracusa": "2026-12-11",
 "P|Cine Teatro Città della Notte, Siracusa": "2026-12-11",
-"Bivio Augusta, Villasmundo - Siracusa": "2026-12-11"
+"Bivio Augusta, Villasmundo - Siracusa": "2026-12-11",
+"Teatro Cinema Garden, Rende": "2026-12-11",
+"P|Teatro Cinema Garden, Rende": "2026-12-11",
+"Cinema Teatro Italia / Tieri Cosenza, Cosenza": "2026-12-11",
+"CineTeatro Metropol, Corigliano-Rossano": "2026-12-11",
+"P|CineTeatro Metropol, Corigliano-Rossano": "2026-12-11",
+"Via Provinciale, 70 - Corigliano Calabro (Cosenza)": "2026-12-11",
+"Loren, Praia a Mare": "2026-12-11",
+"Modica, provincia di Ragusa": "2026-12-11",
+"Modica, città metropolitana di Ragusa": "2026-12-11",
+"P|Modica, città metropolitana di Ragusa": "2026-12-11",
+"Teatro Duemila, Ragusa": "2026-12-11",
+"Ispica, provincia di Ragusa": "2026-12-11",
+"Ispica, città metropolitana di Ragusa": "2026-12-11",
+"P|Ispica, città metropolitana di Ragusa": "2026-12-11",
+"Pozzallo, provincia di Ragusa": "2026-12-11",
+"Pozzallo, città metropolitana di Ragusa": "2026-12-11",
+"P|Pozzallo, città metropolitana di Ragusa": "2026-12-11",
+"Diana, Pozzallo": "2026-12-11",
+"Vittoria, provincia di Ragusa": "2026-12-11"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -68645,6 +68664,756 @@
 "nome": "Via Filisto",
 "classe": "highway",
 "comune": "Lentini"
+}
+],
+"Teatro Rendano, Cosenza": [
+{
+"lat": 39.2862059,
+"lon": 16.2614025,
+"tipo": "theatre",
+"nome": "Teatro Rendano",
+"classe": "amenity",
+"comune": "Cosenza"
+}
+],
+"Cosenza, provincia di Cosenza": [
+{
+"lat": 39.3099931,
+"lon": 16.2501929,
+"tipo": "administrative",
+"nome": "Cosenza",
+"classe": "boundary",
+"comune": "Cosenza"
+}
+],
+"Teatro Cinema Garden, Rende": [],
+"P|Teatro Cinema Garden, Rende": [],
+"W|Teatro Cinema Garden|Rende": [],
+"Rende, provincia di Cosenza": [
+{
+"lat": 39.3319934,
+"lon": 16.1843828,
+"tipo": "administrative",
+"nome": "Rende",
+"classe": "boundary",
+"comune": "Rende"
+}
+],
+"Cosenza, Cosenza": [
+{
+"lat": 39.3099931,
+"lon": 16.2501929,
+"tipo": "administrative",
+"nome": "Cosenza",
+"classe": "boundary",
+"comune": "Cosenza"
+}
+],
+"W|Cosenza|Cosenza": [
+[
+39.3,
+16.25
+],
+[
+45.035224,
+7.64325
+]
+],
+"Cinema Teatro Italia / Tieri Cosenza, Cosenza": [],
+"P|Cinema Teatro Italia / Tieri Cosenza, Cosenza": [
+{
+"lat": 39.2908232,
+"lon": 16.2524655,
+"tipo": "theatre",
+"nome": "Cinema Teatro “Aroldo Tieri\"",
+"classe": "amenity",
+"comune": "Cosenza",
+"fonte": "photon"
+}
+],
+"W|Cinema Teatro Italia / Tieri Cosenza|Cosenza": [],
+"Mood Social Club, Rende": [
+{
+"lat": 39.3345579,
+"lon": 16.2388308,
+"tipo": "nightclub",
+"nome": "Mood Social Club",
+"classe": "amenity",
+"comune": "Rende"
+}
+],
+"Cinema Italia, Cosenza": [
+{
+"lat": 39.2539011,
+"lon": 16.6974196,
+"tipo": "cinema",
+"nome": "Cinema Teatro Italia",
+"classe": "amenity",
+"comune": "San Giovanni in Fiore"
+}
+],
+"W|Cinema Italia|Cosenza": [
+[
+45.44795,
+9.20997
+],
+[
+45.832585,
+9.036594
+],
+[
+43.776111,
+11.250166
+],
+[
+43.846083,
+10.508312
+]
+],
+"Civita, Cosenza": [
+{
+"lat": 39.828804,
+"lon": 16.312488,
+"tipo": "administrative",
+"nome": "Civita",
+"classe": "boundary",
+"comune": "Civita"
+}
+],
+"W|Civita|Cosenza": [
+[
+39.833333,
+16.316667
+],
+[
+42.07675,
+13.04447
+]
+],
+"Spezzano della Sila, Cosenza": [
+{
+"lat": 39.2994106,
+"lon": 16.3394496,
+"tipo": "administrative",
+"nome": "Spezzano della Sila",
+"classe": "boundary",
+"comune": "Spezzano della Sila"
+}
+],
+"W|Spezzano della Sila|Cosenza": [
+[
+39.3,
+16.35
+],
+[
+39.30033,
+16.33923
+]
+],
+"Arena Sicoli, Amantea": [
+{
+"lat": 39.1352396,
+"lon": 16.0746687,
+"tipo": "cinema",
+"nome": "Arena Sicoli",
+"classe": "amenity",
+"comune": "Amantea"
+}
+],
+"Amantea, provincia di Cosenza": [
+{
+"lat": 39.133189,
+"lon": 16.074591,
+"tipo": "administrative",
+"nome": "Amantea",
+"classe": "boundary",
+"comune": "Amantea"
+}
+],
+"Ciminelli, Castrovillari": [
+{
+"lat": 39.8125389,
+"lon": 16.2034344,
+"tipo": "cinema",
+"nome": "Ciminelli",
+"classe": "amenity",
+"comune": "Castrovillari"
+}
+],
+"Castrovillari, provincia di Cosenza": [
+{
+"lat": 39.8119315,
+"lon": 16.2026124,
+"tipo": "administrative",
+"nome": "Castrovillari",
+"classe": "boundary",
+"comune": "Castrovillari"
+}
+],
+"CineTeatro Metropol, Corigliano-Rossano": [],
+"P|CineTeatro Metropol, Corigliano-Rossano": [],
+"Via Provinciale, 70 - Corigliano Calabro (Cosenza)": [],
+"P|Via Provinciale, 70 - Corigliano Calabro (Cosenza)": [
+{
+"lat": 39.6256557,
+"lon": 16.5163058,
+"tipo": "residential",
+"nome": "Via Provinciale",
+"classe": "highway",
+"comune": "Corigliano-Rossano",
+"fonte": "photon"
+},
+{
+"lat": 39.6286983,
+"lon": 16.5191237,
+"tipo": "tertiary",
+"nome": "Via Provinciale",
+"classe": "highway",
+"comune": "Corigliano-Rossano",
+"fonte": "photon"
+}
+],
+"Corigliano-Rossano, provincia di Cosenza": [
+{
+"lat": 39.6043339,
+"lon": 16.6213859,
+"tipo": "administrative",
+"nome": "Corigliano-Rossano",
+"classe": "boundary",
+"comune": "Corigliano-Rossano"
+}
+],
+"W|CineTeatro Metropol|Corigliano-Rossano": [],
+"Cinema Citrigno, Cosenza": [
+{
+"lat": 39.2964667,
+"lon": 16.2538363,
+"tipo": "cinema",
+"nome": "Cinema Citrigno",
+"classe": "amenity",
+"comune": "Cosenza"
+}
+],
+"vittoria, Diamante": [
+{
+"lat": 39.6779404,
+"lon": 15.821406,
+"tipo": "cinema",
+"nome": "Cinema Vittoria",
+"classe": "amenity",
+"comune": "Diamante"
+}
+],
+"Diamante, provincia di Cosenza": [
+{
+"lat": 39.6777304,
+"lon": 15.8211279,
+"tipo": "administrative",
+"nome": "Diamante",
+"classe": "boundary",
+"comune": "Diamante"
+}
+],
+"Cine Teatro Comunale, Mormanno": [
+{
+"lat": 39.8878351,
+"lon": 15.9869988,
+"tipo": "cinema",
+"nome": "Cine Teatro Comunale",
+"classe": "amenity",
+"comune": "Mormanno"
+}
+],
+"Mormanno, provincia di Cosenza": [
+{
+"lat": 39.8883117,
+"lon": 15.9867013,
+"tipo": "administrative",
+"nome": "Mormanno",
+"classe": "boundary",
+"comune": "Mormanno"
+}
+],
+"Loren, Praia a Mare": [],
+"P|Loren, Praia a Mare": [
+{
+"lat": 39.900902,
+"lon": 15.779276,
+"tipo": "town",
+"nome": "Praia a Mare",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.9089219,
+"lon": 15.7752113,
+"tipo": "cemetery",
+"nome": "Cimitero di Praia a Mare",
+"classe": "landuse",
+"comune": "Praia a Mare",
+"fonte": "photon"
+}
+],
+"Via Aieta, 21 - Praia a Mare (Cosenza)": [
+{
+"lat": 39.8992166,
+"lon": 15.7810475,
+"tipo": "residential",
+"nome": "Via Aieta",
+"classe": "highway",
+"comune": "Praia a Mare"
+},
+{
+"lat": 39.9003629,
+"lon": 15.7800264,
+"tipo": "residential",
+"nome": "Via Aieta",
+"classe": "highway",
+"comune": "Praia a Mare"
+}
+],
+"Praia a Mare, provincia di Cosenza": [
+{
+"lat": 39.900902,
+"lon": 15.779276,
+"tipo": "administrative",
+"nome": "Praia a Mare",
+"classe": "boundary",
+"comune": "Praia a Mare"
+}
+],
+"Garden, Rende": [
+{
+"lat": 39.3249953,
+"lon": 16.2416351,
+"tipo": "cinema",
+"nome": "Garden",
+"classe": "amenity",
+"comune": "Rende"
+}
+],
+"Andromeda River, Zumpano": [
+{
+"lat": 39.3149875,
+"lon": 16.2634005,
+"tipo": "cinema",
+"nome": "Andromeda River",
+"classe": "amenity",
+"comune": "Zumpano"
+}
+],
+"Zumpano, provincia di Cosenza": [
+{
+"lat": 39.3110979,
+"lon": 16.2914154,
+"tipo": "administrative",
+"nome": "Zumpano",
+"classe": "boundary",
+"comune": "Zumpano"
+}
+],
+"Ragusa, Ragusa": [
+{
+"lat": 36.9257118,
+"lon": 14.7307524,
+"tipo": "administrative",
+"nome": "Ragusa",
+"classe": "boundary",
+"comune": "Ragusa"
+}
+],
+"W|Ragusa|Ragusa": [
+[
+42.640278,
+18.108333
+],
+[
+36.925,
+14.730556
+]
+],
+"Ragusa, provincia di Ragusa": [
+{
+"lat": 45.4974285,
+"lon": 9.1965476,
+"tipo": "kindergarten",
+"nome": "Scuola dell'Infanzia Ragusa",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"Ragusa, città metropolitana di Ragusa": [
+{
+"lat": 41.8816952,
+"lon": 12.5231681,
+"tipo": "bus_stop",
+"nome": "Ragusa",
+"classe": "highway",
+"comune": "Roma"
+}
+],
+"Teatro Garibaldi Modica, Modica": [
+{
+"lat": 36.8623067,
+"lon": 14.7595023,
+"tipo": "theatre",
+"nome": "Teatro Garibaldi",
+"classe": "amenity",
+"comune": "Modica"
+}
+],
+"Modica, provincia di Ragusa": [],
+"P|Modica, provincia di Ragusa": [
+{
+"lat": 36.7155034,
+"lon": 14.7974293,
+"tipo": "secondary",
+"nome": "Strada provinciale Pozzallo-Sampieri (litoranea)",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.7155966,
+"lon": 14.7925315,
+"tipo": "secondary",
+"nome": "Litoranea Pozzallo Sampieri",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.9506333,
+"lon": 14.8160434,
+"tipo": "unclassified",
+"nome": "Via Comunale Femmina Morta Bibiola Crucià",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+}
+],
+"Modica, città metropolitana di Ragusa": [],
+"P|Modica, città metropolitana di Ragusa": [],
+"Modica, Ragusa": [
+{
+"lat": 36.8589209,
+"lon": 14.7613018,
+"tipo": "administrative",
+"nome": "Modica",
+"classe": "boundary",
+"comune": "Modica"
+}
+],
+"Teatro Duemila, Ragusa": [],
+"P|Teatro Duemila, Ragusa": [
+{
+"lat": 36.8999967,
+"lon": 14.7042205,
+"tipo": "yes",
+"nome": "Flex Duemila",
+"classe": "building",
+"comune": "Ragusa",
+"fonte": "photon"
+},
+{
+"lat": 36.926472,
+"lon": 14.7291783,
+"tipo": "theatre",
+"nome": "Teatro della Concordia",
+"classe": "amenity",
+"comune": "Ragusa",
+"fonte": "photon"
+},
+{
+"lat": 36.9505351,
+"lon": 14.5376414,
+"tipo": "theatre",
+"nome": "Teatro Vittoria Colonna",
+"classe": "amenity",
+"comune": "Vittoria",
+"fonte": "photon"
+}
+],
+"W|Teatro Duemila|Ragusa": [],
+"W|Modica|Ragusa": [
+[
+36.867222,
+14.761389
+],
+[
+36.85868,
+14.75966
+],
+[
+38.126524,
+13.299046
+]
+],
+"Scicli, Ragusa": [
+{
+"lat": 36.7935701,
+"lon": 14.7069644,
+"tipo": "administrative",
+"nome": "Scicli",
+"classe": "boundary",
+"comune": "Scicli"
+}
+],
+"W|Scicli|Ragusa": [
+[
+36.791378,
+14.702486
+],
+[
+36.79014,
+14.7028
+]
+],
+"Ispica, Ragusa": [
+{
+"lat": 36.7858666,
+"lon": 14.9076362,
+"tipo": "administrative",
+"nome": "Ispica",
+"classe": "boundary",
+"comune": "Ispica"
+}
+],
+"W|Ispica|Ragusa": [
+[
+36.785278,
+14.906944
+],
+[
+36.78622,
+14.9053
+],
+[
+36.778192,
+14.914206
+]
+],
+"Cinema Diana, Ispica": [
+{
+"lat": 36.7863855,
+"lon": 14.9117338,
+"tipo": "cinema",
+"nome": "Cinema Diana",
+"classe": "amenity",
+"comune": "Ispica"
+}
+],
+"Ispica, provincia di Ragusa": [],
+"P|Ispica, provincia di Ragusa": [
+{
+"lat": 36.6943909,
+"lon": 14.978707,
+"tipo": "cave_entrance",
+"nome": "Arco di Ciriga",
+"classe": "natural",
+"comune": "Ispica",
+"fonte": "photon"
+},
+{
+"lat": 36.6958304,
+"lon": 14.9815623,
+"tipo": "cave_entrance",
+"nome": "Anfratti di Ciriga",
+"classe": "natural",
+"comune": "Ispica",
+"fonte": "photon"
+},
+{
+"lat": 36.7282661,
+"lon": 14.9036158,
+"tipo": "doctors",
+"nome": "Guardia medica estiva",
+"classe": "amenity",
+"comune": "Ispica",
+"fonte": "photon"
+}
+],
+"Ispica, città metropolitana di Ragusa": [],
+"P|Ispica, città metropolitana di Ragusa": [],
+"Nuovo Cineteatro Aurora, Modica": [
+{
+"lat": 36.8659992,
+"lon": 14.7627003,
+"tipo": "cinema",
+"nome": "Nuovo Cineteatro Aurora",
+"classe": "amenity",
+"comune": "Modica"
+}
+],
+"Cinema Giardino, Pozzallo": [
+{
+"lat": 36.7257456,
+"lon": 14.8458767,
+"tipo": "cinema",
+"nome": "Cinema Giardino",
+"classe": "amenity",
+"comune": "Pozzallo"
+}
+],
+"Pozzallo, provincia di Ragusa": [],
+"P|Pozzallo, provincia di Ragusa": [
+{
+"lat": 36.7155034,
+"lon": 14.7974293,
+"tipo": "secondary",
+"nome": "Strada provinciale Pozzallo-Sampieri (litoranea)",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.7160922,
+"lon": 14.7833493,
+"tipo": "secondary",
+"nome": "Litoranea Pozzallo Sampieri",
+"classe": "highway",
+"comune": "Modica",
+"fonte": "photon"
+},
+{
+"lat": 36.6946281,
+"lon": 14.9588961,
+"tipo": "tertiary",
+"nome": "Strada provinciale Pozzallo-Marza",
+"classe": "highway",
+"comune": "Ispica",
+"fonte": "photon"
+}
+],
+"Pozzallo, città metropolitana di Ragusa": [],
+"P|Pozzallo, città metropolitana di Ragusa": [],
+"Pozzallo, Ragusa": [
+{
+"lat": 36.7265294,
+"lon": 14.8465811,
+"tipo": "administrative",
+"nome": "Pozzallo",
+"classe": "boundary",
+"comune": "Pozzallo"
+}
+],
+"Diana, Pozzallo": [],
+"P|Diana, Pozzallo": [
+{
+"lat": 40.7829297,
+"lon": 17.5917078,
+"tipo": "tertiary",
+"nome": "Complanare NE Villanova- Torre Pozzelle",
+"classe": "highway",
+"comune": "Ostuni",
+"fonte": "photon"
+},
+{
+"lat": 40.7827046,
+"lon": 17.5913048,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 21 Ostuni-Torre Pozzelle",
+"classe": "highway",
+"comune": "Ostuni",
+"fonte": "photon"
+},
+{
+"lat": 40.7829624,
+"lon": 17.5841561,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 21 Ostuni-Torre Pozzelle",
+"classe": "highway",
+"comune": "Ostuni",
+"fonte": "photon"
+}
+],
+"Via Scicli, 2 - Pozzallo (Ragusa)": [
+{
+"lat": 36.7294418,
+"lon": 14.8468719,
+"tipo": "residential",
+"nome": "Via Scicli",
+"classe": "highway",
+"comune": "Pozzallo"
+}
+],
+"Madison Cinemas, Ragusa": [
+{
+"lat": 36.8823041,
+"lon": 14.6817157,
+"tipo": "cinema",
+"nome": "Madison Cinemas",
+"classe": "amenity",
+"comune": "Ragusa"
+}
+],
+"Multisala Golden, Vittoria": [
+{
+"lat": 36.9466078,
+"lon": 14.5249115,
+"tipo": "cinema",
+"nome": "Multisala Golden",
+"classe": "amenity",
+"comune": "Vittoria"
+}
+],
+"Vittoria, provincia di Ragusa": [],
+"P|Vittoria, provincia di Ragusa": [
+{
+"lat": 36.9727529,
+"lon": 14.5519814,
+"tipo": "unclassified",
+"nome": "Via del Cerasuolo di Vittoria",
+"classe": "highway",
+"comune": "Vittoria",
+"fonte": "photon"
+},
+{
+"lat": 36.9595667,
+"lon": 14.5200428,
+"tipo": "secondary",
+"nome": "Via Generale Antonino Cascino",
+"classe": "highway",
+"comune": "Vittoria",
+"fonte": "photon"
+},
+{
+"lat": 36.9803654,
+"lon": 14.5456924,
+"tipo": "proposed",
+"nome": "Strada provinciale Collegamento SS115-Aeroporto di Comiso-SS514",
+"classe": "highway",
+"comune": "Vittoria",
+"fonte": "photon"
+}
+],
+"Vittoria, città metropolitana di Ragusa": [
+{
+"lat": 38.1885392,
+"lon": 15.5558614,
+"tipo": "bank",
+"nome": "Banca Agricola Popolare di Sicilia",
+"classe": "amenity",
+"comune": "Messina"
+},
+{
+"lat": 38.1833989,
+"lon": 15.5526552,
+"tipo": "tailor",
+"nome": "Sartoria Ragusa informal chic",
+"classe": "shop",
+"comune": "Messina"
+}
+],
+"Vittoria, Ragusa": [
+{
+"lat": 36.9514957,
+"lon": 14.5304867,
+"tipo": "administrative",
+"nome": "Vittoria",
+"classe": "boundary",
+"comune": "Vittoria"
 }
 ]
 }
