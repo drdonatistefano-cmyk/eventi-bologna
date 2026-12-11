@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Ach's Events</title>
+<!-- 11/12/2026 (Stefano: un link mandato su WhatsApp portava a una pagina 404): i link condivisi prima della correzione
+     avevano «undefined» al posto della sigla della città (/evento/undefined-e055-oroscopone-2027/). Qui si cerca l'evento
+     per nome in Tutta Italia; ogni altro indirizzo che non esiste torna alla guida. -->
+<script>
+(function(){var p=location.pathname,m=/^\/evento\/[a-z]*-?e\d+-([a-z0-9-]+)\/?$/.exec(p);
+  location.replace(m?"/italia/?cerca="+encodeURIComponent(m[1].replace(/-/g," ")):"/");})();
+</script></head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:3em 1em;color:#3d5f7d">
+<p>Un momento, ti porto su <a href="/">Ach's Events</a>…</p></body></html>
