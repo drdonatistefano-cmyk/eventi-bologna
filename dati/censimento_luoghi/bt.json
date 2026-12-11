@@ -1,0 +1,1164 @@
+{
+ "sigla": "bt",
+ "nome": "Barletta-Andria-Trani",
+ "iso": "IT-BT",
+ "data": "2026-12-11",
+ "fonti": {
+  "comune esatto": 45,
+  "osm": 63,
+  "istat": 10,
+  "wikidata": 156,
+  "mymovies": 5
+ },
+ "errori": [],
+ "localita": {
+  "loconia": "Canosa di Puglia",
+  "montegrosso": "Andria",
+  "montaltino": "Barletta",
+  "fiumara": "Barletta",
+  "san valentino": "Barletta",
+  "quartiere 167": "Bisceglie",
+  "la boccuta": "Barletta",
+  "citta giardino": "Margherita di Savoia",
+  "capirro": "Trani",
+  "troianelli": "Andria"
+ },
+ "comuni": [
+  "Andria",
+  "Barletta",
+  "Bisceglie",
+  "Canosa di Puglia",
+  "Margherita di Savoia",
+  "Minervino Murge",
+  "San Ferdinando di Puglia",
+  "Spinazzola",
+  "Trani",
+  "Trinitapoli"
+ ],
+ "controllo_comuni": {
+  "istat": 10,
+  "osm": 10,
+  "mancano_in_osm": [],
+  "in_osm_non_istat": []
+ },
+ "comuni_osm": [
+  "Andria",
+  "Barletta",
+  "Bisceglie",
+  "Canosa di Puglia",
+  "Margherita di Savoia",
+  "Minervino Murge",
+  "San Ferdinando di Puglia",
+  "Spinazzola",
+  "Trani",
+  "Trinitapoli"
+ ],
+ "sonde": {
+  "mymovies": "barlettaandriatrani",
+  "movieplayer": "barletta-andria-trani",
+  "arte": "barletta-andria-trani"
+ },
+ "luoghi": [
+  {
+   "nome": "Cinemars",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/407143888",
+   "comune": "Andria",
+   "lat": 41.2457734,
+   "lon": 16.2953965,
+   "sito": "https://www.cinemars.it/",
+   "mymovies": "https://www.mymovies.it/cinema/barlettaandriatrani/6789/",
+   "film_oggi": 14,
+   "indirizzo": "Contrada Barba d'Angelo c/o Ipercoop - Andria (Barletta Andria Trani)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Roma",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "node/3109427880",
+   "comune": "Andria",
+   "lat": 41.2241035,
+   "lon": 16.2965508,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/barlettaandriatrani/5856/",
+   "film_oggi": 5,
+   "indirizzo": "via Flavio Giugno, 6 - Andria (Barletta Andria Trani)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Cinema Opera",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/565693494",
+   "comune": "Barletta",
+   "lat": 41.3164654,
+   "lon": 16.2764789,
+   "sito": "http://www.cinemaopera.it",
+   "wikidata": "Q36673878",
+   "mymovies": "https://www.mymovies.it/cinema/barlettaandriatrani/20123/",
+   "film_oggi": 3,
+   "indirizzo": "Via Imbriani, 27 - Barletta (Barletta Andria Trani)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Paolillo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9666138325",
+   "comune": "Barletta",
+   "lat": 41.3179981,
+   "lon": 16.2796968,
+   "sito": "https://cinemapaolillo.it",
+   "wikidata": "Q124562550",
+   "mymovies": "https://www.mymovies.it/cinema/barlettaandriatrani/6778/",
+   "film_oggi": 4,
+   "indirizzo": "Corso Garibaldi, 25 - Barletta (Barletta Andria Trani)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Politeama Italia",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies",
+    "osm"
+   ],
+   "osm": "way/407566149",
+   "comune": "Bisceglie",
+   "lat": 41.2383893,
+   "lon": 16.5019342,
+   "sito": "",
+   "mymovies": "https://www.mymovies.it/cinema/barlettaandriatrani/bisceglie/5252/",
+   "film_oggi": 8,
+   "indirizzo": "Via Montello, 2 - Bisceglie (Barletta Andria Trani)",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Biblioteca diocesana S. Tommaso D'Aquino",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4281630400",
+   "comune": "Andria",
+   "lat": 41.2228203,
+   "lon": 16.289093,
+   "sito": "https://www.diocesiandria.org/biblioteca/biblioteca.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cineteatro Buccomino",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9234998281",
+   "comune": "Spinazzola",
+   "lat": 40.9658633,
+   "lon": 16.0944311,
+   "sito": "https://buccominobistrot.it/cinema/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Borgo Elitè Events",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13045410801",
+   "comune": "Andria",
+   "lat": 41.1702735,
+   "lon": 16.1342245,
+   "sito": "https://temp-mpzvzaratuuktslmoemy.webadorsite.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Garden Federico II",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/602190194",
+   "comune": "Andria",
+   "lat": 41.1873926,
+   "lon": 16.298666,
+   "sito": "http://www.gardenfederico.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Casale San Nicola",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1050994783",
+   "comune": "Bisceglie",
+   "lat": 41.2212094,
+   "lon": 16.5321211,
+   "sito": "https://www.casalesannicola.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Ciardi",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1117387869",
+   "comune": "Bisceglie",
+   "lat": 41.224642,
+   "lon": 16.4915273,
+   "sito": "https://www.villaciardi.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Villa Torre Rossa",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9714097070",
+   "comune": "Bisceglie",
+   "lat": 41.2496497,
+   "lon": 16.4874905,
+   "sito": "https://www.villatorrerossa.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Castel del Monte",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q215897",
+   "lat": 41.0847535,
+   "lon": 16.270934611,
+   "comune": "Andria",
+   "sito": "https://www.casteldelmonte.beniculturali.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del confetto \"Giovanni Mucci\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/267435000",
+   "comune": "Andria",
+   "lat": 41.2262599,
+   "lon": 16.2952115,
+   "sito": "https://www.museodelconfetto.it/",
+   "altri_nomi": [
+    "MU.d'A.V. - Museo d'Arte Venatoria",
+    "Museo del Confetto"
+   ],
+   "wikidata": "Q55672294",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Antiquarium di Canne della Battaglia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/4094255590",
+   "comune": "Barletta",
+   "lat": 41.2958303,
+   "lon": 16.1532255,
+   "sito": "https://museipuglia.cultura.gov.it/musei/museo-e-parco-archeologico-canne-della-battaglia/",
+   "wikidata": "Q3618773",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Archivio della Resistenza e della memoria",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q106571757",
+   "lat": 41.320809,
+   "lon": 16.2864358,
+   "comune": "Barletta",
+   "sito": "http://www.barlettaresistenzaememoria.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Galleria di Ferdinando Cafiero",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/9943078715",
+   "comune": "Barletta",
+   "lat": 41.321257,
+   "lon": 16.288372,
+   "sito": "",
+   "altri_nomi": [
+    "Galleria Antica",
+    "Museo Civico"
+   ],
+   "wikidata": "Q3867757",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca Giuseppe De Nittis",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3489336527",
+   "comune": "Barletta",
+   "lat": 41.3216884,
+   "lon": 16.2818894,
+   "sito": "http://www.barlettamusei.it/denittis.html",
+   "wikidata": "Q16335902",
+   "altri_nomi": [
+    "Pinacoteca De Nittis"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Grotta di Santa Croce",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3777097",
+   "lat": 41.177055,
+   "lon": 16.469138,
+   "comune": "Bisceglie",
+   "sito": "http://www.grottesantacroce.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Civico di Bisceglie",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5799448012",
+   "comune": "Bisceglie",
+   "lat": 41.2410392,
+   "lon": 16.5028499,
+   "sito": "https://www.comune.bisceglie.bt.it/pagine/museo-civico-archeologico",
+   "wikidata": "Q25949891",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano (Bisceglie)",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/6431642303",
+   "comune": "Bisceglie",
+   "lat": 41.2422667,
+   "lon": 16.5037874,
+   "sito": "http://www.ameipuglia.it",
+   "wikidata": "Q3868258",
+   "altri_nomi": [
+    "Museo Diocesano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo etnografico \"Francesco Prelorenzo\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q25949891",
+   "lat": 41.24023,
+   "lon": 16.49584,
+   "comune": "Bisceglie",
+   "sito": "https://www.comune.bisceglie.bt.it/pagine/museo-civico-archeologico",
+   "altri_nomi": [
+    "Museo civico archeologico"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Lapidarium della villa comunale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q49575222",
+   "lat": 41.223258,
+   "lon": 16.067299,
+   "comune": "Canosa di Puglia",
+   "sito": "https://www.canusium.it/patrimonio-culturale/musei-e-mostre/lapidarium-della-villa-comunale",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Archeologico Nazionale di Canosa di Puglia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3629486412",
+   "comune": "Canosa di Puglia",
+   "lat": 41.2263382,
+   "lon": 16.0612789,
+   "sito": "https://musei.puglia.beniculturali.it/musei/palazzo-sinesi-canosa-di-puglia/",
+   "altri_nomi": [
+    "Museo civico archeologico"
+   ],
+   "wikidata": "Q55672270",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo ecclesiastico della ConCattedrale Basilica di San Sabino",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672363",
+   "lat": null,
+   "lon": null,
+   "comune": "Canosa di Puglia",
+   "sito": "http://www.Dromos.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico di Canosa di Puglia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113492969",
+   "lat": null,
+   "lon": null,
+   "comune": "Canosa di Puglia",
+   "sito": "http://www.padrelosito.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo Sinesi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673252",
+   "lat": 41.221345,
+   "lon": 16.0666,
+   "comune": "Canosa di Puglia",
+   "sito": "https://musei.puglia.beniculturali.it/musei/palazzo-sinesi-canosa-di-puglia/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Visite Saline di Margherita di Savoia",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4101133934",
+   "comune": "Margherita di Savoia",
+   "lat": 41.3772002,
+   "lon": 16.1462309,
+   "sito": "https://salinamargheritadisavoia.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico della Salina di Margherita di Savoia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672277",
+   "lat": null,
+   "lon": null,
+   "comune": "Margherita di Savoia",
+   "sito": "http://www.museosalina.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Pinacoteca comunale F. Galante Civera",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672316",
+   "lat": 41.374104,
+   "lon": 16.14652,
+   "comune": "Margherita di Savoia",
+   "sito": "http://www.comune.margheritadisavoia.bt.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di San Ferdinando di Puglia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55369827",
+   "lat": 41.30286,
+   "lon": 16.06713,
+   "comune": "San Ferdinando di Puglia",
+   "sito": "http://www.reciproca.foggia.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Raffaele De Cesare",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/3898480126",
+   "comune": "Spinazzola",
+   "lat": 40.9645426,
+   "lon": 16.0950221,
+   "sito": "",
+   "wikidata": "Q55386567",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della macchina per scrivere",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/10156530849",
+   "comune": "Trani",
+   "lat": 41.2817681,
+   "lon": 16.4179219,
+   "sito": "http://www.fondazioneseca.it/home/polomusealetrani.html",
+   "altri_nomi": [
+    "Museo diocesano"
+   ],
+   "wikidata": "Q3868295",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "castello svevo di Trani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3662987",
+   "lat": 41.281886,
+   "lon": 16.415554,
+   "comune": "Trani",
+   "sito": "http://www.castelloditrani.beniculturali.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "sinagoga Museo S. Anna – Sezione d’Arte Ebraica del Museo Diocesano di Trani",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/407825264",
+   "comune": "Trani",
+   "lat": 41.2802712,
+   "lon": 16.4180335,
+   "sito": "https://sinagogatrani.sistemab.it/il-museo/",
+   "wikidata": "Q113003856",
+   "altri_nomi": [
+    "Museo diocesano di Sant'Anna - sezione di Trani di arte ebraica",
+    "Sinagoga Museo Sant'Anna"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Trinitapoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55672361",
+   "lat": 41.3558297,
+   "lon": 16.0889175,
+   "comune": "Trinitapoli",
+   "sito": "https://www.comune.trinitapoli.bt.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Curci",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/61559432",
+   "comune": "Barletta",
+   "lat": 41.3196762,
+   "lon": 16.2795059,
+   "sito": "https://www.teatrocurci.it/",
+   "wikidata": "Q3981953",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Garibaldi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/368808446",
+   "comune": "Bisceglie",
+   "lat": 41.2404732,
+   "lon": 16.5032273,
+   "sito": "",
+   "wikidata": "Q3982231",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Mediterraneo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/329473955",
+   "comune": "Bisceglie",
+   "lat": 41.2554049,
+   "lon": 16.4766314,
+   "sito": "",
+   "wikidata": "Q3982059",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Lembo",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/399053389",
+   "comune": "Canosa di Puglia",
+   "lat": 41.2223576,
+   "lon": 16.0655117,
+   "sito": "http://www.comune.canosa.bt.it/Cultura-e-PI/Cultura/Teatro-Comunale-Raffaele-Lembo",
+   "wikidata": "Q20009480",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Palazzo delle Arti Beltrani - Pinacoteca Ivo Scaringi",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13457642781",
+   "comune": "Trani",
+   "lat": 41.2800624,
+   "lon": 16.4161791,
+   "sito": "www,palazzodelleartibeltrani.it",
+   "wikidata": "Q113003225",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca \"Community Library\" - Ambito Territoritoriale per la provincia di Barletta-Andria-Trani dell'USR per la Puglia",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12205542632",
+   "comune": "Barletta",
+   "lat": 41.3196917,
+   "lon": 16.283639,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale Mons. Pompeo Sarnelli",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5799448011",
+   "comune": "Bisceglie",
+   "lat": 41.2410614,
+   "lon": 16.5028137,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/407614831",
+   "comune": "Canosa di Puglia",
+   "lat": 41.2246297,
+   "lon": 16.0670235,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "biblioteca e pinacoteca comunale",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/14201443427",
+   "comune": "Spinazzola",
+   "lat": 40.9693697,
+   "lon": 16.0897397,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteca Comunale \"Giovanni Bovio\"",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/5119082250",
+   "comune": "Trani",
+   "lat": 41.2764144,
+   "lon": 16.4193246,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro di Animazione Culturale San Luigi",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6504220589",
+   "comune": "Trani",
+   "lat": 41.2793985,
+   "lon": 16.4155762,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Impero",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/4143467613",
+   "comune": "Trani",
+   "lat": 41.2768999,
+   "lon": 16.4187785,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Sala Rossa",
+   "cat": "evento",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1084709017",
+   "comune": "Barletta",
+   "lat": 41.3213713,
+   "lon": 16.2893254,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Cantina della Sfida",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/6589430686",
+   "comune": "Barletta",
+   "lat": 41.3208501,
+   "lon": 16.2839291,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo diocesano sezione di Barletta",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113492973",
+   "lat": null,
+   "lon": null,
+   "comune": "Barletta",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Palazzo Iliceto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q92397103",
+   "lat": 41.2251123,
+   "lon": 16.0596606,
+   "comune": "Canosa di Puglia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico Minervino Murge",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55385462",
+   "lat": 41.090378,
+   "lon": 16.079933,
+   "comune": "Minervino Murge",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo storico fotografico \"Adduasio\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55379268",
+   "lat": 40.968987,
+   "lon": 16.087057,
+   "comune": "Spinazzola",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Parco Archeologico degli Ipogei",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/524771247",
+   "comune": "Trinitapoli",
+   "lat": 41.3602776,
+   "lon": 16.0796346,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Ipanema Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9918616425",
+   "comune": "Barletta",
+   "lat": 41.319552,
+   "lon": 16.2995602,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Molo 28",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1081555923",
+   "comune": "Barletta",
+   "lat": 41.323487,
+   "lon": 16.285913,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Plaza",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11451939035",
+   "comune": "Barletta",
+   "lat": 41.3219991,
+   "lon": 16.2841887,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Divinae Follie",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/355874304",
+   "comune": "Bisceglie",
+   "lat": 41.2529211,
+   "lon": 16.4692753,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Fico club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/407566329",
+   "comune": "Bisceglie",
+   "lat": 41.2311997,
+   "lon": 16.5200375,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Aphelion Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12128290893",
+   "comune": "Trani",
+   "lat": 41.2890447,
+   "lon": 16.3884138,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Il vecchio e il mare",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/398154353",
+   "comune": "Trani",
+   "lat": 41.2805989,
+   "lon": 16.4222936,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Lampara",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/387223649",
+   "comune": "Trani",
+   "lat": 41.2673766,
+   "lon": 16.4403442,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Portulaca",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/482836933",
+   "comune": "Trani",
+   "lat": 41.2786869,
+   "lon": 16.4193769,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Anfiteatro",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/7920664",
+   "comune": "Barletta",
+   "lat": 41.3194505,
+   "lon": 16.2884696,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Palazzo della Marra",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "relation/956153",
+   "comune": "Barletta",
+   "lat": 41.3215522,
+   "lon": 16.2817926,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro Dilillo",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q125581551",
+   "lat": 41.318124712,
+   "lon": 16.279948393,
+   "comune": "Barletta",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Auditorium",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/407616364",
+   "comune": "Canosa di Puglia",
+   "lat": 41.2178121,
+   "lon": 16.0582572,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}
