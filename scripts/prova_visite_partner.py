@@ -36,4 +36,7 @@ if not q["biglietti"].startswith("https://www.awin1.com/cread.php?awinmid=12427&
     D.append(f"link Tiqets senza Awin: {q['biglietti']}")
 if "Biglietto d'ingresso" not in V.schede("rm", "2026-12-11", d)[0]["descrizione"] and "Biglietto d'ingresso" not in V.schede("rm", "2026-12-11", d)[1]["descrizione"]:
     D.append("un museo deve dire «Biglietto d'ingresso», non «Visita guidata»")
+if V.pulisci("moom matera olive oil museum biglietto d ingresso", "Matera") != "Moom Matera olive oil museum biglietto d'ingresso":
+    D.append(f"pulizia del titolo: {V.pulisci('moom matera olive oil museum biglietto d ingresso', 'Matera')}")
+if V.pulisci("visita guidata dei sassi di matera", "Matera") != "Visita guidata dei Sassi di Matera": D.append("comune e Sassi con la maiuscola")
 print("\n".join(D) or "prova_visite_partner: riuscita"); sys.exit(1 if D else 0)

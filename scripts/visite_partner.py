@@ -27,6 +27,7 @@ import argparse, datetime, glob, json, os, re, sys, unicodedata, urllib.parse
 QUI = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(QUI)
 FILE = os.path.join(R, "dati", "visite_partner.json")
+FILE_IT = os.path.join(R, "dati", "visite_partner_it.json")   # titoli tradotti (scripts/traduci_visite.py)
 GYG = "Y9VWGXI"              # lo stesso di Places (sorgenti/build.py)
 AWIN = "3146807"
 MID = {"Tiqets": 12427, "TicketOne": 9567}
@@ -83,6 +84,23 @@ def dove(citta, slug, m, quante, sicura=False):
     if not sicura and quante.get(citta, 0) < 30 and norm(comune[0]) not in slug and citta not in slug:
         return None
     return comune
+
+
+def memoria_it():
+    try: return json.load(open(FILE_IT, encoding="utf-8"))
+    except (OSError, ValueError): return {}
+
+
+APOSTROFO = re.compile(r"\b(d|l|dell|all|nell|sull|dall|un|quell|sant|c)\s+(?=[aeiouhàèéìòù])", re.I)
+
+
+def pulisci(t, comune=""):
+    """Titolo leggibile: apostrofi («d ingresso» → «d'ingresso»), comune con la maiuscola, prima lettera maiuscola."""
+    t = APOSTROFO.sub(lambda x: x.group(1) + "'", t)
+    for c in {comune, "Sassi", "Matera", "Roma", "Firenze", "Venezia", "Napoli", "Milano", "Unesco"} - {""}:
+        t = re.sub(r"(?i)\b" + re.escape(c) + r"\b", c.upper() if c == "Unesco" else c, t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t[:1].upper() + t[1:]
 
 
 def titolo_da_slug(slug):
@@ -174,8 +192,9 @@ def schede(sigla, oggi=None, dati=None):
     if dati is None:
         try: dati = json.load(open(FILE, encoding="utf-8"))
         except (OSError, ValueError): dati = {}
-    out = []
+    out, it = [], memoria_it()
     for url, comune, tit, partner in dati.get(sigla, []):
+        tit = pulisci(it.get(tit, tit), comune)
         cosa = "Biglietto d'ingresso" if museo(tit) or (partner != "GetYourGuide" and not VISITA.search(norm(tit))) else "Visita guidata"
         out.append({"data": oggi, "fino": fino, "ora": "", "artista": tit, "luogo": comune or "", "comune": comune or "",
                     "genere": "Visite guidate", "tipo": "", "rassegna": "",

@@ -1,0 +1,29 @@
+name: Titoli in italiano delle visite dei partner
+# 11/12/2026 (Stefano: «Io voglio in italiano»): traduce in italiano i titoli inglesi delle visite di GetYourGuide col modello
+# aperto Opus-MT (Helsinki-NLP/opus-mt-en-it), gratis; poi rifà visite.js di tutte le città accese.
+# Gira prima del giro delle visite (lunedì e giovedì 6:03): traduce solo i titoli nuovi (memoria dati/visite_partner_it.json).
+on:
+  schedule:
+    - cron: "41 6 * * 1,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: eventi-auto, cancel-in-progress: false }
+jobs:
+  traduci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Modello di traduzione
+        run: |
+          pip install -q ctranslate2 sentencepiece sacremoses "transformers[torch]" --extra-index-url https://download.pytorch.org/whl/cpu
+          ct2-transformers-converter --model Helsinki-NLP/opus-mt-en-it --output_dir modello --quantization int8
+      - name: Traduci i titoli nuovi
+        run: python3 -u scripts/traduci_visite.py modello
+      - name: Rifà le visite delle città accese
+        run: python3 scripts/visite.py $(python3 -c "import json;print(' '.join(json.load(open('dati/citta_attive.json'))['attive']))")
+      - name: Salva
+        run: bash scripts/salva.sh "Titoli in italiano delle visite dei partner $(date +%F)" visite.js */visite.js dati/visite_partner_it.json dati/visite_auto_*.json dati/visite_mostre_da_aggiungere.json
