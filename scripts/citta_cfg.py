@@ -1172,7 +1172,7 @@ CITTA = {
                           "Spezzano della Sila", "Tarsia", "Terranova da Sibari", "Terravecchia", "Torano Castello",
                           "Tortora", "Trebisacce", "Vaccarizzo Albanese", "Verbicaro", "Villapiana", "Zumpano"],
         },
-        "alias": {"cosenza (cs)": "Cosenza"},
+        "alias": {"arcavacata di rende": "Rende", "arcavacata": "Rende", "cosenza (cs)": "Cosenza"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
     "cz": {

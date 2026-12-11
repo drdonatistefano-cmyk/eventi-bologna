@@ -6168,6 +6168,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ct",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/catania/",
+    "https://www.mentelocale.it/catania/eventi/weekend/",
+    "https://www.mentelocale.it/catania/teatro/",
+    "https://www.mentelocale.it/catania/concerti/"
+   ],
+   "link": "/catania/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "me": [
@@ -6281,6 +6298,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "me",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/messina/",
+    "https://www.mentelocale.it/messina/eventi/weekend/",
+    "https://www.mentelocale.it/messina/teatro/",
+    "https://www.mentelocale.it/messina/concerti/"
+   ],
+   "link": "/messina/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "sr": [
@@ -6394,6 +6428,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "sr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/siracusa/",
+    "https://www.mentelocale.it/siracusa/eventi/weekend/",
+    "https://www.mentelocale.it/siracusa/teatro/",
+    "https://www.mentelocale.it/siracusa/concerti/"
+   ],
+   "link": "/siracusa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "rg": [
@@ -6507,6 +6558,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rg",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ragusa/",
+    "https://www.mentelocale.it/ragusa/eventi/weekend/",
+    "https://www.mentelocale.it/ragusa/teatro/",
+    "https://www.mentelocale.it/ragusa/concerti/"
+   ],
+   "link": "/ragusa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "tp": [
@@ -6620,6 +6688,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "tp",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/trapani/",
+    "https://www.mentelocale.it/trapani/eventi/weekend/",
+    "https://www.mentelocale.it/trapani/teatro/",
+    "https://www.mentelocale.it/trapani/concerti/"
+   ],
+   "link": "/trapani/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "ag": [
@@ -6733,6 +6818,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ag",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/agrigento/",
+    "https://www.mentelocale.it/agrigento/eventi/weekend/",
+    "https://www.mentelocale.it/agrigento/teatro/",
+    "https://www.mentelocale.it/agrigento/concerti/"
+   ],
+   "link": "/agrigento/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "cl": [
@@ -6846,6 +6948,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cl",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/caltanissetta/",
+    "https://www.mentelocale.it/caltanissetta/eventi/weekend/",
+    "https://www.mentelocale.it/caltanissetta/teatro/",
+    "https://www.mentelocale.it/caltanissetta/concerti/"
+   ],
+   "link": "/caltanissetta/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "en": [
@@ -6959,6 +7078,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "en",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/enna/",
+    "https://www.mentelocale.it/enna/eventi/weekend/",
+    "https://www.mentelocale.it/enna/teatro/",
+    "https://www.mentelocale.it/enna/concerti/"
+   ],
+   "link": "/enna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "fg": [
@@ -7072,6 +7208,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fg",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/foggia/",
+    "https://www.mentelocale.it/foggia/eventi/weekend/",
+    "https://www.mentelocale.it/foggia/teatro/",
+    "https://www.mentelocale.it/foggia/concerti/"
+   ],
+   "link": "/foggia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "bt": [
@@ -7185,6 +7338,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bt",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/barletta-andria-trani/",
+    "https://www.mentelocale.it/barletta-andria-trani/eventi/weekend/",
+    "https://www.mentelocale.it/barletta-andria-trani/teatro/",
+    "https://www.mentelocale.it/barletta-andria-trani/concerti/"
+   ],
+   "link": "/barletta-andria-trani/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "ta": [
@@ -7298,6 +7468,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ta",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/taranto/",
+    "https://www.mentelocale.it/taranto/eventi/weekend/",
+    "https://www.mentelocale.it/taranto/teatro/",
+    "https://www.mentelocale.it/taranto/concerti/"
+   ],
+   "link": "/taranto/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "cs": [
@@ -7411,6 +7598,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cs",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/cosenza/",
+    "https://www.mentelocale.it/cosenza/eventi/weekend/",
+    "https://www.mentelocale.it/cosenza/teatro/",
+    "https://www.mentelocale.it/cosenza/concerti/"
+   ],
+   "link": "/cosenza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "cz": [
@@ -7524,6 +7728,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cz",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/catanzaro/",
+    "https://www.mentelocale.it/catanzaro/eventi/weekend/",
+    "https://www.mentelocale.it/catanzaro/teatro/",
+    "https://www.mentelocale.it/catanzaro/concerti/"
+   ],
+   "link": "/catanzaro/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "kr": [
@@ -7637,6 +7858,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "kr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/crotone/",
+    "https://www.mentelocale.it/crotone/eventi/weekend/",
+    "https://www.mentelocale.it/crotone/teatro/",
+    "https://www.mentelocale.it/crotone/concerti/"
+   ],
+   "link": "/crotone/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ],
  "vv": [
@@ -7750,6 +7988,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vv",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/vibo-valentia/",
+    "https://www.mentelocale.it/vibo-valentia/eventi/weekend/",
+    "https://www.mentelocale.it/vibo-valentia/teatro/",
+    "https://www.mentelocale.it/vibo-valentia/concerti/"
+   ],
+   "link": "/vibo-valentia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
   }
  ]
 }
