@@ -281,6 +281,54 @@ CITTA = {
         "meta": "Reggio Calabria e provincia",
         "url": "https://achevents.com/reggio-calabria/",
     },
+    "catania": {
+        "nome": "Catania",
+        "area": "a Catania e in tutta la provincia",
+        "meta": "Catania e provincia",
+        "url": "https://achevents.com/catania/",
+    },
+    "messina": {
+        "nome": "Messina",
+        "area": "a Messina e in tutta la provincia",
+        "meta": "Messina e provincia",
+        "url": "https://achevents.com/messina/",
+    },
+    "siracusa": {
+        "nome": "Siracusa",
+        "area": "a Siracusa e in tutta la provincia",
+        "meta": "Siracusa e provincia",
+        "url": "https://achevents.com/siracusa/",
+    },
+    "ragusa": {
+        "nome": "Ragusa",
+        "area": "a Ragusa e in tutta la provincia",
+        "meta": "Ragusa e provincia",
+        "url": "https://achevents.com/ragusa/",
+    },
+    "trapani": {
+        "nome": "Trapani",
+        "area": "a Trapani e in tutta la provincia",
+        "meta": "Trapani e provincia",
+        "url": "https://achevents.com/trapani/",
+    },
+    "agrigento": {
+        "nome": "Agrigento",
+        "area": "a Agrigento e in tutta la provincia",
+        "meta": "Agrigento e provincia",
+        "url": "https://achevents.com/agrigento/",
+    },
+    "caltanissetta": {
+        "nome": "Caltanissetta",
+        "area": "a Caltanissetta e in tutta la provincia",
+        "meta": "Caltanissetta e provincia",
+        "url": "https://achevents.com/caltanissetta/",
+    },
+    "enna": {
+        "nome": "Enna",
+        "area": "a Enna e in tutta la provincia",
+        "meta": "Enna e provincia",
+        "url": "https://achevents.com/enna/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

@@ -959,6 +959,137 @@ CITTA = {
         },
         "alias": {"reggio calabria (rc)": "Reggio di Calabria"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "ct": {
+        "cartella": "catania", "nome": "Catania", "minimo": 5,
+        "dice": "", "arte": "catania", "tm": "Catania", "movieplayer": "catania", "mymovies": "catania", "techno": "catania",
+        "zone": {
+            "Catania": ["Catania"],
+            "Provincia": ["Aci Bonaccorsi", "Aci Castello", "Aci Catena", "Aci Sant'Antonio", "Acireale", "Adrano",
+                          "Belpasso", "Biancavilla", "Bronte", "Calatabiano", "Caltagirone", "Camporotondo Etneo",
+                          "Castel di Iudica", "Castiglione di Sicilia", "Fiumefreddo di Sicilia", "Giarre",
+                          "Grammichele", "Gravina di Catania", "Licodia Eubea", "Linguaglossa", "Maletto", "Maniace",
+                          "Mascali", "Mascalucia", "Mazzarrone", "Militello in Val di Catania", "Milo", "Mineo",
+                          "Mirabella Imbaccari", "Misterbianco", "Motta Sant'Anastasia", "Nicolosi", "Palagonia",
+                          "Paternò", "Pedara", "Piedimonte Etneo", "Raddusa", "Ragalna", "Ramacca", "Randazzo",
+                          "Riposto", "San Cono", "San Giovanni la Punta", "San Gregorio di Catania",
+                          "San Michele di Ganzaria", "San Pietro Clarenza", "Sant'Agata li Battiati", "Sant'Alfio",
+                          "Santa Maria di Licodia", "Santa Venerina", "Scordia", "Trecastagni", "Tremestieri Etneo",
+                          "Valverde", "Viagrande", "Vizzini", "Zafferana Etnea"],
+        },
+        "alias": {"catania (ct)": "Catania"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "me": {
+        "cartella": "messina", "nome": "Messina", "minimo": 5,
+        "dice": "", "arte": "messina", "tm": "Messina", "movieplayer": "messina", "mymovies": "messina",
+        "zone": {
+            "Messina": ["Messina"],
+            "Provincia": ["Acquedolci", "Alcara li Fusi", "Alì", "Alì Terme", "Antillo", "Barcellona Pozzo di Gotto",
+                          "Basicò", "Brolo", "Capizzi", "Capo d'Orlando", "Capri Leone", "Caronia",
+                          "Casalvecchio Siculo", "Castel di Lucio", "Castell'Umberto", "Castelmola", "Castroreale",
+                          "Cesarò", "Condrò", "Falcone", "Ficarra", "Fiumedinisi", "Floresta", "Fondachelli-Fantina",
+                          "Forza d'Agrò", "Francavilla di Sicilia", "Frazzanò", "Furci Siculo", "Furnari", "Gaggi",
+                          "Galati Mamertino", "Gallodoro", "Giardini-Naxos", "Gioiosa Marea", "Graniti",
+                          "Gualtieri Sicaminò", "Itala", "Leni", "Letojanni", "Librizzi", "Limina", "Lipari",
+                          "Longi", "Malfa", "Malvagna", "Mandanici", "Mazzarrà Sant'Andrea", "Merì", "Milazzo",
+                          "Militello Rosmarino", "Mirto", "Mistretta", "Moio Alcantara", "Monforte San Giorgio",
+                          "Mongiuffi Melia", "Montagnareale", "Montalbano Elicona", "Motta Camastra",
+                          "Motta d'Affermo", "Naso", "Nizza di Sicilia", "Novara di Sicilia", "Oliveri",
+                          "Pace del Mela", "Pagliara", "Patti", "Pettineo", "Piraino", "Raccuja", "Reitano",
+                          "Roccafiorita", "Roccalumera", "Roccavaldina", "Roccella Valdemone", "Rodì Milici",
+                          "Rometta", "San Filippo del Mela", "San Fratello", "San Marco d'Alunzio",
+                          "San Pier Niceto", "San Piero Patti", "San Salvatore di Fitalia", "San Teodoro",
+                          "Sant'Agata di Militello", "Sant'Alessio Siculo", "Sant'Angelo di Brolo",
+                          "Santa Domenica Vittoria", "Santa Lucia del Mela", "Santa Marina Salina",
+                          "Santa Teresa di Riva", "Santo Stefano di Camastra", "Saponara", "Savoca",
+                          "Scaletta Zanclea", "Sinagra", "Spadafora", "Taormina", "Terme Vigliatore", "Torregrotta",
+                          "Torrenova", "Tortorici", "Tripi", "Tusa", "Ucria", "Valdina", "Venetico",
+                          "Villafranca Tirrena"],
+        },
+        "alias": {"messina (me)": "Messina"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "sr": {
+        "cartella": "siracusa", "nome": "Siracusa", "minimo": 5,
+        "dice": "", "arte": "siracusa", "tm": "Siracusa", "movieplayer": "siracusa", "mymovies": "siracusa",
+        "zone": {
+            "Siracusa": ["Siracusa"],
+            "Provincia": ["Augusta", "Avola", "Buccheri", "Buscemi", "Canicattini Bagni", "Carlentini", "Cassaro",
+                          "Ferla", "Floridia", "Francofonte", "Lentini", "Melilli", "Noto", "Pachino",
+                          "Palazzolo Acreide", "Portopalo di Capo Passero", "Priolo Gargallo", "Rosolini",
+                          "Solarino", "Sortino"],
+        },
+        "alias": {"siracusa (sr)": "Siracusa"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "rg": {
+        "cartella": "ragusa", "nome": "Ragusa", "minimo": 5,
+        "dice": "", "arte": "ragusa", "tm": "Ragusa", "movieplayer": "ragusa", "mymovies": "ragusa",
+        "zone": {
+            "Ragusa": ["Ragusa"],
+            "Provincia": ["Acate", "Chiaramonte Gulfi", "Comiso", "Giarratana", "Ispica", "Modica",
+                          "Monterosso Almo", "Pozzallo", "Santa Croce Camerina", "Scicli", "Vittoria"],
+        },
+        "alias": {"ragusa (rg)": "Ragusa"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "tp": {
+        "cartella": "trapani", "nome": "Trapani", "minimo": 5,
+        "dice": "", "arte": "trapani", "tm": "Trapani", "movieplayer": "trapani", "mymovies": "trapani",
+        "zone": {
+            "Trapani": ["Trapani"],
+            "Provincia": ["Alcamo", "Buseto Palizzolo", "Calatafimi-Segesta", "Campobello di Mazara",
+                          "Castellammare del Golfo", "Castelvetrano", "Custonaci", "Erice", "Favignana", "Gibellina",
+                          "Marsala", "Mazara del Vallo", "Misiliscemi", "Paceco", "Pantelleria", "Partanna",
+                          "Petrosino", "Poggioreale", "Salaparuta", "Salemi", "San Vito Lo Capo", "Santa Ninfa",
+                          "Valderice", "Vita"],
+        },
+        "alias": {"trapani (tp)": "Trapani"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "ag": {
+        "cartella": "agrigento", "nome": "Agrigento", "minimo": 5,
+        "dice": "", "arte": "agrigento", "tm": "Agrigento", "movieplayer": "agrigento", "mymovies": "agrigento",
+        "zone": {
+            "Agrigento": ["Agrigento"],
+            "Provincia": ["Alessandria della Rocca", "Aragona", "Bivona", "Burgio", "Calamonaci", "Caltabellotta",
+                          "Camastra", "Cammarata", "Campobello di Licata", "Canicattì", "Casteltermini",
+                          "Castrofilippo", "Cattolica Eraclea", "Cianciana", "Comitini", "Favara", "Grotte",
+                          "Joppolo Giancaxio", "Lampedusa e Linosa", "Licata", "Lucca Sicula", "Menfi",
+                          "Montallegro", "Montevago", "Naro", "Palma di Montechiaro", "Porto Empedocle", "Racalmuto",
+                          "Raffadali", "Ravanusa", "Realmonte", "Ribera", "Sambuca di Sicilia", "San Biagio Platani",
+                          "San Giovanni Gemini", "Sant'Angelo Muxaro", "Santa Elisabetta",
+                          "Santa Margherita di Belice", "Santo Stefano Quisquina", "Sciacca", "Siculiana",
+                          "Villafranca Sicula"],
+        },
+        "alias": {"agrigento (ag)": "Agrigento"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "cl": {
+        "cartella": "caltanissetta", "nome": "Caltanissetta", "minimo": 5,
+        "dice": "", "arte": "caltanissetta", "tm": "Caltanissetta", "movieplayer": "caltanissetta", "mymovies": "caltanissetta",
+        "zone": {
+            "Caltanissetta": ["Caltanissetta"],
+            "Provincia": ["Acquaviva Platani", "Bompensiere", "Butera", "Campofranco", "Delia", "Gela",
+                          "Marianopoli", "Mazzarino", "Milena", "Montedoro", "Mussomeli", "Niscemi", "Resuttano",
+                          "Riesi", "San Cataldo", "Santa Caterina Villarmosa", "Serradifalco", "Sommatino", "Sutera",
+                          "Vallelunga Pratameno", "Villalba"],
+        },
+        "alias": {"caltanissetta (cl)": "Caltanissetta"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
+    "en": {
+        "cartella": "enna", "nome": "Enna", "minimo": 5,
+        "dice": "", "arte": "enna", "tm": "Enna", "movieplayer": "enna", "mymovies": "enna",
+        "zone": {
+            "Enna": ["Enna"],
+            "Provincia": ["Agira", "Aidone", "Assoro", "Barrafranca", "Calascibetta", "Catenanuova", "Centuripe",
+                          "Cerami", "Gagliano Castelferrato", "Leonforte", "Nicosia", "Nissoria", "Piazza Armerina",
+                          "Pietraperzia", "Regalbuto", "Sperlinga", "Troina", "Valguarnera Caropepe", "Villarosa"],
+        },
+        "alias": {"enna (en)": "Enna"},
+    },
 }
 
 
