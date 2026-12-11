@@ -181,6 +181,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bologna/",
+    "https://www.mentelocale.it/bologna/eventi/weekend/"
+   ],
+   "link": "/bologna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "mi": [
@@ -411,6 +426,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/milano/",
+    "https://www.mentelocale.it/milano/eventi/weekend/"
+   ],
+   "link": "/milano/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ra": [
@@ -533,6 +563,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ravenna/",
+    "https://www.mentelocale.it/ravenna/eventi/weekend/"
+   ],
+   "link": "/ravenna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "fe": [
@@ -686,6 +731,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ferrara/",
+    "https://www.mentelocale.it/ferrara/eventi/weekend/"
+   ],
+   "link": "/ferrara/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "to": [
@@ -866,6 +926,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "to",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/torino/",
+    "https://www.mentelocale.it/torino/eventi/weekend/"
+   ],
+   "link": "/torino/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pr": [
@@ -995,6 +1070,21 @@
    "tipo": "Serata",
    "misto": true,
    "note": "8/12/2026: discoteca e live club"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/parma/",
+    "https://www.mentelocale.it/parma/eventi/weekend/"
+   ],
+   "link": "/parma/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pc": [
@@ -1130,6 +1220,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/piacenza/",
+    "https://www.mentelocale.it/piacenza/eventi/weekend/"
+   ],
+   "link": "/piacenza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "rn": [
@@ -1248,6 +1353,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/rimini/",
+    "https://www.mentelocale.it/rimini/eventi/weekend/"
+   ],
+   "link": "/rimini/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "re": [
@@ -1387,6 +1507,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "re",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/reggio-emilia/",
+    "https://www.mentelocale.it/reggio-emilia/eventi/weekend/"
+   ],
+   "link": "/reggio-emilia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "mo": [
@@ -1495,6 +1630,21 @@
    "tipo": "Serata",
    "misto": true,
    "note": "8/12/2026: reggae rock club, serate dj e concerti"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/modena/",
+    "https://www.mentelocale.it/modena/eventi/weekend/"
+   ],
+   "link": "/modena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "fc": [
@@ -1592,6 +1742,21 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/forli-cesena/",
+    "https://www.mentelocale.it/forli-cesena/eventi/weekend/"
+   ],
+   "link": "/forli-cesena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "fi": [
@@ -1705,6 +1870,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/firenze/",
+    "https://www.mentelocale.it/firenze/eventi/weekend/"
+   ],
+   "link": "/firenze/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "rm": [
@@ -1870,6 +2050,21 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/roma/",
+    "https://www.mentelocale.it/roma/eventi/weekend/"
+   ],
+   "link": "/roma/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "vr": [
@@ -2080,6 +2275,21 @@
    "misto": true,
    "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
    "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/verona/",
+    "https://www.mentelocale.it/verona/eventi/weekend/"
+   ],
+   "link": "/verona/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "na": [
@@ -2216,6 +2426,21 @@
    "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "na",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/napoli/",
+    "https://www.mentelocale.it/napoli/eventi/weekend/"
+   ],
+   "link": "/napoli/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ve": [
@@ -2376,6 +2601,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/venezia/",
+    "https://www.mentelocale.it/venezia/eventi/weekend/"
+   ],
+   "link": "/venezia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ge": [
@@ -2518,6 +2758,21 @@
    "note_vecchio_url": "https://www.politeamagenovese.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/genova/",
+    "https://www.mentelocale.it/genova/eventi/weekend/"
+   ],
+   "link": "/genova/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ba": [
@@ -2652,6 +2907,21 @@
    "note_vecchio_url": "https://www.teatridibari.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bari/",
+    "https://www.mentelocale.it/bari/eventi/weekend/"
+   ],
+   "link": "/bari/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "le": [
@@ -2780,6 +3050,21 @@
    "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "le",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/lecce/",
+    "https://www.mentelocale.it/lecce/eventi/weekend/"
+   ],
+   "link": "/lecce/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pa": [
@@ -2922,6 +3207,21 @@
    "note_vecchio_url": "https://www.teatrobiondo.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/palermo/",
+    "https://www.mentelocale.it/palermo/eventi/weekend/"
+   ],
+   "link": "/palermo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "mn": [
@@ -3069,6 +3369,21 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/mantova/",
+    "https://www.mentelocale.it/mantova/eventi/weekend/"
+   ],
+   "link": "/mantova/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pd": [
@@ -3216,6 +3531,21 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/padova/",
+    "https://www.mentelocale.it/padova/eventi/weekend/"
+   ],
+   "link": "/padova/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ca": [
@@ -3341,6 +3671,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/cagliari/",
+    "https://www.mentelocale.it/cagliari/eventi/weekend/"
+   ],
+   "link": "/cagliari/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "bz": [
@@ -3466,6 +3811,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bz",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bolzano/",
+    "https://www.mentelocale.it/bolzano/eventi/weekend/"
+   ],
+   "link": "/bolzano/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "tn": [
@@ -3591,6 +3951,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "tn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/trento/",
+    "https://www.mentelocale.it/trento/eventi/weekend/"
+   ],
+   "link": "/trento/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ts": [
@@ -3716,6 +4091,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/trieste/",
+    "https://www.mentelocale.it/trieste/eventi/weekend/"
+   ],
+   "link": "/trieste/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "va": [
@@ -3840,6 +4230,21 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "va",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/varese/",
+    "https://www.mentelocale.it/varese/eventi/weekend/"
+   ],
+   "link": "/varese/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pi": [
@@ -3965,6 +4370,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/pisa/",
+    "https://www.mentelocale.it/pisa/eventi/weekend/"
+   ],
+   "link": "/pisa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "li": [
@@ -4099,6 +4519,21 @@
    "citta": "li",
    "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "li",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/livorno/",
+    "https://www.mentelocale.it/livorno/eventi/weekend/"
+   ],
+   "link": "/livorno/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "si": [
@@ -4235,6 +4670,21 @@
    "max": 40,
    "escludi": "(?i)presentazione|libro|degustazion|aids|laborator|tesseramento|assemblea|teatro|incontro|conferenz|convegn|metodo|avere cura|social di corte",
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti, jam e serate del centro culturale (ex ospedale psichiatrico, via Roma 56)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "si",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/siena/",
+    "https://www.mentelocale.it/siena/eventi/weekend/"
+   ],
+   "link": "/siena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ar": [
@@ -4360,6 +4810,21 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ar",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/arezzo/",
+    "https://www.mentelocale.it/arezzo/eventi/weekend/"
+   ],
+   "link": "/arezzo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ss": [
@@ -4473,6 +4938,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ss",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/sassari/",
+    "https://www.mentelocale.it/sassari/eventi/weekend/"
+   ],
+   "link": "/sassari/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "br": [
@@ -4586,6 +5066,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "br",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/brindisi/",
+    "https://www.mentelocale.it/brindisi/eventi/weekend/"
+   ],
+   "link": "/brindisi/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pg": [
@@ -4699,6 +5194,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pg",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/perugia/",
+    "https://www.mentelocale.it/perugia/eventi/weekend/"
+   ],
+   "link": "/perugia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "co": [
@@ -4812,6 +5322,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "co",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/como/",
+    "https://www.mentelocale.it/como/eventi/weekend/"
+   ],
+   "link": "/como/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "im": [
@@ -4925,6 +5450,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/imperia/",
+    "https://www.mentelocale.it/imperia/eventi/weekend/"
+   ],
+   "link": "/imperia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "mt": [
@@ -5038,6 +5578,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mt",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/matera/",
+    "https://www.mentelocale.it/matera/eventi/weekend/"
+   ],
+   "link": "/matera/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "bs": [
@@ -5151,6 +5706,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bs",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/brescia/",
+    "https://www.mentelocale.it/brescia/eventi/weekend/"
+   ],
+   "link": "/brescia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "bg": [
@@ -5264,6 +5834,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bg",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/bergamo/",
+    "https://www.mentelocale.it/bergamo/eventi/weekend/"
+   ],
+   "link": "/bergamo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "tv": [
@@ -5377,6 +5962,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "tv",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/treviso/",
+    "https://www.mentelocale.it/treviso/eventi/weekend/"
+   ],
+   "link": "/treviso/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "pn": [
@@ -5490,6 +6090,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/pordenone/",
+    "https://www.mentelocale.it/pordenone/eventi/weekend/"
+   ],
+   "link": "/pordenone/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "ud": [
@@ -5603,6 +6218,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ud",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/udine/",
+    "https://www.mentelocale.it/udine/eventi/weekend/"
+   ],
+   "link": "/udine/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "vt": [
@@ -5716,6 +6346,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vt",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/viterbo/",
+    "https://www.mentelocale.it/viterbo/eventi/weekend/"
+   ],
+   "link": "/viterbo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "cb": [
@@ -5829,6 +6474,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cb",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/campobasso/",
+    "https://www.mentelocale.it/campobasso/eventi/weekend/"
+   ],
+   "link": "/campobasso/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "bn": [
@@ -5942,6 +6602,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/benevento/",
+    "https://www.mentelocale.it/benevento/eventi/weekend/"
+   ],
+   "link": "/benevento/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ],
  "rc": [
@@ -6055,6 +6730,21 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/reggio-calabria/",
+    "https://www.mentelocale.it/reggio-calabria/eventi/weekend/"
+   ],
+   "link": "/reggio-calabria/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight"
   }
  ]
 }
