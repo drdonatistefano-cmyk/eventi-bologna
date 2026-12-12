@@ -181,6 +181,26 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sonora",
+   "comune": "Bologna",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": "https://www.vivibo.it/event-location/sonora/",
+   "note": "12/12/2026 (Stefano 18:17: «perché non hai il locale Sonora?»): bar con musica dal vivo, dj set e karaoke in via San Vitale 31; programma sulla pagina del locale in ViviBO"
+  },
+  {
+   "nome": "ViviBO – agenda delle serate",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "elenco",
+   "url": "https://www.vivibo.it/events/",
+   "link": "/events/[a-z0-9-]+/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|laborator|corso di|degustazion|brunch|aperitiv|yoga|tombola",
+   "note": "12/12/2026: agenda «cosa facciamo stasera» di Bologna (bar, pub, live, dj set, karaoke): i locali piccoli che le agende grandi non hanno"
   }
  ],
  "mi": [
