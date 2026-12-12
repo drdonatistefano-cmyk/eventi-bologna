@@ -243,6 +243,24 @@
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|padel|yoga|corso di|laborator",
    "note": "12/12/2026 (Stefano 18:17: «perché non hai il locale Sonora?»): le 51 pagine dei locali di ViviBO (agenda «cosa facciamo stasera» di Bologna: bar, pub, live, dj set, karaoke), ognuna con i suoi eventi in JSON-LD; elenco dal sitemap event_location del sito"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/bologna/eventi/",
+    "https://zero.eu/it/bologna/eventi/page/2/",
+    "https://zero.eu/it/bologna/eventi/page/3/",
+    "https://zero.eu/it/bologna/eventi/page/4/",
+    "https://zero.eu/it/bologna/eventi/page/5/",
+    "https://zero.eu/it/bologna/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "mi": [
@@ -473,6 +491,24 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/milano/eventi/",
+    "https://zero.eu/it/milano/eventi/page/2/",
+    "https://zero.eu/it/milano/eventi/page/3/",
+    "https://zero.eu/it/milano/eventi/page/4/",
+    "https://zero.eu/it/milano/eventi/page/5/",
+    "https://zero.eu/it/milano/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "ra": [
@@ -928,6 +964,24 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "to",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/torino/eventi/",
+    "https://zero.eu/it/torino/eventi/page/2/",
+    "https://zero.eu/it/torino/eventi/page/3/",
+    "https://zero.eu/it/torino/eventi/page/4/",
+    "https://zero.eu/it/torino/eventi/page/5/",
+    "https://zero.eu/it/torino/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "pr": [
@@ -1767,6 +1821,24 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/firenze/eventi/",
+    "https://zero.eu/it/firenze/eventi/page/2/",
+    "https://zero.eu/it/firenze/eventi/page/3/",
+    "https://zero.eu/it/firenze/eventi/page/4/",
+    "https://zero.eu/it/firenze/eventi/page/5/",
+    "https://zero.eu/it/firenze/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "rm": [
@@ -1932,6 +2004,24 @@
    "max": 80,
    "luogo_da_evento": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/roma/eventi/",
+    "https://zero.eu/it/roma/eventi/page/2/",
+    "https://zero.eu/it/roma/eventi/page/3/",
+    "https://zero.eu/it/roma/eventi/page/4/",
+    "https://zero.eu/it/roma/eventi/page/5/",
+    "https://zero.eu/it/roma/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "vr": [
@@ -2278,6 +2368,24 @@
    "note": "8/12/2026: pagina della sala sul Tacco di Bacco",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "na",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/napoli/eventi/",
+    "https://zero.eu/it/napoli/eventi/page/2/",
+    "https://zero.eu/it/napoli/eventi/page/3/",
+    "https://zero.eu/it/napoli/eventi/page/4/",
+    "https://zero.eu/it/napoli/eventi/page/5/",
+    "https://zero.eu/it/napoli/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "ve": [
@@ -2438,6 +2546,24 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Zero – agenda",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "jsonld",
+   "url": [
+    "https://zero.eu/it/venezia/eventi/",
+    "https://zero.eu/it/venezia/eventi/page/2/",
+    "https://zero.eu/it/venezia/eventi/page/3/",
+    "https://zero.eu/it/venezia/eventi/page/4/",
+    "https://zero.eu/it/venezia/eventi/page/5/",
+    "https://zero.eu/it/venezia/eventi/page/6/"
+   ],
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
+   "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
   }
  ],
  "ge": [
