@@ -18,7 +18,7 @@ jobs:
       - run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add milano ravenna ferrara modena forli-cesena firenze reggio-calabria benevento campobasso viterbo udine pordenone treviso bergamo brescia matera imperia como perugia brindisi sassari arezzo siena livorno pisa varese trieste trento bolzano cagliari padova mantova palermo lecce bari genova venezia napoli verona roma piacenza reggio-emilia parma torino rimini index.html robots.txt sitemap.xml versioni.js eventi-presto.js eventi-resto.js
+          git add milano ravenna ferrara modena forli-cesena firenze savona la-spezia verbania biella asti alessandria reggio-calabria benevento campobasso viterbo udine pordenone treviso bergamo brescia matera imperia como perugia brindisi sassari arezzo siena livorno pisa varese trieste trento bolzano cagliari padova mantova palermo lecce bari genova venezia napoli verona roma piacenza reggio-emilia parma torino rimini index.html robots.txt sitemap.xml versioni.js eventi-presto.js eventi-resto.js
           git diff --cached --quiet || (git commit -m "Pagine delle città (pagine_scorri.py)" && git push)
       - name: Le città accese sono collegate dappertutto? (18/11/2026)
         # se una città è accesa in CITTA_ATTIVE ma manca in un file, il flusso diventa rosso e GitHub manda un'email a Stefano

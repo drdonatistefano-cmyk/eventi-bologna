@@ -281,6 +281,42 @@ CITTA = {
         "meta": "Reggio Calabria e provincia",
         "url": "https://achevents.com/reggio-calabria/",
     },
+    "alessandria": {
+        "nome": "Alessandria",
+        "area": "a Alessandria e in tutta la provincia",
+        "meta": "Alessandria e provincia",
+        "url": "https://achevents.com/alessandria/",
+    },
+    "asti": {
+        "nome": "Asti",
+        "area": "a Asti e in tutta la provincia",
+        "meta": "Asti e provincia",
+        "url": "https://achevents.com/asti/",
+    },
+    "biella": {
+        "nome": "Biella",
+        "area": "a Biella e in tutta la provincia",
+        "meta": "Biella e provincia",
+        "url": "https://achevents.com/biella/",
+    },
+    "verbania": {
+        "nome": "Verbano-Cusio-Ossola",
+        "area": "a Verbania e in tutta la provincia",
+        "meta": "Verbano-Cusio-Ossola e provincia",
+        "url": "https://achevents.com/verbania/",
+    },
+    "la-spezia": {
+        "nome": "La Spezia",
+        "area": "a La Spezia e in tutta la provincia",
+        "meta": "La Spezia e provincia",
+        "url": "https://achevents.com/la-spezia/",
+    },
+    "savona": {
+        "nome": "Savona",
+        "area": "a Savona e in tutta la provincia",
+        "meta": "Savona e provincia",
+        "url": "https://achevents.com/savona/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
