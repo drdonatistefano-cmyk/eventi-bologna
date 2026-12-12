@@ -90,8 +90,53 @@ def conteggi_italia(base):
     print((r.stdout or r.stderr).strip())
 
 
+
+_IND = None
+
+
+def indirizzi():
+    """12/12/2026 (Stefano: «metti tutto su mappa con indirizzo»): «luogo|comune» → «Via X 12», dagli indirizzi scritti a
+    mano, poi da OpenStreetMap per nome (indirizzi_luoghi.json), poi da OpenStreetMap dal punto (indirizzi_dal_punto.json)."""
+    global _IND
+    if _IND is not None: return _IND
+    base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati")
+    _IND = {}
+    for n in ("indirizzi_dal_punto.json", "indirizzi_luoghi.json", "indirizzi_manuali.json"):   # l'ultimo vale sopra gli altri
+        p = os.path.join(base, n)
+        if not os.path.exists(p): continue
+        for k, v in json.load(open(p, encoding="utf-8")).items():
+            if k.startswith("_") or not isinstance(v, dict) or not v.get("via"): continue
+            _IND[k.lower()] = (v["via"] + (" " + v["civico"] if v.get("civico") else "")).strip()
+    return _IND
+
+
+def metti_indirizzi(d, capo):
+    """Scrive il campo «indirizzo» in ogni voce dei file dei dati della cartella d, se il luogo ha un indirizzo noto."""
+    I = indirizzi()
+    for f, chiavi in (("eventi", ("eventi",)), ("serate", ("serate",)), ("mostre", ("mostre",)), ("incontri", ("incontri",)),
+                      ("visite", ("visite",)), ("sport", ("eventi",))):
+        p = os.path.join(d, f + ".js")
+        if not os.path.exists(p): continue
+        s = open(p, encoding="utf-8").read()
+        try: i = s.index("="); dati = json.loads(s[i + 1:].rstrip().rstrip(";"))
+        except Exception: continue
+        cambiati = 0
+        for k in chiavi:
+            for e in dati.get(k) or []:
+                luogo = e.get("luogo") or e.get("sede") or ""
+                citta = e.get("citta") or capo
+                ind = I.get(f"{luogo}|{citta}".lower()) or I.get(f"{luogo}|{capo}".lower())
+                if ind and e.get("indirizzo") != ind:
+                    e["indirizzo"] = ind; cambiati += 1
+        if cambiati:
+            open(p, "w", encoding="utf-8").write(s[:i + 1] + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n")
+
 def main():
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for c in CARTELLE:   # 12/12/2026: prima gli indirizzi nelle province, così entrano anche in «Tutta Italia»
+        if c != "italia" and os.path.isdir(os.path.join(base, c)):
+            capo = next((v.get("capo", v["nome"]) for v in _CC.CITTA.values() if v["cartella"] == c), "Milano" if c == "milano" else "Bologna")
+            metti_indirizzi(os.path.join(base, c), capo)
     import italia as _IT   # 10/12/2026 (Stefano: «pubblica la nuova versione»): prima Italia, unione delle province accese
     _IT.scrivi(base)
     for c in CARTELLE:

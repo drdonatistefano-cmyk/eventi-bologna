@@ -1048,7 +1048,7 @@ var g=a.film[i],ng=Object.keys(g.giorni||{}).length+(g.orari||[]).length,nf=Obje
 ["indirizzo","sito","biglietti"].forEach(function(c){if(!a[c]&&s[c])a[c]=s[c]})});return out}
 function normalizza(k,raw,citta){
 var l=[];
-if(k==="m")raw.forEach(function(m){var gr=/gratu|libero/i.test(m.ingresso||"");l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,
+if(k==="m")raw.forEach(function(m){var gr=/gratu|libero/i.test(m.ingresso||"");l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,indirizzo:m.indirizzo||"",
 genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",haBigl:!!m.biglietti,sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
 f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k),luogo:m.sede,ingresso:gr?"Ingresso gratuito":(m.ingresso?"A pagamento":"")}})});
 else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
@@ -1060,7 +1060,7 @@ descr:f.descrizione||"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?
 f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
 else raw.forEach(function(e0){var dt=e0.date&&typeof e0.date==="object"?Object.keys(e0.date).sort():[];
 (dt.length?dt.map(function(g){return Object.assign({},e0,{data:g,fino:g,ora:e0.date[g]||e0.ora})}):[e0]).forEach(function(e){
-var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Serate"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,
+var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Serate"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,indirizzo:e.indirizzo||"",
 genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",haBigl:!!e.biglietti,scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
 nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
 f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})})});
