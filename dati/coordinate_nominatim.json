@@ -18244,7 +18244,33 @@
 "Cinema Arena San Demetrio, Salerno": "2026-12-12",
 "Cinema Metropol, Cava de' Tirreni": "2026-12-12",
 "Cinema Cine Teatro Italia, Eboli": "2026-12-12",
-"Cinema Teatro Comunale, Mercato San Severino": "2026-12-12"
+"Cinema Teatro Comunale, Mercato San Severino": "2026-12-12",
+"Teatro Europa Aprilia, Aprilia": "2026-12-12",
+"Lux Aprilia, Aprilia": "2026-12-12",
+"Via Pontina km 45.700 - Aprilia (Latina). Sito ufficiale ❯ Facebook ❯": "2026-12-12",
+"P|Via Pontina km 45.700 - Aprilia (Latina). Sito ufficiale ❯ Facebook ❯": "2026-12-12",
+"Cinema Lux, Aprilia": "2026-12-12",
+"Cinema Arena Corso, Latina": "2026-12-12",
+"Teatro Civico 14, Casagiove": "2026-12-12",
+"Teatro Comunale Costantino Parravano, Caserta": "2026-12-12",
+"P|Teatro Comunale Costantino Parravano, Caserta": "2026-12-12",
+"Palazzo Ducale Via Alberto Altieri Castel Morrone, Castel Morrone": "2026-12-12",
+"P|Palazzo Ducale Via Alberto Altieri Castel Morrone, Castel Morrone": "2026-12-12",
+"ComicArt, Orta di Atella": "2026-12-12",
+"Teatro Ariston, Marcianise": "2026-12-12",
+"Thierry House, Riardo": "2026-12-12",
+"P|Thierry House, Riardo": "2026-12-12",
+"Ariston, Mondragone": "2026-12-12",
+"P|Ariston, Mondragone": "2026-12-12",
+"Cinema Don Bosco, Caserta": "2026-12-12",
+"Cinema Duel Multicinema, Caserta": "2026-12-12",
+"Cinema Metropolitan, Aversa": "2026-12-12",
+"Cinema Ricciardi, Capua": "2026-12-12",
+"Cinema S. Aniello, Castel Volturno": "2026-12-12",
+"P|Cinema S. Aniello, Castel Volturno": "2026-12-12",
+"Cinema Big Maxicinema, Marcianise": "2026-12-12",
+"Cinema Ariston, Mondragone": "2026-12-12",
+"Cinema Corso, Sessa Aurunca": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -70508,6 +70534,1131 @@
 "nome": "Vallo della Lucania",
 "classe": "boundary",
 "comune": "Vallo della Lucania"
+}
+],
+"Latina, provincia di Latina": [
+{
+"lat": 41.467299,
+"lon": 12.9037518,
+"tipo": "administrative",
+"nome": "Latina",
+"classe": "boundary",
+"comune": "Latina"
+}
+],
+"Teatro Europa Aprilia, Aprilia": [],
+"P|Teatro Europa Aprilia, Aprilia": [
+{
+"lat": 41.5734915,
+"lon": 12.6611892,
+"tipo": "motorway_junction",
+"nome": "Aprilia viale Europa",
+"classe": "highway",
+"comune": "Aprilia",
+"fonte": "photon"
+},
+{
+"lat": 41.5778034,
+"lon": 12.6630593,
+"tipo": "industrial",
+"nome": "GEODIS | Contract Logistics - Aprilia",
+"classe": "building",
+"comune": "Aprilia",
+"fonte": "photon"
+},
+{
+"lat": 41.5788137,
+"lon": 12.655763,
+"tipo": "theatre",
+"nome": "Teatro Ex Claudia",
+"classe": "amenity",
+"comune": "Aprilia",
+"fonte": "photon"
+}
+],
+"W|Teatro Europa Aprilia|Aprilia": [],
+"Aprilia, provincia di Latina": [
+{
+"lat": 41.5942016,
+"lon": 12.6485765,
+"tipo": "administrative",
+"nome": "Aprilia",
+"classe": "boundary",
+"comune": "Aprilia"
+}
+],
+"Teatro Moderno Latina, Latina": [
+{
+"lat": 41.4634066,
+"lon": 12.902638,
+"tipo": "theatre",
+"nome": "Teatro Moderno \"Don Armando Alessandrini\"",
+"classe": "amenity",
+"comune": "Latina"
+}
+],
+"W|Teatro Moderno Latina|Latina": [],
+"Gaeta, Gaeta": [
+{
+"lat": 41.2085529,
+"lon": 13.5865835,
+"tipo": "neighbourhood",
+"nome": "Gaeta Medievale",
+"classe": "place",
+"comune": "Gaeta"
+},
+{
+"lat": 41.2128231,
+"lon": 13.5734889,
+"tipo": "post_office",
+"nome": "Gaeta",
+"classe": "amenity",
+"comune": "Gaeta"
+},
+{
+"lat": 41.2297269,
+"lon": 13.5569806,
+"tipo": "footway",
+"nome": "ex Sparanise-Formia-Gaeta \"Linea degli Aurunci\"",
+"classe": "highway",
+"comune": "Gaeta"
+}
+],
+"Gaeta, provincia di Latina": [
+{
+"lat": 41.218312,
+"lon": 13.56281,
+"tipo": "administrative",
+"nome": "Gaeta",
+"classe": "boundary",
+"comune": "Gaeta"
+}
+],
+"Ponza, Ponza": [
+{
+"lat": 40.9063305,
+"lon": 12.9522144,
+"tipo": "island",
+"nome": "Isola di Ponza",
+"classe": "place",
+"comune": "Ponza"
+},
+{
+"lat": 40.9692432,
+"lon": 13.0547234,
+"tipo": "archipelago",
+"nome": "Isole Ponziane",
+"classe": "place",
+"comune": "Ponza"
+}
+],
+"W|Ponza|Ponza": [
+[
+40.9,
+12.966667
+],
+[
+41.883333,
+13.116667
+],
+[
+40.9,
+12.966667
+],
+[
+40.89541,
+12.95889
+]
+],
+"Ponza, provincia di Latina": [
+{
+"lat": 40.8932368,
+"lon": 12.9630622,
+"tipo": "administrative",
+"nome": "Ponza",
+"classe": "boundary",
+"comune": "Ponza"
+}
+],
+"Sperlonga, Sperlonga": [
+{
+"lat": 41.2679296,
+"lon": 13.4228578,
+"tipo": "cemetery",
+"nome": "Cimitero Comunale di Sperlonga",
+"classe": "landuse",
+"comune": "Sperlonga"
+},
+{
+"lat": 41.2586316,
+"lon": 13.4592635,
+"tipo": "tertiary",
+"nome": "Strada Provinciale Sperlonga Itri",
+"classe": "highway",
+"comune": "Sperlonga"
+},
+{
+"lat": 41.2603022,
+"lon": 13.4310728,
+"tipo": "motel",
+"nome": "B&B Sperlonga",
+"classe": "tourism",
+"comune": "Sperlonga"
+}
+],
+"Sperlonga, provincia di Latina": [
+{
+"lat": 41.260212,
+"lon": 13.433107,
+"tipo": "administrative",
+"nome": "Sperlonga",
+"classe": "boundary",
+"comune": "Sperlonga"
+}
+],
+"Piccolo Teatro, Latina": [
+{
+"lat": 41.2540275,
+"lon": 13.6017067,
+"tipo": "theatre",
+"nome": "Piccolo Teatro Iqbal Masih",
+"classe": "amenity",
+"comune": "Formia"
+}
+],
+"W|Piccolo Teatro|Latina": [
+[
+45.466389,
+9.184722
+],
+[
+45.35415,
+10.13837
+]
+],
+"Cinema Anna Magnani San Felice Circeo, San Felice Circeo": [
+{
+"lat": 41.2330389,
+"lon": 13.0887775,
+"tipo": "cinema",
+"nome": "Cinema Anna Magnani",
+"classe": "amenity",
+"comune": "San Felice Circeo"
+}
+],
+"San Felice Circeo, provincia di Latina": [
+{
+"lat": 41.2326171,
+"lon": 13.0893977,
+"tipo": "administrative",
+"nome": "San Felice Circeo",
+"classe": "boundary",
+"comune": "San Felice Circeo"
+}
+],
+"Terracina, Terracina": [
+{
+"lat": 41.28835,
+"lon": 13.2213614,
+"tipo": "charging_station",
+"nome": "Terracina",
+"classe": "amenity",
+"comune": "Terracina"
+},
+{
+"lat": 41.2976484,
+"lon": 13.2418848,
+"tipo": "station",
+"nome": "Terracina",
+"classe": "railway",
+"comune": "Terracina"
+},
+{
+"lat": 41.3008136,
+"lon": 13.2615237,
+"tipo": "cemetery",
+"nome": "Cimitero di Terracina",
+"classe": "landuse",
+"comune": "Terracina"
+}
+],
+"Terracina, provincia di Latina": [
+{
+"lat": 41.2871196,
+"lon": 13.2492009,
+"tipo": "administrative",
+"nome": "Terracina",
+"classe": "boundary",
+"comune": "Terracina"
+}
+],
+"Formia, Formia": [
+{
+"lat": 41.2588456,
+"lon": 13.6061871,
+"tipo": "stop",
+"nome": "Formia-Gaeta",
+"classe": "railway",
+"comune": "Formia"
+},
+{
+"lat": 41.2561312,
+"lon": 13.6110295,
+"tipo": "ferry_terminal",
+"nome": "Formia",
+"classe": "amenity",
+"comune": "Formia"
+},
+{
+"lat": 41.2587554,
+"lon": 13.6061368,
+"tipo": "station",
+"nome": "Formia-Gaeta",
+"classe": "railway",
+"comune": "Formia"
+}
+],
+"Formia, provincia di Latina": [
+{
+"lat": 41.259308,
+"lon": 13.6080209,
+"tipo": "administrative",
+"nome": "Formia",
+"classe": "boundary",
+"comune": "Formia"
+},
+{
+"lat": 41.2591067,
+"lon": 13.6588621,
+"tipo": "town",
+"nome": "Formia",
+"classe": "place",
+"comune": "Formia"
+}
+],
+"Lux Aprilia, Aprilia": [],
+"P|Lux Aprilia, Aprilia": [
+{
+"lat": 41.6147509,
+"lon": 12.5931421,
+"tipo": "unclassified",
+"nome": "Via Apriliana",
+"classe": "highway",
+"comune": "Aprilia",
+"fonte": "photon"
+},
+{
+"lat": 41.6439075,
+"lon": 12.6449247,
+"tipo": "unclassified",
+"nome": "Via Apriliana",
+"classe": "highway",
+"comune": "Aprilia",
+"fonte": "photon"
+},
+{
+"lat": 41.6069735,
+"lon": 12.5693153,
+"tipo": "tertiary",
+"nome": "Via Apriliana",
+"classe": "highway",
+"comune": "Aprilia",
+"fonte": "photon"
+}
+],
+"Via Pontina km 45.700 - Aprilia (Latina). Sito ufficiale ❯ Facebook ❯": [],
+"P|Via Pontina km 45.700 - Aprilia (Latina). Sito ufficiale ❯ Facebook ❯": [],
+"W|Lux Aprilia|Aprilia": [],
+"Fondi, provincia di Latina": [
+{
+"lat": 41.3572854,
+"lon": 13.430031,
+"tipo": "administrative",
+"nome": "Fondi",
+"classe": "boundary",
+"comune": "Fondi"
+}
+],
+"Cinema Lux, Aprilia": [],
+"P|Cinema Lux, Aprilia": [
+{
+"lat": 44.5165091,
+"lon": 7.4753259,
+"tipo": "cinema",
+"nome": "Cinema Lux",
+"classe": "amenity",
+"comune": "Busca",
+"fonte": "photon"
+},
+{
+"lat": 43.721069,
+"lon": 10.4041276,
+"tipo": "cinema",
+"nome": "Cinema teatro Lux",
+"classe": "amenity",
+"comune": "Pisa",
+"fonte": "photon"
+}
+],
+"Via Pontina km 45,700, Aprilia": [
+{
+"lat": 41.5817657,
+"lon": 12.6499486,
+"tipo": "restaurant",
+"nome": "Old Wild West",
+"classe": "amenity",
+"comune": "Aprilia"
+}
+],
+"Cinema Arena Corso, Latina": [],
+"P|Cinema Arena Corso, Latina": [
+{
+"lat": 41.2549659,
+"lon": 13.7099624,
+"tipo": "cinema",
+"nome": "Cinema Arena Eden",
+"classe": "amenity",
+"comune": "Minturno",
+"fonte": "photon"
+},
+{
+"lat": 44.2819789,
+"lon": 11.8919054,
+"tipo": "cinema",
+"nome": "Arena Cinema Europa",
+"classe": "amenity",
+"comune": "Faenza",
+"fonte": "photon"
+},
+{
+"lat": 37.5157793,
+"lon": 15.0803561,
+"tipo": "cinema",
+"nome": "Cinema Arena Adua",
+"classe": "amenity",
+"comune": "Catania",
+"fonte": "photon"
+}
+],
+"W|Cinema Arena Corso|Latina": [],
+"Cinema Corso, Latina": [
+{
+"lat": 41.4663865,
+"lon": 12.9037266,
+"tipo": "cinema",
+"nome": "Multisala Corso",
+"classe": "amenity",
+"comune": "Latina"
+}
+],
+"Cinema Oxer, Latina": [
+{
+"lat": 41.4590296,
+"lon": 12.8889597,
+"tipo": "cinema",
+"nome": "Multisala Oxer",
+"classe": "amenity",
+"comune": "Latina"
+}
+],
+"Cinema Supercinema, Latina": [
+{
+"lat": 41.3569707,
+"lon": 13.4279919,
+"tipo": "cinema",
+"nome": "SuperCinema",
+"classe": "amenity",
+"comune": "Fondi"
+},
+{
+"lat": 41.4631368,
+"lon": 12.9046949,
+"tipo": "cinema",
+"nome": "Supercinema 2.0",
+"classe": "amenity",
+"comune": "Latina"
+}
+],
+"Cinema Supercinema, Fondi": [
+{
+"lat": 41.3569707,
+"lon": 13.4279919,
+"tipo": "cinema",
+"nome": "SuperCinema",
+"classe": "amenity",
+"comune": "Fondi"
+}
+],
+"Teatro Civico 14, Casagiove": [],
+"P|Teatro Civico 14, Casagiove": [
+{
+"lat": 41.0725966,
+"lon": 14.3600847,
+"tipo": "theatre",
+"nome": "Teatro Civico 14",
+"classe": "amenity",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 45.0512091,
+"lon": 8.2650426,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Moncalvo",
+"fonte": "photon"
+}
+],
+"W|Teatro Civico 14|Casagiove": [],
+"Casagiove, provincia di Caserta": [
+{
+"lat": 41.074715,
+"lon": 14.307729,
+"tipo": "administrative",
+"nome": "Casagiove",
+"classe": "boundary",
+"comune": "Casagiove"
+}
+],
+"Teatro Comunale Costantino Parravano, Caserta": [],
+"P|Teatro Comunale Costantino Parravano, Caserta": [],
+"W|Teatro Comunale Costantino Parravano|Caserta": [],
+"Caserta, provincia di Caserta": [
+{
+"lat": 41.0720517,
+"lon": 14.3312907,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+},
+{
+"lat": 41.1246199,
+"lon": 14.282413,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+}
+],
+"Lizard Club, Caserta": [
+{
+"lat": 41.0621761,
+"lon": 14.3627567,
+"tipo": "nightclub",
+"nome": "Lizard Club",
+"classe": "amenity",
+"comune": "Caserta"
+}
+],
+"Reggia di Caserta, Caserta": [
+{
+"lat": 41.0731576,
+"lon": 14.3271038,
+"tipo": "attraction",
+"nome": "Reggia di Caserta",
+"classe": "tourism",
+"comune": "Caserta"
+}
+],
+"Teatro Ricciardi, Capua": [
+{
+"lat": 41.1061685,
+"lon": 14.213169,
+"tipo": "theatre",
+"nome": "Teatro Storico Ricciardi",
+"classe": "amenity",
+"comune": "Capua"
+}
+],
+"Capua, provincia di Caserta": [
+{
+"lat": 41.1079984,
+"lon": 14.2097176,
+"tipo": "administrative",
+"nome": "Capua",
+"classe": "boundary",
+"comune": "Capua"
+},
+{
+"lat": 41.1246199,
+"lon": 14.282413,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+}
+],
+"Palazzo Ducale Via Alberto Altieri Castel Morrone, Castel Morrone": [],
+"P|Palazzo Ducale Via Alberto Altieri Castel Morrone, Castel Morrone": [],
+"W|Palazzo Ducale Via Alberto Altieri Castel Morrone|Castel Morrone": [],
+"Castel Morrone, provincia di Caserta": [
+{
+"lat": 41.121016,
+"lon": 14.354729,
+"tipo": "administrative",
+"nome": "Castel Morrone",
+"classe": "boundary",
+"comune": "Castel Morrone"
+}
+],
+"ComicArt, Orta di Atella": [],
+"P|ComicArt, Orta di Atella": [
+{
+"lat": 40.966512,
+"lon": 14.268029,
+"tipo": "town",
+"nome": "Orta di Atella",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.9810315,
+"lon": 14.2619579,
+"tipo": "motorway_junction",
+"nome": "Succivo-Orta di Atella",
+"classe": "highway",
+"comune": "Orta di Atella",
+"fonte": "photon"
+},
+{
+"lat": 40.9630198,
+"lon": 14.2744054,
+"tipo": "post_office",
+"nome": "Ufficio Postale Orta di Atella",
+"classe": "amenity",
+"comune": "Orta di Atella",
+"fonte": "photon"
+}
+],
+"W|ComicArt|Orta di Atella": [],
+"Orta di Atella, provincia di Caserta": [
+{
+"lat": 40.966512,
+"lon": 14.268029,
+"tipo": "administrative",
+"nome": "Orta di Atella",
+"classe": "boundary",
+"comune": "Orta di Atella"
+}
+],
+"Teatro Ariston, Marcianise": [],
+"P|Teatro Ariston, Marcianise": [
+{
+"lat": 43.81751,
+"lon": 7.7779584,
+"tipo": "cinema",
+"nome": "Teatro Ariston",
+"classe": "amenity",
+"comune": "Sanremo",
+"fonte": "photon"
+},
+{
+"lat": 45.155254,
+"lon": 10.7912733,
+"tipo": "theatre",
+"nome": "Cinema Teatro Ariston",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 41.5614033,
+"lon": 14.6610893,
+"tipo": "stable",
+"nome": "Ex Cinema Teatro Ariston",
+"classe": "building",
+"comune": "Campobasso",
+"fonte": "photon"
+}
+],
+"W|Teatro Ariston|Marcianise": [
+[
+43.81744,
+7.777433
+]
+],
+"Marcianise, provincia di Caserta": [
+{
+"lat": 41.0329966,
+"lon": 14.2984228,
+"tipo": "administrative",
+"nome": "Marcianise",
+"classe": "boundary",
+"comune": "Marcianise"
+}
+],
+"Centro Storico Caserta, Caserta": [
+{
+"lat": 41.0800079,
+"lon": 14.4204779,
+"tipo": "motorway_junction",
+"nome": "Centro Storico",
+"classe": "highway",
+"comune": "Valle di Maddaloni"
+}
+],
+"W|Centro Storico Caserta|Caserta": [],
+"Hotel dei Cavalieri Caserta, Caserta": [
+{
+"lat": 41.0758027,
+"lon": 14.3321982,
+"tipo": "hotel",
+"nome": "Hotel dei Cavalieri",
+"classe": "tourism",
+"comune": "Caserta"
+}
+],
+"Caserta, Caserta": [
+{
+"lat": 41.0720517,
+"lon": 14.3312907,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+},
+{
+"lat": 41.1246199,
+"lon": 14.282413,
+"tipo": "administrative",
+"nome": "Caserta",
+"classe": "boundary",
+"comune": "Caserta"
+}
+],
+"W|Caserta|Caserta": [
+[
+41.066667,
+14.333333
+],
+[
+41.166667,
+14.216667
+]
+],
+"Cinema Vittoria, Aversa": [
+{
+"lat": 40.9731551,
+"lon": 14.2095824,
+"tipo": "cinema",
+"nome": "Cinema Vittoria",
+"classe": "amenity",
+"comune": "Aversa"
+}
+],
+"Aversa, provincia di Caserta": [
+{
+"lat": 40.973212,
+"lon": 14.204928,
+"tipo": "administrative",
+"nome": "Aversa",
+"classe": "boundary",
+"comune": "Aversa"
+}
+],
+"Capua, Capua": [
+{
+"lat": 41.1013026,
+"lon": 14.2103856,
+"tipo": "station",
+"nome": "Capua",
+"classe": "railway",
+"comune": "Capua"
+},
+{
+"lat": 41.1102536,
+"lon": 14.2045581,
+"tipo": "residential",
+"nome": "Capua",
+"classe": "landuse",
+"comune": "Capua"
+},
+{
+"lat": 41.1013161,
+"lon": 14.2104121,
+"tipo": "stop",
+"nome": "Capua",
+"classe": "railway",
+"comune": "Capua"
+}
+],
+"Thierry House, Riardo": [],
+"P|Thierry House, Riardo": [],
+"W|Thierry House|Riardo": [],
+"Riardo, provincia di Caserta": [
+{
+"lat": 41.262717,
+"lon": 14.151923,
+"tipo": "administrative",
+"nome": "Riardo",
+"classe": "boundary",
+"comune": "Riardo"
+}
+],
+"UCI Cinemas Cinepolis Marcianise, Marcianise": [
+{
+"lat": 41.0040164,
+"lon": 14.3295152,
+"tipo": "cinema",
+"nome": "UCI Cinemas Cinepolis Marcianise",
+"classe": "amenity",
+"comune": "Marcianise"
+}
+],
+"Ariston, Mondragone": [],
+"P|Ariston, Mondragone": [],
+"Corso Umberto I, 82 - Mondragone (Caserta)": [
+{
+"lat": 41.1163795,
+"lon": 13.8963699,
+"tipo": "residential",
+"nome": "Corso Umberto primo",
+"classe": "highway",
+"comune": "Mondragone"
+}
+],
+"Mondragone, provincia di Caserta": [
+{
+"lat": 41.114112,
+"lon": 13.893519,
+"tipo": "administrative",
+"nome": "Mondragone",
+"classe": "boundary",
+"comune": "Mondragone"
+}
+],
+"Cotton Movie, Piedimonte Matese": [
+{
+"lat": 41.3445755,
+"lon": 14.3660698,
+"tipo": "cinema",
+"nome": "Cotton Movie",
+"classe": "amenity",
+"comune": "Piedimonte Matese"
+}
+],
+"Piedimonte Matese, provincia di Caserta": [
+{
+"lat": 41.3594153,
+"lon": 14.3766315,
+"tipo": "administrative",
+"nome": "Piedimonte Matese",
+"classe": "boundary",
+"comune": "Piedimonte Matese"
+}
+],
+"Cinema Don Bosco, Caserta": [],
+"P|Cinema Don Bosco, Caserta": [
+{
+"lat": 43.7842775,
+"lon": 7.6440698,
+"tipo": "cinema",
+"nome": "Cinema Don Bosco",
+"classe": "amenity",
+"comune": "Vallecrosia al Mare",
+"fonte": "photon"
+},
+{
+"lat": 45.6303354,
+"lon": 12.571607,
+"tipo": "cinema",
+"nome": "Cinema Don Bosco",
+"classe": "amenity",
+"comune": "San Donà di Piave",
+"fonte": "photon"
+},
+{
+"lat": 45.8024696,
+"lon": 11.3512785,
+"tipo": "theatre",
+"nome": "Cinema Patronato Don Bosco",
+"classe": "amenity",
+"comune": "Arsiero",
+"fonte": "photon"
+}
+],
+"W|Cinema Don Bosco|Caserta": [],
+"Cinema Duel Multicinema, Caserta": [],
+"P|Cinema Duel Multicinema, Caserta": [
+{
+"lat": 41.0778409,
+"lon": 14.3536874,
+"tipo": "cinema",
+"nome": "DUEL Village Cinema",
+"classe": "amenity",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 41.0777935,
+"lon": 14.3537518,
+"tipo": "commercial",
+"nome": "DUEL Village Cinema",
+"classe": "landuse",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 41.0784456,
+"lon": 14.3524129,
+"tipo": "service",
+"nome": "Ingresso Cinema Duel",
+"classe": "highway",
+"comune": "Caserta",
+"fonte": "photon"
+}
+],
+"W|Cinema Duel Multicinema|Caserta": [],
+"Cinema Cimarosa, Aversa": [
+{
+"lat": 40.9736135,
+"lon": 14.2040645,
+"tipo": "cinema",
+"nome": "Teatro Domenico Cimarosa",
+"classe": "amenity",
+"comune": "Aversa"
+}
+],
+"Cinema Metropolitan, Aversa": [],
+"P|Cinema Metropolitan, Aversa": [
+{
+"lat": 40.9731551,
+"lon": 14.2095824,
+"tipo": "cinema",
+"nome": "Cinema Vittoria",
+"classe": "amenity",
+"comune": "Aversa",
+"fonte": "photon"
+},
+{
+"lat": 40.9908624,
+"lon": 14.2522647,
+"tipo": "cinema",
+"nome": "Reel Times 2 Cinema",
+"classe": "amenity",
+"comune": "Gricignano di Aversa",
+"fonte": "photon"
+},
+{
+"lat": 42.9232333,
+"lon": 10.5279722,
+"tipo": "theatre",
+"nome": "Cinema Teatro Metropolitan",
+"classe": "amenity",
+"comune": "Piombino",
+"fonte": "photon"
+}
+],
+"W|Cinema Metropolitan|Aversa": [
+[
+41.909587,
+12.476813
+]
+],
+"Cinema Ricciardi, Capua": [],
+"P|Cinema Ricciardi, Capua": [
+{
+"lat": 41.1061685,
+"lon": 14.213169,
+"tipo": "theatre",
+"nome": "Teatro Storico Ricciardi",
+"classe": "amenity",
+"comune": "Capua",
+"fonte": "photon"
+},
+{
+"lat": 41.0774675,
+"lon": 14.251651,
+"tipo": "tertiary",
+"nome": "Via Eugenio Ricciardi",
+"classe": "highway",
+"comune": "Santa Maria Capua Vetere",
+"fonte": "photon"
+},
+{
+"lat": 41.0758669,
+"lon": 14.2511966,
+"tipo": "residential",
+"nome": "Via Eugenio Ricciardi",
+"classe": "highway",
+"comune": "Santa Maria Capua Vetere",
+"fonte": "photon"
+}
+],
+"Cinema S. Aniello, Castel Volturno": [],
+"P|Cinema S. Aniello, Castel Volturno": [],
+"W|Cinema S. Aniello|Castel Volturno": [],
+"Castel Volturno, provincia di Caserta": [
+{
+"lat": 41.034313,
+"lon": 13.9408351,
+"tipo": "administrative",
+"nome": "Castel Volturno",
+"classe": "boundary",
+"comune": "Castel Volturno"
+}
+],
+"Cinema Big Maxicinema, Marcianise": [],
+"P|Cinema Big Maxicinema, Marcianise": [
+{
+"lat": 41.0254408,
+"lon": 14.3236751,
+"tipo": "brownfield",
+"nome": "Area ex \"Big Maxicinema\"",
+"classe": "landuse",
+"comune": "Marcianise",
+"fonte": "photon"
+},
+{
+"lat": 41.0252754,
+"lon": 14.3232786,
+"tipo": "yes",
+"nome": "Ex \"Big Maxicinema\"",
+"classe": "building",
+"comune": "Marcianise",
+"fonte": "photon"
+}
+],
+"W|Cinema Big Maxicinema|Marcianise": [],
+"Cinema Cinepolis, Marcianise": [
+{
+"lat": 41.0040164,
+"lon": 14.3295152,
+"tipo": "cinema",
+"nome": "UCI Cinemas Cinepolis Marcianise",
+"classe": "amenity",
+"comune": "Marcianise"
+}
+],
+"W|Cinema Cinepolis|Marcianise": [],
+"Cinema Ariston, Mondragone": [],
+"P|Cinema Ariston, Mondragone": [
+{
+"lat": 38.136838,
+"lon": 13.345546,
+"tipo": "cinema",
+"nome": "Cinema Ariston",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+},
+{
+"lat": 45.6413783,
+"lon": 13.7552326,
+"tipo": "cinema",
+"nome": "Cinema Ariston",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+},
+{
+"lat": 45.3921204,
+"lon": 9.2881282,
+"tipo": "cinema",
+"nome": "Cinema Ariston",
+"classe": "amenity",
+"comune": "San Giuliano Milanese",
+"fonte": "photon"
+}
+],
+"W|Cinema Ariston|Mondragone": [
+[
+43.842288,
+10.748482
+],
+[
+45.464339,
+9.195256
+],
+[
+45.641449,
+13.755486
+],
+[
+42.45746,
+13.92621
+]
+],
+"Cinema Cotton Movie, Piedimonte Matese": [
+{
+"lat": 41.3445755,
+"lon": 14.3660698,
+"tipo": "cinema",
+"nome": "Cotton Movie",
+"classe": "amenity",
+"comune": "Piedimonte Matese"
+}
+],
+"Cinema Lendi, Sant'Arpino": [
+{
+"lat": 40.9470513,
+"lon": 14.2532607,
+"tipo": "cinema",
+"nome": "Cinema Lendi",
+"classe": "amenity",
+"comune": "Sant'Arpino"
+}
+],
+"Sant'Arpino, provincia di Caserta": [
+{
+"lat": 40.959512,
+"lon": 14.248929,
+"tipo": "administrative",
+"nome": "Sant'Arpino",
+"classe": "boundary",
+"comune": "Sant'Arpino"
+}
+],
+"Cinema Corso, Sessa Aurunca": [],
+"P|Cinema Corso, Sessa Aurunca": [
+{
+"lat": 41.2356132,
+"lon": 13.932672,
+"tipo": "residential",
+"nome": "Corso Lucilio",
+"classe": "highway",
+"comune": "Sessa Aurunca",
+"fonte": "photon"
+},
+{
+"lat": 41.2387027,
+"lon": 13.9339901,
+"tipo": "residential",
+"nome": "Corso Umberto I",
+"classe": "highway",
+"comune": "Sessa Aurunca",
+"fonte": "photon"
+}
+],
+"W|Cinema Corso|Sessa Aurunca": [
+[
+46.00588,
+8.95384
+],
+[
+43.88152,
+11.0976
+],
+[
+40.854402,
+14.273846
+],
+[
+46.097222,
+7.068899
+]
+],
+"Sessa Aurunca, provincia di Caserta": [
+{
+"lat": 41.2369344,
+"lon": 13.9347304,
+"tipo": "administrative",
+"nome": "Sessa Aurunca",
+"classe": "boundary",
+"comune": "Sessa Aurunca"
 }
 ]
 }
