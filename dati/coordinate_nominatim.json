@@ -18342,7 +18342,38 @@
 "Palmi, provincia di Reggio Calabria": "2026-12-12",
 "Sgonico, provincia di Trieste": "2026-12-12",
 "Sgonico, città metropolitana di Trieste": "2026-12-12",
-"P|Sgonico, città metropolitana di Trieste": "2026-12-12"
+"P|Sgonico, città metropolitana di Trieste": "2026-12-12",
+"Alcott Arena, Napoli": "2026-12-12",
+"Teatro Antico di Neapolis Napoli, Napoli": "2026-12-12",
+"Jus Museum / Palazzo Donn'Anna, Napoli": "2026-12-12",
+"P|Jus Museum / Palazzo Donn'Anna, Napoli": "2026-12-12",
+"Trattoria ò vico 1947 Napoli, Napoli": "2026-12-12",
+"P|Trattoria ò vico 1947 Napoli, Napoli": "2026-12-12",
+"Trianon Viviani Napoli, Napoli": "2026-12-12",
+"Girolamini e luoghi storici della musica cittadina Napoli, Napoli": "2026-12-12",
+"P|Girolamini e luoghi storici della musica cittadina Napoli, Napoli": "2026-12-12",
+"Beta Ricambi Arena PalaMangano, Scafati": "2026-12-12",
+"P|Beta Ricambi Arena PalaMangano, Scafati": "2026-12-12",
+"Museo “Matteo Di Lieto” Atrani, Atrani": "2026-12-12",
+"P|Museo “Matteo Di Lieto” Atrani, Atrani": "2026-12-12",
+"Città del Vaticano / Biblioteca Apostolica Vaticana Roma, Roma": "2026-12-12",
+"Plus Arte Puls Roma, Roma": "2026-12-12",
+"IILA, Roma": "2026-12-12",
+"Casa del Cinema di Villa Borghese, Roma": "2026-12-12",
+"Teatro Ariston, Mondragone": "2026-12-12",
+"Teatro Bachelet, Santa Maria a Vico": "2026-12-12",
+"Teatro SantAniello, Castel Volturno": "2026-12-12",
+"P|Teatro SantAniello, Castel Volturno": "2026-12-12",
+"Teatro Sophia, Pescara": "2026-12-12",
+"Teatro Sophia Pescara, Pescara": "2026-12-12",
+"Florian Espace, Pescara": "2026-12-12",
+"A-Club, Pescara": "2026-12-12",
+"Alcyone Beach Club, Pescara": "2026-12-12",
+"Stadio Adriatico G. Cornacchia Pescara, Pescara": "2026-12-12",
+"Maison des Arts, Pescara": "2026-12-12",
+"P|Maison des Arts, Pescara": "2026-12-12",
+"GERMI Luogo di Contaminazione, Milano": "2026-12-12",
+"P|GERMI Luogo di Contaminazione, Milano": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -80511,6 +80542,731 @@
 "nome": "Sabbioneta",
 "classe": "boundary",
 "comune": "Sabbioneta"
+}
+],
+"O|Capri|Capri": [],
+"O|Ischia|Ischia": [],
+"O|Pompei|Pompei": [],
+"Alcott Arena, Napoli": [],
+"P|Alcott Arena, Napoli": [
+{
+"lat": 40.8692614,
+"lon": 14.2712662,
+"tipo": "motorway",
+"nome": "Tangenziale di Napoli",
+"classe": "highway",
+"comune": "Napoli",
+"fonte": "photon"
+},
+{
+"lat": 40.8693685,
+"lon": 14.2583996,
+"tipo": "motorway",
+"nome": "Tangenziale di Napoli",
+"classe": "highway",
+"comune": "Napoli",
+"fonte": "photon"
+},
+{
+"lat": 40.8738802,
+"lon": 14.2627837,
+"tipo": "suburb",
+"nome": "San Carlo all'Arena",
+"classe": "place",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Alcott Arena|Napoli": [],
+"Teatro Antico di Neapolis Napoli, Napoli": [],
+"P|Teatro Antico di Neapolis Napoli, Napoli": [
+{
+"lat": 40.8523132,
+"lon": 14.2565231,
+"tipo": "archaeological_site",
+"nome": "Teatro romano di Neapolis",
+"classe": "historic",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Teatro Antico di Neapolis Napoli|Napoli": [],
+"Parco Archeologico di Ercolano Ercolano, Ercolano": [
+{
+"lat": 40.804603,
+"lon": 14.3472926,
+"tipo": "ticket",
+"nome": "Biglietteria - Parco Archeologico di Ercolano",
+"classe": "shop",
+"comune": "Ercolano"
+}
+],
+"Jus Museum / Palazzo Donn'Anna, Napoli": [],
+"P|Jus Museum / Palazzo Donn'Anna, Napoli": [],
+"W|Jus Museum / Palazzo Donn'Anna|Napoli": [],
+"Funicolare Centrale Napoli, Napoli": [
+{
+"lat": 40.8397823,
+"lon": 14.2444505,
+"tipo": "funicular",
+"nome": "Funicolare Centrale",
+"classe": "railway",
+"comune": "Napoli"
+},
+{
+"lat": 40.8419423,
+"lon": 14.2359487,
+"tipo": "funicular",
+"nome": "Funicolare Centrale",
+"classe": "railway",
+"comune": "Napoli"
+},
+{
+"lat": 40.8410821,
+"lon": 14.2394243,
+"tipo": "funicular",
+"nome": "Funicolare Centrale",
+"classe": "railway",
+"comune": "Napoli"
+}
+],
+"W|Funicolare Centrale Napoli|Napoli": [],
+"Palazzo Zapata Napoli, Napoli": [
+{
+"lat": 40.8371367,
+"lon": 14.2483523,
+"tipo": "yes",
+"nome": "Palazzo del Cardinale Zapata",
+"classe": "building",
+"comune": "Napoli"
+}
+],
+"W|Palazzo Zapata Napoli|Napoli": [],
+"Villa Floridiana Napoli, Napoli": [
+{
+"lat": 40.8394758,
+"lon": 14.2302369,
+"tipo": "building",
+"nome": "Villa Floridiana",
+"classe": "historic",
+"comune": "Napoli"
+},
+{
+"lat": 40.8394208,
+"lon": 14.2301005,
+"tipo": "museum",
+"nome": "Museo nazionale della ceramica Duca di Martina",
+"classe": "tourism",
+"comune": "Napoli"
+}
+],
+"Trattoria ò vico 1947 Napoli, Napoli": [],
+"P|Trattoria ò vico 1947 Napoli, Napoli": [],
+"W|Trattoria ò vico 1947 Napoli|Napoli": [],
+"Trianon Viviani Napoli, Napoli": [],
+"P|Trianon Viviani Napoli, Napoli": [
+{
+"lat": 40.8503989,
+"lon": 14.2633336,
+"tipo": "theatre",
+"nome": "Teatro Trianon",
+"classe": "amenity",
+"comune": "Napoli",
+"fonte": "photon"
+},
+{
+"lat": 40.8484303,
+"lon": 14.2397231,
+"tipo": "park",
+"nome": "Parco Viviani",
+"classe": "leisure",
+"comune": "Napoli",
+"fonte": "photon"
+},
+{
+"lat": 40.9059011,
+"lon": 14.2101435,
+"tipo": "residential",
+"nome": "Via Raffaele Viviani",
+"classe": "highway",
+"comune": "Mugnano di Napoli",
+"fonte": "photon"
+}
+],
+"W|Trianon Viviani Napoli|Napoli": [],
+"Girolamini e luoghi storici della musica cittadina Napoli, Napoli": [],
+"P|Girolamini e luoghi storici della musica cittadina Napoli, Napoli": [],
+"W|Girolamini e luoghi storici della musica cittadina Napoli|Napoli": [],
+"Beta Ricambi Arena PalaMangano, Scafati": [],
+"P|Beta Ricambi Arena PalaMangano, Scafati": [],
+"W|Beta Ricambi Arena PalaMangano|Scafati": [],
+"Museo “Matteo Di Lieto” Atrani, Atrani": [],
+"P|Museo “Matteo Di Lieto” Atrani, Atrani": [],
+"W|Museo “Matteo Di Lieto” Atrani|Atrani": [],
+"Chiesa della Sacra Famiglia Salerno, Salerno": [
+{
+"lat": 40.6936374,
+"lon": 14.7770472,
+"tipo": "church",
+"nome": "Chiesa della Sacra Famiglia vecchia",
+"classe": "building",
+"comune": "Salerno"
+}
+],
+"W|Chiesa della Sacra Famiglia Salerno|Salerno": [],
+"Università degli Studi di Salerno Fisciano, Fisciano": [
+{
+"lat": 40.7720081,
+"lon": 14.7911797,
+"tipo": "university",
+"nome": "UNISA - Università degli studi di Salerno - Campus di Fisciano",
+"classe": "amenity",
+"comune": "Fisciano"
+}
+],
+"W|Università degli Studi di Salerno Fisciano|Fisciano": [],
+"Fisciano, provincia di Salerno": [
+{
+"lat": 40.772812,
+"lon": 14.799443,
+"tipo": "administrative",
+"nome": "Fisciano",
+"classe": "boundary",
+"comune": "Fisciano"
+}
+],
+"Olimpico, Roma": [
+{
+"lat": 41.9339423,
+"lon": 12.4547705,
+"tipo": "stadium",
+"nome": "Stadio Olimpico",
+"classe": "leisure",
+"comune": "Roma"
+},
+{
+"lat": 41.9263637,
+"lon": 12.4618768,
+"tipo": "theatre",
+"nome": "Teatro Olimpico",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"Palazzetto Dello Sport, Roma": [
+{
+"lat": 41.9295974,
+"lon": 12.4707467,
+"tipo": "stadium",
+"nome": "Palazzetto dello Sport",
+"classe": "building",
+"comune": "Roma"
+},
+{
+"lat": 41.9962485,
+"lon": 12.47783,
+"tipo": "construction",
+"nome": "Palazzetto dello sport",
+"classe": "landuse",
+"comune": "Roma"
+}
+],
+"Palazzetto dello Sport, Roma": [
+{
+"lat": 41.9295974,
+"lon": 12.4707467,
+"tipo": "stadium",
+"nome": "Palazzetto dello Sport",
+"classe": "building",
+"comune": "Roma"
+},
+{
+"lat": 41.9962485,
+"lon": 12.47783,
+"tipo": "construction",
+"nome": "Palazzetto dello sport",
+"classe": "landuse",
+"comune": "Roma"
+}
+],
+"Città del Vaticano / Biblioteca Apostolica Vaticana Roma, Roma": [],
+"P|Città del Vaticano / Biblioteca Apostolica Vaticana Roma, Roma": [
+{
+"lat": 41.9006765,
+"lon": 12.4548026,
+"tipo": "conference_centre",
+"nome": "Exedra ex Pontificalibus Audientiis Pauli VI",
+"classe": "amenity",
+"comune": "Città del Vaticano",
+"fonte": "photon"
+}
+],
+"W|Città del Vaticano / Biblioteca Apostolica Vaticana Roma|Roma": [],
+"Plus Arte Puls Roma, Roma": [],
+"P|Plus Arte Puls Roma, Roma": [
+{
+"lat": 45.7546155,
+"lon": 8.8663377,
+"tipo": "museum",
+"nome": "Museo Arte Plastica",
+"classe": "tourism",
+"comune": "Castiglione Olona",
+"fonte": "photon"
+}
+],
+"W|Plus Arte Puls Roma|Roma": [],
+"Quartiere Monteverde Roma, Roma": [
+{
+"lat": 41.8725501,
+"lon": 12.466094,
+"tipo": "station",
+"nome": "Roma Trastevere",
+"classe": "railway",
+"comune": "Roma"
+},
+{
+"lat": 41.8721139,
+"lon": 12.4648394,
+"tipo": "railway",
+"nome": "Roma Trastevere",
+"classe": "landuse",
+"comune": "Roma"
+}
+],
+"W|Quartiere Monteverde Roma|Roma": [],
+"Tor Pignattara Roma, Roma": [
+{
+"lat": 41.8799839,
+"lon": 12.5426678,
+"tipo": "platform",
+"nome": "Tor Pignattara",
+"classe": "railway",
+"comune": "Roma"
+},
+{
+"lat": 41.88041,
+"lon": 12.5417714,
+"tipo": "platform",
+"nome": "Tor Pignattara",
+"classe": "railway",
+"comune": "Roma"
+}
+],
+"W|Tor Pignattara Roma|Roma": [],
+"IILA, Roma": [],
+"P|IILA, Roma": [
+{
+"lat": 41.8864055,
+"lon": 12.5049649,
+"tipo": "square",
+"nome": "Piazza Giovanni Paolo Secondo",
+"classe": "place",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8864055,
+"lon": 12.5049649,
+"tipo": "square",
+"nome": "Piazza Giovanni Paolo Secondo",
+"classe": "place",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 42.1049933,
+"lon": 12.6376033,
+"tipo": "yes",
+"nome": "Edificio 14 - IIA - ISB",
+"classe": "building",
+"comune": "Montelibretti",
+"fonte": "photon"
+}
+],
+"W|IILA|Roma": [
+[
+59.492778,
+26.6425
+]
+],
+"Archivio Storico Capitolino Roma, Roma": [
+{
+"lat": 41.898986,
+"lon": 12.4685978,
+"tipo": "government",
+"nome": "Archivio Storico Capitolino",
+"classe": "office",
+"comune": "Roma"
+}
+],
+"Casa del Cinema di Villa Borghese, Roma": [],
+"P|Casa del Cinema di Villa Borghese, Roma": [
+{
+"lat": 41.9142493,
+"lon": 12.4921863,
+"tipo": "museum",
+"nome": "Casino Nobile di Villa Borghese",
+"classe": "building",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9129261,
+"lon": 12.4864368,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria Immacolata a Villa Borghese",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8605241,
+"lon": 12.7108224,
+"tipo": "residential",
+"nome": "Via del Casale di Santa Maria",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Casa del Cinema di Villa Borghese|Roma": [],
+"Teatro Ariston, Mondragone": [],
+"P|Teatro Ariston, Mondragone": [
+{
+"lat": 43.81751,
+"lon": 7.7779584,
+"tipo": "cinema",
+"nome": "Teatro Ariston",
+"classe": "amenity",
+"comune": "Sanremo",
+"fonte": "photon"
+},
+{
+"lat": 45.155254,
+"lon": 10.7912733,
+"tipo": "theatre",
+"nome": "Cinema Teatro Ariston",
+"classe": "amenity",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 41.5614033,
+"lon": 14.6610893,
+"tipo": "stable",
+"nome": "Ex Cinema Teatro Ariston",
+"classe": "building",
+"comune": "Campobasso",
+"fonte": "photon"
+}
+],
+"W|Teatro Ariston|Mondragone": [
+[
+43.81744,
+7.777433
+]
+],
+"Teatro Bachelet, Santa Maria a Vico": [],
+"P|Teatro Bachelet, Santa Maria a Vico": [
+{
+"lat": 41.0299556,
+"lon": 14.4850498,
+"tipo": "school",
+"nome": "ISISS E. Majorana - V. Bachelet",
+"classe": "amenity",
+"comune": "Santa Maria a Vico",
+"fonte": "photon"
+},
+{
+"lat": 41.0302258,
+"lon": 14.4852233,
+"tipo": "school",
+"nome": "I.S.I.S.S. Ettore Majorana - Plesso Bachelet",
+"classe": "building",
+"comune": "Santa Maria a Vico",
+"fonte": "photon"
+},
+{
+"lat": 40.8396913,
+"lon": 14.2474199,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Rita alla Speranzella",
+"classe": "amenity",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Teatro Bachelet|Santa Maria a Vico": [],
+"Santa Maria a Vico, provincia di Caserta": [
+{
+"lat": 41.0268566,
+"lon": 14.4651862,
+"tipo": "administrative",
+"nome": "Santa Maria a Vico",
+"classe": "boundary",
+"comune": "Santa Maria a Vico"
+}
+],
+"Teatro SantAniello, Castel Volturno": [],
+"P|Teatro SantAniello, Castel Volturno": [],
+"W|Teatro SantAniello|Castel Volturno": [],
+"Teatro Don Bosco, Caserta": [
+{
+"lat": 41.0706699,
+"lon": 14.3347891,
+"tipo": "theatre",
+"nome": "Teatro Don Bosco",
+"classe": "amenity",
+"comune": "Caserta"
+}
+],
+"Teatro Sophia, Pescara": [],
+"P|Teatro Sophia, Pescara": [
+{
+"lat": 42.4573359,
+"lon": 14.2348531,
+"tipo": "theatre",
+"nome": "Teatro D'Annunzio",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4637776,
+"lon": 14.2128492,
+"tipo": "cinema",
+"nome": "Cineteatro Massimo",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4805296,
+"lon": 14.1940779,
+"tipo": "theatre",
+"nome": "Teatro Gianni Cordova Pescara",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|Teatro Sophia|Pescara": [],
+"Pescara, provincia di Pescara": [
+{
+"lat": 42.469613,
+"lon": 14.2059269,
+"tipo": "administrative",
+"nome": "Pescara",
+"classe": "boundary",
+"comune": "Pescara"
+}
+],
+"Teatro Sophia Pescara, Pescara": [],
+"P|Teatro Sophia Pescara, Pescara": [
+{
+"lat": 42.4805296,
+"lon": 14.1940779,
+"tipo": "theatre",
+"nome": "Teatro Gianni Cordova Pescara",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4573359,
+"lon": 14.2348531,
+"tipo": "theatre",
+"nome": "Teatro D'Annunzio",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4637776,
+"lon": 14.2128492,
+"tipo": "cinema",
+"nome": "Cineteatro Massimo",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|Teatro Sophia Pescara|Pescara": [],
+"Florian Espace, Pescara": [],
+"P|Florian Espace, Pescara": [
+{
+"lat": 42.4669729,
+"lon": 14.1826968,
+"tipo": "cafe",
+"nome": "Florian Caffé",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|Florian Espace|Pescara": [],
+"A-Club, Pescara": [],
+"P|A-Club, Pescara": [
+{
+"lat": 42.4604125,
+"lon": 14.2038708,
+"tipo": "boatyard",
+"nome": "Nautica Club Cal del Cigno",
+"classe": "waterway",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4422715,
+"lon": 14.2073794,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Pescara",
+"classe": "office",
+"comune": "Pescara",
+"fonte": "photon"
+},
+{
+"lat": 42.4858929,
+"lon": 14.1939606,
+"tipo": "nightclub",
+"nome": "Kalima Beach Club",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|A-Club|Pescara": [],
+"Pala Dean Martin, Pescara": [
+{
+"lat": 42.5227778,
+"lon": 14.1520458,
+"tipo": "conference_centre",
+"nome": "Pala Dean Martin - Centro Congressi Montesilvano",
+"classe": "amenity",
+"comune": "Montesilvano"
+},
+{
+"lat": 42.5231496,
+"lon": 14.1527713,
+"tipo": "bus_stop",
+"nome": "Montesilvano | Capolinea Pala Dean Martin",
+"classe": "highway",
+"comune": "Montesilvano"
+}
+],
+"W|Pala Dean Martin|Pescara": [],
+"Alcyone Beach Club, Pescara": [],
+"P|Alcyone Beach Club, Pescara": [
+{
+"lat": 42.4858929,
+"lon": 14.1939606,
+"tipo": "nightclub",
+"nome": "Kalima Beach Club",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|Alcyone Beach Club|Pescara": [],
+"Auditorium Flaiano Pescara, Pescara": [
+{
+"lat": 42.4566901,
+"lon": 14.234813,
+"tipo": "theatre",
+"nome": "Auditorium Flaiano",
+"classe": "amenity",
+"comune": "Pescara"
+}
+],
+"Stadio Adriatico G. Cornacchia Pescara, Pescara": [],
+"P|Stadio Adriatico G. Cornacchia Pescara, Pescara": [
+{
+"lat": 42.4553029,
+"lon": 14.2296959,
+"tipo": "stadium",
+"nome": "Stadio Adriatico-Giovanni Cornacchia",
+"classe": "leisure",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"W|Stadio Adriatico G. Cornacchia Pescara|Pescara": [],
+"Città Sant'Angelo, provincia di Pescara": [
+{
+"lat": 42.518144,
+"lon": 14.059203,
+"tipo": "administrative",
+"nome": "Città Sant'Angelo",
+"classe": "boundary",
+"comune": "Città Sant'Angelo"
+}
+],
+"Città Sant'Angelo, Città Sant'Angelo": [
+{
+"lat": 42.5184407,
+"lon": 14.0611379,
+"tipo": "bus_stop",
+"nome": "TUA",
+"classe": "highway",
+"comune": "Città Sant'Angelo"
+}
+],
+"W|Città Sant'Angelo|Città Sant'Angelo": [
+[
+42.516667,
+14.05
+],
+[
+42.51254,
+14.06203
+]
+],
+"Maison des Arts, Pescara": [],
+"P|Maison des Arts, Pescara": [],
+"W|Maison des Arts|Pescara": [
+[
+42.471841,
+14.208448
+],
+[
+50.8596,
+4.37009
+],
+[
+48.7662,
+7.8612
+]
+],
+"GERMI Luogo di Contaminazione, Milano": [],
+"P|GERMI Luogo di Contaminazione, Milano": [],
+"W|GERMI Luogo di Contaminazione|Milano": [],
+"CityOval Milano Milano, Milano": [
+{
+"lat": 45.4774244,
+"lon": 9.1590074,
+"tipo": "events_venue",
+"nome": "CityOval",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"W|CityOval Milano Milano|Milano": [],
+"Biblioteca Lorenteggio Milano, Milano": [
+{
+"lat": 45.4484987,
+"lon": 9.1345656,
+"tipo": "construction",
+"nome": "Nuova Biblioteca Lorenteggio",
+"classe": "landuse",
+"comune": "Milano"
+},
+{
+"lat": 45.4475452,
+"lon": 9.1344417,
+"tipo": "library",
+"nome": "Biblioteca Comunale Lorenteggio",
+"classe": "amenity",
+"comune": "Milano"
 }
 ]
 }
