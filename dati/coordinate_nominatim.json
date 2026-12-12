@@ -18148,7 +18148,17 @@
 "P|LUX DISCO CLUB, Cuneo": "2026-12-12",
 "Colibri Club, Cuneo": "2026-12-12",
 "Palà Club, Cuneo": "2026-12-12",
-"Teatro Civico Milanollo, Savigliano": "2026-12-12"
+"Teatro Civico Milanollo, Savigliano": "2026-12-12",
+"Palazzo Muratori-Cravetta Savigliano, Savigliano": "2026-12-12",
+"P|Palazzo Muratori-Cravetta Savigliano, Savigliano": "2026-12-12",
+"Caraglio e Saluzzo, Caraglio": "2026-12-12",
+"Teatro Gaetano Donizetti, Bergamo": "2026-12-12",
+"Druso Circus, Ranica": "2026-12-12",
+"Teatro alle Grazie, Bergamo": "2026-12-12",
+"Teatro Seminario Vesc. Giovanni XXIII, Bergamo": "2026-12-12",
+"Teatro Crystal, Lovere": "2026-12-12",
+"Borgo Isolabella Wine & Vermouth Relais, Loazzolo": "2026-12-12",
+"P|Borgo Isolabella Wine & Vermouth Relais, Loazzolo": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -66074,6 +66084,411 @@
 "classe": "amenity",
 "comune": "Savigliano",
 "fonte": "photon"
+}
+],
+"W|Teatro Civico Milanollo|Savigliano": [
+[
+44.64638,
+7.65708
+]
+],
+"Teatro Toselli Cuneo, Cuneo": [
+{
+"lat": 44.3937032,
+"lon": 7.5534639,
+"tipo": "theatre",
+"nome": "Teatro Civico Toselli",
+"classe": "amenity",
+"comune": "Cuneo"
+}
+],
+"Palazzetto dello Sport Cuneo, Cuneo": [
+{
+"lat": 44.6896555,
+"lon": 8.0335677,
+"tipo": "sports_centre",
+"nome": "Palazzetto dello sport",
+"classe": "leisure",
+"comune": "Alba"
+},
+{
+"lat": 44.6510833,
+"lon": 7.4801411,
+"tipo": "sports_centre",
+"nome": "Palazzetto dello Sport",
+"classe": "leisure",
+"comune": "Saluzzo"
+},
+{
+"lat": 44.7650167,
+"lon": 7.6728854,
+"tipo": "sports_centre",
+"nome": "Palazzetto dello sport",
+"classe": "leisure",
+"comune": "Racconigi"
+}
+],
+"W|Palazzetto dello Sport Cuneo|Cuneo": [],
+"Palazzo Muratori-Cravetta Savigliano, Savigliano": [],
+"P|Palazzo Muratori-Cravetta Savigliano, Savigliano": [],
+"W|Palazzo Muratori-Cravetta Savigliano|Savigliano": [],
+"Caraglio e Saluzzo, Caraglio": [],
+"P|Caraglio e Saluzzo, Caraglio": [
+{
+"lat": 44.4164837,
+"lon": 7.4331062,
+"tipo": "residential",
+"nome": "Via Saluzzo",
+"classe": "highway",
+"comune": "Caraglio",
+"fonte": "photon"
+},
+{
+"lat": 44.5658893,
+"lon": 7.4834212,
+"tipo": "bank",
+"nome": "Banca di Caraglio",
+"classe": "amenity",
+"comune": "Costigliole Saluzzo",
+"fonte": "photon"
+}
+],
+"W|Caraglio e Saluzzo|Caraglio": [],
+"Teatro Colognola, Bergamo": [
+{
+"lat": 45.6741858,
+"lon": 9.6628425,
+"tipo": "theatre",
+"nome": "Teatro Di Colognola",
+"classe": "amenity",
+"comune": "Bergamo"
+}
+],
+"Teatro Gaetano Donizetti, Bergamo": [],
+"P|Teatro Gaetano Donizetti, Bergamo": [
+{
+"lat": 45.6954522,
+"lon": 9.6717038,
+"tipo": "monument",
+"nome": "Gaetano Donizetti",
+"classe": "historic",
+"comune": "Bergamo",
+"fonte": "photon"
+},
+{
+"lat": 45.6950778,
+"lon": 9.6710859,
+"tipo": "theatre",
+"nome": "Teatro Donizetti",
+"classe": "amenity",
+"comune": "Bergamo",
+"fonte": "photon"
+},
+{
+"lat": 45.7028007,
+"lon": 9.6640785,
+"tipo": "residential",
+"nome": "Via Gaetano Donizetti",
+"classe": "highway",
+"comune": "Bergamo",
+"fonte": "photon"
+}
+],
+"Druso Circus, Ranica": [],
+"P|Druso Circus, Ranica": [
+{
+"lat": 45.710409,
+"lon": 9.6900878,
+"tipo": "nightclub",
+"nome": "Druso Circus",
+"classe": "amenity",
+"comune": "Bergamo",
+"fonte": "photon"
+},
+{
+"lat": 45.7126507,
+"lon": 9.7226213,
+"tipo": "nightclub",
+"nome": "Druso",
+"classe": "amenity",
+"comune": "Ranica",
+"fonte": "photon"
+}
+],
+"W|Druso Circus|Ranica": [],
+"Ranica, provincia di Bergamo": [
+{
+"lat": 45.7284537,
+"lon": 9.7124902,
+"tipo": "administrative",
+"nome": "Ranica",
+"classe": "boundary",
+"comune": "Ranica"
+}
+],
+"Teatro alle Grazie, Bergamo": [],
+"P|Teatro alle Grazie, Bergamo": [
+{
+"lat": 44.9915802,
+"lon": 9.0026779,
+"tipo": "theatre",
+"nome": "Cinema Teatro \"Alle Grazie\"",
+"classe": "amenity",
+"comune": "Voghera",
+"fonte": "photon"
+}
+],
+"W|Teatro alle Grazie|Bergamo": [],
+"Daste, Bergamo": [
+{
+"lat": 45.6920034,
+"lon": 9.7016329,
+"tipo": "unclassified",
+"nome": "Via Daste e Spalenga",
+"classe": "highway",
+"comune": "Bergamo"
+},
+{
+"lat": 45.6979399,
+"lon": 9.7081224,
+"tipo": "unclassified",
+"nome": "Via Daste e Spalenga",
+"classe": "highway",
+"comune": "Gorle"
+},
+{
+"lat": 45.6962654,
+"lon": 9.7103217,
+"tipo": "unclassified",
+"nome": "Via Daste e Spalenga",
+"classe": "highway",
+"comune": "Gorle"
+}
+],
+"W|Daste|Bergamo": [],
+"Teatro Seminario Vesc. Giovanni XXIII, Bergamo": [],
+"P|Teatro Seminario Vesc. Giovanni XXIII, Bergamo": [
+{
+"lat": 45.7047539,
+"lon": 9.658564,
+"tipo": "school",
+"nome": "Seminario Vescovile Papa Giovanni XXIII",
+"classe": "amenity",
+"comune": "Bergamo",
+"fonte": "photon"
+}
+],
+"W|Teatro Seminario Vesc. Giovanni XXIII|Bergamo": [],
+"Teatro Crystal, Lovere": [],
+"P|Teatro Crystal, Lovere": [
+{
+"lat": 44.7492308,
+"lon": 10.2171407,
+"tipo": "theatre",
+"nome": "Teatro Crystal",
+"classe": "amenity",
+"comune": "Collecchio",
+"fonte": "photon"
+},
+{
+"lat": 45.8201303,
+"lon": 10.0753059,
+"tipo": "cinema",
+"nome": "Crystal",
+"classe": "amenity",
+"comune": "Lovere",
+"fonte": "photon"
+}
+],
+"Lovere, provincia di Bergamo": [
+{
+"lat": 45.8168815,
+"lon": 10.0752136,
+"tipo": "administrative",
+"nome": "Lovere",
+"classe": "boundary",
+"comune": "Lovere"
+}
+],
+"Lazzaretto, Bergamo": [
+{
+"lat": 45.7099461,
+"lon": 9.6782819,
+"tipo": "attraction",
+"nome": "Lazzaretto",
+"classe": "tourism",
+"comune": "Bergamo"
+},
+{
+"lat": 45.7080204,
+"lon": 9.6775753,
+"tipo": "residential",
+"nome": "Via del Lazzaretto",
+"classe": "highway",
+"comune": "Bergamo"
+},
+{
+"lat": 45.7080422,
+"lon": 9.679861,
+"tipo": "unclassified",
+"nome": "Via del Lazzaretto",
+"classe": "highway",
+"comune": "Bergamo"
+}
+],
+"Bolgia, Bergamo": [
+{
+"lat": 45.6333574,
+"lon": 9.6032357,
+"tipo": "nightclub",
+"nome": "Bolgia",
+"classe": "amenity",
+"comune": "Osio Sopra"
+},
+{
+"lat": 45.9775475,
+"lon": 9.5071616,
+"tipo": "meadow",
+"nome": "Oasi del Bolgià",
+"classe": "landuse",
+"comune": "Forno Nuovo"
+}
+],
+"W|Bolgia|Bergamo": [
+[
+46.14257,
+9.49779
+]
+],
+"Asti, Asti": [
+{
+"lat": 44.900542,
+"lon": 8.2068876,
+"tipo": "administrative",
+"nome": "Asti",
+"classe": "boundary",
+"comune": "Asti"
+}
+],
+"W|Asti|Asti": [
+[
+44.9,
+8.206944
+],
+[
+44.898889,
+8.207778
+],
+[
+38.763056,
+-122.973056
+],
+[
+46.192846,
+9.0132
+]
+],
+"Asti, provincia di Asti": [
+{
+"lat": 44.900542,
+"lon": 8.2068876,
+"tipo": "administrative",
+"nome": "Asti",
+"classe": "boundary",
+"comune": "Asti"
+}
+],
+"Teatro Alfieri Asti, Asti": [
+{
+"lat": 44.8998797,
+"lon": 8.2058561,
+"tipo": "theatre",
+"nome": "Teatro Alfieri",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Palco 19 Asti, Asti": [
+{
+"lat": 44.9007389,
+"lon": 8.2085568,
+"tipo": "nightclub",
+"nome": "Palco 19",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Cisterna d'Asti, Asti": [
+{
+"lat": 44.8250069,
+"lon": 8.0046185,
+"tipo": "administrative",
+"nome": "Cisterna d'Asti",
+"classe": "boundary",
+"comune": "Cisterna d'Asti"
+}
+],
+"W|Cisterna d'Asti|Asti": [
+[
+44.827222,
+8.001944
+],
+[
+44.82525,
+8.00076
+]
+],
+"Borgo Isolabella Wine & Vermouth Relais, Loazzolo": [],
+"P|Borgo Isolabella Wine & Vermouth Relais, Loazzolo": [],
+"W|Borgo Isolabella Wine & Vermouth Relais|Loazzolo": [],
+"Loazzolo, provincia di Asti": [
+{
+"lat": 44.669043,
+"lon": 8.258442,
+"tipo": "administrative",
+"nome": "Loazzolo",
+"classe": "boundary",
+"comune": "Loazzolo"
+}
+],
+"Palazzo Mazzetti, Asti": [
+{
+"lat": 44.8995611,
+"lon": 8.2007824,
+"tipo": "yes",
+"nome": "Palazzo Mazzetti",
+"classe": "building",
+"comune": "Asti"
+}
+],
+"Cinelandia, Asti": [
+{
+"lat": 44.9068152,
+"lon": 8.226747,
+"tipo": "cinema",
+"nome": "Cinelandia",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Fratelli Lumiere, Asti": [
+{
+"lat": 44.910484,
+"lon": 8.1982062,
+"tipo": "cinema",
+"nome": "Fratelli Lumiere",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Sala Pastrone, Asti": [
+{
+"lat": 44.8999439,
+"lon": 8.2056351,
+"tipo": "cinema",
+"nome": "Sala Giovanni Pastrone",
+"classe": "amenity",
+"comune": "Asti"
 }
 ]
 }
