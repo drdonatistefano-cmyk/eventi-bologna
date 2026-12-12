@@ -21,4 +21,14 @@ riga = (f'<table id="GareGiornata"><tr><td>1ª Giornata Andata - Domenica {d.day
 S.get = lambda u, tent=3, js=False: riga if "IdFase=1" in u else ""
 v = S.superlega_auto()
 assert len(v) == 1 and v[0]["rassegna"] == "Roma Volley", v
+g = (S.OGGI + datetime.timedelta(days=5)).isoformat()
+def finto(u, tent=3, js=False):
+    if not js: return ""
+    if "t_id=" not in u: return {"matches": [{"id": 1, "h_team_id": 10, "v_team_id": 11}]}
+    return {"matches": [{"id": 7, "h_team_id": 10, "h_team_name": "Roma Basket", "v_team_name": "Ospite", "plant_name": "PalaTiziano",
+                         "town_name": "ROMA", "match_datetime": g + " 20:30:00", "game_status": 0, "day_name": "Giornata 9"}]}
+S.get = finto
+S.ora_roma = lambda s: datetime.datetime.fromisoformat(s)
+b = S.lba_auto()
+assert len(b) == 1 and b[0]["citta"] == "Roma", b
 print("prova_sport_auto: riuscita")

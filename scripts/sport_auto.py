@@ -520,6 +520,18 @@ CASA_CALCIO = {"Roma": "Roma", "Lazio": "Roma", "Napoli": "Napoli", "Juventus": 
                "Alessandria": "Alessandria", "Novara": "Novara", "Pro Vercelli": "Vercelli", "Vercelli": "Vercelli"}
 
 
+# stadi delle squadre di Serie B (openfootball non scrive lo stadio): una squadra che manca qui si salta, non si inventa
+STADI_B = {"Palermo": "Stadio Renzo Barbera", "Bari": "Stadio San Nicola", "Pescara": "Stadio Adriatico", "Catanzaro": "Stadio Nicola Ceravolo",
+           "Avellino": "Stadio Partenio-Lombardi", "Padova": "Stadio Euganeo", "Modena": "Stadio Alberto Braglia", "Cesena": "Stadio Dino Manuzzi",
+           "Mantova": "Stadio Danilo Martelli", "Sudtirol": "Stadio Druso", "Südtirol": "Stadio Druso", "Sampdoria": "Stadio Luigi Ferraris",
+           "Spezia": "Stadio Alberto Picco", "Empoli": "Stadio Carlo Castellani", "Monza": "U-Power Stadium", "Salernitana": "Stadio Arechi",
+           "Benevento": "Stadio Ciro Vigorito", "Reggiana": "Mapei Stadium", "Carrarese": "Stadio dei Marmi", "Juve Stabia": "Stadio Romeo Menti",
+           "Cosenza": "Stadio San Vito-Gigi Marulla", "Brescia": "Stadio Mario Rigamonti", "Cremonese": "Stadio Giovanni Zini",
+           "Frosinone": "Stadio Benito Stirpe", "Venezia": "Stadio Pier Luigi Penzo", "Pisa": "Arena Garibaldi", "Perugia": "Stadio Renato Curi",
+           "Arezzo": "Stadio Città di Arezzo", "Triestina": "Stadio Nereo Rocco", "Ternana": "Stadio Libero Liberati",
+           "Catania": "Stadio Angelo Massimino", "Foggia": "Stadio Pino Zaccheria", "Virtus Entella": "Stadio Comunale di Chiavari"}
+
+
 def _qui():
     s = {c.lower() for c in _CC.comuni(CITTA)} if CITTA in _CC.CITTA else set()
     return s | {a.lower() for a in _CC.CITTA.get(CITTA, {}).get("alias", {})}
@@ -553,6 +565,21 @@ def serie_a_auto():
             stadio = (m.get("Location") or "").strip() or f"Stadio di {com}"
             out.append(partita(lega, sq, g, loc.strftime("%H:%M") if fissato else "", nome, FXD_NOMI.get(m["AwayTeam"], m["AwayTeam"]), stadio, com,
                                nomec, f"{nomec}, {GIORNATA(m.get('RoundNumber'))}." + ("" if fissato else " Giorno e orario indicativi: la Lega li fissa poche settimane prima."), sq["sito"]))
+    if not any(v["tipo"] == "Serie B" for v in out):   # fixturedownload non ha la B: openfootball
+        stag = f"{anno}-{str(anno + 1)[2:]}"
+        d = get(f"https://raw.githubusercontent.com/openfootball/football.json/master/{stag}/it.2.json", js=True, tent=2) or {}
+        for m in d.get("matches", []):
+            casa = breve(m.get("team1", ""))
+            com, stadio = CASA_CALCIO.get(casa), STADI_B.get(casa)
+            if not com or not stadio: nonnote.add(casa); continue
+            if not _nel_perimetro(com): continue
+            try: g = datetime.date.fromisoformat(m["date"])
+            except Exception: continue
+            if not dentro(g) or (m.get("score") or {}).get("ft"): continue
+            n = re.search(r"\d+", m.get("round", ""))
+            sq = _sq(casa, "Calcio", "https://www.legab.it/")
+            out.append(partita("serie-b", sq, g, (m.get("time") or "")[:5], casa, breve(m.get("team2", "")), stadio, com,
+                               "Serie B", f"Serie B, {GIORNATA(n.group(0) if n else '')}." + ("" if m.get("time") else " Orario da confermare."), sq["sito"]))
     if nonnote: R["squadre_senza_comune"] = sorted(x for x in nonnote if x)[:60]
     R["fonti"]["calcio_auto"] = len(out)
     return out
@@ -567,7 +594,13 @@ def lba_auto():
     att = [c for c in lista if c.get("status") == 1 and c.get("ctype_code") == "RS"] or [c for c in lista if c.get("focus_on")]
     comp = (att or [{"id": 602}])[-1]["id"]
     d = get(f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={comp}", js=True) or {}
-    for m in d.get("matches", []):
+    # senza squadra la Lega dà una giornata sola: da lì si prendono le squadre e si legge il calendario di ognuna
+    ids = sorted({m.get(k) for m in d.get("matches", []) for k in ("h_team_id", "v_team_id") if m.get(k)})
+    tutte, viste = [], set()
+    for i in ids:
+        for m in (get(f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={comp}&t_id={i}", js=True) or {}).get("matches", []):
+            if m.get("id") not in viste: viste.add(m.get("id")); tutte.append(m)
+    for m in tutte or d.get("matches", []):
         luogo, citta = impianto(m.get("plant_name", ""), (m.get("town_name") or "").title())
         if not _nel_perimetro(citta): continue
         dt = ora_roma(m.get("match_datetime", ""))
