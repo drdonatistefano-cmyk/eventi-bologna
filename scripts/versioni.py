@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 
-FILE = ["eventi", "eventi-presto", "eventi-resto", "serate", "mostre", "cinema", "incontri", "visite", "sport"]
+FILE = ["eventi", "eventi-presto", "eventi-resto", "serate", "mostre", "cinema", "incontri", "visite", "sport", "conteggi"]
 PRIMA = ["eventi", "eventi-presto", "serate", "mostre"]
 GIORNI_PRESTO = 14   # 18/11/2026: all'apertura arrivano solo i prossimi 14 giorni (eventi-presto.js), il resto dopo   # dal 14/11/2026 le loro impronte stanno anche in index.html (marcatore /*V0*/…/*V0*/)
 CARTELLE = [c or "." for n, c in _CC.TUTTE.values()] + ["italia"]   # 28/11/2026: tutte le città; 10/12/2026: e «Tutta Italia» (italia.py)
@@ -78,6 +78,18 @@ def dividi_eventi(d):
             print("diviso", os.path.relpath(dest, os.path.dirname(d)) if d != "." else nome, len(presto) if "presto" in nome else len(resto), "eventi")
 
 
+def conteggi_italia(base):
+    """12/12/2026 (Stefano: «velocità della guida in rosso»): italia/conteggi.js, i numeri delle sezioni della pagina Italia
+    mentre eventi-resto, cinema e visite arrivano solo quando servono. Li conta scripts/conteggi_italia.js con le stesse
+    funzioni della pagina; senza node il file manca e la pagina Italia carica tutto come prima."""
+    import shutil, subprocess
+    if not shutil.which("node"):
+        print("conteggi Italia: node non c'è, la pagina Italia carica tutto come prima")
+        return
+    r = subprocess.run(["node", os.path.join(base, "scripts", "conteggi_italia.js"), base], capture_output=True, text=True)
+    print((r.stdout or r.stderr).strip())
+
+
 def main():
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     import italia as _IT   # 10/12/2026 (Stefano: «pubblica la nuova versione»): prima Italia, unione delle province accese
@@ -87,6 +99,8 @@ def main():
         if not os.path.isdir(d):
             continue
         dividi_eventi(d)
+        if c == "italia":
+            conteggi_italia(base)
         v = {f: impronta(os.path.join(d, f + ".js")) for f in FILE if os.path.exists(os.path.join(d, f + ".js"))}
         testo = "window.ACH_VERSIONI=" + json.dumps(v, separators=(",", ":")) + ";\n"
         dest = os.path.join(d, "versioni.js")
