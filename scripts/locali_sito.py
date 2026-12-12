@@ -435,6 +435,8 @@ def leggi(c):
         elif c.get("sedi"):   # 23/11/2026: siti con più sale (TCBO, ERT): la sala si legge dalla pagina dell'evento
             import regole_auto as RA
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
+        if c.get("titolo_taglia"):   # 12/12/2026 (Mentelocale: «Le serve, spettacolo con Fioretta Mari, …»): via la coda
+            tit = re.sub(c["titolo_taglia"], "", tit).strip(" ,:;–-") or tit
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],

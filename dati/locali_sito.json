@@ -6181,8 +6181,9 @@
    "link": "/catania/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6197,7 +6198,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "me": [
@@ -6324,8 +6325,9 @@
    "link": "/messina/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6340,7 +6342,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "sr": [
@@ -6467,8 +6469,9 @@
    "link": "/siracusa/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6483,7 +6486,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "rg": [
@@ -6610,8 +6613,9 @@
    "link": "/ragusa/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6626,7 +6630,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "tp": [
@@ -6753,8 +6757,9 @@
    "link": "/trapani/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6769,7 +6774,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "ag": [
@@ -6896,8 +6901,9 @@
    "link": "/agrigento/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -6912,7 +6918,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "cl": [
@@ -7039,8 +7045,9 @@
    "link": "/caltanissetta/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -7055,7 +7062,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "en": [
@@ -7182,8 +7189,9 @@
    "link": "/enna/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -7198,7 +7206,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "fg": [
@@ -7325,8 +7333,9 @@
    "link": "/foggia/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "bt": [
@@ -7453,8 +7462,9 @@
    "link": "/barletta-andria-trani/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ta": [
@@ -7581,8 +7591,9 @@
    "link": "/taranto/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "cs": [
@@ -7709,8 +7720,9 @@
    "link": "/cosenza/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "cz": [
@@ -7837,8 +7849,9 @@
    "link": "/catanzaro/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "kr": [
@@ -7965,8 +7978,9 @@
    "link": "/crotone/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "vv": [
@@ -8093,8 +8107,9 @@
    "link": "/vibo-valentia/\\d+-[a-z0-9-]+\\.htm",
    "max": 80,
    "luogo_da_evento": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola",
-   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "nota": "11/12/2026: agenda per provincia (Stefano 22:21: usa la mappa delle fonti e gli schemi di ricerca); Mentelocale ha la pagina anche delle province del Sud",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ]
 }
