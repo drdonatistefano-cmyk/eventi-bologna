@@ -453,6 +453,17 @@ def leggi(c):
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         if c.get("titolo_taglia"):   # 12/12/2026 (Mentelocale: «Le serve, spettacolo con Fioretta Mari, …»): via la coda
             tit = re.sub(c["titolo_taglia"], "", tit).strip(" ,:;–-") or tit
+        if not frase and c.get("dai_fatti") and luogo:
+            # 12/12/2026 (ViviBO non scrive descrizioni): una frase dai soli fatti della serata, mai inventata
+            import datetime as _dt
+            try:
+                g = _dt.date.fromisoformat(str(e["data"])[:10])
+                gg = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"][g.weekday()]
+                mm = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"][g.month - 1]
+                ora = e.get("ora") or ""
+                frase = f"«{tit}», serata al {luogo}{' (' + com + ')' if com else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
+            except Exception:
+                pass
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
