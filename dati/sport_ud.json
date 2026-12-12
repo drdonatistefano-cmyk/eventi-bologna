@@ -1,18 +1,20 @@
 {
  "fonti": {
   "calcio_auto": 11,
-  "lba_auto": 0,
+  "lba_auto": 4,
   "superlega_auto": 0,
   "volleyf_auto": 7,
   "extra": 0
  },
  "errori": [
-  "https://fixturedownload.com/feed/json/serie-b-2026: HTTP Error 404: Not Found"
+  "https://fixturedownload.com/feed/json/serie-b-2026: HTTP Error 404: Not Found",
+  "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.2.json: HTTP Error 404: Not Found"
  ],
  "per_sport": {
   "Volley": 7,
+  "Basket": 4,
   "Calcio": 11
  },
- "totale": 18,
+ "totale": 22,
  "giorno": "2026-12-12"
 }
