@@ -3,6 +3,134 @@
 Scritto da `scripts/censimento_luoghi.py` (flusso «Censimento dei luoghi», il 1° del mese e a mano). Fonti aperte: OpenStreetMap, Wikidata, MyMovies. «Da guardare» = c'è nelle fonti ma non nella guida (né sale del cinema, né luoghi di eventi/mostre/incontri/serate, né mappa delle fonti).
 🔴 cinema con film oggi (da aggiungere subito) · 🟠 con sito ufficiale o in due fonti · ⚪ da verificare (può essere chiuso).
 
+## Alessandria (al) — 2026-12-12
+
+Fonti: comune esatto 56, osm 122, istat 187, wikidata 335, mymovies 8 · comuni 187 · luoghi 158, già nella guida 0
+Comuni ISTAT 187 · non su OpenStreetMap: Camino, Murisengo · su OpenStreetMap ma non ISTAT: Camino Monferrato, Murisengo Monferrato
+
+### Cinema: 11 da guardare
+- 🔴 **Cinema Ariston** (Acqui Terme) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/alessandria/acquiterme/5145/
+- 🔴 **Cristallo** (Acqui Terme) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/alessandria/acquiterme/5147/
+- 🔴 **Multisala Kristalli** (Alessandria) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/alessandria/5146/
+- 🔴 **Cinelandia** (Casale Monferrato) — mymovies, osm · film oggi 14 · https://www.cinelandia.it/le-nostre-sale/cinema-casale.html · https://www.mymovies.it/cinema/alessandria/casalemonferrato/6067/
+- 🔴 **Cineplex Moderno** (Frugarolo) — mymovies · film oggi 11 · https://www.mymovies.it/cinema/alessandria/spinettamarengo/20757/
+- 🔴 **Multisala Moderno** (Novi Ligure) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/alessandria/noviligure/5151/
+- 🔴 **Megaplex Stardust** (Tortona) — mymovies, osm · film oggi 11 · https://www.mymovies.it/cinema/alessandria/tortona/5219/
+- ⚪ **Cinema Teatro Alessandrino** (Alessandria) — osm
+- ⚪ **Cinema Teatro Macallè** (Alessandria) — osm
+- ⚪ **UCI Cinemas** (Alessandria) — osm
+- ⚪ **Cinema Teatro Comunale** (Ovada) — osm
+
+### Teatri e sale da concerto: 33 da guardare
+- 🟠 **Villa Ottolenghi Wedekind** (Acqui Terme) — osm, wikidata · https://www.villaottolenghiwedekind.com
+- 🟠 **Teatro Ambra** (Alessandria) — osm · https://www.dlfal.it/html/cultura/ambra.html
+- 🟠 **Teatro Comunale di Alessandria** (Alessandria) — osm, wikidata
+- 🟠 **Teatro San Francesco** (Alessandria) — osm, wikidata
+- 🟠 **Teatro Municipale di Casale Monferrato** (Casale Monferrato) — osm, wikidata · http://www.comune.casale-monferrato.al.it/teatro
+- 🟠 **La Crescentina** (Fubine Monferrato) — osm · https://www.lacrescentina.com/
+- 🟠 **Teatro Romualdo Marenco** (Novi Ligure) — osm, wikidata · https://www.teatroromualdomarenco.it/
+- 🟠 **Cineteatro Splendor** (Ovada) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/alessandria/ovada/5814/
+- 🟠 **Teatro Verdi** (Pontestura) — osm, wikidata
+- 🟠 **Associazione Amici del teatro Umberto I** (Ricaldone) — osm, wikidata
+- 🟠 **Teatro Comunale F. Cavalli** (San Salvatore Monferrato) — osm, wikidata
+- 🟠 **Teatro Civico** (Tortona) — osm, wikidata · http://www.teatrocivicotortona.it/
+- 🟠 **Teatro Sociale di Valenza** (Valenza) — osm, wikidata · https://www.valenzateatro.it/
+- ⚪ **Kursaal** (Acqui Terme) — wikidata
+- ⚪ **Circolo Ombre Rosse** (Alessandria) — osm
+- ⚪ **Teatro Arnoldi** (Alessandria) — osm
+- ⚪ **Teatro Parvum** (Alessandria) — osm
+- ⚪ **Teatro di Palazzo Guasco** (Alessandria) — wikidata
+- ⚪ **SOMS** (Arquata Scrivia) — osm
+- ⚪ **Teatro Gianni Baucia** (Fubine Monferrato) — osm
+- ⚪ **Teatro Civico Gavi** (Gavi) — osm
+- ⚪ **Centro Polifunzionale della Lea** (Lerma) — osm
+- ⚪ **Circolo San Valerio** (Lu e Cuccaro Monferrato) — osm
+- ⚪ **Teatro Torrielli** (Ovada) — wikidata
+- ⚪ **Sala S.O.A.M.S.** (Pontecurone) — osm
+- ⚪ **Associazione Orizzonti** (Ricaldone) — osm
+- ⚪ **Casa Talice - Evergreen International** (Ricaldone) — osm
+- ⚪ **Teatro Ideal** (Rosignano Monferrato) — osm
+- ⚪ **Teatro Comunale SOMS** (Silvano d'Orba) — osm
+- ⚪ **Circolo ACLI "Al Don"** (Tortona) — osm
+- ⚪ **Circolo Arci Paolo Rossi** (Tortona) — osm
+- ⚪ **Teatro** (Valmacca) — osm
+- ⚪ **ProLoco di Visone** (Visone) — osm
+
+### Locali con musica: 12 da guardare
+- 🟠 **Luna Rossa** (Alessandria) — osm · https://www.discotecalunarossa.com
+- ⚪ **Blanco Summer Club** (Alessandria) — osm
+- ⚪ **The Garden** (Alessandria) — osm
+- ⚪ **ZETTEL** (Alessandria) — osm
+- ⚪ **ex Archivolto** (Altavilla Monferrato) — osm
+- ⚪ **Mulino Club** (Borghetto di Borbera) — osm
+- ⚪ **La Isla** (Isola Sant'Antonio) — osm
+- ⚪ **DeNiro** (Mombello Monferrato) — osm
+- ⚪ **Cometa dancing hall** (Sale) — osm
+- ⚪ **Dancing Le Terrazze** (Tagliolo Monferrato) — osm
+- ⚪ **Ex Fons Salera** (Vignale Monferrato) — osm
+- ⚪ **Area 51** (Vignole Borbera) — osm
+
+### Musei e gallerie (mostre): 86 da guardare
+- 🟠 **Casa Museo Enrico Colombotto Rosso** (?) — wikidata · http://fondazioneenricocolombottorosso.it/la-casa-museo
+- 🟠 **Acquedotto romano di Aquae Statiellae** (Acqui Terme) — wikidata · https://www.acquimusei.it/lacquedotto-romano/
+- 🟠 **Museo Civico Archeologico - Castello dei Paleologi** (Acqui Terme) — osm, wikidata · https://www.acquimusei.it
+- 🟠 **Shangri-la - Movimento ecologico** (Acqui Terme) — wikidata · http://www.shangrila.it
+- 🟠 **Associazione culturale artistica museo del ferro onlus** (Alessandria) — osm, wikidata · http://www.museodelferro.it
+- 🟠 **I percorsi del museo civico a Palazzo Cuttica** (Alessandria) — osm, wikidata · http://www.asmcostruireinsieme.it/sale-darte/
+- 🟠 **Marengo Museum** (Alessandria) — osm, wikidata · http://www.marengomuseum.it
+- 🟠 **Museo ACdB (Alessandria Città delle Biciclette)** (Alessandria) — osm · https://www.acdbmuseo.it/
+- 🟠 **Museo Etnografico "C'era una volta"** (Alessandria) — osm, wikidata · https://www.museogambarina.it
+- 🟠 **Museo del cappello "Giuseppe Borsalino"** (Alessandria) — osm, wikidata · http://www.comune.alessandria.it
+- 🟠 **Museo del fiume di Alessandria** (Alessandria) — osm, wikidata · http://www.cultural.it/musei/fiume.asp
+- 🟠 **Teatro delle scienze - Museo di scienze naturali e laboratorio di astronomia** (Alessandria) — osm, wikidata · http://www.asmcostruireinsieme.it/palazzo-cuttica/
+- 🟠 **Castello di Piovera** (Alluvioni Piovera) — wikidata · http://www.castellodipiovera.it/
+- 🟠 **Antica Distilleria Mazzetti di Altavilla - Museo della Grappa** (Altavilla Monferrato) — osm, wikidata · http://www.altavilla.com
+- 🟠 **Gipsoteca "Giulio Monteverde"** (Bistagno) — osm, wikidata · https://www.gipsotecamonteverde.it/
+- 🟠 **Museo aziendale Sutter** (Borghetto di Borbera) — wikidata · http://www.sutter.it
+- 🟠 **Complesso monumentale di Santa Croce e Tutti i Santi** (Bosco Marengo) — wikidata · http://www.boscomarengo.org
+- 🟠 **Ecomuseo di Cascina Moglioni** (Bosio) — osm, wikidata · https://www.areeprotetteappenninopiemontese.it/2018/12/05/ecomuseo-di-cascina-moglioni/
+- 🟠 **Museo della Cultura Popolare e Contadina** (Carrega Ligure) — osm, wikidata · http://www.alexala.it/ita/risorse/museo/scheda/20545f9e76129a448b71e11517013bf1/museo-della-cultura-popolare-alta-val-borbera-a-carbuninn-a.pdf
+- 🟠 **Museo Civico e Gipsoteca Bistolfi** (Casale Monferrato) — osm, wikidata · https://www.comune.casale-monferrato.al.it/museo
+- 🟠 **Museo della Cattedrale di Sant'Evasio** (Casale Monferrato) — osm, wikidata · https://www.comune.casale-monferrato.al.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4799
+- 🟠 **complesso museale ebraico di Casale Monferrato** (Casale Monferrato) — osm, wikidata · https://www.casalebraica.org/
+- 🟠 **Museo Don Sterpi** (Cassano Spinola) — wikidata · http://www.comune.gavazzana.al.it
+- 🟠 **Museo di San Francesco** (Cassine) — osm, wikidata
+- 🟠 **Museo civico di Castelnuovo Scrivia** (Castelnuovo Scrivia) — wikidata · http://www.castelnuovoscrivia.info
+- 🟠 **Ecomuseo della Pietra da Cantoni** (Cella Monte) — osm, wikidata · https://www.ecomuseopietracantoni.it/
+- 🟠 **Museo delle Miniere** (Coniolo) — osm · http://www.comune.coniolo.al.it/ComSchedaTem.asp?Id=25665
+- 🟠 **Villa Vidua** (Conzano) — wikidata · http://www.comune.conzano.al.it
+- 🟠 **Museo della cultura contadina in Valle** (Fabbrica Curone) — wikidata · http://www.circololunassese.it
+- 🟠 **Centro di Interpretazione del Paesaggio del Po** (Frassineto Po) — osm, wikidata · https://www.comune.casale-monferrato.al.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4803
+- 🟠 **forte di Gavi** (Gavi) — wikidata · http://www.fortedigavi.it
+- 🟠 **Museo storico dell’oro italiano di Lerma (fiume)** (Lerma) — wikidata · http://www.oromuseo.com
+- 🟠 **Museo Cristoforo Colombo** (Lu e Cuccaro Monferrato) — osm, wikidata · http://colombodicuccaro.it
+- 🟠 **Museo di Arte Sacra San Giacomo** (Lu e Cuccaro Monferrato) — osm, wikidata · http://www.museosangiacomo.it/
+- 🟠 **Museo La Torre e il Fiume** (Masio) — wikidata · http://www.latorreeilfiume.it/
+- 🟠 **museo della Civiltà Contadina** (Montechiaro d'Acqui) — osm, wikidata
+- 🟠 **Castello di Morsasco** (Morsasco) — wikidata · https://www.castellodimorsasco.it/
+- 🟠 **Museo dei campionissimi** (Novi Ligure) — osm, wikidata · https://www.museodeicampionissimi.it/
+- 🟠 **Museo etnografico dell'agricoltura** (Orsara Bormida) — osm, wikidata · http://www.amicidelmuseo.net
+- 🟠 **Museo paleontologico "Giulio Maini"** (Ovada) — osm, wikidata · https://www.museopaleontologicomaini.it/
+- … e altri 26 (nel file al.json)
+
+### Biblioteche (incontri e presentazioni): 16 da guardare
+- 🟠 **Centro di documentazione Fausto e Serse Coppi** (Castellania Coppi) — osm, wikidata · https://www.faustocoppi.it/
+- 🟠 **Biblioteca Comunale "Pier Angelo Soldini"** (Castelnuovo Scrivia) — osm · https://www.comune.castelnuovoscrivia.al.it/it-it/biblioteca
+- 🟠 **Biblioteca "Sandro Castelli" di Pontecurone** (Pontecurone) — osm · https://www.comune.pontecurone.al.it/it-it/servizi/studiare-c/biblioteca-132-145-1-4bada39ff8e7d4068eff9e905ea82b09
+- ⚪ **Biblioteca Civica - La Fabbrica dei libri** (Acqui Terme) — osm
+- ⚪ **Biblioteca Civica Vignetta** (Alessandria) — osm
+- ⚪ **Biblioteca per Ragazzi "Emanuele Luzzati"** (Casale Monferrato) — osm
+- ⚪ **Biblioteca Civica** (Cassine) — osm
+- ⚪ **Biblioteca Comunale Alfredo Ferrari** (Morano sul Po) — osm
+- ⚪ **Biblioteca civica** (Novi Ligure) — osm
+- ⚪ **Biblioteca Civica** (Ovada) — osm
+- ⚪ **Civica biblioteca "Tomaso e Angiolina Battaglia"** (Ponzone) — osm
+- ⚪ **Biblioteca comunale G. Deluigi** (Terzo) — osm
+- ⚪ **Biblioteca Civica Tommaso de Ocheda** (Tortona) — osm
+- ⚪ **Biblioteca Civica di Valenza** (Valenza) — osm
+- ⚪ **Biblioteca comunale** (Villadeati) — osm
+- ⚪ **Biblioteca Civica** (Villanova Monferrato) — osm
+
 ## Arezzo (ar) — 2026-12-09
 
 Fonti: comune esatto 0, osm 221, istat 36, wikidata 651, mymovies 2 · comuni 36 · luoghi 157, già nella guida 0
@@ -139,6 +267,103 @@ Comuni ISTAT 36 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca comunale Orfeo Necci** (Subbiano) — osm
 - ⚪ **Biblioteca comunale** (Talla) — osm
 - ⚪ **Biblioteca dei ragazzi** (Terranuova Bracciolini) — osm
+
+## Asti (at) — 2026-12-12
+
+Fonti: comune esatto 41, osm 72, istat 117, wikidata 150, mymovies 4 · comuni 117 · luoghi 83, già nella guida 0
+Comuni ISTAT 117 — combaciano con OpenStreetMap
+
+### Cinema: 6 da guardare
+- 🔴 **Cinelandia** (Asti) — mymovies, osm · film oggi 13 · https://www.mymovies.it/cinema/asti/6802/
+- 🔴 **Fratelli Lumiere** (Asti) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/asti/6120/
+- 🔴 **Sala Pastrone** (Asti) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/asti/6183/
+- 🟠 **Museo Diocesano San Giovanni** (Asti) — osm, wikidata · https://museo.sicdat.it/
+- ⚪ **Nuovo Splendor** (Asti) — osm
+- ⚪ **Cinema comunale** (Villanova d'Asti) — osm
+
+### Teatri e sale da concerto: 14 da guardare
+- 🟠 **Diavolo Rosso** (Asti) — osm · http://www.diavolorosso.it
+- 🟠 **Teatro Giraudi (ex chiesa san Giuseppe)** (Asti) — osm, wikidata
+- 🟠 **Teatro Vittorio Alfieri** (Asti) — osm, wikidata · https://www.teatroalfieriasti.it
+- 🟠 **Anfiteatro naturale San Michele** (Costigliole d'Asti) — osm · https://livingcostigliole.it/costigliole-dasti-lanfiteatro-naturale-san-michele-440
+- 🟠 **Teatro comunale** (Moncalvo) — osm, wikidata · http://www.piemontedalvivo.it/luogo/teatro-civico-di-moncalvo/
+- 🟠 **Cinema Teatro Sociale** (Nizza Monferrato) — mymovies, wikidata · film oggi 1 · http://www.arte-e-tecnica.it/biglietteria-nizza-monferrato/ · https://www.mymovies.it/cinema/asti/nizzamonferrato/5149/
+- ⚪ **Anfiteatro** (Asti) — osm
+- ⚪ **Casa del Popolo** (Asti) — osm
+- ⚪ **Teatro cinema Balbo** (Canelli) — wikidata
+- ⚪ **Teatrino Beppe Olivetti** (Cisterna d'Asti) — osm
+- ⚪ **Centro culturale San Giuseppe** (Fontanile) — osm
+- ⚪ **teatro comunale** (Monastero Bormida) — wikidata
+- ⚪ **Teatro cinema comunale** (Montechiaro d'Asti) — osm
+- ⚪ **Anfiteatro delle scuole** (San Damiano d'Asti) — osm
+
+### Locali con musica: 7 da guardare
+- 🟠 **Palco 19** (Asti) — osm · https://www.palco19.com/
+- 🟠 **Mediterraneo** (Isola d'Asti) — osm · https://www.mediterraneo.playdance.tv/
+- ⚪ **Dietro Le Quinte** (Asti) — osm
+- ⚪ **Loft club** (Asti) — osm
+- ⚪ **Vanilla Summer Club** (Asti) — osm
+- ⚪ **Live Show Club Ex Marlon Brando Nightclub** (Castelnuovo Calcea) — osm
+- ⚪ **Symbol** (Vigliano d'Asti) — osm
+
+### Spazi per eventi: 1 da guardare
+- 🟠 **SèStante Eventi** (Nizza Monferrato) — osm · https://www.sestantenizza.it/
+
+### Musei e gallerie (mostre): 43 da guardare
+- 🟠 **Museo Astense di Geologia, Mineralogia, Arte Mineraria, Cristallografia** (Asti) — osm, wikidata · https://www.comune.asti.it/pagina948_museo-del-risorgimento.html
+- 🟠 **Museo degli Arazzi Scassa** (Asti) — osm, wikidata · https://www.arazzeriascassa.it/
+- 🟠 **Museo del Palio di Asti** (Asti) — osm · https://www.comune.asti.it/pagina936_museo-del-palio.html
+- 🟠 **Museo paleontologico territoriale dell'Astigiano** (Asti) — osm, wikidata · https://www.astipaleontologico.it
+- 🟠 **Torre Troyana** (Asti) — wikidata · http://www.comune.asti.it
+- 🟠 **complesso di San Pietro e museo archeologico** (Asti) — osm, wikidata · http://www.comune.asti.it/cultura/san-pietro-consavia/indesc.shtml
+- 🟠 **Museo Gancia** (Canelli) — wikidata · http://www.gancia.it
+- 🟠 **Museo del Ruchè** (Castagnole Monferrato) — osm · https://sites.google.com/lucaferraris.it/museodelruche/home-page
+- 🟠 **castello di Castell'Alfero** (Castell'Alfero) — wikidata · http://www.castellalfero.net/
+- 🟠 **Museo della vita contadina nell'Ottocento** (Castelnuovo Don Bosco) — osm, wikidata · https://colledonbosco.org/home/museo-della-civilta-contadina-dellottocento/
+- 🟠 **Museo etnologico missionario** (Castelnuovo Don Bosco) — osm, wikidata · https://colledonbosco.org/home/museo-etnologico-missionario-don-bosco/
+- 🟠 **torre e cappella dei Rivalba** (Castelnuovo Don Bosco) — wikidata · http://www.lacabalesta.it
+- 🟠 **Museo Arti e Mestieri di un Tempo** (Cisterna d'Asti) — osm, wikidata · https://museoartiemestieri.wordpress.com
+- 🟠 **Museo della Barbera** (Costigliole d'Asti) — wikidata · http://wwvinow.costigliole.it/
+- 🟠 **Museo Storico Badogliano** (Grazzano Badoglio) — osm, wikidata · http://www.digilander.libero.it/museobadoglio
+- 🟠 **Museo Storico della Vite e del Vino** (Mombercelli) — wikidata · https://www.comune.mombercelli.at.it/it/point-of-interest/museo-storico-della-vite-e-del-vino
+- 🟠 **Museo civico d'arte moderna e contemporanea di Mombercelli - Musarmo** (Mombercelli) — wikidata · http://www.comunemombercelli.at.it
+- 🟠 **Castello di Monastero Bormida** (Monastero Bormida) — wikidata · http://www.comunemonastero.at.it
+- 🟠 **galleria civica d'arte moderna Franco Montanari** (Moncalvo) — osm, wikidata · https://visitmoncalvo.it/museo/
+- 🟠 **museo del gesso - Castello di Moncucco** (Moncucco Torinese) — osm, wikidata · http://www.comune.moncucco.asti.it
+- 🟠 **Castello di Colcavagno** (Montiglio Monferrato) — osm, wikidata · https://castellodicolcavagno.it/
+- 🟠 **Museo Bersano delle Contadinerie e Stampe Antiche del Vino** (Nizza Monferrato) — osm, wikidata · http://www.bersano.it
+- 🟠 **centro documentazione aziendale figli di Pinin Pero - Sugar Packets Museum** (Nizza Monferrato) — wikidata · http://www.sugarhouse.it
+- 🟠 **castello di Piea** (Piea) — wikidata · http://www.castellodipiea.com/
+- 🟠 **Museo del combattente di Piovà Massaia** (Piovà Massaia) — osm, wikidata · https://cultura.gov.it/luogo/museo-del-combattente-di-piova-massaia
+- 🟠 **Casa della Memoria, della Resistenza e della Deportazione di Vinchio** (Vinchio) — osm, wikidata · https://www.comune.vinchio.at.it
+- ⚪ **Museo la gastronomia della Tradizione** (Agliano Terme) — wikidata
+- ⚪ **Museo ebraico di Asti** (Asti) — wikidata
+- ⚪ **Museo della "Distilleria Bocchino"** (Canelli) — wikidata
+- ⚪ **Museo di Mamma Margherita** (Capriglio) — osm
+- ⚪ **Museo della nocciola** (Castellero) — osm
+- ⚪ **Museo del Lavoro Contadino, Bottega del Vino** (Castelletto Molina) — wikidata
+- ⚪ **Museo della Bicicletta Sarachet** (Castello di Annone) — osm
+- ⚪ **Il Nido della Memoria** (Castelnuovo Calcea) — wikidata
+- ⚪ **Museo Me Ritorn** (Castelnuovo Calcea) — wikidata
+- ⚪ **Casa Cafasso** (Castelnuovo Don Bosco) — osm
+- ⚪ **Casa di San Domenico Savio** (Castelnuovo Don Bosco) — osm
+- ⚪ **Muri maestri** (Cerreto d'Asti) — wikidata
+- ⚪ **Museo dell'alpino e del combattente piemontese** (Costigliole d'Asti) — wikidata
+- ⚪ **Museo della Famiglia Contadina** (Montaldo Scarampi) — osm
+
+### Biblioteche (incontri e presentazioni): 12 da guardare
+- 🟠 **Biblioteca del Seminario Vescovile di Asti** (Asti) — osm · https://biblioteca.sicdat.it/
+- 🟠 **Istituto per la Storia della Resistenza** (Asti) — osm, wikidata · http://www.sangiuseppemarello.it
+- ⚪ **Biblioteca Civica** (Buttigliera d'Asti) — osm
+- ⚪ **Ezio Pavia** (Cantarana) — osm
+- ⚪ **Biblioteca Civica Eugenio Rocca** (Cocconato) — osm
+- ⚪ **Biblioteca Comunale Margherita Pelletta** (Cortazzone) — osm
+- ⚪ **Biblioteca Luciano Rapetti** (Fontanile) — osm
+- ⚪ **Biblioteca comunale** (Isola d'Asti) — osm
+- ⚪ **Biblioteca civica Franco e Carolina Franzetti** (Monastero Bormida) — osm
+- ⚪ **Biblioteca dell'infanzia** (Portacomaro) — osm
+- ⚪ **Biblioteca Vittorio Gallesio** (Vaglio Serra) — osm
+- ⚪ **Biblioteca comunale di Villafranca d'Asti** (Villafranca d'Asti) — osm
 
 ## Bari (ba) — 2026-12-07
 
@@ -575,6 +800,107 @@ Comuni ISTAT 243 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Carvico) — osm
 - ⚪ **Biblioteca comunale** (Casirate d'Adda) — osm
 - … e altri 38 (nel file bg.json)
+
+## Biella (bi) — 2026-12-12
+
+Fonti: comune esatto 84, osm 91, istat 74, wikidata 153, mymovies 3 · comuni 74 · luoghi 86, già nella guida 0
+Comuni ISTAT 74 — combaciano con OpenStreetMap
+
+### Cinema: 8 da guardare
+- 🔴 **Cinema Mazzini** (Biella) — mymovies, osm · film oggi 7 · https://www.mymovies.it/cinema/biella/5205/
+- 🔴 **Cinema Teatro Odeon** (Biella) — mymovies, osm, wikidata · film oggi 2 · https://www.cinemabiella.it/ · https://www.mymovies.it/cinema/biella/6481/
+- 🔴 **Cinema Verdi** (Candelo) — mymovies, osm · film oggi 5 · https://www.mymovies.it/cinema/biella/candelo/5207/
+- ⚪ **Cinema Impero** (Biella) — osm
+- ⚪ **Cinema Play Movie** (Cossato) — osm
+- ⚪ **Cinema Teatro Italia** (Lessona) — osm
+- ⚪ **Cineteatro Comunale** (Masserano) — osm
+- ⚪ **Cineteatro comunale O. Giletti** (Valdilana) — osm
+
+### Teatri e sale da concerto: 14 da guardare
+- 🟠 **Teatro Sociale Villani** (Biella) — osm, wikidata · http://www.teatrosocialevillani.it/
+- 🟠 **Cineteatro Erios** (Vigliano Biellese) — osm, wikidata · http://www.vigliano.info/modules/smartsection/item.php?itemid=109
+- ⚪ **Teatro parrocchiale** (Cerrione) — osm
+- ⚪ **Teatro Comunale** (Cossato) — osm
+- ⚪ **Teatro Comunale** (Graglia) — osm
+- ⚪ **Foresteria San Clemente** (Occhieppo Inferiore) — osm
+- ⚪ **Teatro Regina Margherita** (Piedicavallo) — osm
+- ⚪ **Sala Polivalente** (Pray) — osm
+- ⚪ **Anfiteatro Giovanni Paolo II** (Sordevolo) — osm
+- ⚪ **Teatro Sociale** (Strona) — osm
+- ⚪ **Comitato Benefico Bullianese** (Valdilana) — osm
+- ⚪ **Orchesta euforia** (Valdilana) — osm
+- ⚪ **Sede Pro Loco Crocemosso** (Valdilana) — osm
+- ⚪ **Anfiteatro** (Viverone) — osm
+
+### Locali con musica: 4 da guardare
+- ⚪ **Spazio HYDRO** (Biella) — osm
+- ⚪ **La Rotonda** (Dorzano) — osm
+- ⚪ **Dancing-Discoteca "La Peschiera"** (Valdengo) — osm
+- ⚪ **Mob Dance Studio** (Vigliano Biellese) — osm
+
+### Musei e gallerie (mostre): 36 da guardare
+- 🟠 **Casa Menabrea - museo della Birra** (Biella) — wikidata · http://www.birramenabrea.com
+- 🟠 **MACIST - Museo d'Arte Contemporanea Internazionale Senza Tendenze** (Biella) — osm, wikidata · https://www.macist.it/
+- 🟠 **Me.bo. Srl** (Biella) — wikidata · https://www.mebomuseum.it/
+- 🟠 **Museo dei tesori di Oropa. Santuario di Oropa** (Biella) — osm, wikidata · https://www.santuariodioropa.it/db/it/storia-e-cultura/museo-dei-tesori
+- 🟠 **Museo del Territorio Biellese** (Biella) — osm, wikidata · https://www.museodelterritorio.biella.it/
+- 🟠 **Palazzo La Marmora** (Biella) — osm, wikidata · http://www.palazzolamarmora.it
+- 🟠 **Palazzo La Marmora** (Biella) — wikidata · http://www.palazzolamarmora.it
+- 🟠 **Museo del Computer** (Camburzano) — osm · http://www.museodelcomputer.org
+- 🟠 **Museo del Paesaggio Storico e Naturale del Territorio della Civiltà della Vitivinicoltura** (Candelo) — osm, wikidata · https://www.comune.candelo.bi.it/c096012/zf/index.php/servizi-aggiuntivi/index/index/idtesto/33
+- 🟠 **Ecomuseo del Cossatese e delle Baragge** (Cossato) — osm · http://www.ecomuseo.cossato.bi.it
+- 🟠 **Museo di scienze naturali di Graglia** (Graglia) — osm, wikidata · http://www.comune.graglia.bi.it
+- 🟠 **castello di Massazza** (Massazza) — wikidata · http://www.castellomasazza.com
+- 🟠 **Galleria d'arte moderna all'aperto "Bondarte"** (Mezzana Mortigliengo) — wikidata · http://www.bondarte.it
+- 🟠 **Museo Laboratorio del Mortigliengo** (Mezzana Mortigliengo) — osm, wikidata · http://www.comune.mezzanamortigliengo.bi.it
+- 🟠 **Eco Museo del Biellese La Fucina Morino** (Mongrando) — osm, wikidata · https://www.atl.biella.it/vedere-dettaglio/-/d/ecomuseo-della-lavorazione-del-ferro-di-mongrando
+- 🟠 **Cellula di Bagneri - La civiltà montanara** (Muzzano) — osm, wikidata · http://www.ecomuseo.it
+- 🟠 **Cellula ecomuseale delle officine di Netro - La lavorazione del ferro** (Netro) — wikidata · http://www.ecomuseo.it
+- 🟠 **Musa: il Museo della Sacralità dell'Acqua e degli Acquasantini** (Pettinengo) — wikidata · https://www.docbi.it
+- 🟠 **DocBi - Documentazioni Biellesi** (Pray) — osm · https://www.docbi.it/modules/smartsection/item.php?itemid=90
+- 🟠 **Ecomuseo della Terracotta** (Ronco Biellese) — osm, wikidata · http://www.comune.roncobiellese.bi.it/it-it/vivere-il-comune/cosa-vedere/ecomuseo-della-terracotta-40181-1-4e1305627899449bb0078448e5d1a354
+- 🟠 **Ecomuseo del biellese - Casa museo Alta Valle del Cervo** (Rosazza) — osm, wikidata · https://www.casamuseo-altavalledelcervo.it/
+- 🟠 **Museo della Resistenza** (Sala Biellese) — osm, wikidata · https://www.casadellaresistenzasalabiellese.it/
+- 🟠 **Museo Laboratorio dell’Oro e della Pietra** (Salussola) — osm, wikidata · http://www.museolaboratoriosalussola.org/
+- 🟠 **Ecomuseo della Tradizione Costruttiva - Ex Monastero della Trappa di Sordevolo** (Sordevolo) — osm, wikidata · https://www.passionedisordevolo.com/la-passione/il-museo/
+- 🟠 **Ecomuseo della Tradizione Costruttiva - La Trappa** (Sordevolo) — osm, wikidata · http://www.ecomuseo.it/
+- 🟠 **Casa Zegna** (Valdilana) — osm, wikidata · https://www.fondazionezegna.org/
+- 🟠 **Falseum - Museo del falso e dell'inganno** (Verrone) — osm, wikidata · http://www.falseum.it/it/
+- 🟠 **Ecomuseo Storie di carri e carradori** (Zimone) — osm, wikidata · http://www.ecomuseo.it
+- 🟠 **Ecomuseo dell'oro della Bessa** (Zubiena) — osm, wikidata · http://www.ecomuseo.it
+- ⚪ **Fondazione FILA Museum** (Biella) — wikidata
+- ⚪ **Museo Ferrovia Biella Oropa** (Biella) — osm
+- ⚪ **Ecomuseo delle migrazioni** (Donato) — osm
+- ⚪ **casa-museo al Ricetto** (Magnano) — wikidata
+- ⚪ **Museo delle Migrazioni** (Pettinengo) — osm
+- ⚪ **Museo del Bramaterra** (Sostegno) — osm
+- ⚪ **Ecomuseo ex Mulino Susta** (Valdilana) — osm
+
+### Biblioteche (incontri e presentazioni): 24 da guardare
+- 🟠 **Biblioteca Civica - sez. ragazzi Rosalia Aglietta Anderi** (Biella) — osm · https://www.comune.biella.it/web/strutturaorganizzativa/biblioteca-civica
+- ⚪ **Biblioteca Comunale** (Andorno Micca) — osm
+- ⚪ **Biblioteca e magazzino comunale** (Camburzano) — osm
+- ⚪ **Biblioteca Storica** (Campiglia Cervo) — osm
+- ⚪ **Biblioteca "Livio Pozzo"** (Candelo) — osm
+- ⚪ **Biblioteca civica** (Cossato) — osm
+- ⚪ **Biblioteca Civica** (Lessona) — osm
+- ⚪ **Biblioteca Multimediale Centro d'Incontro Don Virgilio Crovella** (Massazza) — osm
+- ⚪ **Biblioteca Civica di Mongrando** (Mongrando) — osm
+- ⚪ **Biblioteca comunale** (Occhieppo Inferiore) — osm
+- ⚪ **Biblioteca Comunale** (Occhieppo Superiore) — osm
+- ⚪ **Biblioteca Civica Benedetto Croce** (Pollone) — osm
+- ⚪ **Biblioteca Civica** (Ponderano) — osm
+- ⚪ **Biblioteca Comunale** (Pralungo) — osm
+- ⚪ **Biblioteca comunale** (Pray) — osm
+- ⚪ **Biblioteca** (Roppolo) — osm
+- ⚪ **Biblioteca civica** (Sagliano Micca) — osm
+- ⚪ **Biblioteca Civica** (Ternengo) — osm
+- ⚪ **Biblioteca Comunale - Centro Incontro** (Tollegno) — osm
+- ⚪ **Biblioteca Comunale di Valle Mosso** (Valdilana) — osm
+- ⚪ **Biblioteca Civica Alfonso Sella** (Verrone) — osm
+- ⚪ **Biblioteca di Vigliano Biellese** (Vigliano Biellese) — osm
+- ⚪ **Biblioteca Civica Maestra Teresa Bertoldo** (Viverone) — osm
+- ⚪ **Biblioteca** (Zubiena) — osm
 
 ## Benevento (bn) — 2026-12-11
 
