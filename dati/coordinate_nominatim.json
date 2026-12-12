@@ -18414,7 +18414,21 @@
 "Ex Cinema Eliseo, Avellino": "2026-12-12",
 "Palasport Jimmy George, Montichiari": "2026-12-12",
 "P|Palasport Jimmy George, Montichiari": "2026-12-12",
-"Palazzo Dello Sport, Cuneo": "2026-12-12"
+"Palazzo Dello Sport, Cuneo": "2026-12-12",
+"BTS, Arena Trento": "2026-12-12",
+"Arena Trento, città metropolitana di Trento": "2026-12-12",
+"P|Arena Trento, città metropolitana di Trento": "2026-12-12",
+"Soevis Arena, Castellanza": "2026-12-12",
+"Palasport Di Cervia, Cervia": "2026-12-12",
+"Tersicore Matera, Matera": "2026-12-12",
+"Pala Igor, Novara": "2026-12-12",
+"Archivio Storico delle Acque e delle Terre Irrigue Novara, Novara": "2026-12-12",
+"P|Archivio Storico delle Acque e delle Terre Irrigue Novara, Novara": "2026-12-12",
+"Generali Arena, Trieste": "2026-12-12",
+"Wonderland Club, Santarcangelo di Romagna": "2026-12-12",
+"Palasport Vigna Marina, Fasano": "2026-12-12",
+"P|Palasport Vigna Marina, Fasano": "2026-12-12",
+"Palasport \"Crisafulli\", Pordenone": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -82489,6 +82503,375 @@
 "nome": "Il Filatoio di Caraglio",
 "classe": "building",
 "comune": "Caraglio"
+}
+],
+"BTS, Arena Trento": [],
+"P|BTS, Arena Trento": [
+{
+"lat": 46.0409829,
+"lon": 11.1227481,
+"tipo": "stadium",
+"nome": "BTS Arena",
+"classe": "leisure",
+"comune": "Trento",
+"fonte": "photon"
+}
+],
+"W|BTS|Arena Trento": [
+[
+48.17,
+17.212778
+]
+],
+"Arena Trento, provincia di Trento": [
+{
+"lat": 46.0409829,
+"lon": 11.1227481,
+"tipo": "stadium",
+"nome": "BTS Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0760465,
+"lon": 11.1045514,
+"tipo": "sports_centre",
+"nome": "Padel Trento Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0256239,
+"lon": 11.1300875,
+"tipo": "festival_grounds",
+"nome": "Trentino Music Arena",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Arena Trento, città metropolitana di Trento": [],
+"P|Arena Trento, città metropolitana di Trento": [],
+"Arena Trento, Trento": [
+{
+"lat": 46.0409829,
+"lon": 11.1227481,
+"tipo": "stadium",
+"nome": "BTS Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0760465,
+"lon": 11.1045514,
+"tipo": "sports_centre",
+"nome": "Padel Trento Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0256239,
+"lon": 11.1300875,
+"tipo": "festival_grounds",
+"nome": "Trentino Music Arena",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Arena Trento, Italia": [
+{
+"lat": 46.0409829,
+"lon": 11.1227481,
+"tipo": "stadium",
+"nome": "BTS Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0760465,
+"lon": 11.1045514,
+"tipo": "sports_centre",
+"nome": "Padel Trento Arena",
+"classe": "leisure",
+"comune": "Trento"
+},
+{
+"lat": 46.0256239,
+"lon": 11.1300875,
+"tipo": "festival_grounds",
+"nome": "Trentino Music Arena",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Soevis Arena, Castellanza": [],
+"P|Soevis Arena, Castellanza": [
+{
+"lat": 43.7265476,
+"lon": 10.9547274,
+"tipo": "stadium",
+"nome": "Stadio Carlo Castellani - Computer Gross Arena",
+"classe": "leisure",
+"comune": "Empoli",
+"fonte": "photon"
+}
+],
+"W|Soevis Arena|Castellanza": [],
+"Palaverde, Villorba": [
+{
+"lat": 45.722638,
+"lon": 12.2616917,
+"tipo": "bus_stop",
+"nome": "Palaverde",
+"classe": "highway",
+"comune": "Carità"
+},
+{
+"lat": 45.724203,
+"lon": 12.2625377,
+"tipo": "sports_centre",
+"nome": "Palaverde Arena",
+"classe": "leisure",
+"comune": "Catena"
+}
+],
+"W|Palaverde|Villorba": [
+[
+45.724225,
+12.262564
+]
+],
+"Villorba, provincia di Treviso": [
+{
+"lat": 45.7292486,
+"lon": 12.2562455,
+"tipo": "administrative",
+"nome": "Villorba",
+"classe": "boundary",
+"comune": "Villorba"
+},
+{
+"lat": 45.7393807,
+"lon": 12.2326974,
+"tipo": "town",
+"nome": "Villorba",
+"classe": "place",
+"comune": "Villorba"
+}
+],
+"Palasport Di Cervia, Cervia": [],
+"P|Palasport Di Cervia, Cervia": [
+{
+"lat": 44.2458179,
+"lon": 12.3657964,
+"tipo": "village",
+"nome": "Pinarella di Cervia",
+"classe": "place",
+"comune": "Cervia",
+"fonte": "photon"
+},
+{
+"lat": 44.2733443,
+"lon": 12.3372793,
+"tipo": "wood",
+"nome": "Pineta di Cervia",
+"classe": "natural",
+"comune": "Cervia",
+"fonte": "photon"
+},
+{
+"lat": 44.2609339,
+"lon": 12.2632587,
+"tipo": "village",
+"nome": "Castiglione di Cervia",
+"classe": "place",
+"comune": "Cervia",
+"fonte": "photon"
+}
+],
+"W|Palasport Di Cervia|Cervia": [],
+"Luigi Ferraris, Genova": [
+{
+"lat": 44.4164753,
+"lon": 8.9525341,
+"tipo": "stadium",
+"nome": "Stadio Luigi Ferraris",
+"classe": "leisure",
+"comune": "Genova"
+}
+],
+"Archivio di Stato di Matera Matera, Matera": [
+{
+"lat": 40.6686206,
+"lon": 16.6079366,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "building",
+"comune": "Matera"
+},
+{
+"lat": 40.6596705,
+"lon": 16.6028669,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Matera"
+}
+],
+"Tersicore Matera, Matera": [],
+"P|Tersicore Matera, Matera": [
+{
+"lat": 40.667029,
+"lon": 16.6063265,
+"tipo": "city",
+"nome": "Matera",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.4476419,
+"lon": 16.4735738,
+"tipo": "administrative",
+"nome": "Matera",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.6673714,
+"lon": 16.6103559,
+"tipo": "neighbourhood",
+"nome": "Sassi di Matera",
+"classe": "place",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"W|Tersicore Matera|Matera": [],
+"Pala Igor, Novara": [],
+"P|Pala Igor, Novara": [
+{
+"lat": 45.4963545,
+"lon": 8.6291008,
+"tipo": "industrial",
+"nome": "Igor S.r.l.",
+"classe": "landuse",
+"comune": "Cameri",
+"fonte": "photon"
+},
+{
+"lat": 45.4951916,
+"lon": 8.6282813,
+"tipo": "industrial",
+"nome": "IGOR",
+"classe": "building",
+"comune": "Cameri",
+"fonte": "photon"
+}
+],
+"W|Pala Igor|Novara": [],
+"Archivio Storico delle Acque e delle Terre Irrigue Novara, Novara": [],
+"P|Archivio Storico delle Acque e delle Terre Irrigue Novara, Novara": [],
+"W|Archivio Storico delle Acque e delle Terre Irrigue Novara|Novara": [],
+"Generali Arena, Trieste": [],
+"P|Generali Arena, Trieste": [
+{
+"lat": 45.6671619,
+"lon": 13.7606173,
+"tipo": "conference_centre",
+"nome": "Generali Convention Center Trieste - Magazzino 27",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+},
+{
+"lat": 45.6671248,
+"lon": 13.7599116,
+"tipo": "conference_centre",
+"nome": "Generali Convention Center Trieste - Magazzino 28",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+}
+],
+"W|Generali Arena|Trieste": [
+[
+50.099716,
+14.416122
+],
+[
+48.162306,
+16.386694
+],
+[
+48.096111,
+20.788056
+]
+],
+"Wonderland Club, Santarcangelo di Romagna": [],
+"P|Wonderland Club, Santarcangelo di Romagna": [
+{
+"lat": 44.0648366,
+"lon": 12.4472408,
+"tipo": "fitness_centre",
+"nome": "New Body Club",
+"classe": "leisure",
+"comune": "Santarcangelo di Romagna",
+"fonte": "photon"
+},
+{
+"lat": 44.0653623,
+"lon": 12.4482177,
+"tipo": "yes",
+"nome": "Odeon Club",
+"classe": "building",
+"comune": "Santarcangelo di Romagna",
+"fonte": "photon"
+}
+],
+"W|Wonderland Club|Santarcangelo di Romagna": [],
+"Palasport Vigna Marina, Fasano": [],
+"P|Palasport Vigna Marina, Fasano": [],
+"W|Palasport Vigna Marina|Fasano": [],
+"Palasport \"Crisafulli\", Pordenone": [],
+"P|Palasport \"Crisafulli\", Pordenone": [
+{
+"lat": 45.9707979,
+"lon": 12.660146,
+"tipo": "sports_centre",
+"nome": "Palazzetto dello sport Maurizio Crisafulli",
+"classe": "leisure",
+"comune": "Pordenone",
+"fonte": "photon"
+},
+{
+"lat": 46.1118443,
+"lon": 12.5149742,
+"tipo": "sports_centre",
+"nome": "Palasport",
+"classe": "leisure",
+"comune": "Aviano",
+"fonte": "photon"
+},
+{
+"lat": 46.0074394,
+"lon": 12.6160531,
+"tipo": "sports_centre",
+"nome": "Palasport comunale \"Cirillo Steffanini\"",
+"classe": "leisure",
+"comune": "Roveredo in Piano",
+"fonte": "photon"
+}
+],
+"W|Palasport \"Crisafulli\"|Pordenone": [],
+"Biblioteca Civica Novi Ligure, Novi Ligure": [
+{
+"lat": 44.7613171,
+"lon": 8.7824004,
+"tipo": "library",
+"nome": "Biblioteca civica",
+"classe": "amenity",
+"comune": "Novi Ligure"
 }
 ]
 }
