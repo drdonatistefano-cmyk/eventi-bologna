@@ -1,0 +1,681 @@
+{
+ "sigla": "aq",
+ "data": "2026-12-12",
+ "luoghi": [
+  {
+   "nome": "Multiplex Astra",
+   "comune": "Avezzano",
+   "cat": "cinema",
+   "sito": "https://www.multicinema.it/programmazione/astra",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Igioland Multisala",
+   "comune": "Corfinio",
+   "cat": "cinema",
+   "sito": "https://www.igioland.com/",
+   "pagina": "https://www.igioland.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Movieplex",
+   "comune": "L'Aquila",
+   "cat": "cinema",
+   "sito": "https://www.movieplex.it",
+   "pagina": "https://www.movieplex.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Pacifico",
+   "comune": "Sulmona",
+   "cat": "cinema",
+   "sito": "https://pacifico.corfinio.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "Fontecchio",
+   "cat": "biblioteca",
+   "sito": "https://anagrafe.iccu.sbn.it/isil/IT-AQ0038",
+   "pagina": "https://anagrafe.iccu.sbn.it/isil/IT-AQ0038",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca dell'Area scientifica. Sezione Scienze- polo Coppito-Universaità degli Studi dell'Aquila",
+   "comune": "L'Aquila",
+   "cat": "biblioteca",
+   "sito": "https://teatrostabile.abruzzo.it/il-tsa/botteghino/",
+   "pagina": "https://teatrostabile.abruzzo.it/il-tsa/botteghino/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Regionale \"Giuseppe Capograssi\"",
+   "comune": "Sulmona",
+   "cat": "biblioteca",
+   "sito": "https://opac-bia.nexusit.it/it/biblioteca-capograssi-sulmona",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Teatro Italia",
+   "comune": "Castel di Sangro",
+   "cat": "cinema",
+   "sito": "http://www.cineteatroitalia.it",
+   "pagina": "http://www.cineteatroitalia.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Roma",
+   "comune": "Roccaraso",
+   "cat": "cinema",
+   "sito": "https://www.cinemaroccaraso.it/",
+   "pagina": "https://www.cinemaroccaraso.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Luna",
+   "comune": "Aielli",
+   "cat": "museo",
+   "sito": "https://www.torredellestelleaielli.it",
+   "pagina": "https://torredellestelleaielli.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Aufidenate \"Antonio De Nino\"",
+   "comune": "Alfedena",
+   "cat": "museo",
+   "sito": "http://www.comune.alfedena.aq.it",
+   "pagina": "https://www.comune.alfedena.aq.it/it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Aia dei Musei",
+   "comune": "Avezzano",
+   "cat": "museo",
+   "sito": "http://www.aiadeimusei.it",
+   "pagina": "http://www.aiadeimusei.it/it_IT/eventi-2/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo dell'intrattenimento elettronico",
+   "comune": "Avezzano",
+   "cat": "museo",
+   "sito": "https://elettroludica.it/",
+   "pagina": "https://elettroludica.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della civiltà contadina e pastorale",
+   "comune": "Avezzano",
+   "cat": "museo",
+   "sito": "http://www.touringclub.it/destinazione/211327/museo-della-civilt%C3%A0-contadina-e-pastorale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo di arte moderna di Avezzano",
+   "comune": "Avezzano",
+   "cat": "museo",
+   "sito": "https://www.comune.avezzano.aq.it/",
+   "pagina": "https://www.comune.avezzano.aq.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro di documentazione Ocriticum",
+   "comune": "Cansano",
+   "cat": "museo",
+   "sito": "http://cult.riqua.eu/centro-di-documentazione-di-ocriticum/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico etnografico di Castel del Monte",
+   "comune": "Castel del Monte",
+   "cat": "museo",
+   "sito": "http://www.comune.casteldelmonte.aq.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Internazionale della Pesca a Mosca Stanislao Kuckiewicz",
+   "comune": "Castel di Sangro",
+   "cat": "museo",
+   "sito": "https://www.museoaufidenate.it",
+   "pagina": "https://www.museoaufidenate.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pinacoteca Patiniana",
+   "comune": "Castel di Sangro",
+   "cat": "museo",
+   "sito": "http://www.comune.casteldisangro.aq.it/joomla2/index.php?option=com_content&view=article&id=128&itemid=681",
+   "pagina": "https://www.comune.casteldisangro.aq.it/vivere-il-comune/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo d'arte sacra della Marsica",
+   "comune": "Celano",
+   "cat": "museo",
+   "sito": "http://www.museodellamarsica.beniculturali.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Nuovo museo Paludi di Celano",
+   "comune": "Celano",
+   "cat": "museo",
+   "sito": "https://www.musei.abruzzo.beniculturali.it/musei?mid=319&nome=muse-nuovo-museo-paludi-di-celano-centro-di-restauro",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico di Cerchio",
+   "comune": "Cerchio",
+   "cat": "museo",
+   "sito": "https://museocivicoartesacraecontadinadicerchio.it/",
+   "pagina": "https://museocivicoartesacraecontadinadicerchio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo Antinum",
+   "comune": "Civita d'Antino",
+   "cat": "museo",
+   "sito": "http://portalecultura.egov.regione.abruzzo.it/abruzzocultura/loadcard.do?id_card=117397&force=1&theme=aritnew",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo pinacoteca Enrico Mattei",
+   "comune": "Civitella Roveto",
+   "cat": "museo",
+   "sito": "http://cult.riqua.eu/pinacoteca-enrico-mattei/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "museo etnografico de' Colucci",
+   "comune": "Civitella Roveto",
+   "cat": "museo",
+   "sito": "http://www.civitellaroveto.org/museo-etnografico-de--colucci.html",
+   "pagina": "http://www.civitellaroveto.org/museo-etnografico-de--colucci.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico etnografico delle tradizioni popolari \"Alfonso Maria di Nola\"",
+   "comune": "Cocullo",
+   "cat": "museo",
+   "sito": "https://www.beniculturali.it/luogo/museo-civico-etnografico-delle-tradizioni-popolari-alfonso-maria-di-nola",
+   "pagina": "https://cultura.gov.it/eventi/cerca-evento",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Archeologico - Palazzo Botticelli",
+   "comune": "Collelongo",
+   "cat": "museo",
+   "sito": "https://museoarcheologicocollelongo.it/",
+   "pagina": "https://museoarcheologicocollelongo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Archeologico 'Antonio De Nino'",
+   "comune": "Corfinio",
+   "cat": "museo",
+   "sito": "http://www.museocorfinio.it/",
+   "pagina": "http://www.museocorfinio.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della cultura della memoria di Fontecchio",
+   "comune": "Fontecchio",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-della-cultura-della-memoria-di-fontecchio",
+   "pagina": "https://cultura.gov.it/eventi/cerca-evento",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dei Bambini L'Aquila",
+   "comune": "Fossa",
+   "cat": "museo",
+   "sito": "https://www.mubaq.it",
+   "pagina": "https://www.mubaq.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "GAMuF - Gagliano Aterno Museo Fotografico",
+   "comune": "Gagliano Aterno",
+   "cat": "museo",
+   "sito": "http://www.comune.gaglianoaterno.gov.it/da-visitare/48-museo-dellorso.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Area archeologica di Amiternum",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "http://www.archeoabruzzo.beniculturali.it/amiternum.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Susanna Pezzopane del Conservatorio di musica A. Casella",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "https://www.musei.abruzzo.beniculturali.it/musei?mid=63&nome=munda-museo-nazionale-dabruzzo",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa museo Signorini Corsi",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "http://h1.ath.cx/muvi/signorinicorsi/index.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Galleria BPER L'Aquila",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "https://www.lagalleriabper.it/sedi/aquila",
+   "pagina": "https://www.lagalleriabper.it/mostre-ed-eventi",
+   "date_future": 8,
+   "esito": "ok"
+  },
+  {
+   "nome": "Galleria d'Arte dell'Istituto Statale d'Arte F. Muzi",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "http://www.leonardodavinciaq.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "MUNDA - Museo Nazionale d’Abruzzo",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "https://museonazionaledabruzzo.it/",
+   "pagina": "https://museonazionaledabruzzo.it/mostre-ed-eventi/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico di Santa Maria dei Raccomandati",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "http://www.sharkyartgallery.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo dei Mestieri e delle Arti del Cinema",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "https://www.istitutocinematografico.org/mumac/",
+   "pagina": "https://www.istitutocinematografico.org/mumac/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle Ceramiche di San Domenico",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "https://www.pomaq.it/index.php?op=collezione&id=6",
+   "pagina": "https://www.pomaq.it/index.php?op=collezione&id=6",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo sperimentale d'arte contemporanea",
+   "comune": "L'Aquila",
+   "cat": "museo",
+   "sito": "http://www.museomuspac.com",
+   "pagina": "https://www.museomuspac.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'uomo e della natura",
+   "comune": "Magliano de' Marsi",
+   "cat": "museo",
+   "sito": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione/tutela-forestale-ambientale-e-agroalimentare/comando-tutela-biodiversita'-e-parchi/utcb-e-le-130-riserve-naturali/utb-di-castel-di-sangro/museo-dell-uomo-e-della-natura-mun-a-magliano-dei-marsi-aq",
+   "pagina": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione/tutela-forestale-ambientale-e-agroalimentare/comando-tutela-biodiversita'-e-parchi/utcb-e-le-130-riserve-naturali/utb-di-castel-di-sangro/museo-dell-uomo-e-della-natura-mun-a-magliano-dei-marsi-aq",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ecomuseo della riserva naturale Zompo lo Schioppo",
+   "comune": "Morino",
+   "cat": "museo",
+   "sito": "http://www.schioppo.aq.it/lecomuseo/",
+   "pagina": "https://www.schioppo.aq.it/lecomuseo/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico di Ocre",
+   "comune": "Ocre",
+   "cat": "museo",
+   "sito": "http://www.giornatafai.it/Abruzzo.htm",
+   "pagina": "https://fondoambiente.it/il-fai/grandi-campagne/giornate-fai-autunno/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del camoscio",
+   "comune": "Opi",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-del-camoscio",
+   "pagina": "https://cultura.gov.it/eventi/cerca-evento",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Centro verde",
+   "comune": "Ortona dei Marsi",
+   "cat": "museo",
+   "sito": "https://www.comune.ortona.aq.it/",
+   "pagina": "https://www.comune.ortona.aq.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo tecnologico di Telespazio",
+   "comune": "Ortucchio",
+   "cat": "museo",
+   "sito": "https://www.telespazio.com/it/business/space-centres-teleports/fucino-space-centre",
+   "pagina": "https://www.telespazio.com/it/business/space-centres-teleports/fucino-space-centre",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Casa museo di palazzo Sipari",
+   "comune": "Pescasseroli",
+   "cat": "museo",
+   "sito": "http://www.fondazionesipari.it",
+   "pagina": "https://www.fondazionesipari.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo naturalistico del parco nazionale d'Abruzzo, Lazio e Molise",
+   "comune": "Pescasseroli",
+   "cat": "museo",
+   "sito": "http://www.parcoabruzzo.it/cen_dettaglio.php?id=10",
+   "pagina": "https://www.parcoabruzzo.it/cen_dettaglio.php?id=10",
+   "date_future": 11,
+   "esito": "ok"
+  },
+  {
+   "nome": "Casa Museo Giulio Raimondo Mazzarino",
+   "comune": "Pescina",
+   "cat": "museo",
+   "sito": "https://www.casamuseomazzarino.org/",
+   "pagina": "https://www.casamuseomazzarino.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo casa natale Ignazio Silone",
+   "comune": "Pescina",
+   "cat": "museo",
+   "sito": "https://www.abruzzoturismo.it/it/destinazioni/casa-museo-ignazio-silone-pescina-aq",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo del merletto a tombolo",
+   "comune": "Pescocostanzo",
+   "cat": "museo",
+   "sito": "http://www.museodeltombolo.it",
+   "pagina": "http://www.museodeltombolo.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico",
+   "comune": "Pratola Peligna",
+   "cat": "museo",
+   "sito": "http://https://www.prolocopratola.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico della civiltà contadina",
+   "comune": "Pratola Peligna",
+   "cat": "museo",
+   "sito": "http://www.concapeligna.it/Comuni/pratola/artcultu/musecivil/pratola_museo_civlt%C3%A0.htm",
+   "pagina": "http://www.concapeligna.it/Comuni/pratola/artcultu/musecivil/pratola_museo_civlt%C3%A0.htm",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico",
+   "comune": "Rivisondoli",
+   "cat": "museo",
+   "sito": "http://comune.rivisondoli.aq.it",
+   "pagina": "http://comune.rivisondoli.aq.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico di documentazione storico-ambientale",
+   "comune": "Rocca Pia",
+   "cat": "museo",
+   "sito": "http://www.rivistamu6.it/pdf/MU6_06_quartina_MUSEI_SPALLETTI.pdf",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo di speleologia Vincenzo Rivera",
+   "comune": "San Demetrio ne' Vestini",
+   "cat": "museo",
+   "sito": "http://www.gruppospeleologicoaquilano.it/museo-di-speleologia-vincenzo-rivera/",
+   "pagina": "http://www.gruppospeleologicoaquilano.it/museo-di-speleologia-vincenzo-rivera/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo del brigantaggio e dell'Unità d'Italia",
+   "comune": "Sante Marie",
+   "cat": "museo",
+   "sito": "https://www.comune.santemarie.aq.it/pagina635_museo-del-brigantaggio.html",
+   "pagina": "https://www.comune.santemarie.aq.it/pagina635_museo-del-brigantaggio.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della lana",
+   "comune": "Scanno",
+   "cat": "museo",
+   "sito": "http://www.regione.abruzzo.it/museum/museo.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Centro museale di documentazione e ricerca scientifica di paleontologia",
+   "comune": "Scontrone",
+   "cat": "museo",
+   "sito": "https://www.comune.scontrone.aq.it/i-borghi/musei/centro-di-documentazione-paleontologico/",
+   "pagina": "https://www.comune.scontrone.aq.it/i-borghi/musei/centro-di-documentazione-paleontologico/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Internazionale della Donna nell'Arte",
+   "comune": "Scontrone",
+   "cat": "museo",
+   "sito": "https://www.comune.scontrone.aq.it/i-borghi/musei/museo-internazionale-della-donna-nellarte/",
+   "pagina": "https://www.comune.scontrone.aq.it/i-borghi/musei/museo-internazionale-della-donna-nellarte/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo \"in situ\" Sala Arianna del Museo archeologico",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "https://cultura.gov.it/luogo/museo-in-situ-sala-arianna-del-museo-archeologico",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell'arte e della tecnologia confettiera",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "http://confettimariopelino.com/museo/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle tecniche fotografiche",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "http://www.muvi.org/museoimmaginesulmona",
+   "pagina": "https://aevo.com/ardig/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo diocesano",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "http://www.muvi.org/museodiocesanosulmona",
+   "pagina": "https://aevo.com/ardig/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "badia Morronese",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "http://www.santospiritoalmorrone.beniculturali.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "santuario di Ercole Curino",
+   "comune": "Sulmona",
+   "cat": "museo",
+   "sito": "http://www.archeoabruzzo.beniculturali.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Orientale e Santuario di Santa Maria dell'Oriente",
+   "comune": "Tagliacozzo",
+   "cat": "museo",
+   "sito": "http://www.comune.tagliacozzo.aq.it",
+   "pagina": "https://www.comune.tagliacozzo.aq.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Transumanza",
+   "comune": "Villetta Barrea",
+   "cat": "museo",
+   "sito": "http://www.borgofattoriadidattica.eu",
+   "pagina": "https://www.borgofattoriadidattica.eu/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro dei Marsi",
+   "comune": "Avezzano",
+   "cat": "teatro",
+   "sito": "http://www.musicateatromarsi.it/",
+   "pagina": "https://www.harmonianovissima.it/stagionemusicale/",
+   "date_future": 9,
+   "esito": "ok"
+  },
+  {
+   "nome": "Fontecchio International Airport",
+   "comune": "Fontecchio",
+   "cat": "teatro",
+   "sito": "https://www.fontecchiointernational.org",
+   "pagina": "https://www.fontecchiointernational.org",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Auditorium del Parco",
+   "comune": "L'Aquila",
+   "cat": "teatro",
+   "sito": "https://auditoriumdelparco.it/",
+   "pagina": "https://winnita-casino1.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Spazio Nobelperlapace",
+   "comune": "San Demetrio ne' Vestini",
+   "cat": "teatro",
+   "sito": "http://artiespettacolo.org",
+   "pagina": "https://www.artiespettacolo.org/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Talia",
+   "comune": "Tagliacozzo",
+   "cat": "teatro",
+   "sito": "https://www.teatrotalia.com/",
+   "pagina": "https://www.teatrotalia.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Fondazione Loreto Grande",
+   "comune": "Villavallelonga",
+   "cat": "teatro",
+   "sito": "https://comune.villavallelonga.aq.it/",
+   "pagina": "https://comune.villavallelonga.aq.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}

@@ -1308,6 +1308,116 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo diocesano monsignor Aurelio Sorrentino (Reggio di Calabria) – mostre](https://www.museodiocesanoreggiocalabria.it/) | museo | mostre | domenica e mercoledì |
 | [Cinema Teatro Nuovo (Siderno) – programma](https://cinemateatronuovosiderno.com/) | teatro | spettacoli | domenica e mercoledì |
 
+## Alessandria
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo ACdB (Alessandria Città delle Biciclette) (Alessandria) – mostre](https://www.acdbmuseo.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico e Gipsoteca Bistolfi (Casale Monferrato) – mostre](https://comune.casale-monferrato.al.it/vivere-il-comune/vivere-casale-monferato/eventi-cultura-turismo/cultura-2/museo-civico-e-gipsoteca-leonardo-bistolfi/museo-civico-mostra-su-carlo-vidua/) | museo | mostre | domenica e mercoledì |
+| [complesso museale ebraico di Casale Monferrato (Casale Monferrato) – mostre](https://www.casalebraica.org/eventi) | museo | mostre | domenica e mercoledì |
+| [Galleria civica d'arte moderna e sala dei reperti di Libarna (Serravalle Scrivia) – mostre](https://comune.serravalle-scrivia.al.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Gioiello (Valenza) – mostre](https://www.archiviorafivalenza.it/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo Didattico in Piazza Quarto Stato (Volpedo) – mostre](https://www.pellizza.it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [La Crescentina (Fubine Monferrato) – programma](https://www.lacrescentina.com/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Romualdo Marenco (Novi Ligure) – programma](https://www.teatroromualdomarenco.it/programma-ouverture) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Sociale di Valenza (Valenza) – programma](https://www.valenzateatro.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Asti
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca del Seminario Vescovile di Asti (Asti) – incontri](https://biblioteca.sicdat.it/eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Istituto per la Storia della Resistenza (Asti) – incontri](https://www.sangiuseppemarello.it/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo Diocesano San Giovanni (Asti) – eventi dal vivo](https://museo.sicdat.it/eventi) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Torre Troyana (Asti) – mostre](https://www.comune.asti.it/vivere-comune/eventi) | museo | mostre | domenica e mercoledì |
+| [Teatro Vittorio Alfieri (Asti) – programma](https://www.teatroalfieriasti.it/events/) | teatro | spettacoli | domenica e mercoledì |
+
+## Biella
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Civica - sez. ragazzi Rosalia Aglietta Anderi (Biella) – incontri](https://comune.biella.it/vivere-il-comune/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Casa Zegna (Valdilana) – mostre](https://www.fondazionezegna.org/mostre-temporanee/luccicanza/) | museo | mostre | domenica e mercoledì |
+| [Teatro Sociale Villani (Biella) – programma](https://www.ilcontato.it/calendario-spettacoli) | teatro | spettacoli | domenica e mercoledì |
+| [Cineteatro Erios (Vigliano Biellese) – programma](https://comune.vigliano.bi.it/it-it/avvisi/2026/cultura-eventi-e-manifestazioni) | teatro | spettacoli | domenica e mercoledì |
+
+## Verbano-cusio-ossola
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Civica "F. Camona" (1904) (Gravellona Toce) – incontri](https://www.bibliotechevco.it/appuntamenti/) | biblioteca | incontri | domenica e mercoledì |
+| [Granum - Museo del granito rosa (Baveno) – mostre](https://www.bavenoturismo.it/eventi-ultimi/) | museo | mostre | domenica e mercoledì |
+| [Musei Civici "Gian Giacomo Galletti" (Domodossola) – mostre](https://museicivicidomodossola.it/eventi-mostre/category/mostra/) | museo | mostre | domenica e mercoledì |
+| [Casa del Profumo Feminis-Farina (Santa Maria Maggiore) – mostre](https://www.museospazzacamino.it/News-eventi-e-curiosita/IT-0e933800) | museo | mostre | domenica e mercoledì |
+| [Museo tattile di scienze naturali del Lago e della Montagna (Trarego Viggiona) – mostre](https://www.distrettolaghi.it/it) | museo | mostre | domenica e mercoledì |
+| [Museo del Paesaggio (Verbania) – mostre](https://www.museodelpaesaggio.it/) | museo | mostre | domenica e mercoledì |
+| [Centro Eventi Multifunzionale "Il Maggiore" (Verbania) – programma](https://ilmaggioreverbania.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## La spezia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo civico archeologico Ubaldo Formentini (La Spezia) – mostre](https://museilaspezia.it/mostra-permanente-agostino-fossati/) | museo | mostre | domenica e mercoledì |
+| [Oratorio della Misericordia (Sarzana) – mostre](https://www.museodiocesanolaspeziasarzanabrugnato.com/category/mostre/) | museo | mostre | domenica e mercoledì |
+| [Teatro degli Impavidi (Sarzana) – programma](https://www.teatroimpavidisarzana.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Savona
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Cinema Teatro Guido Moretti (Pietra Ligure) – eventi dal vivo](https://www.teatromorettipietra.it/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Centro Esposizioni del MuDA (Albissola Marina) – mostre](https://www.museodiffusoalbisola.it/index.php/sedi/centro-esposizioni) | museo | mostre | domenica e mercoledì |
+| [Museo dell'Arte Vetraria (Altare) – mostre](https://www.museodelvetro.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [All About Apple Museum (Savona) – mostre](https://www.allaboutapple.com/2026/05/questioni-di-carattere-la-tipografia-in-mostra-all-about-apple-museum-savona/) | museo | mostre | domenica e mercoledì |
+| [Complesso Monumentale della Cattedrale di Santa Maria Assunta e Cappella Sistina (Savona) – mostre](https://chiesasavona.it/2026/12/11/savona-al-sacro-cuore-la-pieta-ucraina-di-andriy-yermolenko/) | museo | mostre | domenica e mercoledì |
+| [Pinacoteca Civica di Savona (Savona) – mostre](https://musa.savona.it/pinacoteca/news-pinacoteca/) | museo | mostre | domenica e mercoledì |
+| [Festival Teatrale di Borgio Verezzi (Borgio Verezzi) – programma](https://www.festivalverezzi.it/news/3-rassegna-inout-in-preparazione-al-60-festival-teatrale-4-spettacoli-dal-23-maggio-al-14-giugno-2026/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Comunale Gabriello Chiabrera (Savona) – programma](https://teatrochiabrera.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Cuneo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Cinema Monviso (Cuneo) – eventi dal vivo](https://www.comune.cuneo.it/vivere-il-comune/eventi/) | cinema | spettacoli, concerti | domenica e mercoledì |
+| [Museo Diocesano di Alba e Museo della Cattedrale (Alba) – mostre](https://visitmudi.it/alla-biblioteca-diocesana-di-alba-la-mostra-dieci-anni-di-libri-per-tutti/) | museo | mostre | domenica e mercoledì |
+| [Museo Archeologico Palazzo Traversa (Bra) – mostre](https://www.turismoinbra.it/tag/eventi-2026/) | museo | mostre | domenica e mercoledì |
+| [Museo Civico di Storia Naturale Craveri (Bra) – mostre](https://www.museidibra.it/museocraveri) | museo | mostre | domenica e mercoledì |
+| [Museo del Setificio Piemontese (Caraglio) – mostre](https://www.filatoiocaraglio.it/2026/12/03/promo-natale-ticket-mostra-e-aperture-straordinarie/) | museo | mostre | domenica e mercoledì |
+| [Museo Battaglia di Ceresole d'Alba Mubatt (Ceresole Alba) – mostre](https://www.comune.ceresoledalba.cn.it/it-it/appuntamenti) | museo | mostre | domenica e mercoledì |
+| [Collezione Fotografica Michele Pellegrino (Chiusa di Pesio) – mostre](https://www.areeprotettealpimarittime.it/agenda/4984/natale-a-ormea) | museo | mostre | domenica e mercoledì |
+| [Museo geologico Federico Sacco (Fossano) – mostre](https://www.diocesicuneofossano.it/wd-appuntamenti/) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo del Marmo di Frabosa Soprana (Frabosa Soprana) – mostre](https://ecomuseipiemonte.wordpress.com/2024/11/07/dal-7-novembre-al-2-dicembre-mostra-chiese-barocche-ecomuseo-ami/) | museo | mostre | domenica e mercoledì |
+| [Museo della montagna e della sua gente (Frabosa Sottana) – mostre](https://www.frabosasottana.com/) | museo | mostre | domenica e mercoledì |
+| [Museo geo speleologico e pinacoteca civica "Golia (Eugenio Colmo)" (Garessio) – mostre](https://www.comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi) | museo | mostre | domenica e mercoledì |
+| [Museo delle Langhe (Grinzane Cavour) – mostre](https://www.castellogrinzane.com/news-e-eventi/) | museo | mostre | domenica e mercoledì |
+| [Torre civica del Belvedere (Mondovì) – mostre](https://comune.mondovi.cn.it/eventi/3688242/calendario-iniziative-natalizie-2026) | museo | mostre | domenica e mercoledì |
+| [Castello di Monticello d'Alba (Monticello d'Alba) – mostre](https://www.roerodimonticello.it/eventi) | museo | mostre | domenica e mercoledì |
+| [Ecomuseo delle Rocche del Roero (Montà) – mostre](https://www.ecomuseodellerocche.it/it/news.php) | museo | mostre | domenica e mercoledì |
+| [Centro Pavesiano - casa Cesare Pavese (Santo Stefano Belbo) – mostre](https://fondazionecesarepavese.it) | museo | mostre | domenica e mercoledì |
+| [La Fabbrica dei suoni (Venasca) – mostre](https://www.lafabbricadeisuoni.it/agenda/166/venasca-aperture-al-pubblico-2026) | museo | mostre | domenica e mercoledì |
+| [Teatro Sociale Giorgio Busca (Alba) – programma](https://www.comune.alba.cn.it/it) | teatro | spettacoli | domenica e mercoledì |
+| [Rondò dei Talenti (Cuneo) – programma](https://rondodeitalenti.it/appuntamenti/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema e Teatro Baretti (Mondovì) – programma](https://baretti-mondovi.wixsite.com/cinema-baretti) | teatro | spettacoli | domenica e mercoledì |
+
+## Novara
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca N.H Giovanni Gemelli (Orta San Giulio) – incontri](https://www.comune.ortasangiulio.no.it/Eventi) | biblioteca | incontri | domenica e mercoledì |
+| [Museo Tornielli (Ameno) – mostre](https://www.museotornielli.it/it_IT/home/esposizioni/temporanee) | museo | mostre | domenica e mercoledì |
+| [Museo manzoniano (Lesa) – mostre](https://www.comune.lesa.no.it/vivere-il-comune/) | museo | mostre | domenica e mercoledì |
+| [Galleria d'Arte Moderna Paolo ed Adele Giannoni (Novara) – mostre](https://www.galleriagiannoni.it/it/98/eventi) | museo | mostre | domenica e mercoledì |
+| [Museo Ferroviario di Suno (Suno) – mostre](https://www.museoferroviariosuno.it/mostrafermodellismonovara2022) | museo | mostre | domenica e mercoledì |
+
+## Vercelli
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo Ferroviario Valsesiano (Varallo) – mostre](https://www.museoferroviariovalsesiano.it/) | museo | mostre | domenica e mercoledì |
+| [Museo del Tesoro del Duomo (Vercelli) – mostre](https://www.museoborgogna.it/) | museo | mostre | domenica e mercoledì |
+| [Museo della Subacqua Storica Vercelli (Villarboit) – mostre](https://visitvalsesiavercelli.it/partecipa/eventi-e-news/aggiornamenti/) | museo | mostre | domenica e mercoledì |
+| [Studio 10 (Vercelli) – programma](https://studiodiecivercelli.org/eventi/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -2370,3 +2480,68 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo Archeologico Nazionale di Reggio Calabria (Reggio di Calabria) – mostre**: dal censimento dei luoghi del 2026-12-11 (7 date nei prossimi sei mesi)
 - **Museo diocesano monsignor Aurelio Sorrentino (Reggio di Calabria) – mostre**: dal censimento dei luoghi del 2026-12-11 (3 date nei prossimi sei mesi)
 - **Cinema Teatro Nuovo (Siderno) – programma**: dal censimento dei luoghi del 2026-12-11 (4 date nei prossimi sei mesi)
+- **Museo ACdB (Alessandria Città delle Biciclette) (Alessandria) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo Civico e Gipsoteca Bistolfi (Casale Monferrato) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **complesso museale ebraico di Casale Monferrato (Casale Monferrato) – mostre**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
+- **Galleria civica d'arte moderna e sala dei reperti di Libarna (Serravalle Scrivia) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo del Gioiello (Valenza) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **Museo Didattico in Piazza Quarto Stato (Volpedo) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **La Crescentina (Fubine Monferrato) – programma**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **Teatro Romualdo Marenco (Novi Ligure) – programma**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Teatro Sociale di Valenza (Valenza) – programma**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
+- **Biblioteca del Seminario Vescovile di Asti (Asti) – incontri**: dal censimento dei luoghi del 2026-12-12 (21 date nei prossimi sei mesi)
+- **Istituto per la Storia della Resistenza (Asti) – incontri**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo Diocesano San Giovanni (Asti) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-12 (20 date nei prossimi sei mesi)
+- **Torre Troyana (Asti) – mostre**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **Teatro Vittorio Alfieri (Asti) – programma**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Biblioteca Civica - sez. ragazzi Rosalia Aglietta Anderi (Biella) – incontri**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Casa Zegna (Valdilana) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Teatro Sociale Villani (Biella) – programma**: dal censimento dei luoghi del 2026-12-12 (73 date nei prossimi sei mesi)
+- **Cineteatro Erios (Vigliano Biellese) – programma**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Biblioteca Civica "F. Camona" (1904) (Gravellona Toce) – incontri**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Granum - Museo del granito rosa (Baveno) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Musei Civici "Gian Giacomo Galletti" (Domodossola) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Casa del Profumo Feminis-Farina (Santa Maria Maggiore) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo tattile di scienze naturali del Lago e della Montagna (Trarego Viggiona) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Museo del Paesaggio (Verbania) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Centro Eventi Multifunzionale "Il Maggiore" (Verbania) – programma**: dal censimento dei luoghi del 2026-12-12 (18 date nei prossimi sei mesi)
+- **Museo civico archeologico Ubaldo Formentini (La Spezia) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Oratorio della Misericordia (Sarzana) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Teatro degli Impavidi (Sarzana) – programma**: dal censimento dei luoghi del 2026-12-12 (12 date nei prossimi sei mesi)
+- **Cinema Teatro Guido Moretti (Pietra Ligure) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Centro Esposizioni del MuDA (Albissola Marina) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Museo dell'Arte Vetraria (Altare) – mostre**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **All About Apple Museum (Savona) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Complesso Monumentale della Cattedrale di Santa Maria Assunta e Cappella Sistina (Savona) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Pinacoteca Civica di Savona (Savona) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Festival Teatrale di Borgio Verezzi (Borgio Verezzi) – programma**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Teatro Comunale Gabriello Chiabrera (Savona) – programma**: dal censimento dei luoghi del 2026-12-12 (22 date nei prossimi sei mesi)
+- **Cinema Monviso (Cuneo) – eventi dal vivo**: dal censimento dei luoghi del 2026-12-12 (10 date nei prossimi sei mesi)
+- **Museo Diocesano di Alba e Museo della Cattedrale (Alba) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo Archeologico Palazzo Traversa (Bra) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Museo Civico di Storia Naturale Craveri (Bra) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo del Setificio Piemontese (Caraglio) – mostre**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **Museo Battaglia di Ceresole d'Alba Mubatt (Ceresole Alba) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Collezione Fotografica Michele Pellegrino (Chiusa di Pesio) – mostre**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Museo geologico Federico Sacco (Fossano) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **Ecomuseo del Marmo di Frabosa Soprana (Frabosa Soprana) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo della montagna e della sua gente (Frabosa Sottana) – mostre**: dal censimento dei luoghi del 2026-12-12 (28 date nei prossimi sei mesi)
+- **Museo geo speleologico e pinacoteca civica "Golia (Eugenio Colmo)" (Garessio) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo delle Langhe (Grinzane Cavour) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Torre civica del Belvedere (Mondovì) – mostre**: dal censimento dei luoghi del 2026-12-12 (16 date nei prossimi sei mesi)
+- **Castello di Monticello d'Alba (Monticello d'Alba) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Ecomuseo delle Rocche del Roero (Montà) – mostre**: dal censimento dei luoghi del 2026-12-12 (10 date nei prossimi sei mesi)
+- **Centro Pavesiano - casa Cesare Pavese (Santo Stefano Belbo) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **La Fabbrica dei suoni (Venasca) – mostre**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **Teatro Sociale Giorgio Busca (Alba) – programma**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Rondò dei Talenti (Cuneo) – programma**: dal censimento dei luoghi del 2026-12-12 (38 date nei prossimi sei mesi)
+- **Cinema e Teatro Baretti (Mondovì) – programma**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Biblioteca N.H Giovanni Gemelli (Orta San Giulio) – incontri**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo Tornielli (Ameno) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo manzoniano (Lesa) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Galleria d'Arte Moderna Paolo ed Adele Giannoni (Novara) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo Ferroviario di Suno (Suno) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo Ferroviario Valsesiano (Varallo) – mostre**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Museo del Tesoro del Duomo (Vercelli) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **Museo della Subacqua Storica Vercelli (Villarboit) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Studio 10 (Vercelli) – programma**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
