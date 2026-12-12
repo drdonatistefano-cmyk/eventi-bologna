@@ -18299,7 +18299,25 @@
 "P|Ciak City Garden, Guardiagrele": "2026-12-12",
 "Cinema Ciakcity Polycenter, Rocca San Giovanni": "2026-12-12",
 "P|Cinema Ciakcity Polycenter, Rocca San Giovanni": "2026-12-12",
-"Cinema Multisala Del Corso, Vasto": "2026-12-12"
+"Cinema Multisala Del Corso, Vasto": "2026-12-12",
+"Multiplex Mercogliano, Mercogliano": "2026-12-12",
+"Mercogliano, Via Nicola Sant'Angelo (Parco Commerciale Movieplex), Mercogliano": "2026-12-12",
+"P|Mercogliano, Via Nicola Sant'Angelo (Parco Commerciale Movieplex), Mercogliano": "2026-12-12",
+"Cinema Cineplex, Mercogliano": "2026-12-12",
+"P|Cinema Cineplex, Mercogliano": "2026-12-12",
+"Cinema Multisala Carmen, Mirabella Eclano": "2026-12-12",
+"P|Cinema Multisala Carmen, Mirabella Eclano": "2026-12-12",
+"Cappadocia, provincia di L'Aquila": "2026-12-12",
+"Capestrano, città metropolitana di L'Aquila": "2026-12-12",
+"P|Capestrano, città metropolitana di L'Aquila": "2026-12-12",
+"Palazzo Ex OMNI, L'Aquila": "2026-12-12",
+"Fondazione Giorgio de Marchis Bonanni d’Ocre, L'Aquila": "2026-12-12",
+"P|Fondazione Giorgio de Marchis Bonanni d’Ocre, L'Aquila": "2026-12-12",
+"Ettore Scola, Pescasseroli": "2026-12-12",
+"Via Principe di Napoli, 13 - Pescasseroli (L'Aquila). Sito ufficiale ❯ Facebook ❯": "2026-12-12",
+"P|Via Principe di Napoli, 13 - Pescasseroli (L'Aquila). Sito ufficiale ❯ Facebook ❯": "2026-12-12",
+"Pescasseroli, città metropolitana di L'Aquila": "2026-12-12",
+"P|Pescasseroli, città metropolitana di L'Aquila": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -73356,6 +73374,581 @@
 "nome": "Vasto",
 "classe": "boundary",
 "comune": "Vasto"
+}
+],
+"Monteverde, Monteverde": [
+{
+"lat": 43.1022804,
+"lon": 13.5263918,
+"tipo": "yes",
+"nome": "Monteverde",
+"classe": "building",
+"comune": "Piane di Montegiorgio"
+},
+{
+"lat": 41.0148093,
+"lon": 15.4969761,
+"tipo": "water",
+"nome": "Diga di Monteverde",
+"classe": "natural",
+"comune": "Monteverde"
+},
+{
+"lat": 41.4892833,
+"lon": 14.6131446,
+"tipo": "pond",
+"nome": "Nat'Tur Laghetto Collinare di Monteverde",
+"classe": "water",
+"comune": "Vinchiaturo"
+}
+],
+"W|Monteverde|Monteverde": [
+[
+40.999722,
+15.535
+],
+[
+10.305139,
+-84.809556
+],
+[
+41.49889,
+14.48573
+],
+[
+43.163851,
+12.561957
+],
+[
+43.16372,
+12.56169
+]
+],
+"Monteverde, provincia di Avellino": [
+{
+"lat": 40.998922,
+"lon": 15.534157,
+"tipo": "administrative",
+"nome": "Monteverde",
+"classe": "boundary",
+"comune": "Monteverde"
+}
+],
+"Avellino, provincia di Avellino": [
+{
+"lat": 40.9141958,
+"lon": 14.7888764,
+"tipo": "administrative",
+"nome": "Avellino",
+"classe": "boundary",
+"comune": "Avellino"
+}
+],
+"Conservatorio Domenico Cimarosa, Avellino": [
+{
+"lat": 40.915788,
+"lon": 14.8012707,
+"tipo": "university",
+"nome": "Conservatorio \"Domenico Cimarosa\"",
+"classe": "amenity",
+"comune": "Avellino"
+},
+{
+"lat": 40.9159683,
+"lon": 14.8009994,
+"tipo": "university",
+"nome": "Conservatorio \"Domenico Cimarosa\"",
+"classe": "building",
+"comune": "Avellino"
+}
+],
+"Bonito, Bonito": [
+{
+"lat": 41.115486,
+"lon": 15.0123529,
+"tipo": "forest",
+"nome": "Grottaminarda",
+"classe": "landuse",
+"comune": "Bonito"
+},
+{
+"lat": 41.1144981,
+"lon": 15.003613,
+"tipo": "forest",
+"nome": "Grottaminarda",
+"classe": "landuse",
+"comune": "Bonito"
+}
+],
+"W|Bonito|Bonito": [
+[
+41.098611,
+15.002222
+],
+[
+-21.133333,
+-56.483333
+],
+[
+-11.965833,
+-41.266944
+],
+[
+-8.47,
+-35.728889
+]
+],
+"Bonito, provincia di Avellino": [
+{
+"lat": 41.09772,
+"lon": 15.001344,
+"tipo": "administrative",
+"nome": "Bonito",
+"classe": "boundary",
+"comune": "Bonito"
+}
+],
+"Avellino, Avellino": [
+{
+"lat": 40.9141958,
+"lon": 14.7888764,
+"tipo": "administrative",
+"nome": "Avellino",
+"classe": "boundary",
+"comune": "Avellino"
+}
+],
+"W|Avellino|Avellino": [
+[
+40.915278,
+14.789722
+],
+[
+40.915278,
+14.789722
+],
+[
+40.91494,
+14.79103
+]
+],
+"Montefusco, Montefusco": [
+{
+"lat": 41.0345988,
+"lon": 14.8685363,
+"tipo": "tertiary",
+"nome": "Strada Provinciale Montefusco - Bivio Serra",
+"classe": "highway",
+"comune": "Montefusco"
+},
+{
+"lat": 41.028693,
+"lon": 14.8064688,
+"tipo": "tertiary",
+"nome": "Strada Provinciale Chianche Scalo - Montefusco",
+"classe": "highway",
+"comune": "Torrioni"
+}
+],
+"W|Montefusco|Montefusco": [
+[
+41.033333,
+14.85
+],
+[
+41.03691,
+14.85498
+]
+],
+"Montefusco, provincia di Avellino": [
+{
+"lat": 41.037618,
+"lon": 14.854941,
+"tipo": "administrative",
+"nome": "Montefusco",
+"classe": "boundary",
+"comune": "Montefusco"
+}
+],
+"Lioni, provincia di Avellino": [
+{
+"lat": 40.8606625,
+"lon": 15.1798979,
+"tipo": "administrative",
+"nome": "Lioni",
+"classe": "boundary",
+"comune": "Lioni"
+},
+{
+"lat": 40.8990025,
+"lon": 15.1955427,
+"tipo": "administrative",
+"nome": "Sant'Angelo dei Lombardi",
+"classe": "boundary",
+"comune": "Sant'Angelo dei Lombardi"
+},
+{
+"lat": 40.876517,
+"lon": 15.187751,
+"tipo": "village",
+"nome": "Lioni",
+"classe": "place",
+"comune": "Lioni"
+}
+],
+"Mercogliano, provincia di Avellino": [
+{
+"lat": 40.9201621,
+"lon": 14.7386053,
+"tipo": "administrative",
+"nome": "Mercogliano",
+"classe": "boundary",
+"comune": "Mercogliano"
+}
+],
+"Multiplex Mercogliano, Mercogliano": [],
+"P|Multiplex Mercogliano, Mercogliano": [
+{
+"lat": 40.9201621,
+"lon": 14.7386053,
+"tipo": "town",
+"nome": "Mercogliano",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.9131456,
+"lon": 14.7456996,
+"tipo": "cemetery",
+"nome": "Cimitero di Mercogliano",
+"classe": "landuse",
+"comune": "Mercogliano",
+"fonte": "photon"
+},
+{
+"lat": 40.9080467,
+"lon": 14.7535538,
+"tipo": "service",
+"nome": "Via Mercogliano Pitya",
+"classe": "highway",
+"comune": "Mercogliano",
+"fonte": "photon"
+}
+],
+"Mercogliano, Via Nicola Sant'Angelo (Parco Commerciale Movieplex), Mercogliano": [],
+"P|Mercogliano, Via Nicola Sant'Angelo (Parco Commerciale Movieplex), Mercogliano": [],
+"W|Multiplex Mercogliano|Mercogliano": [],
+"Cinema Cineplex, Mercogliano": [],
+"P|Cinema Cineplex, Mercogliano": [],
+"W|Cinema Cineplex|Mercogliano": [],
+"Cinema Multisala Carmen, Mirabella Eclano": [],
+"P|Cinema Multisala Carmen, Mirabella Eclano": [],
+"W|Cinema Multisala Carmen|Mirabella Eclano": [],
+"Mirabella Eclano, provincia di Avellino": [
+{
+"lat": 41.044919,
+"lon": 14.998744,
+"tipo": "administrative",
+"nome": "Mirabella Eclano",
+"classe": "boundary",
+"comune": "Mirabella Eclano"
+}
+],
+"Cappadocia, Cappadocia": [
+{
+"lat": 42.0067048,
+"lon": 13.2800016,
+"tipo": "village",
+"nome": "Cappadocia",
+"classe": "place",
+"comune": "Cappadocia"
+}
+],
+"W|Cappadocia|Cappadocia": [
+[
+38.670556,
+34.839167
+],
+[
+42.0075,
+13.280833
+],
+[
+38.670556,
+34.839167
+]
+],
+"Cappadocia, provincia di L'Aquila": [],
+"P|Cappadocia, provincia di L'Aquila": [
+{
+"lat": 42.0250618,
+"lon": 13.2631687,
+"tipo": "track",
+"nome": "Sentiero di Beatrice",
+"classe": "highway",
+"comune": "Campo Rotondo",
+"fonte": "photon"
+},
+{
+"lat": 44.085927,
+"lon": 8.005247,
+"tipo": "village",
+"nome": "Aquila d'Arroscia",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 42.0151109,
+"lon": 13.2923983,
+"tipo": "cliff",
+"nome": "Placche di Bini",
+"classe": "natural",
+"comune": "Campo Rotondo",
+"fonte": "photon"
+}
+],
+"Capestrano, Capestrano": [
+{
+"lat": 42.2675788,
+"lon": 13.7686558,
+"tipo": "village",
+"nome": "Capestrano",
+"classe": "place",
+"comune": "Capestrano"
+}
+],
+"W|Capestrano|Capestrano": [
+[
+42.269444,
+13.766667
+],
+[
+42.26807,
+13.76779
+],
+[
+38.692106,
+16.289442
+]
+],
+"Capestrano, provincia di L'Aquila": [
+{
+"lat": 42.3506188,
+"lon": 13.40154,
+"tipo": "pedestrian",
+"nome": "Via San Giovanni da Capestrano",
+"classe": "highway",
+"comune": "L'Aquila"
+},
+{
+"lat": 42.3517044,
+"lon": 13.4008533,
+"tipo": "artwork",
+"nome": "San Giovanni da Capestrano",
+"classe": "tourism",
+"comune": "L'Aquila"
+}
+],
+"Capestrano, città metropolitana di L'Aquila": [],
+"P|Capestrano, città metropolitana di L'Aquila": [],
+"Capestrano, L'Aquila": [
+{
+"lat": 42.272936,
+"lon": 13.7828753,
+"tipo": "administrative",
+"nome": "Capestrano",
+"classe": "boundary",
+"comune": "Capestrano"
+},
+{
+"lat": 42.2675788,
+"lon": 13.7686558,
+"tipo": "village",
+"nome": "Capestrano",
+"classe": "place",
+"comune": "Capestrano"
+}
+],
+"Palazzo Ex OMNI, L'Aquila": [],
+"P|Palazzo Ex OMNI, L'Aquila": [
+{
+"lat": 42.3443552,
+"lon": 13.3978905,
+"tipo": "castle",
+"nome": "Palazzo dell'ex GIL",
+"classe": "historic",
+"comune": "L'Aquila",
+"fonte": "photon"
+},
+{
+"lat": 42.3497936,
+"lon": 13.3972176,
+"tipo": "yes",
+"nome": "Palazzo del Littorio",
+"classe": "building",
+"comune": "L'Aquila",
+"fonte": "photon"
+},
+{
+"lat": 42.0339218,
+"lon": 13.4291595,
+"tipo": "yes",
+"nome": "Palazzo ex S.A.Z.A.",
+"classe": "building",
+"comune": "Avezzano",
+"fonte": "photon"
+}
+],
+"W|Palazzo Ex OMNI|L'Aquila": [],
+"L'Aquila, provincia di L'Aquila": [
+{
+"lat": 42.3796217,
+"lon": 13.3091207,
+"tipo": "aerodrome",
+"nome": "Aeroporto di L'Aquila-Parchi",
+"classe": "aeroway",
+"comune": "L'Aquila"
+},
+{
+"lat": 42.3492264,
+"lon": 13.396988,
+"tipo": "place_of_worship",
+"nome": "Cattedrale metropolitana dei Santi Massimo e Giorgio",
+"classe": "amenity",
+"comune": "L'Aquila"
+},
+{
+"lat": 42.3529672,
+"lon": 13.3997946,
+"tipo": "museum",
+"nome": "MAXXI L'Aquila",
+"classe": "tourism",
+"comune": "L'Aquila"
+}
+],
+"L'Aquila, città metropolitana di L'Aquila": [
+{
+"lat": 41.9029498,
+"lon": 12.5573167,
+"tipo": "yes",
+"nome": "Serenissima",
+"classe": "bridge",
+"comune": "Roma"
+}
+],
+"L'Aquila, L'Aquila": [
+{
+"lat": 42.3489203,
+"lon": 13.3979672,
+"tipo": "administrative",
+"nome": "L'Aquila",
+"classe": "boundary",
+"comune": "L'Aquila"
+}
+],
+"Fondazione Giorgio de Marchis Bonanni d’Ocre, L'Aquila": [],
+"P|Fondazione Giorgio de Marchis Bonanni d’Ocre, L'Aquila": [],
+"W|Fondazione Giorgio de Marchis Bonanni d’Ocre|L'Aquila": [],
+"Museo nazionale d'Abruzzo, L'Aquila": [
+{
+"lat": 42.0288999,
+"lon": 13.6653388,
+"tipo": "museum",
+"nome": "Casa Museo Giulio Raimondo Mazzarino",
+"classe": "tourism",
+"comune": "Pescina"
+},
+{
+"lat": 42.027889,
+"lon": 13.6638361,
+"tipo": "museum",
+"nome": "Museo casa natale Ignazio Silone",
+"classe": "tourism",
+"comune": "Pescina"
+}
+],
+"W|Museo nazionale d'Abruzzo|L'Aquila": [],
+"Ettore Scola, Pescasseroli": [],
+"P|Ettore Scola, Pescasseroli": [
+{
+"lat": 43.8918674,
+"lon": 10.2410386,
+"tipo": "primary",
+"nome": "Largo Ettore Scola",
+"classe": "highway",
+"comune": "Viareggio",
+"fonte": "photon"
+},
+{
+"lat": 41.9051276,
+"lon": 12.4414753,
+"tipo": "pedestrian",
+"nome": "Belvedere Ettore Scola",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9049833,
+"lon": 12.4413715,
+"tipo": "footway",
+"nome": "Belvedere Ettore Scola",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"Via Principe di Napoli, 13 - Pescasseroli (L'Aquila). Sito ufficiale ❯ Facebook ❯": [],
+"P|Via Principe di Napoli, 13 - Pescasseroli (L'Aquila). Sito ufficiale ❯ Facebook ❯": [],
+"W|Ettore Scola|Pescasseroli": [],
+"Pescasseroli, provincia di L'Aquila": [
+{
+"lat": 41.808521,
+"lon": 13.7889574,
+"tipo": "townhall",
+"nome": "Municipio di Pescasseroli",
+"classe": "amenity",
+"comune": "Pescasseroli"
+},
+{
+"lat": 41.8074983,
+"lon": 13.7903954,
+"tipo": "bus_stop",
+"nome": "Pescasseroli-Piazza-Fermata Principale (dir Avezzano)",
+"classe": "highway",
+"comune": "Pescasseroli"
+}
+],
+"Pescasseroli, città metropolitana di L'Aquila": [],
+"P|Pescasseroli, città metropolitana di L'Aquila": [],
+"Pescasseroli, L'Aquila": [
+{
+"lat": 41.8122502,
+"lon": 13.7862141,
+"tipo": "administrative",
+"nome": "Pescasseroli",
+"classe": "boundary",
+"comune": "Pescasseroli"
+},
+{
+"lat": 41.808401,
+"lon": 13.789282,
+"tipo": "town",
+"nome": "Pescasseroli",
+"classe": "place",
+"comune": "Pescasseroli"
+}
+],
+"Cinema Movieplex, L'Aquila": [
+{
+"lat": 42.3665258,
+"lon": 13.3724859,
+"tipo": "cinema",
+"nome": "Movieplex",
+"classe": "amenity",
+"comune": "L'Aquila"
 }
 ]
 }
