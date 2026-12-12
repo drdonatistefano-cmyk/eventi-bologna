@@ -433,6 +433,36 @@ def portale():
 
 
 # ---------------- scrittura ----------------
+
+# ---------------- agende delle province (12/12/2026, Stefano 14:39: la regola per tutte le sezioni e tutte le province) ----------------
+# Il Tacco di Bacco ha per ogni città le pagine «incontri» (incontri culturali) e «libri»: le stesse letture (JSON-LD,
+# luogo dall'evento, comune della provincia) che la guida fa già per spettacoli e concerti, con gli stessi limiti.
+def agende():
+    out = []
+    try:
+        import locali_sito as LS
+        tutti = json.load(open(os.path.join(RADICE, "dati", "locali_sito.json"), encoding="utf-8")).get(CITTA, [])
+    except Exception as ex:
+        R["errori"].append(f"agende: {ex}"); return out
+    base = next((c for c in tutti if c.get("nome", "").startswith("Il Tacco di Bacco") and isinstance(c.get("url"), str)), None)
+    if not base: return out
+    radice = base["url"].rstrip("/").rsplit("/", 1)[0]
+    for cat in ("incontri", "libri"):
+        c = dict(base); c["url"] = f"{radice}/{cat}/"; c["nome"] = f"Il Tacco di Bacco – {cat}"
+        c.pop("genere", None); c.pop("misto", None)
+        c["escludi"] = r"(?i)mercatin|sagra|escursion|laborator|corso di|degustazion|concerto|spettacolo teatrale|tombola|cena"
+        try: righe, _ = LS.leggi(c)
+        except Exception as ex:
+            R["errori"].append(f"tacco {cat}: {ex}"); continue
+        for e in righe:
+            try: a = datetime.date.fromisoformat(e["data"]); b = datetime.date.fromisoformat(e.get("fino") or e["data"])
+            except Exception: continue
+            gen = "Libri" if cat == "libri" else genere("", e["titolo"], "", e.get("luogo") or "")
+            out.append(voce("tacco", a, b, e.get("ora") or "", e["titolo"], e.get("luogo") or "", e.get("comune") or CAPO, gen,
+                            e.get("descrizione") or "", e.get("fonte") or c["url"], ingresso(e.get("descrizione") or "")))
+    R["fonti"]["agende"] = len(out)
+    return out
+
 def leggi_vecchio():
     p = os.path.join(RADICE, FILE)
     if not os.path.exists(p): return []
@@ -443,6 +473,7 @@ def leggi_vecchio():
 
 def main():
     nuovi = bologna() if CITTA == "bo" else (casa_cultura() + feltrinelli() + bookcity() if CITTA == "mi" else portale())
+    nuovi += agende()
     vecchi = leggi_vecchio()
     # fonte che stavolta non ha dato nulla: tiene i suoi incontri ancora futuri
     fonti_ok = {v["_f"] for v in nuovi}
