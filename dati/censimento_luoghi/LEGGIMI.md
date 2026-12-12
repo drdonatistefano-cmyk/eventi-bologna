@@ -2887,6 +2887,100 @@ Comuni ISTAT 41 — combaciano con OpenStreetMap e col perimetro
 - ⚪ **Distro** (Sesto Fiorentino) — osm
 - ⚪ **Villa Reghini** (Vinci) — osm
 
+## Frosinone (fr) — 2026-12-12
+
+Fonti: comune esatto 40, osm 61, istat 91, wikidata 280, mymovies 4 · comuni 91 · luoghi 104, già nella guida 0
+Comuni ISTAT 91 — combaciano con OpenStreetMap
+
+### Cinema: 5 da guardare
+- 🔴 **Cinema Teatro Mangoni** (?) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/
+- 🔴 **Supercinema** (Ceprano) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/frosinone/ceprano/6268/
+- 🔴 **Arci Frosinone** (Frosinone) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/frosinone/21220/
+- 🔴 **Dream Cinema** (Frosinone) — mymovies, osm · film oggi 14 · https://www.mymovies.it/cinema/frosinone/21204/
+- ⚪ **Cinema "Arci"** (Frosinone) — osm
+
+### Teatri e sale da concerto: 13 da guardare
+- 🟠 **Cinema Teatro Comunale Alessandro Manzoni** (Cassino) — osm · https://www.comune.cassino.fr.it/per-i-visitatori/teatro-comunale-alessandro-manzoni/
+- 🟠 **Associazione Oltre L'Occidente Srl** (Frosinone) — osm · https://oltreloccidente.org/
+- ⚪ **Teatro comunale di Alvito** (Alvito) — wikidata
+- ⚪ **Sala Giovenale** (Aquino) — osm
+- ⚪ **Cinema - Teatro "Antares"** (Ceccano) — osm
+- ⚪ **Teatro Comunale** (Fiuggi) — wikidata
+- ⚪ **Teatro dei Fonti** (Fiuggi) — wikidata
+- ⚪ **Teatro Vittoria** (Frosinone) — osm
+- ⚪ **Teatro Stabile Comunale Costanzo Costantini** (Isola del Liri) — osm
+- ⚪ **Teatro Comunale di Monte san Giovanni Campano** (Monte San Giovanni Campano) — osm
+- ⚪ **Teatro Comunale Vittorio Gasman** (Ripi) — osm
+- ⚪ **Teatro Karol Wojtyła** (Serrone) — osm
+- ⚪ **Anfiteatro** (Trevi nel Lazio) — osm
+
+### Locali con musica: 2 da guardare
+- ⚪ **Satyricon** (Alatri) — osm
+- ⚪ **Saletta Delle Arti** (Frosinone) — osm
+
+### Spazi per eventi: 3 da guardare
+- ⚪ **Agriturismo Casale San Germano** (Cassino) — osm
+- ⚪ **Aula Pacis** (Cassino) — osm
+- ⚪ **Ex Cinema Italia** (Ceccano) — osm
+
+### Musei e gallerie (mostre): 68 da guardare
+- 🟠 **Museo della Chiesa di Santa Maria Maggiore** (Alatri) — osm, wikidata
+- 🟠 **Museo delle terre di confine** (Amaseno) — wikidata · http://www.museoterrediconfine.it/
+- 🟠 **Museo della cattedrale di Anagni** (Anagni) — osm, wikidata
+- 🟠 **Museo storico bonifaciano del Lazio meridionale** (Anagni) — osm, wikidata · https://www.archeoares.it/palazzo-bonifacio-anagni/
+- 🟠 **Museo della Città di Aquino e del territorio** (Aquino) — osm · https://www.aquinoturismo.it/localita-museo-della-citta-e-area-archeologica
+- 🟠 **Museo della città di Aquino Khaled al-Asaad** (Aquino) — wikidata · https://www.aquinoturismo.it/localita-museo-della-citta-e-area-archeologica
+- 🟠 **casa di San Tommaso D'Aquino** (Aquino) — wikidata · http://www.polomusealelazio.beniculturali.it/index.php?it/258/casa-di-san-tommaso
+- 🟠 **Museo arte della lana di Arpino** (Arpino) — wikidata · http://www.fondazionemastroianni.it/
+- 🟠 **Museo della liuteria "Embergher-Cerrone"** (Arpino) — wikidata · http://www.menteantica.it/museoliuteria.htm
+- 🟠 **torre di Cicerone** (Arpino) — wikidata · http://www.polomusealelazio.beniculturali.it/index.php?it/233/torre-di-ciceronep?it/233/torre-di-cicerone
+- 🟠 **Museo Académie Vitti** (Atina) — wikidata · https://www.museoacademievitti.it/
+- 🟠 **Museo Civico Archeologico di Atina e della Valle di Comino** (Atina) — osm, wikidata · http://www.comune.atina.fr.it
+- 🟠 **Museo archeologico di Atina** (Atina) — osm, wikidata · http://www.comune.atina.fr.it
+- 🟠 **Sale Multimediali Medioeviè - Palazzo Ducale** (Atina) — wikidata · http://museoatina.com
+- 🟠 **Museo della Pietra** (Ausonia) — osm, wikidata · http://www.comune.ausonia.fr.it/museo/museo_action.php?ACTION=due&cod_museo=5
+- 🟠 **Museo Abbaziale di Montecassino** (Cassino) — wikidata · http://www.abbaziamontecassino.org
+- 🟠 **Museo archeologico nazionale G. Carettoni di Cassino** (Cassino) — osm, wikidata · https://www.polomusealelazio.beniculturali.it/index.php?it/561/museo-archeologico-nazionale-g-carettoni-e-area-archeologica-di-casinum
+- 🟠 **Museo d'arte contemporanea di Cassino** (Cassino) — wikidata · http://www.camusac.com/
+- 🟠 **Museo multimediale historiale di Cassino** (Cassino) — osm, wikidata · https://historialecassino.eu/
+- 🟠 **Museo archeologico di Castro dei Volsci** (Castro dei Volsci) — wikidata · http://www.comunecastrodeivolsci.it/museo.htm
+- 🟠 **Museo archeologico di Fregellae** (Ceprano) — wikidata · http://www.menteantica.it/fregellae.htm
+- 🟠 **Museo Vivo della Memoria** (Colle San Magno) — wikidata · http://www.museovivodellamemoria.it
+- 🟠 **Ecomuseo Orto del Centauro Chirone** (Collepardo) — osm · http://www.collepardo.it/erboristeria.htm#ecomuseo
+- 🟠 **Museo archeologico di Frosinone** (Frosinone) — wikidata · http://museoarcheologico.comune.frosinone.it/
+- 🟠 **Casa-Museo Ada e Giuseppe Marchetti Longhi** (Fumone) — wikidata · http://www.comunedifumone.it/turismo/44-museo-ada-giuseppe-marchetti.html
+- 🟠 **EtnoMuseo Monti Lepini** (Giuliano di Roma) — wikidata · http://www.etnomuseo.it
+- 🟠 **Museo della civiltà contadina e dell'ulivo** (Pastena) — osm, wikidata · http://www.comune.pastena.fr.it/
+- 🟠 **Museo preistorico di Pofi** (Pofi) — wikidata · http://www.comunepofi.fr.it
+- 🟠 **Museo naturalistico etnografico** (Posta Fibreno) — wikidata · http://www.comune.posta-fibreno.fr.it
+- 🟠 **Museo dell'Energia di Ripi** (Ripi) — osm, wikidata · https://www.museoenergiaripi.it/
+- 🟠 **Museo del Novecento e della Shoah** (San Donato Val di Comino) — wikidata · https://www.museo900shoah.it/
+- 🟠 **Museo della civiltà contadina di San Donato Val di Comino** (San Donato Val di Comino) — wikidata · https://www.comune.sandonatovaldicomino.fr.it
+- 🟠 **Museo geologico territoriale** (San Donato Val di Comino) — wikidata · https://www.comune.sandonatovaldicomino.fr.it
+- 🟠 **Esposizione permanente di costumi teatrali** (Serrone) — wikidata · http://www.ciociariaturismo.it
+- 🟠 **Museo della media valle del Liri** (Sora) — osm, wikidata · https://www.comune.sora.fr.it/contenuti/669545/museo-media-valle-liri
+- 🟠 **Museo archeologico nazionale dei popoli italici “Amedeo Maiuri”** (Veroli) — osm · https://direzioneregionalemuseilazio.cultura.gov.it/luoghi/museo-archeologico-dei-popoli-italici-amedeo-maiuri/
+- 🟠 **Museo dell'Abbazia di Casamari** (Veroli) — wikidata · http://www.casamari.it
+- 🟠 **museo-laboratorio della zapogna** (Villa Latina) — osm, wikidata
+- ⚪ **Museo civico Assi dell'Aeronautica** (?) — wikidata
+- ⚪ **Alatri in Miniatura** (Alatri) — wikidata
+- … e altri 8 (nel file fr.json)
+
+### Biblioteche (incontri e presentazioni): 13 da guardare
+- 🟠 **Biblioteca di Castelnuovo Parano** (Castelnuovo Parano) — osm · https://comune.castelnuovoparano.fr.it/vivere-il-comune/luoghi/biblioteca/
+- ⚪ **Biblioteca Giuseppe Marchetti-Longhi** (Anagni) — osm
+- ⚪ **Biblioteca comunale** (Ausonia) — osm
+- ⚪ **Biblioteca Comunale Filippo Maria de Sanctis** (Ceccano) — osm
+- ⚪ **Biblioteca Comunale di Ceprano** (Ceprano) — osm
+- ⚪ **Biblioteca Comunale A. Giorgi** (Ferentino) — osm
+- ⚪ **Biblioteca comunale** (Filettino) — osm
+- ⚪ **Biblioteca "Norberto Turriziani"** (Frosinone) — osm
+- ⚪ **Biblioteca Comunale Irenio Pio Valeriani** (Monte San Giovanni Campano) — osm
+- ⚪ **Biblioteca Comunale di Strangolagalli** (Strangolagalli) — osm
+- ⚪ **Biblioteca Comunale di Torrice** (Torrice) — osm
+- ⚪ **Ex Chiesa di Sant'Antonio Abate - Biblioteca comunale** (Vallecorsa) — osm
+- ⚪ **Biblioteca Comunale Giuseppe Lattanzi** (Vico nel Lazio) — osm
+
 ## Genova (ge) — 2026-12-08
 
 Fonti: comune esatto 133, osm 342, istat 67, wikidata 657, mymovies 23 · comuni 67 · luoghi 256, già nella guida 12
@@ -3508,6 +3602,124 @@ Comuni ISTAT 19 — combaciano con OpenStreetMap
 - ⚪ **Centro culturale «Le Creste»** (Rosignano Marittimo) — osm
 - ⚪ **Biblioteca comunale** (San Vincenzo) — osm
 - ⚪ **Biblioteca comunale** (Suvereto) — osm
+
+## Latina (lt) — 2026-12-12
+
+Fonti: comune esatto 78, osm 112, istat 33, wikidata 268, mymovies 9 · comuni 33 · luoghi 118, già nella guida 0
+Comuni ISTAT 33 — combaciano con OpenStreetMap
+
+### Cinema: 15 da guardare
+- 🔴 **Lux Aprilia** (Aprilia) — mymovies · film oggi 12 · https://www.mymovies.it/cinema/latina/aprilia/24452/
+- 🔴 **SuperCinema** (Fondi) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/latina/fondi/6649/
+- 🔴 **Cinema Teatro Ariston** (Gaeta) — mymovies, osm · film oggi 4 · http://www.aristongaeta.it · https://www.mymovies.it/cinema/latina/gaeta/4987/
+- 🔴 **Corso Multisala** (Latina) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/latina/5153/
+- 🔴 **Multisala Oxer** (Latina) — mymovies, osm · film oggi 11 · https://multisalaoxer.18tickets.it/ · https://www.mymovies.it/cinema/latina/20390/
+- 🔴 **Supercinema 2.0** (Latina) — mymovies, osm · film oggi 4 · https://www.cinemalatina.it/supercinema-2-0.html · https://www.mymovies.it/cinema/latina/5154/
+- 🔴 **Cinema Anna Magnani** (San Felice Circeo) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/latina/sanfelicecirceo/20880/
+- 🔴 **Cinema Teatro Traiano** (Terracina) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/latina/terracina/5801/
+- 🔴 **Rio Cinema Multisala** (Terracina) — mymovies, osm · film oggi 8 · https://www.mymovies.it/cinema/latina/terracina/5874/
+- 🟠 **Multisala Del Mare** (Formia) — osm · http://www.multisaladelmare.com
+- 🟠 **Cinema dell'Aquila** (Latina) — osm, wikidata · https://www.cinemalatina.it/multisala-corso.html
+- ⚪ **Multiplex Village** (Aprilia) — osm
+- ⚪ **Cinema Nautilus** (Gaeta) — osm
+- ⚪ **Cinema Arena Eden** (Minturno) — osm
+- ⚪ **Cinema Augusto** (Sperlonga) — osm
+
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **Parco Malibran** (Aprilia) — osm · https://www.parcomalibran.it/
+- 🟠 **Teatro Città di Fondi "Nino Canale"** (Fondi) — osm · http://www.teatrocittadifondininocanale.it
+- 🟠 **Piccolo Teatro Iqbal Masih** (Formia) — osm · http://www.teatrobertoltbrecht.it/cartellone.html
+- 🟠 **Teatro Amilcare Ponchielli** (Latina) — osm · https://www.icvoltalatina.edu.it/sito/teatro-ponchielli/
+- 🟠 **Teatro Federico Fellini** (Pontinia) — osm, wikidata
+- ⚪ **Teatro Ex Claudia** (Aprilia) — osm
+- ⚪ **Oratorio Cuore Immacolato di Maria** (Formia) — osm
+- ⚪ **Teatrino dei Mille "Alessia Berardi"** (Latina) — osm
+- ⚪ **Teatro Moderno "Don Armando Alessandrini"** (Latina) — osm
+- ⚪ **Teatro Parrocchiale** (Latina) — osm
+- ⚪ **Anfiteatro Marino De Filippis** (Lenola) — osm
+- ⚪ **Centro Polivalente Pietro Ingrao** (Lenola) — osm
+- ⚪ **Norbensis Festival Folklore - Gruppo Folkloristico Norbanus - Associazione "Ju Borgo"** (Norma) — osm
+- ⚪ **Auditorium Comunale "Manfredo Tretola"** (Roccagorga) — osm
+- ⚪ **Salone San Francesco** (Sabaudia) — osm
+
+### Locali con musica: 14 da guardare
+- 🟠 **24 Twenty Four** (Latina) — osm · http://www.24disco.it
+- 🟠 **Azul Club** (Ponza) — osm · https://azulclubponza.altervista.org
+- 🟠 **Museo grotta di Tiberio** (Sperlonga) — osm, wikidata
+- ⚪ **INSOMNIA CLUB** (Fondi) — osm
+- ⚪ **Penelope** (Itri) — osm
+- ⚪ **Club 42** (Latina) — osm
+- ⚪ **Dancing Arcobaleno** (Latina) — osm
+- ⚪ **Danzarte** (Latina) — osm
+- ⚪ **Felix** (Latina) — osm
+- ⚪ **Vida Loca** (Norma) — osm
+- ⚪ **Eden Ponza** (Ponza) — osm
+- ⚪ **Le terrazze** (Ponza) — osm
+- ⚪ **Jungle Disco** (Santi Cosma e Damiano) — osm
+- ⚪ **The New King** (Terracina) — osm
+
+### Spazi per eventi: 4 da guardare
+- 🟠 **Delirium Eventi** (Aprilia) — osm · https://www.deliriumeventi.it/
+- 🟠 **La Librata** (Terracina) — osm · https://www.lalibrata.it/
+- ⚪ **Corte32** (Latina) — osm
+- ⚪ **Lellolandia** (Priverno) — osm
+
+### Musei e gallerie (mostre): 57 da guardare
+- 🟠 **Museo delle Scritture Aldo Manunzio** (Bassiano) — osm, wikidata · http://www.museoaldomanuzio.it/museo/
+- 🟠 **Museo della città e del territorio di Cori** (Cori) — osm, wikidata · http://www.comune.cori.lt.it
+- 🟠 **Basement Project Room** (Fondi) — osm · http://basementprojectroom.blogspot.it
+- 🟠 **Castello Baronale di Fondi** (Fondi) — osm, wikidata · http://www.comune.cori.lt.it/il_museo.html
+- 🟠 **Museo civico di Fondi** (Fondi) — wikidata · http://www.comune.cori.lt.it/il_museo.html
+- 🟠 **Museo del Medioevo Ebraico In Fondi** (Fondi) — osm, wikidata · http://www.parchilazio.it/montiausoni
+- 🟠 **Museo Archeologico Nazionale di Formia** (Formia) — osm, wikidata · https://www.polomusealelazio.beniculturali.it/index.php?it/554/museo-archeologico-nazionale-di-formia
+- 🟠 **Museo archeologico di Gaeta** (Gaeta) — osm, wikidata
+- 🟠 **Museo della Scuola Nautica di Gaeta** (Gaeta) — wikidata · http://museostorico.gdf.it
+- 🟠 **Museo diocesano e della religiosità del parco dei Monti Aurunci** (Gaeta) — osm, wikidata
+- 🟠 **Pinacoteca Comunale A. Sapone, già Palazzo San Giacomo, già Diaz, già Spina** (Gaeta) — osm, wikidata
+- 🟠 **Museo del Brigantaggio** (Itri) — osm, wikidata · https://www.museobrigantaggio.it/
+- 🟠 **Galleria civica d'arte moderna e contemporanea di Latina** (Latina) — osm, wikidata · http://www.musei.it/lazio/latina/galleria-civica-d-arte-moderna-e-contemporanea.asp
+- 🟠 **Museo Giannini** (Latina) — osm · https://www.museogiannini.it/
+- 🟠 **Museo civico Duilio Cambellotti** (Latina) — osm, wikidata · https://museocambellotti.cittadifondazione.it/
+- 🟠 **Museo della Terra Pontina** (Latina) — osm, wikidata · http://www.museodellaterrapontina.altervista.org/index.html
+- 🟠 **Museo di Piana delle Orme** (Latina) — osm, wikidata · https://www.pianadelleorme.com/
+- 🟠 **Museo di arte e giacimenti minerari Maurizio Violo** (Latina) — osm, wikidata · https://web.uniroma1.it/museoagm/
+- 🟠 **Museo sessano, 50- Dalla Lestra al Podere** (Latina) — osm, wikidata · http://www.digilander.libero.it/sessano
+- 🟠 **antiquarium comunale Procojo** (Latina) — wikidata · http://www.comune.latina.it/cultura.php?action=a&id=3733
+- 🟠 **Parco archeologico di Minturnae e Ponte Real Ferdinando** (Minturno) — osm, wikidata · https://direzioneregionalemuseilazio.cultura.gov.it/luoghi/comprensorio-archeologico-e-antiquarium-di-minturnae-e-ponte-real-ferdinando/
+- 🟠 **Museo civico archeologico A. Saggi** (Norma) — osm, wikidata · http://www.anticanorba.com/
+- 🟠 **Museo del cioccolato** (Norma) — wikidata · http://www.museodelcioccolatonorma.com
+- 🟠 **Museo dell'Agro Pontino** (Pontinia) — wikidata · http://museoagropontino.it/
+- 🟠 **Museo archeologico malacologico** (Ponza) — wikidata · http://www.comune.ponza.lt.it
+- 🟠 **Museo archeologico di Priverno - sezione antica** (Priverno) — wikidata · https://www.privernomusei.it/
+- 🟠 **area archeologica di Privernum** (Priverno) — wikidata · http://www.musarchpriverno.it/area_introduzione.html
+- 🟠 **EtnoMuseo Monti Lepini** (Roccagorga) — wikidata · http://www.etnomuseo.it
+- 🟠 **Museo Emilio Greco** (Sabaudia) — osm, wikidata · https://www.orvietoviva.com/en/modern-art-museum-greco/
+- 🟠 **Museo del Mare e della Costa “Marcello Zei”** (Sabaudia) — osm, wikidata · http://www.museiresina.it/musei/museo-del-mare-e-della-costa-marcello-zei/
+- 🟠 **Mostra permanente Homo sapiens e habitat** (San Felice Circeo) — wikidata · http://www.fondazionemarcellozei.com
+- 🟠 **Museo Diocesano - Sezione di Sermoneta** (Sermoneta) — osm, wikidata · https://www.comunedisermoneta.it/c059027/zf/index.php/servizi-aggiuntivi/index/index/idtesto/126
+- 🟠 **Museo dell'Abbazia di Valvisciolo** (Sermoneta) — wikidata · http://www.regione.lazio.it/musei/diocesanovalvisciolo/
+- 🟠 **Museo archeologico di Sezze** (Sezze) — wikidata · http://www.comune.sezze.lt.it
+- 🟠 **Museo etnografico del giocattolo LUDUS** (Sezze) — wikidata · http://www.comune.sezze.lt.it
+- 🟠 **Museo delle terre di confine** (Sonnino) — osm, wikidata · http://www.museoterrediconfine.it/
+- 🟠 **Museo Archeologico Nazionale di Sperlonga** (Sperlonga) — osm, wikidata · http://www.polomusealelazio.beniculturali.it/
+- 🟠 **Museo civico archeologico Pio Capponi** (Terracina) — osm, wikidata · http://www.fondazioneterracina.it/attivita/c-d-favisse-del-tempio-maggiore/
+- 🟠 **Museo civico storico e archeologico Luigi Iacono** (Ventotene) — osm, wikidata · https://www.comune.ventotene.lt.it/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/7
+- 🟠 **Museo della Migrazione ed Osservatorio ornitologico Ex Semaforo** (Ventotene) — osm, wikidata · http://www.comune.ventotene.lt.it/c059033/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/8
+
+### Biblioteche (incontri e presentazioni): 13 da guardare
+- 🟠 **Biblioteca Comunale "Adriana Marsella"** (Cisterna di Latina) — osm · https://opac.regione.lazio.it/SebinaOpac/.do?sysb=RL1YN
+- 🟠 **Biblioteca Mario Costa del Centro di ricerca e servizi per lo sviluppo tecnologico sostenibile** (Latina) — osm · https://opac.uniroma1.it/SebinaOpacRMS/library/RMSEL
+- ⚪ **Biblioteca "Sindaco Domenico D'Alessio"** (Aprilia) — osm
+- ⚪ **Biblioteca Civica Elio Filippo Accrocca** (Cori) — osm
+- ⚪ **Biblioteca comunale Dan danino di Sarra** (Fondi) — osm
+- ⚪ **Biblioteca Comunale** (Formia) — osm
+- ⚪ **Biblioteca Comunale di Lenola** (Lenola) — osm
+- ⚪ **Biblioteca Comunale di Monte San Biagio** (Monte San Biagio) — osm
+- ⚪ **Biblioteca Comunale** (Roccagorga) — osm
+- ⚪ **Biblioteca Comunale Feliciano Iannella** (Sabaudia) — osm
+- ⚪ **Biblioteca Comunale di Santi Cosma e Damiano** (Santi Cosma e Damiano) — osm
+- ⚪ **Biblioteca Comunale** (Sonnino) — osm
+- ⚪ **Biblioteca comunale Adriano Olivetti** (Terracina) — osm
 
 ## Milano (mi) — 2026-12-06
 
@@ -5917,6 +6129,65 @@ Comuni ISTAT 42 · non su OpenStreetMap: Reggio nell'Emilia · su OpenStreetMap 
 - ⚪ **Biblioteca comunale** (Sant'Ilario d'Enza) — osm
 - ⚪ **Biblioteca Salvemini** (Scandiano) — osm
 - ⚪ **Biblioteca Febbio** (Villa Minozzo) — osm
+
+## Rieti (ri) — 2026-12-12
+
+Fonti: comune esatto 24, osm 33, istat 73, wikidata 129, mymovies 1 · comuni 73 · luoghi 44, già nella guida 0
+Comuni ISTAT 73 — combaciano con OpenStreetMap
+
+### Cinema: 2 da guardare
+- 🔴 **Multisala Moderno** (Rieti) — mymovies, osm, wikidata · film oggi 9 · https://www.multisalamoderno.com/ · https://www.mymovies.it/cinema/rieti/4983/
+- 🟠 **'U Cinemittu** (Longone Sabino) — osm · https://www.ucinemittu.it/
+
+### Teatri e sale da concerto: 7 da guardare
+- 🟠 **Teatro Flavio Vespasiano** (Rieti) — osm, wikidata
+- ⚪ **Teatro Comunale** (Collevecchio) — wikidata
+- ⚪ **Teatrino comunale** (Labro) — wikidata
+- ⚪ **Teatrino di San Pietro** (Leonessa) — wikidata
+- ⚪ **Teatro Manlio** (Magliano Sabina) — osm
+- ⚪ **Auditorium San Carlo** (Mompeo) — osm
+- ⚪ **Teatro di Salisano** (Salisano) — osm
+
+### Locali con musica: 1 da guardare
+- ⚪ **Black Rose** (Rieti) — osm
+
+### Musei e gallerie (mostre): 27 da guardare
+- 🟠 **Museo civico Cola Filotesio** (Amatrice) — osm, wikidata · http://www.amatrice.net
+- 🟠 **Museo delle arti e tradizioni popolari di Configno** (Amatrice) — wikidata · http://www.museoconfigno-oasiorieterme.it/
+- 🟠 **Museo della citta' Lin Delija e Carlo Cesidi Antrodoco** (Antrodoco) — osm, wikidata · http://www.museoantrodoco.it
+- 🟠 **Museo storico militare degli Alpini** (Antrodoco) — osm, wikidata
+- 🟠 **Museo Archeologico Cicolano - Mac** (Borgorose) — osm, wikidata · https://www.museoarcheologicocicolano.it/
+- 🟠 **Museo dell'Olio della Sabina** (Castelnuovo di Farfa) — osm, wikidata
+- 🟠 **abbazia di Farfa** (Fara in Sabina) — wikidata · http://www.abbaziadifarfa.it
+- 🟠 **Museo Internazionale del Presepe** (Greccio) — osm, wikidata · http://www.comune.greccio.ri.it
+- 🟠 **Museo della nostra terra di Leonessa** (Leonessa) — wikidata · http://www.cta.unisi.it/metl/lazio/comuni/leonessa/ocre
+- 🟠 **museo civico di Leonessa** (Leonessa) — wikidata · http://www.leonessa.org/museodileonessa/index.htm
+- 🟠 **Museo civico archeologico di Magliano Sabina** (Magliano Sabina) — osm, wikidata · http://www.regione.lazio.it/musei/maglianosabina/index.php
+- 🟠 **Museo Civico Archeologico "Trebula Mutuesca" di Monteleone Sabino** (Monteleone Sabino) — osm, wikidata · https://www.museomonteleonesabino.it/
+- 🟠 **Modern Automata Museum** (Montopoli di Sabina) — wikidata · http://www.modernautomatamuseum.com
+- 🟠 **Museo Diocesano Sabino** (Poggio Mirteto) — wikidata · http://www.diocesisabina.it/museo-diocesano
+- 🟠 **Museo delle bande musicali di Poggio Mirteto** (Poggio Mirteto) — wikidata · http://www.mubam.it/
+- 🟠 **Azienda Agricola Capofarfa** (Poggio San Lorenzo) — osm · https://www.capofarfa.it/
+- 🟠 **Museo Civico - sezione storico-artistica** (Rieti) — osm, wikidata · http://www.comune.rieti.it
+- 🟠 **Museo diocesano del tesoro del Duomo** (Rieti) — osm, wikidata · http://www.museodiocesanorieti.it/
+- 🟠 **Museo delle bande musicali di Toffia** (Toffia) — wikidata · http://www.mubam.it/
+- ⚪ **Museo di Amatrice** (Amatrice) — osm
+- ⚪ **Museo di Amatrice "Floriana Svizzeretto"** (Amatrice) — osm
+- ⚪ **Museo permanente arte contemporanea** (Amatrice) — wikidata
+- ⚪ **Centro di Documentazione** (Castel Sant'Angelo) — osm
+- ⚪ **Museo archeologico di Fara in Sabina** (Fara in Sabina) — wikidata
+- ⚪ **Museo della Natività** (Greccio) — wikidata
+- ⚪ **Museo civico delle tradizioni popolari** (Micigliano) — wikidata
+- ⚪ **Museo del Monastero di Santa Filippa Mareri** (Petrella Salto) — wikidata
+
+### Biblioteche (incontri e presentazioni): 7 da guardare
+- 🟠 **Biblioteca Comunale** (Posta) — osm · Postatiamo.blogspot.com
+- 🟠 **Archivio di Stato di Rieti** (Rieti) — osm · http://www.asrieti.it/
+- 🟠 **Biblioteca Angelo di Mario** (Rocca Sinibalda) — osm · https://www.bibliotecasamuseoangelodimario.com
+- ⚪ **Biblioteca comunale** (Fara in Sabina) — osm
+- ⚪ **Biblioteca Comunale** (Montenero Sabino) — osm
+- ⚪ **Biblioteca Peppino Impastato** (Poggio Mirteto) — osm
+- ⚪ **Biblioteca ambientale "Paolo Colli"** (Rieti) — osm
 
 ## Roma (rm) — 2026-12-07
 
