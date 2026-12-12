@@ -44,7 +44,7 @@ def voci(sigla, cfg):
         x = slug(sigla, "xceed", cfg)
         out.append({"nome": "Xceed – serate e club", "comune": "", "citta": sigla, "metodo": "elenco", "url": f"https://xceed.me/it/{x}/events",
                     "link": f"/it/{x}/event/", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"})
+                    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"})
     return out
 
 
