@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-12","mostre":[{"id":"m001","titolo":"Cosma Bompasso. Forme organiche","sede":"Palazzo Gagliardi","citta":"Vibo Valentia","inizio":"2026-12-06","fine":"2027-01-06","categoria":"Scultura","descrizione":"Personale di sculture in ceramica ispirate alla natura, alle sue geometrie e ai processi di crescita della materia.","ingresso":"gratuito","orari":"","fonte":"https://www.informacalabria.it/bompasso-esposizione-vibo-forme-organiche/","sito":"","biglietti":"","biglietti_tipo":""}]};
