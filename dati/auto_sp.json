@@ -1,11 +1,16 @@
 {
  "aggiunti": [
-  "mostra 2026-10-10→2027-03-29 Francesco Clemente. Opere 1975-1980. Il primato del disegno – CAMeC - Centro d'Arte Moderna e Contemporanea (arte.it)",
-  "2027-01-28 Andrea Scanzi – Teatro Impavidi (Il Tacco di Bacco – spettacoli)",
-  "2027-01-30 Valentina Persia – Teatro Civico (Il Tacco di Bacco – spettacoli)",
-  "2027-04-03 Marco Bazzoni – Teatro degli Impavidi Sarzana (Il Tacco di Bacco – spettacoli)",
-  "2027-05-04 Katia Follesa – Teatro Civico (Il Tacco di Bacco – spettacoli)",
-  "2027-01-23 Frozen – Teatro degli Impavidi Sarzana (Il Tacco di Bacco – musical)"
+  "spettacolo 2026-12-21 Arianna Porcelli Safonov - Natale Acido – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-02-09 Lo Schiaccianoci - MM Contemporary Dance Company – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-02-19 Beatrice Arnera - Intanto ti calmi – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-03-06 Queen Rhapsody – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-03-14 Bubbles Revolution – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-04-07 Aldo Cazzullo - Il Genio Italiano – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-04-14 Biagio Izzo - L'arte della Truffa – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-04-16 PIF e Francesco Piccolo in ODIO L'ESTATE – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-04-26 Gran Gala della Danza – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-12-19 Disney Musical World – Teatro Civico (cartelloni, TicketOne)",
+  "spettacolo 2027-12-19 The European Orchestra – Teatro Civico (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,8 +23,10 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 1,
-   "aggiunti": 1,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 1
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -42,7 +49,7 @@
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 4,
     "in_guida": 0,
-    "aggiunti": 4,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -84,7 +91,7 @@
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 12
    },
@@ -98,8 +105,9 @@
   }
  },
  "errori": [],
- "link_ticketone": 0,
- "data": "2026-12-12T08:08",
- "eventi_totali": 5,
+ "link_ticketone": 5,
+ "dai_cartelloni": 11,
+ "data": "2026-12-12T08:41",
+ "eventi_totali": 16,
  "mostre_totali": 1
 }

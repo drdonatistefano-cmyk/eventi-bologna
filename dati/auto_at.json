@@ -1,19 +1,15 @@
 {
  "aggiunti": [
-  "mostra 2026-11-11→2027-05-02 Alphonse Mucha – Palazzo Mazzetti (arte.it)",
-  "mostra 2026-09-19→2027-01-10 This Must Be The Place – Borgo Isolabella Wine & Vermouth Relais (arte.it)",
-  "2026-12-15 Alla scoperta di Morricone – Teatro Vittorio Alfieri (Il Tacco di Bacco – concerti)",
-  "2027-01-05 Omaggio a Morricone – Teatro Vittorio Alfieri (Il Tacco di Bacco – concerti)",
-  "2027-02-13 Davide Van de Sfroos Folkestra 2026 – Teatro Vittorio Alfieri (Il Tacco di Bacco – concerti)",
-  "2027-03-14 Eugenio Finardi – Teatro Vittorio Alfieri (Il Tacco di Bacco – concerti)",
-  "2027-04-15 Filippo Graziani – Teatro Vittorio Alfieri (Il Tacco di Bacco – concerti)",
-  "2027-02-10 Giuseppe Giacobazzi – Teatro Vittorio Alfieri (Il Tacco di Bacco – spettacoli)",
-  "2027-03-04 Federico Basso – Teatro Vittorio Alfieri (Il Tacco di Bacco – spettacoli)",
-  "2027-03-12 Baz in Outsider – Teatro Alfieri Asti (Il Tacco di Bacco – spettacoli)",
-  "2027-03-20 Davide D'Urso – Palco 19 Asti (Il Tacco di Bacco – spettacoli)",
-  "2027-04-18 Roberta Bruzzone – Teatro Vittorio Alfieri (Il Tacco di Bacco – spettacoli)",
-  "2027-04-20 Ale e Franz – Teatro Vittorio Alfieri (Il Tacco di Bacco – spettacoli)",
-  "2027-01-01 18 Concerto di Capodanno – Teatro Vittorio Alfieri (Il Tacco di Bacco – classica-lirica-sinfonica)"
+  "spettacolo 2026-12-20 Alice nel Paese delle Meraviglie – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-01-17 Awed, Dadda e Dose a teatro – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-03-06 Luca Bono “L’Illusionista” – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-04-09 Queen Rhapsody – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-04-14 Antonio Ornano - Il bar sotto il mare – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-04-17 Maria Pia Timo - Una donna di prim'ordine – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-05-09 Enrico Ruggeri - Fuoco e cenere Tour – Palco 19 (cartelloni, TicketOne)",
+  "spettacolo 2027-05-15 Mimì la voce che vive - Jenny Rospo interpreta Mia Martini – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-05-22 Max Mania - I grandi successi di Max Pezzali e 883 – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-07-04 Sting – Piazza Alfieri (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -26,8 +22,10 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 2,
-   "aggiunti": 2,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 2
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -43,21 +41,21 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 5,
     "in_guida": 0,
-    "aggiunti": 5,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 6,
     "in_guida": 0,
-    "aggiunti": 6,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
    },
@@ -80,7 +78,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -106,8 +104,9 @@
   }
  },
  "errori": [],
- "link_ticketone": 0,
- "data": "2026-12-12T08:08",
- "eventi_totali": 12,
+ "link_ticketone": 11,
+ "dai_cartelloni": 10,
+ "data": "2026-12-12T08:41",
+ "eventi_totali": 22,
  "mostre_totali": 2
 }
