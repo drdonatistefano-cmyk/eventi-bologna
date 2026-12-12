@@ -232,6 +232,7 @@ def main():
         if not e.get("luogo"): errori.append(f"{rif}: manca il luogo")
         for _k in ("luogo", "artista", "descrizione", "chi"):   # 12/12/2026: «Teatro&amp;#x20;Pirandello» (Balarm, Mentelocale)
             if e.get(_k): e[_k] = _LSe.senza_entita(e[_k])
+        if e.get("luogo"): e["luogo"] = _LSe.senza_maiuscolo(e["luogo"])   # 12/12/2026: «TEATRO ZANCANARO» → «Teatro Zancanaro»
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
         e["disp"] = (e.get("disp") or "da verificare").lower()
         if e["disp"] not in DISP: avvisi.append(f"{rif}: disponibilità '{e['disp']}' → da verificare"); e["disp"] = "da verificare"
