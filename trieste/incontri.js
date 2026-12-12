@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-12","incontri":[{"id":"i001","data":"2027-02-21","fino":"2027-02-21","ora":"","artista":"Fuorigregge Tour","luogo":"Teatro Bobbio Trieste","citta":"Trieste","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"Il Teatro Bobbio di Trieste ospita l’ultima tappa indicata del Fuorigregge Tour di Matteo Gracis.","fonte":"https://iltaccodibacco.it/friuliveneziagiulia/eventi/331841.html","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"tacco"}]};

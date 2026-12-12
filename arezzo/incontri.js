@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-12","incontri":[{"id":"i001","data":"2027-02-06","fino":"2027-02-06","ora":"","artista":"Fuorigregge Tour","luogo":"Teatro Mecenate Arezzo","citta":"Arezzo","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"Il Teatro Mecenate di Arezzo ospita Fuorigregge Tour con Matteo Gracis.","fonte":"https://iltaccodibacco.it/toscana/eventi/331832.html","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"tacco","chi":"Matteo Gracis"}]};
