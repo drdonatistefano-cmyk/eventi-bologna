@@ -20,7 +20,11 @@ riga = (f'<table id="GareGiornata"><tr><td>1ª Giornata Andata - Domenica {d.day
         f'<tr><td>2</td><td>{d.day}/{d.month}/{d.year} Ore 18:00</td><td>Modena</td><td>-</td><td>Roma Volley</td><td>0-0</td><td>PalaPanini Modena (MO)</td></tr></table>')
 S.get = lambda u, tent=3, js=False: riga if "IdFase=1" in u else ""
 v = S.superlega_auto()
-assert len(v) == 1 and v[0]["rassegna"] == "Roma Volley", v
+assert len(v) == 1 and v[0]["rassegna"] == "Roma Volley" and v[0]["luogo"] == "PalaTiziano" and v[0]["citta"] == "Roma", v
+riga2 = riga.replace("PalaTiziano Roma (RM)", "Kioene Arena Roma (RM)")
+S.get = lambda u, tent=3, js=False: riga2 if "IdFase=1" in u else ""
+v = S.superlega_auto()
+assert v[0]["luogo"] == "Kioene Arena" and v[0]["citta"] == "Roma", v
 g = (S.OGGI + datetime.timedelta(days=5)).isoformat()
 def finto(u, tent=3, js=False):
     if not js: return ""

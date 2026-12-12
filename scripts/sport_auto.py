@@ -637,7 +637,10 @@ def superlega_auto():
             d = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else gdata
             ora = f"{int(m.group(4)):02d}:{m.group(5)}" if m and m.group(4) else ("" if m else gora)
             if not dentro(d): continue
-            luogo, citta = impianto(mm.group(1), mm.group(2))
+            # «Kioene Arena Padova (PD)», «Pala Barton Energy Perugia (PG)»: il comune è la coda del nome che è un comune della provincia
+            nome = re.sub(r"\s*\([A-Z]{2}\)$", "", imp).strip()
+            com = next((c for c in sorted(_qui(), key=len, reverse=True) if nome.lower().endswith(" " + c)), "")
+            luogo, citta = impianto(nome[:len(nome) - len(com)].strip() if com else mm.group(1), nome[len(nome) - len(com):].strip() if com else mm.group(2))
             sq = _sq(tds[2], "Volley", "https://www.legavolley.it/calendario/")
             out.append(partita("superlega", sq, d, ora, tds[2], tds[4], luogo, citta,
                                "SuperLega", f"SuperLega di volley maschile, {GIORNATA(giornata)} ({'andata' if fase == 1 else 'ritorno'})." + ("" if m else " Data ufficiale da confermare."),
