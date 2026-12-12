@@ -1,0 +1,576 @@
+{
+ "sigla": "te",
+ "nome": "Teramo",
+ "iso": "IT-TE",
+ "data": "2026-12-12",
+ "fonti": {
+  "istat": 47,
+  "wikidata": 173,
+  "mymovies": 2
+ },
+ "errori": [
+  "OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "comuni": [
+  "Alba Adriatica",
+  "Ancarano",
+  "Arsita",
+  "Atri",
+  "Basciano",
+  "Bellante",
+  "Bisenti",
+  "Campli",
+  "Canzano",
+  "Castel Castagna",
+  "Castellalto",
+  "Castelli",
+  "Castiglione Messer Raimondo",
+  "Castilenti",
+  "Cellino Attanasio",
+  "Cermignano",
+  "Civitella del Tronto",
+  "Colledara",
+  "Colonnella",
+  "Controguerra",
+  "Corropoli",
+  "Cortino",
+  "Crognaleto",
+  "Fano Adriano",
+  "Giulianova",
+  "Isola del Gran Sasso d'Italia",
+  "Martinsicuro",
+  "Montefino",
+  "Montorio al Vomano",
+  "Morro d'Oro",
+  "Mosciano Sant'Angelo",
+  "Nereto",
+  "Notaresco",
+  "Penna Sant'Andrea",
+  "Pietracamela",
+  "Pineto",
+  "Rocca Santa Maria",
+  "Roseto degli Abruzzi",
+  "Sant'Egidio alla Vibrata",
+  "Sant'Omero",
+  "Silvi",
+  "Teramo",
+  "Torano Nuovo",
+  "Torricella Sicura",
+  "Tortoreto",
+  "Tossicia",
+  "Valle Castellana"
+ ],
+ "controllo_comuni": {
+  "istat": 47,
+  "osm": 1,
+  "mancano_in_osm": [
+   "Alba Adriatica",
+   "Ancarano",
+   "Arsita",
+   "Atri",
+   "Basciano",
+   "Bellante",
+   "Bisenti",
+   "Campli",
+   "Canzano",
+   "Castel Castagna",
+   "Castellalto",
+   "Castelli",
+   "Castiglione Messer Raimondo",
+   "Castilenti",
+   "Cellino Attanasio",
+   "Cermignano",
+   "Civitella del Tronto",
+   "Colledara",
+   "Colonnella",
+   "Controguerra",
+   "Corropoli",
+   "Cortino",
+   "Crognaleto",
+   "Fano Adriano",
+   "Giulianova",
+   "Isola del Gran Sasso d'Italia",
+   "Martinsicuro",
+   "Montefino",
+   "Montorio al Vomano",
+   "Morro d'Oro",
+   "Mosciano Sant'Angelo",
+   "Nereto",
+   "Notaresco",
+   "Penna Sant'Andrea",
+   "Pietracamela",
+   "Pineto",
+   "Rocca Santa Maria",
+   "Roseto degli Abruzzi",
+   "Sant'Egidio alla Vibrata",
+   "Sant'Omero",
+   "Silvi",
+   "Torano Nuovo",
+   "Torricella Sicura",
+   "Tortoreto",
+   "Tossicia",
+   "Valle Castellana"
+  ],
+  "in_osm_non_istat": []
+ },
+ "comuni_osm": [
+  "Teramo"
+ ],
+ "sonde": {
+  "mymovies": "teramo",
+  "movieplayer": "teramo",
+  "arte": "teramo"
+ },
+ "luoghi": [
+  {
+   "nome": "Multiplex Universo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/teramo/silvimarina/23211/",
+   "film_oggi": 9,
+   "indirizzo": "Strada Statale 16 - km 432 - Silvi Marina (Teramo). Sito ufficiale ❯ Facebook ❯",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Smeraldo",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Teramo",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/teramo/5664/",
+   "film_oggi": 7,
+   "indirizzo": "Via Maestri del Lavoro, 4 - Teramo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Loggiato 'Riccardo Cerulli' - Collezione 'Vincenzo Cermignani' e deposito archeologico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552096",
+   "lat": 42.581143,
+   "lon": 13.978864,
+   "comune": "",
+   "sito": "http://www.museocapitolareatri.it",
+   "altri_nomi": [
+    "Museo Archeologico Civico 'De Albentiis - Tascini - De Galitis'",
+    "Museo Etnografico Teramano",
+    "Museo civico etnografico"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Loggiato 'Riccardo Cerulli' - Collezione 'Vincenzo Cermignani' e deposito archeologico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56219518",
+   "lat": 42.752165,
+   "lon": 13.954877,
+   "comune": "",
+   "sito": "http://www.comune.giulianova.te.it",
+   "altri_nomi": [
+    "museo civico archeologico Torrione la Rocca"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Staurós",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867645",
+   "lat": 42.516944,
+   "lon": 13.6575,
+   "comune": "",
+   "sito": "http://www.stauros.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico della cultura materiale",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55196078",
+   "lat": 42.67763,
+   "lon": 13.988134,
+   "comune": "",
+   "sito": "http://www.muvi.org/museodimontepagano",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico di Teramo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867819",
+   "lat": 42.66181389,
+   "lon": 13.6976,
+   "comune": "",
+   "sito": "http://www.teramomusei.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico ed antiquarium",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675277",
+   "lat": 42.879925,
+   "lon": 13.909979,
+   "comune": "",
+   "sito": "http://http://castrumtruentinum-antiquarium.blogspot.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico musicale \"Gaetano Braga\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55196054",
+   "lat": 42.752788,
+   "lon": 13.956529,
+   "comune": "",
+   "sito": "http://www.assoculturalebraga.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo d'arte dello Splendore",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867859",
+   "lat": 42.757864,
+   "lon": 13.952906,
+   "comune": "",
+   "sito": "http://www.museodellosplendore.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della civiltà contadina in Val Vibrata",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55196051",
+   "lat": 42.83447,
+   "lon": 13.801023,
+   "comune": "",
+   "sito": "http://www.abruzzomio.it/musei/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle Armi e delle Mappe Antiche della Fortezza di Civitella del Tronto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868127",
+   "lat": 42.886963,
+   "lon": 13.913195,
+   "comune": "",
+   "sito": "http://www.truentum.org",
+   "altri_nomi": [
+    "Museo delle armi antiche"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle ceramiche di Castelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552206",
+   "lat": 42.487939,
+   "lon": 13.711525,
+   "comune": "",
+   "sito": "http://www.comune.castelli.te.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Nina, museo delle arti creative tessili",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q18288721",
+   "lat": 42.771853,
+   "lon": 13.666031,
+   "comune": "",
+   "sito": "https://www.museonina.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Raccolta Internazionale d'Arte Ceramica Contemporanea",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552360",
+   "lat": 42.484573,
+   "lon": 13.711761,
+   "comune": "",
+   "sito": "http://arteceramica.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "museo delle tradizioni venatorie",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675285",
+   "lat": 42.81653,
+   "lon": 13.8135,
+   "comune": "",
+   "sito": "http://www.cmgransasso.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "osservatorio astronomico d'Abruzzo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q1546378",
+   "lat": 42.654026,
+   "lon": 13.731322,
+   "comune": "",
+   "sito": "http://www.oa-teramo.inaf.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "sala civica di scultura \"Raffaello Pagliaccetti\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21551987",
+   "lat": 42.750615,
+   "lon": 13.957223,
+   "comune": "",
+   "sito": "https://polomuseale.comune.giulianova.te.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Ecomuseo del mare",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56220657",
+   "lat": 42.785855,
+   "lon": 13.951559,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112704336",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Etnografico Teramano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112708724",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del Lupo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q68323378",
+   "lat": 42.50208,
+   "lon": 13.78312,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo didattico degli strumenti musicali, medievali e rinascimentali",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55193992",
+   "lat": 42.579958414,
+   "lon": 13.97539527,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "convento di Sant'Onofrio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55686187",
+   "lat": 42.727881,
+   "lon": 13.689335,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo della Radio e Telecomunicazioni",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q87551593",
+   "lat": 42.829929,
+   "lon": 13.8146786,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Anfiteatro Ennio Flaiano",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q56259138",
+   "lat": 42.749073,
+   "lon": 13.973232,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Comunale",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q46496941",
+   "lat": 42.580216,
+   "lon": 13.978259,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "chiesa di Santo Spirito",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q49164186",
+   "lat": 42.586803,
+   "lon": 13.86006,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "teatro Bertolt Brecht",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q87545988",
+   "lat": 42.8210465,
+   "lon": 13.8178697,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}

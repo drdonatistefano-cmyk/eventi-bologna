@@ -5143,6 +5143,124 @@ Comuni ISTAT 101 — combaciano con OpenStreetMap e col perimetro
 - ⚪ **Montà Legge** (Padova) — osm
 - ⚪ **Biblioo** (Veggiano) — osm
 
+## Pescara (pe) — 2026-12-12
+
+Fonti: comune esatto 0, osm 109, istat 46, wikidata 151, mymovies 4 · comuni 46 · luoghi 101, già nella guida 0
+Comuni ISTAT 46 — combaciano con OpenStreetMap
+
+### Cinema: 5 da guardare
+- 🔴 **The Space Cinema** (Montesilvano) — mymovies, osm · film oggi 18 · https://www.thespacecinema.it/al-cinema/montesilvano · https://www.mymovies.it/cinema/pescara/montesilvano/5680/
+- 🔴 **Cineteatro Sant'Andrea** (Pescara) — mymovies, osm, wikidata · film oggi 1 · https://www.pescaracityplex.it/ · https://www.mymovies.it/cinema/pescara/6446/
+- 🔴 **Cinema Multiplex Arca** (Spoltore) — mymovies, osm · film oggi 20 · https://multicinema.it/Programmazione?cinema=arca · https://www.mymovies.it/cinema/pescara/spoltore/20061/
+- 🟠 **L'AltroCinema** (Pescara) — osm · https://www.pescaraporno.it/
+- ⚪ **Cinema Ariston** (Penne) — wikidata
+
+### Teatri e sale da concerto: 22 da guardare
+- 🟠 **Teatro Comunale di Città Sant’Angelo** (Città Sant'Angelo) — osm, wikidata
+- 🟠 **Calesita** (Montesilvano) — osm · https://www.calesita.it/
+- 🟠 **Auditorium Cerulli** (Pescara) — osm · https://www.auditoriumcerulli.com/
+- 🟠 **S.M.O. Lab** (Pescara) — osm · https://www.smolab.it/
+- 🟠 **Spazio Matta** (Pescara) — osm · https://www.spaziomatta.it/
+- 🟠 **Teatro Circus** (Pescara) — wikidata · http://www.socteatromusica.it/
+- 🟠 **Teatro Massimo** (Pescara) — mymovies, wikidata · film oggi 7 · http://www.socteatromusica.it/ · https://www.mymovies.it/cinema/pescara/5679/
+- ⚪ **Teatrino Trabucco Renato** (Elice) — osm
+- ⚪ **Teatro Comunale di Lettomanoppello** (Lettomanoppello) — osm
+- ⚪ **Auditorium** (Montesilvano) — osm
+- ⚪ **Teatro del Mare** (Montesilvano) — osm
+- ⚪ **Anfiteatro del Porto Turistico** (Pescara) — osm
+- ⚪ **Atelier777** (Pescara) — osm
+- ⚪ **Auditorium Flaiano** (Pescara) — osm
+- ⚪ **Cantiere Teatrale Adriatico** (Pescara) — osm
+- ⚪ **Teatro Cavour** (Pescara) — osm
+- ⚪ **Teatro Gianni Cordova Pescara** (Pescara) — osm
+- ⚪ **Teatro Michetti** (Pescara) — wikidata
+- ⚪ **Teatro Comunale di Pianella** (Pianella) — osm
+- ⚪ **Gruppo Storico Città di Popoli** (Popoli Terme) — osm
+- ⚪ **Anfiteatro** (Tocco da Casauria) — osm
+- ⚪ **Teatro Michetti** (Tocco da Casauria) — osm
+
+### Locali con musica: 22 da guardare
+- 🟠 **Il Dollaro** (Cepagatti) — osm · https://discotecaildollaro.it
+- 🟠 **Diffusione Danza A.S.D. e Culturale c/o Virtus** (Pescara) — osm · https://www.danzapescara.it/
+- 🟠 **Discoteca Piano Terra** (Pescara) — osm · https://www.facebook.com/Zanardipub/?ref=br_rs
+- 🟠 **Koreos Dance School** (Pescara) — osm · https://www.koreos.com/
+- 🟠 **La Nueva Era Dancing School** (Pescara) — osm · https://lanuevaeradancingschool.it/
+- 🟠 **Megà Disco Dinner** (Pescara) — osm · https://linktr.ee/megadiscodinner
+- 🟠 **Scuola di danza Free Dance** (Pescara) — osm · https://www.freedancepescara.it/
+- 🟠 **L'isola di Zeta** (Spoltore) — osm · https://l-isola-di-zeta.business.site/
+- ⚪ **Fico's** (Cepagatti) — osm
+- ⚪ **La Venere** (Cepagatti) — osm
+- ⚪ **Impero Primo** (Città Sant'Angelo) — osm
+- ⚪ **Cult After Dinner** (Montesilvano) — osm
+- ⚪ **Diva** (Montesilvano) — osm
+- ⚪ **Touch** (Montesilvano) — osm
+- ⚪ **Cafe Del Mar** (Pescara) — osm
+- ⚪ **Kalima Beach Club** (Pescara) — osm
+- ⚪ **Natura Club** (Pescara) — osm
+- ⚪ **Swing Time** (Pescara) — osm
+- ⚪ **ares** (Pescara) — osm
+- ⚪ **Discoteca Athenee** (Pianella) — osm
+- ⚪ **Magika 2.0 Disco Dinner** (Spoltore) — osm
+- ⚪ **Sciarra Party Festivita** (Spoltore) — osm
+
+### Spazi per eventi: 9 da guardare
+- 🟠 **Hotel Ristorante Di Rocco** (Loreto Aprutino) — osm · https://ristorantedirocco.it/
+- 🟠 **Museo casa natale Gabriele D'Annunzio** (Pescara) — osm, wikidata · https://www.cittabianca.info/index.php/sala-corsi-citta-bianca.html
+- 🟠 **Pala Fiere** (Pescara) — osm · https://pescarafiere.it/
+- 🟠 **Giardino degli Ulivi** (Rosciano) — osm · https://giardinodegliulivi.com
+- ⚪ **La Cialandra** (Civitella Casanova) — osm
+- ⚪ **Casale Marino** (Collecorvino) — osm
+- ⚪ **Circolo PD "G. Di Vittorio"** (Pescara) — osm
+- ⚪ **Officina del Senatore Luciano D'Alfonso** (Pescara) — osm
+- ⚪ **Ristorante Parco Dei Principi** (Pescara) — osm
+
+### Musei e gallerie (mostre): 36 da guardare
+- 🟠 **Centro D'arte Alberto di Giovanni (Ex Chiesa SS. Annunziata)** (Abbateggio) — osm, wikidata
+- 🟠 **Museo naturalistico archeologico Paolo Barrasso** (Caramanico Terme) — wikidata · http://www.corpoforestale.it
+- 🟠 **Museo Civico "Luigi Chiavetta"** (Città Sant'Angelo) — osm, wikidata · http://www.comune.cittasantangelo.pe.it
+- 🟠 **Museolaboratorio d'Arte Contemporanea c/o ex manifattura tabacchi** (Città Sant'Angelo) — osm, wikidata · https://www.museolaboratorio.org
+- 🟠 **Antiquarium di Loreto Aprutino** (Loreto Aprutino) — wikidata · https://www.museiciviciloretoaprutino.it/antiquarium-casamarte/
+- 🟠 **Galleria delle antiche ceramiche abruzzesi** (Loreto Aprutino) — osm, wikidata · https://www.museiciviciloretoaprutino.it/
+- 🟠 **Museo del Treno** (Montesilvano) — osm, wikidata · http://www.acaf-montesilvano.com/
+- 🟠 **Museo e Archivio degli Artisti Abruzzesi Contemporanei - Castello di Nocciano** (Nocciano) — wikidata · http://www.castellonocciano.it/
+- 🟠 **Museo Civico Diocesano** (Penne) — osm, wikidata · http://www.musap.gov.it
+- 🟠 **CLAP Museum** (Pescara) — osm, wikidata · https://clapmuseum.it/
+- 🟠 **Fuga dal Museo** (Pescara) — wikidata · http://www.comune.pescara.it/internet/index.php?codice=147&idnews=7166
+- 🟠 **Imago Museum** (Pescara) — osm, wikidata · https://imagomuseum.it/
+- 🟠 **MediaMuseum** (Pescara) — osm, wikidata · https://www.mediamuseum.it
+- 🟠 **Museo Paparella Treccia Devlet** (Pescara) — osm, wikidata · http://www.museopaparelladevlet.com/
+- 🟠 **Museo d'arte moderna Vittoria Colonna** (Pescara) — wikidata · http://www.comune.pescara.it/internet/index.php?codice=131
+- 🟠 **Museo del Mare** (Pescara) — osm, wikidata
+- 🟠 **Museo dell'Ottocento** (Pescara) — osm, wikidata · https://museodellottocento.eu/
+- 🟠 **Museo delle Genti d'Abruzzo** (Pescara) — osm, wikidata · https://www.gentidabruzzo.com/
+- 🟠 **museo civico "Basilio Cascella"** (Pescara) — osm, wikidata · https://www.museocascella.it/
+- 🟠 **Taverna ducale** (Popoli Terme) — osm, wikidata · https://www.beniculturali.it/luogo/taverna-ducale
+- 🟠 **Museo delle Corde Armoniche** (Salle) — osm · http://www.comune.salle.pe.gov.it/la-citta.html#Luoghi-da-visitare
+- 🟠 **Museo dei Fossili e delle Ambre** (San Valentino in Abruzzo Citeriore) — osm, wikidata
+- 🟠 **Giardino Botanico “Daniela Brescia”** (Sant'Eufemia a Maiella) — osm · https://www.parcomajella.it/visita-il-parco/giardini-botanici-musei-e-aree-faunistiche/giardino-botanico-brescia/
+- ⚪ **Ecomuseo del paleolitico della valle Giumentina** (Abbateggio) — osm
+- ⚪ **Museo della Fauna** (Caramanico Terme) — wikidata
+- ⚪ **Edolo Masci** (Castiglione a Casauria) — osm
+- ⚪ **Museo d'arte moderna e contemporanea** (Penne) — wikidata
+- ⚪ **museo naturalistico "Nicola De Leone"** (Penne) — wikidata
+- ⚪ **Trabocchi di Pescara** (Pescara) — osm
+- ⚪ **Mostra Permanente di Mestieri, Arti, Ricami e Tradizioni Pianellesi** (Pianella) — wikidata
+- ⚪ **eremo di Santo Spirito a Majella** (Roccamorice) — wikidata
+- ⚪ **collezione di icone** (Rosciano) — wikidata
+- ⚪ **Museo Borbonico** (Salle) — osm
+- ⚪ **museo etnografico Marcello Maria de Giovanni** (Sant'Eufemia a Maiella) — wikidata
+- ⚪ **Museo Civico "Pina di Roberto"** (Tocco da Casauria) — osm
+- ⚪ **Museo 'Pier Luigi Calore'** (Torre de' Passeri) — osm
+
+### Biblioteche (incontri e presentazioni): 7 da guardare
+- 🟠 **Biblioteca Universitaria delle Facoltà di Architettura, Economia e Commercio, Lingue e Letterature Straniere** (Pescara) — osm · https://opac-bia.nexusit.it/it/biblioteca-dannunzio-pescara
+- ⚪ **Biblioteca Comunale** (Alanno) — osm
+- ⚪ **Biblioteca Comunale "Antonio de Angelis"** (Caramanico Terme) — osm
+- ⚪ **Biblioteca Comunale "Emidio Agostinone"** (Montesilvano) — osm
+- ⚪ **Regione Abruzzo Centro Distrettuale** (Penne) — osm
+- ⚪ **Falcone e Borselino** (Pescara) — osm
+- ⚪ **Biblioteco Comunale Città di Spoltore** (Spoltore) — osm
+
 ## Perugia (pg) — 2026-12-10
 
 Fonti: comune esatto 162, osm 352, istat 59, wikidata 1155, mymovies 13 · comuni 59 · luoghi 354, già nella guida 0
@@ -7381,6 +7499,46 @@ Comuni ISTAT 69 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Civica "F.lli Rosselli"** (Vado Ligure) — osm
 - ⚪ **Bilblioteca civica Eugenio Montale** (Varazze) — osm
 - ⚪ **Biblioteca "Nelson Mandela"** (Villanova d'Albenga) — osm
+
+## Teramo (te) — 2026-12-12
+
+Fonti: istat 47, wikidata 173, mymovies 2 · comuni 47 · luoghi 29, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
+Comuni ISTAT 47 · non su OpenStreetMap: Alba Adriatica, Ancarano, Arsita, Atri, Basciano, Bellante, Bisenti, Campli, Canzano, Castel Castagna, Castellalto, Castelli, Castiglione Messer Raimondo, Castilenti, Cellino Attanasio, Cermignano, Civitella del Tronto, Colledara, Colonnella, Controguerra, Corropoli, Cortino, Crognaleto, Fano Adriano, Giulianova, Isola del Gran Sasso d'Italia, Martinsicuro, Montefino, Montorio al Vomano, Morro d'Oro, Mosciano Sant'Angelo, Nereto, Notaresco, Penna Sant'Andrea, Pietracamela, Pineto, Rocca Santa Maria, Roseto degli Abruzzi, Sant'Egidio alla Vibrata, Sant'Omero, Silvi, Torano Nuovo, Torricella Sicura, Tortoreto, Tossicia, Valle Castellana
+
+### Cinema: 2 da guardare
+- 🔴 **Multiplex Universo** (?) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/teramo/silvimarina/23211/
+- 🔴 **Smeraldo** (Teramo) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/teramo/5664/
+
+### Teatri e sale da concerto: 4 da guardare
+- ⚪ **Anfiteatro Ennio Flaiano** (?) — wikidata
+- ⚪ **Teatro Comunale** (?) — wikidata
+- ⚪ **chiesa di Santo Spirito** (?) — wikidata
+- ⚪ **teatro Bertolt Brecht** (?) — wikidata
+
+### Musei e gallerie (mostre): 23 da guardare
+- 🟠 **Loggiato 'Riccardo Cerulli' - Collezione 'Vincenzo Cermignani' e deposito archeologico** (?) — wikidata · http://www.museocapitolareatri.it
+- 🟠 **Loggiato 'Riccardo Cerulli' - Collezione 'Vincenzo Cermignani' e deposito archeologico** (?) — wikidata · http://www.comune.giulianova.te.it
+- 🟠 **Museo Staurós** (?) — wikidata · http://www.stauros.it
+- 🟠 **Museo civico della cultura materiale** (?) — wikidata · http://www.muvi.org/museodimontepagano
+- 🟠 **Museo civico di Teramo** (?) — wikidata · http://www.teramomusei.it
+- 🟠 **Museo civico ed antiquarium** (?) — wikidata · http://http://castrumtruentinum-antiquarium.blogspot.it/
+- 🟠 **Museo civico musicale "Gaetano Braga"** (?) — wikidata · http://www.assoculturalebraga.it
+- 🟠 **Museo d'arte dello Splendore** (?) — wikidata · http://www.museodellosplendore.it
+- 🟠 **Museo della civiltà contadina in Val Vibrata** (?) — wikidata · http://www.abruzzomio.it/musei/
+- 🟠 **Museo delle Armi e delle Mappe Antiche della Fortezza di Civitella del Tronto** (?) — wikidata · http://www.truentum.org
+- 🟠 **Museo delle ceramiche di Castelli** (?) — wikidata · http://www.comune.castelli.te.it
+- 🟠 **Nina, museo delle arti creative tessili** (?) — wikidata · https://www.museonina.it/
+- 🟠 **Raccolta Internazionale d'Arte Ceramica Contemporanea** (?) — wikidata · http://arteceramica.it/
+- 🟠 **museo delle tradizioni venatorie** (?) — wikidata · http://www.cmgransasso.it
+- 🟠 **osservatorio astronomico d'Abruzzo** (?) — wikidata · http://www.oa-teramo.inaf.it
+- 🟠 **sala civica di scultura "Raffaello Pagliaccetti"** (?) — wikidata · https://polomuseale.comune.giulianova.te.it/
+- ⚪ **Ecomuseo del mare** (?) — wikidata
+- ⚪ **Museo Civico** (?) — wikidata
+- ⚪ **Museo Etnografico Teramano** (?) — wikidata
+- ⚪ **Museo del Lupo** (?) — wikidata
+- ⚪ **Museo didattico degli strumenti musicali, medievali e rinascimentali** (?) — wikidata
+- ⚪ **convento di Sant'Onofrio** (?) — wikidata
+- ⚪ **museo della Radio e Telecomunicazioni** (?) — wikidata
 
 ## Trento (tn) — 2026-12-09
 
