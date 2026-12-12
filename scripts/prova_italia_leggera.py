@@ -2,7 +2,7 @@
 se la pagina Italia scarica eventi-resto, cinema o visite prima che servano»).
 
 Apre la pagina «Tutta Italia» (la stessa che la pagina principale apre da sé) con Playwright su una copia locale del sito e controlla:
-1. all'apertura NON arrivano italia/eventi-resto.js, italia/cinema.js, italia/visite.js (arriva italia/conteggi.js);
+1. all'apertura arrivano solo eventi-presto.js e conteggi.js: NON eventi-resto, cinema, visite, serate, mostre, sport, incontri;
 2. i numeri delle sezioni presi dai conteggi sono UGUALI a quelli contati con tutti i dati, in ogni periodo
    (oggi, domani, weekend, 7 giorni, i mesi, tutto);
 3. aprendo Cinema arriva cinema.js, aprendo Visite arriva visite.js, scegliendo «Tutto» arriva eventi-resto.js;
@@ -13,7 +13,8 @@ Uso: python3 scripts/prova_italia_leggera.py"""
 import os, re, socket, subprocess, sys, time, json
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DIFF = ("italia/eventi-resto.js", "italia/cinema.js", "italia/visite.js")
+DIFF = ("italia/eventi-resto.js", "italia/cinema.js", "italia/visite.js", "italia/serate.js", "italia/mostre.js",
+        "italia/sport.js", "italia/incontri.js")   # 12:33: «fa arrivare tutto»
 D = []
 
 
@@ -54,11 +55,12 @@ def main():
             pg.wait_for_function("ACH_PROVA.completo(ACH_PROVA.stato.citta)", timeout=60000)
             dopo = {q: pg.evaluate(leggi, q) for q in periodi}
             for q in periodi:
-                for sez in ("s", "k", "v", "c"):
+                for sez in ("s", "k", "v", "c", "m", "p", "i"):
                     if prima[q].get(sez) != dopo[q].get(sez):
                         D.append(f"periodo {q}, {sez}: dai conteggi {prima[q].get(sez)}, con tutti i dati {dopo[q].get(sez)}")
             # 3. ogni file arriva quando serve
-            for clic, file in (("Cinema", "italia/cinema.js"), ("Visite guidate", "italia/visite.js")):
+            for clic, file in (("Cinema", "italia/cinema.js"), ("Visite guidate", "italia/visite.js"), ("Clubs", "italia/serate.js"),
+                               ("Mostre", "italia/mostre.js"), ("Sport", "italia/sport.js"), ("Incontri", "italia/incontri.js")):
                 p2 = b.new_page(); a2 = []; p2.on("request", lambda r, a2=a2: a2.append(r.url))
                 p2.goto(base + "italia/index.html?provaleggera"); p2.wait_for_function("document.querySelectorAll('.voce').length>3", timeout=30000)
                 p2.locator("#sezioni button", has_text=clic).click(); p2.wait_for_timeout(2500)

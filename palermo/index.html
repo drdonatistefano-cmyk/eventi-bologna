@@ -957,6 +957,7 @@ if(D[citta])return Promise.resolve();
 var cart=CITTA.find(function(c){return c[0]===citta})[1];
 return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0],R={},pr=sezioniSubito();
 var leggera=LEGGERA(citta)&&!!v.conteggi;   // 12/12/2026: pagina Italia, alcuni file arrivano solo quando servono
+if(leggera&&stato.sez!=="k"&&!/^k-/.test(new URLSearchParams(location.search).get("apri")||""))delete pr.k;   // i club solo se si guardano
 var subito=SEZ.filter(function(s){return pr[s.k]}),dopo=SEZ.filter(function(s){return !pr[s.k]&&!(leggera&&DIFFERIBILI[s.k])});
 SEZ.forEach(function(s){R[s.k]=[]});
 var cont=leggera?carica(conImpronta(cart,"conteggi.js",v)).then(function(){CONT[citta]=window.ACH_CONTEGGI||null;window.ACH_CONTEGGI=null}).catch(function(){}):null;
@@ -979,7 +980,7 @@ Promise.all(manca.map(function(f){return f().catch(function(){})})).then(functio
 });
 }
 var ATTESA={};
-var DIFFERIBILI={c:1,v:1},DIFF={},CONT={};
+var DIFFERIBILI={c:1,v:1,k:1,m:1,p:1,i:1},DIFF={},CONT={};   // 12:33 (Stefano: «fa arrivare tutto»): anche club, mostre, sport e incontri
 function LEGGERA(citta){return citta==="Italia"}
 if(/[?&]provaleggera\b/.test(location.search))window.ACH_PROVA={get stato(){return stato},serve:serve,tutto:function(){tutto()},
 disegnaSezioni:function(){disegnaSezioni()},completo:function(c){return COMPLETO[c]===true},dati:function(){return D},get QUANDO(){return QUANDO},numeri:function(){var o={};SEZ.forEach(function(s){var l=elenco(s.k),nc=daConteggi(s.k);o[s.k]=nc!=null?nc:s.k==="c"?nFilm(l):l.length});return o},piu:function(n){return piu(n)}};   // solo per scripts/prova_italia_leggera.py
@@ -997,9 +998,10 @@ if((stato.sez==="s"||stato.sez==="k")&&!/^(incorso|oggi|domani|weekend|sette)$/.
 if(q.length)serve(c,q)}
 function daConteggi(k){   // numero di una sezione dai conteggi, finché i suoi dati non sono arrivati tutti
 var C=CONT[stato.citta];if(!C||COMPLETO[stato.citta]||!C[k]||stato.quando==="incorso"||(k===stato.sez&&(nFiltri()||stato.q)))return null;
+var q=k==="m"&&k!==stato.sez&&!QUANDO_M[stato.quando]?"oggi":stato.quando;
 var n=0;if(k==="c"){C.c.forEach(function(f){var g={};f[0].forEach(function(d){g[d]=1});
-if(nelPeriodo({sez:"c",inizio:f[0][0]||f[1],fine:f[1],giorni:g,orariOggi:f[2]?[1]:[]},stato.quando))n++});return n}
-C[k].forEach(function(r){if(nelPeriodo({sez:k,inizio:r[0],fine:r[1]},stato.quando))n+=r[2]});return n}
+if(nelPeriodo({sez:"c",inizio:f[0][0]||f[1],fine:f[1],giorni:g,orariOggi:f[2]?[1]:[]},q))n++});return n}
+C[k].forEach(function(r){if(nelPeriodo({sez:k,inizio:r[0],fine:r[1]},q))n+=r[2]});return n}
 function resto(citta,cart,v){
 window.EVENTI_RESTO=null;
 return carica(conImpronta(cart,"eventi-resto.js",v)).then(function(){

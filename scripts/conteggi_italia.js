@@ -2,7 +2,7 @@
 // fin dall'inizio, presi da un file piccolo dei conteggi»).
 // Nella pagina Italia eventi-resto.js, cinema.js e visite.js arrivano solo quando servono. Perché i numeri delle sezioni
 // siano giusti subito, questo programma conta le schede con LE STESSE FUNZIONI DELLA PAGINA (prese da scorri/index.html:
-// normalizza, isClub, ltS…) e scrive italia/conteggi.js: per Spettacoli, Clubs e Visite quante schede hanno ogni coppia
+// normalizza, isClub, ltS…) e scrive italia/conteggi.js: per Spettacoli, Clubs, Visite, Mostre, Sport e Incontri quante schede hanno ogni coppia
 // inizio-fine, per il Cinema i giorni di ogni film. La pagina applica a questi il suo nelPeriodo(), quindi i numeri
 // valgono per qualunque giorno e periodo. Prova: scripts/prova_italia_leggera.py.
 // Uso: node scripts/conteggi_italia.js [cartella del sito]   (lo lancia scripts/versioni.py)
@@ -70,6 +70,9 @@ function conta(cart, oggi) {
     s: coppie(ctx.normalizza("s", spet, "Italia")),
     k: coppie(ctx.normalizza("k", club, "Italia")),
     v: coppie(ctx.normalizza("v", leggiJs(path.join(cart, "visite.js"), "visite"), "Italia")),
+    m: coppie(ctx.normalizza("m", leggiJs(path.join(cart, "mostre.js"), "mostre"), "Italia")),
+    p: coppie(ctx.normalizza("p", leggiJs(path.join(cart, "sport.js"), "eventi"), "Italia")),
+    i: coppie(ctx.normalizza("i", leggiJs(path.join(cart, "incontri.js"), "incontri"), "Italia")),
     c: Object.keys(film).sort().map(t => [Object.keys(film[t].g).sort(), film[t].fine, film[t].oggi])
   };
 }
