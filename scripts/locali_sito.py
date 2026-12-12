@@ -81,6 +81,20 @@ def senza_entita(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def senza_maiuscolo(t):
+    """Nome di luogo scritto tutto in maiuscolo («TEATRO ZANCANARO», Mentelocale, 12/12/2026) con le sole iniziali
+    maiuscole («Teatro Zancanaro»); sigle corte (CPA, TAU) e parole con punti (C.C.) restano come sono."""
+    t = t or ""
+    if len(t) < 5 or t != t.upper() or not re.search(r"[A-Z]{3}", t): return t
+    piccole = {"di", "del", "della", "dei", "degli", "delle", "da", "dal", "e", "in", "la", "il", "lo", "al", "alla", "sul", "per", "con"}
+    out = []
+    for i, w in enumerate(t.split()):
+        if "." in w or (len(w) <= 3 and w.isalpha() and w.lower() not in piccole): out.append(w)
+        elif i and w.lower() in piccole: out.append(w.lower())
+        else: out.append("-".join(x[:1] + x[1:].lower() for x in w.split("-")))
+    return " ".join(out)
+
+
 def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
