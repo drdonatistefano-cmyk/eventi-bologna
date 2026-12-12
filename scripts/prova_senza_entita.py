@@ -11,6 +11,9 @@ a = open(os.path.join(R, "scripts", "aggiorna.py"), encoding="utf-8").read()
 ok.append(("aggiorna.py pulisce luogo, artista e descrizione", "_LSe.senza_entita(e[_k])" in a))
 sporchi = [f for f in glob.glob(os.path.join(R, "*", "eventi.js")) if "&amp;#x" in open(f, encoding="utf-8").read()]
 ok.append((f"nessun eventi.js con entità doppie ({', '.join(os.path.basename(os.path.dirname(f)) for f in sporchi[:5])})", not sporchi))
+# 12/12/2026: codici di Divi (Teatro Alfieri di Asti) fuori dai testi
+_t = LS.senza_entita('[et_pb_section fb_built="1" admin_label="X"][et_pb_row]Uno spettacolo di danza.[/et_pb_row][/et_pb_section]')
+ok.append((f"codici di Divi tolti ({_t})", _t == "Uno spettacolo di danza."))
 for d, v in ok: print(("ok   " if v else "MALE ") + d)
 print("prova_senza_entita: " + ("riuscita" if all(v for _, v in ok) else "FALLITA"))
 sys.exit(0 if all(v for _, v in ok) else 1)

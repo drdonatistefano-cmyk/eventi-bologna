@@ -78,6 +78,8 @@ def senza_entita(t):
         u = html.unescape(t)
         if u == t: break
         t = u
+    # 12/12/2026: i codici dei costruttori di pagine WordPress (Divi: «[et_pb_section fb_built="1" …]», Teatro Alfieri di Asti)
+    t = re.sub(r"\[/?(?:et_pb|vc|fusion|av)_[^\]]*(?:\]|$)", " ", t)   # anche un codice tagliato a metà
     return re.sub(r"\s+", " ", t).strip()
 
 
