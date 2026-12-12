@@ -1,13 +1,12 @@
 {
  "aggiunti": [
-  "2026-12-11 Sarajevo – MULINO PACIFICO (Mentelocale – agenda della provincia)",
   "2027-01-08 L’Avaro – MULINO PACIFICO (Mentelocale – agenda della provincia)",
   "2027-01-22 Facimm 'e cunti al Mulino Pacifico di Benevento – Mulino Pacifico (Mentelocale – agenda della provincia)",
   "2027-02-05 Luci della Citta’ – MULINO PACIFICO (Mentelocale – agenda della provincia)",
   "2027-02-19 Caduta nella rete al Mulino Pacifico di Benevento – Mulino Pacifico (Mentelocale – agenda della provincia)",
   "2027-03-05 Rainbow – MULINO PACIFICO (Mentelocale – agenda della provincia)"
  ],
- "link_biglietti": 1,
+ "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -24,7 +23,7 @@
    }
   },
   "Il Tacco di Bacco – mostre": {
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0,
    "esito": "ok"
   },
@@ -46,7 +45,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -98,20 +97,21 @@
     "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 7,
+    "sul_sito": 6,
     "in_guida": 0,
-    "aggiunti": 6,
+    "aggiunti": 5,
     "esito": "ok",
-    "secondi": 24
+    "secondi": 16
    }
   }
  },
  "errori": [
-  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})"
+  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "convalida: Mostre valide: 0 · tolte perché chiuse: 1 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
- "link_ticketone": 1,
+ "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-11T21:43",
- "eventi_totali": 20,
- "mostre_totali": 1
+ "data": "2026-12-12T07:15",
+ "eventi_totali": 19,
+ "mostre_totali": 0
 }
