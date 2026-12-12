@@ -2,7 +2,7 @@
 nello stesso luogo e nello stesso giorno, prende il link TicketOne; uno già su TicketOne resta com'è; uno che TicketOne non
 vende resta com'è; senza elenco TicketOne non cambia niente. Controlla anche che eventi_auto.py lo chiami prima della
 convalida."""
-import copy, os, sys
+import json, copy, os, sys
 QUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, QUI)
 import ticketone_ponte as T
 def gruppo(gid, nome, luogo, data, path):
@@ -22,6 +22,26 @@ ok = [("lo spettacolo in vendita prende il link TicketOne", n == 1 and "ticketon
       ("senza elenco TicketOne non cambia niente", T.applica(copy.deepcopy(prima), "bo", "Bologna", G=[]) == 0)]
 t = open(os.path.join(QUI, "eventi_auto.py"), encoding="utf-8").read()
 ok.append(("eventi_auto.py lo chiama prima della convalida", 0 < t.find("_TP.applica(") < t.find("# ---------- convalida e scrittura")))
+# 11/12/2026: gli spettacoli pronti dei cartelloni entrano in tutte le province (pronti), senza doppioni e nel perimetro
+import tempfile as _tf, subprocess as _sp, ticketone_ponte as _T
+_cand = {"candidati": [
+    {"evento_pronto": {"data": "2099-01-10", "artista": "Spettacolo Nuovo", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/a-1/"}},
+    {"evento_pronto": {"data": "2099-01-11", "artista": "Già in guida", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/b-2/"}},
+    {"evento_pronto": {"data": "2099-01-12", "artista": "Fuori provincia", "luogo": "Teatro Y", "citta": "Verona", "biglietti": "https://www.ticketone.it/event/c-3/"}},
+    {"evento_pronto": {"data": "2000-01-01", "artista": "Passato", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/d-4/"}}]}
+class _R:
+    def __init__(self, t): self.t = t
+    def read(self): return self.t.encode()
+    def __enter__(self): return self
+    def __exit__(self, *a): pass
+_orig = _T.urllib.request.urlopen
+_T.urllib.request.urlopen = lambda *a, **k: _R(json.dumps(_cand))
+try:
+    _n = _T.pronti("le", [{"data": "2099-01-11", "artista": "Già in guida", "biglietti": "https://www.ticketone.it/event/b-2/?affiliate=X"}])
+finally:
+    _T.urllib.request.urlopen = _orig
+ok.append(("pronti: entra solo lo spettacolo nuovo, nel perimetro e non passato", [x["artista"] for x in _n] == ["Spettacolo Nuovo"]))
+ok.append(("eventi_auto.py aggiunge i pronti prima della convalida", 0 < t.find("_TP2.pronti(") < t.find("# ---------- convalida e scrittura")))
 for d, v in ok: print(("ok   " if v else "MALE ") + d)
 print("prova_ticketone_ponte: " + ("riuscita" if all(v for _, v in ok) else "FALLITA"))
 sys.exit(0 if all(v for _, v in ok) else 1)

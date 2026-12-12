@@ -182,3 +182,29 @@ def pulisci_descrizione(t, titolo="", luogo=""):
             parole.pop()
         t = " ".join(parole).rstrip(",;:–-") + "…"
     return t if len(t) >= 25 else ""
+
+
+# 11/12/2026 (Stefano 19:48: «verifica che tutti i link dei biglietti portano effettivamente agli operatori che vendono»).
+# La verifica di tutti i 5.182 link ha trovato link che non vendono niente (Songkick, il profilo TikTok di Xceed, il
+# calendario Google dei programmi di Verona, pagine del Comune e delle agende) e link che portano alla biglietteria in
+# generale invece che allo spettacolo (pagina iniziale del sito, elenco della stagione, pagina del teatro su TicketOne).
+NON_VENDE = re.compile(r"(?i)^https?://(?:[a-z0-9-]+\.)*(?:songkick\.com|tiktok\.com|instagram\.com|facebook\.com|fb\.me|"
+                       r"youtube\.com|youtu\.be|linkedin\.com|twitter\.com|x\.com|wikipedia\.org|calendar\.google\.com|"
+                       r"google\.[a-z.]+|maps\.app\.goo\.gl|wa\.me|whatsapp\.com|t\.me|"
+                       r"culturabologna\.it|bolognateatro\.it|bolognawelcome\.com|bolognatoday\.it|cittametropolitana\.[a-z.]+|"
+                       r"comune\.[a-z0-9.-]+)(?:[/?#:]|$)")
+BIGLIETTERIA_GENERICA = re.compile(r"(?i)listaEventiPub\.do|ticketone\.it/city/[^/]+/venue/|/il-calendario[^/]*/?$|/calendario-eventi/?$")
+
+
+def tipo_link_biglietti(u):
+    """«no» = la pagina non vende biglietti (il link si toglie); «generico» = vende, ma non porta allo spettacolo (pagina
+    iniziale, elenco della stagione, pagina del teatro): si mostra come «Biglietteria»; «vende» = pagina dello spettacolo;
+    «» = nessun link."""
+    u = (u or "").strip()
+    if not u: return ""
+    if NON_VENDE.search(u): return "no"
+    if BIGLIETTERIA_GENERICA.search(u): return "generico"
+    pr = urllib.parse.urlparse(u)
+    percorso = re.sub(r"^/(?:it|en|ita|eng)(?=/|$)", "", pr.path).strip("/")
+    if not percorso and not pr.query: return "generico"
+    return "vende"

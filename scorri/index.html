@@ -1542,7 +1542,7 @@ function carta(x){
    '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
    (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
    '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+((x.sez==="m"||x.sez==="i"||x.sez==="v")&&!x.haBigl?"Info":"Biglietti")+'</span></a>':"")+
+   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.haBigl===false?"Info":x.bigliettiTipo==="Biglietteria"?"Biglietteria":"Biglietti")+'</span></a>':"")+
    '</div><div class="barra"><i></i></div>';
   return el;
 }
@@ -1677,7 +1677,7 @@ function voce(x,i){
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
       (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
       '<div class="vazioni"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
-      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'" title="'+(x.sez==="m"||x.sez==="i"||x.sez==="v"?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
+      '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.haBigl===false?"Informazioni":"Biglietti")+'" title="'+(x.haBigl===false?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
     "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';

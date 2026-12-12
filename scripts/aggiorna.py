@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import protagonisti as _P
 import testi as _TX   # 8/12/2026: descrizioni chiuse a fine frase e controllo della lingua
 import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «date»)
+import regole_auto as _RA
+import locali_sito as _LSe   # 12/12/2026: senza_entita per i nomi dei luoghi   # 11/12/2026: solo link di chi vende (tipo_link_biglietti)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
 DISP = {"disponibile", "pochi posti", "sold out", "non disponibile", "non ancora in vendita", "da verificare"}
@@ -141,6 +143,7 @@ def mostre(src, oggi, out):
             v = pulisci_url(m.get(k))
             if m.get(k) and not v: avvisi.append(f"{rif}: link {k} scartato (non https)")
             m[k] = v
+        if _RA.tipo_link_biglietti(m.get("biglietti")) == "no": m["biglietti"] = ""   # 11/12/2026: solo chi vende
         if m.get("biglietti"): m["biglietti_tipo"] = m.get("biglietti_tipo") if m.get("biglietti_tipo") in ("Acquista", "Biglietteria") else "Acquista"
         else: m["biglietti_tipo"] = ""
         m["descrizione"] = _TX.chiudi(m.get("descrizione"))   # 8/12/2026: mai a metà frase (scripts/testi.py)
@@ -227,6 +230,9 @@ def main():
         e["citta"] = c
         if e.get("genere") not in GENERI: errori.append(f"{rif}: genere '{e.get('genere')}' non ammesso {sorted(GENERI)}")
         if not e.get("luogo"): errori.append(f"{rif}: manca il luogo")
+        for _k in ("luogo", "artista", "descrizione", "chi"):   # 12/12/2026: «Teatro&amp;#x20;Pirandello» (Balarm, Mentelocale)
+            if e.get(_k): e[_k] = _LSe.senza_entita(e[_k])
+        if e.get("luogo"): e["luogo"] = _LSe.senza_maiuscolo(e["luogo"])   # 12/12/2026: «TEATRO ZANCANARO» → «Teatro Zancanaro»
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
         e["disp"] = (e.get("disp") or "da verificare").lower()
         if e["disp"] not in DISP: avvisi.append(f"{rif}: disponibilità '{e['disp']}' → da verificare"); e["disp"] = "da verificare"
@@ -237,6 +243,11 @@ def main():
         # link biglietti che non portano alla data (controllo dell'11/11/2026): pagine di elenco o di altri affiliati
         if re.search(r"developer\.songkick\.com|songkick\.com/metro-areas|dice\.fm/venue/|awin1\.com/|/calendario/?$", e.get("biglietti", "")):
             avvisi.append(f"{rif}: link biglietti di elenco tolto ({e['biglietti'][:60]})"); e["biglietti"] = ""
+        # 11/12/2026: solo link di chi vende davvero (regole_auto.tipo_link_biglietti, verifica di Stefano 19:48)
+        _tl = _RA.tipo_link_biglietti(e.get("biglietti", ""))
+        if _tl == "no":
+            avvisi.append(f"{rif}: link biglietti che non vende tolto ({e['biglietti'][:60]})"); e["biglietti"] = ""
+        elif _tl == "generico": e["biglietti_tipo"] = "Biglietteria"
         if e.get("fonte", "").startswith("https://developer.songkick.com/"): e["fonte"] = e["fonte"].replace("https://developer.songkick.com/", "https://www.songkick.com/")
         # pagina artista/serie di TicketOne (più date): si apre sul mese giusto
         if re.match(r"https://www\.ticketone\.it/(artist|eventseries)/[^#]+$", e.get("biglietti", "")) and re.match(r"\d{4}-\d{2}", e.get("data", "")):
