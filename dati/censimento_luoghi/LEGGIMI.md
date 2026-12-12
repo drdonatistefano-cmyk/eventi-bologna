@@ -5630,6 +5630,95 @@ Comuni ISTAT 35 — combaciano con OpenStreetMap
 - ⚪ **Comunale di San Rocco** (Sovicille) — osm
 - ⚪ **Biblioteca Comunale** (Torrita di Siena) — osm
 
+## La Spezia (sp) — 2026-12-12
+
+Fonti: comune esatto 49, osm 84, istat 32, wikidata 137, mymovies 6 · comuni 32 · luoghi 72, già nella guida 0
+Comuni ISTAT 32 — combaciano con OpenStreetMap
+
+### Cinema: 9 da guardare
+- 🔴 **Il Nuovo** (La Spezia) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/laspezia/4897/
+- 🔴 **Megacine** (La Spezia) — mymovies, osm · film oggi 9 · https://www.megacine.it/ · https://www.mymovies.it/cinema/laspezia/6765/
+- 🔴 **Odeon La Spezia** (La Spezia) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/laspezia/24178/
+- 🔴 **Cinema-Teatro Astoria** (Lerici) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/laspezia/lerici/6199/
+- 🔴 **Cinema Italia** (Sarzana) — mymovies, osm · film oggi 1 · https://www.cattedraledisarzana.it/main.php?m=9&s=200&l=0 · https://www.mymovies.it/cinema/laspezia/sarzana/4904/
+- 🔴 **Cinema Moderno** (Sarzana) — mymovies, osm · film oggi 9 · https://www.moderno.it/ · https://www.mymovies.it/cinema/laspezia/sarzana/4901/
+- ⚪ **Arena La Bussola** (Bonassola) — osm
+- ⚪ **Cinema Teatro Don Bosco** (La Spezia) — osm
+- ⚪ **Cinema Roma** (Levanto) — osm
+
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **Musei Civici del Castello Doria-Malaspina** (Calice al Cornoviglio) — osm, wikidata
+- 🟠 **Teatro Civico** (La Spezia) — osm, wikidata · http://www.laspeziacultura.it
+- 🟠 **Fondazione Devlata** (Sarzana) — osm · https://www.fondazionedevlata.eu/
+- 🟠 **Salone parrocchiale S. Lazzaro** (Sarzana) — osm · https://parrocchiasanlazzaro.wixsite.com/sanlazzaro
+- 🟠 **Teatro degli Impavidi** (Sarzana) — osm, wikidata · https://www.teatroimpavidisarzana.it/
+- ⚪ **Teatro San Carlo** (Arcola) — osm
+- ⚪ **Casa del Popolo** (Bonassola) — osm
+- ⚪ **Sala Ugo Maria Morosi** (Bonassola) — osm
+- ⚪ **Teatrika** (Castelnuovo Magra) — osm
+- ⚪ **Teatro Tenda Molicciara** (Castelnuovo Magra) — osm
+- ⚪ **Anfiteatro Carlo Caselli** (La Spezia) — osm
+- ⚪ **Teatro Cozzani** (La Spezia) — wikidata
+- ⚪ **Teatro Monteverdi** (La Spezia) — wikidata
+- ⚪ **Teatro Trianon** (La Spezia) — wikidata
+- ⚪ **SMOOD** (Vezzano Ligure) — osm
+
+### Locali con musica: 6 da guardare
+- ⚪ **Bar and Restaurant Moor** (Ameglia) — osm
+- ⚪ **Il Tempio dancing club** (La Spezia) — osm
+- ⚪ **Origami** (La Spezia) — osm
+- ⚪ **Shake club** (La Spezia) — osm
+- ⚪ **Skaletta** (La Spezia) — osm
+- ⚪ **Jux Tap** (Sarzana) — osm
+
+### Spazi per eventi: 2 da guardare
+- ⚪ **Frati Minori di Gaggiola** (La Spezia) — osm
+- ⚪ **Sala Dante** (La Spezia) — osm
+
+### Musei e gallerie (mostre): 31 da guardare
+- 🟠 **Museo Diocesano di Brugnato** (Brugnato) — osm, wikidata · https://www.diocesilaspezia.it/
+- 🟠 **Piccolo museo Pietro Rosa** (Calice al Cornoviglio) — wikidata · http://www.comune.calicealcornoviglio.sp.it
+- 🟠 **Pinacoteca David Beghé** (Calice al Cornoviglio) — osm, wikidata · http://www.pinacotecabeghe.com
+- 🟠 **Museo mineralogico della Val di Vara** (Carro) — osm, wikidata · http://www.comune-di-carro.it
+- 🟠 **Associazione Radioamatori Italiani** (La Spezia) — osm · https://www.arilaspezia.it/
+- 🟠 **Baracchetta Faggioni** (La Spezia) — osm · http://www.studiofaggioni.com/museo-baracca-faggioni.php?pag=3
+- 🟠 **Centro d'Arte Contemporanea e Moderna** (La Spezia) — osm, wikidata · https://camec.museilaspezia.it/
+- 🟠 **Museo Nazionale dei Trasporti** (La Spezia) — osm, wikidata · http://www.museonazionaletrasporti.it
+- 🟠 **Museo Tecnico Navale** (La Spezia) — osm, wikidata · https://www.marina.difesa.it/EN/history/museums/Pagine/museotecniconavale.aspx#
+- 🟠 **Museo civico archeologico Ubaldo Formentini** (La Spezia) — osm, wikidata · http://museodelcastello.museilaspezia.it/
+- 🟠 **Palazzina delle arti e museo del sigillo** (La Spezia) — osm, wikidata · http://sigillo.museilaspezia.it/
+- 🟠 **Storicbus** (La Spezia) — wikidata · http://www.museostoricbus.it/
+- 🟠 **museo diocesano** (La Spezia) — wikidata · http://www.diocesilaspezia.it/
+- 🟠 **castello di San Terenzo** (Lerici) — wikidata · https://www.musei.liguria.beniculturali.it/musei?mid=5054&nome=castello-di-san-terenzo
+- 🟠 **Mostra Permanente della Cultura materiale** (Levanto) — osm, wikidata · https://www.levanto.com/1princip/mpcm.htm
+- 🟠 **Museo Archeologico Nazionale di Luni - Sezione epigrafica** (Luni) — osm, wikidata · https://luni.cultura.gov.it/
+- 🟠 **Territorial Museum of Valle Lagorara** (Maissana) — osm, wikidata · http://maissana.ifo
+- 🟠 **Villa Romana del Varignano** (Portovenere) — osm, wikidata · http://www.musei.liguria.beniculturali.it
+- 🟠 **Museo dei Trasporti Autofilotranviari** (Santo Stefano di Magra) — osm, wikidata
+- 🟠 **Oratorio della Misericordia** (Sarzana) — osm, wikidata · https://www.museodiocesanolaspeziasarzanabrugnato.com/museo-diocesano/
+- 🟠 **fortezza di Sarzanello** (Sarzana) — wikidata · http://www.fortezzadisarzanello.com
+- 🟠 **Museo contadino di Varese Ligure** (Varese Ligure) — osm, wikidata
+- 🟠 **Mostra archeologica permanente archeologia dei monti liguri in Alta Val di Vara** (Zignago) — osm, wikidata
+- ⚪ **MURF - Museo delle Risorse Faunistiche** (Calice al Cornoviglio) — wikidata
+- ⚪ **Museo della galassia** (Calice al Cornoviglio) — wikidata
+- ⚪ **Musei Civici** (La Spezia) — osm
+- ⚪ **Museo dell'artiglieria contraerea della Regia Marina Italiana** (La Spezia) — osm
+- ⚪ **Museo Geopaleontologico** (Lerici) — osm
+- ⚪ **Museo Etnografico di Ortonovo** (Luni) — osm
+- ⚪ **Cardelli & Fontana arte contemporanea** (Sarzana) — osm
+- ⚪ **Mostra personale permanente** (Sarzana) — osm
+
+### Biblioteche (incontri e presentazioni): 9 da guardare
+- ⚪ **Biblioteca Comunale** (Arcola) — osm
+- ⚪ **Biblioteca & Information** (Deiva Marina) — osm
+- ⚪ **Framura** (Framura) — osm
+- ⚪ **Biblioteca dell'Istituto Spezzino per la Storia della Resistenza e dell'Et Contemporanea** (La Spezia) — osm
+- ⚪ **A. Doria** (Lerici) — osm
+- ⚪ **Biblioteca Civica Matteo Vinzoni** (Levanto) — osm
+- ⚪ **Soviore Cinque Terre** (Monterosso al Mare) — osm
+- ⚪ **Biblioteca Civica Riccò del Golfo** (Riccò del Golfo di Spezia) — osm
+- ⚪ **Biblioteca Naturalistica dell'Ente Parco Montemarcello - Magra** (Sarzana) — osm
+
 ## Sassari (ss) — 2026-12-10
 
 Fonti: comune esatto 0, osm 173, istat 92, wikidata 213, mymovies 1 · comuni 92 · luoghi 170, già nella guida 0
@@ -5757,6 +5846,135 @@ Comuni ISTAT 92 · non su OpenStreetMap: Aggius, Aglientu, Alghero, Alà dei Sar
 - ⚪ **Biblioteca Comunale Paolo Dettori** (Romana) — osm
 - ⚪ **Biblioteca Comunale di Santa Maria Coghinas** (Santa Maria Coghinas) — osm
 - ⚪ **Biblioteca Comunale Antonio Pigliaru** (Sassari) — osm
+
+## Savona (sv) — 2026-12-12
+
+Fonti: comune esatto 105, osm 133, istat 69, wikidata 290, mymovies 5 · comuni 69 · luoghi 125, già nella guida 0
+Comuni ISTAT 69 — combaciano con OpenStreetMap
+
+### Cinema: 11 da guardare
+- 🔴 **Multiplex** (Albenga) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/savona/albenga/6779/
+- 🔴 **Lux** (Millesimo) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/savona/millesimo/22467/
+- 🔴 **Cinema Teatro Guido Moretti** (Pietra Ligure) — mymovies, osm, wikidata · film oggi 3 · https://www.teatromorettipietra.it/ · https://www.mymovies.it/cinema/savona/pietraligure/20578/
+- 🔴 **Multisala Diana** (Savona) — mymovies, osm · film oggi 8 · http://www.multisaladiana.it/ · https://www.mymovies.it/cinema/savona/6565/
+- 🔴 **Nuovofilmstudio** (Savona) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/savona/4885/
+- 🟠 **Cinema Teatro Don Natale Leone** (Albisola Superiore) — osm, wikidata · https://www.cinealbisola.com/
+- ⚪ **Multiplex Albenga** (Albenga) — osm
+- ⚪ **Cimema Roma Vallechiara** (Altare) — osm
+- ⚪ **Cinema Vittoria** (Borghetto Santo Spirito) — osm
+- ⚪ **Cinema Teatro Gassmann** (Borgio Verezzi) — osm
+- ⚪ **Nuovo Filmstudio** (Savona) — osm
+
+### Teatri e sale da concerto: 20 da guardare
+- 🟠 **Festival Teatrale di Borgio Verezzi** (Borgio Verezzi) — wikidata · https://www.festivalverezzi.it/
+- 🟠 **Cinema Teatro Comunale Osvaldo Chebello** (Cairo Montenotte) — osm · https://www.cinemacairomontenotte.com/
+- 🟠 **Teatro Andrea Aycardi** (Finale Ligure) — osm, wikidata
+- 🟠 **Teatro Civico Camillo Sivori** (Finale Ligure) — osm, wikidata
+- 🟠 **Teatro Luigi Defferrari** (Noli) — osm, wikidata · http://www.filarmonicaamicidellarte.it/
+- 🟠 **Cinema Teatro Guido Moretti** (Pietra Ligure) — wikidata · https://www.teatromorettipietra.it/
+- 🟠 **Antico Teatro Sacco** (Savona) — osm, wikidata · https://www.teatrosacco.com/
+- 🟠 **Teatro Comunale Gabriello Chiabrera** (Savona) — osm, wikidata · https://teatrochiabrera.it
+- ⚪ **Teatro Ambra** (Albenga) — osm
+- ⚪ **Auditorium** (Albisola Superiore) — osm
+- ⚪ **Teatro all'aperto** (Albisola Superiore) — osm
+- ⚪ **Piccolo Teatro Caraibi** (Ceriale) — osm
+- ⚪ **Centro Culturale** (Mallare) — osm
+- ⚪ **Teatro di Valleggia** (Quiliano) — osm
+- ⚪ **Cinema Teatro Don Bosco** (Savona) — osm
+- ⚪ **La corte dei Sogni** (Savona) — osm
+- ⚪ **Teatro del Pozzetto** (Savona) — osm
+- ⚪ **Centro Congressi** (Varazze) — osm
+- ⚪ **Cine Teatro Don Bosco** (Varazze) — osm
+- ⚪ **Teatro Attilio Quinzio Delfino** (Zuccarello) — wikidata
+
+### Locali con musica: 16 da guardare
+- ⚪ **Le Vele** (Alassio) — osm
+- ⚪ **Zero Club** (Alassio) — osm
+- ⚪ **Essaouira Club** (Albenga) — osm
+- ⚪ **Scuola di danza Arabesque** (Albisola Superiore) — osm
+- ⚪ **Il timone** (Andora) — osm
+- ⚪ **La B della P** (Andora) — osm
+- ⚪ **Rocce di Pinamare** (Andora) — osm
+- ⚪ **La Kava** (Bergeggi) — osm
+- ⚪ **El Patio** (Finale Ligure) — osm
+- ⚪ **La Suerte** (Laigueglia) — osm
+- ⚪ **Saitta Dancing** (Loano) — osm
+- ⚪ **Disco Club Bajda** (Noli) — osm
+- ⚪ **A.S.D. Danzeria** (Savona) — osm
+- ⚪ **Gio Ki Tango argentino** (Savona) — osm
+- ⚪ **Scuola di danza Oasi Latina** (Savona) — osm
+- ⚪ **Discoteca Orizzonte** (Varazze) — osm
+
+### Spazi per eventi: 2 da guardare
+- 🟠 **Salone delle Feste** (Borghetto Santo Spirito) — osm · https://www.facebook.com/groups/saloneborghetto/
+- ⚪ **Auditorium dei Frati Stellati** (Varazze) — osm
+
+### Musei e gallerie (mostre): 53 da guardare
+- 🟠 **Galleria Richard West** (Alassio) — wikidata · https://www.visitalassio.eu/west-memorial-gallery/
+- 🟠 **Pinacoteca Carlo Levi** (Alassio) — wikidata · https://www.visitalassio.eu/pinacoteca-carlo-levi/
+- 🟠 **Battistero di Albenga** (Albenga) — osm, wikidata · http://museo.diocesidialbengaimperia.it/
+- 🟠 **Museo della civiltà dell'olivo** (Albenga) — osm, wikidata · http://www.oliosommariva.it
+- 🟠 **Museo storico della Resistenza 1° zona Liguria** (Albenga) — osm, wikidata · http://www.iisl.it/musei/navale/naval.htm
+- 🟠 **Museo della Ceramica Manlio Trucco** (Albisola Superiore) — osm, wikidata · https://comune.albisola-superiore.sv.it/museo-della-ceramica-manlio-trucco/
+- 🟠 **Casa museo Asger Jorn** (Albissola Marina) — osm, wikidata
+- 🟠 **Centro Esposizioni del MuDA** (Albissola Marina) — osm, wikidata · https://www.museodiffusoalbisola.it/index.php/sedi/centro-esposizioni
+- 🟠 **Museo della Ceramica Giuseppe Mazzotti** (Albissola Marina) — osm, wikidata · https://www.gmazzotti1903.it/
+- 🟠 **Villa Faraggiana** (Albissola Marina) — osm, wikidata · https://www.villafaraggiana.it/
+- 🟠 **Museo dell'Arte Vetraria** (Altare) — osm, wikidata · https://www.museodelvetro.org/
+- 🟠 **Museo mineralogico Luciano Dabroi** (Andora) — osm, wikidata · https://palazzotagliaferro.it/
+- 🟠 **Museo dell'Olivo e della Civiltà Contadina di Arnasco** (Arnasco) — osm, wikidata
+- 🟠 **Dopolavoro Aziendale Ferrania** (Cairo Montenotte) — osm, wikidata · https://www.ferraniafilmmuseum.net/
+- 🟠 **Museo d'arte contemporanea Casa del console** (Calice Ligure) — osm, wikidata · http://www.comune.calice-ligure.sv.it
+- 🟠 **Museo alpino di Carcare** (Carcare) — wikidata · http://www.gruppoalpinicarcare.it/museo-alpino.html
+- 🟠 **Museo paleontologico Silvio Lai** (Ceriale) — osm, wikidata · http://www.comune.ceriale.sv.it
+- 🟠 **Museo della Bicicletta** (Cosseria) — osm, wikidata · https://www.veloretro.it/
+- 🟠 **Fortezza di Castelfranco** (Finale Ligure) — wikidata · https://www.fortezzadicastelfranco.com/
+- 🟠 **Museo Archeologico del Finale** (Finale Ligure) — osm, wikidata · http://www.museoarcheofinale.it/
+- 🟠 **Museo multimediale della 500 "Dante Giacosa"** (Garlenda) — osm, wikidata · http://www.500clubitalia.it/museo
+- 🟠 **Museo del Mare** (Loano) — osm, wikidata · http://www.visitloano.it
+- 🟠 **Museo della Civiltà Contadina di Rialto** (Rialto) — osm, wikidata
+- 🟠 **Nuovo Polo Museale Perrando** (Sassello) — osm, wikidata · http://museoperrando.it
+- 🟠 **All About Apple Museum** (Savona) — osm, wikidata · https://www.allaboutapple.com/
+- 🟠 **Complesso Monumentale della Cattedrale di Santa Maria Assunta e Cappella Sistina** (Savona) — osm, wikidata · https://www.chiesasavona.it/cattedrale/
+- 🟠 **Museo Storico Archeologico di Savona** (Savona) — osm, wikidata · https://musa.savona.it/musa/museo-cuneo-pertini/
+- 🟠 **Museo del Santuario di Savona** (Savona) — osm, wikidata · http://www.santuariosavona.eu/
+- 🟠 **Pinacoteca Civica di Savona** (Savona) — osm, wikidata · http://musa.savona.it/pinacoteca/il-museo/
+- 🟠 **museo della Spiaggia** (Savona) — wikidata · https://turismo.savona.it/museo-della-spiaggia-laigueglia/
+- 🟠 **Museo preistorico della Val Varatella Nino Lamboglia** (Toirano) — osm, wikidata · http://www.comune.toirano.sv.it
+- 🟠 **Museo dell'orologio da torre Giovanni Battista Bergallo** (Tovo San Giacomo) — osm, wikidata · https://www.museodellorologio.it
+- 🟠 **Collezione Eredi Arturo Martini** (Vado Ligure) — osm, wikidata · https://www.comune.vado-ligure.sv.it/musei
+- 🟠 **Museo Archeologico Don Cesare Queirolo** (Vado Ligure) — osm, wikidata
+- 🟠 **Museo Archeologico "Mario Fenoglio"** (Varazze) — osm, wikidata · https://www.parcobeigua.it/Emusei-dettaglio.php?id=132
+- 🟠 **Parco delle sculture di Rainer Kriester** (Vendone) — osm, wikidata
+- ⚪ **Museo di scienze naturali "Don Bosco"** (Alassio) — wikidata
+- ⚪ **Centro multimediale "Riserva Isola Gallinara"** (Albenga) — osm
+- ⚪ **Giardino Monumentale Fabbrica Pacetti Ernan** (Albisola Superiore) — osm
+- ⚪ **La Stella Collezione permanente di Arte Contemporanea** (Albisola Superiore) — osm
+
+### Biblioteche (incontri e presentazioni): 23 da guardare
+- 🟠 **Biblioteca Civica “Renzo Deaglio”** (Alassio) — osm · https://liguria.on-line.it/opac/article/il-sistema-bibliotecario-urbano-della-citta-di-alassio/chi_siamo?sysb=LI3AL
+- 🟠 **Biblioteca dell'Istituto Internazionale di Studi Liguri - Sezione Sabazia** (Savona) — osm, wikidata
+- 🟠 **U Pregin** (Savona) — osm · https://www.upregin.it/
+- ⚪ **Biblioteca dell'Istituto Internazionale di Studi Liguri - Sezione Ingauna** (Albenga) — osm
+- ⚪ **Biblioteca dei Ragazzi Pupi Rolandi** (Albisola Superiore) — osm
+- ⚪ **Sala di Lettura Comunale** (Albissola Marina) — osm
+- ⚪ **Tante Storie Per Giocare** (Albissola Marina) — osm
+- ⚪ **Biblioteca Civica** (Andora) — osm
+- ⚪ **Biblioteca Civica di Boissano** (Boissano) — osm
+- ⚪ **Biblioteca Civica di Borghetto SS** (Borghetto Santo Spirito) — osm
+- ⚪ **Biblioteca Civica di Borgio Verezzi** (Borgio Verezzi) — osm
+- ⚪ **Biblioteca Civica "F.C. Rossi"** (Cairo Montenotte) — osm
+- ⚪ **Biblioteca Pietro Costa** (Celle Ligure) — osm
+- ⚪ **Biblioteca San Lorenzo** (Finale Ligure) — osm
+- ⚪ **Biblioteca Civica Angiola Minella** (Noli) — osm
+- ⚪ **Biblioteca civica** (Pietra Ligure) — osm
+- ⚪ **Biblioteca Andrea Aonzo** (Quiliano) — osm
+- ⚪ **Biblioteca del Seminario Vescovile Savona** (Savona) — osm
+- ⚪ **Biblioteca Civica** (Toirano) — osm
+- ⚪ **Biblioteca Civica "Mario Borsalino"** (Tovo San Giacomo) — osm
+- ⚪ **Biblioteca Civica "F.lli Rosselli"** (Vado Ligure) — osm
+- ⚪ **Bilblioteca civica Eugenio Montale** (Varazze) — osm
+- ⚪ **Biblioteca "Nelson Mandela"** (Villanova d'Albenga) — osm
 
 ## Trento (tn) — 2026-12-09
 
@@ -6842,6 +7060,96 @@ Comuni ISTAT 136 — combaciano con OpenStreetMap e col perimetro
 - 🟠 **Biblioteca comunale di Comerio** (Comerio) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Comerio/
 - 🟠 **Biblioteca comunale di Crosio della Valle** (Crosio della Valle) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Crosio-Della-Valle/
 - … e altri 52 (nel file va.json)
+
+## Verbano-Cusio-Ossola (vb) — 2026-12-12
+
+Fonti: comune esatto 71, osm 122, istat 74, wikidata 201, mymovies 0 · comuni 74 · luoghi 122, già nella guida 0
+Comuni ISTAT 74 — combaciano con OpenStreetMap
+
+### Cinema: 2 da guardare
+- 🟠 **Cinema Sociale** (Omegna) — osm, wikidata · http://www.cinemasocialeomegna.it/
+- 🟠 **Cinema Cinelandia** (Verbania) — osm, wikidata · https://www.cinelandia.it/
+
+### Teatri e sale da concerto: 17 da guardare
+- 🟠 **Tones Teatro Natura** (Crevoladossola) — osm · https://tonesteatronatura.com/
+- 🟠 **Centro Studi FERA** (Domodossola) — osm · https://www.ferateatro.it
+- 🟠 **Museo di Scienze Naturali Mellerio Rosmini** (Domodossola) — osm, wikidata · http://www.amossola.it/musei_ossola/it/museo/museo-di-scienze-naturali-“mellerio-rosmini”
+- 🟠 **Centro Eventi Multifunzionale "Il Maggiore"** (Verbania) — osm, wikidata · https://www.ilmaggioreverbania.it/
+- ⚪ **Nostra Domus** (Baveno) — osm
+- ⚪ **Kunpen Lama Gangchen Albagnano Healing Meditation Centre** (Bee) — osm
+- ⚪ **Teatro Nuovo di Canobbio** (Cannobio) — osm
+- ⚪ **Il Cerro** (Casale Corte Cerro) — osm
+- ⚪ **Pane e Libri** (Cesara) — osm
+- ⚪ **Salone Polifunzionale - Teatro** (Cesara) — osm
+- ⚪ **Teatro Brunello Fogagnoli** (Crodo) — osm
+- ⚪ **Circolo Ricreativo ARCI Badulerio** (Domodossola) — osm
+- ⚪ **Anfiteatro** (Malesco) — osm
+- ⚪ **Centro Culturale "Mario Massari"** (Pieve Vergonte) — osm
+- ⚪ **Vecchio Municipio** (Santa Maria Maggiore) — osm
+- ⚪ **Teatro Sociale (Pallanza)** (Verbania) — wikidata
+- ⚪ **La Fabbrica** (Villadossola) — osm
+
+### Locali con musica: 2 da guardare
+- ⚪ **Trocadero** (Domodossola) — osm
+- ⚪ **Tower Town** (Vogogna) — osm
+
+### Musei e gallerie (mostre): 88 da guardare
+- 🟠 **Antico Torchio** (Baceno) — osm · https://www.comune.baceno.vb.it/it-it/vivere-il-comune/cosa-vedere/torchio-19350-1-c88223b97fd4c4c14385ee9888da65c2
+- 🟠 **Museo della Funivia di Goglio** (Baceno) — osm · http://www.amossola.it/musei_ossola/it/museo/museo-della-funivia-di-goglio
+- 🟠 **Granum - Museo del granito rosa** (Baveno) — osm, wikidata · http://www.bavenoturismo.it/il-granito/
+- 🟠 **Museo Baita delle Libertà** (Belgirate) — osm, wikidata · http://www.casadellaresistenza.it
+- 🟠 **Museo etnografico e della spazzola** (Cannero Riviera) — osm, wikidata · http://www.comune.canneroriviera.vb.it
+- 🟠 **Museo della Latteria Turnaria di Casale Corte Cerro** (Casale Corte Cerro) — osm, wikidata
+- 🟠 **Museo Nazionale delle Acque Minerali Carlo Brazzorotto** (Crodo) — osm, wikidata · http://www.museonazionaleacqueminerali.it
+- 🟠 **Museo mineralogico ossolano Aldo Roggiani e Angelo Bianchi** (Crodo) — wikidata · http://www.aldoroggiani.it
+- 🟠 **Musei Civici "Gian Giacomo Galletti"** (Domodossola) — osm, wikidata · https://museicivicidomodossola.it
+- 🟠 **sacro monte Calvario di Domodossola** (Domodossola) — wikidata · http://www.parks.it/riserva.sacro.monte.domodossola/index.html
+- 🟠 **Museo UniversiCà** (Druogno) — osm, wikidata · http://www.universica.it
+- 🟠 **Casa Forte / Steihüs** (Formazza) — osm · https://www.visitossola.it/de/poi/casa-forte/
+- 🟠 **Museo dell'Arte del Cappello** (Ghiffa) — osm, wikidata · https://museodellartedelcappello.com/
+- 🟠 **Museo dell'Ombrello e del Parasole** (Gignese) — osm, wikidata · https://www.museodellombrello.org/
+- 🟠 **Museo etnografico di Gurro e della Valle Cannobina** (Gurro) — osm, wikidata · https://museogurro.wixsite.com/museogurro/en/museo-geologico
+- 🟠 **Miniera d'oro della Guja** (Macugnaga) — osm, wikidata
+- 🟠 **Museo Antica Casa Walser** (Macugnaga) — osm, wikidata · http://www.museowalser.com/
+- 🟠 **Museo Storico della Montagna e del Contrabbando** (Macugnaga) — osm, wikidata
+- 🟠 **Museo del Parco Nazionale della Val Grande** (Malesco) — osm, wikidata · https://ecomuseomalesco.it
+- 🟠 **Civico Museo Archeologico** (Mergozzo) — osm, wikidata · http://www.ecomuseogranitomontorfano.it/
+- 🟠 **MuMAG - Museo del Marmo Rosa e del Granito** (Mergozzo) — osm, wikidata · https://www.ecomuseogranitomontorfano.it
+- 🟠 **Forum Omegna - Fondazione museo arte e industria** (Omegna) — osm, wikidata · www.forumomegna.org
+- 🟠 **Museo Gianni Rodari** (Omegna) — osm · https://museorodari.it/
+- 🟠 **Museo naturalistico Alpe Selviana** (Omegna) — wikidata · http://www.lagodorta.net
+- 🟠 **Museo partigiano "Raggruppamento Alfredo Di Dio"** (Ornavasso) — wikidata · http://www.ornavasso.it
+- 🟠 **sezione archeologica Enrico Bianchetti del Museo del Paesaggio** (Ornavasso) — osm, wikidata · https://parrocchiaornavasso.it/wp/museo/
+- 🟠 **Torre Ferrerio Lithoteca Giorgio Spezia** (Piedimulera) — osm, wikidata
+- 🟠 **Museo mineralogico "Don Giovanni Bonomo"** (Premia) — osm, wikidata · https://www.comune.premia.vb.it/en-us/vivere-il-comune/cosa-vedere/museo-mineralogico-19957-1-472098fa6809611c6d6319484d6a0269
+- 🟠 **Latteria Turnaria Cà Vegia di Cuzzago** (Premosello-Chiovenda) — osm · https://amossola.it/musei_ossola/it/museo/latteria-turnaria-di-cuzzago
+- 🟠 **Museo etnografico e dello strumento musicale a fiato** (Quarna Sotto) — osm, wikidata · https://www.museodellequarne.it/
+- 🟠 **Casa del Profumo Feminis-Farina** (Santa Maria Maggiore) — osm, wikidata · https://www.museospazzacamino.it/
+- 🟠 **Scuola di Belle Arti Rossetti-Valentini** (Santa Maria Maggiore) — osm, wikidata
+- 🟠 **Biblioteca Civica Andrea Zapelloni Pittore** (Stresa) — osm · https://sites.google.com/site/isolapescatori/comunicazioni/ipadspash
+- 🟠 **Palazzo Borromeo dell'Isola Madre** (Stresa) — osm, wikidata · https://www.isoleborromee.it/isola-madre/
+- 🟠 **spazio espositivo Pietro Canonica** (Stresa) — osm, wikidata · https://www.stresaturismo.it/it/cosa-fare/museo-pietro-canonica/
+- 🟠 **Museo tattile di scienze naturali del Lago e della Montagna** (Trarego Viggiona) — wikidata · http://www.distrettolaghi.it
+- 🟠 **La beola e lo scalpellino** (Trontano) — osm · http://www.amossola.it/musei_ossola/it/museo/museo-la-beola-e-lo-scalpellino
+- 🟠 **Museo naturalistico "Mario Bertolani"** (Valstrona) — osm, wikidata · https://www.comune.valstrona.vb.it/it-it/vivere-il-comune/cosa-vedere/centro-museale-naturalistico-di-valle-strona-mario-bertolani-42241-1-6b2d924ab50251935ecad74bb47a3910
+- 🟠 **Museo parrocchiale di arte sacra di Valstrona** (Valstrona) — wikidata · http://www.lagodorta.net
+- 🟠 **Latteria Turnaria Museo della lavorazione del latte** (Vanzone con San Carlo) — osm, wikidata · https://www.comune.vanzoneconsancarlo.vb.it/it-it/vivere-il-comune/cosa-vedere/ca-d-ninin-museo-della-casa-anzaschina-28499-1-a2946f359787f0d1dfcfa80b1ef42c7c
+- … e altri 28 (nel file vb.json)
+
+### Biblioteche (incontri e presentazioni): 13 da guardare
+- 🟠 **Biblioteca Civica "F. Camona" (1904)** (Gravellona Toce) — osm · https://www.bibliotechevco.it/biblioteche/gravellona-toce/
+- 🟠 **Biblioteca Civica "Pietro Ceretti"** (Verbania) — osm, wikidata · http://www.museodelpaesaggio.it
+- ⚪ **Biblioteca civica** (Baveno) — osm
+- ⚪ **Biblioteca Comunale** (Cannobio) — osm
+- ⚪ **Biblioteca Comunale di Caprezzo "Luisa Castelnuovo"** (Caprezzo) — osm
+- ⚪ **Biblioteca Comunale** (Casale Corte Cerro) — osm
+- ⚪ **Biblioteca Vittorio Resta** (Crodo) — osm
+- ⚪ **Biblioteca comunale Gianfranco Contini** (Domodossola) — osm
+- ⚪ **Biblioteca di Druogno** (Druogno) — osm
+- ⚪ **Biblioteca Comunale** (Omegna) — osm
+- ⚪ **Biblioteca Comunale** (Ornavasso) — osm
+- ⚪ **Biblioteca Comunale Don Erminio Ragozza** (Premosello-Chiovenda) — osm
+- ⚪ **Biblioteca Valstrona** (Valstrona) — osm
 
 ## Venezia (ve) — 2026-12-09
 
