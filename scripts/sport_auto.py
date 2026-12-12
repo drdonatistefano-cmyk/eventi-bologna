@@ -73,7 +73,26 @@ MESI = {m: i + 1 for i, m in enumerate("gennaio febbraio marzo aprile maggio giu
 GIORNATA = lambda n: f"{n}ª giornata" if n else ""
 
 
+_CACHE = os.environ.get("SPORT_CACHE", "")   # 12/12/2026: nel giro di tutte le province le stesse pagine si leggono una volta sola
+
+
 def get(u, tent=3, js=False):
+    if _CACHE:
+        import hashlib
+        f = os.path.join(_CACHE, hashlib.sha1(u.encode()).hexdigest())
+        if os.path.exists(f):
+            t = open(f, encoding="utf-8").read()
+            try: return json.loads(t) if js else t
+            except Exception: return None
+        r = _get(u, tent, js)
+        if r is not None:
+            os.makedirs(_CACHE, exist_ok=True)
+            open(f, "w", encoding="utf-8").write(json.dumps(r) if js else r)
+        return r
+    return _get(u, tent, js)
+
+
+def _get(u, tent=3, js=False):
     for i in range(tent):
         try:
             att = 1.0 - (time.time() - _ult[0])
@@ -479,6 +498,144 @@ except Exception:
     ROMA = datetime.timezone(datetime.timedelta(hours=1))
 
 
+
+# ---------------- modo automatico (12/12/2026, Stefano 14:39: «la regola anche alla parte sportiva, per tutte le province») ----------------
+# Le province senza squadre scritte a mano prendono da sole le partite in casa giocate nei loro comuni, dalle stesse fonti:
+# Serie A di calcio (comune della squadra da CASA_CALCIO), basket (comune scritto dalla Lega), SuperLega (sigla della provincia
+# scritta accanto al palazzetto), volley femminile (comune scritto dalla Lega).
+AUTO = not SQUADRE and CITTA not in ("bo", "mi")
+# squadra (nome di fixturedownload) → comune dello stadio
+CASA_CALCIO = {"Roma": "Roma", "Lazio": "Roma", "Napoli": "Napoli", "Juventus": "Torino", "Torino": "Torino", "Genoa": "Genova",
+               "Sampdoria": "Genova", "Atalanta": "Bergamo", "Udinese": "Udine", "Lecce": "Lecce", "Cagliari": "Cagliari",
+               "Hellas Verona": "Verona", "Parma": "Parma", "Como": "Como", "Sassuolo": "Reggio nell'Emilia", "Reggiana": "Reggio nell'Emilia",
+               "Cremonese": "Cremona", "Pisa": "Pisa", "Venezia": "Venezia", "Palermo": "Palermo", "Monza": "Monza", "Empoli": "Empoli",
+               "Frosinone": "Frosinone", "Spezia": "La Spezia", "Salernitana": "Salerno", "Bari": "Bari", "Cesena": "Cesena",
+               "Modena": "Modena", "Catanzaro": "Catanzaro", "Avellino": "Avellino", "Padova": "Padova", "Pescara": "Pescara",
+               "Mantova": "Mantova", "Sudtirol": "Bolzano", "Südtirol": "Bolzano", "Benevento": "Benevento", "Brescia": "Brescia",
+               "Perugia": "Perugia", "Arezzo": "Arezzo", "Triestina": "Trieste", "Vicenza": "Vicenza", "Fiorentina": "Firenze",
+               "Bologna": "Bologna", "Internazionale": "Milano", "Milan": "Milano", "Lecco": "Lecco", "Ternana": "Terni",
+               "Carrarese": "Carrara", "Juve Stabia": "Castellammare di Stabia", "Virtus Entella": "Chiavari", "Cosenza": "Cosenza",
+               "Reggina": "Reggio di Calabria", "Foggia": "Foggia", "Taranto": "Taranto", "Catania": "Catania", "Messina": "Messina",
+               "Trapani": "Trapani", "Latina": "Latina", "Rimini": "Rimini", "Ravenna": "Ravenna", "Piacenza": "Piacenza",
+               "Alessandria": "Alessandria", "Novara": "Novara", "Pro Vercelli": "Vercelli", "Vercelli": "Vercelli"}
+
+
+def _qui():
+    s = {c.lower() for c in _CC.comuni(CITTA)} if CITTA in _CC.CITTA else set()
+    return s | {a.lower() for a in _CC.CITTA.get(CITTA, {}).get("alias", {})}
+
+
+def _nel_perimetro(comune): return bool(comune) and comune.strip().lower() in _qui()
+
+
+def _sq(nome, sport, sito):
+    return {"nome": nome, "sport": sport, "sito": sito}
+
+
+def serie_a_auto():
+    out, nonnote = [], set()
+    anno = OGGI.year if OGGI.month >= 7 else OGGI.year - 1
+    for lega, nomec in (("serie-a", "Serie A"), ("serie-b", "Serie B")):
+        d = get(f"https://fixturedownload.com/feed/json/{lega}-{anno}", js=True, tent=2) or []
+        for m in d:
+            casa = m.get("HomeTeam") or ""
+            if casa not in CASA_CALCIO: nonnote.add(casa); continue
+            com = CASA_CALCIO[casa]
+            if not _nel_perimetro(com): continue
+            try: dt = datetime.datetime.fromisoformat(m["DateUtc"].replace(" ", "T").replace("Z", "+00:00"))
+            except Exception: continue
+            fissato = not (dt.hour == 0 and dt.minute == 0)
+            loc = dt.astimezone(ROMA)
+            g = loc.date() if fissato else dt.date()
+            if not dentro(g) or m.get("HomeTeamScore") is not None: continue
+            nome = FXD_NOMI.get(casa, casa)
+            sq = _sq(nome, "Calcio", f"https://fixturedownload.com/results/{lega}-{anno}")
+            stadio = (m.get("Location") or "").strip() or f"Stadio di {com}"
+            out.append(partita(lega, sq, g, loc.strftime("%H:%M") if fissato else "", nome, FXD_NOMI.get(m["AwayTeam"], m["AwayTeam"]), stadio, com,
+                               nomec, f"{nomec}, {GIORNATA(m.get('RoundNumber'))}." + ("" if fissato else " Giorno e orario indicativi: la Lega li fissa poche settimane prima."), sq["sito"]))
+    if nonnote: R["squadre_senza_comune"] = sorted(x for x in nonnote if x)[:60]
+    R["fonti"]["calcio_auto"] = len(out)
+    return out
+
+
+def lba_auto():
+    out = []
+    h = get("https://www.legabasket.it/calendario") or ""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+    try: lista = json.loads(m.group(1))["props"]["pageProps"]["allCompetitionsBySeriesId"]["competitions"]
+    except Exception: lista = []
+    att = [c for c in lista if c.get("status") == 1 and c.get("ctype_code") == "RS"] or [c for c in lista if c.get("focus_on")]
+    comp = (att or [{"id": 602}])[-1]["id"]
+    d = get(f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={comp}", js=True) or {}
+    for m in d.get("matches", []):
+        luogo, citta = impianto(m.get("plant_name", ""), (m.get("town_name") or "").title())
+        if not _nel_perimetro(citta): continue
+        dt = ora_roma(m.get("match_datetime", ""))
+        if not dt or not dentro(dt.date()) or str(m.get("game_status")) == "2": continue
+        tk = m.get("ticketing_url") or ""
+        sq = _sq(m.get("h_team_name", ""), "Basket", "https://www.legabasket.it/")
+        out.append(partita("lba", sq, dt.date(), dt.strftime("%H:%M"), sq["nome"], m.get("v_team_name", ""), luogo, citta,
+                           "Serie A basket", f"Serie A di basket, {m.get('day_name', '').lower()}.", f"https://www.legabasket.it/game/{m.get('id')}",
+                           tk if tk.startswith("https://") else ""))
+    R["fonti"]["lba_auto"] = len(out)
+    return out
+
+
+def superlega_auto():
+    out = []
+    for fase in (1, 2):
+        h = get(f"https://www.legavolley.it/calendario/?IdCampionato=999&IdFase={fase}") or ""
+        giornata, gdata, gora = "", None, ""
+        for r in re.findall(r"(?s)<tr.*?</tr>", h[h.find('id="GareGiornata"'):]):
+            t = cl(r)
+            g = re.match(r"(\d+)ª Giornata \w+ - \w+ (\d{1,2}) ([A-Za-z]+) (\d{4})(?: Ore (\d{1,2}):(\d{2}))?", t)
+            if g:
+                giornata = g.group(1)
+                try: gdata = datetime.date(int(g.group(4)), MESI[g.group(3).lower()], int(g.group(2)))
+                except Exception: gdata = None
+                gora = f"{int(g.group(5)):02d}:{g.group(6)}" if g.group(5) else ""
+                continue
+            tds = [cl(x) for x in re.findall(r"(?s)<td.*?</td>", r)]
+            if len(tds) < 7 or not tds[0].isdigit(): continue
+            imp = tds[6]
+            mm = re.match(r"(.+?)\s+([A-ZÀ-Ü][\w' ]+?)\s+\(([A-Z]{2})\)$", imp)
+            if not mm or mm.group(3).lower() != CITTA: continue
+            m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})(?: Ore (\d{1,2}):(\d{2}))?", tds[1])
+            d = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else gdata
+            ora = f"{int(m.group(4)):02d}:{m.group(5)}" if m and m.group(4) else ("" if m else gora)
+            if not dentro(d): continue
+            luogo, citta = impianto(mm.group(1), mm.group(2))
+            sq = _sq(tds[2], "Volley", "https://www.legavolley.it/calendario/")
+            out.append(partita("superlega", sq, d, ora, tds[2], tds[4], luogo, citta,
+                               "SuperLega", f"SuperLega di volley maschile, {GIORNATA(giornata)} ({'andata' if fase == 1 else 'ritorno'})." + ("" if m else " Data ufficiale da confermare."),
+                               "https://www.legavolley.it/calendario/"))
+    R["fonti"]["superlega_auto"] = len(out)
+    return out
+
+
+def volley_femminile_auto():
+    out = []
+    h = get("https://www.legavolleyfemminile.it/calendario/") or ""
+    for t in re.findall(r'(?s)<table class="table risultati">.*?</table>', h):
+        th = [cl(x) for x in re.findall(r"(?s)<th[^>]*>(.*?)</th>", t)]
+        squadre = [cl(x) for x in re.findall(r'(?s)<a href="/club/club/\d+/">(.*?)</a>', t)]
+        if len(th) < 5 or len(squadre) < 2: continue
+        mm = re.match(r"(.+?)\s+-\s+(.+)$", th[4])
+        luogo, citta = impianto(mm.group(1) if mm else th[4], mm.group(2).strip() if mm else "")
+        if not _nel_perimetro(citta): continue
+        try: d = datetime.datetime.strptime(th[1], "%d/%m/%Y").date()
+        except Exception: continue
+        if not dentro(d): continue
+        lega = re.match(r"LVF (A\d)", th[3])
+        gm = re.search(r"(\d+)\s*a?\s*Giornata\s*-\s*(Andata|Ritorno)", th[3])
+        url = re.search(r'href="(https://www\.legavolleyfemminile\.it/match-center/\d+/)"', t)
+        comp = f"Serie {lega.group(1) if lega else 'A1'} femminile"
+        sq = _sq(squadre[0], "Volley", "https://www.legavolleyfemminile.it/calendario/")
+        out.append(partita("volleyf", sq, d, th[2] if re.match(r"\d{1,2}:\d{2}$", th[2]) else "", squadre[0], squadre[1], luogo, citta, comp,
+                           f"{comp} di volley" + (f", {GIORNATA(gm.group(1))} ({gm.group(2).lower()})." if gm else "."), url.group(1) if url else ""))
+    R["fonti"]["volleyf_auto"] = len(out)
+    return out
+
 def leggi_vecchio():
     p = os.path.join(RADICE, FILE)
     if not os.path.exists(p): return []
@@ -489,6 +646,11 @@ def leggi_vecchio():
 
 def main():
     nuovi = []
+    if AUTO:   # 12/12/2026: province senza squadre scritte a mano
+        for f in (serie_a_auto, lba_auto, superlega_auto, volley_femminile_auto, extra):
+            try: nuovi += f()
+            except Exception as ex: R["errori"].append(f"{f.__name__}: {ex}")
+        return fine(nuovi)
     for f in (serie_a, uefa, inter_sito, bologna_sito, superlega, volley_femminile, fortitudo, hockey, extra):
         try: nuovi += f()
         except Exception as ex: R["errori"].append(f"{f.__name__}: {ex}")
@@ -500,6 +662,10 @@ def main():
     for v in nuovi:
         if v.get("rassegna") == "Bologna FC" and v["data"] in BFC_MATCH:
             v["biglietti"] = BFC_MATCH[v["data"]] + "?info=ticket"; v["fonte"] = BFC_MATCH[v["data"]]; v["biglietti_tipo"] = "Acquista"
+    return fine(nuovi)
+
+
+def fine(nuovi):
     fonti_ok = {v["_f"] for v in nuovi}
     for v in leggi_vecchio():
         if v.get("_f") and v["_f"] not in fonti_ok and v["data"] >= OGGI.isoformat(): nuovi.append(v)
@@ -516,7 +682,10 @@ def main():
         for v in ok[:60]: print(v["data"], v["ora"], v["genere"], v["tipo"], "|", v["artista"], "|", v["luogo"], v["citta"], "|", v["descrizione"][:60], "|", v["biglietti"][:50])
         return
     if not ok:
-        print("nessuna partita: file lasciato com'era"); sys.exit(1)
+        if AUTO:   # una provincia senza squadre nelle leghe lette: file vuoto e scritto, non è un errore
+            print("nessuna partita in casa nelle leghe lette")
+        else:
+            print("nessuna partita: file lasciato com'era"); sys.exit(1)
     dati = {"aggiornato": OGGI.isoformat(), "eventi": [{k: v[k] for k in ["id"] + [x for x in v if x != "id"]} for v in ok]}
     open(os.path.join(RADICE, FILE), "w", encoding="utf-8").write("window.SPORT_DATA=" + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n")
     json.dump(R, open(os.path.join(RADICE, "dati", f"sport_{CITTA}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

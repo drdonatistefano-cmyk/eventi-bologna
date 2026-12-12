@@ -15,7 +15,7 @@ concurrency: { group: eventi-auto, cancel-in-progress: false }
 jobs:
   sport:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     env:
       PROVA: ${{ inputs.prova && '--prova' || '' }}
     steps:
@@ -38,9 +38,16 @@ jobs:
         id: fi
         run: python3 scripts/sport_auto.py fi $PROVA
         continue-on-error: true
+      - name: Tutte le altre province (modo automatico, 12/12/2026)
+        continue-on-error: true
+        env: { SPORT_CACHE: /tmp/sport_cache }
+        run: |
+          for s in $(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(' '.join(k for k in C.CITTA if k not in ('mo','fi')))"); do
+            echo "############ $s"; python3 scripts/sport_auto.py $s $PROVA | tail -${{ inputs.prova && '25' || '3' }} || echo "(errore $s)"
+          done
       - name: Salva il risultato
         if: ${{ !inputs.prova }}
-        run: bash scripts/salva.sh "Sport automatico $(date +%F)" sport.js milano/sport.js modena/sport.js firenze/sport.js dati/sport_bo.json dati/sport_mi.json dati/sport_mo.json dati/sport_fi.json
+        run: bash scripts/salva.sh "Sport automatico $(date +%F)" sport.js dati/sport_*.json $(python3 -c "import sys;sys.path.insert(0,'scripts');import citta_cfg as C;print(' '.join(v['cartella']+'/sport.js' for k,v in C.CITTA.items()))")
       - name: Segnala se qualcosa non è andato
         if: ${{ !inputs.prova && (steps.bo.outcome == 'failure' || steps.mi.outcome == 'failure') }}
         env: { GH_TOKEN: "${{ github.token }}" }
