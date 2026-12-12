@@ -769,6 +769,16 @@ try:
     R["link_ticketone"] = _TP.applica(ev, CITTA, _CCt.TUTTE[CITTA][0])
 except Exception as ex: R["errori"].append(f"ticketone_ponte: {type(ex).__name__}: {ex}")
 
+# 11/12/2026: gli spettacoli già pronti del giro dei cartelloni (TicketOne) entrano in tutte le province a ogni giro
+DAI_CARTELLONI = []
+try:
+    import ticketone_ponte as _TP2
+    DAI_CARTELLONI = _TP2.pronti(CITTA, ev)
+    ev.extend(DAI_CARTELLONI)
+    R["dai_cartelloni"] = len(DAI_CARTELLONI)
+    R["aggiunti"] += [f"spettacolo {x['data']} {x.get('artista', '')} – {x.get('luogo', '')} (cartelloni, TicketOne)" for x in DAI_CARTELLONI]
+except Exception as ex: R["errori"].append(f"cartelloni pronti: {type(ex).__name__}: {ex}")
+
 # ---------- convalida e scrittura ----------
 os.makedirs(os.path.join(RADICE, "dati"), exist_ok=True)
 tmp_e, tmp_m = f"/tmp/auto_{CITTA}_eventi.json", f"/tmp/auto_{CITTA}_mostre.json"
@@ -780,6 +790,12 @@ if not PROVA:
     os.chdir("/tmp")  # aggiorna.py scrive i suoi .json di servizio nella cartella corrente
     for args in ([tmp_e, "--out", os.path.join(RADICE, CFG["eventi"])], [tmp_m, "--mostre", "--out", os.path.join(RADICE, CFG["mostre"])]):
         p = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py")] + args + cc, capture_output=True, text=True)
+        if p.returncode and DAI_CARTELLONI and args[0] == tmp_e:
+            # uno spettacolo dei cartelloni che non passa la convalida (comune fuori perimetro…) non deve fermare la città:
+            # si riprova senza, e si scrive il perché
+            R["errori"].append("cartelloni pronti scartati per la convalida: " + p.stdout[-300:])
+            json.dump([e for e in ev if not any(e is x for x in DAI_CARTELLONI)], open(tmp_e, "w"), ensure_ascii=False)
+            p = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py")] + args + cc, capture_output=True, text=True)
         print(p.stdout[-1500:])
         if p.returncode: ok = False; R["errori"].append("convalida: " + p.stdout[-600:])
     os.chdir(RADICE)

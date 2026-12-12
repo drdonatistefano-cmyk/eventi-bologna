@@ -730,7 +730,7 @@ CITTA = {
                           "Vezza d'Oglio", "Villa Carcina", "Villachiara", "Villanuova sul Clisi", "Vione", "Visano",
                           "Vobarno", "Zone"],
         },
-        "alias": {"brescia (bs)": "Brescia"},
+        "alias": {"botticino sera": "Botticino", "botticino mattina": "Botticino", "brescia (bs)": "Brescia"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-11: perimetro dal censimento (OpenStreetMap)
     "bg": {
@@ -957,7 +957,7 @@ CITTA = {
                           "Sinopoli", "Staiti", "Stignano", "Stilo", "Taurianova", "Terranova Sappo Minulio",
                           "Varapodio", "Villa San Giovanni"],
         },
-        "alias": {"reggio calabria (rc)": "Reggio di Calabria"},
+        "alias": {"reggio calabria (rc)": "Reggio di Calabria", "reggio calabria": "Reggio di Calabria"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-12: perimetro dal censimento (OpenStreetMap)
     "al": {
