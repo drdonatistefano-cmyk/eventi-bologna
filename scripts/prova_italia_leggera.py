@@ -5,7 +5,7 @@ Apre la pagina «Tutta Italia» (la stessa che la pagina principale apre da sé)
 1. all'apertura arrivano solo eventi-presto.js e conteggi.js: NON eventi-resto, cinema, visite, serate, mostre, sport, incontri;
 2. i numeri delle sezioni presi dai conteggi sono UGUALI a quelli contati con tutti i dati, in ogni periodo
    (oggi, domani, weekend, 7 giorni, i mesi, tutto);
-3. aprendo Cinema arriva cinema.js, aprendo Visite arriva visite.js, scegliendo «Tutto» arriva eventi-resto.js;
+3. aprendo Cinema arriva cinema.js, aprendo Visite arriva visite.js, con «Tutto» (periodo dell'apertura) eventi-resto.js arriva in fondo all'elenco;
 4. una ricerca fa arrivare tutto e dà gli stessi risultati di prima; un link ?apri= a uno spettacolo lontano funziona;
 5. nessun errore di pagina.
 Senza Playwright o senza italia/conteggi.js la prova dice perché e non fallisce (il resto lo controllano le altre prove).
@@ -70,8 +70,13 @@ def main():
                 p2.close()
             p3 = b.new_page(); a3 = []; p3.on("request", lambda r: a3.append(r.url))
             p3.goto(base + "italia/index.html?provaleggera"); p3.wait_for_function("document.querySelectorAll('.voce').length>3", timeout=30000)
-            p3.evaluate("ACH_PROVA.stato.quando='tutto';ACH_PROVA.tutto()"); p3.wait_for_timeout(3000)
-            if not any("italia/eventi-resto.js" in u for u in a3): D.append("scegliendo «Tutto» non arriva eventi-resto.js")
+            # 12/12/2026 (Stefano 18:34): «Tutto» è il periodo dell'apertura: il resto non arriva subito, arriva in fondo all'elenco
+            if p3.evaluate("ACH_PROVA.stato.quando") != "tutto": D.append("all'apertura il periodo non è «Tutto»")
+            for _ in range(40):
+                if any("italia/eventi-resto.js" in u for u in a3): break
+                p3.evaluate("(function(){var P=document.querySelector('#vista .elenco-pag')||document.scrollingElement;P.scrollTop=P.scrollHeight;window.scrollTo(0,document.body.scrollHeight)})()")
+                p3.wait_for_timeout(400)
+            if not any("italia/eventi-resto.js" in u for u in a3): D.append("con «Tutto» in fondo all'elenco non arriva eventi-resto.js")
             p3.close()
             # 4. ricerca e link condiviso a uno spettacolo lontano (in eventi-resto)
             lontano = pg.evaluate("""(function(){var H=ACH_PROVA,l=H.dati()[H.stato.citta].s.filter(function(x){return x.inizio>H.piu(30)});return l.length?l[0].id:null})()""")

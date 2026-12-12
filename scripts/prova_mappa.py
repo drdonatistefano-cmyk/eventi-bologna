@@ -45,7 +45,7 @@ for k, (capo, cart) in _CC.TUTTE.items():
     if os.path.exists(m):
         d = CL.leggi_js(m)
         se(isinstance(d, dict) and d, f"{capo}: mappa.js si legge")
-        lontani = [x for x, v in (d or {}).items() if km(v[:2], CENTRI[k]) > 90]
+        lontani = [x for x, v in (d or {}).items() if k in CENTRI and km(v[:2], CENTRI[k]) > 90]   # 12/12/2026: province senza centro scritto: si salta (prima KeyError)
         se(not lontani, f"{capo}: punti a più di 90 km dalla città: {lontani[:5]}")
         se(all(v[2] in ("luogo", "comune") for v in (d or {}).values()), f"{capo}: precisione dei punti dichiarata")
 # 30/11/2026: luoghi di cui si sa dov'è la porta. Un punto a più di 400 metri è un abbinamento sbagliato.

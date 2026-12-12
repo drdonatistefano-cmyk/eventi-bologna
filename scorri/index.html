@@ -967,7 +967,7 @@ var CSS=getComputedStyle(document.documentElement);
 function col(g,sez){var v=GC[g]||(sez==="m"?"--mostra":sez==="c"?"--cinema":sez==="k"?"--club":"--terra");return CSS.getPropertyValue(v).trim()||"#3d5f7d"}
 function sfondo(c){return "radial-gradient(110% 70% at 15% 10%,"+c+" 0%,transparent 70%),linear-gradient(165deg,"+c+" 0%,#1d1a17 115%)"}
 /* ---------- dati: una città alla volta, dalla sua cartella ---------- */
-var D={},stato={sez:"s",citta:"Bologna",quando:"oggi",f:{},vista:"elenco",q:"",mt:""};
+var D={},stato={sez:"s",citta:"Bologna",quando:"tutto",f:{},vista:"elenco",q:"",mt:""};
 try{var mem=JSON.parse(localStorage.getItem("ach-scorri")||"{}");if(mem.citta)stato.citta=mem.citta;if(mem.sez)stato.sez=mem.sez}catch(e){}
 function ricorda(){try{localStorage.setItem("ach-scorri",JSON.stringify({citta:stato.citta,sez:stato.sez}))}catch(e){}}
 function carica(src){return new Promise(function(ok){var s=document.createElement("script");s.src=src;s.onload=s.onerror=function(){ok();s.remove()};document.head.appendChild(s)})}
@@ -1126,11 +1126,11 @@ function bisogni(){   // che cosa serve per quello che si sta guardando
   var c=stato.citta,d=DIFF[c];if(!d)return;
   if(stato.q||nFiltri()||/^(mappa|luoghi|luogo|cerca|salvati)$/.test(stato.vista))return serve(c,null);
   var q=[];if(DIFFERIBILI[stato.sez])q.push(stato.sez);
-  if((stato.sez==="s"||stato.sez==="k")&&!/^(incorso|oggi|domani|weekend|sette)$/.test(stato.quando))q.push("resto");
+  if((stato.sez==="s"||stato.sez==="k")&&!/^(incorso|oggi|domani|weekend|sette|tutto)$/.test(stato.quando))q.push("resto");   // «Tutto»: il resto arriva in fondo all'elenco
   if(q.length)serve(c,q)}
 function daConteggi(k){   // numero di una sezione dai conteggi, finché i suoi dati non sono arrivati tutti
   var C=CONT[stato.citta];if(!C||COMPLETO[stato.citta]||!C[k]||stato.quando==="incorso"||(k===stato.sez&&(nFiltri()||stato.q)))return null;
-  var q=k==="m"&&k!==stato.sez&&!QUANDO_M[stato.quando]?"oggi":stato.quando;
+  var q=k==="m"&&k!==stato.sez&&!QUANDO_M[stato.quando]?"tutto":stato.quando;
   var n=0;if(k==="c"){C.c.forEach(function(f){var g={};f[0].forEach(function(d){g[d]=1});
       if(nelPeriodo({sez:"c",inizio:f[0][0]||f[1],fine:f[1],giorni:g,orariOggi:f[2]?[1]:[]},q))n++});return n}
   C[k].forEach(function(r){if(nelPeriodo({sez:k,inizio:r[0],fine:r[1]},q))n+=r[2]});return n}
@@ -1282,8 +1282,9 @@ function elencoSale(x){return saleAnteprima(x)}
 var MESI=(function(){var o={},d=new Date(OGGI.getFullYear(),OGGI.getMonth(),1);for(var i=0;i<5;i++){var k="mese:"+d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");
   var n=d.toLocaleDateString("it-IT",{month:"long"});o[k]=n.charAt(0).toUpperCase()+n.slice(1)+(d.getFullYear()!==OGGI.getFullYear()?" "+d.getFullYear():"");d=new Date(d.getFullYear(),d.getMonth()+1,1)}return o})();
 function meseDa(q){var m=/^mese:(\d{4})-(\d{2})$/.exec(q);if(!m)return null;var a=m[1]+"-"+m[2]+"-01",ul=new Date(+m[1],+m[2],0).getDate();return [a<oggi?oggi:a,m[1]+"-"+m[2]+"-"+String(ul).padStart(2,"0")]}
-var QUANDO=Object.assign({incorso:"In corso",oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI,{tutto:"Tutto"});
-var QUANDO_M=Object.assign({oggi:"Aperte oggi",weekend:"Weekend",ultimi:"Ultimi giorni",arrivo:"In arrivo"},MESI,{tutto:"Tutte"});
+/* 12/12/2026 (Stefano 18:34): «Tutto» è il primo periodo ed è quello acceso all'apertura, in ogni provincia e sezione */
+var QUANDO=Object.assign({tutto:"Tutto",incorso:"In corso",oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI);
+var QUANDO_M=Object.assign({tutto:"Tutte",oggi:"Aperte oggi",weekend:"Weekend",ultimi:"Ultimi giorni",arrivo:"In arrivo"},MESI);
 function quandoDi(){return stato.sez==="m"?QUANDO_M:QUANDO}
 /* i sottomenu dei filtri, gli stessi della guida, sezione per sezione */
 var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Teatro o locale"],["tipo","Tipo"],["rassegna","Rassegna"],["disp","Disponibilità"]],
@@ -1316,7 +1317,7 @@ function passa(x,salta,periodo){   // tutti i filtri tranne, se chiesto, quelli 
 function elenco(sez){
   var d=D[stato.citta];if(!d)return [];
   var s=sez||stato.sez,l=d[s]||[];
-  if(s!==stato.sez)return l.filter(function(x){return nelPeriodo(x,s==="m"&&!QUANDO_M[stato.quando]?"oggi":stato.quando)});
+  if(s!==stato.sez)return l.filter(function(x){return nelPeriodo(x,s==="m"&&!QUANDO_M[stato.quando]?"tutto":stato.quando)});
   return l.filter(function(x){return passa(x)}).sort(function(a,b){if(a.id==="sv"||b.id==="sv")return a.id==="sv"?(b.id==="sv"?0:-1):1;/* 3/12/2026: la serata d'anteprima della lettera P6 resta la prima, come dice l'avviso */var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
 }
 function nFiltri(){var n=0;for(var c in stato.f)n+=stato.f[c].length;return n}
@@ -1394,14 +1395,15 @@ function disegnaFiltri(){
   var T=document.getElementById("tempo"),el=document.getElementById("filtri");T.innerHTML="";el.innerHTML="";
   el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
   function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
-  var Q=quandoDi();if(!Q[stato.quando])stato.quando="oggi";
+  var Q=quandoDi();if(!Q[stato.quando])stato.quando="tutto";
   var mesiQ=Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0});
   Object.keys(Q).forEach(function(k){
-    if(k==="tutto"&&PROTO_FILTRI()&&mesiQ.length>1)   // 8/12/2026 20:17 (Stefano: «nel menu metterei anche la selezione dei mesi»): «Altri mesi» apre tutti i mesi nella striscia
-      chip(T,MESI_APERTI?"Meno mesi ▴":"Altri mesi ▾",false,function(){MESI_APERTI=!MESI_APERTI;disegnaFiltri()},"mese");
     if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&!MESI_APERTI&&stato.quando!==k&&k!==mesiQ[0])return;
     if(k==="incorso"&&stato.quando!==k){var ora=new Date();if(!((D[stato.citta]&&D[stato.citta][stato.sez])||[]).some(function(x){return statoOra(x,ora)==="ora"}))return}   // niente in corso: il tasto non compare
     chip(T,Q[k],stato.quando===k,function(){stato.quando=k;tutto()},k.indexOf("mese:")===0?"mese":"")});
+  // 8/12/2026 20:17 (Stefano: «nel menu metterei anche la selezione dei mesi»): «Altri mesi» apre tutti i mesi nella striscia;
+  // 12/12/2026: con «Tutto» primo, il tasto sta in fondo, dopo i mesi
+  if(PROTO_FILTRI()&&mesiQ.length>1)chip(T,MESI_APERTI?"Meno mesi ▴":"Altri mesi ▾",false,function(){MESI_APERTI=!MESI_APERTI;disegnaFiltri()},"mese");
   var on=T.querySelector(".on");if(on)setTimeout(function(){on.scrollIntoView({inline:"center",block:"nearest"})},0);
   var n=nFiltri();chip(el,'<svg viewBox="0 0 24 24" class="ics"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtri'+(n?' <small class="nb">'+n+"</small>":""),n>0,apriFiltri,"filtrib");
   var campo=GRUPPI[stato.sez][0][0],conta={};
