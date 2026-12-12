@@ -31,7 +31,12 @@ def main():
         print("prova_italia_leggera: Playwright non c'è: saltata"); return 0
     p0 = porta_libera()
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(p0)], cwd=R, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(0.8)
+    import urllib.request as _ur
+    for _ in range(60):  # aspetta che il server risponda, non un tempo fisso (REGOLE 12.20)
+        try:
+            _ur.urlopen(f"http://127.0.0.1:{p0}/", timeout=2).close(); break
+        except Exception:
+            time.sleep(0.5)
     base = f"http://127.0.0.1:{p0}/"
     try:
         with sync_playwright() as pw:
