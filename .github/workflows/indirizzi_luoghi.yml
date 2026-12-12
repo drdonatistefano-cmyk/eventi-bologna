@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '17 3 2 * *'
   workflow_dispatch:
+    inputs:
+      solo_punto:
+        description: "Solo l'indirizzo dal punto (salta la ricerca per nome, che con 66 province supera le 5 ore)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: { group: indirizzi, cancel-in-progress: false }
@@ -15,9 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/indirizzi_luoghi.py
+        if: ${{ !inputs.solo_punto }}
+        timeout-minutes: 150
+        continue-on-error: true
       - name: "Indirizzo dal punto per i luoghi che ancora non lo hanno (12/12/2026, tutto su mappa con indirizzo)"
         continue-on-error: true
-        run: python3 scripts/indirizzi_dal_punto.py --minuti 290
+        run: python3 scripts/indirizzi_dal_punto.py --minuti 150
       - name: Salva
         run: |
           git config user.name "github-actions[bot]"
