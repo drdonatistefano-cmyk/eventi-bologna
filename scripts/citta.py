@@ -335,6 +335,54 @@ CITTA = {
         "meta": "Vercelli e provincia",
         "url": "https://achevents.com/vercelli/",
     },
+    "frosinone": {
+        "nome": "Frosinone",
+        "area": "a Frosinone e in tutta la provincia",
+        "meta": "Frosinone e provincia",
+        "url": "https://achevents.com/frosinone/",
+    },
+    "latina": {
+        "nome": "Latina",
+        "area": "a Latina e in tutta la provincia",
+        "meta": "Latina e provincia",
+        "url": "https://achevents.com/latina/",
+    },
+    "rieti": {
+        "nome": "Rieti",
+        "area": "a Rieti e in tutta la provincia",
+        "meta": "Rieti e provincia",
+        "url": "https://achevents.com/rieti/",
+    },
+    "avellino": {
+        "nome": "Avellino",
+        "area": "a Avellino e in tutta la provincia",
+        "meta": "Avellino e provincia",
+        "url": "https://achevents.com/avellino/",
+    },
+    "caserta": {
+        "nome": "Caserta",
+        "area": "a Caserta e in tutta la provincia",
+        "meta": "Caserta e provincia",
+        "url": "https://achevents.com/caserta/",
+    },
+    "salerno": {
+        "nome": "Salerno",
+        "area": "a Salerno e in tutta la provincia",
+        "meta": "Salerno e provincia",
+        "url": "https://achevents.com/salerno/",
+    },
+    "chieti": {
+        "nome": "Chieti",
+        "area": "a Chieti e in tutta la provincia",
+        "meta": "Chieti e provincia",
+        "url": "https://achevents.com/chieti/",
+    },
+    "l-aquila": {
+        "nome": "L'Aquila",
+        "area": "a L'Aquila e in tutta la provincia",
+        "meta": "L'Aquila e provincia",
+        "url": "https://achevents.com/l-aquila/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
