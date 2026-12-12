@@ -5490,6 +5490,13 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Capitol",
+   "url": "https://dice.fm/venue/capitol-d9wq",
+   "metodo": "jsonld",
+   "comune": "Pordenone",
+   "sede": "capitol"
   }
  ],
  "ud": [
@@ -5603,6 +5610,13 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Cas'Aupa",
+   "url": "http://casaupa.org/category/eventi",
+   "metodo": "elenco",
+   "scopri": true,
+   "comune": "Udine"
   }
  ],
  "vt": [
@@ -6290,6 +6304,15 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "sede": "alfieri"
+  },
+  {
+   "nome": "Loft Club",
+   "url": "https://xceed.me/it/asti/venue/loft-club",
+   "metodo": "elenco",
+   "link": "/it/asti/event/",
+   "comune": "Asti",
+   "luogo_da_evento": true,
+   "max": 40
   }
  ],
  "bi": [
