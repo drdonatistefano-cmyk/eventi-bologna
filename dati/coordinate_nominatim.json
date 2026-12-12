@@ -18321,7 +18321,22 @@
 "Castel Gandolfo, provincia di Roma": "2026-12-12",
 "Ariccia, provincia di Roma": "2026-12-12",
 "Cerveteri, provincia di Roma": "2026-12-12",
-"Burgos, provincia di Sassari": "2026-12-12"
+"Burgos, provincia di Sassari": "2026-12-12",
+"Laerru, provincia di Sassari": "2026-12-12",
+"Contessa Entellina, provincia di Palermo": "2026-12-12",
+"Monreale, provincia di Palermo": "2026-12-12",
+"Isola delle Femmine, provincia di Palermo": "2026-12-12",
+"Capaci, provincia di Palermo": "2026-12-12",
+"Teatro Comunale \"Flavio Vespasiano\", Rieti": "2026-12-12",
+"Sala Polifunzionale ATER e Centro Sociale di Villa Reatina Rieti, Rieti": "2026-12-12",
+"P|Sala Polifunzionale ATER e Centro Sociale di Villa Reatina Rieti, Rieti": "2026-12-12",
+"Teatro Sant’Agostino, Antrodoco": "2026-12-12",
+"Portofino, provincia di Genova": "2026-12-12",
+"Camogli, provincia di Genova": "2026-12-12",
+"Rapallo, provincia di Genova": "2026-12-12",
+"Sappada, provincia di Udine": "2026-12-12",
+"Sappada, città metropolitana di Udine": "2026-12-12",
+"P|Sappada, città metropolitana di Udine": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -75431,5 +75446,3318 @@
 "classe": "boundary",
 "comune": "Benetutti"
 }
+],
+"Laerru, Laerru": [
+{
+"lat": 40.8132995,
+"lon": 8.8417671,
+"tipo": "station",
+"nome": "Laerru",
+"classe": "railway",
+"comune": "Laerru"
+},
+{
+"lat": 40.7993116,
+"lon": 8.8729359,
+"tipo": "motorway_junction",
+"nome": "Laerru",
+"classe": "highway",
+"comune": "Laerru"
+},
+{
+"lat": 40.8012758,
+"lon": 8.8756386,
+"tipo": "motorway_junction",
+"nome": "Laerru",
+"classe": "highway",
+"comune": "Laerru"
+}
+],
+"W|Laerru|Laerru": [
+[
+40.817222,
+8.835278
+],
+[
+40.81705,
+8.8365
+]
+],
+"Laerru, provincia di Sassari": [],
+"P|Laerru, provincia di Sassari": [
+{
+"lat": 40.8133893,
+"lon": 8.8416889,
+"tipo": "train_station",
+"nome": "Stazione di Laerru",
+"classe": "building",
+"comune": "Laerru",
+"fonte": "photon"
+},
+{
+"lat": 40.7924449,
+"lon": 8.8837599,
+"tipo": "tomb",
+"nome": "Domus de Janas di Barduedu",
+"classe": "historic",
+"comune": "Laerru",
+"fonte": "photon"
+}
+],
+"Laerru, città metropolitana di Sassari": [
+{
+"lat": 40.817065,
+"lon": 8.835417,
+"tipo": "administrative",
+"nome": "Laerru",
+"classe": "boundary",
+"comune": "Laerru"
+}
+],
+"Castelsardo, Castelsardo": [
+{
+"lat": 40.916692,
+"lon": 8.7122805,
+"tipo": "map",
+"nome": "Castelsardo",
+"classe": "information",
+"comune": "Castheddu/Castelsardo"
+},
+{
+"lat": 40.9137555,
+"lon": 8.7141518,
+"tipo": "education",
+"nome": "Plesso Scolastico di Castelsardo",
+"classe": "landuse",
+"comune": "Castheddu/Castelsardo"
+},
+{
+"lat": 40.9109863,
+"lon": 8.7195099,
+"tipo": "cemetery",
+"nome": "Cimitero di Castelsardo",
+"classe": "landuse",
+"comune": "Castheddu/Castelsardo"
+}
+],
+"W|Castelsardo|Castelsardo": [
+[
+40.914444,
+8.712778
+],
+[
+40.91256,
+8.71453
+]
+],
+"Castelsardo, provincia di Sassari": [
+{
+"lat": 40.9385625,
+"lon": 8.8644293,
+"tipo": "primary",
+"nome": "Strada Provinciale 13M Panoramica di Castelsardo",
+"classe": "highway",
+"comune": "Badesi"
+},
+{
+"lat": 40.9385486,
+"lon": 8.8641624,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 90 Castelsardo - Santa Teresa di Gallura",
+"classe": "highway",
+"comune": "Badesi"
+}
+],
+"Castelsardo, città metropolitana di Sassari": [
+{
+"lat": 40.9162712,
+"lon": 8.7131417,
+"tipo": "administrative",
+"nome": "Castheddu/Castelsardo",
+"classe": "boundary",
+"comune": "Castheddu/Castelsardo"
+}
+],
+"Assisi, Assisi": [
+{
+"lat": 43.0588915,
+"lon": 12.5851173,
+"tipo": "station",
+"nome": "Assisi",
+"classe": "railway",
+"comune": "Assisi"
+},
+{
+"lat": 43.0748487,
+"lon": 12.605806,
+"tipo": "place_of_worship",
+"nome": "Basilica di San Francesco d'Assisi",
+"classe": "amenity",
+"comune": "Assisi"
+},
+{
+"lat": 43.0588549,
+"lon": 12.5855392,
+"tipo": "train_station",
+"nome": "Assisi",
+"classe": "building",
+"comune": "Assisi"
+}
+],
+"Gubbio, Gubbio": [
+{
+"lat": 43.3519893,
+"lon": 12.5707158,
+"tipo": "bus_stop",
+"nome": "Gubbio (Parruccini)",
+"classe": "highway",
+"comune": "Gubbio"
+},
+{
+"lat": 43.2842301,
+"lon": 12.6457233,
+"tipo": "nature_reserve",
+"nome": "Boschi del Bacino di Gubbio",
+"classe": "leisure",
+"comune": "Gubbio"
+},
+{
+"lat": 43.3429235,
+"lon": 12.5963536,
+"tipo": "cemetery",
+"nome": "Cimitero Civico di Gubbio",
+"classe": "landuse",
+"comune": "Gubbio"
+}
+],
+"W|Gubbio|Gubbio": [
+[
+43.353007,
+12.579288
+],
+[
+43.34996,
+12.57309
+]
+],
+"Cascia, Cascia": [
+{
+"lat": 42.7163863,
+"lon": 13.0139889,
+"tipo": "hotel",
+"nome": "Cascia",
+"classe": "tourism",
+"comune": "Cascia"
+},
+{
+"lat": 42.7189147,
+"lon": 13.0126599,
+"tipo": "place_of_worship",
+"nome": "Basilica di Santa Rita da Cascia",
+"classe": "amenity",
+"comune": "Cascia"
+},
+{
+"lat": 43.6715542,
+"lon": 11.5150703,
+"tipo": "hamlet",
+"nome": "Borgo a Cascia",
+"classe": "place",
+"comune": "Reggello"
+}
+],
+"Cascia, provincia di Perugia": [
+{
+"lat": 42.7170082,
+"lon": 13.0135022,
+"tipo": "administrative",
+"nome": "Cascia",
+"classe": "boundary",
+"comune": "Cascia"
+}
+],
+"Norcia, Norcia": [
+{
+"lat": 42.8287758,
+"lon": 13.2076515,
+"tipo": "hamlet",
+"nome": "Castelluccio",
+"classe": "place",
+"comune": "Norcia"
+},
+{
+"lat": 42.7890276,
+"lon": 12.9970851,
+"tipo": "track",
+"nome": "Ex ferrovia Spoleto Norcia",
+"classe": "highway",
+"comune": "Norcia"
+}
+],
+"W|Norcia|Norcia": [
+[
+42.792599,
+13.093177
+],
+[
+42.79105,
+13.096
+]
+],
+"Norcia, provincia di Perugia": [
+{
+"lat": 42.7924117,
+"lon": 13.0929279,
+"tipo": "administrative",
+"nome": "Norcia",
+"classe": "boundary",
+"comune": "Norcia"
+}
+],
+"Bettona, Bettona": [
+{
+"lat": 43.0053439,
+"lon": 12.4949874,
+"tipo": "peak",
+"nome": "Belvedere di Bettona",
+"classe": "natural",
+"comune": "Bettona"
+}
+],
+"W|Bettona|Bettona": [
+[
+43.013572,
+12.484562
+],
+[
+43.01124,
+12.48698
+]
+],
+"Bettona, provincia di Perugia": [
+{
+"lat": 43.013614,
+"lon": 12.4847565,
+"tipo": "administrative",
+"nome": "Bettona",
+"classe": "boundary",
+"comune": "Bettona"
+}
+],
+"Bevagna, Bevagna": [
+{
+"lat": 42.9587985,
+"lon": 12.5972251,
+"tipo": "nature_reserve",
+"nome": "Fiume Timia (Bevagna - Cannara)",
+"classe": "leisure",
+"comune": "Cantalupo"
+},
+{
+"lat": 42.9390126,
+"lon": 12.6290658,
+"tipo": "industrial",
+"nome": "Zona Industriale Bevagna",
+"classe": "landuse",
+"comune": "Bevagna"
+},
+{
+"lat": 42.9510684,
+"lon": 12.6007879,
+"tipo": "cemetery",
+"nome": "Cimitero di Bevagna",
+"classe": "landuse",
+"comune": "Cantalupo"
+}
+],
+"W|Bevagna|Bevagna": [
+[
+42.933878,
+12.609063
+],
+[
+42.93748,
+12.61488
+]
+],
+"Castiglione del Lago, Castiglione del Lago": [
+{
+"lat": 43.123223,
+"lon": 12.0321402,
+"tipo": "station",
+"nome": "Castiglion del Lago",
+"classe": "railway",
+"comune": "Castiglione del Lago"
+},
+{
+"lat": 43.1221707,
+"lon": 12.0379099,
+"tipo": "residential",
+"nome": "Castiglione del Lago",
+"classe": "landuse",
+"comune": "Castiglione del Lago"
+},
+{
+"lat": 43.1233765,
+"lon": 12.0570977,
+"tipo": "ferry_terminal",
+"nome": "Castiglione del Lago",
+"classe": "amenity",
+"comune": "Castiglione del Lago"
+}
+],
+"Città di Castello, Città di Castello": [
+{
+"lat": 43.4551232,
+"lon": 12.2470127,
+"tipo": "station",
+"nome": "Città di Castello",
+"classe": "railway",
+"comune": "Città di Castello"
+},
+{
+"lat": 43.4650702,
+"lon": 12.2274799,
+"tipo": "motorway_junction",
+"nome": "Città di Castello",
+"classe": "highway",
+"comune": "Città di Castello"
+},
+{
+"lat": 43.4545809,
+"lon": 12.2471666,
+"tipo": "stop",
+"nome": "Città di Castello",
+"classe": "railway",
+"comune": "Città di Castello"
+}
+],
+"W|Città di Castello|Città di Castello": [
+[
+43.457051,
+12.238213
+],
+[
+43.46556,
+12.2375
+]
+],
+"Foligno, Foligno": [
+{
+"lat": 42.954275,
+"lon": 12.7108126,
+"tipo": "train_station",
+"nome": "Foligno",
+"classe": "building",
+"comune": "Foligno"
+},
+{
+"lat": 42.9542992,
+"lon": 12.7111425,
+"tipo": "station",
+"nome": "Foligno",
+"classe": "railway",
+"comune": "Foligno"
+},
+{
+"lat": 42.954356,
+"lon": 12.7109722,
+"tipo": "stop",
+"nome": "Foligno",
+"classe": "railway",
+"comune": "Foligno"
+}
+],
+"Opera, Opera": [
+{
+"lat": 45.3697377,
+"lon": 9.2164112,
+"tipo": "industrial",
+"nome": "Zona Industriale 2 di Opera",
+"classe": "landuse",
+"comune": "Opera"
+},
+{
+"lat": 45.3680857,
+"lon": 9.2029419,
+"tipo": "industrial",
+"nome": "Zona Industriale 1 di Opera",
+"classe": "landuse",
+"comune": "Opera"
+},
+{
+"lat": 45.3785262,
+"lon": 9.2246334,
+"tipo": "industrial",
+"nome": "Zona Industriale 3 di Opera",
+"classe": "landuse",
+"comune": "Opera"
+}
+],
+"W|Opera|Opera": [
+[
+45.383333,
+9.216667
+]
+],
+"Conegliano, Conegliano": [
+{
+"lat": 45.8846972,
+"lon": 12.2989957,
+"tipo": "station",
+"nome": "Conegliano",
+"classe": "railway",
+"comune": "Conegliano"
+},
+{
+"lat": 45.8862172,
+"lon": 12.2977566,
+"tipo": "town",
+"nome": "Conegliano",
+"classe": "place",
+"comune": "Conegliano"
+}
+],
+"W|Conegliano|Conegliano": [
+[
+45.887222,
+12.296944
+],
+[
+45.88805,
+12.30201
+]
+],
+"Valdobbiadene, Valdobbiadene": [
+{
+"lat": 45.9014131,
+"lon": 11.9955123,
+"tipo": "town",
+"nome": "Valdobbiadene",
+"classe": "place",
+"comune": "Valdobbiadene"
+}
+],
+"W|Valdobbiadene|Valdobbiadene": [
+[
+45.9163,
+12.014165
+],
+[
+45.89689,
+11.98245
+]
+],
+"Valdobbiadene, provincia di Treviso": [
+{
+"lat": 45.9163158,
+"lon": 12.0273735,
+"tipo": "administrative",
+"nome": "Valdobbiadene",
+"classe": "boundary",
+"comune": "Valdobbiadene"
+},
+{
+"lat": 45.9014131,
+"lon": 11.9955123,
+"tipo": "town",
+"nome": "Valdobbiadene",
+"classe": "place",
+"comune": "Valdobbiadene"
+}
+],
+"Altivole, Altivole": [
+{
+"lat": 45.7540029,
+"lon": 11.9553621,
+"tipo": "village",
+"nome": "Altivole",
+"classe": "place",
+"comune": "Altivole"
+},
+{
+"lat": 45.7301974,
+"lon": 11.9756018,
+"tipo": "motorway_junction",
+"nome": "Altivole",
+"classe": "highway",
+"comune": "Altivole"
+},
+{
+"lat": 45.7316362,
+"lon": 11.9627368,
+"tipo": "motorway_junction",
+"nome": "Altivole",
+"classe": "highway",
+"comune": "Altivole"
+}
+],
+"W|Altivole|Altivole": [
+[
+45.75,
+11.95
+],
+[
+45.7537,
+11.9562
+]
+],
+"Altivole, provincia di Treviso": [
+{
+"lat": 45.7489639,
+"lon": 11.9425597,
+"tipo": "administrative",
+"nome": "Altivole",
+"classe": "boundary",
+"comune": "Altivole"
+},
+{
+"lat": 45.7540029,
+"lon": 11.9553621,
+"tipo": "village",
+"nome": "Altivole",
+"classe": "place",
+"comune": "Altivole"
+}
+],
+"Refrontolo, Refrontolo": [
+{
+"lat": 45.9248578,
+"lon": 12.2078305,
+"tipo": "village",
+"nome": "Refrontolo",
+"classe": "place",
+"comune": "Refrontolo"
+},
+{
+"lat": 45.9230783,
+"lon": 12.2080667,
+"tipo": "viewpoint",
+"nome": "Refrontolo",
+"classe": "tourism",
+"comune": "Refrontolo"
+}
+],
+"Refrontolo, provincia di Treviso": [
+{
+"lat": 45.9119197,
+"lon": 12.2088363,
+"tipo": "administrative",
+"nome": "Refrontolo",
+"classe": "boundary",
+"comune": "Refrontolo"
+},
+{
+"lat": 45.9248578,
+"lon": 12.2078305,
+"tipo": "village",
+"nome": "Refrontolo",
+"classe": "place",
+"comune": "Refrontolo"
+}
+],
+"Possagno, Possagno": [
+{
+"lat": 45.854879,
+"lon": 11.8815695,
+"tipo": "village",
+"nome": "Possagno",
+"classe": "place",
+"comune": "Possagno"
+},
+{
+"lat": 45.8545447,
+"lon": 11.8805933,
+"tipo": "bus_stop",
+"nome": "Possagno",
+"classe": "highway",
+"comune": "Possagno"
+},
+{
+"lat": 45.8434221,
+"lon": 11.8773674,
+"tipo": "peak",
+"nome": "Le Coe di Possagno",
+"classe": "natural",
+"comune": "Possagno"
+}
+],
+"W|Possagno|Possagno": [
+[
+45.85,
+11.883333
+],
+[
+45.84795,
+11.88467
+]
+],
+"Cison di Valmarino, Cison di Valmarino": [
+{
+"lat": 45.9699873,
+"lon": 12.1431366,
+"tipo": "village",
+"nome": "Cison di Valmarino",
+"classe": "place",
+"comune": "Cison di Valmarino"
+}
+],
+"W|Cison di Valmarino|Cison di Valmarino": [
+[
+45.970278,
+12.143056
+],
+[
+45.96694,
+12.14267
+]
+],
+"Cison di Valmarino, provincia di Treviso": [
+{
+"lat": 45.9756086,
+"lon": 12.1675475,
+"tipo": "administrative",
+"nome": "Cison di Valmarino",
+"classe": "boundary",
+"comune": "Cison di Valmarino"
+},
+{
+"lat": 45.9699873,
+"lon": 12.1431366,
+"tipo": "village",
+"nome": "Cison di Valmarino",
+"classe": "place",
+"comune": "Cison di Valmarino"
+}
+],
+"Tarquinia, Tarquinia": [
+{
+"lat": 42.2395922,
+"lon": 11.7271593,
+"tipo": "train_station",
+"nome": "Tarquinia",
+"classe": "building",
+"comune": "Tarquinia"
+},
+{
+"lat": 42.2394976,
+"lon": 11.7267692,
+"tipo": "stop",
+"nome": "Tarquinia",
+"classe": "railway",
+"comune": "Tarquinia"
+},
+{
+"lat": 42.2396211,
+"lon": 11.7271576,
+"tipo": "station",
+"nome": "Tarquinia",
+"classe": "railway",
+"comune": "Tarquinia"
+}
+],
+"Bomarzo, Bomarzo": [
+{
+"lat": 42.4927401,
+"lon": 12.2248135,
+"tipo": "nature_reserve",
+"nome": "Riserva Naturale Monte Casoli di Bomarzo",
+"classe": "leisure",
+"comune": "Bomarzo"
+},
+{
+"lat": 42.4911688,
+"lon": 12.2515291,
+"tipo": "place_of_worship",
+"nome": "Duomo di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Bomarzo"
+},
+{
+"lat": 42.4914454,
+"lon": 12.248588,
+"tipo": "parking",
+"nome": "Parcheggio P3 Bosco Sacro di Bomarzo",
+"classe": "amenity",
+"comune": "Bomarzo"
+}
+],
+"W|Bomarzo|Bomarzo": [
+[
+42.482778,
+12.249444
+],
+[
+42.48273,
+12.25037
+]
+],
+"Bomarzo, provincia di Viterbo": [
+{
+"lat": 42.481928,
+"lon": 12.248764,
+"tipo": "administrative",
+"nome": "Bomarzo",
+"classe": "boundary",
+"comune": "Bomarzo"
+}
+],
+"Bolsena, Bolsena": [
+{
+"lat": 42.6503163,
+"lon": 11.9901524,
+"tipo": "archaeological_site",
+"nome": "Anfiteatro romano di Bolsena",
+"classe": "historic",
+"comune": "Bolsena"
+},
+{
+"lat": 42.6461182,
+"lon": 11.9855544,
+"tipo": "museum",
+"nome": "Museo territoriale del Lago di Bolsena",
+"classe": "tourism",
+"comune": "Bolsena"
+},
+{
+"lat": 42.6447129,
+"lon": 11.9877012,
+"tipo": "townhall",
+"nome": "Comune di Bolsena",
+"classe": "amenity",
+"comune": "Bolsena"
+}
+],
+"W|Bolsena|Bolsena": [
+[
+42.644722,
+11.985833
+],
+[
+42.64326,
+11.98514
+],
+[
+42.6,
+11.933333
+]
+],
+"Caprarola, Caprarola": [
+{
+"lat": 42.3038887,
+"lon": 12.2581818,
+"tipo": "yes",
+"nome": "ex Stazione di Caprarola",
+"classe": "building",
+"comune": "Caprarola"
+},
+{
+"lat": 42.3218282,
+"lon": 12.2329315,
+"tipo": "bank",
+"nome": "Banca Di Credito Cooperativo Di Ronciglione - Filiale di Caprarola",
+"classe": "amenity",
+"comune": "Caprarola"
+}
+],
+"W|Caprarola|Caprarola": [
+[
+42.3275,
+12.236667
+],
+[
+42.3207,
+12.2469
+]
+],
+"Caprarola, provincia di Viterbo": [
+{
+"lat": 42.326625,
+"lon": 12.235766,
+"tipo": "administrative",
+"nome": "Caprarola",
+"classe": "boundary",
+"comune": "Caprarola"
+}
+],
+"Montefiascone, Montefiascone": [
+{
+"lat": 42.5202918,
+"lon": 12.0503741,
+"tipo": "station",
+"nome": "Montefiascone",
+"classe": "railway",
+"comune": "Montefiascone"
+},
+{
+"lat": 42.5434015,
+"lon": 12.0133482,
+"tipo": "unclassified",
+"nome": "Montefiascone",
+"classe": "highway",
+"comune": "Montefiascone"
+},
+{
+"lat": 42.5203872,
+"lon": 12.0503484,
+"tipo": "train_station",
+"nome": "Montefiascone",
+"classe": "building",
+"comune": "Montefiascone"
+}
+],
+"Sutri, Sutri": [
+{
+"lat": 42.2423225,
+"lon": 12.2342524,
+"tipo": "house",
+"nome": "Sutri",
+"classe": "building",
+"comune": "Fontevivola"
+},
+{
+"lat": 42.2386536,
+"lon": 12.2285227,
+"tipo": "nature_reserve",
+"nome": "Parco Naturale Regionale Sutri",
+"classe": "leisure",
+"comune": "Fontevivola"
+}
+],
+"W|Sutri|Sutri": [
+[
+42.247778,
+12.215833
+],
+[
+42.24596,
+12.21715
+],
+[
+56.311111,
+26.53
+]
+],
+"Sutri, provincia di Viterbo": [
+{
+"lat": 42.247023,
+"lon": 12.215067,
+"tipo": "administrative",
+"nome": "Sutri",
+"classe": "boundary",
+"comune": "Sutri"
+}
+],
+"Bagnoregio, Bagnoregio": [
+{
+"lat": 42.6277081,
+"lon": 12.113675,
+"tipo": "village",
+"nome": "Civita di Bagnoregio",
+"classe": "place",
+"comune": "Bagnoregio"
+},
+{
+"lat": 42.6271911,
+"lon": 12.1043731,
+"tipo": "ditch",
+"nome": "Fosso di Bagnoregio",
+"classe": "waterway",
+"comune": "Bagnoregio"
+},
+{
+"lat": 42.6191355,
+"lon": 12.1643473,
+"tipo": "nature_reserve",
+"nome": "SIC Calanchi Civita di Bagnoregio",
+"classe": "leisure",
+"comune": "Bagnoregio"
+}
+],
+"W|Bagnoregio|Bagnoregio": [
+[
+42.63,
+12.089167
+],
+[
+42.62845,
+12.08969
+]
+],
+"Bagnoregio, provincia di Viterbo": [
+{
+"lat": 42.6270611,
+"lon": 12.0907844,
+"tipo": "administrative",
+"nome": "Bagnoregio",
+"classe": "boundary",
+"comune": "Bagnoregio"
+}
+],
+"Acquapendente, Acquapendente": [
+{
+"lat": 42.7425668,
+"lon": 11.8687196,
+"tipo": "museum",
+"nome": "Museo della città di Acquapendente",
+"classe": "tourism",
+"comune": "Acquapendente"
+},
+{
+"lat": 42.7443028,
+"lon": 11.8758621,
+"tipo": "cemetery",
+"nome": "Cimitero di Acquapendente",
+"classe": "landuse",
+"comune": "Acquapendente"
+},
+{
+"lat": 42.7413707,
+"lon": 11.8615006,
+"tipo": "pitch",
+"nome": "Tennis Club Acquapendente",
+"classe": "leisure",
+"comune": "Acquapendente"
+}
+],
+"W|Acquapendente|Acquapendente": [
+[
+42.744722,
+11.865
+],
+[
+42.74259,
+11.86827
+],
+[
+42.742546,
+11.86672
+]
+],
+"Acquapendente, provincia di Viterbo": [
+{
+"lat": 42.7439961,
+"lon": 11.864988,
+"tipo": "administrative",
+"nome": "Acquapendente",
+"classe": "boundary",
+"comune": "Acquapendente"
+}
+],
+"Chioggia, Chioggia": [
+{
+"lat": 45.2102652,
+"lon": 12.275439,
+"tipo": "station",
+"nome": "Chioggia",
+"classe": "railway",
+"comune": "Chioggia"
+},
+{
+"lat": 45.218894,
+"lon": 12.2785805,
+"tipo": "town",
+"nome": "Chioggia",
+"classe": "place",
+"comune": "Chioggia"
+}
+],
+"W|Chioggia|Chioggia": [
+[
+45.21891,
+12.27854
+],
+[
+45.21857,
+12.27774
+]
+],
+"Portogruaro, Portogruaro": [
+{
+"lat": 45.775598,
+"lon": 12.8374571,
+"tipo": "town",
+"nome": "Portogruaro",
+"classe": "place",
+"comune": "Portogruaro"
+}
+],
+"W|Portogruaro|Portogruaro": [
+[
+45.783333,
+12.833333
+],
+[
+45.78071,
+12.84052
+]
+],
+"Caorle, Caorle": [
+{
+"lat": 45.5979147,
+"lon": 12.8876282,
+"tipo": "town",
+"nome": "Caorle",
+"classe": "place",
+"comune": "Caorle"
+}
+],
+"W|Caorle|Caorle": [
+[
+45.600261,
+12.887575
+],
+[
+45.59656,
+12.8758
+]
+],
+"Dolo, Dolo": [
+{
+"lat": 45.4234356,
+"lon": 12.0743252,
+"tipo": "town",
+"nome": "Dolo",
+"classe": "place",
+"comune": "Dolo"
+}
+],
+"W|Dolo|Dolo": [
+[
+45.42488,
+12.07581
+],
+[
+48.383889,
+-2.329444
+],
+[
+4.16364,
+42.07618
+],
+[
+10.8667,
+-3.4
+]
+],
+"Jesolo, Jesolo": [
+{
+"lat": 45.5367094,
+"lon": 12.6383337,
+"tipo": "town",
+"nome": "Jesolo",
+"classe": "place",
+"comune": "Jesolo"
+}
+],
+"W|Jesolo|Jesolo": [
+[
+45.53311,
+12.64475
+],
+[
+45.53724,
+12.64095
+]
+],
+"Alberobello, Alberobello": [
+{
+"lat": 40.7866728,
+"lon": 17.2421912,
+"tipo": "station",
+"nome": "Alberobello",
+"classe": "railway",
+"comune": "Alberobello"
+},
+{
+"lat": 40.7850805,
+"lon": 17.234707,
+"tipo": "residential",
+"nome": "Alberobello",
+"classe": "landuse",
+"comune": "Alberobello"
+},
+{
+"lat": 40.7909046,
+"lon": 17.2420717,
+"tipo": "parking",
+"nome": "Alberobello",
+"classe": "amenity",
+"comune": "Alberobello"
+}
+],
+"Gravina in Puglia, Gravina in Puglia": [
+{
+"lat": 40.8251864,
+"lon": 16.418914,
+"tipo": "station",
+"nome": "Gravina in Puglia",
+"classe": "railway",
+"comune": "Gravina in Puglia"
+},
+{
+"lat": 40.8250858,
+"lon": 16.418848,
+"tipo": "yes",
+"nome": "Gravina In Puglia",
+"classe": "building",
+"comune": "Gravina in Puglia"
+}
+],
+"Gravina in Puglia, provincia di Bari": [
+{
+"lat": 40.7986849,
+"lon": 16.5539575,
+"tipo": "motorway_junction",
+"nome": "Gravina in Puglia",
+"classe": "highway",
+"comune": "Altamura"
+}
+],
+"Gravina in Puglia, città metropolitana di Bari": [
+{
+"lat": 40.819725,
+"lon": 16.422779,
+"tipo": "administrative",
+"nome": "Gravina in Puglia",
+"classe": "boundary",
+"comune": "Gravina in Puglia"
+}
+],
+"Altamura, Altamura": [
+{
+"lat": 40.8376503,
+"lon": 16.5517115,
+"tipo": "station",
+"nome": "Altamura",
+"classe": "railway",
+"comune": "Altamura"
+},
+{
+"lat": 40.8379975,
+"lon": 16.5516577,
+"tipo": "station",
+"nome": "Altamura",
+"classe": "railway",
+"comune": "Altamura"
+},
+{
+"lat": 40.8274291,
+"lon": 16.5587045,
+"tipo": "museum",
+"nome": "Museo Archeologico Nazionale di Altamura",
+"classe": "tourism",
+"comune": "Altamura"
+}
+],
+"W|Altamura|Altamura": [
+[
+40.816667,
+16.55
+],
+[
+40.82664,
+16.54952
+]
+],
+"Cefalù, Cefalù": [
+{
+"lat": 38.0328026,
+"lon": 14.0195567,
+"tipo": "station",
+"nome": "Cefalù",
+"classe": "railway",
+"comune": "Cefalù"
+},
+{
+"lat": 38.0328822,
+"lon": 14.0199383,
+"tipo": "platform",
+"nome": "Cefalù",
+"classe": "railway",
+"comune": "Cefalù"
+},
+{
+"lat": 38.0328164,
+"lon": 14.0195659,
+"tipo": "stop",
+"nome": "Cefalù",
+"classe": "railway",
+"comune": "Cefalù"
+}
+],
+"W|Cefalù|Cefalù": [
+[
+38.039481,
+14.022061
+],
+[
+38.038251,
+14.026402
+],
+[
+38.03856,
+14.02285
+],
+[
+23.64,
+321.11
+]
+],
+"Cefalù, provincia di Palermo": [
+{
+"lat": 37.5607103,
+"lon": 15.0227769,
+"tipo": "bus_stop",
+"nome": "Palermo-Cefalù",
+"classe": "highway",
+"comune": "San Pietro Clarenza"
+}
+],
+"Cefalù, città metropolitana di Palermo": [
+{
+"lat": 38.034957,
+"lon": 14.0244562,
+"tipo": "administrative",
+"nome": "Cefalù",
+"classe": "boundary",
+"comune": "Cefalù"
+}
+],
+"Castelbuono, Castelbuono": [
+{
+"lat": 37.9331292,
+"lon": 14.0877842,
+"tipo": "village",
+"nome": "Castelbuono",
+"classe": "place",
+"comune": "Castelbuono"
+},
+{
+"lat": 37.9324584,
+"lon": 14.0902839,
+"tipo": "post_office",
+"nome": "Castelbuono",
+"classe": "amenity",
+"comune": "Castelbuono"
+},
+{
+"lat": 37.9350428,
+"lon": 14.0898867,
+"tipo": "map",
+"nome": "Castelbuono",
+"classe": "information",
+"comune": "Castelbuono"
+}
+],
+"Contessa Entellina, Contessa Entellina": [
+{
+"lat": 37.7282137,
+"lon": 13.1854777,
+"tipo": "post_office",
+"nome": "Contessa Entellina",
+"classe": "amenity",
+"comune": "Contessa Entellina"
+}
+],
+"Contessa Entellina, provincia di Palermo": [],
+"P|Contessa Entellina, provincia di Palermo": [
+{
+"lat": 37.7279765,
+"lon": 13.1778747,
+"tipo": "cemetery",
+"nome": "Cimitero di Contessa Entellina",
+"classe": "landuse",
+"comune": "Contessa Entellina",
+"fonte": "photon"
+},
+{
+"lat": 37.7284205,
+"lon": 13.1843139,
+"tipo": "townhall",
+"nome": "Municipio di Contessa Entellina",
+"classe": "amenity",
+"comune": "Contessa Entellina",
+"fonte": "photon"
+},
+{
+"lat": 37.7325665,
+"lon": 13.2172903,
+"tipo": "train_station",
+"nome": "Ex stazione di Contessa Entellina",
+"classe": "building",
+"comune": "Bisacquino",
+"fonte": "photon"
+}
+],
+"Contessa Entellina, città metropolitana di Palermo": [
+{
+"lat": 37.7309803,
+"lon": 13.1831444,
+"tipo": "administrative",
+"nome": "Contessa Entellina",
+"classe": "boundary",
+"comune": "Contessa Entellina"
+}
+],
+"Carini, Carini": [
+{
+"lat": 38.1476974,
+"lon": 13.1866897,
+"tipo": "station",
+"nome": "Carini",
+"classe": "railway",
+"comune": "Carini"
+},
+{
+"lat": 38.1344749,
+"lon": 13.1854647,
+"tipo": "post_office",
+"nome": "Carini",
+"classe": "amenity",
+"comune": "Carini"
+},
+{
+"lat": 38.1475956,
+"lon": 13.1862612,
+"tipo": "stop",
+"nome": "Carini",
+"classe": "railway",
+"comune": "Carini"
+}
+],
+"Monreale, Monreale": [
+{
+"lat": 38.0777029,
+"lon": 13.2838121,
+"tipo": "post_office",
+"nome": "Monreale",
+"classe": "amenity",
+"comune": "Monreale"
+},
+{
+"lat": 38.0820313,
+"lon": 13.2922777,
+"tipo": "place_of_worship",
+"nome": "Duomo di Monreale",
+"classe": "amenity",
+"comune": "Monreale"
+},
+{
+"lat": 38.0819916,
+"lon": 13.2927814,
+"tipo": "museum",
+"nome": "Museo Diocesano di Monreale",
+"classe": "tourism",
+"comune": "Monreale"
+}
+],
+"Monreale, provincia di Palermo": [],
+"P|Monreale, provincia di Palermo": [
+{
+"lat": 38.0270001,
+"lon": 13.2418718,
+"tipo": "primary",
+"nome": "Strada Provinciale 20 di San Giuseppe Jato e Camporeale",
+"classe": "highway",
+"comune": "Monreale",
+"fonte": "photon"
+},
+{
+"lat": 37.9179034,
+"lon": 13.1519868,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 20 di San Giuseppe e Camporeale",
+"classe": "highway",
+"comune": "Monreale",
+"fonte": "photon"
+},
+{
+"lat": 37.8169504,
+"lon": 13.0417707,
+"tipo": "secondary",
+"nome": "Strada Provinciale 9 di serie n. 182 Macchia - Sella - Bonfalco",
+"classe": "highway",
+"comune": "Monreale",
+"fonte": "photon"
+}
+],
+"Monreale, città metropolitana di Palermo": [
+{
+"lat": 38.0826321,
+"lon": 13.2919931,
+"tipo": "administrative",
+"nome": "Monreale",
+"classe": "boundary",
+"comune": "Monreale"
+}
+],
+"Isola delle Femmine, Isola delle Femmine": [
+{
+"lat": 38.2099137,
+"lon": 13.2357462,
+"tipo": "islet",
+"nome": "Isola delle Femmine",
+"classe": "place",
+"comune": "Isola delle Femmine"
+},
+{
+"lat": 38.1946353,
+"lon": 13.2502057,
+"tipo": "station",
+"nome": "Isola delle Femmine",
+"classe": "railway",
+"comune": "Isola delle Femmine"
+}
+],
+"W|Isola delle Femmine|Isola delle Femmine": [
+[
+38.2,
+13.25
+],
+[
+38.210278,
+13.235833
+],
+[
+38.19123,
+13.24691
+],
+[
+38.210196,
+13.235904
+]
+],
+"Isola delle Femmine, provincia di Palermo": [],
+"P|Isola delle Femmine, provincia di Palermo": [
+{
+"lat": 38.1948301,
+"lon": 13.2500988,
+"tipo": "train_station",
+"nome": "Stazione di Isola delle Femmine",
+"classe": "building",
+"comune": "Isola delle Femmine",
+"fonte": "photon"
+},
+{
+"lat": 38.1915631,
+"lon": 13.2450776,
+"tipo": "cemetery",
+"nome": "Cimitero di Isola delle Femmine",
+"classe": "landuse",
+"comune": "Isola delle Femmine",
+"fonte": "photon"
+},
+{
+"lat": 38.198546,
+"lon": 13.2486869,
+"tipo": "townhall",
+"nome": "Comune di Isola delle Femmine",
+"classe": "amenity",
+"comune": "Isola delle Femmine",
+"fonte": "photon"
+}
+],
+"Isola delle Femmine, città metropolitana di Palermo": [
+{
+"lat": 38.198295,
+"lon": 13.2473444,
+"tipo": "administrative",
+"nome": "Isola delle Femmine",
+"classe": "boundary",
+"comune": "Isola delle Femmine"
+},
+{
+"lat": 38.2099137,
+"lon": 13.2357462,
+"tipo": "islet",
+"nome": "Isola delle Femmine",
+"classe": "place",
+"comune": "Isola delle Femmine"
+}
+],
+"Capaci, Capaci": [
+{
+"lat": 38.171309,
+"lon": 13.240665,
+"tipo": "post_office",
+"nome": "Capaci",
+"classe": "amenity",
+"comune": "Capaci"
+},
+{
+"lat": 38.17695,
+"lon": 13.2384833,
+"tipo": "station",
+"nome": "Capaci",
+"classe": "railway",
+"comune": "Capaci"
+},
+{
+"lat": 38.1856559,
+"lon": 13.2374573,
+"tipo": "beach",
+"nome": "Lido Polizia di Stato Capaci",
+"classe": "natural",
+"comune": "Capaci"
+}
+],
+"Capaci, provincia di Palermo": [],
+"P|Capaci, provincia di Palermo": [
+{
+"lat": 38.1856559,
+"lon": 13.2374573,
+"tipo": "beach",
+"nome": "Lido Polizia di Stato Capaci",
+"classe": "natural",
+"comune": "Capaci",
+"fonte": "photon"
+},
+{
+"lat": 38.1717206,
+"lon": 13.2324748,
+"tipo": "transportation",
+"nome": "Ex stazione di Capaci",
+"classe": "building",
+"comune": "Capaci",
+"fonte": "photon"
+},
+{
+"lat": 38.172562,
+"lon": 13.2318748,
+"tipo": "cemetery",
+"nome": "Cimitero di Capaci",
+"classe": "landuse",
+"comune": "Capaci",
+"fonte": "photon"
+}
+],
+"Capaci, città metropolitana di Palermo": [
+{
+"lat": 38.1707175,
+"lon": 13.2391699,
+"tipo": "administrative",
+"nome": "Capaci",
+"classe": "boundary",
+"comune": "Capaci"
+}
+],
+"San Gimignano, provincia di Siena": [
+{
+"lat": 43.4677993,
+"lon": 11.0432115,
+"tipo": "administrative",
+"nome": "San Gimignano",
+"classe": "boundary",
+"comune": "San Gimignano"
+}
+],
+"Pienza, Pienza": [
+{
+"lat": 43.0367655,
+"lon": 11.6488427,
+"tipo": "stream",
+"nome": "Fosso Sambuco",
+"classe": "waterway",
+"comune": "Bagno Vignoni"
+},
+{
+"lat": 43.0436503,
+"lon": 11.6557056,
+"tipo": "stream",
+"nome": "Fosso Sambuco",
+"classe": "waterway",
+"comune": "Pienza"
+},
+{
+"lat": 43.105321,
+"lon": 11.6599953,
+"tipo": "secondary",
+"nome": "Strada Provinciale di Petroio e Castelmuzio",
+"classe": "highway",
+"comune": "Pienza"
+}
+],
+"W|Pienza|Pienza": [
+[
+43.078611,
+11.678889
+],
+[
+43.07784,
+11.67794
+]
+],
+"Pienza, provincia di Siena": [
+{
+"lat": 43.0765485,
+"lon": 11.6789076,
+"tipo": "administrative",
+"nome": "Pienza",
+"classe": "boundary",
+"comune": "Pienza"
+}
+],
+"Montepulciano, Montepulciano": [
+{
+"lat": 43.1353128,
+"lon": 11.8567012,
+"tipo": "station",
+"nome": "Montepulciano",
+"classe": "railway",
+"comune": "Montepulciano"
+},
+{
+"lat": 43.1353195,
+"lon": 11.8566949,
+"tipo": "train_station",
+"nome": "Montepulciano",
+"classe": "building",
+"comune": "Montepulciano"
+},
+{
+"lat": 43.1354034,
+"lon": 11.8568548,
+"tipo": "stop",
+"nome": "Montepulciano",
+"classe": "railway",
+"comune": "Montepulciano"
+}
+],
+"Montepulciano, provincia di Siena": [
+{
+"lat": 43.0945279,
+"lon": 11.7826795,
+"tipo": "administrative",
+"nome": "Montepulciano",
+"classe": "boundary",
+"comune": "Montepulciano"
+}
+],
+"Montalcino, Montalcino": [
+{
+"lat": 43.1555268,
+"lon": 11.6717902,
+"tipo": "stream",
+"nome": "Fosso di Camprete",
+"classe": "waterway",
+"comune": "Montalcino"
+},
+{
+"lat": 43.1370921,
+"lon": 11.5184055,
+"tipo": "administrative",
+"nome": "Buonconvento",
+"classe": "boundary",
+"comune": "Montalcino"
+},
+{
+"lat": 43.1740758,
+"lon": 11.6546304,
+"tipo": "stream",
+"nome": "Borro di Montelifré",
+"classe": "waterway",
+"comune": "Trequanda"
+}
+],
+"W|Montalcino|Montalcino": [
+[
+43.059167,
+11.489167
+],
+[
+43.05397,
+11.48853
+]
+],
+"Montalcino, provincia di Siena": [
+{
+"lat": 43.0575578,
+"lon": 11.4902818,
+"tipo": "administrative",
+"nome": "Montalcino",
+"classe": "boundary",
+"comune": "Montalcino"
+}
+],
+"Abbadia San Salvatore, Abbadia San Salvatore": [
+{
+"lat": 42.9112314,
+"lon": 11.723065,
+"tipo": "stream",
+"nome": "Fosso Formoncino",
+"classe": "waterway",
+"comune": "Abbadia San Salvatore"
+},
+{
+"lat": 42.9080106,
+"lon": 11.6258304,
+"tipo": "stream",
+"nome": "Fosso Putrido",
+"classe": "waterway",
+"comune": "Abbadia San Salvatore"
+},
+{
+"lat": 42.9036118,
+"lon": 11.6248022,
+"tipo": "stream",
+"nome": "Fosso Putrido",
+"classe": "waterway",
+"comune": "Seggiano"
+}
+],
+"W|Abbadia San Salvatore|Abbadia San Salvatore": [
+[
+42.883131,
+11.670647
+],
+[
+42.8812,
+11.6722
+]
+],
+"Abbadia San Salvatore, provincia di Siena": [
+{
+"lat": 42.8809558,
+"lon": 11.6723792,
+"tipo": "administrative",
+"nome": "Abbadia San Salvatore",
+"classe": "boundary",
+"comune": "Abbadia San Salvatore"
+}
+],
+"Castelnuovo Berardenga, Castelnuovo Berardenga": [
+{
+"lat": 43.3478173,
+"lon": 11.5035268,
+"tipo": "bus_stop",
+"nome": "Castelnuovo Berardenga",
+"classe": "highway",
+"comune": "Castelnuovo Berardenga"
+},
+{
+"lat": 43.3202356,
+"lon": 11.5059668,
+"tipo": "motorway_junction",
+"nome": "Castelnuovo Berardenga",
+"classe": "highway",
+"comune": "Castelnuovo Berardenga"
+}
+],
+"W|Castelnuovo Berardenga|Castelnuovo Berardenga": [
+[
+43.347222,
+11.504167
+],
+[
+43.34548,
+11.50039
+]
+],
+"Castelnuovo Berardenga, provincia di Siena": [
+{
+"lat": 43.3455237,
+"lon": 11.5018883,
+"tipo": "administrative",
+"nome": "Castelnuovo Berardenga",
+"classe": "boundary",
+"comune": "Castelnuovo Berardenga"
+}
+],
+"Chiusi, Chiusi": [
+{
+"lat": 43.0024988,
+"lon": 11.957601,
+"tipo": "station",
+"nome": "Chiusi-Chianciano Terme",
+"classe": "railway",
+"comune": "Chiusi"
+},
+{
+"lat": 43.0025921,
+"lon": 11.960817,
+"tipo": "industrial",
+"nome": "Chiusi",
+"classe": "landuse",
+"comune": "Chiusi"
+},
+{
+"lat": 43.0178222,
+"lon": 11.9381027,
+"tipo": "bus_stop",
+"nome": "Bv. Montallese",
+"classe": "highway",
+"comune": "Chiusi"
+}
+],
+"Asciano, Asciano": [
+{
+"lat": 43.2356472,
+"lon": 11.5796955,
+"tipo": "station",
+"nome": "Asciano",
+"classe": "railway",
+"comune": "Asciano"
+},
+{
+"lat": 43.1753921,
+"lon": 11.588403,
+"tipo": "stream",
+"nome": "Asciano",
+"classe": "waterway",
+"comune": "Asciano"
+},
+{
+"lat": 43.1739624,
+"lon": 11.6055448,
+"tipo": "stream",
+"nome": "Asciano",
+"classe": "waterway",
+"comune": "Asciano"
+}
+],
+"W|Asciano|Asciano": [
+[
+43.234167,
+11.560833
+],
+[
+43.23232,
+11.56655
+]
+],
+"Asciano, provincia di Siena": [
+{
+"lat": 43.2347752,
+"lon": 11.5594227,
+"tipo": "administrative",
+"nome": "Asciano",
+"classe": "boundary",
+"comune": "Asciano"
+},
+{
+"lat": 43.2554246,
+"lon": 11.412053,
+"tipo": "administrative",
+"nome": "Fosso Albereto",
+"classe": "boundary",
+"comune": "Fosso Albereto"
+}
+],
+"Cologne, Cologne": [
+{
+"lat": 45.5848745,
+"lon": 9.9434629,
+"tipo": "townhall",
+"nome": "Municipio di Cologne",
+"classe": "amenity",
+"comune": "Cologne"
+},
+{
+"lat": 45.5765905,
+"lon": 9.9355122,
+"tipo": "halt",
+"nome": "Cologne",
+"classe": "railway",
+"comune": "Cologne"
+},
+{
+"lat": 45.5765174,
+"lon": 9.9356248,
+"tipo": "stop",
+"nome": "Cologne",
+"classe": "railway",
+"comune": "Cologne"
+}
+],
+"W|Cologne|Cologne": [
+[
+45.58488,
+9.9434
+],
+[
+50.942222,
+6.957778
+],
+[
+43.721944,
+0.977778
+],
+[
+44.771667,
+-93.781389
+]
+],
+"Cologne, provincia di Brescia": [
+{
+"lat": 45.5815203,
+"lon": 9.9411725,
+"tipo": "administrative",
+"nome": "Cologne",
+"classe": "boundary",
+"comune": "Cologne"
+}
+],
+"Sirmione, Sirmione": [
+{
+"lat": 45.4920024,
+"lon": 10.6062217,
+"tipo": "ferry_terminal",
+"nome": "Sirmione",
+"classe": "amenity",
+"comune": "Sirmione"
+},
+{
+"lat": 45.4725221,
+"lon": 10.6048554,
+"tipo": "harbour",
+"nome": "Sirmione 2",
+"classe": "water",
+"comune": "Sirmione"
+},
+{
+"lat": 45.4708761,
+"lon": 10.6095084,
+"tipo": "cemetery",
+"nome": "Cimitero di Sirmione",
+"classe": "landuse",
+"comune": "Sirmione"
+}
+],
+"Sirmione, provincia di Brescia": [
+{
+"lat": 45.492869,
+"lon": 10.6077258,
+"tipo": "administrative",
+"nome": "Sirmione",
+"classe": "boundary",
+"comune": "Sirmione"
+}
+],
+"Castel Sant'Angelo, Castel Sant'Angelo": [
+{
+"lat": 42.379691,
+"lon": 13.0176284,
+"tipo": "station",
+"nome": "Castel Sant'Angelo",
+"classe": "railway",
+"comune": "Castel Sant'Angelo"
+},
+{
+"lat": 42.3938693,
+"lon": 13.0234552,
+"tipo": "village",
+"nome": "Castel Sant'Angelo",
+"classe": "place",
+"comune": "Castel Sant'Angelo"
+},
+{
+"lat": 42.393826,
+"lon": 13.0231639,
+"tipo": "residential",
+"nome": "Castel Sant'Angelo",
+"classe": "landuse",
+"comune": "Castel Sant'Angelo"
+}
+],
+"Teatro Comunale \"Flavio Vespasiano\", Rieti": [],
+"P|Teatro Comunale \"Flavio Vespasiano\", Rieti": [
+{
+"lat": 42.4031301,
+"lon": 12.8625609,
+"tipo": "theatre",
+"nome": "Teatro Flavio Vespasiano",
+"classe": "amenity",
+"comune": "Rieti",
+"fonte": "photon"
+}
+],
+"Rieti, provincia di Rieti": [
+{
+"lat": 42.4025479,
+"lon": 12.8605297,
+"tipo": "administrative",
+"nome": "Rieti",
+"classe": "boundary",
+"comune": "Rieti"
+}
+],
+"Sala Polifunzionale ATER e Centro Sociale di Villa Reatina Rieti, Rieti": [],
+"P|Sala Polifunzionale ATER e Centro Sociale di Villa Reatina Rieti, Rieti": [],
+"W|Sala Polifunzionale ATER e Centro Sociale di Villa Reatina Rieti|Rieti": [],
+"Teatro Sant’Agostino, Antrodoco": [],
+"P|Teatro Sant’Agostino, Antrodoco": [
+{
+"lat": 42.4171796,
+"lon": 13.0804494,
+"tipo": "place_of_worship",
+"nome": "Sant'Agostino",
+"classe": "amenity",
+"comune": "Antrodoco",
+"fonte": "photon"
+},
+{
+"lat": 37.0652211,
+"lon": 14.2542292,
+"tipo": "theatre",
+"nome": "Teatro Eschilo",
+"classe": "amenity",
+"comune": "Gela",
+"fonte": "photon"
+},
+{
+"lat": 46.2320059,
+"lon": 10.2274209,
+"tipo": "theatre",
+"nome": "Teatro Sant'Agostino",
+"classe": "amenity",
+"comune": "Lovero",
+"fonte": "photon"
+}
+],
+"Antrodoco, provincia di Rieti": [
+{
+"lat": 42.4032755,
+"lon": 13.1354121,
+"tipo": "administrative",
+"nome": "Antrodoco",
+"classe": "boundary",
+"comune": "Antrodoco"
+},
+{
+"lat": 42.416134,
+"lon": 13.078683,
+"tipo": "village",
+"nome": "Antrodoco",
+"classe": "place",
+"comune": "Antrodoco"
+}
+],
+"Libreria Moderna, Rieti": [
+{
+"lat": 42.4028543,
+"lon": 12.8638765,
+"tipo": "books",
+"nome": "Libreria Moderna",
+"classe": "shop",
+"comune": "Rieti"
+}
+],
+"Rieti, Rieti": [
+{
+"lat": 42.4025479,
+"lon": 12.8605297,
+"tipo": "administrative",
+"nome": "Rieti",
+"classe": "boundary",
+"comune": "Rieti"
+}
+],
+"W|Rieti|Rieti": [
+[
+42.40443,
+12.856702
+]
+],
+"Multisala Moderno, Rieti": [
+{
+"lat": 42.402878,
+"lon": 12.85773,
+"tipo": "cinema",
+"nome": "Multisala Moderno",
+"classe": "amenity",
+"comune": "Rieti"
+}
+],
+"Cinema Multisala Moderno, Rieti": [
+{
+"lat": 42.402878,
+"lon": 12.85773,
+"tipo": "cinema",
+"nome": "Multisala Moderno",
+"classe": "amenity",
+"comune": "Rieti"
+}
+],
+"Cesena, Cesena": [
+{
+"lat": 44.1453116,
+"lon": 12.2494911,
+"tipo": "train_station",
+"nome": "Cesena",
+"classe": "building",
+"comune": "Cesena"
+},
+{
+"lat": 44.1453952,
+"lon": 12.2494785,
+"tipo": "station",
+"nome": "Cesena",
+"classe": "railway",
+"comune": "Cesena"
+},
+{
+"lat": 44.136352,
+"lon": 12.2422442,
+"tipo": "administrative",
+"nome": "Cesena",
+"classe": "boundary",
+"comune": "Cesena"
+}
+],
+"Forlì, Forlì": [
+{
+"lat": 44.223974,
+"lon": 12.0547212,
+"tipo": "train_station",
+"nome": "Forlì",
+"classe": "building",
+"comune": "Forlì"
+},
+{
+"lat": 44.2240424,
+"lon": 12.0547835,
+"tipo": "station",
+"nome": "Forlì",
+"classe": "railway",
+"comune": "Forlì"
+},
+{
+"lat": 44.2227278,
+"lon": 12.041273,
+"tipo": "administrative",
+"nome": "Forlì",
+"classe": "boundary",
+"comune": "Forlì"
+}
+],
+"Cesenatico, Cesenatico": [
+{
+"lat": 44.2005133,
+"lon": 12.3912824,
+"tipo": "station",
+"nome": "Cesenatico",
+"classe": "railway",
+"comune": "Cesenatico"
+},
+{
+"lat": 44.1989894,
+"lon": 12.3982093,
+"tipo": "yes",
+"nome": "Cesenatico",
+"classe": "building",
+"comune": "Cesenatico"
+},
+{
+"lat": 44.2006348,
+"lon": 12.391417,
+"tipo": "train_station",
+"nome": "Cesenatico",
+"classe": "building",
+"comune": "Cesenatico"
+}
+],
+"Agra, Agra": [
+{
+"lat": 46.0335124,
+"lon": 8.7710916,
+"tipo": "bus_stop",
+"nome": "Agra",
+"classe": "highway",
+"comune": "Agra"
+},
+{
+"lat": 46.0320603,
+"lon": 8.7751541,
+"tipo": "cemetery",
+"nome": "Cimitero di Agra",
+"classe": "landuse",
+"comune": "Agra"
+}
+],
+"W|Agra|Agra": [
+[
+27.18,
+78.02
+],
+[
+46.0349,
+8.7716
+],
+[
+39.76056,
+-99.11944
+],
+[
+35.894167,
+-96.870833
+]
+],
+"Agra, provincia di Varese": [
+{
+"lat": 46.0350465,
+"lon": 8.7717205,
+"tipo": "administrative",
+"nome": "Agra",
+"classe": "boundary",
+"comune": "Agra"
+}
+],
+"Somma Lombardo, Somma Lombardo": [
+{
+"lat": 45.6863802,
+"lon": 8.7129261,
+"tipo": "station",
+"nome": "Somma Lombardo",
+"classe": "railway",
+"comune": "Somma Lombardo"
+},
+{
+"lat": 45.6865482,
+"lon": 8.713048,
+"tipo": "stop",
+"nome": "Somma Lombardo",
+"classe": "railway",
+"comune": "Somma Lombardo"
+},
+{
+"lat": 45.6858583,
+"lon": 8.7114955,
+"tipo": "post_office",
+"nome": "Somma Lombardo",
+"classe": "amenity",
+"comune": "Somma Lombardo"
+}
+],
+"Somma Lombardo, provincia di Varese": [
+{
+"lat": 45.6836207,
+"lon": 8.7070874,
+"tipo": "administrative",
+"nome": "Somma Lombardo",
+"classe": "boundary",
+"comune": "Somma Lombardo"
+}
+],
+"Gallarate, Gallarate": [
+{
+"lat": 45.659624,
+"lon": 8.7982565,
+"tipo": "station",
+"nome": "Gallarate",
+"classe": "railway",
+"comune": "Gallarate"
+},
+{
+"lat": 45.6599754,
+"lon": 8.7986318,
+"tipo": "stop",
+"nome": "Gallarate",
+"classe": "railway",
+"comune": "Gallarate"
+},
+{
+"lat": 45.659775,
+"lon": 8.7983396,
+"tipo": "stop",
+"nome": "Gallarate",
+"classe": "railway",
+"comune": "Gallarate"
+}
+],
+"W|Gallarate|Gallarate": [
+[
+45.6649,
+8.7914
+],
+[
+45.66019,
+8.79164
+],
+[
+39.61875,
+16.65574
+]
+],
+"Morazzone, Morazzone": [
+{
+"lat": 45.7654267,
+"lon": 8.8322165,
+"tipo": "post_office",
+"nome": "Morazzone",
+"classe": "amenity",
+"comune": "Morazzone"
+},
+{
+"lat": 45.7702585,
+"lon": 8.8357046,
+"tipo": "cemetery",
+"nome": "Cimitero di Morazzone",
+"classe": "landuse",
+"comune": "Morazzone"
+}
+],
+"Morazzone, provincia di Varese": [
+{
+"lat": 45.7649609,
+"lon": 8.8315,
+"tipo": "administrative",
+"nome": "Morazzone",
+"classe": "boundary",
+"comune": "Morazzone"
+}
+],
+"Casalzuigno, Casalzuigno": [
+{
+"lat": 45.905772,
+"lon": 8.7071161,
+"tipo": "post_office",
+"nome": "Casalzuigno",
+"classe": "amenity",
+"comune": "Zuigno"
+},
+{
+"lat": 45.9019999,
+"lon": 8.7161824,
+"tipo": "landfill",
+"nome": "Ex Isola Ecologica di Casalzuigno",
+"classe": "landuse",
+"comune": "Zuigno"
+},
+{
+"lat": 45.8994199,
+"lon": 8.7013364,
+"tipo": "park",
+"nome": "Parco Area Feste Casalzuigno",
+"classe": "leisure",
+"comune": "Casale"
+}
+],
+"W|Casalzuigno|Casalzuigno": [
+[
+45.9,
+8.7
+],
+[
+45.90508,
+8.70883
+]
+],
+"Casalzuigno, provincia di Varese": [
+{
+"lat": 45.9044548,
+"lon": 8.7060705,
+"tipo": "administrative",
+"nome": "Casalzuigno",
+"classe": "boundary",
+"comune": "Casalzuigno"
+}
+],
+"Sant'Agata Bolognese, Sant'Agata Bolognese": [
+{
+"lat": 44.6602687,
+"lon": 11.1241048,
+"tipo": "bus_stop",
+"nome": "Sant'Agata Bolognese",
+"classe": "highway",
+"comune": "Sant'Agata Bolognese"
+}
+],
+"W|Sant'Agata Bolognese|Sant'Agata Bolognese": [
+[
+44.666667,
+11.133333
+],
+[
+44.66016,
+11.13292
+]
+],
+"Portofino, Portofino": [
+{
+"lat": 44.3041819,
+"lon": 9.2076929,
+"tipo": "bus_stop",
+"nome": "Portofino",
+"classe": "highway",
+"comune": "Portofino"
+},
+{
+"lat": 44.3231349,
+"lon": 9.1656301,
+"tipo": "nature_reserve",
+"nome": "Parco Naturale Regionale di Portofino",
+"classe": "leisure",
+"comune": "Camogli"
+},
+{
+"lat": 44.2986619,
+"lon": 9.2183732,
+"tipo": "lighthouse",
+"nome": "Faro di Portofino",
+"classe": "man_made",
+"comune": "Portofino"
+}
+],
+"W|Portofino|Portofino": [
+[
+44.304242,
+9.207161
+]
+],
+"Portofino, provincia di Genova": [],
+"P|Portofino, provincia di Genova": [
+{
+"lat": 44.3107129,
+"lon": 9.2087184,
+"tipo": "secondary",
+"nome": "Strada Provinciale di Portofino",
+"classe": "highway",
+"comune": "Portofino",
+"fonte": "photon"
+},
+{
+"lat": 44.3137436,
+"lon": 9.2134409,
+"tipo": "secondary",
+"nome": "Lungomare Raffaele Rossetti",
+"classe": "highway",
+"comune": "Santa Margherita Ligure",
+"fonte": "photon"
+},
+{
+"lat": 44.3365818,
+"lon": 9.2219677,
+"tipo": "secondary",
+"nome": "Via San Michele di Pagana",
+"classe": "highway",
+"comune": "Rapallo",
+"fonte": "photon"
+}
+],
+"Portofino, città metropolitana di Genova": [
+{
+"lat": 44.303253,
+"lon": 9.2095582,
+"tipo": "administrative",
+"nome": "Portofino",
+"classe": "boundary",
+"comune": "Portofino"
+}
+],
+"Camogli, Camogli": [
+{
+"lat": 44.3481173,
+"lon": 9.1567361,
+"tipo": "stop",
+"nome": "Camogli-San Fruttuoso",
+"classe": "railway",
+"comune": "Camogli"
+},
+{
+"lat": 44.3480677,
+"lon": 9.156725,
+"tipo": "station",
+"nome": "Camogli-San Fruttuoso",
+"classe": "railway",
+"comune": "Camogli"
+},
+{
+"lat": 44.3480267,
+"lon": 9.1566506,
+"tipo": "stop",
+"nome": "Camogli-San Fruttuoso",
+"classe": "railway",
+"comune": "Camogli"
+}
+],
+"W|Camogli|Camogli": [
+[
+44.348397,
+9.155758
+],
+[
+44.34945,
+9.15487
+]
+],
+"Camogli, provincia di Genova": [],
+"P|Camogli, provincia di Genova": [
+{
+"lat": 44.34524,
+"lon": 9.1674305,
+"tipo": "secondary",
+"nome": "Via Enrico Figari",
+"classe": "highway",
+"comune": "Camogli",
+"fonte": "photon"
+}
+],
+"Camogli, città metropolitana di Genova": [
+{
+"lat": 44.3511373,
+"lon": 9.1524917,
+"tipo": "administrative",
+"nome": "Camogli",
+"classe": "boundary",
+"comune": "Camogli"
+}
+],
+"Mele, Mele": [
+{
+"lat": 44.4727177,
+"lon": 8.7338104,
+"tipo": "station",
+"nome": "Mele",
+"classe": "railway",
+"comune": "Mele"
+},
+{
+"lat": 44.4727465,
+"lon": 8.733778,
+"tipo": "train_station",
+"nome": "Mele",
+"classe": "building",
+"comune": "Mele"
+},
+{
+"lat": 44.47275,
+"lon": 8.7339369,
+"tipo": "stop",
+"nome": "Mele",
+"classe": "railway",
+"comune": "Mele"
+}
+],
+"Mele, provincia di Genova": [
+{
+"lat": 44.5172279,
+"lon": 8.7565115,
+"tipo": "yes",
+"nome": "C.Pian delle mele",
+"classe": "building",
+"comune": "Masone"
+}
+],
+"Mele, città metropolitana di Genova": [
+{
+"lat": 44.4475498,
+"lon": 8.7477687,
+"tipo": "administrative",
+"nome": "Mele",
+"classe": "boundary",
+"comune": "Mele"
+}
+],
+"Chiavari, Chiavari": [
+{
+"lat": 44.315059,
+"lon": 9.3224198,
+"tipo": "station",
+"nome": "Chiavari",
+"classe": "railway",
+"comune": "Chiavari"
+},
+{
+"lat": 44.3281688,
+"lon": 9.318664,
+"tipo": "motorway_junction",
+"nome": "Chiavari",
+"classe": "highway",
+"comune": "Chiavari"
+},
+{
+"lat": 44.3296718,
+"lon": 9.3136825,
+"tipo": "motorway_junction",
+"nome": "Chiavari",
+"classe": "highway",
+"comune": "Chiavari"
+}
+],
+"W|Chiavari|Chiavari": [
+[
+44.316411,
+9.323736
+],
+[
+44.31771,
+9.32241
+]
+],
+"Rapallo, Rapallo": [
+{
+"lat": 44.3511778,
+"lon": 9.2313068,
+"tipo": "halt",
+"nome": "Rapallo",
+"classe": "railway",
+"comune": "Rapallo"
+},
+{
+"lat": 44.3512719,
+"lon": 9.2313475,
+"tipo": "stop",
+"nome": "Rapallo",
+"classe": "railway",
+"comune": "Rapallo"
+},
+{
+"lat": 44.3602321,
+"lon": 9.2038954,
+"tipo": "motorway_junction",
+"nome": "Rapallo",
+"classe": "highway",
+"comune": "Rapallo"
+}
+],
+"W|Rapallo|Rapallo": [
+[
+44.35,
+9.233333
+],
+[
+44.3496,
+9.22796
+]
+],
+"Rapallo, provincia di Genova": [],
+"P|Rapallo, provincia di Genova": [
+{
+"lat": 44.3374928,
+"lon": 9.2223055,
+"tipo": "secondary",
+"nome": "Via San Michele di Pagana",
+"classe": "highway",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 44.3473769,
+"lon": 9.2266908,
+"tipo": "secondary",
+"nome": "Corso Cristoforo Colombo",
+"classe": "highway",
+"comune": "Rapallo",
+"fonte": "photon"
+}
+],
+"Rapallo, città metropolitana di Genova": [
+{
+"lat": 44.3492083,
+"lon": 9.2316102,
+"tipo": "administrative",
+"nome": "Rapallo",
+"classe": "boundary",
+"comune": "Rapallo"
+}
+],
+"Otranto, Otranto": [
+{
+"lat": 40.1495741,
+"lon": 18.481045,
+"tipo": "station",
+"nome": "Otranto",
+"classe": "railway",
+"comune": "Otranto"
+},
+{
+"lat": 40.1442084,
+"lon": 18.4912019,
+"tipo": "townhall",
+"nome": "Comune di Otranto",
+"classe": "amenity",
+"comune": "Otranto"
+},
+{
+"lat": 40.1440434,
+"lon": 18.491512,
+"tipo": "bus_stop",
+"nome": "Otranto",
+"classe": "highway",
+"comune": "Otranto"
+}
+],
+"W|Otranto|Otranto": [
+[
+40.147825,
+18.485933
+],
+[
+43.4583,
+-92.98575
+],
+[
+43.458056,
+-92.985556
+],
+[
+40.14789,
+18.48682
+]
+],
+"Otranto, provincia di Lecce": [
+{
+"lat": 40.1456661,
+"lon": 18.490757,
+"tipo": "administrative",
+"nome": "Otranto",
+"classe": "boundary",
+"comune": "Otranto"
+}
+],
+"Galatina, Galatina": [
+{
+"lat": 40.1790567,
+"lon": 18.1646636,
+"tipo": "station",
+"nome": "Galatina",
+"classe": "railway",
+"comune": "Galatina"
+},
+{
+"lat": 40.1790314,
+"lon": 18.1646854,
+"tipo": "stop",
+"nome": "Galatina",
+"classe": "railway",
+"comune": "Galatina"
+},
+{
+"lat": 40.221381,
+"lon": 18.1024226,
+"tipo": "motorway_junction",
+"nome": "Copertino; Galatina",
+"classe": "highway",
+"comune": "Galatina"
+}
+],
+"W|Galatina|Galatina": [
+[
+40.166667,
+18.166667
+],
+[
+40.17416,
+18.17032
+]
+],
+"Galatina, provincia di Lecce": [
+{
+"lat": 40.1742781,
+"lon": 18.1678388,
+"tipo": "administrative",
+"nome": "Galatina",
+"classe": "boundary",
+"comune": "Galatina"
+}
+],
+"Gallipoli, Gallipoli": [
+{
+"lat": 40.0574932,
+"lon": 17.9882194,
+"tipo": "station",
+"nome": "Gallipoli",
+"classe": "railway",
+"comune": "Gallipoli"
+},
+{
+"lat": 40.0383657,
+"lon": 18.0228445,
+"tipo": "motorway_junction",
+"nome": "Gallipoli",
+"classe": "highway",
+"comune": "Gallipoli"
+},
+{
+"lat": 40.0466104,
+"lon": 18.0198882,
+"tipo": "motorway_junction",
+"nome": "Gallipoli",
+"classe": "highway",
+"comune": "Gallipoli"
+}
+],
+"W|Gallipoli|Gallipoli": [
+[
+40.055556,
+17.991667
+],
+[
+40.413889,
+26.670278
+],
+[
+40.35,
+26.45
+]
+],
+"Caravaggio, Caravaggio": [
+{
+"lat": 45.511522,
+"lon": 9.6407437,
+"tipo": "motorway_junction",
+"nome": "Caravaggio",
+"classe": "highway",
+"comune": "Caravaggio"
+},
+{
+"lat": 45.5095732,
+"lon": 9.626929,
+"tipo": "motorway_junction",
+"nome": "Caravaggio",
+"classe": "highway",
+"comune": "Caravaggio"
+},
+{
+"lat": 45.4972605,
+"lon": 9.6437404,
+"tipo": "town",
+"nome": "Caravaggio",
+"classe": "place",
+"comune": "Caravaggio"
+}
+],
+"W|Caravaggio|Caravaggio": [
+[
+45.497778,
+9.643056
+]
+],
+"Capriate San Gervasio, Capriate San Gervasio": [
+{
+"lat": 45.6191778,
+"lon": 9.5244535,
+"tipo": "pharmacy",
+"nome": "Farmacia comunale di Capriate San Gervasio",
+"classe": "amenity",
+"comune": "Capriate San Gervasio"
+},
+{
+"lat": 45.6090619,
+"lon": 9.5285898,
+"tipo": "townhall",
+"nome": "Comune di Capriate San Gervasio",
+"classe": "amenity",
+"comune": "Capriate San Gervasio"
+},
+{
+"lat": 45.6084881,
+"lon": 9.5277355,
+"tipo": "memorial",
+"nome": "Capriate San Gervasio ai caduti della Grande Guerra",
+"classe": "historic",
+"comune": "Capriate San Gervasio"
+}
+],
+"Capriate San Gervasio, provincia di Bergamo": [
+{
+"lat": 45.6090529,
+"lon": 9.5335574,
+"tipo": "administrative",
+"nome": "Capriate San Gervasio",
+"classe": "boundary",
+"comune": "Capriate San Gervasio"
+}
+],
+"Sappada, Sappada": [
+{
+"lat": 46.5652904,
+"lon": 12.6695045,
+"tipo": "bus_stop",
+"nome": "Sappada (borgata Lepra)",
+"classe": "highway",
+"comune": "Sappada"
+},
+{
+"lat": 46.5660513,
+"lon": 12.666627,
+"tipo": "bus_stop",
+"nome": "Sappada (piazzale Borgata Lerpa)",
+"classe": "highway",
+"comune": "Sappada"
+},
+{
+"lat": 46.5659789,
+"lon": 12.6842243,
+"tipo": "bus_stop",
+"nome": "Sappada (infopoint)",
+"classe": "highway",
+"comune": "Sappada"
+}
+],
+"W|Sappada|Sappada": [
+[
+46.565539,
+12.680258
+],
+[
+46.56663,
+12.68421
+]
+],
+"Sappada, provincia di Udine": [],
+"P|Sappada, provincia di Udine": [
+{
+"lat": 46.6150526,
+"lon": 12.7308425,
+"tipo": "yes",
+"nome": "Casera di Casa Vecchia",
+"classe": "building",
+"comune": "Sappada",
+"fonte": "photon"
+}
+],
+"Sappada, città metropolitana di Udine": [],
+"P|Sappada, città metropolitana di Udine": [],
+"Aquileia, Aquileia": [
+{
+"lat": 45.7753647,
+"lon": 13.3719182,
+"tipo": "camp_site",
+"nome": "Aquileia",
+"classe": "tourism",
+"comune": "Aquileia"
+},
+{
+"lat": 45.7715492,
+"lon": 13.3679429,
+"tipo": "map",
+"nome": "Aquileia",
+"classe": "information",
+"comune": "Aquileia"
+},
+{
+"lat": 45.7665833,
+"lon": 13.369828,
+"tipo": "bus_stop",
+"nome": "Aquileia",
+"classe": "highway",
+"comune": "Aquileia"
+}
+],
+"Cividale del Friuli, Cividale del Friuli": [
+{
+"lat": 46.0936233,
+"lon": 13.4303277,
+"tipo": "town",
+"nome": "Cividale del Friuli",
+"classe": "place",
+"comune": "Cividale del Friuli"
+},
+{
+"lat": 46.0951426,
+"lon": 13.4237252,
+"tipo": "station",
+"nome": "Cividale del Friuli",
+"classe": "railway",
+"comune": "Cividale del Friuli"
+}
+],
+"W|Cividale del Friuli|Cividale del Friuli": [
+[
+46.0905,
+13.435
+],
+[
+46.09019,
+13.42861
+]
+],
+"Palmanova, Palmanova": [
+{
+"lat": 45.9068451,
+"lon": 13.2966684,
+"tipo": "station",
+"nome": "Palmanova",
+"classe": "railway",
+"comune": "Palmanova"
+},
+{
+"lat": 45.8991519,
+"lon": 13.3097527,
+"tipo": "board",
+"nome": "Palmanova",
+"classe": "information",
+"comune": "Palmanova"
+},
+{
+"lat": 45.8926344,
+"lon": 13.3076792,
+"tipo": "motorway_junction",
+"nome": "Palmanova",
+"classe": "highway",
+"comune": "Palmanova"
+}
+],
+"Palmanova, provincia di Udine": [
+{
+"lat": 45.4914738,
+"lon": 9.2371776,
+"tipo": "pharmacy",
+"nome": "Palmanova",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"Palmanova, città metropolitana di Udine": [
+{
+"lat": 45.4914738,
+"lon": 9.2371776,
+"tipo": "pharmacy",
+"nome": "Palmanova",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"Lugo, Lugo": [
+{
+"lat": 44.4141402,
+"lon": 11.9144998,
+"tipo": "station",
+"nome": "Lugo",
+"classe": "railway",
+"comune": "Lugo"
+},
+{
+"lat": 44.4202951,
+"lon": 11.911365,
+"tipo": "town",
+"nome": "Lugo",
+"classe": "place",
+"comune": "Lugo"
+},
+{
+"lat": 45.5672053,
+"lon": 10.9969456,
+"tipo": "path",
+"nome": "Lugo",
+"classe": "highway",
+"comune": "Grezzana"
+}
+],
+"W|Lugo|Lugo": [
+[
+43.011667,
+-7.557222
+],
+[
+44.416667,
+11.916667
+],
+[
+45.5722,
+10.9922
+]
+],
+"Cervia, Cervia": [
+{
+"lat": 44.2610911,
+"lon": 12.3477122,
+"tipo": "bus_stop",
+"nome": "Cervia (Circonvallazione Sacchetti Ovest)",
+"classe": "highway",
+"comune": "Cervia"
+},
+{
+"lat": 44.2241119,
+"lon": 12.3051738,
+"tipo": "airfield",
+"nome": "Aeroporto Militare Cervia-Pisignano",
+"classe": "military",
+"comune": "Cervia"
+},
+{
+"lat": 44.2458179,
+"lon": 12.3657964,
+"tipo": "village",
+"nome": "Pinarella di Cervia",
+"classe": "place",
+"comune": "Cervia"
+}
+],
+"W|Cervia|Cervia": [
+[
+44.25,
+12.366667
+],
+[
+45.43693,
+11.28449
+],
+[
+44.26204,
+12.34812
+]
+],
+"Faenza, Faenza": [
+{
+"lat": 44.2935907,
+"lon": 11.8832217,
+"tipo": "station",
+"nome": "Faenza",
+"classe": "railway",
+"comune": "Faenza"
+},
+{
+"lat": 44.2812072,
+"lon": 11.8944392,
+"tipo": "post_office",
+"nome": "Faenza",
+"classe": "amenity",
+"comune": "Faenza"
+},
+{
+"lat": 44.3239386,
+"lon": 11.9046931,
+"tipo": "motorway_junction",
+"nome": "Faenza",
+"classe": "highway",
+"comune": "Faenza"
+}
+],
+"Castelfiorentino, Castelfiorentino": [
+{
+"lat": 43.6054202,
+"lon": 10.9682624,
+"tipo": "train_station",
+"nome": "Castelfiorentino",
+"classe": "building",
+"comune": "Castelfiorentino"
+},
+{
+"lat": 43.6053629,
+"lon": 10.9680481,
+"tipo": "stop",
+"nome": "Castelfiorentino",
+"classe": "railway",
+"comune": "Castelfiorentino"
+},
+{
+"lat": 43.6054197,
+"lon": 10.9682231,
+"tipo": "halt",
+"nome": "Castelfiorentino",
+"classe": "railway",
+"comune": "Castelfiorentino"
+}
+],
+"Vinci, Vinci": [
+{
+"lat": 43.7251874,
+"lon": 10.9448435,
+"tipo": "fast_food",
+"nome": "Vinci",
+"classe": "amenity",
+"comune": "Vinci"
+},
+{
+"lat": 43.7877851,
+"lon": 10.9268939,
+"tipo": "museum",
+"nome": "Museo Ideale Leonardo da Vinci",
+"classe": "tourism",
+"comune": "Vinci"
+},
+{
+"lat": 43.799177,
+"lon": 10.9382305,
+"tipo": "museum",
+"nome": "Casa natale di Leonardo da Vinci",
+"classe": "tourism",
+"comune": "Vinci"
+}
+],
+"Vinci, provincia di Firenze": [
+{
+"lat": 45.7617298,
+"lon": 11.7316,
+"tipo": "residential",
+"nome": "Via Leonardo da Vinci",
+"classe": "highway",
+"comune": "Bassano del Grappa"
+},
+{
+"lat": 43.79764,
+"lon": 10.9063525,
+"tipo": "secondary",
+"nome": "Via Leonardo da Vinci",
+"classe": "highway",
+"comune": "Lamporecchio"
+},
+{
+"lat": 43.8527923,
+"lon": 11.1353958,
+"tipo": "bus_stop",
+"nome": "Cellerese Leonardo da Vinci",
+"classe": "highway",
+"comune": "Campi Bisenzio"
+}
+],
+"Vinci, città metropolitana di Firenze": [
+{
+"lat": 43.7873966,
+"lon": 10.9271055,
+"tipo": "administrative",
+"nome": "Vinci",
+"classe": "boundary",
+"comune": "Vinci"
+}
+],
+"Scandicci, Scandicci": [
+{
+"lat": 43.7741142,
+"lon": 11.1537383,
+"tipo": "motorway_junction",
+"nome": "Scandicci",
+"classe": "highway",
+"comune": "Scandicci"
+},
+{
+"lat": 43.7498105,
+"lon": 11.1952943,
+"tipo": "hamlet",
+"nome": "Scandicci Alto",
+"classe": "place",
+"comune": "Scandicci"
+}
+],
+"W|Scandicci|Scandicci": [
+[
+43.754444,
+11.189444
+],
+[
+43.75423,
+11.18794
+]
+],
+"Malé, Malé": [
+{
+"lat": 46.3535817,
+"lon": 10.9170884,
+"tipo": "station",
+"nome": "Malé",
+"classe": "railway",
+"comune": "Malé"
+},
+{
+"lat": 46.3516068,
+"lon": 10.9128757,
+"tipo": "village",
+"nome": "Malé",
+"classe": "place",
+"comune": "Malé"
+}
+],
+"W|Malé|Malé": [
+[
+4.175,
+73.508333
+],
+[
+46.353611,
+10.9125
+]
 ]
 }
