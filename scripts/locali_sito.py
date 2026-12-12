@@ -453,7 +453,7 @@ def leggi(c):
             luogo, com = RA.sala_da_testo(e.get("testo_sala") or e.get("sede") or "", c["sedi"], None)
         if c.get("titolo_taglia"):   # 12/12/2026 (Mentelocale: «Le serve, spettacolo con Fioretta Mari, …»): via la coda
             tit = re.sub(c["titolo_taglia"], "", tit).strip(" ,:;–-") or tit
-        if not frase and c.get("dai_fatti") and luogo:
+        if not frase and c.get("dai_fatti") and (luogo or c.get("nome")):
             # 12/12/2026 (ViviBO non scrive descrizioni): una frase dai soli fatti della serata, mai inventata
             import datetime as _dt
             try:
@@ -461,7 +461,8 @@ def leggi(c):
                 gg = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"][g.weekday()]
                 mm = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"][g.month - 1]
                 ora = e.get("ora") or ""
-                frase = f"«{tit}», serata al {luogo}{' (' + com + ')' if com else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
+                _l, _c = luogo or c.get("nome"), com or c.get("comune") or ""   # un locale solo: il suo nome e comune
+                frase = f"«{tit}», serata al {_l}{' (' + _c + ')' if _c else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
             except Exception:
                 pass
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
