@@ -195,7 +195,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "mi": [
@@ -440,7 +441,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ra": [
@@ -577,7 +579,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "fe": [
@@ -745,7 +748,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "to": [
@@ -940,7 +944,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pr": [
@@ -1084,7 +1089,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pc": [
@@ -1234,7 +1240,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "rn": [
@@ -1367,7 +1374,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "re": [
@@ -1521,7 +1529,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "mo": [
@@ -1644,7 +1653,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "fc": [
@@ -1756,7 +1766,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "fi": [
@@ -1884,7 +1895,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "rm": [
@@ -2064,7 +2076,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "vr": [
@@ -2289,7 +2302,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "na": [
@@ -2440,7 +2454,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ve": [
@@ -2615,7 +2630,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ge": [
@@ -2772,7 +2788,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ba": [
@@ -2921,7 +2938,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "le": [
@@ -3064,7 +3082,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pa": [
@@ -3221,7 +3240,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   },
   {
    "nome": "Balarm – eventi della provincia",
@@ -3236,7 +3256,7 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"
   }
  ],
  "mn": [
@@ -3398,7 +3418,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pd": [
@@ -3560,7 +3581,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ca": [
@@ -3700,7 +3722,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "bz": [
@@ -3840,7 +3863,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "tn": [
@@ -3980,7 +4004,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ts": [
@@ -4120,7 +4145,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "va": [
@@ -4259,7 +4285,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pi": [
@@ -4399,7 +4426,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "li": [
@@ -4548,7 +4576,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "si": [
@@ -4699,7 +4728,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ar": [
@@ -4839,7 +4869,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ss": [
@@ -4967,7 +4998,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "br": [
@@ -5095,7 +5127,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pg": [
@@ -5223,7 +5256,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "co": [
@@ -5351,7 +5385,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "im": [
@@ -5479,7 +5514,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "mt": [
@@ -5607,7 +5643,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "bs": [
@@ -5735,7 +5772,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "bg": [
@@ -5863,7 +5901,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "tv": [
@@ -5991,7 +6030,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "pn": [
@@ -6119,7 +6159,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "ud": [
@@ -6247,7 +6288,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "vt": [
@@ -6375,7 +6417,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "cb": [
@@ -6503,7 +6546,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "bn": [
@@ -6631,7 +6675,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ],
  "rc": [
@@ -6759,7 +6804,8 @@
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust",
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$"
   }
  ]
 }

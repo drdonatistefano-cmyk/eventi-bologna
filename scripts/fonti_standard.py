@@ -50,19 +50,22 @@ def voci(sigla, cfg):
         m = slug(sigla, "mentelocale", cfg)
         out.append({"nome": "Mentelocale – agenda della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.mentelocale.it/{m}/", f"https://www.mentelocale.it/{m}/eventi/weekend/"],
-                    "link": f"/{m}/\\d+-[a-z0-9-]+\\.htm", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"})
+                    "link": f"/{m}/\\d+-[a-z0-9-]+\\.htm", "max": 80, "luogo_da_evento": True, "standard": True, "titolo_taglia": TAGLIA_ML,
+                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"})
     if sigla in SICILIA and "balarm" not in senza:   # 12/12/2026: agenda siciliana, pagine per provincia (sonda dell'11/12)
         b = slug(sigla, "balarm", cfg); a = "ad" if b[:1] in "aeiou" else "a"
         out.append({"nome": "Balarm – eventi della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-della-prossima-settimana",
                             f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-di-domani"],
                     "link": "/eventi/[a-z0-9-]+-\\d+", "max": 80, "luogo_da_evento": True, "standard": True,
-                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola"})
+                    "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"})
     return out
 
 
 SICILIA = {"pa", "ct", "me", "sr", "rg", "tp", "ag", "cl", "en"}
+
+
+TAGLIA_ML = '(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$'   # 12/12/2026: titoli di Mentelocale senza la coda «, spettacolo con…»
 
 
 def mancanti(sigla, L, cfg):
