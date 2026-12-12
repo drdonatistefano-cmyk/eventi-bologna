@@ -1,16 +1,35 @@
 {
- "quando": "2026-12-11T13:27+01:00",
- "giorno": "2026-12-11",
+ "quando": "2026-12-12T03:01+01:00",
+ "giorno": "2026-12-12",
  "ok": true,
- "film": 83,
- "sale_con_film": 47,
- "pagine_lette": 51,
- "pagine_fallite": [],
+ "film": 74,
+ "sale_con_film": 43,
+ "pagine_lette": 49,
+ "pagine_fallite": [
+  "Cinema Sala Ratti (cinemap): HTTP Error 500: Internal Server Error",
+  "UCI Cinemas Pioltello (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema auditorium comunale - cin&città (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema The Space Cinema Multisala Rozzano (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Multisala Troisi (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Multisala Movie Planet (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Notorious Cinemas Sesto San Giovanni (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Rondinella (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Arcobaleno Filmcenter (cinemap): HTTP Error 500: Internal Server Error",
+  "Cineteca Milano Arlecchino (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Centrale (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema CityLife Anteo (cinemap): HTTP Error 500: Internal Server Error",
+  "Anteo Palazzo del Cinema (cinemap): HTTP Error 500: Internal Server Error",
+  "Cinema Beltrade (cinemap): HTTP Error 500: Internal Server Error"
+ ],
  "note": [
-  "mymovies: 61 schede, 307 film abbinati",
-  "wikipedia: 282 film con la voce, 0 ricerche nuove",
-  "wikidata: 8 film completati, 8 letti oggi",
-  "film a mano: 58 campi completati",
-  "film gemelli delle altre città: 17 campi completati"
+  "mymovies: 2 schede, 2 film abbinati",
+  "wikipedia: 248 film con la voce, 0 ricerche nuove",
+  "wikidata: 13 film completati, 2 letti oggi",
+  "film a mano: 64 campi completati",
+  "film gemelli delle altre città: 253 campi completati",
+  "biglietteria https://ariosto.spaziocinema.18tickets.it/: 9 film in vendita, 4 abbinati",
+  "biglietteria https://citylife.spaziocinema.18tickets.it/: 44 film in vendita, 19 abbinati",
+  "biglietteria https://anteo.spaziocinema.18tickets.it/: 49 film in vendita, 14 abbinati",
+  "biglietteria https://noise.ilcinemino.18tickets.it/: 8 film in vendita, 7 abbinati"
  ]
 }
