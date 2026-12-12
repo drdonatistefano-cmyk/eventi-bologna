@@ -5566,6 +5566,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "New Age Club",
+   "comune": "Roncade",
+   "citta": "tv",
+   "metodo": "elenco",
+   "url": "https://www.newageclub.it/events/",
+   "link": "/evento/",
+   "max": 60,
+   "note": "12/12/2026 (Stefano 13:17 «trova tutto quello che serve»): concerti e serate del club di Roncade, trovato con esplora_siti dopo Eventbrite (bloccato) e AllEvents (vietato)",
+   "escludi": "(?i)market|mercatin|laborator|corso di"
   }
  ],
  "pn": [
@@ -5686,6 +5697,16 @@
    "metodo": "jsonld",
    "comune": "Pordenone",
    "sede": "capitol"
+  },
+  {
+   "nome": "Astro Club",
+   "comune": "Fontanafredda",
+   "citta": "pn",
+   "metodo": "elenco",
+   "url": "https://www.astro-club.it/eventi/",
+   "max": 40,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea",
+   "note": "12/12/2026 (Stefano 13:17): concerti e serate (Modular, PN Dub Sound) del club di Fontanafredda, trovato con esplora_siti"
   }
  ],
  "ud": [
@@ -6706,8 +6727,8 @@
    "comune": "",
    "citta": "vb",
    "metodo": "elenco",
-   "url": "https://xceed.me/it/verbano/events",
-   "link": "/it/verbano/event/",
+   "url": "https://xceed.me/it/verbania/events",
+   "link": "/it/verbania/event/",
    "max": 80,
    "luogo_da_evento": true,
    "standard": true,
