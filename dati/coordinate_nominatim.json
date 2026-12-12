@@ -18436,7 +18436,30 @@
 "P|Arena Padova, città metropolitana di Padova": "2026-12-12",
 "E-Work Biella Forum, Biella": "2026-12-12",
 "PalabancaSport, Piacenza": "2026-12-12",
-"P|PalabancaSport, Piacenza": "2026-12-12"
+"P|PalabancaSport, Piacenza": "2026-12-12",
+"30Formiche, Roma": "2026-12-12",
+"P|30Formiche, Roma": "2026-12-12",
+"Porte Rosse, Roma": "2026-12-12",
+"Art Forum Würth Capena, Capena": "2026-12-12",
+"P|Art Forum Würth Capena, Capena": "2026-12-12",
+"Capena, provincia di Roma": "2026-12-12",
+"Carrozzerie_n.o.t, Roma": "2026-12-12",
+"Grande chapiteau Roma, Roma": "2026-12-12",
+"Nexus MaxiMall Entertainment, Torre Annunziata": "2026-12-12",
+"P|Nexus MaxiMall Entertainment, Torre Annunziata": "2026-12-12",
+"Teatro Minerva, Boscoreale": "2026-12-12",
+"Boscoreale, provincia di Napoli": "2026-12-12",
+"Teatro Trianon Viviani Napoli, Napoli": "2026-12-12",
+"Lokura, Bologna": "2026-12-12",
+"Lux Lounge Bar, Bologna": "2026-12-12",
+"Ristorante Ufficio Postale, Bologna": "2026-12-12",
+"Archivio Carol Rama, Torino": "2026-12-12",
+"P|Archivio Carol Rama, Torino": "2026-12-12",
+"Istituto Svizzero di Milano, Milano": "2026-12-12",
+"DURO, Milano": "2026-12-12",
+"P|DURO, Milano": "2026-12-12",
+"Associazione Mercurio, Milano": "2026-12-12",
+"Palasport di Cisterna di Latina, Cisterna di Latina": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -83215,5 +83238,478 @@
 39.199694,
 9.137417
 ]
+],
+"O|Civitavecchia|Civitavecchia": [],
+"30Formiche, Roma": [],
+"P|30Formiche, Roma": [],
+"W|30Formiche|Roma": [],
+"Porte Rosse, Roma": [],
+"P|Porte Rosse, Roma": [
+{
+"lat": 45.3120669,
+"lon": 9.1955022,
+"tipo": "lock_gate",
+"nome": "Porte Rosse",
+"classe": "waterway",
+"comune": "Siziano",
+"fonte": "photon"
+},
+{
+"lat": 45.4065365,
+"lon": 10.5720389,
+"tipo": "isolated_dwelling",
+"nome": "Porte Rosse",
+"classe": "place",
+"comune": "Desenzano del Garda",
+"fonte": "photon"
+},
+{
+"lat": 45.3125293,
+"lon": 9.1965098,
+"tipo": "residential",
+"nome": "Porte Rosse",
+"classe": "landuse",
+"comune": "Siziano",
+"fonte": "photon"
+}
+],
+"W|Porte Rosse|Roma": [
+[
+45.40289,
+10.57511
+]
+],
+"Art Forum Würth Capena, Capena": [],
+"P|Art Forum Würth Capena, Capena": [],
+"W|Art Forum Würth Capena|Capena": [],
+"Capena, provincia di Roma": [],
+"P|Capena, provincia di Roma": [
+{
+"lat": 42.1237633,
+"lon": 12.5830626,
+"tipo": "secondary",
+"nome": "Strada Provinciale 17a",
+"classe": "highway",
+"comune": "Capena",
+"fonte": "photon"
+}
+],
+"Capena, città metropolitana di Roma": [
+{
+"lat": 42.1401497,
+"lon": 12.540201,
+"tipo": "administrative",
+"nome": "Capena",
+"classe": "boundary",
+"comune": "Capena"
+}
+],
+"Kina, Roma": [
+{
+"lat": 41.8666323,
+"lon": 12.5465379,
+"tipo": "nightclub",
+"nome": "KINA Associazione culturale",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"W|Kina|Roma": [],
+"Carrozzerie_n.o.t, Roma": [],
+"P|Carrozzerie_n.o.t, Roma": [
+{
+"lat": 44.1173402,
+"lon": 12.3057227,
+"tipo": "car_repair",
+"nome": "Carrozzerie e Officine F.lli Battistini",
+"classe": "shop",
+"comune": "Cesena",
+"fonte": "photon"
+},
+{
+"lat": 41.8620885,
+"lon": 12.5992467,
+"tipo": "car_repair",
+"nome": "Carrozzeria M.O.",
+"classe": "shop",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8950584,
+"lon": 12.4623719,
+"tipo": "government",
+"nome": "Garante nazionale dei diritti delle persone detenute o private della libertà personale",
+"classe": "office",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Carrozzerie_n.o.t|Roma": [],
+"Macro, Roma": [
+{
+"lat": 41.9131637,
+"lon": 12.503059,
+"tipo": "museum",
+"nome": "MACRO - Museo d'Arte Contemporanea di Roma",
+"classe": "tourism",
+"comune": "Roma"
+},
+{
+"lat": 41.8711633,
+"lon": 12.5767487,
+"tipo": "residential",
+"nome": "Via Emilio Macro",
+"classe": "highway",
+"comune": "Roma"
+}
+],
+"W|Macro|Roma": [
+[
+41.912825,
+12.502217
+]
+],
+"Grande chapiteau Roma, Roma": [],
+"P|Grande chapiteau Roma, Roma": [
+{
+"lat": 41.8410971,
+"lon": 12.5921061,
+"tipo": "motorway",
+"nome": "Grande Raccordo Anulare",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8575634,
+"lon": 12.5986272,
+"tipo": "motorway",
+"nome": "Grande Raccordo Anulare",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Grande chapiteau Roma|Roma": [],
+"Nexus MaxiMall Entertainment, Torre Annunziata": [],
+"P|Nexus MaxiMall Entertainment, Torre Annunziata": [],
+"W|Nexus MaxiMall Entertainment|Torre Annunziata": [],
+"Teatro Minerva, Boscoreale": [],
+"P|Teatro Minerva, Boscoreale": [
+{
+"lat": 44.6230091,
+"lon": 11.4890115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Palazzo Minerva",
+"classe": "amenity",
+"comune": "Minerbio",
+"fonte": "photon"
+}
+],
+"W|Teatro Minerva|Boscoreale": [
+[
+22.970316,
+-82.389539
+],
+[
+22.590278,
+88.361944
+]
+],
+"Boscoreale, provincia di Napoli": [],
+"P|Boscoreale, provincia di Napoli": [
+{
+"lat": 40.8735923,
+"lon": 14.4816748,
+"tipo": "train_station",
+"nome": "ex Stazione F.S. di Boscoreale",
+"classe": "building",
+"comune": "Somma Vesuviana",
+"fonte": "photon"
+},
+{
+"lat": 40.7717173,
+"lon": 14.4801154,
+"tipo": "train_station",
+"nome": "ex Stazione F.S. di Boscoreale",
+"classe": "building",
+"comune": "Boscoreale",
+"fonte": "photon"
+},
+{
+"lat": 40.7742002,
+"lon": 14.4876264,
+"tipo": "cemetery",
+"nome": "Cimitero Comunale di Boscoreale",
+"classe": "landuse",
+"comune": "Boscoreale",
+"fonte": "photon"
+}
+],
+"Boscoreale, città metropolitana di Napoli": [
+{
+"lat": 40.7740398,
+"lon": 14.4774318,
+"tipo": "administrative",
+"nome": "Boscoreale",
+"classe": "boundary",
+"comune": "Boscoreale"
+}
+],
+"Teatro Trianon Viviani Napoli, Napoli": [],
+"P|Teatro Trianon Viviani Napoli, Napoli": [
+{
+"lat": 40.8503989,
+"lon": 14.2633336,
+"tipo": "theatre",
+"nome": "Teatro Trianon",
+"classe": "amenity",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Teatro Trianon Viviani Napoli|Napoli": [],
+"Lokura, Bologna": [],
+"P|Lokura, Bologna": [
+{
+"lat": 44.4889141,
+"lon": 11.3550472,
+"tipo": "bar",
+"nome": "La Locura",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+}
+],
+"W|Lokura|Bologna": [],
+"Empire Bologna, Bologna": [
+{
+"lat": 44.4994795,
+"lon": 11.3485655,
+"tipo": "bicycle",
+"nome": "Bike Empire Bologna",
+"classe": "shop",
+"comune": "Bologna"
+},
+{
+"lat": 44.495978,
+"lon": 11.3497521,
+"tipo": "pub",
+"nome": "English Empire",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"La Cucina sul Lago, Bologna": [
+{
+"lat": 44.5069687,
+"lon": 11.2406325,
+"tipo": "restaurant",
+"nome": "La Cucina sul Lago",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"Sonora, Bologna": [
+{
+"lat": 44.4830791,
+"lon": 11.3490077,
+"tipo": "greenhouse",
+"nome": "Serra Sonora",
+"classe": "building",
+"comune": "Bologna"
+}
+],
+"W|Sonora|Bologna": [
+[
+29.833333,
+-110.95
+],
+[
+37.984444,
+-120.381667
+],
+[
+30.5681,
+-100.644
+],
+[
+-17.576944,
+-54.757778
+],
+[
+37.5258,
+-85.8944
+]
+],
+"Lux Lounge Bar, Bologna": [],
+"P|Lux Lounge Bar, Bologna": [
+{
+"lat": 45.2596588,
+"lon": 8.4641086,
+"tipo": "cafe",
+"nome": "Lux Lounge Bar",
+"classe": "amenity",
+"comune": "Pezzana",
+"fonte": "photon"
+}
+],
+"W|Lux Lounge Bar|Bologna": [],
+"Ristorante Ufficio Postale, Bologna": [],
+"P|Ristorante Ufficio Postale, Bologna": [
+{
+"lat": 44.4571925,
+"lon": 11.3698078,
+"tipo": "post_office",
+"nome": "Ufficio postale Bologna 026",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.5342871,
+"lon": 11.347793,
+"tipo": "post_office",
+"nome": "Ufficio Postale - Bologna 28",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.8299456,
+"lon": 11.6135661,
+"tipo": "post_office",
+"nome": "Ufficio postale Via Bologna",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+}
+],
+"W|Ristorante Ufficio Postale|Bologna": [],
+"Checkpoint Charly, Bologna": [
+{
+"lat": 44.5119446,
+"lon": 11.3441739,
+"tipo": "arts_centre",
+"nome": "Checkpoint Charly Art Studio",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"W|Checkpoint Charly|Bologna": [
+[
+52.5075,
+13.390278
+]
+],
+"Archivio Carol Rama, Torino": [],
+"P|Archivio Carol Rama, Torino": [],
+"W|Archivio Carol Rama|Torino": [],
+"Istituto Svizzero di Milano, Milano": [],
+"P|Istituto Svizzero di Milano, Milano": [
+{
+"lat": 45.4906014,
+"lon": 9.1965611,
+"tipo": "research_institute",
+"nome": "ISTAT Ufficio Regionale Lombardia",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4906014,
+"lon": 9.1965611,
+"tipo": "research",
+"nome": "ISTAT Ufficio Regionale Lombardia",
+"classe": "office",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.506198,
+"lon": 9.2654798,
+"tipo": "hospital",
+"nome": "Istituto di Ricovero e Cura a Carattere Scientifico San Raffaele",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Istituto Svizzero di Milano|Milano": [],
+"DURO, Milano": [],
+"P|DURO, Milano": [],
+"W|DURO|Milano": [],
+"Associazione Mercurio, Milano": [],
+"P|Associazione Mercurio, Milano": [
+{
+"lat": 45.6474633,
+"lon": 9.1391266,
+"tipo": "association",
+"nome": "Confcommercio Milano Lodi Monza e Brianza - Associazione territoriale di Seveso",
+"classe": "office",
+"comune": "Seveso",
+"fonte": "photon"
+},
+{
+"lat": 45.4542455,
+"lon": 9.1744918,
+"tipo": "association",
+"nome": "Associazione Nazionale Marinai d'Italia - Milano",
+"classe": "office",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4983637,
+"lon": 9.2671849,
+"tipo": "association",
+"nome": "Associazione Residenti Milano Die",
+"classe": "office",
+"comune": "Segrate",
+"fonte": "photon"
+}
+],
+"W|Associazione Mercurio|Milano": [],
+"Palasport di Cisterna di Latina, Cisterna di Latina": [],
+"P|Palasport di Cisterna di Latina, Cisterna di Latina": [
+{
+"lat": 41.5865167,
+"lon": 12.8275612,
+"tipo": "station",
+"nome": "Cisterna di Latina",
+"classe": "railway",
+"comune": "Cisterna di Latina",
+"fonte": "photon"
+},
+{
+"lat": 41.590639,
+"lon": 12.829048,
+"tipo": "town",
+"nome": "Cisterna di Latina",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 41.5774416,
+"lon": 12.832857,
+"tipo": "primary",
+"nome": "Variante di Cisterna di Latina",
+"classe": "highway",
+"comune": "Cisterna di Latina",
+"fonte": "photon"
+}
+],
+"W|Palasport di Cisterna di Latina|Cisterna di Latina": [],
+"Cisterna di Latina, provincia di Latina": [
+{
+"lat": 41.590639,
+"lon": 12.829048,
+"tipo": "administrative",
+"nome": "Cisterna di Latina",
+"classe": "boundary",
+"comune": "Cisterna di Latina"
+}
 ]
 }
