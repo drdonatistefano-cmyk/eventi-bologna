@@ -25,7 +25,8 @@ ok.append(("eventi_auto.py lo chiama prima della convalida", 0 < t.find("_TP.app
 # 11/12/2026: gli spettacoli pronti dei cartelloni entrano in tutte le province (pronti), senza doppioni e nel perimetro
 import tempfile as _tf, subprocess as _sp, ticketone_ponte as _T
 _cand = {"candidati": [
-    {"evento_pronto": {"data": "2099-01-10", "artista": "Spettacolo Nuovo", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/a-1/"}},
+    {"evento_pronto": {"data": "2099-01-10", "artista": "Spettacolo Nuovo", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/a-1/", "descrizione": "Il nuovo spettacolo della compagnia, tra musica e parole."}},
+    {"evento_pronto": {"data": "2099-01-13", "artista": "Senza testo", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/e-5/", "descrizione": "Concerto dal vivo al Teatro X."}},
     {"evento_pronto": {"data": "2099-01-11", "artista": "Già in guida", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/b-2/"}},
     {"evento_pronto": {"data": "2099-01-12", "artista": "Fuori provincia", "luogo": "Teatro Y", "citta": "Verona", "biglietti": "https://www.ticketone.it/event/c-3/"}},
     {"evento_pronto": {"data": "2000-01-01", "artista": "Passato", "luogo": "Teatro X", "citta": "Lecce", "biglietti": "https://www.ticketone.it/event/d-4/"}}]}

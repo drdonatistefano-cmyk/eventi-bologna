@@ -146,6 +146,14 @@ if __name__ == "__main__":
 RAW_C = "https://raw.githubusercontent.com/drdonatistefano-cmyk/eventi-bologna/cartelloni/{}/candidati.json"
 
 
+def _generica(t):
+    try:
+        import descrizioni as _D
+        return _D.generica(t or "")
+    except Exception:
+        return not (t or "").strip()
+
+
 def pronti(sigla, eventi, da_git=False):
     """11/12/2026 (Stefano 22:31: «usa la procedura anche per le precedenti province, datti una regola»): gli spettacoli che il
     giro dei cartelloni ha già preparato (candidati con «evento_pronto», quasi tutti di TicketOne) entrano in guida a ogni giro
@@ -176,6 +184,7 @@ def pronti(sigla, eventi, da_git=False):
         p = c.get("evento_pronto") if isinstance(c, dict) else None
         if not p or not p.get("data") or (p.get("fino") or p["data"]) < OGGI: continue
         if perimetro and (p.get("citta") or "").lower() not in perimetro: continue   # Verona nell'elenco di Venezia
+        if _generica(p.get("descrizione")): continue   # 12/12/2026: senza una descrizione vera aspetta (regola del 2%)
         b = re.sub(r"[?#].*$", "", p.get("biglietti") or "").rstrip("/")
         if b and b in gia_b: continue
         if any(d0 == p["data"] and len(t0 & _parole(p.get("artista"))) * 2 >= max(1, min(len(t0), len(_parole(p.get("artista"))))) and t0

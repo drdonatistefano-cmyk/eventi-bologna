@@ -46,13 +46,13 @@ def voci(sigla, cfg):
         out.append({"nome": "Xceed – serate e club", "comune": "", "citta": sigla, "metodo": "elenco", "url": f"https://xceed.me/it/{x}/events",
                     "link": f"/it/{x}/event/", "max": 80, "luogo_da_evento": True, "standard": True,
                     "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"})
-    if "mentelocale" not in senza:   # 11/12/2026 (Stefano 22:21 e 22:31: gli schemi di ricerca per tutte le province)
+    if "mentelocale" not in senza and "mentelocale" not in cfg.get("spente", {}):   # 11/12/2026 (Stefano 22:21 e 22:31: gli schemi di ricerca per tutte le province)
         m = slug(sigla, "mentelocale", cfg)
         out.append({"nome": "Mentelocale – agenda della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.mentelocale.it/{m}/", f"https://www.mentelocale.it/{m}/eventi/weekend/"],
                     "link": f"/{m}/\\d+-[a-z0-9-]+\\.htm", "max": 80, "luogo_da_evento": True, "standard": True, "titolo_taglia": TAGLIA_ML,
                     "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"})
-    if sigla in SICILIA and "balarm" not in senza:   # 12/12/2026: agenda siciliana, pagine per provincia (sonda dell'11/12)
+    if sigla in SICILIA and "balarm" not in senza and "balarm" not in cfg.get("spente", {}):   # 12/12/2026: agenda siciliana, pagine per provincia (sonda dell'11/12)
         b = slug(sigla, "balarm", cfg); a = "ad" if b[:1] in "aeiou" else "a"
         out.append({"nome": "Balarm – eventi della provincia", "comune": "", "citta": sigla, "metodo": "elenco",
                     "url": [f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-della-prossima-settimana",
