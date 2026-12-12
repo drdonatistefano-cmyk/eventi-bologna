@@ -18216,7 +18216,15 @@
 "La Notte, Biella": "2026-12-12",
 "Jimmy's Club, Biella": "2026-12-12",
 "P|Jimmy's Club, Biella": "2026-12-12",
-"Palazzo Gromo Losa I Palazzo Ferrero, Biella": "2026-12-12"
+"Palazzo Gromo Losa I Palazzo Ferrero, Biella": "2026-12-12",
+"Riomaggiore, provincia di La Spezia": "2026-12-12",
+"Riomaggiore, città metropolitana di La Spezia": "2026-12-12",
+"P|Riomaggiore, città metropolitana di La Spezia": "2026-12-12",
+"Vernazza, provincia di La Spezia": "2026-12-12",
+"Vernazza, città metropolitana di La Spezia": "2026-12-12",
+"P|Vernazza, città metropolitana di La Spezia": "2026-12-12",
+"Borgo Isolabella Wine & Vermouth Relais, Loazzolo": "2026-12-12",
+"P|Borgo Isolabella Wine & Vermouth Relais, Loazzolo": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -68983,5 +68991,372 @@
 "comune": "Cossato"
 }
 ],
-"Palazzo Gromo Losa I Palazzo Ferrero, Biella": []
+"Palazzo Gromo Losa I Palazzo Ferrero, Biella": [],
+"P|Palazzo Gromo Losa I Palazzo Ferrero, Biella": [
+{
+"lat": 45.564191,
+"lon": 8.0453815,
+"tipo": "yes",
+"nome": "Palazzo Gromo Losa",
+"classe": "building",
+"comune": "Biella",
+"fonte": "photon"
+},
+{
+"lat": 45.5640971,
+"lon": 8.0459682,
+"tipo": "museum",
+"nome": "Palazzo Ferrero",
+"classe": "tourism",
+"comune": "Biella",
+"fonte": "photon"
+},
+{
+"lat": 45.5653517,
+"lon": 8.0458578,
+"tipo": "yes",
+"nome": "Palazzo Gromo-Ternengo",
+"classe": "building",
+"comune": "Biella",
+"fonte": "photon"
+}
+],
+"Candelo, provincia di Biella": [
+{
+"lat": 45.5462084,
+"lon": 8.1125991,
+"tipo": "administrative",
+"nome": "Candelo",
+"classe": "boundary",
+"comune": "Candelo"
+}
+],
+"Riomaggiore, Riomaggiore": [
+{
+"lat": 44.1006971,
+"lon": 9.7362312,
+"tipo": "train_station",
+"nome": "Riomaggiore",
+"classe": "building",
+"comune": "Manarola"
+},
+{
+"lat": 44.0993276,
+"lon": 9.7385568,
+"tipo": "bus_stop",
+"nome": "Riomaggiore",
+"classe": "highway",
+"comune": "Manarola"
+},
+{
+"lat": 44.1006168,
+"lon": 9.7361425,
+"tipo": "station",
+"nome": "Riomaggiore",
+"classe": "railway",
+"comune": "Manarola"
+}
+],
+"W|Riomaggiore|Riomaggiore": [
+[
+44.099286,
+9.73745
+],
+[
+44.09979,
+9.73869
+]
+],
+"Riomaggiore, provincia di La Spezia": [],
+"P|Riomaggiore, provincia di La Spezia": [
+{
+"lat": 44.1156757,
+"lon": 9.7295131,
+"tipo": "place_of_worship",
+"nome": "Santuario di Nostra Signora della Salute",
+"classe": "amenity",
+"comune": "Riomaggiore",
+"fonte": "photon"
+},
+{
+"lat": 44.1105715,
+"lon": 9.735193,
+"tipo": "charging_station",
+"nome": "DINAclub - Stazione di Ricarica e-Bike",
+"classe": "amenity",
+"comune": "Riomaggiore",
+"fonte": "photon"
+},
+{
+"lat": 44.1139541,
+"lon": 9.7362842,
+"tipo": "restaurant",
+"nome": "Cappun Magru in casa di Marin",
+"classe": "amenity",
+"comune": "Manarola",
+"fonte": "photon"
+}
+],
+"Riomaggiore, città metropolitana di La Spezia": [],
+"P|Riomaggiore, città metropolitana di La Spezia": [],
+"Vernazza, Vernazza": [
+{
+"lat": 44.1350037,
+"lon": 9.6847315,
+"tipo": "stop",
+"nome": "Vernazza",
+"classe": "railway",
+"comune": "Corniglia"
+},
+{
+"lat": 44.1363097,
+"lon": 9.6849626,
+"tipo": "bus_stop",
+"nome": "Vernazza",
+"classe": "highway",
+"comune": "Corniglia"
+},
+{
+"lat": 44.1350299,
+"lon": 9.6845448,
+"tipo": "station",
+"nome": "Vernazza",
+"classe": "railway",
+"comune": "Corniglia"
+}
+],
+"W|Vernazza|Vernazza": [
+[
+44.135161,
+9.683853
+],
+[
+44.13501,
+9.68346
+]
+],
+"Vernazza, provincia di La Spezia": [],
+"P|Vernazza, provincia di La Spezia": [
+{
+"lat": 44.1484627,
+"lon": 9.6792214,
+"tipo": "place_of_worship",
+"nome": "Oratorio di Santa Croce",
+"classe": "amenity",
+"comune": "Vernazza",
+"fonte": "photon"
+},
+{
+"lat": 44.1319761,
+"lon": 9.7209401,
+"tipo": "guidepost",
+"nome": "Prato del Monte o di Corniglia",
+"classe": "information",
+"comune": "Vernazza",
+"fonte": "photon"
+}
+],
+"Vernazza, città metropolitana di La Spezia": [],
+"P|Vernazza, città metropolitana di La Spezia": [],
+"Teatro Civico di Vercelli, Vercelli": [
+{
+"lat": 45.3279312,
+"lon": 8.4216795,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Vercelli"
+},
+{
+"lat": 45.1939814,
+"lon": 8.2974729,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Trino"
+},
+{
+"lat": 45.8143112,
+"lon": 8.2537339,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Varallo"
+}
+],
+"Vercelli, provincia di Vercelli": [
+{
+"lat": 45.3251557,
+"lon": 8.4227666,
+"tipo": "administrative",
+"nome": "Vercelli",
+"classe": "boundary",
+"comune": "Vercelli"
+}
+],
+"Vercelli, Vercelli": [
+{
+"lat": 45.3251557,
+"lon": 8.4227666,
+"tipo": "administrative",
+"nome": "Vercelli",
+"classe": "boundary",
+"comune": "Vercelli"
+}
+],
+"W|Vercelli|Vercelli": [
+[
+45.32615,
+8.42341
+],
+[
+45.316667,
+8.416667
+],
+[
+45.330222,
+8.422
+]
+],
+"Asti, Asti": [
+{
+"lat": 44.900542,
+"lon": 8.2068876,
+"tipo": "administrative",
+"nome": "Asti",
+"classe": "boundary",
+"comune": "Asti"
+}
+],
+"W|Asti|Asti": [
+[
+44.9,
+8.206944
+],
+[
+44.898889,
+8.207778
+],
+[
+38.763056,
+-122.973056
+],
+[
+46.192846,
+9.0132
+]
+],
+"Asti, provincia di Asti": [
+{
+"lat": 44.900542,
+"lon": 8.2068876,
+"tipo": "administrative",
+"nome": "Asti",
+"classe": "boundary",
+"comune": "Asti"
+}
+],
+"Teatro Alfieri Asti, Asti": [
+{
+"lat": 44.8998797,
+"lon": 8.2058561,
+"tipo": "theatre",
+"nome": "Teatro Alfieri",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Palco 19 Asti, Asti": [
+{
+"lat": 44.9007389,
+"lon": 8.2085568,
+"tipo": "nightclub",
+"nome": "Palco 19",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Cisterna d'Asti, Cisterna d'Asti": [
+{
+"lat": 44.8261344,
+"lon": 8.0048135,
+"tipo": "school",
+"nome": "Scuola Primaria Cisterna d'Asti",
+"classe": "amenity",
+"comune": "Cisterna d'Asti"
+}
+],
+"W|Cisterna d'Asti|Cisterna d'Asti": [
+[
+44.827222,
+8.001944
+],
+[
+44.82525,
+8.00076
+]
+],
+"Cisterna d'Asti, provincia di Asti": [
+{
+"lat": 44.8250069,
+"lon": 8.0046185,
+"tipo": "administrative",
+"nome": "Cisterna d'Asti",
+"classe": "boundary",
+"comune": "Cisterna d'Asti"
+}
+],
+"Borgo Isolabella Wine & Vermouth Relais, Loazzolo": [],
+"P|Borgo Isolabella Wine & Vermouth Relais, Loazzolo": [],
+"W|Borgo Isolabella Wine & Vermouth Relais|Loazzolo": [],
+"Loazzolo, provincia di Asti": [
+{
+"lat": 44.669043,
+"lon": 8.258442,
+"tipo": "administrative",
+"nome": "Loazzolo",
+"classe": "boundary",
+"comune": "Loazzolo"
+}
+],
+"Palazzo Mazzetti, Asti": [
+{
+"lat": 44.8995611,
+"lon": 8.2007824,
+"tipo": "yes",
+"nome": "Palazzo Mazzetti",
+"classe": "building",
+"comune": "Asti"
+}
+],
+"Cinelandia, Asti": [
+{
+"lat": 44.9068152,
+"lon": 8.226747,
+"tipo": "cinema",
+"nome": "Cinelandia",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Fratelli Lumiere, Asti": [
+{
+"lat": 44.910484,
+"lon": 8.1982062,
+"tipo": "cinema",
+"nome": "Fratelli Lumiere",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Sala Pastrone, Asti": [
+{
+"lat": 44.8999439,
+"lon": 8.2056351,
+"tipo": "cinema",
+"nome": "Sala Giovanni Pastrone",
+"classe": "amenity",
+"comune": "Asti"
+}
+]
 }
