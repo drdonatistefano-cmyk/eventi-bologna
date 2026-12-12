@@ -1060,7 +1060,7 @@ CITTA = {
     # preparata con scripts/nuova_provincia.py il 2026-12-12: perimetro dal censimento (OpenStreetMap)
     "vb": {
         "cartella": "verbania", "nome": "Verbano-Cusio-Ossola", "minimo": 5,
-        "dice": "", "arte": "verbano-cusio-ossola", "tm": "Verbano-Cusio-Ossola", "movieplayer": "verbano-cusio-ossola", "mymovies": "verbanocusioossola",
+        "dice": "", "arte": "verbano-cusio-ossola", "tm": "Verbano-Cusio-Ossola", "movieplayer": "verbania", "mymovies": "verbanocusioossola",
         "zone": {
             "Verbania": ["Verbania"],
             "Provincia": ["Antrona Schieranco", "Anzola d'Ossola", "Arizzano", "Arola", "Aurano", "Baceno",
