@@ -18180,7 +18180,17 @@
 "P|Fondazione Ago Modena Fabbriche Culturali, Modena": "2026-12-12",
 "Museo di Nonantola, Nonantola": "2026-12-12",
 "Inverso, Lecce": "2026-12-12",
-"Alt Via Calasso 1 Lecce, Lecce": "2026-12-12"
+"Alt Via Calasso 1 Lecce, Lecce": "2026-12-12",
+"Globo, Firenze": "2026-12-12",
+"CDP - Grassina (FI), Firenze": "2026-12-12",
+"CDP - Grassina, Firenze": "2026-12-12",
+"Teatro Falcone Borsellino, Limena": "2026-12-12",
+"Auditorium Fratelli Olivieri, Novara": "2026-12-12",
+"P|Auditorium Fratelli Olivieri, Novara": "2026-12-12",
+"Mostra diffusa, Ravenna": "2026-12-12",
+"MAPRI- Museo Archeologico F.Ribezzo, Brindisi": "2026-12-12",
+"Arena del Mare 42 15, Termoli": "2026-12-12",
+"P|Arena del Mare 42 15, Termoli": "2026-12-12"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -67398,5 +67408,377 @@
 7.74144
 ]
 ],
-"Alt Via Calasso 1 Lecce, Lecce": []
+"Alt Via Calasso 1 Lecce, Lecce": [],
+"P|Alt Via Calasso 1 Lecce, Lecce": [
+{
+"lat": 40.0561038,
+"lon": 17.9921371,
+"tipo": "clothes",
+"nome": "Alcott & Co. Premium",
+"classe": "shop",
+"comune": "Gallipoli",
+"fonte": "photon"
+},
+{
+"lat": 40.366512,
+"lon": 18.1830001,
+"tipo": "house",
+"nome": "Via Alberto Moravia 1",
+"classe": "place",
+"comune": "Lecce",
+"fonte": "photon"
+},
+{
+"lat": 40.3600103,
+"lon": 18.1755525,
+"tipo": "house",
+"nome": "Via Alessandro Manzoni 1",
+"classe": "place",
+"comune": "Lecce",
+"fonte": "photon"
+}
+],
+"W|Alt Via Calasso 1 Lecce|Lecce": [],
+"Globo, Firenze": [],
+"P|Globo, Firenze": [
+{
+"lat": 43.7690473,
+"lon": 11.3019776,
+"tipo": "sport",
+"nome": "Global Gym Boxe Tre",
+"classe": "club",
+"comune": "Firenze",
+"fonte": "photon"
+},
+{
+"lat": 43.7757803,
+"lon": 11.2526222,
+"tipo": "hotel",
+"nome": "Globus Urban Hotel",
+"classe": "tourism",
+"comune": "Firenze",
+"fonte": "photon"
+},
+{
+"lat": 43.8220184,
+"lon": 11.1404531,
+"tipo": "nightclub",
+"nome": "Glass Globe",
+"classe": "amenity",
+"comune": "Campi Bisenzio",
+"fonte": "photon"
+}
+],
+"W|Globo|Firenze": [],
+"CDP - Grassina (FI), Firenze": [],
+"P|CDP - Grassina (FI), Firenze": [
+{
+"lat": 43.7235444,
+"lon": 11.2934515,
+"tipo": "village",
+"nome": "Grassina",
+"classe": "place",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+},
+{
+"lat": 43.7686209,
+"lon": 11.5160842,
+"tipo": "hamlet",
+"nome": "Grassina",
+"classe": "place",
+"comune": "Pelago",
+"fonte": "photon"
+},
+{
+"lat": 43.7182854,
+"lon": 11.2810484,
+"tipo": "stream",
+"nome": "Torrente Grassina",
+"classe": "waterway",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+}
+],
+"CDP - Grassina, Firenze": [],
+"P|CDP - Grassina, Firenze": [
+{
+"lat": 43.7235444,
+"lon": 11.2934515,
+"tipo": "village",
+"nome": "Grassina",
+"classe": "place",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+},
+{
+"lat": 43.7686209,
+"lon": 11.5160842,
+"tipo": "hamlet",
+"nome": "Grassina",
+"classe": "place",
+"comune": "Pelago",
+"fonte": "photon"
+},
+{
+"lat": 43.7182854,
+"lon": 11.2810484,
+"tipo": "stream",
+"nome": "Torrente Grassina",
+"classe": "waterway",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+}
+],
+"W|CDP - Grassina (FI)|Firenze": [],
+"Teatro Falcone Borsellino, Limena": [],
+"P|Teatro Falcone Borsellino, Limena": [
+{
+"lat": 37.81815,
+"lon": 13.8908941,
+"tipo": "theatre",
+"nome": "Teatro Paolo Borsellino",
+"classe": "amenity",
+"comune": "Caltavuturo",
+"fonte": "photon"
+}
+],
+"W|Teatro Falcone Borsellino|Limena": [],
+"Chiesa di Santa Maria Nascente Bodio Lomnago, Bodio Lomnago": [
+{
+"lat": 45.7892255,
+"lon": 8.754221,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria Nascente",
+"classe": "amenity",
+"comune": "Bodio Lomnago"
+}
+],
+"W|Chiesa di Santa Maria Nascente Bodio Lomnago|Bodio Lomnago": [],
+"Auditorium Fratelli Olivieri, Novara": [],
+"P|Auditorium Fratelli Olivieri, Novara": [],
+"W|Auditorium Fratelli Olivieri|Novara": [],
+"Novara, provincia di Novara": [
+{
+"lat": 45.4464036,
+"lon": 8.619655,
+"tipo": "administrative",
+"nome": "Novara",
+"classe": "boundary",
+"comune": "Novara"
+}
+],
+"Fondazione Nuovo Teatro Faraggiana, Novara": [
+{
+"lat": 45.4502837,
+"lon": 8.622721,
+"tipo": "information",
+"nome": "Fondazione Nuovo Teatro Faraggiana",
+"classe": "tourism",
+"comune": "Novara"
+}
+],
+"Borgomanero, provincia di Novara": [
+{
+"lat": 45.6987105,
+"lon": 8.4652724,
+"tipo": "administrative",
+"nome": "Borgomanero",
+"classe": "boundary",
+"comune": "Borgomanero"
+},
+{
+"lat": 45.6989107,
+"lon": 8.4623673,
+"tipo": "town",
+"nome": "Borgomanero",
+"classe": "place",
+"comune": "Borgomanero"
+}
+],
+"Discoteca Celebrità, Novara": [
+{
+"lat": 45.4344871,
+"lon": 8.7057685,
+"tipo": "nightclub",
+"nome": "Celebrità",
+"classe": "amenity",
+"comune": "Trecate"
+}
+],
+"W|Discoteca Celebrità|Novara": [],
+"Discoteca Gilda, Novara": [
+{
+"lat": 45.7205619,
+"lon": 8.6368939,
+"tipo": "nightclub",
+"nome": "Gilda",
+"classe": "amenity",
+"comune": "Castelletto sopra Ticino"
+}
+],
+"W|Discoteca Gilda|Novara": [],
+"Teatro Rosmini Borgomanero, Borgomanero": [
+{
+"lat": 45.6964938,
+"lon": 8.4682316,
+"tipo": "theatre",
+"nome": "Teatro Rosmini",
+"classe": "amenity",
+"comune": "Borgomanero"
+}
+],
+"Parco San Valentino, Pordenone": [
+{
+"lat": 45.9664619,
+"lon": 12.662415,
+"tipo": "park",
+"nome": "Parco San Valentino",
+"classe": "leisure",
+"comune": "Pordenone"
+}
+],
+"Cinema Teatro Astra - Misano Adriatico, Misano Adriatico": [
+{
+"lat": 43.9782355,
+"lon": 12.7001651,
+"tipo": "yes",
+"nome": "Cinema teatro Astra",
+"classe": "building",
+"comune": "Misano Adriatico"
+}
+],
+"Cinema Teatro Astra, Misano Adriatico": [
+{
+"lat": 43.9782355,
+"lon": 12.7001651,
+"tipo": "yes",
+"nome": "Cinema teatro Astra",
+"classe": "building",
+"comune": "Misano Adriatico"
+}
+],
+"Magazzino delle Idee, Trieste": [
+{
+"lat": 45.6546414,
+"lon": 13.7702293,
+"tipo": "museum",
+"nome": "Magazzino delle Idee",
+"classe": "tourism",
+"comune": "Trieste"
+}
+],
+"Teatro Cilea, Reggio di Calabria": [
+{
+"lat": 38.1086763,
+"lon": 15.6452442,
+"tipo": "theatre",
+"nome": "Teatro Francesco Cilea",
+"classe": "amenity",
+"comune": "Reggio di Calabria"
+}
+],
+"Mostra diffusa, Ravenna": [],
+"P|Mostra diffusa, Ravenna": [
+{
+"lat": 44.3045072,
+"lon": 12.3445792,
+"tipo": "clothes",
+"nome": "TEX diffusion",
+"classe": "shop",
+"comune": "Ravenna",
+"fonte": "photon"
+},
+{
+"lat": 44.2979165,
+"lon": 11.8857836,
+"tipo": "hairdresser",
+"nome": "Steve Hair Diffusion",
+"classe": "shop",
+"comune": "Faenza",
+"fonte": "photon"
+},
+{
+"lat": 44.2812617,
+"lon": 11.9031468,
+"tipo": "artwork",
+"nome": "Diffusione Sonora",
+"classe": "tourism",
+"comune": "Faenza",
+"fonte": "photon"
+}
+],
+"W|Mostra diffusa|Ravenna": [],
+"MAPRI- Museo Archeologico F.Ribezzo, Brindisi": [],
+"P|MAPRI- Museo Archeologico F.Ribezzo, Brindisi": [
+{
+"lat": 40.6406918,
+"lon": 17.9454639,
+"tipo": "museum",
+"nome": "Museo Archeologico Provinciale F. Ribezzo",
+"classe": "tourism",
+"comune": "Brindisi",
+"fonte": "photon"
+}
+],
+"W|MAPRI- Museo Archeologico F.Ribezzo|Brindisi": [],
+"Teatro Savoia, Campobasso": [
+{
+"lat": 41.5606983,
+"lon": 14.6595979,
+"tipo": "theatre",
+"nome": "Teatro Savoia",
+"classe": "amenity",
+"comune": "Campobasso"
+}
+],
+"Arena del Mare 42 15, Termoli": [],
+"P|Arena del Mare 42 15, Termoli": [],
+"W|Arena del Mare 42 15|Termoli": [],
+"Teatro Civico di Vercelli, Vercelli": [
+{
+"lat": 45.3279312,
+"lon": 8.4216795,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Vercelli"
+},
+{
+"lat": 45.1939814,
+"lon": 8.2974729,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Trino"
+},
+{
+"lat": 45.8143112,
+"lon": 8.2537339,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Varallo"
+}
+],
+"Vercelli, provincia di Vercelli": [
+{
+"lat": 45.3251557,
+"lon": 8.4227666,
+"tipo": "administrative",
+"nome": "Vercelli",
+"classe": "boundary",
+"comune": "Vercelli"
+}
+],
+"Palazzo Gotico, Piacenza": [
+{
+"lat": 45.0524522,
+"lon": 9.6928266,
+"tipo": "building",
+"nome": "Palazzo Gotico",
+"classe": "historic",
+"comune": "Piacenza"
+}
+]
 }

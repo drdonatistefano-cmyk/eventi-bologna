@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Ex Chiesa di San Marco – Spazio ARCA|Vercelli":[45.32695,8.4218,"luogo"],"Ex Chiesa di San Marco|Vercelli":[45.32695,8.4218,"luogo"],"Teatro Civico di Vercelli|Vercelli":[45.32793,8.42168,"luogo"]};
