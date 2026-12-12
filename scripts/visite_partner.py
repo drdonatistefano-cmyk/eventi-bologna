@@ -77,7 +77,9 @@ def dove(citta, slug, m, quante, sicura=False):
     """(comune, sigla) della voce, o None se non è in Italia o non si sa dove sia."""
     if citta not in m: return None
     p = [x for x in slug.split("-") if x not in ("biglietti", "per", "tickets")]
-    primo = next((m["-".join(p[:n])] for n in (3, 2, 1) if "-".join(p[:n]) in m and len("-".join(p[:n])) > 3), None)
+    # 12/12/2026: con Tiqets la città della pagina è sicura; una sola parola in testa non basta a spostare la voce
+    # («altare-della-patria» di Roma era finito ad Altare, in provincia di Savona)
+    primo = next((m["-".join(p[:n])] for n in ((3, 2) if sicura else (3, 2, 1)) if "-".join(p[:n]) in m and len("-".join(p[:n])) > 3), None)
     if primo and primo != m[citta] and primo[0].lower() not in REGIONI:
         return primo
     comune = m[citta]
@@ -208,7 +210,7 @@ def schede(sigla, oggi=None, dati=None):
     for url, comune, tit, partner in dati.get(sigla, []):
         tit = pulisci(it.get(tit, tit), comune)
         cosa = "Biglietto d'ingresso" if museo(tit) or (partner != "GetYourGuide" and not VISITA.search(norm(tit))) else "Visita guidata"
-        out.append({"data": oggi, "fino": fino, "ora": "", "artista": tit, "luogo": comune or "", "comune": comune or "",
+        out.append({"data": oggi, "fino": fino, "ora": "", "artista": tit, "luogo": comune or "", "comune": comune or "", **({"citta": comune} if comune else {}),
                     "genere": "Visite guidate", "tipo": "", "rassegna": "",
                     "descrizione": f"{cosa}" + (f" a {comune}" if comune else "") + f", prenotabile su {partner}: date, orari e prezzi sul sito.",
                     "fonte": url, "biglietti": link(url, partner), "biglietti_tipo": partner, "disp": "",

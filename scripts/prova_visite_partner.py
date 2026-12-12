@@ -39,4 +39,9 @@ if "Biglietto d'ingresso" not in V.schede("rm", "2026-12-11", d)[0]["descrizione
 if V.pulisci("moom matera olive oil museum biglietto d ingresso", "Matera") != "Moom Matera olive oil museum biglietto d'ingresso":
     D.append(f"pulizia del titolo: {V.pulisci('moom matera olive oil museum biglietto d ingresso', 'Matera')}")
 if V.pulisci("visita guidata dei sassi di matera", "Matera") != "Visita guidata dei Sassi di Matera": D.append("comune e Sassi con la maiuscola")
+_a = V.filtra([], [["https://www.tiqets.com/it/attrazioni-roma-c71631/biglietti-per-altare-della-patria-ascensore-p9/", "attrazioni-roma-c71631", "biglietti-per-altare-della-patria-ascensore", "9"]], t)
+if "sv" in _a or "rm" not in _a: D.append(f"l'Altare della Patria di Roma finito ad Altare (Savona): {sorted(_a)}")
+# 12/12/2026: la città della scheda è il comune della visita (Stresa), non il nome della provincia: serve alla mappa
+_s = V.schede("vb", "2026-12-12", {"vb": [["https://www.getyourguide.com/stresa-l2024/x-t1/", "Stresa", "Tour di Stresa", "GetYourGuide"]]})
+if _s[0].get("citta") != "Stresa": D.append(f"visita a Stresa con città sbagliata: {_s[0].get('citta')}")
 print("\n".join(D) or "prova_visite_partner: riuscita"); sys.exit(1 if D else 0)

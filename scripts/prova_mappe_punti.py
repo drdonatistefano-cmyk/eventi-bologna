@@ -29,6 +29,11 @@ def senza_sala(t):
 SOGLIA_PRECISI = 0.85   # schede col punto del luogo vero (non il centro del comune)
 
 
+def luogo_e_comune(luogo, e):
+    """Vero se il luogo della scheda è il comune stesso (visita «a Stresa»): lì il centro del comune è il punto giusto."""
+    return bool(e.get("comune")) and piano(luogo) == piano(e["comune"])
+
+
 def conta(sigle=None):
     """{capoluogo: {sezione: [schede, senza punto, {luoghi senza punto}, al centro del comune]}}"""
     coord = json.load(open(os.path.join(R, "dati", "coordinate_luoghi.json"), encoding="utf-8"))
@@ -55,7 +60,9 @@ def conta(sigle=None):
                 p = coord.get(f"{luogo}|{com}") or coord.get(f"{luogo}|{capo}") or per_nome.get(senza_sala(luogo), {}).get(piano(com))
                 v = out.setdefault(capo, {}).setdefault(s, [0, 0, set(), 0])
                 v[0] += 1
-                if p and len(p) > 2 and p[2] == "comune":
+                # 12/12/2026: una visita «a Stresa» (GetYourGuide, Tiqets) ha come luogo il comune stesso: il centro del
+                # comune è il suo punto giusto, non un punto impreciso
+                if p and len(p) > 2 and p[2] == "comune" and not luogo_e_comune(luogo, e):
                     v[3] += 1
                 if not p:
                     v[1] += 1
@@ -118,6 +125,9 @@ def main():
             for k, v in sorted(sez.items()):
                 for x in sorted(v[2]):
                     print(f"  {capo} · {k}: {x}")
+    if not luogo_e_comune("Stresa", {"comune": "Stresa"}) or luogo_e_comune("Teatro Chiabrera", {"comune": "Savona"}) \
+            or luogo_e_comune("Savona", {}):
+        D.append("luogo_e_comune: una visita «a Stresa» va al centro del comune, un teatro no")
     for x in D:
         print("FALLITA", x)
     print("prova_mappe_punti:", "riuscita" if not D else f"{len(D)} problemi")
