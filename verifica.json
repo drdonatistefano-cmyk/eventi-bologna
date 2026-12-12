@@ -1,0 +1,5269 @@
+{
+ "quando": "2026-12-11T22:23:17Z",
+ "livello": 1,
+ "richiesta": "",
+ "durata_secondi": 138,
+ "esito": "rosso",
+ "controlli": 1044,
+ "errori": 36,
+ "avvisi": 75,
+ "noti": 0,
+ "viste": [
+  {
+   "nome": "Pagine e disponibilità",
+   "cosa": "Le pagine principali rispondono, in fretta e con il contenuto giusto",
+   "controlli": [
+    {
+     "esito": "ok",
+     "nome": "Places",
+     "dettaglio": "0.24 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, pagina Mappa (filtri.html) rimanda alla Mappa della guida",
+     "dettaglio": "0.49 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, la vecchia /classica/ rimanda alla guida",
+     "dettaglio": "0.86 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Metodo e regole",
+     "dettaglio": "1.18 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Archivio delle fonti",
+     "dettaglio": "1.57 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, inglese nella guida",
+     "dettaglio": "1.77 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Sostenitori nella guida",
+     "dettaglio": "2.15 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Chi siamo",
+     "dettaglio": "2.53 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Privacy",
+     "dettaglio": "2.66 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, mappa del sito",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, robots",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, app: manifesto",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, app: pagina per gli ospiti",
+     "dettaglio": "2.66 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, app: manifesto",
+     "dettaglio": "0.22 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, app: pagina per gli ospiti",
+     "dettaglio": "0.29 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, app: manifesto",
+     "dettaglio": "0.19 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, app: pagina per gli ospiti",
+     "dettaglio": "0.36 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, tasto WhatsApp",
+     "dettaglio": "0.34 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, Scorri pagina principale",
+     "dettaglio": "0.46 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, la vecchia /classica/ rimanda alla guida",
+     "dettaglio": "0.65 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, inglese: file della lingua",
+     "dettaglio": "0.98 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, inglese nelle altre pagine",
+     "dettaglio": "1.09 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, tasto WhatsApp",
+     "dettaglio": "0.18 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano, tasto WhatsApp",
+     "dettaglio": "0.32 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, pagina Collaborano con noi",
+     "dettaglio": "0.58 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, pulsante Collaborano con noi",
+     "dettaglio": "0.79 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, schede piccole accessibili",
+     "dettaglio": "0.97 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, comune nelle schede",
+     "dettaglio": "1.19 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, clic Biglietti con il sito di arrivo",
+     "dettaglio": "1.46 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna",
+     "dettaglio": "1.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara",
+     "dettaglio": "1.99 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dishes",
+     "dettaglio": "0.43 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, bottone Dishes fra le guide",
+     "dettaglio": "2.04 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano, bottone Dishes fra le guide",
+     "dettaglio": "2.21 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, filtri nuovi",
+     "dettaglio": "2.43 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, Scorri pagina principale",
+     "dettaglio": "0.08 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places, tasto WhatsApp",
+     "dettaglio": "0.34 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano, filtri nuovi",
+     "dettaglio": "2.37 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners",
+     "dettaglio": "0.10 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, Chi siamo",
+     "dettaglio": "0.29 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, Privacy",
+     "dettaglio": "0.60 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna",
+     "dettaglio": "2.23 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano",
+     "dettaglio": "2.30 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, Chi siamo",
+     "dettaglio": "2.53 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, Privacy",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, robots",
+     "dettaglio": "2.79 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events, mappa del sito",
+     "dettaglio": "2.84 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, robots",
+     "dettaglio": "0.15 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners, mappa del sito",
+     "dettaglio": "0.41 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna, indirizzo canonico",
+     "dettaglio": "2.37 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano, indirizzo canonico",
+     "dettaglio": "2.44 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna, indirizzo canonico",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara, indirizzo canonico",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Statistiche Places",
+     "dettaglio": "0.14 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Statistiche Dinners",
+     "dettaglio": "0.14 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Statistiche Events",
+     "dettaglio": "2.43 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Velocità",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena",
+     "dettaglio": "2.76 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena, indirizzo canonico",
+     "dettaglio": "2.61 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena",
+     "dettaglio": "2.83 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze",
+     "dettaglio": "2.79 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini",
+     "dettaglio": "2.75 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini, indirizzo canonico",
+     "dettaglio": "2.62 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli, indirizzo canonico",
+     "dettaglio": "2.79 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo",
+     "dettaglio": "2.76 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno, indirizzo canonico",
+     "dettaglio": "2.64 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari",
+     "dettaglio": "2.66 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese",
+     "dettaglio": "2.76 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova",
+     "dettaglio": "2.76 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena, indirizzo canonico",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como, indirizzo canonico",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari, indirizzo canonico",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi",
+     "dettaglio": "2.76 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia",
+     "dettaglio": "2.95 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo",
+     "dettaglio": "2.74 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone",
+     "dettaglio": "2.69 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine",
+     "dettaglio": "2.55 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine, indirizzo canonico",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo",
+     "dettaglio": "2.80 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso",
+     "dettaglio": "2.75 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso, indirizzo canonico",
+     "dettaglio": "2.71 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento",
+     "dettaglio": "2.73 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento, indirizzo canonico",
+     "dettaglio": "2.72 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria",
+     "dettaglio": "2.65 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria, indirizzo canonico",
+     "dettaglio": "2.70 s"
+    },
+    {
+     "esito": "ok",
+     "nome": "places: l'indirizzo senza https porta al sito",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "dinners: l'indirizzo senza https porta al sito",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "events: l'indirizzo senza https porta al sito",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "installa.js uguale nelle tre guide",
+     "dettaglio": "3 copie identiche"
+    }
+   ]
+  },
+  {
+   "nome": "Dati",
+   "cosa": "I file dei dati esistono, si leggono, sono completi e aggiornati",
+   "controlli": [
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: numero di eventi",
+     "dettaglio": "764 (attesi almeno 150)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Bologna: niente descrizioni generiche",
+     "dettaglio": "2 su 764 dicono solo «dal vivo»/«Concerto…» (es. e818, e1913); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: numero di eventi",
+     "dettaglio": "1198 (attesi almeno 200)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Milano: niente descrizioni generiche",
+     "dettaglio": "12 su 1198 dicono solo «dal vivo»/«Concerto…» (es. e1990, e1992, e1993, e2017, e2018); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: numero di eventi",
+     "dettaglio": "135 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Ravenna: niente descrizioni generiche",
+     "dettaglio": "1 su 135 dicono solo «dal vivo»/«Concerto…» (es. e029); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: numero di eventi",
+     "dettaglio": "172 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Ferrara: niente descrizioni generiche",
+     "dettaglio": "1 su 172 dicono solo «dal vivo»/«Concerto…» (es. e223); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: numero di eventi",
+     "dettaglio": "98 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Modena: niente descrizioni generiche",
+     "dettaglio": "2 su 98 dicono solo «dal vivo»/«Concerto…» (es. e123, e124); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: numero di eventi",
+     "dettaglio": "116 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: niente descrizioni generiche",
+     "dettaglio": "0 su 116 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: numero di eventi",
+     "dettaglio": "376 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Firenze: niente descrizioni generiche",
+     "dettaglio": "1 su 376 dicono solo «dal vivo»/«Concerto…» (es. e328); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: numero di eventi",
+     "dettaglio": "46 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: niente descrizioni generiche",
+     "dettaglio": "0 su 46 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: numero di eventi",
+     "dettaglio": "508 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Torino: niente descrizioni generiche",
+     "dettaglio": "8 su 508 dicono solo «dal vivo»/«Concerto…» (es. e125, e126, e524, e525, e526); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: numero di eventi",
+     "dettaglio": "71 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: niente descrizioni generiche",
+     "dettaglio": "0 su 71 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: numero di eventi",
+     "dettaglio": "67 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: niente descrizioni generiche",
+     "dettaglio": "0 su 67 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: numero di eventi",
+     "dettaglio": "97 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: niente descrizioni generiche",
+     "dettaglio": "0 su 97 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: numero di eventi",
+     "dettaglio": "234 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Verona: niente descrizioni generiche",
+     "dettaglio": "1 su 234 dicono solo «dal vivo»/«Concerto…» (es. e232); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: numero di eventi",
+     "dettaglio": "196 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: niente descrizioni generiche",
+     "dettaglio": "0 su 196 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: numero di eventi",
+     "dettaglio": "250 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: niente descrizioni generiche",
+     "dettaglio": "0 su 250 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: numero di eventi",
+     "dettaglio": "160 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: niente descrizioni generiche",
+     "dettaglio": "0 su 160 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: numero di eventi",
+     "dettaglio": "717 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Roma: niente descrizioni generiche",
+     "dettaglio": "2 su 717 dicono solo «dal vivo»/«Concerto…» (es. e755, e743); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: numero di eventi",
+     "dettaglio": "296 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Napoli: niente descrizioni generiche",
+     "dettaglio": "1 su 296 dicono solo «dal vivo»/«Concerto…» (es. e318); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: numero di eventi",
+     "dettaglio": "85 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Lecce: niente descrizioni generiche",
+     "dettaglio": "1 su 85 dicono solo «dal vivo»/«Concerto…» (es. e091); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: numero di eventi",
+     "dettaglio": "43 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: niente descrizioni generiche",
+     "dettaglio": "0 su 43 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: numero di eventi",
+     "dettaglio": "67 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: niente descrizioni generiche",
+     "dettaglio": "0 su 67 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: numero di eventi",
+     "dettaglio": "75 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: niente descrizioni generiche",
+     "dettaglio": "0 su 75 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: numero di eventi",
+     "dettaglio": "53 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: niente descrizioni generiche",
+     "dettaglio": "0 su 53 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: numero di eventi",
+     "dettaglio": "40 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: niente descrizioni generiche",
+     "dettaglio": "0 su 40 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: numero di eventi",
+     "dettaglio": "54 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Trieste: niente descrizioni generiche",
+     "dettaglio": "1 su 54 dicono solo «dal vivo»/«Concerto…» (es. e056); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: numero di eventi",
+     "dettaglio": "71 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: niente descrizioni generiche",
+     "dettaglio": "0 su 71 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: numero di eventi",
+     "dettaglio": "160 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: niente descrizioni generiche",
+     "dettaglio": "0 su 160 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: numero di eventi",
+     "dettaglio": "155 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Padova: niente descrizioni generiche",
+     "dettaglio": "8 su 155 dicono solo «dal vivo»/«Concerto…» (es. e153, e154, e155, e156, e157); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: numero di eventi",
+     "dettaglio": "87 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Venezia: niente descrizioni generiche",
+     "dettaglio": "1 su 87 dicono solo «dal vivo»/«Concerto…» (es. e114); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: numero di eventi",
+     "dettaglio": "105 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events Perugia: niente descrizioni generiche",
+     "dettaglio": "2 su 105 dicono solo «dal vivo»/«Concerto…» (es. e106, e107); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: numero di eventi",
+     "dettaglio": "56 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: niente descrizioni generiche",
+     "dettaglio": "0 su 56 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: numero di eventi",
+     "dettaglio": "16 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: niente descrizioni generiche",
+     "dettaglio": "0 su 16 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: numero di eventi",
+     "dettaglio": "24 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: niente descrizioni generiche",
+     "dettaglio": "0 su 24 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: numero di eventi",
+     "dettaglio": "10 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: niente descrizioni generiche",
+     "dettaglio": "0 su 10 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: numero di eventi",
+     "dettaglio": "17 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: niente descrizioni generiche",
+     "dettaglio": "0 su 17 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: numero di eventi",
+     "dettaglio": "37 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: niente descrizioni generiche",
+     "dettaglio": "0 su 37 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: numero di eventi",
+     "dettaglio": "46 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-10 (1 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Brindisi: niente descrizioni generiche",
+     "dettaglio": "1 su 46 dicono solo «dal vivo»/«Concerto…» (es. e026); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: numero di eventi",
+     "dettaglio": "38 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Brescia: niente descrizioni generiche",
+     "dettaglio": "2 su 38 dicono solo «dal vivo»/«Concerto…» (es. e035, e007); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: numero di eventi",
+     "dettaglio": "56 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Bergamo: niente descrizioni generiche",
+     "dettaglio": "2 su 56 dicono solo «dal vivo»/«Concerto…» (es. e042, e043); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: numero di eventi",
+     "dettaglio": "28 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Treviso: niente descrizioni generiche",
+     "dettaglio": "1 su 28 dicono solo «dal vivo»/«Concerto…» (es. e015); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: numero di eventi",
+     "dettaglio": "11 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Pordenone: niente descrizioni generiche",
+     "dettaglio": "2 su 11 dicono solo «dal vivo»/«Concerto…» (es. e001, e009); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: numero di eventi",
+     "dettaglio": "12 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: niente descrizioni generiche",
+     "dettaglio": "0 su 12 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Viterbo: numero di eventi",
+     "dettaglio": "11 (attesi almeno 40)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Viterbo: niente descrizioni generiche",
+     "dettaglio": "3 su 11 dicono solo «dal vivo»/«Concerto…» (es. e006, e009, e011); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Campobasso: numero di eventi",
+     "dettaglio": "0 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: niente descrizioni generiche",
+     "dettaglio": "0 su 0 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: numero di eventi",
+     "dettaglio": "10 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: niente descrizioni generiche",
+     "dettaglio": "0 su 10 dicono solo «dal vivo»/«Concerto…» (es. ); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: file degli eventi",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: numero di eventi",
+     "dettaglio": "17 (attesi almeno 1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: aggiornato di recente",
+     "dettaglio": "ultimo aggiornamento 2026-12-11 (0 giorni fa)"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Reggio Calabria: niente descrizioni generiche",
+     "dettaglio": "2 su 17 dicono solo «dal vivo»/«Concerto…» (es. e008, e016); elenco: python3 scripts/descrizioni.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: eventi con titolo, luogo e data",
+     "dettaglio": "0 incompleti"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: niente eventi già passati",
+     "dettaglio": "0 finiti prima dell'aggiornamento del 2026-12-11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: niente doppioni",
+     "dettaglio": "0 doppioni"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: protagonisti con il nome nel riquadro (tutte le città)",
+     "dettaglio": "nomi di persona scartati senza motivo: 0"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: mostre.js",
+     "dettaglio": "40 voci, aggiornato 1 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: serate.js",
+     "dettaglio": "18 voci, aggiornato 1 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: incontri.js",
+     "dettaglio": "70 voci, aggiornato 0 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: visite.js",
+     "dettaglio": "71 voci, aggiornato 0 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: sport.js",
+     "dettaglio": "49 voci, aggiornato 1 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: cinema.js",
+     "dettaglio": "49 voci, aggiornato 0 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: impronte dei file (versioni.js)",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: la pagina indica il file dell'indice",
+     "dettaglio": "ix1.83c1062fc4.json"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: indice dei locali",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: indice intero (per i programmi)",
+     "dettaglio": "idx.6f28190138.json: risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: numero di locali nell'indice",
+     "dettaglio": "49.298"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: colonne dell'indice tutte della stessa lunghezza",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: locali in classifica",
+     "dettaglio": "3318"
+    },
+    {
+     "esito": "ok",
+     "nome": "Dinners: dettagli di una provincia (Bologna)",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: la pagina indica i file dei dati",
+     "dettaglio": "114 file"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: i file dei dati citati dalla pagina esistono",
+     "dettaglio": "6 controllati"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: file principale dei luoghi leggibile",
+     "dettaglio": "2187 KB"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: mappa del sito (elenco delle pagine)",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: pagine per Google",
+     "dettaglio": "2847 comuni, 9583 luoghi"
+    },
+    {
+     "esito": "ok",
+     "nome": "Places: pagine a campione dalla mappa del sito",
+     "dettaglio": "6 aperte"
+    }
+   ]
+  },
+  {
+   "nome": "Città di Events",
+   "cosa": "Ogni città accesa è collegata in tutti i file; soglia per aprire nuove province",
+   "controlli": [
+    {
+     "esito": "avviso",
+     "nome": "Città Campobasso",
+     "dettaglio": "campobasso/eventi.js ha 0 eventi: la città è accesa ma vuota"
+    },
+    {
+     "esito": "ok",
+     "nome": "Città collegate dappertutto",
+     "dettaglio": "bo, mi, ra, fe, mo, fc, fi, rn, to, pr, re, pc, vr, ge, ba, pa, rm, na, le, ar, pi, li, mn, ca, ts, tn, va, pd, ve, pg, bz, si, co, im, mt, ss, br, bs, bg, tv, pn, ud, vt, cb, bn, rc"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events: descrizioni pulite",
+     "dettaglio": "13 schede con testo preso dalla pagina (python3 scripts/pulisci_descrizioni.py): Milano e1962, Milano e1965, Milano e1994, Milano e1998, Milano e2000, Torino e500, Verona e176, Roma e268"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events bologna: Spettacoli con descrizione",
+     "dettaglio": "2 su 757 senza descrizione (es. Renzo Rubino, Giulia Vittoria Cavallo e Chiara Emme \"Male Vere\"); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bologna: Club con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bologna: Incontri con descrizione",
+     "dettaglio": "0 su 70 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bologna: Visite guidate con descrizione",
+     "dettaglio": "0 su 71 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events bologna: Mostre con descrizione",
+     "dettaglio": "2 su 40 senza descrizione (es. Repertorio. Arte a Palazzo Vassè, Tullio Vietri. Geografie per il tempo presente); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bologna: Sport con descrizione",
+     "dettaglio": "0 su 49 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events bologna: Cinema con descrizione",
+     "dettaglio": "3 su 91 senza descrizione (es. Ernest e Celestine - L'avventura delle 7 note, La quercia e i suoi abitanti, Il ‘900: Dalle tragedie alla speranza); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events arezzo: Spettacoli con descrizione",
+     "dettaglio": "7 su 43 senza descrizione (es. Stagione Teatrale Cavriglia 2026/27, La notte dei giocattoli, Stagione Teatrale Cavriglia 2026/27, Stagione Teatrale Cavriglia 2026/27); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: Visite guidate con descrizione",
+     "dettaglio": "0 su 24 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events arezzo: Mostre con descrizione",
+     "dettaglio": "1 su 5 senza descrizione (es. L’immagine di Francesco - Dal Medioevo al Novecento); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: Cinema con descrizione",
+     "dettaglio": "0 su 17 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Spettacoli con descrizione",
+     "dettaglio": "0 su 240 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Visite guidate con descrizione",
+     "dettaglio": "0 su 48 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Mostre con descrizione",
+     "dettaglio": "0 su 16 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: Cinema con descrizione",
+     "dettaglio": "0 su 13 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Spettacoli con descrizione",
+     "dettaglio": "0 su 10 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Visite guidate con descrizione",
+     "dettaglio": "0 su 4 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Mostre con descrizione",
+     "dettaglio": "0 su 1 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: Cinema con descrizione",
+     "dettaglio": "0 su 19 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events bergamo: Spettacoli con descrizione",
+     "dettaglio": "2 su 56 senza descrizione (es. Ale e Franz, E la felicità, prof?); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: Visite guidate con descrizione",
+     "dettaglio": "0 su 23 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events bergamo: Mostre con descrizione",
+     "dettaglio": "1 su 4 senza descrizione (es. Alex Da Corte. Sun and Shadow); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: Cinema con descrizione",
+     "dettaglio": "0 su 33 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events bolzano: Spettacoli con descrizione",
+     "dettaglio": "7 su 55 senza descrizione (es. Luis aus Südtirol - Pfiati, Stefan Verra, Monika Gruber - Es huift ja nix, Monika Gruber - Es huift ja nix); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Visite guidate con descrizione",
+     "dettaglio": "0 su 30 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Mostre con descrizione",
+     "dettaglio": "0 su 3 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: Cinema con descrizione",
+     "dettaglio": "0 su 19 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events brescia: Spettacoli con descrizione",
+     "dettaglio": "2 su 38 senza descrizione (es. Ruggero De I Timidi, Davide Van De Sfroos and Folkestra 2026); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: Visite guidate con descrizione",
+     "dettaglio": "0 su 42 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events brescia: Mostre con descrizione",
+     "dettaglio": "4 su 8 senza descrizione (es. Cristina Mittermeier. La grande saggezza, Adoremus, Franca Ghitti. Una storia di Altri Alfabeti, TESORI. Il grande romanzo dei Musei bresciani. 1826 | 2026); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: Cinema con descrizione",
+     "dettaglio": "0 su 36 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events brindisi: Spettacoli con descrizione",
+     "dettaglio": "1 su 46 senza descrizione (es. Enzo Iacchetti e Carlotta Proietti in Buongiorno, Ministro!); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Visite guidate con descrizione",
+     "dettaglio": "0 su 19 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Mostre con descrizione",
+     "dettaglio": "0 su 1 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: Cinema con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Spettacoli con descrizione",
+     "dettaglio": "0 su 40 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Visite guidate con descrizione",
+     "dettaglio": "0 su 41 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Mostre con descrizione",
+     "dettaglio": "0 su 3 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: Cinema con descrizione",
+     "dettaglio": "0 su 24 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Spettacoli con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Visite guidate con descrizione",
+     "dettaglio": "0 su 5 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Mostre con descrizione",
+     "dettaglio": "0 su 1 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: Cinema con descrizione",
+     "dettaglio": "0 su 9 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Spettacoli con descrizione",
+     "dettaglio": "0 su 24 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Visite guidate con descrizione",
+     "dettaglio": "0 su 32 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events como: Mostre con descrizione",
+     "dettaglio": "1 su 1 senza descrizione (es. Lake Como Creativity Week 2026); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: Cinema con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events ferrara: Spettacoli con descrizione",
+     "dettaglio": "1 su 172 senza descrizione (es. Federica Camba e Gianluca Scintilla); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Incontri con descrizione",
+     "dettaglio": "0 su 15 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Visite guidate con descrizione",
+     "dettaglio": "0 su 32 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Mostre con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: Cinema con descrizione",
+     "dettaglio": "0 su 25 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events firenze: Spettacoli con descrizione",
+     "dettaglio": "1 su 374 senza descrizione (es. Maladie d Amour); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: Club con descrizione",
+     "dettaglio": "0 su 9 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: Visite guidate con descrizione",
+     "dettaglio": "0 su 69 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: Mostre con descrizione",
+     "dettaglio": "0 su 31 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: Sport con descrizione",
+     "dettaglio": "0 su 13 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events firenze: Cinema con descrizione",
+     "dettaglio": "1 su 59 senza descrizione (es. Dov’è la fiesta?); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Spettacoli con descrizione",
+     "dettaglio": "0 su 115 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Club con descrizione",
+     "dettaglio": "0 su 173 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Visite guidate con descrizione",
+     "dettaglio": "0 su 3 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Mostre con descrizione",
+     "dettaglio": "0 su 6 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events forli-cesena: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events forli-cesena: Cinema con descrizione",
+     "dettaglio": "1 su 46 senza descrizione (es. Il mio nome è Nevenka); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Spettacoli con descrizione",
+     "dettaglio": "0 su 193 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Visite guidate con descrizione",
+     "dettaglio": "0 su 65 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Mostre con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: Cinema con descrizione",
+     "dettaglio": "0 su 28 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Spettacoli con descrizione",
+     "dettaglio": "0 su 10 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Visite guidate con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Mostre con descrizione",
+     "dettaglio": "0 su 1 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: Cinema con descrizione",
+     "dettaglio": "0 su 12 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events lecce: Spettacoli con descrizione",
+     "dettaglio": "1 su 82 senza descrizione (es. Inverso Nye); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Visite guidate con descrizione",
+     "dettaglio": "0 su 42 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Mostre con descrizione",
+     "dettaglio": "0 su 12 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: Cinema con descrizione",
+     "dettaglio": "0 su 12 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events livorno: Spettacoli con descrizione",
+     "dettaglio": "10 su 75 senza descrizione (es. Mare di ruggine. La favola dell' ILVA, Nemici o amici per Natale 2 - La vendetta di Zago, Nemici o amici per Natale 2 - La vendetta di Zago, De' Cameron); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Visite guidate con descrizione",
+     "dettaglio": "0 su 19 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Mostre con descrizione",
+     "dettaglio": "0 su 2 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events livorno: Cinema con descrizione",
+     "dettaglio": "0 su 19 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events mantova: Spettacoli con descrizione",
+     "dettaglio": "5 su 52 senza descrizione (es. Rosita Celentano, Attilio Fontana, Stefano Artissunch – L’illusione coniugale, Il Berretto a sonagli di Luigi Pirandello - con Silvio Orlando, Paola Quattrini e Gaia De Laurentiis - Le fuggitive, Scaramuccia); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: Visite guidate con descrizione",
+     "dettaglio": "0 su 13 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events mantova: Mostre con descrizione",
+     "dettaglio": "1 su 5 senza descrizione (es. Inventare la natura. Leonardo, Arcimboldo, Caravaggio); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: Cinema con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Spettacoli con descrizione",
+     "dettaglio": "0 su 17 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Visite guidate con descrizione",
+     "dettaglio": "0 su 43 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Mostre con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: Cinema con descrizione",
+     "dettaglio": "0 su 16 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events milano: Spettacoli con descrizione",
+     "dettaglio": "12 su 1183 senza descrizione (es. Hi-Fi Dining - Global Sounds, Hi-Fi Dining w/ Discoamore, SPAGHETTI UNPLUGGED - 12 DICEMBRE MILANO, All You Can Drink); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events milano: Club con descrizione",
+     "dettaglio": "1 su 171 senza descrizione (es. The Music of The Lord of The Rings. Tribute to Howard Shore); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events milano: Incontri con descrizione",
+     "dettaglio": "0 su 10 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events milano: Visite guidate con descrizione",
+     "dettaglio": "0 su 76 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events milano: Mostre con descrizione",
+     "dettaglio": "1 su 76 senza descrizione (es. Verso il Sol Levante. Da Venezia al Giappone: la campagna oceanica della Vettor Pisani nei diari di Luchino dal Verme); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events milano: Sport con descrizione",
+     "dettaglio": "0 su 73 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events milano: Cinema con descrizione",
+     "dettaglio": "0 su 82 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events modena: Spettacoli con descrizione",
+     "dettaglio": "2 su 98 senza descrizione (es. Figli dei Fiori di pesco live + dj Reks, Bob Marley Celebration Day ft:BUNNA,VITOWAR,PIERTOSI); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Visite guidate con descrizione",
+     "dettaglio": "0 su 49 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Mostre con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Sport con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: Cinema con descrizione",
+     "dettaglio": "0 su 49 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events napoli: Spettacoli con descrizione",
+     "dettaglio": "2 su 291 senza descrizione (es. Ciro Barone, Club Bizarre pres Sublevel ep.2 w/ Roberta Deflorio + Deep Futuristic + Flowsound); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: Club con descrizione",
+     "dettaglio": "0 su 37 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: Visite guidate con descrizione",
+     "dettaglio": "0 su 75 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events napoli: Mostre con descrizione",
+     "dettaglio": "2 su 23 senza descrizione (es. Isabella Ducrot, Il fuoco e la luce. Bronzi dal Museo Nazionale della Cina); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: Cinema con descrizione",
+     "dettaglio": "0 su 34 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events padova: Spettacoli con descrizione",
+     "dettaglio": "9 su 154 senza descrizione (es. I Musici di  Guccini - Da quarant'anni... \"Fra la via Emilia e il West\", Venerdì 11 Dicembre, Venerdì 18 Dicembre, Sabato 19 Dicembre); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: Visite guidate con descrizione",
+     "dettaglio": "0 su 35 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events padova: Mostre con descrizione",
+     "dettaglio": "3 su 3 senza descrizione (es. Andrea Previtali discepolo di Giovanni Bellini, MAX PECHSTEIN. Espressionismo dell’anima, Mimmo Rotella. Erotellique); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: Cinema con descrizione",
+     "dettaglio": "0 su 30 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Spettacoli con descrizione",
+     "dettaglio": "0 su 159 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Club con descrizione",
+     "dettaglio": "0 su 2 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Visite guidate con descrizione",
+     "dettaglio": "0 su 65 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Mostre con descrizione",
+     "dettaglio": "0 su 6 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: Cinema con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Spettacoli con descrizione",
+     "dettaglio": "0 su 71 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Visite guidate con descrizione",
+     "dettaglio": "0 su 30 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Mostre con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: Cinema con descrizione",
+     "dettaglio": "0 su 40 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events perugia: Spettacoli con descrizione",
+     "dettaglio": "3 su 105 senza descrizione (es. Rocco Papaleo - Perdere tempo mi viene facile, Riverberi. La materia in dialogo con lo spazio, Vino, Donna. Storie e passione di 90 protagoniste del cambiamento); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: Visite guidate con descrizione",
+     "dettaglio": "0 su 43 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events perugia: Mostre con descrizione",
+     "dettaglio": "4 su 6 senza descrizione (es. Pistoletto illumina Perugia. La Luce del Terzo Paradiso, La Sfinge di Vulci. La custode dell'eterno simposio al MUVIT, Oro e terra. Il Rinascimento della Valnerina, Dario Fo pittore: le macchine teatrali); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: Cinema con descrizione",
+     "dettaglio": "0 su 28 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Spettacoli con descrizione",
+     "dettaglio": "0 su 96 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Visite guidate con descrizione",
+     "dettaglio": "0 su 8 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Mostre con descrizione",
+     "dettaglio": "0 su 5 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: Cinema con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events pisa: Spettacoli con descrizione",
+     "dettaglio": "9 su 67 senza descrizione (es. Domenica a Teatro, L'ora del te' - Sillabe di lirica, L'ora del te' - Racconti di musica, Domenica a Teatro); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: Visite guidate con descrizione",
+     "dettaglio": "0 su 51 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events pisa: Mostre con descrizione",
+     "dettaglio": "2 su 3 senza descrizione (es. Edward Hopper, Guerra senza eroi. Jacques Courtois detto il Borgognone e la pittura di battaglia tra Sei e Settecento); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: Cinema con descrizione",
+     "dettaglio": "0 su 24 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events pordenone: Spettacoli con descrizione",
+     "dettaglio": "2 su 11 senza descrizione (es. C'era una volta...Disney, Pino e Gli Anticorpi); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: Visite guidate con descrizione",
+     "dettaglio": "0 su 3 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events pordenone: Mostre con descrizione",
+     "dettaglio": "1 su 4 senza descrizione (es. Francesco Dolfo. Fuoriserie); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: Cinema con descrizione",
+     "dettaglio": "0 su 24 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events ravenna: Spettacoli con descrizione",
+     "dettaglio": "1 su 134 senza descrizione (es. L'acciarino magico); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Club con descrizione",
+     "dettaglio": "0 su 153 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Incontri con descrizione",
+     "dettaglio": "0 su 8 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Visite guidate con descrizione",
+     "dettaglio": "0 su 39 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Mostre con descrizione",
+     "dettaglio": "0 su 16 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: Cinema con descrizione",
+     "dettaglio": "0 su 34 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events reggio-calabria: Spettacoli con descrizione",
+     "dettaglio": "2 su 17 senza descrizione (es. Giovanni Cacioppo, Federica Camba e Gianluca Scintilla); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Visite guidate con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Mostre con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: Cinema con descrizione",
+     "dettaglio": "0 su 16 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Spettacoli con descrizione",
+     "dettaglio": "0 su 66 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Visite guidate con descrizione",
+     "dettaglio": "0 su 2 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Mostre con descrizione",
+     "dettaglio": "0 su 5 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: Cinema con descrizione",
+     "dettaglio": "0 su 45 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Spettacoli con descrizione",
+     "dettaglio": "0 su 45 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Club con descrizione",
+     "dettaglio": "0 su 317 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Visite guidate con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Mostre con descrizione",
+     "dettaglio": "0 su 6 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: Cinema con descrizione",
+     "dettaglio": "0 su 38 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events roma: Spettacoli con descrizione",
+     "dettaglio": "2 su 717 senza descrizione (es. 18eSto! x Te Quiero, Sherlock Elf e il Mistero di Babbo Natale); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events roma: Club con descrizione",
+     "dettaglio": "1 su 24 senza descrizione (es. Natale al Baronato); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events roma: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events roma: Visite guidate con descrizione",
+     "dettaglio": "0 su 85 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events roma: Mostre con descrizione",
+     "dettaglio": "3 su 90 senza descrizione (es. OMAR ROMA AMOR. La donazione Omar Galliani, Hao Liang. Italian Journey, MCML. Villa Adriana e Salvatore Aurigemma); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events roma: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events roma: Cinema con descrizione",
+     "dettaglio": "0 su 58 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Spettacoli con descrizione",
+     "dettaglio": "0 su 37 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Visite guidate con descrizione",
+     "dettaglio": "0 su 40 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Mostre con descrizione",
+     "dettaglio": "0 su 2 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: Cinema con descrizione",
+     "dettaglio": "0 su 9 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Spettacoli con descrizione",
+     "dettaglio": "0 su 16 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Visite guidate con descrizione",
+     "dettaglio": "0 su 57 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events siena: Mostre con descrizione",
+     "dettaglio": "1 su 4 senza descrizione (es. Ritorno nel Chianti. Dipinti del XIV e XV secolo); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: Cinema con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events torino: Spettacoli con descrizione",
+     "dettaglio": "8 su 500 senza descrizione (es. Pazza, Pazza, Anythingoes Pon di Plaza: Gyoker & Dj Rice at Zenit Club, Perreo Vip presents Perreo City); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events torino: Club con descrizione",
+     "dettaglio": "1 su 31 senza descrizione (es. SPIRITI LIQUIDI | LA COMPAGNIA DEI LUCIDI SOGNATORI!); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events torino: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events torino: Visite guidate con descrizione",
+     "dettaglio": "0 su 71 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events torino: Mostre con descrizione",
+     "dettaglio": "1 su 28 senza descrizione (es. Collezioni. Alessandro Pessoli. Anima equilibrista); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events torino: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events torino: Cinema con descrizione",
+     "dettaglio": "3 su 83 senza descrizione (es. Un Topolino Sotto L'Albero (A Mouse Hunt, Donne, Teatro Secreto); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Spettacoli con descrizione",
+     "dettaglio": "0 su 71 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Visite guidate con descrizione",
+     "dettaglio": "0 su 27 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events trento: Mostre con descrizione",
+     "dettaglio": "6 su 6 senza descrizione (es. I giorni di santa Lucia: il terremoto e le trasformazioni di Riva del Garda, Gianni Berengo Gardin. Mondi da abitare, Walter Moroder. Presënza | Marta Spagnoli. Fotofinish, Jacopo Dimastrogiovanni. Festina lente); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: Cinema con descrizione",
+     "dettaglio": "0 su 14 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events treviso: Spettacoli con descrizione",
+     "dettaglio": "1 su 28 senza descrizione (es. Ale e Franz); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: Visite guidate con descrizione",
+     "dettaglio": "0 su 17 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events treviso: Mostre con descrizione",
+     "dettaglio": "3 su 5 senza descrizione (es. HUMAN ATLAS. Due secoli di Fotografia dalla collezione Mario Trevisan, RITRATTI DI DONNA. Tra Hayez, Boldini e Carrà, “OPERA GRANDIOSA ED IMMORTALE” ANTONIO CANOVA. IL MONUMENTO DI HORATIO NELSON); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: Cinema con descrizione",
+     "dettaglio": "0 su 23 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events trieste: Spettacoli con descrizione",
+     "dettaglio": "1 su 54 senza descrizione (es. Trieste Film Festival 2027); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: Visite guidate con descrizione",
+     "dettaglio": "0 su 32 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events trieste: Mostre con descrizione",
+     "dettaglio": "3 su 3 senza descrizione (es. Carlo & Mirella Sbisà. Amore & Arte, Filippo Tommaso Marinetti e l’Avanguardia futurista a Trieste. 1876-2026, Jack Vettriano); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: Cinema con descrizione",
+     "dettaglio": "0 su 23 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Spettacoli con descrizione",
+     "dettaglio": "0 su 12 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Visite guidate con descrizione",
+     "dettaglio": "0 su 7 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events udine: Mostre con descrizione",
+     "dettaglio": "4 su 4 senza descrizione (es. Marco Petrus Vitale Petrus 2026 1976, Il ‘Giudizio finale’ di Giambattista Tiepolo, RINASCITE. Da Leonardo da Vinci al contemporaneo, IL VANGELO DI MARCO. Sette secoli. Tre frammenti. Un racconto europeo.); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: Cinema con descrizione",
+     "dettaglio": "0 su 27 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events varese: Spettacoli con descrizione",
+     "dettaglio": "5 su 160 senza descrizione (es. La fanciulla di neve, Enzo Iacchetti - Intervista Confidenziale, Infinity Scemette, Iliade Open Mic); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: Visite guidate con descrizione",
+     "dettaglio": "0 su 49 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events varese: Mostre con descrizione",
+     "dettaglio": "1 su 4 senza descrizione (es. Jago. Corpi esposti); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: Cinema con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events venezia: Spettacoli con descrizione",
+     "dettaglio": "1 su 86 senza descrizione (es. Zelda); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Visite guidate con descrizione",
+     "dettaglio": "0 su 70 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Mostre con descrizione",
+     "dettaglio": "0 su 22 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: Cinema con descrizione",
+     "dettaglio": "0 su 46 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events verona: Spettacoli con descrizione",
+     "dettaglio": "1 su 230 senza descrizione (es. Big River (IT)); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Visite guidate con descrizione",
+     "dettaglio": "0 su 51 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Mostre con descrizione",
+     "dettaglio": "0 su 5 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: Cinema con descrizione",
+     "dettaglio": "0 su 26 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events viterbo: Spettacoli con descrizione",
+     "dettaglio": "3 su 11 senza descrizione (es. Samsara ON Tour, Write ON ME, F*ck Xmass); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: Club con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: Incontri con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: Visite guidate con descrizione",
+     "dettaglio": "0 su 20 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events viterbo: Mostre con descrizione",
+     "dettaglio": "1 su 1 senza descrizione (es. Metamorfismo. Forma come transito); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: Sport con descrizione",
+     "dettaglio": "0 su 0 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: Cinema con descrizione",
+     "dettaglio": "0 su 18 senza descrizione (es. ); elenco: python3 scripts/schede_vuote.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bologna: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events arezzo: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bari: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events benevento: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bergamo: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events bolzano: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brescia: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events brindisi: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events cagliari: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events campobasso: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events como: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ferrara: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events firenze: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events forli-cesena: qualità dei testi",
+     "dettaglio": "1 errori (es. e089 titolo = nome di una città); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events genova: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events imperia: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events lecce: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events livorno: qualità dei testi",
+     "dettaglio": "1 errori (es. e055 titolo = nome di una città); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events mantova: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events matera: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events milano: qualità dei testi",
+     "dettaglio": "1 errori (es. e1280 titolo = nome di una città); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events modena: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events napoli: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events padova: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events palermo: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events parma: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events perugia: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events piacenza: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pisa: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events pordenone: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events ravenna: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-calabria: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events reggio-emilia: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events rimini: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events roma: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events sassari: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events siena: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events torino: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trento: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events treviso: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events trieste: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events udine: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events varese: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events venezia: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events verona: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events viterbo: qualità dei testi",
+     "dettaglio": "0 errori (es. ); elenco: python3 scripts/qualita_dati.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Bolzano: provincia completa",
+     "dettaglio": "mappa: 37 schede su 152 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Siena: provincia completa",
+     "dettaglio": "club: nessuna serata; mappa: 25 schede su 98 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Sassari: provincia completa",
+     "dettaglio": "mappa: 43 schede su 117 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Brindisi: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: provincia completa",
+     "dettaglio": "; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Como: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Imperia: provincia completa",
+     "dettaglio": "club: nessuna serata; mappa: 7 schede su 31 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Matera: provincia completa",
+     "dettaglio": "mostre: sezione vuota; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Brescia: provincia completa",
+     "dettaglio": "club: nessuna serata; mappa: 33 schede su 140 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Bergamo: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Treviso: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Pordenone: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Udine: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Viterbo: provincia completa",
+     "dettaglio": "mappa: 16 schede su 49 col punto al centro del comune invece che sul luogo; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Campobasso: provincia completa",
+     "dettaglio": "spettacoli: sezione vuota; club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Benevento: provincia completa",
+     "dettaglio": "club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "errore",
+     "nome": "Events Reggio Calabria: provincia completa",
+     "dettaglio": "mostre: sezione vuota; club: nessuna serata; elenco: python3 scripts/completezza.py"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: spettacoli in due parti",
+     "dettaglio": "128 subito + 636 dopo = 764"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bologna: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: spettacoli in due parti",
+     "dettaglio": "266 subito + 932 dopo = 1198"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Milano: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: spettacoli in due parti",
+     "dettaglio": "24 subito + 111 dopo = 135"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ravenna: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: spettacoli in due parti",
+     "dettaglio": "29 subito + 143 dopo = 172"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Ferrara: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: spettacoli in due parti",
+     "dettaglio": "29 subito + 69 dopo = 98"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Modena: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: spettacoli in due parti",
+     "dettaglio": "17 subito + 99 dopo = 116"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Forlì-Cesena: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: spettacoli in due parti",
+     "dettaglio": "57 subito + 319 dopo = 376"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Firenze: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: spettacoli in due parti",
+     "dettaglio": "9 subito + 37 dopo = 46"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Rimini: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: spettacoli in due parti",
+     "dettaglio": "93 subito + 415 dopo = 508"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Torino: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: spettacoli in due parti",
+     "dettaglio": "15 subito + 56 dopo = 71"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Parma: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: spettacoli in due parti",
+     "dettaglio": "16 subito + 51 dopo = 67"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Emilia: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: spettacoli in due parti",
+     "dettaglio": "29 subito + 68 dopo = 97"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Piacenza: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: spettacoli in due parti",
+     "dettaglio": "58 subito + 176 dopo = 234"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Verona: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: spettacoli in due parti",
+     "dettaglio": "39 subito + 157 dopo = 196"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Genova: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: spettacoli in due parti",
+     "dettaglio": "103 subito + 147 dopo = 250"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bari: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: spettacoli in due parti",
+     "dettaglio": "23 subito + 137 dopo = 160"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Palermo: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: spettacoli in due parti",
+     "dettaglio": "155 subito + 562 dopo = 717"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Roma: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: spettacoli in due parti",
+     "dettaglio": "83 subito + 213 dopo = 296"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Napoli: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: spettacoli in due parti",
+     "dettaglio": "23 subito + 62 dopo = 85"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Lecce: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: spettacoli in due parti",
+     "dettaglio": "5 subito + 38 dopo = 43"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Arezzo: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: spettacoli in due parti",
+     "dettaglio": "14 subito + 53 dopo = 67"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pisa: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: spettacoli in due parti",
+     "dettaglio": "18 subito + 57 dopo = 75"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Livorno: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: spettacoli in due parti",
+     "dettaglio": "12 subito + 41 dopo = 53"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Mantova: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: spettacoli in due parti",
+     "dettaglio": "5 subito + 35 dopo = 40"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Cagliari: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: spettacoli in due parti",
+     "dettaglio": "14 subito + 40 dopo = 54"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trieste: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: spettacoli in due parti",
+     "dettaglio": "11 subito + 60 dopo = 71"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Trento: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: spettacoli in due parti",
+     "dettaglio": "24 subito + 136 dopo = 160"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Varese: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: spettacoli in due parti",
+     "dettaglio": "26 subito + 129 dopo = 155"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Padova: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: spettacoli in due parti",
+     "dettaglio": "15 subito + 72 dopo = 87"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Venezia: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: spettacoli in due parti",
+     "dettaglio": "10 subito + 95 dopo = 105"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Perugia: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: spettacoli in due parti",
+     "dettaglio": "8 subito + 48 dopo = 56"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bolzano: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: spettacoli in due parti",
+     "dettaglio": "8 subito + 8 dopo = 16"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Siena: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: spettacoli in due parti",
+     "dettaglio": "4 subito + 20 dopo = 24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Como: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: spettacoli in due parti",
+     "dettaglio": "0 subito + 10 dopo = 10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Imperia: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: spettacoli in due parti",
+     "dettaglio": "9 subito + 8 dopo = 17"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Matera: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: spettacoli in due parti",
+     "dettaglio": "6 subito + 31 dopo = 37"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Sassari: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: spettacoli in due parti",
+     "dettaglio": "10 subito + 36 dopo = 46"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brindisi: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: spettacoli in due parti",
+     "dettaglio": "7 subito + 31 dopo = 38"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Brescia: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: spettacoli in due parti",
+     "dettaglio": "3 subito + 53 dopo = 56"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Bergamo: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: spettacoli in due parti",
+     "dettaglio": "4 subito + 24 dopo = 28"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Treviso: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: spettacoli in due parti",
+     "dettaglio": "1 subito + 10 dopo = 11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Pordenone: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: spettacoli in due parti",
+     "dettaglio": "2 subito + 10 dopo = 12"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Udine: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: spettacoli in due parti",
+     "dettaglio": "10 subito + 1 dopo = 11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Viterbo: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: spettacoli in due parti",
+     "dettaglio": "0 subito + 0 dopo = 0"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Campobasso: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: spettacoli in due parti",
+     "dettaglio": "4 subito + 6 dopo = 10"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Benevento: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: spettacoli in due parti",
+     "dettaglio": "4 subito + 13 dopo = 17"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events Reggio Calabria: prossimi giorni aggiornati",
+     "dettaglio": "eventi-presto.js arriva fino al 2026-12-24"
+    },
+    {
+     "esito": "ok",
+     "nome": "Events: pagine dei singoli spettacoli",
+     "dettaglio": "6885 pagine, 2122 con i dati «Event»; 5 aperte a campione"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events: spettacoli con indirizzo del luogo",
+     "dettaglio": "31% delle pagine (sotto il 50% Google ne vede pochi: guardare dati/indirizzi_da_vedere.json)"
+    },
+    {
+     "esito": "ok",
+     "nome": "Nuove province: soglia del business plan",
+     "dettaglio": "3964 visite delle tre guide negli ultimi 30 giorni (30 giorni con dati), soglia 10000"
+    }
+   ]
+  },
+  {
+   "nome": "Servizi e posta",
+   "cosa": "Disiscrizione, modulo delle correzioni e impostazioni dei domini per la posta",
+   "controlli": [
+    {
+     "esito": "ok",
+     "nome": "Pagina di disiscrizione raggiungibile",
+     "dettaglio": "risposta 400"
+    },
+    {
+     "esito": "ok",
+     "nome": "Modulo «Segnala una correzione»",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Il modulo rimanda all'informativa privacy",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Modulo aperto su un comune",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "Modulo delle correzioni: elenca i luoghi del comune",
+     "dettaglio": "37 voci nell'elenco (Modena)"
+    },
+    {
+     "esito": "ok",
+     "nome": "La pagina riservata dei numeri non si apre senza chiave",
+     "dettaglio": "risposta 404"
+    },
+    {
+     "esito": "ok",
+     "nome": "La pagina delle verifiche non si apre senza chiave",
+     "dettaglio": "risposta 404"
+    },
+    {
+     "esito": "ok",
+     "nome": "Le correzioni raccolte non si leggono senza autorizzazione",
+     "dettaglio": "risposta 401"
+    },
+    {
+     "esito": "ok",
+     "nome": "Il modulo rifiuta una correzione vuota",
+     "dettaglio": "risposta 400"
+    },
+    {
+     "esito": "ok",
+     "nome": "I numeri della Dashboard non si possono cambiare da fuori",
+     "dettaglio": "risposta 401"
+    },
+    {
+     "esito": "ok",
+     "nome": "places: si apre dal link tracciato di una lettera",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "places: conteggio visite presente (vede da quale lettera arrivano)",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "dinners: si apre dal link tracciato di una lettera",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "dinners: conteggio visite presente (vede da quale lettera arrivano)",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "events: si apre dal link tracciato di una lettera",
+     "dettaglio": "risposta 200"
+    },
+    {
+     "esito": "ok",
+     "nome": "events: conteggio visite presente (vede da quale lettera arrivano)",
+     "dettaglio": ""
+    },
+    {
+     "esito": "ok",
+     "nome": "achplaces.com: la posta arriva alla casella giusta (MX)",
+     "dettaglio": "5 mta-gw.infomaniak.ch."
+    },
+    {
+     "esito": "ok",
+     "nome": "achplaces.com: autorizzazione all'invio (SPF)",
+     "dettaglio": "v=spf1 include:spf.infomaniak.ch -all"
+    },
+    {
+     "esito": "ok",
+     "nome": "achplaces.com: regola antifalsificazione (DMARC)",
+     "dettaglio": "v=DMARC1; p=none; rua=mailto:redazione@achplaces.com"
+    },
+    {
+     "esito": "ok",
+     "nome": "achplaces.com: firma delle email (DKIM)",
+     "dettaglio": "presente"
+    },
+    {
+     "esito": "ok",
+     "nome": "achdinners.com: la posta arriva alla casella giusta (MX)",
+     "dettaglio": "5 mta-gw.infomaniak.ch."
+    },
+    {
+     "esito": "ok",
+     "nome": "achdinners.com: autorizzazione all'invio (SPF)",
+     "dettaglio": "v=spf1 include:spf.infomaniak.ch -all"
+    },
+    {
+     "esito": "ok",
+     "nome": "achdinners.com: regola antifalsificazione (DMARC)",
+     "dettaglio": "v=DMARC1; p=none; rua=mailto:redazione@achplaces.com"
+    },
+    {
+     "esito": "ok",
+     "nome": "achdinners.com: firma delle email (DKIM)",
+     "dettaglio": "presente"
+    },
+    {
+     "esito": "ok",
+     "nome": "achevents.com: la posta arriva alla casella giusta (MX)",
+     "dettaglio": "5 mta-gw.infomaniak.ch."
+    },
+    {
+     "esito": "ok",
+     "nome": "achevents.com: autorizzazione all'invio (SPF)",
+     "dettaglio": "v=spf1 include:spf.infomaniak.ch -all"
+    },
+    {
+     "esito": "ok",
+     "nome": "achevents.com: regola antifalsificazione (DMARC)",
+     "dettaglio": "v=DMARC1; p=none; rua=mailto:redazione@achplaces.com"
+    },
+    {
+     "esito": "ok",
+     "nome": "achevents.com: firma delle email (DKIM)",
+     "dettaglio": "presente"
+    }
+   ]
+  },
+  {
+   "nome": "Velocità",
+   "cosa": "L'ultima misura fatta come da telefono (4G, 3G, ritorno, tocchi)",
+   "controlli": [
+    {
+     "esito": "ok",
+     "nome": "Misure della velocità disponibili",
+     "dettaglio": ""
+    },
+    {
+     "esito": "avviso",
+     "nome": "Places, guida",
+     "dettaglio": "giallo () contenuto: verde; blocco: giallo; tocchi: verde"
+    },
+    {
+     "esito": "errore",
+     "nome": "Places, mappa",
+     "dettaglio": "grigio () "
+    },
+    {
+     "esito": "avviso",
+     "nome": "Dinners, guida",
+     "dettaglio": "giallo () contenuto: verde; blocco: giallo; tocchi: verde"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Events, guida",
+     "dettaglio": "giallo () contenuto: verde; blocco: giallo; tocchi: verde"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Dishes, guida",
+     "dettaglio": "giallo () contenuto: verde; blocco: giallo; tocchi: verde"
+    },
+    {
+     "esito": "ok",
+     "nome": "La misura è recente",
+     "dettaglio": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "nome": "Automazioni",
+   "cosa": "I programmi automatici su GitHub (parte pubblica) stanno funzionando",
+   "controlli": [
+    {
+     "esito": "avviso",
+     "nome": "Cartelloni bo: letti da GitHub questa settimana",
+     "dettaglio": "2026-11-29 22:46 UTC, 11 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Cartelloni bo: pagine lette",
+     "dettaglio": "17 su 22"
+    },
+    {
+     "esito": "ok",
+     "nome": "Cartelloni bo: TicketOne letto",
+     "dettaglio": "{'gruppi': 261, 'abbinamento': \"eventi con TicketOne: 277 su 722\\neventi con TicketOne dopo i controlli: 277\\nnuovi da TicketOne: 6 Counter({'Pop e altra musica/': 2, 'Teatro/Prosa': 2, 'Teatro/Comici"
+    },
+    {
+     "esito": "avviso",
+     "nome": "Cartelloni mi: letti da GitHub questa settimana",
+     "dettaglio": "2026-11-29 23:07 UTC, 11 giorni fa"
+    },
+    {
+     "esito": "ok",
+     "nome": "Cartelloni mi: pagine lette",
+     "dettaglio": "10 su 11"
+    },
+    {
+     "esito": "ok",
+     "nome": "Cartelloni mi: TicketOne letto",
+     "dettaglio": "{'gruppi': 500, 'abbinamento': \"eventi con TicketOne: 517 su 1155\\neventi con TicketOne dopo i controlli: 517\\nnuovi da TicketOne: 26 Counter({'Pop e altra musica/': 12, 'Teatro/Prosa': 9, 'Teatro/Mus"
+    },
+    {
+     "esito": "avviso",
+     "nome": "achplaces: qualche giro fallito negli ultimi 3 giorni, poi ripartito",
+     "dettaglio": "Cerca mappa (Places) (1)"
+    },
+    {
+     "esito": "ok",
+     "nome": "achdinners.com: nessun giro fallito negli ultimi 3 giorni",
+     "dettaglio": "73 giri, 5 programmi"
+    },
+    {
+     "esito": "avviso",
+     "nome": "eventi-bologna: qualche giro fallito negli ultimi 3 giorni, poi ripartito",
+     "dettaglio": "Censimento dei luoghi (1), Coordinate dei luoghi (1)"
+    }
+   ]
+  }
+ ]
+}
