@@ -317,6 +317,24 @@ CITTA = {
         "meta": "Savona e provincia",
         "url": "https://achevents.com/savona/",
     },
+    "cuneo": {
+        "nome": "Cuneo",
+        "area": "a Cuneo e in tutta la provincia",
+        "meta": "Cuneo e provincia",
+        "url": "https://achevents.com/cuneo/",
+    },
+    "novara": {
+        "nome": "Novara",
+        "area": "a Novara e in tutta la provincia",
+        "meta": "Novara e provincia",
+        "url": "https://achevents.com/novara/",
+    },
+    "vercelli": {
+        "nome": "Vercelli",
+        "area": "a Vercelli e in tutta la provincia",
+        "meta": "Vercelli e provincia",
+        "url": "https://achevents.com/vercelli/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
