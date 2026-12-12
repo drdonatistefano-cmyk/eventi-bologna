@@ -383,6 +383,18 @@ CITTA = {
         "meta": "L'Aquila e provincia",
         "url": "https://achevents.com/l-aquila/",
     },
+    "pescara": {
+        "nome": "Pescara",
+        "area": "a Pescara e in tutta la provincia",
+        "meta": "Pescara e provincia",
+        "url": "https://achevents.com/pescara/",
+    },
+    "teramo": {
+        "nome": "Teramo",
+        "area": "a Teramo e in tutta la provincia",
+        "meta": "Teramo e provincia",
+        "url": "https://achevents.com/teramo/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

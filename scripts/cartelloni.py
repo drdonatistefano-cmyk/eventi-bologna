@@ -40,6 +40,8 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "te": {"nome": "Teramo", "eventi": "teramo/eventi.js", "eventim": None, "cerca": ["Teramo"], "provincia": "TE", "songkick": None},
+    "pe": {"nome": "Pescara", "eventi": "pescara/eventi.js", "eventim": None, "cerca": ["Pescara", "Montesilvano", "Spoltore", "Penne", "Città Sant'Angelo", "Loreto Aprutino"], "provincia": "PE", "songkick": None},
     "aq": {"nome": "L'Aquila", "eventi": "l-aquila/eventi.js", "eventim": None, "cerca": ["L'Aquila", "Avezzano", "Sulmona", "Castel di Sangro", "Pescasseroli", "Fontecchio"], "provincia": "AQ", "songkick": None},
     "ch": {"nome": "Chieti", "eventi": "chieti/eventi.js", "eventim": None, "cerca": ["Chieti", "Francavilla al Mare", "Lanciano", "Ortona", "Vasto", "Guardiagrele"], "provincia": "CH", "songkick": None},
     "sa": {"nome": "Salerno", "eventi": "salerno/eventi.js", "eventim": None, "cerca": ["Salerno", "Pagani", "Cava de' Tirreni", "Agropoli", "Amalfi", "Nocera Inferiore"], "provincia": "SA", "songkick": None},

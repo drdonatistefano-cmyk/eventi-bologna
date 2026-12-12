@@ -1433,6 +1433,42 @@ CITTA = {
         },
         "alias": {"l aquila (aq)": "L'Aquila"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-12: perimetro dal censimento (OpenStreetMap)
+    "pe": {
+        "cartella": "pescara", "nome": "Pescara", "minimo": 5,
+        "dice": "", "arte": "pescara", "tm": "Pescara", "movieplayer": "pescara", "mymovies": "pescara",
+        "zone": {
+            "Pescara": ["Pescara"],
+            "Provincia": ["Abbateggio", "Alanno", "Bolognano", "Brittoli", "Bussi sul Tirino", "Cappelle sul Tavo",
+                          "Caramanico Terme", "Carpineto della Nora", "Castiglione a Casauria", "Catignano",
+                          "Cepagatti", "Città Sant'Angelo", "Civitaquana", "Civitella Casanova", "Collecorvino",
+                          "Corvara", "Cugnoli", "Elice", "Farindola", "Lettomanoppello", "Loreto Aprutino",
+                          "Manoppello", "Montebello di Bertona", "Montesilvano", "Moscufo", "Nocciano", "Penne",
+                          "Pescosansonesco", "Pianella", "Picciano", "Pietranico", "Popoli Terme", "Roccamorice",
+                          "Rosciano", "Salle", "San Valentino in Abruzzo Citeriore", "Sant'Eufemia a Maiella",
+                          "Scafa", "Serramonacesca", "Spoltore", "Tocco da Casauria", "Torre de' Passeri",
+                          "Turrivalignani", "Vicoli", "Villa Celiera"],
+        },
+        "alias": {"pescara (pe)": "Pescara"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-12: perimetro dal censimento (OpenStreetMap)
+    "te": {
+        "cartella": "teramo", "nome": "Teramo", "minimo": 5,
+        "dice": "", "arte": "teramo", "tm": "Teramo", "movieplayer": "teramo", "mymovies": "teramo",
+        "zone": {
+            "Teramo": ["Teramo"],
+            "Provincia": ["Alba Adriatica", "Ancarano", "Arsita", "Atri", "Basciano", "Bellante", "Bisenti",
+                          "Campli", "Canzano", "Castel Castagna", "Castellalto", "Castelli",
+                          "Castiglione Messer Raimondo", "Castilenti", "Cellino Attanasio", "Cermignano",
+                          "Civitella del Tronto", "Colledara", "Colonnella", "Controguerra", "Corropoli", "Cortino",
+                          "Crognaleto", "Fano Adriano", "Giulianova", "Isola del Gran Sasso d'Italia",
+                          "Martinsicuro", "Montefino", "Montorio al Vomano", "Morro d'Oro", "Mosciano Sant'Angelo",
+                          "Nereto", "Notaresco", "Penna Sant'Andrea", "Pietracamela", "Pineto", "Rocca Santa Maria",
+                          "Roseto degli Abruzzi", "Sant'Egidio alla Vibrata", "Sant'Omero", "Silvi", "Torano Nuovo",
+                          "Torricella Sicura", "Tortoreto", "Tossicia", "Valle Castellana"],
+        },
+        "alias": {"teramo (te)": "Teramo"},
+    },
 }
 
 
