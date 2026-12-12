@@ -1,1 +1,1 @@
-window.EVENTI_RESTO={"aggiornato":"","dal":"2026-12-12","eventi":[]};
+window.EVENTI_RESTO={"aggiornato":"2026-12-12","dal":"2026-12-12","eventi":[{"id":"e002","data":"2027-02-08","fino":"2027-02-08","ora":"n.d.","artista":"Fuorigregge Tour","luogo":"Teatro Vittoria","citta":"Frosinone","genere":"Teatro","descrizione":"Al Teatro Vittoria di Frosinone Matteo Gracis presenta Fuorigregge Tour, un racconto teatrale sulle contraddizioni della società contemporanea.","fonte":"https://iltaccodibacco.it/lazio/eventi/331833.html","disp":"da verificare"}]};
