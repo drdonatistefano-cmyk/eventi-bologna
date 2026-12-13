@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-13","mostre":[{"id":"m001","titolo":"Sneaker Revolution","sede":"Museo del Tessuto","citta":"Prato","inizio":"2026-11-06","fine":"2027-05-02","categoria":"Design e moda","descrizione":"Mostra a Museo del Tessuto.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/prato/mostra-sneaker-revolution-104752","sito":"","biglietti":"","biglietti_tipo":""}]};

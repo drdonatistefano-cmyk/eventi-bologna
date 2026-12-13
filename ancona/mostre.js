@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-13","mostre":[{"id":"m001","titolo":"Mannucci. Fuoco e genesi","sede":"Polo museale di Zona Conce","citta":"Fabriano","inizio":"2026-10-19","fine":"2027-02-28","categoria":"Pittura","descrizione":"Mostra a Polo museale di Zona Conce.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/ancona/mostra-mannucci-fuoco-e-genesi-104256","sito":"","biglietti":"","biglietti_tipo":""}]};
