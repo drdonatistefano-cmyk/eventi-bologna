@@ -37,7 +37,11 @@ def gia_noti():
 
 def stesso_comune(a, comune_luogo):
     """a: indirizzo di Nominatim; vale se uno dei suoi nomi di comune/frazione è il comune del luogo."""
-    nomi = {norma(a.get(k, "")) for k in ("city", "town", "village", "municipality", "hamlet", "suburb", "city_district")}
+    nomi = set()
+    for k in ("city", "town", "village", "municipality", "hamlet", "suburb", "city_district"):
+        # 13/12/2026: nomi doppi nelle zone bilingui («Casteddu/Cagliari», «Bozen - Bolzano»): vale ogni metà
+        for n in re.split(r"\s*/\s*|\s+-\s+", a.get(k, "") or ""):
+            nomi.add(norma(n))
     return norma(comune_luogo) in nomi
 
 
@@ -67,7 +71,7 @@ def main():
     minuti = float(sys.argv[sys.argv.index("--minuti") + 1]) if "--minuti" in sys.argv else 300
     fine = time.time() + minuti * 60
     coo = carica("coordinate_luoghi.json", {}); noti = gia_noti(); out = carica("indirizzi_dal_punto.json", {})
-    da_fare = [k for k, v in coo.items() if len(v) > 2 and v[2] == "luogo" and k not in noti and k not in out]
+    da_fare = [k for k, v in coo.items() if len(v) > 2 and v[2] == "luogo" and k not in noti and (k not in out or (not out[k].get("via") and out[k].get("v", 1) < 2))]
     print(f"da chiedere: {len(da_fare)}")
     n = 0
     for k in da_fare:
@@ -76,7 +80,7 @@ def main():
         try: a = chiede(lat, lon)
         except Exception as ex:
             print("non letto", k, ex); time.sleep(5); continue
-        out[k] = da_nominatim(a, k.split("|", 1)[1]) or {"via": "", "nota": "OpenStreetMap non dà una via in quel comune"}
+        out[k] = da_nominatim(a, k.split("|", 1)[1]) or {"via": "", "nota": "OpenStreetMap non dà una via in quel comune", "v": 2}
         n += 1
         if n % 25 == 0: json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         time.sleep(1.1)

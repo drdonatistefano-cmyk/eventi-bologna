@@ -9,4 +9,6 @@ assert I.da_nominatim({**a, "house_number": "2an01"}, "Roma")["civico"] == ""
 assert I.da_nominatim(a, "Napoli") is None
 assert I.da_nominatim({"house_number": "3", "city": "Roma"}, "Roma") is None
 assert I.da_nominatim({"road": "Corso Italia", "village": "Pallanza", "town": "Verbania"}, "Verbania")["via"] == "Corso Italia"
+assert I.da_nominatim({"road": "Via Sant'Alenixedda", "city": "Casteddu/Cagliari"}, "Cagliari")["via"]
+assert I.da_nominatim({"road": "Piazza Walther", "city": "Bozen - Bolzano"}, "Bolzano")["via"]
 print("prova_indirizzi_dal_punto: riuscita")
