@@ -18909,7 +18909,20 @@
 "Pozzallo, città metropolitana di Ragusa": "2026-12-13",
 "P|Pozzallo, città metropolitana di Ragusa": "2026-12-13",
 "Vittoria, provincia di Ragusa": "2026-12-13",
-"Diana, Pozzallo": "2026-12-13"
+"Diana, Pozzallo": "2026-12-13",
+"Santa Croce Camerina, provincia di Ragusa": "2026-12-13",
+"Santa Croce Camerina, città metropolitana di Ragusa": "2026-12-13",
+"Cinema Cineplex, Ragusa": "2026-12-13",
+"P|Cinema Cineplex, Ragusa": "2026-12-13",
+"Cinema Arena Marina di Modica, Modica": "2026-12-13",
+"P|Cinema Arena Marina di Modica, Modica": "2026-12-13",
+"Nuovo Cinema Tirreno, Capalbio": "2026-12-13",
+"P.zza della Repubblica 9 - Capalbio (Grosseto)": "2026-12-13",
+"Teatro Amiatino, Castel del Piano": "2026-12-13",
+"Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": "2026-12-13",
+"Teatro Goldoni, Massa Marittima": "2026-12-13",
+"Cinema Arena Le Ferriere, Follonica": "2026-12-13",
+"Agrigento, città metropolitana di Agrigento": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -97679,6 +97692,663 @@
 "classe": "highway",
 "comune": "Ostuni",
 "fonte": "photon"
+}
+],
+"Via Scicli, 2 - Pozzallo (Ragusa)": [
+{
+"lat": 36.7294418,
+"lon": 14.8468719,
+"tipo": "residential",
+"nome": "Via Scicli",
+"classe": "highway",
+"comune": "Pozzallo"
+}
+],
+"Santa Croce Camerina, provincia di Ragusa": [],
+"P|Santa Croce Camerina, provincia di Ragusa": [
+{
+"lat": 36.8217433,
+"lon": 14.5270358,
+"tipo": "secondary",
+"nome": "Strada provinciale Santa Croce-Marina di Ragusa",
+"classe": "highway",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+},
+{
+"lat": 36.7936388,
+"lon": 14.527927,
+"tipo": "secondary",
+"nome": "Strada provinciale Circonvallazione Marina di Ragusa-Casuzze",
+"classe": "highway",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+},
+{
+"lat": 36.7857699,
+"lon": 14.5260921,
+"tipo": "residential",
+"nome": "Via Marina di Ragusa",
+"classe": "highway",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+}
+],
+"Santa Croce Camerina, città metropolitana di Ragusa": [],
+"P|Santa Croce Camerina, città metropolitana di Ragusa": [
+{
+"lat": 36.8217433,
+"lon": 14.5270358,
+"tipo": "secondary",
+"nome": "Strada provinciale Santa Croce-Marina di Ragusa",
+"classe": "highway",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+},
+{
+"lat": 36.8328765,
+"lon": 14.5359639,
+"tipo": "cemetery",
+"nome": "Cimitero di Santa Croce Camerina",
+"classe": "landuse",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+},
+{
+"lat": 36.7872817,
+"lon": 14.4939959,
+"tipo": "lighthouse",
+"nome": "Faro di Capo Scaramia",
+"classe": "man_made",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+}
+],
+"Santa Croce Camerina, Ragusa": [
+{
+"lat": 36.827897,
+"lon": 14.5255384,
+"tipo": "administrative",
+"nome": "Santa Croce Camerina",
+"classe": "boundary",
+"comune": "Santa Croce Camerina"
+}
+],
+"Cinema Cineplex, Ragusa": [],
+"P|Cinema Cineplex, Ragusa": [],
+"W|Cinema Cineplex|Ragusa": [],
+"Cinema Lumiere, Ragusa": [
+{
+"lat": 36.9234744,
+"lon": 14.7197909,
+"tipo": "cinema",
+"nome": "Lumière",
+"classe": "amenity",
+"comune": "Ragusa"
+}
+],
+"Cinema Madison Cinemas Ragusa, Ragusa": [
+{
+"lat": 36.8823041,
+"lon": 14.6817157,
+"tipo": "cinema",
+"nome": "Madison Cinemas",
+"classe": "amenity",
+"comune": "Ragusa"
+}
+],
+"Cinema Arena Marina di Modica, Modica": [],
+"P|Cinema Arena Marina di Modica, Modica": [],
+"W|Cinema Arena Marina di Modica|Modica": [],
+"Cinema Aurora, Modica": [
+{
+"lat": 36.8659992,
+"lon": 14.7627003,
+"tipo": "cinema",
+"nome": "Nuovo Cineteatro Aurora",
+"classe": "amenity",
+"comune": "Modica"
+}
+],
+"Cinema Golden, Vittoria": [
+{
+"lat": 36.9466078,
+"lon": 14.5249115,
+"tipo": "cinema",
+"nome": "Multisala Golden",
+"classe": "amenity",
+"comune": "Vittoria"
+}
+],
+"Grosseto, provincia di Grosseto": [
+{
+"lat": 42.7597261,
+"lon": 11.1137389,
+"tipo": "administrative",
+"nome": "Grosseto",
+"classe": "boundary",
+"comune": "Grosseto"
+}
+],
+"Teatro Moderno Grosseto, Grosseto": [
+{
+"lat": 42.7640147,
+"lon": 11.1152224,
+"tipo": "theatre",
+"nome": "Teatro Moderno",
+"classe": "amenity",
+"comune": "Grosseto"
+}
+],
+"Follonica, provincia di Grosseto": [
+{
+"lat": 42.926326,
+"lon": 10.761625,
+"tipo": "administrative",
+"nome": "Follonica",
+"classe": "boundary",
+"comune": "Follonica"
+}
+],
+"Sorano, Sorano": [
+{
+"lat": 42.6830783,
+"lon": 11.7506365,
+"tipo": "archaeological_site",
+"nome": "Insediamento rupestre di Vitozza - Sorano",
+"classe": "historic",
+"comune": "Cerreto"
+},
+{
+"lat": 42.6830783,
+"lon": 11.7508082,
+"tipo": "archaeological_site",
+"nome": "Insediamento rupestre di Vitozza - Sorano (S.Quirico)",
+"classe": "historic",
+"comune": "Cerreto"
+},
+{
+"lat": 42.6690357,
+"lon": 11.740268,
+"tipo": "peak",
+"nome": "Monte Sorano",
+"classe": "natural",
+"comune": "Sorano"
+}
+],
+"W|Sorano|Sorano": [
+[
+42.681944,
+11.714167
+],
+[
+44.63289,
+7.99296
+],
+[
+42.68118,
+11.71943
+]
+],
+"Sorano, provincia di Grosseto": [
+{
+"lat": 42.6814665,
+"lon": 11.7135722,
+"tipo": "administrative",
+"nome": "Sorano",
+"classe": "boundary",
+"comune": "Sorano"
+}
+],
+"Capalbio, Capalbio": [
+{
+"lat": 42.4080668,
+"lon": 11.3709948,
+"tipo": "station",
+"nome": "Capalbio",
+"classe": "railway",
+"comune": "Capalbio Scalo"
+},
+{
+"lat": 42.4082447,
+"lon": 11.3710934,
+"tipo": "train_station",
+"nome": "Capalbio",
+"classe": "building",
+"comune": "Capalbio Scalo"
+},
+{
+"lat": 42.4080344,
+"lon": 11.3709321,
+"tipo": "stop",
+"nome": "Capalbio",
+"classe": "railway",
+"comune": "Capalbio Scalo"
+}
+],
+"Capalbio, provincia di Grosseto": [
+{
+"lat": 42.4548792,
+"lon": 11.4195148,
+"tipo": "administrative",
+"nome": "Capalbio",
+"classe": "boundary",
+"comune": "Capalbio"
+}
+],
+"Grosseto, Grosseto": [
+{
+"lat": 42.7597261,
+"lon": 11.1137389,
+"tipo": "administrative",
+"nome": "Grosseto",
+"classe": "boundary",
+"comune": "Grosseto"
+}
+],
+"W|Grosseto|Grosseto": [
+[
+42.772222,
+11.108889
+]
+],
+"Pitigliano, Pitigliano": [
+{
+"lat": 42.6324462,
+"lon": 11.6703975,
+"tipo": "cemetery",
+"nome": "Cimitero ebraico di Pitigliano",
+"classe": "landuse",
+"comune": "Pitigliano"
+},
+{
+"lat": 42.6329528,
+"lon": 11.6730114,
+"tipo": "cemetery",
+"nome": "Cimitero di Pitigliano",
+"classe": "landuse",
+"comune": "Pitigliano"
+},
+{
+"lat": 42.6520045,
+"lon": 11.7124837,
+"tipo": "residential",
+"nome": "Terme di Pitigliano",
+"classe": "landuse",
+"comune": "Pitigliano"
+}
+],
+"W|Pitigliano|Pitigliano": [
+[
+42.634444,
+11.668333
+],
+[
+43.45,
+11.93333
+],
+[
+39.38705,
+16.17461
+],
+[
+43.53007,
+12.21173
+],
+[
+42.63582,
+11.67462
+]
+],
+"Pitigliano, provincia di Grosseto": [
+{
+"lat": 42.634827,
+"lon": 11.673549,
+"tipo": "administrative",
+"nome": "Pitigliano",
+"classe": "boundary",
+"comune": "Pitigliano"
+}
+],
+"Nuovo Cinema Tirreno, Capalbio": [],
+"P|Nuovo Cinema Tirreno, Capalbio": [
+{
+"lat": 40.4380402,
+"lon": 15.0189397,
+"tipo": "trunk",
+"nome": "Strada Statale 18 Tirrena Inferiore",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+},
+{
+"lat": 40.4380845,
+"lon": 15.0191378,
+"tipo": "trunk_link",
+"nome": "Strada Statale 18 Tirrena Inferiore",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+},
+{
+"lat": 40.4405221,
+"lon": 15.0191308,
+"tipo": "motorway_junction",
+"nome": "Cafaso/Borgo Nuovo",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+}
+],
+"P.zza della Repubblica 9 - Capalbio (Grosseto)": [],
+"P|P.zza della Repubblica 9 - Capalbio (Grosseto)": [
+{
+"lat": 42.4254274,
+"lon": 11.4183135,
+"tipo": "parking",
+"nome": "Piazza della Repubblica",
+"classe": "amenity",
+"comune": "Capalbio",
+"fonte": "photon"
+},
+{
+"lat": 38.1857985,
+"lon": 15.5598571,
+"tipo": "bus_stop",
+"nome": "P.zza Repubblica",
+"classe": "highway",
+"comune": "Messina",
+"fonte": "photon"
+}
+],
+"Teatro Amiatino, Castel del Piano": [],
+"P|Teatro Amiatino, Castel del Piano": [
+{
+"lat": 42.8890141,
+"lon": 11.5360359,
+"tipo": "primary",
+"nome": "Strada Provinciale Amiatina",
+"classe": "highway",
+"comune": "Castel del Piano",
+"fonte": "photon"
+},
+{
+"lat": 42.9028831,
+"lon": 11.5554109,
+"tipo": "primary",
+"nome": "Strada Provinciale Amiatina",
+"classe": "highway",
+"comune": "Castel del Piano",
+"fonte": "photon"
+},
+{
+"lat": 42.8407529,
+"lon": 12.3519438,
+"tipo": "theatre",
+"nome": "Teatro della Concordia",
+"classe": "amenity",
+"comune": "Monte Castello di Vibio",
+"fonte": "photon"
+}
+],
+"Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": [],
+"P|Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": [
+{
+"lat": 42.9441175,
+"lon": 11.4723074,
+"tipo": "convenience",
+"nome": "La Bottega",
+"classe": "shop",
+"comune": "Montenero d'Orcia",
+"fonte": "photon"
+}
+],
+"W|Teatro Amiatino|Castel del Piano": [],
+"Castel del Piano, provincia di Grosseto": [
+{
+"lat": 42.8932352,
+"lon": 11.5383804,
+"tipo": "administrative",
+"nome": "Castel del Piano",
+"classe": "boundary",
+"comune": "Castel del Piano"
+}
+],
+"Astra, Follonica": [
+{
+"lat": 42.9224071,
+"lon": 10.772544,
+"tipo": "cinema",
+"nome": "Cinema Astra",
+"classe": "amenity",
+"comune": "Follonica"
+}
+],
+"Stella, Grosseto": [
+{
+"lat": 42.3848435,
+"lon": 11.1987684,
+"tipo": "castle",
+"nome": "Forte Stella",
+"classe": "historic",
+"comune": "Porto Ercole"
+},
+{
+"lat": 42.8839793,
+"lon": 10.8547158,
+"tipo": "peak",
+"nome": "Monte Stella",
+"classe": "natural",
+"comune": "Scarlino"
+},
+{
+"lat": 43.1383233,
+"lon": 10.8015522,
+"tipo": "peak",
+"nome": "Poggio alla Stella",
+"classe": "natural",
+"comune": "Monterotondo Marittimo"
+}
+],
+"Via Goffredo Mameli, 24 - Grosseto": [
+{
+"lat": 42.8824023,
+"lon": 11.2757836,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Campagnatico"
+},
+{
+"lat": 42.4387383,
+"lon": 11.2108681,
+"tipo": "pedestrian",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Orbetello"
+},
+{
+"lat": 42.6369183,
+"lon": 11.6725522,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Pitigliano"
+}
+],
+"W|Stella|Grosseto": [
+[
+44.396897,
+8.493314
+]
+],
+"Teatro Goldoni, Massa Marittima": [],
+"P|Teatro Goldoni, Massa Marittima": [
+{
+"lat": 43.0500375,
+"lon": 10.8891049,
+"tipo": "residential",
+"nome": "Via Carlo Goldoni",
+"classe": "highway",
+"comune": "Massa Marittima",
+"fonte": "photon"
+},
+{
+"lat": 43.050186,
+"lon": 10.8885663,
+"tipo": "pedestrian",
+"nome": "Via Carlo Goldoni",
+"classe": "highway",
+"comune": "Massa Marittima",
+"fonte": "photon"
+},
+{
+"lat": 43.0497778,
+"lon": 10.8892548,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Goldoni",
+"classe": "amenity",
+"comune": "Massa Marittima",
+"fonte": "photon"
+}
+],
+"Massa Marittima, provincia di Grosseto": [
+{
+"lat": 43.0500376,
+"lon": 10.8879707,
+"tipo": "administrative",
+"nome": "Massa Marittima",
+"classe": "boundary",
+"comune": "Massa Marittima"
+}
+],
+"Cinema Arena Le Ferriere, Follonica": [],
+"P|Cinema Arena Le Ferriere, Follonica": [
+{
+"lat": 42.9213306,
+"lon": 10.7611033,
+"tipo": "cinema",
+"nome": "Cinema Estivo Le Ferriere",
+"classe": "amenity",
+"comune": "Follonica",
+"fonte": "photon"
+}
+],
+"W|Cinema Arena Le Ferriere|Follonica": [],
+"Cinema Supercinema, Orbetello": [
+{
+"lat": 42.4372881,
+"lon": 11.2092957,
+"tipo": "cinema",
+"nome": "Supercinema",
+"classe": "amenity",
+"comune": "Orbetello"
+}
+],
+"Orbetello, provincia di Grosseto": [
+{
+"lat": 42.4380944,
+"lon": 11.2107429,
+"tipo": "administrative",
+"nome": "Orbetello",
+"classe": "boundary",
+"comune": "Orbetello"
+}
+],
+"Agrigento, Agrigento": [
+{
+"lat": 37.3122991,
+"lon": 13.57465,
+"tipo": "administrative",
+"nome": "Agrigento",
+"classe": "boundary",
+"comune": "Agrigento"
+}
+],
+"W|Agrigento|Agrigento": [
+[
+37.312299,
+13.57465
+],
+[
+37.32084,
+13.58876
+],
+[
+37.31065,
+13.57661
+],
+[
+37.292327,
+13.593571
+]
+],
+"Agrigento, provincia di Agrigento": [
+{
+"lat": 40.0613762,
+"lon": 18.0015031,
+"tipo": "halt",
+"nome": "Gallipoli via Agrigento",
+"classe": "railway",
+"comune": "Gallipoli"
+},
+{
+"lat": 40.3635436,
+"lon": 18.1943073,
+"tipo": "bus_stop",
+"nome": "Via Agrigento",
+"classe": "highway",
+"comune": "Lecce"
+}
+],
+"Agrigento, città metropolitana di Agrigento": [],
+"P|Agrigento, città metropolitana di Agrigento": [
+{
+"lat": 37.5769738,
+"lon": 13.7494162,
+"tipo": "residential",
+"nome": "Via Agrigento",
+"classe": "highway",
+"comune": "Mussomeli",
+"fonte": "photon"
+},
+{
+"lat": 37.3111064,
+"lon": 13.5765649,
+"tipo": "bus_stop",
+"nome": "Piazza Municipio - Palazzo di Città",
+"classe": "highway",
+"comune": "Agrigento",
+"fonte": "photon"
+},
+{
+"lat": 37.1014285,
+"lon": 13.9374259,
+"tipo": "civic",
+"nome": "Palazzo di Città",
+"classe": "building",
+"comune": "Licata",
+"fonte": "photon"
+}
+],
+"Palacongressi, Agrigento": [
+{
+"lat": 37.2724578,
+"lon": 13.6186028,
+"tipo": "yes",
+"nome": "Palacongressi",
+"classe": "building",
+"comune": "Agrigento"
+}
+],
+"MeTe, Siculiana": [
+{
+"lat": 37.3378547,
+"lon": 13.4202203,
+"tipo": "museum",
+"nome": "#MeTe - museo della Memoria e del Territorio",
+"classe": "tourism",
+"comune": "Siculiana"
 }
 ]
 }
