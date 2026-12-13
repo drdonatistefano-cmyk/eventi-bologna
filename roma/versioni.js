@@ -1,1 +1,1 @@
-window.ACH_VERSIONI={"eventi":"23d8cbc83e","eventi-presto":"c8d04c2c29","eventi-resto":"b5b94bf3eb","serate":"6594ddb96f","mostre":"a20f6e5bb1","cinema":"8fc4ab1fce","incontri":"5156b914e3","visite":"c1af126924","sport":"d2a97587d1"};
+window.ACH_VERSIONI={"eventi":"b04a55b8c2","eventi-presto":"0da7bcfb1a","eventi-resto":"7059273797","serate":"6594ddb96f","mostre":"863dc05b23","cinema":"8fc4ab1fce","incontri":"3613a41b79","visite":"f11efcbaaa","sport":"d0ae9246cf"};
