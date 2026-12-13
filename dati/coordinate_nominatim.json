@@ -18536,7 +18536,14 @@
 "Crevoladossola, provincia di Verbano-Cusio-Ossola": "2026-12-13",
 "Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": "2026-12-13",
 "Cinema Corso, Domodossola": "2026-12-13",
-"Teatro Eleonora Duse, Cortemaggiore": "2026-12-13"
+"Teatro Eleonora Duse, Cortemaggiore": "2026-12-13",
+"The Hub Cubo, Parma": "2026-12-13",
+"P|The Hub Cubo, Parma": "2026-12-13",
+"Teatro Opere Parrocchiali Taggia, Taggia": "2026-12-13",
+"Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": "2026-12-13",
+"Parcheggio Nord Stadio Euganeo, Padova": "2026-12-13",
+"P|Parcheggio Nord Stadio Euganeo, Padova": "2026-12-13",
+"Ex Convento Santa Maria delle Grazie Bonefro, Bonefro": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -87294,5 +87301,124 @@
 41.899,
 12.4766
 ]
+],
+"Bontade Bistrot Riccione, Riccione": [
+{
+"lat": 43.9943447,
+"lon": 12.6682234,
+"tipo": "restaurant",
+"nome": "Bontade bistrot",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"The Hub Cubo, Parma": [],
+"P|The Hub Cubo, Parma": [],
+"W|The Hub Cubo|Parma": [],
+"Teatro Opere Parrocchiali Taggia, Taggia": [],
+"P|Teatro Opere Parrocchiali Taggia, Taggia": [
+{
+"lat": 45.469704,
+"lon": 11.8139815,
+"tipo": "public",
+"nome": "Opere parrocchiali",
+"classe": "building",
+"comune": "Villafranca Padovana",
+"fonte": "photon"
+}
+],
+"W|Teatro Opere Parrocchiali Taggia|Taggia": [],
+"Taggia, provincia di Imperia": [
+{
+"lat": 43.8696068,
+"lon": 7.8364582,
+"tipo": "administrative",
+"nome": "Taggia",
+"classe": "boundary",
+"comune": "Taggia"
+},
+{
+"lat": 43.8614402,
+"lon": 7.8522764,
+"tipo": "village",
+"nome": "Taggia",
+"classe": "place",
+"comune": "Taggia"
+}
+],
+"Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": [],
+"P|Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": [
+{
+"lat": 43.8321952,
+"lon": 7.8491225,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Giuseppe e Sant'Antonio",
+"classe": "amenity",
+"comune": "Arma",
+"fonte": "photon"
+},
+{
+"lat": 43.8397692,
+"lon": 7.8527943,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale dei Santi Francesco Saverio e Paola Romana Leva",
+"classe": "amenity",
+"comune": "Arma",
+"fonte": "photon"
+},
+{
+"lat": 45.469704,
+"lon": 11.8139815,
+"tipo": "public",
+"nome": "Opere parrocchiali",
+"classe": "building",
+"comune": "Villafranca Padovana",
+"fonte": "photon"
+}
+],
+"W|Arma di Taggia Teatro Opere Parrocchiali Taggia|Taggia": [],
+"Via Terranuova 41, Ferrara": [
+{
+"lat": 44.8334712,
+"lon": 11.6229626,
+"tipo": "house",
+"nome": "41",
+"classe": "place",
+"comune": "Ferrara"
+},
+{
+"lat": 44.8335197,
+"lon": 11.6229793,
+"tipo": "house",
+"nome": "41",
+"classe": "place",
+"comune": "Ferrara"
+}
+],
+"Parcheggio Nord Stadio Euganeo, Padova": [],
+"P|Parcheggio Nord Stadio Euganeo, Padova": [],
+"W|Parcheggio Nord Stadio Euganeo|Padova": [],
+"Ex Convento Santa Maria delle Grazie Bonefro, Bonefro": [],
+"P|Ex Convento Santa Maria delle Grazie Bonefro, Bonefro": [
+{
+"lat": 41.7049125,
+"lon": 14.9347978,
+"tipo": "yes",
+"nome": "Convento di Santa Maria delle Grazie",
+"classe": "building",
+"comune": "Bonefro",
+"fonte": "photon"
+}
+],
+"W|Ex Convento Santa Maria delle Grazie Bonefro|Bonefro": [],
+"Bonefro, provincia di Campobasso": [
+{
+"lat": 41.704533,
+"lon": 14.933334,
+"tipo": "administrative",
+"nome": "Bonefro",
+"classe": "boundary",
+"comune": "Bonefro"
+}
 ]
 }
