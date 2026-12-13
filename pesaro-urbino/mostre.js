@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-13","mostre":[{"id":"m001","titolo":"Tatuaggi. Storie del Mediterraneo","sede":"Musei Civici di Palazzo Mosca","citta":"Pesaro","inizio":"2026-07-25","fine":"2027-01-10","categoria":"Pittura","descrizione":"Mostra a Musei Civici di Palazzo Mosca.","ingresso":"da verificare","orari":"","fonte":"https://www.arte.it/calendario-arte/pesaro-e-urbino/mostra-tatuaggi-storie-del-mediterraneo-104118","sito":"","biglietti":"","biglietti_tipo":""}]};

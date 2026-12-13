@@ -1,1 +1,1 @@
-window.EVENTI_RESTO={"aggiornato":"","dal":"2026-12-13","eventi":[]};
+window.EVENTI_RESTO={"aggiornato":"2026-12-13","dal":"2026-12-13","eventi":[{"id":"e001","data":"2027-01-30","fino":"2027-01-30","ora":"n.d.","artista":"Omaggio a Morricone","luogo":"Teatro Sociale Rovigo","citta":"Rovigo","genere":"Pop e altra musica","tipo":"Concerto","descrizione":"Orchestra Ensemble Le Muse.","fonte":"https://iltaccodibacco.it/veneto/eventi/338504.html","disp":"da verificare"}]};
