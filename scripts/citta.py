@@ -455,6 +455,24 @@ CITTA = {
         "meta": "Fermo e provincia",
         "url": "https://achevents.com/fermo/",
     },
+    "lucca": {
+        "nome": "Lucca",
+        "area": "a Lucca e in tutta la provincia",
+        "meta": "Lucca e provincia",
+        "url": "https://achevents.com/lucca/",
+    },
+    "grosseto": {
+        "nome": "Grosseto",
+        "area": "a Grosseto e in tutta la provincia",
+        "meta": "Grosseto e provincia",
+        "url": "https://achevents.com/grosseto/",
+    },
+    "massa-carrara": {
+        "nome": "Massa-Carrara",
+        "area": "a Massa e in tutta la provincia",
+        "meta": "Massa-Carrara e provincia",
+        "url": "https://achevents.com/massa-carrara/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

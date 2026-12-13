@@ -1649,6 +1649,49 @@ CITTA = {
         },
         "alias": {"fermo (fm)": "Fermo"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "lu": {
+        "cartella": "lucca", "nome": "Lucca", "minimo": 5,
+        "dice": "", "arte": "lucca", "tm": "Lucca", "movieplayer": "lucca", "mymovies": "lucca",
+        "zone": {
+            "Lucca": ["Lucca"],
+            "Provincia": ["Altopascio", "Bagni di Lucca", "Barga", "Borgo a Mozzano", "Camaiore", "Camporgiano",
+                          "Capannori", "Careggine", "Castelnuovo di Garfagnana", "Castiglione di Garfagnana",
+                          "Coreglia Antelminelli", "Fabbriche di Vergemoli", "Forte dei Marmi", "Fosciandora",
+                          "Gallicano", "Massarosa", "Minucciano", "Molazzana", "Montecarlo", "Pescaglia",
+                          "Piazza al Serchio", "Pietrasanta", "Pieve Fosciana", "Porcari",
+                          "San Romano in Garfagnana", "Seravezza", "Sillano Giuncugnano", "Stazzema", "Vagli Sotto",
+                          "Viareggio", "Villa Basilica", "Villa Collemandina"],
+        },
+        "alias": {"lucca (lu)": "Lucca"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "gr": {
+        "cartella": "grosseto", "nome": "Grosseto", "minimo": 5,
+        "dice": "", "arte": "grosseto", "tm": "Grosseto", "movieplayer": "grosseto", "mymovies": "grosseto",
+        "zone": {
+            "Grosseto": ["Grosseto"],
+            "Provincia": ["Arcidosso", "Campagnatico", "Capalbio", "Castel del Piano", "Castell'Azzara",
+                          "Castiglione della Pescaia", "Cinigiano", "Civitella Paganico", "Follonica", "Gavorrano",
+                          "Isola del Giglio", "Magliano in Toscana", "Manciano", "Massa Marittima",
+                          "Monte Argentario", "Monterotondo Marittimo", "Montieri", "Orbetello", "Pitigliano",
+                          "Roccalbegna", "Roccastrada", "Santa Fiora", "Scansano", "Scarlino", "Seggiano",
+                          "Semproniano", "Sorano"],
+        },
+        "alias": {"grosseto (gr)": "Grosseto"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "ms": {
+        "cartella": "massa-carrara", "nome": "Massa-Carrara", "minimo": 5,
+        "dice": "", "arte": "massa-carrara", "tm": "Massa-Carrara", "movieplayer": "massa-carrara", "mymovies": "massacarrara",
+        "zone": {
+            "Massa": ["Massa"],
+            "Provincia": ["Aulla", "Bagnone", "Carrara", "Casola in Lunigiana", "Comano", "Filattiera", "Fivizzano",
+                          "Fosdinovo", "Licciana Nardi", "Montignoso", "Mulazzo", "Podenzana", "Pontremoli",
+                          "Tresana", "Villafranca in Lunigiana", "Zeri"],
+        },
+        "alias": {"massa carrara (ms)": "Massa"},
+    },
 }
 
 
