@@ -7615,6 +7615,138 @@ Comuni ISTAT 92 · non su OpenStreetMap: Aggius, Aglientu, Alghero, Alà dei Sar
 - ⚪ **Biblioteca Comunale di Santa Maria Coghinas** (Santa Maria Coghinas) — osm
 - ⚪ **Biblioteca Comunale Antonio Pigliaru** (Sassari) — osm
 
+## Sud Sardegna (su) — 2026-12-13
+
+Fonti: comune esatto 234, osm 271, istat 107, wikidata 130, mymovies 0 · comuni 107 · luoghi 251, già nella guida 0
+Comuni ISTAT 107 · non su OpenStreetMap: Armungia, Ballao, Barumini, Buggerru, Burcei, Calasetta, Carloforte, Collinas, Decimoputzu, Dolianova, Domusnovas, Escalaplano, Escolca, Esterzili, Fluminimaggiore, Furtei, Genoni, Genuri, Gergei, Gesico, Gesturi, Gonnosfanadiga, Guamaggiore, Guspini, Iglesias, Isili, Las Plassas, Monastir, Muravera, Narcao, Nurallao, Nuraminis, Orroli, Pabillonis, Pimentel, Portoscuso, Sadali, San Basilio, San Gavino Monreale, San Giovanni Suergiu, San Nicolò Gerrei, San Sperate, San Vito, Sanluri, Sant'Anna Arresi, Sant'Antioco, Sardara, Selegas, Seulo, Siurgus Donigala, Soleminis, Suelli, Ussana, Vallermosa, Villacidro, Villamar, Villamassargia, Villanova Tulo, Villanovaforru, Villanovafranca, Villaperuccio, Villaputzu, Villasalto, Villasimius, Villasor, Villaspeciosa · su OpenStreetMap ma non ISTAT: Armùngia/Armungia, Arresi/Sant'Anna Arresi, Arrolli/Orroli, Ballau/Ballao, Barùmini/Barumini, Bidda Matzràxia/Villamassargia, Biddacidru/Villacidro, Biddanoa 'e Tulu/Villanova Tulo, Biddanoa Franca/Villanovafranca, Biddanoa de Forru/Villanovaforru, Biddaramosa/Vallermosa, Biddaspitziosa/Villaspeciosa, Biddeputzi/Villaputzu, Biddesatu/Villasalto, Biddesorris/Villasor, Brucei/Burcei, Bugerru/Buggerru, Crabonaxa/Villasimius, Câdesédda/Calasetta, Deximeputzu/Decimoputzu, Domunoas/Domusnovas, Forru/Collinas, Frùmini Majori/Fluminimaggiore, Futei/Furtei, Geroni/Genoni, Giauni/Genuri, Gomajori/Guamaggiore, Gonnos/Gonnosfanadiga, Grexei/Gergei, Gèsigu/Gesico, Gèsturi/Gesturi, Gùspini/Guspini, Igrèsias/Iglesias, Is Pratzas/Las Plassas, Iscroca/Escolca, Istersili/Esterzili, Mara Arbarei/Villamar, Murera/Muravera, Muristenis/Monastir, Narcau/Narcao, Nuradda/Nurallao, Nuràminis/Nuraminis, Pabillois/Pabillonis, Patiolla/Dolianova, Pauli Gerrei/San Nicolò Gerrei, Portescusi/Portoscuso, Pramantellu/Pimentel, Sa Baronia/Villaperuccio, Santu 'Asili 'e Monti/San Basilio, Santu 'Èngiu/San Gavino Monreale, Santu Antiogu/Sant'Antioco, Santu Giuanni Suèrgiu/San Giovanni Suergiu, Santu Idu/San Vito, Santu Sparau/San Sperate, Scalepranu/Escalaplano, Seddori/Sanluri, Seulu/Seulo, Seurgus Donigala/Siurgus Donigala, Solèminis/Soleminis, Sueddi/Suelli, Sàdili/Sadali, Sàrdara/Sardara, Sèligas/Selegas, U Pàize/Carloforte, Ìsili/Isili, Ùssana/Ussana
+
+### Cinema: 4 da guardare
+- ⚪ **Supercinema** (Carbonia) — osm
+- ⚪ **Cineworld Multisala** (Iglesias) — osm
+- ⚪ **Cinema Italia** (Samassi) — osm
+- ⚪ **Cinema Vittoria** (Santu Idu/San Vito) — wikidata
+
+### Teatri e sale da concerto: 23 da guardare
+- 🟠 **Teatro di Serrenti** (Serrenti) — osm · https://www.facebook.com/momotu.assocult/info
+- ⚪ **Teatro Perrier** (Buggerru) — osm
+- ⚪ **Anfiteatro** (Carbonia) — osm
+- ⚪ **Teatro Centrale** (Carbonia) — osm
+- ⚪ **Cineteatro Giuseppe Cavallera** (Carloforte) — osm
+- ⚪ **Teatro Sa Mandria** (Castiadas) — osm
+- ⚪ **Anfiteatro del Parco Riola** (Fluminimaggiore) — osm
+- ⚪ **Teatro Comunale Fratelli Melas** (Guasila) — osm
+- ⚪ **Teatro Electra** (Iglesias) — osm
+- ⚪ **La Piccola Galleria Del Corso** (Isili) — osm
+- ⚪ **Teatro di Sant'Antonio** (Isili) — osm
+- ⚪ **Centro Socio Culturale** (Mandas) — osm
+- ⚪ **Anfiteatro Comunale** (San Gavino Monreale) — osm
+- ⚪ **Anfiteatro di Santa Maria Àcuas** (Sardara) — osm
+- ⚪ **Cinema e Teatro** (Sardara) — osm
+- ⚪ **Teatro Comunale** (Selegas) — osm
+- ⚪ **Teatro Comunale** (Serramanna) — osm
+- ⚪ **Centro Polivalente** (Seulo) — osm
+- ⚪ **Teatro Comunale** (Siurgus Donigala) — osm
+- ⚪ **Consulta Giovani** (Villasor) — osm
+- ⚪ **Fueddu e Gestu** (Villasor) — osm
+- ⚪ **Palloncino Blu A.P.S.** (Villasor) — osm
+- ⚪ **Teatro Comunale Maria Carta** (Villaspeciosa) — osm
+
+### Locali con musica: 4 da guardare
+- ⚪ **La Kambusa** (Arbus) — osm
+- ⚪ **Club della musica** (Pabillonis) — osm
+- ⚪ **Biggest** (Samassi) — osm
+- ⚪ **Rotonda** (Seulo) — osm
+
+### Spazi per eventi: 2 da guardare
+- ⚪ **Fiera Mercato** (Gonnosfanadiga) — osm
+- ⚪ **Piazza Fratelli Govoni e Fratelli Cervi** (Monastir) — osm
+
+### Musei e gallerie (mostre): 114 da guardare
+- 🟠 **Archivio Digitale e Installazione Museale Rixe per la Cultura Tabarchina** (?) — wikidata · http://www.raixe.it
+- 🟠 **Associazione PS Museum** (?) — wikidata · https://www.psmuseum.it
+- 🟠 **Museo storico Emilio e Joyce Lussu** (?) — wikidata · http://www.armungiamusei.it
+- 🟠 **Biblioteca Comunale sede distaccata di Sant'Antonio di Santadi** (Arbus) — osm · https://www.museodelcoltello.it/
+- 🟠 **Pozzo Gal** (Arbus) — osm · http://www.miniereingurtosu.it/index.php/area-espositiva-pozzo-gal/57
+- 🟠 **Museo bottega del fabbro** (Armungia) — osm, wikidata · http://www.armungiamusei.it
+- 🟠 **Museo storico-etnografico Sa domu de is ainas** (Armungia) — osm, wikidata · http://www.comune.armungia.ca.it
+- 🟠 **nuraghe Adoni** (Biddanoa 'e Tulu/Villanova Tulo) — wikidata · http://www.iddocca.it
+- 🟠 **Museo del Minatore** (Buggerru) — osm · http://www.museobuggerru.it/
+- 🟠 **Museo Etnografico Su Magasinu De Su Binu** (Calasetta) — osm · https://mabsantantioco.it/
+- 🟠 **Museo d'Arte Contemporanea Calasetta** (Calasetta) — osm · https://www.fondazionemacc.it/
+- 🟠 **mab - Museo Archeologico Ferruccio Barreca** (Calasetta) — osm · https://mabsantantioco.it/
+- 🟠 **Museo del Carbone** (Carbonia) — osm · https://www.museodelcarbone.it/
+- 🟠 **Museo del territorio di Castadias** (Castiadas) — osm, wikidata · http://dati.beniculturali.it/mibact/luoghi/www.comune.castiadas.ca.it
+- 🟠 **Museo Sa Corona Arrubia** (Collinas) — osm · http://www.museosacoronarrubia.it/
+- 🟠 **Fortezza vecchia** (Crabonaxa/Villasimius) — wikidata · http://www.villasimiusweb.com
+- 🟠 **Museo d'arte contemporanea di Calasetta** (Câdesédda/Calasetta) — wikidata · http://www.sardegnacultura.it/j/v/253?s=24561&v=2&c=2487&c1=2128&t=1
+- 🟠 **Museo dell'olio “Sa mola de su notariu”** (Dolianova) — osm, wikidata
+- 🟠 **casa-museo di Domus de Maria** (Domus De Maria) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.comune.domusdemaria.ca.it
+- 🟠 **Museo Etnografico** (Fluminimaggiore) — osm · https://startuno.it/mulino/
+- 🟠 **Museo del Cavallino della Giara** (Genoni) — osm · https://museocavallinodellagiara.it
+- 🟠 **Museo della Giara** (Gesturi) — osm · https://www.museocavallinodellagiara.it/
+- 🟠 **Complesso nuragico di Seruci** (Gonnesa) — osm · http://www.sardegnacultura.it/j/v/253?v=2&c=2488&t=1&s=21531
+- 🟠 **Museo dell'Arte Mineraria** (Iglesias) — osm · https://www.museoartemineraria.it/
+- 🟠 **Museo per l'Arte del rame e del tessuto** (Isili) — osm, wikidata · http://www.marate.it/
+- 🟠 **Mandas Historica Museum - MAHMU** (Mandas) — osm · https://www.mahmu.it/it/#
+- 🟠 **Mif Museo dell'Imprenditoria Femminile - Sezione etnografica Casa dei Candelai** (Muravera) — osm · http://www.visitmuravera.it/museo-la-casa-dei-candelai/
+- 🟠 **Museo Miniera Rosas** (Narcao) — osm · https://museorosasnarcao.it/
+- 🟠 **Museo Etnografico Sa Omo Axiu** (Orroli) — osm, wikidata · http://www.omuaxiu.it/casa_museo.htm
+- 🟠 **Museo del grano di Ortacesus** (Ortacesus) — osm, wikidata · http://dati.beniculturali.it/mibact/luoghi/www.sucorongiu.it
+- 🟠 **Museo Due Fonderie** (San Gavino Monreale) — osm · https://idese.cultura.gov.it/place/museo-e-centro-documentazione-delle-due-fonderie/
+- 🟠 **Ràixe - Spazi digitali per la Cultura tabarchina** (Sant'Antioco) — osm, wikidata · https://www.raixe.it/
+- 🟠 **Villa Abbas** (Sardara) — osm · http://www.coopvillabbas.sardegna.it/museo.htm
+- 🟠 **Museo archeologico Sa Domu Nosta** (Senorbì) — osm, wikidata · https://www.madn.it/
+- 🟠 **santuario nuragico di Santa Vittoria** (Serri) — wikidata · http://www.sardegnaturismo.it/it/punto-di-interesse/area-di-santa-vittoria
+- 🟠 **Centro Culturale multimediale Filo di memoria** (Setzu) — osm · http://www.filodimemoria.it
+- 🟠 **Archivio fotografico seuese** (Seui) — osm · https://museiseui.altervista.org/
+- 🟠 **Carcere Spagnolo** (Seui) — osm · https://museiseui.altervista.org/
+- 🟠 **Galleria Civica** (Seui) — osm · https://museiseui.altervista.org/
+- 🟠 **Ecomuseo dell'Alto Flumendosa** (Seulo) — osm, wikidata · https://www.ecomuseoseulo.com/
+- … e altri 54 (nel file su.json)
+
+### Biblioteche (incontri e presentazioni): 104 da guardare
+- 🟠 **Biblioteca comunale Antonio Segni** (Barumini) — osm · http://www.comunebarumini.it/c-24-biblioteca.html
+- 🟠 **Biblioteca Comunale Sede decentrata di Nuraxi Figus** (Gonnesa) — osm · https://www.sbis.it/le-biblioteche/gonnesa.html
+- 🟠 **Biblioteca Comunale Multimediale di San Gavino** (San Gavino Monreale) — osm · https://www.bibliotecadisangavino.net/
+- 🟠 **Biblioteca Comunale I Sufeti di Sant'Antioco** (Sant'Antioco) — osm · https://www.comune.santantioco.ca.it/cms/biblioteca.html
+- 🟠 **Biblioteca Comunale di Santadi** (Santadi) — osm · https://sbis.it
+- 🟠 **Biblioteca Comunale Agostino Saba** (Serdiana) — osm · https://www.comune.serdiana.ca.it/citta-e-territorio/spazi-culturali/biblioteca.html
+- ⚪ **Biblioteca Comunale Giorgio Mastino Del Rio** (Ballao) — osm
+- ⚪ **Biblioteca Comunale di Barrali** (Barrali) — osm
+- ⚪ **Biblioteca Comunale di Buggerru** (Buggerru) — osm
+- ⚪ **Biblioteca Comunale di Burcei** (Burcei) — osm
+- ⚪ **Biblioteca Comunale di Calasetta** (Calasetta) — osm
+- ⚪ **Biblioteca Comunale Sede Decentrata Cortoghiana** (Carbonia) — osm
+- ⚪ **Biblioteca Comunale Edmondo De Amicis** (Carloforte) — osm
+- ⚪ **Biblioteca Comunale di Castiadas** (Castiadas) — osm
+- ⚪ **Biblioteca Comunale di Decimoputzu** (Decimoputzu) — osm
+- ⚪ **Biblioteca Comunale di Domus de Maria** (Domus De Maria) — osm
+- ⚪ **Biblioteca Comunale Gesualdo Pellegrini** (Domusnovas) — osm
+- ⚪ **Biblioteca Comunale Universo** (Donori) — osm
+- ⚪ **Biblioteca Comunale Escalaplano** (Escalaplano) — osm
+- ⚪ **Biblioteca Comunale Luigi Murtas** (Escolca) — osm
+- ⚪ **Biblioteca Comunale di Esterzili** (Esterzili) — osm
+- ⚪ **Biblioteca Comunale Fluminimaggiore** (Fluminimaggiore) — osm
+- ⚪ **Biblioteca Comunale di Furtei** (Furtei) — osm
+- ⚪ **Biblioteca Comunale Edmondo De Amicis** (Genoni) — osm
+- ⚪ **Biblioteca Comunale di Genuri** (Genuri) — osm
+- ⚪ **Biblioteca Comunale Teresa Brughitta** (Gergei) — osm
+- ⚪ **Biblioteca Comunale di Gesico** (Gesico) — osm
+- ⚪ **Biblioteca Comunale di Gesturi** (Gesturi) — osm
+- ⚪ **Biblioteca Comunale di Giba** (Giba) — osm
+- ⚪ **Biblioteca Comunale di Goni** (Goni) — osm
+- ⚪ **Biblioteca Comunale di Gonnosfanadiga** (Gonnosfanadiga) — osm
+- ⚪ **Biblioteca Comunale di Guamaggiore** (Guamaggiore) — osm
+- ⚪ **Biblioteca Comunale di Guasila** (Guasila) — osm
+- ⚪ **Biblioteca Filodrammatica guspinese** (Guspini) — osm
+- ⚪ **Biblioteca Comunale Sede Decentrata Nebida** (Iglesias) — osm
+- ⚪ **Biblioteca Comunale di Isili** (Isili) — osm
+- ⚪ **Biblioteca Comunale di Las Plassas** (Las Plassas) — osm
+- ⚪ **Biblioteca Comunale di Lunamatrona** (Lunamatrona) — osm
+- ⚪ **Biblioteca Comunale Emilio Pisano** (Mandas) — osm
+- ⚪ **Biblioteca Comunale di Masainas** (Masainas) — osm
+- … e altri 44 (nel file su.json)
+
 ## Savona (sv) — 2026-12-12
 
 Fonti: comune esatto 105, osm 133, istat 69, wikidata 290, mymovies 5 · comuni 69 · luoghi 125, già nella guida 0
