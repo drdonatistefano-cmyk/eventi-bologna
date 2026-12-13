@@ -18998,7 +18998,14 @@
 "Baunei, città metropolitana di Nuoro": "2026-12-13",
 "P|Baunei, città metropolitana di Nuoro": "2026-12-13",
 "Urzulei, città metropolitana di Nuoro": "2026-12-13",
-"P|Urzulei, città metropolitana di Nuoro": "2026-12-13"
+"P|Urzulei, città metropolitana di Nuoro": "2026-12-13",
+"PalaElachem, Vigevano": "2026-12-13",
+"P|PalaElachem, Vigevano": "2026-12-13",
+"Teatro Carbonetti, Broni": "2026-12-13",
+"Cinema Teatro Odeon, Vigevano": "2026-12-13",
+"Cinema Movie Planet Centro Commerciale Bennet, San Martino Siccomario": "2026-12-13",
+"P|Cinema Movie Planet Centro Commerciale Bennet, San Martino Siccomario": "2026-12-13",
+"Cinema Odeon, Vigevano": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -100809,5 +100816,305 @@
 "classe": "boundary",
 "comune": "Orthullè/Urzulei"
 }
+],
+"Pavia, provincia di Pavia": [
+{
+"lat": 45.1860043,
+"lon": 9.1546375,
+"tipo": "administrative",
+"nome": "Pavia",
+"classe": "boundary",
+"comune": "Pavia"
+}
+],
+"Vigevano, provincia di Pavia": [
+{
+"lat": 45.3170942,
+"lon": 8.858603,
+"tipo": "administrative",
+"nome": "Vigevano",
+"classe": "boundary",
+"comune": "Vigevano"
+}
+],
+"Teatro Cagnoni, Vigevano": [
+{
+"lat": 45.3186941,
+"lon": 8.859489,
+"tipo": "theatre",
+"nome": "Civico Teatro Cagnoni",
+"classe": "amenity",
+"comune": "Vigevano"
+}
+],
+"PalaElachem, Vigevano": [],
+"P|PalaElachem, Vigevano": [],
+"W|PalaElachem|Vigevano": [
+[
+45.319561,
+8.83148
+]
+],
+"Teatro Carbonetti, Broni": [],
+"P|Teatro Carbonetti, Broni": [
+{
+"lat": 45.288435,
+"lon": 11.5361408,
+"tipo": "yes",
+"nome": "Teatro Modernissimo",
+"classe": "building",
+"comune": "Noventa Vicentina",
+"fonte": "photon"
+},
+{
+"lat": 45.2885178,
+"lon": 11.5361335,
+"tipo": "theatre",
+"nome": "Teatro Modernissimo",
+"classe": "amenity",
+"comune": "Noventa Vicentina",
+"fonte": "photon"
+}
+],
+"W|Teatro Carbonetti|Broni": [],
+"Broni, provincia di Pavia": [
+{
+"lat": 45.0621619,
+"lon": 9.2611911,
+"tipo": "administrative",
+"nome": "Broni",
+"classe": "boundary",
+"comune": "Broni"
+}
+],
+"Duomo di Voghera, Voghera": [
+{
+"lat": 44.9927943,
+"lon": 9.0092961,
+"tipo": "place_of_worship",
+"nome": "Collegiata di San Lorenzo (Duomo)",
+"classe": "amenity",
+"comune": "Voghera"
+},
+{
+"lat": 44.9927981,
+"lon": 9.0090123,
+"tipo": "square",
+"nome": "Piazza Duomo",
+"classe": "place",
+"comune": "Voghera"
+},
+{
+"lat": 44.9927812,
+"lon": 9.0090232,
+"tipo": "residential",
+"nome": "Piazza Duomo",
+"classe": "highway",
+"comune": "Voghera"
+}
+],
+"W|Duomo di Voghera|Voghera": [
+[
+44.99279,
+9.00933
+]
+],
+"Voghera, provincia di Pavia": [
+{
+"lat": 44.9926704,
+"lon": 9.0086667,
+"tipo": "administrative",
+"nome": "Voghera",
+"classe": "boundary",
+"comune": "Voghera"
+}
+],
+"Vigevano, Vigevano": [
+{
+"lat": 45.3127887,
+"lon": 8.8618416,
+"tipo": "station",
+"nome": "Vigevano",
+"classe": "railway",
+"comune": "Vigevano"
+},
+{
+"lat": 45.3126761,
+"lon": 8.862159,
+"tipo": "stop",
+"nome": "Vigevano",
+"classe": "railway",
+"comune": "Vigevano"
+},
+{
+"lat": 45.3161606,
+"lon": 8.8569939,
+"tipo": "castle",
+"nome": "Castello di Vigevano",
+"classe": "historic",
+"comune": "Vigevano"
+}
+],
+"W|Vigevano|Vigevano": [
+[
+45.316667,
+8.866667
+],
+[
+45.31407,
+8.85437
+]
+],
+"Montebello della Battaglia, provincia di Pavia": [
+{
+"lat": 45.0052144,
+"lon": 9.0902708,
+"tipo": "administrative",
+"nome": "Montebello della Battaglia",
+"classe": "boundary",
+"comune": "Montebello della Battaglia"
+},
+{
+"lat": 45.000959,
+"lon": 9.103454,
+"tipo": "village",
+"nome": "Montebello della Battaglia",
+"classe": "place",
+"comune": "Montebello della Battaglia"
+}
+],
+"Parona, provincia di Pavia": [
+{
+"lat": 45.2827967,
+"lon": 8.7596969,
+"tipo": "administrative",
+"nome": "Parona",
+"classe": "boundary",
+"comune": "Parona"
+}
+],
+"San Martino Siccomario, provincia di Pavia": [
+{
+"lat": 45.160963,
+"lon": 9.135952,
+"tipo": "administrative",
+"nome": "San Martino Siccomario",
+"classe": "boundary",
+"comune": "San Martino Siccomario"
+}
+],
+"Arlecchino, Voghera": [
+{
+"lat": 44.9885942,
+"lon": 9.0087899,
+"tipo": "theatre",
+"nome": "Cinema - Teatro Arlecchino",
+"classe": "amenity",
+"comune": "Voghera"
+},
+{
+"lat": 44.9886083,
+"lon": 9.0088077,
+"tipo": "cinema",
+"nome": "Cinema - Teatro Arlecchino",
+"classe": "amenity",
+"comune": "Voghera"
+}
+],
+"Cinema Teatro Odeon, Vigevano": [],
+"P|Cinema Teatro Odeon, Vigevano": [
+{
+"lat": 45.5570472,
+"lon": 8.0623801,
+"tipo": "cinema",
+"nome": "Cinema Teatro Odeon",
+"classe": "amenity",
+"comune": "Biella",
+"fonte": "photon"
+},
+{
+"lat": 43.6193912,
+"lon": 10.630706,
+"tipo": "theatre",
+"nome": "Cinema teatro Odeon",
+"classe": "amenity",
+"comune": "Ponsacco",
+"fonte": "photon"
+}
+],
+"Via Monsignor Berruti 2, Vigevano": [
+{
+"lat": 45.3173803,
+"lon": 8.8505441,
+"tipo": "residential",
+"nome": "Via Monsignor Pietro Berruti",
+"classe": "highway",
+"comune": "Vigevano"
+}
+],
+"Cinema Movie Planet Parona, Parona": [
+{
+"lat": 45.2763517,
+"lon": 8.7884298,
+"tipo": "cinema",
+"nome": "Movie Planet",
+"classe": "amenity",
+"comune": "Parona"
+}
+],
+"Cinema Movie Planet Centro Commerciale Bennet, San Martino Siccomario": [],
+"P|Cinema Movie Planet Centro Commerciale Bennet, San Martino Siccomario": [],
+"W|Cinema Movie Planet Centro Commerciale Bennet|San Martino Siccomario": [],
+"Cinema Odeon, Vigevano": [],
+"P|Cinema Odeon, Vigevano": [
+{
+"lat": 45.5484808,
+"lon": 11.548334,
+"tipo": "cinema",
+"nome": "Cinema Odeon",
+"classe": "amenity",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.4651207,
+"lon": 9.192365,
+"tipo": "cinema",
+"nome": "The Space Cinema Odeon",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 43.5457902,
+"lon": 10.31129,
+"tipo": "parking",
+"nome": "Ex cinema Odeon",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+}
+],
+"W|Cinema Odeon|Vigevano": [
+[
+45.548926,
+11.548215
+],
+[
+43.770836,
+11.252569
+],
+[
+43.546009,
+10.311189
+],
+[
+45.80905,
+9.08187
+],
+[
+42.925312,
+10.527283
+]
 ]
 }
