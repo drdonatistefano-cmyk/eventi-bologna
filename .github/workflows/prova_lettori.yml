@@ -22,6 +22,14 @@ jobs:
         with: { python-version: "3.12" }
       - name: Lettori
         run: |
+          # 13/12/2026: una riga «sigla|nome» prova un locale solo (tanti locali nuovi in province grandi)
+          if grep -q "|" dati/prova_lettori.txt 2>/dev/null; then
+            while IFS="|" read -r s n; do
+              [ -z "$s" ] && continue
+              echo "############ $s | $n"; python3 -u scripts/locali_sito.py --prova "$s" "$n" || echo "(errore nella prova di $s $n)"
+            done < dati/prova_lettori.txt
+          else
           for s in $(cat dati/prova_lettori.txt 2>/dev/null || echo "rn to pr re pc"); do
             echo "############ $s"; python3 -u scripts/locali_sito.py --prova "$s" || echo "(errore nella prova di $s)"
           done
+          fi
