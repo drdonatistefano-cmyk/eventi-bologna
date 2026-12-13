@@ -377,6 +377,24 @@ def vista_pagine():
 
 
 # ---------------------------------------------------------------- 2. dati
+def solo_accese(conta, ev_citta=None):
+    """13/12/2026 (Cobra): le schede vuote contano solo nelle province ACCESE. schede_vuote.conta() guarda ogni cartella con
+    eventi.js, anche le province preparate e spente (Asti, Biella, Savona…): 8 dei 36 errori del 12/12 erano schede che
+    nessuno vede. Le spente si guardano prima di accenderle (completezza, controlla_citta). -> conta senza le spente."""
+    ev = EV_CITTA if ev_citta is None else ev_citta
+    accese = {(cart.rstrip("/") or "bologna") for cart, _n in ev}
+    return {c: r for c, r in conta.items() if c in accese}
+
+
+def problema_in_deroga(problema, motivo):
+    """13/12/2026 (Cobra): una provincia accesa in deroga da Stefano (dati/citta_attive.json, «deroghe», 10 e 11/12) ha già
+    il suo motivo: il problema della stessa sezione (club, mostre, spettacoli, cinema; «mappa» se il motivo parla di punti)
+    resta un avviso, non un errore. Un problema di un'altra sezione resta errore."""
+    sez = problema.split(":", 1)[0].strip().lower()
+    m = (motivo or "").lower()
+    return bool(sez) and (sez in m or (sez == "mappa" and "punti" in m))
+
+
 def _nomi_in_deroga():
     """Nomi delle province accese in deroga (dati/citta_attive.json, «deroghe»): per loro niente numero minimo di eventi."""
     try:
@@ -638,7 +656,7 @@ def vista_citta():
         che dice solo titolo e luogo. Avviso se ce n'è una; errore se una sezione ne ha più del 10% (e almeno 5).
         Elenco: python3 scripts/schede_vuote.py"""
         import schede_vuote as SV
-        c = SV.conta()
+        c = solo_accese(SV.conta())
         for citta, sez in c.items():
             for nome, r in sez.items():
                 es, grave = SV.giudizio(r)
@@ -664,10 +682,18 @@ def vista_citta():
         in numero adeguato, mostre, cinema con film, club e una fonte per ogni sala principale. Elenco: python3 scripts/completezza.py"""
         import completezza as K
         acc = K.attive(); sp = K.sale_principali(); fo = K.fonti_sorvegliate()
+        der = K.deroghe() if hasattr(K, "deroghe") else {}
         for s, (nome, cart) in K.C.TUTTE.items():
             if s not in acc: continue
             p = K.controlla(s, cart, sp, fo)
-            v.se(not p, f"Events {nome}: provincia completa", "; ".join(p) + "; elenco: python3 scripts/completezza.py")
+            gravi = [x for x in p if not problema_in_deroga(x, der.get(s, ""))]   # 13/12/2026: deroghe di Stefano = avviso
+            lievi = [x for x in p if x not in gravi]
+            if gravi:
+                v.se(False, f"Events {nome}: provincia completa", "; ".join(gravi) + "; elenco: python3 scripts/completezza.py")
+            elif lievi:
+                v.avviso(f"Events {nome}: provincia completa", "in deroga (" + der.get(s, "") + "): " + "; ".join(lievi))
+            else:
+                v.ok(f"Events {nome}: provincia completa", "tutte le sezioni")
     protetto(v, "Events: province complete", completezza)
     protetto(v, "Spettacoli in due parti", due_parti)
     protetto(v, "Pagine dei singoli spettacoli", pagine_evento)

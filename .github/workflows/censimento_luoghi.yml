@@ -21,7 +21,10 @@ on:
 permissions:
   contents: write
 # 7/12/2026 (Stefano: «più veloce senza perdere qualità»): un gruppo per lancio, così più province si censiscono in parallelo
-concurrency: { group: "censimento-luoghi-${{ github.event.inputs.citta || 'tutte' }}-${{ github.event.inputs.lavoro || 'tutto' }}", cancel-in-progress: false }
+# 13/12/2026 (Cobra): una «sonda» con molti indirizzi in «citta» faceva un nome di gruppo troppo lungo e il giro moriva in
+# 2 secondi senza partire (13/12 14:32, ramo claude/events-locali). I lavori che non salvano (sonda, comuni, visitromagna)
+# hanno un gruppo per giro; quelli che salvano restano in fila per provincia. Lo controlla scripts/prova_flussi_gruppi.py.
+concurrency: { group: "censimento-luoghi-${{ (github.event.inputs.lavoro == 'sonda' || github.event.inputs.lavoro == 'comuni' || github.event.inputs.lavoro == 'visitromagna') && github.run_id || github.event.inputs.citta || 'tutte' }}-${{ github.event.inputs.lavoro || 'tutto' }}", cancel-in-progress: false }
 jobs:
   censimento:
     runs-on: ubuntu-latest
