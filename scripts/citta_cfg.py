@@ -1899,6 +1899,53 @@ CITTA = {
         },
         "alias": {"monza e brianza (mb)": "Monza"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "me": {
+        "cartella": "messina", "nome": "Messina", "minimo": 5,
+        "dice": "", "arte": "messina", "tm": "Messina", "movieplayer": "messina", "mymovies": "messina",
+        "zone": {
+            "Messina": ["Messina"],
+            "Provincia": ["Acquedolci", "Alcara li Fusi", "Alì", "Alì Terme", "Antillo", "Barcellona Pozzo di Gotto",
+                          "Basicò", "Brolo", "Capizzi", "Capo d'Orlando", "Capri Leone", "Caronia",
+                          "Casalvecchio Siculo", "Castel di Lucio", "Castell'Umberto", "Castelmola", "Castroreale",
+                          "Cesarò", "Condrò", "Falcone", "Ficarra", "Fiumedinisi", "Floresta", "Fondachelli-Fantina",
+                          "Forza d'Agrò", "Francavilla di Sicilia", "Frazzanò", "Furci Siculo", "Furnari", "Gaggi",
+                          "Galati Mamertino", "Gallodoro", "Giardini-Naxos", "Gioiosa Marea", "Graniti",
+                          "Gualtieri Sicaminò", "Itala", "Leni", "Letojanni", "Librizzi", "Limina", "Lipari",
+                          "Longi", "Malfa", "Malvagna", "Mandanici", "Mazzarrà Sant'Andrea", "Merì", "Milazzo",
+                          "Militello Rosmarino", "Mirto", "Mistretta", "Moio Alcantara", "Monforte San Giorgio",
+                          "Mongiuffi Melia", "Montagnareale", "Montalbano Elicona", "Motta Camastra",
+                          "Motta d'Affermo", "Naso", "Nizza di Sicilia", "Novara di Sicilia", "Oliveri",
+                          "Pace del Mela", "Pagliara", "Patti", "Pettineo", "Piraino", "Raccuja", "Reitano",
+                          "Roccafiorita", "Roccalumera", "Roccavaldina", "Roccella Valdemone", "Rodì Milici",
+                          "Rometta", "San Filippo del Mela", "San Fratello", "San Marco d'Alunzio",
+                          "San Pier Niceto", "San Piero Patti", "San Salvatore di Fitalia", "San Teodoro",
+                          "Sant'Agata di Militello", "Sant'Alessio Siculo", "Sant'Angelo di Brolo",
+                          "Santa Domenica Vittoria", "Santa Lucia del Mela", "Santa Marina Salina",
+                          "Santa Teresa di Riva", "Santo Stefano di Camastra", "Saponara", "Savoca",
+                          "Scaletta Zanclea", "Sinagra", "Spadafora", "Taormina", "Terme Vigliatore", "Torregrotta",
+                          "Torrenova", "Tortorici", "Tripi", "Tusa", "Ucria", "Valdina", "Venetico",
+                          "Villafranca Tirrena"],
+        },
+        "alias": {"messina (me)": "Messina"},
+    },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "vv": {
+        "cartella": "vibo-valentia", "nome": "Vibo Valentia", "minimo": 5,
+        "dice": "", "arte": "vibo-valentia", "tm": "Vibo Valentia", "movieplayer": "vibo-valentia", "mymovies": "vibovalentia",
+        "zone": {
+            "Vibo Valentia": ["Vibo Valentia"],
+            "Provincia": ["Acquaro", "Arena", "Briatico", "Brognaturo", "Capistrano", "Cessaniti", "Dasà", "Dinami",
+                          "Drapia", "Fabrizia", "Filadelfia", "Filandari", "Filogaso", "Francavilla Angitola",
+                          "Francica", "Gerocarne", "Ionadi", "Joppolo", "Limbadi", "Maierato", "Mileto", "Mongiana",
+                          "Monterosso Calabro", "Nardodipace", "Nicotera", "Parghelia", "Pizzo", "Pizzoni", "Polia",
+                          "Ricadi", "Rombiolo", "San Calogero", "San Costantino Calabro", "San Gregorio d'Ippona",
+                          "San Nicola da Crissa", "Sant'Onofrio", "Serra San Bruno", "Simbario", "Sorianello",
+                          "Soriano Calabro", "Spadola", "Spilinga", "Stefanaconi", "Tropea", "Vallelonga", "Vazzano",
+                          "Zaccanopoli", "Zambrone", "Zungri"],
+        },
+        "alias": {"vibo valentia (vv)": "Vibo Valentia"},
+    },
 }
 
 

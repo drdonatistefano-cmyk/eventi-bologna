@@ -40,6 +40,8 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "vv": {"nome": "Vibo Valentia", "eventi": "vibo-valentia/eventi.js", "eventim": None, "cerca": ["Vibo Valentia"], "provincia": "VV", "songkick": None},
+    "me": {"nome": "Messina", "eventi": "messina/eventi.js", "eventim": None, "cerca": ["Messina", "Milazzo", "Taormina", "Barcellona Pozzo di Gotto", "Capo d'Orlando", "Patti"], "provincia": "ME", "songkick": None},
     "mb": {"nome": "Monza e Brianza", "eventi": "monza-brianza/eventi.js", "eventim": None, "cerca": ["Monza e Brianza", "Monza", "Lissone", "Seregno", "Cesano Maderno", "Meda", "Seveso"], "provincia": "MB", "songkick": None},
     "so": {"nome": "Sondrio", "eventi": "sondrio/eventi.js", "eventim": None, "cerca": ["Sondrio", "Morbegno", "Chiavenna", "Tirano", "Livigno", "Ponte in Valtellina"], "provincia": "SO", "songkick": None},
     "lc": {"nome": "Lecco", "eventi": "lecco/eventi.js", "eventim": None, "cerca": ["Lecco", "Galbiate", "Mandello del Lario", "Bellano", "Calolziocorte", "Colico"], "provincia": "LC", "songkick": None},

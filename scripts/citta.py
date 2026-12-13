@@ -521,6 +521,18 @@ CITTA = {
         "meta": "Monza e Brianza e provincia",
         "url": "https://achevents.com/monza-brianza/",
     },
+    "messina": {
+        "nome": "Messina",
+        "area": "a Messina e in tutta la provincia",
+        "meta": "Messina e provincia",
+        "url": "https://achevents.com/messina/",
+    },
+    "vibo-valentia": {
+        "nome": "Vibo Valentia",
+        "area": "a Vibo Valentia e in tutta la provincia",
+        "meta": "Vibo Valentia e provincia",
+        "url": "https://achevents.com/vibo-valentia/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
