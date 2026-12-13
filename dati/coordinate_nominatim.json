@@ -18459,7 +18459,36 @@
 "DURO, Milano": "2026-12-12",
 "P|DURO, Milano": "2026-12-12",
 "Associazione Mercurio, Milano": "2026-12-12",
-"Palasport di Cisterna di Latina, Cisterna di Latina": "2026-12-12"
+"Palasport di Cisterna di Latina, Cisterna di Latina": "2026-12-12",
+"CMP Arena, Bassano del Grappa": "2026-12-13",
+"Teatro comunale Città di Vicenza, Vicenza": "2026-12-13",
+"Teatro Comunale Città di Vicenza, Vicenza": "2026-12-13",
+"Palabassano, Bassano del Grappa": "2026-12-13",
+"Teatro Remondini, Bassano del Grappa": "2026-12-13",
+"UCI Luxe Palladio, Vicenza": "2026-12-13",
+"P|UCI Luxe Palladio, Vicenza": "2026-12-13",
+"Strada Padana verso Padova 60 (C.C. Palladio), Vicenza": "2026-12-13",
+"Gallerie d'Italia, Vicenza": "2026-12-13",
+"Gallerie d'Italia Vicenza, Vicenza": "2026-12-13",
+"Grillo Parlante, Asiago": "2026-12-13",
+"Cineciak, Lonigo": "2026-12-13",
+"P|Cineciak, Lonigo": "2026-12-13",
+"Eliseo, Lonigo": "2026-12-13",
+"P|Eliseo, Lonigo": "2026-12-13",
+"Auditorium Comunale, Piovene Rocchette": "2026-12-13",
+"Cinema Teatro Valbrenta, Solagna": "2026-12-13",
+"P|Cinema Teatro Valbrenta, Solagna": "2026-12-13",
+"Cinema Teatro Dalla Costa, Villaverla": "2026-12-13",
+"P|Cinema Teatro Dalla Costa, Villaverla": "2026-12-13",
+"Cinema Multisala Charlie Chaplin, Arzignano": "2026-12-13",
+"Cinema Grillo parlante, Asiago": "2026-12-13",
+"P|Cinema Grillo parlante, Asiago": "2026-12-13",
+"Cinema Arena Giardino Parolini, Bassano del Grappa": "2026-12-13",
+"Cinema Grotta Azzurra, Bassano del Grappa": "2026-12-13",
+"P|Cinema Grotta Azzurra, Bassano del Grappa": "2026-12-13",
+"Cinema Eliseo, Lonigo": "2026-12-13",
+"Cinema Arena Castello di Romeo, Montecchio Maggiore": "2026-12-13",
+"Cinema Astra, Schio": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -83738,5 +83767,1186 @@
 "comune": "Bra"
 }
 ],
-"W|Palasport di Cuneo|Cuneo": []
+"W|Palasport di Cuneo|Cuneo": [],
+"CMP Arena, Bassano del Grappa": [],
+"P|CMP Arena, Bassano del Grappa": [
+{
+"lat": 45.7417922,
+"lon": 11.7289376,
+"tipo": "clothes",
+"nome": "CMP",
+"classe": "shop",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+}
+],
+"W|CMP Arena|Bassano del Grappa": [],
+"Bassano del Grappa, provincia di Vicenza": [
+{
+"lat": 45.767146,
+"lon": 11.7343807,
+"tipo": "administrative",
+"nome": "Bassano del Grappa",
+"classe": "boundary",
+"comune": "Bassano del Grappa"
+}
+],
+"Vicenza, provincia di Vicenza": [
+{
+"lat": 45.546277,
+"lon": 11.5566829,
+"tipo": "administrative",
+"nome": "Vicenza",
+"classe": "boundary",
+"comune": "Vicenza"
+},
+{
+"lat": 45.5488306,
+"lon": 11.5478825,
+"tipo": "city",
+"nome": "Vicenza",
+"classe": "place",
+"comune": "Vicenza"
+}
+],
+"Teatro San Marco, Vicenza": [
+{
+"lat": 45.5537953,
+"lon": 11.5439246,
+"tipo": "theatre",
+"nome": "Cinema Teatro San Marco",
+"classe": "amenity",
+"comune": "Vicenza"
+}
+],
+"Teatro comunale Città di Vicenza, Vicenza": [],
+"P|Teatro comunale Città di Vicenza, Vicenza": [
+{
+"lat": 45.5166548,
+"lon": 11.6582224,
+"tipo": "yes",
+"nome": "Teatro Comunale di Grumolo Delle Abbadesse",
+"classe": "building",
+"comune": "Grumolo delle Abbadesse",
+"fonte": "photon"
+}
+],
+"W|Teatro comunale Città di Vicenza|Vicenza": [
+[
+45.5483,
+11.5342
+]
+],
+"Schio, provincia di Vicenza": [
+{
+"lat": 45.7233579,
+"lon": 11.355148,
+"tipo": "administrative",
+"nome": "Schio",
+"classe": "boundary",
+"comune": "Schio"
+},
+{
+"lat": 45.7113511,
+"lon": 11.3553593,
+"tipo": "town",
+"nome": "Schio",
+"classe": "place",
+"comune": "Schio"
+}
+],
+"Vicenza, Vicenza": [
+{
+"lat": 45.546277,
+"lon": 11.5566829,
+"tipo": "administrative",
+"nome": "Vicenza",
+"classe": "boundary",
+"comune": "Vicenza"
+},
+{
+"lat": 45.5488306,
+"lon": 11.5478825,
+"tipo": "city",
+"nome": "Vicenza",
+"classe": "place",
+"comune": "Vicenza"
+}
+],
+"W|Vicenza|Vicenza": [
+[
+45.55,
+11.55
+],
+[
+45.55729,
+11.5409
+]
+],
+"O|Vicenza|Vicenza": [],
+"Teatro Astra Vicenza, Vicenza": [
+{
+"lat": 45.7130223,
+"lon": 11.3585277,
+"tipo": "theatre",
+"nome": "Teatro Astra",
+"classe": "amenity",
+"comune": "Schio"
+}
+],
+"W|Teatro Astra Vicenza|Vicenza": [],
+"Teatro Comunale Città di Vicenza, Vicenza": [],
+"P|Teatro Comunale Città di Vicenza, Vicenza": [
+{
+"lat": 45.5166548,
+"lon": 11.6582224,
+"tipo": "yes",
+"nome": "Teatro Comunale di Grumolo Delle Abbadesse",
+"classe": "building",
+"comune": "Grumolo delle Abbadesse",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Città di Vicenza|Vicenza": [
+[
+45.5483,
+11.5342
+]
+],
+"Teatro Super, Valdagno": [
+{
+"lat": 45.6464932,
+"lon": 11.3010664,
+"tipo": "cinema",
+"nome": "Cinema Teatro Super",
+"classe": "amenity",
+"comune": "Valdagno"
+}
+],
+"Valdagno, provincia di Vicenza": [
+{
+"lat": 45.6445885,
+"lon": 11.2829406,
+"tipo": "administrative",
+"nome": "Valdagno",
+"classe": "boundary",
+"comune": "Valdagno"
+},
+{
+"lat": 45.6413213,
+"lon": 11.3040596,
+"tipo": "town",
+"nome": "Valdagno",
+"classe": "place",
+"comune": "Valdagno"
+}
+],
+"Villa Negri, Romano d'Ezzelino": [
+{
+"lat": 45.7859679,
+"lon": 11.7720625,
+"tipo": "nature_reserve",
+"nome": "Villa Negri",
+"classe": "leisure",
+"comune": "Romano d'Ezzelino"
+}
+],
+"Romano d'Ezzelino, provincia di Vicenza": [
+{
+"lat": 45.7940318,
+"lon": 11.7562674,
+"tipo": "administrative",
+"nome": "Romano d'Ezzelino",
+"classe": "boundary",
+"comune": "Romano d'Ezzelino"
+},
+{
+"lat": 45.7962374,
+"lon": 11.7583907,
+"tipo": "town",
+"nome": "Romano d'Ezzelino",
+"classe": "place",
+"comune": "Romano d'Ezzelino"
+}
+],
+"Bassano del Grappa, Bassano del Grappa": [
+{
+"lat": 45.7666297,
+"lon": 11.7412694,
+"tipo": "station",
+"nome": "Bassano del Grappa",
+"classe": "railway",
+"comune": "Bassano del Grappa"
+},
+{
+"lat": 45.7669109,
+"lon": 11.7343469,
+"tipo": "town",
+"nome": "Bassano del Grappa",
+"classe": "place",
+"comune": "Bassano del Grappa"
+}
+],
+"W|Bassano del Grappa|Bassano del Grappa": [
+[
+45.766667,
+11.734167
+],
+[
+45.76656,
+11.72739
+]
+],
+"O|Bassano del Grappa|Bassano del Grappa": [],
+"Brendola, provincia di Vicenza": [
+{
+"lat": 45.4629435,
+"lon": 11.4545974,
+"tipo": "administrative",
+"nome": "Brendola",
+"classe": "boundary",
+"comune": "Brendola"
+},
+{
+"lat": 45.4721218,
+"lon": 11.4469703,
+"tipo": "village",
+"nome": "Brendola",
+"classe": "place",
+"comune": "Brendola"
+}
+],
+"Teatro Jacopo da Ponte Bassano del Grappa, Bassano del Grappa": [
+{
+"lat": 45.7633698,
+"lon": 11.734315,
+"tipo": "theatre",
+"nome": "Sala Jacopo da Ponte",
+"classe": "amenity",
+"comune": "Bassano del Grappa"
+}
+],
+"Teatro Civico Schio, Schio": [
+{
+"lat": 45.7115376,
+"lon": 11.3533173,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Schio"
+},
+{
+"lat": 45.7116896,
+"lon": 11.3535397,
+"tipo": "bar",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Schio"
+}
+],
+"Teatro Comunale di Lonigo, Lonigo": [
+{
+"lat": 45.38655,
+"lon": 11.3889719,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Lonigo"
+}
+],
+"Lonigo, provincia di Vicenza": [
+{
+"lat": 45.38731,
+"lon": 11.3906747,
+"tipo": "administrative",
+"nome": "Lonigo",
+"classe": "boundary",
+"comune": "Lonigo"
+},
+{
+"lat": 45.3881155,
+"lon": 11.38799,
+"tipo": "town",
+"nome": "Lonigo",
+"classe": "place",
+"comune": "Lonigo"
+}
+],
+"Palabassano, Bassano del Grappa": [],
+"P|Palabassano, Bassano del Grappa": [
+{
+"lat": 45.7726007,
+"lon": 11.7206547,
+"tipo": "administrative",
+"nome": "Bassano del Grappa",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.7382128,
+"lon": 11.7687849,
+"tipo": "motorway_link",
+"nome": "Svincolo di Bassano del Grappa Est - Rosà",
+"classe": "highway",
+"comune": "Rosà",
+"fonte": "photon"
+},
+{
+"lat": 45.7378412,
+"lon": 11.7093606,
+"tipo": "motorway",
+"nome": "Ponte Bassano del Grappa Ovest",
+"classe": "highway",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+}
+],
+"W|Palabassano|Bassano del Grappa": [],
+"Teatro Remondini, Bassano del Grappa": [],
+"P|Teatro Remondini, Bassano del Grappa": [
+{
+"lat": 45.7661994,
+"lon": 11.7313446,
+"tipo": "museum",
+"nome": "Museo della stampa Remondini",
+"classe": "tourism",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+},
+{
+"lat": 45.764598,
+"lon": 11.7365679,
+"tipo": "tertiary",
+"nome": "Via Remondini",
+"classe": "highway",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+},
+{
+"lat": 45.7659356,
+"lon": 11.7383907,
+"tipo": "secondary",
+"nome": "Via Remondini",
+"classe": "highway",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+}
+],
+"UCI Luxe Palladio, Vicenza": [],
+"P|UCI Luxe Palladio, Vicenza": [],
+"Strada Padana verso Padova 60 (C.C. Palladio), Vicenza": [],
+"P|Strada Padana verso Padova 60 (C.C. Palladio), Vicenza": [
+{
+"lat": 45.5312027,
+"lon": 11.5935993,
+"tipo": "pharmacy",
+"nome": "Farmacia Palladio",
+"classe": "amenity",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.5291826,
+"lon": 11.5952608,
+"tipo": "electronics",
+"nome": "MediaWorld",
+"classe": "shop",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.5292837,
+"lon": 11.5956395,
+"tipo": "house",
+"nome": "Strada Padana verso Padova 60",
+"classe": "place",
+"comune": "Vicenza",
+"fonte": "photon"
+}
+],
+"Asiago, provincia di Vicenza": [
+{
+"lat": 45.9133079,
+"lon": 11.5025191,
+"tipo": "administrative",
+"nome": "Asiago",
+"classe": "boundary",
+"comune": "Asiago"
+}
+],
+"Cinema Lux, Asiago": [
+{
+"lat": 45.8767223,
+"lon": 11.5118713,
+"tipo": "cinema",
+"nome": "Lux",
+"classe": "amenity",
+"comune": "Asiago"
+}
+],
+"Montecchio Maggiore, provincia di Vicenza": [
+{
+"lat": 45.5050793,
+"lon": 11.4084448,
+"tipo": "administrative",
+"nome": "Montecchio Maggiore",
+"classe": "boundary",
+"comune": "Montecchio Maggiore"
+}
+],
+"Gallerie d'Italia, Vicenza": [],
+"P|Gallerie d'Italia, Vicenza": [
+{
+"lat": 45.5502298,
+"lon": 11.5468069,
+"tipo": "museum",
+"nome": "Gallerie di palazzo Leoni Montanari",
+"classe": "tourism",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.7786865,
+"lon": 11.2278347,
+"tipo": "pedestrian",
+"nome": "Strada delle 52 gallerie",
+"classe": "highway",
+"comune": "Valli del Pasubio",
+"fonte": "photon"
+},
+{
+"lat": 45.7787557,
+"lon": 11.2208367,
+"tipo": "path",
+"nome": "Strada delle 52 gallerie",
+"classe": "highway",
+"comune": "Valli del Pasubio",
+"fonte": "photon"
+}
+],
+"W|Gallerie d'Italia|Vicenza": [
+[
+45.46735,
+9.19004
+],
+[
+40.83973,
+14.248607
+],
+[
+40.840395,
+14.248812
+]
+],
+"Museo Civico di Bassano del Grappa, Bassano del Grappa": [
+{
+"lat": 45.7665406,
+"lon": 11.7352516,
+"tipo": "museum",
+"nome": "Museo Civico",
+"classe": "tourism",
+"comune": "Bassano del Grappa"
+}
+],
+"Gallerie d'Italia Vicenza, Vicenza": [],
+"P|Gallerie d'Italia Vicenza, Vicenza": [
+{
+"lat": 45.5502298,
+"lon": 11.5468069,
+"tipo": "museum",
+"nome": "Gallerie di palazzo Leoni Montanari",
+"classe": "tourism",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.5485983,
+"lon": 11.5462816,
+"tipo": "museum",
+"nome": "Gallerie di Palazzo Thiene",
+"classe": "tourism",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.7786865,
+"lon": 11.2278347,
+"tipo": "pedestrian",
+"nome": "Strada delle 52 gallerie",
+"classe": "highway",
+"comune": "Valli del Pasubio",
+"fonte": "photon"
+}
+],
+"W|Gallerie d'Italia Vicenza|Vicenza": [],
+"Grillo Parlante, Asiago": [],
+"P|Grillo Parlante, Asiago": [
+{
+"lat": 44.7927697,
+"lon": 10.3538969,
+"tipo": "childcare",
+"nome": "Il Grillo Parlante",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+},
+{
+"lat": 44.0504206,
+"lon": 12.5120014,
+"tipo": "school",
+"nome": "Nido d'infanzia Il Grillo parlante",
+"classe": "amenity",
+"comune": "Rimini",
+"fonte": "photon"
+},
+{
+"lat": 44.9967924,
+"lon": 7.806708,
+"tipo": "kindergarten",
+"nome": "Asilo Nido Il Grillo Parlante",
+"classe": "amenity",
+"comune": "Chieri",
+"fonte": "photon"
+}
+],
+"Via Monsignor Bortoli, 8 - Asiago (Vicenza)": [
+{
+"lat": 45.8755487,
+"lon": 11.5117302,
+"tipo": "residential",
+"nome": "Via Monsignor D.Bortoli",
+"classe": "highway",
+"comune": "Asiago"
+}
+],
+"Breganze, provincia di Vicenza": [
+{
+"lat": 45.7037411,
+"lon": 11.5767245,
+"tipo": "administrative",
+"nome": "Breganze",
+"classe": "boundary",
+"comune": "Breganze"
+},
+{
+"lat": 45.7081441,
+"lon": 11.5647668,
+"tipo": "village",
+"nome": "Breganze",
+"classe": "place",
+"comune": "Breganze"
+}
+],
+"Cineciak, Lonigo": [],
+"P|Cineciak, Lonigo": [],
+"Via Cesare Battisti , 116 - Lonigo (Vicenza)": [
+{
+"lat": 45.3839527,
+"lon": 11.3850298,
+"tipo": "residential",
+"nome": "Via Cesare Battisti",
+"classe": "highway",
+"comune": "Lonigo"
+},
+{
+"lat": 45.3879882,
+"lon": 11.3876758,
+"tipo": "tertiary",
+"nome": "Via Cesare Battisti",
+"classe": "highway",
+"comune": "Lonigo"
+},
+{
+"lat": 45.3821511,
+"lon": 11.3872995,
+"tipo": "tertiary",
+"nome": "Via Cesare Battisti",
+"classe": "highway",
+"comune": "Lonigo"
+}
+],
+"Eliseo, Lonigo": [],
+"P|Eliseo, Lonigo": [],
+"Via Trieste, 12 - Lonigo (Vicenza)": [
+{
+"lat": 45.3860514,
+"lon": 11.3897474,
+"tipo": "tertiary",
+"nome": "Via Trieste",
+"classe": "highway",
+"comune": "Lonigo"
+}
+],
+"Malo, provincia di Vicenza": [
+{
+"lat": 45.6507248,
+"lon": 11.4302256,
+"tipo": "administrative",
+"nome": "Malo",
+"classe": "boundary",
+"comune": "Malo"
+},
+{
+"lat": 45.660296,
+"lon": 11.407493,
+"tipo": "town",
+"nome": "Malo",
+"classe": "place",
+"comune": "Malo"
+},
+{
+"lat": 45.6471908,
+"lon": 11.3674695,
+"tipo": "administrative",
+"nome": "Monte di Malo",
+"classe": "boundary",
+"comune": "Monte di Malo"
+}
+],
+"Rosà, provincia di Vicenza": [
+{
+"lat": 45.7162812,
+"lon": 11.7512874,
+"tipo": "administrative",
+"nome": "Rosà",
+"classe": "boundary",
+"comune": "Rosà"
+},
+{
+"lat": 45.7244163,
+"lon": 11.7626859,
+"tipo": "town",
+"nome": "Rosà",
+"classe": "place",
+"comune": "Rosà"
+}
+],
+"Sala Arena, Sandrigo": [
+{
+"lat": 45.6593299,
+"lon": 11.6010768,
+"tipo": "cinema",
+"nome": "Sala polifunzionale 'Arena'",
+"classe": "amenity",
+"comune": "Sandrigo"
+}
+],
+"Sandrigo, provincia di Vicenza": [
+{
+"lat": 45.6509592,
+"lon": 11.6013705,
+"tipo": "administrative",
+"nome": "Sandrigo",
+"classe": "boundary",
+"comune": "Sandrigo"
+},
+{
+"lat": 45.6606078,
+"lon": 11.6029276,
+"tipo": "village",
+"nome": "Sandrigo",
+"classe": "place",
+"comune": "Sandrigo"
+}
+],
+"Sossano, provincia di Vicenza": [
+{
+"lat": 45.3495351,
+"lon": 11.5138688,
+"tipo": "administrative",
+"nome": "Sossano",
+"classe": "boundary",
+"comune": "Sossano"
+},
+{
+"lat": 45.358777,
+"lon": 11.5100293,
+"tipo": "village",
+"nome": "Sossano",
+"classe": "place",
+"comune": "Sossano"
+}
+],
+"Torri di Quartesolo, provincia di Vicenza": [
+{
+"lat": 45.5254607,
+"lon": 11.6303291,
+"tipo": "administrative",
+"nome": "Torri di Quartesolo",
+"classe": "boundary",
+"comune": "Torri di Quartesolo"
+},
+{
+"lat": 45.5192662,
+"lon": 11.6171199,
+"tipo": "town",
+"nome": "Torri di Quartesolo",
+"classe": "place",
+"comune": "Torri di Quartesolo"
+}
+],
+"Camisano Vicentino, provincia di Vicenza": [
+{
+"lat": 45.5265228,
+"lon": 11.7148216,
+"tipo": "administrative",
+"nome": "Camisano Vicentino",
+"classe": "boundary",
+"comune": "Camisano Vicentino"
+},
+{
+"lat": 45.5220266,
+"lon": 11.7134998,
+"tipo": "town",
+"nome": "Camisano Vicentino",
+"classe": "place",
+"comune": "Camisano Vicentino"
+}
+],
+"Piovene Rocchette, provincia di Vicenza": [
+{
+"lat": 45.753535,
+"lon": 11.4267041,
+"tipo": "administrative",
+"nome": "Piovene Rocchette",
+"classe": "boundary",
+"comune": "Piovene Rocchette"
+},
+{
+"lat": 45.7588257,
+"lon": 11.4301268,
+"tipo": "village",
+"nome": "Piovene Rocchette",
+"classe": "place",
+"comune": "Piovene Rocchette"
+}
+],
+"Auditorium Comunale, Piovene Rocchette": [],
+"P|Auditorium Comunale, Piovene Rocchette": [
+{
+"lat": 45.7622794,
+"lon": 11.432996,
+"tipo": "theatre",
+"nome": "Auditorium",
+"classe": "amenity",
+"comune": "Piovene Rocchette",
+"fonte": "photon"
+},
+{
+"lat": 45.7622647,
+"lon": 11.4327496,
+"tipo": "bar",
+"nome": "Auditorium bar",
+"classe": "amenity",
+"comune": "Piovene Rocchette",
+"fonte": "photon"
+},
+{
+"lat": 45.7624267,
+"lon": 11.433539,
+"tipo": "library",
+"nome": "Biblioteca comunale",
+"classe": "amenity",
+"comune": "Piovene Rocchette",
+"fonte": "photon"
+}
+],
+"Cinema Sala Arena, Sandrigo": [
+{
+"lat": 45.6593299,
+"lon": 11.6010768,
+"tipo": "cinema",
+"nome": "Sala polifunzionale 'Arena'",
+"classe": "amenity",
+"comune": "Sandrigo"
+}
+],
+"Cinema Teatro Valbrenta, Solagna": [],
+"P|Cinema Teatro Valbrenta, Solagna": [],
+"Via IV Novembre, Solagna": [
+{
+"lat": 45.8153321,
+"lon": 11.7194849,
+"tipo": "residential",
+"nome": "Via Quattro Novembre",
+"classe": "highway",
+"comune": "Solagna"
+},
+{
+"lat": 45.8198258,
+"lon": 11.7148696,
+"tipo": "unclassified",
+"nome": "Via Quattro Novembre",
+"classe": "highway",
+"comune": "Solagna"
+}
+],
+"Solagna, provincia di Vicenza": [
+{
+"lat": 45.8399481,
+"lon": 11.7209249,
+"tipo": "administrative",
+"nome": "Solagna",
+"classe": "boundary",
+"comune": "Solagna"
+},
+{
+"lat": 45.8167214,
+"lon": 11.7181699,
+"tipo": "village",
+"nome": "Solagna",
+"classe": "place",
+"comune": "Solagna"
+}
+],
+"Thiene, provincia di Vicenza": [
+{
+"lat": 45.6877202,
+"lon": 11.4861438,
+"tipo": "administrative",
+"nome": "Thiene",
+"classe": "boundary",
+"comune": "Thiene"
+},
+{
+"lat": 45.7059893,
+"lon": 11.4797197,
+"tipo": "town",
+"nome": "Thiene",
+"classe": "place",
+"comune": "Thiene"
+}
+],
+"Cinema San Gaetano, Thiene": [
+{
+"lat": 45.7092708,
+"lon": 11.4749486,
+"tipo": "cinema",
+"nome": "Patronato San Gaetano",
+"classe": "amenity",
+"comune": "Thiene"
+}
+],
+"Cinema Teatro Dalla Costa, Villaverla": [],
+"P|Cinema Teatro Dalla Costa, Villaverla": [],
+"Via Giovanni XXIII, Villaverla": [
+{
+"lat": 45.6527508,
+"lon": 11.4919115,
+"tipo": "residential",
+"nome": "Via Giovanni Ventitreesimo",
+"classe": "highway",
+"comune": "Villaverla"
+}
+],
+"Villaverla, provincia di Vicenza": [
+{
+"lat": 45.6450475,
+"lon": 11.4995833,
+"tipo": "administrative",
+"nome": "Villaverla",
+"classe": "boundary",
+"comune": "Villaverla"
+},
+{
+"lat": 45.6511748,
+"lon": 11.4940528,
+"tipo": "village",
+"nome": "Villaverla",
+"classe": "place",
+"comune": "Villaverla"
+}
+],
+"Cinema Arcobaleno, Vicenza": [
+{
+"lat": 45.7180869,
+"lon": 11.3123338,
+"tipo": "cinema",
+"nome": "Cinema Arcobaleno",
+"classe": "amenity",
+"comune": "Torrebelvicino"
+}
+],
+"W|Cinema Arcobaleno|Vicenza": [
+[
+45.47705,
+9.2055
+],
+[
+40.846138,
+14.227205
+]
+],
+"Cinema Patronato Leone XIII, Vicenza": [
+{
+"lat": 45.5508071,
+"lon": 11.5462259,
+"tipo": "cinema",
+"nome": "Patronato Leone XIII Ekuò",
+"classe": "amenity",
+"comune": "Vicenza"
+}
+],
+"Cinema Multisala Charlie Chaplin, Arzignano": [],
+"P|Cinema Multisala Charlie Chaplin, Arzignano": [
+{
+"lat": 45.5186522,
+"lon": 11.33147,
+"tipo": "cinema",
+"nome": "Charlie Chaplin cinemas",
+"classe": "amenity",
+"comune": "Arzignano",
+"fonte": "photon"
+}
+],
+"W|Cinema Multisala Charlie Chaplin|Arzignano": [],
+"Arzignano, provincia di Vicenza": [
+{
+"lat": 45.5283479,
+"lon": 11.3431088,
+"tipo": "administrative",
+"nome": "Arzignano",
+"classe": "boundary",
+"comune": "Arzignano"
+},
+{
+"lat": 45.519292,
+"lon": 11.338594,
+"tipo": "town",
+"nome": "Arzignano",
+"classe": "place",
+"comune": "Arzignano"
+}
+],
+"Cinema Grillo parlante, Asiago": [],
+"P|Cinema Grillo parlante, Asiago": [],
+"W|Cinema Grillo parlante|Asiago": [],
+"Cinema Arena Giardino Parolini, Bassano del Grappa": [],
+"P|Cinema Arena Giardino Parolini, Bassano del Grappa": [
+{
+"lat": 45.7637776,
+"lon": 11.738396,
+"tipo": "cinema",
+"nome": "Cinema all'aperto Giardini Parolini",
+"classe": "amenity",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+},
+{
+"lat": 45.7692176,
+"lon": 11.7382782,
+"tipo": "monument",
+"nome": "Monumento al generale Gaetano Giardino",
+"classe": "historic",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+},
+{
+"lat": 45.7692212,
+"lon": 11.7382974,
+"tipo": "artwork",
+"nome": "Generale Gaetano Giardino",
+"classe": "tourism",
+"comune": "Bassano del Grappa",
+"fonte": "photon"
+}
+],
+"W|Cinema Arena Giardino Parolini|Bassano del Grappa": [],
+"Cinema Grotta Azzurra, Bassano del Grappa": [],
+"P|Cinema Grotta Azzurra, Bassano del Grappa": [],
+"W|Cinema Grotta Azzurra|Bassano del Grappa": [],
+"Cinema Metropolis Cinemas, Bassano del Grappa": [
+{
+"lat": 45.7430007,
+"lon": 11.7355944,
+"tipo": "cinema",
+"nome": "Metropolis cinema multisala",
+"classe": "amenity",
+"comune": "Bassano del Grappa"
+}
+],
+"W|Cinema Metropolis Cinemas|Bassano del Grappa": [],
+"Cinema Sala Martinovich, Bassano del Grappa": [
+{
+"lat": 45.7630639,
+"lon": 11.7344823,
+"tipo": "cinema",
+"nome": "Sala Martinovich",
+"classe": "amenity",
+"comune": "Bassano del Grappa"
+}
+],
+"Cinema Cineghel, Gallio": [
+{
+"lat": 45.8921955,
+"lon": 11.5459344,
+"tipo": "cinema",
+"nome": "Cineghel",
+"classe": "amenity",
+"comune": "Gallio"
+}
+],
+"Gallio, provincia di Vicenza": [
+{
+"lat": 45.9067599,
+"lon": 11.5608769,
+"tipo": "administrative",
+"nome": "Gallio",
+"classe": "boundary",
+"comune": "Gallio"
+},
+{
+"lat": 45.8926258,
+"lon": 11.5471016,
+"tipo": "village",
+"nome": "Gallio",
+"classe": "place",
+"comune": "Gallio"
+}
+],
+"Cinema Eliseo, Lonigo": [],
+"P|Cinema Eliseo, Lonigo": [
+{
+"lat": 45.0651309,
+"lon": 7.6501406,
+"tipo": "commercial",
+"nome": "cinema Eliseo",
+"classe": "building",
+"comune": "Torino",
+"fonte": "photon"
+},
+{
+"lat": 45.0650722,
+"lon": 7.6500046,
+"tipo": "cinema",
+"nome": "Cinema Eliseo",
+"classe": "amenity",
+"comune": "Torino",
+"fonte": "photon"
+},
+{
+"lat": 44.2189504,
+"lon": 12.0454738,
+"tipo": "cinema",
+"nome": "Cinema Eliseo",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"W|Cinema Eliseo|Lonigo": [
+[
+44.139463,
+12.246867
+],
+[
+45.5074,
+9.24544
+]
+],
+"Cinema Campana, Marano Vicentino": [
+{
+"lat": 45.6906586,
+"lon": 11.433256,
+"tipo": "cinema",
+"nome": "Campana",
+"classe": "amenity",
+"comune": "Marano Vicentino"
+}
+],
+"Marano Vicentino, provincia di Vicenza": [
+{
+"lat": 45.6958873,
+"lon": 11.4326207,
+"tipo": "administrative",
+"nome": "Marano Vicentino",
+"classe": "boundary",
+"comune": "Marano Vicentino"
+},
+{
+"lat": 45.69259,
+"lon": 11.4290346,
+"tipo": "village",
+"nome": "Marano Vicentino",
+"classe": "place",
+"comune": "Marano Vicentino"
+}
+],
+"Cinema Starplex, Marano Vicentino": [
+{
+"lat": 45.6980858,
+"lon": 11.4124547,
+"tipo": "cinema",
+"nome": "Starplex Marano Vicentino",
+"classe": "amenity",
+"comune": "Marano Vicentino"
+}
+],
+"Cinema Arena Castello di Romeo, Montecchio Maggiore": [],
+"P|Cinema Arena Castello di Romeo, Montecchio Maggiore": [
+{
+"lat": 45.5123336,
+"lon": 11.4083427,
+"tipo": "castle",
+"nome": "Castello della Villa",
+"classe": "historic",
+"comune": "Montecchio Maggiore",
+"fonte": "photon"
+}
+],
+"W|Cinema Arena Castello di Romeo|Montecchio Maggiore": [],
+"Cinema Teatro Montegrappa, Rosà": [
+{
+"lat": 45.7253096,
+"lon": 11.7622434,
+"tipo": "cinema",
+"nome": "Teatro Montegrappa",
+"classe": "amenity",
+"comune": "Rosà"
+}
+],
+"Cinema Astra, Schio": [],
+"P|Cinema Astra, Schio": [
+{
+"lat": 43.3517003,
+"lon": 12.5804433,
+"tipo": "cinema",
+"nome": "Cinema Astra",
+"classe": "amenity",
+"comune": "Gubbio",
+"fonte": "photon"
+},
+{
+"lat": 40.8474641,
+"lon": 14.2553021,
+"tipo": "cinema",
+"nome": "Cinema Academy Astra",
+"classe": "amenity",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Cinema Astra|Schio": [
+[
+44.791361,
+10.326139
+],
+[
+45.465168,
+9.194624
+],
+[
+42.764237,
+11.114038
+],
+[
+40.742921,
+14.613616
+],
+[
+43.84093,
+10.50337
+]
+]
 }
