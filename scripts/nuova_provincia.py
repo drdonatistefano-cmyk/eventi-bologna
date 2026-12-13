@@ -88,6 +88,8 @@ def blocco_passo(testo, ms, s, mnome, nome):
             nuovo = [x.replace(f"- name: {mnome}", f"- name: {nome}").replace(f"id: {ms}", f"id: {s}")
                       .replace(f"--citta {ms}", f"--citta {s}") for x in blocco]
             nuovo = [re.sub(r"(\.py) " + ms + r"(\s|$)", r"\1 " + s + r"\2", x) for x in nuovo]
+            # 13/12/2026: anche il filtro «solo» del lancio (inputs.solo == 'fi'), se no la provincia nuova non gira mai da sola
+            nuovo = [x.replace(f"inputs.solo == '{ms}'", f"inputs.solo == '{s}'") for x in nuovo]
             return "\n".join(righe[:j] + nuovo + righe[j:])
     return testo
 

@@ -48,6 +48,10 @@ def main():
             pass
         except Exception as e:
             DIFETTI.append(f"un flusso non è più YAML valido: {e}")
+        # 13/12/2026: il passo del cinema della provincia nuova deve girare anche da solo (inputs.solo == 'qq', non 'fi')
+        cin = open(os.path.join(rad, ".github", "workflows", "cinema.yml")).read()
+        if "--citta qq" in cin and "inputs.solo == 'qq'" not in cin:
+            DIFETTI.append("cinema.yml: il passo della provincia nuova ha ancora il filtro «solo» della città modello")
         # 6/12/2026: due province nuove di fila (la seconda non trovava più la fine di CITTA in citta.py: «},}»)
         json.dump(dict(CEN, sigla="zz", nome="Zeta"), open(os.path.join(rad, "dati", "censimento_luoghi", "zz.json"), "w"))
         r2 = gira(rad, "scripts/nuova_provincia.py", "zz", "Zeta", "--cartella", "zeta", "--capoluogo", "Zeta")

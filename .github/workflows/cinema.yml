@@ -52,31 +52,31 @@ jobs:
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta fi ${{ inputs.scopri && '--scopri' || '' }}
       - name: Aosta (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'ao' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta ao ${{ inputs.scopri && '--scopri' || '' }}
       - name: Gorizia (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'go' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta go ${{ inputs.scopri && '--scopri' || '' }}
       - name: Sud Sardegna (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'su' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta su ${{ inputs.scopri && '--scopri' || '' }}
       - name: Oristano (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'or' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta or ${{ inputs.scopri && '--scopri' || '' }}
       - name: Nuoro (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'nu' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta nu ${{ inputs.scopri && '--scopri' || '' }}
       - name: Teramo (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'te' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta te ${{ inputs.scopri && '--scopri' || '' }}
       - name: Pescara (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'pe' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta pe ${{ inputs.scopri && '--scopri' || '' }}
       - name: L'Aquila (film e orari di oggi)
