@@ -1,5 +1,13 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-11-28 Natale muraverese – Muravera (Sardegna Turismo – eventi)",
+  "2026-12-05 Iglesias Magico Natale – Iglesias (Sardegna Turismo – eventi)",
+  "2026-12-05 IlluminiAmo Villaputzu – Villaputzu (Sardegna Turismo – eventi)",
+  "2026-12-08 Il Villaggio di Babbo Natale a Tratalias – Tratalias (Sardegna Turismo – eventi)",
+  "2026-12-08 Natale a Carbonia – Carbonia (Sardegna Turismo – eventi)",
+  "2026-12-08 Natale e Capodanno a Sant'Antioco – Sant'Antioco (Sardegna Turismo – eventi)",
+  "2026-12-31 Capodanno a Iglesias – Iglesias (Sardegna Turismo – eventi)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,11 +18,9 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 377,
+   "letti": 0,
    "aggiunti": 0,
-   "scartate": {
-    "fuori perimetro": 377
-   }
+   "scartate": {}
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -89,16 +95,22 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Sardegna Turismo – eventi": {
+    "sul_sito": 8,
+    "in_guida": 0,
+    "aggiunti": 7,
+    "esito": "ok",
+    "secondi": 22
    }
   }
  },
  "errori": [
-  "arte.it: 377 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 377})",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-13T09:20",
- "eventi_totali": 0,
+ "data": "2026-12-13T13:43",
+ "eventi_totali": 7,
  "mostre_totali": 0
 }
