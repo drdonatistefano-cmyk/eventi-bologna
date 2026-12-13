@@ -426,21 +426,29 @@ def m_sardegna_turismo(c, pagine=None):
             if not permesso(u): break
             _, h = get(u)
         if not h: break
-        pezzi = re.split(r'(?=<a[^>]+href="/it/eventi/[a-z0-9-]+"[^>]*>\s*<img)', h)
+        # ogni evento comincia dal primo link alla sua scheda (immagine o titolo, con o senza <img> subito dentro)
+        link = [(m.start(), m.group(1)) for m in re.finditer(r'href="(/it/eventi/[a-z0-9-]+)"', h)]
+        inizi, gia = [], set()
+        for pos, a in link:
+            if a not in gia: gia.add(a); inizi.append((pos, a))
         nuovi = 0
-        for pz in pezzi[1:]:
-            a = re.search(r'href="(/it/eventi/[a-z0-9-]+)"', pz).group(1)
+        for j, (pos, a) in enumerate(inizi):
             if a in visti: continue
-            tit = re.search(r'<h2[^>]*>.*?<a[^>]+href="%s"[^>]*>(.*?)</a>' % re.escape(a), pz, re.S)
+            pz = h[h.rfind("<", 0, pos):(inizi[j + 1][0] if j + 1 < len(inizi) else len(h))]
+            titoli = [testo(x).strip() for x in re.findall(r'<a[^>]+href="%s"[^>]*>(.*?)</a>' % re.escape(a), pz, re.S)]
+            tit = next((x for x in titoli if x), "")
             if not tit: continue
-            prima = testo(pz[:tit.start()])
-            ini, fin = date_senza_anno(prima, c.get("_oggi"))
+            tutto = testo(pz)
+            ini, fin = date_senza_anno(tutto, c.get("_oggi"))
             if not ini: continue
-            dopo_data = re.split(r"(?i)\d{1,2}\s+(?:%s)\.?" % MRX, prima)[-1].strip(" -–\n")
-            sede = "" if re.search(r"(?i)diverse\s+localit", dopo_data) else dopo_data.strip()
+            md = re.search(r"(?i)\b\d{1,2}\s+(?:%s)\.?(?:\s*[-–]\s*\d{1,2}\s+(?:%s)\.?)?" % (MRX, MRX), tutto)
+            dopo = tutto[md.end():]
+            k = dopo.find(tit)
+            sede = re.sub(r"\s+", " ", dopo[:k] if k > 0 else "").strip(" -–|")
+            if re.search(r"(?i)diverse\s+localit", sede) or len(sede) > 60: sede = ""
             visti.add(a); nuovi += 1
-            out.append({"titolo": testo(tit.group(1)).strip(), "data": ini, "fino": fin, "ora": "", "fonte": urllib.parse.urljoin(base, a),
-                        "biglietti": "", "descrizione": "", "categorie": "", "sede": sede})
+            out.append({"titolo": tit, "data": ini, "fino": fin, "ora": "", "fonte": urllib.parse.urljoin(base, a),
+                        "biglietti": "", "descrizione": "", "categorie": "", "sede": sede, "solo_comune": True})
         if not nuovi: break
     return out
 
@@ -486,7 +494,12 @@ def leggi(c):
         if c.get("luogo_da_evento") and not e.get("sede"): continue
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             e["sede"] = senza_entita(e["sede"])   # 12/12/2026: Balarm e Mentelocale scrivono «Teatro&amp;#x20;Pirandello»
-            luogo, com = luogo_comune(e["sede"], c)
+            if e.get("solo_comune"):   # 13/12/2026 (Sardegna Turismo): la fonte scrive solo il comune; deve essere della provincia
+                com = comune_perimetro(e["sede"], c["citta"]) if c.get("citta") else e["sede"]
+                if not com: continue
+                luogo = com
+            else:
+                luogo, com = luogo_comune(e["sede"], c)
             if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
             if not com and c.get("citta"):
                 # 8/12/2026: il Tacco mette nella pagina di una città anche i dintorni di altre regioni (Rovigo per Ferrara,
