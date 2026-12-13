@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"","parziale":true,"fino_a":"2026-12-26","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-13","parziale":true,"fino_a":"2026-12-26","eventi":[{"id":"e007","data":"2026-12-26","fino":"2026-12-26","ora":"n.d.","artista":"Cenerentola","luogo":"Teatro Moderno Grosseto","citta":"Grosseto","genere":"Teatro","tipo":"Musical","descrizione":"Spettacolo musicale per famiglie sulla fiaba di Cenerentola.","fonte":"https://iltaccodibacco.it/toscana/eventi/339648.html","disp":"da verificare"}]};
