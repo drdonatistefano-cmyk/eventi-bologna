@@ -1763,7 +1763,7 @@ function dintorni(comune,x0){
      (achplaces.com/#<comune>-<pv>); Dinners apre il comune allo stesso modo (achdinners.com/#<comune>-<pv>, dalle 10:42 del 10/12). */
   var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
   var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-  var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
+  var vie=[["d","Dove mangiare",g.d&&g.d.indexOf("#")>0?g.d:(g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:"")],/* 13/12/2026: l'indirizzo di guide_vicine.json (nomi diversi: Reggio Emilia → reggio-nell-emilia) */
            ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
   vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
     h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
