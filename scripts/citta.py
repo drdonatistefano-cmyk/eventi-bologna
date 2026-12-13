@@ -395,6 +395,66 @@ CITTA = {
         "meta": "Teramo e provincia",
         "url": "https://achevents.com/teramo/",
     },
+    "vicenza": {
+        "nome": "Vicenza",
+        "area": "a Vicenza e in tutta la provincia",
+        "meta": "Vicenza e provincia",
+        "url": "https://achevents.com/vicenza/",
+    },
+    "rovigo": {
+        "nome": "Rovigo",
+        "area": "a Rovigo e in tutta la provincia",
+        "meta": "Rovigo e provincia",
+        "url": "https://achevents.com/rovigo/",
+    },
+    "belluno": {
+        "nome": "Belluno",
+        "area": "a Belluno e in tutta la provincia",
+        "meta": "Belluno e provincia",
+        "url": "https://achevents.com/belluno/",
+    },
+    "pistoia": {
+        "nome": "Pistoia",
+        "area": "a Pistoia e in tutta la provincia",
+        "meta": "Pistoia e provincia",
+        "url": "https://achevents.com/pistoia/",
+    },
+    "prato": {
+        "nome": "Prato",
+        "area": "a Prato e in tutta la provincia",
+        "meta": "Prato e provincia",
+        "url": "https://achevents.com/prato/",
+    },
+    "ancona": {
+        "nome": "Ancona",
+        "area": "a Ancona e in tutta la provincia",
+        "meta": "Ancona e provincia",
+        "url": "https://achevents.com/ancona/",
+    },
+    "pesaro-urbino": {
+        "nome": "Pesaro e Urbino",
+        "area": "a Pesaro e in tutta la provincia",
+        "meta": "Pesaro e Urbino e provincia",
+        "url": "https://achevents.com/pesaro-urbino/",
+    },
+    "macerata": {
+        "nome": "Macerata",
+        "area": "a Macerata e in tutta la provincia",
+        "meta": "Macerata e provincia",
+        "url": "https://achevents.com/macerata/",
+    },
+    "ascoli-piceno": {
+        "nome": "Ascoli Piceno",
+        "area": "a Ascoli Piceno e in tutta la provincia",
+        "meta": "Ascoli Piceno e provincia",
+        "url": "https://achevents.com/ascoli-piceno/",
+    },
+    "fermo": {
+        "nome": "Fermo",
+        "area": "a Fermo e in tutta la provincia",
+        "meta": "Fermo e provincia",
+        "url": "https://achevents.com/fermo/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
