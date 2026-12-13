@@ -1,0 +1,504 @@
+{
+ "sigla": "vv",
+ "nome": "Vibo Valentia",
+ "iso": "IT-VV",
+ "data": "2026-12-13",
+ "fonti": {
+  "istat": 50,
+  "wikidata": 99,
+  "mymovies": 1
+ },
+ "errori": [
+  "OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "comuni": [
+  "Acquaro",
+  "Arena",
+  "Briatico",
+  "Brognaturo",
+  "Capistrano",
+  "Cessaniti",
+  "Dasà",
+  "Dinami",
+  "Drapia",
+  "Fabrizia",
+  "Filadelfia",
+  "Filandari",
+  "Filogaso",
+  "Francavilla Angitola",
+  "Francica",
+  "Gerocarne",
+  "Ionadi",
+  "Joppolo",
+  "Limbadi",
+  "Maierato",
+  "Mileto",
+  "Mongiana",
+  "Monterosso Calabro",
+  "Nardodipace",
+  "Nicotera",
+  "Parghelia",
+  "Pizzo",
+  "Pizzoni",
+  "Polia",
+  "Ricadi",
+  "Rombiolo",
+  "San Calogero",
+  "San Costantino Calabro",
+  "San Gregorio d'Ippona",
+  "San Nicola da Crissa",
+  "Sant'Onofrio",
+  "Serra San Bruno",
+  "Simbario",
+  "Sorianello",
+  "Soriano Calabro",
+  "Spadola",
+  "Spilinga",
+  "Stefanaconi",
+  "Tropea",
+  "Vallelonga",
+  "Vazzano",
+  "Vibo Valentia",
+  "Zaccanopoli",
+  "Zambrone",
+  "Zungri"
+ ],
+ "controllo_comuni": {
+  "istat": 50,
+  "osm": 1,
+  "mancano_in_osm": [
+   "Acquaro",
+   "Arena",
+   "Briatico",
+   "Brognaturo",
+   "Capistrano",
+   "Cessaniti",
+   "Dasà",
+   "Dinami",
+   "Drapia",
+   "Fabrizia",
+   "Filadelfia",
+   "Filandari",
+   "Filogaso",
+   "Francavilla Angitola",
+   "Francica",
+   "Gerocarne",
+   "Ionadi",
+   "Joppolo",
+   "Limbadi",
+   "Maierato",
+   "Mileto",
+   "Mongiana",
+   "Monterosso Calabro",
+   "Nardodipace",
+   "Nicotera",
+   "Parghelia",
+   "Pizzo",
+   "Pizzoni",
+   "Polia",
+   "Ricadi",
+   "Rombiolo",
+   "San Calogero",
+   "San Costantino Calabro",
+   "San Gregorio d'Ippona",
+   "San Nicola da Crissa",
+   "Sant'Onofrio",
+   "Serra San Bruno",
+   "Simbario",
+   "Sorianello",
+   "Soriano Calabro",
+   "Spadola",
+   "Spilinga",
+   "Stefanaconi",
+   "Tropea",
+   "Vallelonga",
+   "Vazzano",
+   "Zaccanopoli",
+   "Zambrone",
+   "Zungri"
+  ],
+  "in_osm_non_istat": []
+ },
+ "comuni_osm": [
+  "Vibo Valentia"
+ ],
+ "sonde": {
+  "mymovies": "vibovalentia",
+  "movieplayer": "vibo-valentia",
+  "arte": "vibo-valentia"
+ },
+ "luoghi": [
+  {
+   "nome": "Moderno",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Vibo Valentia",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/vibovalentia/6015/",
+   "film_oggi": 4,
+   "indirizzo": "Via Enrico Gagliardi, 102 - Vibo Valentia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Museo Chirurgico Pasquale Castiglione Morelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675700",
+   "lat": 38.646534,
+   "lon": 16.290693,
+   "comune": "",
+   "sito": "http://www.comune.vallelonga.vv.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico statale Vito Capialbi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867738",
+   "lat": 38.67098,
+   "lon": 16.10835,
+   "comune": "",
+   "sito": "https://www.beniculturali.it/luogo/museo-archeologico-nazionale-vito-capialbi",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico Fortunato Gaccetta",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675686",
+   "lat": 38.750416,
+   "lon": 16.31154,
+   "comune": "",
+   "sito": "http://www.comune.polia.vv.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico del mare",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q86669740",
+   "lat": 38.679236111,
+   "lon": 15.896969444,
+   "comune": "",
+   "sito": "http://www.mumat.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Certosa",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673402",
+   "lat": 38.568165,
+   "lon": 16.319847,
+   "comune": "",
+   "sito": "http://www.museocertosa.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della civiltà rupestre e contadina ed insediamento rupestre",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673750",
+   "lat": 38.61258,
+   "lon": 16.234818,
+   "comune": "",
+   "sito": "http://www.comuesorianello.it",
+   "altri_nomi": [
+    "Museo della civiltà contadina di Sorianello",
+    "museo della civiltà contadina e artigiana della Calabria"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della fabbrica d'armi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q16336758",
+   "lat": 38.5131,
+   "lon": 16.3203,
+   "comune": "",
+   "sito": "http://www.museorealiferrieremongiana.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dell’identità",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675656",
+   "lat": 38.775093,
+   "lon": 16.267956,
+   "comune": "",
+   "sito": "http://www.francavillaangitola.com",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo diocesano di arte sacra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552239",
+   "lat": 38.67814,
+   "lon": 15.89834,
+   "comune": "",
+   "sito": "http://www.museodiocesanotropea.it",
+   "altri_nomi": [
+    "Museo Diocesano di Tropea"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo parrocchiale San Biagio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675694",
+   "lat": 38.5783,
+   "lon": 16.332449,
+   "comune": "",
+   "sito": "http://www.comune.serrasanbruno.vv.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo provinciale Murattiano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q28001091",
+   "lat": 38.73546,
+   "lon": 16.16034,
+   "comune": "",
+   "sito": "https://www.castellomurat.it/",
+   "altri_nomi": [
+    "castello Murat"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Piccolo museo d’arte sacra di Vibo Valentia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673352",
+   "lat": 38.67737,
+   "lon": 16.106771,
+   "comune": "",
+   "sito": "http://www.comune.vibovalentia.vv.it/_ns/?q=node/237",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "chiesetta di Piedigrotta",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24939790",
+   "lat": 38.74219,
+   "lon": 16.17492,
+   "comune": "",
+   "sito": "https://www.chiesadipiedigrotta.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Biblioteca diocesana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113611984",
+   "lat": 38.5511272,
+   "lon": 15.9377767,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Convento di S. Domenico",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55386449",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Nazionale di Mileto",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552303",
+   "lat": 38.605812,
+   "lon": 16.063953,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Villaggio Grotte Zungri",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q72684933",
+   "lat": 38.652773,
+   "lon": 15.986353,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico Ricadi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q116148501",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo dei Marmi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q27992753",
+   "lat": 38.59518,
+   "lon": 16.23166,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del Terremoto – MuTerr",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q135528996",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo dell’emigrazione \"Giovanni Battista Scalabrini\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673354",
+   "lat": 38.726234,
+   "lon": 16.0298,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "antiquarium di Filadelfia (Italia)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55673339",
+   "lat": 38.785217,
+   "lon": 16.288506,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo multimediale delle serre calabresi - La Filanda",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55675667",
+   "lat": 38.718362,
+   "lon": 16.2882258,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}

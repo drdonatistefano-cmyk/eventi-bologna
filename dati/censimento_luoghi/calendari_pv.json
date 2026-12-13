@@ -1,0 +1,402 @@
+{
+ "sigla": "pv",
+ "data": "2026-12-13",
+ "luoghi": [
+  {
+   "nome": "Movie Planet",
+   "comune": "Parona",
+   "cat": "cinema",
+   "sito": "https://www.movieplanetgroup.it/mp_parona/",
+   "pagina": "https://www.movieplanetgroup.it/parona",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca comunale \"Gianni Rodari\"",
+   "comune": "Bressana Bottarone",
+   "cat": "biblioteca",
+   "sito": "https://www.sboltrepo.it/biblioteche-del-sistema/bressana-bottarone-biblioteca-comunale-gianni-rodari",
+   "pagina": "https://www.sboltrepo.it/category/eventi/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Comunale di Landriano",
+   "comune": "Landriano",
+   "cat": "biblioteca",
+   "sito": "https://comune.landriano.pv.it/pagina.cfm?id=42",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca Unificata della Scienza e della Tecnica",
+   "comune": "Pavia",
+   "cat": "biblioteca",
+   "sito": "https://www.instagram.com/biblioteca.paviaest",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Centro congressi Tenuta Pegazzera",
+   "comune": "Casteggio",
+   "cat": "evento",
+   "sito": "https://www.pegazzera.it",
+   "pagina": "https://www.pegazzera.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Borgo Castelvecchio 1891",
+   "comune": "Godiasco Salice Terme",
+   "cat": "evento",
+   "sito": "https://www.facebook.com/castelvecchio1891/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Tenuta San Giovanni Olevano",
+   "comune": "Olevano di Lomellina",
+   "cat": "evento",
+   "sito": "https://www.sangiovanniolevano.it/",
+   "pagina": "https://www.sangiovanniolevano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Little Play House",
+   "comune": "Voghera",
+   "cat": "evento",
+   "sito": "https://www.abetecoop.it/little-play-house/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Civico museo archeologico di Casteggio e Oltrepò pavese",
+   "comune": "Casteggio",
+   "cat": "museo",
+   "sito": "https://www.museocasteggio.it/",
+   "pagina": "https://www.museocasteggio.it/eventi/",
+   "date_future": 21,
+   "esito": "ok"
+  },
+  {
+   "nome": "Raccolta Museale Casa dell'Art Brut",
+   "comune": "Casteggio",
+   "cat": "museo",
+   "sito": "http://www.casadellartbrut.it",
+   "pagina": "https://www.casadellartbrut.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Certosa di Pavia",
+   "comune": "Certosa di Pavia",
+   "cat": "museo",
+   "sito": "http://www.museo.certosadipavia.beniculturali.it",
+   "pagina": "https://museilombardia.cultura.gov.it/musei/museo-della-certosa-di-pavia/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del contadino",
+   "comune": "Frascarolo",
+   "cat": "museo",
+   "sito": "http://www.museodelcontadino.it",
+   "pagina": "https://www.museodelcontadino.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "parco fluviale del Po e dell'Orba - sale didattiche naturalistiche",
+   "comune": "Frascarolo",
+   "cat": "museo",
+   "sito": "http://www.parcodelpo-vcal.it",
+   "pagina": "https://www.parcodelpo-vcal.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "raccolta archeologica e naturalistica Ugo Fantelli",
+   "comune": "Mede",
+   "cat": "museo",
+   "sito": "http://www.comune.mede.pv.it",
+   "pagina": "https://www.comune.mede.pv.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Po",
+   "comune": "Mezzanino",
+   "cat": "museo",
+   "sito": "http://www.comune.mezzanino.pv.it",
+   "pagina": "https://www.comune.mezzanino.pv.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Arte e Tradizione Contadina",
+   "comune": "Olevano di Lomellina",
+   "cat": "museo",
+   "sito": "http://www.comuneolevanolomellina.it/museo_contadino.html",
+   "pagina": "https://comune.olevanodilomellina.pv.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ctrl+Alt Museum",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "https://www.ctrlalt.museum/",
+   "pagina": "https://ctrlalt.museum/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "FabbricaPoggi",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "https://www.fabbricapoggi.com/",
+   "pagina": "https://www.fabbricapoggi.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Archeologia dell'Università degli Studi di Pavia",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "http://musei.unipv.eu/msu/",
+   "pagina": "https://musei.unipv.eu/wp-content/uploads/sites/19/2016/01/MSU.png",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di mineralogia di Pavia",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "http://musei.unipv.it/Mineralogia",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo diocesano di Pavia",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "https://www.diocesi.pavia.it/museo-diocesano/",
+   "pagina": "https://www.diocesi.pavia.it/museo-diocesano/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Scuderie del Castello Visconteo",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "http://www.museicivici.pavia.it/musei.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "museo di storia naturale",
+   "comune": "Pavia",
+   "cat": "museo",
+   "sito": "http://museocamillogolgi.unipv.eu/",
+   "pagina": "http://museocamillogolgi.unipv.eu/2026/10/04/domenica-11-ottobre-2026-visite-guidate-alla-mostra-piu-vasto-del-cielo-e-contagio-museum-escape/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "raccolta museale Franco Leoni",
+   "comune": "Portalbera",
+   "cat": "museo",
+   "sito": "http://www.etnografico-trattori-francoleoni.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico di arte contadina",
+   "comune": "Romagnese",
+   "cat": "museo",
+   "sito": "http://www.varziviva.net/museo_romagnese.htm",
+   "pagina": "https://www.varziviva.net/museo_romagnese.htm",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "fornace romana di S. Margherita di Staffora",
+   "comune": "Santa Margherita di Staffora",
+   "cat": "museo",
+   "sito": "http://www.archeologica.lombardia.beniculturali.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "raccolta archeologica Antonio Strada",
+   "comune": "Scaldasole",
+   "cat": "museo",
+   "sito": "http://www.castellodiscaldasole.it",
+   "pagina": "https://www.castellodiscaldasole.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Civico museo naturalistico Ferruccio Lombardi Uccelli del Po",
+   "comune": "Stradella",
+   "cat": "museo",
+   "sito": "http://www.comune.stradella.pv.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/465",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Ecomuseo della Roggia Mora - Mulino di Mora Bassa",
+   "comune": "Vigevano",
+   "cat": "museo",
+   "sito": "https://www.mtdvigevano.it/it/",
+   "pagina": "https://www.mtdvigevano.it/it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "MIC Museo internazionale della calzatura",
+   "comune": "Vigevano",
+   "cat": "museo",
+   "sito": "https://www.museocalzaturavigevano.it/it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico nazionale della Lomellina",
+   "comune": "Vigevano",
+   "cat": "museo",
+   "sito": "https://www.leonardiana.it/",
+   "pagina": "https://legacyofdeadslot.net/leonardiana-it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'imprenditoria vigevanese",
+   "comune": "Vigevano",
+   "cat": "museo",
+   "sito": "https://www.comune.vigevano.pv.it/contenuti/cultura/sottopagine/musei-1/museo-dellimprenditoria-vigevanese/museo-dellimprenditoria-vigevanese",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Civico Museo di scienze naturali \"Giuseppe Orlandi\"",
+   "comune": "Voghera",
+   "cat": "museo",
+   "sito": "https://www.comune.voghera.pv.it/it/page/civico-museo-di-scienze-naturali-giuseppe-orlandi",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Magazzino dei Ricordi - Museo di Arte, Cultura e Agricoltura",
+   "comune": "Zavattarello",
+   "cat": "museo",
+   "sito": "http://www.magazzinodeiricordi.org",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo d'arte contemporanea",
+   "comune": "Zavattarello",
+   "cat": "museo",
+   "sito": "http://www.zavattarello.org/castello_arte.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo di arte contemporanea Giuseppe e Titina Dal Verme",
+   "comune": "Zavattarello",
+   "cat": "museo",
+   "sito": "http://www.zavattarello.org",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Dancing Lido Po",
+   "comune": "Pieve Porto Morone",
+   "cat": "musica",
+   "sito": "http://www.lidopo.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Martinetti",
+   "comune": "Garlasco",
+   "cat": "teatro",
+   "sito": "https://teatromartinetti.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Fraschini",
+   "comune": "Pavia",
+   "cat": "teatro",
+   "sito": "https://www.teatrofraschini.it/",
+   "pagina": "https://www.teatrofraschini.it/",
+   "date_future": 94,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Sociale di Stradella",
+   "comune": "Stradella",
+   "cat": "teatro",
+   "sito": "https://www.teatrosocialestradella.it/",
+   "pagina": "https://www.teatrosocialestradella.it/",
+   "date_future": 35,
+   "esito": "ok"
+  },
+  {
+   "nome": "Civico Teatro Cagnoni",
+   "comune": "Vigevano",
+   "cat": "teatro",
+   "sito": "http://www.teatrocagnoni.it",
+   "pagina": "http://www.teatrocagnoni.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Moderno",
+   "comune": "Vigevano",
+   "cat": "teatro",
+   "sito": "http://www.teatroilmosaico.it",
+   "pagina": "http://www.teatroilmosaico.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ridotto del Teatro Valentino Garavani",
+   "comune": "Voghera",
+   "cat": "teatro",
+   "sito": "https://www.teatrovalentinogaravani.it",
+   "pagina": "https://www.teatrovalentinogaravani.it/eventi/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Spazio 53",
+   "comune": "Voghera",
+   "cat": "teatro",
+   "sito": "http://spazio53.com",
+   "pagina": "http://spazio53.com/home/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}
