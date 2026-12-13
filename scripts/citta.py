@@ -395,6 +395,36 @@ CITTA = {
         "meta": "Teramo e provincia",
         "url": "https://achevents.com/teramo/",
     },
+    "nuoro": {
+        "nome": "Nuoro",
+        "area": "a Nuoro e in tutta la provincia",
+        "meta": "Nuoro e provincia",
+        "url": "https://achevents.com/nuoro/",
+    },
+    "oristano": {
+        "nome": "Oristano",
+        "area": "a Oristano e in tutta la provincia",
+        "meta": "Oristano e provincia",
+        "url": "https://achevents.com/oristano/",
+    },
+    "sud-sardegna": {
+        "nome": "Sud Sardegna",
+        "area": "a Carbonia e in tutta la provincia",
+        "meta": "Sud Sardegna e provincia",
+        "url": "https://achevents.com/sud-sardegna/",
+    },
+    "gorizia": {
+        "nome": "Gorizia",
+        "area": "a Gorizia e in tutta la provincia",
+        "meta": "Gorizia e provincia",
+        "url": "https://achevents.com/gorizia/",
+    },
+    "aosta": {
+        "nome": "Aosta",
+        "area": "a Aosta e in tutta la provincia",
+        "meta": "Aosta e provincia",
+        "url": "https://achevents.com/aosta/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',
