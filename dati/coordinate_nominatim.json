@@ -18563,7 +18563,15 @@
 "P|Arena Castello dell'Imperatore (Terminale), Prato": "2026-12-13",
 "Arena Castello dell'Imperatore, Prato": "2026-12-13",
 "Centro Pecci Cinema, Prato": "2026-12-13",
-"Cinema Castello dell'Imperatore, Prato": "2026-12-13"
+"Cinema Castello dell'Imperatore, Prato": "2026-12-13",
+"Nuovo Cinema Tirreno, Capalbio": "2026-12-13",
+"P.zza della Repubblica 9 - Capalbio (Grosseto)": "2026-12-13",
+"Teatro Amiatino, Castel del Piano": "2026-12-13",
+"Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": "2026-12-13",
+"Teatro Goldoni, Massa Marittima": "2026-12-13",
+"Cinema Arena Le Ferriere, Follonica": "2026-12-13",
+"Giardino di Piazza della Resistenza Pistoia, Pistoia": "2026-12-13",
+"Cinema Villa Baldi Papini, Pistoia": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -87372,6 +87380,428 @@
 "classe": "tourism",
 "comune": "Prato",
 "fonte": "photon"
+}
+],
+"Grosseto, provincia di Grosseto": [
+{
+"lat": 42.7597261,
+"lon": 11.1137389,
+"tipo": "administrative",
+"nome": "Grosseto",
+"classe": "boundary",
+"comune": "Grosseto"
+}
+],
+"Teatro Moderno Grosseto, Grosseto": [
+{
+"lat": 42.7640147,
+"lon": 11.1152224,
+"tipo": "theatre",
+"nome": "Teatro Moderno",
+"classe": "amenity",
+"comune": "Grosseto"
+}
+],
+"Follonica, provincia di Grosseto": [
+{
+"lat": 42.926326,
+"lon": 10.761625,
+"tipo": "administrative",
+"nome": "Follonica",
+"classe": "boundary",
+"comune": "Follonica"
+}
+],
+"Nuovo Cinema Tirreno, Capalbio": [],
+"P|Nuovo Cinema Tirreno, Capalbio": [
+{
+"lat": 40.4380402,
+"lon": 15.0189397,
+"tipo": "trunk",
+"nome": "Strada Statale 18 Tirrena Inferiore",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+},
+{
+"lat": 40.4380845,
+"lon": 15.0191378,
+"tipo": "trunk_link",
+"nome": "Strada Statale 18 Tirrena Inferiore",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+},
+{
+"lat": 40.4405221,
+"lon": 15.0191308,
+"tipo": "motorway_junction",
+"nome": "Cafaso/Borgo Nuovo",
+"classe": "highway",
+"comune": "Capaccio",
+"fonte": "photon"
+}
+],
+"P.zza della Repubblica 9 - Capalbio (Grosseto)": [],
+"P|P.zza della Repubblica 9 - Capalbio (Grosseto)": [
+{
+"lat": 42.4254274,
+"lon": 11.4183135,
+"tipo": "parking",
+"nome": "Piazza della Repubblica",
+"classe": "amenity",
+"comune": "Capalbio",
+"fonte": "photon"
+},
+{
+"lat": 38.1857985,
+"lon": 15.5598571,
+"tipo": "bus_stop",
+"nome": "P.zza Repubblica",
+"classe": "highway",
+"comune": "Messina",
+"fonte": "photon"
+}
+],
+"Capalbio, provincia di Grosseto": [
+{
+"lat": 42.4548792,
+"lon": 11.4195148,
+"tipo": "administrative",
+"nome": "Capalbio",
+"classe": "boundary",
+"comune": "Capalbio"
+}
+],
+"Teatro Amiatino, Castel del Piano": [],
+"P|Teatro Amiatino, Castel del Piano": [
+{
+"lat": 42.8890141,
+"lon": 11.5360359,
+"tipo": "primary",
+"nome": "Strada Provinciale Amiatina",
+"classe": "highway",
+"comune": "Castel del Piano",
+"fonte": "photon"
+},
+{
+"lat": 42.9028831,
+"lon": 11.5554109,
+"tipo": "primary",
+"nome": "Strada Provinciale Amiatina",
+"classe": "highway",
+"comune": "Castel del Piano",
+"fonte": "photon"
+},
+{
+"lat": 42.8407529,
+"lon": 12.3519438,
+"tipo": "theatre",
+"nome": "Teatro della Concordia",
+"classe": "amenity",
+"comune": "Monte Castello di Vibio",
+"fonte": "photon"
+}
+],
+"Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": [],
+"P|Piazza dell'Arcipretura, 2 - Castel del Piano (Grosseto). Facebook ❯": [
+{
+"lat": 42.9441175,
+"lon": 11.4723074,
+"tipo": "convenience",
+"nome": "La Bottega",
+"classe": "shop",
+"comune": "Montenero d'Orcia",
+"fonte": "photon"
+}
+],
+"W|Teatro Amiatino|Castel del Piano": [],
+"Castel del Piano, provincia di Grosseto": [
+{
+"lat": 42.8932352,
+"lon": 11.5383804,
+"tipo": "administrative",
+"nome": "Castel del Piano",
+"classe": "boundary",
+"comune": "Castel del Piano"
+}
+],
+"Astra, Follonica": [
+{
+"lat": 42.9224071,
+"lon": 10.772544,
+"tipo": "cinema",
+"nome": "Cinema Astra",
+"classe": "amenity",
+"comune": "Follonica"
+}
+],
+"Stella, Grosseto": [
+{
+"lat": 42.3848435,
+"lon": 11.1987684,
+"tipo": "castle",
+"nome": "Forte Stella",
+"classe": "historic",
+"comune": "Porto Ercole"
+},
+{
+"lat": 42.8839793,
+"lon": 10.8547158,
+"tipo": "peak",
+"nome": "Monte Stella",
+"classe": "natural",
+"comune": "Scarlino"
+},
+{
+"lat": 43.1383233,
+"lon": 10.8015522,
+"tipo": "peak",
+"nome": "Poggio alla Stella",
+"classe": "natural",
+"comune": "Monterotondo Marittimo"
+}
+],
+"Via Goffredo Mameli, 24 - Grosseto": [
+{
+"lat": 42.8824023,
+"lon": 11.2757836,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Campagnatico"
+},
+{
+"lat": 42.4387383,
+"lon": 11.2108681,
+"tipo": "pedestrian",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Orbetello"
+},
+{
+"lat": 42.6369183,
+"lon": 11.6725522,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Pitigliano"
+}
+],
+"W|Stella|Grosseto": [
+[
+44.396897,
+8.493314
+]
+],
+"Teatro Goldoni, Massa Marittima": [],
+"P|Teatro Goldoni, Massa Marittima": [
+{
+"lat": 43.0500375,
+"lon": 10.8891049,
+"tipo": "residential",
+"nome": "Via Carlo Goldoni",
+"classe": "highway",
+"comune": "Massa Marittima",
+"fonte": "photon"
+},
+{
+"lat": 43.050186,
+"lon": 10.8885663,
+"tipo": "pedestrian",
+"nome": "Via Carlo Goldoni",
+"classe": "highway",
+"comune": "Massa Marittima",
+"fonte": "photon"
+},
+{
+"lat": 43.0497778,
+"lon": 10.8892548,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Goldoni",
+"classe": "amenity",
+"comune": "Massa Marittima",
+"fonte": "photon"
+}
+],
+"Massa Marittima, provincia di Grosseto": [
+{
+"lat": 43.0500376,
+"lon": 10.8879707,
+"tipo": "administrative",
+"nome": "Massa Marittima",
+"classe": "boundary",
+"comune": "Massa Marittima"
+}
+],
+"Cinema Arena Le Ferriere, Follonica": [],
+"P|Cinema Arena Le Ferriere, Follonica": [
+{
+"lat": 42.9213306,
+"lon": 10.7611033,
+"tipo": "cinema",
+"nome": "Cinema Estivo Le Ferriere",
+"classe": "amenity",
+"comune": "Follonica",
+"fonte": "photon"
+}
+],
+"W|Cinema Arena Le Ferriere|Follonica": [],
+"Cinema Supercinema, Orbetello": [
+{
+"lat": 42.4372881,
+"lon": 11.2092957,
+"tipo": "cinema",
+"nome": "Supercinema",
+"classe": "amenity",
+"comune": "Orbetello"
+}
+],
+"Orbetello, provincia di Grosseto": [
+{
+"lat": 42.4380944,
+"lon": 11.2107429,
+"tipo": "administrative",
+"nome": "Orbetello",
+"classe": "boundary",
+"comune": "Orbetello"
+}
+],
+"Pistoia, provincia di Pistoia": [
+{
+"lat": 43.9336213,
+"lon": 10.9174238,
+"tipo": "administrative",
+"nome": "Pistoia",
+"classe": "boundary",
+"comune": "Pistoia"
+}
+],
+"Pistoia, Pistoia": [
+{
+"lat": 43.9336213,
+"lon": 10.9174238,
+"tipo": "administrative",
+"nome": "Pistoia",
+"classe": "boundary",
+"comune": "Pistoia"
+}
+],
+"W|Pistoia|Pistoia": [
+[
+43.933333,
+10.916667
+]
+],
+"Giardino di Piazza della Resistenza Pistoia, Pistoia": [],
+"P|Giardino di Piazza della Resistenza Pistoia, Pistoia": [
+{
+"lat": 43.95395,
+"lon": 10.7184132,
+"tipo": "pedestrian",
+"nome": "Piazza della Resistenza",
+"classe": "highway",
+"comune": "Pescia",
+"fonte": "photon"
+},
+{
+"lat": 43.929298,
+"lon": 10.9205849,
+"tipo": "wood",
+"nome": "Piazza della Resistenza",
+"classe": "natural",
+"comune": "Pistoia",
+"fonte": "photon"
+},
+{
+"lat": 43.929298,
+"lon": 10.9205849,
+"tipo": "park",
+"nome": "Piazza della Resistenza",
+"classe": "leisure",
+"comune": "Pistoia",
+"fonte": "photon"
+}
+],
+"W|Giardino di Piazza della Resistenza Pistoia|Pistoia": [],
+"Excelsior, Montecatini-Terme": [
+{
+"lat": 43.8856652,
+"lon": 10.7740024,
+"tipo": "attraction",
+"nome": "Terme Excelsior",
+"classe": "tourism",
+"comune": "Montecatini Terme"
+},
+{
+"lat": 43.8844842,
+"lon": 10.7735691,
+"tipo": "cinema",
+"nome": "Cinema Excelsior",
+"classe": "amenity",
+"comune": "Montecatini Terme"
+}
+],
+"Montecatini-Terme, provincia di Pistoia": [
+{
+"lat": 43.883179,
+"lon": 10.7709533,
+"tipo": "administrative",
+"nome": "Montecatini Terme",
+"classe": "boundary",
+"comune": "Montecatini Terme"
+}
+],
+"Cinema Villa Baldi Papini, Pistoia": [],
+"P|Cinema Villa Baldi Papini, Pistoia": [
+{
+"lat": 43.8342313,
+"lon": 10.9636749,
+"tipo": "yes",
+"nome": "Villa Baldi Papini",
+"classe": "building",
+"comune": "Quarrata",
+"fonte": "photon"
+}
+],
+"Via dei Pappagalli, Pistoia": [
+{
+"lat": 43.9371217,
+"lon": 10.9129259,
+"tipo": "tertiary",
+"nome": "Via dei Pappagalli",
+"classe": "highway",
+"comune": "Pistoia"
+}
+],
+"Cinema Splendor, Pescia": [
+{
+"lat": 43.9006913,
+"lon": 10.6874519,
+"tipo": "cinema",
+"nome": "Splendor",
+"classe": "amenity",
+"comune": "Pescia"
+}
+],
+"Pescia, provincia di Pistoia": [
+{
+"lat": 43.90171,
+"lon": 10.6897811,
+"tipo": "administrative",
+"nome": "Pescia",
+"classe": "boundary",
+"comune": "Pescia"
+}
+],
+"Real Casa Santa dell’Annunziata Napoli, Napoli": [
+{
+"lat": 40.8509349,
+"lon": 14.2650493,
+"tipo": "yes",
+"nome": "Real Casa Santa dell'Annunziata",
+"classe": "building",
+"comune": "Napoli"
 }
 ]
 }
