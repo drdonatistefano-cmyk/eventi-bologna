@@ -1747,8 +1747,11 @@ function vistaElenco(lista,salvatiPag){
   document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
   var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
   // si aggiungono schede finché il segnaposto è vicino a quello che si vede (anche se resta in vista dopo un pezzo)
-  function riempi(){var n=0;while(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500&&n++<20){
-      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2}
+  /* 13/12/2026 (Stefano «vanno a scatti, si bloccano»): prima ogni scorrimento aggiungeva fino a 20 pezzi da 80 eventi in un
+       colpo (fino a 0,15 s fermo); ora 10 eventi per fotogramma, una sola misura per fotogramma, finché si è vicini al fondo */
+    var rq=0;function riempi(){if(!rq)rq=requestAnimationFrame(riempi1)}
+    function riempi1(){rq=0;if(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500){
+      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+10));fatte+=10;if(fatte<lista.length)riempi()}
     if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",riempi);if(DIFF[stato.citta])serve(stato.citta,["resto"])}}
   if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
