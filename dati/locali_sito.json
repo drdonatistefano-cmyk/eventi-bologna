@@ -3530,6 +3530,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Sardegna Turismo – eventi",
+   "comune": "Sardegna",
+   "citta": "ca",
+   "metodo": "sardegna_turismo",
+   "url": "https://www.sardegnaturismo.it/it/eventi",
+   "pagine": 8,
+   "luogo_da_evento": true,
+   "max": 120,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
+   "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
+   "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; da confermare con prova_lettori"
   }
  ],
  "bz": [
@@ -4662,6 +4675,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sardegna Turismo – eventi",
+   "comune": "Sardegna",
+   "citta": "ss",
+   "metodo": "sardegna_turismo",
+   "url": "https://www.sardegnaturismo.it/it/eventi",
+   "pagine": 8,
+   "luogo_da_evento": true,
+   "max": 120,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
+   "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
+   "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; da confermare con prova_lettori"
   }
  ],
  "br": [
@@ -8571,6 +8597,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sardegna Turismo – eventi",
+   "comune": "Sardegna",
+   "citta": "nu",
+   "metodo": "sardegna_turismo",
+   "url": "https://www.sardegnaturismo.it/it/eventi",
+   "pagine": 8,
+   "luogo_da_evento": true,
+   "max": 120,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
+   "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
+   "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; da confermare con prova_lettori"
   }
  ],
  "or": [
@@ -8684,6 +8723,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sardegna Turismo – eventi",
+   "comune": "Sardegna",
+   "citta": "or",
+   "metodo": "sardegna_turismo",
+   "url": "https://www.sardegnaturismo.it/it/eventi",
+   "pagine": 8,
+   "luogo_da_evento": true,
+   "max": 120,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
+   "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
+   "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; da confermare con prova_lettori"
   }
  ],
  "su": [
@@ -8797,6 +8849,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sardegna Turismo – eventi",
+   "comune": "Sardegna",
+   "citta": "su",
+   "metodo": "sardegna_turismo",
+   "url": "https://www.sardegnaturismo.it/it/eventi",
+   "pagine": 8,
+   "luogo_da_evento": true,
+   "max": 120,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
+   "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
+   "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; da confermare con prova_lettori"
   }
  ],
  "go": [

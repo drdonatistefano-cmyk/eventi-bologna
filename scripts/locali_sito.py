@@ -394,7 +394,57 @@ def m_elenco(c):
 GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo)\s*$")
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine}
+
+def date_senza_anno(testo, oggi=None):
+    """«05 Settembre - 13 Dicembre» o «13 Dicembre» senza anno (Sardegna Turismo) → (inizio, fine). L'anno è quello di oggi;
+    un inizio di più di 4 mesi fa diventa l'anno dopo, una fine con mese prima dell'inizio passa all'anno dopo."""
+    oggi = datetime.date.fromisoformat(oggi or OGGI)
+    m = re.search(r"(?i)\b(\d{1,2})\s+(%s)\.?(?:\s*[-–]\s*(\d{1,2})\s+(%s)\.?)?" % (MRX, MRX), testo or "")
+    if not m: return "", ""
+    g1, m1 = int(m.group(1)), MESI.get(m.group(2).lower())
+    g2, m2 = (int(m.group(3)), MESI.get(m.group(4).lower())) if m.group(3) else (g1, m1)
+    try:
+        y1 = oggi.year
+        ini = datetime.date(y1, m1, g1)
+        fine = datetime.date(y1 + (1 if (m2, g2) < (m1, g1) else 0), m2, g2)
+        if fine < oggi and (oggi - ini).days > 120:
+            ini = datetime.date(y1 + 1, m1, g1); fine = datetime.date(ini.year + (1 if (m2, g2) < (m1, g1) else 0), m2, g2)
+    except (ValueError, TypeError):
+        return "", ""
+    return ini.isoformat(), fine.isoformat()
+
+
+def m_sardegna_turismo(c, pagine=None):
+    """13/12/2026 (regola del cambio di metodo, province sarde nuove): l'elenco eventi di sardegnaturismo.it, a pagine
+    (?page=N). Ogni evento: link alla scheda /it/eventi/<nome>, date senza anno, luogo (comune o «Diverse località»), titolo.
+    pagine: dizionario {indirizzo: html} per le prove senza rete."""
+    base = c["url"].split("?")[0]; out, visti = [], set()
+    for i in range(c.get("pagine", 6)):
+        u = base if i == 0 else f"{base}?page={i}"
+        if pagine is not None: h = pagine.get(u, "")
+        else:
+            if not permesso(u): break
+            _, h = get(u)
+        if not h: break
+        pezzi = re.split(r'(?=<a[^>]+href="/it/eventi/[a-z0-9-]+"[^>]*>\s*<img)', h)
+        nuovi = 0
+        for pz in pezzi[1:]:
+            a = re.search(r'href="(/it/eventi/[a-z0-9-]+)"', pz).group(1)
+            if a in visti: continue
+            tit = re.search(r'<h2[^>]*>.*?<a[^>]+href="%s"[^>]*>(.*?)</a>' % re.escape(a), pz, re.S)
+            if not tit: continue
+            prima = testo(pz[:tit.start()])
+            ini, fin = date_senza_anno(prima, c.get("_oggi"))
+            if not ini: continue
+            dopo_data = re.split(r"(?i)\d{1,2}\s+(?:%s)\.?" % MRX, prima)[-1].strip(" -–\n")
+            sede = "" if re.search(r"(?i)diverse\s+localit", dopo_data) else dopo_data.strip()
+            visti.add(a); nuovi += 1
+            out.append({"titolo": testo(tit.group(1)).strip(), "data": ini, "fino": fin, "ora": "", "fonte": urllib.parse.urljoin(base, a),
+                        "biglietti": "", "descrizione": "", "categorie": "", "sede": sede})
+        if not nuovi: break
+    return out
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo}
 
 
 def leggi(c):
