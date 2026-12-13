@@ -9464,28 +9464,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "EventiOK – Macerata (jsonld)",
-   "comune": "Macerata",
-   "metodo": "jsonld",
-   "url": "https://eventiok.it/luoghi/teatro-lauro-rossi",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Macerata",
-   "comune": "Macerata",
-   "metodo": "elenco",
-   "url": "https://eventiok.it/luoghi/teatro-lauro-rossi",
-   "link": "^/eventi/[a-z0-9-]+/?$",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "max": 40,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "ap": [
@@ -9599,28 +9577,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "EventiOK – Ascoli Piceno (jsonld)",
-   "comune": "Ascoli Piceno",
-   "metodo": "jsonld",
-   "url": "https://eventiok.it/luoghi/teatro-ventidio-basso",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Ascoli Piceno",
-   "comune": "Ascoli Piceno",
-   "metodo": "elenco",
-   "url": "https://eventiok.it/luoghi/teatro-ventidio-basso",
-   "link": "^/eventi/[a-z0-9-]+/?$",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "max": 40,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "fm": [
@@ -9734,36 +9690,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro dell'Aquila",
-   "comune": "Fermo",
-   "metodo": "elenco",
-   "url": "https://www.amatmarche.net/fermo-2026-27",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Fermo (jsonld)",
-   "comune": "Fermo",
-   "metodo": "jsonld",
-   "url": "https://eventiok.it/luoghi/teatro-dell-aquila",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Fermo",
-   "comune": "Fermo",
-   "metodo": "elenco",
-   "url": "https://eventiok.it/luoghi/teatro-dell-aquila",
-   "link": "^/eventi/[a-z0-9-]+/?$",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "max": 40,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "lu": [
@@ -10114,14 +10040,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro Guglielmi",
-   "comune": "Massa",
-   "metodo": "elenco",
-   "url": "https://www.teatroguglielmi.it/taxonomy/term/12",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "nu": [
@@ -10613,14 +10531,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro Verdi",
-   "comune": "Gorizia",
-   "metodo": "elenco",
-   "url": "https://www.teatroverdi.gorizia.it",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "ao": [
@@ -10734,18 +10644,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro Splendor – Saison Culturelle",
-   "comune": "Aosta",
-   "metodo": "elenco",
-   "url": [
-    "https://saisonculturellevda.it/spettacoli/teatro",
-    "https://saisonculturellevda.it/spettacoli/musica"
-   ],
-   "genere": "Teatro",
-   "misto": true,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "tr": [
@@ -10859,36 +10757,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro Secci",
-   "comune": "Terni",
-   "metodo": "elenco",
-   "url": "https://teatrostabile.umbria.it/teatro/teatro-secci-terni",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Terni (jsonld)",
-   "comune": "Terni",
-   "metodo": "jsonld",
-   "url": "https://eventiok.it/luoghi/teatro-secci",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
-  },
-  {
-   "nome": "EventiOK – Terni",
-   "comune": "Terni",
-   "metodo": "elenco",
-   "url": "https://eventiok.it/luoghi/teatro-secci",
-   "link": "^/eventi/[a-z0-9-]+/?$",
-   "genere": "Teatro",
-   "luogo_da_evento": true,
-   "misto": true,
-   "max": 40,
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "ag": [
@@ -13622,14 +13490,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro della Società",
-   "comune": "Lecco",
-   "metodo": "elenco",
-   "url": "https://teatrosocietalecco.it",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "so": [
@@ -13743,14 +13603,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Teatro Sociale",
-   "comune": "Sondrio",
-   "metodo": "elenco",
-   "url": "https://www.visitasondrio.it/site/home/vivi/teatro-sociale-sondrio/programmazione/visualizza-tutta-la-programmazione.html",
-   "genere": "Teatro",
-   "note": "13/12/2026 sera: provincia sotto 20 eventi, nuovo lettore dal cartellone del teatro (Stefano 19:17 «fai tutto tu»)"
   }
  ],
  "mb": [
