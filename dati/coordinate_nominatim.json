@@ -18779,7 +18779,33 @@
 "Cinema Arena Giardino Corallo, Messina": "2026-12-13",
 "P|Cinema Arena Giardino Corallo, Messina": "2026-12-13",
 "Cinema Multisala Apollo, Messina": "2026-12-13",
-"Cinema Aurora, Sant'Agata di Militello": "2026-12-13"
+"Cinema Aurora, Sant'Agata di Militello": "2026-12-13",
+"Teatro Vittoria, Diamante": "2026-12-13",
+"Teatro Cinema Garden, Rende": "2026-12-13",
+"P|Teatro Cinema Garden, Rende": "2026-12-13",
+"Cinema Teatro Italia / Tieri Cosenza, Cosenza": "2026-12-13",
+"Grande Arena Rende, Rende": "2026-12-13",
+"P|Grande Arena Rende, Rende": "2026-12-13",
+"CineTeatro Metropol, Corigliano-Rossano": "2026-12-13",
+"P|CineTeatro Metropol, Corigliano-Rossano": "2026-12-13",
+"Via Provinciale, 70 - Corigliano Calabro (Cosenza)": "2026-12-13",
+"Cine-Teatro italia A. Tieri, Cosenza": "2026-12-13",
+"Piazza Giovanni Amendola - Cosenza. Sito ufficiale ❯ Facebook ❯": "2026-12-13",
+"P|Piazza Giovanni Amendola - Cosenza. Sito ufficiale ❯ Facebook ❯": "2026-12-13",
+"Loren, Praia a Mare": "2026-12-13",
+"Sale Unical, Rende": "2026-12-13",
+"Piazza Vermicelli, Università della Calabria, Arcavacata di Rende, Rende": "2026-12-13",
+"Cinema Teatro Gatto, Trebisacce": "2026-12-13",
+"P|Cinema Teatro Gatto, Trebisacce": "2026-12-13",
+"Cinema Loren, Praia a Mare": "2026-12-13",
+"P|Cinema Loren, Praia a Mare": "2026-12-13",
+"Cinemateatro Gatto, Trebisacce": "2026-12-13",
+"P|Cinemateatro Gatto, Trebisacce": "2026-12-13",
+"Cinema Multisala Andromeda River, Zumpano": "2026-12-13",
+"P|Cinema Multisala Andromeda River, Zumpano": "2026-12-13",
+"Saloncino della Musica di Palazzo de’ Rossi, Pistoia": "2026-12-13",
+"P|Saloncino della Musica di Palazzo de’ Rossi, Pistoia": "2026-12-13",
+"Teatro Comunale Libero Grassi, Pistoia": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -93209,5 +93235,584 @@
 "comune": "Sant'Agata di Militello",
 "fonte": "photon"
 }
+],
+"Teatro Auditorium Unical, Rende": [
+{
+"lat": 39.3677413,
+"lon": 16.2254252,
+"tipo": "theatre",
+"nome": "TAU Teatro Auditorium Unical",
+"classe": "amenity",
+"comune": "Rende"
+}
+],
+"Rende, provincia di Cosenza": [
+{
+"lat": 39.3319934,
+"lon": 16.1843828,
+"tipo": "administrative",
+"nome": "Rende",
+"classe": "boundary",
+"comune": "Rende"
+}
+],
+"Teatro Vittoria, Diamante": [],
+"P|Teatro Vittoria, Diamante": [
+{
+"lat": 41.9179886,
+"lon": 12.4636939,
+"tipo": "studio",
+"nome": "RAI - Teatro delle Vittorie",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8797422,
+"lon": 12.4750116,
+"tipo": "theatre",
+"nome": "Teatro Vittoria",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 45.6232335,
+"lon": 11.0300532,
+"tipo": "theatre",
+"nome": "Teatro Vittoria",
+"classe": "amenity",
+"comune": "Bosco Chiesanuova",
+"fonte": "photon"
+}
+],
+"W|Teatro Vittoria|Diamante": [],
+"Diamante, provincia di Cosenza": [
+{
+"lat": 39.6777304,
+"lon": 15.8211279,
+"tipo": "administrative",
+"nome": "Diamante",
+"classe": "boundary",
+"comune": "Diamante"
+}
+],
+"Teatro Cinema Garden, Rende": [],
+"P|Teatro Cinema Garden, Rende": [],
+"W|Teatro Cinema Garden|Rende": [],
+"Cosenza, Cosenza": [
+{
+"lat": 39.3099931,
+"lon": 16.2501929,
+"tipo": "administrative",
+"nome": "Cosenza",
+"classe": "boundary",
+"comune": "Cosenza"
+}
+],
+"W|Cosenza|Cosenza": [
+[
+39.3,
+16.25
+],
+[
+45.035224,
+7.64325
 ]
+],
+"Cosenza, provincia di Cosenza": [
+{
+"lat": 39.3099931,
+"lon": 16.2501929,
+"tipo": "administrative",
+"nome": "Cosenza",
+"classe": "boundary",
+"comune": "Cosenza"
+}
+],
+"Cinema Teatro Italia / Tieri Cosenza, Cosenza": [],
+"P|Cinema Teatro Italia / Tieri Cosenza, Cosenza": [
+{
+"lat": 39.2908232,
+"lon": 16.2524655,
+"tipo": "theatre",
+"nome": "Cinema Teatro “Aroldo Tieri\"",
+"classe": "amenity",
+"comune": "Cosenza",
+"fonte": "photon"
+}
+],
+"W|Cinema Teatro Italia / Tieri Cosenza|Cosenza": [],
+"Teatro Sybaris, Cosenza": [
+{
+"lat": 39.8087828,
+"lon": 16.2099849,
+"tipo": "theatre",
+"nome": "Teatro Sybaris",
+"classe": "amenity",
+"comune": "Castrovillari"
+}
+],
+"W|Teatro Sybaris|Cosenza": [
+[
+39.808768,
+16.210261
+]
+],
+"Grande Arena Rende, Rende": [],
+"P|Grande Arena Rende, Rende": [],
+"W|Grande Arena Rende|Rende": [],
+"Teatro Troisi, Morano Calabro": [
+{
+"lat": 39.8416703,
+"lon": 16.1386505,
+"tipo": "theatre",
+"nome": "Auditorium Comunale Massimo Troisi",
+"classe": "amenity",
+"comune": "Morano Calabro"
+}
+],
+"W|Teatro Troisi|Morano Calabro": [
+[
+40.830897,
+14.193581
+]
+],
+"Morano Calabro, provincia di Cosenza": [
+{
+"lat": 39.8439407,
+"lon": 16.135613,
+"tipo": "administrative",
+"nome": "Morano Calabro",
+"classe": "boundary",
+"comune": "Morano Calabro"
+}
+],
+"Cinema Italia, Cosenza": [
+{
+"lat": 39.2539011,
+"lon": 16.6974196,
+"tipo": "cinema",
+"nome": "Cinema Teatro Italia",
+"classe": "amenity",
+"comune": "San Giovanni in Fiore"
+}
+],
+"W|Cinema Italia|Cosenza": [
+[
+45.44795,
+9.20997
+],
+[
+45.832585,
+9.036594
+],
+[
+43.776111,
+11.250166
+],
+[
+43.846083,
+10.508312
+]
+],
+"Arena dei Cedri, Santa Maria del Cedro": [
+{
+"lat": 39.7461086,
+"lon": 15.8062023,
+"tipo": "construction",
+"nome": "Arena dei Cedri",
+"classe": "building",
+"comune": "Santa Maria del Cedro"
+}
+],
+"Santa Maria del Cedro, provincia di Cosenza": [
+{
+"lat": 39.7472648,
+"lon": 15.8365474,
+"tipo": "administrative",
+"nome": "Santa Maria del Cedro",
+"classe": "boundary",
+"comune": "Santa Maria del Cedro"
+}
+],
+"Cinema San Nicola, Cosenza": [
+{
+"lat": 39.2925451,
+"lon": 16.2560929,
+"tipo": "cinema",
+"nome": "Cinema San Nicola",
+"classe": "amenity",
+"comune": "Cosenza"
+}
+],
+"Civita, Civita": [
+{
+"lat": 42.8619941,
+"lon": 13.8985085,
+"tipo": "flowline",
+"nome": "Fosso della Civita",
+"classe": "waterway",
+"comune": "Colonnella"
+},
+{
+"lat": 37.5020066,
+"lon": 15.0930052,
+"tipo": "pedestrian",
+"nome": "Via Civita",
+"classe": "highway",
+"comune": "Catania"
+},
+{
+"lat": 39.8195628,
+"lon": 16.2985234,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 164 Cassano-Civita",
+"classe": "highway",
+"comune": "Civita"
+}
+],
+"W|Civita|Civita": [
+[
+39.833333,
+16.316667
+],
+[
+42.07675,
+13.04447
+]
+],
+"Civita, provincia di Cosenza": [
+{
+"lat": 39.828804,
+"lon": 16.312488,
+"tipo": "administrative",
+"nome": "Civita",
+"classe": "boundary",
+"comune": "Civita"
+}
+],
+"Spezzano della Sila, Spezzano della Sila": [
+{
+"lat": 39.3036117,
+"lon": 16.3372761,
+"tipo": "townhall",
+"nome": "Municipio di Spezzano della Sila",
+"classe": "amenity",
+"comune": "Spezzano della Sila"
+}
+],
+"Spezzano della Sila, provincia di Cosenza": [
+{
+"lat": 39.2994106,
+"lon": 16.3394496,
+"tipo": "administrative",
+"nome": "Spezzano della Sila",
+"classe": "boundary",
+"comune": "Spezzano della Sila"
+}
+],
+"Teatro Vittoria Castrovillari, Castrovillari": [
+{
+"lat": 39.8122515,
+"lon": 16.2030914,
+"tipo": "theatre",
+"nome": "Vittoria",
+"classe": "amenity",
+"comune": "Castrovillari"
+}
+],
+"Castrovillari, provincia di Cosenza": [
+{
+"lat": 39.8119315,
+"lon": 16.2026124,
+"tipo": "administrative",
+"nome": "Castrovillari",
+"classe": "boundary",
+"comune": "Castrovillari"
+}
+],
+"Amantea, provincia di Cosenza": [
+{
+"lat": 39.133189,
+"lon": 16.074591,
+"tipo": "administrative",
+"nome": "Amantea",
+"classe": "boundary",
+"comune": "Amantea"
+}
+],
+"CineTeatro Metropol, Corigliano-Rossano": [],
+"P|CineTeatro Metropol, Corigliano-Rossano": [],
+"Via Provinciale, 70 - Corigliano Calabro (Cosenza)": [],
+"P|Via Provinciale, 70 - Corigliano Calabro (Cosenza)": [
+{
+"lat": 39.6286983,
+"lon": 16.5191237,
+"tipo": "tertiary",
+"nome": "Via Provinciale",
+"classe": "highway",
+"comune": "Corigliano-Rossano",
+"fonte": "photon"
+},
+{
+"lat": 39.6255549,
+"lon": 16.516309,
+"tipo": "residential",
+"nome": "Via Provinciale",
+"classe": "highway",
+"comune": "Corigliano-Rossano",
+"fonte": "photon"
+}
+],
+"Corigliano-Rossano, provincia di Cosenza": [
+{
+"lat": 39.6043339,
+"lon": 16.6213859,
+"tipo": "administrative",
+"nome": "Corigliano-Rossano",
+"classe": "boundary",
+"comune": "Corigliano-Rossano"
+}
+],
+"W|CineTeatro Metropol|Corigliano-Rossano": [],
+"Cine-Teatro italia A. Tieri, Cosenza": [],
+"P|Cine-Teatro italia A. Tieri, Cosenza": [
+{
+"lat": 39.2908232,
+"lon": 16.2524655,
+"tipo": "theatre",
+"nome": "Cinema Teatro “Aroldo Tieri\"",
+"classe": "amenity",
+"comune": "Cosenza",
+"fonte": "photon"
+}
+],
+"Piazza Giovanni Amendola - Cosenza. Sito ufficiale ❯ Facebook ❯": [],
+"P|Piazza Giovanni Amendola - Cosenza. Sito ufficiale ❯ Facebook ❯": [],
+"W|Cine-Teatro italia A. Tieri|Cosenza": [],
+"Mormanno, provincia di Cosenza": [
+{
+"lat": 39.8883117,
+"lon": 15.9867013,
+"tipo": "administrative",
+"nome": "Mormanno",
+"classe": "boundary",
+"comune": "Mormanno"
+}
+],
+"Loren, Praia a Mare": [],
+"P|Loren, Praia a Mare": [
+{
+"lat": 39.900902,
+"lon": 15.779276,
+"tipo": "town",
+"nome": "Praia a Mare",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.9089219,
+"lon": 15.7752113,
+"tipo": "cemetery",
+"nome": "Cimitero di Praia a Mare",
+"classe": "landuse",
+"comune": "Praia a Mare",
+"fonte": "photon"
+}
+],
+"Via Aieta, 21 - Praia a Mare (Cosenza)": [
+{
+"lat": 39.8992166,
+"lon": 15.7810475,
+"tipo": "residential",
+"nome": "Via Aieta",
+"classe": "highway",
+"comune": "Praia a Mare"
+},
+{
+"lat": 39.9003629,
+"lon": 15.7800264,
+"tipo": "residential",
+"nome": "Via Aieta",
+"classe": "highway",
+"comune": "Praia a Mare"
+}
+],
+"Praia a Mare, provincia di Cosenza": [
+{
+"lat": 39.900902,
+"lon": 15.779276,
+"tipo": "administrative",
+"nome": "Praia a Mare",
+"classe": "boundary",
+"comune": "Praia a Mare"
+}
+],
+"Sale Unical, Rende": [],
+"P|Sale Unical, Rende": [
+{
+"lat": 39.355486,
+"lon": 16.2228192,
+"tipo": "residential",
+"nome": "Quartiere \"Maisonnettes\" centro residenziale Unical",
+"classe": "landuse",
+"comune": "Rende",
+"fonte": "photon"
+},
+{
+"lat": 39.3533225,
+"lon": 16.2283951,
+"tipo": "residential",
+"nome": "Quartiere San Gennaro - Unical",
+"classe": "landuse",
+"comune": "Rende",
+"fonte": "photon"
+},
+{
+"lat": 39.3587143,
+"lon": 16.2292836,
+"tipo": "garden",
+"nome": "Orto Botanico Unical",
+"classe": "leisure",
+"comune": "Rende",
+"fonte": "photon"
+}
+],
+"Piazza Vermicelli, Università della Calabria, Arcavacata di Rende, Rende": [],
+"P|Piazza Vermicelli, Università della Calabria, Arcavacata di Rende, Rende": [
+{
+"lat": 39.3614793,
+"lon": 16.2252869,
+"tipo": "library",
+"nome": "Biblioteca di Area tecnico-scientifica. BATS.",
+"classe": "amenity",
+"comune": "Arcavacata di Rende",
+"fonte": "photon"
+},
+{
+"lat": 39.3614566,
+"lon": 16.2263727,
+"tipo": "hackerspace",
+"nome": "Hacklab Cosenza",
+"classe": "leisure",
+"comune": "Arcavacata di Rende",
+"fonte": "photon"
+},
+{
+"lat": 39.3613739,
+"lon": 16.226391,
+"tipo": "educational_institution",
+"nome": "Centro di Calcolo ad Alte Prestazioni",
+"classe": "office",
+"comune": "Rende",
+"fonte": "photon"
+}
+],
+"Cinema Teatro Gatto, Trebisacce": [],
+"P|Cinema Teatro Gatto, Trebisacce": [],
+"Via Prima Piana 34, Trebisacce": [
+{
+"lat": 39.868031,
+"lon": 16.5316923,
+"tipo": "residential",
+"nome": "Via Prima Piana",
+"classe": "highway",
+"comune": "Trebisacce"
+}
+],
+"Trebisacce, provincia di Cosenza": [
+{
+"lat": 39.8701066,
+"lon": 16.530667,
+"tipo": "administrative",
+"nome": "Trebisacce",
+"classe": "boundary",
+"comune": "Trebisacce"
+}
+],
+"Cinema Sirenetta, Acquappesa": [
+{
+"lat": 39.478294,
+"lon": 15.9933998,
+"tipo": "cinema",
+"nome": "La Sirenetta",
+"classe": "amenity",
+"comune": "Acquappesa"
+}
+],
+"Acquappesa, provincia di Cosenza": [
+{
+"lat": 39.495533,
+"lon": 15.9541118,
+"tipo": "administrative",
+"nome": "Acquappesa",
+"classe": "boundary",
+"comune": "Acquappesa"
+}
+],
+"Cinema Sicoli, Amantea": [
+{
+"lat": 39.1352396,
+"lon": 16.0746687,
+"tipo": "cinema",
+"nome": "Arena Sicoli",
+"classe": "amenity",
+"comune": "Amantea"
+}
+],
+"Cinema Ciminelli, Castrovillari": [
+{
+"lat": 39.8125389,
+"lon": 16.2034344,
+"tipo": "cinema",
+"nome": "Ciminelli",
+"classe": "amenity",
+"comune": "Castrovillari"
+}
+],
+"Cinema Loren, Praia a Mare": [],
+"P|Cinema Loren, Praia a Mare": [],
+"W|Cinema Loren|Praia a Mare": [],
+"Cinema Garden, Rende": [
+{
+"lat": 39.3249953,
+"lon": 16.2416351,
+"tipo": "cinema",
+"nome": "Garden",
+"classe": "amenity",
+"comune": "Rende"
+}
+],
+"Cinemateatro Gatto, Trebisacce": [],
+"P|Cinemateatro Gatto, Trebisacce": [],
+"W|Cinemateatro Gatto|Trebisacce": [],
+"Cinema Multisala Andromeda River, Zumpano": [],
+"P|Cinema Multisala Andromeda River, Zumpano": [],
+"W|Cinema Multisala Andromeda River|Zumpano": [],
+"Zumpano, provincia di Cosenza": [
+{
+"lat": 39.3110979,
+"lon": 16.2914154,
+"tipo": "administrative",
+"nome": "Zumpano",
+"classe": "boundary",
+"comune": "Zumpano"
+}
+],
+"Pistoia, provincia di Pistoia": [
+{
+"lat": 43.9336213,
+"lon": 10.9174238,
+"tipo": "administrative",
+"nome": "Pistoia",
+"classe": "boundary",
+"comune": "Pistoia"
+}
+],
+"Saloncino della Musica di Palazzo de’ Rossi, Pistoia": [],
+"P|Saloncino della Musica di Palazzo de’ Rossi, Pistoia": [],
+"W|Saloncino della Musica di Palazzo de’ Rossi|Pistoia": [],
+"Teatro Comunale Libero Grassi, Pistoia": []
 }
