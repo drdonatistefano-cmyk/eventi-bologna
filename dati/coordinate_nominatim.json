@@ -19042,7 +19042,15 @@
 "Courmayeur Cinema, Courmayeur": "2026-12-13",
 "Ayas, provincia di Aosta": "2026-12-13",
 "Ayas, città metropolitana di Aosta": "2026-12-13",
-"Cinema Palanoir, Courmayeur": "2026-12-13"
+"Cinema Palanoir, Courmayeur": "2026-12-13",
+"Viale Ambrosetti, 5 - Morbegno (Sondrio)": "2026-12-13",
+"Cinema Teatro Iris, Morbegno": "2026-12-13",
+"Cinema Bernina, Chiesa in Valmalenco": "2026-12-13",
+"Teatro Politeama, Badia Polesine": "2026-12-13",
+"Teatro Duomo, Rovigo": "2026-12-13",
+"Teatro Politeama Badia Polesine, Badia Polesine": "2026-12-13",
+"Cinema Multisala Cinergia, Rovigo": "2026-12-13",
+"P|Cinema Multisala Cinergia, Rovigo": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -102180,5 +102188,581 @@
 "comune": "Saint-Christophe"
 }
 ],
-"W|Cinema Cinelandia Aosta|Saint-Christophe": []
+"W|Cinema Cinelandia Aosta|Saint-Christophe": [],
+"Teatro sociale, Sondrio": [
+{
+"lat": 46.1703961,
+"lon": 9.8692722,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Sondrio"
+}
+],
+"Sondrio, provincia di Sondrio": [
+{
+"lat": 46.1712084,
+"lon": 9.8716216,
+"tipo": "administrative",
+"nome": "Sondrio",
+"classe": "boundary",
+"comune": "Sondrio"
+}
+],
+"Teatro Sociale, Sondrio": [
+{
+"lat": 46.1703961,
+"lon": 9.8692722,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Sondrio"
+}
+],
+"Cinema Pedretti, Morbegno": [
+{
+"lat": 46.1337844,
+"lon": 9.568779,
+"tipo": "cinema",
+"nome": "Cinema Pedretti",
+"classe": "amenity",
+"comune": "Morbegno"
+}
+],
+"Morbegno, provincia di Sondrio": [
+{
+"lat": 46.1313095,
+"lon": 9.5696759,
+"tipo": "administrative",
+"nome": "Morbegno",
+"classe": "boundary",
+"comune": "Morbegno"
+}
+],
+"Bormio, Bormio": [
+{
+"lat": 46.4635644,
+"lon": 10.3758836,
+"tipo": "station",
+"nome": "Bormio",
+"classe": "aerialway",
+"comune": "Bormio"
+},
+{
+"lat": 46.4621355,
+"lon": 10.3724437,
+"tipo": "station",
+"nome": "Bormio",
+"classe": "aerialway",
+"comune": "Bormio"
+},
+{
+"lat": 46.4707397,
+"lon": 10.369278,
+"tipo": "park",
+"nome": "Bormio Terme",
+"classe": "leisure",
+"comune": "Bormio"
+}
+],
+"Bormio, provincia di Sondrio": [
+{
+"lat": 46.4676705,
+"lon": 10.3774659,
+"tipo": "administrative",
+"nome": "Bormio",
+"classe": "boundary",
+"comune": "Bormio"
+}
+],
+"Chiesa in Valmalenco, Chiesa in Valmalenco": [
+{
+"lat": 46.2641201,
+"lon": 9.8497054,
+"tipo": "village",
+"nome": "Chiesa in Valmalenco",
+"classe": "place",
+"comune": "Chiesa in Valmalenco"
+},
+{
+"lat": 46.2638115,
+"lon": 9.8483975,
+"tipo": "townhall",
+"nome": "Chiesa in Valmalenco",
+"classe": "amenity",
+"comune": "Chiesa in Valmalenco"
+}
+],
+"Chiesa in Valmalenco, provincia di Sondrio": [
+{
+"lat": 46.2958048,
+"lon": 9.7992878,
+"tipo": "administrative",
+"nome": "Chiesa in Valmalenco",
+"classe": "boundary",
+"comune": "Chiesa in Valmalenco"
+},
+{
+"lat": 46.2641201,
+"lon": 9.8497054,
+"tipo": "village",
+"nome": "Chiesa in Valmalenco",
+"classe": "place",
+"comune": "Chiesa in Valmalenco"
+}
+],
+"Teglio, Teglio": [
+{
+"lat": 46.1723767,
+"lon": 10.0671218,
+"tipo": "townhall",
+"nome": "Municipio di Teglio",
+"classe": "amenity",
+"comune": "Tresenda"
+},
+{
+"lat": 46.1591357,
+"lon": 10.0363304,
+"tipo": "village",
+"nome": "San Giacomo",
+"classe": "place",
+"comune": "San Giacomo"
+}
+],
+"W|Teglio|Teglio": [
+[
+46.166667,
+10.066667
+],
+[
+43.9,
+12.4167
+],
+[
+46.17235,
+10.06399
+]
+],
+"Teglio, provincia di Sondrio": [
+{
+"lat": 46.1722169,
+"lon": 10.0669066,
+"tipo": "administrative",
+"nome": "Teglio",
+"classe": "boundary",
+"comune": "Teglio"
+}
+],
+"Valdidentro, Valdidentro": [
+{
+"lat": 46.5089085,
+"lon": 10.2908053,
+"tipo": "administrative",
+"nome": "Valdidentro",
+"classe": "boundary",
+"comune": "Valdidentro"
+}
+],
+"W|Valdidentro|Valdidentro": [
+[
+46.489107,
+10.295149
+]
+],
+"Valdidentro, provincia di Sondrio": [
+{
+"lat": 46.5089085,
+"lon": 10.2908053,
+"tipo": "administrative",
+"nome": "Valdidentro",
+"classe": "boundary",
+"comune": "Valdidentro"
+},
+{
+"lat": 46.4896863,
+"lon": 10.2951245,
+"tipo": "municipality",
+"nome": "Valdidentro",
+"classe": "place",
+"comune": "Valdidentro"
+}
+],
+"Cineteatro Victoria, Chiavenna": [
+{
+"lat": 46.3217422,
+"lon": 9.4070963,
+"tipo": "cinema",
+"nome": "Cineteatro Victoria",
+"classe": "amenity",
+"comune": "Chiavenna"
+}
+],
+"Chiavenna, provincia di Sondrio": [
+{
+"lat": 46.3200662,
+"lon": 9.4007426,
+"tipo": "administrative",
+"nome": "Chiavenna",
+"classe": "boundary",
+"comune": "Chiavenna"
+}
+],
+"Cinelux, Livigno": [
+{
+"lat": 46.5448531,
+"lon": 10.1408216,
+"tipo": "cinema",
+"nome": "Cinelux",
+"classe": "amenity",
+"comune": "Livigno"
+}
+],
+"Livigno, provincia di Sondrio": [
+{
+"lat": 46.5381734,
+"lon": 10.1359928,
+"tipo": "administrative",
+"nome": "Livigno",
+"classe": "boundary",
+"comune": "Livigno"
+}
+],
+"3, Morbegno": [
+{
+"lat": 45.4929952,
+"lon": 9.2160648,
+"tipo": "house",
+"nome": "3",
+"classe": "place",
+"comune": "Milano"
+},
+{
+"lat": 45.5501804,
+"lon": 11.5228196,
+"tipo": "house",
+"nome": "3",
+"classe": "place",
+"comune": "Vicenza"
+},
+{
+"lat": 46.1313095,
+"lon": 9.5696759,
+"tipo": "administrative",
+"nome": "Morbegno",
+"classe": "boundary",
+"comune": "Morbegno"
+}
+],
+"Viale Ambrosetti, 5 - Morbegno (Sondrio)": [],
+"P|Viale Ambrosetti, 5 - Morbegno (Sondrio)": [
+{
+"lat": 46.1339146,
+"lon": 9.5687142,
+"tipo": "cinema",
+"nome": "Cinema Tre",
+"classe": "amenity",
+"comune": "Morbegno",
+"fonte": "photon"
+}
+],
+"Excelsior, Sondrio": [
+{
+"lat": 46.1701094,
+"lon": 9.8735794,
+"tipo": "cinema",
+"nome": "Excelsior",
+"classe": "amenity",
+"comune": "Sondrio"
+}
+],
+"Starplex, Sondrio": [
+{
+"lat": 46.165178,
+"lon": 9.8691258,
+"tipo": "cinema",
+"nome": "Starplex",
+"classe": "amenity",
+"comune": "Sondrio"
+}
+],
+"Mignon, Tirano": [
+{
+"lat": 46.2157421,
+"lon": 10.170328,
+"tipo": "cinema",
+"nome": "Mignon",
+"classe": "amenity",
+"comune": "Tirano"
+}
+],
+"Tirano, provincia di Sondrio": [
+{
+"lat": 46.2156719,
+"lon": 10.1731777,
+"tipo": "administrative",
+"nome": "Tirano",
+"classe": "boundary",
+"comune": "Tirano"
+}
+],
+"Cinema 3, Morbegno": [
+{
+"lat": 46.1339146,
+"lon": 9.5687142,
+"tipo": "cinema",
+"nome": "Cinema Tre",
+"classe": "amenity",
+"comune": "Morbegno"
+}
+],
+"Via Tommaso Ambrosetti 5, Morbegno": [
+{
+"lat": 46.1339146,
+"lon": 9.5687142,
+"tipo": "cinema",
+"nome": "Cinema Tre",
+"classe": "amenity",
+"comune": "Morbegno"
+}
+],
+"Cinema Teatro Iris, Morbegno": [],
+"P|Cinema Teatro Iris, Morbegno": [
+{
+"lat": 46.1345914,
+"lon": 9.5686124,
+"tipo": "cinema",
+"nome": "Cinema Iris",
+"classe": "amenity",
+"comune": "Morbegno",
+"fonte": "photon"
+},
+{
+"lat": 43.0675342,
+"lon": 13.654385,
+"tipo": "theatre",
+"nome": "Teatro comunale dell'Iride",
+"classe": "amenity",
+"comune": "Petritoli",
+"fonte": "photon"
+}
+],
+"Cinema Victoria, Chiavenna": [
+{
+"lat": 46.3217422,
+"lon": 9.4070963,
+"tipo": "cinema",
+"nome": "Cineteatro Victoria",
+"classe": "amenity",
+"comune": "Chiavenna"
+}
+],
+"Cinema Bernina, Chiesa in Valmalenco": [],
+"P|Cinema Bernina, Chiesa in Valmalenco": [
+{
+"lat": 46.2686853,
+"lon": 9.8499226,
+"tipo": "residential",
+"nome": "Via Bernina",
+"classe": "highway",
+"comune": "Chiesa in Valmalenco",
+"fonte": "photon"
+},
+{
+"lat": 46.2726946,
+"lon": 9.8500122,
+"tipo": "unclassified",
+"nome": "Via Bernina",
+"classe": "highway",
+"comune": "Chiesa in Valmalenco",
+"fonte": "photon"
+},
+{
+"lat": 46.2929681,
+"lon": 9.8643108,
+"tipo": "chair_lift",
+"nome": "Baby Bernina",
+"classe": "aerialway",
+"comune": "Chiesa in Valmalenco",
+"fonte": "photon"
+}
+],
+"W|Cinema Bernina|Chiesa in Valmalenco": [],
+"Cinema Cinelux, Livigno": [
+{
+"lat": 46.5448531,
+"lon": 10.1408216,
+"tipo": "cinema",
+"nome": "Cinelux",
+"classe": "amenity",
+"comune": "Livigno"
+}
+],
+"Teatro Politeama, Badia Polesine": [],
+"P|Teatro Politeama, Badia Polesine": [
+{
+"lat": 45.0952166,
+"lon": 11.4934034,
+"tipo": "cinema",
+"nome": "Cinema Politeama",
+"classe": "amenity",
+"comune": "Badia Polesine",
+"fonte": "photon"
+}
+],
+"Badia Polesine, provincia di Rovigo": [
+{
+"lat": 45.0913593,
+"lon": 11.4948552,
+"tipo": "administrative",
+"nome": "Badia Polesine",
+"classe": "boundary",
+"comune": "Badia Polesine"
+},
+{
+"lat": 45.0940564,
+"lon": 11.4934621,
+"tipo": "town",
+"nome": "Badia Polesine",
+"classe": "place",
+"comune": "Badia Polesine"
+}
+],
+"Teatro Duomo, Rovigo": [],
+"P|Teatro Duomo, Rovigo": [
+{
+"lat": 45.0709755,
+"lon": 11.7922367,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Rovigo",
+"fonte": "photon"
+},
+{
+"lat": 45.0694142,
+"lon": 11.7892356,
+"tipo": "place_of_worship",
+"nome": "Duomo di Rovigo",
+"classe": "amenity",
+"comune": "Rovigo",
+"fonte": "photon"
+},
+{
+"lat": 42.7350928,
+"lon": 12.7394869,
+"tipo": "theatre",
+"nome": "Teatro Caio Melisso",
+"classe": "amenity",
+"comune": "Spoleto",
+"fonte": "photon"
+}
+],
+"W|Teatro Duomo|Rovigo": [],
+"Rovigo, provincia di Rovigo": [
+{
+"lat": 45.0698171,
+"lon": 11.7888083,
+"tipo": "administrative",
+"nome": "Rovigo",
+"classe": "boundary",
+"comune": "Rovigo"
+}
+],
+"Teatro Politeama Badia Polesine, Badia Polesine": [],
+"P|Teatro Politeama Badia Polesine, Badia Polesine": [
+{
+"lat": 45.0952166,
+"lon": 11.4934034,
+"tipo": "cinema",
+"nome": "Cinema Politeama",
+"classe": "amenity",
+"comune": "Badia Polesine",
+"fonte": "photon"
+}
+],
+"Teatro Sociale Rovigo, Rovigo": [
+{
+"lat": 45.0709755,
+"lon": 11.7922367,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Rovigo"
+}
+],
+"Teatro Ballarin, Lendinara": [
+{
+"lat": 45.0833188,
+"lon": 11.5984648,
+"tipo": "theatre",
+"nome": "Teatro comunale Ballarin",
+"classe": "amenity",
+"comune": "Lendinara"
+}
+],
+"Lendinara, provincia di Rovigo": [
+{
+"lat": 45.0807335,
+"lon": 11.5826373,
+"tipo": "administrative",
+"nome": "Lendinara",
+"classe": "boundary",
+"comune": "Lendinara"
+},
+{
+"lat": 45.0832589,
+"lon": 11.6041641,
+"tipo": "town",
+"nome": "Lendinara",
+"classe": "place",
+"comune": "Lendinara"
+}
+],
+"Adria, provincia di Rovigo": [
+{
+"lat": 45.0531228,
+"lon": 12.0572,
+"tipo": "administrative",
+"nome": "Adria",
+"classe": "boundary",
+"comune": "Adria"
+}
+],
+"Rovigo, Rovigo": [
+{
+"lat": 45.0698171,
+"lon": 11.7888083,
+"tipo": "administrative",
+"nome": "Rovigo",
+"classe": "boundary",
+"comune": "Rovigo"
+}
+],
+"W|Rovigo|Rovigo": [
+[
+45.0809,
+11.794
+],
+[
+44.09062,
+11.44635
+],
+[
+43.53776,
+-5.559782
+]
+],
+"Palazzo Roncale, Rovigo": [
+{
+"lat": 45.0707838,
+"lon": 11.7895731,
+"tipo": "public",
+"nome": "Palazzo Roncale",
+"classe": "building",
+"comune": "Rovigo"
+}
+],
+"Cinema Multisala Cinergia, Rovigo": [],
+"P|Cinema Multisala Cinergia, Rovigo": [],
+"W|Cinema Multisala Cinergia|Rovigo": []
 }
