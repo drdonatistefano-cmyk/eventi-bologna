@@ -15,4 +15,5 @@ assert e[0]["indirizzo"] == "Via Roma 1" and "indirizzo" not in e[1], e
 assert m[0]["indirizzo"] == "Piazza Grande 2", m
 h = open(os.path.join(R, "scorri", "index.html"), encoding="utf-8").read()
 assert 'luogo:e.luogo,citta:e.citta||citta,indirizzo:e.indirizzo||""' in h and 'indirizzo:m.indirizzo||""' in h
+assert '<small class="vind">' in h, "l'indirizzo non compare nella scheda dell'elenco"
 print("prova_indirizzi_schede: riuscita")
