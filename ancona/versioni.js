@@ -1,0 +1,1 @@
+window.ACH_VERSIONI={"eventi":"fc8c55feaa","eventi-presto":"a79335e100","eventi-resto":"ad115a225c","serate":"9f1b016ebe","mostre":"5669408e65","cinema":"8ed42c7b1b","incontri":"7b90a00b48","visite":"fe0c1eaa5e","sport":"be89516280"};

@@ -1,0 +1,888 @@
+{
+ "sigla": "an",
+ "data": "2026-12-13",
+ "luoghi": [
+  {
+   "nome": "Cinema Azzurro",
+   "comune": "Ancona",
+   "cat": "cinema",
+   "sito": "http://azzurrocinema.altervista.org/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Teatro Italia",
+   "comune": "Ancona",
+   "cat": "cinema",
+   "sito": "https://www.teoremacinema.it/cinema-teatro-italia/",
+   "pagina": "https://www.teoremacinema.it/cinema-teatro-italia/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Multiplex Giometti Ancona",
+   "comune": "Ancona",
+   "cat": "cinema",
+   "sito": "https://www.giomettirealestatecinema.it/cinema/multiplex-ancona/programmazione",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Goldoni, Ancona",
+   "comune": "Ancona",
+   "cat": "cinema",
+   "sito": "https://ancona.movieland.18tickets.it/",
+   "pagina": "https://ancona.movieland.18tickets.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Suasa",
+   "comune": "Castelleone di Suasa",
+   "cat": "cinema",
+   "sito": "https://cinemasuasa.it/",
+   "pagina": "https://cinemasuasa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Movieland Fabriano",
+   "comune": "Fabriano",
+   "cat": "cinema",
+   "sito": "https://fabriano.movieland.18tickets.it/",
+   "pagina": "https://fabriano.movieland.18tickets.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Multiplex Giometti",
+   "comune": "Jesi",
+   "cat": "cinema",
+   "sito": "https://www.giomettirealestatecinema.it/cinema/multiplex-jesi/programmazione",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cineteatro Gabbiano",
+   "comune": "Senigallia",
+   "cat": "cinema",
+   "sito": "https://www.cinemagabbiano.it/",
+   "pagina": "https://www.cinemagabbiano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Tecnico-Scientifica-Biomedica",
+   "comune": "Ancona",
+   "cat": "biblioteca",
+   "sito": "https://cad.univpm.it/SebinaOpac/library/Tecnico-Scientifica-Biomedica/UANBU",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale",
+   "comune": "Castelfidardo",
+   "cat": "biblioteca",
+   "sito": "http://comune.castelfidardo.an.it/",
+   "pagina": "https://comune.castelfidardo.an.it/it/eventi",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Multimediale Romualdo Sassi",
+   "comune": "Fabriano",
+   "cat": "biblioteca",
+   "sito": "http://www.bibliotecafabriano.it",
+   "pagina": "https://bibliomarchenord.it/SebinaOpac/news/unora-di-storia-locale-con-labstoria-calendario/447244",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca dei frati minori del Convento La Pace",
+   "comune": "Sassoferrato",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.sassoferrato.an.it/hh/index.php",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca Comunale Antonelliana",
+   "comune": "Senigallia",
+   "cat": "biblioteca",
+   "sito": "https://biblioteca.comune.senigallia.an.it/",
+   "pagina": "https://biblioteca.comune.senigallia.an.it/categoria/eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Il posto delle parole",
+   "comune": "Serra de' Conti",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.serradeconti.an.it/amministrazione/enti_e_fondazioni/ente_17.html",
+   "pagina": "https://www.comune.serradeconti.an.it/amministrazione/enti_e_fondazioni/ente_17.html",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Rave Space",
+   "comune": "Osimo",
+   "cat": "evento",
+   "sito": "https://www.di-casa-in-casa-catering.it/spazio-feste-rave-space",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "",
+   "cat": "museo",
+   "sito": "https://parcozolfomarcheromagna.it/",
+   "pagina": "https://parcozolfomarcheromagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Tattile Statale Omero",
+   "comune": "Ancona",
+   "cat": "museo",
+   "sito": "https://www.museoomero.it/main?pp=pagina_iniziale",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico nazionale delle Marche",
+   "comune": "Ancona",
+   "cat": "museo",
+   "sito": "https://www.musei.marche.beniculturali.it/musei/?mid=200&nome=museo-archeologico-nazionale-delle-marche",
+   "pagina": "https://museinazionalimarche.cultura.gov.it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo botanico di Ancona",
+   "comune": "Ancona",
+   "cat": "museo",
+   "sito": "http://www.museobotanico.univpm.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo diocesano di Ancona \"Mons. Cesare Recanatini\"",
+   "comune": "Ancona",
+   "cat": "museo",
+   "sito": "http://www.museodiocesanoancona.it/",
+   "pagina": "https://www.museodiocesanoancona.it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Pinacoteca civica \"Francesco Podesti\"",
+   "comune": "Ancona",
+   "cat": "museo",
+   "sito": "https://www.comuneancona.it/ankonline/cultura/pinacoteca-comunale/",
+   "pagina": "https://www.comuneancona.it/ankonline/cultura/pinacoteca-comunale/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico nazionale di Arcevia",
+   "comune": "Arcevia",
+   "cat": "museo",
+   "sito": "https://musei.beniculturali.it/musei?mid=202&nome=museo-archeologico-statale-di-arcevia",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "Arcevia",
+   "cat": "museo",
+   "sito": "https://parcozolfomarcheromagna.it/",
+   "pagina": "https://parcozolfomarcheromagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo internazionale dell'immagine postale di Belvedere Ostrense",
+   "comune": "Belvedere Ostrense",
+   "cat": "museo",
+   "sito": "https://www.comune.belvedere.an.it/vivere-in-citta/visite-virtuali/museo-internazionale-dell-immagine-postale.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Città sotterranea di Camerano",
+   "comune": "Camerano",
+   "cat": "museo",
+   "sito": "http://www.comune.camerano.an.it",
+   "pagina": "https://comune.camerano.an.it/novita/natale-a-camerano-2026-un-mese-di-eventi-tradizioni-e-magia-per-grandi-e-piccini/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "museo del Risorgimento di Castelfidardo",
+   "comune": "Castelfidardo",
+   "cat": "museo",
+   "sito": "https://www.museodelrisorgimentocastelfidardo.it/",
+   "pagina": "https://www.museodelrisorgimentocastelfidardo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo internazionale della fisarmonica di Castelfidardo",
+   "comune": "Castelfidardo",
+   "cat": "museo",
+   "sito": "https://www.museodellafisarmonica.it/",
+   "pagina": "https://www.museodellafisarmonica.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico archeologico della Città romana di Suasa \"Alvaro Casagrande\"",
+   "comune": "Castelleone di Suasa",
+   "cat": "museo",
+   "sito": "https://www.progettosuasa.it/",
+   "pagina": "https://www.progettosuasa.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Civica raccolta di Palazzo Fossa Mancini",
+   "comune": "Castelplanio",
+   "cat": "museo",
+   "sito": "http://www.musei.marche.it/web/RicercaMusei/DettagliMuseo.aspx?id=17",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Carlo Urbani",
+   "comune": "Castelplanio",
+   "cat": "museo",
+   "sito": "http://museocarlourbani.it/",
+   "pagina": "http://museocarlourbani.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "raccolta di opere d’arte Antica Farmacia Giuli",
+   "comune": "Cerreto d'Esi",
+   "cat": "museo",
+   "sito": "http://www.cerretodesi.pannet.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Casa natale di Maria Montessori",
+   "comune": "Chiaravalle",
+   "cat": "museo",
+   "sito": "https://www.casemuseomarche.it/casa-natale-di-maria-montessori/",
+   "pagina": "https://www.casemuseomarche.it/casa-natale-di-maria-montessori/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Antico Molino Patregnani",
+   "comune": "Corinaldo",
+   "cat": "museo",
+   "sito": "http://www.anticomolinopatregnani.it",
+   "pagina": "https://www.anticomolinopatregnani.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Antiquarium di Santa Maria in Portuno",
+   "comune": "Corinaldo",
+   "cat": "museo",
+   "sito": "http://santamariainportuno.it/",
+   "pagina": "https://santamariainportuno.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "sala del costume e delle tradizioni popolari",
+   "comune": "Corinaldo",
+   "cat": "museo",
+   "sito": "https://www.pozzodellapolenta.it/sala-del-costume-delle-tradizioni-popolari/",
+   "pagina": "https://www.pozzodellapolenta.it/sala-del-costume-delle-tradizioni-popolari/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "museo internazionale dell'etichetta del vino",
+   "comune": "Cupramontana",
+   "cat": "museo",
+   "sito": "https://www.museoetichetta.it/",
+   "pagina": "https://www.museoetichetta.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Archivio storico delle Cartiere Miliani Fabriano",
+   "comune": "Fabriano",
+   "cat": "museo",
+   "sito": "http://www.accademiadeimusici.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo dei mestieri in bicicletta",
+   "comune": "Fabriano",
+   "cat": "museo",
+   "sito": "http://www.mestieriinbicicletta.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della Carta e della Filigrana",
+   "comune": "Fabriano",
+   "cat": "museo",
+   "sito": "https://www.museodellacarta.com/",
+   "pagina": "https://www.museodellacarta.com/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della Farmacia Mazzolini-Giuseppucci",
+   "comune": "Fabriano",
+   "cat": "museo",
+   "sito": "https://www.fabriano-matelica.it/museo-diocesano/",
+   "pagina": "https://www.diocesifabriano.it/museo-diocesano/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della civiltà contadina",
+   "comune": "Fabriano",
+   "cat": "museo",
+   "sito": "http://www.museolaginestra.it/MuseoCiviltaContadina",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della Resistenza Capitano Ispettore Goffredo Baldelli",
+   "comune": "Falconara Marittima",
+   "cat": "museo",
+   "sito": "https://www.comune.falconara-marittima.an.it/area_letturaLuogo/536/pagsistema.html/",
+   "pagina": "https://www.comune.falconara-marittima.an.it/area_letturaLuogo/536/pagsistema.html/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pinacoteca internazionale d'arte francescana contemporanea",
+   "comune": "Falconara Marittima",
+   "cat": "museo",
+   "sito": "http://www.bibliotecafrancescanapicena.it/",
+   "pagina": "https://www.bibliotecafrancescanapicena.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo memoriale della battaglia di Filottrano",
+   "comune": "Filottrano",
+   "cat": "museo",
+   "sito": "http://www.filottrano1944.it/",
+   "pagina": "http://www.filottrano1944.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Genga arte storia territorio",
+   "comune": "Genga",
+   "cat": "museo",
+   "sito": "https://www.frasassiexperiences.com/it/museo-arte-storia-territorio/",
+   "pagina": "https://www.frasassiexperiences.com/it/museo-arte-storia-territorio/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo speleo paleontologico ed archeologico Grotte di Frasassi",
+   "comune": "Genga",
+   "cat": "museo",
+   "sito": "https://www.frasassi.com/DintorniMuseoSpeleo.aspx?L=IT",
+   "pagina": "https://www.museodisanvittore.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Adriano Colocci-Vespucci",
+   "comune": "Jesi",
+   "cat": "museo",
+   "sito": "https://www.comune.jesi.an.it/articoli/Casa-museo-Colocci-Vespucci/",
+   "pagina": "https://www.comune.jesi.an.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico archeologico di Jesi e del territorio",
+   "comune": "Jesi",
+   "cat": "museo",
+   "sito": "https://www.palazzopianetti.it/",
+   "pagina": "https://www.palazzopianetti.it/w/la-bocca-del-fiume",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di Palazzo Bisaccioni",
+   "comune": "Jesi",
+   "cat": "museo",
+   "sito": "https://www.fondazionecrj.it/",
+   "pagina": "https://www.fondazionecrj.it/il-primato-dellocchio/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Palazzo Ghislieri Nuovo - Museo di Federico II",
+   "comune": "Jesi",
+   "cat": "museo",
+   "sito": "http://museodiocesanojesi.wordpress.com/",
+   "pagina": "https://museodiocesanojesi.wordpress.com/category/mostre/",
+   "date_future": 19,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Pontificio Santa Casa",
+   "comune": "Loreto",
+   "cat": "museo",
+   "sito": "http://museopontificio.santuarioloreto.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Storico Aeronautico",
+   "comune": "Loreto",
+   "cat": "museo",
+   "sito": "https://museostoricoaeronautico.it/",
+   "pagina": "https://museostoricoaeronautico.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico e della mail art",
+   "comune": "Montecarotto",
+   "cat": "museo",
+   "sito": "https://www.visitmontecarotto.it/cosa-visitare/museo-mail-art/",
+   "pagina": "https://www.visitmontecarotto.it/category/mail-art/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo Utensilia",
+   "comune": "Morro d'Alba",
+   "cat": "museo",
+   "sito": "https://www.comune.morrodalba.an.it/it/vivere/744994?category_id=303105",
+   "pagina": "https://www.comune.morrodalba.an.it/it/events",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Antiquarium Statale di Numana",
+   "comune": "Numana",
+   "cat": "museo",
+   "sito": "https://www.musei.marche.beniculturali.it/musei/?mid=203&nome=antiquarium-statale-di-numana",
+   "pagina": "https://museinazionalimarche.cultura.gov.it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della Rocca di Offagna",
+   "comune": "Offagna",
+   "cat": "museo",
+   "sito": "https://www.visitoffagna.it/museo-della-rocca-offagna/",
+   "pagina": "https://www.visitoffagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di scienze naturali Luigi Paolucci",
+   "comune": "Offagna",
+   "cat": "museo",
+   "sito": "https://www.visitoffagna.it/museo-della-liberazione-di-ancona/",
+   "pagina": "https://www.visitoffagna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo San Giuseppe da Copertino",
+   "comune": "Osimo",
+   "cat": "museo",
+   "sito": "http://www.sgiusecoperosimo.it",
+   "pagina": "http://www.sgiusecoperosimo.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo di scienze Campana",
+   "comune": "Osimo",
+   "cat": "museo",
+   "sito": "http://www.comune.osimo.an.it/museo_civico/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (RemoteDisconnected)"
+  },
+  {
+   "nome": "Pinacoteca comunale di Ostra",
+   "comune": "Ostra",
+   "cat": "museo",
+   "sito": "http://www.sistemamuseale.provincia.ancona.it/musei/ostra.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo civico-parrocchiale Maria Crocefisso Satellico",
+   "comune": "Ostra Vetere",
+   "cat": "museo",
+   "sito": "https://www.regione.marche.it/Regione-Utile/Cultura/Ricerca-Musei/Id/42/OSTRA-VETERE-Polo-Museale-Terra-di-Montenovo",
+   "pagina": "https://www.regione.marche.it/Regione-Utile/Cultura/Ricerca-Musei/Id/42/OSTRA-VETERE-Polo-Museale-Terra-di-Montenovo",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Telefono",
+   "comune": "San Marcello",
+   "cat": "museo",
+   "sito": "https://www.comune.sanmarcello.an.it/c042041/zf/index.php/servizi-aggiuntivi/index/index/idtesto/31",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "MAM'S - Galleria d'Arte Contemporanea",
+   "comune": "Sassoferrato",
+   "cat": "museo",
+   "sito": "https://www.sassoferratoturismo.it/mams-galleria-darte-contemporanea/",
+   "pagina": "https://www.sassoferratoturismo.it/mostra-salvi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della miniera di zolfo di Cabernardi",
+   "comune": "Sassoferrato",
+   "cat": "museo",
+   "sito": "https://www.minieracabernardi.it/",
+   "pagina": "https://www.minieracabernardi.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle arti e tradizioni popolari di Sassoferrato",
+   "comune": "Sassoferrato",
+   "cat": "museo",
+   "sito": "https://www.sassoferratoturismo.it/museo-delle-arti-e-tradizioni-popolari/",
+   "pagina": "https://www.sassoferratoturismo.it/mostra-salvi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+   "comune": "Sassoferrato",
+   "cat": "museo",
+   "sito": "http://www.minieracabernardi.it/parco-archeominerario-cabernardi.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "civica raccolta d’arte e Raccolta \"Incisori marchigiani\"",
+   "comune": "Sassoferrato",
+   "cat": "museo",
+   "sito": "https://www.sassoferratoturismo.it/",
+   "pagina": "https://www.sassoferratoturismo.it/mostra-salvi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo d'arte moderna, dell'informazione e della fotografia",
+   "comune": "Senigallia",
+   "cat": "museo",
+   "sito": "http://www.musinf-senigallia.it",
+   "pagina": "https://www.musinf.it/",
+   "date_future": 33,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del giocattolo antico",
+   "comune": "Senigallia",
+   "cat": "museo",
+   "sito": "http://www.diocesisenigallia.it/",
+   "pagina": "https://www.diocesisenigallia.it/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo di storia della mezzadria Sergio Anselmi",
+   "comune": "Senigallia",
+   "cat": "museo",
+   "sito": "https://www.comune.senigallia.an.it/vivere-il-comune/luoghi/museo-di-storia-della-mezzadria-sergio-anselmi/",
+   "pagina": "https://www.comune.senigallia.an.it/vivere-il-comune/eventi/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Palazzetto Baviera",
+   "comune": "Senigallia",
+   "cat": "museo",
+   "sito": "https://www.roccasenigallia.it/",
+   "pagina": "https://www.roccasenigallia.it/mostre-ed-eventi/",
+   "date_future": 36,
+   "esito": "ok"
+  },
+  {
+   "nome": "Pinacoteca Diocesana di Arte Sacra",
+   "comune": "Senigallia",
+   "cat": "museo",
+   "sito": "https://www.diocesisenigallia.it/pinacoteca-diocesana/",
+   "pagina": "https://www.diocesisenigallia.it/a-pasqua-apre-alla-pinacoteca-di-senigallia-lesposizione-sulla-via-di-francesco-un-percorso-darte-e-di-luoghi-per-conoscere-il-poverello/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo di storia naturale del territorio",
+   "comune": "Serra San Quirico",
+   "cat": "museo",
+   "sito": "https://www.regione.marche.it/Regione-Utile/Cultura/Ricerca-Musei/Id/55/SERRA-SAN-QUIRICO-Cartoteca-Storica-delle-Marche",
+   "pagina": "https://validate.perfdrive.com/?ssa=809bc383-ca29-462f-bf89-c80485f28641&ssb=62143286629&ssc=https%3A%2F%2Fwww.regione.marche.it%2FRegione-Utile%2FCultura%2FRicerca-Musei%2FId%2F55%2FSERRA-SAN-QUIRICO-Cartoteca-Storica-delle-Marche&ssi=7e47cb5b-d3ou-4ac6-ae70-d5bb6525d22b&ssk=botmanager_support@radware.com&ssm=31206603998371195100449153600430&ssn=38d010f164a3a7521b676d5f62a64c411e1f4dfc3f36-40dc-41a3-8ed04b&sso=e0c45579-562ccf90d7138d954973c2158529cb935f7241258fc8399b&ssp=73928213601797101489179710620557142&ssq=23204134797958084281747979898606608867678&ssr=MjAuMTY5LjExNi42NA==&sst=AchEventsCensimento/1.0%20(+https://achevents.com;%20ricerca%20dei%20calendari%20dei%20luoghi)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0ZGZjM2YzNi00MGRjLTQxYTMtODU3OS01NjJjY2Y5MGQ3MTMxLTE3OTcxNDc5NzkxMDAwLTAwNTRmNzU0YTI4MzRmMGVjNzQxMCIsInV6bXgiOiI3ZmMwMDBmODA2YTRiYi1jNzNmLTRlOTEtYmU4My02NDVjYWM2NmEwMTkxLTE3OTcxNDc5NzkxMDAwLTAxMTMwNjdlOWE5ZGQzNjMxYTUxMCIsInJkIjoicmVnaW9uZS5tYXJjaGUuaXQifQ==",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle arti monastiche",
+   "comune": "Serra de' Conti",
+   "cat": "museo",
+   "sito": "http://www.museoartimonastiche.it",
+   "pagina": "http://www.museoartimonastiche.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell’infanzia e del giocattolo",
+   "comune": "Sirolo",
+   "cat": "museo",
+   "sito": "http://www.museodelgiocattolo.net/",
+   "pagina": "https://www.museodelgiocattolo.net/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dell'arte del vino",
+   "comune": "Staffolo",
+   "cat": "museo",
+   "sito": "http://www.enotecastaffolo.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Nori De' Nobili",
+   "comune": "Trecastelli",
+   "cat": "museo",
+   "sito": "http://www.museonoridenobili.it",
+   "pagina": "https://www.museonoridenobili.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatrino del Piano",
+   "comune": "Ancona",
+   "cat": "teatro",
+   "sito": "https://www.marcheteatro.it/",
+   "pagina": "https://www.marcheteatro.it/venerdi-in-prima-galleria/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Della Luna",
+   "comune": "Ancona",
+   "cat": "teatro",
+   "sito": "http://www.lalunadancecenter.com/",
+   "pagina": "https://lalunadancecenter.it/calendario/",
+   "date_future": 2,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Sperimentale \"Lirio Arena\"",
+   "comune": "Ancona",
+   "cat": "teatro",
+   "sito": "http://www.teatrodellemuse.org",
+   "pagina": "https://www.marcheteatro.it/venerdi-in-prima-galleria/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro delle Muse",
+   "comune": "Ancona",
+   "cat": "teatro",
+   "sito": "http://www.teatrodellemuse.org",
+   "pagina": "https://www.marcheteatro.it/venerdi-in-prima-galleria/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Misa",
+   "comune": "Arcevia",
+   "cat": "teatro",
+   "sito": "http://www.arceviaweb.it/hostarceviaweb/Turismo/TeatroMisa/TeatroMisa.htm",
+   "pagina": "http://www.arceviaweb.it/hostarceviaweb/Turismo/TeatroMisa/TeatroMisa.htm",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro comunale",
+   "comune": "Chiaravalle",
+   "cat": "teatro",
+   "sito": "http://www.comune.chiaravalle.an.it/it/speciali/storiadelteatro/lanascitadelteatro.php",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Carlo Goldoni",
+   "comune": "Corinaldo",
+   "cat": "teatro",
+   "sito": "http://www.corinaldo.it/default.asp?page=teatro",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro San Giovanni Bosco",
+   "comune": "Fabriano",
+   "cat": "teatro",
+   "sito": "https://www.teatrosangiovannibosco.it/",
+   "pagina": "https://www.teatrosangiovannibosco.it/",
+   "date_future": 18,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro studio Valeria Moriconi",
+   "comune": "Jesi",
+   "cat": "teatro",
+   "sito": "http://www.fondazionepergolesispontini.com",
+   "pagina": "https://www.fondazionepergolesispontini.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro comunale San Gallo",
+   "comune": "Loreto",
+   "cat": "teatro",
+   "sito": "http://www.comuneloreto.it/eventi/teatro.php",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Teatro Gaspare Spontini",
+   "comune": "Maiolati Spontini",
+   "cat": "teatro",
+   "sito": "https://www.museospontini.it/",
+   "pagina": "https://www.museospontini.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro condominiale La Fortuna",
+   "comune": "Monte San Vito",
+   "cat": "teatro",
+   "sito": "http://www.fondazionepergolesispontini.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "teatro comunale di Montecarotto",
+   "comune": "Montecarotto",
+   "cat": "teatro",
+   "sito": "http://www.fondazionepergolesispontini.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Vittorio Alfieri",
+   "comune": "Montemarciano",
+   "cat": "teatro",
+   "sito": "http://www.montemarcianoturismo.it/pit-punti-turistici/architettura/teatro-comunale-vittorio-alfieri/",
+   "pagina": "http://www.montemarcianoturismo.it/category/news/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro La Nuova Fenice",
+   "comune": "Osimo",
+   "cat": "teatro",
+   "sito": "http://lafeniceosimo.weebly.com",
+   "pagina": "https://lafeniceosimo.weebly.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro La Vittoria",
+   "comune": "Ostra",
+   "cat": "teatro",
+   "sito": "http://www.comune.ostra.an.it/Engine/RAServePG.aspx/P/27851K0101",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Primo Ferrari",
+   "comune": "San Marcello",
+   "cat": "teatro",
+   "sito": "http://www.fondazionepergolesispontini.com",
+   "pagina": "https://www.fondazionepergolesispontini.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro del Sentino",
+   "comune": "Sassoferrato",
+   "cat": "teatro",
+   "sito": "https://www.sassoferratoturismo.it/stagione-di-prosa/",
+   "pagina": "https://www.sassoferratoturismo.it/stagione-di-prosa/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Cinema Teatro La Piccola Fenice",
+   "comune": "Senigallia",
+   "cat": "teatro",
+   "sito": "https://sabapmarche.beniculturali.it/luoghi_cultura/area-archeologica-e-museo-la-fenice/",
+   "pagina": "https://sabapancona.cultura.gov.it/monumentum-aere-perennius-programma-del-convegno-napoli-23-24-novembre-2026/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Nuovo Melograno",
+   "comune": "Senigallia",
+   "cat": "teatro",
+   "sito": "https://www.nuovomelograno.it/",
+   "pagina": "https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html",
+   "date_future": 8,
+   "esito": "ok"
+  },
+  {
+   "nome": "Teatro Cortesi",
+   "comune": "Sirolo",
+   "cat": "teatro",
+   "sito": "https://www.rivieradelconero.info/it/teatro-cortesi-di-sirolo/",
+   "pagina": "https://www.rivieradelconero.info/it/eventi/",
+   "date_future": 20,
+   "esito": "ok"
+  }
+ ]
+}

@@ -394,7 +394,65 @@ def m_elenco(c):
 GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo)\s*$")
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine}
+
+def date_senza_anno(testo, oggi=None):
+    """«05 Settembre - 13 Dicembre» o «13 Dicembre» senza anno (Sardegna Turismo) → (inizio, fine). L'anno è quello di oggi;
+    un inizio di più di 4 mesi fa diventa l'anno dopo, una fine con mese prima dell'inizio passa all'anno dopo."""
+    oggi = datetime.date.fromisoformat(oggi or OGGI)
+    m = re.search(r"(?i)\b(\d{1,2})\s+(%s)\.?(?:\s*[-–]\s*(\d{1,2})\s+(%s)\.?)?" % (MRX, MRX), testo or "")
+    if not m: return "", ""
+    g1, m1 = int(m.group(1)), MESI.get(m.group(2).lower())
+    g2, m2 = (int(m.group(3)), MESI.get(m.group(4).lower())) if m.group(3) else (g1, m1)
+    try:
+        y1 = oggi.year
+        ini = datetime.date(y1, m1, g1)
+        fine = datetime.date(y1 + (1 if (m2, g2) < (m1, g1) else 0), m2, g2)
+        if fine < oggi and (oggi - ini).days > 120:
+            ini = datetime.date(y1 + 1, m1, g1); fine = datetime.date(ini.year + (1 if (m2, g2) < (m1, g1) else 0), m2, g2)
+    except (ValueError, TypeError):
+        return "", ""
+    return ini.isoformat(), fine.isoformat()
+
+
+def m_sardegna_turismo(c, pagine=None):
+    """13/12/2026 (regola del cambio di metodo, province sarde nuove): l'elenco eventi di sardegnaturismo.it, a pagine
+    (?page=N). Ogni evento: link alla scheda /it/eventi/<nome>, date senza anno, luogo (comune o «Diverse località»), titolo.
+    pagine: dizionario {indirizzo: html} per le prove senza rete."""
+    base = c["url"].split("?")[0]; out, visti = [], set()
+    for i in range(c.get("pagine", 6)):
+        u = base if i == 0 else f"{base}?page={i}"
+        if pagine is not None: h = pagine.get(u, "")
+        else:
+            if not permesso(u): break
+            _, h = get(u)
+        if not h: break
+        # ogni evento comincia dal primo link alla sua scheda (immagine o titolo, con o senza <img> subito dentro)
+        link = [(m.start(), m.group(1)) for m in re.finditer(r'href="(/it/eventi/[a-z0-9-]+)"', h)]
+        inizi, gia = [], set()
+        for pos, a in link:
+            if a not in gia: gia.add(a); inizi.append((pos, a))
+        nuovi = 0
+        for j, (pos, a) in enumerate(inizi):
+            if a in visti: continue
+            pz = h[h.rfind("<", 0, pos):(inizi[j + 1][0] if j + 1 < len(inizi) else len(h))]
+            titoli = [testo(x).strip() for x in re.findall(r'<a[^>]+href="%s"[^>]*>(.*?)</a>' % re.escape(a), pz, re.S)]
+            tit = next((x for x in titoli if x), "")
+            if not tit: continue
+            tutto = testo(pz)
+            ini, fin = date_senza_anno(tutto, c.get("_oggi"))
+            if not ini: continue
+            md = re.search(r"(?i)\b\d{1,2}\s+(?:%s)\.?(?:\s*[-–]\s*\d{1,2}\s+(?:%s)\.?)?" % (MRX, MRX), tutto)
+            dopo = tutto[md.end():]
+            k = dopo.find(tit)
+            sede = re.sub(r"\s+", " ", dopo[:k] if k > 0 else "").strip(" -–|")
+            if re.search(r"(?i)diverse\s+localit", sede) or len(sede) > 60: sede = ""
+            visti.add(a); nuovi += 1
+            out.append({"titolo": tit, "data": ini, "fino": fin, "ora": "", "fonte": urllib.parse.urljoin(base, a),
+                        "biglietti": "", "descrizione": "", "categorie": "", "sede": sede, "solo_comune": True})
+        if not nuovi: break
+    return out
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo}
 
 
 def leggi(c):
@@ -436,7 +494,12 @@ def leggi(c):
         if c.get("luogo_da_evento") and not e.get("sede"): continue
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             e["sede"] = senza_entita(e["sede"])   # 12/12/2026: Balarm e Mentelocale scrivono «Teatro&amp;#x20;Pirandello»
-            luogo, com = luogo_comune(e["sede"], c)
+            if e.get("solo_comune"):   # 13/12/2026 (Sardegna Turismo): la fonte scrive solo il comune; deve essere della provincia
+                com = comune_perimetro(e["sede"], c["citta"]) if c.get("citta") else e["sede"]
+                if not com: continue
+                luogo = com
+            else:
+                luogo, com = luogo_comune(e["sede"], c)
             if not luogo or com == "FUORI": continue   # senza il nome del luogo, o in un'altra provincia: si salta
             if not com and c.get("citta"):
                 # 8/12/2026: il Tacco mette nella pagina di una città anche i dintorni di altre regioni (Rovigo per Ferrara,

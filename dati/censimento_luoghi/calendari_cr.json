@@ -1,0 +1,402 @@
+{
+ "sigla": "cr",
+ "data": "2026-12-13",
+ "luoghi": [
+  {
+   "nome": "Cine Chaplin",
+   "comune": "Cremona",
+   "cat": "cinema",
+   "sito": "http://www.cinemacremona.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Cinema Teatro Filo",
+   "comune": "Cremona",
+   "cat": "cinema",
+   "sito": "https://www.cinemafilo.com/",
+   "pagina": "https://www.cinemafilo.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale Virgilio Brocchi",
+   "comune": "Castelleone",
+   "cat": "biblioteca",
+   "sito": "https://comune.castelleone.cr.it/vivere-il-comune/luoghi/biblioteca-civica-virgilio-brocchi/",
+   "pagina": "https://comune.castelleone.cr.it/novita/incontriamoci-in-biblioteca/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca del Seminario Vescovile di Cremona",
+   "comune": "Cremona",
+   "cat": "biblioteca",
+   "sito": "https://biblioseminariocremona.wordpress.com",
+   "pagina": "https://biblioseminariocremona.wordpress.com",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Comunale",
+   "comune": "Dovera",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.dovera.cr.it/ufficio/biblioteca",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca comunale Adelio Lazzarinetti di Persico Dosimo",
+   "comune": "Persico Dosimo",
+   "cat": "biblioteca",
+   "sito": "https://opac.provincia.brescia.it/library/PERSICO-DOSIMO/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca Comunale M. G. Vida",
+   "comune": "San Bassano",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.sanbassano.cr.it/pagine/biblioteca-m-g-vida",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca comunale di Solarolo Raniero",
+   "comune": "Solarolo Rainerio",
+   "cat": "biblioteca",
+   "sito": "http://opac.provincia.brescia.it/library/solarolo-rainerio/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Multisala Portanova",
+   "comune": "Crema",
+   "cat": "cinema",
+   "sito": "https://www.ilregnodelcinema.com/multisalaportanova/",
+   "pagina": "https://www.ilregnodelcinema.com/multisalaportanova/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "La Sala del Podestà",
+   "comune": "Soresina",
+   "cat": "evento",
+   "sito": "http://www.salamostre.comune.soresina.cr.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo La Gremula",
+   "comune": "Azzanello",
+   "cat": "museo",
+   "sito": "https://www.lagremuladiazzanello.it/",
+   "pagina": "https://www.lagremuladiazzanello.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Campana",
+   "comune": "Capergnanica",
+   "cat": "museo",
+   "sito": "https://www.comune.ripaltacremasca.cr.it/turismo/museo-didattico-della-campana",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Diotti",
+   "comune": "Casalmaggiore",
+   "cat": "museo",
+   "sito": "https://www.museodiotti.it/index.html",
+   "pagina": "https://www.museodiotti.it/it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del bijou",
+   "comune": "Casalmaggiore",
+   "cat": "museo",
+   "sito": "https://www.museodelbijou.it/",
+   "pagina": "https://www.museodelbijou.it/it/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "L'Ecomuseo della Provincia di Cremona",
+   "comune": "Castelleone",
+   "cat": "museo",
+   "sito": "https://ecomuseo.provincia.cremona.it/",
+   "pagina": "https://ecomuseo.provincia.cremona.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico di Castelleone",
+   "comune": "Castelleone",
+   "cat": "museo",
+   "sito": "https://comune.castelleone.cr.it/vivere-il-comune/luoghi/museo-civico/",
+   "pagina": "https://comune.castelleone.cr.it/vivere-il-comune/luoghi/museo-civico/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Sezione archeologica del museo civico di Crema e del Cremasco",
+   "comune": "Crema",
+   "cat": "museo",
+   "sito": "http://www.museocrema.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Il territorio come ecomuseo",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "http://ecomuseo.provincia.cremona.it/",
+   "pagina": "http://ecomuseo.provincia.cremona.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo archeologico \"San Lorenzo\"",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "https://www.musei.comune.cremona.it/PostCE-display-ceid-9.phtml",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo civico Ala Ponzone - Museo di storia naturale",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "https://musei.comune.cremona.it/it/musei/museo-civico-ala-ponzone",
+   "pagina": "https://musei.comune.cremona.it/it/musei/museo-civico-ala-ponzone",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo civico della civiltà contadina",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "https://musei.comune.cremona.it/PostCE-display-ceid-7.phtml",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo delle pietre romaniche della Cattedrale",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "http://musei.comune.cremona.it",
+   "pagina": "https://musei.comune.cremona.it/it/mostre-ed-eventi/enrico-scuri",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Palazzo Mina Bolzesi",
+   "comune": "Cremona",
+   "cat": "museo",
+   "sito": "https://www.museodelviolino.org/it/",
+   "pagina": "https://museodelviolino.org/eventi/",
+   "date_future": 22,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Mulino",
+   "comune": "Madignano",
+   "cat": "museo",
+   "sito": "http://www.museomadignano.it",
+   "pagina": "https://www.museomadignano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della Civiltà Contadina e dell'Attività Molitoria",
+   "comune": "Madignano",
+   "cat": "museo",
+   "sito": "https://www.museomadignano.it/",
+   "pagina": "https://www.museomadignano.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo della civiltà contadina di Offanengo",
+   "comune": "Offanengo",
+   "cat": "museo",
+   "sito": "http://comune.offanengo.cr.it",
+   "pagina": "https://comune.offanengo.cr.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo civico ponchielliano",
+   "comune": "Paderno Ponchielli",
+   "cat": "museo",
+   "sito": "http://museoponchielli.e-cremona.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "villa romana e Antiquarium di Palazzo Pignano",
+   "comune": "Palazzo Pignano",
+   "cat": "museo",
+   "sito": "http://www.palazzopignano.info/",
+   "pagina": "https://palazzopignano.info/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Civico Archeologico Platina",
+   "comune": "Piadena Drizzona",
+   "cat": "museo",
+   "sito": "https://www.museopiadena.it/",
+   "pagina": "https://www.museopiadena.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo delle Arti e Mestieri e delle Prigioni (museo delle Mura)",
+   "comune": "Pizzighettone",
+   "cat": "museo",
+   "sito": "http://www.gvmpizzighettone.it",
+   "pagina": "http://www.gvmpizzighettone.it/it/",
+   "date_future": 2,
+   "esito": "ok"
+  },
+  {
+   "nome": "museo civico di Pizzighettone",
+   "comune": "Pizzighettone",
+   "cat": "museo",
+   "sito": "http://www.museocivicopizzighettone.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo naturalistico paleontologico",
+   "comune": "San Daniele Po",
+   "cat": "museo",
+   "sito": "https://www.museosandanielepo.com/",
+   "pagina": "https://www.museosandanielepo.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo dei Cordai",
+   "comune": "Scandolara Ravara",
+   "cat": "museo",
+   "sito": "http://museodeicordai.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo della stampa",
+   "comune": "Soncino",
+   "cat": "museo",
+   "sito": "http://www.museostampasoncino.it/",
+   "pagina": "http://www.museostampasoncino.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Francesco Genala",
+   "comune": "Soresina",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.comune.soresina.cr.it/",
+   "pagina": "http://dati.beniculturali.it/mibact/luoghi/www.comune.soresina.cr.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Magika Disco Club",
+   "comune": "Bagnolo Cremasco",
+   "cat": "musica",
+   "sito": "https://www.magikadisco.com/",
+   "pagina": "https://www.magikadisco.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Juliette 96",
+   "comune": "Cremona",
+   "cat": "musica",
+   "sito": "www.juliette96.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "La Capannina",
+   "comune": "Cremona",
+   "cat": "musica",
+   "sito": "https://www.facebook.com/capanninacremona/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Teatro San Domenico",
+   "comune": "Crema",
+   "cat": "teatro",
+   "sito": "http://www.teatrosandomenico.com/",
+   "pagina": "https://teatrosandomenico.com/",
+   "date_future": 16,
+   "esito": "ok"
+  },
+  {
+   "nome": "Aula camerale Giuseppe Maffei",
+   "comune": "Cremona",
+   "cat": "teatro",
+   "sito": "http://www.cr.camcom.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Cinema Arena Giardino",
+   "comune": "Cremona",
+   "cat": "teatro",
+   "sito": "http://www.cinemacremona.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Teatro Ponchielli",
+   "comune": "Cremona",
+   "cat": "teatro",
+   "sito": "https://www.teatroponchielli.it/",
+   "pagina": "https://www.teatroponchielli.it/",
+   "date_future": 59,
+   "esito": "ok"
+  },
+  {
+   "nome": "Proloco",
+   "comune": "Martignana di Po",
+   "cat": "teatro",
+   "sito": "https://www.prolococasalmaggiore.com/",
+   "pagina": "https://www.prolococasalmaggiore.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro Gonzaga",
+   "comune": "Ostiano",
+   "cat": "teatro",
+   "sito": "http://www.comune.ostiano.cr.it/servizi/menu/dinamica.aspx?ID=115",
+   "pagina": "https://www.comune.ostiano.cr.it/",
+   "date_future": 1,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  }
+ ]
+}

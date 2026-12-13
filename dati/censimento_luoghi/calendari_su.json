@@ -1,0 +1,501 @@
+{
+ "sigla": "su",
+ "data": "2026-12-13",
+ "luoghi": [
+  {
+   "nome": "Biblioteca comunale Antonio Segni",
+   "comune": "Barumini",
+   "cat": "biblioteca",
+   "sito": "http://www.comunebarumini.it/c-24-biblioteca.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Biblioteca Comunale Sede decentrata di Nuraxi Figus",
+   "comune": "Gonnesa",
+   "cat": "biblioteca",
+   "sito": "https://www.sbis.it/le-biblioteche/gonnesa.html",
+   "pagina": "https://sbis.it/eventi/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Comunale Multimediale di San Gavino",
+   "comune": "San Gavino Monreale",
+   "cat": "biblioteca",
+   "sito": "https://www.bibliotecadisangavino.net/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (TimeoutError)"
+  },
+  {
+   "nome": "Biblioteca Comunale I Sufeti di Sant'Antioco",
+   "comune": "Sant'Antioco",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.santantioco.ca.it/cms/biblioteca.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Biblioteca Comunale di Santadi",
+   "comune": "Santadi",
+   "cat": "biblioteca",
+   "sito": "https://sbis.it",
+   "pagina": "https://sbis.it/eventi/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Biblioteca Comunale Agostino Saba",
+   "comune": "Serdiana",
+   "cat": "biblioteca",
+   "sito": "https://www.comune.serdiana.ca.it/citta-e-territorio/spazi-culturali/biblioteca.html",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Archivio Digitale e Installazione Museale Rixe per la Cultura Tabarchina",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://www.raixe.it",
+   "pagina": "http://raixe.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Associazione PS Museum",
+   "comune": "",
+   "cat": "museo",
+   "sito": "https://www.psmuseum.it",
+   "pagina": "https://www.psmuseum.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo storico Emilio e Joyce Lussu",
+   "comune": "",
+   "cat": "museo",
+   "sito": "http://www.armungiamusei.it",
+   "pagina": "https://www.scuoladriftingbologna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Biblioteca Comunale sede distaccata di Sant'Antonio di Santadi",
+   "comune": "Arbus",
+   "cat": "museo",
+   "sito": "https://www.museodelcoltello.it/",
+   "pagina": "https://museodelcoltello.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Pozzo Gal",
+   "comune": "Arbus",
+   "cat": "museo",
+   "sito": "http://www.miniereingurtosu.it/index.php/area-espositiva-pozzo-gal/57",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo bottega del fabbro",
+   "comune": "Armungia",
+   "cat": "museo",
+   "sito": "http://www.armungiamusei.it",
+   "pagina": "https://www.scuoladriftingbologna.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo storico-etnografico Sa domu de is ainas",
+   "comune": "Armungia",
+   "cat": "museo",
+   "sito": "http://www.comune.armungia.ca.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "nuraghe Adoni",
+   "comune": "Biddanoa 'e Tulu/Villanova Tulo",
+   "cat": "museo",
+   "sito": "http://www.iddocca.it",
+   "pagina": "https://iddocca.it/",
+   "date_future": 10,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Minatore",
+   "comune": "Buggerru",
+   "cat": "museo",
+   "sito": "http://www.museobuggerru.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Etnografico Su Magasinu De Su Binu",
+   "comune": "Calasetta",
+   "cat": "museo",
+   "sito": "https://mabsantantioco.it/",
+   "pagina": "https://mabsantantioco.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'Arte Contemporanea Calasetta",
+   "comune": "Calasetta",
+   "cat": "museo",
+   "sito": "https://www.fondazionemacc.it/",
+   "pagina": "https://museomacc.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "mab - Museo Archeologico Ferruccio Barreca",
+   "comune": "Calasetta",
+   "cat": "museo",
+   "sito": "https://mabsantantioco.it/",
+   "pagina": "https://mabsantantioco.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Carbone",
+   "comune": "Carbonia",
+   "cat": "museo",
+   "sito": "https://www.museodelcarbone.it/",
+   "pagina": "https://www.museodelcarbone.it/blog/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del territorio di Castadias",
+   "comune": "Castiadas",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.comune.castiadas.ca.it",
+   "pagina": "http://dati.beniculturali.it/mibact/luoghi/www.comune.castiadas.ca.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Sa Corona Arrubia",
+   "comune": "Collinas",
+   "cat": "museo",
+   "sito": "http://www.museosacoronarrubia.it/",
+   "pagina": "https://museosacoronarrubia.it/",
+   "date_future": 5,
+   "esito": "ok"
+  },
+  {
+   "nome": "Fortezza vecchia",
+   "comune": "Crabonaxa/Villasimius",
+   "cat": "museo",
+   "sito": "http://www.villasimiusweb.com",
+   "pagina": "http://www.villasimiusweb.com",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo d'arte contemporanea di Calasetta",
+   "comune": "Câdesédda/Calasetta",
+   "cat": "museo",
+   "sito": "http://www.sardegnacultura.it/j/v/253?s=24561&v=2&c=2487&c1=2128&t=1",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "casa-museo di Domus de Maria",
+   "comune": "Domus De Maria",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.comune.domusdemaria.ca.it",
+   "pagina": "http://dati.beniculturali.it/mibact/luoghi/www.comune.domusdemaria.ca.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Etnografico",
+   "comune": "Fluminimaggiore",
+   "cat": "museo",
+   "sito": "https://startuno.it/mulino/",
+   "pagina": "https://startuno.it/eventi/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo del Cavallino della Giara",
+   "comune": "Genoni",
+   "cat": "museo",
+   "sito": "https://museocavallinodellagiara.it",
+   "pagina": "https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo della Giara",
+   "comune": "Gesturi",
+   "cat": "museo",
+   "sito": "https://www.museocavallinodellagiara.it/",
+   "pagina": "https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/",
+   "date_future": 4,
+   "esito": "ok"
+  },
+  {
+   "nome": "Complesso nuragico di Seruci",
+   "comune": "Gonnesa",
+   "cat": "museo",
+   "sito": "http://www.sardegnacultura.it/j/v/253?v=2&c=2488&t=1&s=21531",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo dell'Arte Mineraria",
+   "comune": "Iglesias",
+   "cat": "museo",
+   "sito": "https://www.museoartemineraria.it/",
+   "pagina": "https://museoartemineraria.it/index.php",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo per l'Arte del rame e del tessuto",
+   "comune": "Isili",
+   "cat": "museo",
+   "sito": "http://www.marate.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Mandas Historica Museum - MAHMU",
+   "comune": "Mandas",
+   "cat": "museo",
+   "sito": "https://www.mahmu.it/it/#",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Mif Museo dell'Imprenditoria Femminile - Sezione etnografica Casa dei Candelai",
+   "comune": "Muravera",
+   "cat": "museo",
+   "sito": "http://www.visitmuravera.it/museo-la-casa-dei-candelai/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo Miniera Rosas",
+   "comune": "Narcao",
+   "cat": "museo",
+   "sito": "https://museorosasnarcao.it/",
+   "pagina": "https://museorosasnarcao.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Etnografico Sa Omo Axiu",
+   "comune": "Orroli",
+   "cat": "museo",
+   "sito": "http://www.omuaxiu.it/casa_museo.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo del grano di Ortacesus",
+   "comune": "Ortacesus",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.sucorongiu.it",
+   "pagina": "http://dati.beniculturali.it/mibact/luoghi/www.sucorongiu.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Due Fonderie",
+   "comune": "San Gavino Monreale",
+   "cat": "museo",
+   "sito": "https://idese.cultura.gov.it/place/museo-e-centro-documentazione-delle-due-fonderie/",
+   "pagina": "https://idese.cultura.gov.it/place/museo-e-centro-documentazione-delle-due-fonderie/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Ràixe - Spazi digitali per la Cultura tabarchina",
+   "comune": "Sant'Antioco",
+   "cat": "museo",
+   "sito": "https://www.raixe.it/",
+   "pagina": "https://raixe.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Villa Abbas",
+   "comune": "Sardara",
+   "cat": "museo",
+   "sito": "http://www.coopvillabbas.sardegna.it/museo.htm",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo archeologico Sa Domu Nosta",
+   "comune": "Senorbì",
+   "cat": "museo",
+   "sito": "https://www.madn.it/",
+   "pagina": "https://www.madn.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "santuario nuragico di Santa Vittoria",
+   "comune": "Serri",
+   "cat": "museo",
+   "sito": "http://www.sardegnaturismo.it/it/punto-di-interesse/area-di-santa-vittoria",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Centro Culturale multimediale Filo di memoria",
+   "comune": "Setzu",
+   "cat": "museo",
+   "sito": "http://www.filodimemoria.it",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Archivio fotografico seuese",
+   "comune": "Seui",
+   "cat": "museo",
+   "sito": "https://museiseui.altervista.org/",
+   "pagina": "https://museiseui.altervista.org/eventi/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Carcere Spagnolo",
+   "comune": "Seui",
+   "cat": "museo",
+   "sito": "https://museiseui.altervista.org/",
+   "pagina": "https://museiseui.altervista.org/eventi/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Galleria Civica",
+   "comune": "Seui",
+   "cat": "museo",
+   "sito": "https://museiseui.altervista.org/",
+   "pagina": "https://museiseui.altervista.org/eventi/",
+   "date_future": 6,
+   "esito": "ok"
+  },
+  {
+   "nome": "Ecomuseo dell'Alto Flumendosa",
+   "comune": "Seulo",
+   "cat": "museo",
+   "sito": "https://www.ecomuseoseulo.com/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo delle Tradizioni Agroalimentari Casa Steri",
+   "comune": "Siddi",
+   "cat": "museo",
+   "sito": "https://www.museoparcosiddi.it",
+   "pagina": "https://www.museoparcosiddi.it",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "monumento naturale Domo Andesitico di Acquafredda",
+   "comune": "Siliqua",
+   "cat": "museo",
+   "sito": "https://castellodiacquafredda.com/",
+   "pagina": "https://castellodiacquafredda.com/",
+   "date_future": 3,
+   "esito": "ok"
+  },
+  {
+   "nome": "Museo parrocchiale di Selegas",
+   "comune": "Sèligas/Selegas",
+   "cat": "museo",
+   "sito": "http://dati.beniculturali.it/mibact/luoghi/www.parrocchiasantanna.org",
+   "pagina": "http://dati.beniculturali.it/mibact/luoghi/www.parrocchiasantanna.org",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo del Territorio Trataliese",
+   "comune": "Tratalias",
+   "cat": "museo",
+   "sito": "https://www.comune.tratalias.ca.it/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (URLError)"
+  },
+  {
+   "nome": "Museo Archeologico Genna Maria",
+   "comune": "Villanovaforru",
+   "cat": "museo",
+   "sito": "https://www.gennamaria.it/",
+   "pagina": "https://www.gennamaria.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Montessu",
+   "comune": "Villaperuccio",
+   "cat": "museo",
+   "sito": "https://www.sistemamuseo.it/ita/2/musei/277/villaperuccio-sardegna-parco-archeologico-di-montessu/",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito non raggiungibile (HTTPError)"
+  },
+  {
+   "nome": "Museo archeologico-industriale attività mineraria \"Su suergiu\"",
+   "comune": "Villasalto",
+   "cat": "museo",
+   "sito": "https://m.facebook.com/archiviostoricoemuseominerarioSuSuergiu.villasalto",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  },
+  {
+   "nome": "Casa Todde, Museo del Mare Giorgio Capai",
+   "comune": "Villasimius",
+   "cat": "museo",
+   "sito": "http://www.villasimiusturismo.it",
+   "pagina": "https://www.villasimiusturismo.it/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Museo Archeologico di Villasimius",
+   "comune": "Villasimius",
+   "cat": "museo",
+   "sito": "https://www.villasimiusweb.com/",
+   "pagina": "https://www.villasimiusweb.com/",
+   "date_future": 0,
+   "esito": "poche date future (programma non pubblicato o pagina che si apre solo con JavaScript)"
+  },
+  {
+   "nome": "Teatro di Serrenti",
+   "comune": "Serrenti",
+   "cat": "teatro",
+   "sito": "https://www.facebook.com/momotu.assocult/info",
+   "pagina": "",
+   "date_future": 0,
+   "esito": "sito social: niente calendario leggibile"
+  }
+ ]
+}

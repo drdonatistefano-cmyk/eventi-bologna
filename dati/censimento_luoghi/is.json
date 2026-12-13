@@ -1,0 +1,973 @@
+{
+ "sigla": "is",
+ "nome": "Isernia",
+ "iso": "IT-IS",
+ "data": "2026-12-13",
+ "fonti": {
+  "comune esatto": 21,
+  "osm": 31,
+  "istat": 52,
+  "wikidata": 115,
+  "mymovies": 0
+ },
+ "errori": [],
+ "localita": {
+  "castelnuovo al volturno": "Rocchetta a Volturno",
+  "castiglione di carovilli": "Carovilli",
+  "taverna": "Cantalupo nel Sannio",
+  "borgata papaccio": "Cantalupo nel Sannio",
+  "marsilli": "Cantalupo nel Sannio",
+  "case fragnette": "Cantalupo nel Sannio",
+  "le coste": "Cantalupo nel Sannio",
+  "le crete": "Cantalupo nel Sannio",
+  "fonte fantina": "Cantalupo nel Sannio",
+  "santa maria maddalena": "Cantalupo nel Sannio",
+  "santa maria oliveto": "Montaquila",
+  "sant angelo in grotte": "Santa Maria del Molise",
+  "acquevive": "Frosolone",
+  "montalto": "Rionero Sannitico",
+  "roccaravindola alta": "Montaquila",
+  "san pietro in valle": "Frosolone",
+  "ceppagna": "Venafro",
+  "difesa": "Belmonte del Sannio",
+  "castellana": "Belmonte del Sannio",
+  "pietra donata": "Sant'Agapito",
+  "masserie delle monache": "Isernia",
+  "asinina": "Pettoranello del Molise",
+  "colanonni": "Sant'Agapito",
+  "coriemano": "Sant'Agapito",
+  "temennotte": "Sant'Agapito",
+  "sant eusanio": "Monteroduni",
+  "trignete": "Longano",
+  "canocchia": "Isernia",
+  "castelromano": "Isernia",
+  "colle cioffi": "Isernia",
+  "cutoni": "Isernia",
+  "salietto": "Isernia",
+  "coste": "Sessano del Molise",
+  "durante": "Sessano del Molise",
+  "pantaniello": "Pettoranello del Molise",
+  "pescocupo": "Sessano del Molise",
+  "cerreta": "Cerro al Volturno",
+  "cupone": "Cerro al Volturno",
+  "foci": "Cerro al Volturno",
+  "san giovanni": "Macchiagodena",
+  "san vittorino": "Cerro al Volturno",
+  "indiprete": "Castelpetroso",
+  "sotto gli orti": "Belmonte del Sannio",
+  "lagoni": "Filignano",
+  "mastrogiovanni": "Filignano",
+  "cerasuolo": "Scapoli",
+  "roccapipirozzi": "Venafro",
+  "villa san michele": "Vastogirardi",
+  "vandra di forli del sannio": "Forlì del Sannio",
+  "santa lucia": "Cantalupo nel Sannio",
+  "rocchetta alta": "Rocchetta a Volturno",
+  "villa canale": "Agnone",
+  "macchia seconda": "Capracotta",
+  "castel di croce scuola": "Poggio Sannita",
+  "masserie vallocchie": "Castelverrino",
+  "castel di croce scuordo": "Poggio Sannita",
+  "castel di croce vuttaro": "Poggio Sannita",
+  "mucchi": "Poggio Sannita",
+  "quarto scuola": "Poggio Sannita",
+  "quarto secondo marcello": "Poggio Sannita",
+  "rimanci": "Poggio Sannita",
+  "masserie belladonna": "Belmonte del Sannio",
+  "piano di liello": "Belmonte del Sannio",
+  "colle maraschio": "Belmonte del Sannio",
+  "cordari di belmonte": "Belmonte del Sannio",
+  "santa maria la noce": "Belmonte del Sannio",
+  "serra carpini": "Belmonte del Sannio",
+  "colle marino": "Belmonte del Sannio",
+  "castelnuovo": "Belmonte del Sannio",
+  "masserie secchiaro": "Belmonte del Sannio",
+  "serra san martino": "Belmonte del Sannio",
+  "serra del cerro": "Belmonte del Sannio",
+  "piano d amicascio": "Belmonte del Sannio",
+  "cese la corte": "Montaquila",
+  "masserie la corte": "Montaquila",
+  "colle grotta": "Montaquila",
+  "colle masserie": "Montaquila",
+  "carpinete": "Montaquila",
+  "colle pepe": "Montaquila",
+  "mastroleoni": "Montaquila",
+  "taverna ravindola": "Montaquila",
+  "taverna triverno": "Pozzilli",
+  "san nazzaro": "Monteroduni",
+  "signora rosa": "Isernia",
+  "tafarone": "Rionero Sannitico",
+  "macchia prima": "Pescopennataro",
+  "scampamorte": "Pescopennataro",
+  "sant onofrio secondo": "Belmonte del Sannio",
+  "colle marino primo": "Belmonte del Sannio",
+  "colle marino secondo": "Belmonte del Sannio",
+  "sant onofrio primo": "Belmonte del Sannio",
+  "quarto": "Pescopennataro",
+  "monte longo": "Pescopennataro",
+  "prato martello": "Pescopennataro",
+  "cinque cerri": "Pescopennataro",
+  "torre della castagna": "Pietrabbondante",
+  "sant andrea di pietrabbondante": "Pietrabbondante",
+  "fratte di pietrabbondante": "Pescolanciano",
+  "macere": "Pietrabbondante",
+  "tonniello": "Pietrabbondante",
+  "case conze": "Pietrabbondante",
+  "ortovecchio secondo": "Pietrabbondante",
+  "vastaruoli di cerreto": "Vastogirardi",
+  "pagliarone di villa san michele": "Vastogirardi",
+  "trebbante": "Vastogirardi",
+  "pasquale di villa san michele": "Vastogirardi",
+  "chiancate": "Vastogirardi",
+  "mennella": "Filignano",
+  "piano d ischia mancini": "Cerro al Volturno",
+  "case": "Cerro al Volturno",
+  "foresta": "Cerro al Volturno",
+  "petrara": "Cerro al Volturno",
+  "santilli": "Cerro al Volturno",
+  "valloni": "Cerro al Volturno",
+  "rossi": "Cerro al Volturno",
+  "castello": "Fornelli",
+  "casale dei mughetti": "Sant'Angelo del Pesco",
+  "franchitti": "Pozzilli",
+  "bottazzella": "Pozzilli",
+  "valerio": "Pozzilli",
+  "valle di filignano": "Pozzilli",
+  "collemacchia": "Filignano",
+  "cerreto di filignano": "Filignano",
+  "selvone": "Filignano",
+  "pantano": "Filignano",
+  "san lazzaro": "Isernia",
+  "coppolicchio": "Isernia",
+  "centro storico": "Isernia",
+  "pentri": "Isernia",
+  "campopino": "Sesto Campano",
+  "isernia centro": "Isernia",
+  "contrada castra": "Vastogirardi",
+  "casale": "Santa Maria del Molise",
+  "colle di lepre": "Castelpetroso",
+  "guasto": "Castelpetroso",
+  "cifelli": "Castelpetroso",
+  "pastena": "Castelpetroso",
+  "camere": "Santa Maria del Molise",
+  "gallia": "Cantalupo nel Sannio",
+  "masella": "Cantalupo nel Sannio",
+  "contrada di re": "Cantalupo nel Sannio",
+  "bellingieri": "Cantalupo nel Sannio",
+  "contrada colle pettorano": "Cantalupo nel Sannio",
+  "calvario": "Cantalupo nel Sannio",
+  "borgata serra": "Cantalupo nel Sannio",
+  "perna": "Cantalupo nel Sannio",
+  "san biagio": "Cantalupo nel Sannio",
+  "colle san pietro": "Cantalupo nel Sannio",
+  "aia franca": "Cantalupo nel Sannio",
+  "orri": "Cantalupo nel Sannio",
+  "cimerelle": "Cantalupo nel Sannio",
+  "cristofaro": "Cantalupo nel Sannio",
+  "colare": "Cantalupo nel Sannio",
+  "borgata santa anastasia": "Cantalupo nel Sannio",
+  "bertoni": "Santa Maria del Molise",
+  "cagnacci": "Santa Maria del Molise",
+  "pagliarelle": "Santa Maria del Molise",
+  "pezzilitti": "Santa Maria del Molise",
+  "san giusto": "Cantalupo nel Sannio",
+  "caporio": "Macchiagodena",
+  "barile": "Macchiagodena",
+  "gentile": "Macchiagodena",
+  "san sisto": "Macchiagodena",
+  "terrigno": "Macchiagodena",
+  "incoronata": "Macchiagodena",
+  "terriaca": "Sant'Elena Sannita",
+  "masserie grimaldi": "Pettoranello del Molise",
+  "case freda": "Pesche",
+  "macchia la cerva": "Bagnoli del Trigno",
+  "fonte sambuco": "Castelverrino",
+  "masseria cupelle": "Castelverrino",
+  "nucleo leone": "Conca Casale",
+  "panche": "Sessano del Molise",
+  "giacchetta": "Sessano del Molise",
+  "cappellotti": "Sessano del Molise",
+  "fonte": "Sessano del Molise",
+  "vicenne": "Sessano del Molise",
+  "pestieri": "Sessano del Molise",
+  "pescole": "Sessano del Molise",
+  "la cartiera": "Cerro al Volturno"
+ },
+ "comuni": [
+  "Acquaviva d'Isernia",
+  "Agnone",
+  "Bagnoli del Trigno",
+  "Belmonte del Sannio",
+  "Cantalupo nel Sannio",
+  "Capracotta",
+  "Carovilli",
+  "Carpinone",
+  "Castel San Vincenzo",
+  "Castel del Giudice",
+  "Castelpetroso",
+  "Castelpizzuto",
+  "Castelverrino",
+  "Cerro al Volturno",
+  "Chiauci",
+  "Civitanova del Sannio",
+  "Colli a Volturno",
+  "Conca Casale",
+  "Filignano",
+  "Forlì del Sannio",
+  "Fornelli",
+  "Frosolone",
+  "Isernia",
+  "Longano",
+  "Macchia d'Isernia",
+  "Macchiagodena",
+  "Miranda",
+  "Montaquila",
+  "Montenero Val Cocchiara",
+  "Monteroduni",
+  "Pesche",
+  "Pescolanciano",
+  "Pescopennataro",
+  "Pettoranello del Molise",
+  "Pietrabbondante",
+  "Pizzone",
+  "Poggio Sannita",
+  "Pozzilli",
+  "Rionero Sannitico",
+  "Roccamandolfi",
+  "Roccasicura",
+  "Rocchetta a Volturno",
+  "San Pietro Avellana",
+  "Sant'Agapito",
+  "Sant'Angelo del Pesco",
+  "Sant'Elena Sannita",
+  "Santa Maria del Molise",
+  "Scapoli",
+  "Sessano del Molise",
+  "Sesto Campano",
+  "Vastogirardi",
+  "Venafro"
+ ],
+ "controllo_comuni": {
+  "istat": 52,
+  "osm": 52,
+  "mancano_in_osm": [],
+  "in_osm_non_istat": []
+ },
+ "comuni_osm": [
+  "Acquaviva d'Isernia",
+  "Agnone",
+  "Bagnoli del Trigno",
+  "Belmonte del Sannio",
+  "Cantalupo nel Sannio",
+  "Capracotta",
+  "Carovilli",
+  "Carpinone",
+  "Castel San Vincenzo",
+  "Castel del Giudice",
+  "Castelpetroso",
+  "Castelpizzuto",
+  "Castelverrino",
+  "Cerro al Volturno",
+  "Chiauci",
+  "Civitanova del Sannio",
+  "Colli a Volturno",
+  "Conca Casale",
+  "Filignano",
+  "Forlì del Sannio",
+  "Fornelli",
+  "Frosolone",
+  "Isernia",
+  "Longano",
+  "Macchia d'Isernia",
+  "Macchiagodena",
+  "Miranda",
+  "Montaquila",
+  "Montenero Val Cocchiara",
+  "Monteroduni",
+  "Pesche",
+  "Pescolanciano",
+  "Pescopennataro",
+  "Pettoranello del Molise",
+  "Pietrabbondante",
+  "Pizzone",
+  "Poggio Sannita",
+  "Pozzilli",
+  "Rionero Sannitico",
+  "Roccamandolfi",
+  "Roccasicura",
+  "Rocchetta a Volturno",
+  "San Pietro Avellana",
+  "Sant'Agapito",
+  "Sant'Angelo del Pesco",
+  "Sant'Elena Sannita",
+  "Santa Maria del Molise",
+  "Scapoli",
+  "Sessano del Molise",
+  "Sesto Campano",
+  "Vastogirardi",
+  "Venafro"
+ ],
+ "sonde": {
+  "mymovies": "isernia",
+  "movieplayer": "isernia",
+  "arte": "isernia"
+ },
+ "luoghi": [
+  {
+   "nome": "Biblioteca IRCCS Istituto Neurologico Mediterraneo Neuromed",
+   "cat": "biblioteca",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9971841597",
+   "comune": "Pozzilli",
+   "lat": 41.5138592,
+   "lon": 14.0599964,
+   "sito": "https://neuromed.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Cinema \"Il Proscenio\"",
+   "cat": "cinema",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1223078349",
+   "comune": "Isernia",
+   "lat": 41.5948759,
+   "lon": 14.233115,
+   "sito": "https://www.salvatoremincioneguarino.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "La Ramera",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/1462869570",
+   "comune": "Agnone",
+   "lat": 41.8154033,
+   "lon": 14.3731045,
+   "sito": "https://www.museodelrame.it/en-us/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente sulla 'Ndocciata",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/2930674411",
+   "comune": "Agnone",
+   "lat": 41.8058695,
+   "lon": 14.3664727,
+   "sito": "",
+   "wikidata": "Q112762861",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo internazionale della campana",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/5348036642",
+   "comune": "Agnone",
+   "lat": 41.810092,
+   "lon": 14.3762098,
+   "sito": "https://museocampanemarinelli.it/",
+   "wikidata": "Q20009257",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "complesso monumentale di San Vincenzo al Volturno",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55351588",
+   "lat": 41.65009,
+   "lon": 14.083868,
+   "comune": "Castel San Vincenzo",
+   "sito": "https://www.musei.molise.beniculturali.it/musei?mid=210&nome=complesso-monumentale-di-san-vincenzo-al-volturno",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo storico militare \"Linea Gustav\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55351600",
+   "lat": 41.5446339,
+   "lon": 14.0597469,
+   "comune": "Filignano",
+   "sito": "https://www.beniculturali.it/luogo/museo-storico-militare-linea-gustav",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico dei ferri taglienti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55351613",
+   "lat": 41.60109,
+   "lon": 14.448726,
+   "comune": "Frosolone",
+   "sito": "http://www.comune.frosolone.is.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Maci",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867614",
+   "lat": 41.601173,
+   "lon": 14.236953,
+   "comune": "Isernia",
+   "sito": "https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153019&pagename=57",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Nazionale del Paleolitico di Isernia",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/345069348",
+   "comune": "Isernia",
+   "lat": 41.5916083,
+   "lon": 14.2404319,
+   "sito": "https://musei.beniculturali.it/musei?mid=5391&nome=museo-nazionale-del-paleolitico-di-isernia",
+   "wikidata": "Q3868434",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico Santa Maria delle Monache",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "relation/4462553",
+   "comune": "Isernia",
+   "lat": 41.5861479,
+   "lon": 14.2251395,
+   "sito": "https://musei.beniculturali.it/musei?mid=6027&nome=museo-archeologico-santa-maria-delle-monache",
+   "wikidata": "Q3868431",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "leRotaie - Officina della Cultura - Molise",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/953053593",
+   "comune": "Isernia",
+   "lat": 41.5978391,
+   "lon": 14.2368127,
+   "sito": "https://www.lerotaie.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "castello Pignatelli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55351632",
+   "lat": 41.52225,
+   "lon": 14.177135,
+   "comune": "Monteroduni",
+   "sito": "http://www.monteroduni.eu/castello-pignatelli.html",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico della pietra \"Chiara Marinelli\"",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/447393715",
+   "comune": "Pescopennataro",
+   "lat": 41.8768207,
+   "lon": 14.2945109,
+   "sito": "",
+   "wikidata": "Q55351657",
+   "altri_nomi": [
+    "Museo della pietra \"Chiara Marinelli\""
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Santuario italico di Pietrabbondante",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q21552374",
+   "lat": 41.74072,
+   "lon": 14.384625,
+   "comune": "Pietrabbondante",
+   "sito": "https://www.musei.molise.beniculturali.it/musei?mid=6691&nome=santuario-italico",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo internazionale delle guerre mondiali",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/439872741",
+   "comune": "Rocchetta a Volturno",
+   "lat": 41.6243696,
+   "lon": 14.0850245,
+   "sito": "http://www.migm.it/",
+   "wikidata": "Q24941120",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo civico archeologico",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/1101705014",
+   "comune": "San Pietro Avellana",
+   "lat": 41.7914174,
+   "lon": 14.1825737,
+   "sito": "https://museoaltomolise.it/",
+   "wikidata": "Q48810812",
+   "altri_nomi": [
+    "Museo dell'Alto Molise"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo dei profumi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55379090",
+   "lat": 41.574714,
+   "lon": 14.467717,
+   "comune": "Sant'Elena Sannita",
+   "sito": "http://regione.molise.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Mostra permanente di zampogne italiane e straniere",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55351681",
+   "lat": 41.61326,
+   "lon": 14.058536,
+   "comune": "Scapoli",
+   "sito": "http://www.zampogna.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo del Corpo Italiano Liberazione",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/13197473944",
+   "comune": "Scapoli",
+   "lat": 41.616208,
+   "lon": 14.0576836,
+   "sito": "http://museodellazampogna.it",
+   "altri_nomi": [
+    "Museo Internazionale della Zampogna"
+   ],
+   "wikidata": "Q6940571",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo naturalistico",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/125213826",
+   "comune": "Vastogirardi",
+   "lat": 41.7602537,
+   "lon": 14.2093587,
+   "sito": "https://www.montedimezzo.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo archeologico di Venafro",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/1937030474",
+   "comune": "Venafro",
+   "lat": 41.4853213,
+   "lon": 14.0423819,
+   "sito": "https://www.musei.molise.beniculturali.it/musei?mid=213&nome=museo-archeologico-di-venafro",
+   "wikidata": "Q20008551",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo nazionale di Castello Pandone",
+   "cat": "museo",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "node/7840018861",
+   "comune": "Venafro",
+   "lat": 41.4866655,
+   "lon": 14.044784,
+   "sito": "https://www.musei.molise.beniculturali.it/musei?mid=214&nome=museo-nazionale-di-castello-pandone",
+   "altri_nomi": [
+    "Winterline War Museum"
+   ],
+   "wikidata": "Q55685814",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Auditorium Unità d'Italia",
+   "cat": "teatro",
+   "fonti": [
+    "osm",
+    "wikidata"
+   ],
+   "osm": "way/299812196",
+   "comune": "Isernia",
+   "lat": 41.5967096,
+   "lon": 14.2419831,
+   "sito": "",
+   "wikidata": "Q66362638",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Antica Bottega Orafa",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/2930671948",
+   "comune": "Agnone",
+   "lat": 41.8046492,
+   "lon": 14.3657515,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Biblioteche Riunite Comunale e Baldassarre Labanca",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112724381",
+   "lat": null,
+   "lon": null,
+   "comune": "Agnone",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Emidiano di Agnone",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112762916",
+   "lat": null,
+   "lon": null,
+   "comune": "Agnone",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo d’arte sartoriale di Capracotta S.E.B.A.",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13977187740",
+   "comune": "Capracotta",
+   "lat": 41.8327569,
+   "lon": 14.2648033,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro Visita Fauna Appenninica O. Caporaso",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112724382",
+   "lat": null,
+   "lon": null,
+   "comune": "Castel San Vincenzo",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro Don Nicola",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/11930288220",
+   "comune": "Castelpetroso",
+   "lat": 41.5495184,
+   "lon": 14.3103511,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Civico di Fornelli",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/9020106817",
+   "comune": "Fornelli",
+   "lat": 41.6074549,
+   "lon": 14.1390605,
+   "sito": "",
+   "altri_nomi": [
+    "Presepe Portacatello"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Diocesano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112762840",
+   "lat": null,
+   "lon": null,
+   "comune": "Isernia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo civico della Storia e della Memoria",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13983271457",
+   "comune": "Isernia",
+   "lat": 41.591736,
+   "lon": 14.228883,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Castello Baronale De Jorio Frisari d'Alena",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q113512617",
+   "lat": null,
+   "lon": null,
+   "comune": "Macchia d'Isernia",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della Ceramica Pasquale D'Alessandro",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/8381036018",
+   "comune": "Pescolanciano",
+   "lat": 41.6778502,
+   "lon": 14.3384683,
+   "sito": "",
+   "altri_nomi": [
+    "Museo dei castelli d'Italia",
+    "Museo della civiltà contadina"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Multimediale sul Brigantaggio",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/13749387778",
+   "comune": "Roccamandolfi",
+   "lat": 41.4959179,
+   "lon": 14.3520083,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "museo Charles Moulin",
+   "cat": "museo",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/719295750",
+   "comune": "Rocchetta a Volturno",
+   "lat": 41.6223433,
+   "lon": 14.0404112,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Tempio italico di Vastogirardi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q112762842",
+   "lat": 41.785463617,
+   "lon": 14.26215957,
+   "comune": "Vastogirardi",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Roof Club",
+   "cat": "musica",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "node/12056283274",
+   "comune": "Isernia",
+   "lat": 41.5825394,
+   "lon": 14.2194454,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro Italo Argentino",
+   "cat": "teatro",
+   "fonti": [
+    "osm"
+   ],
+   "osm": "way/241581102",
+   "comune": "Agnone",
+   "lat": 41.8067421,
+   "lon": 14.3685526,
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Teatro romano di Pietrabbondante",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24942825",
+   "lat": 41.739812,
+   "lon": 14.387388,
+   "comune": "Pietrabbondante",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}
