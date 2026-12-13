@@ -2946,127 +2946,212 @@ Comuni ISTAT 147 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca di Fino Mornasco** (Fino Mornasco) — osm
 - … e altri 2 (nel file co.json)
 
-## Cremona (cr) — 2026-12-13
+## Catania (ct) — 2026-12-13
 
-Fonti: comune esatto 0, osm 95, istat 113, wikidata 155, mymovies 5 · comuni 113 · luoghi 105, già nella guida 0
-Comuni ISTAT 113 — combaciano con OpenStreetMap
+Fonti: comune esatto 157, osm 245, istat 58, wikidata 328, mymovies 16 · comuni 58 · luoghi 231, già nella guida 0
+Comuni ISTAT 58 — combaciano con OpenStreetMap
 
-### Cinema: 12 da guardare
-- 🔴 **Porta Nova Multisala** (Crema) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/cremona/crema/6071/
-- 🔴 **Anteo spazioCinema** (Cremona) — mymovies · film oggi 20 · https://www.mymovies.it/cinema/cremona/20359/
-- 🔴 **Cine Chaplin** (Cremona) — mymovies, wikidata · film oggi 1 · http://www.cinemacremona.it · https://www.mymovies.it/cinema/cremona/6078/
-- 🔴 **Cinema Teatro Filo** (Cremona) — mymovies, osm, wikidata · film oggi 2 · https://www.cinemafilo.com/ · https://www.mymovies.it/cinema/cremona/5500/
-- 🔴 **Don Rosa** (Ostiano) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/cremona/ostiano/20687/
-- 🟠 **Multisala Portanova** (Crema) — osm · https://www.ilregnodelcinema.com/multisalaportanova/
-- ⚪ **Cinema Teatro Giovanni Paolo Secondo** (Castelleone) — osm
-- ⚪ **Sala Alessandrini** (Crema) — osm
-- ⚪ **Cinema Nuovo Padus** (Cremona) — wikidata
-- ⚪ **Spazio Cinema Cremonapo** (Cremona) — osm
-- ⚪ **Cinema Teatro Zenith** (Martignana di Po) — osm
-- ⚪ **Cinema Vittoria** (Spino d'Adda) — osm
+### Cinema: 28 da guardare
+- 🔴 **Cinema Spadaro** (Acireale) — mymovies, osm · film oggi 2 · https://www.cinemaspadaro.it/ · https://www.mymovies.it/cinema/catania/acireale/5543/
+- 🔴 **Margherita Multisala** (Acireale) — mymovies, osm · film oggi 3 · http://www.margheritamultisala.it/ · https://www.mymovies.it/cinema/catania/acireale/20036/
+- 🔴 **The Space Cinema** (Belpasso) — mymovies, osm · film oggi 21 · https://www.mymovies.it/cinema/catania/20169/
+- 🔴 **Cinema Artanis** (Caltagirone) — mymovies, osm · film oggi 7 · https://www.mymovies.it/cinema/catania/caltagirone/5700/
+- 🔴 **Cinema King** (Catania) — mymovies, osm, wikidata · film oggi 3 · https://www.mymovies.it/cinema/catania/5004/
+- 🔴 **Eplanet Ariston** (Catania) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/catania/5190/
+- 🔴 **Flaba** (Fiumefreddo di Sicilia) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/catania/fiumefreddodisicilia/23506/
+- 🔴 **Multisala Macherione** (Fiumefreddo di Sicilia) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/catania/fiumefreddodisicilia/5997/
+- 🔴 **Cinema Eden** (Giarre) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/catania/giarre/5877/
+- 🔴 **Cinema Moderno** (Mascalucia) — mymovies, osm · film oggi 1 · https://cinemamodernomascalucia.com/ · https://www.mymovies.it/cinema/catania/mascalucia/5006/
+- 🔴 **Uci Cinemas** (Misterbianco) — mymovies, osm · film oggi 13 · https://www.mymovies.it/cinema/catania/misterbianco/21433/
+- 🔴 **Cinema Centrale** (San Giovanni la Punta) — mymovies, osm · film oggi 1 · https://cinemamodernomascalucia.com/cinema-centrale/ · https://www.mymovies.it/cinema/catania/sangiovannilapunta/6333/
+- 🔴 **Multiplex Cinestar** (San Giovanni la Punta) — mymovies, osm · film oggi 15 · https://www.cinestarweb.it/ · https://www.mymovies.it/cinema/catania/sangiovannilapunta/20562/
+- 🟠 **Multisala Politeama** (Caltagirone) — osm, wikidata
+- 🟠 **Cinema Arena Adua** (Catania) — osm · https://cinemamodernomascalucia.com/cinema-arena-adua/
+- 🟠 **Teatro Metropolitan** (Catania) — osm, wikidata · https://www.eplanetcinemas.it/
+- ⚪ **Cinema** (Belpasso) — osm
+- ⚪ **Arena Argentina** (Catania) — osm
+- ⚪ **Cinema Messina** (Catania) — wikidata
+- ⚪ **Cinema Nuovo Sarah** (Catania) — wikidata
+- ⚪ **Midtown 2** (Catania) — osm
+- ⚪ **Cineteatro Garibaldi** (Giarre) — osm
+- ⚪ **Cine-Teatro Colosseo** (Nicolosi) — wikidata
+- ⚪ **Cine Teatro Excelsior** (Paternò) — osm
+- ⚪ **Cine Centrale** (Randazzo) — wikidata
+- ⚪ **Arena Giardino** (Riposto) — osm
+- ⚪ **Metropol** (Scordia) — osm
+- ⚪ **Cineteatro Metropolitan** (Trecastagni) — osm
 
-### Teatri e sale da concerto: 19 da guardare
-- 🟠 **Teatro Parrocchiale San Giovanni Bosco** (Capergnanica) — osm, wikidata
-- 🟠 **Teatro San Domenico** (Crema) — osm, wikidata · http://www.teatrosandomenico.com/
-- 🟠 **Aula camerale Giuseppe Maffei** (Cremona) — osm, wikidata · http://www.cr.camcom.it
-- 🟠 **Cinema Arena Giardino** (Cremona) — osm, wikidata · http://www.cinemacremona.it
-- 🟠 **Teatro Ponchielli** (Cremona) — osm, wikidata · https://www.teatroponchielli.it/
-- 🟠 **Proloco** (Martignana di Po) — osm · https://www.prolococasalmaggiore.com/
-- 🟠 **Teatro Comunale** (Martignana di Po) — osm, wikidata
-- 🟠 **Teatro Gonzaga** (Ostiano) — wikidata · http://www.comune.ostiano.cr.it/servizi/menu/dinamica.aspx?ID=115
-- 🟠 **Teatro municipale Cecilia Gallerani** (San Giovanni in Croce) — osm, wikidata
-- 🟠 **Teatro Sociale** (Soresina) — osm, wikidata
-- ⚪ **Teatro Comunale Vincenzo Bellini** (Casalbuttano ed Uniti) — wikidata
-- ⚪ **Centro culturale Sant'Agostino** (Crema) — osm
-- ⚪ **Casa Stradivari** (Cremona) — osm
-- ⚪ **Sala Puerari** (Cremona) — osm
-- ⚪ **Teatro politeama Verdi** (Cremona) — wikidata
-- ⚪ **Auditorium** (Romanengo) — osm
-- ⚪ **Teatro Galileo Galilei** (Romanengo) — wikidata
-- ⚪ **Filanda Meroni** (Soncino) — osm
-- ⚪ **Teatrino parrocchiale di Vescovato** (Vescovato) — osm
+### Teatri e sale da concerto: 56 da guardare
+- 🟠 **Cinema Teatro Maugeri** (Acireale) — osm, wikidata
+- 🟠 **Teatro Bellini (Acireale)** (Acireale) — osm, wikidata
+- 🟠 **Teatro Opera dei Pupi Emanuele Macrì** (Acireale) — osm · https://www.operadeipupi.com/
+- 🟠 **Teatro Vincenzo Bellini** (Adrano) — osm, wikidata
+- 🟠 **Teatro Comunale** (Belpasso) — wikidata · https://www.comune.belpasso.ct.it/it/point-of-interest/705462
+- 🟠 **Museo-teatro stabile dei pupi siciliani** (Caltagirone) — osm, wikidata · https://www.comune.caltagirone.gov.it/Turismo/pupi_siciliani.aspx
+- 🟠 **Cine Teatro Odeon** (Catania) — osm, wikidata
+- 🟠 **Piccolo Teatro della Città** (Catania) — osm, wikidata · http://piccoloteatrogiannisalvo.it/
+- 🟠 **Teatro Angelo Musco** (Catania) — osm, wikidata
+- 🟠 **Teatro Coppola** (Catania) — wikidata · http://www.teatrocoppola.it/
+- 🟠 **Teatro Giovanni Verga** (Catania) — osm, wikidata
+- 🟠 **Teatro Machiavelli** (Catania) — osm, wikidata
+- 🟠 **Teatro Sangiorgi** (Catania) — osm, wikidata · https://www.teatromassimobellini.it/il-teatro-sangiorgi/
+- 🟠 **Cine Teatro Rex** (Giarre) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/catania/giarre/24397/
+- 🟠 **Centro culturale permanente Paulu Maura** (Mineo) — osm · https://www.paulumaura.it/
+- 🟠 **Artificio spazio scenico** (Sant'Agata li Battiati) — osm · https://www.teatromassimobellini.it/
+- 🟠 **Centro culturale contemporanee Zō** (Sant'Agata li Battiati) — osm · https://www.zoculture.it/
+- 🟠 **Officine Culturali** (Sant'Agata li Battiati) — osm, wikidata · https://www.officineculturali.net/
+- 🟠 **Teatro Coppola** (Sant'Agata li Battiati) — osm · https://teatrocoppola.it/
+- 🟠 **Teatro Metropolitan** (Sant'Agata li Battiati) — osm, wikidata · http://www.metropolitan.catania.it/
+- 🟠 **Teatro Comunale Turi Scalia** (Trecastagni) — osm, wikidata
+- ⚪ **Arena Lucio Battisti** (Aci Catena) — osm
+- ⚪ **Anfiteatro Lorenzo Vecchio** (Acireale) — osm
+- ⚪ **Associazione Ruralbox** (Acireale) — osm
+- ⚪ **Teatro Turi Ferro** (Acireale) — osm
+- ⚪ **Laser Show** (Belpasso) — osm
+- ⚪ **Piccolo Teatro** (Belpasso) — osm
+- ⚪ **Teatro Comunale** (Bronte) — wikidata
+- ⚪ **Teatro Semini** (Caltagirone) — osm
+- ⚪ **Sipario Blu** (Catania) — osm
+- ⚪ **Teatro Ambasciatori** (Catania) — osm
+- ⚪ **Teatro Don Bosco** (Catania) — osm
+- ⚪ **Teatro Erwin Piscator** (Catania) — osm
+- ⚪ **Teatro Fellini** (Catania) — osm
+- ⚪ **Teatro Guido Leontini** (Catania) — osm
+- ⚪ **Teatro Minimo Giuseppe Tovini** (Catania) — osm
+- ⚪ **Teatro Tezzano** (Catania) — osm
+- ⚪ **Teatro Vitaliano Brancati** (Catania) — osm
+- ⚪ **Teatro del Tre** (Catania) — osm
+- ⚪ **Anfiteatro** (Giarre) — osm
+- ⚪ **Anfiteatro Turi Ferro** (Gravina di Catania) — osm
+- ⚪ **Anfiteatro comunale** (Mazzarrone) — osm
+- ⚪ **Auditorium San Domenico** (Militello in Val di Catania) — osm
+- ⚪ **Teatro Tempio** (Militello in Val di Catania) — osm
+- ⚪ **Teatro Lucio Dalla** (Milo) — osm
+- ⚪ **Anfiteatro Comunale** (Misterbianco) — osm
+- ⚪ **Centro Congressi** (Nicolosi) — osm
+- ⚪ **Teatro Don Lorenzo Milani** (Paternò) — osm
+- ⚪ **Teatro comunale Palmento Arena** (Ragalna) — osm
+- ⚪ **Centro Musicale Riposto** (Riposto) — osm
+- ⚪ **Teatro Gilberto Idonea** (Sant'Agata li Battiati) — osm
+- ⚪ **Teatro Comunale La Fenice** (Santa Maria di Licodia) — osm
+- ⚪ **Teatro Eliseo** (Santa Venerina) — osm
+- ⚪ **Teatro Vito Salvatore Monitto** (Scordia) — osm
+- ⚪ **Teatro Cunziria** (Vizzini) — osm
+- ⚪ **Anfiteatro comunale** (Zafferana Etnea) — osm
 
-### Locali con musica: 10 da guardare
-- 🟠 **Magika Disco Club** (Bagnolo Cremasco) — osm · https://www.magikadisco.com/
-- 🟠 **Juliette 96** (Cremona) — osm · www.juliette96.it
-- 🟠 **La Capannina** (Cremona) — osm · https://www.facebook.com/capanninacremona/
-- ⚪ **Momà Club** (Crema) — osm
-- ⚪ **Zanzibar** (Crema) — osm
-- ⚪ **Club Cut** (Cremona) — osm
-- ⚪ **prins** (Gussola) — osm
-- ⚪ **Twirling Club Majorettes Pandino** (Pandino) — osm
-- ⚪ **Tam Tam** (San Giovanni in Croce) — osm
-- ⚪ **River Houseclub** (Soncino) — osm
+### Locali con musica: 6 da guardare
+- 🟠 **Mercati Generali** (Catania) — osm · http://www.mercatigenerali.org/
+- ⚪ **La Venere Dance** (Catania) — osm
+- ⚪ **Qubba** (Misterbianco) — osm
+- ⚪ **Ti Connetto** (Palagonia) — osm
+- ⚪ **Gems** (Sant'Agata li Battiati) — osm
+- ⚪ **Hangar 22** (Sant'Agata li Battiati) — osm
 
-### Spazi per eventi: 2 da guardare
-- 🟠 **La Sala del Podestà** (Soresina) — osm · http://www.salamostre.comune.soresina.cr.it/
-- ⚪ **Castello di San Lorenzo de' Picenardi** (Torre de' Picenardi) — osm
+### Spazi per eventi: 36 da guardare
+- 🟠 **Nuemà** (Aci Bonaccorsi) — osm · https://villanuema.it/
+- 🟠 **Casa delle Terre Forti** (Aci Castello) — osm · https://www.casadelleterreforti.com/
+- 🟠 **Blu Panorama** (Aci Catena) — osm · https://www.blupanorama.info/
+- 🟠 **Villa Corallo dell'Etna** (Aci Catena) — osm · https://www.villacorallodelletna.com/
+- 🟠 **Castello Astoria Park** (Acireale) — osm · https://castellodelleaci.com/
+- 🟠 **Certosa dei Cavalieri** (Acireale) — osm · https://www.pennisigroup.it/
+- 🟠 **La Falconiera** (Acireale) — osm · http://www.lafalconiera.it/index.php
+- 🟠 **Villa La Limonaia** (Acireale) — osm · https://www.villalalimonaia.it/
+- 🟠 **Villa Oasis** (Acireale) — osm · https://www.oasisricevimenti.it/
+- 🟠 **Villa Garufi** (Biancavilla) — osm · https://www.ricevimentivillagarufi.it/
+- 🟠 **Ikebana Eventi** (Catania) — osm · https://www.ikebanacatania.it/
+- 🟠 **Tenuta Pietra Bianca** (Giarre) — osm · https://www.tenutapietrabianca.it/
+- 🟠 **Villa Etrusca** (Randazzo) — osm · https://www.villaetrusca.it/
+- 🟠 **Etna Palace** (Santa Maria di Licodia) — osm · https://etnapalacebanqueting.com/
+- 🟠 **Villa Mirador** (Zafferana Etnea) — osm · https://www.villamirador.it/
+- ⚪ **Grotta Smeralda** (Aci Castello) — osm
+- ⚪ **Villa Margherita** (Aci Sant'Antonio) — osm
+- ⚪ **Giardini di Tecla** (Acireale) — osm
+- ⚪ **Villa Lumia** (Acireale) — osm
+- ⚪ **Divina** (Caltagirone) — osm
+- ⚪ **Villa Rigoletto** (Camporotondo Etneo) — osm
+- ⚪ **Al Canneto** (Castel di Iudica) — osm
+- ⚪ **Auditorium Avvocato Serafino Famà** (Catania) — osm
+- ⚪ **Il Principe Events** (Catania) — osm
+- ⚪ **Margherita Park** (Misterbianco) — osm
+- ⚪ **Agora Beach Club** (Paternò) — osm
+- ⚪ **Petralonga Eventi** (San Giovanni la Punta) — osm
+- ⚪ **Nuova Acropoli Catania - Centro Atena** (Sant'Agata li Battiati) — osm
+- ⚪ **SAL** (Sant'Agata li Battiati) — osm
+- ⚪ **Il Giardino dell'Eden** (Santa Maria di Licodia) — osm
+- ⚪ **I Giardini di Villa Fago** (Santa Venerina) — osm
+- ⚪ **Mumble Mumble** (Santa Venerina) — osm
+- ⚪ **Villa Giuffrida** (Santa Venerina) — osm
+- ⚪ **Villa Princi** (Santa Venerina) — osm
+- ⚪ **Villa del Casale Bongiardo** (Santa Venerina) — osm
+- ⚪ **Villa Francicanava** (Tremestieri Etneo) — osm
 
-### Musei e gallerie (mostre): 35 da guardare
-- 🟠 **Museo La Gremula** (Azzanello) — osm · https://www.lagremuladiazzanello.it/
-- 🟠 **Museo della Campana** (Capergnanica) — osm · https://www.comune.ripaltacremasca.cr.it/turismo/museo-didattico-della-campana
-- 🟠 **Museo Diotti** (Casalmaggiore) — osm, wikidata · https://www.museodiotti.it/index.html
-- 🟠 **Museo del bijou** (Casalmaggiore) — osm, wikidata · https://www.museodelbijou.it/
-- 🟠 **L'Ecomuseo della Provincia di Cremona** (Castelleone) — osm · https://ecomuseo.provincia.cremona.it/
-- 🟠 **Museo civico di Castelleone** (Castelleone) — osm, wikidata · https://comune.castelleone.cr.it/vivere-il-comune/luoghi/museo-civico/
-- 🟠 **Sezione archeologica del museo civico di Crema e del Cremasco** (Crema) — osm, wikidata · http://www.museocrema.it/
-- 🟠 **Il territorio come ecomuseo** (Cremona) — wikidata · http://ecomuseo.provincia.cremona.it/
-- 🟠 **Museo archeologico "San Lorenzo"** (Cremona) — osm, wikidata · https://www.musei.comune.cremona.it/PostCE-display-ceid-9.phtml
-- 🟠 **Museo civico Ala Ponzone - Museo di storia naturale** (Cremona) — osm, wikidata · https://musei.comune.cremona.it/it/musei/museo-civico-ala-ponzone
-- 🟠 **Museo civico della civiltà contadina** (Cremona) — osm, wikidata · https://musei.comune.cremona.it/PostCE-display-ceid-7.phtml
-- 🟠 **Museo delle pietre romaniche della Cattedrale** (Cremona) — osm, wikidata · http://musei.comune.cremona.it
-- 🟠 **Palazzo Mina Bolzesi** (Cremona) — osm, wikidata · https://www.museodelviolino.org/it/
-- 🟠 **Museo del Mulino** (Madignano) — wikidata · http://www.museomadignano.it
-- 🟠 **Museo della Civiltà Contadina e dell'Attività Molitoria** (Madignano) — osm, wikidata · https://www.museomadignano.it/
-- 🟠 **Museo della civiltà contadina di Offanengo** (Offanengo) — wikidata · http://comune.offanengo.cr.it
-- 🟠 **Museo civico ponchielliano** (Paderno Ponchielli) — wikidata · http://museoponchielli.e-cremona.it
-- 🟠 **villa romana e Antiquarium di Palazzo Pignano** (Palazzo Pignano) — wikidata · http://www.palazzopignano.info/
-- 🟠 **Museo del Lino** (Pescarolo ed Uniti) — osm, wikidata
-- 🟠 **Museo Civico Archeologico Platina** (Piadena Drizzona) — osm, wikidata · https://www.museopiadena.it/
-- 🟠 **Museo delle Arti e Mestieri e delle Prigioni (museo delle Mura)** (Pizzighettone) — osm, wikidata · http://www.gvmpizzighettone.it
-- 🟠 **museo civico di Pizzighettone** (Pizzighettone) — osm, wikidata · http://www.museocivicopizzighettone.it
-- 🟠 **Museo naturalistico paleontologico** (San Daniele Po) — osm, wikidata · https://www.museosandanielepo.com/
-- 🟠 **Museo dei Cordai** (Scandolara Ravara) — wikidata · http://museodeicordai.it
-- 🟠 **Museo della stampa** (Soncino) — osm, wikidata · http://www.museostampasoncino.it/
-- 🟠 **Museo storico Associazione combattenti e reduci** (Soncino) — osm, wikidata
-- 🟠 **Museo Francesco Genala** (Soresina) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.comune.soresina.cr.it/
-- ⚪ **Museo Berenziano** (Cremona) — wikidata
-- ⚪ **Museo Lauretano** (Cremona) — osm
-- ⚪ **Museo verticale del Torrazzo** (Cremona) — wikidata
-- ⚪ **Antichi Mestieri della Civiltà Contadina** (Dovera) — osm
-- ⚪ **Museo civico di Ostiano** (Ostiano) — wikidata
-- ⚪ **Museo Paleontologico** (Rivolta d'Adda) — osm
-- ⚪ **Museo archeologico Acquaria** (Soncino) — wikidata
-- ⚪ **Museo del Risorgimento Italiano** (Soncino) — wikidata
+### Musei e gallerie (mostre): 82 da guardare
+- 🟠 **Museo Casa del nespolo** (Aci Castello) — osm, wikidata
+- 🟠 **Museo Civico Castello Normanno** (Aci Castello) — osm, wikidata
+- 🟠 **Museo del Carretto Siciliano** (Aci Sant'Antonio) — osm · www.museodelcarrettosiciliano.it
+- 🟠 **Collezione del Teatro Pennisi-Macrì di Acireale (CT)** (Acireale) — osm, wikidata · https://www.comune.acireale.ct.it/DettaglioGalleria.aspx?ID=1&Img=2
+- 🟠 **Museo della Basilica di S. Sebastiano** (Acireale) — wikidata · http://www.sansebastianoacireale.it/?page_id=20
+- 🟠 **Museo diocesano di Acireale** (Acireale) — wikidata · https://www.diocesiacireale.it/diocesi/curia/beni-culturali/
+- 🟠 **Palazzo Martino Fiorini - Piano nobile** (Acireale) — osm · https://digilander.libero.it/palmartinofiorini
+- 🟠 **Museo archeologico di Adrano** (Adrano) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/museoadrano/
+- 🟠 **Pinacoteca Nunzio Sciavarrello** (Bronte) — wikidata · https://pinacotecasciavarrello.com/
+- 🟠 **Spazio espositivo rotabili storici** (Bronte) — osm, wikidata
+- 🟠 **Galleria civica d'arte moderna e contemporanea di Caltagirone** (Caltagirone) — osm, wikidata · http://www.comune.caltagirone.ct.it
+- 🟠 **Museo Civico Luigi Sturzo al Carcere Borbonico** (Caltagirone) — osm, wikidata · http://www.comune.caltagirone.ci.it
+- 🟠 **Museo Hoffmann** (Caltagirone) — osm · https://museohoffmann.it/
+- 🟠 **Museo Regionale della Ceramica di Caltagirone** (Caltagirone) — osm, wikidata · http://www.museodiocesanocaltagirone.it
+- 🟠 **Museo della fotografia** (Caltagirone) — wikidata · http://www.provincia.ct.it
+- 🟠 **Museo internazionale del presepe "Collezione Luigi Colaleo"** (Caltagirone) — wikidata · http://www.comune.caltagirone.ct.it/index_513htlm
+- 🟠 **Q3868069** (Caltagirone) — wikidata · https://cultura.gov.it/luogo/museo-regionale-della-ceramica-di-caltagirone
+- 🟠 **Biblioteca Metropolitana dei libri editi fuori commercio e Pinacoteca degli autoritratti e dei ritratti Nunzio Sciavarrello** (Catania) — osm, wikidata · https://www.beniculturali.it/luogo/museo-civico-belliniano
+- 🟠 **Biblioteche riunite Civica e Antonio Ursino Recupero** (Catania) — osm, wikidata · https://www.comune.catania.it/la-citta/culture/monumenti-e-siti-archeologici/musei/museo-civico-castello-ursino/
+- 🟠 **Città della scienza di Catania** (Catania) — osm, wikidata · https://www.cds.unict.it/
+- 🟠 **Ludum Science Center** (Catania) — osm · https://www.museodellascienza.com
+- 🟠 **MAGMA** (Catania) — wikidata · https://www.fondazioneantoniopresti.org/magma-il-museo-a-cielo-aperto-di-librino/
+- 🟠 **Museo Diocesano** (Catania) — osm, wikidata · https://www.museodiocesanocatania.com/
+- 🟠 **Museo di Mineralogia, Petrografia e Vulcanologia** (Catania) — osm · https://www.unict.it/it/terza-missione/musei/museo-di-mineralogia-petrografia-e-vulcanologia
+- 🟠 **Museo di archeologia dell'Università di Catania** (Catania) — osm, wikidata · https://www.unict.it/it/terza-missione/musei/museo-di-archeologia
+- 🟠 **Palazzo Biscari** (Catania) — osm · https://www.palazzobiscari.it/
+- 🟠 **Museo del presepio di Giarre** (Giarre) — osm, wikidata · http://www.museodelpresepiogiarre.org
+- 🟠 **Museo Civico** (Grammichele) — osm, wikidata
+- 🟠 **Museo Civico Antonino Di Vita** (Licodia Eubea) — osm, wikidata · http://www.archeolicodia.it/2011/09/museo-civico-antonino-di-vita.html
+- 🟠 **Museo etnografico Etna** (Linguaglossa) — wikidata · http://www.prolocolinguaglossa.it
+- 🟠 **Museo Civico di Scienze Naturali Angelo Priolo** (Maletto) — osm, wikidata
+- 🟠 **Casa-museo di arte contemporanea Antonio Cannata** (Militello in Val di Catania) — wikidata · http://www.antoniocannata.it
+- 🟠 **Museo del Tesoro del Santuario di Santa Maria della Stella** (Militello in Val di Catania) — osm, wikidata · https://militellomuseum.it/museo-guzzone/
+- 🟠 **Museo di arte sacra San Nicolò** (Militello in Val di Catania) — osm, wikidata · http://turistico.comunemilitello.it/portfolio/museo-san-nicolo/
+- 🟠 **Biblioteca-Museo Luigi Capuana** (Mineo) — osm, wikidata · http://www.comune.mineo.ct.it/cultura/Casa_Museo_Luigi_Capuana.aspx
+- 🟠 **Museo del Tombolo** (Mirabella Imbaccari) — osm, wikidata
+- 🟠 **Museo della civiltà contadina di Misterbianco** (Misterbianco) — wikidata · http://www.comune.misterbianco.ct.it
+- 🟠 **Museo della Civiltà Contadina** (Nicolosi) — osm, wikidata · http://www.comune.nicolosi.ct-egov.it/La_Citt%C3%A0/Cultura/museo.asp
+- 🟠 **Museo Civico Gaetano Savasta** (Paternò) — osm, wikidata
+- 🟠 **Museo nazionale italiano del tè** (Raddusa) — wikidata · http://www.casadelte.it
+- … e altri 22 (nel file ct.json)
 
-### Biblioteche (incontri e presentazioni): 27 da guardare
-- 🟠 **Biblioteca Comunale Virgilio Brocchi** (Castelleone) — osm · https://comune.castelleone.cr.it/vivere-il-comune/luoghi/biblioteca-civica-virgilio-brocchi/
-- 🟠 **Biblioteca del Seminario Vescovile di Cremona** (Cremona) — osm · https://biblioseminariocremona.wordpress.com
-- 🟠 **Biblioteca Comunale** (Dovera) — osm · https://www.comune.dovera.cr.it/ufficio/biblioteca
-- 🟠 **Biblioteca comunale Adelio Lazzarinetti di Persico Dosimo** (Persico Dosimo) — osm · https://opac.provincia.brescia.it/library/PERSICO-DOSIMO/
-- 🟠 **Biblioteca Comunale M. G. Vida** (San Bassano) — osm · https://www.comune.sanbassano.cr.it/pagine/biblioteca-m-g-vida
-- 🟠 **Biblioteca comunale di Solarolo Raniero** (Solarolo Rainerio) — osm · http://opac.provincia.brescia.it/library/solarolo-rainerio/
-- ⚪ **Biblioteca comunale** (Agnadello) — osm
-- ⚪ **Biblioteca Comunale** (Bagnolo Cremasco) — osm
-- ⚪ **Biblioteca Comunale di Capergnanica** (Capergnanica) — osm
-- ⚪ **Biblioteca comunale** (Casalbuttano ed Uniti) — osm
-- ⚪ **Biblioteca comunale Fiorino Soldi** (Cella Dati) — osm
-- ⚪ **Biblioteca Comunale di Crema** (Crema) — osm
-- ⚪ **Centro Fumetto "Andrea Pazienza"** (Cremona) — osm
-- ⚪ **Biblioteca** (Formigara) — osm
-- ⚪ **Biblioteca comunale di Grumello Cremonese** (Grumello Cremonese ed Uniti) — osm
-- ⚪ **Bibloteca di Izano** (Izano) — osm
-- ⚪ **Biblioteca di Madignano** (Madignano) — osm
-- ⚪ **Biblioteca Comunale** (Martignana di Po) — osm
-- ⚪ **Biblitoeca di Offanengo** (Offanengo) — osm
-- ⚪ **Biblioteca Comunale di Pandino** (Pandino) — osm
-- ⚪ **Biblioteca Carlo Bertolazzi** (Rivolta d'Adda) — osm
-- ⚪ **Biblioteca comunale Pablo Neruda** (Romanengo) — osm
-- ⚪ **Biblioteca comunale di Salvirola** (Salvirola) — osm
-- ⚪ **Biblioteca Cicilio Guerrini Rocco** (Spino d'Adda) — osm
-- ⚪ **Biblioteca comunale di Trigolo** (Trigolo) — osm
-- ⚪ **Biblioteca Civica** (Vailate) — osm
-- ⚪ **Biblioteca civica "Giuseppe Bonisoli"** (Vescovato) — osm
+### Biblioteche (incontri e presentazioni): 23 da guardare
+- 🟠 **Biblioteca e Pinacoteca Zelantea** (Acireale) — osm, wikidata · http://www.accademiadeglizelanti.it
+- 🟠 **Museo della Fotografia, Mostra dei Fischietti di Terracotta, Biblioteca Tematica della Fotografia** (Caltagirone) — osm, wikidata · http://www.provincia.ct.it
+- 🟠 **Biblioteca delle Scienze dell'Antichità, Filologico-letterarie e Storico-artistiche** (Catania) — osm, wikidata · https://www.disum.unict.it/content/biblioteca-del-dipartimento-di-scienze-umanistiche
+- 🟠 **Teatro Massimo Vincenzo Bellini** (Catania) — osm, wikidata · https://www.teatromassimobellini.it/
+- 🟠 **Biblioteca INAF - Osservatorio astrofisico di Catania** (Gravina di Catania) — osm · https://www.beniculturali.inaf.it/biblioteche/catania
+- 🟠 **Biblioteca delle Scienze Biologiche, Geologiche ed Ambientali** (Sant'Agata li Battiati) — osm · https://www.sida.unict.it/content/biblioteca-delle-scienze-chimiche-e-del-farmaco
+- ⚪ **Biblioteca Comunale Roberto Sava** (Belpasso) — osm
+- ⚪ **Biblioteca comunale Antonino Gullo** (Castiglione di Sicilia) — osm
+- ⚪ **Biblioteca Rosario Livatino** (Catania) — osm
+- ⚪ **Biblioteca Luigi Pirandello** (Fiumefreddo di Sicilia) — osm
+- ⚪ **Biblioteca comunale** (Giarre) — osm
+- ⚪ **Biblioteca Comunale** (Grammichele) — osm
+- ⚪ **Biblioteca Monsignor Nicotra** (Mascali) — osm
+- ⚪ **Biblioteca Popolare Angelo Majorana** (Militello in Val di Catania) — osm
+- ⚪ **Biblioteca comunale Concetto Marchesi** (Misterbianco) — osm
+- ⚪ **Biblioteca Cristoforo Cuscunà** (Nicolosi) — osm
+- ⚪ **Biblioteca Salvatore Quasimodo** (Paternò) — osm
+- ⚪ **Biblioteca comunale Domenico Rizzo** (Pedara) — osm
+- ⚪ **Biblioteca comunale Nitto Indovino** (Ramacca) — osm
+- ⚪ **Biblioteca comunale** (Riposto) — osm
+- ⚪ **Biblioteca Comunale Salvatore Comes** (San Pietro Clarenza) — osm
+- ⚪ **Biblioteca comunale "Abate Ferrara"** (Trecastagni) — osm
+- ⚪ **Biblioteca Comunale Giuseppe Calabrò** (Tremestieri Etneo) — osm
 
 ## Forlì-Cesena (fc) — 2026-12-06
 
@@ -7408,6 +7493,103 @@ Comuni ISTAT 42 · non su OpenStreetMap: Reggio nell'Emilia · su OpenStreetMap 
 - ⚪ **Biblioteca comunale** (Sant'Ilario d'Enza) — osm
 - ⚪ **Biblioteca Salvemini** (Scandiano) — osm
 - ⚪ **Biblioteca Febbio** (Villa Minozzo) — osm
+
+## Ragusa (rg) — 2026-12-13
+
+Fonti: comune esatto 76, osm 78, istat 12, wikidata 68, mymovies 8 · comuni 12 · luoghi 80, già nella guida 0
+Comuni ISTAT 12 — combaciano con OpenStreetMap
+
+### Cinema: 13 da guardare
+- 🔴 **Cinema Diana** (Ispica) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/ragusa/ispica/6506/
+- 🔴 **Nuovo Cineteatro Aurora** (Modica) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/ragusa/modica/5011/
+- 🔴 **Cinema Giardino** (Pozzallo) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/ragusa/pozzallo/6182/
+- 🔴 **Diana** (Pozzallo) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/ragusa/pozzallo/6527/
+- 🔴 **Lumière** (Ragusa) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/ragusa/6083/
+- 🔴 **Madison Cinemas** (Ragusa) — mymovies, osm · film oggi 19 · https://madisoncinemas.it/ · https://www.mymovies.it/cinema/ragusa/20086/
+- 🔴 **Multisala Golden** (Vittoria) — mymovies, osm · film oggi 4 · https://www.mymovies.it/cinema/ragusa/vittoria/6335/
+- ⚪ **Cinema Diana** (Comiso) — wikidata
+- ⚪ **Cine Teatro Don Bosco** (Ragusa) — osm
+- ⚪ **Cinema La Licata** (Ragusa) — osm
+- ⚪ **Arena Giardino d'Estate** (Santa Croce Camerina) — osm
+- ⚪ **Cine-Arena** (Scicli) — osm
+- ⚪ **Cinema Teatro Roxy** (Vittoria) — wikidata
+
+### Teatri e sale da concerto: 17 da guardare
+- 🟠 **Teatro Comunale Naselli** (Comiso) — osm, wikidata
+- 🟠 **Teatro Garibaldi** (Modica) — osm, wikidata
+- 🟠 **Sala Falcone Borsellino** (Ragusa) — osm · https://teatrodonnafugata.it/
+- 🟠 **Teatro della Concordia** (Ragusa) — osm, wikidata
+- 🟠 **Cineteatro Italia** (Scicli) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/ragusa/scicli/6084/
+- 🟠 **teatro comunale Vittoria Colonna** (Vittoria) — osm, wikidata
+- ⚪ **Sala Sciascia** (Chiaramonte Gulfi) — osm
+- ⚪ **Schembarte** (Comiso) — osm
+- ⚪ **Auditorium Pietro Floridia** (Modica) — osm
+- ⚪ **Anfiteatro Lungomare Raganzino** (Pozzallo) — osm
+- ⚪ **Teatro della Musica Augusto Daolio** (Pozzallo) — osm
+- ⚪ **Cine Teatro 2000** (Ragusa) — osm
+- ⚪ **Piccolo Teatro del Mercato** (Ragusa) — osm
+- ⚪ **Sala polifunzionale Ideal** (Ragusa) — osm
+- ⚪ **Teatro Donnafugata** (Ragusa) — wikidata
+- ⚪ **Teatro Tenda** (Ragusa) — osm
+- ⚪ **Teatrino dei Burattini di Rosario Lardieri** (Scicli) — osm
+
+### Locali con musica: 6 da guardare
+- ⚪ **New Rising Stars** (Pozzallo) — osm
+- ⚪ **20 Passi** (Ragusa) — osm
+- ⚪ **Dance With Me** (Ragusa) — osm
+- ⚪ **Koala** (Santa Croce Camerina) — osm
+- ⚪ **Jambo Summer Space** (Scicli) — osm
+- ⚪ **Kamà Music Maison** (Vittoria) — osm
+
+### Spazi per eventi: 6 da guardare
+- 🟠 **Villa Gerosa** (Ragusa) — osm · https://www.villagerosa.it/
+- ⚪ **Villa Santa Rosalia** (Modica) — osm
+- ⚪ **Il Cielo** (Ragusa) — osm
+- ⚪ **Villa Criscione** (Ragusa) — osm
+- ⚪ **Villa Ottaviano** (Ragusa) — osm
+- ⚪ **Villa La Rosa** (Vittoria) — osm
+
+### Musei e gallerie (mostre): 28 da guardare
+- 🟠 **museo d'arte sacra** (Chiaramonte Gulfi) — wikidata · http://www.comune.chiaramonte.rg.it
+- 🟠 **museo degli Strumenti Etnico-Musicali** (Chiaramonte Gulfi) — osm, wikidata · https://www.museionline.info/musei/museo-dell-olio-di-palazzo-montesano
+- 🟠 **museo del Ricamo e dello Sfilato siciliano** (Chiaramonte Gulfi) — wikidata · http://www.comune.chiaramonte.rg.it
+- 🟠 **Museo civico di storia naturale di Comiso** (Comiso) — osm, wikidata · https://museostorianaturalecomiso.it/
+- 🟠 **Chiesa rupestre di San Nicolò Inferiore** (Modica) — osm, wikidata · https://retecivicacomunemo.wixsite.com/museocivico
+- 🟠 **Museo Casa natale di Salvatore Quasimodo** (Modica) — osm, wikidata · http://www.casaquasimodo.it
+- 🟠 **Museo ibleo delle arti e tradizioni popolari "S. A. Guastella"** (Modica) — osm, wikidata · https://cultura.gov.it/luogo/museo-ibleo-delle-arti-e-tradizioni-popolari-s-a-guastella
+- 🟠 **mulino ad acqua "Cavallo d’Ispica" - Museo in grotte** (Modica) — osm, wikidata · https://www.cavallodispica.it/
+- 🟠 **Museo Benedettino** (Ragusa) — osm, wikidata
+- 🟠 **Museo Civico L'Italia in Africa** (Ragusa) — osm, wikidata
+- 🟠 **Museo archeologico regionale di Kamarina** (Ragusa) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=28&IdSito=67&IdC=&IdS=&IdAS=
+- 🟠 **Museo del Costume** (Ragusa) — osm · https://castellodonnafugata.org/mudeco/
+- 🟠 **Museo del Duomo** (Ragusa) — osm, wikidata
+- 🟠 **Museo della Cattedrale di Ragusa** (Ragusa) — osm, wikidata · http://www.cattedralesangiovanni.it
+- 🟠 **Museo d'Arte Contemporanea del Carmine - MACC** (Scicli) — osm · https://maccscicli.it/
+- 🟠 **Museo del Costume, Museo della Cucina** (Scicli) — osm · https://www.museionline.info/musei/museo-della-cucina-iblea
+- 🟠 **complesso di Santa Maria della Croce** (Scicli) — wikidata · https://parchiarcheologici.regione.sicilia.it/kamarina-cava-ispica/siti-archeologici/convento-della-croce/
+- 🟠 **Museo civico polivalente "Virgilio Lavore"** (Vittoria) — wikidata · http://www.comune.vittoria.rg.it
+- 🟠 **Museo del Carretto Siciliano** (Vittoria) — osm · https://www.museodelcarrettovirgadavola.it/
+- ⚪ **Cava d'Ispica** (Ispica) — wikidata
+- ⚪ **Museo della Medicina Sifilicomio Tommaso Campailla** (Modica) — osm
+- ⚪ **Arte & Creatività** (Ragusa) — osm
+- ⚪ **Museo Demologico Camarinense** (Santa Croce Camerina) — osm
+- ⚪ **Commissariato di Vigata** (Scicli) — osm
+- ⚪ **Museo etnografico - La grotta di Don Carmelo** (Scicli) — osm
+- ⚪ **7Coco** (Vittoria) — osm
+- ⚪ **Museo Storico Italo-Ungherese** (Vittoria) — osm
+- ⚪ **Polimuseo Provinciale A. Zarino** (Vittoria) — wikidata
+
+### Biblioteche (incontri e presentazioni): 10 da guardare
+- 🟠 **Biblioteca Fulvio Stanganelli** (Comiso) — osm · https://www.comune.comiso.rg.it/amministrazione/unita_organizzativa/biblioteca-fulvio-stanganelli/
+- 🟠 **Biblioteca Comunale di Modica** (Modica) — osm · http://www.bibliotecamodica.it/
+- 🟠 **Biblioteca Comunale di Pozzallo** (Pozzallo) — osm · http://www.bibliotecapozzallo.it
+- ⚪ **Biblioteca Comunale** (Acate) — osm
+- ⚪ **Biblioteca Comunale Luigi Capuana** (Ispica) — osm
+- ⚪ **Archivio di Stato** (Ragusa) — osm
+- ⚪ **Biblioteca Giovanni Verga** (Ragusa) — osm
+- ⚪ **Centro Studi "F. Rossitto"** (Ragusa) — osm
+- ⚪ **Biblioteca comunale Giovanni Verga** (Santa Croce Camerina) — osm
+- ⚪ **Biblioteca La Rocca** (Scicli) — osm
 
 ## Rieti (ri) — 2026-12-12
 
