@@ -40,6 +40,7 @@ CITTA = {
     "fc": {"nome": "Forlì-Cesena", "eventi": "forli-cesena/eventi.js", "eventim": None, "cerca": ["Forlì", "Cesena", "Cesenatico"], "provincia": "FC",
            "songkick": None},
     "fi": {"nome": "Firenze", "eventi": "firenze/eventi.js", "eventim": None, "cerca": ["Firenze", "Empoli"], "provincia": "FI", "songkick": None},
+    "tr": {"nome": "Terni", "eventi": "terni/eventi.js", "eventim": None, "cerca": ["Terni", "Orvieto", "Amelia", "Narni", "San Gemini", "Castel Viscardo"], "provincia": "TR", "songkick": None},
     "ao": {"nome": "Aosta", "eventi": "aosta/eventi.js", "eventim": None, "cerca": ["Aosta", "Courmayeur", "Saint-Christophe", "Saint-Vincent"], "provincia": "AO", "songkick": None},
     "go": {"nome": "Gorizia", "eventi": "gorizia/eventi.js", "eventim": None, "cerca": ["Gorizia", "Monfalcone", "Grado", "Staranzano", "Gradisca d'Isonzo", "Villesse"], "provincia": "GO", "songkick": None},
     "su": {"nome": "Sud Sardegna", "eventi": "sud-sardegna/eventi.js", "eventim": None, "cerca": ["Sud Sardegna", "Carbonia", "Villacidro", "Arbus", "Iglesias", "Barumini", "San Gavino Monreale"], "provincia": "SU", "songkick": None},

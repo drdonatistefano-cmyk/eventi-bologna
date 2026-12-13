@@ -425,6 +425,12 @@ CITTA = {
         "meta": "Aosta e provincia",
         "url": "https://achevents.com/aosta/",
     },
+    "terni": {
+        "nome": "Terni",
+        "area": "a Terni e in tutta la provincia",
+        "meta": "Terni e provincia",
+        "url": "https://achevents.com/terni/",
+    },
 }
 VUOTI = {
     "eventi.js": 'window.EVENTI_DATA={"aggiornato":"","eventi":[]};\n',

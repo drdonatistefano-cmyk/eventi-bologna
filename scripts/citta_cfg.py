@@ -1570,6 +1570,21 @@ CITTA = {
         },
         "alias": {"aosta (ao)": "Aosta"},
     },
+    # preparata con scripts/nuova_provincia.py il 2026-12-13: perimetro dal censimento (OpenStreetMap)
+    "tr": {
+        "cartella": "terni", "nome": "Terni", "minimo": 5,
+        "dice": "", "arte": "terni", "tm": "Terni", "movieplayer": "terni", "mymovies": "terni",
+        "zone": {
+            "Terni": ["Terni"],
+            "Provincia": ["Acquasparta", "Allerona", "Alviano", "Amelia", "Arrone", "Attigliano", "Avigliano Umbro",
+                          "Baschi", "Calvi dell'Umbria", "Castel Giorgio", "Castel Viscardo", "Fabro", "Ferentillo",
+                          "Ficulle", "Giove", "Guardea", "Lugnano in Teverina", "Montecastrilli", "Montecchio",
+                          "Montefranco", "Montegabbione", "Monteleone d'Orvieto", "Narni", "Orvieto", "Otricoli",
+                          "Parrano", "Penna in Teverina", "Polino", "Porano", "San Gemini", "San Venanzo",
+                          "Stroncone"],
+        },
+        "alias": {"terni (tr)": "Terni"},
+    },
 }
 
 

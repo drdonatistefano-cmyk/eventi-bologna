@@ -9024,5 +9024,118 @@
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   }
+ ],
+ "tr": [
+  {
+   "nome": "Il Tacco di Bacco – concerti",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/concerti/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "misto": true
+  },
+  {
+   "nome": "Il Tacco di Bacco – spettacoli",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/spettacoli/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro"
+  },
+  {
+   "nome": "Il Tacco di Bacco – classica-lirica-sinfonica",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/classica-lirica-sinfonica/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Classica"
+  },
+  {
+   "nome": "Il Tacco di Bacco – nightlife",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/nightlife/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Serate e club"
+  },
+  {
+   "nome": "Il Tacco di Bacco – jazz",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/jazz/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Jazz"
+  },
+  {
+   "nome": "Il Tacco di Bacco – cabaret",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/cabaret/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Comicità"
+  },
+  {
+   "nome": "Il Tacco di Bacco – danza",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/danza/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Danza"
+  },
+  {
+   "nome": "Il Tacco di Bacco – musical",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "jsonld",
+   "url": "https://iltaccodibacco.it/terni/musical/",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra",
+   "standard": true,
+   "genere": "Teatro",
+   "tipo": "Musical"
+  },
+  {
+   "nome": "Xceed – serate e club",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "elenco",
+   "url": "https://xceed.me/it/terni/events",
+   "link": "/it/terni/event/",
+   "max": 80,
+   "luogo_da_evento": true,
+   "standard": true,
+   "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  }
  ]
 }
