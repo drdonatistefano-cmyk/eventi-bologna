@@ -1418,6 +1418,93 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo della Subacqua Storica Vercelli (Villarboit) – mostre](https://visitvalsesiavercelli.it/partecipa/eventi-e-news/aggiornamenti/) | museo | mostre | domenica e mercoledì |
 | [Studio 10 (Vercelli) – programma](https://studiodiecivercelli.org/eventi/) | teatro | spettacoli | domenica e mercoledì |
 
+## Frosinone
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo arte della lana di Arpino (Arpino) – mostre](https://www.fondazionemastroianni.it/mostre-temporanee/) | museo | mostre | domenica e mercoledì |
+| [Museo Abbaziale di Montecassino (Cassino) – mostre](https://abbaziamontecassino.it/) | museo | mostre | domenica e mercoledì |
+| [Museo d'arte contemporanea di Cassino (Cassino) – mostre](https://www.camusac.com/mostre-MOSTRE/2_2/ita/) | museo | mostre | domenica e mercoledì |
+| [Esposizione permanente di costumi teatrali (Serrone) – mostre](https://www.ciociariaturismo.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Associazione Oltre L'Occidente Srl (Frosinone) – programma](https://oltreloccidente.org/) | teatro | spettacoli | domenica e mercoledì |
+
+## Latina
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Mario Costa del Centro di ricerca e servizi per lo sviluppo tecnologico sostenibile (Latina) – incontri](https://opac.uniroma1.it/SebinaOpacRMS/library/RMSEL) | biblioteca | incontri | domenica e mercoledì |
+| [Parco archeologico di Minturnae e Ponte Real Ferdinando (Minturno) – mostre](https://direzioneregionalemuseilazio.cultura.gov.it/luoghi/comprensorio-archeologico-e-antiquarium-di-minturnae-e-ponte-real-ferdinando/) | museo | mostre | domenica e mercoledì |
+| [Teatro Città di Fondi "Nino Canale" (Fondi) – programma](https://teatrocittadifondininocanale.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Rieti
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo della citta' Lin Delija e Carlo Cesidi Antrodoco (Antrodoco) – mostre](https://www.museoantrodoco.it/news-ed-eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo Internazionale del Presepe (Greccio) – mostre](https://www.comune.greccio.ri.it/) | museo | mostre | domenica e mercoledì |
+
+## Caserta
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [FromCaserta (Caserta) – programma](https://www.fromcaserta.it/) | locale | spettacoli, concerti | domenica e mercoledì |
+| [Museo Michelangelo (Caserta) – mostre](https://musemichelangelo.altervista.org/sullo-schermo-e-oltre-videogiochi-dal-passato-mostra/) | museo | mostre | domenica e mercoledì |
+| [C'era Una Volta in America (Caserta) – programma](https://ceraunavolta.fastera.net/eventi.aspx) | locale | concerti | domenica e mercoledì |
+| [Teatro Storico Ricciardi (Capua) – programma](https://teatroricciardi.it/programma/) | teatro | spettacoli | domenica e mercoledì |
+| [Aperia (Caserta) – programma](https://reggiadicaserta.cultura.gov.it/concerti/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Civico 14 (Caserta) – programma](https://teatrocivico14.org/programma/) | teatro | spettacoli | domenica e mercoledì |
+| [Cinema Teatro Lendi (Sant'Arpino) – programma](https://teatrolendi.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Salerno
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo - Itinerario della Memoria e della Pace - Centro studi Giovanni Palatucci (Campagna) – mostre](https://www.museomemoriapalatucci.it/mostre-e-progetti-speciali/) | museo | mostre | domenica e mercoledì |
+| [grotte di Castelcivita (Castelcivita) – mostre](https://www.grottedicastelcivita.com/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico romano (Positano) – mostre](https://marpositano.it/web/) | museo | mostre | domenica e mercoledì |
+| [Museo delle erbe e delle antiche coltivazioni (Teggiano) – mostre](https://www.abocamuseum.it/) | museo | mostre | domenica e mercoledì |
+| [Teatro San Francesco (Scafati) – programma](https://www.teatrosanfrancesco.it/) | teatro | spettacoli | domenica e mercoledì |
+
+## Chieti
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [raccolta comunale di beni culturali di Crecchio (Crecchio) – mostre](https://www.museoabruzzobizantinoaltomedievale.it/) | museo | mostre | domenica e mercoledì |
+| [palazzo San Domenico (Francavilla al Mare) (Francavilla al Mare) – mostre](https://www.museomichetti.it/my-calendar/) | museo | mostre | domenica e mercoledì |
+| [Museo del duomo di Guardiagrele "don Domenico Grossi" (Guardiagrele) – mostre](https://www.fondazioneurbana.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Musicale d'Abruzzo (Ortona) – mostre](https://www.istitutonazionaletostiano.it/it/category/eventi/) | museo | mostre | domenica e mercoledì |
+| [Galleria d'arte contemporanea «Mediterranea» (Vasto) – mostre](https://www.museipalazzodavalos.it/wordpress/) | museo | mostre | domenica e mercoledì |
+| [Michail Cechov Studio (Chieti) – programma](https://www.teatromarrucino.eu/stagione-concertistica/) | teatro | spettacoli | domenica e mercoledì |
+| [Teatro Francesco Paolo Tosti (Ortona) – programma](https://www.teatrotosti.it/bacheca/item/746-la-bella-stagione-sta-arrivando-presentata-la-stagione-di-prosa-26-27-del-teatro-tosti-di-ortona) | teatro | spettacoli | domenica e mercoledì |
+
+## L'aquila
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Pinacoteca Patiniana (Castel di Sangro) – mostre](https://www.comune.casteldisangro.aq.it/vivere-il-comune/eventi/) | museo | mostre | domenica e mercoledì |
+| [Galleria BPER L'Aquila (L'Aquila) – mostre](https://www.lagalleriabper.it/mostre-ed-eventi) | museo | mostre | domenica e mercoledì |
+| [museo naturalistico del parco nazionale d'Abruzzo, Lazio e Molise (Pescasseroli) – mostre](https://www.parcoabruzzo.it/cen_dettaglio.php?id=10) | museo | mostre | domenica e mercoledì |
+| [Museo delle tecniche fotografiche (Sulmona) – mostre](https://aevo.com/ardig/) | museo | mostre | domenica e mercoledì |
+| [Teatro dei Marsi (Avezzano) – programma](https://www.harmonianovissima.it/stagionemusicale/) | teatro | spettacoli | domenica e mercoledì |
+
+## Pescara
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museolaboratorio d'Arte Contemporanea c/o ex manifattura tabacchi (Città Sant'Angelo) – mostre](https://www.museolaboratorio.org/mostre/) | museo | mostre | domenica e mercoledì |
+| [Galleria delle antiche ceramiche abruzzesi (Loreto Aprutino) – mostre](https://www.museiciviciloretoaprutino.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Paparella Treccia Devlet (Pescara) – mostre](https://museopaparelladevlet.com/) | museo | mostre | domenica e mercoledì |
+| [Museo delle Genti d'Abruzzo (Pescara) – mostre](https://www.gentidabruzzo.com/mostre/) | museo | mostre | domenica e mercoledì |
+| [museo civico "Basilio Cascella" (Pescara) – mostre](https://www.museocascella.it/eventi-e-news/) | museo | mostre | domenica e mercoledì |
+| [Il Dollaro (Cepagatti) – programma](https://discotecaildollaro.it/eventi/) | locale | concerti | domenica e mercoledì |
+
+## Teramo
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Museo civico della cultura materiale () – mostre](https://aevo.com/ardig/) | museo | mostre | domenica e mercoledì |
+| [Museo delle ceramiche di Castelli () – mostre](https://www.comune.castelli.te.it/novita/avvisi/novita_201.html) | museo | mostre | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -2545,3 +2632,45 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Museo del Tesoro del Duomo (Vercelli) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
 - **Museo della Subacqua Storica Vercelli (Villarboit) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
 - **Studio 10 (Vercelli) – programma**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Museo arte della lana di Arpino (Arpino) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo Abbaziale di Montecassino (Cassino) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo d'arte contemporanea di Cassino (Cassino) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Esposizione permanente di costumi teatrali (Serrone) – mostre**: dal censimento dei luoghi del 2026-12-12 (25 date nei prossimi sei mesi)
+- **Associazione Oltre L'Occidente Srl (Frosinone) – programma**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Biblioteca Mario Costa del Centro di ricerca e servizi per lo sviluppo tecnologico sostenibile (Latina) – incontri**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **Parco archeologico di Minturnae e Ponte Real Ferdinando (Minturno) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Teatro Città di Fondi "Nino Canale" (Fondi) – programma**: dal censimento dei luoghi del 2026-12-12 (10 date nei prossimi sei mesi)
+- **Museo della citta' Lin Delija e Carlo Cesidi Antrodoco (Antrodoco) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **Museo Internazionale del Presepe (Greccio) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **FromCaserta (Caserta) – programma**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Museo Michelangelo (Caserta) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **C'era Una Volta in America (Caserta) – programma**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
+- **Teatro Storico Ricciardi (Capua) – programma**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Aperia (Caserta) – programma**: dal censimento dei luoghi del 2026-12-12 (25 date nei prossimi sei mesi)
+- **Teatro Civico 14 (Caserta) – programma**: dal censimento dei luoghi del 2026-12-12 (21 date nei prossimi sei mesi)
+- **Cinema Teatro Lendi (Sant'Arpino) – programma**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Museo - Itinerario della Memoria e della Pace - Centro studi Giovanni Palatucci (Campagna) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **grotte di Castelcivita (Castelcivita) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo archeologico romano (Positano) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo delle erbe e delle antiche coltivazioni (Teggiano) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Teatro San Francesco (Scafati) – programma**: dal censimento dei luoghi del 2026-12-12 (10 date nei prossimi sei mesi)
+- **raccolta comunale di beni culturali di Crecchio (Crecchio) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **palazzo San Domenico (Francavilla al Mare) (Francavilla al Mare) – mostre**: dal censimento dei luoghi del 2026-12-12 (23 date nei prossimi sei mesi)
+- **Museo del duomo di Guardiagrele "don Domenico Grossi" (Guardiagrele) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Museo Musicale d'Abruzzo (Ortona) – mostre**: dal censimento dei luoghi del 2026-12-12 (6 date nei prossimi sei mesi)
+- **Galleria d'arte contemporanea «Mediterranea» (Vasto) – mostre**: dal censimento dei luoghi del 2026-12-12 (5 date nei prossimi sei mesi)
+- **Michail Cechov Studio (Chieti) – programma**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
+- **Teatro Francesco Paolo Tosti (Ortona) – programma**: dal censimento dei luoghi del 2026-12-12 (3 date nei prossimi sei mesi)
+- **Pinacoteca Patiniana (Castel di Sangro) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Galleria BPER L'Aquila (L'Aquila) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **museo naturalistico del parco nazionale d'Abruzzo, Lazio e Molise (Pescasseroli) – mostre**: dal censimento dei luoghi del 2026-12-12 (11 date nei prossimi sei mesi)
+- **Museo delle tecniche fotografiche (Sulmona) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Teatro dei Marsi (Avezzano) – programma**: dal censimento dei luoghi del 2026-12-12 (9 date nei prossimi sei mesi)
+- **Museolaboratorio d'Arte Contemporanea c/o ex manifattura tabacchi (Città Sant'Angelo) – mostre**: dal censimento dei luoghi del 2026-12-12 (21 date nei prossimi sei mesi)
+- **Galleria delle antiche ceramiche abruzzesi (Loreto Aprutino) – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo Paparella Treccia Devlet (Pescara) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Museo delle Genti d'Abruzzo (Pescara) – mostre**: dal censimento dei luoghi del 2026-12-12 (8 date nei prossimi sei mesi)
+- **museo civico "Basilio Cascella" (Pescara) – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Il Dollaro (Cepagatti) – programma**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
+- **Museo civico della cultura materiale () – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
+- **Museo delle ceramiche di Castelli () – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)

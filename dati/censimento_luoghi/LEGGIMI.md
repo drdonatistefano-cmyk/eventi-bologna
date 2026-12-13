@@ -131,6 +131,17 @@ Comuni ISTAT 187 · non su OpenStreetMap: Camino, Murisengo · su OpenStreetMap 
 - ⚪ **Biblioteca comunale** (Villadeati) — osm
 - ⚪ **Biblioteca Civica** (Villanova Monferrato) — osm
 
+## Aosta (ao) — 2026-12-13
+
+Fonti: osm 0, istat 74, wikidata 0, mymovies 4 · comuni 74 · luoghi 4, già nella guida 0
+Comuni ISTAT 74 · non su OpenStreetMap: Allein, Antey-Saint-André, Arnad, Arvier, Avise, Ayas, Aymavilles, Bard, Bionaz, Brissogne, Brusson, Challand-Saint-Anselme, Challand-Saint-Victor, Chambave, Chamois, Champdepraz, Champorcher, Charvensod, Châtillon, Cogne, Courmayeur, Donnas, Doues, Emarèse, Etroubles, Fontainemore, Fénis, Gaby, Gignod, Gressan, Gressoney-La-Trinité, Gressoney-Saint-Jean, Hône, Introd, Issime, Issogne, Jovençan, La Magdeleine, La Salle, La Thuile, Lillianes, Montjovet, Morgex, Nus, Ollomont, Oyace, Perloz, Pollein, Pont-Saint-Martin, Pontboset, Pontey, Pré-Saint-Didier, Quart, Rhêmes-Notre-Dame, Rhêmes-Saint-Georges, Roisan, Saint-Christophe, Saint-Denis, Saint-Marcel, Saint-Nicolas, Saint-Oyen, Saint-Pierre, Saint-Rhémy-en-Bosses, Saint-Vincent, Sarre, Torgnon, Valgrisenche, Valpelline, Valsavarenche, Valtournenche, Verrayes, Verrès, Villeneuve
+
+### Cinema: 4 da guardare
+- 🔴 **Theatre De La Ville** (Aosta) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/aosta/6364/
+- 🔴 **Palanoir** (Courmayeur) — mymovies · film oggi 6 · https://www.mymovies.it/cinema/aosta/courmayeur/21156/
+- 🔴 **Cinelandia** (Saint-Christophe) — mymovies · film oggi 10 · https://www.mymovies.it/cinema/aosta/saintchristophe/20164/
+- 🔴 **Auditorium** (Saint-Vincent) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/aosta/saintvincent/5854/
+
 ## L'Aquila (aq) — 2026-12-12
 
 Fonti: comune esatto 78, osm 129, istat 108, wikidata 307, mymovies 6 · comuni 108 · luoghi 154, già nella guida 0
@@ -2257,6 +2268,153 @@ Comuni ISTAT 104 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Monastica** (Santa Maria a Vico) — osm
 - ⚪ **Biblioteca Comunale Giancarlo Siani** (Trentola Ducenta) — osm
 
+## Chieti (ch) — 2026-12-12
+
+Fonti: comune esatto 84, osm 147, istat 104, wikidata 210, mymovies 5 · comuni 104 · luoghi 148, già nella guida 0
+Comuni ISTAT 104 — combaciano con OpenStreetMap
+
+### Cinema: 8 da guardare
+- 🔴 **UCI Cinemas Megalò** (Chieti) — mymovies, osm · film oggi 18 · https://www.ucicinemas.it/cinema/abruzzo/chieti/uci-cinemas-megalo/ · https://www.mymovies.it/cinema/chieti/21416/
+- 🔴 **Ciak City Garden** (Guardiagrele) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/chieti/guardiagrele/6090/
+- 🔴 **Cinema Auditorium "Dino Zambra"** (Ortona) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/chieti/ortona/6346/
+- 🔴 **CiakCity** (Rocca San Giovanni) — mymovies, osm · film oggi 12 · https://www.ciakcity.it/ · https://www.mymovies.it/cinema/chieti/roccasangiovanni/5533/
+- 🔴 **Città del Cinema Vasto** (Vasto) — mymovies, osm · film oggi 9 · https://cittadelcinemavasto.it/?playlist=cd48870&video=5a7bbdd · https://www.mymovies.it/cinema/chieti/vasto/6295/
+- 🟠 **CiakCity** (Guardiagrele) — osm · https://www.ciakcity.it/
+- 🟠 **CiakCity Lanciano** (Lanciano) — osm · https://www.ciakcity.it/
+- ⚪ **Teatro Auditorium Supercinema** (Chieti) — osm
+
+### Teatri e sale da concerto: 26 da guardare
+- 🟠 **Teatro Comunale** (Atessa) — osm, wikidata
+- 🟠 **Michail Cechov Studio** (Chieti) — osm, wikidata · https://www.teatromarrucino.eu/
+- 🟠 **Piccolo Teatro dello Scalo** (Chieti) — osm · https://WWW.PICCOLOTEATRODELLOSCALO.IT
+- 🟠 **Teatro Comunale Fedele Fenaroli** (Lanciano) — osm, wikidata · https://www.comune.lanciano.ch.it/Novita/Comunicati/Riapre-la-Sala-Mazzini
+- 🟠 **Teatro Comunale Camillo De Nardis** (Orsogna) — osm, wikidata
+- 🟠 **Teatro Francesco Paolo Tosti** (Ortona) — osm, wikidata · https://www.teatrotosti.it/
+- 🟠 **Zooart** (Ortona) — osm · https://www.zooartortona.it/
+- 🟠 **DACS-Digital Artistic Cultural Space** (Pennadomo) — osm · https://www.ilconviviodelpensierocritico.it/
+- 🟠 **Teatro Due Pini** (San Vito Chietino) — osm · https://mapio.net/pic/p-12899349/
+- 🟠 **Teatro Rossetti** (Vasto) — osm, wikidata
+- ⚪ **Auditorium Comunale Filippo Andreacola** (Canosa Sannita) — osm
+- ⚪ **Auditorium "Tito Molisani"** (Casalbordino) — osm
+- ⚪ **Teatro Comunale di Loreto Liberati** (Castel Frentano) — osm
+- ⚪ **Piazzetta Teatro Mario Zuccarini - ex Mercato del Pesce** (Chieti) — osm
+- ⚪ **Teatro comunale** (Fara San Martino) — osm
+- ⚪ **Oratorio Parrocchiale Sant'Alfonso** (Francavilla al Mare) — osm
+- ⚪ **auditorium Sirena** (Francavilla al Mare) — wikidata
+- ⚪ **Auditorium Comunale** (Guardiagrele) — osm
+- ⚪ **Auditorium "Mons. Vincenzo Pizzica"** (Miglianico) — osm
+- ⚪ **Oratorio Don Bosco** (Ortona) — osm
+- ⚪ **Teatro Aventino** (Palena) — osm
+- ⚪ **Teatro ex Chiesa di San Filippo** (San Buono) — osm
+- ⚪ **Auditorium Paolo VI** (San Salvo) — osm
+- ⚪ **Centro Culturale "Aldo Moro"** (San Salvo) — osm
+- ⚪ **Arena delle Grazie "Ennio Morricone"** (Vasto) — osm
+- ⚪ **Politeama Ruzzi** (Vasto) — osm
+
+### Locali con musica: 13 da guardare
+- 🟠 **Megà Summer Disco Dinner** (San Giovanni Teatino) — osm · https://linktr.ee/megadiscodinner
+- ⚪ **Subsolo** (Chieti) — osm
+- ⚪ **Real Dance** (Crecchio) — osm
+- ⚪ **Supporter Beach** (Fossacesia) — osm
+- ⚪ **Le Chat Noir** (Francavilla al Mare) — osm
+- ⚪ **Pinocchio Music Hall** (Francavilla al Mare) — osm
+- ⚪ **Ritmo Latino** (Francavilla al Mare) — osm
+- ⚪ **Poker Disco Club** (Lanciano) — osm
+- ⚪ **Brown Moon Braceria** (Orsogna) — osm
+- ⚪ **Scuola Di Ballo "Rhythm and Bounce"** (Ortona) — osm
+- ⚪ **Urban Station** (San Giovanni Teatino) — osm
+- ⚪ **Boars Nest** (Torrebruna) — osm
+- ⚪ **Discoteca Baja Village** (Vasto) — osm
+
+### Spazi per eventi: 22 da guardare
+- 🟠 **Azienda Agrituristica "Tenuta dei Sensi"** (Bucchianico) — osm · https://guias-viajes.com/spain/s-n/azienda-agrituristica-tenuta-dei-sensi/
+- 🟠 **New Gilda** (Chieti) — osm · https://www.ristorantenewgilda.it
+- 🟠 **Dimora Villa Perenich** (Francavilla al Mare) — osm · http://www.dimoravillaperenich.it/
+- 🟠 **Tenuta Querce Grosse** (Francavilla al Mare) — osm · https://tenutaquercegrosse.com
+- 🟠 **Turchi Eventi** (Francavilla al Mare) — osm · https://turchieventi.it/
+- 🟠 **Lancianofiera Polo Fieristico d'Abruzzo** (Lanciano) — osm · https://www.lancianofiera.it/
+- 🟠 **La Chiave Bianca** (Miglianico) — osm · https://www.lachiavebianca.it
+- 🟠 **Di Sipio Wine** (Ripa Teatina) — osm · https://www.disipiowine.com/
+- 🟠 **Fantasilandia** (San Giovanni Teatino) — osm · http://www.fantasilandiaplayandfun.it/
+- 🟠 **Rainieri B&B** (San Martino sulla Marrucina) — osm · https://www.ranieribb.it
+- 🟠 **Invizin** (Tornareccio) — osm · https://invizin.it
+- 🟠 **Villa Floridia** (Torrevecchia Teatina) — osm · https://www.villafloridia.com/en/index.html
+- ⚪ **Villa Elena** (Casalincontrada) — osm
+- ⚪ **Arcobaleno** (Chieti) — osm
+- ⚪ **L'isola della stupidera** (Chieti) — osm
+- ⚪ **Casa Turcarelli** (Francavilla al Mare) — osm
+- ⚪ **Villa Zelis** (Francavilla al Mare) — osm
+- ⚪ **E20 Eventi** (Lanciano) — osm
+- ⚪ **Divina Club 2** (Miglianico) — osm
+- ⚪ **Sala Eden** (Ortona) — osm
+- ⚪ **Sala Conferenze "L. Balduzzi"** (San Salvo) — osm
+- ⚪ **Sala Auditorium Paolo Borsellino** (Tollo) — osm
+
+### Musei e gallerie (mostre): 58 da guardare
+- 🟠 **Museo Etnografico di Bomba** (Bomba) — osm, wikidata · https://www.museoetnograficobomba.it/
+- 🟠 **Museo civico memorie della vita contadina** (Borrello) — wikidata · http://conoscere.abruzzoturismo.it
+- 🟠 **Museo della Guerra per la Pace** (Canosa Sannita) — osm, wikidata · http://www.museodellaguerraperlapace
+- 🟠 **Museo del maiale** (Carpineto Sinello) — wikidata · http://www.museodelmaiale.it
+- 🟠 **centro di documentazione permanente sulle case di terra cruda** (Casalincontrada) — wikidata · http://www.casediterra.it
+- 🟠 **Museo Archeologico Nazionale d'Abruzzo - Villa Frigerj** (Chieti) — osm, wikidata · https://www.musei.abruzzo.beniculturali.it/musei?mid=61&nome=museo-archeologico-nazionale-dabruzzo-villa-frigerj
+- 🟠 **Museo d'Arte "Costantino Barbella"** (Chieti) — osm, wikidata · https://www.museobarbella.it/
+- 🟠 **Museo di storia delle scienze biomediche** (Chieti) — osm, wikidata · https://www.museo.unich.it/
+- 🟠 **raccolta comunale di beni culturali di Crecchio** (Crecchio) — osm, wikidata · https://www.museoabruzzobizantinoaltomedievale.it/
+- 🟠 **Centro visitatori Museo Naturalistico Parco Nazionale Majella** (Fara San Martino) — osm, wikidata · https://www.parcomajella.it/
+- 🟠 **Museo Tradizioni Faresi** (Fara San Martino) — osm, wikidata
+- 🟠 **Mariz** (Francavilla al Mare) — osm · https://www.marizarte.it/
+- 🟠 **Museo Michetti** (Francavilla al Mare) — osm, wikidata · https://www.fondazionemichetti.it/
+- 🟠 **palazzo San Domenico (Francavilla al Mare)** (Francavilla al Mare) — wikidata · https://www.museomichetti.it/palazzo-san-domenico/
+- 🟠 **Museo del Gesso** (Gessopalena) — wikidata · http://www.comune.gessopalena.ch.gov.it
+- 🟠 **Museo del costume e della tradizione della nostra gente** (Guardiagrele) — osm, wikidata · https://www.museodelcostumeguardiagrele.it/
+- 🟠 **Museo del duomo di Guardiagrele "don Domenico Grossi"** (Guardiagrele) — osm, wikidata · https://www.fondazioneurbana.it/
+- 🟠 **Museo dell'artigianato artistico abruzzese** (Guardiagrele) — osm, wikidata · https://www.artigianatoabruzzese.it/
+- 🟠 **Museo naturalistico archeologico Maurizio Locati** (Lama dei Peligni) — osm, wikidata · http://www.coopmajella.it
+- 🟠 **Museo Diocesano** (Lanciano) — osm, wikidata · http://www.diocesilanciano.it
+- 🟠 **Polo museale Santo Spirito - Civico museo archeologico** (Lanciano) — osm, wikidata · https://www.comune.lanciano.ch.it/Vivere-il-comune/Luoghi/Lanciano-sotterranea
+- 🟠 **Museo Archeologico di Iuvanum** (Montenerodomo) — osm, wikidata · https://www.iuvanum.it/
+- 🟠 **Museo Archeologico del Vastese** (Monteodorisio) — wikidata · http://www.fondazionevastese.it
+- 🟠 **Museo per l'economia tra l'antichità ed il Rinascimento** (Monteodorisio) — osm, wikidata · http://www.fondazionevastese.it
+- 🟠 **Museo Musicale d'Abruzzo** (Ortona) — wikidata · http://www.istitutonazionaletostiano.org
+- 🟠 **Museo civico d’arte contemporanea - Pinacoteca Michele Cascella** (Ortona) — osm, wikidata · https://mab.comune.ortona.ch.it/musei/pinacoteca-cascella
+- 🟠 **Museo della Battaglia di Ortona** (Ortona) — osm, wikidata · https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=151594&pagename=57
+- 🟠 **Museo diocesano di Ortona** (Ortona) — wikidata · http://www.diocesilanciano.it
+- 🟠 **Museo dell'Orso Marsicano (MOM)** (Palena) — osm, wikidata
+- 🟠 **Museo geopaleontologico Alto Aventino** (Palena) — osm, wikidata · http://www.museogeopaleontologicopalena.it
+- 🟠 **Museo arte contadina - Museo dei castelli abbandonati** (Palmoli) — wikidata · http://www.museopalmolimuben.it
+- 🟠 **Centro museale San Domenico** (Pretoro) — osm, wikidata · http://www.comune.pretoro.ch.it/c069069/zf/index.php/servizi-aggiuntivi/index/index/idtesto/43
+- 🟠 **Museo del Maestro Fedele Cappelletti e Nipote** (Rapino) — osm, wikidata · http://www.rapino.net/zf/index.php/servizi-aggiuntivi/index/index/idservizio/20014
+- 🟠 **castello di Roccascalegna** (Roccascalegna) — wikidata · https://www.castelloroccascalegna.com/
+- 🟠 **Mostra Permanente ''Esperienza Valdese a San Giovanni Lipioni''** (San Giovanni Lipioni) — osm · https://valdesi-sgl.business.site
+- 🟠 **Museo scienze Naturali** (San Giovanni Teatino) — wikidata · http://www.museoscienzesgt.it/
+- 🟠 **Museo civico Porta della terra** (San Salvo) — wikidata · http://www.comune.sansalvo.ch.it
+- 🟠 **parco archeologico del Quadrilatero** (San Salvo) — osm, wikidata · http://www.comune.sansalvo.ch.it
+- 🟠 **Museo Etnografico Abiti e Tessiture Tradizionali Abruzzesi** (Torrevecchia Teatina) — osm · https://www.museoletteradamore.it/
+- 🟠 **Galleria d'arte contemporanea «Mediterranea»** (Vasto) — osm, wikidata · http://www.museipalazzodavalos.it/
+
+### Biblioteche (incontri e presentazioni): 21 da guardare
+- 🟠 **Bibioteca Comunale "Raffaele Liberatore"** (Lanciano) — osm · https://www.mablanciano.it/
+- 🟠 **Biblioteca "Mons. Mariani Bonifacio"** (San Giovanni Teatino) — osm · https://bibliotecadonbonifaciomariani.webnode.it/
+- 🟠 **Biblioteca comunale** (San Salvo) — osm · http://www.centroculturalealdomoro.it/biblioteca/
+- 🟠 **Biblioteca comunale Cesare De Titta** (Sant'Eusanio del Sangro) — osm, wikidata
+- 🟠 **Ufficio per la Promozione Culturale di Vasto** (Vasto) — osm · https://opac-bia.nexusit.it/it/biblioteca-vasto
+- ⚪ **Biblioteca Comunale** (Canosa Sannita) — osm
+- ⚪ **Biblioteca Comunale** (Castel Frentano) — osm
+- ⚪ **Biblioteca Regionale De Meis** (Chieti) — osm
+- ⚪ **Biblioteca comunale "F. De Ritis"** (Fara Filiorum Petri) — osm
+- ⚪ **Biblioteca Maestro Travaglini** (Fara San Martino) — osm
+- ⚪ **Antonio Russo** (Francavilla al Mare) — osm
+- ⚪ **Biblioteca Comunale Teodoro Rosica** (Guardiagrele) — osm
+- ⚪ **Arcivescovado** (Lanciano) — osm
+- ⚪ **Biblioteca del Convento di Sant'Antonio** (Lanciano) — osm
+- ⚪ **Biblioteca comunale "Pierino Sciascia"** (Lentella) — osm
+- ⚪ **Biblioteca Comunale "Mario Novello"** (Montazzoli) — osm
+- ⚪ **Biblioteca Comunale "Emiliana Zecchini"** (Orsogna) — osm
+- ⚪ **Biblioteca Diocesana S. Domenico** (Ortona) — osm
+- ⚪ **Biblioteca Comunale "Fosco Maraini"** (Rapino) — osm
+- ⚪ **Biblioteca comunale** (Schiavi di Abruzzo) — osm
+- ⚪ **Polo Bibliotecario Mattioli** (Vasto) — osm
+
 ## Cuneo (cn) — 2026-12-12
 
 Fonti: comune esatto 132, osm 255, istat 247, wikidata 548, mymovies 18 · comuni 247 · luoghi 300, già nella guida 0
@@ -3254,6 +3412,92 @@ Comuni ISTAT 67 · **mancano nel perimetro della guida**: Arenzano, Avegno, Barg
 - ⚪ **Biblioteca Comunale** (Sori) — osm
 - ⚪ **Biblioteca Popolare di Torriglia** (Torriglia) — osm
 - ⚪ **Biblioteca per Bambini e Ragazzi Musica di Libri** (Tribogna) — osm
+
+## Gorizia (go) — 2026-12-13
+
+Fonti: comune esatto 63, osm 107, istat 25, wikidata 0, mymovies 3 · comuni 25 · luoghi 69, già nella guida 0
+Comuni ISTAT 25 — combaciano con OpenStreetMap
+
+### Cinema: 3 da guardare
+- 🔴 **Kinemax Gorizia / Gorica** (Gorizia) — mymovies, osm · film oggi 4 · https://www.kinemax.it/ · https://www.mymovies.it/cinema/gorizia/6635/
+- 🔴 **Kinemax Monfalcone** (Monfalcone) — mymovies, osm · film oggi 11 · https://www.kinemax.it/ · https://www.mymovies.it/cinema/gorizia/monfalcone/6160/
+- 🔴 **UCI Cinemas** (Villesse) — mymovies, osm · film oggi 16 · https://www.mymovies.it/cinema/gorizia/villesse/21574/
+
+### Teatri e sale da concerto: 14 da guardare
+- 🟠 **Kulturni center Lojze Bratuž** (Gorizia) — osm · http://www.centerbratuz.org/
+- 🟠 **Piccolo Cielo** (Gorizia) — osm · https://piccolocielo.it/
+- ⚪ **Teatro Comunale** (Cormons) — osm
+- ⚪ **Auditorium della Cultura Friulana** (Gorizia) — osm
+- ⚪ **Magic Stage** (Gorizia) — osm
+- ⚪ **Teatro Verdi** (Gorizia) — osm
+- ⚪ **Trgovski dom** (Gorizia) — osm
+- ⚪ **Teatro Comunale** (Gradisca d'Isonzo) — osm
+- ⚪ **Auditorium Biagio Marin** (Grado) — osm
+- ⚪ **Villaggio Europa** (Grado) — osm
+- ⚪ **Centro Blu** (Monfalcone) — osm
+- ⚪ **Centro di Aggragazione Giovanile** (Monfalcone) — osm
+- ⚪ **Teatro Comunale** (Monfalcone) — osm
+- ⚪ **Auditorium Comunale di Ronchi dei Legionari / Avditorij** (Ronchi dei Legionari) — osm
+
+### Locali con musica: 4 da guardare
+- 🟠 **I AM...** (Staranzano) — osm · https://www.iamspazioeventi.it/
+- ⚪ **Dance Al Day** (Grado) — osm
+- ⚪ **Tiffany** (San Canzian d'Isonzo) — osm
+- ⚪ **I AM... SUMMER** (Staranzano) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Dominique sala per feste** (Monfalcone) — osm
+
+### Musei e gallerie (mostre): 24 da guardare
+- 🟠 **Centro visite Gradina / Sprejemni center Gradina** (Doberdò del Lago) — osm · http://www.gradina.it/
+- 🟠 **DAG – Digital Art Gallery** (Gorizia) — osm · https://www.go2025.eu/it/imports/poi/no-sync/dag-digital-art-gallery
+- 🟠 **Museo Provinciale** (Gorizia) — osm · https://museiprovincialigorizia.regione.fvg.it/
+- 🟠 **Museo della Grande Guerra** (Gorizia) — osm · https://museograndeguerra.regione.fvg.it/
+- 🟠 **Museo di Scienze naturali "Alvise Comel"** (Gorizia) — osm · https://www.museocomel.it/
+- 🟠 **Il Levriero** (Grado) — osm · http://www.galleriaillevriero.com/
+- 🟠 **Museo della pesca e civiltà contadina** (Grado) — osm · https://comune.grado.go.it/it/vivere-il-comune-22477/luoghi-22478/museo-della-pesca-e-della-civilta-lagunare-106718
+- 🟠 **Museo nazionale di archeologia subacquea dell'Alto Adriatico** (Grado) — osm · https://museoarcheologiasubacqueagrado.cultura.gov.it/
+- 🟠 **MuCa - Museo della Cantieristica** (Monfalcone) — osm · https://www.mucamonfalcone.it/
+- 🟠 **Museo Monte Brestovec** (Savogna d'Isonzo) — osm · https://www.thewalkofpeace.com/it/locations/brestovec/
+- ⚪ **Civiltà contadina** (Farra d'Isonzo) — osm
+- ⚪ **Museo Multimediale della Grande Guerra di Redipuglia** (Fogliano Redipuglia) — osm
+- ⚪ **Museo Santa Chiara** (Gorizia) — osm
+- ⚪ **Museo del Lasciapassare / Muzej Prepustnica** (Gorizia) — osm
+- ⚪ **Palazzo Coronini Cronberg** (Gorizia) — osm
+- ⚪ **Galleria Regionale d'Arte Contemporanea Luigi Spazzapan** (Gradisca d'Isonzo) — osm
+- ⚪ **Museo Documentario della Città** (Gradisca d'Isonzo) — osm
+- ⚪ **Galleria Comunale d`Arte Contemporanea** (Monfalcone) — osm
+- ⚪ **Museo Carsico Geologico e Paleontologico** (Monfalcone) — osm
+- ⚪ **Ridotta quota 121** (Monfalcone) — osm
+- ⚪ **Trincea Joffre e Grotta Vergine** (Monfalcone) — osm
+- ⚪ **Museo Grande Guerra** (Sagrado) — osm
+- ⚪ **Museo Storico Militare** (San Pier d'Isonzo) — osm
+- ⚪ **Museo della papera** (Staranzano) — osm
+
+### Biblioteche (incontri e presentazioni): 23 da guardare
+- 🟠 **Biblioteca comunale di Fogliano Redipuglia** (Fogliano Redipuglia) — osm · https://www.bibliogo.it/library/biblioteca-comunale-di-fogliano-redipuglia/
+- 🟠 **Biblioteca della Camera di commercio, industria, artigianato e agricoltura - CCIAA** (Gorizia) — osm · http://www.archivi.beniculturali.it/ASGO/biblioteca.htm?l=it
+- 🟠 **Centro speciale di servizi bibliotecari - Gorizia** (Gorizia) — osm · https://www.uniud.it/didattica/offerta/cego/biblioteca
+- 🟠 **Biblioteca del Corso di diploma universitario per infermieri** (Monfalcone) — osm · https://bibliotecamonfalcone.it/
+- 🟠 **Biblioteca comunale** (Romans d'Isonzo) — osm · https://bibliogo.ccm.it/library/Romans-d-Isonzo/
+- 🟠 **Biblioteca del Consorzio Culturale del Monfalconese** (Ronchi dei Legionari) — osm · https://bibliogo.ccm.it/
+- ⚪ **Biblioteca comunale** (Capriva del Friuli) — osm
+- ⚪ **Biblioteca comunale** (Cormons) — osm
+- ⚪ **Biblioteca comunale** (Doberdò del Lago) — osm
+- ⚪ **Biblioteca comunale** (Farra d'Isonzo) — osm
+- ⚪ **Biblioteca civica e popolare** (Gradisca d'Isonzo) — osm
+- ⚪ **Biblioteca Civica Falco Marin** (Grado) — osm
+- ⚪ **Biblioteca comunale** (Mariano del Friuli) — osm
+- ⚪ **Biblioteca comunale "Eugenio Simonetti"** (Medea) — osm
+- ⚪ **Biblioteca comunale** (Mossa) — osm
+- ⚪ **Biblioteca comunale** (Sagrado) — osm
+- ⚪ **Biblioteca comunale - Sezione staccata "L. Medeot"** (San Canzian d'Isonzo) — osm
+- ⚪ **Biblioteca comunale / Občinska knjižnica** (San Floriano del Collio) — osm
+- ⚪ **Biblioteca comunale** (San Lorenzo Isontino) — osm
+- ⚪ **Biblioteca comunale** (San Pier d'Isonzo) — osm
+- ⚪ **Biblioteca comunale / Občinska knjižnica Sovodnje ob Soči** (Savogna d'Isonzo) — osm
+- ⚪ **Biblioteca comunale** (Staranzano) — osm
+- ⚪ **Biblioteca comunale** (Villesse) — osm
 
 ## Imperia (im) — 2026-12-10
 
