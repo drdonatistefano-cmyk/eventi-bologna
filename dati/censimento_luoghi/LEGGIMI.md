@@ -4653,176 +4653,149 @@ Comuni ISTAT 33 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Sonnino) — osm
 - ⚪ **Biblioteca comunale Adriano Olivetti** (Terracina) — osm
 
-## Monza e Brianza (mb) — 2026-12-13
+## Messina (me) — 2026-12-13
 
-Fonti: comune esatto 50, osm 153, istat 55, wikidata 112, mymovies 0 · comuni 55 · luoghi 155, già nella guida 0
-Comuni ISTAT 55 — combaciano con OpenStreetMap
+Fonti: comune esatto 50, osm 157, istat 108, wikidata 276, mymovies 8 · comuni 108 · luoghi 173, già nella guida 0
+Comuni ISTAT 108 · non su OpenStreetMap: Tripi · su OpenStreetMap ma non ISTAT: Tripi-Abakainon
 
-### Cinema: 19 da guardare
-- 🟠 **Cineteatro Duse** (Agrate Brianza) — osm · https://www.ctduse.it/
-- 🟠 **Cinema Teatro San Giuseppe** (Brugherio) — osm · https://www.sangiuseppeonline.it/
-- 🟠 **Cinema Teatro Sant'Angelo** (Lentate sul Seveso) — osm · https://www.cineteatrolentate.it/
-- 🟠 **Cineteatro Excelsior** (Lissone) — osm · http://www.excelsior-lissone.it/
-- 🟠 **Bloom** (Mezzago) — osm, wikidata · https://bloomnet.org
-- 🟠 **Teatro Manzoni** (Monza) — wikidata · http://www.teatromanzonimonza.it/
-- 🟠 **Teatro Cinema San Rocco** (Seregno) — osm · http://www.teatrosanrocco.com/
-- ⚪ **Nuovo** (Arcore) — osm
-- ⚪ **Cinema Oratorio** (Bellusco) — osm
-- ⚪ **Cinema Teatro La Campanella** (Bovisio Masciago) — osm
-- ⚪ **Excelsior Cinema & Teatro** (Cesano Maderno) — osm
-- ⚪ **Teatro Comunale delle Groane** (Cogliate) — wikidata
-- ⚪ **Cine Teatro Ars** (Cornate d'Adda) — osm
-- ⚪ **Movie Planet Cinema** (Cornate d'Adda) — osm
-- ⚪ **UCI Cinemas Lissone** (Lissone) — osm
-- ⚪ **Capitol Anteo** (Monza) — osm
-- ⚪ **Politeama** (Seveso) — osm
-- ⚪ **Cinema Nuovo Sovico** (Sovico) — osm
-- ⚪ **The Space Cinema** (Vimercate) — osm
+### Cinema: 15 da guardare
+- 🔴 **Vittoria** (Alì Terme) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/messina/aliterme/6410/
+- 🔴 **Cinema Nuovo Corallo** (Barcellona Pozzo di Gotto) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/messina/barcellonapozzodigotto/4999/
+- 🔴 **Alter Cinema** (Brolo) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/messina/gliacadipiraino/20852/
+- 🔴 **Apollo** (Messina) — mymovies, osm · film oggi 9 · https://www.mymovies.it/cinema/messina/5181/
+- 🔴 **Lux** (Messina) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/messina/7277/
+- 🔴 **The Screen Cinemas Messina** (Messina) — mymovies · film oggi 17 · https://www.mymovies.it/cinema/messina/24173/
+- 🔴 **The Screen Cinemas** (Milazzo) — mymovies · film oggi 13 · https://www.mymovies.it/cinema/messina/milazzo/23717/
+- 🟠 **Cineteatro Rosso Di San Secondo** (Capo d'Orlando) — osm · https://www.cinemamultimedia.it/
+- 🟠 **Villaggio Stromboli Cinema sotto le stelle** (Lipari) — osm, wikidata
+- 🟠 **Multisala Iris** (Messina) — osm · https://www.multisalairis.it/
+- 🟠 **Uci Cinemas** (Messina) — osm · https://www.ucicinemas.it/
+- 🟠 **Cinema Tyndaris** (Patti) — osm · https://www.cinematyndaris.it/
+- 🟠 **The Screen Cinemas** (San Filippo del Mela) — osm · http://www.thescreen.it/milazzo/
+- ⚪ **Cine Capitol** (Messina) — osm
+- ⚪ **Cinema Comunale Falcone e Borsellino** (Mistretta) — osm
 
-### Teatri e sale da concerto: 38 da guardare
-- 🟠 **Teatro Antonio Belloni** (Barlassina) — wikidata · http://www.teatrobelloni.it/
-- 🟠 **Aleph** (Bellusco) — osm · https://www.teatroaleph.it/
-- 🟠 **Centro culturale Ferraroli** (Cogliate) — osm · http://www.parrocchiacogliate.com/
-- 🟠 **Sala polifunzionale Carlo Cattaneo** (Cogliate) — osm, wikidata
-- 🟠 **Cineteatro San Luigi** (Concorezzo) — osm · https://www.cineteatrosanluigi.it/
-- 🟠 **Teatro comunale di Limbiate** (Limbiate) — osm · https://teatrocomunalelimbiate.it/
-- 🟠 **Sala Civica "Radio"** (Meda) — osm · https://www.comune.meda.mb.it/vivere-il-comune/luoghi/dettaglio-luogo/Sala-Civica-Radio/
-- 🟠 **Galleria Civica** (Monza) — osm, wikidata · https://www.teatromanzonimonza.it/
-- 🟠 **Teatrino di corte** (Monza) — osm, wikidata
-- 🟠 **Teatro Binario 7** (Monza) — wikidata · https://teatro.binario7.org/
-- 🟠 **Teatro Villoresi** (Monza) — osm, wikidata · http://www.teatrovilloresi.it/
-- 🟠 **Urban Center** (Monza) — osm, wikidata · https://teatro.binario7.org/
-- 🟠 **Teatro Binario Nova** (Nova Milanese) — osm · https://teatrobinarionova.com/
-- 🟠 **Cineteatro Pio XI** (Ronco Briantino) — osm · https://www.cineteatropioxii.it/
-- 🟠 **Corpo Musicale di Villasanta** (Villasanta) — osm · https://www.corpomusicalevillasanta.it/
-- ⚪ **Cittadella della Cultura** (Agrate Brianza) — osm
-- ⚪ **Cine-Teatro Edelweiss** (Besana in Brianza) — osm
-- ⚪ **Auditorium civico** (Brugherio) — osm
-- ⚪ **Sala "Don Caccia"** (Giussano) — osm
-- ⚪ **Sala polivalente "Giovanni Paolo II"** (Giussano) — osm
-- ⚪ **Palazzo Terragni** (Lissone) — osm
-- ⚪ **Teatro Traversi** (Meda) — wikidata
-- ⚪ **Unitre Meda** (Meda) — osm
-- ⚪ **Cinema Centrale** (Monza) — wikidata
-- ⚪ **Cinema Corallo** (Monza) — wikidata
-- ⚪ **Cinema Teatro San Carlo** (Monza) — osm
-- ⚪ **Cineteatro Triante** (Monza) — osm
-- ⚪ **Centro parrocchiale Sant'Ambrogio** (Seregno) — osm
-- ⚪ **Labo Gatto Meo** (Seregno) — osm
-- ⚪ **Teatro Santa Valeria** (Seregno) — osm
-- ⚪ **Cinema via Baracca 24** (Sovico) — wikidata
-- ⚪ **Auditorium Comunale Giampiero Cavenago** (Sulbiate) — osm
-- ⚪ **Associazione Culturale "La Catrina"** (Triuggio) — osm
-- ⚪ **Cine teatro Ideal** (Varedo) — osm
-- ⚪ **Associazione Anziani Verano Brianza** (Verano Brianza) — osm
-- ⚪ **Centro Parrocchiale Monsignor Gervasoni** (Villasanta) — osm
-- ⚪ **Cineteatro Astrolabio** (Villasanta) — osm
-- ⚪ **Cinema Capitol** (Vimercate) — wikidata
+### Teatri e sale da concerto: 33 da guardare
+- 🟠 **Arena Montecroci** (Barcellona Pozzo di Gotto) — osm, wikidata
+- 🟠 **Teatro Placido Mandanici** (Barcellona Pozzo di Gotto) — osm, wikidata · http://www.teatroplacidomandanici.it/
+- 🟠 **parco museo Jalari** (Barcellona Pozzo di Gotto) — osm, wikidata
+- 🟠 **Teatro Comunale** (Furnari) — osm, wikidata
+- 🟠 **Teatro Annibale di Francia** (Messina) — osm, wikidata · http://www.basilicaantoniana.it
+- 🟠 **Teatro Vittorio Emanuele II** (Messina) — osm, wikidata · http://www.teatrovittorioemanuele.it/
+- 🟠 **Teatro Trifiletti** (Milazzo) — osm, wikidata
+- 🟠 **Teatro Vittorio Alfieri** (Naso) — osm, wikidata
+- 🟠 **Teatro Comunale Riccardo Casalaina** (Novara di Sicilia) — osm, wikidata
+- 🟠 **area archeologica di Tindari** (Patti) — wikidata · http://www.regione.sicilia.it
+- 🟠 **Cinetatro Glauco** (Santo Stefano di Camastra) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/messina/santostefanodicamastra/22889/
+- 🟠 **Odeon di Taormina** (Taormina) — osm, wikidata
+- 🟠 **Teatro antico di Taormina** (Taormina) — osm, wikidata · http://dati.beniculturali.it/mibact/luoghi/www.regione.sicilia.it
+- 🟠 **Associazione fiumara d'arte, museo di scultura monumentale all'aperto** (Tusa) — osm, wikidata
+- ⚪ **Arena San Paolo** (Barcellona Pozzo di Gotto) — osm
+- ⚪ **Teatro Vittorio Currò** (Barcellona Pozzo di Gotto) — osm
+- ⚪ **Teatro della Nike** (Giardini-Naxos) — osm
+- ⚪ **La Caveia** (Leni) — osm
+- ⚪ **Teatro Compagnia “Opera dei pupi messinesi Gargano”** (Messina) — osm
+- ⚪ **Teatro Munizione** (Messina) — wikidata
+- ⚪ **Auditorium Comunale** (Nizza di Sicilia) — osm
+- ⚪ **Auditorium Comunale di Pace del Mela** (Pace del Mela) — osm
+- ⚪ **Cineteatro Comunale "Beniamino Joppolo"** (Patti) — osm
+- ⚪ **Teatro di Paglia** (Patti) — osm
+- ⚪ **Teatro Comunale** (Rometta) — osm
+- ⚪ **Centro culturale polivalente e Museo delle tradizioni religiose** (San Salvatore di Fitalia) — osm
+- ⚪ **Cineteatro Aurora** (Sant'Agata di Militello) — osm
+- ⚪ **Casa di Ingrid Bergman** (Santa Marina Salina) — osm
+- ⚪ **Fondazione Mazzullo** (Taormina) — osm
+- ⚪ **Italian Opera** (Taormina) — osm
+- ⚪ **Arena Lungomare Marchesana** (Terme Vigliatore) — osm
+- ⚪ **Arena Mollerino** (Terme Vigliatore) — osm
+- ⚪ **Auditorium della Gioia** (Torregrotta) — osm
 
-### Locali con musica: 27 da guardare
-- 🟠 **Giselle** (Besana in Brianza) — osm · https://www.acgiselle.it/
-- 🟠 **Scuola di danza Isadora Duncan** (Carate Brianza) — osm · https://www.isadoraduncan.it/
-- 🟠 **Noir Club & Restaurant** (Lissone) — osm · https://www.noirclub.it/
-- 🟠 **MEDA Accademia DANZA** (Meda) — osm · https://www.madmedaaccademiadanza.it/
-- 🟠 **New Patti Dance** (Meda) — osm · https://www.facebook.com/newpattidancemeda/
-- 🟠 **Fantasy Dance Line** (Monza) — osm · http://fantasymonza.it/
-- 🟠 **H-Demia Danza** (Monza) — osm · https://www.spaziodanzamonza.it/
-- 🟠 **Musical farm** (Seregno) — osm · https://musicalfarmseregno.it/
-- 🟠 **M'Ama Danza Arte Terapia** (Seveso) — osm · https://www.mamadanza.it/
-- ⚪ **Dance4love** (Barlassina) — osm
-- ⚪ **MOLTO Club & Restaurant** (Carate Brianza) — osm
-- ⚪ **Polaris Studios** (Carate Brianza) — osm
-- ⚪ **Universal dance** (Cesano Maderno) — osm
-- ⚪ **ex Le Club** (Cesano Maderno) — osm
-- ⚪ **MOVIE Club** (Desio) — osm
-- ⚪ **Real Beach** (Desio) — osm
-- ⚪ **Associazione Culturale Centro Danza** (Giussano) — osm
-- ⚪ **Discoteca L'Altro mondo** (Lentate sul Seveso) — osm
-- ⚪ **Gemky Dancing School** (Lentate sul Seveso) — osm
-- ⚪ **Kiwi Dance Studio** (Lentate sul Seveso) — osm
-- ⚪ **STARLIGHT danza&wellness** (Limbiate) — osm
-- ⚪ **Le Le Bahia** (Lissone) — osm
-- ⚪ **Time to Dance** (Misinto) — osm
-- ⚪ **Dance Moves Academy** (Monza) — osm
-- ⚪ **Studio Danza** (Monza) — osm
-- ⚪ **Big Apple Dance** (Nova Milanese) — osm
-- ⚪ **Scuola Danza Ballet Studio** (Seveso) — osm
+### Locali con musica: 13 da guardare
+- 🟠 **Naxos Arena** (Giardini-Naxos) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=25&IdSito=120
+- 🟠 **La Pineta** (Gioiosa Marea) — osm · https://www.discotecalapineta.it/
+- 🟠 **OMA - di Ramona Ferraro** (Pace del Mela) — osm · https://www.facebook.com/opificiodelmovimentoedellearti
+- ⚪ **Coconut** (Capo d'Orlando) — osm
+- ⚪ **Kat discoclub** (Capo d'Orlando) — osm
+- ⚪ **Kai Disco Club** (Caronia) — osm
+- ⚪ **Maracaibo** (Gioiosa Marea) — osm
+- ⚪ **Discoteca Megà** (Lipari) — osm
+- ⚪ **Centro Danza Anna Carroccio** (Milazzo) — osm
+- ⚪ **Diamond Dance** (Milazzo) — osm
+- ⚪ **Le Terrazze** (Milazzo) — osm
+- ⚪ **l'Antonuccio** (Terme Vigliatore) — osm
+- ⚪ **Canarillo Brillo** (Villafranca Tirrena) — osm
 
-### Spazi per eventi: 6 da guardare
-- 🟠 **S Loft** (Lissone) — osm · https://www.s-loft.it/
-- 🟠 **Galleria civica Ezio Mariani** (Seregno) — osm · https://www.comune.seregno.mb.it/it/vivere/galleria-civica-ezio-mariani
-- ⚪ **Auditorium Mario Rigoni Stern** (Agrate Brianza) — osm
-- ⚪ **Sophie's Wedding** (Bernareggio) — osm
-- ⚪ **Piazzale delle Feste** (Cesano Maderno) — osm
-- ⚪ **Sala polifunzionale** (Seveso) — osm
+### Musei e gallerie (mostre): 85 da guardare
+- 🟠 **Museo d'arte sacra di Alcara Li Fusi** (Alcara li Fusi) — osm, wikidata · http://www.diocesipatti.it/musei03.htm
+- 🟠 **Museo Epicentro** (Barcellona Pozzo di Gotto) — osm, wikidata · http://www.museoepicentro.com/
+- 🟠 **Villa Piccolo** (Capo d'Orlando) — wikidata · http://fondazionepiccolo.it
+- 🟠 **area archeologica di Capo d’Orlando** (Capo d'Orlando) — wikidata · http://www.regione.sicilia.it
+- 🟠 **chiesa dei Santi Pietro e Paolo d'Agrò** (Casalvecchio Siculo) — osm, wikidata
+- 🟠 **Fiumara d'arte** (Castel di Lucio) — wikidata · https://www.fondazioneantoniopresti.org/progetto/fiumara-darte/
+- 🟠 **Pinacoteca di Santa Maria degli Angeli** (Castroreale) — wikidata · http://www.castroreale.it
+- 🟠 **Antiquarium di Francavilla di Sicilia** (Francavilla di Sicilia) — osm, wikidata
+- 🟠 **Museo Archeologico di Giardini Naxos** (Giardini-Naxos) — osm, wikidata
+- 🟠 **Museo archeologico regionale eoliano "Luigi Bernabò Brea"** (Lipari) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/museolipari
+- 🟠 **Museo eoliano dell'emigrazione** (Malfa) — wikidata · http://www.emigrazione.it/iniziative/interventi/msaiya.htm
+- 🟠 **pinacoteca e biblioteca comunale** (Malfa) — osm, wikidata · http://www.emigrazione.it/iniziative/interventi/msaiya.htm
+- 🟠 **Museo etnostorico "Nello Cassata"** (Merì) — osm, wikidata
+- 🟠 **Museo "Cultura e musica popolare dei Peloritani"** (Messina) — wikidata · http://www.museomusicapeloritani.it
+- 🟠 **Museo Interdisciplinare Regionale di Messina Villa De Pasquale** (Messina) — osm, wikidata · https://www.beniculturali.it/luogo/museo-regionale-interdisciplinare-di-messina
+- 🟠 **Museo Tesoro del Duomo di Messina** (Messina) — osm, wikidata · http://www.basilicaantoniana.it/contatti.html
+- 🟠 **Museo zoologico Cambrìa** (Messina) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.messenium.altervista.org/
+- 🟠 **Museo della tonnara e del mare** (Milazzo) — osm, wikidata · https://www.mumamilazzo.com/
+- 🟠 **Museo della tonnara e del mare** (Milazzo) — wikidata · https://cultura.gov.it/luogo/museo-della-tonnara-e-del-mare
+- 🟠 **Museo enologico "Grasso"** (Milazzo) — wikidata · http://www.compagniadeivini.it
+- 🟠 **Museo etnoantropologico e naturalistico Domenico Ryolo** (Milazzo) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=191&IdSito=152
+- 🟠 **Museo Regionale delle Tradizioni silvo-pastorali "Giuseppe Cocchiara"** (Mistretta) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/museomistretta
+- 🟠 **Museo diocesano di Patti** (Montagnareale) — osm, wikidata · https://it.cathopedia.org/wiki/Museo_Diocesano_di_Patti
+- 🟠 **Museo d'Arte Sacra** (Naso) — osm · https://www.comune.naso.me.it/index.php?option=com_content&view=article&id=52&Itemid=89
+- 🟠 **Museo del Risorgimento** (Nizza di Sicilia) — osm · https://www.comune.nizzadisicilia.me.it/jo/museo-del-risorgimento
+- 🟠 **Antiquarium della Villa Romana di Patti Marina** (Patti) — osm, wikidata · https://pti.regione.sicilia.it/portal/page/portal/PIR_PORTALE/PIR_LaStrutturaRegionale/PIR_AssBeniCulturali/PIR_BeniCulturaliAmbientali/PIR_Struttura/PIR_Organizzazioneecompetenze/PIR_Parchi/PIR_ParcoArchIsoleEolieME/PIR_VillaRomanadiPatti
+- 🟠 **Museo etnografico di Sorrentini** (Patti) — wikidata · http://www.museosorrentini.altervista.org/
+- 🟠 **Galleria d'Arte Moderna e Contemporanea Corrado Cagli** (Roccalumera) — osm · https://www.comune.nizzadisicilia.me.it/jo/biblioteca-comunale
+- 🟠 **Parco Letterario Salvatore Quasimodo** (Roccalumera) — osm, wikidata · https://www.parcoquasimodo.it/
+- 🟠 **Farmacia cinquecentesca** (Roccavaldina) — osm, wikidata · http://comune.roccavaldina.me.it
+- 🟠 **IDEA - Museo della Scienza e della Tecnologia** (San Marco d'Alunzio) — osm, wikidata · http://www.comune.sanmarcodalunzio.me.it/index.php?option=com_content&view=article&id=54:museo-parrocchiale-di-arte-sacra&catid=8:i-musei
+- 🟠 **Museo della Cultura e delle Arti Figurative Bizantine e Normanne** (San Marco d'Alunzio) — osm, wikidata · http://www.comune.sanmarcodalunzio.me.it
+- 🟠 **Museo civico delle ceramiche** (Santo Stefano di Camastra) — wikidata · http://www.santostefanodicamastra.net/index.php/1-6-it-14-0-1-0-0-Museo_della_ceramica.htm
+- 🟠 **Museo comunale città di Savoca storico-etno-antropologico** (Savoca) — wikidata · http://www.comunedisavoca.it
+- 🟠 **Museo storico artistico castello comunale "Rufo Ruffo"** (Scaletta Zanclea) — wikidata · http://www.comunescalettazanclea.it
+- 🟠 **Castello Samonà** (Spadafora) — wikidata · https://cultura.gov.it/luogo/castello-di-spadafora
+- 🟠 **Casa Cuseni** (Taormina) — wikidata · http://www.casacuseni.it/
+- 🟠 **Lapidario e collezione epigrafica del Teatro greco di Taormina** (Taormina) — osm, wikidata
+- 🟠 **Museo archeologico di Taormina** (Taormina) — osm, wikidata
+- 🟠 **Museo naturalistico regionale di Isolabella e Villa Caronia** (Taormina) — osm, wikidata · http://www.regione.sicilia.it
+- … e altri 25 (nel file me.json)
 
-### Musei e gallerie (mostre): 24 da guardare
-- 🟠 **Centro studi Eugenio Corti** (Besana in Brianza) — osm · https://www.eugeniocorti.net/
-- 🟠 **Museo Civico di Biassono** (Biassono) — osm, wikidata · https://www.museobiassono.it/
-- 🟠 **Rossini Art Site** (Briosco) — osm · https://rossiniartsite.com/
-- 🟠 **Villa Tittoni Traversi** (Desio) — wikidata · https://villatittoni.it/
-- 🟠 **Museo Etnologico Naturalistico del Territorio ora Centro Studi Naturalistici** (Giussano) — osm, wikidata · http://www.centrostudinaturalistici.com
-- 🟠 **Museo etnografico della civiltà lazzatese** (Lazzate) — osm · https://www.facebook.com/museolazzate/
-- 🟠 **Museo civico di Lentate sul Seveso** (Lentate sul Seveso) — osm, wikidata
-- 🟠 **Museo degli attrezzi artigianali** (Lissone) — wikidata · http://www.comune.lissone.mb.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/159
-- 🟠 **museo d'arte contemporanea di Lissone** (Lissone) — osm, wikidata · https://www.comune.lissone.mb.it/museo-arte-contemporanea
-- 🟠 **Cappella Espiatoria** (Monza) — wikidata · https://museilombardia.cultura.gov.it/musei/cappella-espiatoria/
-- 🟠 **Museo Mulino Colombo** (Monza) — osm · https://www.memb.it/
-- 🟠 **Museo e tesoro del Duomo di Monza** (Monza) — osm, wikidata · https://www.museoduomomonza.it/Pages/
-- 🟠 **Reggia di Monza** (Monza) — wikidata · https://reggiadimonza.it
-- 🟠 **lapidarium dei Musei Civici** (Monza) — osm, wikidata · https://www.museicivicimonza.it/
-- 🟠 **Museo di Don Mario Ciceri** (Sulbiate) — osm · https://www.donmariocicerionlus.it/
-- 🟠 **Museo del territorio vimercatese** (Vimercate) — osm, wikidata · https://www.museomust.it/
-- ⚪ **Museo didattico del Legno** (Cesano Maderno) — osm
-- ⚪ **Hotel des Arts** (Monza) — osm
-- ⚪ **Museo Talamoni** (Monza) — osm
-- ⚪ **Museo della Velocità** (Monza) — wikidata
-- ⚪ **Museo della civiltà contadina** (Monza) — wikidata
-- ⚪ **collezione permanente delle arti del fuoco** (Nova Milanese) — wikidata
-- ⚪ **Museo Agricolo** (Ronco Briantino) — wikidata
-- ⚪ **Museo d'Arte Sacra** (Villasanta) — osm
-
-### Biblioteche (incontri e presentazioni): 41 da guardare
-- 🟠 **Bibblioteca Civica Albiate** (Albiate) — osm · https://www.brianzabiblioteche.it/library/albiate/
-- 🟠 **Biblioteca civica "Nanni Valentini"** (Arcore) — osm · https://opac.cubinrete.it/library/Biblioteca-di-Arcore/
-- 🟠 **Biblioteca Civica "Peppino Pressi"** (Besana in Brianza) — osm · https://www.brianzabiblioteche.it/library/besana-in-brianza/
-- 🟠 **Biblioteca Comunale** (Biassono) — osm · https://www.biassono.org/servizi/Menu/dinamica.aspx?idSezione=616&idArea=17200&idCat=17214&ID=17268&TipoElemento=categoria
-- 🟠 **Biblioteca comunale** (Busnago) — osm · https://opac.cubinrete.it/library/Biblioteca-di-Busnago
-- 🟠 **Biblioteca civica "Germano Nobili"** (Carate Brianza) — osm · https://www.comune.caratebrianza.mb.it/it/organizational_unit/15600
-- 🟠 **Biblioteca comunale di Ceriano Laghetto** (Ceriano Laghetto) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Ceriano-Laghetto/
-- 🟠 **Biblioteca civica "Vincenzo Pappalettera"** (Cesano Maderno) — osm · https://www.brianzabiblioteche.it/library/Cesano-Maderno/
-- 🟠 **Biblioteca comunale Alessandro Manzoni** (Cogliate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/
-- 🟠 **Biblioteca comunale di Lazzate** (Lazzate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Lazzate/
-- 🟠 **Biblioteca comunale di Limbiate** (Limbiate) — osm · https://www.brianzabiblioteche.it/library/Limbiate/
-- 🟠 **Biblioteca comunale di Misinto** (Misinto) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Misinto/
-- 🟠 **Biblioteca della Fondazione del Collegio della Guastalla** (Monza) — osm · https://brianzabiblioteche.it/
-- 🟠 **Villa del Sole - Biblioteca comunale di Seveso** (Seveso) — osm · https://www.brianzabiblioteche.it/library/Seveso/
-- 🟠 **Biblioteca Civica Popolare** (Usmate Velate) — osm · https://sbv.mi.it/
-- 🟠 **Biblioteca Civica "Cesare Pavese"** (Veduggio con Colzano) — osm · http://brianzabiblioteche.it/
-- 🟠 **Biblioteca Civica "Monsignor Enrico Galbiati"** (Verano Brianza) — osm · https://brianzabiblioteche.it/library/Verano-Brianza/
-- 🟠 **Biblioteca Civica** (Vimercate) — osm · https://sbv.mi.it/
-- ⚪ **Biblioteca Enzo Biagi - Villa Corneliani** (Agrate Brianza) — osm
-- ⚪ **Biblioteca Comunale Alberto Bertoni** (Barlassina) — osm
-- ⚪ **Biblioteca Civica di Bovisio Masciago** (Bovisio Masciago) — osm
-- ⚪ **Biblioteca Civica** (Brugherio) — osm
-- ⚪ **Biblioteca comunale "Italo Calvino"** (Caponago) — osm
-- ⚪ **Biblioteca civica** (Carnate) — osm
-- ⚪ **Biblioteca Comunale di Concorezzo** (Concorezzo) — osm
-- ⚪ **Biblioteca civica di Desio** (Desio) — osm
-- ⚪ **Biblioteca Civica "Don Rinaldo Beretta"** (Giussano) — osm
-- ⚪ **Biblioteca Comunale di Lesmo** (Lesmo) — osm
-- ⚪ **Biblioteca Civica** (Lissone) — osm
-- ⚪ **Medateca** (Meda) — osm
-- ⚪ **Biblioteca** (Mezzago) — osm
-- ⚪ **Biblioteca Civica di Muggiò** (Muggiò) — osm
-- ⚪ **Biblioteca Comunale di Nova Milanese** (Nova Milanese) — osm
-- ⚪ **Biblioteca Comunale** (Ornago) — osm
-- ⚪ **Biblioteca Comunale di Ronco Briantino** (Ronco Briantino) — osm
-- ⚪ **Biblioteca civica Ettore Pozzoli** (Seregno) — osm
-- ⚪ **Biblioteca comunale di Sovico** (Sovico) — osm
-- ⚪ **Biblioteca Comunale** (Sulbiate) — osm
-- ⚪ **Biblioteca comunale** (Varedo) — osm
-- ⚪ **Biblioteca Civica - Vedano al Lambro - BrianzaBiblioteche** (Vedano al Lambro) — osm
+### Biblioteche (incontri e presentazioni): 27 da guardare
+- 🟠 **Biblioteca Divus Thomas del Seminario Vescovile** (Montagnareale) — osm · https://www.diocesipatti.it/it/archivio-storico-diocesano/
+- 🟠 **Biblioteca Aimée Carmoz** (Santa Marina Salina) — osm · http://www.scuolainmezzoalmare.org/biblioteca-in-mezzo-al-mare/
+- ⚪ **Bibbioteca comunale Oasi** (Barcellona Pozzo di Gotto) — osm
+- ⚪ **Biblioteca Comunale** (Capizzi) — osm
+- ⚪ **Centro culturale polifunzionale Antonio Librizzi** (Capo d'Orlando) — osm
+- ⚪ **Biblioteca comunale** (Capri Leone) — osm
+- ⚪ **Biblioteca comunale** (Castelmola) — osm
+- ⚪ **Bibilioteca comunale Famiglia Nobile Ceraolo Pisani** (Gioiosa Marea) — osm
+- ⚪ **Biblioteca Comunale Durante** (Letojanni) — osm
+- ⚪ **Biblioteca Comunale "Aldo G. Genta"** (Librizzi) — osm
+- ⚪ **Biblioteca comunale Giovanni Cafarella** (Malfa) — osm
+- ⚪ **Biblioteca** (Messina) — osm
+- ⚪ **Libreria Universitas** (Messina) — osm
+- ⚪ **Biblioteca comunale** (Milazzo) — osm
+- ⚪ **Stefano Tuccio** (Monforte San Giorgio) — osm
+- ⚪ **Biblioteca comunale** (Piraino) — osm
+- ⚪ **Biblioteca Comunale Lorenza Lombardo Giammaria** (Reitano) — osm
+- ⚪ **Biblioteca Comunale Tino Parisi** (Roccalumera) — osm
+- ⚪ **Biblioteca comunale** (San Filippo del Mela) — osm
+- ⚪ **Biblioteca Comunale** (San Marco d'Alunzio) — osm
+- ⚪ **Biblioteca Parrocchiale Arc. Carmelo Apostolato** (San Piero Patti) — osm
+- ⚪ **Biblioteca Comunale "Elvira Giorgianni Sellerio"** (Santa Lucia del Mela) — osm
+- ⚪ **Biblioteca Comunale** (Santa Teresa di Riva) — osm
+- ⚪ **Biblioteca Comunale** (Saponara) — osm
+- ⚪ **Biblioteca Comunale** (Taormina) — osm
+- ⚪ **Biblioteca comunale "C. Condipodero"** (Torregrotta) — osm
+- ⚪ **Biblioteca Carmelo Santalco di Villafranca Tirrena - Ex Comune** (Villafranca Tirrena) — osm
 
 ## Milano (mi) — 2026-12-06
 
@@ -11046,4 +11019,37 @@ Comuni ISTAT 60 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Valentano) — osm
 - ⚪ **Biblioteca "Signorina Romagnoli"** (Vejano) — osm
 - ⚪ **Archivio Storico Agostiniani** (Viterbo) — osm
+
+## Vibo Valentia (vv) — 2026-12-13
+
+Fonti: istat 50, wikidata 99, mymovies 1 · comuni 50 · luoghi 24, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
+Comuni ISTAT 50 · non su OpenStreetMap: Acquaro, Arena, Briatico, Brognaturo, Capistrano, Cessaniti, Dasà, Dinami, Drapia, Fabrizia, Filadelfia, Filandari, Filogaso, Francavilla Angitola, Francica, Gerocarne, Ionadi, Joppolo, Limbadi, Maierato, Mileto, Mongiana, Monterosso Calabro, Nardodipace, Nicotera, Parghelia, Pizzo, Pizzoni, Polia, Ricadi, Rombiolo, San Calogero, San Costantino Calabro, San Gregorio d'Ippona, San Nicola da Crissa, Sant'Onofrio, Serra San Bruno, Simbario, Sorianello, Soriano Calabro, Spadola, Spilinga, Stefanaconi, Tropea, Vallelonga, Vazzano, Zaccanopoli, Zambrone, Zungri
+
+### Cinema: 1 da guardare
+- 🔴 **Moderno** (Vibo Valentia) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/vibovalentia/6015/
+
+### Musei e gallerie (mostre): 23 da guardare
+- 🟠 **Museo Chirurgico Pasquale Castiglione Morelli** (?) — wikidata · http://www.comune.vallelonga.vv.it/
+- 🟠 **Museo archeologico statale Vito Capialbi** (?) — wikidata · https://www.beniculturali.it/luogo/museo-archeologico-nazionale-vito-capialbi
+- 🟠 **Museo civico Fortunato Gaccetta** (?) — wikidata · http://www.comune.polia.vv.it
+- 🟠 **Museo civico del mare** (?) — wikidata · http://www.mumat.it
+- 🟠 **Museo della Certosa** (?) — wikidata · http://www.museocertosa.org
+- 🟠 **Museo della civiltà rupestre e contadina ed insediamento rupestre** (?) — wikidata · http://www.comuesorianello.it
+- 🟠 **Museo della fabbrica d'armi** (?) — wikidata · http://www.museorealiferrieremongiana.it/
+- 🟠 **Museo dell’identità** (?) — wikidata · http://www.francavillaangitola.com
+- 🟠 **Museo diocesano di arte sacra** (?) — wikidata · http://www.museodiocesanotropea.it
+- 🟠 **Museo parrocchiale San Biagio** (?) — wikidata · http://www.comune.serrasanbruno.vv.it
+- 🟠 **Museo provinciale Murattiano** (?) — wikidata · https://www.castellomurat.it/
+- 🟠 **Piccolo museo d’arte sacra di Vibo Valentia** (?) — wikidata · http://www.comune.vibovalentia.vv.it/_ns/?q=node/237
+- 🟠 **chiesetta di Piedigrotta** (?) — wikidata · https://www.chiesadipiedigrotta.it/
+- ⚪ **Biblioteca diocesana** (?) — wikidata
+- ⚪ **Museo Convento di S. Domenico** (?) — wikidata
+- ⚪ **Museo Nazionale di Mileto** (?) — wikidata
+- ⚪ **Museo Villaggio Grotte Zungri** (?) — wikidata
+- ⚪ **Museo civico Ricadi** (?) — wikidata
+- ⚪ **Museo dei Marmi** (?) — wikidata
+- ⚪ **Museo del Terremoto – MuTerr** (?) — wikidata
+- ⚪ **Museo dell’emigrazione "Giovanni Battista Scalabrini"** (?) — wikidata
+- ⚪ **antiquarium di Filadelfia (Italia)** (?) — wikidata
+- ⚪ **museo multimediale delle serre calabresi - La Filanda** (?) — wikidata
 
