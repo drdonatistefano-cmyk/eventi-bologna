@@ -2707,6 +2707,119 @@
    "note_vecchio_url": "https://www.politeamagenovese.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Museo di etnomedicina (UniGe)",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "ics",
+   "url": "https://www.etnomedicina.unige.it/events/?ical=1",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Museo di etnomedicina (UniGe).",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Comune di Lavagna – eventi",
+   "comune": "Lavagna",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://comune.lavagna.ge.it/eventi",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Comune di Lavagna – eventi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Comune di Propata – eventi",
+   "comune": "Propata",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://comune.propata.ge.it/vivere-il-comune/eventi/",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Comune di Propata – eventi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Galleria Rizzi",
+   "comune": "Sestri Levante",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://www.galleriarizzi.com/eventi",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Galleria Rizzi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Teatro Sociale",
+   "comune": "Camogli",
+   "citta": "ge",
+   "metodo": "tribe",
+   "url": "https://www.teatrosocialecamogli.it",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Teatro Sociale.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Teatro Akropolis",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "tribe",
+   "url": "https://www.teatroakropolis.com",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Teatro Akropolis.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Teatro dell'Ortica",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://www.teatrortica.it/stagione-bambini-26-27/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Teatro dell'Ortica.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "teatro dell'Arca",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di teatro dell'Arca.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Palazzo Ducale",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://palazzoducale.genova.it/",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Palazzo Ducale.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Filarmonica Sestrese",
+   "comune": "Genova",
+   "citta": "ge",
+   "metodo": "elenco",
+   "url": "https://filarmonicasestrese.com/programma-eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Filarmonica Sestrese.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
   }
  ],
  "ba": [
@@ -5114,6 +5227,85 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Imperia Experience – eventi",
+   "comune": "Imperia",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://www.imperiaexperience.it/it/eventi.html",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Imperia Experience – eventi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Comune di Mendatica – eventi",
+   "comune": "Mendatica",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://comune.mendatica.im.it/eventi",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Comune di Mendatica – eventi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Museo diocesano di arte sacra \"Alta Valle Arroscia\"",
+   "comune": "Pieve di Teco",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://www.formaelucis.com/eventi",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Museo diocesano di arte sacra \"Alta Valle Arroscia\".",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Museo nobeliano (Sanremo)",
+   "comune": "Sanremo",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://villanobel.it/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Museo nobeliano (Sanremo).",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Museo civico archeologico \"Girolamo Rossi\"",
+   "comune": "Ventimiglia",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://www.marventimiglia.it/eventi",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Museo civico archeologico \"Girolamo Rossi\".",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Teatro Cavour",
+   "comune": "Imperia",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": "https://www.teatrocavour.it/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Teatro Cavour.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Club Tenco",
+   "comune": "Sanremo",
+   "citta": "im",
+   "metodo": "ics",
+   "url": "https://www.clubtenco.it/agenda/?ical=1",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Club Tenco.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
   }
  ],
  "mt": [
@@ -6858,6 +7050,39 @@
    "comune": "Sarzana",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Pinacoteca David Beghé",
+   "comune": "Calice al Cornoviglio",
+   "citta": "sp",
+   "metodo": "elenco",
+   "url": "https://pinacotecabeghe.com/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Pinacoteca David Beghé.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "fortezza di Sarzanello",
+   "comune": "Sarzana",
+   "citta": "sp",
+   "metodo": "ics",
+   "url": "https://www.fortezzadisarzanello.com/eventi/?ical=1",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di fortezza di Sarzanello.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Fondazione Devlata",
+   "comune": "Sarzana",
+   "citta": "sp",
+   "metodo": "elenco",
+   "url": "https://www.fondazionedevlata.eu/it/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Fondazione Devlata.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
   }
  ],
  "sv": [
@@ -6989,6 +7214,63 @@
    "comune": "Pietra Ligure",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Comune di Albisola Superiore – eventi",
+   "comune": "Albisola Superiore",
+   "citta": "sv",
+   "metodo": "elenco",
+   "url": "https://comune.albisola-superiore.sv.it/vivere-il-comune/eventi/",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Comune di Albisola Superiore – eventi.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Ferrania Film Museum",
+   "comune": "Cairo Montenotte",
+   "citta": "sv",
+   "metodo": "elenco",
+   "url": "https://www.ferraniafilmmuseum.net/events",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Ferrania Film Museum.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "All About Apple Museum",
+   "comune": "Savona",
+   "citta": "sv",
+   "metodo": "elenco",
+   "url": "https://www.allaboutapple.com/category/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di All About Apple Museum.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Musei di Savona (MuSA)",
+   "comune": "Savona",
+   "citta": "sv",
+   "metodo": "ics",
+   "url": "https://musa.savona.it/events/?ical=1",
+   "max": 60,
+   "luogo_da_evento": true,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Musei di Savona (MuSA).",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
+  },
+  {
+   "nome": "Museo dell'orologio da torre Giovanni Battista Bergallo",
+   "comune": "Tovo San Giacomo",
+   "citta": "sv",
+   "metodo": "elenco",
+   "url": "https://www.museodellorologio.it/eventi",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
+   "dai_fatti": "Il programma è sul sito di Museo dell'orologio da torre Giovanni Battista Bergallo.",
+   "note": "13/12/2026 (Stefano 17:19 «Finisci la Liguria»): luogo del censimento o agenda locale trovata con esplora_siti; da confermare con prova_lettori"
   }
  ],
  "cn": [
