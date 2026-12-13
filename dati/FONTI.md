@@ -1505,6 +1505,47 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 | [Museo civico della cultura materiale () – mostre](https://aevo.com/ardig/) | museo | mostre | domenica e mercoledì |
 | [Museo delle ceramiche di Castelli () – mostre](https://www.comune.castelli.te.it/novita/avvisi/novita_201.html) | museo | mostre | domenica e mercoledì |
 
+## Nuoro
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale Progresso e Lavoro (Orgosolo) – incontri](https://www.sardegnabiblioteche.it/agenda/notizie/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo civico Salvatore Fancello (Dorgali) – mostre](https://www.dorgali.it/) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico Antiquarium (Irgoli) – mostre](https://www.sardegnaturismo.it/it) | museo | mostre | domenica e mercoledì |
+| [area archeologica di Janna 'e Pruna (Irgoli) – mostre](https://www.comune.irgoli.nu.it/) | museo | mostre | domenica e mercoledì |
+| [Casa Natale di Francesco Ciusa (Nuoro) – mostre](https://www.sardegnacultura.it/articolo/nuoro-museo-della-ceramica-isre) | museo | mostre | domenica e mercoledì |
+| [Museo Carmelo Floris (Olzai) – mostre](https://www.comune.olzai.nu.it/index.php/tzente/pagine/museo) | museo | mostre | domenica e mercoledì |
+| [Museo Costantino Nivola (Sarule) – mostre](https://museonivola.it/mostra-evento/nivola-vis-a-vis/) | museo | mostre | domenica e mercoledì |
+
+## Oristano
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Sede Decentrata di Donigala Fenughedu (Oristano) – incontri](https://www.biblioteca.oristano.it/it/index.html) | biblioteca | incontri | domenica e mercoledì |
+| [Museo dell'immagine e del design interattivo (Norbello) – mostre](https://midinorbello.com) | museo | mostre | domenica e mercoledì |
+| [Museo archeologico comunale Giovanni Marongiu (Nurachi) – mostre](https://www.museocabras.it/esposizione/) | museo | mostre | domenica e mercoledì |
+| [Museum Antiquarium Arborese (Oristano) – mostre](https://www.antiquariumarborense.it/) | museo | mostre | domenica e mercoledì |
+
+## Sud sardegna
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca Comunale Sede decentrata di Nuraxi Figus (Gonnesa) – incontri](https://sbis.it/eventi/) | biblioteca | incontri | domenica e mercoledì |
+| [Museo del Carbone (Carbonia) – mostre](https://www.museodelcarbone.it/blog/) | museo | mostre | domenica e mercoledì |
+| [Museo Sa Corona Arrubia (Collinas) – mostre](https://museosacoronarrubia.it/) | museo | mostre | domenica e mercoledì |
+| [Museo Etnografico (Fluminimaggiore) – mostre](https://startuno.it/eventi/) | museo | mostre | domenica e mercoledì |
+| [Museo del Cavallino della Giara (Genoni) – mostre](https://museocavallinodellagiara.it/event/aspettando-il-natale-2026-mostra-mercato-dellartigianato/) | museo | mostre | domenica e mercoledì |
+| [Archivio fotografico seuese (Seui) – mostre](https://museiseui.altervista.org/eventi/) | museo | mostre | domenica e mercoledì |
+| [monumento naturale Domo Andesitico di Acquafredda (Siliqua) – mostre](https://castellodiacquafredda.com/) | museo | mostre | domenica e mercoledì |
+
+## Gorizia
+
+| fonte | tipo | copre | controllo |
+|---|---|---|---|
+| [Biblioteca della Camera di commercio, industria, artigianato e agricoltura - CCIAA (Gorizia) – incontri](https://archivi.cultura.gov.it/in-evidenza/iniziative-ed-eventi) | biblioteca | incontri | domenica e mercoledì |
+| [MuCa - Museo della Cantieristica (Monfalcone) – mostre](https://www.mucamonfalcone.it/archivio-mostre-eventi/) | museo | mostre | domenica e mercoledì |
+| [Piccolo Cielo (Gorizia) – programma](https://www.piccolocielo.it/) | teatro | spettacoli | domenica e mercoledì |
+
 ## Tutte le città
 
 | fonte | tipo | copre | controllo |
@@ -2674,3 +2715,24 @@ Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la 
 - **Il Dollaro (Cepagatti) – programma**: dal censimento dei luoghi del 2026-12-12 (7 date nei prossimi sei mesi)
 - **Museo civico della cultura materiale () – mostre**: dal censimento dei luoghi del 2026-12-12 (4 date nei prossimi sei mesi)
 - **Museo delle ceramiche di Castelli () – mostre**: dal censimento dei luoghi del 2026-12-12 (2 date nei prossimi sei mesi)
+- **Biblioteca Comunale Progresso e Lavoro (Orgosolo) – incontri**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Museo civico Salvatore Fancello (Dorgali) – mostre**: dal censimento dei luoghi del 2026-12-13 (3 date nei prossimi sei mesi)
+- **Museo archeologico Antiquarium (Irgoli) – mostre**: dal censimento dei luoghi del 2026-12-13 (9 date nei prossimi sei mesi)
+- **area archeologica di Janna 'e Pruna (Irgoli) – mostre**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Casa Natale di Francesco Ciusa (Nuoro) – mostre**: dal censimento dei luoghi del 2026-12-13 (4 date nei prossimi sei mesi)
+- **Museo Carmelo Floris (Olzai) – mostre**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Museo Costantino Nivola (Sarule) – mostre**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Biblioteca Sede Decentrata di Donigala Fenughedu (Oristano) – incontri**: dal censimento dei luoghi del 2026-12-13 (4 date nei prossimi sei mesi)
+- **Museo dell'immagine e del design interattivo (Norbello) – mostre**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Museo archeologico comunale Giovanni Marongiu (Nurachi) – mostre**: dal censimento dei luoghi del 2026-12-13 (3 date nei prossimi sei mesi)
+- **Museum Antiquarium Arborese (Oristano) – mostre**: dal censimento dei luoghi del 2026-12-13 (20 date nei prossimi sei mesi)
+- **Biblioteca Comunale Sede decentrata di Nuraxi Figus (Gonnesa) – incontri**: dal censimento dei luoghi del 2026-12-13 (5 date nei prossimi sei mesi)
+- **Museo del Carbone (Carbonia) – mostre**: dal censimento dei luoghi del 2026-12-13 (4 date nei prossimi sei mesi)
+- **Museo Sa Corona Arrubia (Collinas) – mostre**: dal censimento dei luoghi del 2026-12-13 (5 date nei prossimi sei mesi)
+- **Museo Etnografico (Fluminimaggiore) – mostre**: dal censimento dei luoghi del 2026-12-13 (4 date nei prossimi sei mesi)
+- **Museo del Cavallino della Giara (Genoni) – mostre**: dal censimento dei luoghi del 2026-12-13 (4 date nei prossimi sei mesi)
+- **Archivio fotografico seuese (Seui) – mostre**: dal censimento dei luoghi del 2026-12-13 (6 date nei prossimi sei mesi)
+- **monumento naturale Domo Andesitico di Acquafredda (Siliqua) – mostre**: dal censimento dei luoghi del 2026-12-13 (3 date nei prossimi sei mesi)
+- **Biblioteca della Camera di commercio, industria, artigianato e agricoltura - CCIAA (Gorizia) – incontri**: dal censimento dei luoghi del 2026-12-13 (5 date nei prossimi sei mesi)
+- **MuCa - Museo della Cantieristica (Monfalcone) – mostre**: dal censimento dei luoghi del 2026-12-13 (2 date nei prossimi sei mesi)
+- **Piccolo Cielo (Gorizia) – programma**: dal censimento dei luoghi del 2026-12-13 (7 date nei prossimi sei mesi)

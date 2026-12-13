@@ -8620,6 +8620,101 @@ Comuni ISTAT 312 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Front) — osm
 - … e altri 25 (nel file to.json)
 
+## Terni (tr) — 2026-12-13
+
+Fonti: comune esatto 0, osm 84, istat 33, wikidata 291, mymovies 4 · comuni 33 · luoghi 96, già nella guida 0
+Comuni ISTAT 33 — combaciano con OpenStreetMap
+
+### Cinema: 4 da guardare
+- 🔴 **Mario Monicelli** (Narni) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/terni/narni/20853/
+- 🔴 **Cinema Corso** (Orvieto) — mymovies, osm · film oggi 3 · https://www.mymovies.it/cinema/terni/orvieto/4950/
+- 🔴 **Cityplex Politeama Lucioli** (Terni) — mymovies, osm · film oggi 8 · https://www.mymovies.it/cinema/terni/4974/
+- 🔴 **The Space Cinema** (Terni) — mymovies, osm · film oggi 19 · https://www.mymovies.it/cinema/terni/20994/
+
+### Teatri e sale da concerto: 20 da guardare
+- 🟠 **Teatro Sociale** (Amelia) — osm, wikidata · http://www.teatrostabile.umbria.it/pagine/amelia-teatro-sociale
+- 🟠 **Teatro alle Scale** (Amelia) — osm · http://iacoponedatodi.blogspot.com/
+- 🟠 **Teatro degli occhi** (Calvi dell'Umbria) — osm · https://teatrodegliocchi.com/
+- 🟠 **Teatro dei Rustici** (Monteleone d'Orvieto) — osm, wikidata · http://www.comune.monteleone.tr.it
+- 🟠 **Teatro comunale Giuseppe Manini** (Narni) — osm, wikidata · http://www.comune.narni.tr.it
+- 🟠 **Teatro Comunale Mancinelli** (Orvieto) — osm, wikidata · http://www.teatromancinelli.it
+- 🟠 **Teatro Sergio Secci** (Terni) — osm, wikidata · https://www.caos.museum/teatri/teatro-secci/
+- 🟠 **Teatro comunale Giuseppe Verdi** (Terni) — osm, wikidata
+- ⚪ **Auditorium Santa Maria del Colle** (Arrone) — osm
+- ⚪ **Sala del Teatro** (Castel Viscardo) — osm
+- ⚪ **Cinema teatro Valnerina** (Montefranco) — osm
+- ⚪ **Open air** (Narni) — osm
+- ⚪ **Palazzo Negroni Ex Tribunale di Orvieto** (Orvieto) — osm
+- ⚪ **Teatro del Carmine** (Orvieto) — osm
+- ⚪ **Teatro dell'Ortera** (Otricoli) — osm
+- ⚪ **Cerquosino** (Parrano) — osm
+- ⚪ **Centro Socio Culturale "Luigi Malerba"** (Porano) — osm
+- ⚪ **Chiesa di San Michele - Auditorium** (San Gemini) — osm
+- ⚪ **Auditorium Gazzoli** (Terni) — osm
+- ⚪ **Tipocinet** (Terni) — osm
+
+### Locali con musica: 4 da guardare
+- 🟠 **CAOS - Centro Arti Opificio Siri** (Terni) — osm · https://www.caos.museum/
+- ⚪ **Cyborg** (Attigliano) — osm
+- ⚪ **Discoteca Abacab** (San Gemini) — osm
+- ⚪ **Terminal Club** (Terni) — osm
+
+### Spazi per eventi: 2 da guardare
+- 🟠 **Il Convento** (Giove) — osm · https://www.ilconventogiove.it/
+- ⚪ **Tenuta Marchesi Fezia** (San Gemini) — osm
+
+### Musei e gallerie (mostre): 58 da guardare
+- 🟠 **Palazzo Cesi** (Acquasparta) — osm · https://www.palazzocesi-acquasparta.it/
+- 🟠 **Museo dei Cicli Geologici - Il Golfo dei Cetacei** (Allerona) — osm, wikidata · https://www.museidiallerona.it
+- 🟠 **Museo dei Pugnaloni** (Allerona) — wikidata · https://www.museidiallerona.it/pugnaloni/
+- 🟠 **Cisterne romane di Amelia** (Amelia) — wikidata · http://www.ameliasotterranea.it
+- 🟠 **Lampeggiante Blu** (Amelia) — osm · lampeggianteblu.it
+- 🟠 **Museo Civico Archeologico e Pinacoteca "Edilberto Rosa"** (Amelia) — osm, wikidata · https://www.umbriaterremusei.it/it/musei_5/post/museo-civico-archeologico-e-pinacoteca-amelia_13/
+- 🟠 **Museo dei mosaici e del vino** (Amelia) — osm · https://ameliamusei.it/palazzo-venturelli/
+- 🟠 **Palazzo Petrignani** (Amelia) — osm · https://www.umbriaterremusei.it/it/musei_5/post/palazzo-petrignani-amelia_15/
+- 🟠 **Scuderia Traguardo - Museo motoristico d'epoca** (Amelia) — osm, wikidata · https://www.retemuseiumbrialazio.it/museo-scuderia-traguardo/
+- 🟠 **Centro di paleontologia vegetale della foresta fossile di Dunarobba** (Avigliano Umbro) — wikidata · http://www.forestafossile.it
+- 🟠 **Museo Ovo Pinto** (Baschi) — osm, wikidata · http://www.ovopinto.it/
+- 🟠 **antiquarium comunale di Baschi** (Baschi) — osm, wikidata · http://www.sistemamuseo.it
+- 🟠 **Museo del Monastero delle Orsoline** (Calvi dell'Umbria) — wikidata · http://www.comunecalvidellumbria.tr.it
+- 🟠 **Centro di documentazione delle terrecotte** (Castel Viscardo) — osm, wikidata · https://www.musec-castelviscardo.it/
+- 🟠 **Museo delle mummie** (Ferentillo) — osm, wikidata · https://www.mummiediferentillo.it/
+- 🟠 **Museo civico di Lugnano in Teverina** (Lugnano in Teverina) — wikidata · http://lugnanomuseocivico.blogspot.com/
+- 🟠 **Museo della civiltà contadina di Montecchio** (Montecchio) — wikidata · http://dati.beniculturali.it/mibact/luoghi/www.archivi.regioneumbria.eu/default.aspx?IDCont=202920
+- 🟠 **antiquarium comunale di Montecchio** (Montecchio) — osm, wikidata · https://www.montecchiostorianatura.it/
+- 🟠 **centro documentazione di arte musicale "Attilio Parelli"** (Monteleone d'Orvieto) — wikidata · http://www.comune.monteleone.tr.it
+- 🟠 **Associazione Culturale Subterranea** (Narni) — wikidata · http://www.narnisotterranea.it
+- 🟠 **Palazzo Eroli, Museo della Città** (Narni) — osm, wikidata · http://www.museoeroli.it
+- 🟠 **Labirinto di Adriano** (Orvieto) — wikidata · https://www.labirintodiadriano.com/
+- 🟠 **Museo archeologico nazionale di Orvieto** (Orvieto) — osm, wikidata · http://polomusealeumbria.beniculturali.it/?page_id=153
+- 🟠 **Museo delle maioliche medievali e rinascimentali orvietane** (Orvieto) — wikidata · https://www.pozzodellacava.it
+- 🟠 **Necropoli Etrusca del Crocifisso del Tufo** (Orvieto) — osm, wikidata · http://musei.beniculturali.it/musei?mid=472&amp;nome=necropoli-etrusca-crocifisso-del-tufo
+- 🟠 **Palazzo Coelli** (Orvieto) — wikidata · http://fondazione.cariorvieto.it/
+- 🟠 **pozzo di San Patrizio** (Orvieto) — wikidata · https://liveorvieto.com/blog/monumenti/pozzo-di-san-patrizio/
+- 🟠 **torre del Moro** (Orvieto) — osm, wikidata
+- 🟠 **Parco archeologico di Otricoli** (Otricoli) — wikidata · http://www.archeopg.arti.beniculturali.it
+- 🟠 **antiquarium comunale di Otricoli** (Otricoli) — osm, wikidata · http://www.comuneotricoli.it
+- 🟠 **Fondazione Museo dell'Opera di Guido Calori** (San Gemini) — osm, wikidata · http://www.museocalori.it
+- 🟠 **GEOLAB - Museo laboratorio di scienze della Terra** (San Gemini) — osm · http://www.sistemamuseo.it/ita/2/musei/41/san-gemini-umbria-geolab-museo-laboratorio-di-scienze-della-terra/
+- 🟠 **parco e museo vulcanologico di San Venanzo** (San Venanzo) — osm, wikidata · https://www.comune.sanvenanzo.tr.it/parco-e-museo-vulcanologico/
+- 🟠 **Sacrario delle Armi** (Stroncone) — osm · https://www.turismostroncone.it/ita/6/arte-e-cultura/5/sacrario-delle-armi/?ss=4
+- 🟠 **Anfiteatro Fausto** (Terni) — osm, wikidata · https://www.comune.terni.it/anfiteatro-romano
+- 🟠 **Centro di documentazione dell’Area naturale protetta del Parco Fluviale del Nel Nera** (Terni) — osm, wikidata · https://www.carsulae.it/
+- 🟠 **Museo Multimediale Cascata delle Marmore HYDRA** (Terni) — osm · https://museodellacascata.it/
+- 🟠 **Museo diocesano e capitolare di Terni** (Terni) — wikidata · http://www.diocesitna.it
+- 🟠 **Museo d’arte moderna e contemporanea "Aurelio De Felice" - CAOS (Centro Arti Opificio Siri)** (Terni) — osm, wikidata · https://www.caos.museum/luogo/museo-d-arte-moderna-e-contemporanea-aurelio-de-felice/
+- 🟠 **Museo paleontologo** (Terni) — osm, wikidata · https://www.caos.museum/
+
+### Biblioteche (incontri e presentazioni): 8 da guardare
+- 🟠 **Biblioteca del Polo di Terni** (Terni) — osm · https://terni.unipg.it/2014-11-06-09-46-14/struttura-amministrativa/sezione-bibliotecaria/servizi-bibliotecari-del-polo-di-terni
+- 🟠 **Centro Genealogico FamilySearch** (Terni) — osm · https://locations.familysearch.org/it/it/terni-tr/via-del-rivo-252
+- ⚪ **Biblioteca "Luciano Lama"** (Amelia) — osm
+- ⚪ **Centre di Estudi** (Attigliano) — osm
+- ⚪ **Biblioteca Comunale Leopoldo Sandri** (Castel Viscardo) — osm
+- ⚪ **Biblioteca Comunale Peppino Impastato** (Fabro) — osm
+- ⚪ **Biblioteca comunale Luigi Fumi** (Orvieto) — osm
+- ⚪ **Biblioteca Comunale di San Gemini** (San Gemini) — osm
+
 ## Trieste (ts) — 2026-12-09
 
 Fonti: comune esatto 98, osm 199, istat 6, wikidata 0, mymovies 5 · comuni 6 · luoghi 83, già nella guida 0
