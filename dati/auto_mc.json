@@ -1,18 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2026-11-27→2027-03-29 Federica Giulianini. Neverland – Musei Civici Palazzo Buonaccorsi (arte.it)",
-  "2027-09-08 Claudio Baglioni – Arena Sferisterio (Il Tacco di Bacco – concerti)",
-  "2027-11-16 Diodato – Cinema Rossini (Il Tacco di Bacco – concerti)",
-  "2027-04-01 Amélie – Cinema Rossini (Il Tacco di Bacco – spettacoli)",
-  "2026-12-19 Rave Machinery – Azure Club (Xceed – serate e club)",
-  "spettacolo 2026-12-18 Beatles Multimedia Show - The Ladders to the Toppermost – Teatro Piermarini (cartelloni, TicketOne)",
-  "spettacolo 2027-01-10 Bubbles Revolution – Teatro Rossini (cartelloni, TicketOne)",
-  "spettacolo 2027-01-26 Maccio Capatonda - Spettacolo Teatrale – Teatro Rossini (cartelloni, TicketOne)",
-  "spettacolo 2027-03-05 Monica Calcagni- Il mio viaggio al fianco delle donne: tra corpo, sesso e libertà – Teatro Rossini (cartelloni, TicketOne)",
-  "spettacolo 2027-03-20 Topo Gigio - Strapazzami di Coccole - Il Musical – Teatro Rossini (cartelloni, TicketOne)",
-  "spettacolo 2027-04-17 Max Angioni - Reunion – Teatro Rossini (cartelloni, TicketOne)",
-  "spettacolo 2027-05-22 Alice nel Paese delle Meraviglie – Teatro Rossini (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -24,8 +11,10 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 1,
-   "aggiunti": 1,
-   "scartate": {}
+   "aggiunti": 0,
+   "scartate": {
+    "già in guida": 1
+   }
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -41,14 +30,14 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
@@ -92,22 +81,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
    }
   }
  },
  "errori": [],
- "descrizioni_migliorate": 1,
- "link_ticketone": 1,
- "dai_cartelloni": 7,
- "data": "2026-12-13T17:58",
+ "link_ticketone": 0,
+ "dai_cartelloni": 0,
+ "data": "2026-12-13T19:08",
  "eventi_totali": 11,
  "mostre_totali": 1
 }
