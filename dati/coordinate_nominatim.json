@@ -19121,7 +19121,14 @@
 "San Sperate, provincia di Sud Sardegna": "2026-12-13",
 "San Sperate, città metropolitana di Sud Sardegna": "2026-12-13",
 "San Sperate, Sud Sardegna": "2026-12-13",
-"Pala Terni Terni, Terni": "2026-12-13"
+"Pala Terni Terni, Terni": "2026-12-13",
+"Pala Terni, Terni": "2026-12-13",
+"Aura Club, Terni": "2026-12-13",
+"P|Aura Club, Terni": "2026-12-13",
+"Ponga Club, Terni": "2026-12-13",
+"Archivio di Stato di Terni Terni, Terni": "2026-12-13",
+"Teatro lAgora, Carate Brianza": "2026-12-13",
+"P|Teatro lAgora, Carate Brianza": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -105461,6 +105468,197 @@
 "nome": "Terni",
 "classe": "boundary",
 "comune": "Terni"
+}
+],
+"Pala Terni, Terni": [],
+"P|Pala Terni, Terni": [
+{
+"lat": 37.3282785,
+"lon": 14.7433542,
+"tipo": "residential",
+"nome": "Via Terni",
+"classe": "highway",
+"comune": "Palagonia",
+"fonte": "photon"
+},
+{
+"lat": 45.3611804,
+"lon": 9.6829626,
+"tipo": "yes",
+"nome": "Palazzo Terni 1500",
+"classe": "building",
+"comune": "Crema",
+"fonte": "photon"
+},
+{
+"lat": 45.6959034,
+"lon": 9.6703923,
+"tipo": "pharmacy",
+"nome": "Farmacia Terni",
+"classe": "amenity",
+"comune": "Bergamo",
+"fonte": "photon"
+}
+],
+"W|Pala Terni|Terni": [],
+"Narni, Narni": [
+{
+"lat": 42.4899556,
+"lon": 12.4616521,
+"tipo": "trunk_link",
+"nome": "Narni",
+"classe": "highway",
+"comune": "Narni"
+},
+{
+"lat": 42.4878802,
+"lon": 12.458244,
+"tipo": "motorway_junction",
+"nome": "Narni",
+"classe": "highway",
+"comune": "Narni"
+},
+{
+"lat": 42.5358011,
+"lon": 12.5196282,
+"tipo": "village",
+"nome": "Narni Scalo",
+"classe": "place",
+"comune": "Narni"
+}
+],
+"W|Narni|Narni": [
+[
+42.519298,
+12.515138
+],
+[
+42.51956,
+12.52758
+]
+],
+"Narni, provincia di Terni": [
+{
+"lat": 42.5195891,
+"lon": 12.5152257,
+"tipo": "administrative",
+"nome": "Narni",
+"classe": "boundary",
+"comune": "Narni"
+}
+],
+"Aura Club, Terni": [],
+"P|Aura Club, Terni": [],
+"W|Aura Club|Terni": [],
+"Ponga Club, Terni": [],
+"P|Ponga Club, Terni": [
+{
+"lat": 42.571131,
+"lon": 12.6827054,
+"tipo": "pitch",
+"nome": "Tennis Club terni",
+"classe": "leisure",
+"comune": "Terni",
+"fonte": "photon"
+},
+{
+"lat": 42.574855,
+"lon": 12.6638551,
+"tipo": "sports_centre",
+"nome": "Junior Club Terni",
+"classe": "leisure",
+"comune": "Terni",
+"fonte": "photon"
+},
+{
+"lat": 42.5618173,
+"lon": 12.6476389,
+"tipo": "baduk",
+"nome": "GO Club Terni",
+"classe": "club",
+"comune": "Terni",
+"fonte": "photon"
+}
+],
+"W|Ponga Club|Terni": [],
+"Archivio di Stato di Terni Terni, Terni": [],
+"P|Archivio di Stato di Terni Terni, Terni": [
+{
+"lat": 42.5655005,
+"lon": 12.6555207,
+"tipo": "college",
+"nome": "Istituto Professionale di Stato per l'Industria e l'Artigianato",
+"classe": "amenity",
+"comune": "Terni",
+"fonte": "photon"
+},
+{
+"lat": 42.5317764,
+"lon": 12.6710938,
+"tipo": "yes",
+"nome": "Viadotto del Mago - Fosso di Valenza",
+"classe": "bridge",
+"comune": "Terni",
+"fonte": "photon"
+},
+{
+"lat": 42.5815974,
+"lon": 12.5944091,
+"tipo": "hamlet",
+"nome": "Fontana di Polo",
+"classe": "place",
+"comune": "Terni",
+"fonte": "photon"
+}
+],
+"W|Archivio di Stato di Terni Terni|Terni": [],
+"Terni, Terni": [
+{
+"lat": 42.5641417,
+"lon": 12.6405466,
+"tipo": "administrative",
+"nome": "Terni",
+"classe": "boundary",
+"comune": "Terni"
+}
+],
+"W|Terni|Terni": [
+[
+42.560771,
+12.646782
+]
+],
+"Teatro Manzoni, Monza": [
+{
+"lat": 45.5830031,
+"lon": 9.2719475,
+"tipo": "theatre",
+"nome": "Teatro Manzoni",
+"classe": "amenity",
+"comune": "Monza"
+}
+],
+"Teatro Villoresi, Monza": [
+{
+"lat": 45.5869186,
+"lon": 9.2766557,
+"tipo": "theatre",
+"nome": "Teatro Villoresi",
+"classe": "amenity",
+"comune": "Monza"
+}
+],
+"Teatro lAgora, Carate Brianza": [],
+"P|Teatro lAgora, Carate Brianza": [],
+"W|Teatro lAgora|Carate Brianza": [],
+"Carate Brianza, provincia di Monza e Brianza": [
+{
+"lat": 45.6765494,
+"lon": 9.2371619,
+"tipo": "administrative",
+"nome": "Carate Brianza",
+"classe": "boundary",
+"comune": "Carate Brianza"
 }
 ]
 }
