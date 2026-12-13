@@ -19081,7 +19081,17 @@
 "Cinema Cortile delle Magnolie, Porto San Giorgio": "2026-12-13",
 "P|Cinema Cortile delle Magnolie, Porto San Giorgio": "2026-12-13",
 "Cinema Multiplex Giometti Cinema Porto Sant'Elipdio, Porto Sant'Elpidio": "2026-12-13",
-"Uci Cinemas Porto Sant'Elpidio, Porto Sant'Elpidio": "2026-12-13"
+"Uci Cinemas Porto Sant'Elpidio, Porto Sant'Elpidio": "2026-12-13",
+"Teatro Dino Buzzati, Belluno": "2026-12-13",
+"Cinema La Petit Lumiere, Belluno": "2026-12-13",
+"P|Cinema La Petit Lumiere, Belluno": "2026-12-13",
+"Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": "2026-12-13",
+"Cinema Dolomiti, Falcade": "2026-12-13",
+"Cinema Teatro Officinema, Feltre": "2026-12-13",
+"P|Cinema Teatro Officinema, Feltre": "2026-12-13",
+"Cinema Teatro Concordia, San Benedetto del Tronto": "2026-12-13",
+"Cinema Multisala Delle Palme, San Benedetto del Tronto": "2026-12-13",
+"UCI Cinemas Palariviera, San Benedetto del Tronto": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -103507,5 +103517,547 @@
 "fonte": "photon"
 }
 ],
-"W|Uci Cinemas Porto Sant'Elpidio|Porto Sant'Elpidio": []
+"W|Uci Cinemas Porto Sant'Elpidio|Porto Sant'Elpidio": [],
+"Teatro Dino Buzzati, Belluno": [],
+"P|Teatro Dino Buzzati, Belluno": [
+{
+"lat": 46.1392618,
+"lon": 12.2089913,
+"tipo": "tertiary_link",
+"nome": "Via Dino Buzzati",
+"classe": "highway",
+"comune": "Belluno",
+"fonte": "photon"
+},
+{
+"lat": 46.1346731,
+"lon": 12.2191693,
+"tipo": "tertiary",
+"nome": "Via Dino Buzzati",
+"classe": "highway",
+"comune": "Belluno",
+"fonte": "photon"
+}
+],
+"W|Teatro Dino Buzzati|Belluno": [],
+"Belluno, provincia di Belluno": [
+{
+"lat": 46.1375185,
+"lon": 12.2181711,
+"tipo": "administrative",
+"nome": "Belluno",
+"classe": "boundary",
+"comune": "Belluno"
+}
+],
+"Teatro Comunale, Belluno": [
+{
+"lat": 46.1395491,
+"lon": 12.21764,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Belluno"
+}
+],
+"Belluno, Belluno": [
+{
+"lat": 46.1375185,
+"lon": 12.2181711,
+"tipo": "administrative",
+"nome": "Belluno",
+"classe": "boundary",
+"comune": "Belluno"
+}
+],
+"W|Belluno|Belluno": [
+[
+46.140831,
+12.215561
+]
+],
+"Cortina d'Ampezzo, Cortina d'Ampezzo": [
+{
+"lat": 46.5383332,
+"lon": 12.1373506,
+"tipo": "town",
+"nome": "Cortina d'Ampezzo",
+"classe": "place",
+"comune": "Cortina d'Ampezzo"
+},
+{
+"lat": 46.5549669,
+"lon": 12.1587513,
+"tipo": "winter_sports",
+"nome": "Cortina d'Ampezzo",
+"classe": "landuse",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Feltre, Feltre": [
+{
+"lat": 46.0129958,
+"lon": 11.9114212,
+"tipo": "station",
+"nome": "Feltre",
+"classe": "railway",
+"comune": "Feltre"
+},
+{
+"lat": 46.0163755,
+"lon": 11.9062541,
+"tipo": "town",
+"nome": "Feltre",
+"classe": "place",
+"comune": "Feltre"
+}
+],
+"W|Feltre|Feltre": [
+[
+46.016667,
+11.9
+],
+[
+46.02085,
+11.90031
+]
+],
+"Feltre, provincia di Belluno": [
+{
+"lat": 46.0463692,
+"lon": 11.9323564,
+"tipo": "administrative",
+"nome": "Feltre",
+"classe": "boundary",
+"comune": "Feltre"
+},
+{
+"lat": 46.0163755,
+"lon": 11.9062541,
+"tipo": "town",
+"nome": "Feltre",
+"classe": "place",
+"comune": "Feltre"
+}
+],
+"Pedavena, Pedavena": [
+{
+"lat": 46.0396242,
+"lon": 11.8804327,
+"tipo": "village",
+"nome": "Pedavena",
+"classe": "place",
+"comune": "Pedavena"
+}
+],
+"W|Pedavena|Pedavena": [
+[
+46.033333,
+11.883333
+],
+[
+46.03951,
+11.8831
+]
+],
+"Pedavena, provincia di Belluno": [
+{
+"lat": 46.0458713,
+"lon": 11.8595495,
+"tipo": "administrative",
+"nome": "Pedavena",
+"classe": "boundary",
+"comune": "Pedavena"
+},
+{
+"lat": 46.0396242,
+"lon": 11.8804327,
+"tipo": "village",
+"nome": "Pedavena",
+"classe": "place",
+"comune": "Pedavena"
+}
+],
+"Museo d'Arte Moderna Mario Rimoldi, Cortina d'Ampezzo": [
+{
+"lat": 46.5369279,
+"lon": 12.1371836,
+"tipo": "museum",
+"nome": "Museo d'Arte Moderna Mario Rimoldi",
+"classe": "tourism",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Cortina d'Ampezzo, provincia di Belluno": [
+{
+"lat": 46.5685125,
+"lon": 12.1323186,
+"tipo": "administrative",
+"nome": "Cortina d'Ampezzo",
+"classe": "boundary",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Cinema Italia, Belluno": [
+{
+"lat": 46.1394309,
+"lon": 12.2130855,
+"tipo": "building",
+"nome": "Cinema Italia",
+"classe": "historic",
+"comune": "Belluno"
+},
+{
+"lat": 46.139438,
+"lon": 12.2130747,
+"tipo": "cinema",
+"nome": "Cinema Italia",
+"classe": "amenity",
+"comune": "Belluno"
+}
+],
+"Lumière, Belluno": [
+{
+"lat": 46.1571047,
+"lon": 12.2317568,
+"tipo": "cinema",
+"nome": "Lumière",
+"classe": "amenity",
+"comune": "Belluno"
+}
+],
+"Officinema, Feltre": [
+{
+"lat": 46.0161346,
+"lon": 11.9098492,
+"tipo": "cinema",
+"nome": "Officinema",
+"classe": "amenity",
+"comune": "Feltre"
+}
+],
+"Cinema La Petit Lumiere, Belluno": [],
+"P|Cinema La Petit Lumiere, Belluno": [],
+"W|Cinema La Petit Lumiere|Belluno": [],
+"Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": [],
+"P|Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": [
+{
+"lat": 46.5403303,
+"lon": 12.1314123,
+"tipo": "yes",
+"nome": "Alexander Girardi Hall",
+"classe": "office",
+"comune": "Cortina d'Ampezzo",
+"fonte": "photon"
+}
+],
+"W|Cinema Eden-Alexander Girardi|Cortina d'Ampezzo": [],
+"Cinema Dolomiti, Falcade": [],
+"P|Cinema Dolomiti, Falcade": [
+{
+"lat": 46.3486626,
+"lon": 11.0910096,
+"tipo": "cinema",
+"nome": "Cinema Dolomiti",
+"classe": "amenity",
+"comune": "Predaia",
+"fonte": "photon"
+},
+{
+"lat": 46.3673395,
+"lon": 11.8969588,
+"tipo": "estate_agent",
+"nome": "Agenzia Immobiliare Dolomiti Falcade",
+"classe": "office",
+"comune": "Falcade",
+"fonte": "photon"
+},
+{
+"lat": 46.3611632,
+"lon": 11.8802394,
+"tipo": "residential",
+"nome": "Via Dolomiti",
+"classe": "highway",
+"comune": "Falcade",
+"fonte": "photon"
+}
+],
+"W|Cinema Dolomiti|Falcade": [],
+"Falcade, provincia di Belluno": [
+{
+"lat": 46.3581276,
+"lon": 11.8721031,
+"tipo": "administrative",
+"nome": "Falcade",
+"classe": "boundary",
+"comune": "Falcade"
+}
+],
+"Cinema Teatro Officinema, Feltre": [],
+"P|Cinema Teatro Officinema, Feltre": [],
+"W|Cinema Teatro Officinema|Feltre": [],
+"Cinema Piave, Santo Stefano di Cadore": [
+{
+"lat": 46.5571978,
+"lon": 12.5495195,
+"tipo": "cinema",
+"nome": "Cinema Piave",
+"classe": "amenity",
+"comune": "Santo Stefano di Cadore"
+}
+],
+"Santo Stefano di Cadore, provincia di Belluno": [
+{
+"lat": 46.5822169,
+"lon": 12.6453686,
+"tipo": "administrative",
+"nome": "Santo Stefano di Cadore",
+"classe": "boundary",
+"comune": "Santo Stefano di Cadore"
+},
+{
+"lat": 46.5579382,
+"lon": 12.5491422,
+"tipo": "village",
+"nome": "Santo Stefano di Cadore",
+"classe": "place",
+"comune": "Santo Stefano di Cadore"
+}
+],
+"Ascoli Piceno, provincia di Ascoli Piceno": [
+{
+"lat": 42.8510389,
+"lon": 13.6170263,
+"tipo": "administrative",
+"nome": "Ascoli Piceno",
+"classe": "boundary",
+"comune": "Ascoli Piceno"
+},
+{
+"lat": 42.8546185,
+"lon": 13.5755038,
+"tipo": "city",
+"nome": "Ascoli Piceno",
+"classe": "place",
+"comune": "Ascoli Piceno"
+}
+],
+"Cinema Teatro Concordia, San Benedetto del Tronto": [],
+"P|Cinema Teatro Concordia, San Benedetto del Tronto": [
+{
+"lat": 42.9519593,
+"lon": 13.8766926,
+"tipo": "theatre",
+"nome": "Teatro Concordia",
+"classe": "amenity",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 42.9206498,
+"lon": 13.8980255,
+"tipo": "cinema",
+"nome": "Madison Cinemas Palariviera",
+"classe": "amenity",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 45.9191813,
+"lon": 11.0626742,
+"tipo": "theatre",
+"nome": "Cinema Teatro Concordia",
+"classe": "amenity",
+"comune": "Volano",
+"fonte": "photon"
+}
+],
+"San Benedetto del Tronto, provincia di Ascoli Piceno": [
+{
+"lat": 42.9525328,
+"lon": 13.8807144,
+"tipo": "administrative",
+"nome": "San Benedetto del Tronto",
+"classe": "boundary",
+"comune": "San Benedetto del Tronto"
+}
+],
+"Offida, Offida": [
+{
+"lat": 42.9348208,
+"lon": 13.6910435,
+"tipo": "village",
+"nome": "Offida",
+"classe": "place",
+"comune": "Offida"
+}
+],
+"W|Offida|Offida": [
+[
+42.93535,
+13.692
+],
+[
+42.93499,
+13.69773
+]
+],
+"Offida, provincia di Ascoli Piceno": [
+{
+"lat": 42.9386073,
+"lon": 13.7174961,
+"tipo": "administrative",
+"nome": "Offida",
+"classe": "boundary",
+"comune": "Offida"
+},
+{
+"lat": 42.9348208,
+"lon": 13.6910435,
+"tipo": "village",
+"nome": "Offida",
+"classe": "place",
+"comune": "Offida"
+}
+],
+"Montalto delle Marche, Montalto delle Marche": [
+{
+"lat": 42.989851,
+"lon": 13.609186,
+"tipo": "village",
+"nome": "Montalto delle Marche",
+"classe": "place",
+"comune": "Montalto delle Marche"
+}
+],
+"W|Montalto delle Marche|Montalto delle Marche": [
+[
+42.987253,
+13.606853
+],
+[
+42.98964,
+13.6082
+]
+],
+"Montalto delle Marche, provincia di Ascoli Piceno": [
+{
+"lat": 42.9884048,
+"lon": 13.620281,
+"tipo": "administrative",
+"nome": "Montalto delle Marche",
+"classe": "boundary",
+"comune": "Montalto delle Marche"
+},
+{
+"lat": 42.989851,
+"lon": 13.609186,
+"tipo": "village",
+"nome": "Montalto delle Marche",
+"classe": "place",
+"comune": "Montalto delle Marche"
+}
+],
+"Ripatransone, Ripatransone": [
+{
+"lat": 42.9961784,
+"lon": 13.7617959,
+"tipo": "village",
+"nome": "Ripatransone",
+"classe": "place",
+"comune": "Ripatransone"
+}
+],
+"W|Ripatransone|Ripatransone": [
+[
+43.000217,
+13.762492
+],
+[
+43.00015,
+13.76203
+]
+],
+"Ripatransone, provincia di Ascoli Piceno": [
+{
+"lat": 42.9880923,
+"lon": 13.7662647,
+"tipo": "administrative",
+"nome": "Ripatransone",
+"classe": "boundary",
+"comune": "Ripatransone"
+},
+{
+"lat": 42.9961784,
+"lon": 13.7617959,
+"tipo": "village",
+"nome": "Ripatransone",
+"classe": "place",
+"comune": "Ripatransone"
+}
+],
+"Multiplex Delle Stelle, Ascoli Piceno": [
+{
+"lat": 42.8582282,
+"lon": 13.7096668,
+"tipo": "cinema",
+"nome": "Multiplex delle Stelle",
+"classe": "amenity",
+"comune": "Ascoli Piceno"
+}
+],
+"Cinema Multiplex Delle Stelle, Ascoli Piceno": [
+{
+"lat": 42.8582282,
+"lon": 13.7096668,
+"tipo": "cinema",
+"nome": "Multiplex delle Stelle",
+"classe": "amenity",
+"comune": "Ascoli Piceno"
+}
+],
+"Cinema Multisala Delle Palme, San Benedetto del Tronto": [],
+"P|Cinema Multisala Delle Palme, San Benedetto del Tronto": [
+{
+"lat": 42.9206498,
+"lon": 13.8980255,
+"tipo": "cinema",
+"nome": "Madison Cinemas Palariviera",
+"classe": "amenity",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 42.9302964,
+"lon": 13.8902855,
+"tipo": "stadium",
+"nome": "Stadio Riviera delle Palme",
+"classe": "leisure",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 42.9211401,
+"lon": 13.901428,
+"tipo": "park",
+"nome": "Giardino delle Palme",
+"classe": "leisure",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+}
+],
+"W|Cinema Multisala Delle Palme|San Benedetto del Tronto": [],
+"UCI Cinemas Palariviera, San Benedetto del Tronto": [],
+"P|UCI Cinemas Palariviera, San Benedetto del Tronto": [
+{
+"lat": 42.9206498,
+"lon": 13.8980255,
+"tipo": "cinema",
+"nome": "Madison Cinemas Palariviera",
+"classe": "amenity",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+}
+],
+"W|UCI Cinemas Palariviera|San Benedetto del Tronto": []
 }
