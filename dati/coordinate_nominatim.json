@@ -18536,7 +18536,34 @@
 "Cityplex Politeama Fano, Fano": "2026-12-13",
 "Orciano, Piazza Giuseppe Garibaldi, Terre Roveresche": "2026-12-13",
 "Cinema Multisala Metropolis, Pesaro": "2026-12-13",
-"Cinema Multiplex Giometti Cinema Fano, Fano": "2026-12-13"
+"Cinema Multiplex Giometti Cinema Fano, Fano": "2026-12-13",
+"Cinema Rossini, Civitanova Marche": "2026-12-13",
+"Azure Club, Macerata": "2026-12-13",
+"Musei Civici Palazzo Buonaccorsi, Macerata": "2026-12-13",
+"P|Musei Civici Palazzo Buonaccorsi, Macerata": "2026-12-13",
+"Cine Teatro Cecchetti, Civitanova Marche": "2026-12-13",
+"P|Cine Teatro Cecchetti, Civitanova Marche": "2026-12-13",
+"Divina Provvidenza, Potenza Picena": "2026-12-13",
+"P|Divina Provvidenza, Potenza Picena": "2026-12-13",
+"Sala Gigli, Recanati": "2026-12-13",
+"Cinema Farnese, Cingoli": "2026-12-13",
+"P|Cinema Farnese, Cingoli": "2026-12-13",
+"Cinema Cecchetti, Civitanova Marche": "2026-12-13",
+"Cinema Multisala Sabbatini, Recanati": "2026-12-13",
+"P|Cinema Multisala Sabbatini, Recanati": "2026-12-13",
+"Teatro Politeama Pratese, Prato": "2026-12-13",
+"P|Teatro Politeama Pratese, Prato": "2026-12-13",
+"Centro per l'arte contemporanea Luigi Pecci, Prato": "2026-12-13",
+"Politeama Pratese Prato, Prato": "2026-12-13",
+"Monster A-Live Prato, Prato": "2026-12-13",
+"P|Monster A-Live Prato, Prato": "2026-12-13",
+"TerminaleCinema - Casa del Cinema, Prato": "2026-12-13",
+"P|TerminaleCinema - Casa del Cinema, Prato": "2026-12-13",
+"Arena Castello dell'Imperatore (Terminale), Prato": "2026-12-13",
+"P|Arena Castello dell'Imperatore (Terminale), Prato": "2026-12-13",
+"Arena Castello dell'Imperatore, Prato": "2026-12-13",
+"Centro Pecci Cinema, Prato": "2026-12-13",
+"Cinema Castello dell'Imperatore, Prato": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -86597,5 +86624,754 @@
 "fonte": "photon"
 }
 ],
-"W|Cinema Multiplex Giometti Cinema Fano|Fano": []
+"W|Cinema Multiplex Giometti Cinema Fano|Fano": [],
+"Fontescodella, Macerata": [
+{
+"lat": 43.2925908,
+"lon": 13.4408007,
+"tipo": "halt",
+"nome": "Macerata Fontescodella",
+"classe": "railway",
+"comune": "Macerata"
+},
+{
+"lat": 43.2945747,
+"lon": 13.4409087,
+"tipo": "recycling",
+"nome": "Centro di raccolta Fontescodella",
+"classe": "amenity",
+"comune": "Macerata"
+},
+{
+"lat": 43.2925827,
+"lon": 13.4408064,
+"tipo": "stop",
+"nome": "Macerata Fontescodella",
+"classe": "railway",
+"comune": "Macerata"
+}
+],
+"W|Fontescodella|Macerata": [],
+"Macerata, provincia di Macerata": [
+{
+"lat": 43.3007275,
+"lon": 13.4535897,
+"tipo": "administrative",
+"nome": "Macerata",
+"classe": "boundary",
+"comune": "Macerata"
+}
+],
+"Civitanova Marche, provincia di Macerata": [
+{
+"lat": 43.3055233,
+"lon": 13.7229297,
+"tipo": "administrative",
+"nome": "Civitanova Marche",
+"classe": "boundary",
+"comune": "Civitanova Marche"
+}
+],
+"Cinema Rossini, Civitanova Marche": [],
+"P|Cinema Rossini, Civitanova Marche": [
+{
+"lat": 43.315569,
+"lon": 13.7234217,
+"tipo": "tertiary",
+"nome": "Via Gioacchino Rossini",
+"classe": "highway",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+},
+{
+"lat": 43.3157164,
+"lon": 13.7237922,
+"tipo": "residential",
+"nome": "Via Gioacchino Rossini",
+"classe": "highway",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+},
+{
+"lat": 43.3068468,
+"lon": 13.7279957,
+"tipo": "theatre",
+"nome": "Teatro Rossini",
+"classe": "amenity",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+}
+],
+"Recanati, Recanati": [
+{
+"lat": 43.4063443,
+"lon": 13.5439539,
+"tipo": "place_of_worship",
+"nome": "Duomo di Recanati",
+"classe": "amenity",
+"comune": "Recanati"
+},
+{
+"lat": 43.4228165,
+"lon": 13.5664613,
+"tipo": "cemetery",
+"nome": "Cimitero dell'Addolorata a Recanati",
+"classe": "landuse",
+"comune": "Recanati"
+},
+{
+"lat": 43.397061,
+"lon": 13.5521369,
+"tipo": "square",
+"nome": "Piazzale Andrea da Recanati",
+"classe": "place",
+"comune": "Recanati"
+}
+],
+"W|Recanati|Recanati": [
+[
+43.39855,
+13.552531
+],
+[
+43.40381,
+13.55379
+]
+],
+"Recanati, provincia di Macerata": [
+{
+"lat": 43.4035085,
+"lon": 13.5486016,
+"tipo": "administrative",
+"nome": "Recanati",
+"classe": "boundary",
+"comune": "Recanati"
+}
+],
+"Azure Club, Macerata": [],
+"P|Azure Club, Macerata": [
+{
+"lat": 43.2882744,
+"lon": 13.4349626,
+"tipo": "artwork",
+"nome": "Lions Club Macerata 50",
+"classe": "tourism",
+"comune": "Macerata",
+"fonte": "photon"
+},
+{
+"lat": 43.2868405,
+"lon": 13.4326507,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Macerata",
+"classe": "office",
+"comune": "Macerata",
+"fonte": "photon"
+}
+],
+"W|Azure Club|Macerata": [],
+"Cinema Excelsior, Macerata": [
+{
+"lat": 43.301081,
+"lon": 13.4431616,
+"tipo": "commercial",
+"nome": "Cinema Excelsior",
+"classe": "building",
+"comune": "Macerata"
+}
+],
+"Sarnano, Sarnano": [
+{
+"lat": 43.0360147,
+"lon": 13.2979259,
+"tipo": "bus_stop",
+"nome": "Sarnano",
+"classe": "highway",
+"comune": "Sarnano"
+},
+{
+"lat": 43.0239739,
+"lon": 13.2890451,
+"tipo": "waterfall",
+"nome": "Cascatelle di Sarnano",
+"classe": "waterway",
+"comune": "Sarnano"
+}
+],
+"W|Sarnano|Sarnano": [
+[
+43.035614,
+13.300731
+],
+[
+43.03475,
+13.29818
+]
+],
+"Sarnano, provincia di Macerata": [
+{
+"lat": 43.0353798,
+"lon": 13.2983099,
+"tipo": "administrative",
+"nome": "Sarnano",
+"classe": "boundary",
+"comune": "Sarnano"
+}
+],
+"Macerata, Macerata": [
+{
+"lat": 43.3007275,
+"lon": 13.4535897,
+"tipo": "administrative",
+"nome": "Macerata",
+"classe": "boundary",
+"comune": "Macerata"
+}
+],
+"W|Macerata|Macerata": [
+[
+43.300278,
+13.453333
+]
+],
+"Musei Civici Palazzo Buonaccorsi, Macerata": [],
+"P|Musei Civici Palazzo Buonaccorsi, Macerata": [],
+"W|Musei Civici Palazzo Buonaccorsi|Macerata": [],
+"Cine Teatro Cecchetti, Civitanova Marche": [],
+"P|Cine Teatro Cecchetti, Civitanova Marche": [],
+"Viale Vittorio Veneto, 128 - Civitanova Marche (Macerata)": [
+{
+"lat": 43.3064816,
+"lon": 13.7321657,
+"tipo": "tertiary",
+"nome": "Viale Vittorio Veneto",
+"classe": "highway",
+"comune": "Civitanova Marche"
+},
+{
+"lat": 43.3072505,
+"lon": 13.7314859,
+"tipo": "tertiary",
+"nome": "Viale Vittorio Veneto",
+"classe": "highway",
+"comune": "Civitanova Marche"
+},
+{
+"lat": 43.302625,
+"lon": 13.7355762,
+"tipo": "tertiary",
+"nome": "Viale Vittorio Veneto",
+"classe": "highway",
+"comune": "Civitanova Marche"
+}
+],
+"Multiplex 2000, Macerata": [
+{
+"lat": 43.2183637,
+"lon": 13.308296,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Tolentino"
+},
+{
+"lat": 43.2452869,
+"lon": 13.0145215,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Matelica"
+}
+],
+"Via Velluti - Piediripa - Macerata": [
+{
+"lat": 43.2775569,
+"lon": 13.5032035,
+"tipo": "charging_station",
+"nome": "Via Giovanbattista Velluti",
+"classe": "amenity",
+"comune": "Macerata"
+}
+],
+"Multiplex Matelica, Matelica": [
+{
+"lat": 43.2452869,
+"lon": 13.0145215,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Matelica"
+}
+],
+"Matelica, provincia di Macerata": [
+{
+"lat": 43.25656,
+"lon": 13.0105143,
+"tipo": "administrative",
+"nome": "Matelica",
+"classe": "boundary",
+"comune": "Matelica"
+}
+],
+"Divina Provvidenza, Potenza Picena": [],
+"P|Divina Provvidenza, Potenza Picena": [],
+"Via Cristoforo Colombo, 17 - Porto Potenza Picena - Potenza Picena (Macerata)": [
+{
+"lat": 43.3607059,
+"lon": 13.6945115,
+"tipo": "residential",
+"nome": "Via Cristoforo Colombo",
+"classe": "highway",
+"comune": "Potenza Picena"
+}
+],
+"Potenza Picena, provincia di Macerata": [
+{
+"lat": 43.366409,
+"lon": 13.620695,
+"tipo": "administrative",
+"nome": "Potenza Picena",
+"classe": "boundary",
+"comune": "Potenza Picena"
+}
+],
+"Sala Gigli, Recanati": [],
+"P|Sala Gigli, Recanati": [
+{
+"lat": 43.4021238,
+"lon": 13.5499233,
+"tipo": "park",
+"nome": "Giardini Beniamino Gigli",
+"classe": "leisure",
+"comune": "Recanati",
+"fonte": "photon"
+},
+{
+"lat": 43.3975836,
+"lon": 13.6083863,
+"tipo": "tertiary",
+"nome": "Via Lorenzo Gigli",
+"classe": "highway",
+"comune": "Recanati",
+"fonte": "photon"
+},
+{
+"lat": 43.4024801,
+"lon": 13.5499296,
+"tipo": "square",
+"nome": "Piazzale Beniamino Gigli",
+"classe": "place",
+"comune": "Recanati",
+"fonte": "photon"
+}
+],
+"Viale Cesare Battisti, 52 - Recanati (Macerata)": [
+{
+"lat": 43.4028248,
+"lon": 13.5509828,
+"tipo": "tertiary",
+"nome": "Viale Cesare Battisti",
+"classe": "highway",
+"comune": "Recanati"
+},
+{
+"lat": 43.4023168,
+"lon": 13.5537182,
+"tipo": "tertiary",
+"nome": "Viale Cesare Battisti",
+"classe": "highway",
+"comune": "Recanati"
+},
+{
+"lat": 43.4075348,
+"lon": 13.5471173,
+"tipo": "tertiary",
+"nome": "Viale Cesare Battisti",
+"classe": "highway",
+"comune": "Recanati"
+}
+],
+"San Severino Marche, provincia di Macerata": [
+{
+"lat": 43.2290211,
+"lon": 13.1779663,
+"tipo": "administrative",
+"nome": "San Severino Marche",
+"classe": "boundary",
+"comune": "San Severino Marche"
+}
+],
+"San Paolo, San Severino Marche": [
+{
+"lat": 43.2283118,
+"lon": 13.169378,
+"tipo": "quarter",
+"nome": "San Paolo",
+"classe": "place",
+"comune": "San Severino Marche"
+}
+],
+"Via San Paolo, 4 - San Severino Marche (Macerata)": [
+{
+"lat": 43.2281267,
+"lon": 13.1699822,
+"tipo": "residential",
+"nome": "Via San Paolo",
+"classe": "highway",
+"comune": "San Severino Marche"
+},
+{
+"lat": 43.2283136,
+"lon": 13.1669175,
+"tipo": "residential",
+"nome": "Via San Paolo",
+"classe": "highway",
+"comune": "San Severino Marche"
+},
+{
+"lat": 43.2268632,
+"lon": 13.1659582,
+"tipo": "residential",
+"nome": "Via San Paolo",
+"classe": "highway",
+"comune": "San Severino Marche"
+}
+],
+"Multiplex Tolentino, Tolentino": [
+{
+"lat": 43.2183637,
+"lon": 13.308296,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Tolentino"
+}
+],
+"Tolentino, provincia di Macerata": [
+{
+"lat": 43.2087546,
+"lon": 13.2844096,
+"tipo": "administrative",
+"nome": "Tolentino",
+"classe": "boundary",
+"comune": "Tolentino"
+}
+],
+"Cinema Multiplex 2000, Macerata": [
+{
+"lat": 43.2183637,
+"lon": 13.308296,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Tolentino"
+},
+{
+"lat": 43.2452869,
+"lon": 13.0145215,
+"tipo": "cinema",
+"nome": "Multiplex Giometti",
+"classe": "amenity",
+"comune": "Matelica"
+}
+],
+"W|Cinema Multiplex 2000|Macerata": [],
+"Cinema Farnese, Cingoli": [],
+"P|Cinema Farnese, Cingoli": [],
+"W|Cinema Farnese|Cingoli": [
+[
+41.895282,
+12.472677
+],
+[
+44.487598,
+9.765183
+]
+],
+"Cingoli, provincia di Macerata": [
+{
+"lat": 43.3738411,
+"lon": 13.2163133,
+"tipo": "administrative",
+"nome": "Cingoli",
+"classe": "boundary",
+"comune": "Cingoli"
+}
+],
+"Cinema Capitol, Civitanova Marche": [
+{
+"lat": 43.3218617,
+"lon": 13.7168944,
+"tipo": "cinema",
+"nome": "Capitol",
+"classe": "amenity",
+"comune": "Civitanova Marche"
+}
+],
+"Cinema Cecchetti, Civitanova Marche": [],
+"P|Cinema Cecchetti, Civitanova Marche": [
+{
+"lat": 43.3025443,
+"lon": 13.7254638,
+"tipo": "park",
+"nome": "Parco Caduti sul Lavoro Impresa Cecchetti",
+"classe": "leisure",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+},
+{
+"lat": 43.3060809,
+"lon": 13.7262536,
+"tipo": "tertiary",
+"nome": "Via Adriano Cecchetti",
+"classe": "highway",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+}
+],
+"W|Cinema Cecchetti|Civitanova Marche": [],
+"Cinema Multisala Sabbatini, Recanati": [],
+"P|Cinema Multisala Sabbatini, Recanati": [],
+"W|Cinema Multisala Sabbatini|Recanati": [],
+"Teatro Politeama Pratese, Prato": [],
+"P|Teatro Politeama Pratese, Prato": [],
+"W|Teatro Politeama Pratese|Prato": [],
+"Prato, provincia di Prato": [
+{
+"lat": 43.880598,
+"lon": 11.0969262,
+"tipo": "administrative",
+"nome": "Prato",
+"classe": "boundary",
+"comune": "Prato"
+}
+],
+"Centro per l'arte contemporanea Luigi Pecci, Prato": [],
+"P|Centro per l'arte contemporanea Luigi Pecci, Prato": [
+{
+"lat": 43.8608285,
+"lon": 11.1088242,
+"tipo": "museum",
+"nome": "Museo d'arte contemporanea Luigi Pecci",
+"classe": "tourism",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"W|Centro per l'arte contemporanea Luigi Pecci|Prato": [
+[
+43.861033,
+11.108934
+],
+[
+43.861573,
+11.109904
+]
+],
+"Prato, Prato": [
+{
+"lat": 43.880598,
+"lon": 11.0969262,
+"tipo": "administrative",
+"nome": "Prato",
+"classe": "boundary",
+"comune": "Prato"
+}
+],
+"W|Prato|Prato": [
+[
+43.880814,
+11.096561
+],
+[
+46.483333,
+8.75
+]
+],
+"Politeama Pratese Prato, Prato": [],
+"P|Politeama Pratese Prato, Prato": [
+{
+"lat": 43.8814048,
+"lon": 11.0994234,
+"tipo": "theatre",
+"nome": "Politeama",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+},
+{
+"lat": 43.8585509,
+"lon": 11.1440113,
+"tipo": "secondary",
+"nome": "Via Pratese",
+"classe": "highway",
+"comune": "Prato",
+"fonte": "photon"
+},
+{
+"lat": 43.8983092,
+"lon": 11.1056843,
+"tipo": "residential",
+"nome": "Pratese B",
+"classe": "building",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"W|Politeama Pratese Prato|Prato": [],
+"Monster A-Live Prato, Prato": [],
+"P|Monster A-Live Prato, Prato": [],
+"W|Monster A-Live Prato|Prato": [],
+"Montemurlo, Montemurlo": [
+{
+"lat": 43.926652,
+"lon": 11.0369109,
+"tipo": "bus_stop",
+"nome": "Montemurlo",
+"classe": "highway",
+"comune": "Montemurlo"
+},
+{
+"lat": 43.9248987,
+"lon": 11.0398361,
+"tipo": "bus_stop",
+"nome": "Montemurlo",
+"classe": "highway",
+"comune": "Montemurlo"
+},
+{
+"lat": 43.9266856,
+"lon": 11.0378067,
+"tipo": "bus_stop",
+"nome": "Montemurlo",
+"classe": "highway",
+"comune": "Montemurlo"
+}
+],
+"W|Montemurlo|Montemurlo": [
+[
+43.927778,
+11.04
+],
+[
+43.92686,
+11.03718
+]
+],
+"Montemurlo, provincia di Prato": [
+{
+"lat": 43.9269279,
+"lon": 11.0366993,
+"tipo": "administrative",
+"nome": "Montemurlo",
+"classe": "boundary",
+"comune": "Montemurlo"
+}
+],
+"TerminaleCinema - Casa del Cinema, Prato": [],
+"P|TerminaleCinema - Casa del Cinema, Prato": [],
+"Casa del Cinema, Prato": [
+{
+"lat": 43.8771907,
+"lon": 11.0966942,
+"tipo": "cinema",
+"nome": "Cinema Terminale",
+"classe": "amenity",
+"comune": "Prato"
+}
+],
+"Via Carbonaia, 31 - Prato": [
+{
+"lat": 43.8771907,
+"lon": 11.0966942,
+"tipo": "cinema",
+"nome": "Cinema Terminale",
+"classe": "amenity",
+"comune": "Prato"
+}
+],
+"Poggio a Caiano, provincia di Prato": [
+{
+"lat": 43.8154222,
+"lon": 11.0480619,
+"tipo": "administrative",
+"nome": "Poggio a Caiano",
+"classe": "boundary",
+"comune": "Poggio a Caiano"
+},
+{
+"lat": 43.8160891,
+"lon": 11.0546502,
+"tipo": "town",
+"nome": "Poggio a Caiano",
+"classe": "place",
+"comune": "Poggio a Caiano"
+}
+],
+"Eden, Prato": [
+{
+"lat": 43.880088,
+"lon": 11.0978766,
+"tipo": "cinema",
+"nome": "Cinema Eden",
+"classe": "amenity",
+"comune": "Prato"
+}
+],
+"Arena Castello dell'Imperatore (Terminale), Prato": [],
+"P|Arena Castello dell'Imperatore (Terminale), Prato": [],
+"Arena Castello dell'Imperatore, Prato": [],
+"P|Arena Castello dell'Imperatore, Prato": [
+{
+"lat": 43.8789317,
+"lon": 11.0981914,
+"tipo": "attraction",
+"nome": "Castello dell'Imperatore",
+"classe": "tourism",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"Centro Pecci Cinema, Prato": [],
+"P|Centro Pecci Cinema, Prato": [
+{
+"lat": 43.8607976,
+"lon": 11.1092075,
+"tipo": "arts_centre",
+"nome": "Centro Pecci",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+},
+{
+"lat": 43.862263,
+"lon": 11.1087231,
+"tipo": "bus_stop",
+"nome": "Centro Pecci",
+"classe": "highway",
+"comune": "Prato",
+"fonte": "photon"
+},
+{
+"lat": 43.8594973,
+"lon": 11.106474,
+"tipo": "bus_stop",
+"nome": "Berlinguer - Centro Pecci",
+"classe": "highway",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"Cinema Castello dell'Imperatore, Prato": [],
+"P|Cinema Castello dell'Imperatore, Prato": [
+{
+"lat": 43.8789317,
+"lon": 11.0981914,
+"tipo": "attraction",
+"nome": "Castello dell'Imperatore",
+"classe": "tourism",
+"comune": "Prato",
+"fonte": "photon"
+}
+]
 }
