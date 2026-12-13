@@ -275,30 +275,6 @@
    "dai_fatti": "Il programma è sul sito di Acque Minerali."
   },
   {
-   "nome": "Senzaspine",
-   "comune": "Bologna",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.senzaspine.org/",
-   "link": "/eventi/",
-   "luogo_da_evento": true,
-   "max": 40,
-   "dai_fatti": "Il programma è sul sito di Senzaspine.",
-   "note": "13/12/2026 (Stefano 11:39, foto dei pannelli di Bologna: «vedi se ci sono fonti o spettacoli non compresi»): fonte vista sulle locandine e trovata con esplora_siti; da confermare con prova_lettori",
-   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion|masterclass"
-  },
-  {
-   "nome": "ITC Teatro",
-   "comune": "San Lazzaro di Savena",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://www.teatrodellargine.org/itcteatro/stg/stagione-2026-2027",
-   "max": 60,
-   "dai_fatti": "Il programma è sul sito dell'ITC Teatro.",
-   "note": "13/12/2026 (Stefano 11:39, foto dei pannelli di Bologna: «vedi se ci sono fonti o spettacoli non compresi»): fonte vista sulle locandine e trovata con esplora_siti; da confermare con prova_lettori",
-   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion|masterclass"
-  },
-  {
    "nome": "Scuola di Musica Inno alla Gioia",
    "comune": "Bologna",
    "citta": "bo",
@@ -307,32 +283,8 @@
    "luogo_da_evento": true,
    "max": 30,
    "dai_fatti": "Il programma è sul sito della Scuola di Musica Inno alla Gioia.",
-   "note": "13/12/2026 (Stefano 11:39, foto dei pannelli di Bologna: «vedi se ci sono fonti o spettacoli non compresi»): fonte vista sulle locandine e trovata con esplora_siti; da confermare con prova_lettori",
+   "note": "13/12/2026 (Stefano 11:39, foto dei pannelli di Bologna: «vedi se ci sono fonti o spettacoli non compresi»): fonte vista sulle locandine e trovata con esplora_siti; confermato con prova_lettori il 13/12",
    "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion|masterclass"
-  },
-  {
-   "nome": "Youkali",
-   "comune": "Bologna",
-   "citta": "bo",
-   "metodo": "ics",
-   "url": "https://www.youkali.it/eventi/?ical=1",
-   "luogo_da_evento": true,
-   "max": 30,
-   "dai_fatti": "Il programma è sul sito di Youkali.",
-   "note": "13/12/2026 (Stefano 11:39, foto dei pannelli di Bologna: «vedi se ci sono fonti o spettacoli non compresi»): fonte vista sulle locandine e trovata con esplora_siti; da confermare con prova_lettori",
-   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion|masterclass"
-  },
-  {
-   "nome": "Stagione Agorà",
-   "comune": "Reno Galliera",
-   "citta": "bo",
-   "metodo": "elenco",
-   "url": "https://stagioneagora.it/prossimi-eventi/",
-   "luogo_da_evento": true,
-   "max": 60,
-   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|iscrizion",
-   "dai_fatti": "Il programma è sul sito della stagione Agorà.",
-   "note": "13/12/2026 (Stefano 11:39 e 12:07, locandine di Bologna): calendario completo della stagione diffusa nei comuni dell'Unione Reno Galliera; da confermare con prova_lettori"
   }
  ],
  "mi": [
