@@ -18459,7 +18459,11 @@
 "DURO, Milano": "2026-12-12",
 "P|DURO, Milano": "2026-12-12",
 "Associazione Mercurio, Milano": "2026-12-12",
-"Palasport di Cisterna di Latina, Cisterna di Latina": "2026-12-12"
+"Palasport di Cisterna di Latina, Cisterna di Latina": "2026-12-12",
+"Cinema Paradiso, Crevoladossola": "2026-12-13",
+"Crevoladossola, provincia di Verbano-Cusio-Ossola": "2026-12-13",
+"Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": "2026-12-13",
+"Cinema Corso, Domodossola": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -83738,5 +83742,137 @@
 "comune": "Bra"
 }
 ],
-"W|Palasport di Cuneo|Cuneo": []
+"W|Palasport di Cuneo|Cuneo": [],
+"Cinelandia Verbania, Verbania": [
+{
+"lat": 45.9343636,
+"lon": 8.5717169,
+"tipo": "cinema",
+"nome": "Cinema Cinelandia",
+"classe": "amenity",
+"comune": "Verbania"
+}
+],
+"Cinema Paradiso, Crevoladossola": [],
+"P|Cinema Paradiso, Crevoladossola": [
+{
+"lat": 45.0775731,
+"lon": 7.5927322,
+"tipo": "cinema",
+"nome": "Cinema Paradiso",
+"classe": "amenity",
+"comune": "Collegno",
+"fonte": "photon"
+}
+],
+"Via Giuseppe Garibaldi 2/4, Preglia, Crevoladossola": [
+{
+"lat": 46.1343276,
+"lon": 8.2895906,
+"tipo": "unclassified",
+"nome": "Via Giuseppe Garibaldi",
+"classe": "highway",
+"comune": "Crevoladossola"
+}
+],
+"Crevoladossola, provincia di Verbano-Cusio-Ossola": [],
+"P|Crevoladossola, provincia di Verbano-Cusio-Ossola": [
+{
+"lat": 46.1509527,
+"lon": 8.3089265,
+"tipo": "secondary",
+"nome": "Strada provinciale 71 di Masera",
+"classe": "highway",
+"comune": "Crevoladossola",
+"fonte": "photon"
+}
+],
+"Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": [],
+"P|Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": [
+{
+"lat": 46.1533891,
+"lon": 8.3019258,
+"tipo": "cemetery",
+"nome": "Cimitero di Crevoladossola",
+"classe": "landuse",
+"comune": "Crevoladossola",
+"fonte": "photon"
+},
+{
+"lat": 46.1560739,
+"lon": 8.3036096,
+"tipo": "townhall",
+"nome": "Municipio di Crevoladossola",
+"classe": "amenity",
+"comune": "Crevoladossola",
+"fonte": "photon"
+},
+{
+"lat": 46.1875707,
+"lon": 8.3016133,
+"tipo": "peak",
+"nome": "Croce di sasso",
+"classe": "natural",
+"comune": "Crevoladossola",
+"fonte": "photon"
+}
+],
+"Crevoladossola, Verbano-Cusio-Ossola": [
+{
+"lat": 46.1643821,
+"lon": 8.2710986,
+"tipo": "administrative",
+"nome": "Crevoladossola",
+"classe": "boundary",
+"comune": "Crevoladossola"
+},
+{
+"lat": 46.1557224,
+"lon": 8.3037533,
+"tipo": "village",
+"nome": "Crevoladossola",
+"classe": "place",
+"comune": "Crevoladossola"
+}
+],
+"Cinema Corso, Domodossola": [],
+"P|Cinema Corso, Domodossola": [
+{
+"lat": 46.1165489,
+"lon": 8.294769,
+"tipo": "restaurant",
+"nome": "Domodossola",
+"classe": "amenity",
+"comune": "Domodossola",
+"fonte": "photon"
+},
+{
+"lat": 45.4820659,
+"lon": 9.1635561,
+"tipo": "tram_stop",
+"nome": "Domodossola FN M5",
+"classe": "railway",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.48254,
+"lon": 9.1628545,
+"tipo": "platform",
+"nome": "Domodossola FN M5",
+"classe": "highway",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"Corso Paolo Ferraris 50, Domodossola": [
+{
+"lat": 46.1153819,
+"lon": 8.2952958,
+"tipo": "house",
+"nome": "50",
+"classe": "place",
+"comune": "Domodossola"
+}
+]
 }
