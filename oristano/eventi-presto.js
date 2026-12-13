@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"","parziale":true,"fino_a":"2026-12-26","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-13","parziale":true,"fino_a":"2026-12-26","eventi":[{"id":"e002","data":"2026-12-25","fino":"2026-12-26","ora":"23:00","artista":"Xmas Xxl","luogo":"Lux Club","citta":"Oristano","genere":"Serate e club","tipo":"Serata","descrizione":"Serata nel club Lux Club.","fonte":"https://xceed.me/it/oristano/event/xmas-xxl/255548","biglietti":"https://xceed.me/it/oristano/event/xmas-xxl/255548","biglietti_tipo":"Acquista","disp":"disponibile"}]};

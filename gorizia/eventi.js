@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-13","eventi":[{"id":"e001","data":"2027-02-06","fino":"2027-02-06","ora":"n.d.","artista":"Canto Libero","luogo":"Teatro Comunale","citta":"Monfalcone","genere":"Pop e altra musica","tipo":"Concerto","rassegna":"","descrizione":"Omaggio a Battisti e Mogol.","fonte":"https://iltaccodibacco.it/friuliveneziagiulia/eventi/338561.html","biglietti":"","biglietti_tipo":"","disp":"da verificare","disp_nota":"","disp_verificata":"","sito_luogo":""}]};

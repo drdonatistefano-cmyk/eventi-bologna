@@ -1,1 +1,1 @@
-window.EVENTI_RESTO={"aggiornato":"","dal":"2026-12-13","eventi":[]};
+window.EVENTI_RESTO={"aggiornato":"2026-12-13","dal":"2026-12-13","eventi":[{"id":"e001","data":"2027-05-30","fino":"2027-05-30","ora":"n.d.","artista":"Eleazaro Rossi","luogo":"Teatro Garau","citta":"Oristano","genere":"Teatro","tipo":"Comicità","descrizione":"Il comico Eleazaro Rossi con lo spettacolo di stand-up «Kamikaze».","fonte":"https://iltaccodibacco.it/sardegna/eventi/338063.html","disp":"da verificare"}]};
