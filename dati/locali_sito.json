@@ -8932,6 +8932,18 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Visit Pistoia",
+   "comune": "Pistoia",
+   "citta": "pt",
+   "metodo": "tribe",
+   "url": "https://www.visitpistoia.eu",
+   "luogo_da_evento": true,
+   "max": 80,
+   "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion",
+   "dai_fatti": "L'appuntamento è nel calendario di Visit Pistoia.",
+   "note": "13/12/2026 (regola del cambio di metodo, province nuove sotto 20 eventi): portale ufficiale trovato con esplora_siti; da confermare con prova_lettori"
   }
  ],
  "po": [
