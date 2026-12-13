@@ -2511,75 +2511,6 @@ Comuni ISTAT 104 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca comunale** (Schiavi di Abruzzo) — osm
 - ⚪ **Polo Bibliotecario Mattioli** (Vasto) — osm
 
-## Caltanissetta (cl) — 2026-12-13
-
-Fonti: comune esatto 40, osm 43, istat 22, wikidata 62, mymovies 2 · comuni 22 · luoghi 52, già nella guida 0
-Comuni ISTAT 22 — combaciano con OpenStreetMap
-
-### Cinema: 4 da guardare
-- 🔴 **Multisala palazzo Moncada** (Caltanissetta) — mymovies · film oggi 4 · https://www.mymovies.it/cinema/caltanissetta/21111/
-- 🔴 **Eplanet Hollywood** (Gela) — mymovies, osm · film oggi 5 · https://www.eplanetcinemas.it/ · https://www.mymovies.it/cinema/caltanissetta/gela/21580/
-- 🟠 **Cine Teatro Antidoto** (Gela) — osm · http://cineteatroantidoto.it/
-- ⚪ **Multisala Teatro Rosso di San Secondo** (Caltanissetta) — osm
-
-### Teatri e sale da concerto: 11 da guardare
-- 🟠 **Teatro Regina Margherita** (Caltanissetta) — osm, wikidata
-- 🟠 **Teatro comunale Eschilo** (Gela) — osm, wikidata · http://teatroeschilogela.com/
-- ⚪ **Teatro Don Giulio Scuvera** (Butera) — osm
-- ⚪ **Teatro di pietra Palmintelli** (Caltanissetta) — osm
-- ⚪ **Teatro Villa Greca** (Gela) — osm
-- ⚪ **Anfiteatro** (Mazzarino) — osm
-- ⚪ **Cine-Teatro Bartolotta** (Mazzarino) — osm
-- ⚪ **Anfiteatro** (Montedoro) — osm
-- ⚪ **Teatro Comunale Lina Caico** (Montedoro) — osm
-- ⚪ **Salone Polivalente "P. Oertli Sr."** (Riesi) — osm
-- ⚪ **Teatro all'aperto** (Riesi) — osm
-
-### Locali con musica: 3 da guardare
-- ⚪ **Il Cigno** (Gela) — osm
-- ⚪ **Paranà** (Gela) — osm
-- ⚪ **Tanguera Village Club** (Gela) — osm
-
-### Spazi per eventi: 1 da guardare
-- 🟠 **Villa Giocolano** (Gela) — osm · http://villagiocolano.it
-
-### Musei e gallerie (mostre): 25 da guardare
-- 🟠 **Archivio di Comunicazione Visiva e Libri d’Artista** (Caltanissetta) — wikidata · https://www.archiviolibridartista.org/wordpress/?page_id=2
-- 🟠 **Museo Mineralogico, Paleontologico e della Zolfara Sebastiano Mottura** (Caltanissetta) — osm, wikidata · https://www.beniculturali.it/luogo/museo-mineralogico-di-caltanissetta
-- 🟠 **Museo diocesano di Caltanissetta** (Caltanissetta) — wikidata · http://www.diocesicaltanissetta.it/la-diocesi/istituti-diocesani/museo-diocesano.html
-- 🟠 **Museo regionale interdisciplinare di Caltanissetta** (Caltanissetta) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/sitepda/pagina_musei.asp?ID=18&IdSito=16&IdC=&IdS=&IdAS=&Prov=E
-- 🟠 **Antiquarium Iconografico di Capo Soprano** (Gela) — osm, wikidata
-- 🟠 **Museo Archeologico Regionale di Gela** (Gela) — osm, wikidata · https://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=19&IdSito=19
-- 🟠 **Museo dei relitti greci** (Gela) — wikidata · https://parchiarcheologici.regione.sicilia.it/gela/siti-archeologici/museo-dei-relitti-greci-di-gela/
-- 🟠 **Parco Archeologico Regionale di Gela - Museo Archeologico Regionale di Marianopoli** (Marianopoli) — osm, wikidata · http://www.regione.sicilia.it/beniculturali/parcoarcheologicogela
-- 🟠 **Museo Civico di Niscemi** (Niscemi) — osm, wikidata · https://www.comune.niscemi.cl.it/Servizi/Museo-Civico-di-Niscemi
-- 🟠 **Museo delle solfare di Trabia Tallarita** (Riesi) — osm, wikidata · http://www.regione.sicilia.it
-- 🟠 **Servizio Cristiano - Museo** (Riesi) — osm · https://serviziocristiano.org/
-- 🟠 **sito archeologico di Vassallaggi** (San Cataldo) — wikidata · http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=164&IdSito=25
-- 🟠 **Museo comunale di storia naturale ed arte mineraria** (Sommatino) — osm, wikidata · https://sommatinomuseozolfo.wordpress.com/
-- 🟠 **Museo Etno-antropologico di Sutera** (Sutera) — osm, wikidata · https://www.comune.sutera.cl.it/vivere-il-comune/luoghi/museo-etnoantropologico/
-- 🟠 **Museo della civiltà contadina** (Villalba) — osm, wikidata
-- ⚪ **Museo dell'emigrazione** (Acquaviva Platani) — osm
-- ⚪ **Centro Espositivo di Arte Contemporanea di Caltanissetta** (Caltanissetta) — wikidata
-- ⚪ **Gibil Gabib** (Caltanissetta) — wikidata
-- ⚪ **Museo Tripisciano** (Caltanissetta) — wikidata
-- ⚪ **Sabucina** (Caltanissetta) — wikidata
-- ⚪ **Foresteria** (Gela) — osm
-- ⚪ **Museo Antiquarium "Arturo Petix"** (Milena) — osm
-- ⚪ **Museo della Zolfara Angelo Petix** (Montedoro) — osm
-- ⚪ **Museo Archeologico** (Mussomeli) — osm
-- ⚪ **Museo della Civiltà Contadina** (Niscemi) — wikidata
-
-### Biblioteche (incontri e presentazioni): 8 da guardare
-- ⚪ **Biblioteca Scarabelli** (Caltanissetta) — osm
-- ⚪ **Biblioteca Comunale "Euclide"** (Gela) — osm
-- ⚪ **Biblioteca Comunale "Leonardo Sciascia** (Milena) — osm
-- ⚪ **Biblioteca Comunale** (Mussomeli) — osm
-- ⚪ **Biblioteca Comunale Mario Gori** (Niscemi) — osm
-- ⚪ **Biblioteca Comunale P. Panvini** (Santa Caterina Villarmosa) — osm
-- ⚪ **biblioteca comunale** (Vallelunga Pratameno) — osm
-- ⚪ **Biblioteca Comunale** (Villalba) — osm
-
 ## Cuneo (cn) — 2026-12-12
 
 Fonti: comune esatto 132, osm 255, istat 247, wikidata 548, mymovies 18 · comuni 247 · luoghi 300, già nella guida 0
@@ -3757,6 +3688,62 @@ Comuni ISTAT 66 · non su OpenStreetMap: Cosio d'Arroscia, Vallecrosia · su Ope
 - ⚪ **Biblioteca civica Ugo Pirero** (San Lorenzo al Mare) — osm
 - ⚪ **Biblioteca dell'Istituto Sperimentale per la Floricoltura** (Sanremo) — osm
 - ⚪ **Biblioteca Parrochiale Caterina Conio** (Santo Stefano al Mare) — osm
+
+## Isernia (is) — 2026-12-13
+
+Fonti: comune esatto 21, osm 31, istat 52, wikidata 115, mymovies 0 · comuni 52 · luoghi 41, già nella guida 0
+Comuni ISTAT 52 — combaciano con OpenStreetMap
+
+### Cinema: 1 da guardare
+- 🟠 **Cinema "Il Proscenio"** (Isernia) — osm · https://www.salvatoremincioneguarino.com/
+
+### Teatri e sale da concerto: 3 da guardare
+- 🟠 **Auditorium Unità d'Italia** (Isernia) — osm, wikidata
+- ⚪ **Teatro Italo Argentino** (Agnone) — osm
+- ⚪ **Teatro romano di Pietrabbondante** (Pietrabbondante) — wikidata
+
+### Locali con musica: 1 da guardare
+- ⚪ **Roof Club** (Isernia) — osm
+
+### Musei e gallerie (mostre): 35 da guardare
+- 🟠 **La Ramera** (Agnone) — osm · https://www.museodelrame.it/en-us/
+- 🟠 **Mostra permanente sulla 'Ndocciata** (Agnone) — osm, wikidata
+- 🟠 **Museo internazionale della campana** (Agnone) — osm, wikidata · https://museocampanemarinelli.it/
+- 🟠 **complesso monumentale di San Vincenzo al Volturno** (Castel San Vincenzo) — wikidata · https://www.musei.molise.beniculturali.it/musei?mid=210&nome=complesso-monumentale-di-san-vincenzo-al-volturno
+- 🟠 **Museo storico militare "Linea Gustav"** (Filignano) — wikidata · https://www.beniculturali.it/luogo/museo-storico-militare-linea-gustav
+- 🟠 **Museo civico dei ferri taglienti** (Frosolone) — wikidata · http://www.comune.frosolone.is.it
+- 🟠 **Museo Maci** (Isernia) — wikidata · https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153019&pagename=57
+- 🟠 **Museo Nazionale del Paleolitico di Isernia** (Isernia) — osm, wikidata · https://musei.beniculturali.it/musei?mid=5391&nome=museo-nazionale-del-paleolitico-di-isernia
+- 🟠 **Museo archeologico Santa Maria delle Monache** (Isernia) — osm, wikidata · https://musei.beniculturali.it/musei?mid=6027&nome=museo-archeologico-santa-maria-delle-monache
+- 🟠 **leRotaie - Officina della Cultura - Molise** (Isernia) — osm · https://www.lerotaie.com/
+- 🟠 **castello Pignatelli** (Monteroduni) — wikidata · http://www.monteroduni.eu/castello-pignatelli.html
+- 🟠 **Museo civico della pietra "Chiara Marinelli"** (Pescopennataro) — osm, wikidata
+- 🟠 **Santuario italico di Pietrabbondante** (Pietrabbondante) — wikidata · https://www.musei.molise.beniculturali.it/musei?mid=6691&nome=santuario-italico
+- 🟠 **Museo internazionale delle guerre mondiali** (Rocchetta a Volturno) — osm, wikidata · http://www.migm.it/
+- 🟠 **Museo civico archeologico** (San Pietro Avellana) — osm, wikidata · https://museoaltomolise.it/
+- 🟠 **Museo dei profumi** (Sant'Elena Sannita) — wikidata · http://regione.molise.it/
+- 🟠 **Mostra permanente di zampogne italiane e straniere** (Scapoli) — wikidata · http://www.zampogna.org
+- 🟠 **Museo del Corpo Italiano Liberazione** (Scapoli) — osm, wikidata · http://museodellazampogna.it
+- 🟠 **Museo naturalistico** (Vastogirardi) — osm · https://www.montedimezzo.it/
+- 🟠 **Museo archeologico di Venafro** (Venafro) — osm, wikidata · https://www.musei.molise.beniculturali.it/musei?mid=213&nome=museo-archeologico-di-venafro
+- 🟠 **Museo nazionale di Castello Pandone** (Venafro) — osm, wikidata · https://www.musei.molise.beniculturali.it/musei?mid=214&nome=museo-nazionale-di-castello-pandone
+- ⚪ **Antica Bottega Orafa** (Agnone) — osm
+- ⚪ **Biblioteche Riunite Comunale e Baldassarre Labanca** (Agnone) — wikidata
+- ⚪ **Museo Emidiano di Agnone** (Agnone) — wikidata
+- ⚪ **Museo d’arte sartoriale di Capracotta S.E.B.A.** (Capracotta) — osm
+- ⚪ **Centro Visita Fauna Appenninica O. Caporaso** (Castel San Vincenzo) — wikidata
+- ⚪ **Centro Don Nicola** (Castelpetroso) — osm
+- ⚪ **Museo Civico di Fornelli** (Fornelli) — osm
+- ⚪ **Museo Diocesano** (Isernia) — wikidata
+- ⚪ **Museo civico della Storia e della Memoria** (Isernia) — osm
+- ⚪ **Castello Baronale De Jorio Frisari d'Alena** (Macchia d'Isernia) — wikidata
+- ⚪ **Museo della Ceramica Pasquale D'Alessandro** (Pescolanciano) — osm
+- ⚪ **Museo Multimediale sul Brigantaggio** (Roccamandolfi) — osm
+- ⚪ **museo Charles Moulin** (Rocchetta a Volturno) — osm
+- ⚪ **Tempio italico di Vastogirardi** (Vastogirardi) — wikidata
+
+### Biblioteche (incontri e presentazioni): 1 da guardare
+- 🟠 **Biblioteca IRCCS Istituto Neurologico Mediterraneo Neuromed** (Pozzilli) — osm · https://neuromed.it/
 
 ## Lecce (le) — 2026-12-07
 
@@ -6302,6 +6289,119 @@ Comuni ISTAT 44 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca comunale Giuseppe Tonna** (Sissa Trecasali) — osm
 - ⚪ **Biblioteca Comunale** (Tizzano Val Parma) — osm
 - ⚪ **Biblioteca Comunale** (Torrile) — osm
+
+## Potenza (pz) — 2026-12-13
+
+Fonti: comune esatto 0, osm 104, istat 100, wikidata 208, mymovies 9 · comuni 100 · luoghi 126, già nella guida 0
+Comuni ISTAT 100 — combaciano con OpenStreetMap
+
+### Cinema: 12 da guardare
+- 🔴 **Columbia** (?) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/potenza/francavillasulsinni/5394/
+- 🔴 **Auditorium Fedele Zotta** (Genzano di Lucania) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/potenza/genzanodilucania/24673/
+- 🔴 **Iris** (Lagonegro) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/potenza/lagonegro/5393/
+- 🔴 **Nuova Italia** (Latronico) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/potenza/latronico/4870/
+- 🔴 **Cine-teatro San Mauro** (Lavello) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/potenza/lavello/22912/
+- 🔴 **Cinema Teatro Due Torri** (Potenza) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/potenza/5357/
+- 🔴 **Cineteatro Don Bosco** (Potenza) — mymovies, osm · film oggi 1 · http://www.cineteatrodonbosco.com · https://www.mymovies.it/cinema/potenza/5358/
+- 🔴 **Multicinema Ranieri** (Tito) — mymovies, osm · film oggi 12 · http://www.multicinemaranieri.it · https://www.mymovies.it/cinema/potenza/tito/20170/
+- 🟠 **Columbia Multisala** (Francavilla in Sinni) — osm · https://columbiamultisala.it/index.html
+- ⚪ **Cinema Lovaglio** (Maschito) — osm
+- ⚪ **2Torri** (Potenza) — osm
+- ⚪ **Selena** (Rotonda) — osm
+
+### Teatri e sale da concerto: 16 da guardare
+- 🟠 **Città dell'Utopia** (Campomaggiore) — osm, wikidata
+- 🟠 **Teatro romano di Grumento Nova** (Grumento Nova) — wikidata · http://www.archeobasilicata.beniculturali.it
+- 🟠 **Teatro Ruggiero II** (Melfi) — mymovies, wikidata · film oggi 2 · https://www.mymovies.it/cinema/potenza/melfi/22441/
+- 🟠 **Teatro Francesco Stabile** (Potenza) — osm, wikidata
+- ⚪ **Auditorium Fedele Zotta** (Banzi) — osm
+- ⚪ **Parco della Grancia** (Brindisi Montagna) — osm
+- ⚪ **Anfiteatro** (Episcopia) — osm
+- ⚪ **Re Ruggero II** (Melfi) — osm
+- ⚪ **anfiteatro comunale** (Montemilone) — osm
+- ⚪ **Arena Sinni** (Noepoli) — osm
+- ⚪ **Anfiteatro Peppino Impastato** (Picerno) — osm
+- ⚪ **PLUG - Pignola Linux Users Group** (Pignola) — osm
+- ⚪ **Anfiteatro Chiaradia** (Roccanova) — osm
+- ⚪ **Anfiteatro** (San Paolo Albanese) — osm
+- ⚪ **teatro** (Sasso di Castalda) — osm
+- ⚪ **Teatro Morticello** (Viggiano) — wikidata
+
+### Locali con musica: 5 da guardare
+- ⚪ **The Garden** (Castelluccio Inferiore) — osm
+- ⚪ **Mistral Dance** (Potenza) — osm
+- ⚪ **Disco** (San Severino Lucano) — osm
+- ⚪ **A passo di danza** (Teana) — osm
+- ⚪ **Cycas Latino** (Tito) — osm
+
+### Spazi per eventi: 1 da guardare
+- 🟠 **Villa Fiorentina Banqueting** (Baragiano) — osm · https://www.villafiorentina-banqueting.it/
+
+### Musei e gallerie (mostre): 71 da guardare
+- 🟠 **Museo interattivo del giocattolo povero e del gioco di strada** (Albano di Lucania) — wikidata · http://www.museodelgiocattolopovero.it
+- 🟠 **castello di Lagopesole** (Avigliano) — wikidata · http://www.castellodilagopesole.com
+- 🟠 **Museo archeologico nazionale dell'Alta Val d'Agri** (Grumento Nova) — osm, wikidata · https://musei.basilicata.beniculturali.it/musei/?mid=72&nome=museo-archeologico-nazionale-dellalta-val-dagri
+- 🟠 **convento francescano di Santa Maria della neve** (Laurenzana) — wikidata · http://www.comune.laurenzana.pz.it
+- 🟠 **Palazzo De Lieto - Pinacoteca Angelo Brando** (Maratea) — osm, wikidata · https://musei.basilicata.beniculturali.it/musei/?mid=1353&nome=palazzo-de-lieto-pinacoteca-angelo-brando
+- 🟠 **Museo Civico "Palazzo Donadoni"** (Melfi) — osm, wikidata · https://www.comune.melfi.pz.it/page/museodiocesanoepalazzovescovile
+- 🟠 **Museo archeologico nazionale del melfese** (Melfi) — osm, wikidata · https://museomassimopallottino.beniculturali.it/
+- 🟠 **Museo-laboratorio scientifico** (Melfi) — wikidata · http://www.melfigasp.it
+- 🟠 **MAM - Musei Aiello Moliterno - Biblioteca Lucana Angela Aiello** (Moliterno) — osm, wikidata
+- 🟠 **Casa delle Muse di Sinisgalli - Fondazione Leonardo Sinisgalli** (Montemurro) — osm · https://www.fondazionesinisgalli.eu
+- 🟠 **Museo Archeologico Nazionale di Muro Lucano** (Muro Lucano) — osm, wikidata · https://musei.beniculturali.it/musei?mid=74&nome=museo-archeologico-nazionale-di-muro-lucano
+- 🟠 **Museo parrocchiale di arte sacra di Pescopagano** (Pescopagano) — wikidata · http://dati.beniculturali.it/mibact/luoghi/http//it.cathopedia.org
+- 🟠 **museo diocesano** (Potenza) — wikidata · http://www.arcidiocesipotenza.it/museo-diocesano-blog/
+- 🟠 **Museo di Storia Naturale del Vulture** (Rionero in Vulture) — osm, wikidata · https://museodelvulture.polodellacultura-provinciapotenza.it/
+- 🟠 **Museo della Cultura Arbëreshe** (San Paolo Albanese) — osm, wikidata · http://www.comune.sanpaoloalbanese.pz.it
+- 🟠 **Museo della civiltà contadina** (San Severino Lucano) — osm, wikidata
+- 🟠 **Museo-laboratorio della fauna minore del Parco nazionale del Pollino** (San Severino Lucano) — osm, wikidata
+- 🟠 **Museo Giovanni Passannante** (Sant'Angelo Le Fratte) — osm, wikidata
+- 🟠 **Museo Satriano le origini** (Satriano di Lucania) — wikidata · https://www.beniculturali.it/luogo/museo-satriano-le-origini
+- 🟠 **Torre di Satriano** (Satriano di Lucania) — osm · http://www.torresatriano.it/
+- 🟠 **Museo etnografico del senisese** (Senise) — osm, wikidata · http://www.museoetnograficodisenise.it
+- 🟠 **Museo Multimediale di Torre di Satriano in Tito** (Tito) — wikidata · http://www.torresatriano.it
+- 🟠 **Museo delle Antiche Genti di Lucania** (Vaglio Basilicata) — osm, wikidata · http://www.comunevagliobasilicata.it
+- 🟠 **Museo Archeologico Nazionale di Venosa** (Venosa) — osm, wikidata · https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=152870&pagename=157031
+- 🟠 **Museo delle Tradizioni Locali** (Viggiano) — osm, wikidata · http://museidea.basilicata.it/index.php?option=com_content&view=article&id=30&Itemid=31
+- ⚪ **Casone La Ferla** (Acerenza) — wikidata
+- ⚪ **Museo della civiltà contadina** (Acerenza) — wikidata
+- ⚪ **Museo diocesano di arte sacra** (Acerenza) — wikidata
+- ⚪ **Museo storico-fotografico Anamnesis** (Calvera) — wikidata
+- ⚪ **Museo della Cultura Contadina** (Castelluccio Inferiore) — osm
+- ⚪ **Museo della pastorizia** (Castelsaraceno) — wikidata
+- ⚪ **Museo Comunale Michele Lacava** (Corleto Perticara) — osm
+- ⚪ **Museo Carpini** (Filiano) — wikidata
+- ⚪ **Museo della civiltà contadina** (Filiano) — wikidata
+- ⚪ **Casa contadina** (Forenza) — wikidata
+- ⚪ **Museo etnografico dei maestri artigiani e della civiltà contadina** (Genzano di Lucania) — wikidata
+- ⚪ **Museo Mula+** (Latronico) — wikidata
+- ⚪ **Museo civico archeologico** (Latronico) — wikidata
+- ⚪ **Antiquarium archeologico** (Lavello) — wikidata
+- ⚪ **Museo della civiltà contadina di Lavello** (Lavello) — wikidata
+- … e altri 11 (nel file pz.json)
+
+### Biblioteche (incontri e presentazioni): 21 da guardare
+- 🟠 **Biblioteca del Libro Lucano** (Corleto Perticara) — osm · https://www.bibliotecalucana.it/
+- 🟠 **Biblioteca Comunale di Filiano** (Filiano) — osm · https://www.prolocofiliano.it/Servizi/Biblioteca
+- 🟠 **Biblioteca delle Soprintendenze per i beni architettonici e per il paesaggio, per il patrimonio storico, artistico e demoetnoantropologico della Basilicata** (Maratea) — osm · https://soprintendenzabasilicata.cultura.gov.it/area-educazione-ricerca/
+- 🟠 **BiblioMediateca Comunale Giacomo Racioppi** (Moliterno) — osm · https://www.comune.moliterno.pz.it/bibliomediateca.html
+- 🟠 **Biblioteca della Deputazione di Storia Patria per la Lucania** (Potenza) — osm, wikidata · https://biblioteca.unibas.it/site/home/biblioteca/sedi/polo-tecnico-scientifico.html
+- 🟠 **Museo Archeologico Nazionale della Basilicata Dinu Adamesteanu** (Potenza) — osm, wikidata · https://musei.beniculturali.it/musei?mid=76&nome=museo-archeologico-nazionale-della-basilicata-dinu-adamesteanu
+- 🟠 **Pinacoteca provinciale di Potenza** (Potenza) — osm, wikidata · http://www.provincia.potenza.it
+- 🟠 **Biblioteca Biomedica IRCCS CROB** (Rionero in Vulture) — osm · https://www.crob.it/crob/home.jsp
+- 🟠 **Biblioteca centralizzata CNR dell'Area della ricerca di Potenza** (Tito) — osm · https://www.biblioteca.pz.cnr.it/
+- ⚪ **Ludoteca Comunale "Robinson Crusoe"** (Corleto Perticara) — osm
+- ⚪ **Biblioteca Comunale** (Fardella) — osm
+- ⚪ **Biblioteca comunale G. Salerno** (Gallicchio) — osm
+- ⚪ **Biblioteca Comunale Annita Stingone** (Montemilone) — osm
+- ⚪ **Biblioteca Rizieri Ferrante** (Nemoli) — osm
+- ⚪ **Biblioteca Comunale** (Picerno) — osm
+- ⚪ **Palazzo Muscio-Messina** (Pietragalla) — osm
+- ⚪ **Archivio di Stato di Potenza** (Potenza) — osm
+- ⚪ **Libreria Senza Nome** (Potenza) — osm
+- ⚪ **Biblioteca Comunale** (San Chirico Nuovo) — osm
+- ⚪ **Biblioteca Comunale** (Trecchina) — osm
+- ⚪ **Biblioteca Comunale Ferdinando Santoro** (Viggianello) — osm
 
 ## Ravenna (ra) — 2026-12-06
 
