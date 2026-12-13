@@ -18707,7 +18707,30 @@
 "P|Cinema Multisala Metropol SpazioCinema, Monza": "2026-12-13",
 "Cinema Cineteatro Edelweiss, Besana in Brianza": "2026-12-13",
 "P|Cinema Cineteatro Edelweiss, Besana in Brianza": "2026-12-13",
-"Cinema Cine Teatro S. Maria, Biassono": "2026-12-13"
+"Cinema Cine Teatro S. Maria, Biassono": "2026-12-13",
+"Cinema Movie Planet Busnago, Busnago": "2026-12-13",
+"P|Cinema Movie Planet Busnago, Busnago": "2026-12-13",
+"Cinema Movie Planet Centro Commerciale Globo, Busnago": "2026-12-13",
+"Cinema Multisala Politeama, Seveso": "2026-12-13",
+"P|Cinema Multisala Politeama, Seveso": "2026-12-13",
+"Cinema The Space Cinema Torribianche, Vimercate": "2026-12-13",
+"Teatro Comunale Raffaele Lembo, Trani": "2026-12-13",
+"P|Teatro Comunale Raffaele Lembo, Trani": "2026-12-13",
+"Spazio Duende, Andria": "2026-12-13",
+"Atrio22, Barletta": "2026-12-13",
+"P|Atrio22, Barletta": "2026-12-13",
+"Monastero delle Clarisse, Bisceglie": "2026-12-13",
+"Teatro Fantàsia, Barletta": "2026-12-13",
+"Auditorium GOS Barletta, Barletta": "2026-12-13",
+"Santo Graal, Trani": "2026-12-13",
+"P|Santo Graal, Trani": "2026-12-13",
+"Astare, Barletta": "2026-12-13",
+"P|Astare, Barletta": "2026-12-13",
+"Luma Club, Barletta": "2026-12-13",
+"Fossato del Castello Barletta, Barletta": "2026-12-13",
+"Cinema Multisala Cinemars, Barletta": "2026-12-13",
+"Cinema Multisala Roma Circuito d'Autore, Barletta": "2026-12-13",
+"P|Cinema Multisala Roma Circuito d'Autore, Barletta": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -90991,5 +91014,596 @@
 "classe": "amenity",
 "comune": "Bovisio Masciago"
 }
+],
+"Cinema Movie Planet Busnago, Busnago": [],
+"P|Cinema Movie Planet Busnago, Busnago": [],
+"W|Cinema Movie Planet Busnago|Busnago": [],
+"Cinema Movie Planet Centro Commerciale Globo, Busnago": [],
+"P|Cinema Movie Planet Centro Commerciale Globo, Busnago": [
+{
+"lat": 45.6231171,
+"lon": 9.47514,
+"tipo": "cinema",
+"nome": "Movie Planet Cinema",
+"classe": "amenity",
+"comune": "Cornate d'Adda",
+"fonte": "photon"
+}
+],
+"W|Cinema Movie Planet Centro Commerciale Globo|Busnago": [],
+"Cinema Excelsior, Cesano Maderno": [
+{
+"lat": 45.6306715,
+"lon": 9.1475023,
+"tipo": "cinema",
+"nome": "Excelsior Cinema & Teatro",
+"classe": "amenity",
+"comune": "Cesano Maderno"
+}
+],
+"UCi Cinemas Lissone, Lissone": [
+{
+"lat": 45.6338327,
+"lon": 9.2238369,
+"tipo": "cinema",
+"nome": "UCI Cinemas Lissone",
+"classe": "amenity",
+"comune": "Lissone"
+}
+],
+"Cinema San Rocco, Seregno": [
+{
+"lat": 45.6502892,
+"lon": 9.2104599,
+"tipo": "cinema",
+"nome": "Teatro Cinema San Rocco",
+"classe": "amenity",
+"comune": "Seregno"
+}
+],
+"Cinema Multisala Politeama, Seveso": [],
+"P|Cinema Multisala Politeama, Seveso": [],
+"W|Cinema Multisala Politeama|Seveso": [],
+"Cinema Nuovo Sovico, Sovico": [
+{
+"lat": 45.6462366,
+"lon": 9.2640579,
+"tipo": "cinema",
+"nome": "Cinema Nuovo Sovico",
+"classe": "amenity",
+"comune": "Sovico"
+}
+],
+"Cinema The Space Cinema Torribianche, Vimercate": [],
+"P|Cinema The Space Cinema Torribianche, Vimercate": [
+{
+"lat": 45.601036,
+"lon": 9.3591004,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Vimercate",
+"fonte": "photon"
+}
+],
+"Barletta, provincia di Barletta-Andria-Trani": [
+{
+"lat": 41.3214976,
+"lon": 16.2868696,
+"tipo": "administrative",
+"nome": "Barletta",
+"classe": "boundary",
+"comune": "Barletta"
+}
+],
+"Palazzo Vives frisari, Trani": [
+{
+"lat": 41.2408081,
+"lon": 16.5037591,
+"tipo": "yes",
+"nome": "Palazzo Vives Frisari",
+"classe": "building",
+"comune": "Bisceglie"
+}
+],
+"W|Palazzo Vives frisari|Trani": [],
+"Trani, provincia di Barletta-Andria-Trani": [
+{
+"lat": 41.2781809,
+"lon": 16.4186056,
+"tipo": "administrative",
+"nome": "Trani",
+"classe": "boundary",
+"comune": "Trani"
+}
+],
+"Palazzo Beltrani, Trani": [
+{
+"lat": 41.2800624,
+"lon": 16.4161791,
+"tipo": "arts_centre",
+"nome": "Palazzo delle Arti Beltrani - Pinacoteca Ivo Scaringi",
+"classe": "amenity",
+"comune": "Trani"
+}
+],
+"W|Palazzo Beltrani|Trani": [
+[
+41.280082,
+16.416383
 ]
+],
+"Teatro Comunale Raffaele Lembo, Trani": [],
+"P|Teatro Comunale Raffaele Lembo, Trani": [],
+"W|Teatro Comunale Raffaele Lembo|Trani": [],
+"Spazio Duende, Andria": [],
+"P|Spazio Duende, Andria": [
+{
+"lat": 41.2473714,
+"lon": 16.2971594,
+"tipo": "supermarket",
+"nome": "Spazio Conad",
+"classe": "shop",
+"comune": "Andria",
+"fonte": "photon"
+},
+{
+"lat": 41.3536509,
+"lon": 16.0915904,
+"tipo": "energy_supplier",
+"nome": "Spazio Enel",
+"classe": "office",
+"comune": "Trinitapoli",
+"fonte": "photon"
+},
+{
+"lat": 41.2313132,
+"lon": 16.4970084,
+"tipo": "energy_supplier",
+"nome": "Spazio Enel",
+"classe": "office",
+"comune": "Bisceglie",
+"fonte": "photon"
+}
+],
+"W|Spazio Duende|Andria": [],
+"Andria, provincia di Barletta-Andria-Trani": [
+{
+"lat": 41.2275731,
+"lon": 16.2954806,
+"tipo": "administrative",
+"nome": "Andria",
+"classe": "boundary",
+"comune": "Andria"
+}
+],
+"Teatro Curci, Trani": [
+{
+"lat": 41.3196428,
+"lon": 16.2794856,
+"tipo": "theatre",
+"nome": "Teatro Curci",
+"classe": "amenity",
+"comune": "Barletta"
+}
+],
+"W|Teatro Curci|Trani": [
+[
+41.320011,
+16.279503
+]
+],
+"Atrio22, Barletta": [],
+"P|Atrio22, Barletta": [],
+"W|Atrio22|Barletta": [],
+"Monastero delle Clarisse, Bisceglie": [],
+"P|Monastero delle Clarisse, Bisceglie": [
+{
+"lat": 44.3482601,
+"lon": 9.2355148,
+"tipo": "place_of_worship",
+"nome": "Monastero delle Clarisse",
+"classe": "amenity",
+"comune": "Rapallo",
+"fonte": "photon"
+},
+{
+"lat": 45.9426915,
+"lon": 10.2863175,
+"tipo": "monastery",
+"nome": "Monastero delle Clarisse",
+"classe": "amenity",
+"comune": "Bienno",
+"fonte": "photon"
+},
+{
+"lat": 44.1699139,
+"lon": 9.6127615,
+"tipo": "yes",
+"nome": "ex Monastero delle Clarisse",
+"classe": "building",
+"comune": "Levanto",
+"fonte": "photon"
+}
+],
+"W|Monastero delle Clarisse|Bisceglie": [
+[
+46.711736,
+11.658209
+],
+[
+41.287064,
+14.563639
+],
+[
+32.695833,
+35.294722
+],
+[
+44.315926,
+9.329935
+],
+[
+44.170005,
+9.612731
+]
+],
+"Bisceglie, provincia di Barletta-Andria-Trani": [
+{
+"lat": 41.2407788,
+"lon": 16.5019124,
+"tipo": "administrative",
+"nome": "Bisceglie",
+"classe": "boundary",
+"comune": "Bisceglie"
+}
+],
+"Prendi Luna, Bisceglie": [
+{
+"lat": 41.2407046,
+"lon": 16.503888,
+"tipo": "books",
+"nome": "Prendi la Luna",
+"classe": "shop",
+"comune": "Bisceglie"
+}
+],
+"Palazzo Vives Frisari, Bisceglie": [
+{
+"lat": 41.2408081,
+"lon": 16.5037591,
+"tipo": "yes",
+"nome": "Palazzo Vives Frisari",
+"classe": "building",
+"comune": "Bisceglie"
+}
+],
+"Trani, Trani": [
+{
+"lat": 41.2726957,
+"lon": 16.4176867,
+"tipo": "station",
+"nome": "Trani",
+"classe": "railway",
+"comune": "Trani"
+},
+{
+"lat": 41.2726406,
+"lon": 16.4175806,
+"tipo": "stop",
+"nome": "Trani",
+"classe": "railway",
+"comune": "Trani"
+},
+{
+"lat": 41.219215,
+"lon": 16.4119616,
+"tipo": "motorway_junction",
+"nome": "Trani",
+"classe": "highway",
+"comune": "Trani"
+}
+],
+"W|Trani|Trani": [
+[
+41.266667,
+16.416667
+]
+],
+"Palazzo Della Marra, Trani": [
+{
+"lat": 41.3215544,
+"lon": 16.2817906,
+"tipo": "arts_centre",
+"nome": "Palazzo della Marra",
+"classe": "amenity",
+"comune": "Barletta"
+}
+],
+"W|Palazzo Della Marra|Trani": [
+[
+41.321267,
+16.281589
+]
+],
+"Polo Museale di Trani, Trani": [
+{
+"lat": 41.32102,
+"lon": 16.2882947,
+"tipo": "ticket",
+"nome": "Biglietteria polo museale",
+"classe": "shop",
+"comune": "Barletta"
+}
+],
+"W|Polo Museale di Trani|Trani": [],
+"Teatro Fantàsia, Barletta": [],
+"P|Teatro Fantàsia, Barletta": [
+{
+"lat": 41.3196428,
+"lon": 16.2794856,
+"tipo": "theatre",
+"nome": "Teatro Curci",
+"classe": "amenity",
+"comune": "Barletta",
+"fonte": "photon"
+},
+{
+"lat": 41.2223609,
+"lon": 16.0655273,
+"tipo": "theatre",
+"nome": "Teatro Lembo",
+"classe": "amenity",
+"comune": "Canosa di Puglia",
+"fonte": "photon"
+},
+{
+"lat": 41.2404681,
+"lon": 16.5032256,
+"tipo": "theatre",
+"nome": "Teatro Garibaldi",
+"classe": "amenity",
+"comune": "Bisceglie",
+"fonte": "photon"
+}
+],
+"W|Teatro Fantàsia|Barletta": [],
+"Auditorium GOS Barletta, Barletta": [],
+"P|Auditorium GOS Barletta, Barletta": [
+{
+"lat": 41.2178139,
+"lon": 16.0582732,
+"tipo": "arts_centre",
+"nome": "Auditorium",
+"classe": "amenity",
+"comune": "Canosa di Puglia",
+"fonte": "photon"
+},
+{
+"lat": 45.0483126,
+"lon": 7.6411375,
+"tipo": "bus_stop",
+"nome": "Barletta",
+"classe": "highway",
+"comune": "Torino",
+"fonte": "photon"
+}
+],
+"W|Auditorium GOS Barletta|Barletta": [],
+"Santo Graal, Trani": [],
+"P|Santo Graal, Trani": [],
+"W|Santo Graal|Trani": [],
+"da Sergio e Davide, Bisceglie": [
+{
+"lat": 41.2550706,
+"lon": 16.47737,
+"tipo": "restaurant",
+"nome": "Da Sergio e Davide",
+"classe": "amenity",
+"comune": "Bisceglie"
+}
+],
+"Astare, Barletta": [],
+"P|Astare, Barletta": [],
+"W|Astare|Barletta": [],
+"Luma Club, Barletta": [],
+"P|Luma Club, Barletta": [
+{
+"lat": 41.319552,
+"lon": 16.2995602,
+"tipo": "nightclub",
+"nome": "Ipanema Club",
+"classe": "amenity",
+"comune": "Barletta",
+"fonte": "photon"
+},
+{
+"lat": 41.2890447,
+"lon": 16.3884138,
+"tipo": "nightclub",
+"nome": "Aphelion Club",
+"classe": "amenity",
+"comune": "Trani",
+"fonte": "photon"
+}
+],
+"W|Luma Club|Barletta": [],
+"Fossato del Castello Barletta, Barletta": [],
+"P|Fossato del Castello Barletta, Barletta": [
+{
+"lat": 41.2965028,
+"lon": 16.152445,
+"tipo": "ruins",
+"nome": "Castello",
+"classe": "historic",
+"comune": "Barletta",
+"fonte": "photon"
+},
+{
+"lat": 41.0776831,
+"lon": 16.2729996,
+"tipo": "isolated_dwelling",
+"nome": "Masseria del Castello",
+"classe": "place",
+"comune": "Andria",
+"fonte": "photon"
+},
+{
+"lat": 40.9689463,
+"lon": 16.0825763,
+"tipo": "footway",
+"nome": "Castello - Vallone del Locone",
+"classe": "highway",
+"comune": "Spinazzola",
+"fonte": "photon"
+}
+],
+"W|Fossato del Castello Barletta|Barletta": [],
+"Castello di Barletta, Barletta": [
+{
+"lat": 41.3211503,
+"lon": 16.2890206,
+"tipo": "attraction",
+"nome": "Castello di Barletta",
+"classe": "tourism",
+"comune": "Barletta"
+}
+],
+"Andria, Andria": [
+{
+"lat": 41.241317,
+"lon": 16.2905357,
+"tipo": "bus_stop",
+"nome": "Andria",
+"classe": "highway",
+"comune": "Andria"
+},
+{
+"lat": 41.2275731,
+"lon": 16.2954806,
+"tipo": "administrative",
+"nome": "Andria",
+"classe": "boundary",
+"comune": "Andria"
+}
+],
+"W|Andria|Andria": [
+[
+41.231667,
+16.308333
+]
+],
+"Bisceglie, Bisceglie": [
+{
+"lat": 41.2354247,
+"lon": 16.499503,
+"tipo": "station",
+"nome": "Bisceglie",
+"classe": "railway",
+"comune": "Bisceglie"
+},
+{
+"lat": 41.2355403,
+"lon": 16.4996126,
+"tipo": "train_station",
+"nome": "Bisceglie",
+"classe": "building",
+"comune": "Bisceglie"
+},
+{
+"lat": 41.2354482,
+"lon": 16.4993899,
+"tipo": "stop",
+"nome": "Bisceglie",
+"classe": "railway",
+"comune": "Bisceglie"
+}
+],
+"Margherita di Savoia, Margherita di Savoia": [
+{
+"lat": 41.4099646,
+"lon": 16.0190081,
+"tipo": "salt_pool",
+"nome": "Saline di Margherita di Savoia",
+"classe": "water",
+"comune": "Trinitapoli"
+},
+{
+"lat": 41.3430843,
+"lon": 16.1361183,
+"tipo": "yes",
+"nome": "ex Stazione di Margherita di Savoia-Ofantino",
+"classe": "building",
+"comune": "Trinitapoli"
+},
+{
+"lat": 41.3660199,
+"lon": 16.1376403,
+"tipo": "cemetery",
+"nome": "Cimitero Comunale di Margherita di Savoia",
+"classe": "landuse",
+"comune": "Margherita di Savoia"
+}
+],
+"W|Margherita di Savoia|Margherita di Savoia": [
+[
+41.366667,
+16.15
+]
+],
+"Margherita di Savoia, provincia di Barletta-Andria-Trani": [
+{
+"lat": 41.374235,
+"lon": 16.150166,
+"tipo": "administrative",
+"nome": "Margherita di Savoia",
+"classe": "boundary",
+"comune": "Margherita di Savoia"
+}
+],
+"Cinema Multisala Cinemars, Barletta": [],
+"P|Cinema Multisala Cinemars, Barletta": [
+{
+"lat": 44.8326787,
+"lon": 11.6195356,
+"tipo": "cinema",
+"nome": "Cinema Multisala Apollo Cinepark",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+},
+{
+"lat": 41.2457834,
+"lon": 16.2953916,
+"tipo": "cinema",
+"nome": "Cinemars",
+"classe": "amenity",
+"comune": "Andria",
+"fonte": "photon"
+},
+{
+"lat": 42.9206498,
+"lon": 13.8980255,
+"tipo": "cinema",
+"nome": "Madison Cinemas Palariviera",
+"classe": "amenity",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+}
+],
+"W|Cinema Multisala Cinemars|Barletta": [],
+"Cinema Multisala Roma, Barletta": [
+{
+"lat": 41.2241035,
+"lon": 16.2965508,
+"tipo": "cinema",
+"nome": "Multisala Roma",
+"classe": "amenity",
+"comune": "Andria"
+}
+],
+"W|Cinema Multisala Roma|Barletta": [],
+"Cinema Multisala Roma Circuito d'Autore, Barletta": [],
+"P|Cinema Multisala Roma Circuito d'Autore, Barletta": [],
+"W|Cinema Multisala Roma Circuito d'Autore|Barletta": []
 }
