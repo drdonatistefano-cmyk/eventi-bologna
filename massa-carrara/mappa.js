@@ -1,0 +1,1 @@
+window.MAPPA_LUOGHI={"Manzoni|Pontremoli":[44.3759,9.88176,"luogo"],"Multisala Splendor|Massa":[44.02765,10.10547,"luogo"],"Teatro Città|Villafranca in Lunigiana":[44.29446,9.94947,"luogo"],"Teatro Garibaldi|Carrara":[44.07693,10.10093,"luogo"],"Teatro dei Servi|Massa":[44.0397,10.14258,"luogo"]};

@@ -18600,7 +18600,16 @@
 "Cinema Multisala Cinergia, Rovigo": "2026-12-13",
 "P|Cinema Multisala Cinergia, Rovigo": "2026-12-13",
 "Centro Storico Bitonto, Bitonto": "2026-12-13",
-"Sauvar Faenza, Faenza": "2026-12-13"
+"Sauvar Faenza, Faenza": "2026-12-13",
+"Cinema Paradiso, Crevoladossola": "2026-12-13",
+"Crevoladossola, provincia di Verbano-Cusio-Ossola": "2026-12-13",
+"Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": "2026-12-13",
+"Cinema Corso, Domodossola": "2026-12-13",
+"Manzoni, Pontremoli": "2026-12-13",
+"P|Manzoni, Pontremoli": "2026-12-13",
+"Teatro Città, Villafranca in Lunigiana": "2026-12-13",
+"P|Teatro Città, Villafranca in Lunigiana": "2026-12-13",
+"Teatro Eleonora Duse, Cortemaggiore": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -88826,5 +88835,328 @@
 "fonte": "photon"
 }
 ],
-"W|Sauvar Faenza|Faenza": []
+"W|Sauvar Faenza|Faenza": [],
+"Palazzo D’Aronco Udine, Udine": [
+{
+"lat": 46.0626614,
+"lon": 13.2346167,
+"tipo": "board",
+"nome": "Palazzo d'Aronco",
+"classe": "information",
+"comune": "Udine"
+},
+{
+"lat": 46.527913,
+"lon": 13.015262,
+"tipo": "yes",
+"nome": "Palazzo d'Aronco",
+"classe": "building",
+"comune": "Paluzza"
+}
+],
+"Cinelandia Verbania, Verbania": [
+{
+"lat": 45.9343636,
+"lon": 8.5717169,
+"tipo": "cinema",
+"nome": "Cinema Cinelandia",
+"classe": "amenity",
+"comune": "Verbania"
+}
+],
+"Cinema Paradiso, Crevoladossola": [],
+"P|Cinema Paradiso, Crevoladossola": [
+{
+"lat": 45.0775731,
+"lon": 7.5927322,
+"tipo": "cinema",
+"nome": "Cinema Paradiso",
+"classe": "amenity",
+"comune": "Collegno",
+"fonte": "photon"
+}
+],
+"Via Giuseppe Garibaldi 2/4, Preglia, Crevoladossola": [
+{
+"lat": 46.1343276,
+"lon": 8.2895906,
+"tipo": "unclassified",
+"nome": "Via Giuseppe Garibaldi",
+"classe": "highway",
+"comune": "Crevoladossola"
+}
+],
+"Crevoladossola, provincia di Verbano-Cusio-Ossola": [],
+"P|Crevoladossola, provincia di Verbano-Cusio-Ossola": [
+{
+"lat": 46.1509527,
+"lon": 8.3089265,
+"tipo": "secondary",
+"nome": "Strada provinciale 71 di Masera",
+"classe": "highway",
+"comune": "Crevoladossola",
+"fonte": "photon"
+}
+],
+"Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": [],
+"P|Crevoladossola, città metropolitana di Verbano-Cusio-Ossola": [
+{
+"lat": 46.1533891,
+"lon": 8.3019258,
+"tipo": "cemetery",
+"nome": "Cimitero di Crevoladossola",
+"classe": "landuse",
+"comune": "Crevoladossola",
+"fonte": "photon"
+},
+{
+"lat": 46.1560739,
+"lon": 8.3036096,
+"tipo": "townhall",
+"nome": "Municipio di Crevoladossola",
+"classe": "amenity",
+"comune": "Crevoladossola",
+"fonte": "photon"
+},
+{
+"lat": 46.1875707,
+"lon": 8.3016133,
+"tipo": "peak",
+"nome": "Croce di sasso",
+"classe": "natural",
+"comune": "Crevoladossola",
+"fonte": "photon"
+}
+],
+"Crevoladossola, Verbano-Cusio-Ossola": [
+{
+"lat": 46.1643821,
+"lon": 8.2710986,
+"tipo": "administrative",
+"nome": "Crevoladossola",
+"classe": "boundary",
+"comune": "Crevoladossola"
+},
+{
+"lat": 46.1557224,
+"lon": 8.3037533,
+"tipo": "village",
+"nome": "Crevoladossola",
+"classe": "place",
+"comune": "Crevoladossola"
+}
+],
+"Cinema Corso, Domodossola": [],
+"P|Cinema Corso, Domodossola": [
+{
+"lat": 46.1165489,
+"lon": 8.294769,
+"tipo": "restaurant",
+"nome": "Domodossola",
+"classe": "amenity",
+"comune": "Domodossola",
+"fonte": "photon"
+},
+{
+"lat": 45.4820659,
+"lon": 9.1635561,
+"tipo": "tram_stop",
+"nome": "Domodossola FN M5",
+"classe": "railway",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.48254,
+"lon": 9.1628545,
+"tipo": "platform",
+"nome": "Domodossola FN M5",
+"classe": "highway",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"Corso Paolo Ferraris 50, Domodossola": [
+{
+"lat": 46.1153819,
+"lon": 8.2952958,
+"tipo": "house",
+"nome": "50",
+"classe": "place",
+"comune": "Domodossola"
+}
+],
+"Teatro Garibaldi, Carrara": [
+{
+"lat": 44.0785437,
+"lon": 10.0964522,
+"tipo": "restaurant",
+"nome": "Pizzeria al teatro",
+"classe": "amenity",
+"comune": "Carrara"
+}
+],
+"Via Verdi, 15C - Carrara (Massa Carrara)": [
+{
+"lat": 44.0769283,
+"lon": 10.1009256,
+"tipo": "house",
+"nome": "15c",
+"classe": "place",
+"comune": "Carrara"
+},
+{
+"lat": 44.0770911,
+"lon": 10.1009524,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Garibaldi",
+"classe": "amenity",
+"comune": "Carrara"
+}
+],
+"Carrara, provincia di Massa-Carrara": [
+{
+"lat": 44.0796519,
+"lon": 10.0977529,
+"tipo": "administrative",
+"nome": "Carrara",
+"classe": "boundary",
+"comune": "Carrara"
+}
+],
+"Massa, provincia di Massa-Carrara": [
+{
+"lat": 44.0359323,
+"lon": 10.1395519,
+"tipo": "administrative",
+"nome": "Massa",
+"classe": "boundary",
+"comune": "Massa"
+}
+],
+"Manzoni, Pontremoli": [],
+"P|Manzoni, Pontremoli": [],
+"Piazza San Francesco, 8 - Pontremoli (Massa Carrara)": [
+{
+"lat": 44.3758994,
+"lon": 9.8817621,
+"tipo": "residential",
+"nome": "Piazza San Francesco",
+"classe": "highway",
+"comune": "Pontremoli"
+}
+],
+"Pontremoli, provincia di Massa-Carrara": [
+{
+"lat": 44.3771813,
+"lon": 9.8829911,
+"tipo": "administrative",
+"nome": "Pontremoli",
+"classe": "boundary",
+"comune": "Pontremoli"
+}
+],
+"Teatro Città, Villafranca in Lunigiana": [],
+"P|Teatro Città, Villafranca in Lunigiana": [],
+"Via Roma, 2 - Villafranca in Lunigiana (Massa Carrara)": [
+{
+"lat": 44.2944621,
+"lon": 9.9494717,
+"tipo": "townhall",
+"nome": "Municipio",
+"classe": "amenity",
+"comune": "Villafranca in Lunigiana"
+}
+],
+"Villafranca in Lunigiana, provincia di Massa-Carrara": [
+{
+"lat": 44.2946703,
+"lon": 9.9496556,
+"tipo": "administrative",
+"nome": "Villafranca in Lunigiana",
+"classe": "boundary",
+"comune": "Villafranca in Lunigiana"
+}
+],
+"Teatro Eleonora Duse, Cortemaggiore": [],
+"P|Teatro Eleonora Duse, Cortemaggiore": [
+{
+"lat": 44.4886352,
+"lon": 11.3483691,
+"tipo": "theatre",
+"nome": "Teatro Eleonora Duse",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 45.8453002,
+"lon": 8.6639431,
+"tipo": "theatre",
+"nome": "Teatro Duse",
+"classe": "amenity",
+"comune": "Besozzo",
+"fonte": "photon"
+}
+],
+"W|Teatro Eleonora Duse|Cortemaggiore": [
+[
+44.996037,
+9.931297
+],
+[
+44.997497,
+9.933374
+],
+[
+44.99748,
+9.933443
+],
+[
+44.411389,
+8.938333
+],
+[
+45.69521,
+9.66699
+]
+],
+"Cortemaggiore, provincia di Piacenza": [
+{
+"lat": 44.9963532,
+"lon": 9.9310724,
+"tipo": "administrative",
+"nome": "Cortemaggiore",
+"classe": "boundary",
+"comune": "Cortemaggiore"
+}
+],
+"Centro storico, Piacenza": [
+{
+"lat": 44.6450713,
+"lon": 10.9355741,
+"tipo": "bank",
+"nome": "Banca di Piacenza",
+"classe": "amenity",
+"comune": "Modena"
+},
+{
+"lat": 45.4624813,
+"lon": 9.1982993,
+"tipo": "bank",
+"nome": "Banca di Piacenza",
+"classe": "amenity",
+"comune": "Milano"
+}
+],
+"W|Centro storico|Piacenza": [
+[
+42.760587,
+11.114023
+],
+[
+41.899,
+12.4766
+]
+]
 }
