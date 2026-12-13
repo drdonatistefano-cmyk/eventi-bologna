@@ -3882,61 +3882,137 @@ Comuni ISTAT 66 · non su OpenStreetMap: Cosio d'Arroscia, Vallecrosia · su Ope
 - ⚪ **Biblioteca dell'Istituto Sperimentale per la Floricoltura** (Sanremo) — osm
 - ⚪ **Biblioteca Parrochiale Caterina Conio** (Santo Stefano al Mare) — osm
 
-## Isernia (is) — 2026-12-13
+## Lecco (lc) — 2026-12-13
 
-Fonti: comune esatto 21, osm 31, istat 52, wikidata 115, mymovies 0 · comuni 52 · luoghi 41, già nella guida 0
-Comuni ISTAT 52 — combaciano con OpenStreetMap
+Fonti: comune esatto 74, osm 121, istat 84, wikidata 229, mymovies 8 · comuni 84 · luoghi 138, già nella guida 0
+Comuni ISTAT 84 — combaciano con OpenStreetMap
 
-### Cinema: 1 da guardare
-- 🟠 **Cinema "Il Proscenio"** (Isernia) — osm · https://www.salvatoremincioneguarino.com/
+### Cinema: 15 da guardare
+- 🔴 **Auditorium** (Casatenovo) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lecco/casatenovo/6149/
+- 🔴 **Cinema Teatro Cardinal Ferrari** (Galbiate) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/lecco/galbiate/7292/
+- 🔴 **Nuovo Aquilone - Cinema Teatro** (Lecco) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/lecco/24135/
+- 🔴 **Palladium** (Lecco) — mymovies, osm · film oggi 1 · https://cinemapalladium.com/ · https://www.mymovies.it/cinema/lecco/5498/
+- 🔴 **Cineteatro Manzoni** (Merate) — mymovies, osm · film oggi 1 · http://www.meratecinema.brianzaest.it · https://www.mymovies.it/cinema/lecco/merate/20688/
+- 🔴 **Cinema Teatro Jolly** (Olginate) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/lecco/olginate/21827/
+- 🔴 **Sala Cine-Teatro don Giuseppe Sironi** (Osnago) — mymovies, osm · film oggi 1 · https://www.mymovies.it/cinema/lecco/osnago/6228/
+- 🔴 **Cinteatro Artesfera** (Valmadrera) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lecco/valmadrera/22915/
+- 🟠 **Cinema Teatro Bellano** (Bellano) — osm · https://www.cinemabellano.it/
+- 🟠 **Auditorium di Casatenovo** (Casatenovo) — osm, wikidata · https://www.auditoriumcasatenovo.com/
+- 🟠 **Cinema Teatro Comunale Fabrizio De Andrè** (Mandello del Lario) — osm, wikidata · http://www.cinemamandellodellario.it
+- ⚪ **Cinema Smeraldo** (Airuno) — osm
+- ⚪ **Cinema Auditorium** (Calolziocorte) — osm
+- ⚪ **Multisala Nuovo Mignon** (Lecco) — wikidata
+- ⚪ **Cineteatro "Bruno Colombo"** (Pasturo) — osm
 
-### Teatri e sale da concerto: 3 da guardare
-- 🟠 **Auditorium Unità d'Italia** (Isernia) — osm, wikidata
-- ⚪ **Teatro Italo Argentino** (Agnone) — osm
-- ⚪ **Teatro romano di Pietrabbondante** (Pietrabbondante) — wikidata
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **Auditorium di Casatenovo** (Casatenovo) — wikidata · https://www.auditoriumcasatenovo.com/
+- 🟠 **Sala provinciale Don Ticozzi** (Lecco) — osm, wikidata
+- 🟠 **Teatro della Società** (Lecco) — osm, wikidata · https://teatrosocietalecco.it/
+- ⚪ **Teatro Comunale** (Abbadia Lariana) — osm
+- ⚪ **Area spettacoli Casargo** (Casargo) — osm
+- ⚪ **Auditorium Michele Ghisla** (Colico) — osm
+- ⚪ **Teatro della scuola dell'infanzia** (Esino Lario) — osm
+- ⚪ **Auditorium Cesare Golfari** (Galbiate) — osm
+- ⚪ **Circolo Arci Libertà** (Galbiate) — osm
+- ⚪ **Parco Ludico** (Galbiate) — osm
+- ⚪ **Cenacolo Francescano** (Lecco) — osm
+- ⚪ **Salone Parrocchiale "Cine Grigna"** (Moggio) — osm
+- ⚪ **Teatro all'aperto** (Monte Marenzo) — osm
+- ⚪ **Teatro comunale "Il Parlaschino"** (Parlasco) — osm
+- ⚪ **Teatro S. Rocco** (Premana) — osm
 
-### Locali con musica: 1 da guardare
-- ⚪ **Roof Club** (Isernia) — osm
+### Locali con musica: 3 da guardare
+- ⚪ **Dancing Lavello** (Calolziocorte) — osm
+- ⚪ **Continental Club & Restaurant** (Colico) — osm
+- ⚪ **Tsunami Club** (Osnago) — osm
 
-### Musei e gallerie (mostre): 35 da guardare
-- 🟠 **La Ramera** (Agnone) — osm · https://www.museodelrame.it/en-us/
-- 🟠 **Mostra permanente sulla 'Ndocciata** (Agnone) — osm, wikidata
-- 🟠 **Museo internazionale della campana** (Agnone) — osm, wikidata · https://museocampanemarinelli.it/
-- 🟠 **complesso monumentale di San Vincenzo al Volturno** (Castel San Vincenzo) — wikidata · https://www.musei.molise.beniculturali.it/musei?mid=210&nome=complesso-monumentale-di-san-vincenzo-al-volturno
-- 🟠 **Museo storico militare "Linea Gustav"** (Filignano) — wikidata · https://www.beniculturali.it/luogo/museo-storico-militare-linea-gustav
-- 🟠 **Museo civico dei ferri taglienti** (Frosolone) — wikidata · http://www.comune.frosolone.is.it
-- 🟠 **Museo Maci** (Isernia) — wikidata · https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153019&pagename=57
-- 🟠 **Museo Nazionale del Paleolitico di Isernia** (Isernia) — osm, wikidata · https://musei.beniculturali.it/musei?mid=5391&nome=museo-nazionale-del-paleolitico-di-isernia
-- 🟠 **Museo archeologico Santa Maria delle Monache** (Isernia) — osm, wikidata · https://musei.beniculturali.it/musei?mid=6027&nome=museo-archeologico-santa-maria-delle-monache
-- 🟠 **leRotaie - Officina della Cultura - Molise** (Isernia) — osm · https://www.lerotaie.com/
-- 🟠 **castello Pignatelli** (Monteroduni) — wikidata · http://www.monteroduni.eu/castello-pignatelli.html
-- 🟠 **Museo civico della pietra "Chiara Marinelli"** (Pescopennataro) — osm, wikidata
-- 🟠 **Santuario italico di Pietrabbondante** (Pietrabbondante) — wikidata · https://www.musei.molise.beniculturali.it/musei?mid=6691&nome=santuario-italico
-- 🟠 **Museo internazionale delle guerre mondiali** (Rocchetta a Volturno) — osm, wikidata · http://www.migm.it/
-- 🟠 **Museo civico archeologico** (San Pietro Avellana) — osm, wikidata · https://museoaltomolise.it/
-- 🟠 **Museo dei profumi** (Sant'Elena Sannita) — wikidata · http://regione.molise.it/
-- 🟠 **Mostra permanente di zampogne italiane e straniere** (Scapoli) — wikidata · http://www.zampogna.org
-- 🟠 **Museo del Corpo Italiano Liberazione** (Scapoli) — osm, wikidata · http://museodellazampogna.it
-- 🟠 **Museo naturalistico** (Vastogirardi) — osm · https://www.montedimezzo.it/
-- 🟠 **Museo archeologico di Venafro** (Venafro) — osm, wikidata · https://www.musei.molise.beniculturali.it/musei?mid=213&nome=museo-archeologico-di-venafro
-- 🟠 **Museo nazionale di Castello Pandone** (Venafro) — osm, wikidata · https://www.musei.molise.beniculturali.it/musei?mid=214&nome=museo-nazionale-di-castello-pandone
-- ⚪ **Antica Bottega Orafa** (Agnone) — osm
-- ⚪ **Biblioteche Riunite Comunale e Baldassarre Labanca** (Agnone) — wikidata
-- ⚪ **Museo Emidiano di Agnone** (Agnone) — wikidata
-- ⚪ **Museo d’arte sartoriale di Capracotta S.E.B.A.** (Capracotta) — osm
-- ⚪ **Centro Visita Fauna Appenninica O. Caporaso** (Castel San Vincenzo) — wikidata
-- ⚪ **Centro Don Nicola** (Castelpetroso) — osm
-- ⚪ **Museo Civico di Fornelli** (Fornelli) — osm
-- ⚪ **Museo Diocesano** (Isernia) — wikidata
-- ⚪ **Museo civico della Storia e della Memoria** (Isernia) — osm
-- ⚪ **Castello Baronale De Jorio Frisari d'Alena** (Macchia d'Isernia) — wikidata
-- ⚪ **Museo della Ceramica Pasquale D'Alessandro** (Pescolanciano) — osm
-- ⚪ **Museo Multimediale sul Brigantaggio** (Roccamandolfi) — osm
-- ⚪ **museo Charles Moulin** (Rocchetta a Volturno) — osm
-- ⚪ **Tempio italico di Vastogirardi** (Vastogirardi) — wikidata
+### Spazi per eventi: 3 da guardare
+- 🟠 **Antico Borgo** (Annone di Brianza) — osm · https://anticoborgodiannone.com/
+- 🟠 **Sagra delle Sagre** (Barzio) — osm · https://www.sagradellesagre.it/
+- 🟠 **Castello di Rossino** (Calolziocorte) — osm · https://www.castellodirossino.com/
 
-### Biblioteche (incontri e presentazioni): 1 da guardare
-- 🟠 **Biblioteca IRCCS Istituto Neurologico Mediterraneo Neuromed** (Pozzilli) — osm · https://neuromed.it/
+### Musei e gallerie (mostre): 64 da guardare
+- 🟠 **Casa Museo di Villa Gerosa** (Abbadia Lariana) — osm, wikidata · https://www.sistemamuseale.provincia.lecco.it/index.php/musei-naturalistico-scientifici/casa-museo-villa-gerosa-piani-resinelli
+- 🟠 **Civico Museo Setificio Monti** (Abbadia Lariana) — osm, wikidata · http://museoabbadia.it
+- 🟠 **Casa Gipsoteca di Medardo Rosso** (Barzio) — osm, wikidata · https://medardorosso.org/
+- 🟠 **Museo La Fornace** (Barzio) — osm · https://valsassinacultura.it/cosa-vedere/museo-la-fornace-in-barzio/
+- 🟠 **Museo Giancarlo Vitali** (Bellano) — osm, wikidata · https://leccoheritage.it/la-ca-di-radio-vecc/
+- 🟠 **Museo del Latte e della Storia della Muggiasca** (Bellano) — osm, wikidata · http://www.muu-vendrogno.it/
+- 🟠 **San Nicolao Arte Contemporanea** (Bellano) — osm · https://www.bacbellano.eu/it/siti-bac/san-nicolao-arte-contemporanea/
+- 🟠 **Museo Cesare Cantù** (Brivio) — wikidata · https://www.cesarecantu.it/museo-casa-natale-cesare-cantu/
+- 🟠 **Giardino botanico di Villa De Ponti** (Calolziocorte) — wikidata · https://www.ecomuseovsm.it/index.php?option=com_content&view=article&id=78&Itemid=340
+- 🟠 **Forte Montecchio** (Colico) — wikidata · https://www.fortemontecchionord.it/
+- 🟠 **Museo della cultura contadina** (Colico) — osm, wikidata · https://www.museocontadinocolico.it/
+- 🟠 **Castello di Orezia** (Dervio) — wikidata · https://leccoheritage.it/torre-di-orezia-e-percorso-borgo-medioevale-di-corenno-plinio/
+- 🟠 **Progettazione del Museo delle Grigne** (Esino Lario) — osm, wikidata · https://ecomuseodellegrigne.it/
+- 🟠 **CFA - Centro Flora Autoctona** (Galbiate) — wikidata · https://leccoheritage.it/villa-bertarelli/
+- 🟠 **Museo etnografico dell'Alta Brianza - sede staccata** (Galbiate) — osm, wikidata · http://meab.parcobarro.it/
+- 🟠 **Parco Archeologico dei Piani di Barra** (Galbiate) — osm, wikidata · https://mabparcobarro.weebly.com/
+- 🟠 **Stazione ornitologica di Costa Perla** (Galbiate) — wikidata · https://leccoheritage.it/la-stazione-ornitologica-di-costa-perla/
+- 🟠 **Civico museo della seta Abegg** (Garlate) — osm, wikidata · http://www.museosetagarlate.it
+- 🟠 **Fondazione Giuseppe Mozzanica** (Lecco) — wikidata · http://www.fondazionegiuseppemozzanica.it/
+- 🟠 **Galleria Bellinzona** (Lecco) — osm · http://www.galleriabellinzona.com/
+- 🟠 **Galleria comunale d'arte di Lecco** (Lecco) — osm, wikidata · http://www.museilecco.org/museomanzoniano.htm
+- 🟠 **MUD – Museo Urbano Diffuso del rinascimento** (Lecco) — wikidata · https://leccoheritage.it/mud-museo-urbano-del-rinascimento-in-brianza/
+- 🟠 **Museo Beato Serafino Morazzone** (Lecco) — osm, wikidata · https://museobeatoserafino.wixsite.com/donserafinomorazzone/museo-beato
+- 🟠 **Museo Manzoniano** (Lecco) — wikidata · http://www.museilecco.org/museomanzoniano.htm
+- 🟠 **Museo della montagna e alpinismo lecchese** (Lecco) — osm, wikidata · http://www.museilecco.org/
+- 🟠 **Museo liturgico etnografico (Moggio)** (Lecco) — wikidata · https://leccoheritage.it/museo-liturgico-etnografico/
+- 🟠 **Museo storico: Sala virtuale dell’industria e Sale della Resistenza** (Lecco) — osm, wikidata · http://www.museilecco.org/oraritariffe.htm
+- 🟠 **Orto botanico di Valmadrera** (Lecco) — wikidata · https://www.comune.valmadrera.lc.it/it-it/vivere-il-comune/cosa-vedere/orto-botanico-43622-1-340d1b6a7bc3857d8486642764397b6f
+- 🟠 **Museo Castiglioni** (Lierna) — wikidata · https://www.associazionecastiglionilierna.eu
+- 🟠 **Museo Moto Guzzi** (Mandello del Lario) — osm, wikidata · http://www.motoguzzi.com/uk_EN/passion/Museum/
+- 🟠 **Museo d'arte sacra di Mandello del Lario** (Mandello del Lario) — osm, wikidata
+- 🟠 **Torre del Barbarossa** (Mandello del Lario) — osm, wikidata · http://www.museotorremaggiana.it/
+- 🟠 **Civico museo di storia naturale Don Michelangelo Ambrosioni** (Merate) — osm, wikidata · https://www.comune.merate.lc.it/vivere_il_comune/luoghi/luogo_5.html
+- 🟠 **Museo della Vita Contadina** (Missaglia) — osm, wikidata
+- 🟠 **Casa museo di Moggio** (Moggio) — osm, wikidata
+- 🟠 **Villa Greppi** (Monticello Brianza) — wikidata · https://www.villagreppi.it/
+- 🟠 **Museo di arte Contemporanea all'aperto di Morterone** (Morterone) — osm, wikidata · https://macamorterone.it/
+- 🟠 **Perleidus - piccolo museo** (Perledo) — wikidata · https://www.perleidus.org
+- 🟠 **Museo archeologico di Monte Castelletto** (Pescate) — wikidata · https://leccoheritage.it/larea-archeologica-di-monte-castelletto/
+- 🟠 **Museo etnografico comunale di Premana** (Premana) — osm, wikidata · http://www.museo.premana.lc.it
+- … e altri 4 (nel file lc.json)
+
+### Biblioteche (incontri e presentazioni): 38 da guardare
+- 🟠 **Biblioteca Civica di Abbadia Lariana** (Abbadia Lariana) — osm · https://lecco.biblioteche.it/library/Abbadia-Lariana/
+- 🟠 **Biblioteca comunale Giuseppe Parini** (Bosisio Parini) — osm · https://lecco.biblioteche.it/library/Bosisio-Parini/
+- 🟠 **Biblioteca Comunale Pietro Frigerio** (Brivio) — osm · https://www.comune.brivio.lc.it/
+- 🟠 **MABEL– Museo Archivio Biblioteca Ecclesiastici di Lecco** (Lecco) — osm, wikidata · https://www.comune.lecco.it/docinf.jhtml?param1_1=N109641973e7e6b65b8a
+- 🟠 **Biblioteca Ercole Carcano** (Mandello del Lario) — osm · http://lecco.biblioteche.it/library/mandello-del-lario
+- 🟠 **Biblioteca Comunale Francesco Cherubini** (Missaglia) — osm · http://www.biblioteca-maresso.it/
+- 🟠 **Biblioteca comunale di Pescate** (Pescate) — osm · https://bibliotecadipescate.wordpress.com/
+- 🟠 **Biblioteca Comunale "Maestro Giovanni Marcucci"** (Rogeno) — osm · https://comune.rogeno.lc.it/c097072/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20009
+- ⚪ **Biblioteca civica** (Annone di Brianza) — osm
+- ⚪ **Biblioteca Comunale** (Barzanò) — osm
+- ⚪ **Biblioteca Anna Marcati** (Bellano) — osm
+- ⚪ **Biblioteca comunale** (Calolziocorte) — osm
+- ⚪ **Villa Facchi** (Casatenovo) — osm
+- ⚪ **Biblioteca comunale "Rita Levi-Montalcini"** (Cassago Brianza) — osm
+- ⚪ **Biblioteca comunale** (Civate) — osm
+- ⚪ **Biblioteca Oratorio San Giovanni Bosco** (Colico) — osm
+- ⚪ **Biblioteca Comunale** (Costa Masnaga) — osm
+- ⚪ **Biblioteca comunale di Cremella** (Cremella) — osm
+- ⚪ **Biblioteca Civica "Aldo Moro"** (Cremeno) — osm
+- ⚪ **Biblioteca Comunale di Dervio** (Dervio) — osm
+- ⚪ **Library boat** (Dervio) — osm
+- ⚪ **Biblioteca Civica Fortunata Valsecchi** (Erve) — osm
+- ⚪ **Biblioteca civica di Esino Lario** (Esino Lario) — osm
+- ⚪ **Biblioteca Comunale** (Galbiate) — osm
+- ⚪ **Biblioteca comunale** (Garlate) — osm
+- ⚪ **Biblioteca Comunale** (Introbio) — osm
+- ⚪ **Biblioteca Paolo VI** (La Valletta Brianza) — osm
+- ⚪ **Biblioteca di Lierna** (Lierna) — osm
+- ⚪ **Biblioteca Malgrate** (Malgrate) — osm
+- ⚪ **Biblioteca Civica di Merate** (Merate) — osm
+- ⚪ **biblioteca civica** (Monte Marenzo) — osm
+- ⚪ **Biblioteca Comunale di Monticello Brianza** (Monticello Brianza) — osm
+- ⚪ **Biblioteca comunale** (Olginate) — osm
+- ⚪ **Centro Parco Cascina Maria** (Paderno d'Adda) — osm
+- ⚪ **Biblioteca di Sirone** (Sirone) — osm
+- ⚪ **Biblioteca civica Villa San Carlo** (Valgreghentino) — osm
+- ⚪ **Biblioteca comunale - Villa Gallavresi** (Verderio) — osm
+- ⚪ **Biblioteca Comunale "Don Guglielmo RIgamonti"** (Viganò) — osm
 
 ## Lecce (le) — 2026-12-07
 
@@ -4364,6 +4440,177 @@ Comuni ISTAT 33 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale di Santi Cosma e Damiano** (Santi Cosma e Damiano) — osm
 - ⚪ **Biblioteca Comunale** (Sonnino) — osm
 - ⚪ **Biblioteca comunale Adriano Olivetti** (Terracina) — osm
+
+## Monza e Brianza (mb) — 2026-12-13
+
+Fonti: comune esatto 50, osm 153, istat 55, wikidata 112, mymovies 0 · comuni 55 · luoghi 155, già nella guida 0
+Comuni ISTAT 55 — combaciano con OpenStreetMap
+
+### Cinema: 19 da guardare
+- 🟠 **Cineteatro Duse** (Agrate Brianza) — osm · https://www.ctduse.it/
+- 🟠 **Cinema Teatro San Giuseppe** (Brugherio) — osm · https://www.sangiuseppeonline.it/
+- 🟠 **Cinema Teatro Sant'Angelo** (Lentate sul Seveso) — osm · https://www.cineteatrolentate.it/
+- 🟠 **Cineteatro Excelsior** (Lissone) — osm · http://www.excelsior-lissone.it/
+- 🟠 **Bloom** (Mezzago) — osm, wikidata · https://bloomnet.org
+- 🟠 **Teatro Manzoni** (Monza) — wikidata · http://www.teatromanzonimonza.it/
+- 🟠 **Teatro Cinema San Rocco** (Seregno) — osm · http://www.teatrosanrocco.com/
+- ⚪ **Nuovo** (Arcore) — osm
+- ⚪ **Cinema Oratorio** (Bellusco) — osm
+- ⚪ **Cinema Teatro La Campanella** (Bovisio Masciago) — osm
+- ⚪ **Excelsior Cinema & Teatro** (Cesano Maderno) — osm
+- ⚪ **Teatro Comunale delle Groane** (Cogliate) — wikidata
+- ⚪ **Cine Teatro Ars** (Cornate d'Adda) — osm
+- ⚪ **Movie Planet Cinema** (Cornate d'Adda) — osm
+- ⚪ **UCI Cinemas Lissone** (Lissone) — osm
+- ⚪ **Capitol Anteo** (Monza) — osm
+- ⚪ **Politeama** (Seveso) — osm
+- ⚪ **Cinema Nuovo Sovico** (Sovico) — osm
+- ⚪ **The Space Cinema** (Vimercate) — osm
+
+### Teatri e sale da concerto: 38 da guardare
+- 🟠 **Teatro Antonio Belloni** (Barlassina) — wikidata · http://www.teatrobelloni.it/
+- 🟠 **Aleph** (Bellusco) — osm · https://www.teatroaleph.it/
+- 🟠 **Centro culturale Ferraroli** (Cogliate) — osm · http://www.parrocchiacogliate.com/
+- 🟠 **Sala polifunzionale Carlo Cattaneo** (Cogliate) — osm, wikidata
+- 🟠 **Cineteatro San Luigi** (Concorezzo) — osm · https://www.cineteatrosanluigi.it/
+- 🟠 **Teatro comunale di Limbiate** (Limbiate) — osm · https://teatrocomunalelimbiate.it/
+- 🟠 **Sala Civica "Radio"** (Meda) — osm · https://www.comune.meda.mb.it/vivere-il-comune/luoghi/dettaglio-luogo/Sala-Civica-Radio/
+- 🟠 **Galleria Civica** (Monza) — osm, wikidata · https://www.teatromanzonimonza.it/
+- 🟠 **Teatrino di corte** (Monza) — osm, wikidata
+- 🟠 **Teatro Binario 7** (Monza) — wikidata · https://teatro.binario7.org/
+- 🟠 **Teatro Villoresi** (Monza) — osm, wikidata · http://www.teatrovilloresi.it/
+- 🟠 **Urban Center** (Monza) — osm, wikidata · https://teatro.binario7.org/
+- 🟠 **Teatro Binario Nova** (Nova Milanese) — osm · https://teatrobinarionova.com/
+- 🟠 **Cineteatro Pio XI** (Ronco Briantino) — osm · https://www.cineteatropioxii.it/
+- 🟠 **Corpo Musicale di Villasanta** (Villasanta) — osm · https://www.corpomusicalevillasanta.it/
+- ⚪ **Cittadella della Cultura** (Agrate Brianza) — osm
+- ⚪ **Cine-Teatro Edelweiss** (Besana in Brianza) — osm
+- ⚪ **Auditorium civico** (Brugherio) — osm
+- ⚪ **Sala "Don Caccia"** (Giussano) — osm
+- ⚪ **Sala polivalente "Giovanni Paolo II"** (Giussano) — osm
+- ⚪ **Palazzo Terragni** (Lissone) — osm
+- ⚪ **Teatro Traversi** (Meda) — wikidata
+- ⚪ **Unitre Meda** (Meda) — osm
+- ⚪ **Cinema Centrale** (Monza) — wikidata
+- ⚪ **Cinema Corallo** (Monza) — wikidata
+- ⚪ **Cinema Teatro San Carlo** (Monza) — osm
+- ⚪ **Cineteatro Triante** (Monza) — osm
+- ⚪ **Centro parrocchiale Sant'Ambrogio** (Seregno) — osm
+- ⚪ **Labo Gatto Meo** (Seregno) — osm
+- ⚪ **Teatro Santa Valeria** (Seregno) — osm
+- ⚪ **Cinema via Baracca 24** (Sovico) — wikidata
+- ⚪ **Auditorium Comunale Giampiero Cavenago** (Sulbiate) — osm
+- ⚪ **Associazione Culturale "La Catrina"** (Triuggio) — osm
+- ⚪ **Cine teatro Ideal** (Varedo) — osm
+- ⚪ **Associazione Anziani Verano Brianza** (Verano Brianza) — osm
+- ⚪ **Centro Parrocchiale Monsignor Gervasoni** (Villasanta) — osm
+- ⚪ **Cineteatro Astrolabio** (Villasanta) — osm
+- ⚪ **Cinema Capitol** (Vimercate) — wikidata
+
+### Locali con musica: 27 da guardare
+- 🟠 **Giselle** (Besana in Brianza) — osm · https://www.acgiselle.it/
+- 🟠 **Scuola di danza Isadora Duncan** (Carate Brianza) — osm · https://www.isadoraduncan.it/
+- 🟠 **Noir Club & Restaurant** (Lissone) — osm · https://www.noirclub.it/
+- 🟠 **MEDA Accademia DANZA** (Meda) — osm · https://www.madmedaaccademiadanza.it/
+- 🟠 **New Patti Dance** (Meda) — osm · https://www.facebook.com/newpattidancemeda/
+- 🟠 **Fantasy Dance Line** (Monza) — osm · http://fantasymonza.it/
+- 🟠 **H-Demia Danza** (Monza) — osm · https://www.spaziodanzamonza.it/
+- 🟠 **Musical farm** (Seregno) — osm · https://musicalfarmseregno.it/
+- 🟠 **M'Ama Danza Arte Terapia** (Seveso) — osm · https://www.mamadanza.it/
+- ⚪ **Dance4love** (Barlassina) — osm
+- ⚪ **MOLTO Club & Restaurant** (Carate Brianza) — osm
+- ⚪ **Polaris Studios** (Carate Brianza) — osm
+- ⚪ **Universal dance** (Cesano Maderno) — osm
+- ⚪ **ex Le Club** (Cesano Maderno) — osm
+- ⚪ **MOVIE Club** (Desio) — osm
+- ⚪ **Real Beach** (Desio) — osm
+- ⚪ **Associazione Culturale Centro Danza** (Giussano) — osm
+- ⚪ **Discoteca L'Altro mondo** (Lentate sul Seveso) — osm
+- ⚪ **Gemky Dancing School** (Lentate sul Seveso) — osm
+- ⚪ **Kiwi Dance Studio** (Lentate sul Seveso) — osm
+- ⚪ **STARLIGHT danza&wellness** (Limbiate) — osm
+- ⚪ **Le Le Bahia** (Lissone) — osm
+- ⚪ **Time to Dance** (Misinto) — osm
+- ⚪ **Dance Moves Academy** (Monza) — osm
+- ⚪ **Studio Danza** (Monza) — osm
+- ⚪ **Big Apple Dance** (Nova Milanese) — osm
+- ⚪ **Scuola Danza Ballet Studio** (Seveso) — osm
+
+### Spazi per eventi: 6 da guardare
+- 🟠 **S Loft** (Lissone) — osm · https://www.s-loft.it/
+- 🟠 **Galleria civica Ezio Mariani** (Seregno) — osm · https://www.comune.seregno.mb.it/it/vivere/galleria-civica-ezio-mariani
+- ⚪ **Auditorium Mario Rigoni Stern** (Agrate Brianza) — osm
+- ⚪ **Sophie's Wedding** (Bernareggio) — osm
+- ⚪ **Piazzale delle Feste** (Cesano Maderno) — osm
+- ⚪ **Sala polifunzionale** (Seveso) — osm
+
+### Musei e gallerie (mostre): 24 da guardare
+- 🟠 **Centro studi Eugenio Corti** (Besana in Brianza) — osm · https://www.eugeniocorti.net/
+- 🟠 **Museo Civico di Biassono** (Biassono) — osm, wikidata · https://www.museobiassono.it/
+- 🟠 **Rossini Art Site** (Briosco) — osm · https://rossiniartsite.com/
+- 🟠 **Villa Tittoni Traversi** (Desio) — wikidata · https://villatittoni.it/
+- 🟠 **Museo Etnologico Naturalistico del Territorio ora Centro Studi Naturalistici** (Giussano) — osm, wikidata · http://www.centrostudinaturalistici.com
+- 🟠 **Museo etnografico della civiltà lazzatese** (Lazzate) — osm · https://www.facebook.com/museolazzate/
+- 🟠 **Museo civico di Lentate sul Seveso** (Lentate sul Seveso) — osm, wikidata
+- 🟠 **Museo degli attrezzi artigianali** (Lissone) — wikidata · http://www.comune.lissone.mb.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/159
+- 🟠 **museo d'arte contemporanea di Lissone** (Lissone) — osm, wikidata · https://www.comune.lissone.mb.it/museo-arte-contemporanea
+- 🟠 **Cappella Espiatoria** (Monza) — wikidata · https://museilombardia.cultura.gov.it/musei/cappella-espiatoria/
+- 🟠 **Museo Mulino Colombo** (Monza) — osm · https://www.memb.it/
+- 🟠 **Museo e tesoro del Duomo di Monza** (Monza) — osm, wikidata · https://www.museoduomomonza.it/Pages/
+- 🟠 **Reggia di Monza** (Monza) — wikidata · https://reggiadimonza.it
+- 🟠 **lapidarium dei Musei Civici** (Monza) — osm, wikidata · https://www.museicivicimonza.it/
+- 🟠 **Museo di Don Mario Ciceri** (Sulbiate) — osm · https://www.donmariocicerionlus.it/
+- 🟠 **Museo del territorio vimercatese** (Vimercate) — osm, wikidata · https://www.museomust.it/
+- ⚪ **Museo didattico del Legno** (Cesano Maderno) — osm
+- ⚪ **Hotel des Arts** (Monza) — osm
+- ⚪ **Museo Talamoni** (Monza) — osm
+- ⚪ **Museo della Velocità** (Monza) — wikidata
+- ⚪ **Museo della civiltà contadina** (Monza) — wikidata
+- ⚪ **collezione permanente delle arti del fuoco** (Nova Milanese) — wikidata
+- ⚪ **Museo Agricolo** (Ronco Briantino) — wikidata
+- ⚪ **Museo d'Arte Sacra** (Villasanta) — osm
+
+### Biblioteche (incontri e presentazioni): 41 da guardare
+- 🟠 **Bibblioteca Civica Albiate** (Albiate) — osm · https://www.brianzabiblioteche.it/library/albiate/
+- 🟠 **Biblioteca civica "Nanni Valentini"** (Arcore) — osm · https://opac.cubinrete.it/library/Biblioteca-di-Arcore/
+- 🟠 **Biblioteca Civica "Peppino Pressi"** (Besana in Brianza) — osm · https://www.brianzabiblioteche.it/library/besana-in-brianza/
+- 🟠 **Biblioteca Comunale** (Biassono) — osm · https://www.biassono.org/servizi/Menu/dinamica.aspx?idSezione=616&idArea=17200&idCat=17214&ID=17268&TipoElemento=categoria
+- 🟠 **Biblioteca comunale** (Busnago) — osm · https://opac.cubinrete.it/library/Biblioteca-di-Busnago
+- 🟠 **Biblioteca civica "Germano Nobili"** (Carate Brianza) — osm · https://www.comune.caratebrianza.mb.it/it/organizational_unit/15600
+- 🟠 **Biblioteca comunale di Ceriano Laghetto** (Ceriano Laghetto) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Ceriano-Laghetto/
+- 🟠 **Biblioteca civica "Vincenzo Pappalettera"** (Cesano Maderno) — osm · https://www.brianzabiblioteche.it/library/Cesano-Maderno/
+- 🟠 **Biblioteca comunale Alessandro Manzoni** (Cogliate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/
+- 🟠 **Biblioteca comunale di Lazzate** (Lazzate) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Lazzate/
+- 🟠 **Biblioteca comunale di Limbiate** (Limbiate) — osm · https://www.brianzabiblioteche.it/library/Limbiate/
+- 🟠 **Biblioteca comunale di Misinto** (Misinto) — osm · https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Misinto/
+- 🟠 **Biblioteca della Fondazione del Collegio della Guastalla** (Monza) — osm · https://brianzabiblioteche.it/
+- 🟠 **Villa del Sole - Biblioteca comunale di Seveso** (Seveso) — osm · https://www.brianzabiblioteche.it/library/Seveso/
+- 🟠 **Biblioteca Civica Popolare** (Usmate Velate) — osm · https://sbv.mi.it/
+- 🟠 **Biblioteca Civica "Cesare Pavese"** (Veduggio con Colzano) — osm · http://brianzabiblioteche.it/
+- 🟠 **Biblioteca Civica "Monsignor Enrico Galbiati"** (Verano Brianza) — osm · https://brianzabiblioteche.it/library/Verano-Brianza/
+- 🟠 **Biblioteca Civica** (Vimercate) — osm · https://sbv.mi.it/
+- ⚪ **Biblioteca Enzo Biagi - Villa Corneliani** (Agrate Brianza) — osm
+- ⚪ **Biblioteca Comunale Alberto Bertoni** (Barlassina) — osm
+- ⚪ **Biblioteca Civica di Bovisio Masciago** (Bovisio Masciago) — osm
+- ⚪ **Biblioteca Civica** (Brugherio) — osm
+- ⚪ **Biblioteca comunale "Italo Calvino"** (Caponago) — osm
+- ⚪ **Biblioteca civica** (Carnate) — osm
+- ⚪ **Biblioteca Comunale di Concorezzo** (Concorezzo) — osm
+- ⚪ **Biblioteca civica di Desio** (Desio) — osm
+- ⚪ **Biblioteca Civica "Don Rinaldo Beretta"** (Giussano) — osm
+- ⚪ **Biblioteca Comunale di Lesmo** (Lesmo) — osm
+- ⚪ **Biblioteca Civica** (Lissone) — osm
+- ⚪ **Medateca** (Meda) — osm
+- ⚪ **Biblioteca** (Mezzago) — osm
+- ⚪ **Biblioteca Civica di Muggiò** (Muggiò) — osm
+- ⚪ **Biblioteca Comunale di Nova Milanese** (Nova Milanese) — osm
+- ⚪ **Biblioteca Comunale** (Ornago) — osm
+- ⚪ **Biblioteca Comunale di Ronco Briantino** (Ronco Briantino) — osm
+- ⚪ **Biblioteca civica Ettore Pozzoli** (Seregno) — osm
+- ⚪ **Biblioteca comunale di Sovico** (Sovico) — osm
+- ⚪ **Biblioteca Comunale** (Sulbiate) — osm
+- ⚪ **Biblioteca comunale** (Varedo) — osm
+- ⚪ **Biblioteca Civica - Vedano al Lambro - BrianzaBiblioteche** (Vedano al Lambro) — osm
 
 ## Milano (mi) — 2026-12-06
 
@@ -7833,6 +8080,108 @@ Comuni ISTAT 35 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale Idilio Dell'Era** (Sovicille) — osm
 - ⚪ **Comunale di San Rocco** (Sovicille) — osm
 - ⚪ **Biblioteca Comunale** (Torrita di Siena) — osm
+
+## Sondrio (so) — 2026-12-13
+
+Fonti: comune esatto 51, osm 86, istat 77, wikidata 109, mymovies 7 · comuni 77 · luoghi 85, già nella guida 0
+Comuni ISTAT 77 — combaciano con OpenStreetMap
+
+### Cinema: 10 da guardare
+- 🔴 **Cineteatro Victoria** (Chiavenna) — mymovies, osm · film oggi 2 · https://www.cineteatrovictoria.com/ · https://www.mymovies.it/cinema/sondrio/chiavenna/6345/
+- 🔴 **Cinelux** (Livigno) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/sondrio/livigno/6154/
+- 🔴 **3** (Morbegno) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/sondrio/morbegno/6093/
+- 🔴 **Cinema Pedretti** (Morbegno) — mymovies, osm, wikidata · film oggi 1 · http://www.cinegest.it/info-cinema-pedretti/ · https://www.mymovies.it/cinema/sondrio/morbegno/5537/
+- 🔴 **Excelsior** (Sondrio) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/sondrio/5551/
+- 🔴 **Starplex** (Sondrio) — mymovies, osm · film oggi 10 · https://www.mymovies.it/cinema/sondrio/21269/
+- 🔴 **Mignon** (Tirano) — mymovies, osm · film oggi 2 · https://www.mymovies.it/cinema/sondrio/tirano/5538/
+- ⚪ **Cinema Teatro** (Chiesa in Valmalenco) — osm
+- ⚪ **Cinema Teatro Vittoria** (Ponte in Valtellina) — osm
+- ⚪ **Cine-Oratorio San Cassiano** (Prata Camportaccio) — osm
+
+### Teatri e sale da concerto: 8 da guardare
+- 🟠 **Teatro Sociale** (Sondrio) — osm, wikidata · http://www.teatrosocialesondrio.it/
+- ⚪ **Teatro della Società Operaia** (Chiavenna) — osm
+- ⚪ **Teatro Sant'Agostino** (Lovero) — osm
+- ⚪ **Auditorium Sant Antonio** (Morbegno) — osm
+- ⚪ **Teatro Comunale Giuseppe Piazzi** (Ponte in Valtellina) — osm
+- ⚪ **Sala Polifunzionale Don Vittorio Chiari** (Sondrio) — osm
+- ⚪ **Spazio 42** (Sondrio) — osm
+- ⚪ **Spazio 44** (Sondrio) — osm
+
+### Locali con musica: 3 da guardare
+- ⚪ **Charlie discoclub** (Aprica) — osm
+- ⚪ **Bivio Club** (Livigno) — osm
+- ⚪ **Balletto di Tirano** (Tirano) — osm
+
+### Spazi per eventi: 2 da guardare
+- ⚪ **Campofiera** (Prata Camportaccio) — osm
+- ⚪ **Centro Polifunzionale Rasin** (Valdidentro) — osm
+
+### Musei e gallerie (mostre): 40 da guardare
+- 🟠 **Museo Civico Di Bormio** (Bormio) — osm, wikidata · https://www.museocivicobormio.it/
+- 🟠 **Museo Storico Carlo Donegani** (Bormio) — wikidata · https://www.valtellina.it/it/approfondimenti/musei/museo-storico-carlo-donegani
+- 🟠 **Museo della Via Spluga e della Val San Giacomo** (Campodolcino) — osm, wikidata · https://www.museoviaspluga.it/
+- 🟠 **Museo Archeologico della Valchiavenna** (Chiavenna) — wikidata · https://cmvalchiavenna.gov.it/
+- 🟠 **Museo del Mulino Moro di Bottonera** (Chiavenna) — osm, wikidata
+- 🟠 **Museo del tesoro e Battistero della Collegiata di San Lorenzo** (Chiavenna) — osm, wikidata · https://sondrio.comperio.it/library/biblioteca-della-valchiavenna/
+- 🟠 **Museo homo salvadego** (Cosio Valtellino) — osm, wikidata · http://www.cmmorbegno.it
+- 🟠 **Museo civico Visconti Venosta** (Grosio) — wikidata · http://protocollocomune.grosio.so.it
+- 🟠 **Ecomuseo della Valmalenco - Museo Miniera della Bagnada** (Lanzada) — osm, wikidata · http://www.minieradellabagnada.it
+- 🟠 **Museo Etnografico Mus** (Livigno) — osm, wikidata · http://www.museolivigno.it
+- 🟠 **Museo civico di storia naturale di Morbegno** (Morbegno) — osm, wikidata · https://www.museostorianaturale.it
+- 🟠 **Torchio di Cerido** (Morbegno) — osm, wikidata · http://www.morbegno.it
+- 🟠 **Museo del picapreda** (Novate Mezzola) — wikidata · http://www.comune.novatemezzola.so.it
+- 🟠 **Museo dei Sanatori di Sondalo** (Sondalo) — osm, wikidata · http://museodeisanatori.com
+- 🟠 **Ecomuseo del Monte Rolla** (Sondrio) — osm · https://www.monterolla.it
+- 🟠 **Museo Valtellinese della Moto d'Epoca** (Sondrio) — osm, wikidata · https://www.visitasondrio.it/site/home/vivi/mvsa.html
+- 🟠 **Museo dei Minerali di Valtellina e Valchiavenna** (Sondrio) — osm, wikidata · https://www.visitasondrio.it/site/home/vivi/cast-a-castello-masegra.html
+- 🟠 **Palazzo Besta** (Teglio) — osm, wikidata · https://musei.lombardia.beniculturali.it/musei/palazzo-besta/
+- 🟠 **Museo di Palazzo Salis** (Tirano) — osm, wikidata · https://www.palazzosalis.com/en/node/34
+- 🟠 **Centro Visitatori Parco Nazionale dello Stelvio** (Valfurva) — osm, wikidata
+- 🟠 **Museo Punta Linke (I guerra mondiale)** (Valfurva) — osm · https://www.museopejo.it/il-museo-di-punta-linke/
+- ⚪ **Museo Mineralogico Naturalistico Valli di Bormio** (Bormio) — osm
+- ⚪ **Dioli** (Caspoggio) — osm
+- ⚪ **Torrione del Castellaccio** (Chiavenna) — osm
+- ⚪ **Antiquarium** (Grosio) — osm
+- ⚪ **Museo Mineralogico della Valmalenco** (Lanzada) — osm
+- ⚪ **Museo del Latte** (Mese) — osm
+- ⚪ **Palazzo Malacrida** (Morbegno) — osm
+- ⚪ **Museo Storico Etnografico Naturalistico della Val Codera** (Novate Mezzola) — osm
+- ⚪ **Museo degli scavi di Piuro** (Piuro) — osm
+- ⚪ **Museo di Piuro** (Piuro) — wikidata
+- ⚪ **Palazzo Vertemate Franchi** (Piuro) — wikidata
+- ⚪ **Museo etnografico della civiltà contadina** (Ponte in Valtellina) — wikidata
+- ⚪ **Vanseraf** (Rasura) — osm
+- ⚪ **Museo etnografico Culumbée** (Samolaco) — osm
+- ⚪ **Museo del Legno** (Tartano) — osm
+- ⚪ **Museo Etnografico Tiranese** (Tirano) — osm
+- ⚪ **Sala mostre di Palazzo Foppoli** (Tirano) — osm
+- ⚪ **Museo Etnografico Vallivo** (Val Masino) — osm
+- ⚪ **Galleria di Mina San Fedele** (Verceia) — wikidata
+
+### Biblioteche (incontri e presentazioni): 22 da guardare
+- 🟠 **Biblioteca comunale di Campodolcino** (Campodolcino) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-campodolcino/
+- 🟠 **Biblioteca Comunale Luigi Faccinelli** (Chiuro) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-luigi-faccinelli-di-chiuro/
+- 🟠 **Biblioteca comunale di Gordona** (Gordona) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-gordona/
+- 🟠 **Biblioteca comunale di Madesimo** (Madesimo) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-madesimo/
+- 🟠 **Biblioteca di Mese** (Mese) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-mese/
+- 🟠 **Biblioteca comunale di Novate Mezzola** (Novate Mezzola) — osm · https://sondrio.comperio.it/library/NOVATE-MEZZOLA-/
+- 🟠 **Biblioteca Comunale di Ponte in Valtellina** (Ponte in Valtellina) — osm · https://www.biblioponte.eu/
+- 🟠 **Biblioteca comunale di Prata Camportaccio** (Prata Camportaccio) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-prata-camportaccio/
+- 🟠 **Biblioteca comunale di Samolaco** (Samolaco) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-samolaco/
+- 🟠 **Biblioteca Civica "Pio Rajna"** (Sondrio) — osm · https://www.popso.bibliotecacredaro.it/
+- 🟠 **Biblioteca di Valdisotto** (Valdisotto) — osm · https://biblioteche.provinciasondrio.it/library/biblioteca-comunale-di-valdisotto/
+- 🟠 **Biblioteca comunale di Verceia** (Verceia) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-di-verceia/
+- 🟠 **Biblioteca comunale Stefano Ghiggi** (Villa di Chiavenna) — osm · https://sondrio.comperio.it/library/biblioteca-comunale-stefano-ghiggi/
+- ⚪ **Biblioteca Sertorio** (Bormio) — osm
+- ⚪ **Biblioteca Comunale "Aurelio Tognini"** (Castione Andevenno) — osm
+- ⚪ **Biblioteca comunale di Delebio** (Delebio) — osm
+- ⚪ **Biblioteca Civica** (Livigno) — osm
+- ⚪ **Libreria Comunale** (Montagna in Valtellina) — osm
+- ⚪ **Biblioteca civica Ezio Vanoni** (Morbegno) — osm
+- ⚪ **Biblioteca Comunale Elisa Branchi** (Teglio) — osm
+- ⚪ **Biblioteca Civica "Paolo e Paola Maria Arcari"** (Tirano) — osm
+- ⚪ **Casa del Turismo** (Valdidentro) — osm
 
 ## La Spezia (sp) — 2026-12-12
 
