@@ -18571,7 +18571,27 @@
 "Teatro Goldoni, Massa Marittima": "2026-12-13",
 "Cinema Arena Le Ferriere, Follonica": "2026-12-13",
 "Giardino di Piazza della Resistenza Pistoia, Pistoia": "2026-12-13",
-"Cinema Villa Baldi Papini, Pistoia": "2026-12-13"
+"Cinema Villa Baldi Papini, Pistoia": "2026-12-13",
+"Teatro Dino Buzzati, Belluno": "2026-12-13",
+"Cinema La Petit Lumiere, Belluno": "2026-12-13",
+"P|Cinema La Petit Lumiere, Belluno": "2026-12-13",
+"Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": "2026-12-13",
+"Cinema Dolomiti, Falcade": "2026-12-13",
+"Cinema Teatro Officinema, Feltre": "2026-12-13",
+"P|Cinema Teatro Officinema, Feltre": "2026-12-13",
+"Manzoni, Montegiorgio": "2026-12-13",
+"P|Manzoni, Montegiorgio": "2026-12-13",
+"Via G. Cestoni, 2 - Montegiorgio (Fermo)": "2026-12-13",
+"P|Via G. Cestoni, 2 - Montegiorgio (Fermo)": "2026-12-13",
+"Cine Teatro Nuovo (Capodarco), Fermo": "2026-12-13",
+"Arena Cortile Bazzani (Porto San Giorgio), Porto San Giorgio": "2026-12-13",
+"Arena Cortile Bazzani, Porto San Giorgio": "2026-12-13",
+"P|Arena Cortile Bazzani, Porto San Giorgio": "2026-12-13",
+"Porto San Giorgio, Lungomare Gramsci 157, Porto San Giorgio": "2026-12-13",
+"Cinema Cortile delle Magnolie, Porto San Giorgio": "2026-12-13",
+"P|Cinema Cortile delle Magnolie, Porto San Giorgio": "2026-12-13",
+"Cinema Multiplex Giometti Cinema Porto Sant'Elipdio, Porto Sant'Elpidio": "2026-12-13",
+"Uci Cinemas Porto Sant'Elpidio, Porto Sant'Elpidio": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -87803,5 +87823,504 @@
 "classe": "building",
 "comune": "Napoli"
 }
+],
+"Teatro Dino Buzzati, Belluno": [],
+"P|Teatro Dino Buzzati, Belluno": [
+{
+"lat": 46.1392618,
+"lon": 12.2089913,
+"tipo": "tertiary_link",
+"nome": "Via Dino Buzzati",
+"classe": "highway",
+"comune": "Belluno",
+"fonte": "photon"
+},
+{
+"lat": 46.1346731,
+"lon": 12.2191693,
+"tipo": "tertiary",
+"nome": "Via Dino Buzzati",
+"classe": "highway",
+"comune": "Belluno",
+"fonte": "photon"
+}
+],
+"W|Teatro Dino Buzzati|Belluno": [],
+"Belluno, provincia di Belluno": [
+{
+"lat": 46.1375185,
+"lon": 12.2181711,
+"tipo": "administrative",
+"nome": "Belluno",
+"classe": "boundary",
+"comune": "Belluno"
+}
+],
+"Belluno, Belluno": [
+{
+"lat": 46.1375185,
+"lon": 12.2181711,
+"tipo": "administrative",
+"nome": "Belluno",
+"classe": "boundary",
+"comune": "Belluno"
+}
+],
+"W|Belluno|Belluno": [
+[
+46.140831,
+12.215561
 ]
+],
+"Cortina d'Ampezzo, Cortina d'Ampezzo": [
+{
+"lat": 46.5383332,
+"lon": 12.1373506,
+"tipo": "town",
+"nome": "Cortina d'Ampezzo",
+"classe": "place",
+"comune": "Cortina d'Ampezzo"
+},
+{
+"lat": 46.5549669,
+"lon": 12.1587513,
+"tipo": "winter_sports",
+"nome": "Cortina d'Ampezzo",
+"classe": "landuse",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Feltre, Feltre": [
+{
+"lat": 46.0129958,
+"lon": 11.9114212,
+"tipo": "station",
+"nome": "Feltre",
+"classe": "railway",
+"comune": "Feltre"
+},
+{
+"lat": 46.0163755,
+"lon": 11.9062541,
+"tipo": "town",
+"nome": "Feltre",
+"classe": "place",
+"comune": "Feltre"
+}
+],
+"W|Feltre|Feltre": [
+[
+46.016667,
+11.9
+],
+[
+46.02085,
+11.90031
+]
+],
+"Feltre, provincia di Belluno": [
+{
+"lat": 46.0463692,
+"lon": 11.9323564,
+"tipo": "administrative",
+"nome": "Feltre",
+"classe": "boundary",
+"comune": "Feltre"
+},
+{
+"lat": 46.0163755,
+"lon": 11.9062541,
+"tipo": "town",
+"nome": "Feltre",
+"classe": "place",
+"comune": "Feltre"
+}
+],
+"Pedavena, Pedavena": [
+{
+"lat": 46.0396242,
+"lon": 11.8804327,
+"tipo": "village",
+"nome": "Pedavena",
+"classe": "place",
+"comune": "Pedavena"
+}
+],
+"W|Pedavena|Pedavena": [
+[
+46.033333,
+11.883333
+],
+[
+46.03951,
+11.8831
+]
+],
+"Pedavena, provincia di Belluno": [
+{
+"lat": 46.0458713,
+"lon": 11.8595495,
+"tipo": "administrative",
+"nome": "Pedavena",
+"classe": "boundary",
+"comune": "Pedavena"
+},
+{
+"lat": 46.0396242,
+"lon": 11.8804327,
+"tipo": "village",
+"nome": "Pedavena",
+"classe": "place",
+"comune": "Pedavena"
+}
+],
+"Cinema La Petit Lumiere, Belluno": [],
+"P|Cinema La Petit Lumiere, Belluno": [],
+"W|Cinema La Petit Lumiere|Belluno": [],
+"Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": [],
+"P|Cinema Eden-Alexander Girardi, Cortina d'Ampezzo": [
+{
+"lat": 46.5403303,
+"lon": 12.1314123,
+"tipo": "yes",
+"nome": "Alexander Girardi Hall",
+"classe": "office",
+"comune": "Cortina d'Ampezzo",
+"fonte": "photon"
+}
+],
+"W|Cinema Eden-Alexander Girardi|Cortina d'Ampezzo": [],
+"Cortina d'Ampezzo, provincia di Belluno": [
+{
+"lat": 46.5685125,
+"lon": 12.1323186,
+"tipo": "administrative",
+"nome": "Cortina d'Ampezzo",
+"classe": "boundary",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Cinema Dolomiti, Falcade": [],
+"P|Cinema Dolomiti, Falcade": [
+{
+"lat": 46.3486626,
+"lon": 11.0910096,
+"tipo": "cinema",
+"nome": "Cinema Dolomiti",
+"classe": "amenity",
+"comune": "Predaia",
+"fonte": "photon"
+},
+{
+"lat": 46.3673395,
+"lon": 11.8969588,
+"tipo": "estate_agent",
+"nome": "Agenzia Immobiliare Dolomiti Falcade",
+"classe": "office",
+"comune": "Falcade",
+"fonte": "photon"
+},
+{
+"lat": 46.3611632,
+"lon": 11.8802394,
+"tipo": "residential",
+"nome": "Via Dolomiti",
+"classe": "highway",
+"comune": "Falcade",
+"fonte": "photon"
+}
+],
+"W|Cinema Dolomiti|Falcade": [],
+"Falcade, provincia di Belluno": [
+{
+"lat": 46.3581276,
+"lon": 11.8721031,
+"tipo": "administrative",
+"nome": "Falcade",
+"classe": "boundary",
+"comune": "Falcade"
+}
+],
+"Cinema Teatro Officinema, Feltre": [],
+"P|Cinema Teatro Officinema, Feltre": [],
+"W|Cinema Teatro Officinema|Feltre": [],
+"Santo Stefano di Cadore, provincia di Belluno": [
+{
+"lat": 46.5822169,
+"lon": 12.6453686,
+"tipo": "administrative",
+"nome": "Santo Stefano di Cadore",
+"classe": "boundary",
+"comune": "Santo Stefano di Cadore"
+},
+{
+"lat": 46.5579382,
+"lon": 12.5491422,
+"tipo": "village",
+"nome": "Santo Stefano di Cadore",
+"classe": "place",
+"comune": "Santo Stefano di Cadore"
+}
+],
+"Teatro dell'Aquila, Fermo": [
+{
+"lat": 43.1602632,
+"lon": 13.7172792,
+"tipo": "theatre",
+"nome": "Teatro dell'Aquila",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Fermo, provincia di Fermo": [
+{
+"lat": 43.1615947,
+"lon": 13.7182225,
+"tipo": "administrative",
+"nome": "Fermo",
+"classe": "boundary",
+"comune": "Fermo"
+}
+],
+"Fermo, Fermo": [
+{
+"lat": 43.1615947,
+"lon": 13.7182225,
+"tipo": "administrative",
+"nome": "Fermo",
+"classe": "boundary",
+"comune": "Fermo"
+}
+],
+"W|Fermo|Fermo": [
+[
+43.161284,
+13.718397
+]
+],
+"Teatro Nuovo, Fermo": [
+{
+"lat": 43.189001,
+"lon": 13.7603193,
+"tipo": "theatre",
+"nome": "Teatro nuovo di Capodarco",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Cinema Sala degli Artisti, Fermo": [
+{
+"lat": 43.1622125,
+"lon": 13.7196002,
+"tipo": "cinema",
+"nome": "Cinema Sala degli Artisti",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Multiplex \"Super 8\", Fermo": [
+{
+"lat": 43.1749359,
+"lon": 13.6754601,
+"tipo": "cinema",
+"nome": "Multiplex \"Super 8\"",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Manzoni, Montegiorgio": [],
+"P|Manzoni, Montegiorgio": [],
+"Via G. Cestoni, 2 - Montegiorgio (Fermo)": [],
+"P|Via G. Cestoni, 2 - Montegiorgio (Fermo)": [],
+"W|Manzoni|Montegiorgio": [
+[
+41.890576,
+12.506509
+],
+[
+44.58055,
+7.94335
+]
+],
+"Montegiorgio, provincia di Fermo": [
+{
+"lat": 43.132253,
+"lon": 13.536383,
+"tipo": "administrative",
+"nome": "Montegiorgio",
+"classe": "boundary",
+"comune": "Montegiorgio"
+}
+],
+"Giometti Cinema, Porto Sant'Elpidio": [
+{
+"lat": 43.2887609,
+"lon": 13.7366725,
+"tipo": "cinema",
+"nome": "Giometti Cinema",
+"classe": "amenity",
+"comune": "Porto Sant'Elpidio"
+}
+],
+"Porto Sant'Elpidio, provincia di Fermo": [
+{
+"lat": 43.2586872,
+"lon": 13.7584226,
+"tipo": "administrative",
+"nome": "Porto Sant'Elpidio",
+"classe": "boundary",
+"comune": "Porto Sant'Elpidio"
+}
+],
+"Cine Teatro Nuovo (Capodarco), Fermo": [],
+"P|Cine Teatro Nuovo (Capodarco), Fermo": [
+{
+"lat": 43.189001,
+"lon": 13.7603193,
+"tipo": "theatre",
+"nome": "Teatro nuovo di Capodarco",
+"classe": "amenity",
+"comune": "Fermo",
+"fonte": "photon"
+}
+],
+"Arena Cortile Bazzani (Porto San Giorgio), Porto San Giorgio": [],
+"P|Arena Cortile Bazzani (Porto San Giorgio), Porto San Giorgio": [
+{
+"lat": 43.1808101,
+"lon": 13.7972087,
+"tipo": "recreation_ground",
+"nome": "Arena Europa",
+"classe": "landuse",
+"comune": "Porto San Giorgio",
+"fonte": "photon"
+},
+{
+"lat": 42.3466884,
+"lon": 13.4012235,
+"tipo": "city_gate",
+"nome": "Porta Bazzano",
+"classe": "historic",
+"comune": "L'Aquila",
+"fonte": "photon"
+},
+{
+"lat": 42.346832,
+"lon": 13.4011942,
+"tipo": "square",
+"nome": "Piazzetta di Porta Bazzano",
+"classe": "place",
+"comune": "L'Aquila",
+"fonte": "photon"
+}
+],
+"Arena Cortile Bazzani, Porto San Giorgio": [],
+"P|Arena Cortile Bazzani, Porto San Giorgio": [],
+"Porto San Giorgio, Lungomare Gramsci 157, Porto San Giorgio": [],
+"P|Porto San Giorgio, Lungomare Gramsci 157, Porto San Giorgio": [
+{
+"lat": 43.1670412,
+"lon": 13.8059001,
+"tipo": "residential",
+"nome": "Lungomare Antonio Gramsci",
+"classe": "highway",
+"comune": "Porto San Giorgio",
+"fonte": "photon"
+},
+{
+"lat": 43.1980225,
+"lon": 13.7908517,
+"tipo": "tertiary",
+"nome": "Lungomare Antonio Gramsci",
+"classe": "highway",
+"comune": "Porto San Giorgio",
+"fonte": "photon"
+},
+{
+"lat": 43.1657285,
+"lon": 13.810899,
+"tipo": "marina",
+"nome": "Marina di Porto San Giorgio",
+"classe": "leisure",
+"comune": "Porto San Giorgio",
+"fonte": "photon"
+}
+],
+"Porto San Giorgio, provincia di Fermo": [
+{
+"lat": 43.1826562,
+"lon": 13.7933863,
+"tipo": "administrative",
+"nome": "Porto San Giorgio",
+"classe": "boundary",
+"comune": "Porto San Giorgio"
+}
+],
+"Cinema Multiplex Super 8, Fermo": [
+{
+"lat": 43.1749359,
+"lon": 13.6754601,
+"tipo": "cinema",
+"nome": "Multiplex \"Super 8\"",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Cinema Sala degli Artisti cinema, Fermo": [
+{
+"lat": 43.1622125,
+"lon": 13.7196002,
+"tipo": "cinema",
+"nome": "Cinema Sala degli Artisti",
+"classe": "amenity",
+"comune": "Fermo"
+}
+],
+"Cinema Cortile delle Magnolie, Porto San Giorgio": [],
+"P|Cinema Cortile delle Magnolie, Porto San Giorgio": [],
+"W|Cinema Cortile delle Magnolie|Porto San Giorgio": [],
+"Cinema Multiplex Giometti Cinema Porto Sant'Elipdio, Porto Sant'Elpidio": [],
+"P|Cinema Multiplex Giometti Cinema Porto Sant'Elipdio, Porto Sant'Elpidio": [
+{
+"lat": 43.2887609,
+"lon": 13.7366725,
+"tipo": "cinema",
+"nome": "Giometti Cinema",
+"classe": "amenity",
+"comune": "Porto Sant'Elpidio",
+"fonte": "photon"
+}
+],
+"W|Cinema Multiplex Giometti Cinema Porto Sant'Elipdio|Porto Sant'Elpidio": [],
+"Uci Cinemas Porto Sant'Elpidio, Porto Sant'Elpidio": [],
+"P|Uci Cinemas Porto Sant'Elpidio, Porto Sant'Elpidio": [
+{
+"lat": 43.2586872,
+"lon": 13.7584226,
+"tipo": "town",
+"nome": "Porto Sant'Elpidio",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 43.2567342,
+"lon": 13.7607928,
+"tipo": "station",
+"nome": "Porto Sant'Elpidio",
+"classe": "railway",
+"comune": "Porto Sant'Elpidio",
+"fonte": "photon"
+},
+{
+"lat": 43.2322731,
+"lon": 13.749851,
+"tipo": "charging_station",
+"nome": "Porto Sant'Elpidio Supercharger",
+"classe": "amenity",
+"comune": "Porto Sant'Elpidio",
+"fonte": "photon"
+}
+],
+"W|Uci Cinemas Porto Sant'Elpidio|Porto Sant'Elpidio": []
 }
