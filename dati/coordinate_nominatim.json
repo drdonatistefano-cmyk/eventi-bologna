@@ -19091,7 +19091,37 @@
 "P|Cinema Teatro Officinema, Feltre": "2026-12-13",
 "Cinema Teatro Concordia, San Benedetto del Tronto": "2026-12-13",
 "Cinema Multisala Delle Palme, San Benedetto del Tronto": "2026-12-13",
-"UCI Cinemas Palariviera, San Benedetto del Tronto": "2026-12-13"
+"UCI Cinemas Palariviera, San Benedetto del Tronto": "2026-12-13",
+"Musei, provincia di Sud Sardegna": "2026-12-13",
+"Musei, città metropolitana di Sud Sardegna": "2026-12-13",
+"Musei, Sud Sardegna": "2026-12-13",
+"Monastir, provincia di Sud Sardegna": "2026-12-13",
+"Iglesias, provincia di Sud Sardegna": "2026-12-13",
+"Iglesias, città metropolitana di Sud Sardegna": "2026-12-13",
+"Sant'Antioco, provincia di Sud Sardegna": "2026-12-13",
+"Sant'Antioco, città metropolitana di Sud Sardegna": "2026-12-13",
+"Sant'Antioco, Sud Sardegna": "2026-12-13",
+"Tuili, provincia di Sud Sardegna": "2026-12-13",
+"Muravera, provincia di Sud Sardegna": "2026-12-13",
+"Muravera, città metropolitana di Sud Sardegna": "2026-12-13",
+"Muravera, Sud Sardegna": "2026-12-13",
+"Villaputzu, provincia di Sud Sardegna": "2026-12-13",
+"Tratalias, provincia di Sud Sardegna": "2026-12-13",
+"Tratalias, città metropolitana di Sud Sardegna": "2026-12-13",
+"Tratalias, Sud Sardegna": "2026-12-13",
+"Carbonia, provincia di Sud Sardegna": "2026-12-13",
+"Carbonia, città metropolitana di Sud Sardegna": "2026-12-13",
+"Carbonia, Sud Sardegna": "2026-12-13",
+"Barumini, provincia di Sud Sardegna": "2026-12-13",
+"Carloforte, provincia di Sud Sardegna": "2026-12-13",
+"Carloforte, città metropolitana di Sud Sardegna": "2026-12-13",
+"Carloforte, Sud Sardegna": "2026-12-13",
+"Genoni, provincia di Sud Sardegna": "2026-12-13",
+"San Vito, provincia di Sud Sardegna": "2026-12-13",
+"San Sperate, provincia di Sud Sardegna": "2026-12-13",
+"San Sperate, città metropolitana di Sud Sardegna": "2026-12-13",
+"San Sperate, Sud Sardegna": "2026-12-13",
+"Pala Terni Terni, Terni": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -104059,5 +104089,1378 @@
 "fonte": "photon"
 }
 ],
-"W|UCI Cinemas Palariviera|San Benedetto del Tronto": []
+"W|UCI Cinemas Palariviera|San Benedetto del Tronto": [],
+"Musei, Musei": [
+{
+"lat": 39.3100592,
+"lon": 8.6603127,
+"tipo": "motorway_junction",
+"nome": "Musei",
+"classe": "highway",
+"comune": "Domunoas/Domusnovas"
+},
+{
+"lat": 39.3048898,
+"lon": 8.7126177,
+"tipo": "stream",
+"nome": "Riu Coddu de Musei",
+"classe": "waterway",
+"comune": "Musei"
+}
+],
+"W|Musei|Musei": [
+[
+39.302026,
+8.667526
+],
+[
+39.30232,
+8.66613
+]
+],
+"Musei, provincia di Sud Sardegna": [],
+"P|Musei, provincia di Sud Sardegna": [
+{
+"lat": 40.3214448,
+"lon": 9.3336531,
+"tipo": "museum",
+"nome": "MAN - Museo d'Arte della Provincia di Nuoro",
+"classe": "tourism",
+"comune": "Nuoro",
+"fonte": "photon"
+},
+{
+"lat": 39.301667,
+"lon": 8.6688916,
+"tipo": "post_office",
+"nome": "Ufficio Postale di Musei",
+"classe": "amenity",
+"comune": "Musei",
+"fonte": "photon"
+},
+{
+"lat": 39.30231,
+"lon": 8.6673786,
+"tipo": "townhall",
+"nome": "Comune di Musei",
+"classe": "amenity",
+"comune": "Musei",
+"fonte": "photon"
+}
+],
+"Musei, città metropolitana di Sud Sardegna": [],
+"P|Musei, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Musei, Sud Sardegna": [],
+"P|Musei, Sud Sardegna": [
+{
+"lat": 39.302285,
+"lon": 8.6674064,
+"tipo": "village",
+"nome": "Musei",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.3028872,
+"lon": 8.6662106,
+"tipo": "tertiary",
+"nome": "Via Sardegna",
+"classe": "highway",
+"comune": "Musei",
+"fonte": "photon"
+},
+{
+"lat": 39.2225373,
+"lon": 9.1168452,
+"tipo": "university",
+"nome": "Cittadella dei Musei",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Monastir, Monastir": [
+{
+"lat": 39.3871687,
+"lon": 9.0440531,
+"tipo": "townhall",
+"nome": "Comune di Monastir",
+"classe": "amenity",
+"comune": "Muristenis/Monastir"
+},
+{
+"lat": 39.3706493,
+"lon": 9.0473504,
+"tipo": "motorway_junction",
+"nome": "Monastir",
+"classe": "highway",
+"comune": "Muristenis/Monastir"
+},
+{
+"lat": 39.3938521,
+"lon": 9.0372045,
+"tipo": "dam",
+"nome": "Traversa di Monastir",
+"classe": "waterway",
+"comune": "Muristenis/Monastir"
+}
+],
+"W|Monastir|Monastir": [
+[
+35.77799,
+10.82617
+],
+[
+35.783333,
+10.833333
+],
+[
+39.384468,
+9.044495
+],
+[
+41.031944,
+21.334722
+],
+[
+39.3836,
+9.04445
+]
+],
+"Monastir, provincia di Sud Sardegna": [],
+"P|Monastir, provincia di Sud Sardegna": [
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"Iglesias, Iglesias": [
+{
+"lat": 39.3105007,
+"lon": 8.5402652,
+"tipo": "train_station",
+"nome": "Iglesias",
+"classe": "building",
+"comune": "Igrèsias/Iglesias"
+},
+{
+"lat": 39.3105383,
+"lon": 8.5397439,
+"tipo": "station",
+"nome": "Iglesias",
+"classe": "railway",
+"comune": "Igrèsias/Iglesias"
+},
+{
+"lat": 39.3104961,
+"lon": 8.5397419,
+"tipo": "stop",
+"nome": "Iglesias",
+"classe": "railway",
+"comune": "Igrèsias/Iglesias"
+}
+],
+"W|Iglesias|Iglesias": [
+[
+39.310261,
+8.537235
+],
+[
+42.297778,
+-3.99
+],
+[
+17.595278,
+-95.021667
+]
+],
+"Iglesias, provincia di Sud Sardegna": [],
+"P|Iglesias, provincia di Sud Sardegna": [
+{
+"lat": 39.3126241,
+"lon": 8.5374112,
+"tipo": "bank",
+"nome": "Banco di Sardegna",
+"classe": "amenity",
+"comune": "Igrèsias / Iglesias",
+"fonte": "photon"
+},
+{
+"lat": 39.3096159,
+"lon": 8.5469092,
+"tipo": "cemetery",
+"nome": "Cimitero di Iglesias",
+"classe": "landuse",
+"comune": "Igrèsias / Iglesias",
+"fonte": "photon"
+},
+{
+"lat": 39.2695821,
+"lon": 8.4693774,
+"tipo": "residential",
+"nome": "Vico Secondo di Via Iglesias",
+"classe": "highway",
+"comune": "Gonnesa",
+"fonte": "photon"
+}
+],
+"Iglesias, città metropolitana di Sud Sardegna": [],
+"P|Iglesias, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Iglesias, Sud Sardegna": [
+{
+"lat": 39.2985709,
+"lon": 8.509631,
+"tipo": "motorway_junction",
+"nome": "Iglesias",
+"classe": "highway",
+"comune": "Igrèsias/Iglesias"
+}
+],
+"Iglesias, Italia": [
+{
+"lat": 39.3125402,
+"lon": 8.5341109,
+"tipo": "administrative",
+"nome": "Igrèsias/Iglesias",
+"classe": "boundary",
+"comune": "Igrèsias/Iglesias"
+}
+],
+"Sant'Antioco, Sant'Antioco": [
+{
+"lat": 39.0654902,
+"lon": 8.4604923,
+"tipo": "marina",
+"nome": "Sant'Antioco",
+"classe": "leisure",
+"comune": "Santu Antiogu/Sant'Antioco"
+}
+],
+"W|Sant'Antioco|Sant'Antioco": [
+[
+39.06637,
+8.45448
+],
+[
+39.07017,
+8.45243
+],
+[
+40.119593,
+8.83359
+],
+[
+40.644444,
+8.8925
+],
+[
+40.633743,
+8.8229
+],
+[
+40.6447,
+8.89277
+]
+],
+"Sant'Antioco, provincia di Sud Sardegna": [],
+"P|Sant'Antioco, provincia di Sud Sardegna": [
+{
+"lat": 39.0657111,
+"lon": 8.4573417,
+"tipo": "house",
+"nome": "Ex Stazione ferroviaria di Sant'Antioco",
+"classe": "building",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+},
+{
+"lat": 39.0654687,
+"lon": 8.4553447,
+"tipo": "bank",
+"nome": "Banco di Sardegna",
+"classe": "amenity",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+},
+{
+"lat": 40.2362333,
+"lon": 8.6136847,
+"tipo": "place_of_worship",
+"nome": "Sant'Antioco",
+"classe": "amenity",
+"comune": "Iscanu/Scano di Montiferro",
+"fonte": "photon"
+}
+],
+"Sant'Antioco, città metropolitana di Sud Sardegna": [],
+"P|Sant'Antioco, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 39.0657111,
+"lon": 8.4573417,
+"tipo": "house",
+"nome": "Ex Stazione ferroviaria di Sant'Antioco",
+"classe": "building",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+},
+{
+"lat": 39.0654687,
+"lon": 8.4553447,
+"tipo": "bank",
+"nome": "Banco di Sardegna",
+"classe": "amenity",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+}
+],
+"Sant'Antioco, Sud Sardegna": [],
+"P|Sant'Antioco, Sud Sardegna": [
+{
+"lat": 39.0831801,
+"lon": 8.48834,
+"tipo": "secondary",
+"nome": "Strada Statale 126 Sud Occidentale Sarda",
+"classe": "highway",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+},
+{
+"lat": 39.0806683,
+"lon": 8.4165825,
+"tipo": "secondary",
+"nome": "Strada Statale 126 dir Sud Occidentale Sarda",
+"classe": "highway",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+}
+],
+"Sant'Antioco, Italia": [
+{
+"lat": 39.0648291,
+"lon": 8.4562962,
+"tipo": "administrative",
+"nome": "Santu Antiogu/Sant'Antioco",
+"classe": "boundary",
+"comune": "Santu Antiogu/Sant'Antioco"
+},
+{
+"lat": 39.0353458,
+"lon": 8.4117701,
+"tipo": "island",
+"nome": "Santu Antiogu/Sant'Antióccu/Sant'Antioco",
+"classe": "place",
+"comune": ""
+}
+],
+"Tuili, Tuili": [
+{
+"lat": 39.716181,
+"lon": 8.953672,
+"tipo": "grave_yard",
+"nome": "Cimitero di Tuili",
+"classe": "amenity",
+"comune": "Tuili"
+},
+{
+"lat": 39.7134176,
+"lon": 8.9590149,
+"tipo": "school",
+"nome": "Scuola Primaria Tuili",
+"classe": "amenity",
+"comune": "Tuili"
+},
+{
+"lat": 39.7151229,
+"lon": 8.9599219,
+"tipo": "townhall",
+"nome": "Comune di Tuili",
+"classe": "amenity",
+"comune": "Tuili"
+}
+],
+"W|Tuili|Tuili": [
+[
+39.714747,
+8.959823
+],
+[
+39.71477,
+8.9602
+],
+[
+11.983333,
+-1.383333
+]
+],
+"Tuili, provincia di Sud Sardegna": [],
+"P|Tuili, provincia di Sud Sardegna": [
+{
+"lat": 39.7058854,
+"lon": 8.9931748,
+"tipo": "cafe",
+"nome": "Bar di Su Nuraxi",
+"classe": "amenity",
+"comune": "Tuili",
+"fonte": "photon"
+},
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"Muravera, Muravera": [
+{
+"lat": 39.42152,
+"lon": 9.5700097,
+"tipo": "bus_stop",
+"nome": "Muravera",
+"classe": "highway",
+"comune": "Murera/Muravera"
+},
+{
+"lat": 39.4217866,
+"lon": 9.570953,
+"tipo": "bus_stop",
+"nome": "Muravera",
+"classe": "highway",
+"comune": "Murera/Muravera"
+},
+{
+"lat": 39.4153184,
+"lon": 9.5923989,
+"tipo": "industrial",
+"nome": "Zona industrale Muravera",
+"classe": "landuse",
+"comune": "Murera/Muravera"
+}
+],
+"W|Muravera|Muravera": [
+[
+39.419619,
+9.576302
+],
+[
+39.41972,
+9.57471
+]
+],
+"Muravera, provincia di Sud Sardegna": [],
+"P|Muravera, provincia di Sud Sardegna": [
+{
+"lat": 39.4200048,
+"lon": 9.5795383,
+"tipo": "social_centre",
+"nome": "Circolo di lettura Di Bella",
+"classe": "amenity",
+"comune": "Muravera",
+"fonte": "photon"
+},
+{
+"lat": 39.2975145,
+"lon": 9.6093329,
+"tipo": "museum",
+"nome": "Ceas Centro di educazione ambientale - Naturalia",
+"classe": "tourism",
+"comune": "Murera/Muravera",
+"fonte": "photon"
+},
+{
+"lat": 39.3168555,
+"lon": 9.604108,
+"tipo": "caravan_site",
+"nome": "Spiaggia di Feraxi",
+"classe": "tourism",
+"comune": "Murera/Muravera",
+"fonte": "photon"
+}
+],
+"Muravera, città metropolitana di Sud Sardegna": [],
+"P|Muravera, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Muravera, Sud Sardegna": [],
+"P|Muravera, Sud Sardegna": [
+{
+"lat": 39.420945,
+"lon": 9.573551,
+"tipo": "village",
+"nome": "Murera/Muravera",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.2628907,
+"lon": 8.7621669,
+"tipo": "tertiary",
+"nome": "Via Muravera",
+"classe": "highway",
+"comune": "Macumere/Macomèr",
+"fonte": "photon"
+},
+{
+"lat": 39.4396094,
+"lon": 9.5722334,
+"tipo": "educational_institution",
+"nome": "Istituto Comprensivo Villaputzu-Muravera",
+"classe": "office",
+"comune": "Biddeputzi/Villaputzu",
+"fonte": "photon"
+}
+],
+"Villaputzu, Villaputzu": [
+{
+"lat": 39.5412128,
+"lon": 9.5043068,
+"tipo": "nature_reserve",
+"nome": "Cantiere forestale M.Cardiga Villaputzu",
+"classe": "leisure",
+"comune": "Biddeputzi/Villaputzu"
+},
+{
+"lat": 39.4371834,
+"lon": 9.5683391,
+"tipo": "cemetery",
+"nome": "Cimitero di Villaputzu",
+"classe": "landuse",
+"comune": "Biddeputzi/Villaputzu"
+},
+{
+"lat": 39.4458044,
+"lon": 9.5655762,
+"tipo": "track",
+"nome": "Svincolo sostitutivo per Villaputzu",
+"classe": "highway",
+"comune": "Biddeputzi/Villaputzu"
+}
+],
+"W|Villaputzu|Villaputzu": [
+[
+39.439167,
+9.576111
+],
+[
+39.44058,
+9.57564
+]
+],
+"Villaputzu, provincia di Sud Sardegna": [],
+"P|Villaputzu, provincia di Sud Sardegna": [
+{
+"lat": 39.4389323,
+"lon": 9.6361877,
+"tipo": "tower",
+"nome": "Torre di Porto Corallo",
+"classe": "man_made",
+"comune": "Biddeputzi/Villaputzu",
+"fonte": "photon"
+},
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"Tratalias, Tratalias": [
+{
+"lat": 39.0979067,
+"lon": 8.571811,
+"tipo": "hamlet",
+"nome": "Tratalias Vecchio",
+"classe": "place",
+"comune": "Tratalias"
+},
+{
+"lat": 39.0967679,
+"lon": 8.5908444,
+"tipo": "forest",
+"nome": "Pineta Tratalias",
+"classe": "landuse",
+"comune": "Tratalias"
+},
+{
+"lat": 39.1021549,
+"lon": 8.5787347,
+"tipo": "school",
+"nome": "Scuola Primaria Tratalias",
+"classe": "amenity",
+"comune": "Tratalias"
+}
+],
+"W|Tratalias|Tratalias": [
+[
+39.102624,
+8.579121
+],
+[
+39.10347,
+8.57858
+]
+],
+"Tratalias, provincia di Sud Sardegna": [],
+"P|Tratalias, provincia di Sud Sardegna": [
+{
+"lat": 39.1058136,
+"lon": 8.5776454,
+"tipo": "police",
+"nome": "Stazione dei Carabinieri di Tratalias",
+"classe": "amenity",
+"comune": "Tratalias",
+"fonte": "photon"
+},
+{
+"lat": 39.1002348,
+"lon": 8.5952188,
+"tipo": "dam",
+"nome": "Sbarramento di Bastuppa",
+"classe": "waterway",
+"comune": "Tratalias",
+"fonte": "photon"
+},
+{
+"lat": 39.0849895,
+"lon": 8.6036222,
+"tipo": "dam",
+"nome": "Sbarramento di Case Miais",
+"classe": "waterway",
+"comune": "Tratalias",
+"fonte": "photon"
+}
+],
+"Tratalias, città metropolitana di Sud Sardegna": [],
+"P|Tratalias, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Tratalias, Sud Sardegna": [],
+"P|Tratalias, Sud Sardegna": [
+{
+"lat": 39.1035305,
+"lon": 8.5789604,
+"tipo": "village",
+"nome": "Tratalias",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.0974199,
+"lon": 8.5719801,
+"tipo": "museum",
+"nome": "Museo del Territorio Trataliese",
+"classe": "tourism",
+"comune": "Tratalias",
+"fonte": "photon"
+},
+{
+"lat": 39.0979067,
+"lon": 8.571811,
+"tipo": "hamlet",
+"nome": "Tratalias Vecchio",
+"classe": "place",
+"comune": "Tratalias",
+"fonte": "photon"
+}
+],
+"Carbonia, Carbonia": [
+{
+"lat": 39.196793,
+"lon": 8.5031446,
+"tipo": "motorway_junction",
+"nome": "Carbonia",
+"classe": "highway",
+"comune": "Carbonia"
+},
+{
+"lat": 39.164128,
+"lon": 8.5129293,
+"tipo": "station",
+"nome": "Carbonia Serbariu",
+"classe": "railway",
+"comune": "Carbonia"
+},
+{
+"lat": 39.1696797,
+"lon": 8.5090753,
+"tipo": "stop",
+"nome": "Carbonia Stato",
+"classe": "railway",
+"comune": "Carbonia"
+}
+],
+"W|Carbonia|Carbonia": [
+[
+39.166803,
+8.521957
+]
+],
+"Carbonia, provincia di Sud Sardegna": [],
+"P|Carbonia, provincia di Sud Sardegna": [
+{
+"lat": 39.1588288,
+"lon": 8.5215394,
+"tipo": "beekeeper",
+"nome": "Apicoltura Apiflora - Miele di Sardegna",
+"classe": "craft",
+"comune": "Carbonia",
+"fonte": "photon"
+},
+{
+"lat": 39.902223,
+"lon": 8.5828307,
+"tipo": "public",
+"nome": "Provìntzia de Aristanis/Provincia di Oristano",
+"classe": "building",
+"comune": "Oristano",
+"fonte": "photon"
+},
+{
+"lat": 39.164128,
+"lon": 8.5129293,
+"tipo": "station",
+"nome": "Carbonia Serbariu",
+"classe": "railway",
+"comune": "Carbonia",
+"fonte": "photon"
+}
+],
+"Carbonia, città metropolitana di Sud Sardegna": [],
+"P|Carbonia, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Carbonia, Sud Sardegna": [],
+"P|Carbonia, Sud Sardegna": [
+{
+"lat": 39.1543127,
+"lon": 8.5103581,
+"tipo": "primary",
+"nome": "Rotatoria Carbonia Sud",
+"classe": "highway",
+"comune": "Carbonia",
+"fonte": "photon"
+},
+{
+"lat": 39.1467374,
+"lon": 8.5116206,
+"tipo": "primary",
+"nome": "Strada Statale 126 Sud Occidentale Sarda",
+"classe": "highway",
+"comune": "Carbonia",
+"fonte": "photon"
+},
+{
+"lat": 39.1535801,
+"lon": 8.5104695,
+"tipo": "primary",
+"nome": "Strada statale 126 Sud Occidentale Sarda",
+"classe": "highway",
+"comune": "Carbonia",
+"fonte": "photon"
+}
+],
+"Carbonia, Italia": [
+{
+"lat": 39.165332,
+"lon": 8.527834,
+"tipo": "administrative",
+"nome": "Carbonia",
+"classe": "boundary",
+"comune": "Carbonia"
+}
+],
+"Barumini, Barumini": [
+{
+"lat": 39.7058674,
+"lon": 8.9908939,
+"tipo": "grassland",
+"nome": "Su Nuraxi",
+"classe": "natural",
+"comune": "Barùmini/Barumini"
+}
+],
+"W|Barumini|Barumini": [
+[
+39.703753,
+9.003639
+],
+[
+39.70215,
+9.00338
+],
+[
+39.700151,
+9.001497
+]
+],
+"Barumini, provincia di Sud Sardegna": [],
+"P|Barumini, provincia di Sud Sardegna": [
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"Carloforte, Carloforte": [
+{
+"lat": 39.1444532,
+"lon": 8.3078274,
+"tipo": "ferry_terminal",
+"nome": "Carloforte",
+"classe": "amenity",
+"comune": "U Pàize/Carloforte"
+},
+{
+"lat": 39.145001,
+"lon": 8.307967,
+"tipo": "ferry_terminal",
+"nome": "Carloforte",
+"classe": "amenity",
+"comune": "U Pàize/Carloforte"
+},
+{
+"lat": 39.1285225,
+"lon": 8.304736,
+"tipo": "cemetery",
+"nome": "Cimitero di Carloforte",
+"classe": "landuse",
+"comune": "U Pàize/Carloforte"
+}
+],
+"W|Carloforte|Carloforte": [
+[
+39.145006,
+8.305449
+],
+[
+39.14081,
+8.3039
+]
+],
+"Carloforte, provincia di Sud Sardegna": [],
+"P|Carloforte, provincia di Sud Sardegna": [
+{
+"lat": 39.1285225,
+"lon": 8.304736,
+"tipo": "cemetery",
+"nome": "Cimitero di Carloforte",
+"classe": "landuse",
+"comune": "U Pàize/Carloforte",
+"fonte": "photon"
+},
+{
+"lat": 39.1427091,
+"lon": 8.3056023,
+"tipo": "yes",
+"nome": "Monumento ai Caduti di Carloforte",
+"classe": "building",
+"comune": "U Pàize/Carloforte",
+"fonte": "photon"
+},
+{
+"lat": 39.1457791,
+"lon": 8.3056162,
+"tipo": "townhall",
+"nome": "Comune di Carloforte",
+"classe": "amenity",
+"comune": "Carloforte",
+"fonte": "photon"
+}
+],
+"Carloforte, città metropolitana di Sud Sardegna": [],
+"P|Carloforte, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Carloforte, Sud Sardegna": [],
+"P|Carloforte, Sud Sardegna": [
+{
+"lat": 39.1454814,
+"lon": 8.306427,
+"tipo": "village",
+"nome": "U Pàize/Carloforte",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.1285225,
+"lon": 8.304736,
+"tipo": "cemetery",
+"nome": "Cimitero di Carloforte",
+"classe": "landuse",
+"comune": "U Pàize/Carloforte",
+"fonte": "photon"
+},
+{
+"lat": 39.0714067,
+"lon": 8.4478585,
+"tipo": "residential",
+"nome": "Via Carloforte",
+"classe": "highway",
+"comune": "Santu Antiogu/Sant'Antioco",
+"fonte": "photon"
+}
+],
+"Genoni, Genoni": [
+{
+"lat": 39.7940066,
+"lon": 9.0083019,
+"tipo": "townhall",
+"nome": "Comune di Genoni",
+"classe": "amenity",
+"comune": "Geroni/Genoni"
+},
+{
+"lat": 39.7954546,
+"lon": 9.0126973,
+"tipo": "cemetery",
+"nome": "Cimitero di Genoni",
+"classe": "landuse",
+"comune": "Geroni/Genoni"
+}
+],
+"W|Genoni|Genoni": [
+[
+39.793897,
+9.006987
+],
+[
+39.79361,
+9.00797
+]
+],
+"Genoni, provincia di Sud Sardegna": [],
+"P|Genoni, provincia di Sud Sardegna": [
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"San Vito, San Vito": [
+{
+"lat": 41.0134114,
+"lon": 17.1929243,
+"tipo": "beach",
+"nome": "San Vito",
+"classe": "natural",
+"comune": "Polignano a Mare"
+},
+{
+"lat": 45.4793073,
+"lon": 10.4117378,
+"tipo": "unclassified",
+"nome": "San Vito",
+"classe": "highway",
+"comune": "Bedizzole"
+},
+{
+"lat": 46.0754092,
+"lon": 11.1388973,
+"tipo": "bus_stop",
+"nome": "San Vito",
+"classe": "highway",
+"comune": "Trento"
+}
+],
+"W|San Vito|San Vito": [
+[
+39.441894,
+9.540424
+],
+[
+8.839985,
+-82.978381
+],
+[
+8.820833,
+-82.970833
+],
+[
+45.41736,
+9.01374
+],
+[
+45.417222,
+9.0125
+],
+[
+45.75514,
+11.91553
+],
+[
+45.755278,
+11.911944
+]
+],
+"San Vito, provincia di Sud Sardegna": [],
+"P|San Vito, provincia di Sud Sardegna": [
+{
+"lat": 46.0344976,
+"lon": 11.2203951,
+"tipo": "hamlet",
+"nome": "San Vito",
+"classe": "place",
+"comune": "Pergine Valsugana",
+"fonte": "photon"
+},
+{
+"lat": 45.8664275,
+"lon": 10.9340387,
+"tipo": "peak",
+"nome": "San Vito",
+"classe": "natural",
+"comune": "Mori",
+"fonte": "photon"
+},
+{
+"lat": 46.0746951,
+"lon": 11.139099,
+"tipo": "quarter",
+"nome": "San Vito",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+}
+],
+"San Sperate, San Sperate": [
+{
+"lat": 39.356181,
+"lon": 8.9958865,
+"tipo": "cemetery",
+"nome": "Cimitero di San Sperate",
+"classe": "landuse",
+"comune": "Santu Sparau/San Sperate"
+},
+{
+"lat": 39.3612165,
+"lon": 9.002503,
+"tipo": "residential",
+"nome": "Via Rio San Sperate",
+"classe": "highway",
+"comune": "Santu Sparau/San Sperate"
+},
+{
+"lat": 39.3598231,
+"lon": 9.0136624,
+"tipo": "kindergarten",
+"nome": "Scuola dell'Infanzia Statale San Sperate",
+"classe": "amenity",
+"comune": "Santu Sparau/San Sperate"
+}
+],
+"W|San Sperate|San Sperate": [
+[
+39.357529,
+9.008274
+],
+[
+39.35758,
+9.00814
+],
+[
+39.359944,
+9.00142
+]
+],
+"San Sperate, provincia di Sud Sardegna": [],
+"P|San Sperate, provincia di Sud Sardegna": [
+{
+"lat": 39.3540626,
+"lon": 9.0462211,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Barbara",
+"classe": "amenity",
+"comune": "Santu Sparau/San Sperate",
+"fonte": "photon"
+},
+{
+"lat": 39.3429211,
+"lon": 9.0205691,
+"tipo": "car_repair",
+"nome": "Officina Meccanica a Posto sul Posto",
+"classe": "shop",
+"comune": "San Sperate",
+"fonte": "photon"
+},
+{
+"lat": 40.914405,
+"lon": 9.5016686,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"San Sperate, città metropolitana di Sud Sardegna": [],
+"P|San Sperate, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 40.7852627,
+"lon": 9.6705499,
+"tipo": "path",
+"nome": "località La Cinta",
+"classe": "highway",
+"comune": "Santu Diadòru/San Teodoro",
+"fonte": "photon"
+},
+{
+"lat": 40.7850459,
+"lon": 9.6701887,
+"tipo": "footway",
+"nome": "località La Cinta",
+"classe": "highway",
+"comune": "Santu Diadòru/San Teodoro",
+"fonte": "photon"
+}
+],
+"San Sperate, Sud Sardegna": [],
+"P|San Sperate, Sud Sardegna": [
+{
+"lat": 39.358739,
+"lon": 9.006741,
+"tipo": "village",
+"nome": "Santu Sparau/San Sperate",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 39.356181,
+"lon": 8.9958865,
+"tipo": "cemetery",
+"nome": "Cimitero di San Sperate",
+"classe": "landuse",
+"comune": "Santu Sparau/San Sperate",
+"fonte": "photon"
+},
+{
+"lat": 39.3814355,
+"lon": 8.9459341,
+"tipo": "tertiary",
+"nome": "Via San Sperate",
+"classe": "highway",
+"comune": "Biddesorris/Villasor",
+"fonte": "photon"
+}
+],
+"Orvieto, Orvieto": [
+{
+"lat": 42.7239959,
+"lon": 12.1266901,
+"tipo": "station",
+"nome": "Orvieto",
+"classe": "railway",
+"comune": "Orvieto"
+},
+{
+"lat": 42.7239886,
+"lon": 12.1267984,
+"tipo": "stop",
+"nome": "Orvieto",
+"classe": "railway",
+"comune": "Orvieto"
+},
+{
+"lat": 42.7155053,
+"lon": 12.1488702,
+"tipo": "motorway_junction",
+"nome": "Orvieto",
+"classe": "highway",
+"comune": "Orvieto"
+}
+],
+"W|Orvieto|Orvieto": [
+[
+42.7182,
+12.108269
+]
+],
+"Orvieto, provincia di Terni": [
+{
+"lat": 42.7186152,
+"lon": 12.1087907,
+"tipo": "administrative",
+"nome": "Orvieto",
+"classe": "boundary",
+"comune": "Orvieto"
+}
+],
+"Pala Terni Terni, Terni": [],
+"P|Pala Terni Terni, Terni": [
+{
+"lat": 45.3611804,
+"lon": 9.6829626,
+"tipo": "yes",
+"nome": "Palazzo Terni 1500",
+"classe": "building",
+"comune": "Crema",
+"fonte": "photon"
+},
+{
+"lat": 37.3282785,
+"lon": 14.7433542,
+"tipo": "residential",
+"nome": "Via Terni",
+"classe": "highway",
+"comune": "Palagonia",
+"fonte": "photon"
+},
+{
+"lat": 45.3621163,
+"lon": 9.6902481,
+"tipo": "yes",
+"nome": "Palazzo Terni Gregori",
+"classe": "building",
+"comune": "Crema",
+"fonte": "photon"
+}
+],
+"W|Pala Terni Terni|Terni": [],
+"Terni, provincia di Terni": [
+{
+"lat": 42.5641417,
+"lon": 12.6405466,
+"tipo": "administrative",
+"nome": "Terni",
+"classe": "boundary",
+"comune": "Terni"
+}
+]
 }
