@@ -18985,7 +18985,20 @@
 "Villa del Prefetto, ingresso Via Mazzini, Potenza": "2026-12-13",
 "P|Villa del Prefetto, ingresso Via Mazzini, Potenza": "2026-12-13",
 "Cinema Due Torri, Potenza": "2026-12-13",
-"Cinema Teatro Don Bosco, Potenza": "2026-12-13"
+"Cinema Teatro Don Bosco, Potenza": "2026-12-13",
+"Ulassai, provincia di Nuoro": "2026-12-13",
+"Ulassai, città metropolitana di Nuoro": "2026-12-13",
+"P|Ulassai, città metropolitana di Nuoro": "2026-12-13",
+"Ulassai, Nuoro": "2026-12-13",
+"Tortolì, città metropolitana di Nuoro": "2026-12-13",
+"P|Tortolì, città metropolitana di Nuoro": "2026-12-13",
+"Bari Sardo, provincia di Nuoro": "2026-12-13",
+"Bari Sardo, città metropolitana di Nuoro": "2026-12-13",
+"P|Bari Sardo, città metropolitana di Nuoro": "2026-12-13",
+"Baunei, città metropolitana di Nuoro": "2026-12-13",
+"P|Baunei, città metropolitana di Nuoro": "2026-12-13",
+"Urzulei, città metropolitana di Nuoro": "2026-12-13",
+"P|Urzulei, città metropolitana di Nuoro": "2026-12-13"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -100099,6 +100112,702 @@
 "nome": "Venosa",
 "classe": "boundary",
 "comune": "Venosa"
+}
+],
+"Dorgali, Dorgali": [
+{
+"lat": 40.2895355,
+"lon": 9.5809831,
+"tipo": "cemetery",
+"nome": "Cimitero di Dorgali",
+"classe": "landuse",
+"comune": "Durgali/Dorgali"
+},
+{
+"lat": 40.2929405,
+"lon": 9.5875499,
+"tipo": "post_office",
+"nome": "Ufficio Postale di Dorgali",
+"classe": "amenity",
+"comune": "Durgali/Dorgali"
+},
+{
+"lat": 40.2892362,
+"lon": 9.5881022,
+"tipo": "townhall",
+"nome": "Comune di Dorgali",
+"classe": "amenity",
+"comune": "Durgali/Dorgali"
+}
+],
+"W|Dorgali|Dorgali": [
+[
+40.291573,
+9.587631
+],
+[
+40.29221,
+9.58702
+]
+],
+"Dorgali, provincia di Nuoro": [
+{
+"lat": 40.2928022,
+"lon": 9.588832,
+"tipo": "administrative",
+"nome": "Durgali/Dorgali",
+"classe": "boundary",
+"comune": "Durgali/Dorgali"
+}
+],
+"Nuoro, Nuoro": [
+{
+"lat": 40.3210601,
+"lon": 9.3297339,
+"tipo": "administrative",
+"nome": "Nùgoro/Nuoro",
+"classe": "boundary",
+"comune": "Nùgoro/Nuoro"
+}
+],
+"W|Nuoro|Nuoro": [
+[
+40.320062,
+9.328079
+]
+],
+"Nuoro, provincia di Nuoro": [
+{
+"lat": 40.3210601,
+"lon": 9.3297339,
+"tipo": "administrative",
+"nome": "Nùgoro/Nuoro",
+"classe": "boundary",
+"comune": "Nùgoro/Nuoro"
+}
+],
+"Oliena, Oliena": [
+{
+"lat": 40.2861269,
+"lon": 9.3986237,
+"tipo": "industrial",
+"nome": "Area Artigianale e Industriale - Oliena",
+"classe": "landuse",
+"comune": "Ulìana/Oliena"
+},
+{
+"lat": 40.2766308,
+"lon": 9.4061826,
+"tipo": "cemetery",
+"nome": "Cimitero di Oliena",
+"classe": "landuse",
+"comune": "Ulìana/Oliena"
+},
+{
+"lat": 40.2319961,
+"lon": 9.3832868,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 22 Oliena - Orgosolo",
+"classe": "highway",
+"comune": "Orgòsolo/Orgosolo"
+}
+],
+"W|Oliena|Oliena": [
+[
+40.271013,
+9.402752
+],
+[
+40.27617,
+9.40193
+]
+],
+"Oliena, provincia di Nuoro": [
+{
+"lat": 40.27226,
+"lon": 9.403036,
+"tipo": "administrative",
+"nome": "Ulìana/Oliena",
+"classe": "boundary",
+"comune": "Ulìana/Oliena"
+}
+],
+"Ulassai, Ulassai": [
+{
+"lat": 39.8121746,
+"lon": 9.498185,
+"tipo": "guidepost",
+"nome": "Ulassai",
+"classe": "information",
+"comune": "Ulassa/Ulassai"
+},
+{
+"lat": 39.7691704,
+"lon": 9.4414025,
+"tipo": "stream",
+"nome": "Riu de Ulassai",
+"classe": "waterway",
+"comune": "Ulassa/Ulassai"
+}
+],
+"W|Ulassai|Ulassai": [
+[
+39.811701,
+9.498968
+],
+[
+39.81033,
+9.49962
+]
+],
+"Ulassai, provincia di Nuoro": [],
+"P|Ulassai, provincia di Nuoro": [
+{
+"lat": 40.3214448,
+"lon": 9.3336531,
+"tipo": "museum",
+"nome": "MAN - Museo d'Arte della Provincia di Nuoro",
+"classe": "tourism",
+"comune": "Nuoro",
+"fonte": "photon"
+},
+{
+"lat": 40.4521716,
+"lon": 9.1607574,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 22 Benetutti - Rio Mannu - Provincia di Nuoro",
+"classe": "highway",
+"comune": "Benetutti",
+"fonte": "photon"
+},
+{
+"lat": 40.4314011,
+"lon": 9.1898094,
+"tipo": "unclassified",
+"nome": "Strada Provinciale 149 Sant'Arvara - Provincia di Nuoro",
+"classe": "highway",
+"comune": "Benetutti",
+"fonte": "photon"
+}
+],
+"Ulassai, città metropolitana di Nuoro": [],
+"P|Ulassai, città metropolitana di Nuoro": [],
+"Ulassai, Nuoro": [],
+"P|Ulassai, Nuoro": [
+{
+"lat": 39.8101226,
+"lon": 9.5000708,
+"tipo": "bar",
+"nome": "Il Nuovo Portico",
+"classe": "amenity",
+"comune": "Ulassa/Ulassai",
+"fonte": "photon"
+}
+],
+"Ulassai, Italia": [
+{
+"lat": 39.810552,
+"lon": 9.499045,
+"tipo": "administrative",
+"nome": "Ulassa/Ulassai",
+"classe": "boundary",
+"comune": "Ulassa/Ulassai"
+}
+],
+"Tortolì, Tortolì": [
+{
+"lat": 39.9289586,
+"lon": 9.6584785,
+"tipo": "station",
+"nome": "Tortolì",
+"classe": "railway",
+"comune": "Tortolì"
+},
+{
+"lat": 39.923347,
+"lon": 9.647947,
+"tipo": "motorway_junction",
+"nome": "Tortolì",
+"classe": "highway",
+"comune": "Tortolì"
+},
+{
+"lat": 39.9186919,
+"lon": 9.6830193,
+"tipo": "aerodrome",
+"nome": "Aeroporto di Tortolì-Arbatax",
+"classe": "aeroway",
+"comune": "Tortolì"
+}
+],
+"W|Tortolì|Tortolì": [
+[
+39.933333,
+9.65
+]
+],
+"Tortolì, provincia di Nuoro": [
+{
+"lat": 40.2847072,
+"lon": 9.3923525,
+"tipo": "unclassified",
+"nome": "Via Tortolì",
+"classe": "highway",
+"comune": "Ulìana/Oliena"
+}
+],
+"Tortolì, città metropolitana di Nuoro": [],
+"P|Tortolì, città metropolitana di Nuoro": [],
+"Tortolì, Nuoro": [
+{
+"lat": 40.2847072,
+"lon": 9.3923525,
+"tipo": "unclassified",
+"nome": "Via Tortolì",
+"classe": "highway",
+"comune": "Ulìana/Oliena"
+},
+{
+"lat": 39.9271112,
+"lon": 9.6570139,
+"tipo": "residential",
+"nome": "Via Nuoro",
+"classe": "highway",
+"comune": "Tortolì"
+},
+{
+"lat": 39.9267664,
+"lon": 9.6568567,
+"tipo": "footway",
+"nome": "Via Nuoro",
+"classe": "highway",
+"comune": "Tortolì"
+}
+],
+"Tortolì, Italia": [
+{
+"lat": 39.9266045,
+"lon": 9.6591551,
+"tipo": "administrative",
+"nome": "Tortolì",
+"classe": "boundary",
+"comune": "Tortolì"
+}
+],
+"Bari Sardo, Bari Sardo": [
+{
+"lat": 39.8443993,
+"lon": 9.6350188,
+"tipo": "motorway_junction",
+"nome": "Bari Sardo",
+"classe": "highway",
+"comune": "Barì/Bari Sardo"
+},
+{
+"lat": 39.8209585,
+"lon": 9.6376793,
+"tipo": "motorway_junction",
+"nome": "Bari Sardo",
+"classe": "highway",
+"comune": "Barì/Bari Sardo"
+}
+],
+"W|Bari Sardo|Bari Sardo": [
+[
+39.841363,
+9.647198
+],
+[
+39.84135,
+9.64606
+]
+],
+"Bari Sardo, provincia di Nuoro": [],
+"P|Bari Sardo, provincia di Nuoro": [
+{
+"lat": 40.3214448,
+"lon": 9.3336531,
+"tipo": "museum",
+"nome": "MAN - Museo d'Arte della Provincia di Nuoro",
+"classe": "tourism",
+"comune": "Nuoro",
+"fonte": "photon"
+},
+{
+"lat": 40.4521716,
+"lon": 9.1607574,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 22 Benetutti - Rio Mannu - Provincia di Nuoro",
+"classe": "highway",
+"comune": "Benetutti",
+"fonte": "photon"
+},
+{
+"lat": 40.4314011,
+"lon": 9.1898094,
+"tipo": "unclassified",
+"nome": "Strada Provinciale 149 Sant'Arvara - Provincia di Nuoro",
+"classe": "highway",
+"comune": "Benetutti",
+"fonte": "photon"
+}
+],
+"Bari Sardo, città metropolitana di Nuoro": [],
+"P|Bari Sardo, città metropolitana di Nuoro": [],
+"Bari Sardo, Nuoro": [
+{
+"lat": 39.8457843,
+"lon": 9.6430484,
+"tipo": "residential",
+"nome": "Via Nuoro",
+"classe": "highway",
+"comune": "Barì/Bari Sardo"
+}
+],
+"Bari Sardo, Italia": [
+{
+"lat": 39.842053,
+"lon": 9.644147,
+"tipo": "administrative",
+"nome": "Barì/Bari Sardo",
+"classe": "boundary",
+"comune": "Barì/Bari Sardo"
+}
+],
+"Ortueri, Ortueri": [
+{
+"lat": 40.0382607,
+"lon": 8.9905636,
+"tipo": "grave_yard",
+"nome": "Cimitero di Ortueri",
+"classe": "amenity",
+"comune": "Ortueri"
+},
+{
+"lat": 40.036303,
+"lon": 8.9854101,
+"tipo": "townhall",
+"nome": "Comune di Ortueri",
+"classe": "amenity",
+"comune": "Ortueri"
+},
+{
+"lat": 40.0345182,
+"lon": 8.9872703,
+"tipo": "post_office",
+"nome": "Ufficio Postale di Ortueri",
+"classe": "amenity",
+"comune": "Ortueri"
+}
+],
+"W|Ortueri|Ortueri": [
+[
+40.035369,
+8.98613
+],
+[
+40.03545,
+8.98591
+]
+],
+"Ortueri, provincia di Nuoro": [
+{
+"lat": 40.0356425,
+"lon": 8.9872498,
+"tipo": "administrative",
+"nome": "Ortueri",
+"classe": "boundary",
+"comune": "Ortueri"
+}
+],
+"Baunei, Baunei": [
+{
+"lat": 40.0263741,
+"lon": 9.6696758,
+"tipo": "cemetery",
+"nome": "Cimitero di Baunei",
+"classe": "landuse",
+"comune": "Baunei"
+},
+{
+"lat": 40.0274905,
+"lon": 9.6670179,
+"tipo": "bus_stop",
+"nome": "Baunei Monte Argiolu - SS 125",
+"classe": "highway",
+"comune": "Baunei"
+},
+{
+"lat": 40.0332192,
+"lon": 9.660712,
+"tipo": "kindergarten",
+"nome": "Scuola dell'Infanzia Statale di Baunei",
+"classe": "amenity",
+"comune": "Baunei"
+}
+],
+"W|Baunei|Baunei": [
+[
+40.030933,
+9.664321
+],
+[
+40.03132,
+9.66374
+]
+],
+"Baunei, provincia di Nuoro": [
+{
+"lat": 40.1297072,
+"lon": 9.4197759,
+"tipo": "stream",
+"nome": "Riu Sos de Baunei",
+"classe": "waterway",
+"comune": "Orgòsolo/Orgosolo"
+},
+{
+"lat": 40.4439008,
+"lon": 9.4106933,
+"tipo": "archaeological_site",
+"nome": "Nuraghe Coe e Serra - Baunei",
+"classe": "historic",
+"comune": "Bitzi/Bitti"
+}
+],
+"Baunei, città metropolitana di Nuoro": [],
+"P|Baunei, città metropolitana di Nuoro": [],
+"Baunei, Nuoro": [
+{
+"lat": 40.1297072,
+"lon": 9.4197759,
+"tipo": "stream",
+"nome": "Riu Sos de Baunei",
+"classe": "waterway",
+"comune": "Orgòsolo/Orgosolo"
+},
+{
+"lat": 40.4439008,
+"lon": 9.4106933,
+"tipo": "archaeological_site",
+"nome": "Nuraghe Coe e Serra - Baunei",
+"classe": "historic",
+"comune": "Bitzi/Bitti"
+}
+],
+"Baunei, Italia": [
+{
+"lat": 40.0323613,
+"lon": 9.6634049,
+"tipo": "administrative",
+"nome": "Baunei",
+"classe": "boundary",
+"comune": "Baunei"
+}
+],
+"Mamoiada, Mamoiada": [
+{
+"lat": 40.174693,
+"lon": 9.2965212,
+"tipo": "motorway_junction",
+"nome": "Mamoiada",
+"classe": "highway",
+"comune": "Mamujada/Mamoiada"
+}
+],
+"W|Mamoiada|Mamoiada": [
+[
+40.214167,
+9.283611
+],
+[
+40.21487,
+9.28189
+]
+],
+"Mamoiada, provincia di Nuoro": [
+{
+"lat": 40.215657,
+"lon": 9.280435,
+"tipo": "administrative",
+"nome": "Mamujada/Mamoiada",
+"classe": "boundary",
+"comune": "Mamujada/Mamoiada"
+}
+],
+"Fonni, Fonni": [
+{
+"lat": 40.1199144,
+"lon": 9.2522702,
+"tipo": "townhall",
+"nome": "Comune di Fonni",
+"classe": "amenity",
+"comune": "'Onne/Fonni"
+},
+{
+"lat": 40.1121767,
+"lon": 9.2734359,
+"tipo": "secondary",
+"nome": "Strada Provinciale 69 Fonni - Passo Caravai - Passo Correboi",
+"classe": "highway",
+"comune": "'Onne/Fonni"
+},
+{
+"lat": 40.0784885,
+"lon": 9.3553543,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 69 Fonni - Passo Caravai - Passo Correboi",
+"classe": "highway",
+"comune": "'Onne/Fonni"
+}
+],
+"W|Fonni|Fonni": [
+[
+40.118778,
+9.253578
+],
+[
+42.86687,
+12.89312
+],
+[
+40.11932,
+9.25347
+],
+[
+61.55224,
+7.3075
+]
+],
+"Fonni, provincia di Nuoro": [
+{
+"lat": 40.118804,
+"lon": 9.2519707,
+"tipo": "administrative",
+"nome": "'Onne/Fonni",
+"classe": "boundary",
+"comune": "'Onne/Fonni"
+}
+],
+"Orosei, Orosei": [
+{
+"lat": 40.3711139,
+"lon": 9.7235226,
+"tipo": "beach",
+"nome": "Marina di Orosei",
+"classe": "natural",
+"comune": "Orosei"
+},
+{
+"lat": 40.375841,
+"lon": 9.6869287,
+"tipo": "cemetery",
+"nome": "Cimitero di Orosei",
+"classe": "landuse",
+"comune": "Orosei"
+},
+{
+"lat": 40.3826643,
+"lon": 9.6819031,
+"tipo": "primary",
+"nome": "Circonvallazione di Orosei",
+"classe": "highway",
+"comune": "Orosei"
+}
+],
+"W|Orosei|Orosei": [
+[
+40.379722,
+9.694167
+],
+[
+40.37826,
+9.69248
+]
+],
+"Orosei, provincia di Nuoro": [
+{
+"lat": 40.3791803,
+"lon": 9.6950141,
+"tipo": "administrative",
+"nome": "Orosei",
+"classe": "boundary",
+"comune": "Orosei"
+}
+],
+"Urzulei, Urzulei": [
+{
+"lat": 40.0897792,
+"lon": 9.5049779,
+"tipo": "cemetery",
+"nome": "Cimitero di Urzulei",
+"classe": "landuse",
+"comune": "Orthullè/Urzulei"
+},
+{
+"lat": 40.0917276,
+"lon": 9.5096558,
+"tipo": "education",
+"nome": "Plesso Scolastico di Urzulei",
+"classe": "landuse",
+"comune": "Orthullè/Urzulei"
+},
+{
+"lat": 40.0926465,
+"lon": 9.5096259,
+"tipo": "kindergarten",
+"nome": "Scuola dell'Infanzia Statale di Urzulei",
+"classe": "amenity",
+"comune": "Orthullè/Urzulei"
+}
+],
+"W|Urzulei|Urzulei": [
+[
+40.092945,
+9.507594
+],
+[
+40.09284,
+9.508
+]
+],
+"Urzulei, provincia di Nuoro": [
+{
+"lat": 40.1928395,
+"lon": 9.4611947,
+"tipo": "nature_reserve",
+"nome": "Supramonte di Oliena, Orgosolo e Urzulei - Su Sercone",
+"classe": "leisure",
+"comune": ""
+}
+],
+"Urzulei, città metropolitana di Nuoro": [],
+"P|Urzulei, città metropolitana di Nuoro": [],
+"Urzulei, Nuoro": [
+{
+"lat": 40.1928395,
+"lon": 9.4611947,
+"tipo": "nature_reserve",
+"nome": "Supramonte di Oliena, Orgosolo e Urzulei - Su Sercone",
+"classe": "leisure",
+"comune": ""
+},
+{
+"lat": 40.0943756,
+"lon": 9.5125,
+"tipo": "residential",
+"nome": "Via Nuoro",
+"classe": "highway",
+"comune": "Orthullè/Urzulei"
+}
+],
+"Urzulei, Italia": [
+{
+"lat": 40.0933379,
+"lon": 9.5080494,
+"tipo": "administrative",
+"nome": "Orthullè/Urzulei",
+"classe": "boundary",
+"comune": "Orthullè/Urzulei"
 }
 ]
 }
