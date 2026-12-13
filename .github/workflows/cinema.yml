@@ -52,51 +52,51 @@ jobs:
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta fi ${{ inputs.scopri && '--scopri' || '' }}
       - name: Fermo (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'fm' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta fm ${{ inputs.scopri && '--scopri' || '' }}
       - name: Ascoli Piceno (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'ap' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta ap ${{ inputs.scopri && '--scopri' || '' }}
       - name: Macerata (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'mc' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta mc ${{ inputs.scopri && '--scopri' || '' }}
       - name: Pesaro e Urbino (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'pu' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta pu ${{ inputs.scopri && '--scopri' || '' }}
       - name: Ancona (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'an' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta an ${{ inputs.scopri && '--scopri' || '' }}
       - name: Prato (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'po' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta po ${{ inputs.scopri && '--scopri' || '' }}
       - name: Pistoia (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'pt' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta pt ${{ inputs.scopri && '--scopri' || '' }}
       - name: Belluno (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'bl' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta bl ${{ inputs.scopri && '--scopri' || '' }}
       - name: Rovigo (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'ro' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta ro ${{ inputs.scopri && '--scopri' || '' }}
       - name: Vicenza (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'vi' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta vi ${{ inputs.scopri && '--scopri' || '' }}
       - name: Teramo (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'te' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta te ${{ inputs.scopri && '--scopri' || '' }}
       - name: Pescara (film e orari di oggi)
-        if: ${{ !inputs.solo || inputs.solo == 'fi' }}
+        if: ${{ !inputs.solo || inputs.solo == 'pe' }}
         continue-on-error: true
         run: python3 scripts/cinema_auto.py --citta pe ${{ inputs.scopri && '--scopri' || '' }}
       - name: L'Aquila (film e orari di oggi)
