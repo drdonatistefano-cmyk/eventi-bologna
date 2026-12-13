@@ -30,7 +30,7 @@ def main():
     P, D = os.path.join(d, "p.xml"), os.path.join(d, "d.xml")
     open(P, "w").write(sitemap("https://achplaces.com", "comune", pl))
     open(D, "w").write(sitemap("https://achdinners.com", "citta", di))
-    cmd = [sys.executable, os.path.join(d, "scripts", "guide_vicine.py"), "--places", P, "--dinners", D]
+    cmd = [sys.executable, os.path.join(d, "scripts", "guide_vicine.py"), "--places", P, "--dinners", D, "--dinners-comuni", "nessuno"]
     run = lambda: subprocess.run(cmd, capture_output=True, text=True)
     dest = os.path.join(d, "scorri", "guide_vicine.json")
     r = run()
@@ -60,8 +60,26 @@ def main():
     json.dump(j, open(dest, "w"))
     r = subprocess.run(cmd + ["--se-serve"], capture_output=True, text=True)
     ok.append(("--se-serve con un comune nuovo: rilegge le mappe", "comuni nuovi" in r.stdout and "Bologna" in json.load(open(dest))["visti"]))
+    # 13/12/2026: con comuni.json di Dinners «Dove mangiare» va a #<comune>-<pv> in ogni comune con locali, anche senza
+    # pagina /citta/; i nomi diversi (Reggio Emilia / reggio-nell-emilia) si trovano; senza locali nessun link
+    CJ = os.path.join(d, "comuni.json")
+    json.dump({"comuni": [f"paese-{i}-zz" for i in range(1100)] + ["firenze-fi", "reggio-nell-emilia-re", "bologna-bo"]}, open(CJ, "w"))
+    j0 = json.load(open(dest)); j0["visti"] = []; json.dump(j0, open(dest, "w"))
+    cmd2 = cmd[:-1] + [CJ]
+    r = subprocess.run(cmd2, capture_output=True, text=True)
+    j = json.load(open(dest))["comuni"]
+    ok.append(("comuni.json: Firenze ha «Dove mangiare» con #firenze-fi", j.get("Firenze", {}).get("d") == "https://achdinners.com/#firenze-fi"))
+    ok.append(("comuni.json: Milano senza locali nell'elenco: niente link a Dinners", "d" not in j.get("Milano", {"d": 1})))
+    ok.append(("comuni.json: le fonti dicono l'elenco usato", json.load(open(dest))["fonti"]["dinners"] == CJ))
+    open(CJ, "w").write('{"comuni": ["corto-xx"]}')
+    r = subprocess.run(cmd2, capture_output=True, text=True)
+    ok.append(("comuni.json troppo corto: si torna alle pagine /citta/, dicendolo", "troppo corto" in r.stdout))
     sys.path.insert(0, os.path.join(RADICE, "scripts"))
     import guide_vicine as G
+    ok.append(("nomi uguali: Reggio Emilia prova anche reggio-nell-emilia", G.nomi_uguali("Reggio Emilia") == ["reggio-emilia", "reggio-nell-emilia"]))
+    ok.append(("nomi uguali: un nome qualsiasi resta solo", G.nomi_uguali("Imola") == ["imola"]))
+    pag = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
+    ok.append(("la pagina usa l'indirizzo di Dinners dell'elenco", 'g.d&&g.d.indexOf("#")>0?g.d:' in pag))
     ok.append(("stesso nome in due province: vince quella di Events", G.scegli({"ct": "a", "fc": "b"}) == "b"))
     ok.append(("stesso nome fuori da Events: nessun link (non si tira a indovinare)", G.scegli({"ct": "a", "pv": "b"}) == ""))
     shutil.rmtree(d, ignore_errors=True)

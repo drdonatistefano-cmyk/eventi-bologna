@@ -79,7 +79,9 @@ def main(pagina=False):
         for n, v in com.items():
             if v.get("p") and not re.match(r"https://achplaces\.com/#[a-z0-9-]+-[a-z]{2}$", v["p"]):
                 errori.append(f"Places, link strano per {n}: {v['p']}")
-            if v.get("d") and v["d"] != "https://achdinners.com/":
+            # 13/12/2026: «Dove mangiare» apre il comune nella guida nuova (#<comune>-<pv>, dall'elenco comuni.json di Dinners);
+            # la sola pagina iniziale resta valida quando l'elenco non si è potuto leggere
+            if v.get("d") and v["d"] != "https://achdinners.com/" and not re.match(r"https://achdinners\.com/#[a-z0-9-]+-[a-z]{2}$", v["d"]):
                 errori.append(f"Dinners, link strano per {n}: {v['d']}")
         for capo in ("Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì"):
             if not (com.get(capo) or {}).get("p"):

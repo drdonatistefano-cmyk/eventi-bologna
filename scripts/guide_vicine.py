@@ -52,6 +52,23 @@ def pagine(testo, parte):
     return r
 
 
+# 13/12/2026: lo stesso comune ha nomi diversi nelle guide e nei dati (Places «reggio-emilia», Dinners «reggio-nell-emilia»;
+# Events «Reggio Calabria», le guide «Reggio di Calabria»); a volte il luogo è il nome della provincia. Si provano in ordine.
+STESSO = [["Reggio Emilia", "Reggio nell'Emilia"], ["Reggio Calabria", "Reggio di Calabria"],
+          ["Verbano-Cusio-Ossola", "Verbania"], ["Forlì-Cesena", "Forlì"], ["Pesaro e Urbino", "Pesaro"],
+          ["Massa-Carrara", "Massa"], ["Barletta-Andria-Trani", "Barletta"], ["Monza e della Brianza", "Monza"],
+          ["Monza e Brianza", "Monza"], ["Bolzano/Bozen", "Bolzano"], ["Aosta/Aoste", "Aosta"]]
+
+
+def nomi_uguali(n):
+    """il nome e i suoi equivalenti, come slug, senza doppioni (il nome stesso per primo)"""
+    out = [slug(n)]
+    for g in STESSO:
+        if slug(n) in {slug(x) for x in g}:
+            out += [slug(x) for x in g]
+    return list(dict.fromkeys(out))
+
+
 def scegli(per_prov):
     if not per_prov:
         return ""
@@ -108,15 +125,34 @@ def main(argv):
     pl = argv[argv.index("--places") + 1] if "--places" in argv else "https://achplaces.com/sitemap-1.xml"
     di = argv[argv.index("--dinners") + 1] if "--dinners" in argv else "https://achdinners.com/sitemap-pagine.xml"
     P, D = pagine(leggi(pl), "comune"), pagine(leggi(di), "citta")
+    # 13/12/2026 (Stefano 18:47: «i collegamenti tra Events, Places, Dinners… devono funzionare al meglio, soprattutto con le
+    # province nuove»): Dinners pubblica comuni.json, i comuni che la sua guida sa aprire (#<comune>-<pv>, almeno un locale).
+    # Con quell'elenco «Dove mangiare» c'è in ogni comune con locali (prima solo nei 241 con la vecchia pagina /citta/:
+    # 134 comuni di Events su 755). Se l'elenco non si legge, si resta alle vecchie pagine, dicendolo.
+    dc = argv[argv.index("--dinners-comuni") + 1] if "--dinners-comuni" in argv else "https://achdinners.com/comuni.json"
+    DC = None
+    if dc != "nessuno":
+        try:
+            DC = set(json.loads(leggi(dc)).get("comuni") or [])
+            if len(DC) < 1000:
+                print(f"guide_vicine: comuni.json di Dinners troppo corto ({len(DC)}): uso le vecchie pagine /citta/")
+                DC = None
+        except Exception as e:  # noqa: BLE001
+            print(f"guide_vicine: comuni.json di Dinners non letto ({e}): uso le vecchie pagine /citta/")
     if len(P) < 1000 or len(D) < 100:
         print(f"guide_vicine: mappe del sito troppo corte (Places {len(P)}, Dinners {len(D)}): non scrivo niente")
         return 1
     out, senza, tutti = {}, [], comuni_events()
     pv_di = provincia_events()
     for n in tutti:
-        s = slug(n)
-        p, d = scegli(P.get(s, {})), scegli(D.get(s, {}))
+        uguali = nomi_uguali(n)
+        s = uguali[0]
+        p = next((scegli(P[x]) for x in uguali if x in P and scegli(P[x])), "")
+        d = next((scegli(D[x]) for x in uguali if x in D and scegli(D[x])), "")
         pv = pv_di.get(n) or next((re.search(r"-([a-z]{2})/$", u).group(1) for u in (p, d) if u), "")
+        if not pv and DC is not None:   # 13/12/2026: provincia dall'elenco di Dinners, se il nome è di un comune solo (o uno in Events)
+            pv = next((v for v in (scegli({x[len(u) + 1:]: x[len(u) + 1:] for x in DC if x.startswith(u + "-") and len(x) == len(u) + 3})
+                                    for u in uguali) if v), "")
         # 10/12/2026 (Stefano: «mi raccomando poi i collegamenti con places, dinners e dishes»): Ach's Dishes apre la
         # provincia con achdishes.com/#provincia-<sigla> (le ricette e i prodotti di quel territorio), per ogni provincia
         r = f"https://achdishes.com/#provincia-{pv}" if pv else ""
@@ -124,6 +160,8 @@ def main(argv):
         # /comune/ e /citta/ sono le vecchie pagine per Google. Places apre il comune nella guida nuova con
         # achplaces.com/#<comune>-<pv>; la guida nuova di Dinners non ha ancora un indirizzo per comune: si apre la guida.
         p, d = guida_nuova(p, d)
+        if DC is not None:
+            d = next((f"https://achdinners.com/#{x}-{pv}" for x in uguali if pv and f"{x}-{pv}" in DC), "")
         if p or d or r:
             out[n] = {k: v for k, v in (("p", p), ("d", d), ("s", r)) if v}
         if not (p or d):
@@ -142,7 +180,7 @@ def main(argv):
         nuovi = sorted(n for n in out if out[n] != prima.get(n))
         tolti = sorted(n for n in prima if n not in out)
         print(f"guide_vicine: cambiati o nuovi {nuovi[:12]}; tolti {tolti[:12]}")
-    json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": di}, "comuni": out, "visti": tutti},
+    json.dump({"quando": datetime.date.today().isoformat(), "fonti": {"places": pl, "dinners": dc if DC is not None else di}, "comuni": out, "visti": tutti},
               open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"guide_vicine: {len(out)} comuni con un link (Places {sum('p' in v for v in out.values())}, "
           f"Dinners {sum('d' in v for v in out.values())}, Dishes {sum('s' in v for v in out.values())}); senza pagina: {len(senza)} {senza[:8]}")
