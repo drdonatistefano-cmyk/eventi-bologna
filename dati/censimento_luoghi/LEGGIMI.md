@@ -5005,6 +5005,251 @@ Comuni ISTAT 87 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Civica** (Trecate) — osm
 - ⚪ **Biblioteca Comunale G. Tiboni** (Varallo Pombia) — osm
 
+## Nuoro (nu) — 2026-12-13
+
+Fonti: comune esatto 105, osm 140, istat 74, wikidata 213, mymovies 1 · comuni 74 · luoghi 147, già nella guida 0
+Comuni ISTAT 74 · non su OpenStreetMap: Aritzo, Arzana, Bari Sardo, Baunei, Belvì, Birori, Bitti, Bolotana, Borore, Bortigali, Cardedu, Desulo, Dorgali, Dualchi, Elini, Fonni, Gairo, Galtellì, Girasole, Ilbono, Jerzu, Lanusei, Loceri, Loculi, Lotzorai, Lula, Macomer, Mamoiada, Meana Sardo, Nuoro, Oliena, Ollolai, Olzai, Onanì, Onifai, Oniferi, Orani, Orgosolo, Orotelli, Osidda, Osini, Ottana, Perdasdefogu, Posada, Silanus, Sindia, Siniscola, Sorgono, Talana, Tertenia, Tiana, Tortolì, Triei, Ulassai, Urzulei, Ussassai, Villagrande Strisaili · su OpenStreetMap ma non ISTAT: 'Onne/Fonni, Aritzu/Aritzo, Bitzi/Bitti, Bolòtana/Bolotana, Bortigale/Bortigali, Brebì/Belvì, Bìroro/Birori, Bòrore/Borore, Duarche/Dualchi, Durgali/Dorgali, Dèsulu/Desulo, Garteddi/Galtellì, Lòcula/Loculi, Lùvula/Lula, Macumere/Macomer, Mamujada/Mamoiada, Meana/Meana Sardo, Nùgoro/Nuoro, Ollollai/Ollolai, Onanìe/Onanì, Onieri/Oniferi, Oniài/Onifai, Orane/Orani, Orgòsolo/Orgosolo, Oroteddi/Orotelli, Ortzai/Olzai, Osidde/Osidda, Otzana/Ottana, Pasada/Posada, Seulu/Seulo, Silanos/Silanus, Sindìa/Sindia, Sòrgono/Sorgono, Thiniscole/Siniscola, Tìana/Tiana, Ulìana/Oliena
+
+### Cinema: 1 da guardare
+- 🔴 **Multiplex Prato** (Nuoro) — mymovies, osm · film oggi 7 · https://www.mymovies.it/cinema/nuoro/20398/
+
+### Teatri e sale da concerto: 12 da guardare
+- 🟠 **Bocheteatro** (Nuoro) — osm · https://www.bocheteatro.com/
+- 🟠 **Teatro Eliseo** (Nuoro) — osm, wikidata · https://teatroeliseonuoro.sardegnateatro.it/
+- ⚪ **Cineteatro Arena** (Dorgali) — osm
+- ⚪ **Teatro parrocchiale** (Mamoiada) — osm
+- ⚪ **Anfiteatro Fabrizio De Andrè** (Nuoro) — osm
+- ⚪ **Anfiteatro Pasqualina Fois** (Onifai) — osm
+- ⚪ **Auditorium Comunale** (Orgosolo) — osm
+- ⚪ **Camping Theatre** (Orosei) — osm
+- ⚪ **Ex Cinema Pitagora** (Orosei) — osm
+- ⚪ **Teatro** (Orosei) — osm
+- ⚪ **Centro Polivalente** (Seulu/Seulo) — osm
+- ⚪ **Teatro Salvatore Murgia** (Sorgono) — osm
+
+### Locali con musica: 3 da guardare
+- ⚪ **Long Coast Bay** (Dorgali) — osm
+- ⚪ **Killtime** (Nuoro) — osm
+- ⚪ **Rotonda** (Seulu/Seulo) — osm
+
+### Spazi per eventi: 1 da guardare
+- ⚪ **Centro Polifunzionale Cittadino** (Macomer) — osm
+
+### Musei e gallerie (mostre): 76 da guardare
+- 🟠 **Sa Domo De Sa Poesia Cantada** (?) — wikidata · https://www.sapoesiacantada.it
+- 🟠 **Carcere Spagnolo Sa Bovida** (Aritzo) — osm, wikidata
+- 🟠 **Ecomuseo della montagna sarda o del Gennargentu** (Aritzo) — osm, wikidata · https://www.aritzomusei.it
+- 🟠 **Museo Antonio Mura** (Aritzo) — osm · https://www.aritzomusei.it
+- 🟠 **Museo Etnografico** (Aritzo) — osm · https://www.aritzomusei.it
+- 🟠 **Casa Devilla** (Aritzu/Aritzo) — wikidata · http://aritzomusei.it
+- 🟠 **Museo d'arte Moderna e contemporanea Antonio Ortiz Echagüe** (Atzara) — osm · http://web.tiscali.it/balero/
+- 🟠 **Museo d'arte moderna e contemporanea di Atzara** (Atzara) — wikidata · http://www.comune.atzara.nu.it/www/Sinistra/ScopriAtzara/Atzara_Cultura/Il_museo/
+- 🟠 **complesso nuragico di Romanzesu** (Bitzi/Bitti) — wikidata · http://www.coopistelai.com
+- 🟠 **Museo del pane rituale** (Borore) — osm, wikidata · http://www.museodelpanerituale.it/
+- 🟠 **Museo civico Salvatore Fancello** (Dorgali) — osm, wikidata · http://www.dorgali.it
+- 🟠 **Museo archeologico Dorgali** (Durgali/Dorgali) — wikidata · http://www.ghivine.com
+- 🟠 **Tiscali** (Durgali/Dorgali) — wikidata · http://www.sardegnacultura.it/j/v/253?s=20719&v=2&c=2565&c1=2617&t=1
+- 🟠 **area archeologica di Nuraghe Mannu** (Durgali/Dorgali) — wikidata · http://www.ghivine.com
+- 🟠 **villaggio nuragico di Serra Orrios** (Durgali/Dorgali) — wikidata · http://www.ghivine.com/
+- 🟠 **miniera di Funtana Raminosa** (Gadoni) — wikidata · http://www.sardegnacultura.it/j/v/253?v=2&c=2488&t=1&s=21473
+- 🟠 **Museo Etnografico Sa Domo 'e Sos Marras** (Galtellì) — osm, wikidata · https://museomarras.com/
+- 🟠 **Museo del Fiore Sardo** (Gavoi) — osm, wikidata
+- 🟠 **Museo archeologico Antiquarium** (Irgoli) — osm, wikidata · http://www.sardegnaturismo.it
+- 🟠 **area archeologica di Janna 'e Pruna** (Irgoli) — wikidata · http://www.comune.irgoli.nu.it
+- 🟠 **Museo Arte Contemporanea Lula** (Lula) — osm · https://www.maclula.com/
+- 🟠 **Museo etnografico "Le arti antiche"** (Macomer) — osm, wikidata · http://www.esedraescursioni.it
+- 🟠 **necropoli di Filigosa** (Macumere/Macomer) — wikidata · https://www.sardegnacultura.it/j/v/258?s=20776&v=2&c=2489&t=1
+- 🟠 **nuraghe Santa Barbara** (Macumere/Macomer) — wikidata · http://www.sardegnacultura.it
+- 🟠 **MATer - Museo dell'Archeologia e del Territorio** (Mamoiada) — osm, wikidata · http://www.viseras.it/
+- 🟠 **Museo delle Maschere Mediterranee** (Mamoiada) — osm, wikidata · https://www.museodellemaschere.it/
+- 🟠 **nuraghe Nolza** (Meana/Meana Sardo) — wikidata · http://www.archeoetnos.com/siti/nolza.htm
+- 🟠 **Casa Museo di Grazia Deledda** (Nuoro) — osm, wikidata · https://www.mancaspazio.com/
+- 🟠 **Casa Natale di Francesco Ciusa** (Nuoro) — osm · https://www.sardegnacultura.it/articolo/nuoro-museo-della-ceramica-isre
+- 🟠 **Casa museo Efisio Chessa** (Nuoro) — osm, wikidata
+- 🟠 **MAN - Museo d'Arte della Provincia di Nuoro** (Nuoro) — osm, wikidata · https://www.spazioilisso.it/
+- 🟠 **Museo della vita e delle tradizioni popolari sarde** (Nuoro) — osm, wikidata · http://www.isresardegna.it
+- 🟠 **Spazio Tribu - Museo comunale Francesco Ciusa** (Nuoro) — osm, wikidata · https://tribunuoro.it/
+- 🟠 **Museo d'arte della provincia di Nuoro** (Nùgoro/Nuoro) — wikidata · http://www.museoman.it
+- 🟠 **Museo Carmelo Floris** (Olzai) — osm · https://www.comune.olzai.nu.it/index.php/tzente/pagine/museo
+- 🟠 **Museo civico "Don Giovanni Guiso"** (Orosei) — osm, wikidata · http://www.musei.confartigianato.it/Museo.asp?id=281
+- 🟠 **Museo della Civiltà Pastorale e Contadina - Museo Multimediale del Canto a Tenore** (Orune) — osm, wikidata · http://www.romanzesu.sardegna.it
+- 🟠 **Museo multimediale del canto a tenore** (Orune) — wikidata · http://www.coopistelai.com
+- 🟠 **fonte sacra Su Tempiesu** (Orune) — wikidata · http://sutempieru.it
+- 🟠 **MAT - Museo Arti e Tradizioni - Casa Fenudi** (Ottana) — osm · https://www.comune.ottana.nu.it/
+- … e altri 16 (nel file nu.json)
+
+### Biblioteche (incontri e presentazioni): 54 da guardare
+- 🟠 **Biblioteca Sebastiano Satta - Sezione Sardegna** (Nuoro) — osm · http://www.bibliotecasatta.org
+- 🟠 **Biblioteca Comunale Progresso e Lavoro** (Orgosolo) — osm · https://www.sardegnabiblioteche.it/index.php?xsl=839&s=2&v=9&c=5670&codice=IT-NU0055
+- 🟠 **Biblioteca Comunale Sede decentrata di Santa Lucia** (Siniscola) — osm · http://www.sardegnabiblioteche.it/index.php?xsl=839&s=2&v=9&c=5941&codice=IT-NU0082
+- ⚪ **Biblioteca Comunale di Aritzo** (Aritzo) — osm
+- ⚪ **Biblioteca Comunale di Atzara** (Atzara) — osm
+- ⚪ **Biblioteca Comunale Francesco Curreli** (Austis) — osm
+- ⚪ **Biblioteca Comunale Serena Sanna Conti** (Belvì) — osm
+- ⚪ **Biblioteca Comunale di Birori** (Birori) — osm
+- ⚪ **Biblioteca Comunale Padre Raimondo Turtas** (Bitti) — osm
+- ⚪ **Biblioteca Comunale Bachisio Raimondo Basolu** (Bolotana) — osm
+- ⚪ **Biblioteca Comunale di Borore** (Borore) — osm
+- ⚪ **Biblioteca Comunale di Bortigali** (Bortigali) — osm
+- ⚪ **Biblioteca Comunale Montanaru** (Desulo) — osm
+- ⚪ **Biblioteca Comunale sede decentrata di Cala Gonone** (Dorgali) — osm
+- ⚪ **Biblioteca Comunale Celestino Caddeo** (Dualchi) — osm
+- ⚪ **Biblioteca Comunale di Fonni** (Fonni) — osm
+- ⚪ **Biblioteca Comunale di Gadoni** (Gadoni) — osm
+- ⚪ **Biblioteca Comunale Don Giovanni Cosseddu** (Galtellì) — osm
+- ⚪ **Biblioteca Comunale Fratelli Satta** (Gavoi) — osm
+- ⚪ **Biblioteca Comunale di Irgoli** (Irgoli) — osm
+- ⚪ **Biblioteca Comunale di Lei** (Lei) — osm
+- ⚪ **Biblioteca Comunale di Loculi** (Loculi) — osm
+- ⚪ **Biblioteca Comunale Giannina Concas** (Lodine) — osm
+- ⚪ **Biblioteca Comunale di Lodè** (Lodè) — osm
+- ⚪ **Biblioteca Comunale di Lula** (Lula) — osm
+- ⚪ **Biblioteca comunale sede decentrata di Casa Attene** (Macomer) — osm
+- ⚪ **Biblioteca Comunale di Mamoiada** (Mamoiada) — osm
+- ⚪ **Biblioteca Comunale di Meana Sardo** (Meana Sardo) — osm
+- ⚪ **Biblioteca Comunale** (Noragugume) — osm
+- ⚪ **Spazio Book Sharing** (Nuoro) — osm
+- ⚪ **Biblioteca Comunale Mario Ciusa Romagna** (Oliena) — osm
+- ⚪ **Biblioteca Comunale Carmelo Floris** (Ollolai) — osm
+- ⚪ **Biblioteca storica Sindaco Pietro Meloni Satta** (Olzai) — osm
+- ⚪ **Biblioteca Comunale di Onanì** (Onanì) — osm
+- ⚪ **Biblioteca Comunale di Onifai** (Onifai) — osm
+- ⚪ **Biblioteca Comunale Sacerdote Salvatore Merche** (Oniferi) — osm
+- ⚪ **Biblioteca Comunale Castagna-Gatti** (Orani) — osm
+- ⚪ **Biblioteca Comunale di Orosei** (Orosei) — osm
+- ⚪ **Biblioteca Comunale Nunzio Cossu** (Orotelli) — osm
+- ⚪ **Biblioteca Comunale di Ortueri** (Ortueri) — osm
+
+## Oristano (or) — 2026-12-13
+
+Fonti: comune esatto 80, osm 185, istat 87, wikidata 270, mymovies 1 · comuni 87 · luoghi 192, già nella guida 0
+Comuni ISTAT 87 · non su OpenStreetMap: Aidomaggiore, Albagiara, Ales, Allai, Ardauli, Assolo, Baradili, Baratili San Pietro, Baressa, Bauladu, Bidonì, Bonarcado, Busachi, Cabras, Cuglieri, Curcuris, Flussio, Ghilarza, Gonnoscodina, Gonnosnò, Laconi, Magomadas, Marrubiu, Masullas, Modolo, Mogorella, Mogoro, Morgongiori, Narbolia, Neoneli, Norbello, Nughedu Santa Vittoria, Ollastra, Oristano, Palmas Arborea, Paulilatino, Riola Sardo, Ruinas, Sagama, San Nicolò d'Arcidano, San Vero Milis, Santa Giusta, Santu Lussurgiu, Scano di Montiferro, Sedilo, Seneghe, Sennariolo, Siamaggiore, Siapiccia, Simala, Simaxis, Soddì, Solarussa, Suni, Tadasuni, Terralba, Ulà Tirso, Usellus, Villa Sant'Antonio, Villa Verde, Villanova Truschedu, Villaurbana, Zerfaliu · su OpenStreetMap ma non ISTAT: Abas/Ales, Aidumajore/Aidomaggiore, Arcidanu/San Nicolò d'Arcidano, Ardaule/Ardauli, Aressa/Baressa, Aristanis/Oristano, Arriora/Riola Sardo, Arruinas/Ruinas, Assolu/Assolo, Baulau/Bauladu, Biddanoa Truschedu/Villanova Truschedu, Biddobrana/Villaurbana, Bidoniu/Bidonì, Bobadri/Baradili, Bonàrcadu/Bonarcado, Boàtiri/Baratili San Pietro, Busache/Busachi, Bàini/Villa Verde, Crabas/Cabras, Crucuris/Curcuris, Cùllieri/Cuglieri, Flùssio/Flussio, Gonnacodina/Gonnoscodina, Gonnonnò/Gonnosnò, Ilartzi/Ghilarza, Iscanu/Scano di Montiferro, Làconi/Laconi, Magumadas/Magomadas, Margaxori/Morgongiori, Marrùbiu/Marrubiu, Masuddas/Masullas, Mogoredda/Mogorella, Mòdolo/Modolo, Mòguru/Mogoro, Narabuia/Narbolia, Neunele/Neoneli, Norghiddo/Norbello, Nughedu Santa Itòria/Nughedu Santa Vittoria, Ollasta Useddus/Albagiara, Ollasta/Ollastra, Paulle/Paulilatino, Prammas/Palmas Arborea, Sabarussa/Solarussa, Santa Justa/Santa Giusta, Santeru/San Vero Milis, Santu Antoni Arruinas/Villa Sant'Antonio, Santu Lussurzu/Santu Lussurgiu, Siamajori/Siamaggiore, Siapicia/Siapiccia, Simaba/Simala, Simaghis/Simaxis, Sinnariolo/Sennariolo, Soddie/Soddì, Sune/Suni, Sàgama/Sagama, Sèdilo/Sedilo, Sèneghe/Seneghe, Tadasune/Tadasuni, Terraba/Terralba, Ula/Ulà Tirso, Useddus/Usellus, Zrofolliu/Zerfaliu, Àllai/Allai
+
+### Cinema: 2 da guardare
+- 🔴 **Cinema Multisala Ariston** (Oristano) — mymovies, osm · film oggi 9 · https://www.mymovies.it/cinema/oristano/5162/
+- ⚪ **Cinema Joseph** (Ghilarza) — osm
+
+### Teatri e sale da concerto: 21 da guardare
+- ⚪ **Teatro San Martino** (?) — wikidata
+- ⚪ **Anfiteatro Comunale** (Asuni) — osm
+- ⚪ **Anfiteatro Comunale** (Bauladu) — osm
+- ⚪ **Anfiteatro comunale** (Bonarcado) — osm
+- ⚪ **Teatro communale di Bosa** (Bosa) — osm
+- ⚪ **Circolo di Lettura** (Ghilarza) — osm
+- ⚪ **Cineteatro Fabrizio de André** (Laconi) — osm
+- ⚪ **Salone scuole elementari** (Masullas) — osm
+- ⚪ **Anfiteatro Villa Boyl** (Milis) — osm
+- ⚪ **Anfiteatro Antonio Zedda** (Montresta) — osm
+- ⚪ **Anfiteatro comunale** (Ollastra) — osm
+- ⚪ **Oratorio San Sebastiano** (Oristano) — osm
+- ⚪ **Sala Concerti** (Oristano) — osm
+- ⚪ **Teatro Antonio Garau** (Oristano) — osm
+- ⚪ **Teatro San Martino** (Oristano) — osm
+- ⚪ **Teatro Grazia Deledda** (Paulilatino) — osm
+- ⚪ **Arena Parco dei Suoni** (Riola Sardo) — osm
+- ⚪ **Centro Biodiversità e Archeologia Subacquea** (Santa Giusta) — osm
+- ⚪ **Teatro Nonnu Mannu** (Scano di Montiferro) — osm
+- ⚪ **Anfiteatro Comunale** (Sedilo) — osm
+- ⚪ **Teatro civico** (Terralba) — osm
+
+### Locali con musica: 6 da guardare
+- ⚪ **Casa Del Popolo** (Bosa) — osm
+- ⚪ **Bnn Fashion Club** (Cabras) — osm
+- ⚪ **Why Not Disco** (Marrubiu) — osm
+- ⚪ **Beach bar** (Nurachi) — osm
+- ⚪ **Neo Geo** (Oristano) — osm
+- ⚪ **Shams Al Sharq - Dance Academy** (Oristano) — osm
+
+### Spazi per eventi: 2 da guardare
+- ⚪ **Centro fieristico di Arborea** (Arborea) — osm
+- ⚪ **The castle** (Nurachi) — osm
+
+### Musei e gallerie (mostre): 82 da guardare
+- 🟠 **Centro di Documentazione e Studio Sulla Sartiglia** (?) — wikidata · https://www.sartiglia.info/il-centro-di-documentazione-e-studio-sulla-sartiglia
+- 🟠 **Museo Avifaunistico** (?) — wikidata · https://www.sardegnaforeste.it/
+- 🟠 **Museo Civico Pedru Serra** (?) — wikidata · https://www.tacsvt.it
+- 🟠 **Museo dell'immagine e del Design Interattivo** (?) — wikidata · http://www.comune.norbello.or.it/index.php
+- 🟠 **nuraghe Losa** (Abbasanta) — wikidata · http://www.nuraghelosa.net
+- 🟠 **Museo del giocattolo Tradizionale della Sardegna** (Ales) — osm, wikidata · https://www.museodelgiocattolosardegna.it/
+- 🟠 **Museo diocesano d’arte sacra di Ales** (Ales) — osm, wikidata · http://www.museionline.info/tipologia/item/museo-diocesano-di-arte-sacra-di-ales.html
+- 🟠 **CIMA - Civico Museo Allai** (Allai) — osm, wikidata · https://www.tacsvt.it/musei/museo-civico-di-allai-cima;https://cimallai.it/museo
+- 🟠 **Museo della Bonifica di Arborea** (Arborea) — osm, wikidata · http://www.comune.arborea.or.it
+- 🟠 **Antiquarium arborense** (Aristanis/Oristano) — wikidata · http://www.antiquariumarborense.it/
+- 🟠 **Archivio di Stato di Oristano** (Aristanis/Oristano) — wikidata · http://www.archiviodistatooristano.beniculturali.it
+- 🟠 **Casa Della Mandorla** (Baressa) — osm, wikidata
+- 🟠 **Museo de S'Omo 'e Sa Majarza** (Bidonì) — osm, wikidata · http://www.polisardegna.com
+- 🟠 **Casa Museo Antonio Gramsci** (Boroneddu) — osm, wikidata · https://www.casagramscighilarza.org/
+- 🟠 **Museo delle Conce** (Bosa) — osm, wikidata
+- 🟠 **collezione permanente Pinacoteca Antonio Atza** (Bosa) — osm, wikidata · http://www.sardegnaturismo.it/it/punto-di-interesse/museo-casa-deriu
+- 🟠 **Tharros** (Crabas/Cabras) — wikidata · http://www.penisoladelsinis.it
+- 🟠 **casa aragonese** (Fordongianus) — wikidata · http://www.forumtraiani.it
+- 🟠 **terme di Fordongianus** (Fordongianus) — wikidata · http://www.forumtraiani.it
+- 🟠 **Museo etnografico comunale** (Ghilarza) — osm, wikidata
+- 🟠 **Museo "Turcus e Morus"** (Gonnostramatza) — wikidata · http://www.turcusemorus.it/orariapertura.html
+- 🟠 **Museo Turcos e Morus** (Gonnostramatza) — osm · https://www.turcusemorus.it
+- 🟠 **Menhir Museum - Museo della Statuaria Preistorica in Sardegna** (Laconi) — osm, wikidata · http://www.menhirmuseum.eu
+- 🟠 **Museo Casa Deriu** (Magomadas) — osm, wikidata
+- 🟠 **Museo dei minerali del monte Arci "Stefano Incani"** (Masuddas/Masullas) — wikidata · http://www.geomuseomontearci.it
+- 🟠 **Museo I Cavalieri delle Colline** (Masullas) — osm, wikidata · http://www.polomusealemasullas.it
+- 🟠 **Castello di Serravalle** (Modolo) — osm · https://www.castellodibosa.com/
+- 🟠 **area archeologica di Cuccurada** (Mòguru/Mogoro) — wikidata · http://www.nuraghecuccurada.it
+- 🟠 **Museo dell'immagine e del design interattivo** (Norbello) — osm · https://midinorbello.com
+- 🟠 **Museo archeologico comunale Giovanni Marongiu** (Nurachi) — osm, wikidata · https://www.museocabras.it/
+- 🟠 **Museo parrocchiale S. Ignazio** (Nureci) — wikidata · https://www.delacon.it/
+- 🟠 **Museo Diocesano Arborense** (Oristano) — osm · https://www.museodiocesanoarborense.it/
+- 🟠 **Museum Antiquarium Arborese** (Oristano) — osm, wikidata · http://www.antiquariumarborense.it/
+- 🟠 **Pinacoteca Comunale Carlo Contini** (Oristano) — osm, wikidata · https://www.comune.oristano.it/it/vivioristano/citta/luoghi-della-cultura/pinacoteca-carlo-contini/
+- 🟠 **Museo dell'Ossidiana** (Pau) — osm, wikidata · https://www.museossidiana.it/
+- 🟠 **Museo Archeologico / Etnografico Palazzo Atzori** (Paulilatino) — osm, wikidata · http://museoatzori.altervista.org/
+- 🟠 **area archeologica di Santa Cristina** (Paulle/Paulilatino) — wikidata · http://www.archeotour.net
+- 🟠 **MuVAT - Museo Vivente dell'Arte Tessile** (Pompu) — osm, wikidata · http://www.muvat.it
+- 🟠 **MURATS - Museo Unico Regionale Arte Tessile Sarda** (Samugheo) — osm, wikidata · https://www.murats.it/
+- 🟠 **Museo della tecnologia contadina** (Santu Lussurgiu) — osm, wikidata · https://www.sardegnacultura.it/j/v/253?s=24547&v=2&c=2487&c1=2125&t=1
+- … e altri 22 (nel file or.json)
+
+### Biblioteche (incontri e presentazioni): 79 da guardare
+- 🟠 **Biblioteca comunale Predi Antiogu** (Masullas) — osm · http://www.masullas.gov.it/
+- 🟠 **Biblioteca Sede Decentrata di Donigala Fenughedu** (Oristano) — osm · https://www.biblioteca.oristano.it
+- 🟠 **Casa Borrelli Biblioteca Caffè Letterario** (Pau) — osm · http://casaborrelli.it
+- ⚪ **Biblioteca Comunale di Abbasanta** (Abbasanta) — osm
+- ⚪ **Biblioteca Comunale Emilio Lussu** (Aidomaggiore) — osm
+- ⚪ **Biblioteca Comunale** (Albagiara) — osm
+- ⚪ **Biblioteca Comunale Peppinetto Boy** (Ales) — osm
+- ⚪ **Biblioteca Comunale di Allai** (Allai) — osm
+- ⚪ **Biblioteca Comunale di Arborea** (Arborea) — osm
+- ⚪ **Biblioteca Comunale di Ardauli** (Ardauli) — osm
+- ⚪ **Biblioteca Comunale** (Assolo) — osm
+- ⚪ **Biblioteca Comunale di Asuni** (Asuni) — osm
+- ⚪ **Biblioteca Comunale di Baratili San Pietro** (Baratili San Pietro) — osm
+- ⚪ **Biblioteca Comunale** (Baressa) — osm
+- ⚪ **Biblioteca Comunale di Bauladu** (Bauladu) — osm
+- ⚪ **Biblioteca Comunale di Sorradile** (Bidonì) — osm
+- ⚪ **Biblioteca Comunale di Bonarcado** (Bonarcado) — osm
+- ⚪ **Biblioteca Comunale di Boroneddu** (Boroneddu) — osm
+- ⚪ **Biblioteca Comunale di Cabras** (Cabras) — osm
+- ⚪ **Biblioteca Comunale sede decentrata di Santa Caterina** (Cuglieri) — osm
+- ⚪ **Biblioteca Comunale di Curcuris** (Curcuris) — osm
+- ⚪ **Biblioteca Comunale di Flussio** (Flussio) — osm
+- ⚪ **Biblioteca Comunale di Fordongianus** (Fordongianus) — osm
+- ⚪ **Biblioteca Comunale di Ghilarza** (Ghilarza) — osm
+- ⚪ **Biblioteca Comunale** (Gonnoscodina) — osm
+- ⚪ **Biblioteca Comunale** (Gonnosnò) — osm
+- ⚪ **Biblioteca Comunale Monsignor Michele Pinna** (Gonnostramatza) — osm
+- ⚪ **Biblioteca Comunale** (Laconi) — osm
+- ⚪ **Biblioteca Comunale di Magomadas** (Magomadas) — osm
+- ⚪ **Biblioteca Comunale Grazia Deledda** (Marrubiu) — osm
+- ⚪ **Biblioteca Comunale Giorgio Manca** (Milis) — osm
+- ⚪ **Biblioteca Civica di Bosa** (Modolo) — osm
+- ⚪ **Biblioteca comunale Maria Teresa Sechi** (Mogorella) — osm
+- ⚪ **Biblioteca comunale di Mogoro** (Mogoro) — osm
+- ⚪ **Biblioteca Comunale di Montresta** (Montresta) — osm
+- ⚪ **Biblioteca Comunale** (Morgongiori) — osm
+- ⚪ **Biblioteca di Narbolia** (Narbolia) — osm
+- ⚪ **Biblioteca Comunale di Neoneli** (Neoneli) — osm
+- ⚪ **Biblioteca Comunale di Nughedu Santa Vittoria** (Nughedu Santa Vittoria) — osm
+- ⚪ **Biblioteca Comunale Sede decentrata di Torregrande** (Nurachi) — osm
+- … e altri 19 (nel file or.json)
+
 ## Palermo (pa) — 2026-12-07
 
 Fonti: comune esatto 80, osm 231, istat 82, wikidata 386, mymovies 14 · comuni 82 · luoghi 232, già nella guida 7
