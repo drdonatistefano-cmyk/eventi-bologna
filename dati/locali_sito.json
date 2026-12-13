@@ -8571,6 +8571,62 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Sala Jacopo da Ponte",
+   "comune": "Bassano del Grappa",
+   "citta": "vi",
+   "metodo": "elenco",
+   "url": "https://sale.centrogiovanilebassano.it/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Sala Jacopo da Ponte."
+  },
+  {
+   "nome": "Teatro Comunale di Lonigo",
+   "comune": "Lonigo",
+   "citta": "vi",
+   "metodo": "elenco",
+   "url": "https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Comunale di Lonigo."
+  },
+  {
+   "nome": "Teatro Astra",
+   "comune": "Schio",
+   "citta": "vi",
+   "metodo": "elenco",
+   "url": "https://teatrocivicoschio.net/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Astra.",
+   "luogo_da_evento": true
+  },
+  {
+   "nome": "Teatro Astra",
+   "comune": "Vicenza",
+   "citta": "vi",
+   "metodo": "elenco",
+   "url": "https://www.piccionaia.org/centro-teatrale-piccionaia/calendario/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Astra."
+  },
+  {
+   "nome": "Teatro comunale Città di Vicenza",
+   "comune": "Vicenza",
+   "citta": "vi",
+   "metodo": "elenco",
+   "url": "https://www.tcvi.it/it/eventi/stagione/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro comunale Città di Vicenza."
   }
  ],
  "ro": [
@@ -8910,6 +8966,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Verdi",
+   "comune": "Montecatini Terme",
+   "citta": "pt",
+   "metodo": "elenco",
+   "url": "http://www.teatroverdimontecatini.it/programma.aspx",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Verdi."
   }
  ],
  "po": [
@@ -9023,6 +9090,51 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Centro per l'arte contemporanea Luigi Pecci",
+   "comune": "Prato",
+   "citta": "po",
+   "metodo": "elenco",
+   "url": "https://centropecci.it/programma/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Centro per l'arte contemporanea Luigi Pecci."
+  },
+  {
+   "nome": "Magnolfi Nuovo",
+   "comune": "Prato",
+   "citta": "po",
+   "metodo": "elenco",
+   "url": "https://www.comune.prato.it/it/vivere-il-comune/eventi/pagina4213.html",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Magnolfi Nuovo."
+  },
+  {
+   "nome": "Teatro Fabbrichino",
+   "comune": "Prato",
+   "citta": "po",
+   "metodo": "elenco",
+   "url": "https://www.metastasio.it/it/teatri",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Fabbrichino."
+  },
+  {
+   "nome": "Teatro Fabbricone",
+   "comune": "Prato",
+   "citta": "po",
+   "metodo": "elenco",
+   "url": "https://www.metastasio.it/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Fabbricone.",
+   "luogo_da_evento": true
   }
  ],
  "an": [
@@ -9136,6 +9248,51 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatrino del Piano",
+   "comune": "Ancona",
+   "citta": "an",
+   "metodo": "tribe",
+   "url": "https://www.marcheteatro.it",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatrino del Piano.",
+   "luogo_da_evento": true
+  },
+  {
+   "nome": "Teatro San Giovanni Bosco",
+   "comune": "Fabriano",
+   "citta": "an",
+   "metodo": "elenco",
+   "url": "https://www.teatrosangiovannibosco.it/category/spettacoli/spettacoli-interni/stagione-di-prosa/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro San Giovanni Bosco."
+  },
+  {
+   "nome": "Teatro Vittorio Alfieri",
+   "comune": "Montemarciano",
+   "citta": "an",
+   "metodo": "elenco",
+   "url": "http://www.montemarcianoturismo.it/category/news/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Vittorio Alfieri."
+  },
+  {
+   "nome": "Teatro del Sentino",
+   "comune": "Sassoferrato",
+   "citta": "an",
+   "metodo": "ics",
+   "url": "https://www.sassoferratoturismo.it/events/?ical=1",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro del Sentino."
   }
  ],
  "pu": [
@@ -9249,6 +9406,50 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Baia Imperiale",
+   "comune": "Gabicce Mare",
+   "citta": "pu",
+   "metodo": "elenco",
+   "url": "https://baiaimperiale.net/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Baia Imperiale."
+  },
+  {
+   "nome": "Teatro della Fortuna",
+   "comune": "Fano",
+   "citta": "pu",
+   "metodo": "elenco",
+   "url": "https://www.teatrodellafortuna.it/calendario/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro della Fortuna."
+  },
+  {
+   "nome": "Teatro comunale Angelo Battelli",
+   "comune": "Macerata Feltria",
+   "citta": "pu",
+   "metodo": "elenco",
+   "url": "https://www.comune.maceratafeltria.pu.it/vivere-il-comune/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro comunale Angelo Battelli."
+  },
+  {
+   "nome": "Teatro sperimentale \"Odoardo Giansanti\"",
+   "comune": "Pesaro",
+   "citta": "pu",
+   "metodo": "elenco",
+   "url": "https://www.comune.pesaro.pu.it/cultura/teatri-arene-e-spazi-per-la-musica/teatri/teatro-sperimentale/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro sperimentale \"Odoardo Giansanti\"."
   }
  ],
  "mc": [
@@ -9362,6 +9563,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Museo del Santuario di San Nicola",
+   "comune": "Tolentino",
+   "citta": "mc",
+   "metodo": "elenco",
+   "url": "https://www.teatrovaccaj.it/la-stagione2026-27",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Museo del Santuario di San Nicola."
   }
  ],
  "ap": [
@@ -9588,6 +9800,39 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mormora Bay",
+   "comune": "Porto Sant'Elpidio",
+   "citta": "fm",
+   "metodo": "ics",
+   "url": "https://www.mormorabay.it/events/?ical=1",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Mormora Bay."
+  },
+  {
+   "nome": "Teatro delle Api",
+   "comune": "Porto Sant'Elpidio",
+   "citta": "fm",
+   "metodo": "jsonld",
+   "url": "https://teatrodelleapi.it/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro delle Api."
+  },
+  {
+   "nome": "Teatro G. Emiliani",
+   "comune": "Rapagnano",
+   "citta": "fm",
+   "metodo": "elenco",
+   "url": "https://comune.rapagnano.fm.it/eventi",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro G. Emiliani."
   }
  ],
  "lu": [
@@ -9701,6 +9946,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro dell'Olivo",
+   "comune": "",
+   "citta": "lu",
+   "metodo": "elenco",
+   "url": "https://comune.camaiore.lu.it/vivere-il-comune/eventi/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro dell'Olivo."
   }
  ],
  "gr": [
@@ -9814,6 +10070,28 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Moderno",
+   "comune": "",
+   "citta": "gr",
+   "metodo": "elenco",
+   "url": "https://www.teatromodernogrosseto.it/",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro Moderno."
+  },
+  {
+   "nome": "Teatro dei Concordi",
+   "comune": "",
+   "citta": "gr",
+   "metodo": "elenco",
+   "url": "https://www.comune.roccastrada.gr.it/it-it/vivere-il-comune/cultura/teatro-dei-concordi-48442-1-bcad4f723e80a5cad3df9869d7489e1c",
+   "max": 60,
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; da confermare con prova_lettori",
+   "dai_fatti": "Il programma è sul sito di Teatro dei Concordi."
   }
  ],
  "ms": [
