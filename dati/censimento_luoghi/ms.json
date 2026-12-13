@@ -1,0 +1,576 @@
+{
+ "sigla": "ms",
+ "nome": "Massa-Carrara",
+ "iso": "IT-MS",
+ "data": "2026-12-13",
+ "fonti": {
+  "osm": 0,
+  "istat": 17,
+  "wikidata": 261,
+  "mymovies": 5
+ },
+ "errori": [],
+ "comuni": [
+  "Aulla",
+  "Bagnone",
+  "Carrara",
+  "Casola in Lunigiana",
+  "Comano",
+  "Filattiera",
+  "Fivizzano",
+  "Fosdinovo",
+  "Licciana Nardi",
+  "Massa",
+  "Montignoso",
+  "Mulazzo",
+  "Podenzana",
+  "Pontremoli",
+  "Tresana",
+  "Villafranca in Lunigiana",
+  "Zeri"
+ ],
+ "controllo_comuni": {
+  "istat": 17,
+  "osm": 1,
+  "mancano_in_osm": [
+   "Aulla",
+   "Bagnone",
+   "Carrara",
+   "Casola in Lunigiana",
+   "Comano",
+   "Filattiera",
+   "Fivizzano",
+   "Fosdinovo",
+   "Licciana Nardi",
+   "Massa",
+   "Montignoso",
+   "Mulazzo",
+   "Podenzana",
+   "Pontremoli",
+   "Tresana",
+   "Villafranca in Lunigiana",
+   "Zeri"
+  ],
+  "in_osm_non_istat": [
+   "Massa-Carrara"
+  ]
+ },
+ "comuni_osm": [
+  "Massa-Carrara"
+ ],
+ "sonde": {
+  "mymovies": "massacarrara",
+  "arte": "massa-carrara"
+ },
+ "luoghi": [
+  {
+   "nome": "Teatro Garibaldi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Carrara",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/massacarrara/carrara/22926/",
+   "film_oggi": 2,
+   "indirizzo": "Via Verdi, 15C - Carrara (Massa Carrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Multisala Splendor",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Massa",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/massacarrara/massa/21361/",
+   "film_oggi": 14,
+   "indirizzo": "Via Dorsale, 11 - Massa (Massa Carrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro dei Servi",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Massa",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/massacarrara/massa/20095/",
+   "film_oggi": 1,
+   "indirizzo": "Via Palestro - Massa (Massa Carrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Manzoni",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Pontremoli",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/massacarrara/pontremoli/6408/",
+   "film_oggi": 1,
+   "indirizzo": "Piazza San Francesco, 8 - Pontremoli (Massa Carrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "Teatro Città",
+   "cat": "cinema",
+   "fonti": [
+    "mymovies"
+   ],
+   "comune": "Villafranca in Lunigiana",
+   "lat": null,
+   "lon": null,
+   "mymovies": "https://www.mymovies.it/cinema/massacarrara/villafrancainlunigiana/21139/",
+   "film_oggi": 1,
+   "indirizzo": "Via Roma, 2 - Villafranca in Lunigiana (Massa Carrara)",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 0
+  },
+  {
+   "nome": "CARMI - Museo Carrara e Michelangelo",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3328406",
+   "lat": 44.06579,
+   "lon": 10.07339,
+   "comune": "",
+   "sito": "http://giove.cnuce.cnr.it/museo.html",
+   "altri_nomi": [
+    "Museo civico del marmo di Carrara"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Castello Aghinolfi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3662302",
+   "lat": 44.008715,
+   "lon": 10.167246,
+   "comune": "",
+   "sito": "https://www.castellodifosdinovo.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Centro Arti Plastiche (Cap)",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55674468",
+   "lat": 44.07392,
+   "lon": 10.101414,
+   "comune": "",
+   "sito": "https://mudac.museodellearticarrara.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "MAM - Museo archivio della memoria",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55374617",
+   "lat": 44.315408,
+   "lon": 9.994422,
+   "comune": "",
+   "sito": "http://museoarchiviodellamemoria.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Diocesano di Arte Sacra di Pontremoli",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868272",
+   "lat": 44.034191,
+   "lon": 10.143515,
+   "comune": "",
+   "sito": "http://www.museodiocesanomassa.it",
+   "altri_nomi": [
+    "museo diocesano"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo Gigi Guadagnucci",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q67443811",
+   "lat": 44.020337971,
+   "lon": 10.128693254,
+   "comune": "",
+   "sito": "https://www.museoguadagnucci.it/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo audiovisivo della Resistenza",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867744",
+   "lat": 44.13206,
+   "lon": 10.017336,
+   "comune": "",
+   "sito": "http://www.museodellaresistenza.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo della Venerabile Confraternita della Misericordia",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q107477830",
+   "lat": 44.373303652,
+   "lon": 9.885877212,
+   "comune": "",
+   "sito": "https://www.pontremoliportaditoscana.it/museo-della-venerabile-confraternita-della-misericordia/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo delle statue stele lunigianesi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q24938819",
+   "lat": 44.379657,
+   "lon": 9.881489,
+   "comune": "",
+   "sito": "http://www.statuestele.org",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo di storia naturale della Lunigiana",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3867881",
+   "lat": 44.3158056,
+   "lon": 9.8897889,
+   "comune": "",
+   "sito": "http://www.lunigianadantesca.it",
+   "altri_nomi": [
+    "Casa di Dante in Lunigiana"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo emigrazione \"Gente di Toscana\"",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55374646",
+   "lat": 44.265607,
+   "lon": 9.947643,
+   "comune": "",
+   "sito": "http://www.museogenteditoscana.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Museo etnologico delle Apuane",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868371",
+   "lat": 44.023773,
+   "lon": 10.107756,
+   "comune": "",
+   "sito": "https://www.museimassacarrara.it/museo-etnologico-delle-apuane-luigi-bonacoscia/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Parco culturale delle grotte di Equi e museo archeologico Cesare Ambrosi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3868177",
+   "lat": 44.207608,
+   "lon": 9.96784,
+   "comune": "",
+   "sito": "http://www.sancaprasio.it",
+   "altri_nomi": [
+    "Museo di San Caprasio",
+    "abbazia di San Caprasio. Sito archeologico e sale espositive"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Animosi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3981907",
+   "lat": 44.078795,
+   "lon": 10.096712,
+   "comune": "",
+   "sito": "http://www.comune.carrara.ms.it/Home.aspx",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Ferdinando Quartieri",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q122270796",
+   "lat": 44.31492,
+   "lon": 9.9957,
+   "comune": "",
+   "sito": "https://teatroquartieribagnone.wordpress.com/",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro Guglielmi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982010",
+   "lat": 44.03584,
+   "lon": 10.14105,
+   "comune": "",
+   "sito": "http://www.teatroguglielmi.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Teatro della Rosa",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3982304",
+   "lat": 44.376025,
+   "lon": 9.884991,
+   "comune": "",
+   "sito": "http://www.comune.pontremoli.ms.it",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 1
+  },
+  {
+   "nome": "Apuangeolab - Museo Interattivo di Scienze della Terra",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q93317282",
+   "lat": 44.1687468,
+   "lon": 10.1512675,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Centro di Documentazione e Produzione Didattica di Filattiera",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55674016",
+   "lat": 44.017750538,
+   "lon": 10.175858045,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Centro di documentazione sulla Linea Gotica"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo Il Mugnaio",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q93317303",
+   "lat": 44.1946091,
+   "lon": 9.8700619,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo del lavoro nella Valle del Lucido",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55674453",
+   "lat": 44.165875,
+   "lon": 10.12388,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo della stampa Jacopo da Fivizzano",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q55674234",
+   "lat": 44.238907,
+   "lon": 10.123579,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo di Fantiscritti",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q116030707",
+   "lat": 44.09029,
+   "lon": 10.13357,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Museo territoriale dell'alta valle Aulella",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q17636863",
+   "lat": 44.199455,
+   "lon": 10.174303,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Orto Botanico Pellegrini-Ansaldi",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q93124469",
+   "lat": null,
+   "lon": null,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "raccolta d’arte sacra dell’ex Convento degli Agostiniani",
+   "cat": "museo",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q20008343",
+   "lat": 44.237213888,
+   "lon": 10.122622222,
+   "comune": "",
+   "sito": "",
+   "altri_nomi": [
+    "Museo di San Giovanni"
+   ],
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  },
+  {
+   "nome": "Politeama Giuseppe Verdi",
+   "cat": "teatro",
+   "fonti": [
+    "wikidata"
+   ],
+   "wikidata": "Q3907411",
+   "lat": 44.07654,
+   "lon": 10.09822,
+   "comune": "",
+   "sito": "",
+   "coperto": false,
+   "coperto_da": "",
+   "priorita": 2
+  }
+ ]
+}

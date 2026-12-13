@@ -3712,6 +3712,77 @@ Comuni ISTAT 67 · **mancano nel perimetro della guida**: Arenzano, Avegno, Barg
 - ⚪ **Biblioteca Popolare di Torriglia** (Torriglia) — osm
 - ⚪ **Biblioteca per Bambini e Ragazzi Musica di Libri** (Tribogna) — osm
 
+## Grosseto (gr) — 2026-12-13
+
+Fonti: osm 0, istat 28, wikidata 311, mymovies 8 · comuni 28 · luoghi 60, già nella guida 0
+Comuni ISTAT 28 · non su OpenStreetMap: Arcidosso, Campagnatico, Capalbio, Castel del Piano, Castell'Azzara, Castiglione della Pescaia, Cinigiano, Civitella Paganico, Follonica, Gavorrano, Isola del Giglio, Magliano in Toscana, Manciano, Massa Marittima, Monte Argentario, Monterotondo Marittimo, Montieri, Orbetello, Pitigliano, Roccalbegna, Roccastrada, Santa Fiora, Scansano, Scarlino, Seggiano, Semproniano, Sorano
+
+### Cinema: 9 da guardare
+- 🔴 **Nuovo Cinema Tirreno** (Capalbio) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/grosseto/capalbio/21298/
+- 🔴 **Teatro Amiatino** (Castel del Piano) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/grosseto/casteldelpiano/23167/
+- 🔴 **Astra** (Follonica) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/grosseto/follonica/6245/
+- 🔴 **Multisala Aurelia Antica** (Grosseto) — mymovies · film oggi 9 · https://www.mymovies.it/cinema/grosseto/23196/
+- 🔴 **Stella** (Grosseto) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/grosseto/6553/
+- 🔴 **The Space Cinema Grosseto** (Grosseto) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/grosseto/7237/
+- 🔴 **Teatro Goldoni** (Massa Marittima) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/grosseto/massamarittima/22366/
+- 🔴 **Supercinema** (Orbetello) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/grosseto/orbetello/5126/
+- ⚪ **ex cinema Pidocchino** (?) — wikidata
+
+### Teatri e sale da concerto: 11 da guardare
+- 🟠 **Teatro Castagnoli** (?) — wikidata · http://www.comune.scansano.gr.it
+- 🟠 **Teatro Moderno** (?) — wikidata · https://www.teatromodernogrosseto.it/
+- 🟠 **Teatro dei Concordi** (?) — wikidata · https://www.comune.roccastrada.gr.it/it-it/vivere-il-comune/cultura/teatro-dei-concordi-48442-1-bcad4f723e80a5cad3df9869d7489e1c
+- 🟠 **Teatro delle Rocce** (?) — wikidata · http://www.teatrodellerocce.it/
+- 🟠 **teatro degli Industri** (?) — wikidata · http://www.gol.grosseto.it/industri/index.html
+- ⚪ **Forum Fondazione Bertarelli** (?) — wikidata
+- ⚪ **Sala teatrale di Boccheggiano** (?) — wikidata
+- ⚪ **Teatro Comunale** (?) — wikidata
+- ⚪ **Teatro Salvini** (?) — wikidata
+- ⚪ **Teatro degli Unanimi** (?) — wikidata
+- ⚪ **teatro del Ciliegio** (?) — wikidata
+
+### Musei e gallerie (mostre): 40 da guardare
+- 🟠 **Acquario mediterraneo della Costa d'Argento** (?) — wikidata · http://www.acquarioargentario.org/
+- 🟠 **Aquarium Mondo Marino** (?) — wikidata · http://www.aquariummondomarino.com/
+- 🟠 **Centro di documentazione permanente sui beni culturali del territorio** (?) — wikidata · http://www.castellare.it/it/rocca-di-frassinello/gli-etruschi-a-rocca-di-frassinello/
+- 🟠 **Centro espositivo di arte contemporanea Angiolino Martini** (?) — wikidata · http://www.museiartesacra.net/massa.html
+- 🟠 **Centro studi David Lazzaretti** (?) — wikidata · http://www.centrostudidavidlazzaretti.it
+- 🟠 **Geomuseo delle Biancane** (?) — wikidata · http://www.mubia.it
+- 🟠 **Giardino di Daniel Spoerri** (?) — wikidata · https://ilgiardinodeitarocchi.it/
+- 🟠 **Il Medioevo: Arcidosso e La Nascita del Paesaggio Amiatino e Maremmano Secoli X-XIV** (?) — wikidata · http://www.comune.casteldelpiano.gr.it
+- 🟠 **Miniera del Cornacchino** (?) — wikidata · http://www.coopcollinemetallifere.it/musei
+- 🟠 **Museo Storico di Monterotondo** (?) — wikidata · http://www.icmcomune.it
+- 🟠 **Museo d'arte sacra della diocesi di Grosseto** (?) — wikidata · https://maam.comune.grosseto.it/
+- 🟠 **Museo della civiltà rurale di Rocca di Montemassi** (?) — wikidata · https://roccadimontemassi.it/museo/
+- 🟠 **Museo della vite e del vino di Montenero d'Orcia** (?) — wikidata · http://www.sistemamusealeamiata.it
+- 🟠 **Museo delle arti in ghisa nella Maremma** (?) — wikidata · http://www.comune.follonica.gr.it/ferro
+- 🟠 **Museo delle miniere di mercurio del Monte Amiata** (?) — wikidata · http://www.minieredimercurio.it/
+- 🟠 **Museo di Palazzo Orsini** (?) — wikidata · http://www.palazzo-orsini-pitigliano.it
+- 🟠 **Museo di cultura ebraica la piccola Gerusalemme** (?) — wikidata · http://www.lapiccolagerusalemme.it
+- 🟠 **Museo di preistoria e protostoria della Valle del Fiora** (?) — wikidata · http://www.comune.manciano.gr.it
+- 🟠 **Museo minerario del parco minerario naturalistico di Gavorrano** (?) — wikidata · http://www.parcominerario.it
+- 🟠 **Parco nazionale delle Colline metallifere grossetane** (?) — wikidata · http://www.parcocollinemetallifere.it
+- 🟠 **Pinacoteca civica di Follonica** (?) — wikidata · http://www.comune.follonica.gr.it/pinacoteca/
+- 🟠 **Torre del Candeliere** (?) — wikidata · http://www.coopcollinemetallifere.it/musei
+- 🟠 **chiesa di San Mamiliano** (?) — wikidata · https://www.sovana.info/chiesa-di-san-mamiliano/
+- 🟠 **concattedrale dei Santi Pietro e Paolo** (?) — wikidata · http://www.palazzo-orsini-pitigliano.it
+- 🟠 **raccolta d'arte di Palazzo Nerucci** (?) — wikidata · http://www.sistemamusealeamiata.it
+- ⚪ **Casa della memoria di Maiano Lavacchio** (?) — wikidata
+- ⚪ **Collezione “Menoni Renzo” di Veicoli Militari della Seconda Guerra Mondiale** (?) — wikidata
+- ⚪ **Forte Stella** (?) — wikidata
+- ⚪ **La Casa dei Secchi e dei Triachi** (?) — wikidata
+- ⚪ **Le Roste** (?) — wikidata
+- ⚪ **Museo Mineralogico Istituto Tecnico Industriale "B. Lotti"** (?) — wikidata
+- ⚪ **Museo del Risorgimento** (?) — wikidata
+- ⚪ **Museo dell'olio di Seggiano** (?) — wikidata
+- ⚪ **Museo della Mineralogia e Geologia dell'Isola del Giglio** (?) — wikidata
+- ⚪ **Museo della pesca e delle tradizioni lagunari** (?) — wikidata
+- ⚪ **Museo della storia locale "Ildebrando Imberciadori"** (?) — wikidata
+- ⚪ **Museo geologico** (?) — wikidata
+- ⚪ **Villa Sforzesca** (?) — wikidata
+- ⚪ **fortezza spagnola** (?) — wikidata
+- ⚪ **villa Romana nell'isola di Giannutri** (?) — wikidata
+
 ## Imperia (im) — 2026-12-10
 
 Fonti: comune esatto 80, osm 148, istat 66, wikidata 232, mymovies 3 · comuni 66 · luoghi 137, già nella guida 0
@@ -4255,153 +4326,90 @@ Comuni ISTAT 33 — combaciano con OpenStreetMap
 - ⚪ **Biblioteca Comunale** (Sonnino) — osm
 - ⚪ **Biblioteca comunale Adriano Olivetti** (Terracina) — osm
 
-## Macerata (mc) — 2026-12-13
+## Lucca (lu) — 2026-12-13
 
-Fonti: comune esatto 72, osm 121, istat 55, wikidata 562, mymovies 9 · comuni 55 · luoghi 194, già nella guida 0
-Comuni ISTAT 55 — combaciano con OpenStreetMap
+Fonti: istat 33, wikidata 519, mymovies 13 · comuni 33 · luoghi 84, già nella guida 0 · **errori: OpenStreetMap: Overpass non risponde: Expecting value: line 1 column 1 (char 0)**
+Comuni ISTAT 33 · non su OpenStreetMap: Altopascio, Bagni di Lucca, Barga, Borgo a Mozzano, Camaiore, Camporgiano, Capannori, Careggine, Castelnuovo di Garfagnana, Castiglione di Garfagnana, Coreglia Antelminelli, Fabbriche di Vergemoli, Forte dei Marmi, Fosciandora, Gallicano, Massarosa, Minucciano, Molazzana, Montecarlo, Pescaglia, Piazza al Serchio, Pietrasanta, Pieve Fosciana, Porcari, San Romano in Garfagnana, Seravezza, Sillano Giuncugnano, Stazzema, Vagli Sotto, Viareggio, Villa Basilica, Villa Collemandina
 
-### Cinema: 14 da guardare
-- 🔴 **Cine Teatro Cecchetti** (Civitanova Marche) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/macerata/civitanovamarche/5808/
-- 🔴 **Cinema Teatro Italia** (Macerata) — mymovies, osm · film oggi 3 · https://www.cinemaitaliamacerata.it/ · https://www.mymovies.it/cinema/macerata/5657/
-- 🔴 **Multiplex 2000** (Macerata) — mymovies · film oggi 16 · https://www.mymovies.it/cinema/macerata/6000/
-- 🔴 **Multiplex Matelica** (Matelica) — mymovies · film oggi 7 · https://www.mymovies.it/cinema/macerata/matelica/20586/
-- 🔴 **Divina Provvidenza** (Potenza Picena) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/macerata/potenzapicena/6607/
-- 🔴 **Sala Gigli** (Recanati) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/macerata/recanati/24449/
-- 🔴 **San Paolo** (San Severino Marche) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/macerata/sanseverinomarche/6549/
-- 🔴 **Multiplex Tolentino** (Tolentino) — mymovies · film oggi 14 · https://www.mymovies.it/cinema/macerata/tolentino/21262/
-- 🟠 **Multiplex Giometti** (Tolentino) — osm · https://www.giomettirealestatecinema.it/cinema/multiplex-tolentino/programmazione
-- ⚪ **Capitol** (Civitanova Marche) — osm
-- ⚪ **Multiplex2000** (Corridonia) — osm
-- ⚪ **Multiplex Giometti** (Matelica) — osm
-- ⚪ **Cine teatro Moderno** (Montecosaro) — osm
-- ⚪ **Video Time** (Recanati) — osm
+### Cinema: 19 da guardare
+- 🔴 **Puccini** (Altopascio) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/altopascio/21321/
+- 🔴 **Roma** (Barga) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/barga/6360/
+- 🔴 **Borsalino** (Camaiore) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/camaiore/22957/
+- 🔴 **Cinema Estivo** (Capannori) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/capannori/21655/
+- 🔴 **Eden** (Castelnuovo di Garfagnana) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/castelnuovodigarfagnana/6823/
+- 🔴 **Nuovo Lido Multisala** (Forte dei Marmi) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/lucca/fortedeimarmi/5323/
+- 🔴 **Astra** (Lucca) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/4862/
+- 🔴 **Centrale** (Lucca) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/lucca/4867/
+- 🔴 **Moderno** (Lucca) — mymovies · film oggi 3 · https://www.mymovies.it/cinema/lucca/4869/
+- 🔴 **Comunale** (Pietrasanta) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/lucca/pietrasanta/6377/
+- 🔴 **Scuderie Granducali** (Seravezza) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/lucca/seravezza/22454/
+- 🔴 **Centrale** (Viareggio) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/lucca/viareggio/5792/
+- 🔴 **Goldoni Multisala** (Viareggio) — mymovies · film oggi 5 · https://www.mymovies.it/cinema/lucca/viareggio/6358/
+- 🟠 **Bagno Cristallo Lido Di Camaiore** (?) — wikidata · http://www.bagnocristallo.it/
+- ⚪ **Cinema Astra** (?) — wikidata
+- ⚪ **Cinema Centrale** (?) — wikidata
+- ⚪ **Cinema Italia** (?) — wikidata
+- ⚪ **Cinema Moderno** (?) — wikidata
+- ⚪ **Cinema Odeon** (?) — wikidata
 
-### Teatri e sale da concerto: 44 da guardare
-- 🟠 **Teatro Giovanni Mestica** (Apiro) — osm, wikidata · https://www.teatrodionisio.org/
-- 🟠 **Teatrino parrocchiale** (Caldarola) — osm, wikidata
-- 🟠 **Teatro Filippo Marchetti** (Camerino) — osm, wikidata
-- 🟠 **Cinema teatro Gioachino Rossini** (Civitanova Marche) — mymovies, osm, wikidata · film oggi 1 · https://www.mymovies.it/cinema/macerata/civitanovamarche/5742/
-- 🟠 **Teatro Annibal Caro** (Civitanova Marche) — osm, wikidata · https://tdic.it/
-- 🟠 **Teatro Gian Battista Velluti** (Corridonia) — osm, wikidata
-- 🟠 **Galleria degli antichi forni** (Macerata) — osm · http://www.tuttiteatri-mc.net/?page_id=26
-- 🟠 **sferisterio di Macerata** (Macerata) — osm, wikidata · https://www.sferisterio.it/
-- 🟠 **Teatro Giuseppe Piermarini** (Matelica) — osm, wikidata · http://www.comune.matelica.mc.it/teatropiermarini/
-- 🟠 **Teatro Apollo** (Mogliano) — osm, wikidata
-- 🟠 **Teatro delle Logge** (Montecosaro) — osm, wikidata · http://www.tuttiteatri-mc.net/?cat=27
-- 🟠 **Teatro Comunale Montefano** (Montefano) — osm, wikidata · http://www.tuttiteatri-mc.net/?page_id=844
-- 🟠 **Teatro Nicola Degli Angeli** (Montelupone) — osm, wikidata · https://www.comune.montelupone.mc.it/
-- 🟠 **Teatro comunale Flora di Penna San Giovanni** (Penna San Giovanni) — osm, wikidata
-- 🟠 **Teatro Giuseppe Verdi (Pollenza)** (Pollenza) — osm, wikidata
-- 🟠 **Arena Beniamino Gigli** (Porto Recanati) — osm, wikidata
-- 🟠 **Teatro Bruno Mugellini** (Potenza Picena) — osm, wikidata
-- 🟠 **Teatro Giuseppe Persiani** (Recanati) — osm, wikidata · http://www.teatropersiani.com
-- 🟠 **teatro comunale di Ripe San Ginesio** (Ripe San Ginesio) — wikidata · http://www.comune.ripesanginesio.mc.it/info-e-servizi-cms/ex-teatro-comunale/
-- 🟠 **Teatro comunale Giacomo Leopardi San Ginesio** (San Ginesio) — osm, wikidata · http://coralebonagiunta.it
-- 🟠 **Teatro Comunale Nicola Antonio Angeletti** (Sant'Angelo in Pontano) — osm, wikidata
-- 🟠 **Teatro Della Vittoria** (Sarnano) — osm, wikidata
-- 🟠 **Museo del Santuario di San Nicola** (Tolentino) — osm, wikidata · http://www.teatrovaccaj.it
-- 🟠 **Teatro Comunale** (Treia) — osm, wikidata · https://www.treiamusei.it/teatro-comunale/
-- ⚪ **teatro comunale di Apiro** (Apiro) — wikidata
-- ⚪ **Teatro comunale, Appignano (distrutto)** (Appignano) — wikidata
-- ⚪ **Teatro comunale, Castelraimondo** (Castelraimondo) — wikidata
-- ⚪ **Teatro Farnese** (Cingoli) — wikidata
-- ⚪ **Teatro condominiale "G.Verdi"** (Cingoli) — wikidata
-- ⚪ **Teatro Enrico Cechetti** (Civitanova Marche) — wikidata
-- ⚪ **Teatro Comunale** (Esanatoglia) — wikidata
-- ⚪ **Teatro comunale, Loro Piceno** (Loro Piceno) — wikidata
-- ⚪ **Anfiteatro Villa Potenza** (Macerata) — osm
-- ⚪ **Teatro della Società Filarmonico Drammatica** (Macerata) — wikidata
-- ⚪ **Terrazza dei popoli** (Macerata) — osm
-- ⚪ **Teatro Durastante** (Monte San Giusto) — wikidata
-- ⚪ **Circolo** (Morrovalle) — osm
-- ⚪ **Teatro Comunale** (Morrovalle) — wikidata
-- ⚪ **Teatro L. Marenco** (Muccia) — wikidata
-- ⚪ **Teatro Comunale di Petriolo** (Petriolo) — wikidata
-- ⚪ **Centro Culturale e Ricreativo Le Grazie** (Recanati) — osm
-- ⚪ **Teatrino dell'Assunta** (Recanati) — osm
-- ⚪ **Teatro de' Nobili** (Recanati) — wikidata
-- ⚪ **Teatro Feronia** (San Severino Marche) — osm
+### Teatri e sale da concerto: 15 da guardare
+- 🟠 **Teatro Accademico** (?) — wikidata · http://www.comunebagnidilucca.it
+- 🟠 **Teatro Politeama** (?) — wikidata · http://www.odeonpoliteama.it
+- 🟠 **Teatro comunale** (?) — wikidata · http://www.laversilianafestival.com
+- 🟠 **Teatro dei Differenti** (?) — wikidata · https://www.comune.barga.lu.it/vivere-il-comune/luoghi/teatro-dei-differenti/
+- 🟠 **Teatro dell'Olivo** (?) — wikidata · http://www.comune.camaiore.lu.it
+- 🟠 **Teatro di San Girolamo** (?) — wikidata · http://www.teatrodelgiglio.it
+- ⚪ **Auditorium del Suffragio** (?) — wikidata
+- ⚪ **Hotel Kursaal** (?) — wikidata
+- ⚪ **Teatrino di Vetriano** (?) — wikidata
+- ⚪ **Teatro Colombo** (?) — wikidata
+- ⚪ **Teatro Comunale Vittorio Alfieri** (?) — wikidata
+- ⚪ **Teatro Eden** (?) — wikidata
+- ⚪ **Teatro Elpidio Jenco** (?) — wikidata
+- ⚪ **Teatro Pantera** (?) — wikidata
+- ⚪ **teatro dei Rassicurati** (?) — wikidata
 
-### Locali con musica: 21 da guardare
-- ⚪ **Etra** (Camerino) — osm
-- ⚪ **Angelo Azzurro** (Castelraimondo) — osm
-- ⚪ **Bambu** (Civitanova Marche) — osm
-- ⚪ **Brahma** (Civitanova Marche) — osm
-- ⚪ **Divine Follie** (Civitanova Marche) — osm
-- ⚪ **Donoma** (Civitanova Marche) — osm
-- ⚪ **La Serra** (Civitanova Marche) — osm
-- ⚪ **Top Music Hall Night Club** (Civitanova Marche) — osm
-- ⚪ **CAVE CLUB** (Macerata) — osm
-- ⚪ **Casablanca** (Macerata) — osm
-- ⚪ **Circolo Dong** (Macerata) — osm
-- ⚪ **Jungle Club** (Macerata) — osm
-- ⚪ **Krystal** (Macerata) — osm
-- ⚪ **La Gramaccia** (Macerata) — osm
-- ⚪ **Much More** (Matelica) — osm
-- ⚪ **Eden Night Club** (Morrovalle) — osm
-- ⚪ **Privilege Club** (Petriolo) — osm
-- ⚪ **Mia Clubbing** (Porto Recanati) — osm
-- ⚪ **SKY club** (Potenza Picena) — osm
-- ⚪ **Mirage Disco Club** (San Ginesio) — osm
-- ⚪ **Magma** (Tolentino) — osm
-
-### Spazi per eventi: 1 da guardare
-- 🟠 **Villa Gazzani** (Civitanova Marche) — osm · https://www.gazzani.net/
-
-### Musei e gallerie (mostre): 104 da guardare
-- 🟠 **Museo Internazionale Dinamico di Arte Contemporanea** (Belforte del Chienti) — osm, wikidata · https://midac.wordpress.com/
-- 🟠 **Museo Midac** (Belforte del Chienti) — wikidata · http://www.midac-terradellarte.org/
-- 🟠 **mostra permanente Filippo Marchetti** (Bolognola) — wikidata · http://www.bolognola.sinp.net
-- 🟠 **Antiquarium di Pievefavera** (Caldarola) — osm, wikidata · http://turismo.comune.caldarola.mc.it/musei-cms/antiquarium/
-- 🟠 **Castello Pallotta** (Caldarola) — wikidata · http://www.castellopallotta.com
-- 🟠 **Museo della Resistenza** (Caldarola) — osm, wikidata · http://www.caldarola.sinp.net
-- 🟠 **Museo di Arte Povera Contadina Luigi Fagianella** (Caldarola) — osm, wikidata
-- 🟠 **Museo del Convento di Santa Chiara** (Camerino) — wikidata · http://www.sorellepoveredisantachiara.it
-- 🟠 **Pinacoteca e Museo civico di Camerino** (Camerino) — wikidata · http://www.musei.marche.it/web/RicercaMusei/DettagliMuseo.aspx?id=117
-- 🟠 **centro espositivo permanente dell’artigianato artistico** (Camerino) — osm, wikidata · https://museodiocesanocamerino.it
-- 🟠 **Museo Nazionale del Costume Folcloristico** (Castelraimondo) — wikidata · http://www.gruppofolk.it
-- 🟠 **Museo archeologico nazionale di Cingoli** (Cingoli) — osm, wikidata · https://musei.beniculturali.it/musei?mid=205&nome=museo-archeologico-statale-di-cingoli
-- 🟠 **Museo del Sidecar** (Cingoli) — osm, wikidata · http://www.sidecar.it
-- 🟠 **Palazzo Castiglioni** (Cingoli) — wikidata · http://dati.beniculturali.it/iccd/cf/resource/www.palazzocastiglioni.com
-- 🟠 **Casa natale di Annibale Caro** (Civitanova Marche) — wikidata · http://www.pinacotecamoretti.it
-- 🟠 **MAGMA - Museo Archivio della Grafica e del Manifesto** (Civitanova Marche) — wikidata · http://www.museomagma.com
-- 🟠 **museo storico del trotto** (Civitanova Marche) — wikidata · http://www.macks.it/museo/
-- 🟠 **Museo della memoria Renzo Contratti Ventura** (Colmurano) — wikidata · http://www.museoventura.sinp.net
-- 🟠 **Museo Casa natale Filippo Corridoni** (Corridonia) — wikidata · http://www.museocorridoni.it
-- 🟠 **Museo parrocchiale di Corridonia** (Corridonia) — wikidata · http://www.sistemamuseale-mc.it
-- 🟠 **pinacoteca comunale** (Corridonia) — wikidata · http://www.museionline.info/tipologia/item/pinacoteca-civica-di-corridonia.html
-- 🟠 **esposizione archeologica permanente** (Fiastra) — wikidata · http://www.fiastra.sinp.net
-- 🟠 **Museo di storia naturale di Gagliole** (Gagliole) — wikidata · http://www.gagliole.sinp.net
-- 🟠 **Museo delle attrezzature e degli utensili per il vino cotto** (Loro Piceno) — wikidata · https://www.comune.loropiceno.mc.it/
-- 🟠 **Ecomuseo delle Case di Terra Villa Ficana** (Macerata) — osm, wikidata · https://www.ecomuseoficana.it/
-- 🟠 **Musei civici di Palazzo Buonaccorsi** (Macerata) — wikidata · https://www.comune.macerata.it
-- 🟠 **Museo Palazzo Ricci** (Macerata) — osm, wikidata · https://www.palazzoricci.it/
-- 🟠 **Museo della Scuola Paolo e Ornella Ricca** (Macerata) — osm, wikidata · http://museodellascuola.unimc.it
-- 🟠 **Museo Archeologico Comunale** (Matelica) — wikidata · http://www.comune.matelica.mc.it
-- 🟠 **Museo Venanzio Filippo Piersanti** (Matelica) — wikidata · http://www.comune.matelica.mc.it
-- 🟠 **pinacoteca comunale 'R. Fidanza'** (Matelica) — osm, wikidata · https://www.comune.matelica.mc.it/museopiersanti/index.asp
-- 🟠 **Museo Arte Sacra Mogliano** (Mogliano) — wikidata · http://www.masm.it/home_ita.php
-- 🟠 **Museo parrocchiale della Chiesa di S. Maria di Piazza** (Mogliano) — wikidata · http://turismo.comune.mogliano.mc.it/musei-cms/pinacoteca-e-museo-comunale/
-- 🟠 **collezione "A. Maggiori: disegni dal '500 al '700"** (Monte San Giusto) — wikidata · http://www.montesangiusto.sinp.net
-- 🟠 **Pinacoteca della Chiesa di San Martino Vescovo** (Monte San Martino) — osm, wikidata
-- 🟠 **cantina dei Papi** (Monte San Martino) — wikidata · http://www.comunemontesanmartino.it/Contatti.html?iframe
-- 🟠 **Museo Cinema a Pennello** (Montecosaro) — osm · https://www.cinemaapennello.it/index.asp
-- 🟠 **Pinacoteca Peschi-Graziosi** (Montecosaro) — wikidata · http://turismo.comune.montecosaro.mc.it/musei-cms/pinacoteca-peschi-graziosi/
-- 🟠 **Pinacoteca civica di Montelupone** (Montelupone) — wikidata · http://turismo.comune.montelupone.mc.it/musei-cms/pinacoteca-civica/#
-- 🟠 **museo pinacoteca internazionale del presepio Morrovalle "Don Eugenio De Angelis"** (Morrovalle) — osm, wikidata · http://turismo.comune.morrovalle.mc.it/musei-cms/museo-civico-pinacoteca-palazzo-lazzarini/
-- … e altri 44 (nel file mc.json)
-
-### Biblioteche (incontri e presentazioni): 10 da guardare
-- 🟠 **Biblioteca di Scienze Archeologiche e Storiche dell'Antichità - Università di Macerata** (Macerata) — osm · https://sfbct.unimc.it/it
-- 🟠 **museo pinacoteca internazionale del presepio Morrovalle "Don Eugenio De Angelis"** (Morrovalle) — osm, wikidata · http://www.comune.morrovalle.mc.it
-- 🟠 **pinacoteca comunale A. Moroni** (Porto Recanati) — osm, wikidata · http://www.portorecanati.turismo.it
-- ⚪ **Biblioteca Giuridica - Giurisprudenza** (Camerino) — osm
-- ⚪ **Biblioteca Comunale Silvio Zavatti** (Civitanova Marche) — osm
-- ⚪ **Biblioteca Comunale** (Corridonia) — osm
-- ⚪ **Biblioteca del Centro studi Romolo Murri** (Gualdo) — osm
-- ⚪ **Biblioteca Comunale Libero Bigiaretti** (Matelica) — osm
-- ⚪ **Biblioteca Comunale** (Potenza Picena) — osm
-- ⚪ **Biblioteca Comunale** (Recanati) — osm
+### Musei e gallerie (mostre): 50 da guardare
+- 🟠 **Casa Museo Pascoli** (?) — wikidata · http://pascoli.archivi.beniculturali.it
+- 🟠 **Domus Romana Lucca – Casa del Fanciullo sul Delfino** (?) — wikidata · http://www.domusromanalucca.it
+- 🟠 **Esposizione archeologica della storia dell’antico Ospedale di Altopascio sulla Via Francigena** (?) — wikidata · https://sistemamusealevalledelserchio.it/museo-civico-del-territorio-antonio-mordini/
+- 🟠 **Fondazione Centro Studi sull'arte Licia e Carlo Ludovico Ragghianti** (?) — wikidata · http://www.fondazioneragghianti.it/
+- 🟠 **Galleria d'arte moderna e contemporanea Lorenzo Viani** (?) — wikidata · http://www.gamc.it/
+- 🟠 **Gran teatro all'aperto Giacomo Puccini** (?) — wikidata · http://www.fondazionegiacomopuccini.it/page.php?page=31&langId=1
+- 🟠 **Molino di Menicone** (?) — wikidata · http://www.molinomenicone.it
+- 🟠 **Mostra permanente attrezzi di vita contadina** (?) — wikidata · http://www.cribecu.sns.it/lucca/ita/mus/mus50008
+- 🟠 **Musei civici di Villa Paolina - Museo archeologico Alberto Carlo Blanc, Museo degli strumenti musicali Giovanni Ciuffreda e Atelier Alfredo Catarsini** (?) — wikidata · http://www.museoartesacracamaiore.it
+- 🟠 **Museo Ettore Pesetti** (?) — wikidata · https://www.museomitoraj.it/
+- 🟠 **Museo Ugo Guidi** (?) — wikidata · http://www.ugoguidi.it
+- 🟠 **Museo Virtuale e Multimediale Rocche e Fortificazioni della Valle del Serchio** (?) — wikidata · https://sistemamusealevalledelserchio.it/museo-virtuale-e-multimediale-rocche-e-fortificazioni-della-valle-del-serchio/
+- 🟠 **Museo dei Bozzetti "Pierluigi Gherardi"** (?) — wikidata · http://www.museodeibozzetti.it
+- 🟠 **Museo del Carnevale** (?) — wikidata · http://www.ilcarnevale.com
+- 🟠 **Museo del fumetto e dell'immagine** (?) — wikidata · http://museodelrisorgimento.provincia.lucca.it/info-e-contatti/
+- 🟠 **Museo del lavoro e delle tradizioni popolari della Versilia storica** (?) — wikidata · http://www.museolavoroseravezza.it
+- 🟠 **Museo del motore a scoppio Barsanti e Matteucci** (?) — wikidata · http://www.barsantiematteucci.it
+- 🟠 **Museo della Antica Zecca di Lucca** (?) — wikidata · http://www.zeccadilucca.it
+- 🟠 **Museo della Memoria di Borgo a Mozzano** (?) — wikidata · https://sistemamusealevalledelserchio.it/museo-della-memoria/
+- 🟠 **Museo della figurina di gesso e dell'emigrazione "Guglielmo Lera"** (?) — wikidata · https://sistemamusealevalledelserchio.it/museo-della-figurina-di-gesso-e-dellemigrazione/
+- 🟠 **Museo della satira e della caricatura** (?) — wikidata · http://www.museosatira.com/index.php
+- 🟠 **Museo dell’identità dell’alta Garfagnana Olinto Cammelli** (?) — wikidata · http://gorfigliano.blogspot.com/
+- 🟠 **Museo di Casa Cordati** (?) — wikidata · http://picasaweb.google.com/casacordati
+- 🟠 **Museo di palazzo Mansi** (?) — wikidata · http://www.luccamuseinazionali.it/it/mansi/museo-nazionale-di-palazzo-mansi
+- 🟠 **Museo etnografico "Don Luigi Pellegrini"** (?) — wikidata · http://www.centrotradizionipopolari.it
+- 🟠 **Museo italiano dell’immaginario folklorico** (?) — wikidata · https://museoimmaginario.net
+- 🟠 **Museo naturalistico del centro visitatori Orecchiella** (?) — wikidata · http://giove.cnuce.cnr.it/museo.html
+- 🟠 **Museo nazionale di Villa Guinigi** (?) — wikidata · https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_villa_guinigi/
+- 🟠 **Museo pucciniano di Celle di Pescaglia** (?) — wikidata · https://sistemamusealevalledelserchio.it/museo-puccini/
+- 🟠 **Museo storico della Resistenza** (?) — wikidata · http://www.santannadistazzema.org
+- 🟠 **Orto botanico comunale di Lucca** (?) — wikidata · http://www.operadellemura.it/parcodellemura/botanico_presentazione.asp
+- 🟠 **Studio Simi** (?) — wikidata · https://www.filadelfoenerasimipittori.it/
+- 🟠 **Villa Reale di Marlia** (?) — wikidata · https://villarealedimarlia.it/en/
+- 🟠 **Villa Webb** (?) — wikidata · https://sistemamusealevalledelserchio.it/sale-espositive-villa-buonvisi/
+- 🟠 **civica raccolta di ceramiche rinascimentali** (?) — wikidata · http://www.comunecamporgiano.it/res
+- 🟠 **ex cappella di Sant'Apollinare - Cattedrale di Lucca** (?) — wikidata · http://www.cattedralelucca.it
+- 🟠 **villa di Camigliano già Torrigiani** (?) — wikidata · https://www.capannori-terraditoscana.org/scopri/storia-e-architettura/ville-storiche/villa-torrigiani/
+- ⚪ **Antiquarium Espositivo della Villa Medicea di Seravezza** (?) — wikidata
+- ⚪ **Casa Natale di Giosuè Carducci** (?) — wikidata
+- ⚪ **Casa-museo di Galileo Chini** (?) — wikidata
 
 ## Milano (mi) — 2026-12-06
 
@@ -4857,6 +4865,49 @@ Comuni ISTAT 47 — combaciano con OpenStreetMap e col perimetro
 ### Biblioteche (incontri e presentazioni): 2 da guardare
 - 🟠 **Memo** (Modena) — osm · https://www.comune.modena.it/memo
 - ⚪ **Mabic** (Maranello) — osm
+
+## Massa-Carrara (ms) — 2026-12-13
+
+Fonti: osm 0, istat 17, wikidata 261, mymovies 5 · comuni 17 · luoghi 32, già nella guida 0
+Comuni ISTAT 17 · non su OpenStreetMap: Aulla, Bagnone, Carrara, Casola in Lunigiana, Comano, Filattiera, Fivizzano, Fosdinovo, Licciana Nardi, Massa, Montignoso, Mulazzo, Podenzana, Pontremoli, Tresana, Villafranca in Lunigiana, Zeri · su OpenStreetMap ma non ISTAT: Massa-Carrara
+
+### Cinema: 5 da guardare
+- 🔴 **Teatro Garibaldi** (Carrara) — mymovies · film oggi 2 · https://www.mymovies.it/cinema/massacarrara/carrara/22926/
+- 🔴 **Multisala Splendor** (Massa) — mymovies · film oggi 14 · https://www.mymovies.it/cinema/massacarrara/massa/21361/
+- 🔴 **Teatro dei Servi** (Massa) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/massacarrara/massa/20095/
+- 🔴 **Manzoni** (Pontremoli) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/massacarrara/pontremoli/6408/
+- 🔴 **Teatro Città** (Villafranca in Lunigiana) — mymovies · film oggi 1 · https://www.mymovies.it/cinema/massacarrara/villafrancainlunigiana/21139/
+
+### Teatri e sale da concerto: 5 da guardare
+- 🟠 **Teatro Animosi** (?) — wikidata · http://www.comune.carrara.ms.it/Home.aspx
+- 🟠 **Teatro Ferdinando Quartieri** (?) — wikidata · https://teatroquartieribagnone.wordpress.com/
+- 🟠 **Teatro Guglielmi** (?) — wikidata · http://www.teatroguglielmi.it
+- 🟠 **Teatro della Rosa** (?) — wikidata · http://www.comune.pontremoli.ms.it
+- ⚪ **Politeama Giuseppe Verdi** (?) — wikidata
+
+### Musei e gallerie (mostre): 22 da guardare
+- 🟠 **CARMI - Museo Carrara e Michelangelo** (?) — wikidata · http://giove.cnuce.cnr.it/museo.html
+- 🟠 **Castello Aghinolfi** (?) — wikidata · https://www.castellodifosdinovo.it/
+- 🟠 **Centro Arti Plastiche (Cap)** (?) — wikidata · https://mudac.museodellearticarrara.it/
+- 🟠 **MAM - Museo archivio della memoria** (?) — wikidata · http://museoarchiviodellamemoria.it
+- 🟠 **Museo Diocesano di Arte Sacra di Pontremoli** (?) — wikidata · http://www.museodiocesanomassa.it
+- 🟠 **Museo Gigi Guadagnucci** (?) — wikidata · https://www.museoguadagnucci.it/
+- 🟠 **Museo audiovisivo della Resistenza** (?) — wikidata · http://www.museodellaresistenza.it
+- 🟠 **Museo della Venerabile Confraternita della Misericordia** (?) — wikidata · https://www.pontremoliportaditoscana.it/museo-della-venerabile-confraternita-della-misericordia/
+- 🟠 **Museo delle statue stele lunigianesi** (?) — wikidata · http://www.statuestele.org
+- 🟠 **Museo di storia naturale della Lunigiana** (?) — wikidata · http://www.lunigianadantesca.it
+- 🟠 **Museo emigrazione "Gente di Toscana"** (?) — wikidata · http://www.museogenteditoscana.it
+- 🟠 **Museo etnologico delle Apuane** (?) — wikidata · https://www.museimassacarrara.it/museo-etnologico-delle-apuane-luigi-bonacoscia/
+- 🟠 **Parco culturale delle grotte di Equi e museo archeologico Cesare Ambrosi** (?) — wikidata · http://www.sancaprasio.it
+- ⚪ **Apuangeolab - Museo Interattivo di Scienze della Terra** (?) — wikidata
+- ⚪ **Centro di Documentazione e Produzione Didattica di Filattiera** (?) — wikidata
+- ⚪ **Museo Il Mugnaio** (?) — wikidata
+- ⚪ **Museo del lavoro nella Valle del Lucido** (?) — wikidata
+- ⚪ **Museo della stampa Jacopo da Fivizzano** (?) — wikidata
+- ⚪ **Museo di Fantiscritti** (?) — wikidata
+- ⚪ **Museo territoriale dell'alta valle Aulella** (?) — wikidata
+- ⚪ **Orto Botanico Pellegrini-Ansaldi** (?) — wikidata
+- ⚪ **raccolta d’arte sacra dell’ex Convento degli Agostiniani** (?) — wikidata
 
 ## Matera (mt) — 2026-12-10
 
