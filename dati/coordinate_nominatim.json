@@ -20106,7 +20106,36 @@
 "P|Fondazione Sabe per l'arte, Ravenna": "2026-12-14",
 "Dim Teatro Comunale, Castelnuovo del Garda": "2026-12-14",
 "Centro Culturale Giovanni d' Arcole, Arcole": "2026-12-14",
-"Spazio Artis, Legnago": "2026-12-14"
+"Spazio Artis, Legnago": "2026-12-14",
+"Logge del Comune, Sansepolcro": "2026-12-14",
+"Chiesa di San Filippo, Cortona": "2026-12-14",
+"Casa della Cultura Palomar, San Giovanni Valdarno": "2026-12-14",
+"CasermArcheologica, Sansepolcro": "2026-12-14",
+"P|CasermArcheologica, Sansepolcro": "2026-12-14",
+"La libreria la casa sull'albero, Arezzo": "2026-12-14",
+"Fondazione Arezzo Comunità, Arezzo": "2026-12-14",
+"Nerolodio Music Factory, Como": "2026-12-14",
+"P|Nerolodio Music Factory, Como": "2026-12-14",
+"Teatro Comunale di Fiuggi, Fiuggi": "2026-12-14",
+"P|Teatro Comunale di Fiuggi, Fiuggi": "2026-12-14",
+"loc. La Forma, Serrone": "2026-12-14",
+"Biblioteca Comunale Luigi Ceci, Alatri": "2026-12-14",
+"P|Biblioteca Comunale Luigi Ceci, Alatri": "2026-12-14",
+"Auditorium I.C. Fibonacci, Pisa": "2026-12-14",
+"Auditorium Crec del Villaggio Piaggio di Pontedera, Pontedera": "2026-12-14",
+"Mondadori Bookstore Caserta Caserta, Caserta": "2026-12-14",
+"La Torre dell'Orologio, Castrolibero": "2026-12-14",
+"Palazzo Luci Spezzano Albanese, Spezzano Albanese": "2026-12-14",
+"Aula Magna Palazzo Gallenga, Perugia": "2026-12-14",
+"P|Aula Magna Palazzo Gallenga, Perugia": "2026-12-14",
+"Cappella Salus Infirmorum Monteluce, Perugia": "2026-12-14",
+"P|Cappella Salus Infirmorum Monteluce, Perugia": "2026-12-14",
+"Istituto di Storia Contemporanea, Ferrara": "2026-12-14",
+"Sala Neo-estense, Ferrara": "2026-12-14",
+"Muggia, provincia di Trieste": "2026-12-14",
+"Muggia, città metropolitana di Trieste": "2026-12-14",
+"P|Muggia, città metropolitana di Trieste": "2026-12-14",
+"Ristorante Antico Spazzacamino, Trieste": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -130570,6 +130599,799 @@
 "nome": "Cinema Teatro Alcione",
 "classe": "amenity",
 "comune": "Verona"
+}
+],
+"Logge del Comune, Sansepolcro": [],
+"P|Logge del Comune, Sansepolcro": [
+{
+"lat": 43.331332,
+"lon": 11.7252682,
+"tipo": "hotel",
+"nome": "Hotel Logge dei Mercanti",
+"classe": "tourism",
+"comune": "Monte San Savino",
+"fonte": "photon"
+},
+{
+"lat": 43.8803701,
+"lon": 11.0966556,
+"tipo": "restaurant",
+"nome": "I Frari delle Logge",
+"classe": "amenity",
+"comune": "Prato",
+"fonte": "photon"
+},
+{
+"lat": 43.5862086,
+"lon": 12.1153235,
+"tipo": "unclassified",
+"nome": "Strada Comunale del Melello",
+"classe": "highway",
+"comune": "Sansepolcro",
+"fonte": "photon"
+}
+],
+"W|Logge del Comune|Sansepolcro": [
+[
+43.050361,
+10.88825
+]
+],
+"Teatro degli Antei, Arezzo": [
+{
+"lat": 43.7883273,
+"lon": 11.7191946,
+"tipo": "theatre",
+"nome": "Teatro Degli Antei",
+"classe": "amenity",
+"comune": "Pratovecchio"
+}
+],
+"W|Teatro degli Antei|Arezzo": [
+[
+43.788306,
+11.719111
+]
+],
+"Chiesa di San Filippo, Cortona": [],
+"P|Chiesa di San Filippo, Cortona": [
+{
+"lat": 43.2751709,
+"lon": 11.9844024,
+"tipo": "place_of_worship",
+"nome": "Chiesa San Filippo Neri",
+"classe": "amenity",
+"comune": "Cortona",
+"fonte": "photon"
+},
+{
+"lat": 42.7353154,
+"lon": 12.7361593,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Filippo Neri",
+"classe": "amenity",
+"comune": "Spoleto",
+"fonte": "photon"
+},
+{
+"lat": 40.6825063,
+"lon": 14.758715,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Filippo Neri",
+"classe": "amenity",
+"comune": "Salerno",
+"fonte": "photon"
+}
+],
+"Casa della Cultura Palomar, San Giovanni Valdarno": [],
+"P|Casa della Cultura Palomar, San Giovanni Valdarno": [
+{
+"lat": 42.4103487,
+"lon": 14.2022405,
+"tipo": "common",
+"nome": "Casa della Cultura",
+"classe": "leisure",
+"comune": "San Giovanni Teatino",
+"fonte": "photon"
+},
+{
+"lat": 45.61318,
+"lon": 8.85372,
+"tipo": "yes",
+"nome": "Sedes Sapientiae",
+"classe": "building",
+"comune": "Busto Arsizio",
+"fonte": "photon"
+},
+{
+"lat": 44.4591625,
+"lon": 8.9012532,
+"tipo": "public",
+"nome": "Casa della Cultura Edoardo Sanguineti",
+"classe": "building",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|Casa della Cultura Palomar|San Giovanni Valdarno": [],
+"CasermArcheologica, Sansepolcro": [],
+"P|CasermArcheologica, Sansepolcro": [],
+"W|CasermArcheologica|Sansepolcro": [],
+"La libreria la casa sull'albero, Arezzo": [],
+"P|La libreria la casa sull'albero, Arezzo": [
+{
+"lat": 43.4642574,
+"lon": 11.8809055,
+"tipo": "books",
+"nome": "La Casa sull'Albero",
+"classe": "shop",
+"comune": "Arezzo",
+"fonte": "photon"
+},
+{
+"lat": 43.2257934,
+"lon": 11.8000206,
+"tipo": "interior_decoration",
+"nome": "La Casa sull'Albero",
+"classe": "shop",
+"comune": "Foiano della Chiana",
+"fonte": "photon"
+},
+{
+"lat": 44.4115583,
+"lon": 8.9306743,
+"tipo": "social_center",
+"nome": "La casa sull'albero",
+"classe": "amenity",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"Fondazione Arezzo Comunità, Arezzo": [],
+"P|Fondazione Arezzo Comunità, Arezzo": [
+{
+"lat": 43.5711206,
+"lon": 12.1424806,
+"tipo": "library",
+"nome": "Biblioteca della Fondazione Piero della Francesca Onlus",
+"classe": "amenity",
+"comune": "Sansepolcro",
+"fonte": "photon"
+},
+{
+"lat": 43.6687158,
+"lon": 12.0419059,
+"tipo": "library",
+"nome": "Biblioteca della Fondazione Archivio diaristico nazionale onlus",
+"classe": "amenity",
+"comune": "Pieve Santo Stefano",
+"fonte": "photon"
+},
+{
+"lat": 43.7262818,
+"lon": 11.7747443,
+"tipo": "library",
+"nome": "Mediateca del Centro risorse educative didattiche della Comunità Montana del Casentino (CRED)",
+"classe": "amenity",
+"comune": "Poppi",
+"fonte": "photon"
+}
+],
+"W|Fondazione Arezzo Comunità|Arezzo": [],
+"Duomo, Como": [
+{
+"lat": 45.811768,
+"lon": 9.0836622,
+"tipo": "place_of_worship",
+"nome": "Duomo di Como",
+"classe": "amenity",
+"comune": "Como"
+},
+{
+"lat": 45.8116464,
+"lon": 9.0829233,
+"tipo": "pedestrian",
+"nome": "Piazza del Duomo",
+"classe": "highway",
+"comune": "Como"
+},
+{
+"lat": 45.8113614,
+"lon": 9.0831619,
+"tipo": "pedestrian",
+"nome": "Piazza del Duomo",
+"classe": "highway",
+"comune": "Como"
+}
+],
+"W|Duomo|Como": [
+[
+45.464722,
+9.190278
+]
+],
+"Nerolodio Music Factory, Como": [],
+"P|Nerolodio Music Factory, Como": [],
+"W|Nerolodio Music Factory|Como": [],
+"Teatro Excelsior, Erba": [
+{
+"lat": 45.8095383,
+"lon": 9.2245906,
+"tipo": "cinema",
+"nome": "Cinema Teatro Excelsior",
+"classe": "amenity",
+"comune": "Erba"
+}
+],
+"Teatro Comunale di Fiuggi, Fiuggi": [],
+"P|Teatro Comunale di Fiuggi, Fiuggi": [],
+"W|Teatro Comunale di Fiuggi|Fiuggi": [
+[
+41.804417,
+13.221926
+]
+],
+"Fiuggi, provincia di Frosinone": [
+{
+"lat": 41.7985608,
+"lon": 13.2204887,
+"tipo": "administrative",
+"nome": "Fiuggi",
+"classe": "boundary",
+"comune": "Fiuggi"
+}
+],
+"Supino, provincia di Frosinone": [
+{
+"lat": 41.6102092,
+"lon": 13.224731,
+"tipo": "administrative",
+"nome": "Supino",
+"classe": "boundary",
+"comune": "Supino"
+}
+],
+"loc. La Forma, Serrone": [],
+"P|loc. La Forma, Serrone": [
+{
+"lat": 41.8346096,
+"lon": 13.0903172,
+"tipo": "village",
+"nome": "La Forma",
+"classe": "place",
+"comune": "Serrone",
+"fonte": "photon"
+},
+{
+"lat": 41.8344926,
+"lon": 13.0913206,
+"tipo": "bus_stop",
+"nome": "Serrone | La Forma",
+"classe": "highway",
+"comune": "Serrone",
+"fonte": "photon"
+},
+{
+"lat": 41.8345411,
+"lon": 13.0953157,
+"tipo": "bus_stop",
+"nome": "Serrone | Via Prenestina, Via Felici",
+"classe": "highway",
+"comune": "Serrone",
+"fonte": "photon"
+}
+],
+"W|loc. La Forma|Serrone": [],
+"Serrone, provincia di Frosinone": [
+{
+"lat": 41.842121,
+"lon": 13.095192,
+"tipo": "administrative",
+"nome": "Serrone",
+"classe": "boundary",
+"comune": "Serrone"
+}
+],
+"Biblioteca Comunale Luigi Ceci, Alatri": [],
+"P|Biblioteca Comunale Luigi Ceci, Alatri": [],
+"W|Biblioteca Comunale Luigi Ceci|Alatri": [
+[
+41.727049,
+13.342635
+]
+],
+"Teatro Nuovo, Pisa": [
+{
+"lat": 43.6752323,
+"lon": 10.5490678,
+"tipo": "theatre",
+"nome": "Teatro Nuovo",
+"classe": "amenity",
+"comune": "Cascina"
+}
+],
+"W|Teatro Nuovo|Pisa": [
+[
+45.6509,
+13.7687
+],
+[
+40.842297,
+14.247517
+],
+[
+45.40925,
+11.87125
+],
+[
+44.060593,
+12.565931
+],
+[
+44.060384,
+12.565299
+],
+[
+44.060383,
+12.565237
+]
+],
+"Auditorium I.C. Fibonacci, Pisa": [],
+"P|Auditorium I.C. Fibonacci, Pisa": [
+{
+"lat": 43.720688,
+"lon": 10.4083967,
+"tipo": "university",
+"nome": "Polo Fibonacci (INFN Pisa), edificio C",
+"classe": "amenity",
+"comune": "Pisa",
+"fonte": "photon"
+},
+{
+"lat": 43.6814229,
+"lon": 10.8467886,
+"tipo": "conference_centre",
+"nome": "Auditorium di San Martino",
+"classe": "amenity",
+"comune": "San Miniato",
+"fonte": "photon"
+},
+{
+"lat": 41.8660882,
+"lon": 12.3634242,
+"tipo": "residential",
+"nome": "Via Leonardo Fibonacci",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Auditorium I.C. Fibonacci|Pisa": [],
+"Cattedrale di Pisa, Pisa": [
+{
+"lat": 43.7227584,
+"lon": 10.3964953,
+"tipo": "board",
+"nome": "Cattedrale",
+"classe": "information",
+"comune": "Pisa"
+},
+{
+"lat": 43.7232833,
+"lon": 10.395728,
+"tipo": "place_of_worship",
+"nome": "Cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Pisa"
+},
+{
+"lat": 43.4017869,
+"lon": 10.8589964,
+"tipo": "place_of_worship",
+"nome": "Basilica Cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Volterra"
+}
+],
+"W|Cattedrale di Pisa|Pisa": [
+[
+43.723293,
+10.395502
+]
+],
+"Piazza dei Cavalieri, Pisa": [
+{
+"lat": 43.7194618,
+"lon": 10.4000909,
+"tipo": "pedestrian",
+"nome": "Piazza dei Cavalieri",
+"classe": "highway",
+"comune": "Pisa"
+},
+{
+"lat": 43.7192118,
+"lon": 10.4005152,
+"tipo": "residential",
+"nome": "Piazza dei Cavalieri",
+"classe": "highway",
+"comune": "Pisa"
+},
+{
+"lat": 43.7195753,
+"lon": 10.3998848,
+"tipo": "pedestrian",
+"nome": "Piazza dei Cavalieri",
+"classe": "highway",
+"comune": "Pisa"
+}
+],
+"Auditorium Crec del Villaggio Piaggio di Pontedera, Pontedera": [],
+"P|Auditorium Crec del Villaggio Piaggio di Pontedera, Pontedera": [
+{
+"lat": 43.6641489,
+"lon": 10.6160565,
+"tipo": "fire_station",
+"nome": "Vigili del Fuoco - Distaccamento Volontari di Pontedera",
+"classe": "amenity",
+"comune": "Pontedera",
+"fonte": "photon"
+},
+{
+"lat": 43.6630342,
+"lon": 10.6282463,
+"tipo": "library",
+"nome": "Biblioteca della Tavola della Pace e della Cooperazione di Pontedera",
+"classe": "amenity",
+"comune": "Pontedera",
+"fonte": "photon"
+},
+{
+"lat": 43.6647503,
+"lon": 10.6224407,
+"tipo": "place_of_worship",
+"nome": "Cappella del Sacro Cuore di Gesù",
+"classe": "amenity",
+"comune": "Pontedera",
+"fonte": "photon"
+}
+],
+"W|Auditorium Crec del Villaggio Piaggio di Pontedera|Pontedera": [],
+"Piazza Toniolo, Pisa": [
+{
+"lat": 43.7112106,
+"lon": 10.4054225,
+"tipo": "residential",
+"nome": "Piazza Giuseppe Toniolo",
+"classe": "highway",
+"comune": "Pisa"
+}
+],
+"W|Piazza Toniolo|Pisa": [
+[
+43.711029,
+10.405379
+]
+],
+"Mondadori Bookstore Caserta Caserta, Caserta": [],
+"P|Mondadori Bookstore Caserta Caserta, Caserta": [
+{
+"lat": 41.0033782,
+"lon": 14.3282868,
+"tipo": "books",
+"nome": "Mondadori",
+"classe": "shop",
+"comune": "Marcianise",
+"fonte": "photon"
+},
+{
+"lat": 41.0168217,
+"lon": 14.2245596,
+"tipo": "books",
+"nome": "Mondadori",
+"classe": "shop",
+"comune": "Teverola",
+"fonte": "photon"
+},
+{
+"lat": 41.3240057,
+"lon": 14.0957535,
+"tipo": "books",
+"nome": "Mondadori",
+"classe": "shop",
+"comune": "Marzano Appio",
+"fonte": "photon"
+}
+],
+"W|Mondadori Bookstore Caserta Caserta|Caserta": [],
+"Libreria Pacifico, Caserta": [
+{
+"lat": 41.0750381,
+"lon": 14.334106,
+"tipo": "books",
+"nome": "Pacifico Libri",
+"classe": "shop",
+"comune": "Caserta"
+},
+{
+"lat": 41.0749757,
+"lon": 14.3375254,
+"tipo": "books",
+"nome": "Pacifico Libri",
+"classe": "shop",
+"comune": "Caserta"
+}
+],
+"W|Libreria Pacifico|Caserta": [],
+"La Torre dell'Orologio, Castrolibero": [],
+"P|La Torre dell'Orologio, Castrolibero": [
+{
+"lat": 41.899088,
+"lon": 12.4686814,
+"tipo": "tower",
+"nome": "Torre dell'Orologio",
+"classe": "man_made",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 44.1847027,
+"lon": 9.5835178,
+"tipo": "tower",
+"nome": "Torre dell'orologio",
+"classe": "man_made",
+"comune": "Bonassola",
+"fonte": "photon"
+},
+{
+"lat": 42.1557994,
+"lon": 12.2463849,
+"tipo": "board",
+"nome": "La Torre dell'Orologio",
+"classe": "information",
+"comune": "Trevignano Romano",
+"fonte": "photon"
+}
+],
+"W|La Torre dell'Orologio|Castrolibero": [],
+"Castrolibero, provincia di Cosenza": [
+{
+"lat": 39.308093,
+"lon": 16.194392,
+"tipo": "administrative",
+"nome": "Castrolibero",
+"classe": "boundary",
+"comune": "Castrolibero"
+}
+],
+"Palazzo Luci Spezzano Albanese, Spezzano Albanese": [],
+"P|Palazzo Luci Spezzano Albanese, Spezzano Albanese": [
+{
+"lat": 39.6716913,
+"lon": 16.3121098,
+"tipo": "service",
+"nome": "Via Vincenzo Luci",
+"classe": "highway",
+"comune": "Spezzano Albanese",
+"fonte": "photon"
+}
+],
+"W|Palazzo Luci Spezzano Albanese|Spezzano Albanese": [],
+"Spezzano Albanese, provincia di Cosenza": [
+{
+"lat": 39.668801,
+"lon": 16.31049,
+"tipo": "administrative",
+"nome": "Spezzano Albanese",
+"classe": "boundary",
+"comune": "Spezzano Albanese"
+}
+],
+"basilica di San Pietro, Perugia": [
+{
+"lat": 43.1015592,
+"lon": 12.395758,
+"tipo": "place_of_worship",
+"nome": "Basilica di San Pietro",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Aula Magna Palazzo Gallenga, Perugia": [],
+"P|Aula Magna Palazzo Gallenga, Perugia": [],
+"W|Aula Magna Palazzo Gallenga|Perugia": [],
+"Cappella Salus Infirmorum Monteluce, Perugia": [],
+"P|Cappella Salus Infirmorum Monteluce, Perugia": [],
+"W|Cappella Salus Infirmorum Monteluce|Perugia": [],
+"Teatro Comunale, Ferrara": [
+{
+"lat": 44.8374354,
+"lon": 11.6206626,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Ferrara",
+"classe": "amenity",
+"comune": "Ferrara"
+},
+{
+"lat": 44.893283,
+"lon": 11.8270666,
+"tipo": "theatre",
+"nome": "Teatro Comunale De Micheli",
+"classe": "amenity",
+"comune": "Copparo"
+}
+],
+"Istituto di Storia Contemporanea, Ferrara": [],
+"P|Istituto di Storia Contemporanea, Ferrara": [
+{
+"lat": 45.8142323,
+"lon": 9.0871155,
+"tipo": "library",
+"nome": "Biblioteca dell'Istituto di Storia Contemporanea \"Pier Amato Perretta\"",
+"classe": "amenity",
+"comune": "Como",
+"fonte": "photon"
+},
+{
+"lat": 44.6987923,
+"lon": 10.6371616,
+"tipo": "social_centre",
+"nome": "Istoreco",
+"classe": "amenity",
+"comune": "Reggio Emilia",
+"fonte": "photon"
+},
+{
+"lat": 43.8412014,
+"lon": 10.5029341,
+"tipo": "library",
+"nome": "Biblioteca R. Papini dell'Istituto storico della Resistenza e dell'età contemporanea in provincia di Lucca",
+"classe": "amenity",
+"comune": "Lucca",
+"fonte": "photon"
+}
+],
+"W|Istituto di Storia Contemporanea|Ferrara": [],
+"Piangipane, 81, Ferrara": [
+{
+"lat": 44.8354867,
+"lon": 11.6134151,
+"tipo": "house",
+"nome": "81",
+"classe": "place",
+"comune": "Ferrara"
+}
+],
+"W|Piangipane, 81|Ferrara": [],
+"Sala Neo-estense, Ferrara": [],
+"P|Sala Neo-estense, Ferrara": [
+{
+"lat": 44.8362562,
+"lon": 11.6189913,
+"tipo": "theatre",
+"nome": "Sala Estense",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+},
+{
+"lat": 44.6635335,
+"lon": 12.243505,
+"tipo": "amusement_arcade",
+"nome": "Sala giochi Apollo",
+"classe": "leisure",
+"comune": "Comacchio",
+"fonte": "photon"
+},
+{
+"lat": 44.6665569,
+"lon": 12.2439204,
+"tipo": "amusement_arcade",
+"nome": "Sala giochi Galaxia",
+"classe": "leisure",
+"comune": "Comacchio",
+"fonte": "photon"
+}
+],
+"W|Sala Neo-estense|Ferrara": [],
+"Muggia, Muggia": [
+{
+"lat": 45.6025375,
+"lon": 13.770095,
+"tipo": "platform",
+"nome": "Muggia",
+"classe": "highway",
+"comune": "Muggia"
+},
+{
+"lat": 45.5966348,
+"lon": 13.8059521,
+"tipo": "motorway_junction",
+"nome": "Muggia / Milje",
+"classe": "highway",
+"comune": "Muggia"
+},
+{
+"lat": 45.5882652,
+"lon": 13.7987456,
+"tipo": "motorway_junction",
+"nome": "Muggia / Milje",
+"classe": "highway",
+"comune": "Muggia"
+}
+],
+"W|Muggia|Muggia": [
+[
+45.6,
+13.766667
+],
+[
+45.60419,
+13.76754
+]
+],
+"Muggia, provincia di Trieste": [],
+"P|Muggia, provincia di Trieste": [
+{
+"lat": 45.5974726,
+"lon": 13.7850495,
+"tipo": "secondary",
+"nome": "Strada provinciale Farnei",
+"classe": "highway",
+"comune": "Muggia / Milje",
+"fonte": "photon"
+},
+{
+"lat": 45.5901365,
+"lon": 13.8003355,
+"tipo": "unclassified",
+"nome": "Strada provinciale Farnei",
+"classe": "highway",
+"comune": "Muggia / Milje",
+"fonte": "photon"
+}
+],
+"Muggia, città metropolitana di Trieste": [],
+"P|Muggia, città metropolitana di Trieste": [],
+"Muggia, Trieste": [
+{
+"lat": 45.5986173,
+"lon": 13.7710497,
+"tipo": "administrative",
+"nome": "Muggia",
+"classe": "boundary",
+"comune": "Muggia"
+}
+],
+"Ristorante Antico Spazzacamino, Trieste": [],
+"P|Ristorante Antico Spazzacamino, Trieste": [
+{
+"lat": 45.6411807,
+"lon": 13.7914231,
+"tipo": "restaurant",
+"nome": "''Antico Spazzacamin''",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+},
+{
+"lat": 45.5048915,
+"lon": 12.3105019,
+"tipo": "restaurant",
+"nome": "Ristorante Pizzeria Torre Antica",
+"classe": "amenity",
+"comune": "Venezia",
+"fonte": "photon"
+}
+],
+"W|Ristorante Antico Spazzacamino|Trieste": [],
+"Acquario di Genova, Genova": [
+{
+"lat": 44.4101445,
+"lon": 8.9262906,
+"tipo": "aquarium",
+"nome": "Acquario di Genova",
+"classe": "tourism",
+"comune": "Genova"
 }
 ]
 }
