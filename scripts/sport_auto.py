@@ -554,7 +554,9 @@ SERIE_C = {"Union Brescia": ("Brescia", "Stadio Mario Rigamonti"), "Carpi": ("Ca
            "Casertana": ("Caserta", "Stadio Alberto Pinto"), "Barletta": ("Barletta", "Stadio Cosimo Puttilli"),
            "Crotone": ("Crotone", "Stadio Ezio Scida"), "Giugliano": ("Giugliano in Campania", "Stadio Alberto De Cristofaro"),
            "Picerno": ("Picerno", "Stadio Donato Curcio"), "Savoia": ("Torre Annunziata", "Stadio Alfredo Giraud"),
-           "Casarano": ("Casarano", "Stadio Giuseppe Capozza"), "Potenza": ("Potenza", "Stadio Alfredo Viviani")}
+           "Casarano": ("Casarano", "Stadio Giuseppe Capozza"), "Potenza": ("Potenza", "Stadio Alfredo Viviani"),
+           "Forlì": ("Forlì", "Stadio Tullio Morgagni"), "Trento": ("Trento", "Stadio Briamasco"),
+           "Sambenedettese": ("San Benedetto del Tronto", "Stadio Riviera delle Palme"), "Vado": ("Vado Ligure", "Stadio Ferruccio Chittolina")}
 for _n, (_c, _s) in SERIE_C.items():
     CASA_CALCIO.setdefault(_n, _c); STADI_B.setdefault(_n, _s)
 
