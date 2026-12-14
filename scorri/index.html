@@ -2067,7 +2067,14 @@ function urlCitta(n){if(n==="Bologna")return "/?citta=bo";   // 10/12/2026: «/�
   var c=CITTA.find(function(x){return x[0]===n});return c?c[1].replace(/^\.\.?/,"")+"/":"/"}
 function cartDi(n){var c=CITTA.find(function(x){return x[0]===n});return c&&c[1]!==".."?c[1].replace(/[.\/]/g,""):""}
 if(PAG){
+  /* 14/12/2026 (Stefano: «è determinante l'interscambiabilità tra le guide»): «?pv=<sigla>» (dalle altre guide) porta alla
+     provincia accesa; se la provincia non è ancora su Events si apre Tutta Italia */
+  var QPV=(Q.get("pv")||"").toLowerCase();
+  if(/^[a-z]{2}$/.test(QPV)){var NPV=Object.keys(SIGLA).filter(function(n){return String(SIGLA[n]).toLowerCase()===QPV&&CITTA.some(function(c){return c[0]===n})})[0];
+    if(NPV){location.replace(urlCitta(NPV));return}
+    if(PAG.citta!=="Bologna"){location.replace("/?pv="+QPV);return}}
   var memC=stato.citta;stato.citta=PAG.citta;
+  if(QPV&&PAG.citta==="Bologna"&&CITTA.some(function(c){return c[0]==="Italia"}))stato.citta="Italia";
   /* 10/12/2026 20:06 (Stefano): la pagina principale apre «Tutta Italia» con l'ordine «vicino a me» già attivo, così ognuno
      vede per prima la città in cui si trova. Chi aveva scelto un'altra provincia ci torna come prima; Bologna è /?citta=bo. */
   if(PAG.citta==="Bologna"&&!location.search&&!location.hash){
