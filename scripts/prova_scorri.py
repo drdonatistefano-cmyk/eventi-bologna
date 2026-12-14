@@ -113,10 +113,15 @@ def main(pagina=False):
             for x in brutti[:5]:
                 errori.append(f"{nome} · {k}: link che non è un indirizzo web: {x[:80]}")
             if k == "Spettacoli":
+                # 14/12/2026: le «Visite guidate» la pagina le mette nella sua sezione, non fra gli spettacoli (8/12)
+                dati = [e for e in dati if not re.match(r"^\s*visit[ae] guidat", e.get("artista") or "", re.I)]
                 nomi = [f"{sig}-{slug(e['id'], 12)}-{slug(e['artista'])}" for e in dati]
                 manca = [n for n in nomi if n not in pagine]
                 # nella pagina gli spettacoli stanno fra Spettacoli e Clubs (concerti e serate nei locali): si contano insieme
-                attese[nome] = len(nomi) - len(manca)
+                # 14/12/2026: con le repliche («date») la pagina mostra una scheda per ogni data che viene
+                rep = {f"{sig}-{slug(e['id'], 12)}-{slug(e['artista'])}": (sum(1 for g in e["date"] if g >= OGGI) or 1)
+                       if isinstance(e.get("date"), dict) and e["date"] else 1 for e in dati}
+                attese[nome] = sum(rep[n] for n in nomi if n not in manca)
                 conti["schede"] = (len(nomi) - len(manca), len(manca))
                 if manca:
                     avvisi.append(f"{nome}: {len(manca)} spettacoli futuri senza pagina evento/ (es. {', '.join(manca[:2])})")
@@ -154,8 +159,13 @@ def conta_schede(pg):
         pg.wait_for_timeout(500)
         pg.locator("#tempo button", has_text=re.compile("^Tutt")).first.click()
         pg.wait_for_timeout(500)
-        m = re.search(r"(\d+)", pg.locator("#sezioni button", has_text=nome).first.inner_text().replace(nome, ""))
+        bt = pg.locator("#sezioni button", has_text=nome).first.inner_text().replace(nome, "")
+        m = re.search(r"(\d+)", bt)
         r[k] = int(m.group(1)) if m else 0
+        if "+" in bt:   # 14/12/2026: oltre 999 il pulsante scrive «999+»: il numero vero è nell'intestazione («1027 appuntamenti»)
+            m2 = re.search(r"(\d[\d.]*)\s+appuntament", pg.locator("#vista").inner_text())
+            if m2:
+                r[k] = int(m2.group(1).replace(".", ""))
     return r
 
 
@@ -174,9 +184,29 @@ def conta_dati(nome):
     ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
     fut = lambda e: (e.get("fino") or e.get("data") or "") >= OGGI  # noqa: E731
     ev = [e for e in L("eventi.js", "eventi") if e and ISO.match(e.get("data") or "") and e.get("artista")]
-    gia = {e["data"] + "|" + vkey(e.get("luogo")) for e in ev}
+    # 14/12/2026: come la pagina (costruisci, 11/12): doppione anche se un nome del luogo è più lungo («Teatro Socjale» e
+    # «Teatro Socjale di Piangipane», «Mama's Club» e «Mama’s Club Ravenna»); le visite guidate non sono spettacoli.
+    # Prima la prova contava quei doppioni due volte: 8 errori di conteggio (Bologna, Milano, Firenze, Ravenna, Forlì-Cesena)
+    gia = {}
+    for e in ev:
+        gia.setdefault(e["data"], []).append(vkey(e.get("luogo")))
+    def doppio(e):
+        v = vkey(e["luogo"])
+        return any(k == v or (len(k) >= 4 and len(v) >= 4 and (k.startswith(v) or v.startswith(k))) for k in gia.get(e["data"], []))
     se = [e for e in L("serate.js", "serate") if e and ISO.match(e.get("data") or "") and e.get("artista") and e.get("luogo")
-          and e["data"] + "|" + vkey(e["luogo"]) not in gia]
+          and not doppio(e)]
+    VISITA = re.compile(r"^\s*visit[ae] guidat", re.I)
+    ev = [e for e in ev if not VISITA.match(e.get("artista") or "")]
+    se = [e for e in se if not VISITA.match(e.get("artista") or "")]
+    # 14/12/2026: un evento con «date» (repliche sparse: Otello alla Scala, i Candlelight) la pagina lo mostra una volta per
+    # ogni data (4/12/2026), non una volta sola per tutto il periodo: la prova conta allo stesso modo
+    def repliche(l):
+        out = []
+        for e in l:
+            dt = sorted(e["date"]) if isinstance(e.get("date"), dict) and e["date"] else []
+            out += [dict(e, data=g, fino=g) for g in dt] if dt else [e]
+        return out
+    ev, se = repliche(ev), repliche(se)
     mo = [m for m in L("mostre.js", "mostre") if m and ISO.match(m.get("inizio") or "") and ISO.match(m.get("fine") or "") and m.get("titolo") and m.get("sede")]
     return {"ks": sum(map(fut, ev + se)), "i": sum(1 for e in L("incontri.js", "incontri") if e and ISO.match(e.get("data") or "") and fut(e)),
             "v": sum(1 for e in L("visite.js", "visite") if e and ISO.match(e.get("data") or "") and fut(e)),
