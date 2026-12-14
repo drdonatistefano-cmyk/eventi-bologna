@@ -20224,7 +20224,13 @@
 "Teatro comunale Umberto Giordano, Foggia": "2026-12-14",
 "teatro dell'Arca, Genova": "2026-12-14",
 "P|Museo Contadino della Val Varenna e Archivio Storico, Genova": "2026-12-14",
-"Museo Contadino della Val Varenna e Archivio Storico, Genova": "2026-12-14"
+"Museo Contadino della Val Varenna e Archivio Storico, Genova": "2026-12-14",
+"Teatro Carlo Rossi, Lodi": "2026-12-14",
+"Sala Rivolta, Lodi": "2026-12-14",
+"Politeama sociale, Sassuolo": "2026-12-14",
+"Nuovo Teatro Comunale, Bagno a Ripoli": "2026-12-14",
+"Museo Nazionale Rossini, Pesaro": "2026-12-14",
+"Auditorium Comunale Filadelfia, Vibo Valentia": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -134626,5 +134632,326 @@
 44.442095,
 8.820688
 ]
+],
+"Torre dei Templari, San Felice Circeo": [
+{
+"lat": 41.2329656,
+"lon": 13.0889075,
+"tipo": "tower",
+"nome": "Torre dei Templari",
+"classe": "man_made",
+"comune": "San Felice Circeo"
+}
+],
+"Teatro Nuovo Melograno, Senigallia": [
+{
+"lat": 43.7277878,
+"lon": 13.1922801,
+"tipo": "theatre",
+"nome": "Teatro Nuovo Melograno",
+"classe": "amenity",
+"comune": "Senigallia"
+}
+],
+"Teatro Ambra, Prato": [
+{
+"lat": 43.8159124,
+"lon": 11.0540607,
+"tipo": "cinema",
+"nome": "Cinema Teatro Ambra",
+"classe": "amenity",
+"comune": "Poggio a Caiano"
+}
+],
+"W|Teatro Ambra|Prato": [],
+"Carmignano, provincia di Prato": [
+{
+"lat": 43.7998705,
+"lon": 11.0208838,
+"tipo": "administrative",
+"nome": "Carmignano",
+"classe": "boundary",
+"comune": "Carmignano"
+},
+{
+"lat": 43.8140654,
+"lon": 11.0190297,
+"tipo": "town",
+"nome": "Carmignano",
+"classe": "place",
+"comune": "Carmignano"
+}
+],
+"Cinema Theatre DE la Ville, Aosta": [
+{
+"lat": 45.7394343,
+"lon": 7.3199007,
+"tipo": "cinema",
+"nome": "Cinéma Théâtre de la Ville",
+"classe": "amenity",
+"comune": "Aosta / Aoste"
+}
+],
+"Teatro Garibaldi, Enna": [
+{
+"lat": 37.567582,
+"lon": 14.2784071,
+"tipo": "theatre",
+"nome": "Teatro Comunale Giuseppe Garibaldi",
+"classe": "amenity",
+"comune": "Enna"
+},
+{
+"lat": 37.385859,
+"lon": 14.3700703,
+"tipo": "theatre",
+"nome": "Teatro Giuseppe Garibaldi",
+"classe": "amenity",
+"comune": "Piazza Armerina"
+}
+],
+"W|Teatro Garibaldi|Enna": [
+[
+38.114575,
+13.368642
+],
+[
+37.385793,
+14.370123
+],
+[
+43.61921,
+11.46943
+],
+[
+37.651611,
+12.587287
+],
+[
+41.079946,
+14.255922
 ]
+],
+"Biblioteca Comunale, Enna": [
+{
+"lat": 37.5690194,
+"lon": 14.2758949,
+"tipo": "library",
+"nome": "Biblioteca Comunale",
+"classe": "amenity",
+"comune": "Enna"
+},
+{
+"lat": 37.7841217,
+"lon": 14.5986803,
+"tipo": "library",
+"nome": "Biblioteca Comunale",
+"classe": "amenity",
+"comune": "Troina"
+},
+{
+"lat": 37.6436532,
+"lon": 14.4025104,
+"tipo": "library",
+"nome": "Biblioteca Comunale",
+"classe": "amenity",
+"comune": "Leonforte"
+}
+],
+"Teatro Carlo Rossi, Lodi": [],
+"P|Teatro Carlo Rossi, Lodi": [
+{
+"lat": 45.1788945,
+"lon": 9.6488302,
+"tipo": "theatre",
+"nome": "Teatro comunale",
+"classe": "amenity",
+"comune": "Casalpusterlengo",
+"fonte": "photon"
+},
+{
+"lat": 43.9078818,
+"lon": 12.9087047,
+"tipo": "theatre",
+"nome": "Teatro Rossini",
+"classe": "amenity",
+"comune": "Pesaro",
+"fonte": "photon"
+},
+{
+"lat": 45.1752528,
+"lon": 9.6482584,
+"tipo": "residential",
+"nome": "Via Carlo Rosselli",
+"classe": "highway",
+"comune": "Casalpusterlengo",
+"fonte": "photon"
+}
+],
+"W|Teatro Carlo Rossi|Lodi": [],
+"Sala Rivolta, Lodi": [],
+"P|Sala Rivolta, Lodi": [
+{
+"lat": 45.4685689,
+"lon": 9.5167343,
+"tipo": "residential",
+"nome": "Via Fanfulla da Lodi",
+"classe": "highway",
+"comune": "Rivolta d'Adda",
+"fonte": "photon"
+},
+{
+"lat": 45.4690714,
+"lon": 9.516208,
+"tipo": "bus_stop",
+"nome": "Giulio Cesare/Fanfulla da Lodi",
+"classe": "highway",
+"comune": "Rivolta d'Adda",
+"fonte": "photon"
+},
+{
+"lat": 45.3160957,
+"lon": 9.5042544,
+"tipo": "yes",
+"nome": "Sala San Paolo",
+"classe": "building",
+"comune": "Lodi",
+"fonte": "photon"
+}
+],
+"W|Sala Rivolta|Lodi": [],
+"Teatro Comunale di Carpi, Carpi": [
+{
+"lat": 44.7824193,
+"lon": 10.8853857,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Carpi"
+}
+],
+"Politeama sociale, Sassuolo": [],
+"P|Politeama sociale, Sassuolo": [
+{
+"lat": 44.4963214,
+"lon": 10.7900194,
+"tipo": "cheese",
+"nome": "Caseificio Sociale San Pietro",
+"classe": "shop",
+"comune": "Sassuolo",
+"fonte": "photon"
+}
+],
+"W|Politeama sociale|Sassuolo": [
+[
+44.54167,
+10.784302
+],
+[
+44.541167,
+10.784028
+],
+[
+44.541263,
+10.784098
+],
+[
+43.79178,
+7.60738
+]
+],
+"Nuovo Teatro Comunale, Bagno a Ripoli": [],
+"P|Nuovo Teatro Comunale, Bagno a Ripoli": [
+{
+"lat": 43.7261823,
+"lon": 11.323627,
+"tipo": "theatre",
+"nome": "Teatro dell'Antella",
+"classe": "amenity",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+},
+{
+"lat": 43.72462,
+"lon": 11.2942875,
+"tipo": "theatre",
+"nome": "Teatro SMS",
+"classe": "amenity",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+}
+],
+"W|Nuovo Teatro Comunale|Bagno a Ripoli": [
+[
+46.495556,
+11.353889
+],
+[
+43.726111,
+11.323678
+],
+[
+45.88854,
+13.501874
+]
+],
+"Museo Nazionale Rossini, Pesaro": [],
+"P|Museo Nazionale Rossini, Pesaro": [
+{
+"lat": 43.9111732,
+"lon": 12.9142848,
+"tipo": "museum",
+"nome": "Museo Diocesano",
+"classe": "tourism",
+"comune": "Pesaro",
+"fonte": "photon"
+},
+{
+"lat": 43.9096364,
+"lon": 12.9138152,
+"tipo": "museum",
+"nome": "Museo Nazionale della motocicletta",
+"classe": "tourism",
+"comune": "Pesaro",
+"fonte": "photon"
+},
+{
+"lat": 43.9097335,
+"lon": 12.9139122,
+"tipo": "museum",
+"nome": "Museo Nazionale della motocicletta",
+"classe": "tourism",
+"comune": "Pesaro",
+"fonte": "photon"
+}
+],
+"W|Museo Nazionale Rossini|Pesaro": [
+[
+43.909573,
+12.90809
+]
+],
+"Vicoforte, provincia di Cuneo": [
+{
+"lat": 44.3623423,
+"lon": 7.8581566,
+"tipo": "administrative",
+"nome": "Vicoforte",
+"classe": "boundary",
+"comune": "Vicoforte"
+}
+],
+"Auditorium Comunale Filadelfia, Vibo Valentia": [],
+"P|Auditorium Comunale Filadelfia, Vibo Valentia": [
+{
+"lat": 38.5980032,
+"lon": 16.0029097,
+"tipo": "conference_centre",
+"nome": "Auditorium Comunale",
+"classe": "amenity",
+"comune": "Rombiolo",
+"fonte": "photon"
+}
+],
+"W|Auditorium Comunale Filadelfia|Vibo Valentia": []
 }
