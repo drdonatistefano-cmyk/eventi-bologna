@@ -525,8 +525,7 @@ def m_atcl(c, pagine=None):
 
 def m_ertfvg(c, pagine=None):
     """14/12/2026 (Gorizia, ultime province spente): il calendario del circuito regionale ERT FVG (ertfvg.it/calendario/).
-    Ogni spettacolo è un riquadro con titolo, genere e le date «18/12 — Lestizza»; la scheda /spettacoli/<nome>/ ha tutte le
-    date nello stesso modo. Il luogo è il comune (solo_comune: deve essere della provincia); l'anno è quello che mette la data
+    Ogni spettacolo è un riquadro con titolo, genere e le prossime date «18/12 — Lestizza». Il luogo è il comune (solo_comune: deve essere della provincia); l'anno è quello che mette la data
     nei 12 mesi da oggi. pagine: dizionario {indirizzo: html} per le prove senza rete."""
     def leggi_url(u):
         if pagine is not None: return pagine.get(u, "")
@@ -539,8 +538,8 @@ def m_ertfvg(c, pagine=None):
         tit = re.search(r"(?s)<h2[^>]*>(.*?)</h2>", art); a = re.search(r'href="(https://ertfvg\.it/spettacoli/[^"]+)"', art)
         if not tit or not a: continue
         gen = testo((re.search(r'class="item--catbadge[^"]*"[^>]*>(.*?)<', art, re.S) or [None, ""])[1]).strip()
-        scheda = leggi_url(a.group(1)) or art
-        for g, m, com in re.findall(r"<li>\s*(\d{1,2})/(\d{1,2})\s*(?:&mdash;|—|-)\s*([^<]+?)\s*</li>", scheda):
+        # le date si leggono nel riquadro del calendario (la scheda dello spettacolo le scrive in un altro modo, teatro per teatro)
+        for g, m, com in re.findall(r"<li>\s*(\d{1,2})/(\d{1,2})\s*(?:&mdash;|—|-)\s*([^<]+?)\s*</li>", art):
             try:
                 d = datetime.date(oggi.year, int(m), int(g))
                 if d < oggi - datetime.timedelta(days=15): d = datetime.date(oggi.year + 1, int(m), int(g))
