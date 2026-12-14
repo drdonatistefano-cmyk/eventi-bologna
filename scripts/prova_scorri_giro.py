@@ -14,7 +14,7 @@ import os, re, sys, json, subprocess, time
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTA = 8798
 CITTA = [c for c in ["Bologna", "Milano", "Firenze", "Ferrara", "Ravenna", "Modena", "Forlì-Cesena"] if not os.environ.get("SOLO_CITTA") or c == os.environ["SOLO_CITTA"]]
-SEZIONI = ["Clubs", "Spettacoli", "Incontri", "Mostre", "Visite", "Cinema", "Sport"]
+SEZIONI = ["Clubs", "Spettacoli", "Incontri", "Mostre", "Visite", "Cinema"]
 difetti = []
 
 

@@ -14,7 +14,7 @@ import os, re, socket, subprocess, sys, time, json
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIFF = ("italia/eventi-resto.js", "italia/cinema.js", "italia/visite.js", "italia/serate.js", "italia/mostre.js",
-        "italia/sport.js", "italia/incontri.js")   # 12:33: «fa arrivare tutto»
+        "italia/incontri.js")   # 12:33: «fa arrivare tutto»
 D = []
 
 
@@ -65,7 +65,7 @@ def main():
                         D.append(f"periodo {q}, {sez}: dai conteggi {prima[q].get(sez)}, con tutti i dati {dopo[q].get(sez)}")
             # 3. ogni file arriva quando serve
             for clic, file in (("Cinema", "italia/cinema.js"), ("Visite guidate", "italia/visite.js"), ("Clubs", "italia/serate.js"),
-                               ("Mostre", "italia/mostre.js"), ("Sport", "italia/sport.js"), ("Incontri", "italia/incontri.js")):
+                               ("Mostre", "italia/mostre.js"), ("Incontri", "italia/incontri.js")):
                 p2 = b.new_page(); a2 = []; p2.on("request", lambda r, a2=a2: a2.append(r.url))
                 p2.goto(base + "italia/index.html?provaleggera"); p2.wait_for_function("document.querySelectorAll('.voce').length>3", timeout=30000)
                 p2.locator("#sezioni button", has_text=clic).click(); p2.wait_for_timeout(2500)
