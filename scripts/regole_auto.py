@@ -9,7 +9,7 @@
      riconosce dal testo della pagina (sala_da_testo) e, se non basta, un evento con lo stesso titolo,
      date che si toccano e la fonte sullo stesso sito è considerato già in guida (stesso_organizzatore).
 """
-import html, re, urllib.parse
+import html, json, re, urllib.parse
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
@@ -208,3 +208,24 @@ def tipo_link_biglietti(u):
     percorso = re.sub(r"^/(?:it|en|ita|eng)(?=/|$)", "", pr.path).strip("/")
     if not percorso and not pr.query: return "generico"
     return "vende"
+
+
+# 14/12/2026: mostre di cosedicasa.com (usata da eventi_auto.cosedicasa_mostre, provata in prova_cosedicasa.py)
+def cosedicasa_scheda(h):
+    """Dati schema.org (ExhibitionEvent) di una scheda di cosedicasa.com/mostre/: titolo, inizio, fine, sede, comune."""
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        for e in (x if isinstance(x, list) else [x]):
+            if not isinstance(e, dict) or e.get("@type") != "ExhibitionEvent": continue
+            ini, fin = (e.get("startDate") or "")[:10], (e.get("endDate") or "")[:10]
+            loc = e.get("location") or {}
+            adr = (loc.get("address") or {}) if isinstance(loc, dict) else {}
+            com = re.sub(r"\s*\(.*$", "", adr.get("addressLocality") or "").strip()
+            sede = re.split(r",", html.unescape(loc.get("name") or ""))[0].strip() if isinstance(loc, dict) else ""
+            tit = re.sub(r"(?i)^mostra\s+", "", html.unescape(e.get("name") or "")).strip()
+            if com: tit = re.sub(r"\s+-\s+%s$" % re.escape(com), "", tit)
+            if tit and sede and com and re.match(r"\d{4}-\d{2}-\d{2}$", ini) and re.match(r"\d{4}-\d{2}-\d{2}$", fin):
+                return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
+    return None
+
