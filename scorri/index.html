@@ -1023,7 +1023,7 @@ function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\
 /* 3/12 00:16 (Stefano: «tutti i link con Places e Dinners gestiti e corretti»): guide_vicine.json (scripts/guide_vicine.py)
    dice, comune per comune, se esiste la pagina vera su Places (/comune/…) e su Dinners (/citta/…). Link solo a pagine che esistono;
    se il comune non ce l'ha, quella del capoluogo; se manca anche quella, la pagina principale della guida. */
-var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì","Sud Sardegna":"Carbonia"};   // 14/12/2026: i tondi di Sud Sardegna portano a Carbonia nelle altre guide   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
 function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
 /* 10/12/2026 (Stefano: «mi raccomando poi i collegamenti con places, dinners e dishes»): anche Ach's Dishes ("s") apre la
@@ -1746,8 +1746,11 @@ function vistaElenco(lista,salvatiPag){
   document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
   var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
   // si aggiungono schede finché il segnaposto è vicino a quello che si vede (anche se resta in vista dopo un pezzo)
-  function riempi(){var n=0;while(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500&&n++<20){
-      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2}
+  /* 13/12/2026 (Stefano «vanno a scatti, si bloccano»): prima ogni scorrimento aggiungeva fino a 20 pezzi da 80 eventi in un
+       colpo (fino a 0,15 s fermo); ora 10 eventi per fotogramma, una sola misura per fotogramma, finché si è vicini al fondo */
+    var rq=0;function riempi(){if(!rq)rq=requestAnimationFrame(riempi1)}
+    function riempi1(){rq=0;if(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500){
+      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+10));fatte+=10;if(fatte<lista.length)riempi()}
     if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",riempi);if(DIFF[stato.citta])serve(stato.citta,["resto"])}}
   if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
@@ -1762,7 +1765,7 @@ function dintorni(comune,x0){
      (achplaces.com/#<comune>-<pv>); Dinners apre il comune allo stesso modo (achdinners.com/#<comune>-<pv>, dalle 10:42 del 10/12). */
   var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
   var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-  var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
+  var vie=[["d","Dove mangiare",g.d&&g.d.indexOf("#")>0?g.d:(g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:"")],/* 13/12/2026: l'indirizzo di guide_vicine.json (nomi diversi: Reggio Emilia → reggio-nell-emilia) */
            ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
   vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
     h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
@@ -2066,7 +2069,14 @@ function urlCitta(n){if(n==="Bologna")return "/?citta=bo";   // 10/12/2026: «/�
   var c=CITTA.find(function(x){return x[0]===n});return c?c[1].replace(/^\.\.?/,"")+"/":"/"}
 function cartDi(n){var c=CITTA.find(function(x){return x[0]===n});return c&&c[1]!==".."?c[1].replace(/[.\/]/g,""):""}
 if(PAG){
+  /* 14/12/2026 (Stefano: «è determinante l'interscambiabilità tra le guide»): «?pv=<sigla>» (dalle altre guide) porta alla
+     provincia accesa; se la provincia non è ancora su Events si apre Tutta Italia */
+  var QPV=(Q.get("pv")||"").toLowerCase();
+  if(/^[a-z]{2}$/.test(QPV)){var NPV=Object.keys(SIGLA).filter(function(n){return String(SIGLA[n]).toLowerCase()===QPV&&CITTA.some(function(c){return c[0]===n})})[0];
+    if(NPV){location.replace(urlCitta(NPV));return}
+    if(PAG.citta!=="Bologna"){location.replace("/?pv="+QPV);return}}
   var memC=stato.citta;stato.citta=PAG.citta;
+  if(QPV&&PAG.citta==="Bologna"&&CITTA.some(function(c){return c[0]==="Italia"}))stato.citta="Italia";
   /* 10/12/2026 20:06 (Stefano): la pagina principale apre «Tutta Italia» con l'ordine «vicino a me» già attivo, così ognuno
      vede per prima la città in cui si trova. Chi aveva scelto un'altra provincia ci torna come prima; Bologna è /?citta=bo. */
   if(PAG.citta==="Bologna"&&!location.search&&!location.hash){

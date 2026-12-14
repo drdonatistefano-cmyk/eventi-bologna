@@ -918,7 +918,7 @@ if(grande)return false;                               // nei teatri, nelle arene
 return BALLO2.test(s);                                // party, disco, elettronica nei locali
 }
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
-var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì","Sud Sardegna":"Carbonia"};   // 14/12/2026: i tondi di Sud Sardegna portano a Carbonia nelle altre guide   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
 function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("/scorri/guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
 var GUIDA_HOME={p:"https://achplaces.com/",d:"https://achdinners.com/",s:"https://achdishes.com/"},
@@ -1555,8 +1555,9 @@ if(ev.target.closest(".vd")&&!ev.target.closest(".vd").classList.contains("apert
 vistaScorri(lista,+a.dataset.i)});
 document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
 var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
-function riempi(){var n=0;while(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500&&n++<20){
-an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+PEZZO*2));fatte+=PEZZO*2}
+var rq=0;function riempi(){if(!rq)rq=requestAnimationFrame(riempi1)}
+function riempi1(){rq=0;if(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500){
+an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+10));fatte+=10;if(fatte<lista.length)riempi()}
 if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",riempi);if(DIFF[stato.citta])serve(stato.citta,["resto"])}}
 if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
@@ -1566,7 +1567,7 @@ function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stat
 function dintorni(comune,x0){
 var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
 var sl=comune.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-var vie=[["d","Dove mangiare",g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:""],
+var vie=[["d","Dove mangiare",g.d&&g.d.indexOf("#")>0?g.d:(g.d&&pv?"https://achdinners.com/#"+sl+"-"+pv:"")],
 ["p","Cosa vedere",g.p&&g.p.indexOf("#")>0?g.p:(pv?"https://achplaces.com/#"+sl+"-"+pv:"")]],h="";
 vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .tondo[data-g="'+v[0]+'"] svg');
 h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
@@ -1825,7 +1826,12 @@ function urlCitta(n){if(n==="Bologna")return "/?citta=bo";   // 10/12/2026: «/�
 var c=CITTA.find(function(x){return x[0]===n});return c?c[1].replace(/^\.\.?/,"")+"/":"/"}
 function cartDi(n){var c=CITTA.find(function(x){return x[0]===n});return c&&c[1]!==".."?c[1].replace(/[.\/]/g,""):""}
 if(PAG){
+var QPV=(Q.get("pv")||"").toLowerCase();
+if(/^[a-z]{2}$/.test(QPV)){var NPV=Object.keys(SIGLA).filter(function(n){return String(SIGLA[n]).toLowerCase()===QPV&&CITTA.some(function(c){return c[0]===n})})[0];
+if(NPV){location.replace(urlCitta(NPV));return}
+if(PAG.citta!=="Bologna"){location.replace("/?pv="+QPV);return}}
 var memC=stato.citta;stato.citta=PAG.citta;
+if(QPV&&PAG.citta==="Bologna"&&CITTA.some(function(c){return c[0]==="Italia"}))stato.citta="Italia";
 if(PAG.citta==="Bologna"&&!location.search&&!location.hash){
 if(memC&&memC!=="Bologna"&&memC!=="Italia"&&SU_WEB&&!(document.referrer&&new URL(document.referrer).host===location.host)){location.replace(urlCitta(memC));return}
 if(CITTA.some(function(c){return c[0]==="Italia"})){stato.citta="Italia";window.ACH_AUTO_QUI=true}}   // 20:53: poi «vicino a me» sceglie la provincia
