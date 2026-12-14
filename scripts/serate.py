@@ -36,7 +36,7 @@ COMUNI_OK = {"ra": {"cervia", "milano marittima", "pinarella", "ravenna", "marin
                     "punta marina", "faenza", "lugo", "russi", "bagnacavallo"}}
 if _CC:
     for _k in _CC.CITTA:
-        if _k in CITTA and _k not in COMUNI_OK and _CC.CITTA[_k].get("techno"):
+        if _k not in COMUNI_OK:   # 14/12/2026: per tutte, servono anche alle pagine di zona
             COMUNI_OK[_k] = {c.lower() for c in _CC.comuni(_k)} | set(_CC.CITTA[_k].get("alias", {}))
 NOMI_CITTA = {"": None, "Bologna": None, "Milan": None, "Milano": None, "Florence": None, "Firenze": None,
               "Milano Marittima": "Cervia", "Pinarella": "Cervia", "Marina di Ravenna": "Ravenna", "Lido di Classe": "Ravenna",
@@ -134,7 +134,7 @@ def descrizione_serata(titolo, luogo, artisti, ora):
     return f"{testa} {prep}{luogo}."   # senza nomi: schede_vuote.py la conta come vuota, da completare a mano
 
 
-def leggi_pagina(t, chiave):
+def leggi_pagina(t, chiave, severo=False):
     _, capo, _ = CITTA[chiave]
     ld = dati_strutturati(t)
     righe = []
@@ -156,6 +156,9 @@ def leggi_pagina(t, chiave):
         if "awin1.com/" in bigl or re.match(r"^https?://[^/]+/?$", bigl):   # link affiliato di altri o pagina iniziale: non porta alla serata
             bigl = ""
         loc = ((e.get("location") or {}).get("address") or {}).get("addressLocality", "")
+        loc = NOMI_EN.get(loc.strip().lower(), loc.strip()).title() if loc.strip().lower() in NOMI_EN else loc
+        if severo and (not loc or chiave not in COMUNI_OK or loc.lower() not in COMUNI_OK[chiave]):
+            continue   # 14/12/2026: pagina di zona: solo serate col comune scritto e della provincia
         if chiave in COMUNI_OK and loc and loc.lower() not in COMUNI_OK[chiave]:
             continue
         citta = COMUNE.get(luogo) or (NOMI_CITTA.get(loc) or capo if loc in NOMI_CITTA else ALIAS.get(loc.lower(), loc))
@@ -165,6 +168,40 @@ def leggi_pagina(t, chiave):
                       "fonte": url, "biglietti": bigl or url, "biglietti_tipo": "Acquista" if bigl else "Info",
                       "disp": "da verificare", "disp_nota": "", "disp_verificata": "", "sito_luogo": ""})
     return righe
+
+
+# 14/12/2026 (Stefano: «Pisa non ha serate … verifica minuziosa delle serate in tutte le province»): technoairlines ha anche le
+# pagine di macro-zona (north-italy, central-italy, south-italy, sicily, sardinia) e di alcune località balneari. Ogni provincia
+# legge anche la pagina della sua zona, ma ne tiene SOLO le serate col comune scritto nei dati schema.org e dentro la provincia.
+ZONA_TECHNO = {"Piemonte": ["north-italy"], "Valle d'Aosta": ["north-italy"], "Lombardia": ["north-italy"],
+               "Trentino-Alto Adige": ["north-italy"], "Veneto": ["north-italy"], "Friuli-Venezia Giulia": ["north-italy"],
+               "Liguria": ["north-italy"], "Emilia-Romagna": ["north-italy"], "Toscana": ["central-italy"], "Umbria": ["central-italy"],
+               "Marche": ["central-italy"], "Lazio": ["central-italy"], "Abruzzo": ["central-italy", "south-italy"],
+               "Molise": ["south-italy"], "Campania": ["south-italy"], "Puglia": ["south-italy"], "Basilicata": ["south-italy"],
+               "Calabria": ["south-italy"], "Sicilia": ["sicily"], "Sardegna": ["sardinia"]}
+LOCALITA_TECHNO = {"lu": ["lucca", "forte-dei-marmi"], "ct": ["catania"], "ss": ["porto-cervo", "baja-sardinia"], "le": ["gallipoli"],
+                   "sa": ["positano"], "an": ["senigallia"], "pu": ["gabicce-mare", "marotta"], "ve": ["jesolo", "musile-di-piave"],
+                   "rn": ["riccione", "misano-adriatico"]}
+NOMI_EN = {"naples": "napoli", "rome": "roma", "turin": "torino", "venice": "venezia", "milan": "milano", "florence": "firenze",
+           "genoa": "genova", "padua": "padova", "syracuse": "siracusa", "mantua": "mantova", "leghorn": "livorno"}
+
+
+def pagine_extra(ch):
+    """Pagine di zona e di località che la provincia ch legge in modo severo (solo comuni della provincia)."""
+    if not _CC or ch not in _CC.CITTA: return []
+    try: reg = _CC.regione(ch)
+    except Exception: reg = ""
+    own = CITTA.get(ch, ("",))[0]
+    return [s for s in LOCALITA_TECHNO.get(ch, []) + ZONA_TECHNO.get(reg, []) if s and s != own]
+
+
+_CACHE = {}
+
+
+def scarica_una_volta(url):
+    """La stessa pagina di zona serve a molte province: si scarica una volta sola per giro."""
+    if url not in _CACHE: _CACHE[url] = scarica(url)
+    return _CACHE[url]
 
 
 def mesi(n=3):
@@ -371,6 +408,15 @@ def main():
             except Exception as ex:
                 print("errore", url, ex); errori += 1
             time.sleep(2)
+        for zona in pagine_extra(ch):   # 14/12/2026: pagine di zona e località, solo comuni della provincia
+            for m in mesi():
+                url = f"https://www.technoairlines.com/events/{zona}/{m}"
+                nuovo = url not in _CACHE
+                try:
+                    righe += leggi_pagina(scarica_una_volta(url), ch, severo=True); lette += 1
+                except Exception as ex:
+                    print("errore", url, ex); _CACHE[url] = ""
+                if nuovo: time.sleep(2)
         try: completa_nomi(righe, scarica)   # 8/12/2026: lineup dalla pagina della serata quando il calendario non la dà
         except Exception as ex: print("lineup", ch, ex)
         try: righe += clubbel(ch, 450 if ch in ("ra", "fc", "rn") else 120)   # 7/12/2026: Romagna; 9/12: le altre fino a 120
