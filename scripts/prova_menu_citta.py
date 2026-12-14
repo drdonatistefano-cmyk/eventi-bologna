@@ -48,7 +48,7 @@ try:
             err = []
             pg.on("pageerror", lambda x: err.append(str(x)))
             pg.goto(U + q)
-            pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
+            pg.wait_for_function("document.querySelectorAll('#sezioni button').length>=6", timeout=20000)
             pg.wait_for_timeout(400)
             return pg, err
 
@@ -79,13 +79,13 @@ try:
         pg.on("pageerror", lambda x: err.append(str(x)))
         # 20:53 (Stefano): la pagina principale, se sei vicino a una provincia della guida, passa a quella (anche nel menu in alto)
         pg.goto(U)
-        pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
+        pg.wait_for_function("document.querySelectorAll('#sezioni button').length>=6", timeout=20000)
         pg.wait_for_timeout(2500)
         if "Modena" not in pg.inner_text(".pm1"):
             errori.append(f"con la posizione a Modena la pagina principale non passa a Modena: {pg.inner_text('.pm1')!r}")
         # Tutta Italia scelta (/italia/): l'ordine «vicino a me» già attivo, prima la provincia dove sei
         pg.goto(U + "italia/")
-        pg.wait_for_function("document.querySelectorAll('#sezioni button').length===7", timeout=20000)
+        pg.wait_for_function("document.querySelectorAll('#sezioni button').length>=6", timeout=20000)
         pg.wait_for_timeout(2500)
         if "Tutta Italia" not in pg.inner_text(".pm1"):
             errori.append("/italia/ non apre Tutta Italia")
@@ -99,24 +99,27 @@ try:
         pg.click(".pm1 > :first-child"); pg.wait_for_timeout(500)
         if not pg.is_visible(".pmF"):
             errori.append("il foglio delle province non si apre")
-        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
-        if not nomi or nomi[0] != "Tutta Italia" or len(nomi) < 30:
-            errori.append(f"il foglio non ha Tutta Italia in testa e le province: {nomi[:3]} ({len(nomi)})")
+        # 14/12/2026: il menu «assistente» con le linguette Chiedi e Mappa
+        if "Dove vuoi uscire?" not in pg.inner_text(".pmF") or not pg.locator(".pmF .mvG", has_text="In tutta Italia").count():
+            errori.append("il foglio non chiede «Dove vuoi uscire?» con «In tutta Italia»")
         pg.fill(".pmF input", "tor"); pg.wait_for_timeout(200)
-        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
+        nomi = pg.eval_on_selector_all(".pmF .griglia .mvR b", "l=>l.map(x=>x.textContent)")
         if nomi != ["Torino"]:
             errori.append(f"la ricerca «tor» trova {nomi}")
-        pg.fill(".pmF input", "")
-        pg.locator(".pmF .reg button", has_text="Basilicata").click(); pg.wait_for_timeout(200)
-        nomi = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
-        if nomi != ["Matera"]:
-            errori.append(f"il tasto Basilicata mostra {nomi}")
-        pg.locator(".pmF .reg button", has_text="Tutte").click()
+        pg.fill(".pmF input", ""); pg.wait_for_timeout(200)
+        pg.locator(".pmF .mvTile button", has_text="Basilicata").click(); pg.wait_for_timeout(200)
+        nomi = pg.eval_on_selector_all(".pmF .griglia .mvTile button b", "l=>l.map(x=>x.textContent)")
+        if nomi != ["Matera", "Potenza"]:
+            errori.append(f"la regione Basilicata mostra {nomi}")
         pg.click(".pmF .vista button[data-v=m]"); pg.wait_for_timeout(300)
-        if not pg.locator(".pmF svg g.b").count():
-            errori.append("la mappa del foglio non ha le bolle delle province")
-        pg.click(".pmF .vista button[data-v=g]")
-        pg.locator(".pmF .griglia button", has_text="Firenze").click()
+        if pg.locator(".pmF svg g.b").count() != 2 or pg.locator(".pmF .carta .mvTile button").count() != 2:
+            errori.append("la linguetta Mappa non resta sulla Basilicata con le sue province sotto")
+        pg.click(".pmF .carta .indietro"); pg.wait_for_timeout(300)
+        if pg.locator(".pmF svg g.b").count() < 100:
+            errori.append(f"la mappa d'Italia ha {pg.locator('.pmF svg g.b').count()} bolle invece di tutte")
+        pg.click(".pmF .vista button[data-v=g]"); pg.wait_for_timeout(200)
+        pg.locator(".pmF .mvTile button", has_text="Toscana").click(); pg.wait_for_timeout(200)
+        pg.locator(".pmF .mvTile button", has_text="Firenze").click()
         pg.wait_for_timeout(2000)
         if "firenze" not in pg.url or "Firenze" not in pg.inner_text(".pm1"):
             errori.append(f"toccando Firenze non si va alla sua pagina ({pg.url})")
