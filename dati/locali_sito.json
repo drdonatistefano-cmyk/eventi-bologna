@@ -5253,38 +5253,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Matera Welcome EVENTS (jsonld)",
-   "comune": "Matera",
-   "metodo": "jsonld",
-   "url": "https://events.materawelcome.it",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare"
-  },
-  {
-   "nome": "Matera Welcome EVENTS (elenco)",
-   "comune": "Matera",
-   "metodo": "elenco",
-   "url": "https://events.materawelcome.it",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare",
-   "link": "/events/view/[a-z0-9-]+/[0-9]+/[a-z0-9_-]+$",
-   "max": 60
-  },
-  {
-   "nome": "Matera Welcome EVENTS (ics)",
-   "comune": "Matera",
-   "metodo": "ics",
-   "url": "https://events.materawelcome.it/events/ical",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare"
   }
  ],
  "bs": [
@@ -12599,24 +12567,6 @@
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   },
   {
-   "nome": "Biglietti.Pro Francesco Stabile",
-   "comune": "Potenza",
-   "metodo": "jsonld",
-   "url": "https://biglietti.pro/location/teatro-francesco-stabile-potenza",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
-  },
-  {
-   "nome": "Biglietti.Pro Teatro Don Bosco",
-   "comune": "Potenza",
-   "metodo": "jsonld",
-   "url": "https://biglietti.pro/location/teatrodonbosco-potenza",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi, provato: legge le date"
-  },
-  {
    "nome": "Cineteatro Don Bosco",
    "comune": "Potenza",
    "metodo": "ics",
@@ -12737,15 +12687,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Biglietti.Pro Auditorium Isernia",
-   "comune": "Isernia",
-   "metodo": "jsonld",
-   "url": "https://biglietti.pro/location/auditorium10settembre1943-isernia",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
   }
  ],
  "cr": [
