@@ -20145,7 +20145,17 @@
 "Basilica Cattedrale, Messina": "2026-12-14",
 "Spazi pubblici di Matera Matera, Matera": "2026-12-14",
 "Teatro Lea Padovani, Montalto di Castro": "2026-12-14",
-"P|Teatro Lea Padovani, Montalto di Castro": "2026-12-14"
+"P|Teatro Lea Padovani, Montalto di Castro": "2026-12-14",
+"BPER Forum Monzani, Modena": "2026-12-14",
+"Arci CDC, Parma": "2026-12-14",
+"Associazione Remo Gaibazzi, Parma": "2026-12-14",
+"P|Associazione Remo Gaibazzi, Parma": "2026-12-14",
+"Teatro Opere Parrocchiali Taggia, Taggia": "2026-12-14",
+"Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": "2026-12-14",
+"Aula Magna Università degli Studi di Teramo, Teramo": "2026-12-14",
+"Basilica Cattedrale, Reggio di Calabria": "2026-12-14",
+"Colorais, Verbania": "2026-12-14",
+"P|Colorais, Verbania": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -131561,6 +131571,382 @@
 "nome": "Cineteatro Circus",
 "classe": "amenity",
 "comune": "Pescara"
+}
+],
+"BPER Forum Monzani, Modena": [],
+"P|BPER Forum Monzani, Modena": [
+{
+"lat": 44.6420691,
+"lon": 10.8891672,
+"tipo": "arts_centre",
+"nome": "Forum Guido Monzani",
+"classe": "amenity",
+"comune": "Modena",
+"fonte": "photon"
+}
+],
+"W|BPER Forum Monzani|Modena": [],
+"Parco Novi Sad, Modena": [
+{
+"lat": 44.6511186,
+"lon": 10.9227117,
+"tipo": "pedestrian",
+"nome": "Parco Novi Sad",
+"classe": "highway",
+"comune": "Modena"
+},
+{
+"lat": 44.6516379,
+"lon": 10.9253899,
+"tipo": "bicycle_rental",
+"nome": "Parco Novi Sad",
+"classe": "amenity",
+"comune": "Modena"
+}
+],
+"Arci CDC, Parma": [],
+"P|Arci CDC, Parma": [
+{
+"lat": 44.8056299,
+"lon": 10.345849,
+"tipo": "association",
+"nome": "ARCI Parma",
+"classe": "office",
+"comune": "Parma",
+"fonte": "photon"
+},
+{
+"lat": 44.7966796,
+"lon": 10.3204914,
+"tipo": "social_centre",
+"nome": "Circolo culturale ARCI Parma Lirica",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+},
+{
+"lat": 44.8146057,
+"lon": 10.3048591,
+"tipo": "community_centre",
+"nome": "Circolo Arci Post",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+}
+],
+"W|Arci CDC|Parma": [],
+"Associazione Remo Gaibazzi, Parma": [],
+"P|Associazione Remo Gaibazzi, Parma": [],
+"W|Associazione Remo Gaibazzi|Parma": [],
+"Teatro Opere Parrocchiali Taggia, Taggia": [],
+"P|Teatro Opere Parrocchiali Taggia, Taggia": [
+{
+"lat": 45.469704,
+"lon": 11.8139815,
+"tipo": "public",
+"nome": "Opere parrocchiali",
+"classe": "building",
+"comune": "Villafranca Padovana",
+"fonte": "photon"
+}
+],
+"W|Teatro Opere Parrocchiali Taggia|Taggia": [],
+"Taggia, provincia di Imperia": [
+{
+"lat": 43.8696068,
+"lon": 7.8364582,
+"tipo": "administrative",
+"nome": "Taggia",
+"classe": "boundary",
+"comune": "Taggia"
+},
+{
+"lat": 43.8614402,
+"lon": 7.8522764,
+"tipo": "village",
+"nome": "Taggia",
+"classe": "place",
+"comune": "Taggia"
+}
+],
+"Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": [],
+"P|Arma di Taggia Teatro Opere Parrocchiali Taggia, Taggia": [
+{
+"lat": 43.8321952,
+"lon": 7.8491225,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Giuseppe e Sant'Antonio",
+"classe": "amenity",
+"comune": "Arma",
+"fonte": "photon"
+},
+{
+"lat": 43.8397692,
+"lon": 7.8527943,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale dei Santi Francesco Saverio e Paola Romana Leva",
+"classe": "amenity",
+"comune": "Arma",
+"fonte": "photon"
+},
+{
+"lat": 45.469704,
+"lon": 11.8139815,
+"tipo": "public",
+"nome": "Opere parrocchiali",
+"classe": "building",
+"comune": "Villafranca Padovana",
+"fonte": "photon"
+}
+],
+"W|Arma di Taggia Teatro Opere Parrocchiali Taggia|Taggia": [],
+"Chiesa del Carmine Alessandria, Alessandria": [
+{
+"lat": 44.9145807,
+"lon": 8.6161807,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria del Carmine",
+"classe": "amenity",
+"comune": "Alessandria"
+},
+{
+"lat": 37.5688353,
+"lon": 13.4550556,
+"tipo": "place_of_worship",
+"nome": "Chiesa del Carmine",
+"classe": "amenity",
+"comune": "Alessandria della Rocca"
+},
+{
+"lat": 44.6375147,
+"lon": 8.5859242,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Nostra Signora del Carmine",
+"classe": "amenity",
+"comune": "Cremolino"
+}
+],
+"Villa Picchetta, Cameri": [
+{
+"lat": 45.5147627,
+"lon": 8.6995886,
+"tipo": "public",
+"nome": "Villa Picchetta",
+"classe": "building",
+"comune": "Cameri"
+},
+{
+"lat": 45.5144851,
+"lon": 8.6991228,
+"tipo": "guidepost",
+"nome": "Villa Picchetta",
+"classe": "information",
+"comune": "Cameri"
+}
+],
+"Cameri, provincia di Novara": [
+{
+"lat": 45.5159707,
+"lon": 8.6607217,
+"tipo": "administrative",
+"nome": "Cameri",
+"classe": "boundary",
+"comune": "Cameri"
+},
+{
+"lat": 45.4996737,
+"lon": 8.6604512,
+"tipo": "town",
+"nome": "Cameri",
+"classe": "place",
+"comune": "Cameri"
+}
+],
+"Ex Chiesa del Carmine Avellino, Avellino": [
+{
+"lat": 41.0698141,
+"lon": 15.0614464,
+"tipo": "monument",
+"nome": "Arcate chiostro ex Chiesa del Carmine",
+"classe": "historic",
+"comune": "Grottaminarda"
+}
+],
+"W|Ex Chiesa del Carmine Avellino|Avellino": [],
+"Aula Magna Università degli Studi di Teramo, Teramo": [],
+"P|Aula Magna Università degli Studi di Teramo, Teramo": [
+{
+"lat": 42.6697722,
+"lon": 13.7003706,
+"tipo": "university",
+"nome": "Università degli studi di Teramo",
+"classe": "amenity",
+"comune": "Teramo",
+"fonte": "photon"
+},
+{
+"lat": 42.7112368,
+"lon": 13.9028034,
+"tipo": "university",
+"nome": "Università degli Studi di Teramo",
+"classe": "amenity",
+"comune": "Mosciano Sant'Angelo",
+"fonte": "photon"
+},
+{
+"lat": 42.6809617,
+"lon": 13.756005,
+"tipo": "university",
+"nome": "Facoltà di Medicina Veterinaria - Università degli Studi di Teramo",
+"classe": "amenity",
+"comune": "Teramo",
+"fonte": "photon"
+}
+],
+"W|Aula Magna Università degli Studi di Teramo|Teramo": [],
+"Teatro Spazio 14 Trento, Trento": [
+{
+"lat": 46.0745632,
+"lon": 11.1229335,
+"tipo": "arts_centre",
+"nome": "Spazio 14",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"Casa del Popolo “Ruggero Condò”, Reggio di Calabria": [
+{
+"lat": 38.0999755,
+"lon": 15.6466166,
+"tipo": "social_centre",
+"nome": "Casa del Popolo \"Ruggero Condò\"",
+"classe": "amenity",
+"comune": "Reggio di Calabria"
+}
+],
+"Basilica Cattedrale, Reggio di Calabria": [],
+"P|Basilica Cattedrale, Reggio di Calabria": [
+{
+"lat": 39.0815568,
+"lon": 17.1288758,
+"tipo": "cathedral",
+"nome": "Basilica Cattedrale di Santa Maria Assunta",
+"classe": "building",
+"comune": "Crotone",
+"fonte": "photon"
+},
+{
+"lat": 38.10534,
+"lon": 15.6423129,
+"tipo": "place_of_worship",
+"nome": "Basilica Maria Santissima Assunta",
+"classe": "amenity",
+"comune": "Reggio di Calabria",
+"fonte": "photon"
+},
+{
+"lat": 38.2365381,
+"lon": 16.2609093,
+"tipo": "place_of_worship",
+"nome": "Cattedrale di Santa Maria del Mastro",
+"classe": "amenity",
+"comune": "Locri",
+"fonte": "photon"
+}
+],
+"W|Basilica Cattedrale|Reggio di Calabria": [
+[
+41.801,
+14.9103
+],
+[
+44.80334,
+10.33092
+],
+[
+44.059952,
+12.570276
+]
+],
+"Pollone, provincia di Biella": [
+{
+"lat": 45.579763,
+"lon": 8.005919,
+"tipo": "administrative",
+"nome": "Pollone",
+"classe": "boundary",
+"comune": "Pollone"
+}
+],
+"Oratorio dei Santi Fabiano e Sebastiano, Pollone": [
+{
+"lat": 45.5815323,
+"lon": 8.0069954,
+"tipo": "place_of_worship",
+"nome": "Oratorio dei Santi Fabiano e Sebastiano",
+"classe": "amenity",
+"comune": "Pollone"
+}
+],
+"Colorais, Verbania": [],
+"P|Colorais, Verbania": [],
+"W|Colorais|Verbania": [],
+"Magliano Sabina, provincia di Rieti": [
+{
+"lat": 42.3613571,
+"lon": 12.4811695,
+"tipo": "administrative",
+"nome": "Magliano Sabina",
+"classe": "boundary",
+"comune": "Magliano Sabina"
+}
+],
+"Francavilla al Mare, provincia di Chieti": [
+{
+"lat": 42.4168011,
+"lon": 14.2914819,
+"tipo": "administrative",
+"nome": "Francavilla al Mare",
+"classe": "boundary",
+"comune": "Francavilla al Mare"
+}
+],
+"Monfalcone, Monfalcone": [
+{
+"lat": 45.8075124,
+"lon": 13.5430428,
+"tipo": "station",
+"nome": "Monfalcone",
+"classe": "railway",
+"comune": "Monfalcone"
+},
+{
+"lat": 45.8076429,
+"lon": 13.5430538,
+"tipo": "stop",
+"nome": "Monfalcone",
+"classe": "railway",
+"comune": "Monfalcone"
+}
+],
+"W|Monfalcone|Monfalcone": [
+[
+45.8,
+13.533333
+],
+[
+45.80463,
+13.53292
+]
+],
+"Teatro Comunale di Vibo Valentia, Vibo Valentia": [
+{
+"lat": 38.6671157,
+"lon": 16.0834067,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Vibo",
+"classe": "amenity",
+"comune": "Vibo Valentia"
 }
 ]
 }
