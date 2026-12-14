@@ -798,6 +798,60 @@ body.compatto .pmRiga{opacity:0;pointer-events:none}
 .pmF .carta .sopra .ita.on{border-color:var(--terra)}
 .pmF .carta .indietro{border:0;background:none;font:700 13px var(--sans);color:var(--terra)}
 .pmF .carta svg{width:100%;height:min(52dvh,440px);touch-action:manipulation}
+/* 14/12/2026: le tre prove del menu più semplice (?menu=a, b, c) */
+.pmF.mv-a .griglia,.pmF.mv-b .griglia,.pmF.mv-c .griglia{display:block}
+.pmF .mvH{margin:16px 2px 8px;font:800 12px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pmF .mvR{display:flex;align-items:center;gap:12px;width:100%;padding:9px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:var(--ink)}
+.pmF .mvR.on b{color:var(--terra)}
+.pmF .mvS{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;color:#fff;background:var(--terra);font:800 12px/1 var(--sans)}
+.pmF .mvT{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+.pmF .mvT b{font:700 16px/1.15 var(--sans)}
+.pmF .mvT small{font:500 13px/1.2 var(--sans);color:var(--mute)}
+.pmF .mvR i,.pmF .mvA i{font-style:normal;color:var(--mute);font-size:18px}
+.pmF .mvG{display:flex;align-items:center;gap:14px;width:100%;padding:14px;margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:var(--paper);text-align:left;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.pmF .mvI{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--terra-soft);color:var(--terra);flex:none}
+.pmF .mvI svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pmF .mvDue{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pmF .mvDue .mvG{flex-direction:column;align-items:flex-start;gap:10px;margin:0}
+.pmF .mvChip{display:flex;flex-wrap:wrap;gap:8px}
+.pmF .mvChip button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 14px;font:650 14px/1 var(--sans);color:var(--ink)}
+.pmF .mvChip button.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.pmF .mvChip.dentro{padding:4px 0 12px 22px}
+.pmF .mvA{display:flex;align-items:center;gap:12px;width:100%;padding:13px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:var(--ink)}
+.pmF .mvA b{flex:1;font:700 16px/1.1 var(--sans)}
+.pmF .mvA small{font:500 13px var(--sans);color:var(--mute)}
+.pmF .mvA.su i{transform:rotate(180deg)}
+.pmF .mvD{width:10px;height:10px;border-radius:50%;flex:none}
+.pmF .reg .mvP{flex:none;width:auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 14px;font:650 13px/1 var(--sans);color:var(--ink)}
+.pmF .reg .mvP.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.pmF .mvQ{font:800 24px/1.15 var(--sans);color:var(--ink);margin:4px 2px 14px}
+.pmF .mvTile{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pmF .mvTile button{border:0;border-radius:16px;padding:14px 12px;min-height:74px;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
+.pmF .mvTile button.on{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--terra)}
+.pmF .mvTile b{font:750 15px/1.15 var(--sans)}
+.pmF .mvTile small{font:500 12px var(--sans);opacity:.85}
+.pmF .mvInd{border:0;background:none;color:var(--terra);font:700 14px var(--sans);padding:4px 0}
+.pmF .griglia.mv button{font:inherit;gap:12px}
+.pmF .griglia.mv .mvR,.pmF .griglia.mv .mvA,.pmF .griglia.mv .mvG{flex-direction:row;align-items:center;text-align:left;justify-content:flex-start}
+.pmF .griglia.mv .mvDue .mvG{flex-direction:column;align-items:flex-start}
+.pmF .griglia.mv .mvTile button{align-items:flex-start;text-align:left;justify-content:flex-end;gap:4px;color:#fff}
+.pmF .griglia.mv .mvChip button{flex-direction:row;font:650 14px/1 var(--sans);color:var(--ink)}
+.pmF .griglia.mv .mvChip button.on{color:#fff}
+.pmF .griglia.mv .mvInd{flex-direction:row;color:var(--terra);font:700 14px var(--sans)}
+.pmF .griglia.mv .mvR{padding:10px 4px}.pmF .griglia.mv .mvA{padding:14px 4px}.pmF .griglia.mv .mvG{padding:14px}
+.pmF .griglia.mv .mvChip button{padding:9px 14px}.pmF .griglia.mv .mvTile button{padding:14px 12px}.pmF .griglia.mv .mvInd{padding:4px 0}
+.pmF.mv-a>div,.pmF.mv-b>div,.pmF.mv-c>div{height:78dvh}
+.pmF.mv-c .vista{display:grid;grid-template-columns:1fr 1fr;align-self:stretch;border-radius:14px;padding:4px}
+.pmF.mv-c .vista button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:11px;font:750 15px/1 var(--sans)}
+.pmF.mv-c .vista svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pmF.mv-c .carta{overflow-y:auto}
+.pmF.mv-c .carta>*{flex:none}
+.pmF.mv-c .carta svg{height:min(46dvh,400px)}
+.pmF.mv-c .carta g.b text{fill:#fff}
+.pmF .mvSotto{margin-top:12px;width:100%}
+.pmF .carta .mvTile button{border:0;border-radius:16px;padding:14px 12px;min-height:74px;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;font:inherit}
+.pmF .carta .mvTile b{font:750 15px/1.15 var(--sans)}.pmF .carta .mvTile small{font:500 12px var(--sans);opacity:.85}
+
 .pmF .carta path.r{fill:#ece3d4;stroke:#fffdf9;stroke-linejoin:round}
 .pmF .carta path.ha{fill:#dfe7ef;cursor:pointer}
 .pmF .carta path.su{fill:#c9d8e6}
@@ -2158,7 +2212,23 @@ new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
     "Palermo":[38.116,13.361],"Roma":[41.903,12.496],"Napoli":[40.852,14.268],"Lecce":[40.352,18.172],"Arezzo":[43.463,11.88],
     "Pisa":[43.716,10.402],"Livorno":[43.548,10.311],"Mantova":[45.156,10.791],"Cagliari":[39.224,9.122],"Trieste":[45.65,13.777],
     "Trento":[46.07,11.121],"Varese":[45.82,8.825],"Padova":[45.406,11.877],"Venezia":[45.44,12.316],"Perugia":[43.11,12.389],
-    "Bolzano":[46.498,11.354],"Siena":[43.318,11.331],"Como":[45.808,9.085],"Imperia":[43.889,8.039],"Matera":[40.666,16.604],"Sassari":[40.727,8.56],"Brindisi":[40.632,17.937]};
+    "Bolzano":[46.498,11.354],"Siena":[43.318,11.331],"Como":[45.808,9.085],"Imperia":[43.889,8.039],"Matera":[40.666,16.604],"Sassari":[40.727,8.56],"Brindisi":[40.632,17.937],
+    /* 14/12/2026: i capoluoghi delle altre 70 province (mediana dei punti già noti del comune, dati/coordinate_luoghi.json):
+       prima la mappa e «vicino a me» ne conoscevano solo 37. Prova: scripts/prova_menu_province.py */
+    "Brescia":[45.539,10.22], "Bergamo":[45.694,9.671], "Treviso":[45.666,12.246], "Pordenone":[45.957,12.66], "Udine":[46.065,13.234],
+    "Viterbo":[42.424,12.098], "Campobasso":[41.561,14.662], "Benevento":[41.131,14.781], "Reggio Calabria":[38.109,15.651], "Alessandria":[44.912,8.615],
+    "Cuneo":[44.386,7.547], "Novara":[45.446,8.62], "Vicenza":[45.548,11.55], "Rovigo":[45.07,11.789], "Belluno":[46.14,12.218],
+    "Pistoia":[43.934,10.917], "Prato":[43.877,11.098], "Ancona":[43.616,13.515], "Pesaro e Urbino":[43.907,12.913], "Macerata":[43.3,13.454],
+    "Ascoli Piceno":[42.858,13.579], "Fermo":[43.169,13.719], "Lucca":[43.843,10.503], "Grosseto":[42.764,11.114], "Nuoro":[40.323,9.328],
+    "Oristano":[39.906,8.592], "Sud Sardegna":[39.167,8.522], "Terni":[42.564,12.641], "Agrigento":[37.302,13.588], "Caltanissetta":[37.491,14.063],
+    "Cosenza":[39.293,16.254], "Catanzaro":[38.906,16.594], "Potenza":[40.64,15.802], "Isernia":[41.597,14.242], "Cremona":[45.133,10.025],
+    "Lodi":[45.314,9.502], "Pavia":[45.188,9.154], "Lecco":[45.86,9.389], "Sondrio":[46.17,9.869], "Monza e Brianza":[45.584,9.275],
+    "Catania":[37.504,15.087], "Messina":[38.19,15.554], "Taranto":[40.471,17.243], "Foggia":[41.462,15.544], "Barletta-Andria-Trani":[41.321,16.287],
+    "Siracusa":[37.047,15.212], "Trapani":[37.9,12.712], "Ragusa":[36.923,14.72], "Latina":[41.463,12.904], "Pescara":[42.467,14.213],
+    "Salerno":[40.68,14.772], "Caserta":[41.072,14.333], "Asti":[44.9,8.206], "Savona":[44.309,8.481], "La Spezia":[44.104,9.822],
+    "Biella":[45.56,8.058], "Verbano-Cusio-Ossola":[45.934,8.572], "Avellino":[40.914,14.789], "Rieti":[42.403,12.86], "L'Aquila":[42.352,13.398],
+    "Frosinone":[41.639,13.35], "Vercelli":[45.327,8.422], "Aosta":[45.739,7.32], "Gorizia":[45.94,13.622], "Massa-Carrara":[44.033,10.133],
+    "Teramo":[42.661,13.704], "Chieti":[42.346,14.167], "Crotone":[39.081,17.127], "Vibo Valentia":[38.674,16.101], "Enna":[37.567,14.278]};
   window.PM_LL=LL;window.PM_SIG=SIG;
   var COL=["#3d5f7d","#b5523b","#4f7d5c","#8a5a9e","#c28a2c","#2f7f8f","#a14868","#5b6bb0","#7a6a3a","#3f8a6e","#b0663a","#6a4f8a"];
   /* le iconcine delle regioni: tratti bianchi su tondo colorato (24×24) */
@@ -2212,31 +2282,103 @@ new ResizeObserver(altezzaTestata).observe(document.querySelector("header"));
   var K=Math.cos(42*Math.PI/180);
   function px(lon,lat){return [(lon-6.5)*K*40,(47.2-lat)*40]}
   function regDi(n){return CITTA.find(function(c){return c[0]!=="Italia"&&(n===c[2]||n.indexOf(c[2])===0)})}
-  function carta(){var l=elenco(),vis={},bb=null;l.forEach(function(c){vis[c[0]]=1});
+  /* 14/12/2026 «velocizza»: il disegno della mappa (contorni e bolle già distanziate) si calcola una volta per vista e poi si riusa */
+  var CARTE={};
+  function carta(){var l=elenco(),vis={},bb=null;l.forEach(function(c){vis[c[0]]=1});var CK=filtro+"|"+l.length+"|"+pianoC(inp.value);
     function allarga(p){bb=bb?[Math.min(bb[0],p[0]),Math.min(bb[1],p[1]),Math.max(bb[2],p[0]),Math.max(bb[3],p[1])]:[p[0],p[1],p[0],p[1]]}
     if(filtro)(window.PM_REG||[]).forEach(function(r){var c=regDi(r.n);if(c&&c[2]===filtro)r.p.forEach(function(pp){pp.forEach(function(q){allarga(px(q[0],q[1]))})})});
     var vb=bb?[bb[0]-10,bb[1]-10,bb[2]-bb[0]+20,bb[3]-bb[1]+20]:[0,0,(18.7-6.5)*K*40,(47.2-36.5)*40];
     var R=Math.max(vb[2],vb[3])/(filtro?24:40);
-    var s='<svg viewBox="'+vb.map(function(v){return v.toFixed(1)}).join(" ")+'" preserveAspectRatio="xMidYMid meet">';
+    var s,B,M=CARTE[CK];if(M){s=M.s;B=M.B}else{s='<svg viewBox="'+vb.map(function(v){return v.toFixed(1)}).join(" ")+'" preserveAspectRatio="xMidYMid meet">';
     (window.PM_REG||[]).forEach(function(r){var c=regDi(r.n);
       s+='<path class="r'+(c?" ha":"")+(c&&filtro===c[2]?" su":"")+'" data-r="'+(c?c[2]:"")+'" style="stroke-width:'+(R/9).toFixed(2)+'" d="'+r.p.map(function(pp){return "M"+pp.map(function(q){return px(q[0],q[1]).map(function(v){return v.toFixed(1)}).join(",")}).join("L")+"Z"}).join("")+'"/>'});
     /* le bolle non si coprono: si allontanano un poco fra loro, restando vicine al capoluogo */
-    var B=CITTA.filter(function(c){return LL[c[0]]&&vis[c[0]]}).map(function(c){var p=px(LL[c[0]][1],LL[c[0]][0]);return {c:c,x:p[0],y:p[1]}});
+    B=CITTA.filter(function(c){return LL[c[0]]&&vis[c[0]]}).map(function(c){var p=px(LL[c[0]][1],LL[c[0]][0]);return {c:c,x:p[0],y:p[1]}});
     for(var it=0;it<60;it++)for(var i=0;i<B.length;i++)for(var j=i+1;j<B.length;j++){var dx=B[j].x-B[i].x,dy=B[j].y-B[i].y,d=Math.sqrt(dx*dx+dy*dy)||.01,m=R*2.1;
       if(d<m){var k=(m-d)/2/d;B[i].x-=dx*k;B[i].y-=dy*k;B[j].x+=dx*k;B[j].y+=dy*k}}
+    CARTE[CK]={s:s,B:B}}
     B.forEach(function(o){var c=o.c,p=[o.x,o.y];
-      s+='<g class="b'+(c[0]===stato.citta?" on":"")+'" data-n="'+c[0]+'"><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+R.toFixed(1)+'" style="stroke-width:'+(R/6).toFixed(2)+'"/><text x="'+p[0].toFixed(1)+'" y="'+(p[1]+R*.34).toFixed(1)+'" font-size="'+(R*.92).toFixed(1)+'">'+sg(c[0])+'</text></g>'});
+      s+='<g class="b'+(c[0]===stato.citta?" on":"")+'" data-n="'+c[0]+'"><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+R.toFixed(1)+'" style="stroke-width:'+(R/6).toFixed(2)+(MV==="c"&&c[0]!==stato.citta?';fill:'+colReg(c[2])+';stroke:#fff':'')+'"/><text x="'+p[0].toFixed(1)+'" y="'+(p[1]+R*.34).toFixed(1)+'" font-size="'+(R*.92).toFixed(1)+'">'+sg(c[0])+'</text></g>'});
     s+="</svg>";
     ca.innerHTML='<div class="sopra"><button class="ita'+(stato.citta==="Italia"?" on":"")+'">'+bolla("Italia")+'<span>Tutta Italia</span></button>'+(filtro?'<button class="indietro">‹ Tutta la mappa</button>':"")+'</div>'+s+
       '<p class="nota">Tocca una regione per avvicinarti, una bolla per scegliere la provincia.</p>';
+    if(MV==="c"&&filtro){var tt=document.createElement("div");tt.className="mvTile mvSotto";   /* sotto la mappa, le province della regione toccata */
+      provDiReg(filtro).forEach(function(n){var b=document.createElement("button");b.style.background=colReg(filtro);if(n===stato.citta)b.className="on";
+        b.innerHTML="<b></b><small>tutta la provincia</small>";b.querySelector("b").textContent=n;b.onclick=function(){scegli(n)};tt.appendChild(b)});ca.appendChild(tt)}
     ca.querySelector(".ita").onclick=function(){scegli("Italia")};
     var ind=ca.querySelector(".indietro");if(ind)ind.onclick=function(){filtro="";tasti();disegna()};
     ca.querySelectorAll("g.b").forEach(function(g){g.onclick=function(e){e.stopPropagation();scegli(g.dataset.n)}});
     ca.querySelectorAll("path.ha").forEach(function(p){p.onclick=function(){filtro=p.dataset.r;tasti();disegna();centra()}})}
+  /* ===== 14/12/2026 19:06 (Stefano: «menu più semplice, la cartina va benissimo ma regioni e province non si capiscono;
+     alternative in chiave moderna, TikTok, Airbnb, Alexa; tieni la ricerca per mappa»): tre prove, ?menu=a, b o c.
+     a «Airbnb»: scorciatoie (vicino a me, tutta Italia, grandi città), poi le regioni che si aprono a fisarmonica.
+     b «Rubrica»: regioni come etichette di testo, poi l'elenco A–Z con nome e regione, come i contatti del telefono.
+     c «Assistente»: una domanda e tre risposte grandi, poi le regioni e dentro le province, un passo alla volta.
+     La mappa resta uguale in tutte e tre. Prova: scripts/prova_menu_province.py ===== */
+  var MV0=0;var MV=(new URLSearchParams(location.search).get("menu")||"").toLowerCase();if(!/^[abc]$/.test(MV))MV="c";   /* 14/12/2026 19:37 Stefano: «Perfetto, pubblica e velocizza»: l'assistente (c) con la linguetta Mappa è il menu di tutti */
+  if(MV){F.classList.add("mv-"+MV);var VG=F.querySelector('.vista [data-v="g"]'),VM=F.querySelector('.vista [data-v="m"]');
+    if(MV==="c"){VG.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Chiedi';VM.innerHTML='<svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>Mappa';inp.placeholder="Scrivi una città o una regione"}
+    else VG.textContent="Elenco"}
+  var GRANDI=["Bologna","Milano","Roma","Napoli","Torino","Firenze","Venezia","Palermo","Bari","Genova"].filter(function(n){return CITTA.some(function(c){return c[0]===n})});
+  var aperte={};
+  function provDiReg(r){return CITTA.filter(function(c){return c[0]!=="Italia"&&c[2]===r}).map(function(c){return c[0]}).sort(function(a,b){return a.localeCompare(b,"it")})}
+  function vicino(btn){var t=btn.querySelector("small");if(!navigator.geolocation){t.textContent="Il telefono non dà la posizione";return}
+    t.textContent="Cerco dove sei…";navigator.geolocation.getCurrentPosition(function(p){var b=null,bd=1e9;
+      for(var n in LL){var dx=(LL[n][1]-p.coords.longitude)*Math.cos(p.coords.latitude*Math.PI/180),dy=LL[n][0]-p.coords.latitude,d=dx*dx+dy*dy;
+        if(d<bd&&CITTA.some(function(c){return c[0]===n})){bd=d;b=n}}
+      if(b)scegli(b);else t.textContent="Nessuna provincia vicina"},function(){t.textContent="Posizione non concessa: scrivi la città"},{timeout:8000,maximumAge:600000})}
+  function riga(n,sotto){var b=document.createElement("button");b.className="mvR"+(n===stato.citta?" on":"");
+    b.innerHTML='<span class="mvS"></span><span class="mvT"><b></b><small></small></span><i>›</i>';
+    b.querySelector(".mvS").textContent=n==="Italia"?"IT":sg(n);if(n!=="Italia")b.querySelector(".mvS").style.background=colReg((CITTA.find(function(c){return c[0]===n})||[])[2]);
+    b.querySelector("b").textContent=nome(n);b.querySelector("small").textContent=sotto||"";b.onclick=function(){scegli(n)};return b}
+  function grande(ico,tit,sot,fn){var b=document.createElement("button");b.className="mvG";b.innerHTML='<span class="mvI">'+ico+'</span><span class="mvT"><b></b><small></small></span>';
+    b.querySelector("b").textContent=tit;b.querySelector("small").textContent=sot;b.onclick=function(){fn(b)};return b}
+  function titolo(s){var h=document.createElement("h4");h.className="mvH";h.textContent=s;return h}
+  var PIN='<svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.8 6.5-11.2a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21z"/><circle cx="12" cy="9.6" r="2.3"/></svg>';
+  var ITA='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>';
+  function risultati(){var q=pianoC(inp.value),l=CITTA.filter(function(c){return c[0]!=="Italia"&&(pianoC(c[0]).indexOf(q)>=0||pianoC(c[2]).indexOf(q)>=0)});
+    if(!l.length){gr.innerHTML='<p class="vuoto">Nessuna provincia con questo nome, per ora.</p>';return}
+    l.forEach(function(c){gr.appendChild(riga(c[0],c[2]))})}
+  function grigliaMV(){gr.innerHTML="";gr.className="griglia mv";reg.hidden=MV!=="b";
+    if(inp.value.trim()&&MV!=="b")return risultati();
+    if(MV==="a"){
+      var s=document.createElement("div");s.className="mvDue";
+      s.appendChild(grande(PIN,"Vicino a me","la provincia dove sei",vicino));s.appendChild(grande(ITA,"Tutta Italia",(CITTA.length-1)+" province",function(){scegli("Italia")}));gr.appendChild(s);
+      gr.appendChild(titolo("Grandi città"));var g=document.createElement("div");g.className="mvChip";
+      GRANDI.forEach(function(n){var b=document.createElement("button");b.textContent=n;if(n===stato.citta)b.className="on";b.onclick=function(){scegli(n)};g.appendChild(b)});gr.appendChild(g);
+      gr.appendChild(titolo("Per regione"));
+      regioni.forEach(function(r){var pv=provDiReg(r),b=document.createElement("button");b.className="mvA"+(aperte[r]?" su":"");
+        b.innerHTML='<span class="mvD" style="background:'+colReg(r)+'"></span><b></b><small></small><i>⌄</i>';b.querySelector("b").textContent=r;
+        b.querySelector("small").textContent=pv.length+(pv.length===1?" provincia":" province");b.onclick=function(){aperte[r]=!aperte[r];grigliaMV()};gr.appendChild(b);
+        if(aperte[r]){var w=document.createElement("div");w.className="mvChip dentro";
+          pv.forEach(function(n){var c=document.createElement("button");c.textContent=n;if(n===stato.citta)c.className="on";c.onclick=function(){scegli(n)};w.appendChild(c)});gr.appendChild(w)}})
+    }else if(MV==="b"){
+      if(!filtro)gr.appendChild(riga("Italia",(CITTA.length-1)+" province"));
+      var l=elenco().filter(function(c){return c[0]!=="Italia"}).sort(function(a,b){return a[0].localeCompare(b[0],"it")}),ini="";
+      if(!l.length){gr.innerHTML='<p class="vuoto">Nessuna provincia con questo nome, per ora.</p>';return}
+      l.forEach(function(c){var L=pianoC(c[0]).charAt(0).toUpperCase();if(L!==ini&&!filtro){ini=L;gr.appendChild(titolo(L))}gr.appendChild(riga(c[0],c[2]))})
+    }else{
+      if(!filtro){
+        var h=document.createElement("p");h.className="mvQ";h.textContent="Dove vuoi uscire?";gr.appendChild(h);
+        gr.appendChild(grande(PIN,"Qui vicino","trovo io la provincia dove sei",vicino));
+        gr.appendChild(grande(ITA,"In tutta Italia","tutte le "+(CITTA.length-1)+" province insieme",function(){scegli("Italia")}));
+        gr.appendChild(grande('<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',"Scrivo la città","basta l'inizio del nome",function(){inp.focus()}));
+        gr.appendChild(titolo("Oppure scegli la regione"));var w=document.createElement("div");w.className="mvTile";
+        regioni.forEach(function(r){var b=document.createElement("button");b.style.background=colReg(r);b.innerHTML="<b></b><small></small>";b.querySelector("b").textContent=r;
+          var n=provDiReg(r).length;b.querySelector("small").textContent=n+(n===1?" provincia":" province");b.onclick=function(){filtro=r;grigliaMV();gr.scrollTop=0};w.appendChild(b)});gr.appendChild(w)
+      }else{
+        var ind=document.createElement("button");ind.className="mvInd";ind.textContent="‹ Tutte le regioni";ind.onclick=function(){filtro="";grigliaMV()};gr.appendChild(ind);
+        var dq=document.createElement("p");dq.className="mvQ";dq.textContent="Quale provincia in "+filtro+"?";gr.appendChild(dq);var w2=document.createElement("div");w2.className="mvTile";
+        provDiReg(filtro).forEach(function(n){var b=document.createElement("button");b.style.background=colReg(filtro);if(n===stato.citta)b.className="on";
+          b.innerHTML="<b></b><small>tutta la provincia</small>";b.querySelector("b").textContent=n;b.onclick=function(){scegli(n)};w2.appendChild(b)});gr.appendChild(w2)}
+    }}
+  if(MV){var griglia0=griglia;griglia=function(){grigliaMV()};
+    var tasti0=tasti;tasti=function(){reg.innerHTML="";if(MV!=="b")return;[""].concat(regioni).forEach(function(r){var b=document.createElement("button");b.className="mvP"+(r===filtro?" on":"");
+      b.textContent=r||"Tutte";b.onclick=function(){filtro=r;tasti();disegna();centra()};reg.appendChild(b)})}}
   function disegna(){gr.hidden=vista!=="g";ca.hidden=vista!=="m";if(vista==="g")griglia();else carta()}
   F.querySelectorAll(".vista button").forEach(function(b){b.onclick=function(){vista=b.dataset.v;
     F.querySelectorAll(".vista button").forEach(function(x){x.classList.toggle("on",x===b)});disegna()}});
-  function apri(){filtro="";inp.value="";tasti();disegna();F.classList.add("aperto")}
+  function apri(){filtro="";inp.value="";if(typeof aperte!=="undefined"){aperte={}}tasti();disegna();F.classList.add("aperto")}
   function chiudi(){F.classList.remove("aperto")}
   F.querySelector(".pmX").onclick=chiudi;F.onclick=function(e){if(e.target===F)chiudi()};inp.oninput=disegna;
   inp.onkeydown=function(e){if(e.key==="Enter"){var p=gr.querySelector("button");if(p)p.click()}};

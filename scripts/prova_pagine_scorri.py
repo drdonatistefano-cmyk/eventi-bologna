@@ -89,9 +89,11 @@ def browser():
                     err.append(f"{nome}: il menu delle province non dice la città ({pg.inner_text('.pm1')!r})")
                 pg.click(".pm1 > :first-child")
                 pg.wait_for_timeout(400)
-                nb = pg.eval_on_selector_all(".pmF .griglia button span:last-child", "l=>l.map(x=>x.textContent)")
-                if not nb or nb[0] != "Tutta Italia" or len(nb) != 1 + len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):
-                    err.append(f"{nome}: il foglio delle province non ha Tutta Italia e tutte le accese ({len(nb)})")
+                # 14/12/2026: il menu «assistente» (Chiedi / Mappa): «In tutta Italia» e le regioni contano tutte le province accese
+                nb = pg.eval_on_selector_all(".pmF .mvTile button small", "l=>l.map(x=>parseInt(x.textContent))")
+                tutta = pg.locator(".pmF .mvG", has_text="In tutta Italia").count()
+                if not tutta or sum(nb) != len(json.load(open(os.path.join(RADICE, "dati", "citta_attive.json")))["attive"]):
+                    err.append(f"{nome}: il foglio delle province non ha Tutta Italia e tutte le accese ({sum(nb)})")
                 if e:
                     err.append(f"{nome}: errori nella pagina: {e[:2]}")
                 pg.close()
