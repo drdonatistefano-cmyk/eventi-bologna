@@ -452,7 +452,19 @@ def m_sardegna_turismo(c, pagine=None):
         if not nuovi: break
     return out
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo}
+def m_citynews(c):
+    """14/12/2026 (Stefano: «cerca guide cittadine, giornali cittadini… guarda ovunque»): agenda dei giornali della rete
+    Citynews (PisaToday, PadovaOggi, TriestePrima… una cinquantina di città, pagine fatte allo stesso modo). L'elenco per
+    date «/eventi/dal/OGGI/al/FINE/» con le pagine «/pag/N/» porta ai singoli eventi «/eventi/<nome>.html», che hanno
+    l'evento schema.org con data e luogo: li legge m_elenco. Opzioni: «giorni» (120), «pagine_max» (8), «max» (150)."""
+    base = (c["url"] if isinstance(c["url"], str) else c["url"][0]).split("/eventi")[0].rstrip("/") + "/eventi"
+    oggi = datetime.date.today(); fine = oggi + datetime.timedelta(days=int(c.get("giorni", 120)))
+    elenco = f"{base}/dal/{oggi.isoformat()}/al/{fine.isoformat()}/"
+    urls = [elenco] + [f"{elenco}pag/{p}/" for p in range(2, 1 + int(c.get("pagine_max", 8)))]
+    return m_elenco(dict(c, url=urls, scopri=False, link=r"^/eventi/[a-z0-9-]+\.html$", max=c.get("max", 150)))
+
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews}
 
 
 def leggi(c):
