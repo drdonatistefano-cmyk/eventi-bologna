@@ -534,6 +534,31 @@ STADI_B = {"Palermo": "Stadio Renzo Barbera", "Bari": "Stadio San Nicola", "Pesc
            "Vicenza": "Stadio Romeo Menti"}
 
 
+# 14/12/2026: squadre di Serie C con comune e stadio (verificati); quelle che mancano si saltano e finiscono in «squadre_senza_comune»
+SERIE_C = {"Union Brescia": ("Brescia", "Stadio Mario Rigamonti"), "Carpi": ("Carpi", "Stadio Sandro Cabassi"),
+           "Cittadella": ("Cittadella", "Stadio Pier Cesare Tombolato"), "Pergolettese": ("Crema", "Stadio Giuseppe Voltini"),
+           "Novara": ("Novara", "Stadio Silvio Piola"), "Lumezzane": ("Lumezzane", "Stadio Tullio Saleri"),
+           "Giana Erminio": ("Gorgonzola", "Stadio Città di Gorgonzola"), "Albinoleffe": ("Zanica", "AlbinoLeffe Stadium"),
+           "AlbinoLeffe": ("Zanica", "AlbinoLeffe Stadium"), "Lecco": ("Lecco", "Stadio Rigamonti-Ceppi"),
+           "Arzignano": ("Arzignano", "Stadio Tommaso Dal Molin"), "Arzignano V.": ("Arzignano", "Stadio Tommaso Dal Molin"),
+           "Arzignano Valchiampo": ("Arzignano", "Stadio Tommaso Dal Molin"), "Pro Vercelli": ("Vercelli", "Stadio Silvio Piola"),
+           "Treviso": ("Treviso", "Stadio Omobono Tenni"), "Renate": ("Meda", "Stadio Città di Meda"),
+           "Campobasso": ("Campobasso", "Stadio Nuovo Romagnoli"), "Grosseto": ("Grosseto", "Stadio Carlo Zecchini"),
+           "Gubbio": ("Gubbio", "Stadio Pietro Barbetti"), "Latina": ("Latina", "Stadio Domenico Francioni"),
+           "Pineto": ("Pineto", "Stadio Pavone-Mariani"), "Livorno": ("Livorno", "Stadio Armando Picchi"),
+           "Torres": ("Sassari", "Stadio Vanni Sanna"), "Ostiamare": ("Roma", "Stadio Anco Marzio"), "OstiaMare": ("Roma", "Stadio Anco Marzio"),
+           "Vis Pesaro": ("Pesaro", "Stadio Tonino Benelli"), "Ravenna": ("Ravenna", "Stadio Bruno Benelli"),
+           "Altamura": ("Altamura", "Stadio Tonino D'Angelo"), "Team Altamura": ("Altamura", "Stadio Tonino D'Angelo"),
+           "Monopoli": ("Monopoli", "Stadio Vito Simone Veneziani"), "Audace Cerignola": ("Cerignola", "Stadio Domenico Monterisi"),
+           "A. Cerignola": ("Cerignola", "Stadio Domenico Monterisi"), "Cavese": ("Cava de' Tirreni", "Stadio Simonetta Lamberti"),
+           "Casertana": ("Caserta", "Stadio Alberto Pinto"), "Barletta": ("Barletta", "Stadio Cosimo Puttilli"),
+           "Crotone": ("Crotone", "Stadio Ezio Scida"), "Giugliano": ("Giugliano in Campania", "Stadio Alberto De Cristofaro"),
+           "Picerno": ("Picerno", "Stadio Donato Curcio"), "Savoia": ("Torre Annunziata", "Stadio Alfredo Giraud"),
+           "Casarano": ("Casarano", "Stadio Giuseppe Capozza"), "Potenza": ("Potenza", "Stadio Alfredo Viviani")}
+for _n, (_c, _s) in SERIE_C.items():
+    CASA_CALCIO.setdefault(_n, _c); STADI_B.setdefault(_n, _s)
+
+
 def _qui():
     s = {c.lower() for c in _CC.comuni(CITTA)} if CITTA in _CC.CITTA else set()
     return s | {a.lower() for a in _CC.CITTA.get(CITTA, {}).get("alias", {})}
@@ -571,6 +596,21 @@ def tmw_partite(h, anno):
             except ValueError: continue
             if ora == "00:00": ora = ""
             out.append((gior, casa, osp, g, ora.zfill(5) if ora else ""))
+    # 14/12/2026: la Serie C ha andata e ritorno nella stessa riga («Casa-Ospite | andata | ritorno»): al ritorno gioca in casa la
+    # seconda squadra, giornata + 19 (gironi da 20 squadre)
+    for blocco in re.split(r'(?=<h3[^>]*>Giornata n\. \d+)', h or ""):
+        n = re.search(r"Giornata n\. (\d+)", blocco)
+        if not n: continue
+        for sq, an, ri in re.findall(r'col-sm-6 col-6">([^<]+?)</div>\s*<div class="col-sm-3 col-3 text-center">(.*?)</div>\s*<div class="col-sm-3 col-3 text-center">(.*?)</div>', blocco):
+            if "-" not in sq: continue
+            a, b = [x.strip() for x in html.unescape(sq).split("-", 1)]
+            for cella, casa, osp, gg in ((an, a, b, n.group(1)), (ri, b, a, str(int(n.group(1)) + 19))):
+                q = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{2})(?:\s+(\d{1,2}:\d{2}))?", re.sub(r"<[^>]+>", "", cella).strip())
+                if not q: continue
+                try: g = datetime.date(2000 + int(q.group(3)), int(q.group(2)), int(q.group(1)))
+                except ValueError: continue
+                ora = "" if (q.group(4) or "00:00") == "00:00" else q.group(4).zfill(5)
+                out.append((gg, casa, osp, g, ora))
     return out
 
 
@@ -739,6 +779,9 @@ def main():
     for f in (serie_a, uefa, inter_sito, bologna_sito, superlega, volley_femminile, fortitudo, hockey, extra):
         try: nuovi += f()
         except Exception as ex: R["errori"].append(f"{f.__name__}: {ex}")
+    try:   # 14/12/2026: anche le province con squadre scritte a mano prendono la Serie B e la C (Modena, Carpi)
+        nuovi += [v for v in serie_a_auto() if v["tipo"] in ("Serie B", "Serie C")]
+    except Exception as ex: R["errori"].append(f"serie B e C: {ex}")
     try:
         l, big = lba(); nuovi += l
         nuovi += euroleague(big)
