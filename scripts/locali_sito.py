@@ -456,7 +456,8 @@ def m_citynews(c):
     """14/12/2026 (Stefano: «cerca guide cittadine, giornali cittadini… guarda ovunque»): agenda dei giornali della rete
     Citynews (PisaToday, PadovaOggi, TriestePrima… una cinquantina di città, pagine fatte allo stesso modo). L'elenco per
     date «/eventi/dal/OGGI/al/FINE/» con le pagine «/pag/N/» porta ai singoli eventi «/eventi/<nome>.html», che hanno
-    l'evento schema.org con data e luogo: li legge m_elenco. Opzioni: «giorni» (120), «pagine_max» (8), «max» (150)."""
+    l'evento schema.org con data e luogo: li legge m_elenco. Solo spettacoli, concerti e serate: mostre e incontri dagli stessi
+    giornali li legge scripts/citynews.py (altra chat, 14/12/2026), per questo «escludi» toglie mostre, conferenze, presentazioni. Opzioni: «giorni» (120), «pagine_max» (8), «max» (150)."""
     base = (c["url"] if isinstance(c["url"], str) else c["url"][0]).split("/eventi")[0].rstrip("/") + "/eventi"
     oggi = datetime.date.today(); fine = oggi + datetime.timedelta(days=int(c.get("giorni", 120)))
     elenco = f"{base}/dal/{oggi.isoformat()}/al/{fine.isoformat()}/"

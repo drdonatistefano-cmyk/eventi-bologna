@@ -1,4 +1,5 @@
-"""Prova del lettore dei giornali Citynews (14/12/2026): indirizzi dell'elenco per date e delle pagine successive, link
+"""Prova del lettore degli SPETTACOLI dai giornali Citynews (14/12/2026, metodo «citynews» di locali_sito.py; mostre e incontri
+ li legge scripts/citynews.py dell'altra chat, con la sua prova_citynews.py): indirizzi dell'elenco per date e delle pagine successive, link
 dei singoli eventi, registrazione fra i metodi. Non va in rete (m_elenco è sostituito da una finta)."""
 import datetime, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
