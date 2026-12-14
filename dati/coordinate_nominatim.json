@@ -19180,7 +19180,8 @@
 "Manzoni, Pontremoli": "2026-12-14",
 "P|Manzoni, Pontremoli": "2026-12-14",
 "Teatro Città, Villafranca in Lunigiana": "2026-12-14",
-"P|Teatro Città, Villafranca in Lunigiana": "2026-12-14"
+"P|Teatro Città, Villafranca in Lunigiana": "2026-12-14",
+"Centro Storico Bitonto, Bitonto": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -107626,5 +107627,244 @@
 "classe": "boundary",
 "comune": "Villafranca in Lunigiana"
 }
+],
+"Filadelfia, Filadelfia": [
+{
+"lat": 45.0352515,
+"lon": 7.6578186,
+"tipo": "bus_stop",
+"nome": "Filadelfia",
+"classe": "highway",
+"comune": "Torino"
+},
+{
+"lat": 45.039609,
+"lon": 7.6540465,
+"tipo": "tram_stop",
+"nome": "Filadelfia",
+"classe": "railway",
+"comune": "Torino"
+},
+{
+"lat": 45.0382464,
+"lon": 7.6585483,
+"tipo": "stadium",
+"nome": "Stadio Filadelfia",
+"classe": "leisure",
+"comune": "Torino"
+}
+],
+"W|Filadelfia|Filadelfia": [
+[
+39.952778,
+-75.163611
+],
+[
+38.35,
+28.516667
+],
+[
+38.783889,
+16.291111
+],
+[
+-22.333333,
+-60.016667
+],
+[
+5.296111,
+-75.561667
 ]
+],
+"Filadelfia, provincia di Vibo Valentia": [
+{
+"lat": 38.7838211,
+"lon": 16.2912123,
+"tipo": "administrative",
+"nome": "Filadelfia",
+"classe": "boundary",
+"comune": "Filadelfia"
+}
+],
+"Tropea, Tropea": [
+{
+"lat": 38.6722638,
+"lon": 15.894614,
+"tipo": "station",
+"nome": "Tropea",
+"classe": "railway",
+"comune": "Tropea"
+},
+{
+"lat": 38.6721342,
+"lon": 15.8947466,
+"tipo": "train_station",
+"nome": "Tropea",
+"classe": "building",
+"comune": "Tropea"
+},
+{
+"lat": 38.6722017,
+"lon": 15.8946337,
+"tipo": "stop",
+"nome": "Tropea",
+"classe": "railway",
+"comune": "Tropea"
+}
+],
+"Tropea, provincia di Vibo Valentia": [
+{
+"lat": 38.6752674,
+"lon": 15.8948507,
+"tipo": "administrative",
+"nome": "Tropea",
+"classe": "boundary",
+"comune": "Tropea"
+}
+],
+"Arena, Arena": [
+{
+"lat": 45.0819025,
+"lon": 9.6091519,
+"tipo": "residential",
+"nome": "Località Arena",
+"classe": "highway",
+"comune": "Cotrebbia Nuova"
+},
+{
+"lat": 45.0971714,
+"lon": 9.3643913,
+"tipo": "castle",
+"nome": "Castello di Arena Po",
+"classe": "historic",
+"comune": "Arena Po"
+},
+{
+"lat": 40.8568957,
+"lon": 14.2579672,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Carlo all'Arena",
+"classe": "amenity",
+"comune": "Napoli"
+}
+],
+"W|Arena|Arena": [
+[
+38.56278,
+16.20991
+],
+[
+43.16583,
+-89.90722
+]
+],
+"Arena, provincia di Vibo Valentia": [
+{
+"lat": 38.5627284,
+"lon": 16.2110319,
+"tipo": "administrative",
+"nome": "Arena",
+"classe": "boundary",
+"comune": "Arena"
+}
+],
+"Pizzo, Pizzo": [
+{
+"lat": 38.726357,
+"lon": 16.1506026,
+"tipo": "station",
+"nome": "Pizzo",
+"classe": "railway",
+"comune": "Pizzo"
+},
+{
+"lat": 38.7259047,
+"lon": 16.1553467,
+"tipo": "mall",
+"nome": "Pizzo",
+"classe": "shop",
+"comune": "Pizzo"
+},
+{
+"lat": 38.7264488,
+"lon": 16.150442,
+"tipo": "train_station",
+"nome": "Pizzo",
+"classe": "building",
+"comune": "Pizzo"
+}
+],
+"Pizzo, provincia di Vibo Valentia": [
+{
+"lat": 38.7356749,
+"lon": 16.1622949,
+"tipo": "administrative",
+"nome": "Pizzo",
+"classe": "boundary",
+"comune": "Pizzo"
+}
+],
+"Vibo Valentia, Vibo Valentia": [
+{
+"lat": 38.6748544,
+"lon": 16.0985276,
+"tipo": "administrative",
+"nome": "Vibo Valentia",
+"classe": "boundary",
+"comune": "Vibo Valentia"
+}
+],
+"W|Vibo Valentia|Vibo Valentia": [
+[
+38.675278,
+16.0959
+],
+[
+38.675581,
+16.097648
+]
+],
+"Vibo Valentia, provincia di Vibo Valentia": [
+{
+"lat": 38.6748544,
+"lon": 16.0985276,
+"tipo": "administrative",
+"nome": "Vibo Valentia",
+"classe": "boundary",
+"comune": "Vibo Valentia"
+}
+],
+"Moderno, Vibo Valentia": [
+{
+"lat": 38.6737857,
+"lon": 16.1044017,
+"tipo": "cinema",
+"nome": "Cinema Moderno",
+"classe": "amenity",
+"comune": "Vibo Valentia"
+}
+],
+"Grotta di Curtomartino, Acquaviva delle Fonti": [
+{
+"lat": 40.8644064,
+"lon": 16.8096321,
+"tipo": "cave_entrance",
+"nome": "Grotta di Curtomartino",
+"classe": "natural",
+"comune": "Acquaviva delle Fonti"
+}
+],
+"Centro Storico Bitonto, Bitonto": [],
+"P|Centro Storico Bitonto, Bitonto": [
+{
+"lat": 40.6663052,
+"lon": 16.6063528,
+"tipo": "clothes",
+"nome": "Di Bitonto",
+"classe": "shop",
+"comune": "Matera",
+"fonte": "photon"
+}
+],
+"W|Centro Storico Bitonto|Bitonto": []
 }

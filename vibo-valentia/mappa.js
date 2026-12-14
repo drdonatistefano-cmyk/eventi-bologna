@@ -1,1 +1,1 @@
-window.MAPPA_LUOGHI={};
+window.MAPPA_LUOGHI={"Arena|Arena":[38.56278,16.20991,"luogo"],"Cinema Moderno|Vibo Valentia":[38.67379,16.1044,"luogo"],"Filadelfia|Filadelfia":[38.78389,16.29111,"luogo"],"Moderno|Vibo Valentia":[38.67379,16.1044,"luogo"],"Pizzo|Pizzo":[38.7259,16.15535,"luogo"],"Tropea|Tropea":[38.67213,15.89475,"luogo"],"Vibo Valentia|Vibo Valentia":[38.67528,16.0959,"luogo"]};
