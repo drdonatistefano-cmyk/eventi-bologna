@@ -262,6 +262,17 @@
    "standard": true,
    "escludi": "(?i)brunch|pranzo|cena con|menu|degustazion|aperitivo|yoga|corso di|laborator|mercatin",
    "note": "12/12/2026 (Stefano 18:17, caso Sonora): agenda di zero.eu (club, bar, live, dj set) per le sette città che copre"
+  },
+  {
+   "nome": "Giornale – bolognatoday.it",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "elenco",
+   "url": "https://www.bolognatoday.it/eventi/",
+   "link": "/eventi/(?!location/|dal/|cinema/)[a-z0-9-]+/[a-z0-9-]+\\.html",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|corso di|degustazion|fiera|mercato|cinema|film"
   }
  ],
  "mi": [
@@ -3405,6 +3416,17 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Giornale – padovaoggi.it",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "elenco",
+   "url": "https://www.padovaoggi.it/eventi/",
+   "link": "/eventi/(?!location/|dal/|cinema/)[a-z0-9-]+/[a-z0-9-]+\\.html",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|corso di|degustazion|fiera|mercato|cinema|film"
   }
  ],
  "ca": [
@@ -3918,6 +3940,17 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Giornale – triesteprima.it",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "elenco",
+   "url": "https://www.triesteprima.it/eventi/",
+   "link": "/eventi/(?!location/|dal/|cinema/)[a-z0-9-]+/[a-z0-9-]+\\.html",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|corso di|degustazion|fiera|mercato|cinema|film"
   }
  ],
  "va": [
@@ -4167,6 +4200,17 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Giornale – pisatoday.it",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "elenco",
+   "url": "https://www.pisatoday.it/eventi/",
+   "link": "/eventi/(?!location/|dal/|cinema/)[a-z0-9-]+/[a-z0-9-]+\\.html",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|corso di|degustazion|fiera|mercato|cinema|film"
   }
  ],
  "li": [
@@ -5366,6 +5410,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Giornale – bresciatoday.it",
+   "comune": "",
+   "citta": "bs",
+   "metodo": "elenco",
+   "url": "https://www.bresciatoday.it/eventi/",
+   "link": "/eventi/(?!location/|dal/|cinema/)[a-z0-9-]+/[a-z0-9-]+\\.html",
+   "max": 80,
+   "luogo_da_evento": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|corso di|degustazion|fiera|mercato|cinema|film"
   }
  ],
  "bg": [
