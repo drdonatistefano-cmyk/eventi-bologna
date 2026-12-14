@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"2026-12-12","parziale":true,"fino_a":"2026-12-26","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-12","parziale":true,"fino_a":"2026-12-27","eventi":[]};
