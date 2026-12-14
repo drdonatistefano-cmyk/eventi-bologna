@@ -81,7 +81,7 @@ def main():
     pag = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
     ok.append(("la pagina usa l'indirizzo di Dinners dell'elenco", 'g.d&&g.d.indexOf("#")>0?g.d:' in pag))
     ok.append(("stesso nome in due province: vince quella di Events", G.scegli({"ct": "a", "fc": "b"}) == "b"))
-    ok.append(("stesso nome fuori da Events: nessun link (non si tira a indovinare)", G.scegli({"zy": "a", "zz": "b"}) == ""  # sigle inesistenti: dal 13/12 Pavia (pv) è in Events))
+    ok.append(("stesso nome fuori da Events: nessun link (non si tira a indovinare)", G.scegli({"zy": "a", "zz": "b"}) == ""))  # sigle inesistenti: dal 13/12 Pavia (pv) è in Events
     shutil.rmtree(d, ignore_errors=True)
     for n, v in ok:
         print(("ok   " if v else "NO   ") + n)
