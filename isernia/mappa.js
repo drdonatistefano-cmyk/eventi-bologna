@@ -1,1 +1,1 @@
-window.MAPPA_LUOGHI={};
+window.MAPPA_LUOGHI={"Agnone|Agnone":[41.8104,14.3785,"luogo"],"Auditorium \"10 Settembre 1943\"|Isernia":[41.60018,14.2383,"comune"],"Auditorium 10 Settembre 1943|Isernia":[41.60018,14.2383,"comune"],"Isernia|Isernia":[41.60278,14.23972,"luogo"],"Miranda|Miranda":[41.64513,14.24632,"comune"],"Poggio Sannita|Poggio Sannita":[41.76676,14.41462,"luogo"]};

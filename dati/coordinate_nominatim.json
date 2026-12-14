@@ -19181,7 +19181,15 @@
 "P|Manzoni, Pontremoli": "2026-12-14",
 "Teatro Città, Villafranca in Lunigiana": "2026-12-14",
 "P|Teatro Città, Villafranca in Lunigiana": "2026-12-14",
-"Centro Storico Bitonto, Bitonto": "2026-12-14"
+"Centro Storico Bitonto, Bitonto": "2026-12-14",
+"Auditorium \"10 Settembre 1943\", Isernia": "2026-12-14",
+"P|Auditorium \"10 Settembre 1943\", Isernia": "2026-12-14",
+"Auditorium 10 Settembre 1943, Isernia": "2026-12-14",
+"P|Auditorium 10 Settembre 1943, Isernia": "2026-12-14",
+"Sauvar Faenza, Faenza": "2026-12-14",
+"Faenza Uno Café, Faenza": "2026-12-14",
+"Arena Saracena, Cirò Marina": "2026-12-14",
+"Bar della Secante, Cesena": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -107866,5 +107874,348 @@
 "fonte": "photon"
 }
 ],
-"W|Centro Storico Bitonto|Bitonto": []
+"W|Centro Storico Bitonto|Bitonto": [],
+"Auditorium \"10 Settembre 1943\", Isernia": [],
+"P|Auditorium \"10 Settembre 1943\", Isernia": [],
+"W|Auditorium \"10 Settembre 1943\"|Isernia": [],
+"Isernia, provincia di Isernia": [
+{
+"lat": 41.600175,
+"lon": 14.2383017,
+"tipo": "administrative",
+"nome": "Isernia",
+"classe": "boundary",
+"comune": "Isernia"
+}
+],
+"Auditorium 10 Settembre 1943, Isernia": [],
+"P|Auditorium 10 Settembre 1943, Isernia": [],
+"W|Auditorium 10 Settembre 1943|Isernia": [],
+"Agnone, Agnone": [
+{
+"lat": 41.8095612,
+"lon": 14.3770463,
+"tipo": "town",
+"nome": "Agnone",
+"classe": "place",
+"comune": "Agnone"
+},
+{
+"lat": 40.2169407,
+"lon": 14.993673,
+"tipo": "beach",
+"nome": "Agnone( Campania)",
+"classe": "natural",
+"comune": "Agnone"
+}
+],
+"W|Agnone|Agnone": [
+[
+41.8104,
+14.3785
+],
+[
+41.41833,
+13.8477
+],
+[
+41.81043,
+14.37524
+]
+],
+"Agnone, provincia di Isernia": [
+{
+"lat": 41.8031692,
+"lon": 14.3742447,
+"tipo": "administrative",
+"nome": "Agnone",
+"classe": "boundary",
+"comune": "Agnone"
+},
+{
+"lat": 41.8095612,
+"lon": 14.3770463,
+"tipo": "town",
+"nome": "Agnone",
+"classe": "place",
+"comune": "Agnone"
+}
+],
+"Miranda, Miranda": [
+{
+"lat": 41.6192915,
+"lon": 14.2396844,
+"tipo": "industrial",
+"nome": "Zona Industriale Miranda",
+"classe": "landuse",
+"comune": "Miranda"
+},
+{
+"lat": 41.6217877,
+"lon": 14.2393878,
+"tipo": "industrial",
+"nome": "Miranda Ortofrutta",
+"classe": "landuse",
+"comune": "Miranda"
+},
+{
+"lat": 42.5326576,
+"lon": 12.6873199,
+"tipo": "track",
+"nome": "Vocabolo Miranda",
+"classe": "highway",
+"comune": "Terni"
+}
+],
+"W|Miranda|Miranda": [
+[
+10.25,
+-66.416667
+],
+[
+43.514722,
+0.404167
+]
+],
+"Miranda, provincia di Isernia": [
+{
+"lat": 41.645126,
+"lon": 14.24632,
+"tipo": "administrative",
+"nome": "Miranda",
+"classe": "boundary",
+"comune": "Miranda"
+}
+],
+"Isernia, Isernia": [
+{
+"lat": 41.600175,
+"lon": 14.2383017,
+"tipo": "administrative",
+"nome": "Isernia",
+"classe": "boundary",
+"comune": "Isernia"
+}
+],
+"W|Isernia|Isernia": [
+[
+41.602778,
+14.239722
+]
+],
+"Poggio Sannita, Poggio Sannita": [
+{
+"lat": 41.7667554,
+"lon": 14.4146198,
+"tipo": "yes",
+"nome": "Poggio Sannita",
+"classe": "junction",
+"comune": "Poggio Sannita"
+}
+],
+"Poggio Sannita, provincia di Isernia": [
+{
+"lat": 41.7788339,
+"lon": 14.4141996,
+"tipo": "administrative",
+"nome": "Poggio Sannita",
+"classe": "boundary",
+"comune": "Poggio Sannita"
+}
+],
+"Sauvar Faenza, Faenza": [],
+"P|Sauvar Faenza, Faenza": [
+{
+"lat": 44.2935907,
+"lon": 11.8832217,
+"tipo": "station",
+"nome": "Faenza",
+"classe": "railway",
+"comune": "Faenza",
+"fonte": "photon"
+},
+{
+"lat": 44.2855555,
+"lon": 11.8832055,
+"tipo": "town",
+"nome": "Faenza",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 44.2894707,
+"lon": 11.8810593,
+"tipo": "museum",
+"nome": "Museo Internazionale delle Ceramiche in Faenza",
+"classe": "tourism",
+"comune": "Faenza",
+"fonte": "photon"
+}
+],
+"W|Sauvar Faenza|Faenza": [],
+"Faenza Uno Café, Faenza": [],
+"P|Faenza Uno Café, Faenza": [
+{
+"lat": 44.2855555,
+"lon": 11.8832055,
+"tipo": "town",
+"nome": "Faenza",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 44.2935907,
+"lon": 11.8832217,
+"tipo": "station",
+"nome": "Faenza",
+"classe": "railway",
+"comune": "Faenza",
+"fonte": "photon"
+},
+{
+"lat": 44.2894707,
+"lon": 11.8810593,
+"tipo": "museum",
+"nome": "Museo Internazionale delle Ceramiche in Faenza",
+"classe": "tourism",
+"comune": "Faenza",
+"fonte": "photon"
+}
+],
+"W|Faenza Uno Café|Faenza": [],
+"Arena Saracena, Cirò Marina": [],
+"P|Arena Saracena, Cirò Marina": [
+{
+"lat": 39.4023783,
+"lon": 17.1265802,
+"tipo": "archaeological_site",
+"nome": "Mercati Saraceni",
+"classe": "historic",
+"comune": "Cirò Marina",
+"fonte": "photon"
+},
+{
+"lat": 38.1512636,
+"lon": 13.3713657,
+"tipo": "boat_storage",
+"nome": "Marina Arenella",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Arena Saracena|Cirò Marina": [],
+"Cirò Marina, provincia di Crotone": [
+{
+"lat": 39.3690917,
+"lon": 17.1328568,
+"tipo": "administrative",
+"nome": "Cirò Marina",
+"classe": "boundary",
+"comune": "Cirò Marina"
+}
+],
+"Crotone, provincia di Crotone": [
+{
+"lat": 39.0806223,
+"lon": 17.127196,
+"tipo": "administrative",
+"nome": "Crotone",
+"classe": "boundary",
+"comune": "Crotone"
+}
+],
+"Santa Severina, Santa Severina": [
+{
+"lat": 39.1492945,
+"lon": 16.9062781,
+"tipo": "grave_yard",
+"nome": "Cimitero di Santa Severina",
+"classe": "amenity",
+"comune": "Santa Severina"
+},
+{
+"lat": 39.14795,
+"lon": 16.914953,
+"tipo": "attraction",
+"nome": "Santa Severina - Nella lista I Borghi più Belli d'Italia",
+"classe": "tourism",
+"comune": "Santa Severina"
+},
+{
+"lat": 39.1476469,
+"lon": 16.9155544,
+"tipo": "townhall",
+"nome": "Muncipio di Santa Severina - Uffici",
+"classe": "amenity",
+"comune": "Santa Severina"
+}
+],
+"Santa Severina, provincia di Crotone": [
+{
+"lat": 39.1479012,
+"lon": 16.9127762,
+"tipo": "administrative",
+"nome": "Santa Severina",
+"classe": "boundary",
+"comune": "Santa Severina"
+}
+],
+"Crotone, Crotone": [
+{
+"lat": 39.0806223,
+"lon": 17.127196,
+"tipo": "administrative",
+"nome": "Crotone",
+"classe": "boundary",
+"comune": "Crotone"
+}
+],
+"W|Crotone|Crotone": [
+[
+39.083333,
+17.116667
+],
+[
+39.081167,
+17.127966
+],
+[
+39.080763,
+17.12708
+]
+],
+"Bar della Secante, Cesena": [],
+"P|Bar della Secante, Cesena": [
+{
+"lat": 44.1539159,
+"lon": 12.2386867,
+"tipo": "secondary",
+"nome": "Rotonda della Secante",
+"classe": "highway",
+"comune": "Cesena",
+"fonte": "photon"
+},
+{
+"lat": 44.2236556,
+"lon": 12.0418341,
+"tipo": "bar",
+"nome": "Bar della Posta",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.121617,
+"lon": 11.8875141,
+"tipo": "bar",
+"nome": "Bar Sport",
+"classe": "amenity",
+"comune": "Dovadola",
+"fonte": "photon"
+}
+],
+"W|Bar della Secante|Cesena": []
 }
