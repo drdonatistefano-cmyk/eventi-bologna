@@ -5255,42 +5255,26 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "Teatro Comunale Guerrieri (jsonld)",
+   "nome": "Basilicata Turistica – eventi (jsonld)",
    "comune": "Matera",
    "metodo": "jsonld",
-   "url": "https://www.teatro.it/teatri/comunale-matera-cartellone",
+   "url": "https://www.basilicataturistica.it/eventi-in-basilicata",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "luogo_da_evento": true
   },
   {
-   "nome": "Teatro Comunale Guerrieri (elenco)",
+   "nome": "Basilicata Turistica – eventi (elenco)",
    "comune": "Matera",
    "metodo": "elenco",
-   "url": "https://www.teatro.it/teatri/comunale-matera-cartellone",
+   "url": "https://www.basilicataturistica.it/eventi-in-basilicata",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Arte Basilicata – Matera (tribe)",
-   "comune": "Matera",
-   "metodo": "tribe",
-   "url": "https://artebasilicata.it",
-   "genere": "Teatro",
-   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
    "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Arte Basilicata – Matera (jsonld)",
-   "comune": "Matera",
-   "metodo": "jsonld",
-   "url": "https://artebasilicata.it/eventi",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "link": "/eventi-in-basilicata/[a-z0-9-]+/?$",
+   "max": 40
   }
  ],
  "bs": [
@@ -6115,22 +6099,25 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "Teatro Savoia (jsonld)",
+   "nome": "Fondazione Molise Cultura (tribe)",
    "comune": "Campobasso",
-   "metodo": "jsonld",
-   "url": "https://www.teatro.it/teatri/savoia-campobasso-cartellone",
+   "metodo": "tribe",
+   "url": "https://www.fondazionecultura.eu",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "luogo_da_evento": true
   },
   {
-   "nome": "Teatro Savoia (elenco)",
+   "nome": "Fondazione Molise Cultura (elenco)",
    "comune": "Campobasso",
    "metodo": "elenco",
-   "url": "https://www.teatro.it/teatri/savoia-campobasso-cartellone",
+   "url": "https://www.fondazionecultura.eu/category/eventi-fondazione",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "luogo_da_evento": true,
+   "max": 30
   }
  ],
  "bn": [
@@ -12623,59 +12610,30 @@
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   },
   {
-   "nome": "Teatro Francesco Stabile (jsonld)",
-   "comune": "Potenza",
-   "metodo": "jsonld",
-   "url": "https://www.teatro.it/teatri/francesco-stabile-potenza-cartellone",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Teatro Francesco Stabile (elenco)",
-   "comune": "Potenza",
-   "metodo": "elenco",
-   "url": "https://www.teatro.it/teatri/francesco-stabile-potenza-cartellone",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Biglietti.Pro Francesco Stabile (jsonld)",
+   "nome": "Biglietti.Pro Francesco Stabile",
    "comune": "Potenza",
    "metodo": "jsonld",
    "url": "https://biglietti.pro/location/teatro-francesco-stabile-potenza",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
   },
   {
-   "nome": "Biglietti.Pro Francesco Stabile (elenco)",
-   "comune": "Potenza",
-   "metodo": "elenco",
-   "url": "https://biglietti.pro/location/teatro-francesco-stabile-potenza",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Arte Basilicata – Potenza (tribe)",
-   "comune": "Potenza",
-   "metodo": "tribe",
-   "url": "https://artebasilicata.it",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Arte Basilicata – Potenza (jsonld)",
+   "nome": "Biglietti.Pro Teatro Don Bosco",
    "comune": "Potenza",
    "metodo": "jsonld",
-   "url": "https://artebasilicata.it/eventi",
+   "url": "https://biglietti.pro/location/teatrodonbosco-potenza",
    "genere": "Teatro",
    "misto": true,
-   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+  },
+  {
+   "nome": "Biglietti.Pro Sala Pertini Latronico",
+   "comune": "Latronico",
+   "metodo": "jsonld",
+   "url": "https://biglietti.pro/location/sala-sandro-pertini-latronico",
+   "genere": "Teatro",
+   "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   }
  ],
@@ -12792,22 +12750,13 @@
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   },
   {
-   "nome": "Biglietti.Pro Auditorium Isernia (jsonld)",
+   "nome": "Biglietti.Pro Auditorium Isernia",
    "comune": "Isernia",
    "metodo": "jsonld",
    "url": "https://biglietti.pro/location/auditorium10settembre1943-isernia",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "Biglietti.Pro Auditorium Isernia (elenco)",
-   "comune": "Isernia",
-   "metodo": "elenco",
-   "url": "https://biglietti.pro/location/auditorium10settembre1943-isernia",
-   "genere": "Teatro",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
   }
  ],
  "cr": [
