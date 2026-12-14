@@ -4,16 +4,6 @@
   "comune": 50,
   "manca": 0
  },
- "Catania": {
-  "luogo": 51,
-  "comune": 13,
-  "manca": 0
- },
- "Trapani": {
-  "luogo": 26,
-  "comune": 12,
-  "manca": 0
- },
  "Pavia": {
   "luogo": 18,
   "comune": 4,
@@ -29,6 +19,11 @@
   "comune": 4,
   "manca": 0
  },
+ "Catania": {
+  "luogo": 51,
+  "comune": 13,
+  "manca": 0
+ },
  "Sondrio": {
   "luogo": 16,
   "comune": 2,
@@ -39,19 +34,9 @@
   "comune": 2,
   "manca": 0
  },
- "Enna": {
-  "luogo": 7,
-  "comune": 5,
-  "manca": 0
- },
  "Catanzaro": {
   "luogo": 12,
   "comune": 5,
-  "manca": 0
- },
- "Barletta-Andria-Trani": {
-  "luogo": 23,
-  "comune": 9,
   "manca": 0
  },
  "Vicenza": {
@@ -69,9 +54,9 @@
   "comune": 7,
   "manca": 0
  },
- "Foggia": {
-  "luogo": 22,
-  "comune": 9,
+ "Trapani": {
+  "luogo": 26,
+  "comune": 12,
   "manca": 0
  },
  "Ascoli Piceno": {
@@ -89,19 +74,14 @@
   "comune": 6,
   "manca": 0
  },
- "Siracusa": {
-  "luogo": 19,
-  "comune": 7,
-  "manca": 0
- },
  "Ancona": {
   "luogo": 32,
   "comune": 10,
   "manca": 0
  },
- "Messina": {
+ "Barletta-Andria-Trani": {
   "luogo": 23,
-  "comune": 10,
+  "comune": 9,
   "manca": 0
  },
  "Monza e Brianza": {
@@ -109,9 +89,9 @@
   "comune": 11,
   "manca": 0
  },
- "Cosenza": {
-  "luogo": 25,
-  "comune": 11,
+ "Enna": {
+  "luogo": 7,
+  "comune": 5,
   "manca": 0
  },
  "Pistoia": {
@@ -119,9 +99,14 @@
   "comune": 8,
   "manca": 0
  },
- "Caltanissetta": {
-  "luogo": 6,
-  "comune": 4,
+ "Cosenza": {
+  "luogo": 25,
+  "comune": 11,
+  "manca": 0
+ },
+ "Foggia": {
+  "luogo": 22,
+  "comune": 9,
   "manca": 0
  },
  "Lodi": {
@@ -144,14 +129,29 @@
   "comune": 6,
   "manca": 0
  },
- "Torino": {
-  "luogo": 204,
-  "comune": 8,
+ "Caltanissetta": {
+  "luogo": 6,
+  "comune": 4,
+  "manca": 0
+ },
+ "Messina": {
+  "luogo": 23,
+  "comune": 10,
   "manca": 0
  },
  "Gorizia": {
   "luogo": 9,
   "comune": 0,
+  "manca": 0
+ },
+ "Siracusa": {
+  "luogo": 19,
+  "comune": 7,
+  "manca": 0
+ },
+ "Torino": {
+  "luogo": 204,
+  "comune": 8,
   "manca": 0
  },
  "Roma": {
@@ -164,16 +164,6 @@
   "comune": 0,
   "manca": 0
  },
- "Vibo Valentia": {
-  "luogo": 7,
-  "comune": 0,
-  "manca": 0
- },
- "Potenza": {
-  "luogo": 14,
-  "comune": 7,
-  "manca": 0
- },
  "Macerata": {
   "luogo": 24,
   "comune": 3,
@@ -184,9 +174,14 @@
   "comune": 4,
   "manca": 0
  },
- "Lecco": {
-  "luogo": 19,
-  "comune": 5,
+ "Vibo Valentia": {
+  "luogo": 7,
+  "comune": 0,
+  "manca": 0
+ },
+ "Potenza": {
+  "luogo": 14,
+  "comune": 7,
   "manca": 0
  },
  "Bari": {
@@ -204,14 +199,14 @@
   "comune": 4,
   "manca": 0
  },
- "Ragusa": {
-  "luogo": 19,
-  "comune": 3,
-  "manca": 0
- },
  "Isernia": {
   "luogo": 3,
   "comune": 3,
+  "manca": 0
+ },
+ "Lecco": {
+  "luogo": 19,
+  "comune": 5,
   "manca": 0
  },
  "Bologna": {
@@ -237,11 +232,6 @@
  "Grosseto": {
   "luogo": 20,
   "comune": 3,
-  "manca": 0
- },
- "Agrigento": {
-  "luogo": 18,
-  "comune": 5,
   "manca": 0
  },
  "Crotone": {
@@ -284,9 +274,9 @@
   "comune": 1,
   "manca": 0
  },
- "Rimini": {
-  "luogo": 127,
-  "comune": 2,
+ "Ragusa": {
+  "luogo": 19,
+  "comune": 3,
   "manca": 0
  },
  "Venezia": {
@@ -334,6 +324,16 @@
   "comune": 1,
   "manca": 0
  },
+ "Agrigento": {
+  "luogo": 18,
+  "comune": 2,
+  "manca": 0
+ },
+ "Rimini": {
+  "luogo": 128,
+  "comune": 1,
+  "manca": 0
+ },
  "Palermo": {
   "luogo": 39,
   "comune": 2,
@@ -355,7 +355,7 @@
   "manca": 0
  },
  "Viterbo": {
-  "luogo": 23,
+  "luogo": 22,
   "comune": 2,
   "manca": 0
  },
