@@ -12478,8 +12478,12 @@
   },
   {
    "nome": "AMA Calabria – eventi",
-   "metodo": "tribe",
-   "url": "https://www.amaeventi.org",
+   "metodo": "jsonld",
+   "url": [
+    "https://www.amaeventi.org/eventi/",
+    "https://www.amaeventi.org/eventi/lista/?tribe-bar-date=2026-12-14",
+    "https://www.amaeventi.org/eventi/lista/page/2/"
+   ],
    "citta": "kr",
    "comune": "",
    "luogo_da_evento": true,
@@ -12715,8 +12719,12 @@
   },
   {
    "nome": "AMA Calabria – eventi",
-   "metodo": "tribe",
-   "url": "https://www.amaeventi.org",
+   "metodo": "jsonld",
+   "url": [
+    "https://www.amaeventi.org/eventi/",
+    "https://www.amaeventi.org/eventi/lista/?tribe-bar-date=2026-12-14",
+    "https://www.amaeventi.org/eventi/lista/page/2/"
+   ],
    "citta": "vv",
    "comune": "",
    "luogo_da_evento": true,
