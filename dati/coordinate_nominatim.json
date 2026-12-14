@@ -19923,7 +19923,31 @@
 "Cinema Gaveli Maxicinema, Benevento": "2026-12-14",
 "P|Cinema Gaveli Maxicinema, Benevento": "2026-12-14",
 "Cinema Torre Village Multiplex, Torrecuso": "2026-12-14",
-"P|Cinema Torre Village Multiplex, Torrecuso": "2026-12-14"
+"P|Cinema Torre Village Multiplex, Torrecuso": "2026-12-14",
+"Cinema Multisala Corso, Orvieto": "2026-12-14",
+"Omni Art Open Gallery, Latina": "2026-12-14",
+"P|Omni Art Open Gallery, Latina": "2026-12-14",
+"Polo Culturale Le Clarisse, Grosseto": "2026-12-14",
+"P|Polo Culturale Le Clarisse, Grosseto": "2026-12-14",
+"Cinema Sociale, Nizza Monferrato": "2026-12-14",
+"P|Cinema Sociale, Nizza Monferrato": "2026-12-14",
+"Cinema Teatro Giletti, Valdilana": "2026-12-14",
+"P|Cinema Teatro Giletti, Valdilana": "2026-12-14",
+"Piazza XXV Aprile, Fraz. Ponzone, Valdilana": "2026-12-14",
+"Cinema Corso Multisala, Domodossola": "2026-12-14",
+"Circolo Acli di Pontelagoscuro, Ferrara": "2026-12-14",
+"P|Circolo Acli di Pontelagoscuro, Ferrara": "2026-12-14",
+"Jazz Club/Torrione San Giovanni, Ferrara": "2026-12-14",
+"P|Jazz Club/Torrione San Giovanni, Ferrara": "2026-12-14",
+"The Hub Cubo, Parma": "2026-12-14",
+"P|The Hub Cubo, Parma": "2026-12-14",
+"Cinema Nuovo Italia, Vercelli": "2026-12-14",
+"Stadio Nuovo Romagnoli, Campobasso": "2026-12-14",
+"Cinema Multiplex Maestoso, Campobasso": "2026-12-14",
+"P|Cinema Multiplex Maestoso, Campobasso": "2026-12-14",
+"Auditorium del rettorato università d'Annunzio, Chieti": "2026-12-14",
+"Platea | Palazzo Galeano, Lodi": "2026-12-14",
+"Palazzo Galeano, Lodi": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -124705,5 +124729,466 @@
 39.29001,
 16.255695
 ]
+],
+"Cityplex Politeama Lucioli, Terni": [
+{
+"lat": 42.5607819,
+"lon": 12.6461674,
+"tipo": "cinema",
+"nome": "Cityplex Politeama Lucioli",
+"classe": "amenity",
+"comune": "Terni"
+}
+],
+"Mario Monicelli, Narni": [
+{
+"lat": 42.5173814,
+"lon": 12.5149089,
+"tipo": "cinema",
+"nome": "Mario Monicelli",
+"classe": "amenity",
+"comune": "Narni"
+}
+],
+"Cinema Corso, Orvieto": [
+{
+"lat": 42.718139,
+"lon": 12.1104056,
+"tipo": "cinema",
+"nome": "Cinema Corso",
+"classe": "amenity",
+"comune": "Orvieto"
+}
+],
+"The Space Cinema, Terni": [
+{
+"lat": 42.5709345,
+"lon": 12.6368715,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Terni"
+}
+],
+"Cinema The Space Cinema Terni, Terni": [
+{
+"lat": 42.5709345,
+"lon": 12.6368715,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Terni"
+}
+],
+"Cinema Multisala Corso, Orvieto": [],
+"P|Cinema Multisala Corso, Orvieto": [
+{
+"lat": 43.9308197,
+"lon": 10.9148162,
+"tipo": "cinema",
+"nome": "Cinema Multisala Lux",
+"classe": "amenity",
+"comune": "Pistoia",
+"fonte": "photon"
+},
+{
+"lat": 44.1181933,
+"lon": 12.3388188,
+"tipo": "cinema",
+"nome": "Multisala Abbondanza",
+"classe": "amenity",
+"comune": "Gambettola",
+"fonte": "photon"
+},
+{
+"lat": 44.7482109,
+"lon": 11.3034407,
+"tipo": "cinema",
+"nome": "Cinepark Cinema Multisala",
+"classe": "amenity",
+"comune": "Cento",
+"fonte": "photon"
+}
+],
+"W|Cinema Multisala Corso|Orvieto": [],
+"Stadio Domenico Francioni, Latina": [
+{
+"lat": 41.463893,
+"lon": 12.8985341,
+"tipo": "pitch",
+"nome": "Stadio Domenico Francioni",
+"classe": "leisure",
+"comune": "Latina"
+}
+],
+"Omni Art Open Gallery, Latina": [],
+"P|Omni Art Open Gallery, Latina": [],
+"W|Omni Art Open Gallery|Latina": [],
+"Fontescodella, Macerata": [
+{
+"lat": 43.2925908,
+"lon": 13.4408007,
+"tipo": "halt",
+"nome": "Macerata Fontescodella",
+"classe": "railway",
+"comune": "Macerata"
+},
+{
+"lat": 43.2945747,
+"lon": 13.4409087,
+"tipo": "recycling",
+"nome": "Centro di raccolta Fontescodella",
+"classe": "amenity",
+"comune": "Macerata"
+},
+{
+"lat": 43.2925827,
+"lon": 13.4408064,
+"tipo": "stop",
+"nome": "Macerata Fontescodella",
+"classe": "railway",
+"comune": "Macerata"
+}
+],
+"W|Fontescodella|Macerata": [],
+"Polo Culturale Le Clarisse, Grosseto": [],
+"P|Polo Culturale Le Clarisse, Grosseto": [],
+"W|Polo Culturale Le Clarisse|Grosseto": [
+[
+42.761531,
+11.113971
 ]
+],
+"Cinema Cinelandia, Asti": [
+{
+"lat": 44.9068152,
+"lon": 8.226747,
+"tipo": "cinema",
+"nome": "Cinelandia",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Cinema Lumiere, Asti": [
+{
+"lat": 44.910484,
+"lon": 8.1982062,
+"tipo": "cinema",
+"nome": "Fratelli Lumiere",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Cinema Sala Pastrone, Asti": [
+{
+"lat": 44.8999439,
+"lon": 8.2056351,
+"tipo": "cinema",
+"nome": "Sala Giovanni Pastrone",
+"classe": "amenity",
+"comune": "Asti"
+}
+],
+"Cinema Sociale, Nizza Monferrato": [],
+"P|Cinema Sociale, Nizza Monferrato": [],
+"W|Cinema Sociale|Nizza Monferrato": [
+[
+45.93467,
+8.57208
+]
+],
+"Nizza Monferrato, provincia di Asti": [
+{
+"lat": 44.7733095,
+"lon": 8.353709,
+"tipo": "administrative",
+"nome": "Nizza Monferrato",
+"classe": "boundary",
+"comune": "Nizza Monferrato"
+}
+],
+"Cinema Teatro Giletti, Valdilana": [],
+"P|Cinema Teatro Giletti, Valdilana": [],
+"Piazza XXV Aprile, Fraz. Ponzone, Valdilana": [],
+"P|Piazza XXV Aprile, Fraz. Ponzone, Valdilana": [
+{
+"lat": 45.6543403,
+"lon": 8.1879089,
+"tipo": "service",
+"nome": "Piazza Venticinque Aprile",
+"classe": "highway",
+"comune": "Ponzone",
+"fonte": "photon"
+},
+{
+"lat": 45.6544179,
+"lon": 8.188048,
+"tipo": "footway",
+"nome": "Piazza Venticinque Aprile",
+"classe": "highway",
+"comune": "Ponzone",
+"fonte": "photon"
+}
+],
+"W|Cinema Teatro Giletti|Valdilana": [],
+"Valdilana, provincia di Biella": [
+{
+"lat": 45.666126,
+"lon": 8.144302,
+"tipo": "administrative",
+"nome": "Valdilana",
+"classe": "boundary",
+"comune": "Valdilana"
+}
+],
+"Cinema Corso Multisala, Domodossola": [],
+"P|Cinema Corso Multisala, Domodossola": [
+{
+"lat": 43.9308197,
+"lon": 10.9148162,
+"tipo": "cinema",
+"nome": "Cinema Multisala Lux",
+"classe": "amenity",
+"comune": "Pistoia",
+"fonte": "photon"
+},
+{
+"lat": 44.1181933,
+"lon": 12.3388188,
+"tipo": "cinema",
+"nome": "Multisala Abbondanza",
+"classe": "amenity",
+"comune": "Gambettola",
+"fonte": "photon"
+},
+{
+"lat": 44.7482109,
+"lon": 11.3034407,
+"tipo": "cinema",
+"nome": "Cinepark Cinema Multisala",
+"classe": "amenity",
+"comune": "Cento",
+"fonte": "photon"
+}
+],
+"W|Cinema Corso Multisala|Domodossola": [],
+"Circolo Acli di Pontelagoscuro, Ferrara": [],
+"P|Circolo Acli di Pontelagoscuro, Ferrara": [],
+"W|Circolo Acli di Pontelagoscuro|Ferrara": [],
+"Jazz Club/Torrione San Giovanni, Ferrara": [],
+"P|Jazz Club/Torrione San Giovanni, Ferrara": [],
+"W|Jazz Club/Torrione San Giovanni|Ferrara": [],
+"Via Terranuova 41, Ferrara": [
+{
+"lat": 44.8334712,
+"lon": 11.6229626,
+"tipo": "house",
+"nome": "41",
+"classe": "place",
+"comune": "Ferrara"
+},
+{
+"lat": 44.8335197,
+"lon": 11.6229793,
+"tipo": "house",
+"nome": "41",
+"classe": "place",
+"comune": "Ferrara"
+}
+],
+"Pilotta, Parma": [
+{
+"lat": 44.777473,
+"lon": 10.2621276,
+"tipo": "isolated_dwelling",
+"nome": "Pilotta",
+"classe": "place",
+"comune": "Parma"
+},
+{
+"lat": 44.8056033,
+"lon": 10.3255198,
+"tipo": "bus_stop",
+"nome": "Pilotta",
+"classe": "highway",
+"comune": "Parma"
+},
+{
+"lat": 44.8051897,
+"lon": 10.325992,
+"tipo": "yes",
+"nome": "Palazzo della Pilotta",
+"classe": "building",
+"comune": "Parma"
+}
+],
+"W|Pilotta|Parma": [
+[
+44.805,
+10.326111
+]
+],
+"The Hub Cubo, Parma": [],
+"P|The Hub Cubo, Parma": [],
+"W|The Hub Cubo|Parma": [],
+"Cinema Nuovo Italia, Vercelli": [],
+"P|Cinema Nuovo Italia, Vercelli": [
+{
+"lat": 44.4030055,
+"lon": 8.6843511,
+"tipo": "assembly_point",
+"nome": "Nuovo Cinema Italia",
+"classe": "emergency",
+"comune": "Arenzano",
+"fonte": "photon"
+},
+{
+"lat": 45.6325139,
+"lon": 8.8853573,
+"tipo": "cinema",
+"nome": "Cinema Nuovo",
+"classe": "amenity",
+"comune": "Olgiate Olona",
+"fonte": "photon"
+},
+{
+"lat": 45.5561273,
+"lon": 10.2937361,
+"tipo": "cliff",
+"nome": "Nuovo Cinema Maddalena - Biglietteria",
+"classe": "natural",
+"comune": "Botticino",
+"fonte": "photon"
+}
+],
+"W|Cinema Nuovo Italia|Vercelli": [],
+"Cinema Movie Planet Borgo Vercelli, Borgo Vercelli": [
+{
+"lat": 45.338478,
+"lon": 8.4518157,
+"tipo": "cinema",
+"nome": "Movie Planet",
+"classe": "amenity",
+"comune": "Borgo Vercelli"
+}
+],
+"Borgo Vercelli, provincia di Vercelli": [
+{
+"lat": 45.3598042,
+"lon": 8.4667771,
+"tipo": "administrative",
+"nome": "Borgo Vercelli",
+"classe": "boundary",
+"comune": "Borgo Vercelli"
+},
+{
+"lat": 45.357862,
+"lon": 8.463033,
+"tipo": "village",
+"nome": "Borgo Vercelli",
+"classe": "place",
+"comune": "Borgo Vercelli"
+}
+],
+"Stadio Partenio-Lombardi, Avellino": [
+{
+"lat": 40.9270228,
+"lon": 14.7926493,
+"tipo": "stadium",
+"nome": "Stadio Partenio-Adriano Lombardi",
+"classe": "leisure",
+"comune": "Avellino"
+}
+],
+"Stadio Ezio Scida, Crotone": [
+{
+"lat": 39.0792582,
+"lon": 17.1162792,
+"tipo": "stadium",
+"nome": "Stadio Ezio Scida",
+"classe": "leisure",
+"comune": "Crotone"
+}
+],
+"Stadio Nuovo Romagnoli, Campobasso": [],
+"P|Stadio Nuovo Romagnoli, Campobasso": [
+{
+"lat": 41.9373626,
+"lon": 15.0854935,
+"tipo": "yes",
+"nome": "Vecchia Stazione di Nuova Cliternia",
+"classe": "building",
+"comune": "Campomarino",
+"fonte": "photon"
+}
+],
+"W|Stadio Nuovo Romagnoli|Campobasso": [],
+"Cinema Multiplex Maestoso, Campobasso": [],
+"P|Cinema Multiplex Maestoso, Campobasso": [],
+"W|Cinema Multiplex Maestoso|Campobasso": [],
+"Auditorium del rettorato università d'Annunzio, Chieti": [],
+"P|Auditorium del rettorato università d'Annunzio, Chieti": [
+{
+"lat": 42.3681846,
+"lon": 14.148434,
+"tipo": "university",
+"nome": "Università G. d'Annunzio - Campus di Chieti",
+"classe": "amenity",
+"comune": "Chieti",
+"fonte": "photon"
+},
+{
+"lat": 41.1300394,
+"lon": 14.7798171,
+"tipo": "university",
+"nome": "Università degli Studi del Sannio - Rettorato",
+"classe": "amenity",
+"comune": "Benevento",
+"fonte": "photon"
+}
+],
+"W|Auditorium del rettorato università d'Annunzio|Chieti": [],
+"Platea | Palazzo Galeano, Lodi": [],
+"P|Platea | Palazzo Galeano, Lodi": [
+{
+"lat": 45.3153294,
+"lon": 9.5042419,
+"tipo": "residential",
+"nome": "Palazzo Galleano",
+"classe": "building",
+"comune": "Lodi",
+"fonte": "photon"
+}
+],
+"Palazzo Galeano, Lodi": [],
+"P|Palazzo Galeano, Lodi": [
+{
+"lat": 45.3153294,
+"lon": 9.5042419,
+"tipo": "residential",
+"nome": "Palazzo Galleano",
+"classe": "building",
+"comune": "Lodi",
+"fonte": "photon"
+},
+{
+"lat": 45.3145257,
+"lon": 9.5027856,
+"tipo": "townhall",
+"nome": "Palazzo Broletto",
+"classe": "amenity",
+"comune": "Lodi",
+"fonte": "photon"
+},
+{
+"lat": 45.3135919,
+"lon": 9.506288,
+"tipo": "yes",
+"nome": "Palazzo Mozzanica",
+"classe": "building",
+"comune": "Lodi",
+"fonte": "photon"
+}
+],
+"W|Platea | Palazzo Galeano|Lodi": []
 }
