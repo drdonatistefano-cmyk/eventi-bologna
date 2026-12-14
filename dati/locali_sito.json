@@ -5169,12 +5169,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/mantova/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
    "citta": "mn",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -5944,12 +5950,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/trento/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/trentino/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/trentino/eventi/gennaio-2027/"
+   ],
    "citta": "tn",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -6867,12 +6879,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/siena/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/toscana/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/toscana/eventi/gennaio-2027/"
+   ],
    "citta": "si",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -7156,12 +7174,18 @@
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/sassari/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sardegna/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sardegna/eventi/gennaio-2027/"
+   ],
    "citta": "ss",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -7777,15 +7801,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/imperia/pdf/",
-   "citta": "im",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Imperia – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.imperia.it/it/events",
@@ -7797,6 +7812,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "im",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/liguria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/liguria/eventi/gennaio-2027/"
+   ],
+   "citta": "im",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -7923,12 +7953,18 @@
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/matera/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/basilicata/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/basilicata/eventi/gennaio-2027/"
+   ],
    "citta": "mt",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -8140,12 +8176,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/brescia/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
    "citta": "bs",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9101,12 +9143,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/campobasso/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/molise/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/molise/eventi/gennaio-2027/"
+   ],
    "citta": "cb",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9240,15 +9288,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/benevento/pdf/",
-   "citta": "bn",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Benevento – agenda",
    "metodo": "elenco",
    "url": "https://comune.benevento.it/vivere-il-comune/eventi/",
@@ -9260,6 +9299,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "bn",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/campania/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/campania/eventi/gennaio-2027/"
+   ],
+   "citta": "bn",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9414,12 +9468,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/reggio-calabria/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/calabria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/calabria/eventi/gennaio-2027/"
+   ],
    "citta": "rc",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9536,12 +9596,18 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/alessandria/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "al",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9684,12 +9750,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/asti/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "at",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -9831,15 +9903,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/biella/pdf/",
-   "citta": "bi",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Biella – agenda",
    "metodo": "elenco",
    "url": "https://comune.biella.it/vivere-il-comune/eventi/",
@@ -9851,6 +9914,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "bi",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
+   "citta": "bi",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10006,12 +10084,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/verbano/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "vb",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10313,15 +10397,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/savona/pdf/",
-   "citta": "sv",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Savona – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.savona.it/it/events",
@@ -10333,6 +10408,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "sv",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/liguria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/liguria/eventi/gennaio-2027/"
+   ],
+   "citta": "sv",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10470,12 +10560,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/cuneo/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "cn",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10602,12 +10698,18 @@
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/novara/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "no",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10752,12 +10854,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/vercelli/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/piemonte/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/piemonte/eventi/gennaio-2027/"
+   ],
    "citta": "vc",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -10915,15 +11023,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/frosinone/pdf/",
-   "citta": "fr",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Frosinone – agenda",
    "metodo": "elenco",
    "url": "https://comune.frosinone.it/vivere-il-comune/eventi/",
@@ -10935,6 +11034,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "fr",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lazio/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lazio/eventi/gennaio-2027/"
+   ],
+   "citta": "fr",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -11230,12 +11344,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/rieti/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lazio/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lazio/eventi/gennaio-2027/"
+   ],
    "citta": "ri",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -11379,12 +11499,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/avellino/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/campania/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/campania/eventi/gennaio-2027/"
+   ],
    "citta": "av",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -11835,15 +11961,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/chieti/pdf/",
-   "citta": "ch",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Chieti – agenda",
    "metodo": "elenco",
    "url": "https://comune.chieti.it/vivere-il-comune/eventi/",
@@ -11855,6 +11972,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "ch",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/abruzzo/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/abruzzo/eventi/gennaio-2027/"
+   ],
+   "citta": "ch",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -12007,12 +12139,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/l-aquila/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/abruzzo/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/abruzzo/eventi/gennaio-2027/"
+   ],
    "citta": "aq",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -12160,12 +12298,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/pescara/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/abruzzo/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/abruzzo/eventi/gennaio-2027/"
+   ],
    "citta": "pe",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -12310,15 +12454,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/teramo/pdf/",
-   "citta": "te",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Teramo – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.teramo.it/it/events",
@@ -12330,6 +12465,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "te",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/abruzzo/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/abruzzo/eventi/gennaio-2027/"
+   ],
+   "citta": "te",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -12778,12 +12928,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/belluno/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/veneto/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/veneto/eventi/gennaio-2027/"
+   ],
    "citta": "bl",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -13107,12 +13263,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/prato/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/toscana/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/toscana/eventi/gennaio-2027/"
+   ],
    "citta": "po",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -13304,12 +13466,18 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/ancona/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/marche/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/marche/eventi/gennaio-2027/"
+   ],
    "citta": "an",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -13475,12 +13643,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/pesaro-e-urbino/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/marche/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/marche/eventi/gennaio-2027/"
+   ],
    "citta": "pu",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -13755,12 +13929,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/ascoli-piceno/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/marche/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/marche/eventi/gennaio-2027/"
+   ],
    "citta": "ap",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -13921,12 +14101,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/fermo/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/marche/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/marche/eventi/gennaio-2027/"
+   ],
    "citta": "fm",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14070,15 +14256,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/lucca/pdf/",
-   "citta": "lu",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Lucca – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.lucca.it/vivere-il-comune/eventi/",
@@ -14090,6 +14267,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "lu",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/toscana/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/toscana/eventi/gennaio-2027/"
+   ],
+   "citta": "lu",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14234,12 +14426,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/grosseto/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/toscana/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/toscana/eventi/gennaio-2027/"
+   ],
    "citta": "gr",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14384,12 +14582,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/massa/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/toscana/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/toscana/eventi/gennaio-2027/"
+   ],
    "citta": "ms",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14547,12 +14751,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/nuoro/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sardegna/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sardegna/eventi/gennaio-2027/"
+   ],
    "citta": "nu",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14699,12 +14909,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/oristano/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sardegna/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sardegna/eventi/gennaio-2027/"
+   ],
    "citta": "or",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -14851,12 +15067,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/sud-sardegna/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sardegna/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sardegna/eventi/gennaio-2027/"
+   ],
    "citta": "su",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -15001,12 +15223,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/gorizia/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/friuli/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/friuli/eventi/gennaio-2027/"
+   ],
    "citta": "go",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -15140,15 +15368,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/aosta/pdf/",
-   "citta": "ao",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Aosta – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.aosta.it/it/events",
@@ -15160,6 +15379,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "ao",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/valdaosta/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/valdaosta/eventi/gennaio-2027/"
+   ],
+   "citta": "ao",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -15454,15 +15688,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/agrigento/pdf/",
-   "citta": "ag",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Agrigento – agenda",
    "metodo": "elenco",
    "url": "https://comune.agrigento.it/vivere-il-comune/eventi/",
@@ -15474,6 +15699,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "ag",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
+   "citta": "ag",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -15607,15 +15847,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/caltanissetta/pdf/",
-   "citta": "cl",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Caltanissetta – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.caltanissetta.it/it/events",
@@ -15627,6 +15858,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "cl",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
+   "citta": "cl",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -15760,15 +16006,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/enna/pdf/",
-   "citta": "en",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Enna – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.enna.it/vivere-enna/eventi",
@@ -15780,6 +16017,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "en",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
+   "citta": "en",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16075,15 +16327,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/ragusa/pdf/",
-   "citta": "rg",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Ragusa – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.ragusa.it/it/events",
@@ -16095,6 +16338,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "rg",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
+   "citta": "rg",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16238,12 +16496,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/siracusa/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
    "citta": "sr",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16387,12 +16651,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/trapani/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
    "citta": "tp",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16547,12 +16817,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/messina/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/sicilia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/sicilia/eventi/gennaio-2027/"
+   ],
    "citta": "me",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16697,15 +16973,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/cosenza/pdf/",
-   "citta": "cs",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Cosenza – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.cosenza.it/it/vivere/eventi",
@@ -16717,6 +16984,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "cs",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/calabria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/calabria/eventi/gennaio-2027/"
+   ],
+   "citta": "cs",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -16850,15 +17132,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/crotone/pdf/",
-   "citta": "kr",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Crotone – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.crotone.it/vivere-il-comune/eventi/",
@@ -16870,6 +17143,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "kr",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/calabria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/calabria/eventi/gennaio-2027/"
+   ],
+   "citta": "kr",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -17022,15 +17310,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/catanzaro/pdf/",
-   "citta": "cz",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Catanzaro – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.catanzaro.it/eventi/",
@@ -17042,6 +17321,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "cz",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/calabria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/calabria/eventi/gennaio-2027/"
+   ],
+   "citta": "cz",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -17185,12 +17479,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/vibo-valentia/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/calabria/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/calabria/eventi/gennaio-2027/"
+   ],
    "citta": "vv",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -17736,12 +18036,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/potenza/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/basilicata/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/basilicata/eventi/gennaio-2027/"
+   ],
    "citta": "pz",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -17875,15 +18181,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/isernia/pdf/",
-   "citta": "is",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Isernia – agenda",
    "metodo": "elenco",
    "url": "https://comune.isernia.it/vivere-il-comune/eventi/",
@@ -17895,6 +18192,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "is",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/molise/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/molise/eventi/gennaio-2027/"
+   ],
+   "citta": "is",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -18188,12 +18500,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/lodi/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
    "citta": "lo",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -18505,12 +18823,18 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/lecco/pdf/",
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
    "citta": "lc",
    "comune": "",
    "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -18654,15 +18978,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/sondrio/pdf/",
-   "citta": "so",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Sondrio – agenda",
    "metodo": "elenco",
    "url": "https://comune.sondrio.it/vivere-il-comune/eventi/",
@@ -18674,6 +18989,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "so",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
+   "citta": "so",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ],
@@ -18868,15 +19198,6 @@
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   },
   {
-   "nome": "Il Tacco di Bacco – tutti gli eventi della città",
-   "metodo": "tacco_pdf",
-   "url": "https://iltaccodibacco.it/monza-e-brianza/pdf/",
-   "citta": "mb",
-   "comune": "",
-   "luogo_da_evento": true,
-   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
-  },
-  {
    "nome": "Comune di Monza e Brianza – agenda",
    "metodo": "elenco",
    "url": "https://www.comune.monza.it/it/events",
@@ -18888,6 +19209,21 @@
    "escludi": "(?i)mercatin|sagra|consiglio comunale|seduta|riunione|bando|avviso|corso|laborator|mostra|esposizion|incontro|presentazion|convegno|conferenz|visita guidat|escursion|fiera|raccolta|vaccin|screening|elezion|tombola|messa\\b|processione|degustaz|pranzo|cena\\b|webinar|seminar|giornata mondiale|letture?\\b",
    "citta": "mb",
    "comune": "",
+   "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
+  },
+  {
+   "nome": "Il Tacco di Bacco – agenda del mese della regione",
+   "metodo": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lombardia/eventi/dicembre-2026/",
+    "https://iltaccodibacco.it/lombardia/eventi/gennaio-2027/"
+   ],
+   "citta": "mb",
+   "comune": "",
+   "luogo_da_evento": true,
+   "titolo_dopo_barra": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|fiera|tombola|presepe",
    "nota": "14/12/2026: agende comunali e pagine per città (Stefano 20:43 «fonti comunali, agende provinciali, teatri, musica dal vivo»)"
   }
  ]
