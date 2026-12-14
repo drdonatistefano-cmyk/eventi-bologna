@@ -19915,7 +19915,15 @@
 "Cinema The Space Cinema Cinecity, Sestu": "2026-12-14",
 "Bosco delle Favole, Cassino": "2026-12-14",
 "Aula Consiliare, San Donato Val di Comino": "2026-12-14",
-"centro storico, Ausonia": "2026-12-14"
+"centro storico, Ausonia": "2026-12-14",
+"Auditorium parrocchiale, Barzio": "2026-12-14",
+"Via Statale, 24B, Fiorano Modenese, MO, Italia, Fiorano Modenese": "2026-12-14",
+"Sala Ex Poste, Carpi": "2026-12-14",
+"METRONOM, Modena": "2026-12-14",
+"Cinema Gaveli Maxicinema, Benevento": "2026-12-14",
+"P|Cinema Gaveli Maxicinema, Benevento": "2026-12-14",
+"Cinema Torre Village Multiplex, Torrecuso": "2026-12-14",
+"P|Cinema Torre Village Multiplex, Torrecuso": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -124548,5 +124556,154 @@
 "classe": "boundary",
 "comune": "Ausonia"
 }
+],
+"Stadio Rigamonti-Ceppi, Lecco": [
+{
+"lat": 45.8577587,
+"lon": 9.3988698,
+"tipo": "stadium",
+"nome": "Stadio Rigamonti Ceppi",
+"classe": "leisure",
+"comune": "Lecco"
+}
+],
+"Auditorium parrocchiale, Barzio": [],
+"P|Auditorium parrocchiale, Barzio": [
+{
+"lat": 40.4671496,
+"lon": 16.9391859,
+"tipo": "events_venue",
+"nome": "Auditorium Parrocchiale",
+"classe": "amenity",
+"comune": "Castellaneta",
+"fonte": "photon"
+},
+{
+"lat": 44.3886698,
+"lon": 11.8263388,
+"tipo": "theatre",
+"nome": "Auditorium parrocchiale",
+"classe": "amenity",
+"comune": "Bagnara di Romagna",
+"fonte": "photon"
+},
+{
+"lat": 40.6416795,
+"lon": 17.5164544,
+"tipo": "yes",
+"nome": "Auditorium Parrocchiale",
+"classe": "building",
+"comune": "Ceglie Messapica",
+"fonte": "photon"
+}
+],
+"W|Auditorium parrocchiale|Barzio": [],
+"Barzio, provincia di Lecco": [
+{
+"lat": 45.9460948,
+"lon": 9.4687648,
+"tipo": "administrative",
+"nome": "Barzio",
+"classe": "boundary",
+"comune": "Barzio"
+}
+],
+"Via Statale, 24B, Fiorano Modenese, MO, Italia, Fiorano Modenese": [],
+"P|Via Statale, 24B, Fiorano Modenese, MO, Italia, Fiorano Modenese": [
+{
+"lat": 44.5336814,
+"lon": 10.8389479,
+"tipo": "house",
+"nome": "Via Statale 24b",
+"classe": "place",
+"comune": "Fiorano Modenese",
+"fonte": "photon"
+}
+],
+"Sala Ex Poste, Carpi": [],
+"P|Sala Ex Poste, Carpi": [
+{
+"lat": 42.0277033,
+"lon": 13.4283508,
+"tipo": "yes",
+"nome": "Ex Poste centrali",
+"classe": "building",
+"comune": "Avezzano",
+"fonte": "photon"
+},
+{
+"lat": 41.0099397,
+"lon": 14.8231681,
+"tipo": "parcel_locker",
+"nome": "PuntoPoste",
+"classe": "amenity",
+"comune": "Tufo",
+"fonte": "photon"
+}
+],
+"W|Sala Ex Poste|Carpi": [],
+"METRONOM, Modena": [],
+"P|METRONOM, Modena": [
+{
+"lat": 44.6463105,
+"lon": 10.9255105,
+"tipo": "place_of_worship",
+"nome": "Duomo di Modena",
+"classe": "amenity",
+"comune": "Modena",
+"fonte": "photon"
+},
+{
+"lat": 40.9342606,
+"lon": 14.3685007,
+"tipo": "residential",
+"nome": "Via Modena",
+"classe": "highway",
+"comune": "Acerra",
+"fonte": "photon"
+}
+],
+"W|METRONOM|Modena": [],
+"Cinema Gaveli Maxicinema, Benevento": [],
+"P|Cinema Gaveli Maxicinema, Benevento": [],
+"W|Cinema Gaveli Maxicinema|Benevento": [],
+"Cinema Torre Village Multiplex, Torrecuso": [],
+"P|Cinema Torre Village Multiplex, Torrecuso": [],
+"W|Cinema Torre Village Multiplex|Torrecuso": [],
+"Complesso di San Francesco, Lucca": [
+{
+"lat": 43.8461091,
+"lon": 10.5111263,
+"tipo": "school",
+"nome": "Scuola IMT Alti Studi Lucca",
+"classe": "building",
+"comune": "Lucca"
+}
+],
+"W|Complesso di San Francesco|Lucca": [
+[
+44.412641,
+11.931752
+],
+[
+40.84936,
+15.04844
+],
+[
+40.833604,
+14.225664
+],
+[
+40.850897,
+14.245872
+],
+[
+39.289917,
+16.255262
+],
+[
+39.29001,
+16.255695
+]
 ]
 }
