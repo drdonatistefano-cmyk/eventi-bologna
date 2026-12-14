@@ -24,7 +24,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402
 CARTELLE = [c for _n, c in _CC.TUTTE.values()]
 FILE = [("eventi.js", "eventi", "citta"), ("serate.js", "serate", "citta"), ("incontri.js", "incontri", "citta"), ("visite.js", "visite", "citta"),
-        ("mostre.js", "mostre", "citta"), ("sport.js", "eventi", "citta"), ("cinema.js", "sale", "citta")]
+        ("mostre.js", "mostre", "citta"), ("cinema.js", "sale", "citta")]
 PROV_EVENTS = list(_CC.TUTTE)
 CAPO = {c: ("Forlì" if c == "forli-cesena" else n) for n, c in _CC.TUTTE.values()}
 

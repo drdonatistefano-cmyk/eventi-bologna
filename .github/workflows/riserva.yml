@@ -89,7 +89,7 @@ jobs:
           giorni = (ora.date() - d).days
           inizio = datetime.datetime.combine(d, datetime.time(0, 0), rome)
           if giorni <= 1 and not (giorni == 0 and ora.hour < 9):
-              for wf in ["eventi_auto.yml", "incontri.yml", "serate.yml", "sport.yml"]:
+              for wf in ["eventi_auto.yml", "incontri.yml", "serate.yml"]:
                   ok = [x for x in runs(wf, 15) if x["conclusion"] == "success"
                         and datetime.datetime.fromisoformat(x["createdAt"].replace("Z", "+00:00")) >= inizio]
                   if ok:

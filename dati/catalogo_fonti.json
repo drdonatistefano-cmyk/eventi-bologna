@@ -210,17 +210,6 @@
    "accensione": "solo Bologna"
   },
   {
-   "id": "sport",
-   "nome": "Calendari ufficiali delle leghe (calcio, basket, volley)",
-   "sezioni": [
-    "sport"
-   ],
-   "ambito": "città",
-   "province": "tutte: bo mi mo fi con squadre scritte a mano, le altre in modo automatico (Serie A, B, C, basket, volley)",
-   "programma": "sport_auto.py",
-   "accensione": "a mano: squadre della città"
-  },
-  {
    "id": "censimento",
    "nome": "Censimento dei luoghi: OpenStreetMap, Wikidata, MyMovies",
    "sezioni": [
@@ -298,17 +287,6 @@
    "ambito": "zona",
    "province": "tutte (solo serate col comune della provincia)",
    "programma": "serate.py pagine_extra()",
-   "accensione": "automatico (14/12/2026)"
-  },
-  {
-   "id": "sport_bc",
-   "nome": "Serie B e Serie C da tuttomercatoweb.com/calendario_classifica",
-   "sezioni": [
-    "sport"
-   ],
-   "ambito": "nazionale",
-   "province": "tutte (comune e stadio in sport_auto.CASA_CALCIO, STADI_B, SERIE_C)",
-   "programma": "sport_auto.py tmw_partite()",
    "accensione": "automatico (14/12/2026)"
   }
  ]

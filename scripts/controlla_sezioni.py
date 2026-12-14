@@ -13,7 +13,7 @@ Esce con 1 se trova problemi gravi (sezione sbagliata o date impossibili). Prova
 import datetime, json, os, re, sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FILE = {"eventi": "Spettacoli", "serate": "Clubs", "incontri": "Incontri", "mostre": "Mostre", "visite": "Visite guidate", "sport": "Sport"}
+FILE = {"eventi": "Spettacoli", "serate": "Clubs", "incontri": "Incontri", "mostre": "Mostre", "visite": "Visite guidate"}
 
 CONCERTO = r"\bin concerto\b|\bconcerto\b|\blive\b(?! (?:painting|show cooking))|\bdj[ -]?set\b|\btour 20\d\d\b"
 SPETTACOLO = r"\bspettacolo\b|\bin scena\b|\bmusical\b|\bstand[- ]up\b|\bballetto\b"
