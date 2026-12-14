@@ -1,0 +1,28 @@
+name: Ripasso del lunedì
+# 14/12/2026 (Stefano 17:45: «fai in modo che tutto venga incorporato nelle regole base con cui il lunedì mattino
+# l'aggiornamento avvenga nel modo più semplice ed efficace possibile, a costi zero, ma fai le verifiche del caso»).
+# Dopo i giri del lunedì (eventi, incontri, serate, coordinate, crediti) rifà il quadro della copertura: ogni provincia ×
+# sezione con il segnale 🔴/🟠/🟢, la causa e le dieci ottiche da provare (dati/COPERTURA.md). Un minuto, senza rete,
+# gratis (repository pubblico). La chat Events lo legge all'apertura per sapere dove lavorare.
+on:
+  schedule:
+    - cron: "29 8 * * 1"   # lunedì alle 9:29 ora italiana (inverno), dopo tutti i giri del mattino
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ripasso-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  ripasso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Copertura
+        run: python3 scripts/copertura.py >/dev/null && python3 scripts/completezza.py > /dev/null || true
+      - name: Salva
+        run: bash scripts/salva.sh "Ripasso del lunedì $(date +%F)" dati/COPERTURA.md

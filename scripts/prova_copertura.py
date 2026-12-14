@@ -29,6 +29,8 @@ for r in righe:
         atteso = "vuota" if c["voci"] == 0 else "debole" if c["voci"] < K.SOGLIA[s] else "ok"
         if c["stato"] != atteso:
             D.append(f"{r['nome']} {s}: stato {c['stato']} invece di {atteso}")
+# 14/12/2026: le dieci ottiche finiscono nel quadro, l'ultima è la posta
+if len(K.OTTICHE) < 10 or K.OTTICHE[-1][0] != "posta": D.append("le ottiche devono essere almeno dieci e finire con la posta")
 if D:
     print("prova_copertura: FALLITA"); [print("  -", d) for d in D]; sys.exit(1)
 print("prova_copertura: riuscita")

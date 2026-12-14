@@ -93,6 +93,23 @@ def tabella(oggi=None):
     return righe
 
 
+# 14/12/2026 (Stefano 17:45: «cerca di nuovo … con almeno 10 ottiche differenti … incorporato nelle regole base del lunedì»):
+# le dieci ottiche con cui si cerca una sezione povera, nell'ordine in cui costano meno. Le prime sette le fanno i giri
+# automatici (gratis, repository pubblico); l'ottava e la nona sono ricerche della chat; la decima è la posta.
+OTTICHE = [
+    ("aggregatori nazionali", "Tacco di Bacco, Xceed, Cose di Casa, arte.it, Ticketmaster: accesi per tutte le province"),
+    ("giornale cittadino", "agenda Citynews (scripts/citynews.py, metodo «citynews»): 55 città"),
+    ("circuito regionale", "ATCL (Lazio), ERT FVG (Friuli), AMA Calabria, AMAT (Marche), Toscana Spettacolo, Piemonte dal Vivo, TSA, Teatro Pubblico Pugliese"),
+    ("calendario del sito", "per ogni teatro, club, museo o biblioteca: /events.ics, ?ical=1, The Events Calendar (tribe), dati schema.org"),
+    ("pagina a righe o a schede", "metodi «righe», «elenco», «atcl», «ertfvg», «sardegna_turismo» in locali_sito.py"),
+    ("pagine di zona", "technoairlines (north-italy, central-italy, south-italy, sicily, sardinia) e località per le serate"),
+    ("biglietterie", "DICE, Ticketmaster/TicketOne, Vivaticket, Ciaotickets: pagine del luogo o dell'organizzatore"),
+    ("censimento dei luoghi", "luoghi che esistono (OpenStreetMap, Comuni) e la guida non legge: cercarne il calendario"),
+    ("agende del Comune e del turismo", "pagine eventi dei Comuni, uffici turistici e regioni (sardegnaturismo, visitromagna…)"),
+    ("posta", "lettere approvate a musei, biblioteche e club (contatti/elenchi/events-*): i programmi arrivano e si caricano da soli"),
+]
+
+
 def scrivi(righe, oggi=None):
     oggi = oggi or datetime.date.today()
     seg = {"vuota": "🔴", "debole": "🟠", "ok": "🟢"}
@@ -112,6 +129,9 @@ def scrivi(righe, oggi=None):
             if c["luoghi_fuori"]:
                 causa += f"; {c['luoghi_fuori']} luoghi del censimento fuori dalla guida"
             t.append(f"- {seg[c['stato']]} **{r['nome']} · {sez}** ({c['voci']} voci): {causa}")
+    t += ["", "## Le dieci ottiche per una casella povera (in ordine di costo)", ""]
+    t += [f"{i}. **{n}**: {d}" for i, (n, d) in enumerate(OTTICHE, 1)]
+    t += ["", "Una casella resta in deroga (`dati/citta_attive.json`) solo dopo aver provato tutte le ottiche: il motivo scrive quali."]
     open(os.path.join(RADICE, "dati", "COPERTURA.md"), "w", encoding="utf-8").write("\n".join(t) + "\n")
     return t
 

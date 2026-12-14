@@ -4158,6 +4158,17 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "ERT FVG – calendario",
+   "metodo": "ertfvg",
+   "url": "https://ertfvg.it/calendario/",
+   "citta": "ts",
+   "comune": "",
+   "luogo_da_evento": true,
+   "max": 120,
+   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
   }
  ],
  "va": [
@@ -6088,6 +6099,17 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "ERT FVG – calendario",
+   "metodo": "ertfvg",
+   "url": "https://ertfvg.it/calendario/",
+   "citta": "pn",
+   "comune": "",
+   "luogo_da_evento": true,
+   "max": 120,
+   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
   }
  ],
  "ud": [
@@ -6211,6 +6233,17 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "ERT FVG – calendario",
+   "metodo": "ertfvg",
+   "url": "https://ertfvg.it/calendario/",
+   "citta": "ud",
+   "comune": "",
+   "luogo_da_evento": true,
+   "max": 120,
+   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
   }
  ],
  "vt": [
@@ -6334,6 +6367,20 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "ATCL – stagione del Lazio",
+   "metodo": "atcl",
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/",
+   "tutte_le_citta": true,
+   "con_citta": true,
+   "citta": "vt",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "max": 200,
+   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
+   "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
   }
  ],
  "cb": [
@@ -7882,15 +7929,18 @@
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   },
   {
-   "nome": "ATCL – stagione di Frosinone",
+   "nome": "ATCL – stagione del Lazio",
    "metodo": "atcl",
-   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/frosinone/",
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/",
+   "tutte_le_citta": true,
+   "con_citta": true,
    "citta": "fr",
-   "comune": "Frosinone",
-   "max": 40,
-   "note": "14/12/2026: circuito regionale ATCL, schede degli spettacoli della città",
+   "comune": "",
    "luogo_da_evento": true,
-   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro."
+   "comune_obbligatorio": true,
+   "max": 200,
+   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
+   "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
   }
  ],
  "lt": [
@@ -8016,15 +8066,18 @@
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   },
   {
-   "nome": "ATCL – stagione di Latina",
+   "nome": "ATCL – stagione del Lazio",
    "metodo": "atcl",
-   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/latina/",
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/",
+   "tutte_le_citta": true,
+   "con_citta": true,
    "citta": "lt",
-   "comune": "Latina",
-   "max": 40,
-   "note": "14/12/2026: circuito regionale ATCL, schede degli spettacoli della città",
+   "comune": "",
    "luogo_da_evento": true,
-   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro."
+   "comune_obbligatorio": true,
+   "max": 200,
+   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
+   "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
   }
  ],
  "ri": [
@@ -8140,15 +8193,18 @@
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   },
   {
-   "nome": "ATCL – stagione di Rieti",
+   "nome": "ATCL – stagione del Lazio",
    "metodo": "atcl",
-   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/rieti/",
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/",
+   "tutte_le_citta": true,
+   "con_citta": true,
    "citta": "ri",
-   "comune": "Rieti",
-   "max": 40,
-   "note": "14/12/2026: circuito regionale ATCL, schede degli spettacoli della città",
+   "comune": "",
    "luogo_da_evento": true,
-   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro."
+   "comune_obbligatorio": true,
+   "max": 200,
+   "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
+   "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
   }
  ],
  "av": [
@@ -12588,6 +12644,26 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "AMA Calabria – stagione di Catanzaro",
+   "metodo": "jsonld",
+   "url": "https://www.amaeventi.org/eventi/categoria/teatro/stcz2627e/",
+   "citta": "cz",
+   "comune": "",
+   "luogo_da_evento": true,
+   "max": 80,
+   "note": "14/12/2026: circuito regionale AMA Calabria"
+  },
+  {
+   "nome": "AMA Calabria – stagione di Lamezia Terme",
+   "metodo": "jsonld",
+   "url": "https://www.amaeventi.org/eventi/categoria/teatro/stlt2627e/",
+   "citta": "cz",
+   "comune": "",
+   "luogo_da_evento": true,
+   "max": 80,
+   "note": "14/12/2026: circuito regionale AMA Calabria"
   }
  ],
  "vv": [

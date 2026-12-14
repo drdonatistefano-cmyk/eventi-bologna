@@ -510,6 +510,15 @@ def m_atcl(c, pagine=None):
         _, h = get(u)
     mesi = {m: i for i, m in enumerate("GEN FEB MAR APR MAG GIU LUG AGO SET OTT NOV DIC".split(), 1)}
     out = []
+    if '<article class="card"' not in (h or "") and c.get("tutte_le_citta"):
+        # 14/12/2026: pagina della stagione intera: si leggono le pagine di tutte le città (il comune entra nella sede e
+        # locali_sito tiene solo quelle della provincia)
+        for cu in sorted(set(re.findall(r'href="(https://www\.atcllazio\.it/stagione-teatrale-\d{4}-\d{4}/[a-z0-9-]+/)"', h or "")))[:80]:
+            if cu == u: continue
+            for e in m_atcl(dict(c, url=cu, tutte_le_citta=False), pagine):
+                out.append(e)
+        return out
+    citta_pag = re.sub(r"\s*\|.*$", "", testo((re.search(r"(?s)<title>(.*?)</title>", h or "") or [None, ""])[1])).strip()
     for card in re.findall(r'(?s)<article class="card".*?</article>', h or ""):
         d = re.search(r'class="data">\s*(\d{1,2})\s+([A-Z]{3})\s+(\d{4})', card)
         tit = re.search(r"(?s)<h3>(.*?)</h3>", card); a = re.search(r'href="([^"]+)"', card)
@@ -519,7 +528,8 @@ def m_atcl(c, pagine=None):
         tipo = testo((re.search(r'class="gtag">(.*?)<', card) or [None, ""])[1]).strip()
         sede = testo((re.search(r'class="teatro">(.*?)<', card) or [None, ""])[1]).strip()
         out.append({"titolo": testo(tit.group(1)).strip(), "data": g.isoformat(), "fino": g.isoformat(), "ora": "", "fonte": a.group(1),
-                    "biglietti": "", "descrizione": "", "categorie": tipo, "sede": sede})
+                    "biglietti": "", "descrizione": "", "categorie": tipo,
+                    "sede": f"{sede}, {citta_pag}" if c.get("con_citta") and citta_pag and sede else sede})
     return out
 
 
