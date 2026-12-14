@@ -29,4 +29,7 @@ assert C.scheda("<p>niente</p>") is None
 z = C.scheda(pagina({"@type": "Event", "name": "Mostra X", "startDate": "2026-12-01", "location": {"name": "Gamec"}},
                     "<p>Il museo è chiuso dal 24 al 26 dicembre.</p>"))
 assert z["fine"] == z["inizio"], z
+n = C.scheda(pagina({"@type": "Event", "name": "Alla Fondazione Fioroni di Legnago la mostra “Comune sentire”", "startDate": "2026-11-07",
+                     "location": {"name": "Fondazione Fioroni", "address": "Legnago"}}, "<p>dal 7 novembre al 31 gennaio 2027</p>"))
+assert n["titolo"] == "Comune sentire" and n["fine"] == datetime.date(2027, 1, 31), n
 print("prova_citynews: riuscita")

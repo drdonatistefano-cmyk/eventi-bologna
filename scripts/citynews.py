@@ -86,6 +86,9 @@ def scheda(h, url=""):
     tit = html.unescape(ev["name"]).strip()
     q = re.match(r"(?i)^(?:mostra|esposizione|incontro|presentazione(?: del libro)?|conferenza)\s*[:\-–]?\s*['‘’\"“«](.+?)['’\"”»](.*)$", tit)
     if q: tit = q.group(1).strip()
+    else:   # 14/12/2026: titoli-notizia («Alla Fondazione Fioroni di Legnago la mostra “Comune sentire”»): si tiene il titolo virgolettato
+        v = re.search(r'[“«"]([^”»"]{3,120})[”»"]', tit)
+        if v and (len(tit) > 60 or not tit.startswith(v.group(0))): tit = v.group(1).strip(" ,.:")
     return {"titolo": tit, "inizio": inizio, "fine": fine, "ora": ora, "luogo": luogo, "indirizzo": ind, "url": url,
             "gratis": bool(re.search(r"(?i)\b(gratis|gratuit[oa]|ingresso libero)\b", t[:4000]))}
 
