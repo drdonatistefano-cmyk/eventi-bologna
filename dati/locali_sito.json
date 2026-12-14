@@ -5543,6 +5543,23 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/cagliari/",
+    "https://www.mentelocale.it/cagliari/eventi/weekend/"
+   ],
+   "link": "/cagliari/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "bz": [
@@ -6813,6 +6830,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "si",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/siena/",
+    "https://www.mentelocale.it/siena/eventi/weekend/"
+   ],
+   "link": "/siena/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ar": [
@@ -7538,6 +7572,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "co",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/como/",
+    "https://www.mentelocale.it/como/eventi/weekend/"
+   ],
+   "link": "/como/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "im": [
@@ -7671,6 +7722,23 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "im",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/imperia/",
+    "https://www.mentelocale.it/imperia/eventi/weekend/"
+   ],
+   "link": "/imperia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "mt": [
@@ -8937,6 +9005,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cb",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/campobasso/",
+    "https://www.mentelocale.it/campobasso/eventi/weekend/"
+   ],
+   "link": "/campobasso/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "bn": [
@@ -9050,6 +9135,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bn",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/benevento/",
+    "https://www.mentelocale.it/benevento/eventi/weekend/"
+   ],
+   "link": "/benevento/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "rc": [
@@ -9184,6 +9286,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/reggio-calabria/",
+    "https://www.mentelocale.it/reggio-calabria/eventi/weekend/"
+   ],
+   "link": "/reggio-calabria/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "al": [
@@ -9419,6 +9538,23 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "sede": "alfieri"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "at",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/asti/",
+    "https://www.mentelocale.it/asti/eventi/weekend/"
+   ],
+   "link": "/asti/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "bi": [
@@ -9540,6 +9676,23 @@
    "metodo": "jsonld",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bi",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/biella/",
+    "https://www.mentelocale.it/biella/eventi/weekend/"
+   ],
+   "link": "/biella/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "vb": [
@@ -9675,6 +9828,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vb",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/verbano/",
+    "https://www.mentelocale.it/verbano/eventi/weekend/"
+   ],
+   "link": "/verbano/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "sp": [
@@ -9808,6 +9978,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "sp",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/la-spezia/",
+    "https://www.mentelocale.it/la-spezia/eventi/weekend/"
+   ],
+   "link": "/la-spezia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "sv": [
@@ -9939,6 +10126,23 @@
    "comune": "Pietra Ligure",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "sv",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/savona/",
+    "https://www.mentelocale.it/savona/eventi/weekend/"
+   ],
+   "link": "/savona/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "cn": [
@@ -10320,6 +10524,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/vercelli/",
+    "https://www.mentelocale.it/vercelli/eventi/weekend/"
+   ],
+   "link": "/vercelli/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "fr": [
@@ -10457,6 +10678,23 @@
    "max": 200,
    "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
    "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/frosinone/",
+    "https://www.mentelocale.it/frosinone/eventi/weekend/"
+   ],
+   "link": "/frosinone/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "lt": [
@@ -10732,6 +10970,23 @@
    "max": 200,
    "dai_fatti": "Stagione teatrale 2026/27 del circuito ATCL; orario sul sito del teatro.",
    "note": "14/12/2026: circuito regionale ATCL, tutte le città della stagione, solo i comuni della provincia"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ri",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/rieti/",
+    "https://www.mentelocale.it/rieti/eventi/weekend/"
+   ],
+   "link": "/rieti/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "av": [
@@ -10855,6 +11110,23 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "av",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/avellino/",
+    "https://www.mentelocale.it/avellino/eventi/weekend/"
+   ],
+   "link": "/avellino/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ce": [
@@ -11285,6 +11557,23 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ch",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/chieti/",
+    "https://www.mentelocale.it/chieti/eventi/weekend/"
+   ],
+   "link": "/chieti/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "aq": [
@@ -11417,6 +11706,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "aq",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/l-aquila/",
+    "https://www.mentelocale.it/l-aquila/eventi/weekend/"
+   ],
+   "link": "/l-aquila/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "pe": [
@@ -11685,6 +11991,23 @@
    "dai_fatti": "Stagione della Società della Musica e del Teatro «Primo Riccitelli».",
    "note": "14/12/2026: stagione di Teramo",
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "te",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/teramo/",
+    "https://www.mentelocale.it/teramo/eventi/weekend/"
+   ],
+   "link": "/teramo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "vi": [
@@ -11964,6 +12287,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ro",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/rovigo/",
+    "https://www.mentelocale.it/rovigo/eventi/weekend/"
+   ],
+   "link": "/rovigo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "bl": [
@@ -12096,6 +12436,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "bl",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/belluno/",
+    "https://www.mentelocale.it/belluno/eventi/weekend/"
+   ],
+   "link": "/belluno/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "pt": [
@@ -12399,6 +12756,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "po",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/prato/",
+    "https://www.mentelocale.it/prato/eventi/weekend/"
+   ],
+   "link": "/prato/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "an": [
@@ -12732,6 +13106,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pu",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/pesaro-e-urbino/",
+    "https://www.mentelocale.it/pesaro-e-urbino/eventi/weekend/"
+   ],
+   "link": "/pesaro-e-urbino/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "mc": [
@@ -12856,6 +13247,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/macerata/",
+    "https://www.mentelocale.it/macerata/eventi/weekend/"
+   ],
+   "link": "/macerata/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ap": [
@@ -12969,6 +13377,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ap",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ascoli-piceno/",
+    "https://www.mentelocale.it/ascoli-piceno/eventi/weekend/"
+   ],
+   "link": "/ascoli-piceno/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "fm": [
@@ -13109,6 +13534,23 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "fm",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/fermo/",
+    "https://www.mentelocale.it/fermo/eventi/weekend/"
+   ],
+   "link": "/fermo/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "lu": [
@@ -13232,6 +13674,23 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "lu",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/lucca/",
+    "https://www.mentelocale.it/lucca/eventi/weekend/"
+   ],
+   "link": "/lucca/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "gr": [
@@ -13356,6 +13815,23 @@
    "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
    "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; confermato con prova_lettori il 13/12",
    "dai_fatti": "Il programma è sul sito di Teatro Moderno."
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "gr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/grosseto/",
+    "https://www.mentelocale.it/grosseto/eventi/weekend/"
+   ],
+   "link": "/grosseto/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ms": [
@@ -13480,6 +13956,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ms",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/massa/",
+    "https://www.mentelocale.it/massa/eventi/weekend/"
+   ],
+   "link": "/massa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "nu": [
@@ -13617,6 +14110,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "nu",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/nuoro/",
+    "https://www.mentelocale.it/nuoro/eventi/weekend/"
+   ],
+   "link": "/nuoro/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "or": [
@@ -13743,6 +14253,23 @@
    "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
    "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
    "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; confermato con prova_lettori il 13/12 (nu 10, or 4, su 8, ca 3, ss 12 date)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "or",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/oristano/",
+    "https://www.mentelocale.it/oristano/eventi/weekend/"
+   ],
+   "link": "/oristano/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "su": [
@@ -13869,6 +14396,23 @@
    "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
    "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
    "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; confermato con prova_lettori il 13/12 (nu 10, or 4, su 8, ca 3, ss 12 date)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "su",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/sud-sardegna/",
+    "https://www.mentelocale.it/sud-sardegna/eventi/weekend/"
+   ],
+   "link": "/sud-sardegna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "go": [
@@ -13993,6 +14537,23 @@
    "max": 80,
    "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
    "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "go",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/gorizia/",
+    "https://www.mentelocale.it/gorizia/eventi/weekend/"
+   ],
+   "link": "/gorizia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ao": [
@@ -14106,6 +14667,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ao",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/aosta/",
+    "https://www.mentelocale.it/aosta/eventi/weekend/"
+   ],
+   "link": "/aosta/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "tr": [
@@ -14240,6 +14818,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/terni/",
+    "https://www.mentelocale.it/terni/eventi/weekend/"
+   ],
+   "link": "/terni/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ag": [
@@ -14363,6 +14958,23 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "ag",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/agrigento/",
+    "https://www.mentelocale.it/agrigento/eventi/weekend/"
+   ],
+   "link": "/agrigento/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "cl": [
@@ -14476,6 +15088,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cl",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/caltanissetta/",
+    "https://www.mentelocale.it/caltanissetta/eventi/weekend/"
+   ],
+   "link": "/caltanissetta/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "en": [
@@ -14589,6 +15218,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "en",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/enna/",
+    "https://www.mentelocale.it/enna/eventi/weekend/"
+   ],
+   "link": "/enna/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "ct": [
@@ -14864,6 +15510,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "rg",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/ragusa/",
+    "https://www.mentelocale.it/ragusa/eventi/weekend/"
+   ],
+   "link": "/ragusa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "sr": [
@@ -14987,6 +15650,23 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "sr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/siracusa/",
+    "https://www.mentelocale.it/siracusa/eventi/weekend/"
+   ],
+   "link": "/siracusa/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "tp": [
@@ -15110,6 +15790,23 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "tp",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/trapani/",
+    "https://www.mentelocale.it/trapani/eventi/weekend/"
+   ],
+   "link": "/trapani/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "me": [
@@ -15244,6 +15941,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "me",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/messina/",
+    "https://www.mentelocale.it/messina/eventi/weekend/"
+   ],
+   "link": "/messina/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "cs": [
@@ -15368,6 +16082,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cs",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/cosenza/",
+    "https://www.mentelocale.it/cosenza/eventi/weekend/"
+   ],
+   "link": "/cosenza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "kr": [
@@ -15481,6 +16212,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "kr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/crotone/",
+    "https://www.mentelocale.it/crotone/eventi/weekend/"
+   ],
+   "link": "/crotone/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "cz": [
@@ -15613,6 +16361,23 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cz",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/catanzaro/",
+    "https://www.mentelocale.it/catanzaro/eventi/weekend/"
+   ],
+   "link": "/catanzaro/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "vv": [
@@ -15736,6 +16501,23 @@
    "luogo_da_evento": true,
    "max": 120,
    "note": "14/12/2026: circuito regionale AMA Calabria, solo i comuni della provincia"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "vv",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/vibo-valentia/",
+    "https://www.mentelocale.it/vibo-valentia/eventi/weekend/"
+   ],
+   "link": "/vibo-valentia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "fg": [
@@ -16261,6 +17043,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pz",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/potenza/",
+    "https://www.mentelocale.it/potenza/eventi/weekend/"
+   ],
+   "link": "/potenza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "is": [
@@ -16374,6 +17173,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "is",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/isernia/",
+    "https://www.mentelocale.it/isernia/eventi/weekend/"
+   ],
+   "link": "/isernia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "cr": [
@@ -16517,6 +17333,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "cr",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/cremona/",
+    "https://www.mentelocale.it/cremona/eventi/weekend/"
+   ],
+   "link": "/cremona/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "lo": [
@@ -16630,6 +17463,23 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "lo",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/lodi/",
+    "https://www.mentelocale.it/lodi/eventi/weekend/"
+   ],
+   "link": "/lodi/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "pv": [
@@ -16770,6 +17620,23 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "pv",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/pavia/",
+    "https://www.mentelocale.it/pavia/eventi/weekend/"
+   ],
+   "link": "/pavia/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "lc": [
@@ -16904,6 +17771,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "lc",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/lecco/",
+    "https://www.mentelocale.it/lecco/eventi/weekend/"
+   ],
+   "link": "/lecco/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "so": [
@@ -17027,6 +17911,23 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "so",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/sondrio/",
+    "https://www.mentelocale.it/sondrio/eventi/weekend/"
+   ],
+   "link": "/sondrio/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ],
  "mb": [
@@ -17201,6 +18102,23 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Mentelocale – agenda della provincia",
+   "comune": "",
+   "citta": "mb",
+   "metodo": "elenco",
+   "url": [
+    "https://www.mentelocale.it/monza-e-brianza/",
+    "https://www.mentelocale.it/monza-e-brianza/eventi/weekend/"
+   ],
+   "link": "/monza-e-brianza/\\d+-[a-z0-9-]+\\.htm",
+   "max": 80,
+   "luogo_da_evento": true,
+   "misto": true,
+   "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
+   "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
   }
  ]
 }
