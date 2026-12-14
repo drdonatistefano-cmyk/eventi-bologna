@@ -1,9 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-15 Metropolis – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 Officina del Battagliero – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 S Messing With Stravinskij – Teatro Bismantova (Teatro Bismantova)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -25,10 +21,20 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Teatro Municipale Valli": {
@@ -36,26 +42,26 @@
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 130
+    "secondi": 139
    },
    "Teatro Asioli": {
     "sul_sito": 21,
     "in_guida": 21,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 54
+    "secondi": 62
    },
    "Teatro Novellara": {
     "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 7
    },
    "Teatro Bismantova": {
     "sul_sito": 5,
     "in_guida": 5,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 11
    },
@@ -82,10 +88,13 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/reggio-emilia/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/reggio-emilia/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T14:51",
- "eventi_totali": 68,
+ "data": "2026-12-14T17:02",
+ "eventi_totali": 63,
  "mostre_totali": 5
 }

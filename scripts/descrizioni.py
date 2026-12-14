@@ -50,6 +50,46 @@ def _tutte():
         yield os.path.relpath(p, radice), json.loads(s[s.index("=") + 1:].rstrip().rstrip(";"))["eventi"]
 
 
+GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
+MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+
+
+def dai_fatti(e):
+    """14/12/2026 (Stefano 17:45: «aggiornamento del lunedì semplice ed efficace»): una scheda con descrizione generica
+    riceve una frase fatta SOLO dei suoi fatti verificati (titolo, luogo, comune, giorno, ora), mai inventata. Le serate
+    citano la biglietteria se è Xceed. Restituisce la frase, o "" se mancano titolo, luogo o data."""
+    import datetime
+    tit, luogo, com = (e.get("artista") or "").strip(), (e.get("luogo") or "").strip(), (e.get("citta") or "").strip()
+    try: g = datetime.date.fromisoformat(str(e.get("data"))[:10])
+    except ValueError: return ""
+    if not tit or not luogo: return ""
+    ora = e.get("ora") or ""
+    quando = f"{GIORNI[g.weekday()]} {g.day} {MESI[g.month - 1]}"
+    if re.fullmatch(r"\d{2}:\d{2}", ora): quando += " alle " + (ora[:2].lstrip("0") or "0") + ("" if ora.endswith(":00") else "." + ora[3:])
+    dove = luogo + ("" if not com or com.lower() in luogo.lower() else f" ({com})")
+    if e.get("genere") == "Serate e club" or "xceed.me" in (e.get("fonte") or ""):
+        return f"Serata «{tit}» al {dove}, {quando}" + ("; biglietti su Xceed." if "xceed.me" in (e.get("fonte") or "") else ".")
+    al = "all'" if re.match(r"(?i)[aeiouàèéìòù]", luogo) else "al "
+    return f"«{tit}» {al}{dove}, {quando}."
+
+
+if __name__ == "__main__" and "--dai-fatti" in sys.argv:
+    # scrive la frase dai fatti in ogni scheda generica di ogni */eventi.js (lo fa il giro «Eventi e mostre automatici»)
+    radice = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    n = 0
+    for p in [os.path.join(radice, "eventi.js")] + sorted(glob.glob(os.path.join(radice, "*", "eventi.js"))):
+        s = open(p, encoding="utf-8").read(); i = s.index("=") + 1
+        d = json.loads(s[i:].rstrip().rstrip(";")); cambiate = 0
+        for e in d.get("eventi", []):
+            if generica(e.get("descrizione")):
+                f = dai_fatti(e)
+                if f: e["descrizione"] = f; cambiate += 1
+        if cambiate:
+            open(p, "w", encoding="utf-8").write(s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n"); n += cambiate
+    print(f"descrizioni dai fatti: {n}")
+    sys.exit(0)
+
+
 if __name__ == "__main__":
     tot = 0
     for nome, ev in _tutte():

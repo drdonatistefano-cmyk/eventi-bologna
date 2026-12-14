@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "spettacolo 2027-04-03 I Love 80's – Teatro Grandinetti (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -23,10 +21,20 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -34,7 +42,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 20
+    "secondi": 3
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 27,
@@ -69,7 +77,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -90,14 +98,31 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
+    "secondi": 3
+   },
+   "AMA Calabria – stagione di Catanzaro": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
     "secondi": 2
+   },
+   "AMA Calabria – stagione di Lamezia Terme": {
+    "sul_sito": 10,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 11
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/catanzaro/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/catanzaro/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
- "dai_cartelloni": 1,
- "data": "2026-12-14T15:14",
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T17:13",
  "eventi_totali": 40,
  "mostre_totali": 1
 }

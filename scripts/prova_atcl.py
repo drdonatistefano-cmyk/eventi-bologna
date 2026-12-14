@@ -10,4 +10,8 @@ H = ('<article class="card" data-tags="prosa"> <div class="ph"> <span class="dat
 r = LS.m_atcl({"url": U}, pagine={U: H})
 assert r == [{"titolo": "OTELLO", "data": "2027-02-19", "fino": "2027-02-19", "ora": "", "fonte": "https://www.atcllazio.it/stagione-teatrale-2026-2027/otello/",
               "biglietti": "", "descrizione": "", "categorie": "Prosa", "sede": "Teatro Flavio Vespasiano"}], r
+R0 = "https://www.atcllazio.it/stagione-teatrale-2026-2027/"
+H0 = f'<a href="{U}">Rieti</a><a href="{R0}">x</a>'
+r2 = LS.m_atcl({"url": R0, "tutte_le_citta": True, "con_citta": True}, pagine={R0: H0, U: "<title>Rieti | ATCL Lazio</title>" + H})
+assert [x["sede"] for x in r2] == ["Teatro Flavio Vespasiano, Rieti"], r2
 print("prova_atcl: riuscita")
