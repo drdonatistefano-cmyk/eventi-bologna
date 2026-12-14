@@ -1,0 +1,34 @@
+{
+ "fonti": {
+  "calcio_auto": 22,
+  "lba_auto": 4,
+  "superlega_auto": 6,
+  "volleyf_auto": 0,
+  "extra": 0
+ },
+ "errori": [
+  "https://fixturedownload.com/feed/json/serie-b-2026: HTTP Error 404: Not Found",
+  "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.2.json: HTTP Error 404: Not Found"
+ ],
+ "per_sport": {
+  "Basket": 4,
+  "Volley": 6,
+  "Calcio": 22
+ },
+ "squadre_senza_comune": [
+  "Alcione Milano",
+  "Atalanta U23",
+  "Desenzano",
+  "Dolomiti Bellunesi",
+  "Folgore Caratese",
+  "Guidonia Montecelio",
+  "Inter U23",
+  "Juventus Next Gen",
+  "Ospitaletto",
+  "Pianese",
+  "Scafatese",
+  "Sorrento"
+ ],
+ "totale": 32,
+ "giorno": "2026-12-14"
+}

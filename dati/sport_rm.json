@@ -1,9 +1,9 @@
 {
  "fonti": {
-  "calcio_auto": 24,
-  "lba_auto": 8,
+  "calcio_auto": 33,
+  "lba_auto": 7,
   "superlega_auto": 0,
-  "volleyf_auto": 0,
+  "volleyf_auto": 10,
   "extra": 0
  },
  "errori": [
@@ -11,10 +11,24 @@
   "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.2.json: HTTP Error 404: Not Found"
  ],
  "per_sport": {
-  "Basket": 8,
-  "Calcio": 24,
-  "Volley": 11
+  "Calcio": 33,
+  "Basket": 7,
+  "Volley": 10
  },
- "totale": 43,
- "giorno": "2026-12-12"
+ "squadre_senza_comune": [
+  "Alcione Milano",
+  "Atalanta U23",
+  "Desenzano",
+  "Dolomiti Bellunesi",
+  "Folgore Caratese",
+  "Guidonia Montecelio",
+  "Inter U23",
+  "Juventus Next Gen",
+  "Ospitaletto",
+  "Pianese",
+  "Scafatese",
+  "Sorrento"
+ ],
+ "totale": 50,
+ "giorno": "2026-12-14"
 }

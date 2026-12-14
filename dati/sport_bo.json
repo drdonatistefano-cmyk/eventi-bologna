@@ -3,18 +3,36 @@
   "seriea": 12,
   "uefa": 0,
   "bologna_sito": 1,
-  "volleyf": 0,
+  "volleyf": 9,
   "fortitudo": 12,
   "extra": 0,
-  "lba": 10,
+  "calcio_auto": 0,
+  "lba": 9,
   "euroleague": 11
  },
- "errori": [],
+ "errori": [
+  "https://fixturedownload.com/feed/json/serie-b-2026: HTTP Error 404: Not Found",
+  "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.2.json: HTTP Error 404: Not Found"
+ ],
  "per_sport": {
-  "Volley": 10,
-  "Basket": 27,
-  "Calcio": 13
+  "Basket": 26,
+  "Calcio": 13,
+  "Volley": 9
  },
- "totale": 50,
- "giorno": "2026-12-12"
+ "squadre_senza_comune": [
+  "Alcione Milano",
+  "Atalanta U23",
+  "Desenzano",
+  "Dolomiti Bellunesi",
+  "Folgore Caratese",
+  "Guidonia Montecelio",
+  "Inter U23",
+  "Juventus Next Gen",
+  "Ospitaletto",
+  "Pianese",
+  "Scafatese",
+  "Sorrento"
+ ],
+ "totale": 48,
+ "giorno": "2026-12-14"
 }
