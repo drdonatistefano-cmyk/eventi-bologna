@@ -5255,25 +5255,25 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "Basilicata Turistica – eventi (jsonld)",
+   "nome": "FestScanner matera (jsonld)",
    "comune": "Matera",
    "metodo": "jsonld",
-   "url": "https://www.basilicataturistica.it/eventi-in-basilicata",
+   "url": "https://festscanner.com/en/matera",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "Basilicata Turistica – eventi (elenco)",
+   "nome": "FestScanner matera (elenco)",
    "comune": "Matera",
    "metodo": "elenco",
-   "url": "https://www.basilicataturistica.it/eventi-in-basilicata",
+   "url": "https://festscanner.com/en/matera",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
    "luogo_da_evento": true,
-   "link": "/eventi-in-basilicata/[a-z0-9-]+/?$",
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "link": "/en/event/[a-z0-9-]+$",
    "max": 40
   }
  ],
@@ -6099,25 +6099,26 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "Fondazione Molise Cultura (tribe)",
+   "nome": "FestScanner campobasso (jsonld)",
    "comune": "Campobasso",
-   "metodo": "tribe",
-   "url": "https://www.fondazionecultura.eu",
+   "metodo": "jsonld",
+   "url": "https://festscanner.com/en/campobasso",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "Fondazione Molise Cultura (elenco)",
+   "nome": "FestScanner campobasso (elenco)",
    "comune": "Campobasso",
    "metodo": "elenco",
-   "url": "https://www.fondazionecultura.eu/category/eventi-fondazione",
+   "url": "https://festscanner.com/en/campobasso",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
    "luogo_da_evento": true,
-   "max": 30
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "link": "/en/event/[a-z0-9-]+$",
+   "max": 40
   }
  ],
  "bn": [
@@ -12625,16 +12626,29 @@
    "url": "https://biglietti.pro/location/teatrodonbosco-potenza",
    "genere": "Teatro",
    "misto": true,
+   "note": "14/12/2026: regola dei metodi, provato: legge le date"
+  },
+  {
+   "nome": "FestScanner potenza (jsonld)",
+   "comune": "Potenza",
+   "metodo": "jsonld",
+   "url": "https://festscanner.com/en/potenza",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "Biglietti.Pro Sala Pertini Latronico",
-   "comune": "Latronico",
-   "metodo": "jsonld",
-   "url": "https://biglietti.pro/location/sala-sandro-pertini-latronico",
+   "nome": "FestScanner potenza (elenco)",
+   "comune": "Potenza",
+   "metodo": "elenco",
+   "url": "https://festscanner.com/en/potenza",
    "genere": "Teatro",
    "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "link": "/en/event/[a-z0-9-]+$",
+   "max": 40
   }
  ],
  "is": [
@@ -12757,6 +12771,28 @@
    "genere": "Teatro",
    "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
+  },
+  {
+   "nome": "FestScanner isernia (jsonld)",
+   "comune": "Isernia",
+   "metodo": "jsonld",
+   "url": "https://festscanner.com/en/isernia",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+  },
+  {
+   "nome": "FestScanner isernia (elenco)",
+   "comune": "Isernia",
+   "metodo": "elenco",
+   "url": "https://festscanner.com/en/isernia",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "link": "/en/event/[a-z0-9-]+$",
+   "max": 40
   }
  ],
  "cr": [
