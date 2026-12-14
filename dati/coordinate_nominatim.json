@@ -19171,7 +19171,16 @@
 "Cinema Hollywood Multicinema, Gela": "2026-12-14",
 "P|Cinema Hollywood Multicinema, Gela": "2026-12-14",
 "Cinema Multicinema Hollywood, Gela": "2026-12-14",
-"P|Cinema Multicinema Hollywood, Gela": "2026-12-14"
+"P|Cinema Multicinema Hollywood, Gela": "2026-12-14",
+"Monfalcone, provincia di Gorizia": "2026-12-14",
+"Monfalcone, città metropolitana di Gorizia": "2026-12-14",
+"Villesse, provincia di Gorizia": "2026-12-14",
+"Villesse, città metropolitana di Gorizia": "2026-12-14",
+"Club 21, Torino": "2026-12-14",
+"Manzoni, Pontremoli": "2026-12-14",
+"P|Manzoni, Pontremoli": "2026-12-14",
+"Teatro Città, Villafranca in Lunigiana": "2026-12-14",
+"P|Teatro Città, Villafranca in Lunigiana": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -107111,5 +107120,511 @@
 "W|Cinema Hollywood Multicinema|Gela": [],
 "Cinema Multicinema Hollywood, Gela": [],
 "P|Cinema Multicinema Hollywood, Gela": [],
-"W|Cinema Multicinema Hollywood|Gela": []
+"W|Cinema Multicinema Hollywood|Gela": [],
+"Monfalcone, provincia di Gorizia": [],
+"P|Monfalcone, provincia di Gorizia": [
+{
+"lat": 45.8067927,
+"lon": 13.532858,
+"tipo": "library",
+"nome": "Biblioteca della Società monfalconese di mutuo soccorso",
+"classe": "amenity",
+"comune": "Monfalcone",
+"fonte": "photon"
+},
+{
+"lat": 45.7888744,
+"lon": 13.5572538,
+"tipo": "industrial",
+"nome": "Porto di Monfalcone",
+"classe": "landuse",
+"comune": "Monfalcone",
+"fonte": "photon"
+},
+{
+"lat": 45.8122273,
+"lon": 13.5375294,
+"tipo": "yes",
+"nome": "Rocca di Monfalcone",
+"classe": "building",
+"comune": "Monfalcone",
+"fonte": "photon"
+}
+],
+"Monfalcone, città metropolitana di Gorizia": [],
+"P|Monfalcone, città metropolitana di Gorizia": [
+{
+"lat": 45.8104718,
+"lon": 13.5314043,
+"tipo": "parking",
+"nome": "Piazza Città di Salta (Argentina)",
+"classe": "amenity",
+"comune": "Monfalcone",
+"fonte": "photon"
+},
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 45.6828932,
+"lon": 13.4071051,
+"tipo": "board",
+"nome": "Laguna di Grado",
+"classe": "information",
+"comune": "Grado",
+"fonte": "photon"
+}
+],
+"Monfalcone, Gorizia": [
+{
+"lat": 45.8049454,
+"lon": 13.5330592,
+"tipo": "administrative",
+"nome": "Monfalcone",
+"classe": "boundary",
+"comune": "Monfalcone"
+}
+],
+"Gorizia, Gorizia": [
+{
+"lat": 45.9441278,
+"lon": 13.6252288,
+"tipo": "administrative",
+"nome": "Gorizia",
+"classe": "boundary",
+"comune": "Gorizia"
+}
+],
+"W|Gorizia|Gorizia": [
+[
+45.9352,
+13.6193
+],
+[
+44.0415,
+15.414788
+],
+[
+45.98334,
+8.74885
+]
+],
+"Gorizia, provincia di Gorizia": [
+{
+"lat": 45.1848003,
+"lon": 9.1648219,
+"tipo": "parking",
+"nome": "Gorizia",
+"classe": "amenity",
+"comune": "Pavia"
+},
+{
+"lat": 44.5370301,
+"lon": 10.7922175,
+"tipo": "bus_stop",
+"nome": "Gorizia",
+"classe": "highway",
+"comune": "Sassuolo"
+},
+{
+"lat": 45.5221032,
+"lon": 9.119602,
+"tipo": "unclassified",
+"nome": "Via Gorizia",
+"classe": "highway",
+"comune": "Baranzate"
+}
+],
+"Gorizia, città metropolitana di Gorizia": [
+{
+"lat": 41.0646452,
+"lon": 16.8734852,
+"tipo": "bus_stop",
+"nome": "Gorizia",
+"classe": "highway",
+"comune": "Bari"
+},
+{
+"lat": 45.5221032,
+"lon": 9.119602,
+"tipo": "unclassified",
+"nome": "Via Gorizia",
+"classe": "highway",
+"comune": "Baranzate"
+}
+],
+"Grado, Grado": [
+{
+"lat": 45.6814675,
+"lon": 13.3866767,
+"tipo": "artwork",
+"nome": "Grado",
+"classe": "tourism",
+"comune": "Grado"
+},
+{
+"lat": 45.6792318,
+"lon": 13.3868451,
+"tipo": "bus_stop",
+"nome": "Grado (stazione autocorriere)",
+"classe": "highway",
+"comune": "Grado"
+},
+{
+"lat": 45.6819532,
+"lon": 13.4319855,
+"tipo": "board",
+"nome": "Grado",
+"classe": "information",
+"comune": "Grado"
+}
+],
+"Grado, provincia di Gorizia": [
+{
+"lat": 42.9193154,
+"lon": 10.7592429,
+"tipo": "school",
+"nome": "Scuola Secondaria Statale di Primo Grado Luca Pacioli",
+"classe": "amenity",
+"comune": "Follonica"
+},
+{
+"lat": 44.5005305,
+"lon": 11.316805,
+"tipo": "school",
+"nome": "Scuola Secondaria I grado Fabrizio De Andrè",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"Grado, città metropolitana di Gorizia": [
+{
+"lat": 44.5005305,
+"lon": 11.316805,
+"tipo": "school",
+"nome": "Scuola Secondaria I grado Fabrizio De Andrè",
+"classe": "amenity",
+"comune": "Bologna"
+}
+],
+"Grado, Gorizia": [
+{
+"lat": 45.6781065,
+"lon": 13.3979091,
+"tipo": "administrative",
+"nome": "Grado",
+"classe": "boundary",
+"comune": "Grado"
+}
+],
+"Villesse, provincia di Gorizia": [],
+"P|Villesse, provincia di Gorizia": [
+{
+"lat": 45.9042461,
+"lon": 13.5662763,
+"tipo": "motorway",
+"nome": "Autostrada Villesse-Gorizia",
+"classe": "highway",
+"comune": "Savogna d'Isonzo",
+"fonte": "photon"
+},
+{
+"lat": 45.8723967,
+"lon": 13.4538076,
+"tipo": "industrial",
+"nome": "Zona Industriale di Villesse",
+"classe": "landuse",
+"comune": "Villesse",
+"fonte": "photon"
+},
+{
+"lat": 45.8542869,
+"lon": 13.4343872,
+"tipo": "cemetery",
+"nome": "Cimitero di Villesse",
+"classe": "landuse",
+"comune": "Villesse",
+"fonte": "photon"
+}
+],
+"Villesse, città metropolitana di Gorizia": [],
+"P|Villesse, città metropolitana di Gorizia": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Villesse, Gorizia": [
+{
+"lat": 45.8594798,
+"lon": 13.4372045,
+"tipo": "administrative",
+"nome": "Villesse",
+"classe": "boundary",
+"comune": "Villesse"
+}
+],
+"Cinema Kinemax, Monfalcone": [
+{
+"lat": 45.7971664,
+"lon": 13.5238563,
+"tipo": "cinema",
+"nome": "Kinemax Monfalcone",
+"classe": "amenity",
+"comune": "Monfalcone"
+}
+],
+"Club 21, Torino": [],
+"P|Club 21, Torino": [
+{
+"lat": 45.1116457,
+"lon": 7.6343744,
+"tipo": "sport",
+"nome": "Juventus Football Club",
+"classe": "club",
+"comune": "Torino",
+"fonte": "photon"
+},
+{
+"lat": 45.1116457,
+"lon": 7.6343744,
+"tipo": "company",
+"nome": "Juventus Football Club",
+"classe": "office",
+"comune": "Torino",
+"fonte": "photon"
+},
+{
+"lat": 45.0596658,
+"lon": 7.6983337,
+"tipo": "residential",
+"nome": "Salita al Club Alpino Italiano Torino",
+"classe": "highway",
+"comune": "Torino",
+"fonte": "photon"
+}
+],
+"W|Club 21|Torino": [
+[
+45.526744,
+-122.644692
+],
+[
+40.7605,
+-73.9774
+],
+[
+47.509416,
+19.05661
+]
+],
+"Carrara, Carrara": [
+{
+"lat": 44.0731245,
+"lon": 10.107146,
+"tipo": "yes",
+"nome": "Carrara",
+"classe": "bridge",
+"comune": "Carrara"
+},
+{
+"lat": 44.053781,
+"lon": 10.029767,
+"tipo": "motorway_junction",
+"nome": "Carrara",
+"classe": "highway",
+"comune": "Carrara"
+},
+{
+"lat": 44.0524136,
+"lon": 10.0344057,
+"tipo": "motorway_junction",
+"nome": "Carrara",
+"classe": "highway",
+"comune": "Carrara"
+}
+],
+"Carrara, provincia di Massa-Carrara": [
+{
+"lat": 44.0796519,
+"lon": 10.0977529,
+"tipo": "administrative",
+"nome": "Carrara",
+"classe": "boundary",
+"comune": "Carrara"
+}
+],
+"Massa, Massa": [
+{
+"lat": 44.3876892,
+"lon": 10.5974105,
+"tipo": "administrative",
+"nome": "Massa",
+"classe": "boundary",
+"comune": "Massa"
+},
+{
+"lat": 44.0372043,
+"lon": 10.1391736,
+"tipo": "bus_stop",
+"nome": "Massa",
+"classe": "highway",
+"comune": "Massa"
+},
+{
+"lat": 44.0226485,
+"lon": 10.1012494,
+"tipo": "motorway_junction",
+"nome": "Massa",
+"classe": "highway",
+"comune": "Massa"
+}
+],
+"W|Massa|Massa": [
+[
+44.033333,
+10.133333
+],
+[
+46.329386,
+8.012876
+],
+[
+30.033333,
+-9.633333
+],
+[
+29.96069,
+-9.65881
+]
+],
+"Massa, provincia di Massa-Carrara": [
+{
+"lat": 44.0359323,
+"lon": 10.1395519,
+"tipo": "administrative",
+"nome": "Massa",
+"classe": "boundary",
+"comune": "Massa"
+}
+],
+"Pontremoli, Pontremoli": [
+{
+"lat": 44.3720137,
+"lon": 9.8877798,
+"tipo": "station",
+"nome": "Pontremoli",
+"classe": "railway",
+"comune": "Pontremoli"
+},
+{
+"lat": 44.3720118,
+"lon": 9.8879917,
+"tipo": "stop",
+"nome": "Pontremoli",
+"classe": "railway",
+"comune": "Pontremoli"
+}
+],
+"W|Pontremoli|Pontremoli": [
+[
+44.376111,
+9.8799
+],
+[
+44.37515,
+9.87888
+]
+],
+"Pontremoli, provincia di Massa-Carrara": [
+{
+"lat": 44.3771813,
+"lon": 9.8829911,
+"tipo": "administrative",
+"nome": "Pontremoli",
+"classe": "boundary",
+"comune": "Pontremoli"
+}
+],
+"Teatro Garibaldi, Carrara": [
+{
+"lat": 44.0787911,
+"lon": 10.0967175,
+"tipo": "theatre",
+"nome": "Teatro Animosi",
+"classe": "amenity",
+"comune": "Carrara"
+},
+{
+"lat": 44.0785437,
+"lon": 10.0964522,
+"tipo": "restaurant",
+"nome": "Pizzeria al teatro",
+"classe": "amenity",
+"comune": "Carrara"
+}
+],
+"Via Verdi, 15C - Carrara (Massa Carrara)": [
+{
+"lat": 44.0769283,
+"lon": 10.1009256,
+"tipo": "house",
+"nome": "15c",
+"classe": "place",
+"comune": "Carrara"
+},
+{
+"lat": 44.0770911,
+"lon": 10.1009524,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Garibaldi",
+"classe": "amenity",
+"comune": "Carrara"
+}
+],
+"Manzoni, Pontremoli": [],
+"P|Manzoni, Pontremoli": [],
+"Piazza San Francesco, 8 - Pontremoli (Massa Carrara)": [
+{
+"lat": 44.3758994,
+"lon": 9.8817621,
+"tipo": "residential",
+"nome": "Piazza San Francesco",
+"classe": "highway",
+"comune": "Pontremoli"
+}
+],
+"Teatro Città, Villafranca in Lunigiana": [],
+"P|Teatro Città, Villafranca in Lunigiana": [],
+"Via Roma, 2 - Villafranca in Lunigiana (Massa Carrara)": [
+{
+"lat": 44.2944621,
+"lon": 9.9494717,
+"tipo": "townhall",
+"nome": "Municipio",
+"classe": "amenity",
+"comune": "Villafranca in Lunigiana"
+}
+],
+"Villafranca in Lunigiana, provincia di Massa-Carrara": [
+{
+"lat": 44.2946703,
+"lon": 9.9496556,
+"tipo": "administrative",
+"nome": "Villafranca in Lunigiana",
+"classe": "boundary",
+"comune": "Villafranca in Lunigiana"
+}
+]
 }
