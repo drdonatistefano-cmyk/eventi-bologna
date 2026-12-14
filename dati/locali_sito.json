@@ -818,6 +818,17 @@
    "standard": true,
    "genere": "Teatro",
    "tipo": "Musical"
+  },
+  {
+   "nome": "Giornale – ferraratoday.it",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "citynews",
+   "url": "https://www.ferraratoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   }
  ],
  "to": [
@@ -1804,6 +1815,17 @@
    "citta": "fc",
    "metodo": "citynews",
    "url": "https://www.forlitoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Giornale – cesenatoday.it",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "citynews",
+   "url": "https://www.cesenatoday.it/eventi/",
    "luogo_da_evento": true,
    "misto": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
@@ -3456,6 +3478,32 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Turismo Mantova",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "elenco",
+   "url": "https://www.turismo.mantova.it/index.php/eventi",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
+  },
+  {
+   "nome": "Mantovauno – eventi",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "elenco",
+   "url": "https://mantovauno.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "pd": [
@@ -3614,6 +3662,19 @@
    "misto": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Turismo Padova",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "elenco",
+   "url": "https://www.turismopadova.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "ca": [
@@ -4963,6 +5024,17 @@
    "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
    "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
    "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; confermato con prova_lettori il 13/12 (nu 10, or 4, su 8, ca 3, ss 12 date)"
+  },
+  {
+   "nome": "Giornale – sassaritoday.it",
+   "comune": "",
+   "citta": "ss",
+   "metodo": "citynews",
+   "url": "https://www.sassaritoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   }
  ],
  "br": [
@@ -5087,6 +5159,19 @@
    "misto": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Comune di Brindisi – eventi",
+   "comune": "",
+   "citta": "br",
+   "metodo": "elenco",
+   "url": "https://www.comune.brindisi.it/vivere-il-comune/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "pg": [
@@ -5685,6 +5770,19 @@
    "misto": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Visit Brescia",
+   "comune": "",
+   "citta": "bs",
+   "metodo": "elenco",
+   "url": "https://www.visitbrescia.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "bg": [
@@ -5798,6 +5896,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Eppen – Eco di Bergamo",
+   "comune": "",
+   "citta": "bg",
+   "metodo": "elenco",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "tv": [
@@ -6314,6 +6425,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Giornale – viterbotoday.it",
+   "comune": "",
+   "citta": "vt",
+   "metodo": "citynews",
+   "url": "https://www.viterbotoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   }
  ],
  "cb": [
@@ -11598,6 +11720,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Comune di Enna – eventi",
+   "comune": "",
+   "citta": "en",
+   "metodo": "elenco",
+   "url": "https://www.comune.enna.it/vivere-enna/eventi",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "ct": [
@@ -12411,6 +12546,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Comune di Crotone – eventi",
+   "comune": "",
+   "citta": "kr",
+   "metodo": "elenco",
+   "url": "https://www.comune.crotone.it/vivere-il-comune/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "max": 40,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "prova": true,
+   "nota": "14/12/2026: in prova"
   }
  ],
  "cz": [
@@ -12987,6 +13135,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Giornale – tarantotoday.it",
+   "comune": "",
+   "citta": "ta",
+   "metodo": "citynews",
+   "url": "https://www.tarantotoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   }
  ],
  "pz": [
@@ -13789,6 +13948,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Giornale – sondriotoday.it",
+   "comune": "",
+   "citta": "so",
+   "metodo": "citynews",
+   "url": "https://www.sondriotoday.it/eventi/",
+   "luogo_da_evento": true,
+   "misto": true,
+   "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
+   "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
   }
  ],
  "mb": [
