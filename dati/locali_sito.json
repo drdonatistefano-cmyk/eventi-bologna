@@ -5253,6 +5253,38 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Matera Welcome EVENTS (jsonld)",
+   "comune": "Matera",
+   "metodo": "jsonld",
+   "url": "https://events.materawelcome.it",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare"
+  },
+  {
+   "nome": "Matera Welcome EVENTS (elenco)",
+   "comune": "Matera",
+   "metodo": "elenco",
+   "url": "https://events.materawelcome.it",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare",
+   "link": "/events/view/[a-z0-9-]+/[0-9]+/[a-z0-9_-]+$",
+   "max": 60
+  },
+  {
+   "nome": "Matera Welcome EVENTS (ics)",
+   "comune": "Matera",
+   "metodo": "ics",
+   "url": "https://events.materawelcome.it/events/ical",
+   "genere": "Teatro",
+   "misto": true,
+   "luogo_da_evento": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise, lettore da provare"
   }
  ],
  "bs": [
