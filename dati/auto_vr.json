@@ -1,30 +1,6 @@
 {
- "aggiunti": [
-  "mostra 2026-11-07→2027-01-31 Alla Fondazione Fioroni di Legnago la mostra “Comune sentire” – Fondazione Fioroni – Casa Museo (Citynews)",
-  "mostra 2026-10-01→2027-01-12 Alla Biblioteca Capitolare di Verona la mostra dedicata a Scipione Maffei – Biblioteca Capitolare di Verona (Citynews)",
-  "mostra 2026-10-25→2026-12-20 “Andrea Jori. Fenomenologia di Pinocchio: Processi identitari dai miti arcaici alla metamorfosi del digitale” – Fondazione Centro Studi Campostrini (Citynews)",
-  "mostra 2026-09-22→2027-01-06 Raffaello Galiotto in mostra al Museo archeologico al Teatro Romano: \"Pieghe di pietra\" – Museo Archeologico al Teatro Romano (Citynews)",
-  "mostra 2026-12-10→2027-01-10 Alla Biblioteca Frinzi la mostra fotografica “Veronensis” – Biblioteca Arturo Frinzi (Citynews)",
-  "mostra 2026-11-21→2026-12-18 “In Humanitate” – Atelier Alice Voglino (Citynews)",
-  "2026-12-16 Aspettando Beethoven – Teatro Filarmonico (Teatro Filarmonico)",
-  "2026-12-16 Calendario Spettacoli – Teatro Filarmonico (Teatro Filarmonico)",
-  "2026-12-16 Musei in musica: i concerti da camera di Fondazione Arena – Teatro Filarmonico (Teatro Filarmonico)",
-  "2027-09-29 Antonello Venditti – Arena di Verona (Songkick – concerti)",
-  "2026-12-19 Candlelight Special: i Grandi Classici del Natale – Sala Lounge Arch (veronaevents – concerti)",
-  "2026-12-19 Dinner & Live Music – Piazzetta Scalette Rubiani (veronaevents – concerti)",
-  "2026-12-20 Una voce che continua a cantare – Parrocchia Santa Maria Regina (veronaevents – concerti)",
-  "2027-01-25 Massimiliano Ferrati e i Fiati di Venezia – Sala Maffeiana (veronaevents – concerti)",
-  "2027-01-30 SATANTANGO Live – Damage Inc (veronaevents – concerti)",
-  "2027-02-04 Candlelight: Tributo ad Adele – Sala Lounge Arch (veronaevents – concerti)",
-  "2027-02-05 NOCTURNAL DEPRESSION (The Last Italian Rites) + Stormcrow + Guests TBA – Damage Inc (veronaevents – concerti)",
-  "2027-02-12 ENTHRONED (UNICA DATA IT ) + Nel Buio + Sum herald + Guest TBA – Damage Inc (veronaevents – concerti)",
-  "2027-02-16 Andrea Cicalese, Massimo Spada – Sala Maffeiana (veronaevents – concerti)",
-  "2027-02-19 Piccola Orchestra Delle Osterie di Fuori Porta – Teatro Alcione (VR) (veronaevents – concerti)",
-  "2027-02-15 BELLE RIPIENE “Una gustosa commedia dimagrante” – Teatro Nuovo (veronaevents – teatro)",
-  "2027-02-16 Nessuno – Teatro Nuovo (veronaevents – teatro)",
-  "2027-02-20 Il Fuoco Era la Cura – Teatro Camploy (VR) (veronaevents – teatro)"
- ],
- "link_biglietti": 1,
+ "aggiunti": [],
+ "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -47,13 +23,18 @@
   },
   "Citynews – mostre": {
    "letti": 10,
-   "aggiunti": 6,
+   "aggiunti": 0,
    "esito": "10 schede, 10 con dati"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
   },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – musical": {
@@ -68,7 +49,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -96,56 +77,59 @@
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 24
+    "secondi": 28
    },
    "Teatro Filarmonico": {
     "sul_sito": 8,
     "in_guida": 9,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 31
+    "secondi": 23
    },
    "Teatro Camploy": {
     "sul_sito": 13,
     "in_guida": 14,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 73
+    "secondi": 56
    },
    "Songkick – concerti": {
     "sul_sito": 23,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
    "veronaevents – concerti": {
     "sul_sito": 42,
     "in_guida": 0,
-    "aggiunti": 10,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 270
    },
    "veronaevents – teatro": {
     "sul_sito": 30,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 271
+    "secondi": 272
    },
    "veronaevents – opera": {
     "sul_sito": 56,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 261
+    "secondi": 260
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/verona/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/verona/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T10:27",
- "eventi_totali": 255,
- "mostre_totali": 11
+ "data": "2026-12-14T11:02",
+ "eventi_totali": 222,
+ "mostre_totali": 14
 }

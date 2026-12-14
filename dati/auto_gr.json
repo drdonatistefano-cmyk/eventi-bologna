@@ -1,40 +1,8 @@
 {
  "aggiunti": [
-  "2027-02-27 Una Notte Per Faber – Teatro Moderno Grosseto (Il Tacco di Bacco – concerti)",
-  "2027-03-19 Canto Libero Omaggio a Battisti e Mogol – Teatro Moderno Grosseto (Il Tacco di Bacco – concerti)",
-  "2027-11-06 Diodato – Teatro Moderno Grosseto (Il Tacco di Bacco – concerti)",
-  "2027-01-23 Giovanni Storti e Stefano Mancuso – Teatro Moderno Grosseto (Il Tacco di Bacco – spettacoli)",
-  "2027-02-07 Wasabi – Teatro Moderno Grosseto (Il Tacco di Bacco – spettacoli)",
-  "2027-02-14 Marco Travaglio – Teatro Moderno Grosseto (Il Tacco di Bacco – spettacoli)",
-  "2026-12-26 Cenerentola – Teatro Moderno Grosseto (Il Tacco di Bacco – musical)",
-  "2027-01-06 A Christmas Carol – Teatro Moderno Grosseto (Il Tacco di Bacco – musical)",
-  "2027-01-08 L’attrice – Teatro Moderno (Teatro Moderno)",
-  "2027-01-10 Movies the show – Teatro Moderno (Teatro Moderno)",
-  "2027-01-24 Mi separo 1 – Teatro Moderno (Teatro Moderno)",
-  "2027-01-29 Innuendo Experience – Teatro Moderno (Teatro Moderno)",
-  "2027-02-03 Totalmente incompatibili – Teatro Moderno (Teatro Moderno)",
-  "2027-02-05 Lina Sastri – Teatro Moderno (Teatro Moderno)",
-  "2027-02-06 Bubbles Revolution – Teatro Moderno (Teatro Moderno)",
-  "2027-02-07 Shamzy – Teatro Moderno (Teatro Moderno)",
-  "2027-02-21 Buongiorno, Ministro! – Teatro Moderno (Teatro Moderno)",
-  "2027-02-26 Il Lago dei Cigni – Teatro Moderno (Teatro Moderno)",
-  "2027-03-06 Big One -The European Pink Floyd Show – Teatro Moderno (Teatro Moderno)",
-  "2027-03-08 Maccio Capatonda – Teatro Moderno (Teatro Moderno)",
-  "2027-03-14 Grupo Compay Segundo – Teatro Moderno (Teatro Moderno)",
-  "2027-04-02 A Cena con Sorpresa – Teatro Moderno (Teatro Moderno)",
-  "2027-04-03 Danilo Rea \"Piano Solo\" – Teatro Moderno (Teatro Moderno)",
-  "2027-04-10 soul legacy – Teatro Moderno (Teatro Moderno)",
-  "2027-04-13 Biagio Izzo – Teatro Moderno (Teatro Moderno)",
-  "2027-04-17 Michela Borgia – Teatro Moderno (Teatro Moderno)",
-  "2027-05-09 Incanti – Teatro Moderno (Teatro Moderno)",
-  "2027-05-14 Michael – Teatro Moderno (Teatro Moderno)",
-  "2027-05-16 Alice nel paese delle meraviglie il musical – Teatro Moderno (Teatro Moderno)",
-  "2027-10-23 Maradona El Diego – Teatro Moderno (Teatro Moderno)",
-  "spettacolo 2027-03-20 Samuele Rossi - Gli Sfoghi del Rossi in viaggio... – Chiostro Fonderia Leopolda (cartelloni, TicketOne)",
-  "spettacolo 2027-04-02 De Andrè la Storia - Anime Salve 30° tour – Chiostro Fonderia Leopolda (cartelloni, TicketOne)",
-  "spettacolo 2027-04-10 Gianmaria Vassallo - TUTTOTOSCANO - niuediscion – Chiostro Fonderia Leopolda (cartelloni, TicketOne)"
+  "mostra 2027-01-16→2027-02-14 IL RITMO DELLA VITA. Vecchi e bambini nella fotografia umanista del XX e XXI secolo – Polo Culturale Le Clarisse (Cose di Casa)"
  ],
- "link_biglietti": 5,
+ "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -55,6 +23,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 1,
+   "lette": 1,
+   "aggiunti": 1
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -64,16 +42,16 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -101,7 +79,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -113,7 +91,7 @@
    "Il Tacco di Bacco – musical": {
     "sul_sito": 2,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 11
    },
@@ -122,25 +100,24 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Moderno": {
     "sul_sito": 28,
     "in_guida": 22,
-    "aggiunti": 22,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 84
+    "secondi": 70
    }
   }
  },
  "errori": [
   "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
-  "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
+  "https://www.cosedicasa.com/mostre/provincia/grosseto/mese/dicembre-2026: HTTP Error 404: Not Found"
  ],
- "descrizioni_migliorate": 5,
- "link_ticketone": 3,
- "dai_cartelloni": 3,
- "data": "2026-12-13T17:59",
+ "link_ticketone": 0,
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T11:03",
  "eventi_totali": 33,
- "mostre_totali": 0
+ "mostre_totali": 1
 }

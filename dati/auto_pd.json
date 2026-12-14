@@ -1,26 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2026-12-12→2027-03-29 L'universo eclettico di Angelo Rinaldi tra segno, forma e colore – Palazzo Zuckermann (arte.it)",
-  "mostra 2026-11-29→2027-01-10 Tony Gallo porta a Padova la sua \"Melancholy\": 60 tele e 12 sculture alla Galleria Cavour – Galleria civica Cavour (Citynews)",
-  "mostra 2026-09-25→2027-01-30 Emma Talbot, “Ancestral Energies. Transformations of Mind and Matter” a 21Art Padova – 21Art Padova - Palazzo Colonne (Citynews)",
-  "mostra 2026-12-08→2027-05-09 Nel bicentenario di Collodi, agli Eremitani la mostra \"Pinocchio: The Immersive Story\" – Sala Ipogea del Museo Eremitani (Citynews)",
-  "mostra 2026-12-12→2027-01-31 Undici artisti, undici interpretazioni, undici opere uniche: “EVA, tra arte e design” negli spazi di Gabriela Herma Art Studio – Gabriela Herma Art Studio (Citynews)",
-  "mostra 2026-11-19→2026-12-20 \"Oltre la copertina, Padova contemporanea nello sguardo degli artisti\" – Gallery IN Padova (Citynews)",
-  "mostra 2026-11-21→2027-03-07 \"Pensieri Preziosi\" XXI edizione, la mostra con la collezione di Pilar Garrigosa all'Oratorio di San Rocco – Oratorio di San Rocco (Citynews)",
-  "mostra 2026-12-04→2027-01-16 \"Natale, una festa per due. Alle origini di Babbo Natale e della Befana\" – Biblioteca Comunale Villa Ferri (Citynews)",
-  "mostra 2026-12-12→2027-02-28 Nader Khaleghpour con opere inedite: \"Carte d'Oriente Carte d'Occidente\" al MAC di Teolo – MAC Dino Formaggio, Palazzetto dei Vicari (Citynews)",
-  "mostra 2026-12-15→2027-01-12 A cinque anni dalla donazione, la mostra \"La segreta geografia degli oggetti\" racconta Armando Morbiato – Museo di Geografia (Citynews)",
-  "2027-07-04 kneecap – Parcheggio Nord Stadio Euganeo (Songkick – concerti)",
-  "2026-12-18 Venerdì 18 Dicembre – Big Club (Big Club)",
-  "2026-12-19 Sabato 19 Dicembre – Big Club (Big Club)",
-  "2026-12-25 Venerdì 25 Dicembre – Big Club (Big Club)",
-  "2026-12-26 Sabato 26 Dicembre – Big Club (Big Club)",
-  "2026-12-31 Blog Archives – Big Club (Big Club)",
-  "2027-01-30 Blog Archives – Big Club (Big Club)",
-  "2027-01-30 Prossime serate – Big Club (Big Club)",
-  "spettacolo 2027-04-03 La vedova allegra - Compagnia italiana di Operette – Gran Teatro Geox (cartelloni, TicketOne)",
-  "spettacolo 2027-04-09 Giorgio Panariello - E se domani – Gran Teatro Geox (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -32,9 +11,9 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 4,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "scartate": {
-    "già in guida": 3
+    "già in guida": 4
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -44,13 +23,18 @@
   },
   "Citynews – mostre": {
    "letti": 14,
-   "aggiunti": 9,
+   "aggiunti": 0,
    "esito": "14 schede, 14 con dati"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
   },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -79,19 +63,19 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Songkick – concerti": {
     "sul_sito": 46,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
@@ -104,17 +88,20 @@
    },
    "Big Club": {
     "sul_sito": 8,
-    "in_guida": 13,
-    "aggiunti": 7,
+    "in_guida": 12,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 26
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/padova/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/padova/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
- "dai_cartelloni": 2,
- "data": "2026-12-14T10:23",
- "eventi_totali": 157,
- "mostre_totali": 13
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T10:49",
+ "eventi_totali": 147,
+ "mostre_totali": 20
 }

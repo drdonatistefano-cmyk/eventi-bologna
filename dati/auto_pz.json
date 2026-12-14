@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "spettacolo 2027-02-24 I Ditelo Voi - Tour se Potrei – Teatro Don Bosco (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -22,6 +20,16 @@
    "letti": 1,
    "aggiunti": 0,
    "esito": "ok"
+  },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
   },
   "visitromagna": {
    "letti": 0,
@@ -95,11 +103,13 @@
   }
  },
  "errori": [
-  "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})"
+  "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})",
+  "https://www.cosedicasa.com/mostre/provincia/potenza/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/potenza/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
- "dai_cartelloni": 1,
- "data": "2026-12-13T19:08",
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T11:04",
  "eventi_totali": 6,
  "mostre_totali": 1
 }
