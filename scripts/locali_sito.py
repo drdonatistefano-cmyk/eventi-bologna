@@ -553,7 +553,40 @@ def m_ertfvg(c, pagine=None):
     return out
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg}
+def righe_di(h):
+    """Il testo di una pagina riga per riga (una riga per blocco HTML), senza righe vuote."""
+    h = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<noscript.*?</noscript>", " ", h or "")
+    h = re.sub(r"(?i)<br\s*/?>|</(?:p|div|h[1-6]|li|span|a|td|tr|strong|em|b)>", "\n", h)
+    return [x for x in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", r))).strip() for r in h.split("\n")) if x]
+
+
+def m_righe(c, pagine=None):
+    """14/12/2026 (Teramo, ultime province spente): pagine di stagione scritte a righe, senza dati strutturati:
+    «Titolo / Interpreti / martedì 19 gennaio 2027 ore 20:30 / Luogo» (primoriccitelli.it). Si cerca ogni riga con la data
+    completa; il titolo è «prima» righe sopra (2), gli interpreti la riga sopra se «prima» è 2, il luogo la riga sotto.
+    pagine: dizionario {indirizzo: html} per le prove senza rete."""
+    u = c["url"]
+    if pagine is not None: h = pagine.get(u, "")
+    else:
+        if not permesso(u): return []
+        _, h = get(u)
+    r = righe_di(h); out = []
+    mesi = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+    prima = int(c.get("prima", 2))
+    for i, x in enumerate(r):
+        m = re.fullmatch(r"(?i)(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\s+(\d{1,2})\s+(%s)\s+(\d{4})(?:\s*(?:ore|alle)\s*(\d{1,2})[:.](\d{2}))?" % "|".join(mesi), x)
+        if not m or i < prima: continue
+        try: g = datetime.date(int(m.group(3)), mesi.index(m.group(2).lower()) + 1, int(m.group(1)))
+        except ValueError: continue
+        ora = f"{int(m.group(4)):02d}:{m.group(5)}" if m.group(4) else ""
+        tit = r[i - prima]; artisti = r[i - 1] if prima == 2 else ""
+        sede = r[i + 1] if i + 1 < len(r) else ""
+        out.append({"titolo": tit + (f" – {artisti}" if artisti else ""), "data": g.isoformat(), "fino": g.isoformat(), "ora": ora,
+                    "fonte": u, "biglietti": "", "descrizione": "", "categorie": "", "sede": sede})
+    return out
+
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
 
 
 def leggi(c):
