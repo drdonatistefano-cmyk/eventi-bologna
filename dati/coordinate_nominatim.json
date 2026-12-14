@@ -20135,7 +20135,17 @@
 "Muggia, provincia di Trieste": "2026-12-14",
 "Muggia, città metropolitana di Trieste": "2026-12-14",
 "P|Muggia, città metropolitana di Trieste": "2026-12-14",
-"Ristorante Antico Spazzacamino, Trieste": "2026-12-14"
+"Ristorante Antico Spazzacamino, Trieste": "2026-12-14",
+"Exma - Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"P|Exma - Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"Teatro Comunale D'Annunzio, Latina": "2026-12-14",
+"Teatro Comunale Gigi Proietti, Priverno": "2026-12-14",
+"P|Teatro Comunale Gigi Proietti, Priverno": "2026-12-14",
+"Basilica Cattedrale, Messina": "2026-12-14",
+"Spazi pubblici di Matera Matera, Matera": "2026-12-14",
+"Teatro Lea Padovani, Montalto di Castro": "2026-12-14",
+"P|Teatro Lea Padovani, Montalto di Castro": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -131392,6 +131402,165 @@
 "nome": "Acquario di Genova",
 "classe": "tourism",
 "comune": "Genova"
+}
+],
+"Exma - Centro comunale d'arte e cultura, Cagliari": [],
+"P|Exma - Centro comunale d'arte e cultura, Cagliari": [],
+"Centro comunale d'arte e cultura, Cagliari": [],
+"P|Centro comunale d'arte e cultura, Cagliari": [
+{
+"lat": 43.7156502,
+"lon": 10.3997452,
+"tipo": "museum",
+"nome": "Palazzo Blu - Museo d'Arte e Cultura",
+"classe": "tourism",
+"comune": "Pisa",
+"fonte": "photon"
+}
+],
+"W|Exma - Centro comunale d'arte e cultura|Cagliari": [],
+"Teatro Comunale D'Annunzio, Latina": [],
+"P|Teatro Comunale D'Annunzio, Latina": [
+{
+"lat": 41.4632385,
+"lon": 12.9057306,
+"tipo": "theatre",
+"nome": "Teatro Gabriele D'Annunzio",
+"classe": "amenity",
+"comune": "Latina",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale D'Annunzio|Latina": [],
+"Teatro Comunale Gigi Proietti, Priverno": [],
+"P|Teatro Comunale Gigi Proietti, Priverno": [],
+"W|Teatro Comunale Gigi Proietti|Priverno": [],
+"Priverno, provincia di Latina": [
+{
+"lat": 41.4726165,
+"lon": 13.1798388,
+"tipo": "administrative",
+"nome": "Priverno",
+"classe": "boundary",
+"comune": "Priverno"
+}
+],
+"Basilica Cattedrale, Messina": [],
+"P|Basilica Cattedrale, Messina": [
+{
+"lat": 40.1800014,
+"lon": 18.0304724,
+"tipo": "place_of_worship",
+"nome": "Basilica cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Nardò",
+"fonte": "photon"
+},
+{
+"lat": 43.4017869,
+"lon": 10.8589964,
+"tipo": "place_of_worship",
+"nome": "Basilica Cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Volterra",
+"fonte": "photon"
+},
+{
+"lat": 40.8213887,
+"lon": 14.1205425,
+"tipo": "place_of_worship",
+"nome": "Basilica Cattedrale San Procolo Martire",
+"classe": "amenity",
+"comune": "Pozzuoli",
+"fonte": "photon"
+}
+],
+"W|Basilica Cattedrale|Messina": [
+[
+41.801,
+14.9103
+],
+[
+44.80334,
+10.33092
+],
+[
+44.059952,
+12.570276
+]
+],
+"Spazi pubblici di Matera Matera, Matera": [],
+"P|Spazi pubblici di Matera Matera, Matera": [
+{
+"lat": 40.6492124,
+"lon": 16.7042364,
+"tipo": "suburb",
+"nome": "Contrada \"Terlecchia\" Centro di Geodesia Spaziale Matera",
+"classe": "place",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.6475884,
+"lon": 16.7037587,
+"tipo": "research_institute",
+"nome": "Centro Spaziale di Matera",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.3573692,
+"lon": 16.8328406,
+"tipo": "toilets",
+"nome": "Bagni pubblici estivi",
+"classe": "amenity",
+"comune": "Bernalda",
+"fonte": "photon"
+}
+],
+"W|Spazi pubblici di Matera Matera|Matera": [],
+"Teatro Lea Padovani, Montalto di Castro": [],
+"P|Teatro Lea Padovani, Montalto di Castro": [],
+"W|Teatro Lea Padovani|Montalto di Castro": [],
+"Montalto di Castro, provincia di Viterbo": [
+{
+"lat": 42.3515417,
+"lon": 11.6072988,
+"tipo": "administrative",
+"nome": "Montalto di Castro",
+"classe": "boundary",
+"comune": "Montalto di Castro"
+}
+],
+"Capranica, provincia di Viterbo": [
+{
+"lat": 42.2564918,
+"lon": 12.1776114,
+"tipo": "administrative",
+"nome": "Capranica",
+"classe": "boundary",
+"comune": "Capranica"
+}
+],
+"Teatro Massimo, Pescara": [
+{
+"lat": 42.4637776,
+"lon": 14.2128492,
+"tipo": "cinema",
+"nome": "Cineteatro Massimo",
+"classe": "amenity",
+"comune": "Pescara"
+}
+],
+"Teatro Circus, Pescara": [
+{
+"lat": 42.4667691,
+"lon": 14.2087684,
+"tipo": "cinema",
+"nome": "Cineteatro Circus",
+"classe": "amenity",
+"comune": "Pescara"
 }
 ]
 }
