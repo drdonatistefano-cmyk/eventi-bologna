@@ -919,7 +919,7 @@ if(grande)return false;                               // nei teatri, nelle arene
 return BALLO2.test(s);                                // party, disco, elettronica nei locali
 }
 function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\b(club|circolo|teatro|milano|bologna)\b/g,"").replace(/[^a-z0-9]/g,"")}
-var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì","Sud Sardegna":"Carbonia"};   // 14/12/2026: i tondi di Sud Sardegna portano a Carbonia nelle altre guide   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
 function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("/scorri/guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
 var GUIDA_HOME={p:"https://achplaces.com/",d:"https://achdinners.com/",s:"https://achdishes.com/"},

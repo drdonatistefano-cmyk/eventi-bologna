@@ -1024,7 +1024,7 @@ function vkey(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\
 /* 3/12 00:16 (Stefano: «tutti i link con Places e Dinners gestiti e corretti»): guide_vicine.json (scripts/guide_vicine.py)
    dice, comune per comune, se esiste la pagina vera su Places (/comune/…) e su Dinners (/citta/…). Link solo a pagine che esistono;
    se il comune non ce l'ha, quella del capoluogo; se manca anche quella, la pagina principale della guida. */
-var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì"};   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
+var GV=null,CAPO_DIVERSO={"Forlì-Cesena":"Forlì","Sud Sardegna":"Carbonia"};   // 14/12/2026: i tondi di Sud Sardegna portano a Carbonia nelle altre guide   /* 9/12/2026: il capoluogo è il nome della città (prima un elenco fisso di 7: Roma, Napoli, Torino… avevano i tondini verso le pagine principali) */
 function capo(c){return CAPO_DIVERSO[c]||c}
 function guideVicine(){if(GV)return Promise.resolve(GV);return fetch("guide_vicine.json").then(function(r){return r.json()}).then(function(j){GV=j.comuni||{};return GV}).catch(function(){GV={};return GV})}
 /* 10/12/2026 (Stefano: «mi raccomando poi i collegamenti con places, dinners e dishes»): anche Ach's Dishes ("s") apre la
