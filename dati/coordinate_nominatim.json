@@ -19189,7 +19189,8 @@
 "Sauvar Faenza, Faenza": "2026-12-14",
 "Faenza Uno Café, Faenza": "2026-12-14",
 "Arena Saracena, Cirò Marina": "2026-12-14",
-"Bar della Secante, Cesena": "2026-12-14"
+"Bar della Secante, Cesena": "2026-12-14",
+"Cinema Costantino, Macomer": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -108217,5 +108218,67 @@
 "fonte": "photon"
 }
 ],
-"W|Bar della Secante|Cesena": []
+"W|Bar della Secante|Cesena": [],
+"Museo MAN, Nuoro": [
+{
+"lat": 40.3214448,
+"lon": 9.3336531,
+"tipo": "museum",
+"nome": "MAN - Museo d'Arte della Provincia di Nuoro",
+"classe": "tourism",
+"comune": "Nùgoro/Nuoro"
+}
+],
+"W|Museo MAN|Nuoro": [],
+"Cinema Garibaldi, Tortolì": [
+{
+"lat": 39.9264073,
+"lon": 9.6591247,
+"tipo": "cinema",
+"nome": "Cinema Garibaldi",
+"classe": "amenity",
+"comune": "Tortolì"
+}
+],
+"Cinema Costantino, Macomer": [],
+"P|Cinema Costantino, Macomer": [
+{
+"lat": 40.2595591,
+"lon": 8.7684561,
+"tipo": "residential",
+"nome": "Via Costantino Nivola",
+"classe": "highway",
+"comune": "Macumere/Macomèr",
+"fonte": "photon"
+}
+],
+"W|Cinema Costantino|Macomer": [],
+"Macomer, provincia di Nuoro": [
+{
+"lat": 40.2651904,
+"lon": 8.7813868,
+"tipo": "administrative",
+"nome": "Macumere/Macomer",
+"classe": "boundary",
+"comune": "Macumere/Macomer"
+}
+],
+"Palazzo D’Aronco Udine, Udine": [
+{
+"lat": 46.0626614,
+"lon": 13.2346167,
+"tipo": "board",
+"nome": "Palazzo d'Aronco",
+"classe": "information",
+"comune": "Udine"
+},
+{
+"lat": 46.527913,
+"lon": 13.015262,
+"tipo": "yes",
+"nome": "Palazzo d'Aronco",
+"classe": "building",
+"comune": "Paluzza"
+}
+]
 }
