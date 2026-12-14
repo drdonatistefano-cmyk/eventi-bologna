@@ -35,4 +35,11 @@ S.get = finto
 S.ora_roma = lambda s: datetime.datetime.fromisoformat(s)
 b = S.lba_auto()
 assert len(b) == 1 and b[0]["citta"] == "Roma", b
+# 14/12/2026 (Pisa senza sport): Serie B da tuttomercatoweb quando fixturedownload e openfootball non l'hanno
+d2 = S.OGGI + datetime.timedelta(days=20)
+MM = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"][d2.month - 1]
+tmw = (f'<a>Giornata n. 19</a><div class="row"> <div class="col-sm-7 col-8">Lazio-Pisa</div> <div class="col-sm-5 col-4 text-center">dom {d2.day} {MM}, 15:00</div></div>'
+       f'<div class="row"> <div class="col-sm-7 col-8">Lazio-Bari</div> <div class="col-sm-5 col-4 text-center"><a href="x">3-3</a></div></div>')
+p_ = S.tmw_partite(tmw, S.OGGI.year if S.OGGI.month >= 7 else S.OGGI.year - 1)
+assert p_ == [("19", "Lazio", "Pisa", d2, "15:00")], p_
 print("prova_sport_auto: riuscita")

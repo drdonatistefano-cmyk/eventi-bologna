@@ -517,7 +517,7 @@ CASA_CALCIO = {"Roma": "Roma", "Lazio": "Roma", "Napoli": "Napoli", "Juventus": 
                "Carrarese": "Carrara", "Juve Stabia": "Castellammare di Stabia", "Virtus Entella": "Chiavari", "Cosenza": "Cosenza",
                "Reggina": "Reggio di Calabria", "Foggia": "Foggia", "Taranto": "Taranto", "Catania": "Catania", "Messina": "Messina",
                "Trapani": "Trapani", "Latina": "Latina", "Rimini": "Rimini", "Ravenna": "Ravenna", "Piacenza": "Piacenza",
-               "Alessandria": "Alessandria", "Novara": "Novara", "Pro Vercelli": "Vercelli", "Vercelli": "Vercelli"}
+               "Alessandria": "Alessandria", "Ascoli": "Ascoli Piceno", "Novara": "Novara", "Pro Vercelli": "Vercelli", "Vercelli": "Vercelli"}
 
 
 # stadi delle squadre di Serie B (openfootball non scrive lo stadio): una squadra che manca qui si salta, non si inventa
@@ -529,7 +529,9 @@ STADI_B = {"Palermo": "Stadio Renzo Barbera", "Bari": "Stadio San Nicola", "Pesc
            "Cosenza": "Stadio San Vito-Gigi Marulla", "Brescia": "Stadio Mario Rigamonti", "Cremonese": "Stadio Giovanni Zini",
            "Frosinone": "Stadio Benito Stirpe", "Venezia": "Stadio Pier Luigi Penzo", "Pisa": "Arena Garibaldi", "Perugia": "Stadio Renato Curi",
            "Arezzo": "Stadio Città di Arezzo", "Triestina": "Stadio Nereo Rocco", "Ternana": "Stadio Libero Liberati",
-           "Catania": "Stadio Angelo Massimino", "Foggia": "Stadio Pino Zaccheria", "Virtus Entella": "Stadio Comunale di Chiavari"}
+           "Catania": "Stadio Angelo Massimino", "Foggia": "Stadio Pino Zaccheria", "Virtus Entella": "Stadio Comunale di Chiavari",
+           "Hellas Verona": "Stadio Marcantonio Bentegodi", "Parma": "Stadio Ennio Tardini", "Ascoli": "Stadio Cino e Lillo Del Duca",
+           "Vicenza": "Stadio Romeo Menti"}
 
 
 def _qui():
@@ -542,6 +544,28 @@ def _nel_perimetro(comune): return bool(comune) and comune.strip().lower() in _q
 
 def _sq(nome, sport, sito):
     return {"nome": nome, "sport": sport, "sito": sito}
+
+
+MESI_TMW = {"gen": 1, "feb": 2, "mar": 3, "apr": 4, "mag": 5, "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10, "nov": 11, "dic": 12}
+
+
+def tmw_partite(h, anno):
+    """14/12/2026: calendario di una lega da tuttomercatoweb.com/calendario_classifica/<lega>/<stagione>. Le partite giocate hanno il
+    risultato, quelle da giocare «dom 27 dic, 15:00»: si prendono solo queste. Dà (giornata, casa, ospite, data, ora)."""
+    out, gior = [], ""
+    for blocco in re.split(r'(?=Giornata n\. \d+)', h or ""):
+        n = re.match(r"Giornata n\. (\d+)", blocco)
+        if n: gior = n.group(1)
+        for sq, quando in re.findall(r'col-sm-7 col-8">([^<]+?)</div>\s*<div class="col-sm-5 col-4 text-center">(.*?)</div>', blocco):
+            q = re.sub(r"<[^>]+>", "", quando).strip()
+            m = re.search(r"(\d{1,2}) (gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)\w*,?\s*(\d{1,2}:\d{2})?", q)
+            if not m or "-" not in sq: continue
+            casa, osp = [x.strip() for x in html.unescape(sq).split("-", 1)]
+            mese = MESI_TMW[m.group(2)]
+            try: g = datetime.date(anno if mese >= 7 else anno + 1, mese, int(m.group(1)))
+            except ValueError: continue
+            out.append((gior, casa, osp, g, (m.group(3) or "").zfill(5) if m.group(3) else ""))
+    return out
 
 
 def serie_a_auto():
@@ -580,7 +604,26 @@ def serie_a_auto():
             sq = _sq(casa, "Calcio", "https://www.legab.it/")
             out.append(partita("serie-b", sq, g, (m.get("time") or "")[:5], casa, breve(m.get("team2", "")), stadio, com,
                                "Serie B", f"Serie B, {GIORNATA(n.group(0) if n else '')}." + ("" if m.get("time") else " Orario da confermare."), sq["sito"]))
-    if nonnote: R["squadre_senza_comune"] = sorted(x for x in nonnote if x)[:60]
+    if not any(v["tipo"] == "Serie B" for v in out):   # 14/12/2026 (Pisa senza sport): né fixturedownload né openfootball
+        h = get(f"https://www.tuttomercatoweb.com/calendario_classifica/serie_b/{anno}-{anno + 1}", tent=2) or ""   # hanno la B 2026/27
+        for gior, casa, osp, g, ora in tmw_partite(h, anno):
+            com, stadio = CASA_CALCIO.get(casa), STADI_B.get(casa)
+            if not com or not stadio: nonnote.add(casa); continue
+            if not _nel_perimetro(com) or not dentro(g): continue
+            sq = _sq(casa, "Calcio", "https://www.legab.it/")
+            out.append(partita("serie-b", sq, g, ora, casa, osp, stadio, com, "Serie B",
+                               f"Serie B, {GIORNATA(gior)}." + ("" if ora else " Orario da confermare."), sq["sito"]))
+    # 14/12/2026 (Stefano: «Pisa non ha sport»): anche la Serie C (tre gironi nella stessa pagina); una squadra senza comune e stadio
+    # scritti in CASA_CALCIO e STADI_B si salta e finisce nell'elenco «squadre_senza_comune», da completare
+    h = get(f"https://www.tuttomercatoweb.com/calendario_classifica/serie_c/{anno}-{anno + 1}", tent=2) or ""
+    for gior, casa, osp, g, ora in tmw_partite(h, anno):
+        com, stadio = CASA_CALCIO.get(casa), STADI_B.get(casa)
+        if not com or not stadio: nonnote.add(casa); continue
+        if not _nel_perimetro(com) or not dentro(g): continue
+        sq = _sq(casa, "Calcio", "https://www.lega-pro.com/")
+        out.append(partita("serie-c", sq, g, ora, casa, osp, stadio, com, "Serie C",
+                           f"Serie C, {GIORNATA(gior)}." + ("" if ora else " Orario da confermare."), sq["sito"]))
+    if nonnote: R["squadre_senza_comune"] = sorted(x for x in nonnote if x)[:120]
     R["fonti"]["calcio_auto"] = len(out)
     return out
 
