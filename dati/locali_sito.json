@@ -12475,21 +12475,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "AMA Calabria – eventi",
-   "metodo": "jsonld",
-   "url": [
-    "https://www.amaeventi.org/eventi/",
-    "https://www.amaeventi.org/eventi/lista/?tribe-bar-date=2026-12-14",
-    "https://www.amaeventi.org/eventi/lista/page/2/"
-   ],
-   "citta": "kr",
-   "comune": "",
-   "luogo_da_evento": true,
-   "comune_obbligatorio": true,
-   "max": 120,
-   "note": "14/12/2026: circuito regionale AMA Calabria, solo i comuni della provincia"
   }
  ],
  "cz": [
@@ -12718,17 +12703,12 @@
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
   },
   {
-   "nome": "AMA Calabria – eventi",
+   "nome": "AMA Calabria – stagione di Vibo Valentia",
    "metodo": "jsonld",
-   "url": [
-    "https://www.amaeventi.org/eventi/",
-    "https://www.amaeventi.org/eventi/lista/?tribe-bar-date=2026-12-14",
-    "https://www.amaeventi.org/eventi/lista/page/2/"
-   ],
+   "url": "https://www.amaeventi.org/eventi/categoria/teatro/stvv2627e/",
    "citta": "vv",
    "comune": "",
    "luogo_da_evento": true,
-   "comune_obbligatorio": true,
    "max": 120,
    "note": "14/12/2026: circuito regionale AMA Calabria, solo i comuni della provincia"
   }
