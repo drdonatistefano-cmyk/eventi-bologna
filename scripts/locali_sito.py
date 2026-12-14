@@ -608,7 +608,45 @@ def m_righe(c, pagine=None):
     return out
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
+TACCO_CAT = {"concerti": ("", ""), "teatro": ("Teatro", ""), "cabaret & comedy": ("Teatro", "Comicità"), "danza": ("Teatro", "Danza"),
+             "musical": ("Teatro", "Musical"), "jazz e dintorni": ("Jazz", ""), "classica, lirica, sinfonica": ("Classica", ""),
+             "vita notturna": ("Serate e club", "Serata"), "spettacoli per bambini": ("Teatro", "Per ragazzi")}
+
+
+def m_tacco_pdf(c, pagine=None):
+    """14/12/2026 (Stefano 20:43 «agende… vai a vedere i siti»): la pagina «Stampa gli eventi» del Tacco di Bacco di una città
+    (iltaccodibacco.it/<città>/pdf/) elenca TUTTI gli eventi della zona, anche quelli che le pagine per categoria non mostrano:
+    «Giovedì 10 dicembre 2026 / 21:00 · Aosta, Cinema Teatro Giacosa · Titolo · Categoria · Info: …». Si tengono solo gli
+    spettacoli (TACCO_CAT) nei comuni della provincia c["citta"] (dati/comuni_italia.json); mostre, sagre e incontri no."""
+    u = c["url"]
+    if pagine is not None: h = pagine.get(u, "")
+    else:
+        if not permesso(u): return []
+        _, h = get(u)
+    r = righe_di(h); out = []
+    mesi = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+    try: com = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"]
+    except (OSError, ValueError, KeyError): com = {}
+    sig = (c.get("citta") or "").upper()
+    for i, x in enumerate(r):
+        m = re.fullmatch(r"(?i)(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\s+(\d{1,2})\s+(%s)\s+(\d{4})(?:\s*/\s*(\d{1,2})[:.](\d{2}))?" % "|".join(mesi), x)
+        if not m or i + 3 >= len(r): continue
+        try: g = datetime.date(int(m.group(3)), mesi.index(m.group(2).lower()) + 1, int(m.group(1)))
+        except ValueError: continue
+        dove, tit, cat = r[i + 1], r[i + 2], r[i + 3]
+        paese, _, sede = dove.partition(",")
+        if com and sig and com.get(paese.strip()) != sig: continue
+        gen = TACCO_CAT.get(cat.lower().strip())
+        for k in ([] if gen else cat.lower().split(",")):
+            if k.strip() in TACCO_CAT: gen = TACCO_CAT[k.strip()]; break
+        if gen is None: continue
+        out.append({"titolo": tit, "data": g.isoformat(), "fino": g.isoformat(), "ora": f"{int(m.group(4)):02d}:{m.group(5)}" if m.group(4) else "",
+                    "fonte": u, "biglietti": "", "descrizione": "", "categorie": cat, "sede": f"{sede.strip()}, {paese.strip()}", "luogo": sede.strip(),
+                    "comune": paese.strip(), "genere": gen[0], "tipo_genere": gen[1]})
+    return out
+
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "tacco_pdf": m_tacco_pdf}
 
 
 def leggi(c):
