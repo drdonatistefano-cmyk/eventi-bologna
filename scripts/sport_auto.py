@@ -558,13 +558,19 @@ def tmw_partite(h, anno):
         if n: gior = n.group(1)
         for sq, quando in re.findall(r'col-sm-7 col-8">([^<]+?)</div>\s*<div class="col-sm-5 col-4 text-center">(.*?)</div>', blocco):
             q = re.sub(r"<[^>]+>", "", quando).strip()
-            m = re.search(r"(\d{1,2}) (gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)\w*,?\s*(\d{1,2}:\d{2})?", q)
-            if not m or "-" not in sq: continue
+            if "-" not in sq: continue
+            n2 = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{2})(?:\s+(\d{1,2}:\d{2}))?", q)   # «27/12/26 17:15» (così il sito)
+            m = None if n2 else re.search(r"(\d{1,2}) (gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)\w*,?\s*(\d{1,2}:\d{2})?", q)
+            if not n2 and not m: continue
             casa, osp = [x.strip() for x in html.unescape(sq).split("-", 1)]
-            mese = MESI_TMW[m.group(2)]
-            try: g = datetime.date(anno if mese >= 7 else anno + 1, mese, int(m.group(1)))
+            try:
+                if n2: g, ora = datetime.date(2000 + int(n2.group(3)), int(n2.group(2)), int(n2.group(1))), n2.group(4) or ""
+                else:
+                    mese = MESI_TMW[m.group(2)]
+                    g, ora = datetime.date(anno if mese >= 7 else anno + 1, mese, int(m.group(1))), m.group(3) or ""
             except ValueError: continue
-            out.append((gior, casa, osp, g, (m.group(3) or "").zfill(5) if m.group(3) else ""))
+            if ora == "00:00": ora = ""
+            out.append((gior, casa, osp, g, ora.zfill(5) if ora else ""))
     return out
 
 

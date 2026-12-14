@@ -42,4 +42,7 @@ tmw = (f'<a>Giornata n. 19</a><div class="row"> <div class="col-sm-7 col-8">Lazi
        f'<div class="row"> <div class="col-sm-7 col-8">Lazio-Bari</div> <div class="col-sm-5 col-4 text-center"><a href="x">3-3</a></div></div>')
 p_ = S.tmw_partite(tmw, S.OGGI.year if S.OGGI.month >= 7 else S.OGGI.year - 1)
 assert p_ == [("19", "Lazio", "Pisa", d2, "15:00")], p_
+tmw2 = (f'<a>Giornata n. 19</a><div class="row"> <div class="col-sm-7 col-8">Cesena-Pisa</div> <div class="col-sm-5 col-4 text-center">'
+        f'<span class="small">{d2.day:02d}/{d2.month:02d}/{d2.year % 100:02d} 17:15</span></div></div>')
+assert S.tmw_partite(tmw2, 2026) == [("19", "Cesena", "Pisa", d2, "17:15")], S.tmw_partite(tmw2, 2026)
 print("prova_sport_auto: riuscita")
