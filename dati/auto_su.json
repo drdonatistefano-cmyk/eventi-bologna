@@ -1,5 +1,24 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-17 Basta Poco – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-01-12 Geografie Mistiche – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-01-13 Onora i Padri e Paga la Psicologa- una Nuova Operaccia Satirica – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-01-23 Sos Sinnos – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-02-15 La Magnifica Imperfezione- Giro nel Mondo di una Palla in Volo – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-02-19 L'Ombra Perduta di Peter Schlemihl – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-02-26 Troilo e Cressida – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-02-27 Elettra, 1944 – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-03-07 Poetry in the Park – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-03-14 Contratto- Dialogo per un Rapporto di Coppia – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-03-19 Migrantes un Viaggio Musicale tra Traizione Integrazione Diversità – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-03-20 Resourding Concept – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-03-26 Bandiera – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-04-02 Pupo – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2027-04-10 Il Berretto a Sonagli – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-04-15 L'Avaro Immaginario – Teatro Comunale (Mentelocale – agenda della provincia)",
+  "2027-04-18 Alice Non Canta De Andrè – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
+  "2027-05-08 Mai Come Ieri – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,10 +29,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 377,
+   "letti": 379,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 377
+    "fuori perimetro": 379
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -42,7 +61,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 0,
@@ -56,7 +75,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 0,
@@ -105,19 +124,27 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 8
+   },
+   "Mentelocale – agenda della provincia": {
+    "sul_sito": 18,
+    "in_guida": 0,
+    "aggiunti": 18,
+    "esito": "ok",
+    "secondi": 42
    }
   }
  },
  "errori": [
-  "arte.it: 377 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 377})",
+  "arte.it: 379 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 379})",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "convalida: metropolitana)\n  errore: #19 «Bandiera»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #20 «Pupo»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #21 «Il Berretto a Sonagli»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #23 «Alice Non Canta De Andrè»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #24 «Mai Come Ieri»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T17:06",
- "eventi_totali": 7,
+ "data": "2026-12-14T19:10",
+ "eventi_totali": 25,
  "mostre_totali": 0
 }
