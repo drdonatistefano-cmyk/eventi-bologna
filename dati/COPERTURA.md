@@ -6,12 +6,12 @@ Scritto da `scripts/copertura.py` il 2026-12-14 (voci dei prossimi 30 giorni; ci
 |---|---|---|---|---|---|
 | Bologna | 🟢 193 | 🟢 41 | 🟢 48 | 🟢 15 | 🟢 35 |
 | Milano | 🟢 293 | 🟢 93 | 🟢 22 | 🟢 87 | 🟢 47 |
-| Ravenna | 🟠 24 | 🟢 18 | 🟢 12 | 🟢 101 | 🟢 15 |
+| Ravenna | 🟠 24 | 🟢 18 | 🟢 12 | 🟢 103 | 🟢 15 |
 | Ferrara | 🟠 28 | 🟢 19 | 🟢 15 | 🔴 0 | 🟢 11 |
 | Modena | 🟠 12 | 🟢 23 | 🟠 2 | 🔴 0 | 🟢 29 |
-| Forlì-Cesena | 🟠 26 | 🟢 13 | 🟢 15 | 🟢 29 | 🟢 21 |
+| Forlì-Cesena | 🟠 26 | 🟢 13 | 🟢 15 | 🟢 122 | 🟢 21 |
 | Firenze | 🟢 84 | 🟢 42 | 🟠 5 | 🟢 9 | 🟢 52 |
-| Rimini | 🟠 14 | 🟠 7 | 🟠 3 | 🟢 209 | 🟢 16 |
+| Rimini | 🟠 14 | 🟠 7 | 🟠 3 | 🟢 211 | 🟢 16 |
 | Torino | 🟢 119 | 🟢 32 | 🟢 22 | 🟢 17 | 🟢 76 |
 | Parma | 🟠 23 | 🟢 11 | 🔴 0 | 🔴 0 | 🟢 15 |
 | Reggio Emilia | 🟠 15 | 🟠 5 | 🔴 0 | 🔴 0 | 🟢 29 |
@@ -75,7 +75,7 @@ Scritto da `scripts/copertura.py` il 2026-12-14 (voci dei prossimi 30 giorni; ci
 | Pistoia | 🟠 12 | 🟠 3 | 🟠 1 | 🔴 0 | 🟢 11 |
 | Prato | 🟠 9 | 🟠 1 | 🔴 0 | 🔴 0 | 🟢 10 |
 | Ancona | 🟠 10 | 🟠 3 | 🔴 0 | 🔴 0 | 🟢 18 |
-| Pesaro e Urbino | 🟠 4 | 🟠 2 | 🔴 0 | 🟢 67 | 🟢 14 |
+| Pesaro e Urbino | 🟠 4 | 🟠 2 | 🔴 0 | 🟢 7 | 🟢 14 |
 | Macerata | 🟠 3 | 🟠 1 | 🔴 0 | 🔴 0 | 🟢 16 |
 | Ascoli Piceno | 🟠 1 | 🔴 0 | 🔴 0 | 🔴 0 | 🟠 3 |
 | Fermo | 🔴 0 | 🔴 0 | 🔴 0 | 🔴 0 | 🟠 8 |
