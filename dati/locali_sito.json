@@ -5253,16 +5253,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Orchestra ICO Magna Grecia – Matera",
-   "comune": "Matera",
-   "metodo": "tribe",
-   "url": "https://www.orchestramagnagrecia.info",
-   "genere": "Concerti",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "luogo_da_evento": true
   }
  ],
  "bs": [
@@ -12462,16 +12452,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
-  },
-  {
-   "nome": "Orchestra ICO Magna Grecia – Taranto",
-   "comune": "Taranto",
-   "metodo": "tribe",
-   "url": "https://www.orchestramagnagrecia.info",
-   "genere": "Concerti",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "luogo_da_evento": true
   }
  ],
  "pz": [
@@ -12605,39 +12585,47 @@
    "note": "14/12/2026: regola dei metodi, provato: legge le date"
   },
   {
-   "nome": "Cineteatro Don Bosco – Sartoria Teatrale (jsonld)",
+   "nome": "Cineteatro Don Bosco prova 1 (tribe)",
    "comune": "Potenza",
-   "metodo": "jsonld",
-   "url": "https://www.cineteatrodonbosco.com/eventi/categorie/26-27-sartoria-teatrale",
-   "genere": "Concerti",
+   "metodo": "tribe",
+   "url": "https://www.cineteatrodonbosco.com",
+   "genere": "Teatro",
    "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "Cineteatro Don Bosco – Sartoria Teatrale (elenco)",
-   "comune": "Potenza",
-   "metodo": "elenco",
-   "url": "https://www.cineteatrodonbosco.com/eventi/categorie/26-27-sartoria-teatrale",
-   "genere": "Concerti",
-   "misto": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "max": 30
-  },
-  {
-   "nome": "Cineteatro Don Bosco – eventi (ics)",
+   "nome": "Cineteatro Don Bosco prova 2 (ics)",
    "comune": "Potenza",
    "metodo": "ics",
-   "url": "https://www.cineteatrodonbosco.com/eventi?format=ical",
-   "genere": "Concerti",
+   "url": "https://www.cineteatrodonbosco.com/?mec-ical-feed=1",
+   "genere": "Teatro",
    "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "Biglietti.com Teatro Don Bosco",
+   "nome": "Cineteatro Don Bosco prova 3 (ics)",
+   "comune": "Potenza",
+   "metodo": "ics",
+   "url": "https://www.cineteatrodonbosco.com/events.ics",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+  },
+  {
+   "nome": "Cineteatro Don Bosco prova 4 (ics)",
+   "comune": "Potenza",
+   "metodo": "ics",
+   "url": "https://www.cineteatrodonbosco.com/?ical=1",
+   "genere": "Teatro",
+   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+  },
+  {
+   "nome": "Cineteatro Don Bosco prova 5 (jsonld)",
    "comune": "Potenza",
    "metodo": "jsonld",
-   "url": "https://www.biglietti.com/luoghi/teatro-don-bosco-potenza",
-   "genere": "Concerti",
+   "url": "https://www.cineteatrodonbosco.com/eventi/",
+   "genere": "Teatro",
    "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   }
