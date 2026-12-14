@@ -129,8 +129,17 @@ def in_strada(n, d):
     return bool(pos) and all(STRADA.search(d[max(0, i - 25):i]) for i in pos)
 
 
+def in_strada(n, d):
+    """14/12/2026 (Cobra): vero se il nome compare nella descrizione SOLO dentro un indirizzo («Via Gabriele D'Annunzio, 19»,
+    «corso Vittorio Emanuele II 52»): è una strada, non chi va in scena. Il 14/12 tre serate (Genova e207, Milano e2090,
+    Bologna e2034) avevano nel riquadro il nome della via del locale."""
+    pos = [m.start() for m in re.finditer(re.escape(n), d)]
+    return bool(pos) and all(STRADA.search(d[max(0, i - 25):i]) for i in pos)
+
+
 def chi(e):
-    if (e.get("chi") or "").strip(): return e["chi"].strip()
+    d0 = unicodedata.normalize("NFC", e.get("descrizione") or "")
+    if (e.get("chi") or "").strip() and not in_strada(e["chi"].strip(), d0): return e["chi"].strip()
     c = _chi_regole(e)
     if c: return c
     d = unicodedata.normalize("NFC", e.get("descrizione") or "")
@@ -186,6 +195,7 @@ def _chi_regole(e):
     for m in STRUM.finditer(d):
         n = m.group(1).strip()
         if buono(n, tit) and n not in nomi: nomi.append(n); ruolo[n] = "con"
+    nomi = [n for n in nomi if not in_strada(n, d)]   # 14/12/2026: un nome solo dentro un indirizzo è una via, da ogni regola
     nomi = [n for n in nomi if not any(n != x and n in x for x in nomi)][:3]
     if not nomi: return ""
     con = [n for n in nomi if ruolo[n] == "con"]; altri = [n for n in nomi if ruolo[n] != "con"]

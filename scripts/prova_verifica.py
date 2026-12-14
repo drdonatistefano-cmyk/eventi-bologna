@@ -508,6 +508,9 @@ prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADI
 prova("regola dei nomi: un nome dentro un indirizzo è una strada, non un sospetto",
       PR.sospetti({"artista": "X", "descrizione": "Il Teatro Ponchielli (corso Vittorio Emanuele II 52) ospita lo spettacolo."}) == []
       and PR.sospetti({"artista": "X", "descrizione": "Al Teatro Massimo (via Edoardo De Magistris 12) va in scena."}) == [])
+prova("riquadro: il nome della via del locale non diventa chi va in scena (Genova e207, 14/12)",
+      PR.chi({"artista": "UnigeParty", "chi": "Gabriele D'Annunzio",
+              "descrizione": "Giovedì 31 Dicembre Tao Disco Club — Via Gabriele D'Annunzio, 19, Genova. La notte di Capodanno a ritmo reggaeton!"}) == "")
 prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
       PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
 
