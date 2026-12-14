@@ -663,6 +663,8 @@ def siti_locali():
             elif c.get("misto") and re.search(r"musical", low): g, t = "Teatro", "Musical"
             elif c.get("misto") and re.search(r"gospel|tribut|cover band|zampogn", low): g, t = "Pop e altra musica", TIPO_G.get("Pop e altra musica", "")   # 7/12: non è classica
             elif c.get("misto") and re.search(r"pianofort|violin|violoncell|orchestra|filarmonic|quartett|\btrio\b|ensemble|sinfoni|concerto|musicisti|academy|conservatorio", low): g, t = "Classica", TIPO_G.get("Classica", "")
+            elif c.get("misto") and re.search(r"\bballett|schiaccianoci", low): g, t = "Teatro", "Danza"   # 14/12/2026: agende miste (mentelocale)
+            elif c.get("misto") and re.search(r"\bspettacol|commedi|monolog|\bregia\b|\bprosa\b", low): g, t = "Teatro", "Prosa"   # 14/12/2026: idem, le commedie non sono «musica»
             elif c.get("misto") and re.search(r"pink floyd|tribute|queen|beatles|rock", low): g, t = "Rock", TIPO_G.get("Rock", "")
             elif e.get("genere"): g = e["genere"]; t = e.get("tipo_genere") or TIPO_G.get(g, "")   # 14/12/2026: genere scritto dalla fonte (tipo delle schede Citynews)
             elif c.get("genere"): g = c["genere"]; t = c.get("tipo") or TIPO_G.get(g, "")
