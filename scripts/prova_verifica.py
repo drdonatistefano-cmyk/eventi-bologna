@@ -503,5 +503,13 @@ prova("Dinners: le schede nel browser si provano nella vista Cerca della guida",
 prova("Dinners: nessun controllo guarda ancora la guida classica", 'B["dinners"] + "classica/", "function waDin(' not in _src and "button.card" not in _src.split('"dinners": {')[1].split("}")[0])
 prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADICE-SCORRI"' in _src)
 
+# ---------------------------------------------------------------- velocità del controllo delle città
+# 14/12/2026 (Cobra): cartella_di ricompilava scripts/citta_cfg.py a ogni chiamata (5.670 volte per controllo, 78 s):
+# questa prova arrivava a 12 minuti e la notte delle prove del 14/12 non ha finito. Ora il file si legge una volta per versione.
+CC._TUTTE.clear()
+for _k in ("bo", "mi", "to", "rm", "xx"):
+    CC.cartella_di(RAD, _k)
+prova("controllo delle città: citta_cfg.py si legge una volta sola, non una per città", len(CC._TUTTE) <= 1)
+
 print(f"\n{len(FALLITE)} prove fallite" if FALLITE else "\nTutte le prove passano")
 sys.exit(1 if FALLITE else 0)

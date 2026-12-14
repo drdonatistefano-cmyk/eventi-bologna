@@ -54,10 +54,24 @@ def cartella_di(rad, k):
     if m:
         return m.group(1)
     try:   # senza toccare sys.path (le prove lo chiamano su copie del repository)
-        import runpy
-        return runpy.run_path(os.path.join(rad, "scripts", "citta_cfg.py"))["TUTTE"].get(k, (None, None))[1]
+        return _tutte(os.path.join(rad, "scripts", "citta_cfg.py")).get(k, (None, None))[1]
     except Exception:
         return None
+
+
+_TUTTE = {}
+
+
+def _tutte(f):
+    """14/12/2026 (Cobra): TUTTE di citta_cfg.py letto una volta sola per versione del file. Prima runpy lo ricompilava a ogni
+    chiamata: 5.670 volte per controllo, 78 s su 82, e prova_verifica (8 controlli) arrivava a 12 minuti, fino a far
+    sforare la notte delle prove (14/12 04:52). La chiave è percorso + data + grandezza: le prove cambiano le copie."""
+    st = os.stat(f)
+    chiave = (os.path.abspath(f), st.st_mtime_ns, st.st_size)
+    if chiave not in _TUTTE:
+        import runpy
+        _TUTTE[chiave] = runpy.run_path(f)["TUTTE"]
+    return _TUTTE[chiave]
 
 
 def controlla(rad="."):
@@ -147,8 +161,9 @@ def controlla(rad="."):
             avv("dati/sentinella.json: nessuna pagina di teatri o locali da sorvegliare")
 
     # al contrario: città preparate ma non accese (normale mentre si prepara, da non dimenticare)
+    accese = {cartella_di(rad, k) for k in att}   # 14/12/2026: una volta sola, non una per città preparata
     for c in re.findall(r'^    "([a-z-]+)": \{', citta_py, re.M):
-        if not any(cartella_di(rad, k) == c for k in att):
+        if c not in accese:
             mn = re.search(r'"' + c + r'": \{\s*"nome": "([^"]+)"', citta_py)
             out.append(("avviso", mn.group(1) if mn else c.capitalize(), "preparata in scripts/citta.py ma non accesa in dati/citta_attive.json"))
     return out
