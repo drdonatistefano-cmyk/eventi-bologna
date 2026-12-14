@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-13",
- "giorno_orari": "2026-12-13",
+ "aggiornato": "2026-12-14",
+ "giorno_orari": "2026-12-14",
  "sale": [
   {
    "id": "c001",
@@ -47,26 +47,61 @@
    "mymovies": "https://www.mymovies.it/cinema/fermo/5766/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "19:30"
+      ],
+      "2026-12-16": [
+       "21:30"
+      ]
+     },
+     "versione": "Versione originale (solo ore 19:30)",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721329&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fsaladegliartisti",
+     "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "Lincontro",
      "orari": [
-      "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-13": [
-       "19:30",
+      "2026-12-14": [
        "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Fabrizio Galatea",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721327&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fsaladegliartisti",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 94
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:30"
+      ],
+      "2026-12-16": [
+       "19:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721313",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721315",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -83,12 +118,57 @@
    "mymovies": "https://www.mymovies.it/cinema/fermo/21279/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "17:00",
+       "17:10",
+       "18:00",
+       "20:30",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-17": [
+       "17:10",
+       "18:00",
+       "20:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "17:10",
+       "20:30",
+       "22:00"
+      ],
+      "2026-12-19": [
+       "17:10",
+       "20:30",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "15:40",
+       "17:10",
+       "20:30",
+       "22:00"
+      ]
+     },
+     "versione": "Versione originale (solo ore 00:01, 17:00, 21:00)",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Dune - Parte due",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:00"
       ]
      },
@@ -97,10 +177,49 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "paese": "USA",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "20:30"
+      ],
+      "2026-12-16": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-17": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:00)",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
     },
     {
      "titolo": "Exit 8",
@@ -108,7 +227,10 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "21:30"
+      ],
+      "2026-12-15": [
        "21:30"
       ]
      },
@@ -117,10 +239,28 @@
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "paese": "Giappone",
      "durata": 95,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "17:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -128,7 +268,7 @@
       "20:40"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:40"
       ]
      },
@@ -137,10 +277,10 @@
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "paese": "USA",
      "durata": 158,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -148,19 +288,50 @@
       "20:40"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "20:40"
+      ],
+      "2026-12-15": [
+       "20:40"
+      ],
+      "2026-12-16": [
        "20:40"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Il grande Giaffa",
+     "orari": [
+      "19:30"
+     ],
+     "giorni": {
+      "2026-12-14": [
+       "19:30"
+      ],
+      "2026-12-15": [
+       "20:30"
+      ],
+      "2026-12-16": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Marco Santi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 100,
+     "interpreti": "Barbara Chichiarelli, Carlotta Gamba, Edoardo Pesce e Roberto Zibetti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -168,8 +339,11 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:30"
+      ],
+      "2026-12-15": [
+       "21:10"
       ]
      },
      "versione": "",
@@ -177,10 +351,10 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
@@ -188,7 +362,10 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "21:00"
+      ],
+      "2026-12-15": [
        "21:00"
       ]
      },
@@ -197,8 +374,28 @@
      "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "paese": "Giappone",
      "durata": 120,
+     "anno": 2026,
+     "paese": "Giappone"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "21:10"
+     ],
+     "giorni": {
+      "2026-12-14": [
+       "21:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
      "anno": 2026
     },
     {
@@ -207,8 +404,14 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:00"
+      ],
+      "2026-12-15": [
+       "21:00"
+      ],
+      "2026-12-16": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -216,18 +419,35 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
     },
     {
      "titolo": "You Can See Everything",
-     "orari": [
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-16": [
+       "17:30",
        "20:30"
       ]
      },
@@ -236,9 +456,9 @@
      "regia": "Nathan Fielder e Lance Oppenheim",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "paese": "USA",
      "durata": 174,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -255,26 +475,24 @@
    "mymovies": "https://www.mymovies.it/cinema/fermo/montegiorgio/22445/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "I figli della scimmia",
      "orari": [
-      "18:00",
-      "21:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-13": [
-       "18:00",
-       "21:15"
+      "2026-12-14": [
+       "21:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721463",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "regia": "Tommaso Landucci",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721466&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineteatromanzoni",
+     "scheda": "https://it.wikipedia.org/wiki/I_figli_della_scimmia",
+     "interpreti": "Riccardo Scamarcio, Fausto Russo Alesi e Lidija Liberman",
      "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "durata": 110,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -585,24 +803,46 @@
    "cinemap": "https://www.cinemap.it/fermo/cinema/cine-teatro-nuovo-capodarco",
    "film": [
     {
-     "titolo": "I Swear",
-     "orari": [
-      "19:15"
-     ],
+     "titolo": "Canto di Natale",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "19:15"
+      "2026-12-18": [
+       "17:00"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "David Hugh Jones",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721187",
+     "scheda": "https://it.wikipedia.org/wiki/Canto_di_Natale_%28film_1999%29",
+     "interpreti": "Patrick Stewart, Richard E. Grant e Joel Grey",
+     "paese": "Stati Uniti",
+     "durata": 95,
+     "anno": 1999
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:30"
+      ],
+      "2026-12-16": [
+       "21:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721335",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721336",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     }
    ],
    "auto": true
@@ -634,18 +874,18 @@
       "15:20"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Giallo",
      "regia": "Takahiro Hasui",
      "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
      "durata": 109,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:20"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada"
+     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
+     "paese": "Giappone"
     },
     {
      "titolo": "Exit 8",
@@ -653,18 +893,18 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:30"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -673,19 +913,19 @@
       "17:40"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
@@ -694,19 +934,19 @@
       "20:40"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
+     "genere": "Azione, Avventura, Fantastico",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:10",
        "20:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -715,19 +955,19 @@
       "20:40"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:40",
        "20:40"
       ]
      },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il grande Giaffa",
@@ -741,7 +981,7 @@
      "durata": 100,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:00"
       ]
      },
@@ -753,13 +993,13 @@
       "15:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Ragazzi",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30"
       ]
      },
@@ -778,13 +1018,13 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:50",
        "20:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
@@ -798,7 +1038,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:00"
       ]
      },
@@ -816,12 +1056,12 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:50"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky"
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "paese": "USA"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -829,18 +1069,18 @@
       "17:40"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Shrek",
@@ -848,18 +1088,18 @@
       "15:40"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Ragazzi",
      "regia": "Andrew Adamson , Vicky Jenson e Scott Marshall",
      "interpreti": "Mike Myers, Eddie Murphy e Cameron Diaz",
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
@@ -869,20 +1109,20 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:20",
        "17:30",
        "21:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "Ti presento i Fotter",
@@ -896,12 +1136,12 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:20"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "You Can See Everything",
@@ -909,13 +1149,13 @@
       "20:30"
      ],
      "versione": "",
-     "genere": "Documentario",
+     "genere": "Documentario, Commedia, Poliziesco",
      "regia": "Nathan Fielder e Lance Oppenheim",
      "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
      "durata": 174,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:30"
       ]
      },
@@ -945,7 +1185,7 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30"
       ]
      },
@@ -957,17 +1197,17 @@
       "15:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Drammatico, Ragazzi",
      "regia": "Louis Clichy",
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30"
       ]
      },
-     "paese": "Francia"
+     "paese": "Francia, Belgio"
     },
     {
      "titolo": "Succederà questa notte",
@@ -976,19 +1216,19 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:30",
        "21:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true

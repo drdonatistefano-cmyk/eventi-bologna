@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-13",
- "giorno_orari": "2026-12-13",
+ "aggiornato": "2026-12-14",
+ "giorno_orari": "2026-12-14",
  "sale": [
   {
    "id": "c001",
@@ -13,12 +13,109 @@
    "mymovies": "https://www.mymovies.it/cinema/caltanissetta/21111/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-17": [
+       "17:30",
+       "19:30",
+       "20:30"
+      ],
+      "2026-12-18": [
+       "17:30",
+       "19:30",
+       "20:30"
+      ],
+      "2026-12-19": [
+       "17:30",
+       "19:30",
+       "20:30"
+      ],
+      "2026-12-20": [
+       "17:30",
+       "19:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Dio ride",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-14": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Giovanni Veronesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
+     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 114
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "17:00",
+       "20:00"
+      ],
+      "2026-12-17": [
+       "17:00",
+       "19:45"
+      ],
+      "2026-12-18": [
+       "17:00",
+       "19:45"
+      ],
+      "2026-12-19": [
+       "17:00",
+       "19:45"
+      ],
+      "2026-12-20": [
+       "17:00",
+       "19:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
      "titolo": "I Swear",
      "orari": [
       "20:15"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "20:15"
+      ],
+      "2026-12-15": [
        "20:15"
       ]
      },
@@ -27,9 +124,9 @@
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
+     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
@@ -38,7 +135,10 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:30"
+      ],
+      "2026-12-15": [
        "17:30"
       ]
      },
@@ -47,9 +147,9 @@
      "regia": "Seongho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "La notte delle fragole",
@@ -59,10 +159,27 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30",
        "19:15",
        "21:00"
+      ],
+      "2026-12-15": [
+       "17:30",
+       "19:15",
+       "21:00"
+      ],
+      "2026-12-17": [
+       "17:30"
+      ],
+      "2026-12-18": [
+       "17:30"
+      ],
+      "2026-12-19": [
+       "17:30"
+      ],
+      "2026-12-20": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -70,10 +187,36 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:00",
+       "20:30"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "20:30"
+      ],
+      "2026-12-19": [
+       "18:00",
+       "20:30"
+      ],
+      "2026-12-20": [
+       "18:00",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756"
     },
     {
      "titolo": "Succederà questa notte",
@@ -82,7 +225,11 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-15": [
        "18:30",
        "20:30"
       ]
@@ -92,9 +239,9 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
@@ -112,13 +259,55 @@
    "mymovies": "https://www.mymovies.it/cinema/caltanissetta/gela/21580/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "00:10",
+       "18:00",
+       "18:30",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-17": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-19": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-20": [
+       "18:00",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Exit 8",
      "orari": [
       "20:15",
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-15": [
        "20:15",
        "22:30"
       ]
@@ -127,11 +316,11 @@
      "genere": "Horror, Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
      "durata": 95,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -139,19 +328,22 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30"
+      ],
+      "2026-12-15": [
+       "16:45"
       ]
      },
      "versione": "",
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "I Swear",
@@ -160,7 +352,11 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-15": [
        "19:00",
        "21:30"
       ]
@@ -170,9 +366,9 @@
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
+     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
@@ -181,8 +377,11 @@
       "16:45"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:45"
+      ],
+      "2026-12-15": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -190,9 +389,9 @@
      "regia": "Seongho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "La notte delle fragole",
@@ -206,7 +405,7 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "17:30",
        "18:30",
@@ -214,6 +413,14 @@
        "20:30",
        "21:30",
        "22:30"
+      ],
+      "2026-12-15": [
+       "16:30",
+       "17:30",
+       "18:30",
+       "19:30",
+       "20:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -221,9 +428,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -251,7 +458,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:15"
       ]
      },
@@ -270,7 +477,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30"
       ]
      },
@@ -290,7 +497,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30",
        "19:15",
        "21:00"
@@ -312,7 +519,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:30",
        "20:30"
       ]
@@ -345,7 +552,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:15",
        "22:30"
       ]
@@ -365,12 +572,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "I Swear",
@@ -385,7 +592,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:00",
        "21:30"
       ]
@@ -405,7 +612,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:45"
       ]
      },
@@ -429,7 +636,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "17:30",
        "18:30",
@@ -466,12 +673,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Il rumore delle cose nuove",
@@ -485,7 +692,7 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:00"
       ]
      },
@@ -504,7 +711,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:00"
       ]
      },

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-13",
- "giorno_orari": "2026-12-13",
+ "aggiornato": "2026-12-14",
+ "giorno_orari": "2026-12-14",
  "sale": [
   {
    "id": "c001",
@@ -13,6 +13,46 @@
    "mymovies": "https://www.mymovies.it/cinema/agrigento/5862/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-17": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5823",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "18:30",
@@ -20,10 +60,14 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:30",
        "20:30",
        "22:30"
+      ],
+      "2026-12-15": [
+       "18:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -31,9 +75,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5823",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -51,14 +95,44 @@
    "mymovies": "https://www.mymovies.it/cinema/agrigento/20881/",
    "film": [
     {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-14": [
+       "16:30"
+      ],
+      "2026-12-15": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seongho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5822",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "paese": "Corea del sud",
+     "durata": 103,
+     "anno": 2025
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
+      "17:00",
       "19:00",
       "21:00",
       "22:45"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:00",
+       "19:00",
+       "21:00",
+       "22:45"
+      ],
+      "2026-12-15": [
+       "17:00",
        "19:00",
        "21:00",
        "22:45"
@@ -69,19 +143,26 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5822",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "18:15",
       "20:15",
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "18:15",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-15": [
+       "18:15",
        "20:15",
        "22:30"
       ]
@@ -91,9 +172,9 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5822",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
@@ -111,12 +192,54 @@
    "mymovies": "https://www.mymovies.it/cinema/agrigento/castrofilippo/21223/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "00:10",
+       "00:15",
+       "18:00",
+       "18:30",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-17": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-19": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-20": [
+       "18:00",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Buddy",
      "orari": [
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "22:00"
+      ],
+      "2026-12-15": [
        "22:00"
       ]
      },
@@ -124,11 +247,29 @@
      "genere": "Horror",
      "regia": "Chris 'Casper' Kelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA",
-     "anno": 2026,
+     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
      "durata": 95,
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
     },
     {
      "titolo": "Exit 8",
@@ -137,7 +278,11 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-15": [
        "19:30",
        "21:30"
       ]
@@ -146,11 +291,11 @@
      "genere": "Horror, Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
      "durata": 95,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -158,7 +303,10 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:00"
+      ],
+      "2026-12-15": [
        "17:00"
       ]
      },
@@ -166,11 +314,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -179,7 +327,11 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-15": [
        "17:30",
        "20:45"
       ]
@@ -188,11 +340,11 @@
      "genere": "Drammatico, Azione, Avventura",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
      "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
      "durata": 158,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "I Swear",
@@ -201,7 +353,11 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:00",
+       "19:30"
+      ],
+      "2026-12-15": [
        "17:00",
        "19:30"
       ]
@@ -210,11 +366,11 @@
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -222,7 +378,10 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:15"
+      ],
+      "2026-12-15": [
        "17:15"
       ]
      },
@@ -231,9 +390,9 @@
      "regia": "Seongho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "La notte delle fragole",
@@ -247,7 +406,7 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "17:30",
        "18:30",
@@ -255,6 +414,13 @@
        "20:30",
        "21:30",
        "22:30"
+      ],
+      "2026-12-15": [
+       "16:30",
+       "17:30",
+       "18:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -262,9 +428,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
@@ -274,7 +440,11 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "19:15",
+       "21:45"
+      ],
+      "2026-12-15": [
        "19:15",
        "21:45"
       ]
@@ -283,11 +453,11 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Succederà questa notte",
@@ -297,7 +467,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-15": [
        "17:00",
        "19:15",
        "21:30"
@@ -308,9 +483,9 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
@@ -383,12 +558,68 @@
    "mymovies": "https://www.mymovies.it/cinema/agrigento/ribera/6276/",
    "film": [
     {
-     "titolo": "Il re dei re",
-     "orari": [
-      "16:30"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-16": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-17": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://cinemaribera.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Avengers: Doomsday – Premiere",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://cinemaribera.it/"
+    },
+    {
+     "titolo": "Il re dei re",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "16:30"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
        "16:30"
       ]
      },
@@ -397,20 +628,16 @@
      "regia": "Seongho Jang",
      "biglietti": "https://cinemaribera.it/",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
      "anno": 2025,
+     "paese": "Corea del sud",
      "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29"
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "20:30",
-      "22:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-15": [
        "18:30",
        "20:30",
        "22:30"
@@ -421,9 +648,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://cinemaribera.it/",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -513,43 +740,103 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "17:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-13": [
-       "17:00"
+      "2026-12-14": [
+       "18:00"
+      ],
+      "2026-12-16": [
+       "18:00"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Seongho Jang",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720764",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720767",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:00",
-      "21:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-13": [
-       "19:00",
-       "21:00"
+      "2026-12-14": [
+       "20:30"
+      ],
+      "2026-12-16": [
+       "20:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=712646",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720848",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Rocky",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "20:30"
+      ],
+      "2026-12-18": [
+       "20:30"
+      ],
+      "2026-12-19": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Azione",
+     "regia": "John G. Avildsen",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720863",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
+     "paese": "Stati Uniti",
+     "durata": 119,
+     "anno": 1976
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:00"
+      ],
+      "2026-12-18": [
+       "18:00"
+      ],
+      "2026-12-19": [
+       "17:00"
+      ],
+      "2026-12-20": [
+       "17:00",
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720854",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -565,46 +852,39 @@
    "cinemap": "https://www.cinemap.it/licata/cinema/fly-cinema-licata",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "18:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "18:00"
+      "2026-12-16": [
+       "00:01",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-17": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5638",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
      "paese": "Stati Uniti",
-     "durata": 103,
-     "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:00",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-13": [
-       "20:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5638",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "anno": 2026
     }
    ],
    "auto": true
@@ -620,72 +900,41 @@
    "cinemap": "https://www.cinemap.it/sciacca/cinema/badia-grande-sciacca",
    "film": [
     {
-     "titolo": "I Swear",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "17:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23000/1569?settore=C",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
-     "durata": 120,
-     "anno": 2025
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:00",
-      "19:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-13": [
-       "17:00",
+      "2026-12-15": [
+       "23:59"
+      ],
+      "2026-12-16": [
        "19:00",
-       "21:00"
+       "21:30"
+      ],
+      "2026-12-17": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "19:00",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22883/1569?settore=C",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-13": [
-       "17:00",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22389/1569?settore=C",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22699/1569?settore=C",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
     }
    ],
    "auto": true
@@ -711,7 +960,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30"
       ]
      },
@@ -732,7 +981,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:00",
        "19:00",
        "21:00",
@@ -756,7 +1005,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:00",
        "20:15",
        "22:30"
@@ -791,7 +1040,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:30",
        "20:30",
        "22:30"
@@ -835,7 +1084,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30"
       ]
      },
@@ -854,7 +1103,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:30"
       ]
      },
@@ -873,7 +1122,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:00"
       ]
      },

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-13",
- "giorno_orari": "2026-12-13",
+ "aggiornato": "2026-12-14",
+ "giorno_orari": "2026-12-14",
  "sale": [
   {
    "id": "c001",
@@ -13,14 +13,51 @@
    "mymovies": "https://www.mymovies.it/cinema/laquila/avezzano/5669/",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:50",
-      "18:10"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "15:50",
+      "2026-12-16": [
+       "17:30",
+       "17:40",
+       "18:30",
+       "20:00",
+       "20:45",
+       "21:00",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/215072",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/229494",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
        "18:10"
       ]
      },
@@ -35,31 +72,103 @@
      "paese": "USA"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "I Swear",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "16:00"
+      "2026-12-15": [
+       "18:00",
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://astra.multicinema.18tickets.it/film/225636",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
+     "genere": "Biografico, Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/229495",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "interpreti": "Robert Aramayo e Maxine Peake",
+     "paese": "Regno Unito",
+     "durata": 120,
+     "anno": 2025
+    },
+    {
+     "titolo": "Il mio nemico immaginario",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "18:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Antonia Liskova",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/229496",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 97,
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "18:00",
+       "20:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/221804",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
+    },
+    {
+     "titolo": "Rocky",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "18:10",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Azione",
+     "regia": "John G. Avildsen",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/225764",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
+     "paese": "Stati Uniti",
+     "durata": 119,
+     "anno": 1976
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "18:00",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/213196",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     },
     {
      "titolo": "Spider-Man: Brand New Day",
-     "orari": [
-      "20:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-15": [
        "20:40"
       ]
      },
@@ -72,6 +181,25 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
      "paese": "USA"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "18:15",
+       "20:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://astra.multicinema.18tickets.it/film/225798",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "paese": "Italia, Francia",
+     "durata": 103,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -88,37 +216,52 @@
    "mymovies": "https://www.mymovies.it/cinema/laquila/corfinio/20393/",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "16:00"
+      "2026-12-16": [
+       "18:00",
+       "18:10",
+       "21:10"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AQ/5472",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:10"
+      ],
+      "2026-12-16": [
+       "18:10",
+       "21:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AQ/5472",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "16:00",
-      "18:10",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "16:00",
-       "18:10",
-       "21:10"
+      "2026-12-15": [
+       "18:10"
       ]
      },
      "versione": "",
@@ -133,14 +276,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00",
-      "18:10",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "16:00",
+      "2026-12-15": [
        "18:10",
        "21:10"
       ]
@@ -157,12 +295,9 @@
     },
     {
      "titolo": "Ti presento i Fotter",
-     "orari": [
-      "18:10",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-15": [
        "18:10",
        "21:10"
       ]
@@ -175,7 +310,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -559,7 +694,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "21:40"
       ]
      },
@@ -578,7 +713,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30"
       ]
      },
@@ -598,7 +733,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "19:00"
       ]
@@ -620,7 +755,7 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "19:00",
        "21:30"
@@ -640,7 +775,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:30"
       ]
      },
@@ -659,7 +794,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:00",
        "19:00"
       ]
@@ -680,13 +815,13 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:00",
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Shrek",
@@ -700,7 +835,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30"
       ]
      },
@@ -721,7 +856,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:30",
        "19:00",
        "21:30"
@@ -754,7 +889,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:10"
       ]
      },
@@ -774,7 +909,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:00",
        "20:45"
       ]
@@ -794,7 +929,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:15"
       ]
      },
@@ -812,7 +947,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:00"
       ]
      },
@@ -832,7 +967,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:00",
        "18:00",
        "20:45"
@@ -855,14 +990,14 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:45",
        "18:10",
        "20:50"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -877,13 +1012,13 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:00",
        "20:50"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Spider-Man: Brand New Day",
@@ -897,7 +1032,7 @@
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:40"
       ]
      },
@@ -918,7 +1053,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:00",
        "18:15",
        "20:40"
@@ -951,8 +1086,28 @@
    "fonte": "https://movieplayer.it/cinema/multisala-igioland_1733/",
    "film": [
     {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "16:00"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-14": [
+       "16:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
+      "16:00",
       "18:10",
       "21:10"
      ],
@@ -963,7 +1118,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "16:00",
        "18:10",
        "21:10"
       ]
@@ -974,6 +1130,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:00",
       "18:10",
       "21:10"
      ],
@@ -984,7 +1141,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "16:00",
        "18:10",
        "21:10"
       ]
@@ -1005,13 +1163,13 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:10",
        "21:10"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -1038,13 +1196,13 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:10",
        "21:10"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
+     "paese": "Stati Uniti, Canada"
     }
    ],
    "auto": true

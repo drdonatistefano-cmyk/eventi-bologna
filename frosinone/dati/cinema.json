@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-13",
- "giorno_orari": "2026-12-13",
+ "aggiornato": "2026-12-14",
+ "giorno_orari": "2026-12-14",
  "sale": [
   {
    "id": "c001",
@@ -143,26 +143,76 @@
    "mymovies": "https://www.mymovies.it/cinema/frosinone/21204/",
    "film": [
     {
-     "titolo": "Detective Conan: L'angelo ribelle dell'autostrada",
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "10:00",
+       "15:00",
+       "16:00",
+       "17:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "22:00"
+      ],
+      "2026-12-17": [
+       "15:00",
+       "16:00",
+       "17:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "22:00"
+      ],
+      "2026-12-18": [
+       "15:00",
+       "18:30",
+       "22:00"
+      ],
+      "2026-12-19": [
+       "15:00",
+       "18:30",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "18:30",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/98213",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Buddy",
      "orari": [
-      "17:30",
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
-       "17:30",
+      "2026-12-14": [
+       "22:30"
+      ],
+      "2026-12-15": [
        "22:30"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Takahiro Hasui",
-     "biglietti": "https://dreamcinema.dreamcinema.net/film/115968",
-     "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
-     "durata": 109,
+     "genere": "Horror, Fantascienza",
+     "regia": "Casper Kelly",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/116098",
+     "scheda": "https://it.wikipedia.org/wiki/Buddy",
+     "paese": "USA",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
-     "paese": "Giappone"
+     "durata": 95,
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace"
     },
     {
      "titolo": "Dune - Parte due",
@@ -171,7 +221,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "19:00",
        "22:00"
       ]
@@ -187,13 +237,60 @@
      "paese": "USA"
     },
     {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-15": [
+       "21:00"
+      ],
+      "2026-12-16": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-17": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-18": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-20": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/90589",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
      "titolo": "Exit 8",
      "orari": [
       "20:00",
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-15": [
        "20:00",
        "22:00"
       ]
@@ -215,7 +312,11 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "15:00",
+       "17:15"
+      ],
+      "2026-12-15": [
        "15:00",
        "17:15"
       ]
@@ -228,7 +329,7 @@
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -238,10 +339,14 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:00",
        "19:00",
        "22:00"
+      ],
+      "2026-12-15": [
+       "16:00",
+       "19:00"
       ]
      },
      "versione": "",
@@ -252,7 +357,7 @@
      "durata": 158,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "I Swear",
@@ -261,7 +366,11 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "17:45",
+       "20:15"
+      ],
+      "2026-12-15": [
        "17:45",
        "20:15"
       ]
@@ -282,7 +391,10 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "20:00"
+      ],
+      "2026-12-15": [
        "20:00"
       ]
      },
@@ -301,7 +413,10 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "15:30"
+      ],
+      "2026-12-15": [
        "15:30"
       ]
      },
@@ -323,11 +438,15 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:50",
        "20:10",
        "22:30"
+      ],
+      "2026-12-15": [
+       "15:30",
+       "17:50"
       ]
      },
      "versione": "",
@@ -347,7 +466,11 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "16:00",
+       "19:00"
+      ],
+      "2026-12-15": [
        "16:00",
        "19:00"
       ]
@@ -360,7 +483,7 @@
      "durata": 119,
      "anno": 1976,
      "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -370,7 +493,12 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "15:30",
+       "17:30",
+       "22:30"
+      ],
+      "2026-12-15": [
        "15:30",
        "17:30",
        "22:30"
@@ -392,7 +520,10 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "15:00"
+      ],
+      "2026-12-15": [
        "15:00"
       ]
      },
@@ -411,15 +542,18 @@
      "orari": [
       "15:30",
       "17:50",
-      "20:10",
-      "22:30"
+      "20:10"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:50",
-       "20:10",
-       "22:30"
+       "20:10"
+      ],
+      "2026-12-15": [
+       "15:30",
+       "17:50",
+       "20:10"
       ]
      },
      "versione": "",
@@ -435,10 +569,16 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
+      "16:00",
       "22:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "16:00",
+       "22:30"
+      ],
+      "2026-12-15": [
+       "16:00",
        "22:30"
       ]
      },
@@ -450,7 +590,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "You Can See Everything",
@@ -458,7 +598,7 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:45"
       ]
      },
@@ -466,10 +606,10 @@
      "genere": "Documentario",
      "regia": "Nathan Fielder, Lance Oppenheim",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/118112",
-     "anno": 2026,
-     "paese": "USA",
+     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
      "durata": 174,
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried"
+     "anno": 2026,
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -486,33 +626,49 @@
    "cinemap": "https://www.cinemap.it/cassino/cinema/manzoni-cassino",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "16:00"
+      "2026-12-16": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-17": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "17:00",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://manzoni.18tickets.it/film/97340",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://manzoni.18tickets.it/film/86120",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:30",
-      "21:00"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
+       "18:30"
+      ],
+      "2026-12-15": [
        "18:30",
        "21:00"
       ]
@@ -547,7 +703,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:00",
        "22:00"
       ]
@@ -565,12 +721,10 @@
     {
      "titolo": "Il mio nemico immaginario",
      "orari": [
-      "16:00",
       "18:00"
      ],
      "giorni": {
-      "2026-12-13": [
-       "16:00",
+      "2026-12-14": [
        "18:00"
       ]
      },
@@ -586,14 +740,12 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
       "18:00",
       "20:00",
       "22:00"
      ],
      "giorni": {
-      "2026-12-13": [
-       "16:00",
+      "2026-12-14": [
        "18:00",
        "20:00",
        "22:00"
@@ -628,19 +780,19 @@
       "20:15"
      ],
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Drammatico, Commedia",
      "regia": "Gianni Zanasi",
      "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "18:00",
        "20:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -667,7 +819,7 @@
      "durata": 109,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:30",
        "22:30"
       ]
@@ -688,7 +840,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:00",
        "22:00"
       ]
@@ -709,13 +861,13 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:00",
        "17:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
@@ -731,14 +883,14 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "16:00",
        "19:00",
        "22:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "I Swear",
@@ -753,7 +905,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "17:45",
        "20:15"
       ]
@@ -773,7 +925,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "20:00"
       ]
      },
@@ -791,7 +943,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30"
       ]
      },
@@ -812,7 +964,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:50",
        "20:10",
@@ -836,7 +988,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:30",
        "22:30"
@@ -857,7 +1009,7 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:00"
       ]
      },
@@ -879,7 +1031,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "15:30",
        "17:50",
        "20:10",
@@ -901,11 +1053,29 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-13": [
+      "2026-12-14": [
        "22:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "You Can See Everything",
+     "orari": [
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Documentario, Commedia, Poliziesco",
+     "regia": "Nathan Fielder e Lance Oppenheim",
+     "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
+     "durata": 174,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-14": [
+       "20:45"
+      ]
+     },
      "paese": "USA"
     }
    ],
