@@ -1,20 +1,5 @@
 {
- "aggiunti": [
-  "2026-12-21 Toren – Monfalcone (ERT FVG – calendario)",
-  "2027-01-14 Tartufo – Monfalcone (ERT FVG – calendario)",
-  "2027-01-24 Fantasie in aria – Monfalcone (ERT FVG – calendario)",
-  "2027-01-26 Lebensraum – Monfalcone (ERT FVG – calendario)",
-  "2027-02-09 Chotto Desh – Monfalcone (ERT FVG – calendario)",
-  "2027-02-16 L’uomo, la bestia e la virtù – Monfalcone (ERT FVG – calendario)",
-  "2027-02-21 Le nuove avventure dei Musicanti di Brema – Monfalcone (ERT FVG – calendario)",
-  "2027-02-24 Drum Brothers – Monfalcone (ERT FVG – calendario)",
-  "2027-03-02 Eumenidi – Monfalcone (ERT FVG – calendario)",
-  "2027-03-09 Malinconico Moderatamente felice – Monfalcone (ERT FVG – calendario)",
-  "2027-03-17 Area Jeune Ballet de Genève – Monfalcone (ERT FVG – calendario)",
-  "2027-03-19 L’ultimo sole – Grado (ERT FVG – calendario)",
-  "2027-04-03 Voce umana – Grado (ERT FVG – calendario)",
-  "2027-04-07 Totalmente incompatibili – Monfalcone (ERT FVG – calendario)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -42,8 +27,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 1,
-   "lette": 1,
+   "schede": 0,
+   "lette": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -78,7 +63,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -118,20 +103,21 @@
    "ERT FVG – calendario": {
     "sul_sito": 14,
     "in_guida": 0,
-    "aggiunti": 14,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 20
+    "secondi": 14
    }
   }
  },
  "errori": [
   "arte.it: 5 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 5})",
+  "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/gennaio-2027: HTTP Error 404: Not Found",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T16:31",
+ "data": "2026-12-14T17:16",
  "eventi_totali": 16,
  "mostre_totali": 0
 }

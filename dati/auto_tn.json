@@ -1,8 +1,5 @@
 {
- "aggiunti": [
-  "2026-12-20 Cenere – Teatro Spazio 14 Trento (Il Tacco di Bacco – spettacoli)",
-  "spettacolo 2027-02-13 Michela Giraud - Fisicamente mi piacciono tutti – Teatro Auditorium Santa Chiara (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -24,10 +21,20 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 1,
+   "aggiunti": 0,
+   "esito": "1 schede, 1 con dati"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -40,7 +47,7 @@
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 17,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
@@ -70,14 +77,17 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 9
    }
   }
  },
- "errori": [],
- "link_ticketone": 1,
- "dai_cartelloni": 1,
- "data": "2026-12-14T15:10",
- "eventi_totali": 72,
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/trento/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/trento/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
+ "link_ticketone": 0,
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T16:59",
+ "eventi_totali": 69,
  "mostre_totali": 6
 }
