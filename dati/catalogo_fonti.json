@@ -216,7 +216,7 @@
     "sport"
    ],
    "ambito": "città",
-   "province": "bo mi",
+   "province": "tutte: bo mi mo fi con squadre scritte a mano, le altre in modo automatico (Serie A, B, C, basket, volley)",
    "programma": "sport_auto.py",
    "accensione": "a mano: squadre della città"
   },
@@ -265,6 +265,51 @@
    "province": "tutte",
    "programma": "calendari_luoghi.py (categoria cinema)",
    "accensione": "automatico dal censimento (anche per le sale già nella guida)"
+  },
+  {
+   "id": "citynews",
+   "nome": "Agende dei quotidiani Citynews (pisatoday, livornotoday, veronasera…): mostre e incontri",
+   "sezioni": [
+    "mostre",
+    "incontri"
+   ],
+   "ambito": "provinciale",
+   "province": "48 (le sigle in scripts/citynews.py DOMINI)",
+   "programma": "citynews.py; eventi_auto.py citynews_mostre(), incontri_auto.py citynews()",
+   "accensione": "automatico: dominio in citynews.DOMINI (14/12/2026)"
+  },
+  {
+   "id": "cosedicasa",
+   "nome": "cosedicasa.com, calendario mensile delle mostre per provincia (dati schema.org)",
+   "sezioni": [
+    "mostre"
+   ],
+   "ambito": "provinciale",
+   "province": "tutte (pagina col nome del capoluogo)",
+   "programma": "eventi_auto.py cosedicasa_mostre(), regole_auto.cosedicasa_scheda",
+   "accensione": "automatico (14/12/2026)"
+  },
+  {
+   "id": "technoairlines_zone",
+   "nome": "technoairlines.com, pagine di zona (north-italy, central-italy, south-italy, sicily, sardinia) e località",
+   "sezioni": [
+    "club"
+   ],
+   "ambito": "zona",
+   "province": "tutte (solo serate col comune della provincia)",
+   "programma": "serate.py pagine_extra()",
+   "accensione": "automatico (14/12/2026)"
+  },
+  {
+   "id": "sport_bc",
+   "nome": "Serie B e Serie C da tuttomercatoweb.com/calendario_classifica",
+   "sezioni": [
+    "sport"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte (comune e stadio in sport_auto.CASA_CALCIO, STADI_B, SERIE_C)",
+   "programma": "sport_auto.py tmw_partite()",
+   "accensione": "automatico (14/12/2026)"
   }
  ]
 }
