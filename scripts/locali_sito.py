@@ -523,7 +523,38 @@ def m_atcl(c, pagine=None):
     return out
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl}
+def m_ertfvg(c, pagine=None):
+    """14/12/2026 (Gorizia, ultime province spente): il calendario del circuito regionale ERT FVG (ertfvg.it/calendario/).
+    Ogni spettacolo è un riquadro con titolo, genere e le date «18/12 — Lestizza»; la scheda /spettacoli/<nome>/ ha tutte le
+    date nello stesso modo. Il luogo è il comune (solo_comune: deve essere della provincia); l'anno è quello che mette la data
+    nei 12 mesi da oggi. pagine: dizionario {indirizzo: html} per le prove senza rete."""
+    def leggi_url(u):
+        if pagine is not None: return pagine.get(u, "")
+        if not permesso(u): return ""
+        return get(u)[1] or ""
+    oggi = c.get("_oggi") or datetime.date.today()
+    if isinstance(oggi, str): oggi = datetime.date.fromisoformat(oggi)
+    h = leggi_url(c["url"]); out, visti = [], set()
+    for art in re.findall(r'(?s)<article class="item--wrapper.*?</article>', h):
+        tit = re.search(r"(?s)<h2[^>]*>(.*?)</h2>", art); a = re.search(r'href="(https://ertfvg\.it/spettacoli/[^"]+)"', art)
+        if not tit or not a: continue
+        gen = testo((re.search(r'class="item--catbadge[^"]*"[^>]*>(.*?)<', art, re.S) or [None, ""])[1]).strip()
+        scheda = leggi_url(a.group(1)) or art
+        for g, m, com in re.findall(r"<li>\s*(\d{1,2})/(\d{1,2})\s*(?:&mdash;|—|-)\s*([^<]+?)\s*</li>", scheda):
+            try:
+                d = datetime.date(oggi.year, int(m), int(g))
+                if d < oggi - datetime.timedelta(days=15): d = datetime.date(oggi.year + 1, int(m), int(g))
+            except ValueError: continue
+            k = (a.group(1), d, com.strip())
+            if k in visti: continue
+            visti.add(k)
+            out.append({"titolo": testo(tit.group(1)).strip(),   # i titoli in maiuscolo li sistema chi legge, come per ATCL
+                        "data": d.isoformat(), "fino": d.isoformat(), "ora": "", "fonte": a.group(1), "biglietti": "", "descrizione": "",
+                        "categorie": gen, "sede": html.unescape(com.strip()), "solo_comune": True})
+    return out
+
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg}
 
 
 def leggi(c):
