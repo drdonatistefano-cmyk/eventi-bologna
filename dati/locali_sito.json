@@ -5255,26 +5255,14 @@
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
   },
   {
-   "nome": "FestScanner matera (jsonld)",
+   "nome": "Orchestra ICO Magna Grecia – Matera",
    "comune": "Matera",
-   "metodo": "jsonld",
-   "url": "https://festscanner.com/en/matera",
-   "genere": "Teatro",
+   "metodo": "tribe",
+   "url": "https://www.orchestramagnagrecia.info",
+   "genere": "Concerti",
    "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "FestScanner matera (elenco)",
-   "comune": "Matera",
-   "metodo": "elenco",
-   "url": "https://festscanner.com/en/matera",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "link": "/en/event/[a-z0-9-]+$",
-   "max": 40
+   "luogo_da_evento": true
   }
  ],
  "bs": [
@@ -6097,28 +6085,6 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
-  },
-  {
-   "nome": "FestScanner campobasso (jsonld)",
-   "comune": "Campobasso",
-   "metodo": "jsonld",
-   "url": "https://festscanner.com/en/campobasso",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "FestScanner campobasso (elenco)",
-   "comune": "Campobasso",
-   "metodo": "elenco",
-   "url": "https://festscanner.com/en/campobasso",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "link": "/en/event/[a-z0-9-]+$",
-   "max": 40
   }
  ],
  "bn": [
@@ -12496,6 +12462,16 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Orchestra ICO Magna Grecia – Taranto",
+   "comune": "Taranto",
+   "metodo": "tribe",
+   "url": "https://www.orchestramagnagrecia.info",
+   "genere": "Concerti",
+   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
+   "luogo_da_evento": true
   }
  ],
  "pz": [
@@ -12629,26 +12605,41 @@
    "note": "14/12/2026: regola dei metodi, provato: legge le date"
   },
   {
-   "nome": "FestScanner potenza (jsonld)",
+   "nome": "Cineteatro Don Bosco – Sartoria Teatrale (jsonld)",
    "comune": "Potenza",
    "metodo": "jsonld",
-   "url": "https://festscanner.com/en/potenza",
-   "genere": "Teatro",
+   "url": "https://www.cineteatrodonbosco.com/eventi/categorie/26-27-sartoria-teatrale",
+   "genere": "Concerti",
    "misto": true,
-   "luogo_da_evento": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   },
   {
-   "nome": "FestScanner potenza (elenco)",
+   "nome": "Cineteatro Don Bosco – Sartoria Teatrale (elenco)",
    "comune": "Potenza",
    "metodo": "elenco",
-   "url": "https://festscanner.com/en/potenza",
-   "genere": "Teatro",
+   "url": "https://www.cineteatrodonbosco.com/eventi/categorie/26-27-sartoria-teatrale",
+   "genere": "Concerti",
    "misto": true,
-   "luogo_da_evento": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "link": "/en/event/[a-z0-9-]+$",
-   "max": 40
+   "max": 30
+  },
+  {
+   "nome": "Cineteatro Don Bosco – eventi (ics)",
+   "comune": "Potenza",
+   "metodo": "ics",
+   "url": "https://www.cineteatrodonbosco.com/eventi?format=ical",
+   "genere": "Concerti",
+   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
+  },
+  {
+   "nome": "Biglietti.com Teatro Don Bosco",
+   "comune": "Potenza",
+   "metodo": "jsonld",
+   "url": "https://www.biglietti.com/luoghi/teatro-don-bosco-potenza",
+   "genere": "Concerti",
+   "misto": true,
+   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
   }
  ],
  "is": [
@@ -12771,28 +12762,6 @@
    "genere": "Teatro",
    "misto": true,
    "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40): provato, legge le date"
-  },
-  {
-   "nome": "FestScanner isernia (jsonld)",
-   "comune": "Isernia",
-   "metodo": "jsonld",
-   "url": "https://festscanner.com/en/isernia",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare"
-  },
-  {
-   "nome": "FestScanner isernia (elenco)",
-   "comune": "Isernia",
-   "metodo": "elenco",
-   "url": "https://festscanner.com/en/isernia",
-   "genere": "Teatro",
-   "misto": true,
-   "luogo_da_evento": true,
-   "note": "14/12/2026: regola dei metodi per Basilicata e Molise (Stefano 08:40), lettore da provare",
-   "link": "/en/event/[a-z0-9-]+$",
-   "max": 40
   }
  ],
  "cr": [
