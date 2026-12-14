@@ -437,18 +437,7 @@ open(os.path.join(_d2, "pieno.js"), "w").write("window.EVENTI_DATA=" + json.dump
 _r4 = _sp2.run([sys.executable, _ag, "ev.json", "--citta", "si", "--out", os.path.join(_d2, "pieno.js"), "--oggi", "2026-12-09"], cwd=_d2, capture_output=True)
 prova("eventi: 3 spettacoli di una provincia nuova si scrivono, un crollo da 400 a 3 no", _r3.returncode == 0 and _r4.returncode == 1)
 
-# ---------------------------------------------------------------- sport delle province nuove (28/11/2026)
-_r = _sp2.run([sys.executable, "-c", """
-import sys, datetime; sys.argv = ['x', 'fi']; sys.path.insert(0, %r)
-import sport_auto as S
-S.OGGI = datetime.date(2026, 11, 28); S.FINE = datetime.date(2027, 11, 28)
-S.get = lambda u, tent=3, js=False: [{"RoundNumber": 14, "DateUtc": "2026-12-07 19:45:00Z", "HomeTeam": "Fiorentina", "AwayTeam": "Cagliari", "HomeTeamScore": None},
-                                     {"RoundNumber": 15, "DateUtc": "2026-12-13 14:00:00Z", "HomeTeam": "Lazio", "AwayTeam": "Fiorentina", "HomeTeamScore": None}] if 'fixturedownload' in u else None
-p = S.serie_a()
-print(S.FILE, len(p), p[0]['artista'], p[0]['ora'], p[0]['luogo'])
-""" % os.path.dirname(os.path.abspath(__file__))], capture_output=True, text=True)
-prova("sport: Firenze scrive firenze/sport.js e prende solo le partite in casa della Fiorentina",
-      _r.stdout.strip() == "firenze/sport.js 1 Fiorentina – Cagliari 20:45 Stadio Artemio Franchi")
+# sport tolto il 14/12/2026 (Stefano: «cancella tutto»): la sua prova è nell'archivio di ristoranti-archivio
 
 # ---------------------------------------------------------------- mappa delle fonti (28/11/2026)
 import fonti as _FO  # noqa: E402

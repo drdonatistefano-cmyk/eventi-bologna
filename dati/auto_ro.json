@@ -21,6 +21,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -39,14 +49,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 0,
@@ -92,10 +102,13 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/rovigo/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/rovigo/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-13T19:09",
+ "data": "2026-12-14T11:01",
  "eventi_totali": 12,
  "mostre_totali": 2
 }

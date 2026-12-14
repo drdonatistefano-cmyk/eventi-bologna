@@ -1,12 +1,19 @@
 {
  "fonti": {
-  "agende": 1
+  "agende": 1,
+  "citynews": {
+   "letti": 0,
+   "presi": 0,
+   "esito": "0 schede, 0 con dati"
+  }
  },
- "errori": [],
+ "errori": [
+  "https://www.arezzonotizie.it/eventi/tipo/incontri/: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ ],
  "per_genere": {
   "Incontri e conferenze": 1
  },
  "totale": 1,
  "gratuiti": 0,
- "giorno": "2026-12-13"
+ "giorno": "2026-12-14"
 }

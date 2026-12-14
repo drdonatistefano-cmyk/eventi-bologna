@@ -343,7 +343,7 @@ def noti(sigla):
     except (OSError, ValueError, KeyError):
         pass
     for f, lista, campo in (("eventi.js", "eventi", "luogo"), ("mostre.js", "mostre", "sede"), ("incontri.js", "incontri", "luogo"), ("visite.js", "visite", "luogo"),
-                            ("serate.js", "serate", "luogo"), ("sport.js", "partite", "luogo")):
+                            ("serate.js", "serate", "luogo")):
         d = leggi_js(os.path.join(base, f))
         for e in d.get(lista, []) or []:
             if e.get(campo):

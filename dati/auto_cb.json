@@ -21,6 +21,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -88,23 +98,18 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 2
    }
   }
  },
  "errori": [
-  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})"
+  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "https://www.cosedicasa.com/mostre/provincia/campobasso/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/campobasso/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-12T07:18",
+ "data": "2026-12-14T10:51",
  "eventi_totali": 3,
  "mostre_totali": 1
 }

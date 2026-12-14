@@ -1,36 +1,5 @@
 {
- "aggiunti": [
-  "2026-12-11 Vita Privata (Vie Privée) – Cinema Teatro Impero (Mentelocale – agenda della provincia)",
-  "2026-12-13 Fallstaff. L'Arte di Farla Franca – Nuovo Teatro Verdi (Mentelocale – agenda della provincia)",
-  "2026-12-15 Ti Lascio una Canzone – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2026-12-21 Gospel – Teatro Kennedy (Mentelocale – agenda della provincia)",
-  "2027-01-01 Concerto di Capodanno – Nuovo Teatro Verdi (Mentelocale – agenda della provincia)",
-  "2027-01-06 Le Stagioni di Antonio Vivaldi – Nuovo Teatro Verdi (Mentelocale – agenda della provincia)",
-  "2027-01-12 Lisistrata – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-01-15 Il Ritratto di Dorian Gray – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-01-22 Il Ripetente – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-01-22 Jannacci Arrenditi! La Citta' Ascolta – Teatro Kennedy (Mentelocale – agenda della provincia)",
-  "2027-01-24 Làqua – Teatro Comunale (Mentelocale – agenda della provincia)",
-  "2027-01-28 Vanzetti & Sacco – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-01-31 Mr Bloom – Teatro Comunale di Ceglie Messapica (Mentelocale – agenda della provincia)",
-  "2027-02-03 Baby Reindeer – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-02-07 Winx Club: The Magic Is Back – Nuovo Teatro Verdi (Mentelocale – agenda della provincia)",
-  "2027-02-10 Spossati – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-02-12 I Giorni di Napoli – Teatro Kennedy (Mentelocale – agenda della provincia)",
-  "2027-02-21 Oh! Gli Straordinari Racconti del Grande Libro Bianco – Teatro Comunale di Ceglie Messapica (Mentelocale – agenda della provincia)",
-  "2027-02-24 Uno Nessuno Centomila – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-02-26 ''Per Aspera ad Astra'' Simphonic Live – Teatro Kennedy (Mentelocale – agenda della provincia)",
-  "2027-02-27 I Fabliaux – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-03-07 Luna e Zenzero – Teatro Comunale (Mentelocale – agenda della provincia)",
-  "2027-03-09 Buongiorno ministro – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-03-13 Marie Magdalene D. – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-04-04 La Favola dell'Uccellin che Parla – Teatro Comunale di Ceglie Messapica (Mentelocale – agenda della provincia)",
-  "2027-04-08 Insight Lucrezia – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-04-14 Ti Ho Sposato per Allegria – Cinema Teatro Italia (Mentelocale – agenda della provincia)",
-  "2027-04-21 Le Nostre Donne – Teatro Comunale (Mesagne) (Mentelocale – agenda della provincia)",
-  "2027-05-05 Serena Autieri – Nuovo Teatro Verdi (Mentelocale – agenda della provincia)",
-  "2027-07-02 Francesco – SCAVI EGNATHIA 2 ALL’ APERTO (Mentelocale – agenda della provincia)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -52,6 +21,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 2,
+   "aggiunti": 0,
+   "esito": "2 schede, 2 con dati"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -59,21 +38,21 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 15,
+    "sul_sito": 12,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 22,
+    "sul_sito": 21,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
-    "sul_sito": 3,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -98,7 +77,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 9
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 1,
@@ -113,30 +92,18 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 12
-   },
-   "Xceed – serate e club": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 42,
-    "in_guida": 0,
-    "aggiunti": 30,
-    "esito": "ok",
-    "secondi": 95
    }
   }
  },
  "errori": [
   "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})",
+  "https://www.cosedicasa.com/mostre/provincia/brindisi/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/brindisi/mese/gennaio-2027: HTTP Error 404: Not Found",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 1 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-12T07:20",
- "eventi_totali": 76,
+ "data": "2026-12-14T11:00",
+ "eventi_totali": 46,
  "mostre_totali": 0
 }

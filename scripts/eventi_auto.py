@@ -460,6 +460,71 @@ def tacco_mostre():
     R["fonti"]["Il Tacco di Bacco – mostre"] = {"letti": len(evs), "aggiunti": n, "esito": esito}
 
 
+def citynews_mostre():
+    """14/12/2026 (Stefano: «Pisa ha 2 mostre? Non dire cagate»): mostre dall'agenda del quotidiano Citynews della provincia
+    (pisatoday.it/eventi/tipo/mostre/ …, vedi citynews.py). Solo con data di chiusura scritta, nei comuni della provincia, non
+    permanenti, non già in guida. La descrizione la scriviamo noi dai fatti (non si copia il testo del giornale)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import citynews as CN, regole_auto as RA, locali_sito as LS
+    schede, esito = CN.leggi(CITTA, "mostre", lambda u: get(u, tent=1) or "", LS.permesso)
+    n = 0
+    for s in schede:
+        tit, ini, fin, sede = s["titolo"], s["inizio"].isoformat(), s["fine"].isoformat(), s["luogo"]
+        com = comune("", s["indirizzo"]) or comune(s["indirizzo"].split(",")[-1])
+        if not com or fin < OGGI or ini > LIMITE or fin == ini or RA.permanente(ini, fin, OGGI): continue
+        if re.search(r"(?i)\bfestival|laborator|visita guidata|visite guidate|mercatin|presepe|presepi", tit): continue
+        tt = tok(tit)
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        cat = next((v for rx, v in CAT if re.search(rx, tit.lower())), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
+                   "descrizione": f"Mostra {al}{sede}" + (", a ingresso gratuito." if s["gratis"] else "."),
+                   "ingresso": "gratuito" if s["gratis"] else "da verificare", "orari": "", "fonte": s["url"], "sito": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Citynews)"); n += 1
+    R["fonti"]["Citynews – mostre"] = {"letti": len(schede), "aggiunti": n, "esito": esito}
+
+
+MESI_NOMI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+
+
+
+def cosedicasa_mostre():
+    """14/12/2026 (Stefano: «Pisa ha 2 mostre? … fonti che si aggiornano da sole»): il calendario mensile delle mostre per
+    provincia di cosedicasa.com (anche gallerie e spazi piccoli), con le date e la sede dai dati schema.org di ogni scheda.
+    Mese in corso e successivo; solo comuni della provincia, non permanenti, non già in guida; descrizione nostra."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import regole_auto as RA, locali_sito as LS
+    nome = CFG.get("nome") or ""
+    slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", nome.lower()).encode("ascii", "ignore").decode()).strip("-")
+    if not slug: return
+    oggi = datetime.date.today(); mesi = [(oggi.year, oggi.month), (oggi.year + (oggi.month == 12), oggi.month % 12 + 1)]
+    links = []
+    for y, m in mesi:
+        u = f"https://www.cosedicasa.com/mostre/provincia/{slug}/mese/{MESI_NOMI[m - 1]}-{y}"
+        if not LS.permesso(u): R["fonti"]["cosedicasa"] = {"nota": "robots.txt vieta"}; return
+        h = get(u, tent=1) or ""
+        for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!provincia/)[a-z0-9][a-z0-9-]+)/?"?', h):
+            if l not in links: links.append(l)
+        time.sleep(1.5)
+    n = letti = 0
+    for u in links[:80]:
+        s = RA.cosedicasa_scheda(get(u, tent=1) or ""); time.sleep(1.5)
+        if not s: continue
+        letti += 1
+        com = comune(s["comune"])
+        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+        if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata", s["titolo"]): continue
+        tt = tok(s["titolo"])
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", s["sede"]) else "a "
+        mo.append({"id": "", "titolo": s["titolo"], "sede": s["sede"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
+                   "categoria": cat, "descrizione": f"Mostra {al}{s['sede']}.", "ingresso": "da verificare", "orari": "",
+                   "fonte": u, "sito": ""})
+        R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {s['sede']} (Cose di Casa)"); n += 1
+    R["fonti"]["cosedicasa"] = {"schede": len(links), "lette": letti, "aggiunti": n}
+
+
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
 MESI_EN = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 
@@ -759,7 +824,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

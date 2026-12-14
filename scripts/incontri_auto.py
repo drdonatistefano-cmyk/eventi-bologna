@@ -463,6 +463,26 @@ def agende():
     R["fonti"]["agende"] = len(out)
     return out
 
+def citynews():
+    """14/12/2026 (Stefano: «in quasi nessuna delle province ci sono incontri»): incontri e presentazioni dall'agenda del
+    quotidiano Citynews della provincia (pisatoday.it/eventi/tipo/incontri/ …, vedi citynews.py). Solo nei comuni della
+    provincia; la descrizione è nostra, dai fatti (luogo, giorno, ingresso), non il testo del giornale."""
+    import citynews as CN, locali_sito as LS
+    out = []
+    if CITTA in ("bo", "mi"): return out   # hanno già l'agenda del Comune e delle fondazioni: niente doppioni
+    schede, esito = CN.leggi(CITTA, "incontri", lambda u: get(u, tent=1) or "", LS.permesso, pausa=0)
+    for s in schede:
+        com = next((x for x in COMUNI if re.search(r"\b%s\b" % re.escape(x), s["indirizzo"])), "")
+        if not com or s["fine"] < OGGI or (s["fine"] - s["inizio"]).days > 20: continue
+        if re.search(r"(?i)mercatin|sagra|laborator|corso di|degustazion|concerto|spettacolo|tombola|cena|mostra", s["titolo"]): continue
+        gen = genere("", s["titolo"], "", s["luogo"])
+        descr = f"{'Presentazione' if gen == 'Libri' else 'Incontro'} a {s['luogo']} ({com})" + (", ingresso libero." if s["gratis"] else ".")
+        out.append(voce("citynews", max(s["inizio"], OGGI), s["fine"], s["ora"], s["titolo"], s["luogo"], com, gen, descr, s["url"],
+                        "gratuito" if s["gratis"] else ""))
+    R["fonti"]["citynews"] = {"letti": len(schede), "presi": len(out), "esito": esito}
+    return out
+
+
 def leggi_vecchio():
     p = os.path.join(RADICE, FILE)
     if not os.path.exists(p): return []
@@ -474,6 +494,7 @@ def leggi_vecchio():
 def main():
     nuovi = bologna() if CITTA == "bo" else (casa_cultura() + feltrinelli() + bookcity() if CITTA == "mi" else portale())
     nuovi += agende()
+    nuovi += citynews()
     vecchi = leggi_vecchio()
     # fonte che stavolta non ha dato nulla: tiene i suoi incontri ancora futuri
     fonti_ok = {v["_f"] for v in nuovi}

@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 
-FILE = ["eventi", "eventi-presto", "eventi-resto", "serate", "mostre", "cinema", "incontri", "visite", "sport", "conteggi"]
+FILE = ["eventi", "eventi-presto", "eventi-resto", "serate", "mostre", "cinema", "incontri", "visite", "conteggi"]
 PRIMA = ["eventi", "eventi-presto", "serate", "mostre"]
 GIORNI_PRESTO = 14   # 18/11/2026: all'apertura arrivano solo i prossimi 14 giorni (eventi-presto.js), il resto dopo   # dal 14/11/2026 le loro impronte stanno anche in index.html (marcatore /*V0*/…/*V0*/)
 CARTELLE = [c or "." for n, c in _CC.TUTTE.values()] + ["italia"]   # 28/11/2026: tutte le città; 10/12/2026: e «Tutta Italia» (italia.py)
@@ -114,7 +114,7 @@ def metti_indirizzi(d, capo):
     """Scrive il campo «indirizzo» in ogni voce dei file dei dati della cartella d, se il luogo ha un indirizzo noto."""
     I = indirizzi()
     for f, chiavi in (("eventi", ("eventi",)), ("serate", ("serate",)), ("mostre", ("mostre",)), ("incontri", ("incontri",)),
-                      ("visite", ("visite",)), ("sport", ("eventi",))):
+                      ("visite", ("visite",))):
         p = os.path.join(d, f + ".js")
         if not os.path.exists(p): continue
         s = open(p, encoding="utf-8").read()

@@ -30,7 +30,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORTA = 20
 SOGLIA_ERRORE = 0.10      # verifica.py: errore se in una città una sezione ha più del 10% di schede vuote (e almeno 5)
 SEZIONI = [("Spettacoli", "eventi.js", "eventi"), ("Club", "serate.js", "serate"), ("Incontri", "incontri.js", "incontri"), ("Visite guidate", "visite.js", "visite"),
-           ("Mostre", "mostre.js", "mostre"), ("Sport", "sport.js", "eventi"), ("Cinema", "cinema.js", "sale")]
+           ("Mostre", "mostre.js", "mostre"), ("Cinema", "cinema.js", "sale")]
 
 SOLO_TIPO = re.compile(
     r"^(spettacolo( di (prosa|danza|teatro|magia|cabaret))?|spettacolo comico|monologo( comico)?|commedia|prosa|"

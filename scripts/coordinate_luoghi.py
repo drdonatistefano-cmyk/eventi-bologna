@@ -48,7 +48,7 @@ def rete():
     return RETE and (not MINUTI or time.time() - _INIZIO < MINUTI * 60)
 CACHE_P = os.path.join(DATI, "coordinate_nominatim.json")
 UA = {"User-Agent": "achevents-mappa/1.0 (redazione@achplaces.com)"}
-FILE_DATI = ("eventi.js", "eventi-presto.js", "eventi-resto.js", "incontri.js", "visite.js", "mostre.js", "cinema.js", "sport.js",
+FILE_DATI = ("eventi.js", "eventi-presto.js", "eventi-resto.js", "incontri.js", "visite.js", "mostre.js", "cinema.js",
              "serate.js")
 PROVINCIA_OSM = {"fc": "Forlì-Cesena"}
 

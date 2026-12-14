@@ -16511,22 +16511,6 @@
    ]
   },
   {
-   "flusso": "sport.yml",
-   "script": "scripts/sport_auto.py",
-   "quando": "lunedì e giovedì",
-   "citta": "bo mi mo fi",
-   "copre": [
-    "sport"
-   ],
-   "fonti": [
-    "fixturedownload.com (Serie A)",
-    "UEFA (coppe)",
-    "legabasket.it, EuroLeague",
-    "legavolley.it, legavolleyfemminile.it",
-    "siti di Inter, Bologna FC, Fortitudo, Milano Hockey"
-   ]
-  },
-  {
    "flusso": "serate.yml",
    "script": "scripts/serate.py",
    "quando": "lunedì e giovedì 6:23",

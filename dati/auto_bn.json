@@ -1,10 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-08 L’Avaro – MULINO PACIFICO (Mentelocale – agenda della provincia)",
-  "2027-01-22 Facimm 'e cunti al Mulino Pacifico di Benevento – Mulino Pacifico (Mentelocale – agenda della provincia)",
-  "2027-02-05 Luci della Citta’ – MULINO PACIFICO (Mentelocale – agenda della provincia)",
-  "2027-02-19 Caduta nella rete al Mulino Pacifico di Benevento – Mulino Pacifico (Mentelocale – agenda della provincia)",
-  "2027-03-05 Rainbow – MULINO PACIFICO (Mentelocale – agenda della provincia)"
+  "2026-12-15 Massimo Lopez Show – Cinema Modernissimo (Il Tacco di Bacco – concerti)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -27,6 +23,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -36,16 +42,16 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 6,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 5,
+    "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -95,23 +101,18 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 6,
-    "in_guida": 0,
-    "aggiunti": 5,
-    "esito": "ok",
-    "secondi": 16
    }
   }
  },
  "errori": [
   "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "https://www.cosedicasa.com/mostre/provincia/benevento/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/benevento/mese/gennaio-2027: HTTP Error 404: Not Found",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 1 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-12T07:15",
- "eventi_totali": 19,
+ "data": "2026-12-14T10:57",
+ "eventi_totali": 11,
  "mostre_totali": 0
 }

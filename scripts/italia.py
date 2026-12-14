@@ -17,8 +17,7 @@ import citta_cfg as CC  # noqa: E402
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARTELLA = "italia"
 FILE = {"eventi.js": ("EVENTI_DATA", "eventi"), "serate.js": ("SERATE_DATA", "serate"), "mostre.js": ("MOSTRE_DATA", "mostre"),
-        "incontri.js": ("INCONTRI_DATA", "incontri"), "visite.js": ("VISITE_DATA", "visite"), "cinema.js": ("CINEMA_DATA", "sale"),
-        "sport.js": ("SPORT_DATA", "eventi")}
+        "incontri.js": ("INCONTRI_DATA", "incontri"), "visite.js": ("VISITE_DATA", "visite"), "cinema.js": ("CINEMA_DATA", "sale")}   # sport tolto il 14/12/2026
 
 
 def leggi(p):

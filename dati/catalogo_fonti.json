@@ -210,17 +210,6 @@
    "accensione": "solo Bologna"
   },
   {
-   "id": "sport",
-   "nome": "Calendari ufficiali delle leghe (calcio, basket, volley)",
-   "sezioni": [
-    "sport"
-   ],
-   "ambito": "città",
-   "province": "bo mi",
-   "programma": "sport_auto.py",
-   "accensione": "a mano: squadre della città"
-  },
-  {
    "id": "censimento",
    "nome": "Censimento dei luoghi: OpenStreetMap, Wikidata, MyMovies",
    "sezioni": [
@@ -265,6 +254,40 @@
    "province": "tutte",
    "programma": "calendari_luoghi.py (categoria cinema)",
    "accensione": "automatico dal censimento (anche per le sale già nella guida)"
+  },
+  {
+   "id": "citynews",
+   "nome": "Agende dei quotidiani Citynews (pisatoday, livornotoday, veronasera…): mostre e incontri",
+   "sezioni": [
+    "mostre",
+    "incontri"
+   ],
+   "ambito": "provinciale",
+   "province": "48 (le sigle in scripts/citynews.py DOMINI)",
+   "programma": "citynews.py; eventi_auto.py citynews_mostre(), incontri_auto.py citynews()",
+   "accensione": "automatico: dominio in citynews.DOMINI (14/12/2026)"
+  },
+  {
+   "id": "cosedicasa",
+   "nome": "cosedicasa.com, calendario mensile delle mostre per provincia (dati schema.org)",
+   "sezioni": [
+    "mostre"
+   ],
+   "ambito": "provinciale",
+   "province": "tutte (pagina col nome del capoluogo)",
+   "programma": "eventi_auto.py cosedicasa_mostre(), regole_auto.cosedicasa_scheda",
+   "accensione": "automatico (14/12/2026)"
+  },
+  {
+   "id": "technoairlines_zone",
+   "nome": "technoairlines.com, pagine di zona (north-italy, central-italy, south-italy, sicily, sardinia) e località",
+   "sezioni": [
+    "club"
+   ],
+   "ambito": "zona",
+   "province": "tutte (solo serate col comune della provincia)",
+   "programma": "serate.py pagine_extra()",
+   "accensione": "automatico (14/12/2026)"
   }
  ]
 }

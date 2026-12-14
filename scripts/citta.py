@@ -654,7 +654,6 @@ VUOTI = {
     "cinema.js": 'window.CINEMA_DATA={"aggiornato":"","giorno_orari":"","sale":[]};\n',
     "incontri.js": 'window.INCONTRI_DATA={"aggiornato":"","incontri":[]};\n',
     "visite.js": 'window.VISITE_DATA={"aggiornato":"","visite":[]};\n',
-    "sport.js": 'window.SPORT_DATA={"aggiornato":"","eventi":[]};\n',
     "serate.js": 'window.SERATE_DATA={"aggiornato":"","serate":[]};\n',
 }
 
