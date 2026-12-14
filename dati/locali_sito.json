@@ -8990,6 +8990,18 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Teatro Comunale di Teramo (Primo Riccitelli)",
+   "metodo": "elenco",
+   "url": "https://www.primoriccitelli.it/spettacoli.asp",
+   "link": "https?://www\\.primoriccitelli\\.it/spettacolo\\.asp\\?idrassegna=\\d+&(?:amp;)?id=\\d+[^\\\"']*",
+   "citta": "te",
+   "comune": "Teramo",
+   "luogo": "Teatro Comunale di Teramo",
+   "max": 40,
+   "dai_fatti": "Stagione della Società della Musica e del Teatro «Primo Riccitelli».",
+   "note": "14/12/2026: stagione di Teramo"
   }
  ],
  "vi": [
@@ -12464,6 +12476,17 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Comune di Crotone – eventi",
+   "metodo": "elenco",
+   "url": "https://www.comune.crotone.it/vivere-il-comune/eventi/",
+   "link": "https://www\\.comune\\.crotone\\.it/vivere-il-comune/eventi/[a-z0-9-]+/",
+   "citta": "kr",
+   "comune": "Crotone",
+   "luogo_da_evento": true,
+   "max": 40,
+   "note": "14/12/2026: agenda del Comune"
   }
  ],
  "cz": [
