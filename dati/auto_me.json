@@ -1,7 +1,23 @@
 {
  "aggiunti": [
-  "2026-12-17 Concerto di Natale dell'Orchestra e coro del liceo Ainis: ospite famoso a sorpresa in Cattedrale – Basilica Cattedrale (Giornale – messinatoday.it)",
-  "2026-12-22 Christmas Gospel Concert: Vincent Tharpe & Kenosis – Teatro Vittorio Emanuele (Giornale – messinatoday.it)"
+  "2026-12-18 Cirano – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2026-12-23 Incognito – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2026-12-26 Simona Molinari con l’Orchestra Jazz Siciliana – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-01 Concerto di Capodanno – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-08 I fratelli De Filippo – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-14 Lucio in orchestra – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-15 La bisbetica domata – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-22 Fratello Sole sorella Luna – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-01-28 È mio padre – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-02-03 Freedom – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-02-05 Il medico dei maiali – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-02-09 Serena Autieri canta Raffaella – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-02-26 Madama Butterfly – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-03-05 Delusio Teatro – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-03-12 Cantando sotto la pioggia – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-03-16 Ama… e ferma il tempo – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-03-19 Luna Tu – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)",
+  "2027-03-21 Caruso 2.0 – Teatro Vittorio Emanuele II (Teatro Vittorio Emanuele II)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -24,10 +40,20 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 1,
+   "aggiunti": 0,
+   "esito": "1 schede, 1 con dati"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -35,14 +61,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 0,
@@ -56,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -70,7 +96,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -84,7 +110,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
@@ -96,19 +122,28 @@
    "Giornale – messinatoday.it": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 99
+    "secondi": 93
+   },
+   "Teatro Vittorio Emanuele II": {
+    "sul_sito": 18,
+    "in_guida": 18,
+    "aggiunti": 18,
+    "esito": "ok",
+    "secondi": 63
    }
   }
  },
  "errori": [
   "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "https://www.cosedicasa.com/mostre/provincia/messina/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/messina/mese/gennaio-2027: HTTP Error 404: Not Found",
   "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
  ],
- "link_ticketone": 1,
+ "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T15:15",
- "eventi_totali": 23,
+ "data": "2026-12-14T17:28",
+ "eventi_totali": 41,
  "mostre_totali": 0
 }

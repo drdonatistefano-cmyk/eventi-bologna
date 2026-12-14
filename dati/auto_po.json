@@ -1,5 +1,13 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-06-07 Festa della Ciliegia – Polisportiva Bacchereto (Polisportiva Bacchereto)",
+  "2026-12-16 L'Italia nello Spazio – Magnolfi Nuovo (Magnolfi Nuovo)",
+  "2026-12-17 Workshop sui libri tattili – Magnolfi Nuovo (Magnolfi Nuovo)",
+  "2026-12-18 Christmas with the yours – Magnolfi Nuovo (Magnolfi Nuovo)",
+  "2026-12-22 Auguri alla citt – Magnolfi Nuovo (Magnolfi Nuovo)",
+  "2026-12-31 Camerata con Euphoria – Magnolfi Nuovo (Magnolfi Nuovo)",
+  "2027-01-01 Concerto di Capodanno – Magnolfi Nuovo (Magnolfi Nuovo)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -21,10 +29,20 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -32,7 +50,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 2,
@@ -81,7 +99,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
@@ -96,13 +114,37 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 25
+   },
+   "Polisportiva Bacchereto": {
+    "sul_sito": 1,
+    "in_guida": 1,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Magnolfi Nuovo": {
+    "sul_sito": 8,
+    "in_guida": 6,
+    "aggiunti": 6,
+    "esito": "ok",
+    "secondi": 36
+   },
+   "Teatro Fabbrichino": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/prato/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/prato/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T14:49",
- "eventi_totali": 30,
+ "data": "2026-12-14T17:27",
+ "eventi_totali": 35,
  "mostre_totali": 1
 }

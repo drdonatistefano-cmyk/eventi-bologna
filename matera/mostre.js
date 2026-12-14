@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-14","mostre":[{"id":"m001","titolo":"Lontano lontano","sede":"Spazi pubblici di Matera Matera","citta":"Matera","inizio":"2026-12-14","fine":"2026-12-14","categoria":"Pittura","descrizione":"Dal 14 dicembre 2026, negli spazi pubblici di Matera, i manifesti di una serie di venti soggetti porteranno le frasi con cui le alunne…","ingresso":"da verificare","orari":"","fonte":"https://iltaccodibacco.it/basilicata/eventi/340781.html","sito":"","biglietti":"","biglietti_tipo":""}]};
