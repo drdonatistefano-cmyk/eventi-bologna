@@ -1171,7 +1171,8 @@ if(/[?&]provaleggera\b/.test(location.search))window.ACH_PROVA={get stato(){retu
   disegnaSezioni:function(){disegnaSezioni()},completo:function(c){return COMPLETO[c]===true},dati:function(){return D},get QUANDO(){return QUANDO},numeri:function(){var o={};SEZ.forEach(function(s){var l=elenco(s.k),nc=daConteggi(s.k);o[s.k]=nc!=null?nc:s.k==="c"?nFilm(l):l.length});return o},piu:function(n){return piu(n)}};   // solo per scripts/prova_italia_leggera.py
 function serve(citta,quali){   // fa arrivare i file rimandati: quali = ["resto","c","v"] o null per tutti
   var d=DIFF[citta];if(!d)return Promise.resolve();
-  var l=(quali||Object.keys(d)).filter(function(q){return d[q]}).map(function(q){var f=d[q];d[q]=null;
+  var l=(quali||Object.keys(d)).filter(function(q){return q!=="inCorso"&&typeof d[q]==="function"}).map(   // 14/12/2026: «inCorso» è l'elenco dei caricamenti, non un file («f is not a function» aprendo un luogo)
+    function(q){var f=d[q];d[q]=null;
     var p=f().catch(function(){});(d.inCorso=d.inCorso||[]).push(p);return p});
   return Promise.all(l.concat(d.inCorso||[])).then(function(){
     if(!Object.keys(d).some(function(q){return q!=="inCorso"&&d[q]}))return (ATTESA[citta]||Promise.resolve()).then(function(){COMPLETO[citta]=true})})}
@@ -1401,6 +1402,7 @@ function disegnaSezioni(){
 var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
  [/drammatic/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 15c1.5-1.5 4.5-1.5 6 0M9 9h.01M15 9h.01'],
+ [/\bfamily\b|famigli/i,'M8 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM16 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM3 21v-5a5 5 0 0 1 10 0v5M12 21v-3.5a4 4 0 0 1 8 0V21'],   // 14/12/2026: i film «Family» (Salerno)
  [/animazion|cartoon/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
  [/commedia/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 14c1 1.5 2.5 2 4 2s3-.5 4-2M9 9h.01M15 9h.01'],
  [/azione/i,'M13 2L4 14h7l-1 8 9-12h-7z'],
@@ -1804,7 +1806,7 @@ function vistaElenco(lista,salvatiPag){
        colpo (fino a 0,15 s fermo); ora 10 eventi per fotogramma, una sola misura per fotogramma, finché si è vicini al fondo */
     var rq=0;function riempi(){if(!rq)rq=requestAnimationFrame(riempi1)}
     function riempi1(){rq=0;if(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500){
-      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+10));fatte+=10;if(fatte<lista.length)riempi()}
+      an.insertAdjacentHTML("beforebegin",pezzo(fatte,fatte+10));fatte+=10;if(DIFF[stato.citta]&&fatte>=lista.length*.85)serve(stato.citta,["resto"]);if(fatte<lista.length)riempi()}   // 14/12/2026: il resto parte all'85% dell'elenco, così è già arrivato quando si tocca il fondo
     if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",riempi);if(DIFF[stato.citta])serve(stato.citta,["resto"])}}
   if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
@@ -1981,7 +1983,16 @@ function inquadra(punti,f){
   var stretta=cr.width<700;   // sul telefono il tasto «Vicino a me» copre il fondo; su PC sta in un angolo
   var opz={paddingTopLeft:[28,alto+24],paddingBottomRight:[28,(stretta?basso:0)+24],maxZoom:punti.length===1?17:16};
   if(punti.length===1)carta_.setView(punti[0],f?17:16);else carta_.fitBounds(punti,opz);
-  if(punti.length===1&&basso&&stretta)carta_.panBy([0,Math.round((basso-alto)/2)],{animate:false})}
+  if(punti.length===1&&basso&&stretta)carta_.panBy([0,Math.round((basso-alto)/2)],{animate:false});
+  /* 14/12/2026 (prova_mappa_tessere: 2 punti di Bologna sotto la barra «Tutti / Oggi»): la testata può cambiare misura subito dopo
+     l'inquadratura; poco dopo si ricontrolla con le misure vere e, se un punto è sotto la barra o sotto «Vicino a me», si riinquadra
+     (al massimo due volte) */
+  if(punti.length>1){var giri=0;(function ricontrolla(){setTimeout(function(){if(!carta_||giri++>1)return;
+    var cr2=c.getBoundingClientRect(),a2=s?Math.max(0,s.getBoundingClientRect().bottom-cr2.top):0,b2=v&&stretta?Math.max(0,cr2.bottom-v.getBoundingClientRect().top):0,
+      vr=v?v.getBoundingClientRect():null,fuori=punti.some(function(q){var p=carta_.latLngToContainerPoint(q),x=p.x+cr2.left,y=p.y+cr2.top;
+        return p.y<a2+10||p.y>cr2.height-10||p.x<10||p.x>cr2.width-10||(vr&&stretta&&y>vr.top-10&&x>vr.left-10&&x<vr.right+10)});
+    if(fuori){carta_.invalidateSize(false);carta_.fitBounds(punti,{paddingTopLeft:[34,a2+30],paddingBottomRight:[34,b2+30],maxZoom:16});
+      if(carta_.getZoom()>carta_.getMinZoom())carta_.setZoom(carta_.getZoom()-(giri>1?.5:0),{animate:false});ricontrolla()}},300)})()}}
 var REND=null;function rendPunti(){if(stato.citta!=="Italia")return undefined;if(!REND)REND=L.canvas({padding:.3});return REND}   // 10/12/2026: Italia, tanti punti: canvas
 /* 10/12/2026 21:50 (Stefano: «i puntini delle sottocategorie nella mappa non sono di colori diversi, sono tutti uguali»): il punto
    prende lo stesso colore del tasto della sua sottocategoria nella fila dei filtri (per le mostre, Pittura, Fotografia… erano

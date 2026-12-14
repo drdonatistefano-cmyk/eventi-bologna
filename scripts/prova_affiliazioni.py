@@ -27,7 +27,8 @@ for p in ["scorri/index.html", "index.html"] + sorted(glob.glob(os.path.join(R, 
     if "window.ACH_PAGINA" not in s and "ACH_CITTA" not in s: continue
     if "function affUrl(" not in s or "a[href^='https://']" not in s or "var AFF=" not in s:
         male.append(f"{os.path.relpath(p, R)}: senza AFF o senza il convertitore dei clic")
-    if "haBigl" not in s or '!x.haBigl?"Info":"Biglietti"' not in s:
+    # 11/12/2026 (Stefano 19:48): «Info» solo se si sa che il link non vende biglietti; se no «Biglietti» (o «Biglietteria»)
+    if "haBigl" not in s or 'x.haBigl===false?"Info":' not in s:
         male.append(f"{os.path.relpath(p, R)}: mostre e visite con biglietti mostrerebbero «Info»")
 n = 0
 for f in glob.glob(os.path.join(R, "**", "*.js"), recursive=True):

@@ -88,7 +88,7 @@ finally:
 
 wf = open(os.path.join(RADICE, ".github", "workflows", "censimento_luoghi.yml"), encoding="utf-8").read()
 atteso("flusso: aggiunge le sale del cinema", "--applica" in wf)
-atteso("flusso: il 1° del mese", '"17 4 1 * *"' in wf)
+atteso("flusso: il 1° del mese", bool(re.search(r'cron: "\d+ \d+ 1 \* \*"', wf)))   # 10/12/2026: l'ora si è spostata alle 4:53
 atteso("flusso: salva dati/censimento_luoghi", "dati/censimento_luoghi" in wf and "salva.sh" in wf)
 
 # 6/12/2026: più province nuove nello stesso giro (--nuova rn:Rimini --nuova re:Reggio_Emilia) e nome inglese nelle sonde

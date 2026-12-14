@@ -119,6 +119,10 @@ prova("eventi_auto: le regole si caricano senza leggere siti", callable(EA.get("
 prova("eventi_auto: titolo ripulito da «@ luogo» e dalla città",
       EA["pulisci_titolo"]("Nick Cave @ Unipol Arena - Bologna", "Unipol Arena") == "Nick Cave"
       and EA["pulisci_titolo"]("Afterhours (Bologna)", "Estragon Club") == "Afterhours")
+prova("titoli: niente «<BR/>» (Pistoia, 14/12/2026)", "<" not in EA["pulisci_titolo"]("I filosofi e la guerra&lt;BR/&gt;Leopardi", "Fondazione Collodi"))
+import locali_sito as _LS  # noqa: E402
+prova("titoli: «Vita – Diego Longhin» resta intero (Vita è un comune, 14/12/2026)", _LS.pulisci_titolo("Vita – Diego Longhin", "teatroartegna.it")[0] == "Vita – Diego Longhin")
+prova("titoli: «Amleto – Teatro Artegna» perde il nome del sito", _LS.pulisci_titolo("Amleto – Teatro Artegna", "teatroartegna.it")[0] == "Amleto")
 prova("eventi_auto: un titolo vuoto diventa il nome del luogo", EA["pulisci_titolo"]("   ", "Locomotiv Club") == "Locomotiv Club")
 prova("eventi_auto: date italiane lette giuste", EA["data_it"]("5 dicembre 2026") == "2026-12-05" and EA["data_it"]("boh") == "")
 prova("eventi_auto: comune scritto in un altro modo riconosciuto", EA["comune"]("bologna") == "Bologna" and EA["comune"]("Atlantide") == "")

@@ -108,6 +108,8 @@ try:
                 await pg.route("**/eventi.js*", lambda r: r.fulfill(body="window.EVENTI_DATA=" + corpo + ";", content_type="application/javascript"))
                 await pg.route("**/eventi-resto.js*", lambda r: r.fulfill(body='window.EVENTI_RESTO={"eventi":[]};', content_type="application/javascript"))
                 await pg.goto("http://localhost:8897/", wait_until="load"); await pg.wait_for_timeout(2500)
+                # 14/12/2026: dal 12/12 la pagina si apre su «Tutto» (Stefano 18:34), che mostra anche le date future: qui si guarda «Oggi»
+                await pg.get_by_role("button", name="Oggi", exact=True).first.click(); await pg.wait_for_timeout(600)
                 r = await pg.evaluate("""()=>[...document.querySelectorAll('#vista .voce')].map(v=>v.innerText.replace(/\\s+/g,' '))""")
                 await b.close(); return r
         finally:

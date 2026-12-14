@@ -97,17 +97,29 @@ def senza_maiuscolo(t):
     return " ".join(out)
 
 
+_COMUNI = None
+def _comuni():
+    global _COMUNI
+    if _COMUNI is None:
+        try: _COMUNI = {c.lower() for c in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"]}
+        except Exception: _COMUNI = set()
+    return _COMUNI
+
+
 def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
     t = unicodedata.normalize("NFKC", t or "")
     t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f"))
-    t = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or ""))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
+    # 14/12/2026: prima si decodifica e poi si tolgono i tag (Pistoia: «&lt;BR/&gt;» diventava «<BR/>» nel titolo)
+    t = re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or "")))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
     parti = re.split(r"\s+[|–—-]\s+", t)
     if len(parti) > 1:
         dom = re.sub(r"^www\.|\.[a-z]+$", "", sito).replace("-", " ").lower()
         parti = [p for p in parti if not (dom and (dom.split(".")[0][:6] in p.lower().replace(" ", "")))] or parti[:1]
-        t = parti[0]
+        # 14/12/2026 (Artegna: «Vita – Diego Longhin» diventava «Vita», che è anche un comune): se la prima parte da sola è il nome
+        # di un comune, si tiene anche la seconda
+        t = parti[0] + (" – " + parti[1] if len(parti) > 1 and parti[0].strip().lower() in _comuni() else "")
     esaurito = bool(re.match(r"(?i)\s*sold\s*-?\s*out\s*[/:|-]*\s*", t))
     t = re.sub(r"(?i)^\s*(sold\s*-?\s*out|annullato|rinviato|nuova data)\s*[/:|–-]+\s*", "", t).strip()
     sig = {"DJ", "MC", "CCCP", "AC/DC", "USA", "UK", "EP", "LP", "BJF", "TCBO", "ERT", "OCM"}

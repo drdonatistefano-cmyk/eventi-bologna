@@ -149,6 +149,8 @@ TIPO_G = {"Rock": "Concerto rock", "Jazz": "Concerto jazz", "Classica": "Concert
 
 CITTA_RX = r"(?:Bologna|Milano|Milan)(?:,?\s*(?:Italy|Italia|IT))?"
 def pulisci_titolo(t, luogo):
+    import html as _h
+    t = re.sub(r"<[^>]+>", " ", _h.unescape(t or ""))   # 14/12/2026: niente tag né entità nei titoli («<BR/>» a Pistoia)
     t = re.sub(r"\s+", " ", t).strip()
     t = re.sub(r"(?i)\s*@\s*%s\b.*$" % re.escape(luogo.split()[0]) if luogo else r"$^", "", t)  # «@Teatro Testoni …»
     t = re.sub(r"\s*@\s*[^@]{3,40}$", "", t)                                # «… @ luogo»

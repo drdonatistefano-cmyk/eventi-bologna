@@ -18,7 +18,8 @@ CASI = [  # (evento, tipo di luogo, nei Clubs?)
     ({"artista": "Orchestra Giovanile Luigi Cherubini - James Conlon", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Rossini"}, "Club e locali", False),
     ({"artista": "To Be Choir - Coro Gospel", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Jazzamore"}, "Club e locali", False),
     ({"artista": "Serata Folk con Orchestra Storia di Romagna", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Euroclub Dancing"}, "Club e locali", True),
-    ({"artista": "Vida Loca - Teatro Verdi", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Verdi Cesena"}, "Club e locali", True),
+    # 11/12/2026 10:35 (Stefano: «i teatri stanno negli spettacoli»): anche una serata «Serate e club» dentro un teatro
+    ({"artista": "Vida Loca - Teatro Verdi", "genere": "Serate e club", "tipo": "", "descrizione": "", "luogo": "Teatro Verdi Cesena"}, "Club e locali", False),
     ({"artista": "Aida", "genere": "Classica", "tipo": "Opera", "descrizione": ""}, "Teatri", False),
 ]
 js = "\n".join(pezzi) + "\nvar LT;function ltS(e){return LT}\nvar casi=" + json.dumps(CASI) + \
