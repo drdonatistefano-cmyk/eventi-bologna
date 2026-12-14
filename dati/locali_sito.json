@@ -2233,6 +2233,19 @@
    "misto": true,
    "escludi": "(?i)mercatin|market|mercato|sagra|visita guidata|escursion|laborator|corso di|lezione|meeting|degustazion|presentazione del libro|mostra|tour di babbo|santa lucia per tutti|mamme zen|yoga|fiera",
    "note": "8/12/2026: agenda di Verona e provincia (103 concerti in programma l'8/12)"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--verona/nightlife/",
+   "citta": "vr",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "na": [
@@ -2707,6 +2720,19 @@
    "note_vecchio_url": "https://www.politeamagenovese.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--genova/nightlife/",
+   "citta": "ge",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "ba": [
@@ -3111,6 +3137,19 @@
    "note_vecchio_url": "https://www.teatrobiondo.it/",
    "titolo_dopo_barra": true,
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--palermo/nightlife/",
+   "citta": "pa",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "mn": [
@@ -3405,6 +3444,19 @@
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
    "tipo": "Serata"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--padova/nightlife/",
+   "citta": "pd",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "ca": [
@@ -3543,6 +3595,19 @@
    "escludi": "(?i)laborator|corso di|mercatin|sagra|escursion|visita guidata|degustazion|stage|lezion|saboris",
    "dai_fatti": "L'appuntamento è nel calendario ufficiale di Sardegna Turismo.",
    "note": "13/12/2026 (Stefano 14:37 «sì, fallo»; regola del cambio di metodo): lettore dedicato del portale ufficiale della Regione (scripts/prova_sardegna_turismo.py); tiene solo gli eventi con un comune della provincia; confermato con prova_lettori il 13/12 (nu 10, or 4, su 8, ca 3, ss 12 date)"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--cagliari/nightlife/",
+   "citta": "ca",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "bz": [
@@ -3793,6 +3858,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--trento/nightlife/",
+   "citta": "tn",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "ts": [
@@ -4167,6 +4245,19 @@
    "tipo": "Concerto",
    "max": 80,
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti della zona, anche nei locali piccoli; i comuni di altre province si scartano"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--pisa/nightlife/",
+   "citta": "pi",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "li": [
@@ -4301,6 +4392,19 @@
    "citta": "li",
    "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--livorno/nightlife/",
+   "citta": "li",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "si": [
@@ -4437,6 +4541,19 @@
    "max": 40,
    "escludi": "(?i)presentazione|libro|degustazion|aids|laborator|tesseramento|assemblea|teatro|incontro|conferenz|convegn|metodo|avere cura|social di corte",
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): concerti, jam e serate del centro culturale (ex ospedale psichiatrico, via Roma 56)"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--siena/nightlife/",
+   "citta": "si",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "ar": [
@@ -4914,6 +5031,19 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Eventbrite – serate",
+   "metodo": "jsonld",
+   "url": "https://www.eventbrite.it/d/italy--perugia/nightlife/",
+   "citta": "pg",
+   "comune": "",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "genere": "Serate e club",
+   "max": 60,
+   "escludi": "(?i)speed ?dat|aperitiv|apericena|degustazion|corso|lezion|workshop|tour|crocier|cena|brunch|single|webinar|online",
+   "note": "14/12/2026 (Stefano: «Pisa non ha serate»): serate della città da Eventbrite (dati schema.org); solo i comuni della provincia"
   }
  ],
  "co": [
