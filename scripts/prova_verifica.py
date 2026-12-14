@@ -503,6 +503,14 @@ prova("Dinners: le schede nel browser si provano nella vista Cerca della guida",
 prova("Dinners: nessun controllo guarda ancora la guida classica", 'B["dinners"] + "classica/", "function waDin(' not in _src and "button.card" not in _src.split('"dinners": {')[1].split("}")[0])
 prova("Dinners: si controlla che la pagina principale sia lo Scorri", '"ACH-RADICE-SCORRI"' in _src)
 
+# ---------------------------------------------------------------- nomi dentro un indirizzo
+# 14/12/2026 (Cobra): 8 dei 19 «sospetti» del 14/12 erano vie scritte in minuscolo («corso Vittorio Emanuele II 52»)
+prova("regola dei nomi: un nome dentro un indirizzo è una strada, non un sospetto",
+      PR.sospetti({"artista": "X", "descrizione": "Il Teatro Ponchielli (corso Vittorio Emanuele II 52) ospita lo spettacolo."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "Al Teatro Massimo (via Edoardo De Magistris 12) va in scena."}) == [])
+prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
+      PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
+
 # ---------------------------------------------------------------- velocità del controllo delle città
 # 14/12/2026 (Cobra): cartella_di ricompilava scripts/citta_cfg.py a ogni chiamata (5.670 volte per controllo, 78 s):
 # questa prova arrivava a 12 minuti e la notte delle prove del 14/12 non ha finito. Ora il file si legge una volta per versione.

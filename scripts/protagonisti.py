@@ -121,6 +121,14 @@ def _nome_arte(d):
     return ""
 
 
+def in_strada(n, d):
+    """14/12/2026 (Cobra): vero se il nome compare nella descrizione SOLO dentro un indirizzo («Via Gabriele D'Annunzio, 19»,
+    «corso Vittorio Emanuele II 52»): è una strada, non chi va in scena. Il 14/12 tre serate (Genova e207, Milano e2090,
+    Bologna e2034) avevano nel riquadro il nome della via del locale."""
+    pos = [m.start() for m in re.finditer(re.escape(n), d)]
+    return bool(pos) and all(STRADA.search(d[max(0, i - 25):i]) for i in pos)
+
+
 def chi(e):
     if (e.get("chi") or "").strip(): return e["chi"].strip()
     c = _chi_regole(e)
@@ -225,6 +233,8 @@ try:
 except OSError:
     ACCETTATI = set()
 
+STRADA = re.compile(r"\b(?:via|viale|corso|piazza|piazzale|piazzetta|largo|vicolo|vico|borgo|strada|contrada|lungomare|lungarno|lungotevere|riviera|salita|calle|fondamenta|campo|rotonda)\s+(?:[A-Z]\.\s*)*$", re.I)
+
 def sospetti(e):
     if (e.get("chi") or "").strip() or chi(e): return []
     d = unicodedata.normalize("NFC", e.get("descrizione") or ""); out = []
@@ -234,6 +244,9 @@ def sospetti(e):
         frase = re.split(r"[.;!?|·(]", d[:m.start()])[-1]
         if AUTORE.search(frase) or SOGGETTO.search(frase) or DOPO_NO.search(d[m.end():m.end() + 30]): continue
         if re.search(rf"[{U}][{L}'’]*\s+$", d[max(0, m.start() - 40):m.start()]): continue   # dentro un nome di luogo
+        # 14/12/2026 (Cobra): un nome dentro un indirizzo è una strada, non una persona («corso Vittorio Emanuele II 52»,
+        # «via Edoardo De Magistris 12»: 8 dei 19 sospetti del 14/12, perché via e corso sono scritti in minuscolo)
+        if STRADA.search(d[max(0, m.start() - 25):m.start()]): continue
         out.append(n)
     return out
 
