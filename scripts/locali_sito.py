@@ -455,14 +455,47 @@ def m_sardegna_turismo(c, pagine=None):
 def m_citynews(c):
     """14/12/2026 (Stefano: «cerca guide cittadine, giornali cittadini… guarda ovunque»): agenda dei giornali della rete
     Citynews (PisaToday, PadovaOggi, TriestePrima… una cinquantina di città, pagine fatte allo stesso modo). L'elenco per
-    date «/eventi/dal/OGGI/al/FINE/» con le pagine «/pag/N/» porta ai singoli eventi «/eventi/<nome>.html», che hanno
-    l'evento schema.org con data e luogo: li legge m_elenco. Solo spettacoli, concerti e serate: mostre e incontri dagli stessi
-    giornali li legge scripts/citynews.py (altra chat, 14/12/2026), per questo «escludi» toglie mostre, conferenze, presentazioni. Opzioni: «giorni» (120), «pagine_max» (8), «max» (150)."""
+    date «/eventi/dal/OGGI/al/FINE/» con le pagine «/pag/N/» porta ai singoli eventi «/eventi/<nome>.html»: ognuno ha
+    l'evento schema.org (titolo, giorno, luogo) e il suo tipo («/eventi/tipo/concerti/», «teatri», «disco-feste»…).
+    Si tengono SOLO concerti, teatro e serate (mostre e incontri dagli stessi giornali li legge scripts/citynews.py,
+    altra chat, 14/12/2026); il genere viene dal tipo, l'ora dal testo («alle 21:00», «ore 21.30»).
+    Opzioni: «giorni» (120), «pagine_max» (8), «max» (150)."""
     base = (c["url"] if isinstance(c["url"], str) else c["url"][0]).split("/eventi")[0].rstrip("/") + "/eventi"
     oggi = datetime.date.today(); fine = oggi + datetime.timedelta(days=int(c.get("giorni", 120)))
     elenco = f"{base}/dal/{oggi.isoformat()}/al/{fine.isoformat()}/"
-    urls = [elenco] + [f"{elenco}pag/{p}/" for p in range(2, 1 + int(c.get("pagine_max", 8)))]
-    return m_elenco(dict(c, url=urls, scopri=False, link=r"^/eventi/[a-z0-9-]+\.html$", max=c.get("max", 150)))
+    links = []
+    for p in range(1, 1 + int(c.get("pagine_max", 8))):
+        u = elenco if p == 1 else f"{elenco}pag/{p}/"
+        if not permesso(u): break
+        f, h = get(u)
+        if not h: break
+        nuovi = [urllib.parse.urljoin(f, a) for a in re.findall(r'href="((?:https?:)?(?://[^/"]+)?/eventi/[a-z0-9-]+\.html)"', h)]
+        nuovi = [a for a in nuovi if urllib.parse.urlparse(a).netloc == urllib.parse.urlparse(f).netloc and a not in links]
+        if not nuovi: break   # pagina oltre l'ultima: stessi eventi o nessuno
+        links += nuovi
+    out = []
+    for u in links[:int(c.get("max", 150))]:
+        if not permesso(u): continue
+        f, h = get(u)
+        if not h: continue
+        tipo = CITYNEWS_TIPI.get((re.search(r"/eventi/tipo/([a-z-]+)/", h) or [None, ""])[1])
+        if not tipo: continue   # incontri, mostre, escursioni, mercatini, cinema… o tipo non scritto: non è uno spettacolo
+        jl = [e for e in jsonld(h) if data_iso(e["inizio"])[0]]
+        if not jl: continue
+        e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
+        if not ora:
+            i1 = h.find("<h1"); t = testo(h[i1:] if i1 > 0 else h)[:2500]
+            mo = re.search(r"\b(?:alle|ore)\s+(?:ore\s+)?([01]?\d|2[0-3])[.:]([0-5]\d)\b", t)
+            if mo: ora = f"{int(mo.group(1)):02d}:{mo.group(2)}"
+        out.append({"titolo": e["titolo"], "data": ini, "fino": fin or ini, "ora": ora, "fonte": f, "genere": tipo[0], "tipo_genere": tipo[1],
+                    "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, urllib.parse.urlparse(f).netloc),
+                    "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
+    return out
+
+
+# tipo della scheda Citynews → (genere di Events, tipo); «» = genere scelto dal titolo (classica, rock, pop…)
+CITYNEWS_TIPI = {"concerti": ("", ""), "teatri": ("Teatro", ""), "teatro": ("Teatro", ""), "disco-feste": ("Serate e club", "Serata"),
+                 "serate": ("Serate e club", "Serata")}
 
 
 METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews}
@@ -544,7 +577,7 @@ def leggi(c):
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
-                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0]})
+                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", "")})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:
