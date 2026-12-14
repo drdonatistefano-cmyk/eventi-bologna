@@ -20126,7 +20126,28 @@
 "Auditorium Crec del Villaggio Piaggio di Pontedera, Pontedera": "2026-12-14",
 "Mondadori Bookstore Caserta Caserta, Caserta": "2026-12-14",
 "La Torre dell'Orologio, Castrolibero": "2026-12-14",
-"Palazzo Luci Spezzano Albanese, Spezzano Albanese": "2026-12-14"
+"Palazzo Luci Spezzano Albanese, Spezzano Albanese": "2026-12-14",
+"Aula Magna Palazzo Gallenga, Perugia": "2026-12-14",
+"P|Aula Magna Palazzo Gallenga, Perugia": "2026-12-14",
+"Cappella Salus Infirmorum Monteluce, Perugia": "2026-12-14",
+"P|Cappella Salus Infirmorum Monteluce, Perugia": "2026-12-14",
+"Istituto di Storia Contemporanea, Ferrara": "2026-12-14",
+"Sala Neo-estense, Ferrara": "2026-12-14",
+"Muggia, provincia di Trieste": "2026-12-14",
+"Muggia, città metropolitana di Trieste": "2026-12-14",
+"P|Muggia, città metropolitana di Trieste": "2026-12-14",
+"Ristorante Antico Spazzacamino, Trieste": "2026-12-14",
+"Exma - Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"P|Exma - Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"Centro comunale d'arte e cultura, Cagliari": "2026-12-14",
+"Teatro Comunale D'Annunzio, Latina": "2026-12-14",
+"Teatro Comunale Gigi Proietti, Priverno": "2026-12-14",
+"P|Teatro Comunale Gigi Proietti, Priverno": "2026-12-14",
+"Basilica Cattedrale, Messina": "2026-12-14",
+"Teatro Carlo Goldoni, Collesalvetti": "2026-12-14",
+"Spazi pubblici di Matera Matera, Matera": "2026-12-14",
+"Teatro Lea Padovani, Montalto di Castro": "2026-12-14",
+"P|Teatro Lea Padovani, Montalto di Castro": "2026-12-14"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -131165,6 +131186,446 @@
 "classe": "highway",
 "comune": "Spezzano Albanese",
 "fonte": "photon"
+}
+],
+"W|Palazzo Luci Spezzano Albanese|Spezzano Albanese": [],
+"Spezzano Albanese, provincia di Cosenza": [
+{
+"lat": 39.668801,
+"lon": 16.31049,
+"tipo": "administrative",
+"nome": "Spezzano Albanese",
+"classe": "boundary",
+"comune": "Spezzano Albanese"
+}
+],
+"basilica di San Pietro, Perugia": [
+{
+"lat": 43.1015592,
+"lon": 12.395758,
+"tipo": "place_of_worship",
+"nome": "Basilica di San Pietro",
+"classe": "amenity",
+"comune": "Perugia"
+}
+],
+"Aula Magna Palazzo Gallenga, Perugia": [],
+"P|Aula Magna Palazzo Gallenga, Perugia": [],
+"W|Aula Magna Palazzo Gallenga|Perugia": [],
+"Cappella Salus Infirmorum Monteluce, Perugia": [],
+"P|Cappella Salus Infirmorum Monteluce, Perugia": [],
+"W|Cappella Salus Infirmorum Monteluce|Perugia": [],
+"Teatro Comunale, Ferrara": [
+{
+"lat": 44.8374354,
+"lon": 11.6206626,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Ferrara",
+"classe": "amenity",
+"comune": "Ferrara"
+},
+{
+"lat": 44.893283,
+"lon": 11.8270666,
+"tipo": "theatre",
+"nome": "Teatro Comunale De Micheli",
+"classe": "amenity",
+"comune": "Copparo"
+}
+],
+"Istituto di Storia Contemporanea, Ferrara": [],
+"P|Istituto di Storia Contemporanea, Ferrara": [
+{
+"lat": 45.8142323,
+"lon": 9.0871155,
+"tipo": "library",
+"nome": "Biblioteca dell'Istituto di Storia Contemporanea \"Pier Amato Perretta\"",
+"classe": "amenity",
+"comune": "Como",
+"fonte": "photon"
+},
+{
+"lat": 44.6987923,
+"lon": 10.6371616,
+"tipo": "social_centre",
+"nome": "Istoreco",
+"classe": "amenity",
+"comune": "Reggio Emilia",
+"fonte": "photon"
+},
+{
+"lat": 43.8412014,
+"lon": 10.5029341,
+"tipo": "library",
+"nome": "Biblioteca R. Papini dell'Istituto storico della Resistenza e dell'età contemporanea in provincia di Lucca",
+"classe": "amenity",
+"comune": "Lucca",
+"fonte": "photon"
+}
+],
+"W|Istituto di Storia Contemporanea|Ferrara": [],
+"Piangipane, 81, Ferrara": [
+{
+"lat": 44.8354867,
+"lon": 11.6134151,
+"tipo": "house",
+"nome": "81",
+"classe": "place",
+"comune": "Ferrara"
+}
+],
+"W|Piangipane, 81|Ferrara": [],
+"Sala Neo-estense, Ferrara": [],
+"P|Sala Neo-estense, Ferrara": [
+{
+"lat": 44.8362562,
+"lon": 11.6189913,
+"tipo": "theatre",
+"nome": "Sala Estense",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+},
+{
+"lat": 44.6635335,
+"lon": 12.243505,
+"tipo": "amusement_arcade",
+"nome": "Sala giochi Apollo",
+"classe": "leisure",
+"comune": "Comacchio",
+"fonte": "photon"
+},
+{
+"lat": 44.6665569,
+"lon": 12.2439204,
+"tipo": "amusement_arcade",
+"nome": "Sala giochi Galaxia",
+"classe": "leisure",
+"comune": "Comacchio",
+"fonte": "photon"
+}
+],
+"W|Sala Neo-estense|Ferrara": [],
+"Muggia, Muggia": [
+{
+"lat": 45.6025375,
+"lon": 13.770095,
+"tipo": "platform",
+"nome": "Muggia",
+"classe": "highway",
+"comune": "Muggia"
+},
+{
+"lat": 45.5882652,
+"lon": 13.7987456,
+"tipo": "motorway_junction",
+"nome": "Muggia / Milje",
+"classe": "highway",
+"comune": "Muggia"
+},
+{
+"lat": 45.5966348,
+"lon": 13.8059521,
+"tipo": "motorway_junction",
+"nome": "Muggia / Milje",
+"classe": "highway",
+"comune": "Muggia"
+}
+],
+"W|Muggia|Muggia": [
+[
+45.6,
+13.766667
+],
+[
+45.60419,
+13.76754
+]
+],
+"Muggia, provincia di Trieste": [],
+"P|Muggia, provincia di Trieste": [
+{
+"lat": 45.5974726,
+"lon": 13.7850495,
+"tipo": "secondary",
+"nome": "Strada provinciale Farnei",
+"classe": "highway",
+"comune": "Muggia / Milje",
+"fonte": "photon"
+},
+{
+"lat": 45.5901365,
+"lon": 13.8003355,
+"tipo": "unclassified",
+"nome": "Strada provinciale Farnei",
+"classe": "highway",
+"comune": "Muggia / Milje",
+"fonte": "photon"
+}
+],
+"Muggia, città metropolitana di Trieste": [],
+"P|Muggia, città metropolitana di Trieste": [],
+"Muggia, Trieste": [
+{
+"lat": 45.5986173,
+"lon": 13.7710497,
+"tipo": "administrative",
+"nome": "Muggia",
+"classe": "boundary",
+"comune": "Muggia"
+}
+],
+"Ristorante Antico Spazzacamino, Trieste": [],
+"P|Ristorante Antico Spazzacamino, Trieste": [
+{
+"lat": 45.6411807,
+"lon": 13.7914231,
+"tipo": "restaurant",
+"nome": "''Antico Spazzacamin''",
+"classe": "amenity",
+"comune": "Trieste",
+"fonte": "photon"
+},
+{
+"lat": 45.5048915,
+"lon": 12.3105019,
+"tipo": "restaurant",
+"nome": "Ristorante Pizzeria Torre Antica",
+"classe": "amenity",
+"comune": "Venezia",
+"fonte": "photon"
+}
+],
+"W|Ristorante Antico Spazzacamino|Trieste": [],
+"Morengo, provincia di Bergamo": [
+{
+"lat": 45.5336039,
+"lon": 9.7052776,
+"tipo": "administrative",
+"nome": "Morengo",
+"classe": "boundary",
+"comune": "Morengo"
+}
+],
+"Acquario di Genova, Genova": [
+{
+"lat": 44.4101445,
+"lon": 8.9262906,
+"tipo": "aquarium",
+"nome": "Acquario di Genova",
+"classe": "tourism",
+"comune": "Genova"
+}
+],
+"Exma - Centro comunale d'arte e cultura, Cagliari": [],
+"P|Exma - Centro comunale d'arte e cultura, Cagliari": [],
+"Centro comunale d'arte e cultura, Cagliari": [],
+"P|Centro comunale d'arte e cultura, Cagliari": [
+{
+"lat": 43.7156502,
+"lon": 10.3997452,
+"tipo": "museum",
+"nome": "Palazzo Blu - Museo d'Arte e Cultura",
+"classe": "tourism",
+"comune": "Pisa",
+"fonte": "photon"
+}
+],
+"W|Exma - Centro comunale d'arte e cultura|Cagliari": [],
+"Teatro Comunale D'Annunzio, Latina": [],
+"P|Teatro Comunale D'Annunzio, Latina": [
+{
+"lat": 41.4632385,
+"lon": 12.9057306,
+"tipo": "theatre",
+"nome": "Teatro Gabriele D'Annunzio",
+"classe": "amenity",
+"comune": "Latina",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale D'Annunzio|Latina": [],
+"Teatro Comunale Gigi Proietti, Priverno": [],
+"P|Teatro Comunale Gigi Proietti, Priverno": [],
+"W|Teatro Comunale Gigi Proietti|Priverno": [],
+"Priverno, provincia di Latina": [
+{
+"lat": 41.4726165,
+"lon": 13.1798388,
+"tipo": "administrative",
+"nome": "Priverno",
+"classe": "boundary",
+"comune": "Priverno"
+}
+],
+"Basilica Cattedrale, Messina": [],
+"P|Basilica Cattedrale, Messina": [
+{
+"lat": 40.1800014,
+"lon": 18.0304724,
+"tipo": "place_of_worship",
+"nome": "Basilica cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Nardò",
+"fonte": "photon"
+},
+{
+"lat": 43.4017869,
+"lon": 10.8589964,
+"tipo": "place_of_worship",
+"nome": "Basilica Cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Volterra",
+"fonte": "photon"
+},
+{
+"lat": 40.8213887,
+"lon": 14.1205425,
+"tipo": "place_of_worship",
+"nome": "Basilica Cattedrale San Procolo Martire",
+"classe": "amenity",
+"comune": "Pozzuoli",
+"fonte": "photon"
+}
+],
+"W|Basilica Cattedrale|Messina": [
+[
+41.801,
+14.9103
+],
+[
+44.80334,
+10.33092
+],
+[
+44.059952,
+12.570276
+]
+],
+"Teatro Carlo Goldoni, Collesalvetti": [],
+"P|Teatro Carlo Goldoni, Collesalvetti": [
+{
+"lat": 45.436346,
+"lon": 12.3352192,
+"tipo": "theatre",
+"nome": "Teatro stabile del Veneto Carlo Goldoni",
+"classe": "amenity",
+"comune": "Venezia",
+"fonte": "photon"
+},
+{
+"lat": 43.64932,
+"lon": 13.04549,
+"tipo": "theatre",
+"nome": "Teatro Carlo Goldoni",
+"classe": "amenity",
+"comune": "Corinaldo",
+"fonte": "photon"
+},
+{
+"lat": 44.4165471,
+"lon": 11.9780011,
+"tipo": "theatre",
+"nome": "Teatro Carlo Goldoni",
+"classe": "amenity",
+"comune": "Bagnacavallo",
+"fonte": "photon"
+}
+],
+"W|Teatro Carlo Goldoni|Collesalvetti": [
+[
+43.546,
+10.3134
+],
+[
+44.416256,
+11.977233
+],
+[
+44.416437,
+11.977829
+],
+[
+44.416483,
+11.977925
+],
+[
+43.649167,
+13.045556
+]
+],
+"Spazi pubblici di Matera Matera, Matera": [],
+"P|Spazi pubblici di Matera Matera, Matera": [
+{
+"lat": 40.6492124,
+"lon": 16.7042364,
+"tipo": "suburb",
+"nome": "Contrada \"Terlecchia\" Centro di Geodesia Spaziale Matera",
+"classe": "place",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.6475884,
+"lon": 16.7037587,
+"tipo": "research_institute",
+"nome": "Centro Spaziale di Matera",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.3573692,
+"lon": 16.8328406,
+"tipo": "toilets",
+"nome": "Bagni pubblici estivi",
+"classe": "amenity",
+"comune": "Bernalda",
+"fonte": "photon"
+}
+],
+"W|Spazi pubblici di Matera Matera|Matera": [],
+"Teatro Lea Padovani, Montalto di Castro": [],
+"P|Teatro Lea Padovani, Montalto di Castro": [],
+"W|Teatro Lea Padovani|Montalto di Castro": [],
+"Montalto di Castro, provincia di Viterbo": [
+{
+"lat": 42.3515417,
+"lon": 11.6072988,
+"tipo": "administrative",
+"nome": "Montalto di Castro",
+"classe": "boundary",
+"comune": "Montalto di Castro"
+}
+],
+"Capranica, provincia di Viterbo": [
+{
+"lat": 42.2564918,
+"lon": 12.1776114,
+"tipo": "administrative",
+"nome": "Capranica",
+"classe": "boundary",
+"comune": "Capranica"
+}
+],
+"Teatro Massimo, Pescara": [
+{
+"lat": 42.4637776,
+"lon": 14.2128492,
+"tipo": "cinema",
+"nome": "Cineteatro Massimo",
+"classe": "amenity",
+"comune": "Pescara"
+}
+],
+"Teatro Circus, Pescara": [
+{
+"lat": 42.4667691,
+"lon": 14.2087684,
+"tipo": "cinema",
+"nome": "Cineteatro Circus",
+"classe": "amenity",
+"comune": "Pescara"
 }
 ]
 }
