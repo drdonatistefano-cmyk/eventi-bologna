@@ -1,0 +1,31 @@
+# Cartelloni di Sassari letti da GitHub — 2026-12-14 10:07 UTC
+
+Il giro del lunedì legge questi file e non apre pagine web.
+
+- Candidati da giudicare (non ancora in guida): **2** in `candidati.json`
+- TicketOne: {'gruppi': 28, 'ricerca': "per nome «['Sassari', 'Olbia', 'Alghero', 'Arzachena', 'Porto Torres', 'Tempio Pausania']», provincia SS: 28 gruppi", 'abbinamento': "eventi con TicketOne: 30 su 37\neventi con TicketOne dopo i controlli: 30\nnuovi da TicketOne: 2 Counter({'Pop e altra musica/': 1, 'Teatro/Comicità': 1})", 'link_nuovi': 0, 'spettacoli_mancanti': 2}
+- Songkick: non previsto per questa città
+
+## Controllo TicketOne (date in vendita nei prossimi 3 mesi)
+
+- Date in vendita: 14, già in guida con il link: 13
+- Date in più di spettacoli già in guida, messe fra i candidati pronti: **0**
+- Forse in guida ma senza link TicketOne, da controllare: **0**
+- In vendita e non in guida (spesso pacchetti, prove TV, laboratori): 0
+- Mostre in vendita su TicketOne: senza link in guida 0, non in guida 0
+
+Il dettaglio è in `candidati.json`, voce `controllo_ticketone.da_controllare`.
+
+## Schede povere (prossime 3 settimane)
+
+- Eventi con la scheda povera: 4, pagina dell'evento letta: **2** (testo in `povere/<id>.txt`, elenco in `povere.json`)
+- Da completare con parole tue: protagonisti in `chi`, ora, durata e prezzi se scritti, una descrizione di 1-2 frasi. Mai copiare il testo.
+
+## Pagine dei cartelloni
+
+| Pagina | Esito | Cambiata | Eventi strutturati | Testo |
+|---|---|---|---|---|
+| Biblioteca del monastero di Santa Maria di Betlem (Muros) – incontri | ok | no | 0 | `pagine/biblioteca-del-monastero-di-santa-maria-di-betlem-muros-inco.txt` |
+| Ecomuseo Egea (Alghero) – mostre | ok | no | 0 | `pagine/ecomuseo-egea-alghero-mostre.txt` |
+| MASE -  Museo Antoine de Saint-Exupéry (Alghero) – mostre | ok | no | 0 | `pagine/mase-museo-antoine-de-saint-exupery-alghero-mostre.txt` |
+| Museo della Tonnara (Stintino) – mostre | ok | no | 0 | `pagine/museo-della-tonnara-stintino-mostre.txt` |

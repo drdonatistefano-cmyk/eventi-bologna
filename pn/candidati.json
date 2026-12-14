@@ -1,0 +1,100 @@
+{
+ "citta": "Pordenone",
+ "quando": "2026-12-14 10:06 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca civica (Meduno) – incontri",
+   "url": "https://www.peraulis.net/",
+   "file": "pagine/biblioteca-civica-meduno-incontri.txt",
+   "esito": "ok",
+   "caratteri": 2820,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca dell'Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della provincia di Pordenone (Pordenone) – incontri",
+   "url": "https://www.architettipordenone.it/",
+   "file": "pagine/biblioteca-dell-ordine-degli-architetti-pianificatori-paesag.txt",
+   "esito": "ok",
+   "caratteri": 5127,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mulino di Ampiano (Pinzano al Tagliamento) – mostre",
+   "url": "https://www.ecomuseolisaganis.it/it/f/16mt14c/eventi.html",
+   "file": "pagine/mulino-di-ampiano-pinzano-al-tagliamento-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2122,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Palazzo del fumetto (Pordenone) – mostre",
+   "url": "https://palazzodelfumetto.it/esposizioni/",
+   "file": "pagine/palazzo-del-fumetto-pordenone-mostre.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 24,
+  "ricerca": "per nome «['Pordenone', 'San Vito al Tagliamento', 'Sacile', 'Fiume Veneto', 'Aviano', 'Porcia']», provincia PN: 24 gruppi",
+  "abbinamento": "eventi con TicketOne: 24 su 65\neventi con TicketOne dopo i controlli: 24\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 13,
+  "coperte": 12,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-02-12",
+   "fino": "2027-02-12",
+   "ora": "20:00",
+   "titolo": "Alva Noto - Live Performance",
+   "luogo": "Mercati Culturali Pordenone",
+   "comune": "Pordenone",
+   "url": "https://www.ticketone.it/event/alva-noto-live-performance-mercati-culturali-pordenone-22525738/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-12",
+    "fino": "2027-02-12",
+    "ora": "20:00",
+    "artista": "Alva Noto - Live Performance",
+    "luogo": "Mercati Culturali Pordenone",
+    "citta": "Pordenone",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/alva-noto/",
+    "biglietti": "https://www.ticketone.it/event/alva-noto-live-performance-mercati-culturali-pordenone-22525738/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-14",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

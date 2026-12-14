@@ -1,0 +1,83 @@
+{
+ "citta": "Enna",
+ "quando": "2026-12-13 18:24 UTC",
+ "pagine": [
+  {
+   "nome": "Cine Teatro Grivi (Enna) – eventi dal vivo",
+   "url": "https://cinemagrivi.it/",
+   "file": "pagine/cine-teatro-grivi-enna-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 617,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo regionale e Area archeologica della Villa romana del Casale (Piazza Armerina) – mostre",
+   "url": "https://www.villaromanadelcasale.it/",
+   "file": "pagine/museo-regionale-e-area-archeologica-della-villa-romana-del-c.txt",
+   "esito": "ok",
+   "caratteri": 8923,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 2,
+  "ricerca": "per nome «['Enna', 'Piazza Armerina', 'Troina', 'Leonforte', 'Agira', 'Aidone']», provincia EN: 2 gruppi",
+  "abbinamento": "eventi con TicketOne: 1 su 6\neventi con TicketOne dopo i controlli: 1\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 2,
+  "coperte": 1,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 3,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2026-12-19",
+   "fino": "2026-12-19",
+   "ora": "21:00",
+   "titolo": "Omaggio a Franco Battiato",
+   "luogo": "Teatro Comunale Garibaldi",
+   "comune": "Enna",
+   "url": "https://www.ticketone.it/event/omaggio-a-franco-battiato-teatro-comunale-garibaldi-22337747/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2026-12-19",
+    "fino": "2026-12-19",
+    "ora": "21:00",
+    "artista": "Omaggio a Franco Battiato",
+    "luogo": "Teatro Comunale Garibaldi",
+    "citta": "Enna",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/omaggio-a-franco-battiato-4240484/",
+    "biglietti": "https://www.ticketone.it/event/omaggio-a-franco-battiato-teatro-comunale-garibaldi-22337747/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-13",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

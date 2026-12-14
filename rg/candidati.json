@@ -1,0 +1,132 @@
+{
+ "citta": "Ragusa",
+ "quando": "2026-12-14 10:53 UTC",
+ "pagine": [
+  {
+   "nome": "Museo d'Arte Contemporanea del Carmine - MACC (Scicli) – mostre",
+   "url": "https://maccscicli.it/2026/06/lattore-cesare-bocci-al-macc-alla-mostra-di-de-chirico/",
+   "file": "pagine/museo-d-arte-contemporanea-del-carmine-macc-scicli-mostre.txt",
+   "esito": "ok",
+   "caratteri": 4177,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca Fulvio Stanganelli (Comiso) – incontri",
+   "url": "https://www.comune.comiso.rg.it/vivere-il-comune/eventi/",
+   "file": "pagine/biblioteca-fulvio-stanganelli-comiso-incontri.txt",
+   "esito": "ok",
+   "caratteri": 14111,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo civico di storia naturale di Comiso (Comiso) – mostre",
+   "url": "https://museostorianaturalecomiso.it/",
+   "file": "pagine/museo-civico-di-storia-naturale-di-comiso-comiso-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2807,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 11,
+  "ricerca": "per nome «['Ragusa', 'Modica', 'Vittoria', 'Scicli', 'Pozzallo', 'Comiso']», provincia RG: 11 gruppi",
+  "abbinamento": "eventi con TicketOne: 9 su 9\neventi con TicketOne dopo i controlli: 9\nnuovi da TicketOne: 2 Counter({'Pop e altra musica/': 1, 'Teatro/Musical': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 2
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 4,
+  "coperte": 3,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 1,
+  "da_controllare": [
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Museo Civico di Storia Naturale di Comiso",
+    "luogo": "Museo Civico di Storia Naturale di Comiso",
+    "url": "https://www.ticketone.it/artist/museo-civico-storia-naturale-comiso/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 0,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-03-12",
+   "fino": "2027-03-12",
+   "ora": "21:00",
+   "titolo": "La sera dei miracoli - Omaggio a Lucio Dalla",
+   "luogo": "Teatro Duemila",
+   "comune": "Ragusa",
+   "url": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-duemila-22146969/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-12",
+    "fino": "2027-03-12",
+    "ora": "21:00",
+    "artista": "La sera dei miracoli - Omaggio a Lucio Dalla",
+    "luogo": "Teatro Duemila",
+    "citta": "Ragusa",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/la-sera-dei-miracoli/",
+    "biglietti": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-duemila-22146969/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-14",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-20",
+   "fino": "2027-03-20",
+   "ora": "21:00",
+   "titolo": "Nottingham - La vera storia di Robin Hood",
+   "luogo": "Teatro Duemila",
+   "comune": "Ragusa",
+   "url": "https://www.ticketone.it/event/nottingham-la-vera-storia-di-robin-hood-teatro-duemila-22286926/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Musical.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-20",
+    "fino": "2027-03-20",
+    "ora": "21:00",
+    "artista": "Nottingham - La vera storia di Robin Hood",
+    "luogo": "Teatro Duemila",
+    "citta": "Ragusa",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Musical.",
+    "fonte": "https://www.ticketone.it/eventseries/nottingham-la-vera-storia-di-robin-hood-4263487/",
+    "biglietti": "https://www.ticketone.it/event/nottingham-la-vera-storia-di-robin-hood-teatro-duemila-22286926/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-14",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}
