@@ -1,17 +1,5 @@
 {
- "aggiunti": [
-  "spettacolo 2026-12-27 Lo schiaccianoci - Compagnia Almatanz – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-01-23 Roberto Saviano - Quel che resta di me – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-01-28 Monica Calcagni- Il mio viaggio al fianco delle donne: tra corpo, sesso e libertà – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-02-09 Alessandro Siani - Viva Voce \"Nuovo Spettacolo\" – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-02-13 Maurizio Battista - Uno, nessuno e centomila – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-03-12 Chiara Becchimanzi - Eroina – Teatro San Filippo Neri (cartelloni, TicketOne)",
-  "spettacolo 2027-03-12 ENRICO BRIGNANO – Bello di Mamma 2026 – Palasport (cartelloni, TicketOne)",
-  "spettacolo 2027-04-11 Eleazaro Rossi - KAMIKAZE – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-04-16 Uno, Nessuno, Centomila – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-04-24 Il lago dei cigni - Compagnia Almatanz – Teatro dei Marsi (cartelloni, TicketOne)",
-  "spettacolo 2027-05-07 Xhuliano Dule - REMUNTADA – Teatro San Filippo Neri (cartelloni, TicketOne)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -33,6 +21,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -44,7 +42,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 0,
@@ -58,7 +56,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 0,
@@ -104,10 +102,13 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
- "dai_cartelloni": 11,
- "data": "2026-12-12T13:20",
+ "dai_cartelloni": 0,
+ "data": "2026-12-14T15:09",
  "eventi_totali": 11,
  "mostre_totali": 3
 }

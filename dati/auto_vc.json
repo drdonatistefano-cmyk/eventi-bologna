@@ -21,6 +21,16 @@
    "aggiunti": 0,
    "esito": "ok"
   },
+  "Citynews – mostre": {
+   "letti": 0,
+   "aggiunti": 0,
+   "esito": "nessun giornale Citynews"
+  },
+  "cosedicasa": {
+   "schede": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -42,7 +52,7 @@
     "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -92,10 +102,13 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/vercelli/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/vercelli/mese/gennaio-2027: HTTP Error 404: Not Found"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-12T10:19",
+ "data": "2026-12-14T15:10",
  "eventi_totali": 8,
  "mostre_totali": 2
 }

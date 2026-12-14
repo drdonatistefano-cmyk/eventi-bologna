@@ -498,7 +498,32 @@ CITYNEWS_TIPI = {"concerti": ("", ""), "teatri": ("Teatro", ""), "teatro": ("Tea
                  "serate": ("Serate e club", "Serata")}
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews}
+def m_atcl(c, pagine=None):
+    """14/12/2026 (province spente del Lazio: Rieti, Latina, Frosinone): la pagina di una città nella stagione del circuito
+    regionale ATCL (atcllazio.it/stagione-teatrale-AAAA-AAAA/<città>/). Ogni spettacolo è una scheda «card» con la data
+    («19 FEB 2027»), il teatro, il titolo, il tipo (Prosa, Danza, Teatro ragazzi…) e il link alla scheda; l'ora non c'è.
+    pagine: dizionario {indirizzo: html} per le prove senza rete."""
+    u = c["url"]
+    if pagine is not None: h = pagine.get(u, "")
+    else:
+        if not permesso(u): return []
+        _, h = get(u)
+    mesi = {m: i for i, m in enumerate("GEN FEB MAR APR MAG GIU LUG AGO SET OTT NOV DIC".split(), 1)}
+    out = []
+    for card in re.findall(r'(?s)<article class="card".*?</article>', h or ""):
+        d = re.search(r'class="data">\s*(\d{1,2})\s+([A-Z]{3})\s+(\d{4})', card)
+        tit = re.search(r"(?s)<h3>(.*?)</h3>", card); a = re.search(r'href="([^"]+)"', card)
+        if not (d and tit and a and d.group(2) in mesi): continue
+        try: g = datetime.date(int(d.group(3)), mesi[d.group(2)], int(d.group(1)))
+        except ValueError: continue
+        tipo = testo((re.search(r'class="gtag">(.*?)<', card) or [None, ""])[1]).strip()
+        sede = testo((re.search(r'class="teatro">(.*?)<', card) or [None, ""])[1]).strip()
+        out.append({"titolo": testo(tit.group(1)).strip(), "data": g.isoformat(), "fino": g.isoformat(), "ora": "", "fonte": a.group(1),
+                    "biglietti": "", "descrizione": "", "categorie": tipo, "sede": sede})
+    return out
+
+
+METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl}
 
 
 def leggi(c):
