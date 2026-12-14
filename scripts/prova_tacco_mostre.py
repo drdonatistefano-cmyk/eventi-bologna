@@ -11,7 +11,8 @@ if not m or "tacco_mostre" not in m.group(1): D.append("tacco_mostre non chiamat
 if "/mostre/" not in src: D.append("indirizzo della categoria mostre mancante")
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
 for s, slug in {"rm": "roma", "ve": "venezia", "ge": "genova", "ba": "bari", "le": "lecce", "na": "napoli", "pa": "palermo", "vr": "verona"}.items():
-    u = {e["url"] for e in L.get(s, [])}
+    u = set()   # 14/12/2026: «url» può essere anche un elenco di pagine (Zero – agenda)
+    for e in L.get(s, []): u.update(e["url"] if isinstance(e["url"], list) else [e["url"]])
     for cat in ("nightlife", "jazz", "cabaret", "danza", "musical"):
         if f"https://iltaccodibacco.it/{slug}/{cat}/" not in u: D.append(f"{s}: manca {cat}")
 for x in D: print("FALLITA", x)

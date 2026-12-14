@@ -91,9 +91,17 @@ try:
             errori.append("/italia/ non apre Tutta Italia")
         if not pg.is_visible(".pmOrd") or "Vicino a me" not in pg.inner_text(".pmOrd"):
             errori.append(f"l'ordine «vicino a me» non è già attivo: {pg.inner_text('.pmOrd') if pg.locator('.pmOrd').count() else 'manca'}")
-        luoghi = pg.eval_on_selector_all(".voce", "e=>e.slice(0,2).map(x=>((x.querySelector('.vcom')||{}).textContent||'')+' '+x.querySelector('.vl').textContent)")   # 21:18: il comune sta sotto la data
-        if not luoghi or not all("Modena" in x for x in luoghi):
-            errori.append(f"con la posizione a Modena i primi eventi non sono di Modena: {luoghi}")
+        # 14/12/2026: dentro il primo giorno prima gli eventi della provincia dove sei, poi gli altri dal più vicino; se quel giorno
+        # la provincia non ne ha (lunedì Modena era vuota) in testa va la provincia più vicina (Bologna, 37 km), non è un errore
+        luoghi = pg.evaluate("""()=>{const L=[...document.querySelectorAll('.giorno,.voce')];let out=[],g=0;
+          for(const x of L){if(x.classList.contains('giorno')){if(++g>1)break;continue}out.push(((x.querySelector('.vcom')||{}).textContent||''))}return out}""")
+        mod = [i for i, x in enumerate(luoghi) if "Modena" in x]
+        if not luoghi:
+            errori.append("con la posizione a Modena l'elenco di Tutta Italia è vuoto")
+        elif mod and mod != list(range(len(mod))):
+            errori.append(f"con la posizione a Modena gli eventi di Modena del primo giorno non sono in testa: {luoghi[:6]}")
+        elif not mod and "Bologna" not in luoghi[0]:
+            errori.append(f"senza eventi a Modena il primo giorno non parte dalla provincia più vicina (Bologna): {luoghi[:3]}")
         if pg.evaluate("[...document.querySelectorAll('.tempo .chip.on,.filtri .chip.on')].some(e=>getComputedStyle(e).backgroundColor==='rgb(35, 29, 24)')"):
             errori.append("resta il nero sui tasti scelti")
         pg.click(".pm1 > :first-child"); pg.wait_for_timeout(500)

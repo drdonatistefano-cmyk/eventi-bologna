@@ -77,10 +77,10 @@ def main():
             p3.goto(base + "italia/index.html?provaleggera"); p3.wait_for_function("document.querySelectorAll('.voce').length>3", timeout=30000)
             # 12/12/2026 (Stefano 18:34): «Tutto» è il periodo dell'apertura: il resto non arriva subito, arriva in fondo all'elenco
             if p3.evaluate("ACH_PROVA.stato.quando") != "tutto": D.append("all'apertura il periodo non è «Tutto»")
-            for _ in range(40):
+            for _ in range(400):   # 14/12/2026: con 107 province l'apertura ha ~1.650 eventi: si scorre davvero fino in fondo
                 if any("italia/eventi-resto.js" in u for u in a3): break
                 p3.evaluate("(function(){var P=document.querySelector('#vista .elenco-pag')||document.scrollingElement;P.scrollTop=P.scrollHeight;window.scrollTo(0,document.body.scrollHeight)})()")
-                p3.wait_for_timeout(400)
+                p3.wait_for_timeout(150)
             if not any("italia/eventi-resto.js" in u for u in a3): D.append("con «Tutto» in fondo all'elenco non arriva eventi-resto.js")
             p3.close()
             # 4. ricerca e link condiviso a uno spettacolo lontano (in eventi-resto)
