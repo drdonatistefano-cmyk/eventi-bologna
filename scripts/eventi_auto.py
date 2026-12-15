@@ -389,7 +389,7 @@ def data_it(s):
     return f"{int(m.group(3)):04d}-{MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m and m.group(2).lower() in MESI else ""
 
 CAT = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant", "Storia e archeologia"),
+       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant|colosso|costantino|imperator", "Storia e archeologia"),
        (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
        (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
        (r"contemporane|installazion|video", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
