@@ -395,6 +395,18 @@ CAT = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesig
        (r"contemporane|installazion|video", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
 
 
+
+# 15/12/2026 (Stefano 11:01: «le esposizioni permanenti devono andare in places»): una mostra permanente (o di anni, o un nuovo
+# allestimento stabile) non entra in Events ma si mette da parte per Ach's Places: R["permanenti"] → dati/auto_xx.json →
+# scripts/permanenti_places.py le raccoglie in dati/permanenti_places.json per la chat Places.
+def perm(ini, fin, tit, sede, com, fonte):
+    if not RA.permanente(ini, fin, OGGI): return False
+    if com and fin >= OGGI and tit:
+        el = R.setdefault("permanenti", [])
+        if not any(x["titolo"] == tit and x["sede"] == sede for x in el):
+            el.append({"titolo": tit, "sede": sede, "comune": com, "inizio": ini, "fine": fin, "fonte": fonte})
+    return True
+
 def arte():
     """Mostre dal calendario di arte.it (mese corrente e successivo). Lettura dei riquadri in regole_auto.arte_blocchi:
     23/11/2026 corretto l'errore per cui nessuna mostra entrava mai (sede non letta)."""
@@ -415,7 +427,7 @@ def arte():
             c = comune(b["citta"])
             if not c: scarta("fuori perimetro"); continue
             if fin < OGGI or ini > LIMITE: scarta("finita o troppo lontana"); continue
-            if RA.permanente(ini, fin, OGGI): scarta("permanente o di anni"); continue
+            if perm(ini, fin, tit, sede, c, b["href"]): scarta("permanente o di anni"); continue
             if re.search(r"(?i)\bfestival\b", tit): scarta("festival, non mostra"); continue
             tt = tok(tit)
             if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])):
@@ -447,7 +459,7 @@ def tacco_mostre():
     n = 0
     for e in evs:
         tit, ini, fin, sede, com = e["titolo"], e["data"], e["fino"], e["luogo"], comune(e["comune"] or "")
-        if not com or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        if not com or fin < OGGI or ini > LIMITE or perm(ini, fin, tit, sede, com, e.get("url", "")): continue
         if re.search(r"(?i)\bfestival|laborator|visita guidata|mercatin", tit): continue
         tt = tok(tit)
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
@@ -473,7 +485,7 @@ def citynews_mostre():
     for s in schede:
         tit, ini, fin, sede = s["titolo"], s["inizio"].isoformat(), s["fine"].isoformat(), s["luogo"]
         com = comune("", s["indirizzo"]) or comune(s["indirizzo"].split(",")[-1])
-        if not com or fin < OGGI or ini > LIMITE or fin == ini or RA.permanente(ini, fin, OGGI): continue
+        if not com or fin < OGGI or ini > LIMITE or fin == ini or perm(ini, fin, tit, sede, com, s.get("url", "")): continue
         if re.search(r"(?i)\bfestival|laborator|visita guidata|visite guidate|mercatin|presepe|presepi", tit): continue
         tt = tok(tit)
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
@@ -514,7 +526,7 @@ def cosedicasa_mostre():
         if not s: continue
         letti += 1
         com = comune(s["comune"])
-        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or perm(s["inizio"], s["fine"], s["titolo"], s["sede"], com, u): continue
         if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata", s["titolo"]): continue
         tt = tok(s["titolo"])
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
@@ -554,7 +566,7 @@ def artribune_mostre():
         if not s: continue
         letti += 1
         com = comune(s["comune"])
-        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or perm(s["inizio"], s["fine"], s["titolo"], s["sede"], com, u): continue
         if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata|\bpremio\b|residenz", s["titolo"]): continue
         tt = tok(s["titolo"])
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
@@ -603,9 +615,12 @@ def mic_mostre():
     for s in schede[:40]:
         time.sleep(1.5); ini, fin = RA.mic_date(leggi(s["url"]))
         com = comune(s["comune"])
-        if not (ini and fin and com) or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        if not (ini and fin and com) or fin < OGGI or ini > LIMITE: continue
         tit = re.sub(r"^(Musei nazionali di [^-–]+|Museo [^-–]+)\s[-–]\s", "", s["titolo"]).strip()
-        if re.search(r"(?i)allestiment|apertura straordinaria|riapertura|\bnuova sala", tit): continue
+        if perm(ini, fin, tit, s["sede"], com, s["url"]): continue
+        if re.search(r"(?i)allestiment|\bnuova sala|mostra permanente|collezione permanente", tit + " " + s["titolo"]):   # allestimento stabile: a Places
+            R.setdefault("permanenti", []).append({"titolo": tit, "sede": s["sede"], "comune": com, "inizio": ini, "fine": fin, "fonte": s["url"]}); continue
+        if re.search(r"(?i)apertura straordinaria|riapertura", tit): continue
         tt = tok(tit)
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
         sede = re.sub(r"^Musei nazionali di \w+ - ", "", s["sede"]) or s["sede"]
@@ -632,7 +647,7 @@ def musei_mostre():
         time.sleep(1.5); el = RA.ics_mostre(get(m["url"], tent=1) or "", OGGI); letti += len(el)
         com = comune(m.get("comune") or "")
         for s in el:
-            if not com or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+            if not com or s["inizio"] > LIMITE or perm(s["inizio"], s["fine"], s["titolo"], m["nome"], com, m.get("pagina") or m["url"]): continue
             if re.search(r"(?i)laborator|visita guidata|workshop|\bcorso\b", s["titolo"]): continue
             tt = tok(s["titolo"])
             if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
