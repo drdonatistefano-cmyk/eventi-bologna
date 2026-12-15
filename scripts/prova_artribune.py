@@ -13,4 +13,8 @@ assert RA.artribune_scheda(f'<script type="application/ld+json">{json.dumps(ld)}
 ld["@graph"][1].pop("endDate")
 assert RA.artribune_scheda(f'<script type="application/ld+json">{json.dumps(ld)}</script>') is None   # senza chiusura non entra
 assert RA.artribune_scheda("<p>niente</p>") is None
+# com'è davvero la scheda (15/12/2026): «@graph» è un solo evento, non un elenco
+vero = {"@context": "https://schema.org", "@graph": {"@type": "Event", "name": "Atlanti Babelici", "startDate": "2026-12-01", "endDate": "2026-12-18",
+        "location": {"@type": "Place", "name": "CASA DI ORTEGA", "address": {"@type": "PostalAddress", "addressLocality": "Matera"}}}}
+assert RA.artribune_scheda(f'<script type="application/ld+json">{json.dumps(vero)}</script>')["sede"] == "Casa di Ortega"
 print("prova_artribune: riuscita")

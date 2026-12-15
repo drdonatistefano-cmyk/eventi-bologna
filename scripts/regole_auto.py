@@ -238,6 +238,7 @@ def artribune_scheda(h):
         try: x = json.loads(b)
         except ValueError: continue
         el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        if isinstance(el, dict): el = [el]   # Artribune: «@graph» con un solo evento, non un elenco
         for e in el if isinstance(el, list) else []:
             if not isinstance(e, dict) or e.get("@type") not in ("Event", "ExhibitionEvent"): continue
             ini, fin = (e.get("startDate") or "")[:10], (e.get("endDate") or "")[:10]
