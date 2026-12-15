@@ -527,6 +527,40 @@ def cosedicasa_mostre():
     R["fonti"]["cosedicasa"] = {"schede": len(links), "lette": letti, "aggiunti": n}
 
 
+def artribune_mostre():
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera? … almeno 10 metodi»): le schede delle mostre di
+    artribune.com, cercate per nome del capoluogo nell'elenco ufficiale del sito (/wp-json/wp/v2/event, le più nuove prima).
+    Date, sede e comune dai dati schema.org di ogni scheda; solo comuni della provincia, non chiuse, non permanenti, non già in
+    guida; descrizione nostra."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import regole_auto as RA, locali_sito as LS
+    nm = CFG.get("nome") or ""
+    if not nm: return
+    u = "https://www.artribune.com/wp-json/wp/v2/event?" + urllib.parse.urlencode({"search": nm, "per_page": 40, "_fields": "link,modified"})
+    if not LS.permesso(u): R["fonti"]["artribune"] = {"nota": "robots.txt vieta"}; return
+    try: el = json.loads(get(u, tent=1) or "[]")
+    except ValueError: el = []
+    vecchie = (datetime.date.today() - datetime.timedelta(days=400)).isoformat()
+    links = [x["link"] for x in (el if isinstance(el, list) else []) if isinstance(x, dict) and x.get("link") and (x.get("modified") or "") >= vecchie]
+    n = letti = 0
+    for u in links[:40]:
+        time.sleep(1.5); s = RA.artribune_scheda(get(u, tent=1) or "")
+        if not s: continue
+        letti += 1
+        com = comune(s["comune"])
+        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+        if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata|\bpremio\b|residenz", s["titolo"]): continue
+        tt = tok(s["titolo"])
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", s["sede"]) else "a "
+        mo.append({"id": "", "titolo": s["titolo"], "sede": s["sede"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
+                   "categoria": cat, "descrizione": f"Mostra {al}{s['sede']}.", "ingresso": "da verificare", "orari": "",
+                   "fonte": u, "sito": ""})
+        R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {s['sede']} (Artribune)"); n += 1
+    R["fonti"]["artribune"] = {"schede": len(links), "lette": letti, "aggiunti": n}
+
+
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
 MESI_EN = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 
@@ -828,7 +862,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

@@ -1,13 +1,12 @@
 [
- {"nome": "Artribune: elenco ufficiale delle schede", "passi": [
-   {"url": "https://www.artribune.com/wp-json/wp/v2/event?per_page=2&_fields=id,date,modified,link,title,acf,meta,event_city,event_date,class_list", "cerca": "{", "volte": 1}]},
- {"nome": "Artribune: elenco completo di una scheda", "passi": [
-   {"url": "https://www.artribune.com/wp-json/wp/v2/event?per_page=1", "cerca": "{", "volte": 2}]},
- {"nome": "Artribune: cerca Matera tra le schede", "passi": [
-   {"url": "https://www.artribune.com/wp-json/wp/v2/event?search=matera&per_page=5&_fields=link,title,modified", "cerca": "{", "volte": 1}]},
- {"nome": "MiC: modulo, mostre a Bologna, risultati", "passi": [
+ {"nome": "MiC: modulo, mostre in Basilicata", "passi": [
+   {"url": "https://cultura.gov.it/eventi/cerca-evento"},
+   {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
+    "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "regione-basilicata", "event_type": "mostra", "keyword": "", "view": ""},
+    "cerca": ">Mostra<", "volte": 5}]},
+ {"nome": "MiC: modulo, mostre a Bologna (cerca la sigla)", "passi": [
    {"url": "https://cultura.gov.it/eventi/cerca-evento"},
    {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
     "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "provincia-bologna", "event_type": "mostra", "keyword": "", "view": ""},
-    "cerca": "card-calendar", "volte": 4}]}
+    "cerca": "(BO)", "volte": 3}]}
 ]

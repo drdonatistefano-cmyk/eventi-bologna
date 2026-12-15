@@ -229,3 +229,28 @@ def cosedicasa_scheda(h):
                 return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
     return None
 
+
+def artribune_scheda(h):
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera?»): dati schema.org di una scheda delle mostre di
+    artribune.com (blocco @graph con un «Event»): titolo, inizio, fine, sede, comune. La sede arriva in maiuscolo: si rimette
+    in forma normale (CASA DI ORTEGA → Casa di Ortega)."""
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        for e in el if isinstance(el, list) else []:
+            if not isinstance(e, dict) or e.get("@type") not in ("Event", "ExhibitionEvent"): continue
+            ini, fin = (e.get("startDate") or "")[:10], (e.get("endDate") or "")[:10]
+            loc = e.get("location") or {}
+            if isinstance(loc, list): loc = loc[0] if loc else {}
+            adr = (loc.get("address") or {}) if isinstance(loc, dict) else {}
+            com = (adr.get("addressLocality") or "").strip() if isinstance(adr, dict) else ""
+            sede = html.unescape(loc.get("name") or "").strip() if isinstance(loc, dict) else ""
+            if sede.isupper():
+                piccole = {"di", "del", "della", "dei", "delle", "e", "a", "in", "da", "la", "il", "lo", "per", "con"}
+                sede = " ".join(w if (i and w in piccole) else w.capitalize() for i, w in enumerate(sede.lower().split()))
+                sede = re.sub(r"(?i)\b(Musma|Tam|Maxxi|Mart|Mambo|Macro|Mudec|Gam|Mann|Apt)\b", lambda m: m.group(1).upper(), sede)
+            tit = html.unescape(e.get("name") or "").strip()
+            if tit and sede and com and re.match(r"\d{4}-\d{2}-\d{2}$", ini) and re.match(r"\d{4}-\d{2}-\d{2}$", fin):
+                return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
+    return None
