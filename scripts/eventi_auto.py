@@ -605,6 +605,34 @@ def mic_mostre():
     R["fonti"]["mic"] = {"regione": val, "schede della provincia": len(schede), "aggiunti": n}
 
 
+def musei_mostre():
+    """15/12/2026 (Stefano: «almeno 10 metodi»): il calendario pubblicato dai musei stessi (dati/musei_sito.json, per sigla:
+    nome, comune, url, metodo). Per ora il metodo «ics» (il calendario che si importa nel telefono, es. MUSMA di Matera): entrano
+    gli eventi lunghi almeno tre giorni o col titolo «mostra». Sede = il museo; non permanenti, non già in guida."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import regole_auto as RA, locali_sito as LS
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "musei_sito.json")
+    try: musei = json.load(open(p, encoding="utf-8")).get(CITTA, [])
+    except (OSError, ValueError): musei = []
+    n = letti = 0
+    for m in musei:
+        if m.get("metodo") != "ics" or not LS.permesso(m["url"]): continue
+        time.sleep(1.5); el = RA.ics_mostre(get(m["url"], tent=1) or "", OGGI); letti += len(el)
+        com = comune(m.get("comune") or "")
+        for s in el:
+            if not com or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+            if re.search(r"(?i)laborator|visita guidata|workshop|\bcorso\b", s["titolo"]): continue
+            tt = tok(s["titolo"])
+            if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+            cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+            al = "all'" if re.match(r"(?i)[aeiou]", m["nome"]) else "a "
+            mo.append({"id": "", "titolo": s["titolo"], "sede": m["nome"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
+                       "categoria": cat, "descrizione": f"Mostra {al}{m['nome']}.", "ingresso": "da verificare", "orari": "",
+                       "fonte": m.get("pagina") or m["url"], "sito": m.get("sito", "")})
+            R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {m['nome']} (calendario del museo)"); n += 1
+    R["fonti"]["siti dei musei"] = {"musei": len(musei), "letti": letti, "aggiunti": n}
+
+
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
 MESI_EN = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 
@@ -906,7 +934,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, mic_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, mic_mostre, musei_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

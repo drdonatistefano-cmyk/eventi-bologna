@@ -279,3 +279,28 @@ def mic_date(h):
     for data, cosa in re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})[^"]*"(?:(?!<time ).){0,1500}?(Inizio evento|Fine evento)', h or "", re.S):
         d.setdefault(cosa, data)
     return d.get("Inizio evento", ""), d.get("Fine evento", "")
+
+
+def ics_mostre(testo, oggi):
+    """15/12/2026 (mostre di Matera, siti dei musei): dal calendario ICS di un museo, gli eventi che sono mostre: durano
+    almeno tre giorni oppure il titolo dice «mostra»/«esposizione». Restano solo quelli non ancora chiusi. Date AAAA-MM-GG."""
+    out = []
+    t = re.sub(r"\r?\n[ \t]", "", testo or "")   # righe piegate dell'ICS
+    for b in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", t, re.S):
+        def campo(k):
+            m = re.search(r"^%s(?:;[^:\n]*)?:(.*)$" % k, b, re.M)
+            return m.group(1).strip() if m else ""
+        tit = re.sub(r"\\([,;])", r"\1", campo("SUMMARY")).replace("\\n", " ").strip()
+        ini, fin = campo("DTSTART")[:8], campo("DTEND")[:8]
+        if not (tit and re.match(r"\d{8}$", ini)): continue
+        ini = f"{ini[:4]}-{ini[4:6]}-{ini[6:]}"
+        fin = f"{fin[:4]}-{fin[4:6]}-{fin[6:]}" if re.match(r"\d{8}$", fin) else ini
+        if "VALUE=DATE" in b and fin > ini:   # nei giorni interi DTEND è il giorno dopo l'ultimo
+            import datetime as _d
+            fin = (_d.date.fromisoformat(fin) - _d.timedelta(days=1)).isoformat()
+        import datetime as _d
+        lunga = (_d.date.fromisoformat(fin) - _d.date.fromisoformat(ini)).days >= 2
+        if re.search(r"(?i)inaugurazion|finissage|vernissage|incontro|presentazione|conferenza", tit): continue   # un giorno solo, non la mostra
+        if not (lunga or re.search(r"(?i)\bmostra\b|esposizion|\bexhibition", tit)) or fin < oggi: continue
+        out.append({"titolo": html.unescape(tit), "inizio": ini, "fine": fin})
+    return out

@@ -2,7 +2,7 @@
 Il catalogo deve essere completo (ogni famiglia con sezioni, ambito, province, programma e accensione; ogni sezione della
 guida coperta da almeno una famiglia nazionale o regionale, così una provincia nuova parte già con qualcosa) e la tabella
 deve dare una riga per città con le cinque sezioni e segnare vuote e deboli."""
-import json, os, sys
+import re, json, os, sys
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RADICE, "scripts"))
 import copertura as K  # noqa: E402
@@ -31,6 +31,13 @@ for r in righe:
             D.append(f"{r['nome']} {s}: stato {c['stato']} invece di {atteso}")
 # 14/12/2026: le dieci ottiche finiscono nel quadro, l'ultima è la posta
 if len(K.OTTICHE) < 10 or K.OTTICHE[-1][0] != "posta": D.append("le ottiche devono essere almeno dieci e finire con la posta")
+# 15/12/2026: per le mostre almeno dieci canali con meccanismi diversi, e ogni «acceso» nomina una funzione che c'è davvero
+if len(K.OTTICHE_MOSTRE) < 10: D.append("le ottiche delle mostre devono essere almeno dieci")
+_ea = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "eventi_auto.py"), encoding="utf-8").read()
+for n, d, s in K.OTTICHE_MOSTRE:
+    for f in re.findall(r"acceso: ([a-z_, ]+)$", s)[:1]:
+        for g in [x.strip() for x in f.split(",") if x.strip()]:
+            if f"def {g}(" not in _ea: D.append(f"ottica delle mostre «{n}»: la funzione {g} non c'è in eventi_auto.py")
 if D:
     print("prova_copertura: FALLITA"); [print("  -", d) for d in D]; sys.exit(1)
 print("prova_copertura: riuscita")
