@@ -6,8 +6,10 @@ name: Verifica delle guide
 # il bottone lascia una richiesta su servizi.achplaces.com, questo flusso la raccoglie entro 10 minuti.
 # Il rapporto va nel ramo «statistiche» (verifica.json): è pubblico, niente dati riservati.
 on:
+  # 15/12/2026 (Stefano: «semplifica, razionalizza»): niente più giro ogni 10 minuti per cercare i bottoni. Il bottone della
+  # Dashboard fa lanciare questo flusso subito dal worker (servizi/worker.js svegliaVerifica, con livello e id); le
+  # Statistiche le sveglia il worker ogni 2 ore, le Versioni partono a ogni cambio dei dati. Restano gli orari fissi.
   schedule:
-    - cron: "*/10 * * * *"    # c'è una richiesta dai bottoni?
     - cron: "37 5 * * *"      # rapida, ogni mattina
     - cron: "52 5 * * 1"      # completa, il lunedì
   workflow_dispatch:
@@ -15,31 +17,14 @@ on:
       livello:
         description: "1 rapida, 2 completa, 3 approfondita"
         default: "1"
+      id:
+        description: "id della richiesta del bottone (lo mette il worker)"
+        default: ""
 permissions:
   contents: write
   actions: read
   issues: write   # 18/11/2026: la domanda «aprire nuove province?» arriva a Stefano come segnalazione (email)
 jobs:
-  # 3/12/2026: sveglia dei flussi che GitHub salta (Statistiche, Versioni dei dati): questo flusso gira davvero ogni
-  # 10 minuti, quelli a mezz'ora/ora no. Lancia solo ciò che è fermo oltre soglia (scripts/sveglia.py, prova_sveglia.py).
-  sveglia:
-    if: github.event_name == 'schedule'
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    permissions:
-      actions: write
-      contents: read
-    steps:
-      # 4/12/2026 (Cobra): la prova legge anche questo file; con «sparse-checkout: scripts» cadeva ogni 10 minuti dal 4/12 08:55
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: |
-            scripts
-            .github/workflows
-      - run: python3 scripts/prova_sveglia.py >/dev/null && python3 scripts/sveglia.py
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
   decide:
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -51,7 +36,8 @@ jobs:
         run: |
           liv=0; id=""
           case "${{ github.event_name }}:${{ github.event.schedule }}" in
-            workflow_dispatch:*) liv="${{ github.event.inputs.livello }}" ;;
+            workflow_dispatch:*) liv="${{ github.event.inputs.livello }}"
+               id=$(echo "${{ github.event.inputs.id }}" | tr -cd '0-9a-f-') ;;
             "schedule:37 5 * * *") liv=1 ;;
             "schedule:52 5 * * 1") liv=2 ;;
             *) r=$(curl -s -m 20 -A "Mozilla/5.0 (compatible; ach-verifica/1.0)" "https://servizi.achplaces.com/verifica/richiesta?prendi=1" || echo '{}')

@@ -23,7 +23,11 @@ here = os.path.dirname(os.path.abspath(__file__))
 for f in SORVEGLIATI:
     guarda(os.path.exists(os.path.join(here, "..", ".github", "workflows", f)), f"il flusso {f} esiste")
 wf = open(os.path.join(here, "..", ".github", "workflows", "verifica.yml"), encoding="utf-8").read()
-guarda("scripts/sveglia.py" in wf and "actions: write" in wf, "la Verifica lancia la sveglia con il permesso giusto")
+# 15/12/2026 (Cobra; Stefano «semplifica, razionalizza»): l'orologio unico è il worker (servizi/worker.js del privato:
+# Statistiche ogni 2 ore, verifica subito col bottone). La Verifica non gira più ogni 10 minuti e non lancia più la
+# sveglia; sveglia.py resta qui, usabile a mano, finché Stefano non dice di archiviarla.
+guarda("*/10" not in wf and "scripts/sveglia.py" not in wf, "la Verifica non gira più ogni 10 minuti né lancia la sveglia")
+guarda("inputs.id" in wf, "la Verifica riceve dal worker l'id della richiesta del bottone")
 # 4/12/2026 (Cobra): questa prova gira dentro il lavoro «sveglia», che scarica solo alcune cartelle: se manca
 # .github/workflows la prova stessa cade (dal 4/12 08:55 ogni 10 minuti: «Verifica delle guide» sempre fallita)
 _sv = wf.split("  sveglia:", 1)[1].split("\n  decide:", 1)[0] if "  sveglia:" in wf else ""

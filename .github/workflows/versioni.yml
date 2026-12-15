@@ -121,7 +121,7 @@ on:
       - "torino/*.js"
       - "rimini/*.js"
   schedule:
-    - cron: "43 * * * *"   # riserva: ogni ora, salva solo se qualcosa è cambiato (e a mezzanotte sposta i 14 giorni di eventi-presto.js)
+    - cron: "43 */6 * * *"    # 15/12/2026: solo riserva; la sveglia vera è il worker (svegliaVersioni, se fermo da 2 ore)
   workflow_dispatch:
 permissions:
   contents: write
