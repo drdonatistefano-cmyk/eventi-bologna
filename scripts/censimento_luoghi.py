@@ -33,7 +33,7 @@ WIKIDATA = "https://query.wikidata.org/sparql"
 MYMOVIES = {"bo": "bologna", "mi": "milano"}
 CATEGORIE = {"cinema": "cinema", "theatre": "teatro", "concert_hall": "teatro", "arts_centre": "teatro",
              "nightclub": "musica", "music_venue": "musica", "events_venue": "evento", "museum": "museo", "gallery": "museo",
-             "library": "biblioteca"}   # 6/12/2026: biblioteche, i luoghi degli incontri e delle presentazioni
+             "library": "biblioteca", "exhibition_centre": "evento"}   # 6/12/2026: biblioteche, i luoghi degli incontri e delle presentazioni
 STOP = {"cinema", "cine", "cinemas", "multisala", "multiplex", "teatro", "teatri", "museo", "musei", "civico", "civica",
         "comunale", "sala", "club", "arena", "auditorium", "galleria", "gallery", "centro", "spazio", "della", "delle",
         "dello", "degli", "dei", "del", "di", "da", "la", "il", "lo", "le", "gli", "the", "and", "e", "ed", "al", "alla",
@@ -102,7 +102,11 @@ area["ISO3166-2"="{iso}"]->.p;
 (nwr(area.p)["amenity"~"^(cinema|theatre|arts_centre|nightclub|music_venue|events_venue|concert_hall|library)$"];
  nwr(area.p)["tourism"~"^(museum|gallery)$"];
  nwr(area.p)["leisure"~"^(dance|dance_hall)$"];
- nwr(area.p)["amenity"~"^(dancing|dance_hall|disco)$"];);
+ nwr(area.p)["amenity"~"^(dancing|dance_hall|disco)$"];
+ nwr(area.p)["amenity"="exhibition_centre"];
+ nwr(area.p)["leisure"~"^(sports_hall|sports_centre|stadium)$"]["name"~"^(pala|palazzetto|palasport|palazzo dello sport)",i];
+ nwr(area.p)["disused:amenity"="place_of_worship"]["name"];
+ nwr(area.p)["name"~"^ex[ -](chiesa|convento|oratorio|chiostro|monastero)",i];);
 out center tags;
 rel(area.p)["boundary"="administrative"]["admin_level"="8"];
 out center tags;
@@ -462,6 +466,10 @@ def censisci(sigla, nome=None, prov_mm=None):
             tipo = t.get("amenity") if t.get("amenity") in CATEGORIE else t.get("tourism")
             if t.get("leisure") in ("dance", "dance_hall") or t.get("amenity") in ("dancing", "dance_hall", "disco"):
                 tipo = "nightclub"   # 7/12/2026 (Stefano: «discoteche, ex discoteche, sale da ballo»): balere e sale da ballo → club
+            # 15/12/2026 (Stefano: «palazzetti sport, multisale, chiese sconsacrate ecc»): palazzetti → luoghi di eventi (concerti,
+            # spettacoli); chiese dismesse ed ex chiese, conventi, oratori → spazi delle mostre
+            if t.get("leisure") in ("sports_hall", "sports_centre", "stadium"): tipo = "events_venue"
+            elif t.get("disused:amenity") == "place_of_worship" or re.match(r"(?i)ex[ -](chiesa|convento|oratorio|chiostro|monastero)", t.get("name", "")): tipo = "gallery"
             if tipo not in CATEGORIE or not t.get("name"):
                 continue
             c = e.get("center") or {"lat": e.get("lat"), "lon": e.get("lon")}

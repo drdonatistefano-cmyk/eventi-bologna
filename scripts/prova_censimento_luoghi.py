@@ -149,3 +149,9 @@ _q = _ins.getsource(C.osm)
 if 'leisure"~"^(dance|dance_hall)$' not in _q or "dancing|dance_hall|disco" not in _q:
     print("FALLITA: il censimento non cerca le sale da ballo"); sys.exit(1)
 print("prova_censimento_luoghi: sale da ballo comprese")
+
+# 15/12/2026 (Stefano: «palazzetti sport, multisale, chiese sconsacrate»): la ricerca su OpenStreetMap li comprende
+_q = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "censimento_luoghi.py"), encoding="utf-8").read()
+for _x in ("exhibition_centre", "sports_hall", "palazzetto", "disused:amenity", "ex[ -](chiesa"):
+    assert _x in _q, f"censimento: manca «{_x}» nella ricerca"
+print("prova_censimento_luoghi: palazzetti, fiere ed ex chiese comprese")

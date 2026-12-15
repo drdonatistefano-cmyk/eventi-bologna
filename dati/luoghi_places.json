@@ -1,0 +1,4383 @@
+{
+"_nota": "15/12/2026: luoghi culturali di Ach's Places con un sito proprio (nome, comune, sito ufficiale), copia per il percorso inverso di Events (scripts/percorso_inverso.py). Si rifà con lo stesso comando quando Places cresce.",
+"province": {
+"en": [
+{
+"nome": "museo della fotografia di robert capa",
+"comune_places": "troina-en",
+"sito": "https://www.robertcapatroina.it/",
+"chiave_places": "troina-en--museo-della-fotografia-di-robert-capa"
+},
+{
+"nome": "museo archeologico regionale di aidone e",
+"comune_places": "aidone-en",
+"sito": "https://parchiarcheologici.regione.sicilia.it/morgantina-villa-romana-casale/en/",
+"chiave_places": "aidone-en--museo-archeologico-regionale-di-aidone-e"
+}
+],
+"no": [
+{
+"nome": "fondazione antonio e carmela calderara c",
+"comune_places": "ameno-no",
+"sito": "https://www.fondazionecalderara.it/",
+"chiave_places": "ameno-no--fondazione-antonio-e-carmela-calderara-c"
+},
+{
+"nome": "abbazia dei santi nazario e celso",
+"comune_places": "san-nazzaro-sesia-no",
+"sito": "https://www.abbaziasannazzarosesia.it",
+"chiave_places": "san-nazzaro-sesia-no--abbazia-dei-santi-nazario-e-celso"
+}
+],
+"fc": [
+{
+"nome": "biblioteca malatestiana",
+"comune_places": "cesena-fc",
+"sito": "https://sititematici.comune.cesena.fc.it/malatestiana/prenota-la-visita",
+"chiave_places": "cesena-fc--biblioteca-malatestiana"
+},
+{
+"nome": "musei san domenico",
+"comune_places": "forli-fc",
+"sito": "https://www.comune.forli.fc.it/it/vivere/museo-civico-di-san-domenico",
+"chiave_places": "forli-fc--musei-san-domenico"
+}
+],
+"pg": [
+{
+"nome": "laboratorio di tessitura a mano giuditta",
+"comune_places": "perugia-pg",
+"sito": "https://www.brozzetti.com",
+"chiave_places": "perugia-pg--laboratorio-di-tessitura-a-mano-giuditta"
+},
+{
+"nome": "studio moretti caselli museo laboratorio",
+"comune_places": "perugia-pg",
+"sito": "https://www.studiomoretticaselli.it/",
+"chiave_places": "perugia-pg--studio-moretti-caselli-museo-laboratorio"
+},
+{
+"nome": "palazzo baldeschi al corso",
+"comune_places": "perugia-pg",
+"sito": "https://www.fondazioneperugia.it/edificio/palazzo-baldeschi/",
+"chiave_places": "perugia-pg--palazzo-baldeschi-al-corso"
+},
+{
+"nome": "complesso museale di san francesco",
+"comune_places": "montone-pg",
+"sito": "https://www.museomontone.com/",
+"chiave_places": "montone-pg--complesso-museale-di-san-francesco"
+},
+{
+"nome": "rocca flea e museo civico",
+"comune_places": "gualdo-tadino-pg",
+"sito": "https://www.roccaflea.com/",
+"chiave_places": "gualdo-tadino-pg--rocca-flea-e-museo-civico"
+},
+{
+"nome": "museo regionale dell emigrazione pietro ",
+"comune_places": "gualdo-tadino-pg",
+"sito": "https://www.emigrazione.it/",
+"chiave_places": "gualdo-tadino-pg--museo-regionale-dell-emigrazione-pietro-"
+},
+{
+"nome": "museo opificio rubboli",
+"comune_places": "gualdo-tadino-pg",
+"sito": "https://polomusealegualdotadino.it",
+"chiave_places": "gualdo-tadino-pg--museo-opificio-rubboli"
+},
+{
+"nome": "museo del vetro",
+"comune_places": "piegaro-pg",
+"sito": "https://www.museodelvetropiegaro.it/",
+"chiave_places": "piegaro-pg--museo-del-vetro"
+},
+{
+"nome": "museo della canapa",
+"comune_places": "sant-anatolia-di-narco-pg",
+"sito": "https://www.museodellacanapa.it/",
+"chiave_places": "sant-anatolia-di-narco-pg--museo-della-canapa"
+}
+],
+"ba": [
+{
+"nome": "museo civico di bari",
+"comune_places": "bari-ba",
+"sito": "https://www.museocivicobari.it",
+"chiave_places": "bari-ba--museo-civico-di-bari"
+},
+{
+"nome": "museo archeologico di santa scolastica",
+"comune_places": "bari-ba",
+"sito": "https://www.museoarcheologicosantascolastica.it/",
+"chiave_places": "bari-ba--museo-archeologico-di-santa-scolastica"
+},
+{
+"nome": "centro storico",
+"comune_places": "altamura-ba",
+"sito": "https://www.comune.altamura.ba.it/it/vivere/centro-storico",
+"chiave_places": "altamura-ba--centro-storico"
+},
+{
+"nome": "castello caracciolo e museo della civilt",
+"comune_places": "sammichele-di-bari-ba",
+"sito": "https://comune.sammicheledibari.ba.it/vivere-il-comune/luoghi/castello-caracciolo/",
+"chiave_places": "sammichele-di-bari-ba--castello-caracciolo-e-museo-della-civilt"
+},
+{
+"nome": "grotte di castellana",
+"comune_places": "castellana-grotte-ba",
+"sito": "https://www.grottedicastellana.it/",
+"chiave_places": "castellana-grotte-ba--grotte-di-castellana"
+},
+{
+"nome": "galleria civica d arte moderna e contemp",
+"comune_places": "noicattaro-ba",
+"sito": "https://www.comune.noicattaro.bari.it/it/vivere/palazzo-della-cultura",
+"chiave_places": "noicattaro-ba--galleria-civica-d-arte-moderna-e-contemp"
+},
+{
+"nome": "fondazione museo pino pascali",
+"comune_places": "polignano-a-mare-ba",
+"sito": "https://www.fondazionepascali.it/it",
+"chiave_places": "polignano-a-mare-ba--fondazione-museo-pino-pascali"
+}
+],
+"cr": [
+{
+"nome": "museo del violino",
+"comune_places": "cremona-cr",
+"sito": "https://museodelviolino.org/",
+"chiave_places": "cremona-cr--museo-del-violino"
+},
+{
+"nome": "museo della stampa casa degli stampatori",
+"comune_places": "soncino-cr",
+"sito": "https://museostampasoncino.it/",
+"chiave_places": "soncino-cr--museo-della-stampa-casa-degli-stampatori"
+},
+{
+"nome": "museo dei cordai",
+"comune_places": "scandolara-ravara-cr",
+"sito": "https://www.in-lombardia.it/en/museo-dei-cordai",
+"chiave_places": "scandolara-ravara-cr--museo-dei-cordai"
+}
+],
+"pc": [
+{
+"nome": "kronos museo della cattedrale e salita a",
+"comune_places": "piacenza-pc",
+"sito": "https://piacenzapace.it/",
+"chiave_places": "piacenza-pc--kronos-museo-della-cattedrale-e-salita-a"
+},
+{
+"nome": "galleria d arte moderna ricci oddi",
+"comune_places": "piacenza-pc",
+"sito": "https://riccioddi.it/",
+"chiave_places": "piacenza-pc--galleria-d-arte-moderna-ricci-oddi"
+},
+{
+"nome": "galleria del collegio alberoni",
+"comune_places": "piacenza-pc",
+"sito": "https://www.collegioalberoni.it/",
+"chiave_places": "piacenza-pc--galleria-del-collegio-alberoni"
+},
+{
+"nome": "teatro dei filodrammatici",
+"comune_places": "piacenza-pc",
+"sito": "https://www.teatripiacenza.it",
+"chiave_places": "piacenza-pc--teatro-dei-filodrammatici"
+},
+{
+"nome": "castello di rivalta",
+"comune_places": "gazzola-pc",
+"sito": "https://www.castellodirivalta.it/castello-visite-guidate",
+"chiave_places": "gazzola-pc--castello-di-rivalta"
+},
+{
+"nome": "castello di san pietro in cerro",
+"comune_places": "san-pietro-in-cerro-pc",
+"sito": "https://www.castellodisanpietro.it/",
+"chiave_places": "san-pietro-in-cerro-pc--castello-di-san-pietro-in-cerro"
+},
+{
+"nome": "museo civico archeologico nel castello a",
+"comune_places": "travo-pc",
+"sito": "https://parcoarcheologicoditravo.it/",
+"chiave_places": "travo-pc--museo-civico-archeologico-nel-castello-a"
+},
+{
+"nome": "parco archeologico del villaggio neoliti",
+"comune_places": "travo-pc",
+"sito": "https://parcoarcheologicoditravo.it/",
+"chiave_places": "travo-pc--parco-archeologico-del-villaggio-neoliti"
+}
+],
+"aq": [
+{
+"nome": "munda museo nazionale d abruzzo",
+"comune_places": "l-aquila-aq",
+"sito": "https://turismo.abruzzo.it/en/laquila/",
+"chiave_places": "l-aquila-aq--munda-museo-nazionale-d-abruzzo"
+},
+{
+"nome": "museo civico etnografico delle tradizion",
+"comune_places": "cocullo-aq",
+"sito": "https://comune.cocullo.aq.it/vivere-il-comune/luoghi/centro-studi-e-documentazione-alfonso-di-nola/",
+"chiave_places": "cocullo-aq--museo-civico-etnografico-delle-tradizion"
+},
+{
+"nome": "museo civico archeologico palazzo bottic",
+"comune_places": "collelongo-aq",
+"sito": "https://comune.collelongo.aq.it/luoghi/2566790/palazzo-botticelli",
+"chiave_places": "collelongo-aq--museo-civico-archeologico-palazzo-bottic"
+}
+],
+"lo": [
+{
+"nome": "castello bolognini e museo morando bolog",
+"comune_places": "sant-angelo-lodigiano-lo",
+"sito": "https://www.castellobolognini.it/",
+"chiave_places": "sant-angelo-lodigiano-lo--castello-bolognini-e-museo-morando-bolog"
+}
+],
+"fr": [
+{
+"nome": "castello longhi de paolis e cella di cel",
+"comune_places": "fumone-fr",
+"sito": "https://www.castellodifumone.it/",
+"chiave_places": "fumone-fr--castello-longhi-de-paolis-e-cella-di-cel"
+},
+{
+"nome": "museo della pietra",
+"comune_places": "ausonia-fr",
+"sito": "https://museodellapietra.it/",
+"chiave_places": "ausonia-fr--museo-della-pietra"
+}
+],
+"cn": [
+{
+"nome": "museo craveri di storia naturale",
+"comune_places": "bra-cn",
+"sito": "https://comune.bra.cn.it/it/vivere/museo-civico-di-storia-naturale-craveri-755975",
+"chiave_places": "bra-cn--museo-craveri-di-storia-naturale"
+},
+{
+"nome": "castello reale di govone",
+"comune_places": "govone-cn",
+"sito": "https://fondoambiente.it/luoghi/castello-di-govone",
+"chiave_places": "govone-cn--castello-reale-di-govone"
+},
+{
+"nome": "museo dello sci",
+"comune_places": "limone-piemonte-cn",
+"sito": "https://museoscilimone.it/index.php",
+"chiave_places": "limone-piemonte-cn--museo-dello-sci"
+},
+{
+"nome": "museo della regia fabbrica di vetri e cr",
+"comune_places": "chiusa-di-pesio-cn",
+"sito": "https://www.chiusaantica.it/",
+"chiave_places": "chiusa-di-pesio-cn--museo-della-regia-fabbrica-di-vetri-e-cr"
+},
+{
+"nome": "castello della manta",
+"comune_places": "manta-cn",
+"sito": "https://fondoambiente.it/luoghi/castello-della-manta?lang=ita",
+"chiave_places": "manta-cn--castello-della-manta"
+},
+{
+"nome": "palazzo giriodi di monastero",
+"comune_places": "costigliole-saluzzo-cn",
+"sito": "https://www.comune.costigliolesaluzzo.cn.it/pagine/8/Palazzo-Giriodi-di-Monastero",
+"chiave_places": "costigliole-saluzzo-cn--palazzo-giriodi-di-monastero"
+},
+{
+"nome": "museo adriana filippi",
+"comune_places": "boves-cn",
+"sito": "https://www.visitcuneese.it/dettaglio-punto-di-interesse/-/d/museo-adriana-filippi-boves",
+"chiave_places": "boves-cn--museo-adriana-filippi"
+},
+{
+"nome": "museo ferroviario piemontese",
+"comune_places": "savigliano-cn",
+"sito": "https://museoferroviariopiemontese.it",
+"chiave_places": "savigliano-cn--museo-ferroviario-piemontese"
+},
+{
+"nome": "castello e parco del roccolo",
+"comune_places": "busca-cn",
+"sito": "https://www.castellodelroccolo.it",
+"chiave_places": "busca-cn--castello-e-parco-del-roccolo"
+},
+{
+"nome": "filatoio rosso museo del setificio piemo",
+"comune_places": "caraglio-cn",
+"sito": "https://www.filatoiocaraglio.it/",
+"chiave_places": "caraglio-cn--filatoio-rosso-museo-del-setificio-piemo"
+},
+{
+"nome": "centro visita aleve",
+"comune_places": "casteldelfino-cn",
+"sito": "https://www.parcomonviso.eu/visite/i-centri-visita/il-centro-visita-aleve",
+"chiave_places": "casteldelfino-cn--centro-visita-aleve"
+},
+{
+"nome": "museo della fondazione cesare pavese",
+"comune_places": "santo-stefano-belbo-cn",
+"sito": "https://fondazionecesarepavese.it/",
+"chiave_places": "santo-stefano-belbo-cn--museo-della-fondazione-cesare-pavese"
+},
+{
+"nome": "complesso feudale malingri castello e pa",
+"comune_places": "bagnolo-piemonte-cn",
+"sito": "https://castellodibagnolo.it/",
+"chiave_places": "bagnolo-piemonte-cn--complesso-feudale-malingri-castello-e-pa"
+},
+{
+"nome": "museo seles museo multimediale dei mesti",
+"comune_places": "celle-di-macra-cn",
+"sito": "https://ecomuseoaltavallemaira.it/",
+"chiave_places": "celle-di-macra-cn--museo-seles-museo-multimediale-dei-mesti"
+},
+{
+"nome": "castello degli alfieri",
+"comune_places": "magliano-alfieri-cn",
+"sito": "https://www.castellodimaglianoalfieri.com/",
+"chiave_places": "magliano-alfieri-cn--castello-degli-alfieri"
+},
+{
+"nome": "museo delle arti e tradizioni popolari c",
+"comune_places": "magliano-alfieri-cn",
+"sito": "https://www.castellodimaglianoalfieri.com/",
+"chiave_places": "magliano-alfieri-cn--museo-delle-arti-e-tradizioni-popolari-c"
+},
+{
+"nome": "teatro del paesaggio",
+"comune_places": "magliano-alfieri-cn",
+"sito": "https://www.castellodimaglianoalfieri.com/",
+"chiave_places": "magliano-alfieri-cn--teatro-del-paesaggio"
+},
+{
+"nome": "museo della seta",
+"comune_places": "monesiglio-cn",
+"sito": "https://www.visitlmr.it/it/itinerari/paesaggistici/alta-langa/alta-langa-della-bormida",
+"chiave_places": "monesiglio-cn--museo-della-seta"
+},
+{
+"nome": "museo etnografico coumboscuro della civi",
+"comune_places": "monterosso-grana-cn",
+"sito": "https://www.coumboscuro.org/",
+"chiave_places": "monterosso-grana-cn--museo-etnografico-coumboscuro-della-civi"
+},
+{
+"nome": "ecomuseo terra del castelmagno",
+"comune_places": "monterosso-grana-cn",
+"sito": "https://www.terradelcastelmagno.it/",
+"chiave_places": "monterosso-grana-cn--ecomuseo-terra-del-castelmagno"
+},
+{
+"nome": "ecomuseo delle rocche del roero",
+"comune_places": "monta-cn",
+"sito": "https://www.ecomuseodellerocche.it/it/",
+"chiave_places": "monta-cn--ecomuseo-delle-rocche-del-roero"
+},
+{
+"nome": "museo della canapa e del lavoro femminil",
+"comune_places": "prazzo-cn",
+"sito": "https://ecomuseoaltavallemaira.it/",
+"chiave_places": "prazzo-cn--museo-della-canapa-e-del-lavoro-femminil"
+},
+{
+"nome": "castello di rocca de baldi",
+"comune_places": "rocca-de-baldi-cn",
+"sito": "https://museodoro.org/",
+"chiave_places": "rocca-de-baldi-cn--castello-di-rocca-de-baldi"
+},
+{
+"nome": "museo storico etnografico provinciale au",
+"comune_places": "rocca-de-baldi-cn",
+"sito": "https://museodoro.org/",
+"chiave_places": "rocca-de-baldi-cn--museo-storico-etnografico-provinciale-au"
+},
+{
+"nome": "borgata museo balma boves",
+"comune_places": "sanfront-cn",
+"sito": "https://www.balmaboves.it/",
+"chiave_places": "sanfront-cn--borgata-museo-balma-boves"
+},
+{
+"nome": "museo della guerra e resistenza",
+"comune_places": "valloriate-cn",
+"sito": "https://www.visitcuneese.it/dettaglio-punto-di-interesse/-/d/museo-della-guerra-e-resistenza-e-museo-diffuso-della-memoria-valloriate",
+"chiave_places": "valloriate-cn--museo-della-guerra-e-resistenza"
+}
+],
+"go": [
+{
+"nome": "museo civico del territorio",
+"comune_places": "cormons-go",
+"sito": "https://www.comune.cormons.go.it/",
+"chiave_places": "cormons-go--museo-civico-del-territorio"
+},
+{
+"nome": "museo documentario della citta",
+"comune_places": "gradisca-d-isonzo-go",
+"sito": "https://www.comune.gradiscadisonzo.go.it",
+"chiave_places": "gradisca-d-isonzo-go--museo-documentario-della-citta"
+}
+],
+"an": [
+{
+"nome": "palazzetto baviera",
+"comune_places": "senigallia-an",
+"sito": "https://www.comune.senigallia.an.it/vivere-il-comune/luoghi/palazzetto-baviera/",
+"chiave_places": "senigallia-an--palazzetto-baviera"
+},
+{
+"nome": "museo internazionale della fisarmonica",
+"comune_places": "castelfidardo-an",
+"sito": "https://www.museodellafisarmonica.it/",
+"chiave_places": "castelfidardo-an--museo-internazionale-della-fisarmonica"
+}
+],
+"mn": [
+{
+"nome": "museo diffuso giuseppe gorni",
+"comune_places": "quistello-mn",
+"sito": "https://www.museogorni.it/",
+"chiave_places": "quistello-mn--museo-diffuso-giuseppe-gorni"
+},
+{
+"nome": "palazzo ducale",
+"comune_places": "sabbioneta-mn",
+"sito": "https://www.visitsabbioneta.it/it/monumenti-luoghi/il-palazzo-ducale/",
+"chiave_places": "sabbioneta-mn--palazzo-ducale"
+},
+{
+"nome": "museo dei madonnari",
+"comune_places": "curtatone-mn",
+"sito": "https://comune.curtatone.mn.it/it/vivere/il-museo-dei-madonnari",
+"chiave_places": "curtatone-mn--museo-dei-madonnari"
+},
+{
+"nome": "museo civico goffredo bellini",
+"comune_places": "asola-mn",
+"sito": "https://museobellini.it/",
+"chiave_places": "asola-mn--museo-civico-goffredo-bellini"
+},
+{
+"nome": "mast museo della citta",
+"comune_places": "castel-goffredo-mn",
+"sito": "https://www.mastcastelgoffredo.it/",
+"chiave_places": "castel-goffredo-mn--mast-museo-della-citta"
+},
+{
+"nome": "parco giardino tenuta di sant apollonio",
+"comune_places": "castel-goffredo-mn",
+"sito": "https://www.parcosantapollonio.com/",
+"chiave_places": "castel-goffredo-mn--parco-giardino-tenuta-di-sant-apollonio"
+},
+{
+"nome": "torre civica e museo delle armi antiche ",
+"comune_places": "castellucchio-mn",
+"sito": "https://museodellearmi.comunecastellucchio.it/",
+"chiave_places": "castellucchio-mn--torre-civica-e-museo-delle-armi-antiche-"
+},
+{
+"nome": "museo diffuso di rivalta sul mincio",
+"comune_places": "rodigo-mn",
+"sito": "https://www.rivaltasiracconta.it/",
+"chiave_places": "rodigo-mn--museo-diffuso-di-rivalta-sul-mincio"
+}
+],
+"ts": [
+{
+"nome": "museo lets letteratura trieste",
+"comune_places": "trieste-ts",
+"sito": "https://lets.trieste.it/ita/",
+"chiave_places": "trieste-ts--museo-lets-letteratura-trieste"
+}
+],
+"mc": [
+{
+"nome": "museo storico del trotto",
+"comune_places": "civitanova-marche-mc",
+"sito": "https://www.macks.it/museo/",
+"chiave_places": "civitanova-marche-mc--museo-storico-del-trotto"
+}
+],
+"co": [
+{
+"nome": "museo archeologico paolo giovio",
+"comune_places": "como-co",
+"sito": "https://www.visitcomo.eu/it/scoprire/musei/museo-archeologico/index.html",
+"chiave_places": "como-co--museo-archeologico-paolo-giovio"
+},
+{
+"nome": "pinacoteca civica di palazzo volpi",
+"comune_places": "como-co",
+"sito": "https://www.visitcomo.eu/it/scoprire/musei/pinacoteca-civica/index.html",
+"chiave_places": "como-co--pinacoteca-civica-di-palazzo-volpi"
+},
+{
+"nome": "museo didattico della seta",
+"comune_places": "como-co",
+"sito": "https://www.museosetacomo.com",
+"chiave_places": "como-co--museo-didattico-della-seta"
+},
+{
+"nome": "villa mylius vigoni e loveno",
+"comune_places": "menaggio-co",
+"sito": "https://www.villavigoni.eu/",
+"chiave_places": "menaggio-co--villa-mylius-vigoni-e-loveno"
+},
+{
+"nome": "villa carlotta e giardino botanico",
+"comune_places": "tremezzina-co",
+"sito": "https://www.villacarlotta.it/it/",
+"chiave_places": "tremezzina-co--villa-carlotta-e-giardino-botanico"
+},
+{
+"nome": "villa del balbianello",
+"comune_places": "tremezzina-co",
+"sito": "https://fondoambiente.it/luoghi/villa-del-balbianello",
+"chiave_places": "tremezzina-co--villa-del-balbianello"
+},
+{
+"nome": "villa fogazzaro roi",
+"comune_places": "valsolda-co",
+"sito": "https://fondoambiente.it/luoghi/villa-fogazzaro-roi",
+"chiave_places": "valsolda-co--villa-fogazzaro-roi"
+},
+{
+"nome": "giardini di villa melzi",
+"comune_places": "bellagio-co",
+"sito": "https://www.giardinidivillamelzi.it/",
+"chiave_places": "bellagio-co--giardini-di-villa-melzi"
+},
+{
+"nome": "museo degli strumenti per la navigazione",
+"comune_places": "bellagio-co",
+"sito": "https://sites.google.com/view/bellagiomuseo",
+"chiave_places": "bellagio-co--museo-degli-strumenti-per-la-navigazione"
+},
+{
+"nome": "museo etnografico e naturalistico val sa",
+"comune_places": "grandola-ed-uniti-co",
+"sito": "https://www.museovalsanagra.it/",
+"chiave_places": "grandola-ed-uniti-co--museo-etnografico-e-naturalistico-val-sa"
+},
+{
+"nome": "museo del ciclismo madonna del ghisallo",
+"comune_places": "magreglio-co",
+"sito": "https://www.museodelghisallo.it/",
+"chiave_places": "magreglio-co--museo-del-ciclismo-madonna-del-ghisallo"
+},
+{
+"nome": "museo della barca lariana",
+"comune_places": "pianello-del-lario-co",
+"sito": "https://www.museobarcalariana.it/",
+"chiave_places": "pianello-del-lario-co--museo-della-barca-lariana"
+}
+],
+"pd": [
+{
+"nome": "oratorio di san giorgio",
+"comune_places": "padova-pd",
+"sito": "https://www.santantonio.org/it/content/oratorio-di-san-giorgio-0",
+"chiave_places": "padova-pd--oratorio-di-san-giorgio"
+},
+{
+"nome": "museo del precinema",
+"comune_places": "padova-pd",
+"sito": "https://www.minicizotti.it",
+"chiave_places": "padova-pd--museo-del-precinema"
+},
+{
+"nome": "palazzo zabarella",
+"comune_places": "padova-pd",
+"sito": "https://www.zabarella.it/",
+"chiave_places": "padova-pd--palazzo-zabarella"
+},
+{
+"nome": "villa dei vescovi",
+"comune_places": "torreglia-pd",
+"sito": "https://fondoambiente.it/luoghi/villa-dei-vescovi",
+"chiave_places": "torreglia-pd--villa-dei-vescovi"
+},
+{
+"nome": "abbazia di praglia",
+"comune_places": "teolo-pd",
+"sito": "https://praglia.it/turismo/",
+"chiave_places": "teolo-pd--abbazia-di-praglia"
+},
+{
+"nome": "biblioteca monumentale di praglia",
+"comune_places": "teolo-pd",
+"sito": "https://praglia.it/turismo/",
+"chiave_places": "teolo-pd--biblioteca-monumentale-di-praglia"
+},
+{
+"nome": "museo villa bassi rathgeb",
+"comune_places": "abano-terme-pd",
+"sito": "https://www.museovillabassiabano.it/",
+"chiave_places": "abano-terme-pd--museo-villa-bassi-rathgeb"
+},
+{
+"nome": "centro culturale aldo rossi",
+"comune_places": "borgoricco-pd",
+"sito": "https://www.turismopadova.it/en/events/centro-culturale-aldo-rossi-e-museo-della-centuriazione-romana/",
+"chiave_places": "borgoricco-pd--centro-culturale-aldo-rossi"
+},
+{
+"nome": "castello di monselice castello cini",
+"comune_places": "monselice-pd",
+"sito": "https://www.castellodimonselice.it/",
+"chiave_places": "monselice-pd--castello-di-monselice-castello-cini"
+}
+],
+"bl": [
+{
+"nome": "museo dell occhiale",
+"comune_places": "pieve-di-cadore-bl",
+"sito": "https://www.museodellocchiale.it/",
+"chiave_places": "pieve-di-cadore-bl--museo-dell-occhiale"
+},
+{
+"nome": "serrai di sottoguda",
+"comune_places": "rocca-pietore-bl",
+"sito": "https://www.serraidisottoguda.it/",
+"chiave_places": "rocca-pietore-bl--serrai-di-sottoguda"
+},
+{
+"nome": "museo d arte moderna mario rimoldi",
+"comune_places": "cortina-d-ampezzo-bl",
+"sito": "https://musei.regole.it",
+"chiave_places": "cortina-d-ampezzo-bl--museo-d-arte-moderna-mario-rimoldi"
+},
+{
+"nome": "museo paleontologico rinaldo zardini",
+"comune_places": "cortina-d-ampezzo-bl",
+"sito": "https://musei.regole.it",
+"chiave_places": "cortina-d-ampezzo-bl--museo-paleontologico-rinaldo-zardini"
+},
+{
+"nome": "museo etnografico regole d ampezzo",
+"comune_places": "cortina-d-ampezzo-bl",
+"sito": "https://musei.regole.it",
+"chiave_places": "cortina-d-ampezzo-bl--museo-etnografico-regole-d-ampezzo"
+},
+{
+"nome": "castelliere di noal",
+"comune_places": "sedico-bl",
+"sito": "https://castellieredinoal.it/",
+"chiave_places": "sedico-bl--castelliere-di-noal"
+},
+{
+"nome": "museo civico vittorino cazzetta",
+"comune_places": "selva-di-cadore-bl",
+"sito": "https://www.museoselvadicadore.it/",
+"chiave_places": "selva-di-cadore-bl--museo-civico-vittorino-cazzetta"
+}
+],
+"so": [
+{
+"nome": "museo civico villa visconti venosta",
+"comune_places": "grosio-so",
+"sito": "https://www.villaviscontivenosta.it/",
+"chiave_places": "grosio-so--museo-civico-villa-visconti-venosta"
+},
+{
+"nome": "museo degli scavi di piuro",
+"comune_places": "piuro-so",
+"sito": "https://www.valtellina.it/it/approfondimenti/musei/museo-degli-scavi-di-piuro",
+"chiave_places": "piuro-so--museo-degli-scavi-di-piuro"
+},
+{
+"nome": "belfort e info piuro centro multimediale",
+"comune_places": "piuro-so",
+"sito": "https://www.valtellina.it/it/approfondimenti/musei/museo-degli-scavi-di-piuro",
+"chiave_places": "piuro-so--belfort-e-info-piuro-centro-multimediale"
+},
+{
+"nome": "castel grumello",
+"comune_places": "montagna-in-valtellina-so",
+"sito": "https://fondoambiente.it/luoghi/castel-grumello",
+"chiave_places": "montagna-in-valtellina-so--castel-grumello"
+},
+{
+"nome": "palazzo salis",
+"comune_places": "tirano-so",
+"sito": "https://palazzosalis.com/",
+"chiave_places": "tirano-so--palazzo-salis"
+},
+{
+"nome": "museo vallivo mario testorelli",
+"comune_places": "valfurva-so",
+"sito": "https://www.museovalfurva.it/",
+"chiave_places": "valfurva-so--museo-vallivo-mario-testorelli"
+}
+],
+"gr": [
+{
+"nome": "centro storico e vicoli",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/i-vicoli/",
+"chiave_places": "massa-marittima-gr--centro-storico-e-vicoli"
+},
+{
+"nome": "complesso museale di san pietro all orto",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/complesso-museale-di-san-pietro-allorto/",
+"chiave_places": "massa-marittima-gr--complesso-museale-di-san-pietro-all-orto"
+},
+{
+"nome": "chiesa e chiostro di sant agostino",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/la-chiesa-di-santagostino/",
+"chiave_places": "massa-marittima-gr--chiesa-e-chiostro-di-sant-agostino"
+},
+{
+"nome": "museo degli organi meccanici antichi",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/museodegliorgani/",
+"chiave_places": "massa-marittima-gr--museo-degli-organi-meccanici-antichi"
+},
+{
+"nome": "museo archeologico giovannangelo campore",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/",
+"chiave_places": "massa-marittima-gr--museo-archeologico-giovannangelo-campore"
+},
+{
+"nome": "subterraneo polo museale della miniera",
+"comune_places": "massa-marittima-gr",
+"sito": "https://www.turismomassamarittima.it/il-museo-della-miniera/",
+"chiave_places": "massa-marittima-gr--subterraneo-polo-museale-della-miniera"
+},
+{
+"nome": "magma museo delle arti in ghisa della ma",
+"comune_places": "follonica-gr",
+"sito": "https://www.comune.follonica.gr.it/Vivere-il-comune/Luoghi/Museo-MAGMA",
+"chiave_places": "follonica-gr--magma-museo-delle-arti-in-ghisa-della-ma"
+},
+{
+"nome": "museo minerario in galleria e parco dell",
+"comune_places": "gavorrano-gr",
+"sito": "https://parcocollinemetallifere.it/",
+"chiave_places": "gavorrano-gr--museo-minerario-in-galleria-e-parco-dell"
+},
+{
+"nome": "museo della focarazza di santa caterina",
+"comune_places": "roccalbegna-gr",
+"sito": "https://www.museidimaremma.it/museo/museo-della-focarazza-di-santa-caterina/",
+"chiave_places": "roccalbegna-gr--museo-della-focarazza-di-santa-caterina"
+},
+{
+"nome": "museo archeologico di scansano",
+"comune_places": "scansano-gr",
+"sito": "https://www.museidimaremma.it/",
+"chiave_places": "scansano-gr--museo-archeologico-di-scansano"
+},
+{
+"nome": "museo della vite e del vino",
+"comune_places": "scansano-gr",
+"sito": "https://www.museidimaremma.it/",
+"chiave_places": "scansano-gr--museo-della-vite-e-del-vino"
+}
+],
+"or": [
+{
+"nome": "museo diocesano d arte sacra",
+"comune_places": "ales-or",
+"sito": "https://www.sardegnaturismo.it/it/esplora/ales",
+"chiave_places": "ales-or--museo-diocesano-d-arte-sacra"
+},
+{
+"nome": "muba museo della bonifica",
+"comune_places": "arborea-or",
+"sito": "https://www.sardegnaturismo.it/it/esplora/arborea",
+"chiave_places": "arborea-or--muba-museo-della-bonifica"
+},
+{
+"nome": "casa museo di antonio gramsci",
+"comune_places": "ghilarza-or",
+"sito": "https://www.casamuseogramsci.it",
+"chiave_places": "ghilarza-or--casa-museo-di-antonio-gramsci"
+},
+{
+"nome": "museo dell ossidiana",
+"comune_places": "pau-or",
+"sito": "https://museossidiana.it/",
+"chiave_places": "pau-or--museo-dell-ossidiana"
+}
+],
+"ms": [
+{
+"nome": "castello malaspina di fosdinovo",
+"comune_places": "fosdinovo-ms",
+"sito": "https://castellodifosdinovo.it/",
+"chiave_places": "fosdinovo-ms--castello-malaspina-di-fosdinovo"
+},
+{
+"nome": "museo delle statue stele nel castello de",
+"comune_places": "pontremoli-ms",
+"sito": "https://www.statuestele.org",
+"chiave_places": "pontremoli-ms--museo-delle-statue-stele-nel-castello-de"
+},
+{
+"nome": "grotte di equi e museo archeologico",
+"comune_places": "fivizzano-ms",
+"sito": "https://www.grottediequi.it",
+"chiave_places": "fivizzano-ms--grotte-di-equi-e-museo-archeologico"
+},
+{
+"nome": "castello aghinolfi",
+"comune_places": "montignoso-ms",
+"sito": "https://istitutovalorizzazionecastelli.it/castelloaghinolfi/",
+"chiave_places": "montignoso-ms--castello-aghinolfi"
+},
+{
+"nome": "museo etnografico della lunigiana",
+"comune_places": "villafranca-in-lunigiana-ms",
+"sito": "https://www.museoetnograficodellalunigiana.it/",
+"chiave_places": "villafranca-in-lunigiana-ms--museo-etnografico-della-lunigiana"
+}
+],
+"mo": [
+{
+"nome": "musei del duomo",
+"comune_places": "modena-mo",
+"sito": "https://emiliaromagnaturismo.it/en/towns/modena",
+"chiave_places": "modena-mo--musei-del-duomo"
+},
+{
+"nome": "museo civico di modena",
+"comune_places": "modena-mo",
+"sito": "https://www.museocivicomodena.it/it",
+"chiave_places": "modena-mo--museo-civico-di-modena"
+},
+{
+"nome": "museo enzo ferrari",
+"comune_places": "modena-mo",
+"sito": "https://emiliaromagnaturismo.it/en/towns/modena",
+"chiave_places": "modena-mo--museo-enzo-ferrari"
+},
+{
+"nome": "collezione maserati umberto panini",
+"comune_places": "modena-mo",
+"sito": "https://www.paninimotormuseum.it/",
+"chiave_places": "modena-mo--collezione-maserati-umberto-panini"
+},
+{
+"nome": "castello campori",
+"comune_places": "soliera-mo",
+"sito": "https://www.solieracastelloarte.it",
+"chiave_places": "soliera-mo--castello-campori"
+},
+{
+"nome": "museo della bilancia",
+"comune_places": "campogalliano-mo",
+"sito": "https://www.museodellabilancia.it/",
+"chiave_places": "campogalliano-mo--museo-della-bilancia"
+},
+{
+"nome": "parco archeologico e museo all aperto de",
+"comune_places": "castelnuovo-rangone-mo",
+"sito": "https://www.parcomontale.it/",
+"chiave_places": "castelnuovo-rangone-mo--parco-archeologico-e-museo-all-aperto-de"
+},
+{
+"nome": "rocca di vignola",
+"comune_places": "vignola-mo",
+"sito": "https://www.roccadivignola.it/",
+"chiave_places": "vignola-mo--rocca-di-vignola"
+}
+],
+"cb": [
+{
+"nome": "museo civico giuseppe barone",
+"comune_places": "baranello-cb",
+"sito": "https://museodibaranello.it/",
+"chiave_places": "baranello-cb--museo-civico-giuseppe-barone"
+}
+],
+"ao": [
+{
+"nome": "museo del tesoro della cattedrale",
+"comune_places": "aosta-ao",
+"sito": "https://www.lovevda.it/it/banca-dati/8/musei/aosta/museo-del-tesoro-della-cattedrale/738",
+"chiave_places": "aosta-ao--museo-del-tesoro-della-cattedrale"
+},
+{
+"nome": "castel savoia",
+"comune_places": "gressoney-saint-jean-ao",
+"sito": "https://www.touringclub.it/notizie/bandiere-arancioni/che-cosa-vedere-gressoney-saint-jean",
+"chiave_places": "gressoney-saint-jean-ao--castel-savoia"
+}
+],
+"cs": [
+{
+"nome": "museo archeologico nazionale vincenzo la",
+"comune_places": "amendolara-cs",
+"sito": "https://parchicrotonesibari.it",
+"chiave_places": "amendolara-cs--museo-archeologico-nazionale-vincenzo-la"
+},
+{
+"nome": "palazzo sanseverino falcone e maca",
+"comune_places": "acri-cs",
+"sito": "https://www.museomaca.it/index.php?lang=it",
+"chiave_places": "acri-cs--palazzo-sanseverino-falcone-e-maca"
+},
+{
+"nome": "palazzo rossi museo di storia naturale d",
+"comune_places": "tarsia-cs",
+"sito": "https://www.riservetarsiacrati.it/",
+"chiave_places": "tarsia-cs--palazzo-rossi-museo-di-storia-naturale-d"
+}
+],
+"li": [
+{
+"nome": "teatro goldoni",
+"comune_places": "livorno-li",
+"sito": "https://www.goldoniteatro.it/",
+"chiave_places": "livorno-li--teatro-goldoni"
+},
+{
+"nome": "museo della vecchia officina",
+"comune_places": "capoliveri-li",
+"sito": "https://www.minieredicalamita.it/",
+"chiave_places": "capoliveri-li--museo-della-vecchia-officina"
+},
+{
+"nome": "museo del mare",
+"comune_places": "capoliveri-li",
+"sito": "https://www.museodelmare-elba.it/",
+"chiave_places": "capoliveri-li--museo-del-mare"
+}
+],
+"re": [
+{
+"nome": "palazzo dei musei",
+"comune_places": "reggio-emilia-re",
+"sito": "https://emiliaromagnaturismo.it/en/towns/reggio-emilia",
+"chiave_places": "reggio-emilia-re--palazzo-dei-musei"
+},
+{
+"nome": "museo del tricolore e sala del tricolore",
+"comune_places": "reggio-emilia-re",
+"sito": "https://emiliaromagnaturismo.it/en/towns/reggio-emilia",
+"chiave_places": "reggio-emilia-re--museo-del-tricolore-e-sala-del-tricolore"
+},
+{
+"nome": "galleria parmeggiani",
+"comune_places": "reggio-emilia-re",
+"sito": "https://emiliaromagnaturismo.it/en/towns/reggio-emilia",
+"chiave_places": "reggio-emilia-re--galleria-parmeggiani"
+},
+{
+"nome": "chiostri di san pietro",
+"comune_places": "reggio-emilia-re",
+"sito": "https://www.musei.re.it/",
+"chiave_places": "reggio-emilia-re--chiostri-di-san-pietro"
+},
+{
+"nome": "museo di storia della psichiatria",
+"comune_places": "reggio-emilia-re",
+"sito": "https://www.musei.re.it/",
+"chiave_places": "reggio-emilia-re--museo-di-storia-della-psichiatria"
+},
+{
+"nome": "museo del santuario della ghiara",
+"comune_places": "reggio-emilia-re",
+"sito": "https://emiliaromagnaturismo.it/en/towns/reggio-emilia",
+"chiave_places": "reggio-emilia-re--museo-del-santuario-della-ghiara"
+},
+{
+"nome": "palazzo magnani",
+"comune_places": "reggio-emilia-re",
+"sito": "https://www.palazzomagnani.it/",
+"chiave_places": "reggio-emilia-re--palazzo-magnani"
+},
+{
+"nome": "museo brescello e guareschi il territori",
+"comune_places": "brescello-re",
+"sito": "https://www.comune.brescello.re.it/Vivere-il-comune/Luoghi/Museo-Brescello-e-Guareschi-il-territorio-e-il-cinema",
+"chiave_places": "brescello-re--museo-brescello-e-guareschi-il-territori"
+},
+{
+"nome": "teatro comunale giovanni rinaldi",
+"comune_places": "reggiolo-re",
+"sito": "https://teatrorinaldi.it/",
+"chiave_places": "reggiolo-re--teatro-comunale-giovanni-rinaldi"
+},
+{
+"nome": "oratorio di san lodovico",
+"comune_places": "rio-saliceto-re",
+"sito": "https://comune.riosaliceto.re.it/it/vivere/oratorio-di-san-lodovico",
+"chiave_places": "rio-saliceto-re--oratorio-di-san-lodovico"
+},
+{
+"nome": "museo della tarsia",
+"comune_places": "rolo-re",
+"sito": "https://www.museodellatarsia.com",
+"chiave_places": "rolo-re--museo-della-tarsia"
+}
+],
+"vc": [
+{
+"nome": "museo borgogna",
+"comune_places": "vercelli-vc",
+"sito": "https://www.visitpiemonte.com/en/destinations/vercelli-an-ancient-heart-on-the-via-francigena",
+"chiave_places": "vercelli-vc--museo-borgogna"
+},
+{
+"nome": "castello di albano vercellese",
+"comune_places": "albano-vercellese-vc",
+"sito": "https://visitvalsesiavercelli.it/vivi/arte-e-cultura/castello-di-albano-vercellese/",
+"chiave_places": "albano-vercellese-vc--castello-di-albano-vercellese"
+},
+{
+"nome": "museo di archeologia e paleontologia car",
+"comune_places": "borgosesia-vc",
+"sito": "https://www.museocarloconti.it",
+"chiave_places": "borgosesia-vc--museo-di-archeologia-e-paleontologia-car"
+}
+],
+"le": [
+{
+"nome": "abbazia di santa maria di cerrate",
+"comune_places": "lecce-le",
+"sito": "https://fondoambiente.it/luoghi/abbazia-di-santa-maria-di-cerrate",
+"chiave_places": "lecce-le--abbazia-di-santa-maria-di-cerrate"
+},
+{
+"nome": "fondazione biscozzi rimbaud",
+"comune_places": "lecce-le",
+"sito": "https://www.fondazionebiscozzirimbaud.it/it/",
+"chiave_places": "lecce-le--fondazione-biscozzi-rimbaud"
+},
+{
+"nome": "must museo storico della citta di lecce",
+"comune_places": "lecce-le",
+"sito": "https://mustlecce.it/",
+"chiave_places": "lecce-le--must-museo-storico-della-citta-di-lecce"
+},
+{
+"nome": "museo di storia naturale del salento",
+"comune_places": "calimera-le",
+"sito": "https://www.msns.it/",
+"chiave_places": "calimera-le--museo-di-storia-naturale-del-salento"
+},
+{
+"nome": "museo di biologia marina pietro parenzan",
+"comune_places": "porto-cesareo-le",
+"sito": "https://interregaismart.regione.puglia.it/en/-/museo-di-biologia-marina-pietro-parenzan-e-museo-talassografico",
+"chiave_places": "porto-cesareo-le--museo-di-biologia-marina-pietro-parenzan"
+}
+],
+"tr": [
+{
+"nome": "abbazia di san pietro in valle",
+"comune_places": "ferentillo-tr",
+"sito": "https://www.sanpietroinvalle.com/",
+"chiave_places": "ferentillo-tr--abbazia-di-san-pietro-in-valle"
+},
+{
+"nome": "foresta fossile di dunarobba e centro di",
+"comune_places": "avigliano-umbro-tr",
+"sito": "https://www.forestafossile.it/",
+"chiave_places": "avigliano-umbro-tr--foresta-fossile-di-dunarobba-e-centro-di"
+},
+{
+"nome": "castel di fiori",
+"comune_places": "montegabbione-tr",
+"sito": "https://www.umbriatourism.it/en/w/the-castle-of-castel-di-fiori",
+"chiave_places": "montegabbione-tr--castel-di-fiori"
+}
+],
+"bi": [
+{
+"nome": "collezione enrico a villa flecchia",
+"comune_places": "magnano-bi",
+"sito": "https://fondoambiente.it/luoghi/collezione-enrico-a-villa-flecchia",
+"chiave_places": "magnano-bi--collezione-enrico-a-villa-flecchia"
+}
+],
+"te": [
+{
+"nome": "chiesa di san pietro martire",
+"comune_places": "castel-castagna-te",
+"sito": "https://www.discoverteramo.it/en/Destinations/Castel-Castagna/Castel-Castagna-City/Attractions/Church-of-S-Pietro-Martire/6-2-1.html",
+"chiave_places": "castel-castagna-te--chiesa-di-san-pietro-martire"
+}
+],
+"ss": [
+{
+"nome": "museo etnografico nel palazzo baronale",
+"comune_places": "ossi-ss",
+"sito": "https://www.comune.ossi.ss.it/it/page/museo-etnografico",
+"chiave_places": "ossi-ss--museo-etnografico-nel-palazzo-baronale"
+},
+{
+"nome": "organica museo di arte ambientale",
+"comune_places": "tempio-pausania-ss",
+"sito": "https://www.sardegnaturismo.it/it/esplora/tempio-pausania",
+"chiave_places": "tempio-pausania-ss--organica-museo-di-arte-ambientale"
+},
+{
+"nome": "roccia dell orso",
+"comune_places": "palau-ss",
+"sito": "https://www.rocciadellorso.com/",
+"chiave_places": "palau-ss--roccia-dell-orso"
+},
+{
+"nome": "fortezza di monte altura",
+"comune_places": "palau-ss",
+"sito": "https://www.fortezzamontealtura.com/",
+"chiave_places": "palau-ss--fortezza-di-monte-altura"
+},
+{
+"nome": "batteria militare talmone",
+"comune_places": "palau-ss",
+"sito": "https://fondoambiente.it/luoghi/batteria-militare-talmone",
+"chiave_places": "palau-ss--batteria-militare-talmone"
+},
+{
+"nome": "museo maria carta",
+"comune_places": "siligo-ss",
+"sito": "https://www.fondazionemariacarta.it/",
+"chiave_places": "siligo-ss--museo-maria-carta"
+},
+{
+"nome": "museo archeologico di viddalba",
+"comune_places": "viddalba-ss",
+"sito": "https://www.mav-viddalba.it",
+"chiave_places": "viddalba-ss--museo-archeologico-di-viddalba"
+}
+],
+"ag": [
+{
+"nome": "museo archeologico salvatore lauricella",
+"comune_places": "ravanusa-ag",
+"sito": "https://parchiarcheologici.regione.sicilia.it/valle-templi/en/siti-archeologici/museo-archeologico-lauricella-ravanusa/",
+"chiave_places": "ravanusa-ag--museo-archeologico-salvatore-lauricella"
+}
+],
+"ap": [
+{
+"nome": "museo dell alto medioevo",
+"comune_places": "ascoli-piceno-ap",
+"sito": "https://www.ascolimusei.it/_fortemalatesta/",
+"chiave_places": "ascoli-piceno-ap--museo-dell-alto-medioevo"
+},
+{
+"nome": "museo d arte sacra ciccolini musei sisti",
+"comune_places": "rotella-ap",
+"sito": "https://museisistini.it/",
+"chiave_places": "rotella-ap--museo-d-arte-sacra-ciccolini-musei-sisti"
+}
+],
+"av": [
+{
+"nome": "castello lancellotti",
+"comune_places": "lauro-av",
+"sito": "https://fondoambiente.it/luoghi/castello-lancellotti-lauro-978?ldc=",
+"chiave_places": "lauro-av--castello-lancellotti"
+},
+{
+"nome": "museo etnografico beniamino tartaglia me",
+"comune_places": "aquilonia-av",
+"sito": "https://www.museomeda.it/",
+"chiave_places": "aquilonia-av--museo-etnografico-beniamino-tartaglia-me"
+},
+{
+"nome": "abbazia del goleto san guglielmo al gole",
+"comune_places": "sant-angelo-dei-lombardi-av",
+"sito": "https://goleto.it/",
+"chiave_places": "sant-angelo-dei-lombardi-av--abbazia-del-goleto-san-guglielmo-al-gole"
+}
+],
+"fi": [
+{
+"nome": "campanile di giotto battistero e museo d",
+"comune_places": "firenze-fi",
+"sito": "https://duomo.firenze.it/",
+"chiave_places": "firenze-fi--campanile-di-giotto-battistero-e-museo-d"
+},
+{
+"nome": "galleria degli uffizi",
+"comune_places": "firenze-fi",
+"sito": "https://www.uffizi.it/",
+"chiave_places": "firenze-fi--galleria-degli-uffizi"
+},
+{
+"nome": "palazzo pitti",
+"comune_places": "firenze-fi",
+"sito": "https://www.uffizi.it/",
+"chiave_places": "firenze-fi--palazzo-pitti"
+},
+{
+"nome": "villa e giardino bardini",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--villa-e-giardino-bardini"
+},
+{
+"nome": "galleria dell accademia",
+"comune_places": "firenze-fi",
+"sito": "https://www.galleriaaccademiafirenze.it/",
+"chiave_places": "firenze-fi--galleria-dell-accademia"
+},
+{
+"nome": "museo nazionale del bargello",
+"comune_places": "firenze-fi",
+"sito": "https://bargellomusei.it/",
+"chiave_places": "firenze-fi--museo-nazionale-del-bargello"
+},
+{
+"nome": "museo di palazzo davanzati",
+"comune_places": "firenze-fi",
+"sito": "https://bargellomusei.it/",
+"chiave_places": "firenze-fi--museo-di-palazzo-davanzati"
+},
+{
+"nome": "museo di palazzo vecchio",
+"comune_places": "firenze-fi",
+"sito": "https://musefirenze.it/en/museum/museo-di-palazzo-vecchio/",
+"chiave_places": "firenze-fi--museo-di-palazzo-vecchio"
+},
+{
+"nome": "biblioteca medicea laurenziana",
+"comune_places": "firenze-fi",
+"sito": "https://www.bmlonline.it/",
+"chiave_places": "firenze-fi--biblioteca-medicea-laurenziana"
+},
+{
+"nome": "palazzo medici riccardi",
+"comune_places": "firenze-fi",
+"sito": "https://musefirenze.it/en/museum/palazzo-medici-riccardi/",
+"chiave_places": "firenze-fi--palazzo-medici-riccardi"
+},
+{
+"nome": "museo novecento",
+"comune_places": "firenze-fi",
+"sito": "https://musefirenze.it/en/museum/museo-novecento/",
+"chiave_places": "firenze-fi--museo-novecento"
+},
+{
+"nome": "museo stefano bardini",
+"comune_places": "firenze-fi",
+"sito": "https://musefirenze.it/en/museum/museo-stefano-bardini/",
+"chiave_places": "firenze-fi--museo-stefano-bardini"
+},
+{
+"nome": "museo galileo",
+"comune_places": "firenze-fi",
+"sito": "https://www.museogalileo.it/it/",
+"chiave_places": "firenze-fi--museo-galileo"
+},
+{
+"nome": "museo stibbert",
+"comune_places": "firenze-fi",
+"sito": "https://www.museostibbert.it/frontend/index.php",
+"chiave_places": "firenze-fi--museo-stibbert"
+},
+{
+"nome": "sinagoga e museo ebraico",
+"comune_places": "firenze-fi",
+"sito": "https://www.firenzebraica.it/",
+"chiave_places": "firenze-fi--sinagoga-e-museo-ebraico"
+},
+{
+"nome": "museo la specola",
+"comune_places": "firenze-fi",
+"sito": "https://www.sma.unifi.it/vp-245-la-specola.html",
+"chiave_places": "firenze-fi--museo-la-specola"
+},
+{
+"nome": "palazzo strozzi",
+"comune_places": "firenze-fi",
+"sito": "https://www.palazzostrozzi.org/",
+"chiave_places": "firenze-fi--palazzo-strozzi"
+},
+{
+"nome": "museo casa di dante",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--museo-casa-di-dante"
+},
+{
+"nome": "museo marino marini e cappella rucellai",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--museo-marino-marini-e-cappella-rucellai"
+},
+{
+"nome": "museo salvatore ferragamo",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--museo-salvatore-ferragamo"
+},
+{
+"nome": "museo horne",
+"comune_places": "firenze-fi",
+"sito": "https://www.museohorne.it",
+"chiave_places": "firenze-fi--museo-horne"
+},
+{
+"nome": "museo del ciclismo gino bartali",
+"comune_places": "firenze-fi",
+"sito": "https://www.ciclomuseo-bartali.it",
+"chiave_places": "firenze-fi--museo-del-ciclismo-gino-bartali"
+},
+{
+"nome": "palazzo corsini suarez",
+"comune_places": "firenze-fi",
+"sito": "https://www.vieusseux.it/",
+"chiave_places": "firenze-fi--palazzo-corsini-suarez"
+},
+{
+"nome": "palazzo guadagni strozzi sacrati",
+"comune_places": "firenze-fi",
+"sito": "https://www.regione.toscana.it/it/regione/approfondimenti/mostre-ed-eventi",
+"chiave_places": "firenze-fi--palazzo-guadagni-strozzi-sacrati"
+},
+{
+"nome": "galleria il ponte",
+"comune_places": "firenze-fi",
+"sito": "https://www.galleriailponte.com/",
+"chiave_places": "firenze-fi--galleria-il-ponte"
+},
+{
+"nome": "cenacolo e museo di andrea del sarto a s",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--cenacolo-e-museo-di-andrea-del-sarto-a-s"
+},
+{
+"nome": "fondazione salvatore romano nel cenacolo",
+"comune_places": "firenze-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "firenze-fi--fondazione-salvatore-romano-nel-cenacolo"
+},
+{
+"nome": "museo strumenti dell istituto geografico",
+"comune_places": "firenze-fi",
+"sito": "https://igmi.esercito.difesa.it/istituto/museo-e-biblioteca/il-museo-strumenti/",
+"chiave_places": "firenze-fi--museo-strumenti-dell-istituto-geografico"
+},
+{
+"nome": "area archeologica e museo archeologico d",
+"comune_places": "fiesole-fi",
+"sito": "https://www.museidifiesole.it/",
+"chiave_places": "fiesole-fi--area-archeologica-e-museo-archeologico-d"
+},
+{
+"nome": "museo bandini",
+"comune_places": "fiesole-fi",
+"sito": "https://www.museidifiesole.it/allcategories-it-it/visita",
+"chiave_places": "fiesole-fi--museo-bandini"
+},
+{
+"nome": "museo leonardiano",
+"comune_places": "vinci-fi",
+"sito": "https://museoleonardiano.it/",
+"chiave_places": "vinci-fi--museo-leonardiano"
+},
+{
+"nome": "certaldo alto e palazzo pretorio",
+"comune_places": "certaldo-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "certaldo-fi--certaldo-alto-e-palazzo-pretorio"
+},
+{
+"nome": "museo della ceramica",
+"comune_places": "montelupo-fiorentino-fi",
+"sito": "https://museomontelupo.it/",
+"chiave_places": "montelupo-fiorentino-fi--museo-della-ceramica"
+},
+{
+"nome": "fornace del museo",
+"comune_places": "montelupo-fiorentino-fi",
+"sito": "https://museomontelupo.it/",
+"chiave_places": "montelupo-fiorentino-fi--fornace-del-museo"
+},
+{
+"nome": "bego museo benozzo gozzoli",
+"comune_places": "castelfiorentino-fi",
+"sito": "https://www.museobenozzogozzoli.it",
+"chiave_places": "castelfiorentino-fi--bego-museo-benozzo-gozzoli"
+},
+{
+"nome": "museo delle genti di montagna",
+"comune_places": "palazzuolo-sul-senio-fi",
+"sito": "https://www.museogentidimontagna.it/",
+"chiave_places": "palazzuolo-sul-senio-fi--museo-delle-genti-di-montagna"
+},
+{
+"nome": "museo ginori della manifattura di doccia",
+"comune_places": "sesto-fiorentino-fi",
+"sito": "https://museoginori.org",
+"chiave_places": "sesto-fiorentino-fi--museo-ginori-della-manifattura-di-doccia"
+},
+{
+"nome": "parco mediceo di pratolino villa demidof",
+"comune_places": "vaglia-fi",
+"sito": "https://www.destinationflorence.com/it",
+"chiave_places": "vaglia-fi--parco-mediceo-di-pratolino-villa-demidof"
+}
+],
+"fe": [
+{
+"nome": "castello estense",
+"comune_places": "ferrara-fe",
+"sito": "https://www.castelloestense.it/it",
+"chiave_places": "ferrara-fe--castello-estense"
+},
+{
+"nome": "museo della cattedrale",
+"comune_places": "ferrara-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/ferrara",
+"chiave_places": "ferrara-fe--museo-della-cattedrale"
+},
+{
+"nome": "palazzo schifanoia e salone dei mesi",
+"comune_places": "ferrara-fe",
+"sito": "https://www.museiferrara.it/",
+"chiave_places": "ferrara-fe--palazzo-schifanoia-e-salone-dei-mesi"
+},
+{
+"nome": "palazzo dei diamanti",
+"comune_places": "ferrara-fe",
+"sito": "https://www.palazzodiamanti.it/",
+"chiave_places": "ferrara-fe--palazzo-dei-diamanti"
+},
+{
+"nome": "meis museo nazionale dell ebraismo itali",
+"comune_places": "ferrara-fe",
+"sito": "https://meis.museum/",
+"chiave_places": "ferrara-fe--meis-museo-nazionale-dell-ebraismo-itali"
+},
+{
+"nome": "palazzina marfisa d este",
+"comune_places": "ferrara-fe",
+"sito": "https://www.museiferrara.it/",
+"chiave_places": "ferrara-fe--palazzina-marfisa-d-este"
+},
+{
+"nome": "museo boldini palazzo massari",
+"comune_places": "ferrara-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/ferrara",
+"chiave_places": "ferrara-fe--museo-boldini-palazzo-massari"
+},
+{
+"nome": "museo del risorgimento e della resistenz",
+"comune_places": "ferrara-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/ferrara",
+"chiave_places": "ferrara-fe--museo-del-risorgimento-e-della-resistenz"
+},
+{
+"nome": "museo di storia naturale",
+"comune_places": "ferrara-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/ferrara",
+"chiave_places": "ferrara-fe--museo-di-storia-naturale"
+},
+{
+"nome": "spazio antonioni",
+"comune_places": "ferrara-fe",
+"sito": "https://www.museiferrara.it/spazio-antonioni/",
+"chiave_places": "ferrara-fe--spazio-antonioni"
+},
+{
+"nome": "palazzo barbantini koch la galleria bper",
+"comune_places": "ferrara-fe",
+"sito": "https://www.lagalleriabper.it/",
+"chiave_places": "ferrara-fe--palazzo-barbantini-koch-la-galleria-bper"
+},
+{
+"nome": "museo delta antico",
+"comune_places": "comacchio-fe",
+"sito": "https://www.museodeltaantico.com/",
+"chiave_places": "comacchio-fe--museo-delta-antico"
+},
+{
+"nome": "casa museo remo brindisi",
+"comune_places": "comacchio-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/comacchio",
+"chiave_places": "comacchio-fe--casa-museo-remo-brindisi"
+},
+{
+"nome": "delizia di belriguardo e museo civico",
+"comune_places": "voghiera-fe",
+"sito": "https://emiliaromagnaturismo.it/en/towns/voghiera",
+"chiave_places": "voghiera-fe--delizia-di-belriguardo-e-museo-civico"
+},
+{
+"nome": "civica pinacoteca il guercino",
+"comune_places": "cento-fe",
+"sito": "https://www.civicapinacotecailguercino.it/",
+"chiave_places": "cento-fe--civica-pinacoteca-il-guercino"
+}
+],
+"pt": [
+{
+"nome": "villa medicea la magia",
+"comune_places": "quarrata-pt",
+"sito": "https://villegiardinimedicei.it/en/the-medici-villa-la-magia/?lang=en",
+"chiave_places": "quarrata-pt--villa-medicea-la-magia"
+},
+{
+"nome": "museo della civilta contadina casa dei",
+"comune_places": "larciano-pt",
+"sito": "https://www.museocasadei.it/",
+"chiave_places": "larciano-pt--museo-della-civilta-contadina-casa-dei"
+},
+{
+"nome": "museo ferrucciano",
+"comune_places": "san-marcello-piteglio-pt",
+"sito": "https://museoferrucciano.it/",
+"chiave_places": "san-marcello-piteglio-pt--museo-ferrucciano"
+},
+{
+"nome": "palazzo achilli e munap",
+"comune_places": "san-marcello-piteglio-pt",
+"sito": "https://www.ecomuseopt.it",
+"chiave_places": "san-marcello-piteglio-pt--palazzo-achilli-e-munap"
+},
+{
+"nome": "ecomuseo della montagna pistoiese polo d",
+"comune_places": "sambuca-pistoiese-pt",
+"sito": "https://www.ecomuseopt.it",
+"chiave_places": "sambuca-pistoiese-pt--ecomuseo-della-montagna-pistoiese-polo-d"
+}
+],
+"mb": [
+{
+"nome": "museo civico carlo verri",
+"comune_places": "biassono-mb",
+"sito": "https://www.museobiassono.it/",
+"chiave_places": "biassono-mb--museo-civico-carlo-verri"
+},
+{
+"nome": "palazzo terragni",
+"comune_places": "lissone-mb",
+"sito": "https://segnalazioni.comune.lissone.mb.it/it/vivere/753732?category_id=429598",
+"chiave_places": "lissone-mb--palazzo-terragni"
+},
+{
+"nome": "villa baldironi reati",
+"comune_places": "lissone-mb",
+"sito": "https://fondoambiente.it/luoghi/villa-baldironi-reati",
+"chiave_places": "lissone-mb--villa-baldironi-reati"
+}
+],
+"pi": [
+{
+"nome": "museo delle sinopie",
+"comune_places": "pisa-pi",
+"sito": "https://www.opapisa.it",
+"chiave_places": "pisa-pi--museo-delle-sinopie"
+},
+{
+"nome": "museo dell opera del duomo",
+"comune_places": "pisa-pi",
+"sito": "https://www.opapisa.it/",
+"chiave_places": "pisa-pi--museo-dell-opera-del-duomo"
+},
+{
+"nome": "museo delle navi antiche",
+"comune_places": "pisa-pi",
+"sito": "https://www.navidipisa.it",
+"chiave_places": "pisa-pi--museo-delle-navi-antiche"
+},
+{
+"nome": "palazzo blu",
+"comune_places": "pisa-pi",
+"sito": "https://palazzoblu.it/",
+"chiave_places": "pisa-pi--palazzo-blu"
+},
+{
+"nome": "museo di anatomia umana filippo civinini",
+"comune_places": "pisa-pi",
+"sito": "https://www.mau.sma.unipi.it/",
+"chiave_places": "pisa-pi--museo-di-anatomia-umana-filippo-civinini"
+},
+{
+"nome": "palazzo viti",
+"comune_places": "volterra-pi",
+"sito": "https://www.palazzoviti.it/",
+"chiave_places": "volterra-pi--palazzo-viti"
+},
+{
+"nome": "museo della geotermia di larderello",
+"comune_places": "pomarance-pi",
+"sito": "https://www.visitgeotermia.com/en/",
+"chiave_places": "pomarance-pi--museo-della-geotermia-di-larderello"
+},
+{
+"nome": "museo di storia naturale dell universita",
+"comune_places": "calci-pi",
+"sito": "https://www.msn.unipi.it/it/",
+"chiave_places": "calci-pi--museo-di-storia-naturale-dell-universita"
+},
+{
+"nome": "museo piaggio",
+"comune_places": "pontedera-pi",
+"sito": "https://www.museopiaggio.it/",
+"chiave_places": "pontedera-pi--museo-piaggio"
+},
+{
+"nome": "palp palazzo pretorio",
+"comune_places": "pontedera-pi",
+"sito": "https://www.palp-pontedera.it/",
+"chiave_places": "pontedera-pi--palp-palazzo-pretorio"
+},
+{
+"nome": "borgo di palaia e torre dell orologio",
+"comune_places": "palaia-pi",
+"sito": "https://www.palaiatoscana.it/",
+"chiave_places": "palaia-pi--borgo-di-palaia-e-torre-dell-orologio"
+},
+{
+"nome": "museo della civilta contadina e casa mus",
+"comune_places": "palaia-pi",
+"sito": "https://www.museociviltacontadinamontefoscoli.it/",
+"chiave_places": "palaia-pi--museo-della-civilta-contadina-e-casa-mus"
+},
+{
+"nome": "musei di villa baciocchi",
+"comune_places": "capannoli-pi",
+"sito": "https://www.museivillabaciocchi.it/",
+"chiave_places": "capannoli-pi--musei-di-villa-baciocchi"
+},
+{
+"nome": "parco botanico di villa baciocchi",
+"comune_places": "capannoli-pi",
+"sito": "https://www.museivillabaciocchi.it/",
+"chiave_places": "capannoli-pi--parco-botanico-di-villa-baciocchi"
+},
+{
+"nome": "museo delle miniere",
+"comune_places": "montecatini-val-di-cecina-pi",
+"sito": "https://www.museodelleminieremontecatini.it/",
+"chiave_places": "montecatini-val-di-cecina-pi--museo-delle-miniere"
+}
+],
+"bn": [
+{
+"nome": "museo del telefono",
+"comune_places": "airola-bn",
+"sito": "https://www.comune.airola.bn.it/sito/luogo/2413279-biblioteca-e-museo-del-telefono",
+"chiave_places": "airola-bn--museo-del-telefono"
+}
+],
+"su": [
+{
+"nome": "museo del carbone grande miniera di serb",
+"comune_places": "carbonia-su",
+"sito": "https://www.sardegnaturismo.it/it/esplora/carbonia",
+"chiave_places": "carbonia-su--museo-del-carbone-grande-miniera-di-serb"
+},
+{
+"nome": "museo ornitologico della sardegna",
+"comune_places": "siddi-su",
+"sito": "https://www.museoparcosiddi.it/biglietti-e-prenotazioni/index.html",
+"chiave_places": "siddi-su--museo-ornitologico-della-sardegna"
+},
+{
+"nome": "museo civico casa del duca",
+"comune_places": "carloforte-su",
+"sito": "https://www.sardegnaturismo.it/it/luoghi/sud/carloforte",
+"chiave_places": "carloforte-su--museo-civico-casa-del-duca"
+},
+{
+"nome": "museo del coltello sardo",
+"comune_places": "arbus-su",
+"sito": "https://www.museodelcoltello.it",
+"chiave_places": "arbus-su--museo-del-coltello-sardo"
+},
+{
+"nome": "museo del cavallino della giara",
+"comune_places": "genoni-su",
+"sito": "https://www.sardegnaturismo.it/it/esplora/genoni",
+"chiave_places": "genoni-su--museo-del-cavallino-della-giara"
+},
+{
+"nome": "galleria anglosarda pozzo sant antonio",
+"comune_places": "guspini-su",
+"sito": "https://www.minieradimontevecchio.it/galleria-anglosarda.html",
+"chiave_places": "guspini-su--galleria-anglosarda-pozzo-sant-antonio"
+},
+{
+"nome": "villaggio minerario di montevecchio dire",
+"comune_places": "guspini-su",
+"sito": "https://www.minieradimontevecchio.it",
+"chiave_places": "guspini-su--villaggio-minerario-di-montevecchio-dire"
+},
+{
+"nome": "castello di sanluri castello di eleonora",
+"comune_places": "sanluri-su",
+"sito": "https://www.castellosanluri.it",
+"chiave_places": "sanluri-su--castello-di-sanluri-castello-di-eleonora"
+},
+{
+"nome": "museo storico etnografico dei padri capp",
+"comune_places": "sanluri-su",
+"sito": "https://www.sardegnaturismo.it/it/esplora/sanluri",
+"chiave_places": "sanluri-su--museo-storico-etnografico-dei-padri-capp"
+},
+{
+"nome": "museo del pane e panificazione del civra",
+"comune_places": "sanluri-su",
+"sito": "https://www.sardegnaturismo.it/it/esplora/sanluri",
+"chiave_places": "sanluri-su--museo-del-pane-e-panificazione-del-civra"
+},
+{
+"nome": "galleria civica",
+"comune_places": "seui-su",
+"sito": "https://museiseui.altervista.org/",
+"chiave_places": "seui-su--galleria-civica"
+},
+{
+"nome": "civico museo archeologico su mulinu",
+"comune_places": "villanovafranca-su",
+"sito": "https://museosumulinu.it/",
+"chiave_places": "villanovafranca-su--civico-museo-archeologico-su-mulinu"
+}
+],
+"sa": [
+{
+"nome": "museo della carta",
+"comune_places": "amalfi-sa",
+"sito": "https://www.museodellacarta.it",
+"chiave_places": "amalfi-sa--museo-della-carta"
+},
+{
+"nome": "teatro ellenistico romano di pareti",
+"comune_places": "nocera-superiore-sa",
+"sito": "https://www.comune.nocera-superiore.sa.it/battistero-paleocristiano-santa-maria-maggiore",
+"chiave_places": "nocera-superiore-sa--teatro-ellenistico-romano-di-pareti"
+},
+{
+"nome": "museo dell operazione avalanche",
+"comune_places": "eboli-sa",
+"sito": "https://comune.eboli.sa.it/luoghi/3106403/m-museo-operazione-avalanche",
+"chiave_places": "eboli-sa--museo-dell-operazione-avalanche"
+},
+{
+"nome": "museo del duomo",
+"comune_places": "ravello-sa",
+"sito": "https://www.duomoravello.it/museo-del-duomo/",
+"chiave_places": "ravello-sa--museo-del-duomo"
+},
+{
+"nome": "museo del corallo",
+"comune_places": "ravello-sa",
+"sito": "https://www.museodelcorallo.com",
+"chiave_places": "ravello-sa--museo-del-corallo"
+}
+],
+"sv": [
+{
+"nome": "museo perrando",
+"comune_places": "sassello-sv",
+"sito": "https://museoperrando.it",
+"chiave_places": "sassello-sv--museo-perrando"
+},
+{
+"nome": "chiesa dell assunta a veravo",
+"comune_places": "castelbianco-sv",
+"sito": "https://comune.castelbianco.sv.it/it/vivere/parrocchia-di-n-s-assunta-frazione-veravo",
+"chiave_places": "castelbianco-sv--chiesa-dell-assunta-a-veravo"
+},
+{
+"nome": "cappella dell annunziata a vesallo",
+"comune_places": "castelbianco-sv",
+"sito": "https://comune.castelbianco.sv.it/it/vivere/santuario-della-s-s-annunziata-frazione-vesallo",
+"chiave_places": "castelbianco-sv--cappella-dell-annunziata-a-vesallo"
+},
+{
+"nome": "villa rosa museo dell arte vetraria alta",
+"comune_places": "altare-sv",
+"sito": "https://www.museodelvetro.org",
+"chiave_places": "altare-sv--villa-rosa-museo-dell-arte-vetraria-alta"
+},
+{
+"nome": "museo dell orologio da torre g b bergall",
+"comune_places": "tovo-san-giacomo-sv",
+"sito": "https://www.museodellorologio.it/",
+"chiave_places": "tovo-san-giacomo-sv--museo-dell-orologio-da-torre-g-b-bergall"
+}
+],
+"lc": [
+{
+"nome": "villa bertarelli e giardini storici",
+"comune_places": "galbiate-lc",
+"sito": "https://www.in-lombardia.it/en/monte-barro-natura-e-storia",
+"chiave_places": "galbiate-lc--villa-bertarelli-e-giardini-storici"
+},
+{
+"nome": "villa monastero casa museo",
+"comune_places": "varenna-lc",
+"sito": "https://www.villamonastero.eu/en/home_en/",
+"chiave_places": "varenna-lc--villa-monastero-casa-museo"
+},
+{
+"nome": "giardino botanico di villa monastero",
+"comune_places": "varenna-lc",
+"sito": "https://www.villamonastero.eu/en/home_en/",
+"chiave_places": "varenna-lc--giardino-botanico-di-villa-monastero"
+}
+],
+"br": [
+{
+"nome": "castello normanno svevo",
+"comune_places": "mesagne-br",
+"sito": "https://www.turismo.comune.mesagne.br.it/",
+"chiave_places": "mesagne-br--castello-normanno-svevo"
+}
+],
+"nu": [
+{
+"nome": "man museo d arte della provincia di nuor",
+"comune_places": "nuoro-nu",
+"sito": "https://www.sardegnaturismo.it/it/luoghi/centro/nuoro",
+"chiave_places": "nuoro-nu--man-museo-d-arte-della-provincia-di-nuor"
+},
+{
+"nome": "villaggio santuario nuragico di romanzes",
+"comune_places": "bitti-nu",
+"sito": "https://www.sardegnaturismo.it/it/esplora/bitti",
+"chiave_places": "bitti-nu--villaggio-santuario-nuragico-di-romanzes"
+},
+{
+"nome": "museo della civilta contadina e pastoral",
+"comune_places": "bitti-nu",
+"sito": "https://www.sardegnaturismo.it/it/esplora/bitti",
+"chiave_places": "bitti-nu--museo-della-civilta-contadina-e-pastoral"
+},
+{
+"nome": "museo nivola",
+"comune_places": "orani-nu",
+"sito": "https://museonivola.it/",
+"chiave_places": "orani-nu--museo-nivola"
+}
+],
+"na": [
+{
+"nome": "museo civico gaetano filangieri",
+"comune_places": "napoli-na",
+"sito": "https://filangierimuseo.it/",
+"chiave_places": "napoli-na--museo-civico-gaetano-filangieri"
+},
+{
+"nome": "centro musei delle scienze naturali e fi",
+"comune_places": "napoli-na",
+"sito": "https://www.museiscienzenaturaliefisiche.it/",
+"chiave_places": "napoli-na--centro-musei-delle-scienze-naturali-e-fi"
+},
+{
+"nome": "museo nazionale ferroviario di pietrarsa",
+"comune_places": "napoli-na",
+"sito": "https://www.fondazionefs.it/it/esplora-il-museo/visita-pietrarsa.html",
+"chiave_places": "napoli-na--museo-nazionale-ferroviario-di-pietrarsa"
+},
+{
+"nome": "gallerie d italia napoli",
+"comune_places": "napoli-na",
+"sito": "https://gallerieditalia.com/it/napoli/",
+"chiave_places": "napoli-na--gallerie-d-italia-napoli"
+},
+{
+"nome": "palazzo caracciolo di avellino fondazion",
+"comune_places": "napoli-na",
+"sito": "https://www.fondazionemorragreco.com/",
+"chiave_places": "napoli-na--palazzo-caracciolo-di-avellino-fondazion"
+},
+{
+"nome": "teatro antico",
+"comune_places": "ercolano-na",
+"sito": "https://whc.unesco.org/en/list/829",
+"chiave_places": "ercolano-na--teatro-antico"
+},
+{
+"nome": "villa campolieto",
+"comune_places": "ercolano-na",
+"sito": "https://www.villevesuviane.net/le-ville/villa-campolieto/",
+"chiave_places": "ercolano-na--villa-campolieto"
+},
+{
+"nome": "villa delle ginestre",
+"comune_places": "torre-del-greco-na",
+"sito": "https://www.villevesuviane.net/",
+"chiave_places": "torre-del-greco-na--villa-delle-ginestre"
+},
+{
+"nome": "villa jovis palazzo di tiberio",
+"comune_places": "capri-na",
+"sito": "https://www.capritourism.com/en/e/top-things-to-do",
+"chiave_places": "capri-na--villa-jovis-palazzo-di-tiberio"
+},
+{
+"nome": "certosa di san giacomo e museo archeolog",
+"comune_places": "capri-na",
+"sito": "https://www.capritourism.com/en/e/top-things-to-do",
+"chiave_places": "capri-na--certosa-di-san-giacomo-e-museo-archeolog"
+},
+{
+"nome": "museo del centro caprense ignazio cerio",
+"comune_places": "capri-na",
+"sito": "https://www.capritourism.com/en/e/top-things-to-do",
+"chiave_places": "capri-na--museo-del-centro-caprense-ignazio-cerio"
+},
+{
+"nome": "villa lysis villa fersen",
+"comune_places": "capri-na",
+"sito": "https://www.capritourism.com/en/e/top-things-to-do",
+"chiave_places": "capri-na--villa-lysis-villa-fersen"
+},
+{
+"nome": "villa regina",
+"comune_places": "boscoreale-na",
+"sito": "https://pompeiisites.org/en/boscoreale-en/villa-regina-boscoreale/",
+"chiave_places": "boscoreale-na--villa-regina"
+},
+{
+"nome": "museo del parco nazionale del vesuvio",
+"comune_places": "boscoreale-na",
+"sito": "https://www.parconazionaledelvesuvio.it/en/visit-the-park/museo-del-parco-nazionale-del-vesuvio/",
+"chiave_places": "boscoreale-na--museo-del-parco-nazionale-del-vesuvio"
+},
+{
+"nome": "museo archeologico di pithecusae",
+"comune_places": "lacco-ameno-na",
+"sito": "https://www.pithecusae.it/en/",
+"chiave_places": "lacco-ameno-na--museo-archeologico-di-pithecusae"
+},
+{
+"nome": "teatro di costanzo",
+"comune_places": "pompei-na",
+"sito": "https://comune.pompei.na.it/it/vivere/teatro-di-costanzo",
+"chiave_places": "pompei-na--teatro-di-costanzo"
+},
+{
+"nome": "museo correale di terranova",
+"comune_places": "sorrento-na",
+"sito": "https://www.museocorreale.it/en/",
+"chiave_places": "sorrento-na--museo-correale-di-terranova"
+},
+{
+"nome": "museo mineralogico campano",
+"comune_places": "vico-equense-na",
+"sito": "https://www.museomineralogicocampano.it/en/",
+"chiave_places": "vico-equense-na--museo-mineralogico-campano"
+},
+{
+"nome": "museo archeologico territoriale di terzi",
+"comune_places": "terzigno-na",
+"sito": "https://www.parconazionaledelvesuvio.it/en/the-vesuvius-territory/the-municipalities-of-the-vesuvius-national-park/terzigno/",
+"chiave_places": "terzigno-na--museo-archeologico-territoriale-di-terzi"
+},
+{
+"nome": "scavi di oplontis villa di poppea",
+"comune_places": "torre-annunziata-na",
+"sito": "https://pompeiisites.org/en/oplontis/",
+"chiave_places": "torre-annunziata-na--scavi-di-oplontis-villa-di-poppea"
+},
+{
+"nome": "cam casoria contemporary art museum",
+"comune_places": "casoria-na",
+"sito": "https://casoriacontemporaryartmuseum.com/it/",
+"chiave_places": "casoria-na--cam-casoria-contemporary-art-museum"
+},
+{
+"nome": "castello di lettere",
+"comune_places": "lettere-na",
+"sito": "https://pompeiisites.org/en/lettere/",
+"chiave_places": "lettere-na--castello-di-lettere"
+}
+],
+"rm": [
+{
+"nome": "colosseo anfiteatro flavio",
+"comune_places": "roma-rm",
+"sito": "https://colosseo.it/",
+"chiave_places": "roma-rm--colosseo-anfiteatro-flavio"
+},
+{
+"nome": "foro romano e palatino",
+"comune_places": "roma-rm",
+"sito": "https://colosseo.it/",
+"chiave_places": "roma-rm--foro-romano-e-palatino"
+},
+{
+"nome": "musei capitolini",
+"comune_places": "roma-rm",
+"sito": "https://museicapitolini.org/",
+"chiave_places": "roma-rm--musei-capitolini"
+},
+{
+"nome": "museo di roma a palazzo braschi",
+"comune_places": "roma-rm",
+"sito": "https://www.museodiroma.it/",
+"chiave_places": "roma-rm--museo-di-roma-a-palazzo-braschi"
+},
+{
+"nome": "museo dell ara pacis",
+"comune_places": "roma-rm",
+"sito": "https://www.arapacis.it",
+"chiave_places": "roma-rm--museo-dell-ara-pacis"
+},
+{
+"nome": "maxxi museo nazionale delle arti del xxi",
+"comune_places": "roma-rm",
+"sito": "https://www.fondazionemaxxi.it",
+"chiave_places": "roma-rm--maxxi-museo-nazionale-delle-arti-del-xxi"
+},
+{
+"nome": "gallerie nazionali di arte antica palazz",
+"comune_places": "roma-rm",
+"sito": "https://www.barberinicorsini.org",
+"chiave_places": "roma-rm--gallerie-nazionali-di-arte-antica-palazz"
+},
+{
+"nome": "palazzo delle esposizioni",
+"comune_places": "roma-rm",
+"sito": "https://www.palazzoesposizioniroma.it",
+"chiave_places": "roma-rm--palazzo-delle-esposizioni"
+},
+{
+"nome": "museo nazionale etrusco di villa giulia",
+"comune_places": "roma-rm",
+"sito": "https://www.museoetru.it/",
+"chiave_places": "roma-rm--museo-nazionale-etrusco-di-villa-giulia"
+},
+{
+"nome": "museo civico di zoologia",
+"comune_places": "roma-rm",
+"sito": "https://www.turismoroma.it/en/node/6130",
+"chiave_places": "roma-rm--museo-civico-di-zoologia"
+},
+{
+"nome": "museo di roma in trastevere",
+"comune_places": "roma-rm",
+"sito": "https://www.museodiromaintrastevere.it/",
+"chiave_places": "roma-rm--museo-di-roma-in-trastevere"
+},
+{
+"nome": "museo nazionale romano palazzo altemps",
+"comune_places": "roma-rm",
+"sito": "https://www.turismoroma.it/en/node/6130",
+"chiave_places": "roma-rm--museo-nazionale-romano-palazzo-altemps"
+},
+{
+"nome": "museo delle civilta",
+"comune_places": "roma-rm",
+"sito": "https://www.museodellecivilta.it/",
+"chiave_places": "roma-rm--museo-delle-civilta"
+},
+{
+"nome": "museo nazionale romano crypta balbi",
+"comune_places": "roma-rm",
+"sito": "https://www.turismoroma.it/en/node/6130",
+"chiave_places": "roma-rm--museo-nazionale-romano-crypta-balbi"
+},
+{
+"nome": "galleria d arte moderna di roma capitale",
+"comune_places": "roma-rm",
+"sito": "https://www.galleriaartemodernaroma.it",
+"chiave_places": "roma-rm--galleria-d-arte-moderna-di-roma-capitale"
+},
+{
+"nome": "museo napoleonico",
+"comune_places": "roma-rm",
+"sito": "https://www.museonapoleonico.it",
+"chiave_places": "roma-rm--museo-napoleonico"
+},
+{
+"nome": "explora il museo dei bambini di roma",
+"comune_places": "roma-rm",
+"sito": "https://www.turismoroma.it/en/node/6130",
+"chiave_places": "roma-rm--explora-il-museo-dei-bambini-di-roma"
+},
+{
+"nome": "abbazia delle tre fontane",
+"comune_places": "roma-rm",
+"sito": "https://www.abbaziatrefontane.it",
+"chiave_places": "roma-rm--abbazia-delle-tre-fontane"
+},
+{
+"nome": "galleria colonna",
+"comune_places": "roma-rm",
+"sito": "https://www.galleriacolonna.it/en/info/",
+"chiave_places": "roma-rm--galleria-colonna"
+},
+{
+"nome": "galleria doria pamphilj",
+"comune_places": "roma-rm",
+"sito": "https://www.doriapamphilj.it/en/rome/the-place/the-gallery/",
+"chiave_places": "roma-rm--galleria-doria-pamphilj"
+},
+{
+"nome": "villa medici accademia di francia",
+"comune_places": "roma-rm",
+"sito": "https://villamedici.it/it/visite/",
+"chiave_places": "roma-rm--villa-medici-accademia-di-francia"
+},
+{
+"nome": "castello orsini odescalchi",
+"comune_places": "bracciano-rm",
+"sito": "https://www.odescalchi.it",
+"chiave_places": "bracciano-rm--castello-orsini-odescalchi"
+},
+{
+"nome": "palazzo apostolico e ville pontificie",
+"comune_places": "castel-gandolfo-rm",
+"sito": "https://www.villepontificie.va/en/visits",
+"chiave_places": "castel-gandolfo-rm--palazzo-apostolico-e-ville-pontificie"
+},
+{
+"nome": "museo civico archeologico",
+"comune_places": "anzio-rm",
+"sito": "https://museoarcheologicoanzio.it/",
+"chiave_places": "anzio-rm--museo-civico-archeologico"
+},
+{
+"nome": "museo dello sbarco",
+"comune_places": "anzio-rm",
+"sito": "https://www.sbarcodianzio.it/",
+"chiave_places": "anzio-rm--museo-dello-sbarco"
+},
+{
+"nome": "museo civico citta di cave museo lorenzo",
+"comune_places": "cave-rm",
+"sito": "https://www.museolorenzoferricave.eu/",
+"chiave_places": "cave-rm--museo-civico-citta-di-cave-museo-lorenzo"
+},
+{
+"nome": "museo archeologico e multimediale",
+"comune_places": "monterotondo-rm",
+"sito": "https://www.mucim.it/",
+"chiave_places": "monterotondo-rm--museo-archeologico-e-multimediale"
+},
+{
+"nome": "museo delle culture di villa garibaldi m",
+"comune_places": "riofreddo-rm",
+"sito": "https://crossfitorobica.it/",
+"chiave_places": "riofreddo-rm--museo-delle-culture-di-villa-garibaldi-m"
+},
+{
+"nome": "museo di geoscienze mugeos museo geofisi",
+"comune_places": "rocca-di-papa-rm",
+"sito": "https://museoroccadipapa.ingv.it/",
+"chiave_places": "rocca-di-papa-rm--museo-di-geoscienze-mugeos-museo-geofisi"
+},
+{
+"nome": "palazzo rospigliosi",
+"comune_places": "zagarolo-rm",
+"sito": "https://www.museogiocattolo.it/",
+"chiave_places": "zagarolo-rm--palazzo-rospigliosi"
+},
+{
+"nome": "museo del giocattolo",
+"comune_places": "zagarolo-rm",
+"sito": "https://www.museogiocattolo.it/",
+"chiave_places": "zagarolo-rm--museo-del-giocattolo"
+}
+],
+"bo": [
+{
+"nome": "palazzo tozzoni",
+"comune_places": "imola-bo",
+"sito": "https://imolamusei.it/",
+"chiave_places": "imola-bo--palazzo-tozzoni"
+},
+{
+"nome": "museo di san domenico",
+"comune_places": "imola-bo",
+"sito": "https://imolamusei.it/visita/",
+"chiave_places": "imola-bo--museo-di-san-domenico"
+},
+{
+"nome": "museo del cielo e della terra",
+"comune_places": "san-giovanni-in-persiceto-bo",
+"sito": "https://www.museocieloeterra.org",
+"chiave_places": "san-giovanni-in-persiceto-bo--museo-del-cielo-e-della-terra"
+},
+{
+"nome": "casa museo nena",
+"comune_places": "casalecchio-di-reno-bo",
+"sito": "https://www.museonena.it/",
+"chiave_places": "casalecchio-di-reno-bo--casa-museo-nena"
+}
+],
+"pa": [
+{
+"nome": "cappella palatina",
+"comune_places": "palermo-pa",
+"sito": "https://www.cappellapalatinapalermo.it",
+"chiave_places": "palermo-pa--cappella-palatina"
+},
+{
+"nome": "museo internazionale delle marionette an",
+"comune_places": "palermo-pa",
+"sito": "https://www.museodellemarionette.it/",
+"chiave_places": "palermo-pa--museo-internazionale-delle-marionette-an"
+},
+{
+"nome": "palazzo bonocore",
+"comune_places": "palermo-pa",
+"sito": "https://www.palazzobonocore.it/",
+"chiave_places": "palermo-pa--palazzo-bonocore"
+},
+{
+"nome": "palazzo sant elia",
+"comune_places": "palermo-pa",
+"sito": "https://www.fondazionesantelia.it/",
+"chiave_places": "palermo-pa--palazzo-sant-elia"
+},
+{
+"nome": "palazzo drago airoldi di santa colomba",
+"comune_places": "palermo-pa",
+"sito": "https://palazzodragoajroldi.com/index.php/visitare-il-palazzo/",
+"chiave_places": "palermo-pa--palazzo-drago-airoldi-di-santa-colomba"
+},
+{
+"nome": "villa palagonia villa dei mostri",
+"comune_places": "bagheria-pa",
+"sito": "https://villapalagonia.it/",
+"chiave_places": "bagheria-pa--villa-palagonia-villa-dei-mostri"
+}
+],
+"ud": [
+{
+"nome": "battistero palazzo episcopale e s dhalle",
+"comune_places": "aquileia-ud",
+"sito": "https://whc.unesco.org/en/list/825",
+"chiave_places": "aquileia-ud--battistero-palazzo-episcopale-e-s-dhalle"
+},
+{
+"nome": "museo archeologico nazionale",
+"comune_places": "aquileia-ud",
+"sito": "https://whc.unesco.org/en/list/825",
+"chiave_places": "aquileia-ud--museo-archeologico-nazionale"
+},
+{
+"nome": "museo geologico della carnia",
+"comune_places": "ampezzo-ud",
+"sito": "https://www.carniamusei.org/",
+"chiave_places": "ampezzo-ud--museo-geologico-della-carnia"
+},
+{
+"nome": "pinacoteca marco davanzo",
+"comune_places": "ampezzo-ud",
+"sito": "https://www.carniamusei.org/",
+"chiave_places": "ampezzo-ud--pinacoteca-marco-davanzo"
+},
+{
+"nome": "museo tiere motus",
+"comune_places": "venzone-ud",
+"sito": "https://www.tieremotus.it/",
+"chiave_places": "venzone-ud--museo-tiere-motus"
+},
+{
+"nome": "museo archeologico medioevale",
+"comune_places": "attimis-ud",
+"sito": "https://www.museoattimis.it/",
+"chiave_places": "attimis-ud--museo-archeologico-medioevale"
+},
+{
+"nome": "centro visite storico archeologico",
+"comune_places": "pozzuolo-del-friuli-ud",
+"sito": "https://patrimonioculturale.regione.fvg.it/museo/?s_id=440643",
+"chiave_places": "pozzuolo-del-friuli-ud--centro-visite-storico-archeologico"
+},
+{
+"nome": "museo gino tonutti",
+"comune_places": "remanzacco-ud",
+"sito": "https://www.museionline.info/musei/museo-gino-tonutti",
+"chiave_places": "remanzacco-ud--museo-gino-tonutti"
+},
+{
+"nome": "castelliere di sedegliano",
+"comune_places": "sedegliano-ud",
+"sito": "https://patrimonioculturale.regione.fvg.it/sito-archeologico/?s_id=548386",
+"chiave_places": "sedegliano-ud--castelliere-di-sedegliano"
+},
+{
+"nome": "museo carnico delle arti e tradizioni po",
+"comune_places": "tolmezzo-ud",
+"sito": "https://museocarnico.it/it/",
+"chiave_places": "tolmezzo-ud--museo-carnico-delle-arti-e-tradizioni-po"
+}
+],
+"to": [
+{
+"nome": "museo egizio",
+"comune_places": "torino-to",
+"sito": "https://www.museoegizio.it",
+"chiave_places": "torino-to--museo-egizio"
+},
+{
+"nome": "palazzo madama museo civico d arte antic",
+"comune_places": "torino-to",
+"sito": "https://www.palazzomadamatorino.it/",
+"chiave_places": "torino-to--palazzo-madama-museo-civico-d-arte-antic"
+},
+{
+"nome": "castello del valentino",
+"comune_places": "torino-to",
+"sito": "https://castellodelvalentino.polito.it/",
+"chiave_places": "torino-to--castello-del-valentino"
+},
+{
+"nome": "mau museo d arte urbana",
+"comune_places": "torino-to",
+"sito": "https://www.museoarteurbana.it/",
+"chiave_places": "torino-to--mau-museo-d-arte-urbana"
+},
+{
+"nome": "centro storico fiat",
+"comune_places": "torino-to",
+"sito": "https://www.centrostoricofiat.com/",
+"chiave_places": "torino-to--centro-storico-fiat"
+},
+{
+"nome": "museo di antropologia criminale cesare l",
+"comune_places": "torino-to",
+"sito": "https://www.museolombroso.unito.it/",
+"chiave_places": "torino-to--museo-di-antropologia-criminale-cesare-l"
+},
+{
+"nome": "museo regionale di scienze naturali",
+"comune_places": "torino-to",
+"sito": "https://mrsntorino.it/",
+"chiave_places": "torino-to--museo-regionale-di-scienze-naturali"
+},
+{
+"nome": "camera centro italiano per la fotografia",
+"comune_places": "torino-to",
+"sito": "https://camera.to/",
+"chiave_places": "torino-to--camera-centro-italiano-per-la-fotografia"
+},
+{
+"nome": "museo pietro micca e dell assedio del 17",
+"comune_places": "torino-to",
+"sito": "https://www.museopietromicca.it",
+"chiave_places": "torino-to--museo-pietro-micca-e-dell-assedio-del-17"
+},
+{
+"nome": "museo della radio e della televisione",
+"comune_places": "torino-to",
+"sito": "https://www.rai.it/museoradiotv/",
+"chiave_places": "torino-to--museo-della-radio-e-della-televisione"
+},
+{
+"nome": "palazzo barolo appartamenti storici",
+"comune_places": "torino-to",
+"sito": "https://www.palazzobarolo.it/",
+"chiave_places": "torino-to--palazzo-barolo-appartamenti-storici"
+},
+{
+"nome": "musli museo della scuola e del libro per",
+"comune_places": "torino-to",
+"sito": "https://www.fondazionetancredidibarolo.com/il-musli/",
+"chiave_places": "torino-to--musli-museo-della-scuola-e-del-libro-per"
+},
+{
+"nome": "castello della mandria",
+"comune_places": "venaria-reale-to",
+"sito": "https://lavenaria.it/en/explore-the-venaria-reale/",
+"chiave_places": "venaria-reale-to--castello-della-mandria"
+},
+{
+"nome": "castello di rivoli museo d arte contempo",
+"comune_places": "rivoli-to",
+"sito": "https://turismotorino.org/en/visit/territory/torino-metropoli/rivoli",
+"chiave_places": "rivoli-to--castello-di-rivoli-museo-d-arte-contempo"
+},
+{
+"nome": "museo etnografico l rubat",
+"comune_places": "piscina-to",
+"sito": "https://www.comune.piscina.to.it/it-it/vivere-il-comune/cosa-vedere/museo-etnogtrafico-l-rubat-4971-1-48ee6d58118e8635522e85273a9b74e2",
+"chiave_places": "piscina-to--museo-etnografico-l-rubat"
+},
+{
+"nome": "ecomuseo delle miniere e della valle ger",
+"comune_places": "prali-to",
+"sito": "https://ecomuseominiere.it/",
+"chiave_places": "prali-to--ecomuseo-delle-miniere-e-della-valle-ger"
+},
+{
+"nome": "civica galleria d arte contemporanea fil",
+"comune_places": "torre-pellice-to",
+"sito": "https://www.galleriascroppo.org/",
+"chiave_places": "torre-pellice-to--civica-galleria-d-arte-contemporanea-fil"
+},
+{
+"nome": "parco di villa claretta assandri",
+"comune_places": "grugliasco-to",
+"sito": "https://comune.grugliasco.to.it/it/vivere/villa-claretta-assandri-seconda-meta-xvii-secolo",
+"chiave_places": "grugliasco-to--parco-di-villa-claretta-assandri"
+},
+{
+"nome": "infini to planetario di torino museo del",
+"comune_places": "pino-torinese-to",
+"sito": "https://www.planetarioditorino.it/home/chi-siamo",
+"chiave_places": "pino-torinese-to--infini-to-planetario-di-torino-museo-del"
+},
+{
+"nome": "museo balbiano",
+"comune_places": "andezeno-to",
+"sito": "https://www.balbiano.com/",
+"chiave_places": "andezeno-to--museo-balbiano"
+},
+{
+"nome": "munlab ecomuseo dell argilla",
+"comune_places": "cambiano-to",
+"sito": "https://www.munlabtorino.it/territorio-Cambiano/",
+"chiave_places": "cambiano-to--munlab-ecomuseo-dell-argilla"
+},
+{
+"nome": "castello e parco di masino",
+"comune_places": "caravino-to",
+"sito": "https://fondoambiente.it/luoghi/castello-e-parco-di-masino",
+"chiave_places": "caravino-to--castello-e-parco-di-masino"
+},
+{
+"nome": "museo delle carrozze",
+"comune_places": "caravino-to",
+"sito": "https://turismotorino.org/it/visita/cosa-fare-e-vedere/musei-e-cultura/museo-delle-carrozze",
+"chiave_places": "caravino-to--museo-delle-carrozze"
+},
+{
+"nome": "castello provana",
+"comune_places": "collegno-to",
+"sito": "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/museums-and-heritage/castello-provana-di-collegno",
+"chiave_places": "collegno-to--castello-provana"
+},
+{
+"nome": "macam museo d arte contemporanea all ape",
+"comune_places": "maglione-to",
+"sito": "https://www.macam.org/",
+"chiave_places": "maglione-to--macam-museo-d-arte-contemporanea-all-ape"
+},
+{
+"nome": "castello di mazze e museo degli strument",
+"comune_places": "mazze-to",
+"sito": "https://www.castellodimazze.it/visita/visita.html",
+"chiave_places": "mazze-to--castello-di-mazze-e-museo-degli-strument"
+},
+{
+"nome": "castello dei conti frola",
+"comune_places": "montanaro-to",
+"sito": "https://www.comune.montanaro.to.it/it-it/home",
+"chiave_places": "montanaro-to--castello-dei-conti-frola"
+},
+{
+"nome": "ecomuseo delle attivita industriali emit",
+"comune_places": "perosa-argentina-to",
+"sito": "https://www.ecomuseoperosa.it/",
+"chiave_places": "perosa-argentina-to--ecomuseo-delle-attivita-industriali-emit"
+},
+{
+"nome": "castello dei conti di biandrate",
+"comune_places": "san-giorgio-canavese-to",
+"sito": "https://www.comune.sangiorgiocanavese.to.it/it-it/vivere-il-comune/cosa-vedere/castello-dei-conti-di-biandrate-sec-xii-xviii-4851-1-7eefb6d283e7ddca4d9c33e7e8eff20f",
+"chiave_places": "san-giorgio-canavese-to--castello-dei-conti-di-biandrate"
+},
+{
+"nome": "castello e parco di miradolo",
+"comune_places": "san-secondo-di-pinerolo-to",
+"sito": "https://www.fondazionecosso.com/",
+"chiave_places": "san-secondo-di-pinerolo-to--castello-e-parco-di-miradolo"
+},
+{
+"nome": "castello cavour e memoriale cavour",
+"comune_places": "santena-to",
+"sito": "https://fondazionecavour.it/",
+"chiave_places": "santena-to--castello-cavour-e-memoriale-cavour"
+},
+{
+"nome": "parco del castello cavour",
+"comune_places": "santena-to",
+"sito": "https://fondazionecavour.it/",
+"chiave_places": "santena-to--parco-del-castello-cavour"
+},
+{
+"nome": "ecomuseo il ferro e la diorite museo min",
+"comune_places": "traversella-to",
+"sito": "https://comune.traversella.to.it/luoghi/2727968/museo-mineralogico",
+"chiave_places": "traversella-to--ecomuseo-il-ferro-e-la-diorite-museo-min"
+}
+],
+"si": [
+{
+"nome": "palazzo pubblico e museo civico",
+"comune_places": "siena-si",
+"sito": "https://museocivico.comune.siena.it/",
+"chiave_places": "siena-si--palazzo-pubblico-e-museo-civico"
+},
+{
+"nome": "museo dell opera e facciatone",
+"comune_places": "siena-si",
+"sito": "https://operaduomo.siena.it/",
+"chiave_places": "siena-si--museo-dell-opera-e-facciatone"
+},
+{
+"nome": "museo archeologico nazionale di siena",
+"comune_places": "siena-si",
+"sito": "https://www.santamariadellascala.com/",
+"chiave_places": "siena-si--museo-archeologico-nazionale-di-siena"
+},
+{
+"nome": "pinacoteca nazionale di siena",
+"comune_places": "siena-si",
+"sito": "https://www.terredisiena.it/i-luoghi/siena/",
+"chiave_places": "siena-si--pinacoteca-nazionale-di-siena"
+},
+{
+"nome": "museo di storia naturale dell accademia ",
+"comune_places": "siena-si",
+"sito": "https://www.fisiocritici.it",
+"chiave_places": "siena-si--museo-di-storia-naturale-dell-accademia-"
+},
+{
+"nome": "biblioteca comunale degli intronati",
+"comune_places": "siena-si",
+"sito": "https://www.bibliotecasiena.it",
+"chiave_places": "siena-si--biblioteca-comunale-degli-intronati"
+},
+{
+"nome": "museo delle biccherne archivio di stato ",
+"comune_places": "siena-si",
+"sito": "https://www.terredisiena.it/i-luoghi/siena/",
+"chiave_places": "siena-si--museo-delle-biccherne-archivio-di-stato-"
+}
+],
+"tn": [
+{
+"nome": "galleria civica di trento",
+"comune_places": "trento-tn",
+"sito": "https://www.mart.tn.it/visita-galleria-civica",
+"chiave_places": "trento-tn--galleria-civica-di-trento"
+},
+{
+"nome": "centro di documentazione lusern dokument",
+"comune_places": "luserna-tn",
+"sito": "https://www.lusern.it",
+"chiave_places": "luserna-tn--centro-di-documentazione-lusern-dokument"
+},
+{
+"nome": "castel pergine",
+"comune_places": "pergine-valsugana-tn",
+"sito": "https://www.fondazionecastelpergine.eu",
+"chiave_places": "pergine-valsugana-tn--castel-pergine"
+},
+{
+"nome": "museo della centrale idroelettrica di se",
+"comune_places": "pergine-valsugana-tn",
+"sito": "https://www.visitvalsugana.it/en/discover-valsugana/places/pergine-valsugana/",
+"chiave_places": "pergine-valsugana-tn--museo-della-centrale-idroelettrica-di-se"
+},
+{
+"nome": "centro visitatori di paneveggio",
+"comune_places": "predazzo-tn",
+"sito": "https://parcopan.org/",
+"chiave_places": "predazzo-tn--centro-visitatori-di-paneveggio"
+},
+{
+"nome": "casa museo cirillo grott",
+"comune_places": "folgaria-tn",
+"sito": "https://cirillogrott.com/",
+"chiave_places": "folgaria-tn--casa-museo-cirillo-grott"
+},
+{
+"nome": "museo ladin de fascia",
+"comune_places": "san-giovanni-di-fassa-tn",
+"sito": "https://www.visittrentino.info/it/trentino/destinazioni/vigo-di-fassa_md_184",
+"chiave_places": "san-giovanni-di-fassa-tn--museo-ladin-de-fascia"
+},
+{
+"nome": "palazzo della magnifica comunita di fiem",
+"comune_places": "cavalese-tn",
+"sito": "https://mcfiemme.eu/",
+"chiave_places": "cavalese-tn--palazzo-della-magnifica-comunita-di-fiem"
+},
+{
+"nome": "centro d arte contemporanea",
+"comune_places": "cavalese-tn",
+"sito": "https://artecavalese.it/",
+"chiave_places": "cavalese-tn--centro-d-arte-contemporanea"
+},
+{
+"nome": "museo del miele",
+"comune_places": "lavarone-tn",
+"sito": "https://casamuseodelmiele.it/it/",
+"chiave_places": "lavarone-tn--museo-del-miele"
+},
+{
+"nome": "museo sul fronte dei ricordi stala de la",
+"comune_places": "moena-tn",
+"sito": "https://www.frontedeiricordi.it/",
+"chiave_places": "moena-tn--museo-sul-fronte-dei-ricordi-stala-de-la"
+},
+{
+"nome": "rocca di riva e mag museo alto garda",
+"comune_places": "riva-del-garda-tn",
+"sito": "https://www.museoaltogarda.it/it/",
+"chiave_places": "riva-del-garda-tn--rocca-di-riva-e-mag-museo-alto-garda"
+},
+{
+"nome": "castel beseno",
+"comune_places": "besenello-tn",
+"sito": "https://www.buonconsiglio.it/en/castel-beseno/plan-your-visit/",
+"chiave_places": "besenello-tn--castel-beseno"
+},
+{
+"nome": "museo casa porfido",
+"comune_places": "albiano-tn",
+"sito": "https://www.casaporfido.it/",
+"chiave_places": "albiano-tn--museo-casa-porfido"
+},
+{
+"nome": "castello di sabbionara d avio fai",
+"comune_places": "avio-tn",
+"sito": "https://fondoambiente.it/",
+"chiave_places": "avio-tn--castello-di-sabbionara-d-avio-fai"
+},
+{
+"nome": "castel caldes",
+"comune_places": "caldes-tn",
+"sito": "https://www.buonconsiglio.it",
+"chiave_places": "caldes-tn--castel-caldes"
+},
+{
+"nome": "villa romana di isera",
+"comune_places": "isera-tn",
+"sito": "https://www.fondazionemcr.it/",
+"chiave_places": "isera-tn--villa-romana-di-isera"
+},
+{
+"nome": "distilleria e museo villa de varda",
+"comune_places": "mezzolombardo-tn",
+"sito": "https://www.villadevarda.com/",
+"chiave_places": "mezzolombardo-tn--distilleria-e-museo-villa-de-varda"
+},
+{
+"nome": "casa museo degli spaventapasseri",
+"comune_places": "roncegno-terme-tn",
+"sito": "https://lacasadeglispaventapasseri.net",
+"chiave_places": "roncegno-terme-tn--casa-museo-degli-spaventapasseri"
+},
+{
+"nome": "museo degli strumenti musicali popolari",
+"comune_places": "roncegno-terme-tn",
+"sito": "https://www.museodellamusicaroncegno.it/",
+"chiave_places": "roncegno-terme-tn--museo-degli-strumenti-musicali-popolari"
+},
+{
+"nome": "mets museo etnografico trentino san mich",
+"comune_places": "san-michele-all-adige-tn",
+"sito": "https://www.museosanmichele.it/",
+"chiave_places": "san-michele-all-adige-tn--mets-museo-etnografico-trentino-san-mich"
+},
+{
+"nome": "castel stenico",
+"comune_places": "stenico-tn",
+"sito": "https://www.buonconsiglio.it/en/castel-stenico/",
+"chiave_places": "stenico-tn--castel-stenico"
+},
+{
+"nome": "centro di documentazione stava 1985",
+"comune_places": "tesero-tn",
+"sito": "https://www.stava1985.it/",
+"chiave_places": "tesero-tn--centro-di-documentazione-stava-1985"
+},
+{
+"nome": "museo della guerra bianca",
+"comune_places": "vermiglio-tn",
+"sito": "https://www.vermigliovacanze.it/it/",
+"chiave_places": "vermiglio-tn--museo-della-guerra-bianca"
+},
+{
+"nome": "museo diocesano tridentino palazzo liber",
+"comune_places": "villa-lagarina-tn",
+"sito": "https://www.museodiocesanotridentino.it/",
+"chiave_places": "villa-lagarina-tn--museo-diocesano-tridentino-palazzo-liber"
+}
+],
+"ch": [
+{
+"nome": "museo archeologico nazionale la civitell",
+"comune_places": "chieti-ch",
+"sito": "https://turismo.abruzzo.it/en/chieti/",
+"chiave_places": "chieti-ch--museo-archeologico-nazionale-la-civitell"
+}
+],
+"rc": [
+{
+"nome": "musaba parco museo laboratorio santa bar",
+"comune_places": "mammola-rc",
+"sito": "https://www.musaba.org/",
+"chiave_places": "mammola-rc--musaba-parco-museo-laboratorio-santa-bar"
+}
+],
+"ta": [
+{
+"nome": "museo della civilta del vino primitivo",
+"comune_places": "manduria-ta",
+"sito": "https://www.museodelprimitivo.it/",
+"chiave_places": "manduria-ta--museo-della-civilta-del-vino-primitivo"
+}
+],
+"ar": [
+{
+"nome": "museo archeologico nazionale gaio cilnio",
+"comune_places": "arezzo-ar",
+"sito": "https://www.visittuscany.com/en/towns-and-villages/arezzo/",
+"chiave_places": "arezzo-ar--museo-archeologico-nazionale-gaio-cilnio"
+},
+{
+"nome": "museo di casa vasari",
+"comune_places": "arezzo-ar",
+"sito": "https://www.visittuscany.com/en/towns-and-villages/arezzo/",
+"chiave_places": "arezzo-ar--museo-di-casa-vasari"
+},
+{
+"nome": "casa museo ivan bruschi",
+"comune_places": "arezzo-ar",
+"sito": "https://www.fondazioneivanbruschi.it/casa-museo/",
+"chiave_places": "arezzo-ar--casa-museo-ivan-bruschi"
+},
+{
+"nome": "museo della pietra lavorata",
+"comune_places": "castel-san-niccolo-ar",
+"sito": "https://www.visittuscany.com/en/towns-and-villages/castel-san-niccolo/",
+"chiave_places": "castel-san-niccolo-ar--museo-della-pietra-lavorata"
+},
+{
+"nome": "ecomuseo del carbonaio",
+"comune_places": "castel-san-niccolo-ar",
+"sito": "https://www.visittuscany.com/en/towns-and-villages/castel-san-niccolo/",
+"chiave_places": "castel-san-niccolo-ar--ecomuseo-del-carbonaio"
+},
+{
+"nome": "mine museo delle miniere e del territori",
+"comune_places": "cavriglia-ar",
+"sito": "https://www.minecavriglia.it/",
+"chiave_places": "cavriglia-ar--mine-museo-delle-miniere-e-del-territori"
+},
+{
+"nome": "piccolo museo del diario",
+"comune_places": "pieve-santo-stefano-ar",
+"sito": "https://www.piccolomuseodeldiario.it/",
+"chiave_places": "pieve-santo-stefano-ar--piccolo-museo-del-diario"
+}
+],
+"pz": [
+{
+"nome": "castello di monteserico",
+"comune_places": "genzano-di-lucania-pz",
+"sito": "https://www.comune.genzano.pz.it/page/i-luoghi-e-i-monumenti",
+"chiave_places": "genzano-di-lucania-pz--castello-di-monteserico"
+},
+{
+"nome": "convento di santa maria degli angeli",
+"comune_places": "atella-pz",
+"sito": "https://comune.atella.pz.it/luoghiAll",
+"chiave_places": "atella-pz--convento-di-santa-maria-degli-angeli"
+},
+{
+"nome": "museo archeologico nazionale",
+"comune_places": "muro-lucano-pz",
+"sito": "https://www.museiitaliani.it/musei/2cefc9ce-8f32-4055-8ab1-833b21fd9da4",
+"chiave_places": "muro-lucano-pz--museo-archeologico-nazionale"
+}
+],
+"ve": [
+{
+"nome": "palazzo ducale e ponte dei sospiri",
+"comune_places": "venezia-ve",
+"sito": "https://palazzoducale.visitmuve.it/",
+"chiave_places": "venezia-ve--palazzo-ducale-e-ponte-dei-sospiri"
+},
+{
+"nome": "museo correr e museo archeologico nazion",
+"comune_places": "venezia-ve",
+"sito": "https://correr.visitmuve.it/",
+"chiave_places": "venezia-ve--museo-correr-e-museo-archeologico-nazion"
+},
+{
+"nome": "gallerie dell accademia",
+"comune_places": "venezia-ve",
+"sito": "https://www.gallerieaccademia.it/",
+"chiave_places": "venezia-ve--gallerie-dell-accademia"
+},
+{
+"nome": "ca d oro e galleria franchetti",
+"comune_places": "venezia-ve",
+"sito": "https://www.cadoro.org/",
+"chiave_places": "venezia-ve--ca-d-oro-e-galleria-franchetti"
+},
+{
+"nome": "teatro la fenice",
+"comune_places": "venezia-ve",
+"sito": "https://www.teatrolafenice.it/",
+"chiave_places": "venezia-ve--teatro-la-fenice"
+},
+{
+"nome": "murano e museo del vetro",
+"comune_places": "venezia-ve",
+"sito": "https://museovetro.visitmuve.it/",
+"chiave_places": "venezia-ve--murano-e-museo-del-vetro"
+},
+{
+"nome": "burano e museo del merletto",
+"comune_places": "venezia-ve",
+"sito": "https://www.museomerletto.visitmuve.it/en",
+"chiave_places": "venezia-ve--burano-e-museo-del-merletto"
+},
+{
+"nome": "museo storico navale",
+"comune_places": "venezia-ve",
+"sito": "https://munav.it/",
+"chiave_places": "venezia-ve--museo-storico-navale"
+},
+{
+"nome": "ca pesaro galleria internazionale d arte",
+"comune_places": "venezia-ve",
+"sito": "https://capesaro.visitmuve.it/",
+"chiave_places": "venezia-ve--ca-pesaro-galleria-internazionale-d-arte"
+},
+{
+"nome": "ca rezzonico museo del settecento venezi",
+"comune_places": "venezia-ve",
+"sito": "https://carezzonico.visitmuve.it/",
+"chiave_places": "venezia-ve--ca-rezzonico-museo-del-settecento-venezi"
+},
+{
+"nome": "museo di storia naturale di venezia",
+"comune_places": "venezia-ve",
+"sito": "https://msn.visitmuve.it/",
+"chiave_places": "venezia-ve--museo-di-storia-naturale-di-venezia"
+},
+{
+"nome": "fondazione querini stampalia",
+"comune_places": "venezia-ve",
+"sito": "https://www.querinistampalia.org",
+"chiave_places": "venezia-ve--fondazione-querini-stampalia"
+},
+{
+"nome": "palazzo grassi pinault collection",
+"comune_places": "venezia-ve",
+"sito": "https://www.pinaultcollection.com/palazzograssi/",
+"chiave_places": "venezia-ve--palazzo-grassi-pinault-collection"
+},
+{
+"nome": "m9 museo del 900",
+"comune_places": "venezia-ve",
+"sito": "https://www.m9museum.it/",
+"chiave_places": "venezia-ve--m9-museo-del-900"
+},
+{
+"nome": "palazzetto bru zane",
+"comune_places": "venezia-ve",
+"sito": "https://bru-zane.com/",
+"chiave_places": "venezia-ve--palazzetto-bru-zane"
+},
+{
+"nome": "jmuseo",
+"comune_places": "jesolo-ve",
+"sito": "https://jmuseo.it/",
+"chiave_places": "jesolo-ve--jmuseo"
+},
+{
+"nome": "museo nazionale di altino",
+"comune_places": "quarto-d-altino-ve",
+"sito": "https://www.comune.quartodaltino.ve.it/vivere-il-comune/luoghi/altino/",
+"chiave_places": "quarto-d-altino-ve--museo-nazionale-di-altino"
+},
+{
+"nome": "villa foscari detta la malcontenta",
+"comune_places": "mira-ve",
+"sito": "https://lamalcontenta.com/",
+"chiave_places": "mira-ve--villa-foscari-detta-la-malcontenta"
+}
+],
+"ri": [
+{
+"nome": "museo civico archeologico",
+"comune_places": "magliano-sabina-ri",
+"sito": "https://comune.maglianosabina.ri.it/it/vivere/il-museo-civico-archeologico-di-magliano-sabina",
+"chiave_places": "magliano-sabina-ri--museo-civico-archeologico"
+},
+{
+"nome": "museo civico archeologico trebula mutues",
+"comune_places": "monteleone-sabino-ri",
+"sito": "https://www.museomonteleonesabino.it/",
+"chiave_places": "monteleone-sabino-ri--museo-civico-archeologico-trebula-mutues"
+}
+],
+"ra": [
+{
+"nome": "museo arcivescovile e cappella di sant a",
+"comune_places": "ravenna-ra",
+"sito": "https://www.ravennamosaici.it/",
+"chiave_places": "ravenna-ra--museo-arcivescovile-e-cappella-di-sant-a"
+},
+{
+"nome": "classis ravenna museo della citta e del ",
+"comune_places": "ravenna-ra",
+"sito": "https://ravennantica.it/",
+"chiave_places": "ravenna-ra--classis-ravenna-museo-della-citta-e-del-"
+},
+{
+"nome": "mar museo d arte della citta",
+"comune_places": "ravenna-ra",
+"sito": "https://mar.ra.it/",
+"chiave_places": "ravenna-ra--mar-museo-d-arte-della-citta"
+},
+{
+"nome": "mdt museo didattico del territorio",
+"comune_places": "ravenna-ra",
+"sito": "https://www.ravennantica.it/mdt",
+"chiave_places": "ravenna-ra--mdt-museo-didattico-del-territorio"
+},
+{
+"nome": "museo internazionale delle ceramiche mic",
+"comune_places": "faenza-ra",
+"sito": "https://www.micfaenza.org/",
+"chiave_places": "faenza-ra--museo-internazionale-delle-ceramiche-mic"
+},
+{
+"nome": "isia palazzo mazzolani",
+"comune_places": "faenza-ra",
+"sito": "https://www.isiafaenza.it/",
+"chiave_places": "faenza-ra--isia-palazzo-mazzolani"
+},
+{
+"nome": "musa museo del sale",
+"comune_places": "cervia-ra",
+"sito": "https://www.turismo.comunecervia.it/en/discover-the-area/art-and-culture/museums-galleries/musa-salt-museum",
+"chiave_places": "cervia-ra--musa-museo-del-sale"
+}
+],
+"tp": [
+{
+"nome": "museo del satiro",
+"comune_places": "mazara-del-vallo-tp",
+"sito": "https://parchiarcheologici.regione.sicilia.it/selinunte-cave-cusa-pantelleria/en/biglietti/museo-del-satiro-mazara-del-vallo/",
+"chiave_places": "mazara-del-vallo-tp--museo-del-satiro"
+},
+{
+"nome": "selinunte collina orientale e templi e f",
+"comune_places": "castelvetrano-tp",
+"sito": "https://www.visitsicily.info/castelvetrano/",
+"chiave_places": "castelvetrano-tp--selinunte-collina-orientale-e-templi-e-f"
+},
+{
+"nome": "selinunte acropoli e porta nord",
+"comune_places": "castelvetrano-tp",
+"sito": "https://www.visitsicily.info/castelvetrano/",
+"chiave_places": "castelvetrano-tp--selinunte-acropoli-e-porta-nord"
+},
+{
+"nome": "selinunte santuario della malophoros",
+"comune_places": "castelvetrano-tp",
+"sito": "https://www.visitsicily.info/castelvetrano/",
+"chiave_places": "castelvetrano-tp--selinunte-santuario-della-malophoros"
+},
+{
+"nome": "museo etnoantropologico della civilta co",
+"comune_places": "castelvetrano-tp",
+"sito": "https://comune.castelvetrano.tp.it/it/vivere/museo-etnoantropologico-della-civilta-contadina",
+"chiave_places": "castelvetrano-tp--museo-etnoantropologico-della-civilta-co"
+}
+],
+"bz": [
+{
+"nome": "museo delle donne",
+"comune_places": "merano-bz",
+"sito": "https://www.museia.it",
+"chiave_places": "merano-bz--museo-delle-donne"
+},
+{
+"nome": "museo altoatesino della frutticoltura",
+"comune_places": "lana-bz",
+"sito": "https://www.obstbaumuseum.it/",
+"chiave_places": "lana-bz--museo-altoatesino-della-frutticoltura"
+},
+{
+"nome": "palazzo vescovile hofburg e museo dioces",
+"comune_places": "bressanone-bz",
+"sito": "https://www.hofburg.it/",
+"chiave_places": "bressanone-bz--palazzo-vescovile-hofburg-e-museo-dioces"
+},
+{
+"nome": "museo geologico di redagno",
+"comune_places": "aldino-bz",
+"sito": "https://www.bletterbach.info/",
+"chiave_places": "aldino-bz--museo-geologico-di-redagno"
+},
+{
+"nome": "museo locale di aldino",
+"comune_places": "aldino-bz",
+"sito": "https://www.museum-aldein.com/",
+"chiave_places": "aldino-bz--museo-locale-di-aldino"
+},
+{
+"nome": "castello di brunico e messner mountain m",
+"comune_places": "brunico-bz",
+"sito": "https://www.messner-mountain-museum.it/it/",
+"chiave_places": "brunico-bz--castello-di-brunico-e-messner-mountain-m"
+},
+{
+"nome": "museo provinciale degli usi e costumi di",
+"comune_places": "brunico-bz",
+"sito": "https://www.museo-etnografico.it/",
+"chiave_places": "brunico-bz--museo-provinciale-degli-usi-e-costumi-di"
+},
+{
+"nome": "abbazia di monte maria e museo",
+"comune_places": "malles-venosta-bz",
+"sito": "https://www.marienberg.it/it/home.html",
+"chiave_places": "malles-venosta-bz--abbazia-di-monte-maria-e-museo"
+},
+{
+"nome": "miniera di monteneve museo provinciale m",
+"comune_places": "moso-in-passiria-bz",
+"sito": "https://www.museominiere.it/it/monteneve/sede-di-monteneve-903.html",
+"chiave_places": "moso-in-passiria-bz--miniera-di-monteneve-museo-provinciale-m"
+},
+{
+"nome": "castel wolfsthurn e museo provinciale de",
+"comune_places": "racines-bz",
+"sito": "https://www.wolfsthurn.it/",
+"chiave_places": "racines-bz--castel-wolfsthurn-e-museo-provinciale-de"
+},
+{
+"nome": "museo provinciale miniere sede di ridann",
+"comune_places": "racines-bz",
+"sito": "https://www.museominiere.it/it/benvenuti-1.html",
+"chiave_places": "racines-bz--museo-provinciale-miniere-sede-di-ridann"
+},
+{
+"nome": "castel coira churburg",
+"comune_places": "sluderno-bz",
+"sito": "https://www.churburg.com/en/",
+"chiave_places": "sluderno-bz--castel-coira-churburg"
+},
+{
+"nome": "castel tirolo museo storico culturale de",
+"comune_places": "tirolo-bz",
+"sito": "https://www.schlosstirol.it/it/",
+"chiave_places": "tirolo-bz--castel-tirolo-museo-storico-culturale-de"
+},
+{
+"nome": "castel d appiano hocheppan",
+"comune_places": "appiano-sulla-strada-del-vino-bz",
+"sito": "https://hocheppan.it/",
+"chiave_places": "appiano-sulla-strada-del-vino-bz--castel-d-appiano-hocheppan"
+},
+{
+"nome": "cappella di castel d appiano",
+"comune_places": "appiano-sulla-strada-del-vino-bz",
+"sito": "https://hocheppan.it/",
+"chiave_places": "appiano-sulla-strada-del-vino-bz--cappella-di-castel-d-appiano"
+},
+{
+"nome": "museum ladin ursus ladinicus",
+"comune_places": "badia-bz",
+"sito": "https://museumladin.it/",
+"chiave_places": "badia-bz--museum-ladin-ursus-ladinicus"
+},
+{
+"nome": "museo provinciale del vino",
+"comune_places": "caldaro-sulla-strada-del-vino-bz",
+"sito": "https://www.weinmuseum.it/en/",
+"chiave_places": "caldaro-sulla-strada-del-vino-bz--museo-provinciale-del-vino"
+},
+{
+"nome": "messner mountain museum juval",
+"comune_places": "castelbello-ciardes-bz",
+"sito": "https://www.messner-mountain-museum.it/en/discover/juval/",
+"chiave_places": "castelbello-ciardes-bz--messner-mountain-museum-juval"
+},
+{
+"nome": "castel castelbello",
+"comune_places": "castelbello-ciardes-bz",
+"sito": "https://www.schloss-kastelbell.com/it/il-castello.html",
+"chiave_places": "castelbello-ciardes-bz--castel-castelbello"
+},
+{
+"nome": "museo dei minerali di tiso",
+"comune_places": "funes-bz",
+"sito": "https://www.mineralienmuseum-teis.it/it.html",
+"chiave_places": "funes-bz--museo-dei-minerali-di-tiso"
+},
+{
+"nome": "museum gherd ina",
+"comune_places": "ortisei-bz",
+"sito": "https://www.museumgherdeina.it/it/",
+"chiave_places": "ortisei-bz--museum-gherd-ina"
+},
+{
+"nome": "castel trostburg e museo dei castelli de",
+"comune_places": "ponte-gardena-bz",
+"sito": "https://www.burgeninstitut.com/",
+"chiave_places": "ponte-gardena-bz--castel-trostburg-e-museo-dei-castelli-de"
+},
+{
+"nome": "museumpasseier al sandhof",
+"comune_places": "san-leonardo-in-passiria-bz",
+"sito": "https://www.museum.passeier.it/",
+"chiave_places": "san-leonardo-in-passiria-bz--museumpasseier-al-sandhof"
+},
+{
+"nome": "castel giovo jaufenburg",
+"comune_places": "san-leonardo-in-passiria-bz",
+"sito": "https://www.museum.passeier.it/",
+"chiave_places": "san-leonardo-in-passiria-bz--castel-giovo-jaufenburg"
+},
+{
+"nome": "museo mansio sebatum",
+"comune_places": "san-lorenzo-di-sebato-bz",
+"sito": "https://www.mansio-sebatum.it/",
+"chiave_places": "san-lorenzo-di-sebato-bz--museo-mansio-sebatum"
+},
+{
+"nome": "museum ladin ciastel de tor",
+"comune_places": "san-martino-in-badia-bz",
+"sito": "https://museumladin.it/",
+"chiave_places": "san-martino-in-badia-bz--museum-ladin-ciastel-de-tor"
+},
+{
+"nome": "museo rohrerhaus",
+"comune_places": "sarentino-bz",
+"sito": "https://www.rohrerhaus.it/it",
+"chiave_places": "sarentino-bz--museo-rohrerhaus"
+},
+{
+"nome": "centro visitatori lahners ge",
+"comune_places": "ultimo-bz",
+"sito": "https://www.nationalpark-stelvio.it/it/parco-nazionale-dello-stelvio.html",
+"chiave_places": "ultimo-bz--centro-visitatori-lahners-ge"
+},
+{
+"nome": "abbazia agostiniana di novacella",
+"comune_places": "varna-bz",
+"sito": "https://www.kloster-neustift.it/it/",
+"chiave_places": "varna-bz--abbazia-agostiniana-di-novacella"
+},
+{
+"nome": "giardino storico dell abbazia di novacel",
+"comune_places": "varna-bz",
+"sito": "https://www.kloster-neustift.it/it/",
+"chiave_places": "varna-bz--giardino-storico-dell-abbazia-di-novacel"
+},
+{
+"nome": "museo del turismo dell alta pusteria cas",
+"comune_places": "villabassa-bz",
+"sito": "https://www.niederdorf.eu/it",
+"chiave_places": "villabassa-bz--museo-del-turismo-dell-alta-pusteria-cas"
+}
+],
+"lu": [
+{
+"nome": "museo dell emigrazione italiana",
+"comune_places": "lucca-lu",
+"sito": "https://www.fondazionepaolocresci.it/museo/",
+"chiave_places": "lucca-lu--museo-dell-emigrazione-italiana"
+},
+{
+"nome": "casa museo giovanni pascoli",
+"comune_places": "barga-lu",
+"sito": "https://www.comune.barga.lu.it/vivere-il-comune/luoghi/casa-museo-giovanni-pascoli/",
+"chiave_places": "barga-lu--casa-museo-giovanni-pascoli"
+},
+{
+"nome": "museo di celle dei puccini",
+"comune_places": "pescaglia-lu",
+"sito": "https://www.museodicelledeipuccini.it/",
+"chiave_places": "pescaglia-lu--museo-di-celle-dei-puccini"
+},
+{
+"nome": "teatrino di vetriano",
+"comune_places": "pescaglia-lu",
+"sito": "https://www.visittuscany.com/en/towns-and-villages/pescaglia/",
+"chiave_places": "pescaglia-lu--teatrino-di-vetriano"
+},
+{
+"nome": "museo nazionale del castagno",
+"comune_places": "pescaglia-lu",
+"sito": "https://www.museodelcastagno.it/index.php",
+"chiave_places": "pescaglia-lu--museo-nazionale-del-castagno"
+},
+{
+"nome": "casa museo ugo guidi",
+"comune_places": "forte-dei-marmi-lu",
+"sito": "https://www.museougoguidi.it/",
+"chiave_places": "forte-dei-marmi-lu--casa-museo-ugo-guidi"
+},
+{
+"nome": "villa bertelli",
+"comune_places": "forte-dei-marmi-lu",
+"sito": "https://www.villabertelli.it/",
+"chiave_places": "forte-dei-marmi-lu--villa-bertelli"
+},
+{
+"nome": "museo storico della resistenza",
+"comune_places": "stazzema-lu",
+"sito": "https://santannadistazzema.org/",
+"chiave_places": "stazzema-lu--museo-storico-della-resistenza"
+},
+{
+"nome": "museo della pietra piegata e museo lavor",
+"comune_places": "stazzema-lu",
+"sito": "https://www.corchiapark.it/",
+"chiave_places": "stazzema-lu--museo-della-pietra-piegata-e-museo-lavor"
+},
+{
+"nome": "fondazione lazzareschi",
+"comune_places": "porcari-lu",
+"sito": "https://www.fondazionelazzareschi.it/",
+"chiave_places": "porcari-lu--fondazione-lazzareschi"
+}
+],
+"pv": [
+{
+"nome": "museo civico della fisarmonica mariano d",
+"comune_places": "stradella-pv",
+"sito": "https://www.comune.stradella.pv.it/pagina_museo_fisa",
+"chiave_places": "stradella-pv--museo-civico-della-fisarmonica-mariano-d"
+},
+{
+"nome": "museo del contadino e castello di frasca",
+"comune_places": "frascarolo-pv",
+"sito": "https://www.museodelcontadino.it/",
+"chiave_places": "frascarolo-pv--museo-del-contadino-e-castello-di-frasca"
+},
+{
+"nome": "castello di sant alessio",
+"comune_places": "sant-alessio-con-vialone-pv",
+"sito": "https://www.in-lombardia.it/visitare-la-lombardia/turismo-culturale-lombardia/il-pavese-cuore-della-bassa",
+"chiave_places": "sant-alessio-con-vialone-pv--castello-di-sant-alessio"
+},
+{
+"nome": "museo contadino della bassa pavese museo",
+"comune_places": "santa-cristina-e-bissone-pv",
+"sito": "https://museo.comune.santacristinaebissone.pv.it/",
+"chiave_places": "santa-cristina-e-bissone-pv--museo-contadino-della-bassa-pavese-museo"
+}
+],
+"sr": [
+{
+"nome": "area archeologica di akrai",
+"comune_places": "palazzolo-acreide-sr",
+"sito": "https://parchiarcheologici.regione.sicilia.it/siracusa-eloro-villa-tellaro-akrai/en/biglietti/area-archeologica-akrai/",
+"chiave_places": "palazzolo-acreide-sr--area-archeologica-di-akrai"
+},
+{
+"nome": "museo archeologico di lentini",
+"comune_places": "lentini-sr",
+"sito": "https://www.comune.lentini.sr.it",
+"chiave_places": "lentini-sr--museo-archeologico-di-lentini"
+}
+],
+"ct": [
+{
+"nome": "museo dello sbarco in sicilia 1943",
+"comune_places": "catania-ct",
+"sito": "https://www.cittametropolitana.ct.it/it/page/museo-storico-dello-sbarco-in-sicilia-1943",
+"chiave_places": "catania-ct--museo-dello-sbarco-in-sicilia-1943"
+},
+{
+"nome": "museo casa del nespolo",
+"comune_places": "aci-castello-ct",
+"sito": "https://www.visitsicily.info/aci-castello/",
+"chiave_places": "aci-castello-ct--museo-casa-del-nespolo"
+}
+],
+"rn": [
+{
+"nome": "museo della citta",
+"comune_places": "rimini-rn",
+"sito": "https://www.museicomunalirimini.it/pagina/biglietto-individuale",
+"chiave_places": "rimini-rn--museo-della-citta"
+},
+{
+"nome": "fellini museum castel sismondo e palazzo",
+"comune_places": "rimini-rn",
+"sito": "https://fellinimuseum.it/",
+"chiave_places": "rimini-rn--fellini-museum-castel-sismondo-e-palazzo"
+},
+{
+"nome": "teatro angelo mariani",
+"comune_places": "sant-agata-feltria-rn",
+"sito": "https://comune.santagatafeltria.rn.it/luoghi/2611777/teatro-angelo-mariani",
+"chiave_places": "sant-agata-feltria-rn--teatro-angelo-mariani"
+}
+],
+"at": [
+{
+"nome": "teatro",
+"comune_places": "moncalvo-at",
+"sito": "https://comune.moncalvo.at.it/it/vivere/teatro-civico-di-moncalvo",
+"chiave_places": "moncalvo-at--teatro"
+},
+{
+"nome": "castello di piea e parco",
+"comune_places": "piea-at",
+"sito": "https://www.castellodipiea.com/",
+"chiave_places": "piea-at--castello-di-piea-e-parco"
+}
+],
+"pu": [
+{
+"nome": "teatro sanzio",
+"comune_places": "urbino-pu",
+"sito": "https://www.teatrosanzio.it/",
+"chiave_places": "urbino-pu--teatro-sanzio"
+},
+{
+"nome": "museo della marineria washington patrign",
+"comune_places": "pesaro-pu",
+"sito": "https://www.museomarineriapesaro.it/",
+"chiave_places": "pesaro-pu--museo-della-marineria-washington-patrign"
+},
+{
+"nome": "castello brancaleoni e museo civico bran",
+"comune_places": "piobbico-pu",
+"sito": "https://turismo.comune.piobbico.pu.it/contenuti/3455204/castello-brancaleoni",
+"chiave_places": "piobbico-pu--castello-brancaleoni-e-museo-civico-bran"
+}
+],
+"bs": [
+{
+"nome": "museo di santa giulia",
+"comune_places": "brescia-bs",
+"sito": "https://www.bresciamusei.com/",
+"chiave_places": "brescia-bs--museo-di-santa-giulia"
+},
+{
+"nome": "pinacoteca tosio martinengo",
+"comune_places": "brescia-bs",
+"sito": "https://www.bresciamusei.com/",
+"chiave_places": "brescia-bs--pinacoteca-tosio-martinengo"
+},
+{
+"nome": "castello bonoris",
+"comune_places": "montichiari-bs",
+"sito": "https://www.montichiari.it/it/page/castello-bonoris",
+"chiave_places": "montichiari-bs--castello-bonoris"
+},
+{
+"nome": "museo lechi",
+"comune_places": "montichiari-bs",
+"sito": "https://comune.montichiari.bs.it/it/page/museo-lechi",
+"chiave_places": "montichiari-bs--museo-lechi"
+},
+{
+"nome": "pinacoteca laura e antonio pasinetti",
+"comune_places": "montichiari-bs",
+"sito": "https://comune.montichiari.bs.it/it/page/pinacoteca-laura-e-antonio-pasinetti",
+"chiave_places": "montichiari-bs--pinacoteca-laura-e-antonio-pasinetti"
+},
+{
+"nome": "museo demologico giacomo bergomi",
+"comune_places": "montichiari-bs",
+"sito": "https://comune.montichiari.bs.it/it/page/museo-demologico-giacomo-bergomi",
+"chiave_places": "montichiari-bs--museo-demologico-giacomo-bergomi"
+},
+{
+"nome": "torre museo e ossario di san martino del",
+"comune_places": "desenzano-del-garda-bs",
+"sito": "https://www.solferinoesanmartino.it/",
+"chiave_places": "desenzano-del-garda-bs--torre-museo-e-ossario-di-san-martino-del"
+},
+{
+"nome": "rocca visconteo veneta",
+"comune_places": "lonato-del-garda-bs",
+"sito": "https://www.fondazioneugodacomo.it/",
+"chiave_places": "lonato-del-garda-bs--rocca-visconteo-veneta"
+},
+{
+"nome": "casa del podesta fondazione ugo da como",
+"comune_places": "lonato-del-garda-bs",
+"sito": "https://www.fondazioneugodacomo.it/",
+"chiave_places": "lonato-del-garda-bs--casa-del-podesta-fondazione-ugo-da-como"
+},
+{
+"nome": "musa museo di salo",
+"comune_places": "salo-bs",
+"sito": "https://museodisalo.it/",
+"chiave_places": "salo-bs--musa-museo-di-salo"
+},
+{
+"nome": "museo della carta",
+"comune_places": "toscolano-maderno-bs",
+"sito": "https://www.valledellecartiere.it/it/",
+"chiave_places": "toscolano-maderno-bs--museo-della-carta"
+},
+{
+"nome": "musil museo dell energia idroelettrica d",
+"comune_places": "cedegolo-bs",
+"sito": "https://www.musilbrescia.it/it/sedi/musil-cedegolo/",
+"chiave_places": "cedegolo-bs--musil-museo-dell-energia-idroelettrica-d"
+},
+{
+"nome": "museo d arte orientale collezione mazzoc",
+"comune_places": "coccaglio-bs",
+"sito": "https://maomazzocchi.altervista.org/",
+"chiave_places": "coccaglio-bs--museo-d-arte-orientale-collezione-mazzoc"
+},
+{
+"nome": "museo didattico della riserva",
+"comune_places": "ceto-bs",
+"sito": "https://arterupestre.it/",
+"chiave_places": "ceto-bs--museo-didattico-della-riserva"
+},
+{
+"nome": "museo civico archeologico della valle sa",
+"comune_places": "gavardo-bs",
+"sito": "https://www.museoarcheologicogavardo.it/",
+"chiave_places": "gavardo-bs--museo-civico-archeologico-della-valle-sa"
+},
+{
+"nome": "museo il maglio averoldi",
+"comune_places": "ome-bs",
+"sito": "https://www.fondazionemalossi.org/",
+"chiave_places": "ome-bs--museo-il-maglio-averoldi"
+},
+{
+"nome": "casa museo pietro malossi",
+"comune_places": "ome-bs",
+"sito": "https://www.fondazionemalossi.org/",
+"chiave_places": "ome-bs--casa-museo-pietro-malossi"
+},
+{
+"nome": "museo orma broletto di mondaro",
+"comune_places": "pezzaze-bs",
+"sito": "https://www.museoorma.it/",
+"chiave_places": "pezzaze-bs--museo-orma-broletto-di-mondaro"
+},
+{
+"nome": "pinac pinacoteca internazionale dell eta",
+"comune_places": "rezzato-bs",
+"sito": "https://pinac.it/",
+"chiave_places": "rezzato-bs--pinac-pinacoteca-internazionale-dell-eta"
+},
+{
+"nome": "musil museo dell industria e del lavoro",
+"comune_places": "rodengo-saiano-bs",
+"sito": "https://www.musilrodengosaiano.it/",
+"chiave_places": "rodengo-saiano-bs--musil-museo-dell-industria-e-del-lavoro"
+},
+{
+"nome": "museo del marmo",
+"comune_places": "botticino-bs",
+"sito": "https://www.museodelmarmo.it/",
+"chiave_places": "botticino-bs--museo-del-marmo"
+},
+{
+"nome": "museo della guerra bianca in adamello",
+"comune_places": "temu-bs",
+"sito": "https://www.museoguerrabianca.it/",
+"chiave_places": "temu-bs--museo-della-guerra-bianca-in-adamello"
+}
+],
+"vr": [
+{
+"nome": "museo africano",
+"comune_places": "verona-vr",
+"sito": "https://www.museoafricano.org",
+"chiave_places": "verona-vr--museo-africano"
+},
+{
+"nome": "abbazia di san pietro a villanova",
+"comune_places": "san-bonifacio-vr",
+"sito": "https://www.comune.sanbonifacio.vr.it/vivere-il-comune/luoghi/abbazia-benedettina-di-s-pietro-a-villanova/",
+"chiave_places": "san-bonifacio-vr--abbazia-di-san-pietro-a-villanova"
+},
+{
+"nome": "museo civico geopaleontologico abate don",
+"comune_places": "san-bonifacio-vr",
+"sito": "https://www.comune.sanbonifacio.vr.it/vivere-il-comune/luoghi/museo-civico-geopaleontologico-abate-don-giuseppe-dalla-tomba/",
+"chiave_places": "san-bonifacio-vr--museo-civico-geopaleontologico-abate-don"
+},
+{
+"nome": "villa carlotti",
+"comune_places": "san-bonifacio-vr",
+"sito": "https://www.comune.sanbonifacio.vr.it/vivere-il-comune/luoghi/villa-carlotti/",
+"chiave_places": "san-bonifacio-vr--villa-carlotti"
+},
+{
+"nome": "museo paleontologico e preistorico",
+"comune_places": "sant-anna-d-alfaedo-vr",
+"sito": "https://www.visitverona.it/it/luoghi/museo-paleontologico-e-preistorico-di-sant-anna-d-alfaedo",
+"chiave_places": "sant-anna-d-alfaedo-vr--museo-paleontologico-e-preistorico"
+}
+],
+"bg": [
+{
+"nome": "il bernareggi museo diocesano",
+"comune_places": "bergamo-bg",
+"sito": "https://www.fondazionebernareggi.it",
+"chiave_places": "bergamo-bg--il-bernareggi-museo-diocesano"
+},
+{
+"nome": "museo civico di scienze naturali enrico ",
+"comune_places": "bergamo-bg",
+"sito": "https://www.museoscienzebergamo.it/",
+"chiave_places": "bergamo-bg--museo-civico-di-scienze-naturali-enrico-"
+},
+{
+"nome": "palazzo e giardini moroni",
+"comune_places": "bergamo-bg",
+"sito": "https://www.visitbergamo.net/en/oggetto/citta-alta/",
+"chiave_places": "bergamo-bg--palazzo-e-giardini-moroni"
+},
+{
+"nome": "museo donizettiano",
+"comune_places": "bergamo-bg",
+"sito": "https://museodellestorie.bergamo.it/luogo/museo-donizettiano/",
+"chiave_places": "bergamo-bg--museo-donizettiano"
+},
+{
+"nome": "museo del falegname tino sana",
+"comune_places": "almenno-san-bartolomeo-bg",
+"sito": "https://www.museotinosana.it/",
+"chiave_places": "almenno-san-bartolomeo-bg--museo-del-falegname-tino-sana"
+},
+{
+"nome": "mat museo arte tempo e parco nastro azzu",
+"comune_places": "clusone-bg",
+"sito": "https://museoartetempo.it/",
+"chiave_places": "clusone-bg--mat-museo-arte-tempo-e-parco-nastro-azzu"
+},
+{
+"nome": "museo dei tasso e della storia postale",
+"comune_places": "camerata-cornello-bg",
+"sito": "https://www.museodeitasso.com/it/",
+"chiave_places": "camerata-cornello-bg--museo-dei-tasso-e-della-storia-postale"
+},
+{
+"nome": "museo casa di arlecchino",
+"comune_places": "san-giovanni-bianco-bg",
+"sito": "https://www.visitbergamo.net/en/oggetto/harlequin-house-in-oneta/",
+"chiave_places": "san-giovanni-bianco-bg--museo-casa-di-arlecchino"
+},
+{
+"nome": "museo del presepio",
+"comune_places": "dalmine-bg",
+"sito": "https://www.museodelpresepio.com/",
+"chiave_places": "dalmine-bg--museo-del-presepio"
+},
+{
+"nome": "museo del tessile martinelli ginetto",
+"comune_places": "leffe-bg",
+"sito": "https://www.museodeltessile.it/",
+"chiave_places": "leffe-bg--museo-del-tessile-martinelli-ginetto"
+},
+{
+"nome": "museo d arte contemporanea di luzzana do",
+"comune_places": "luzzana-bg",
+"sito": "https://museoluzzana.it/",
+"chiave_places": "luzzana-bg--museo-d-arte-contemporanea-di-luzzana-do"
+},
+{
+"nome": "museo della miniera e dei minerali",
+"comune_places": "oltre-il-colle-bg",
+"sito": "https://www.visitbrembo.it/elemento/museo-della-miniera-e-dei-minerali/",
+"chiave_places": "oltre-il-colle-bg--museo-della-miniera-e-dei-minerali"
+},
+{
+"nome": "museo civico di scienze naturali severo ",
+"comune_places": "villa-d-alme-bg",
+"sito": "https://www.museosini.org/",
+"chiave_places": "villa-d-alme-bg--museo-civico-di-scienze-naturali-severo-"
+}
+],
+"vi": [
+{
+"nome": "teatro olimpico",
+"comune_places": "vicenza-vi",
+"sito": "https://www.teatroolimpico.vicenza.it/",
+"chiave_places": "vicenza-vi--teatro-olimpico"
+},
+{
+"nome": "museo della grappa poli",
+"comune_places": "bassano-del-grappa-vi",
+"sito": "https://www.poligrappa.com",
+"chiave_places": "bassano-del-grappa-vi--museo-della-grappa-poli"
+},
+{
+"nome": "museo civico domenico dal lago",
+"comune_places": "valdagno-vi",
+"sito": "https://museodallago.it/",
+"chiave_places": "valdagno-vi--museo-civico-domenico-dal-lago"
+}
+],
+"al": [
+{
+"nome": "castello dei paleologi",
+"comune_places": "casale-monferrato-al",
+"sito": "https://comune.casale-monferrato.al.it/vivere-il-comune/vivere-casale-monferato/eventi-cultura-turismo/casale-citta-aperta/",
+"chiave_places": "casale-monferrato-al--castello-dei-paleologi"
+},
+{
+"nome": "teatro municipale",
+"comune_places": "casale-monferrato-al",
+"sito": "https://comune.casale-monferrato.al.it/vivere-il-comune/vivere-casale-monferato/eventi-cultura-turismo/casale-citta-aperta/",
+"chiave_places": "casale-monferrato-al--teatro-municipale"
+},
+{
+"nome": "museo dei campionissimi",
+"comune_places": "novi-ligure-al",
+"sito": "https://www.museodeicampionissimi.it/",
+"chiave_places": "novi-ligure-al--museo-dei-campionissimi"
+}
+],
+"pn": [
+{
+"nome": "centro visite del parco l avifauna del p",
+"comune_places": "andreis-pn",
+"sito": "https://www.parcodolomitifriulane.it/",
+"chiave_places": "andreis-pn--centro-visite-del-parco-l-avifauna-del-p"
+},
+{
+"nome": "museo dell emigrazione museo della vita ",
+"comune_places": "cavasso-nuovo-pn",
+"sito": "https://museoemigrazione-cavasso.regione.fvg.it/",
+"chiave_places": "cavasso-nuovo-pn--museo-dell-emigrazione-museo-della-vita-"
+},
+{
+"nome": "centro visite del parco la fauna del par",
+"comune_places": "cimolais-pn",
+"sito": "https://www.parcodolomitifriulane.it/",
+"chiave_places": "cimolais-pn--centro-visite-del-parco-la-fauna-del-par"
+},
+{
+"nome": "centro visite e museo casa clautana",
+"comune_places": "claut-pn",
+"sito": "https://www.parcodolomitifriulane.it/",
+"chiave_places": "claut-pn--centro-visite-e-museo-casa-clautana"
+},
+{
+"nome": "museo della grotta",
+"comune_places": "clauzetto-pn",
+"sito": "https://www.grottedipradis.it/",
+"chiave_places": "clauzetto-pn--museo-della-grotta"
+},
+{
+"nome": "centro visite del parco di poffabro",
+"comune_places": "frisanco-pn",
+"sito": "https://www.parcodolomitifriulane.it/",
+"chiave_places": "frisanco-pn--centro-visite-del-parco-di-poffabro"
+}
+],
+"po": [
+{
+"nome": "museo della deportazione e resistenza",
+"comune_places": "prato-po",
+"sito": "https://www.museodelladeportazione.it/",
+"chiave_places": "prato-po--museo-della-deportazione-e-resistenza"
+}
+],
+"is": [
+{
+"nome": "pontificia fonderia marinelli e museo st",
+"comune_places": "agnone-is",
+"sito": "https://campanemarinelli.com/",
+"chiave_places": "agnone-is--pontificia-fonderia-marinelli-e-museo-st"
+}
+],
+"vt": [
+{
+"nome": "museo archeologico nazionale palazzo vit",
+"comune_places": "tarquinia-vt",
+"sito": "https://www.visitlazio.com/en/tarquinia/",
+"chiave_places": "tarquinia-vt--museo-archeologico-nazionale-palazzo-vit"
+},
+{
+"nome": "opera bosco museo di arte nella natura",
+"comune_places": "calcata-vt",
+"sito": "https://www.operabosco.eu/",
+"chiave_places": "calcata-vt--opera-bosco-museo-di-arte-nella-natura"
+},
+{
+"nome": "villa caviciana",
+"comune_places": "gradoli-vt",
+"sito": "https://fondoambiente.it/luoghi/villa-caviciana",
+"chiave_places": "gradoli-vt--villa-caviciana"
+},
+{
+"nome": "museo delle tradizioni popolari",
+"comune_places": "canepina-vt",
+"sito": "https://www.comune.canepina.vt.it/home/vivere/luoghi/Luogo-3.html",
+"chiave_places": "canepina-vt--museo-delle-tradizioni-popolari"
+},
+{
+"nome": "museo della navigazione nelle acque inte",
+"comune_places": "capodimonte-vt",
+"sito": "https://comune.capodimonte.vt.it/luoghi/2488332/museo-navigazione",
+"chiave_places": "capodimonte-vt--museo-della-navigazione-nelle-acque-inte"
+},
+{
+"nome": "museo della preistoria della tuscia e ro",
+"comune_places": "valentano-vt",
+"sito": "https://www.museovalentano.it/",
+"chiave_places": "valentano-vt--museo-della-preistoria-della-tuscia-e-ro"
+},
+{
+"nome": "abbazia di santa maria di falleri",
+"comune_places": "fabrica-di-roma-vt",
+"sito": "https://www.comune.fabricadiroma.vt.it/home/info/argomenti/058.html",
+"chiave_places": "fabrica-di-roma-vt--abbazia-di-santa-maria-di-falleri"
+}
+],
+"mi": [
+{
+"nome": "museo del duomo",
+"comune_places": "milano-mi",
+"sito": "https://www.duomomilano.it/cultura-e-arte/museo-del-duomo/",
+"chiave_places": "milano-mi--museo-del-duomo"
+},
+{
+"nome": "pinacoteca di brera",
+"comune_places": "milano-mi",
+"sito": "https://pinacotecabrera.org/",
+"chiave_places": "milano-mi--pinacoteca-di-brera"
+},
+{
+"nome": "museo nazionale della scienza e della te",
+"comune_places": "milano-mi",
+"sito": "https://www.museoscienza.org/it",
+"chiave_places": "milano-mi--museo-nazionale-della-scienza-e-della-te"
+},
+{
+"nome": "biblioteca e pinacoteca ambrosiana",
+"comune_places": "milano-mi",
+"sito": "https://www.ambrosiana.it/",
+"chiave_places": "milano-mi--biblioteca-e-pinacoteca-ambrosiana"
+},
+{
+"nome": "museo bagatti valsecchi",
+"comune_places": "milano-mi",
+"sito": "https://www.museobagattivalsecchi.org/",
+"chiave_places": "milano-mi--museo-bagatti-valsecchi"
+},
+{
+"nome": "villa necchi campiglio",
+"comune_places": "milano-mi",
+"sito": "https://fondoambiente.it/villa-necchi-campiglio-eng/",
+"chiave_places": "milano-mi--villa-necchi-campiglio"
+},
+{
+"nome": "casa museo boschi di stefano",
+"comune_places": "milano-mi",
+"sito": "https://www.fondazioneboschidistefano.it",
+"chiave_places": "milano-mi--casa-museo-boschi-di-stefano"
+},
+{
+"nome": "gallerie d italia",
+"comune_places": "milano-mi",
+"sito": "https://www.gallerieditalia.com/it/homepage/milano/",
+"chiave_places": "milano-mi--gallerie-d-italia"
+},
+{
+"nome": "adi design museum",
+"comune_places": "milano-mi",
+"sito": "https://www.adidesignmuseum.org/en/",
+"chiave_places": "milano-mi--adi-design-museum"
+},
+{
+"nome": "palazzo citterio",
+"comune_places": "milano-mi",
+"sito": "https://pinacotecabrera.org/",
+"chiave_places": "milano-mi--palazzo-citterio"
+},
+{
+"nome": "fondazione luigi rovati museo d arte",
+"comune_places": "milano-mi",
+"sito": "https://www.fondazioneluigirovati.org/",
+"chiave_places": "milano-mi--fondazione-luigi-rovati-museo-d-arte"
+},
+{
+"nome": "biblioteca nazionale braidense",
+"comune_places": "milano-mi",
+"sito": "https://bibliotecabraidense.org/",
+"chiave_places": "milano-mi--biblioteca-nazionale-braidense"
+},
+{
+"nome": "centro culturale di milano",
+"comune_places": "milano-mi",
+"sito": "https://www.centroculturaledimilano.it/",
+"chiave_places": "milano-mi--centro-culturale-di-milano"
+},
+{
+"nome": "galleria san fedele",
+"comune_places": "milano-mi",
+"sito": "https://www.sanfedele.net",
+"chiave_places": "milano-mi--galleria-san-fedele"
+},
+{
+"nome": "fondazione luciana matalon",
+"comune_places": "milano-mi",
+"sito": "https://www.fondazionematalon.org/",
+"chiave_places": "milano-mi--fondazione-luciana-matalon"
+},
+{
+"nome": "galleria monica de cardenas",
+"comune_places": "milano-mi",
+"sito": "https://www.monicadecardenas.com/",
+"chiave_places": "milano-mi--galleria-monica-de-cardenas"
+},
+{
+"nome": "galleria m77",
+"comune_places": "milano-mi",
+"sito": "https://m77gallery.com",
+"chiave_places": "milano-mi--galleria-m77"
+},
+{
+"nome": "mic museo interattivo del cinema",
+"comune_places": "milano-mi",
+"sito": "https://www.cinetecamilano.it/",
+"chiave_places": "milano-mi--mic-museo-interattivo-del-cinema"
+},
+{
+"nome": "museo della permanente",
+"comune_places": "milano-mi",
+"sito": "https://www.lapermanente.it/",
+"chiave_places": "milano-mi--museo-della-permanente"
+},
+{
+"nome": "fondazione arnaldo pomodoro",
+"comune_places": "milano-mi",
+"sito": "https://www.fondazionearnaldopomodoro.it/",
+"chiave_places": "milano-mi--fondazione-arnaldo-pomodoro"
+},
+{
+"nome": "osservatorio fondazione prada",
+"comune_places": "milano-mi",
+"sito": "https://www.fondazioneprada.org/",
+"chiave_places": "milano-mi--osservatorio-fondazione-prada"
+},
+{
+"nome": "palazzo marino",
+"comune_places": "milano-mi",
+"sito": "https://www.comune.milano.it/servizi/cultura/visitare-palazzo-marino",
+"chiave_places": "milano-mi--palazzo-marino"
+},
+{
+"nome": "monastero e museo dell abbazia",
+"comune_places": "morimondo-mi",
+"sito": "https://www.abbaziamorimondo.it/",
+"chiave_places": "morimondo-mi--monastero-e-museo-dell-abbazia"
+},
+{
+"nome": "mumac museo della macchina per caffe",
+"comune_places": "binasco-mi",
+"sito": "https://www.mumac.it",
+"chiave_places": "binasco-mi--mumac-museo-della-macchina-per-caffe"
+},
+{
+"nome": "villa ghirlanda silva e parco storico",
+"comune_places": "cinisello-balsamo-mi",
+"sito": "https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique3839",
+"chiave_places": "cinisello-balsamo-mi--villa-ghirlanda-silva-e-parco-storico"
+},
+{
+"nome": "munaf museo nazionale di fotografia",
+"comune_places": "cinisello-balsamo-mi",
+"sito": "https://www.musei.regione.lombardia.it/wps/portal/site/musei-riconosciuti-in-lombardia/ricerca-musei/dettagliostruttura/MI/munaf-cinisello-balsamo",
+"chiave_places": "cinisello-balsamo-mi--munaf-museo-nazionale-di-fotografia"
+},
+{
+"nome": "palazzi di villa visconti borromeo litta",
+"comune_places": "lainate-mi",
+"sito": "https://www.villalittalainate.it/",
+"chiave_places": "lainate-mi--palazzi-di-villa-visconti-borromeo-litta"
+},
+{
+"nome": "ninfeo di villa litta palazzo delle acqu",
+"comune_places": "lainate-mi",
+"sito": "https://www.villalittalainate.it/",
+"chiave_places": "lainate-mi--ninfeo-di-villa-litta-palazzo-delle-acqu"
+},
+{
+"nome": "kartell museo",
+"comune_places": "noviglio-mi",
+"sito": "https://www.kartell.com/it/it/ktit/st/museo",
+"chiave_places": "noviglio-mi--kartell-museo"
+},
+{
+"nome": "cascina del castellazzo",
+"comune_places": "noviglio-mi",
+"sito": "https://www.comune.noviglio.mi.it/it/vivere/cascina-del-castellazzo",
+"chiave_places": "noviglio-mi--cascina-del-castellazzo"
+}
+],
+"me": [
+{
+"nome": "villa romana di patti e antiquarium",
+"comune_places": "patti-me",
+"sito": "https://www.visitsicily.info/patti/",
+"chiave_places": "patti-me--villa-romana-di-patti-e-antiquarium"
+},
+{
+"nome": "villa piccolo casa museo",
+"comune_places": "capo-d-orlando-me",
+"sito": "https://www.fondazionepiccolo.it/villa-piccolo/",
+"chiave_places": "capo-d-orlando-me--villa-piccolo-casa-museo"
+},
+{
+"nome": "museo archeologico regionale eoliano lui",
+"comune_places": "lipari-me",
+"sito": "https://parchiarcheologici.regione.sicilia.it/isole-eolie/en/",
+"chiave_places": "lipari-me--museo-archeologico-regionale-eoliano-lui"
+},
+{
+"nome": "parco letterario salvatore quasimodo",
+"comune_places": "roccalumera-me",
+"sito": "https://www.parcoquasimodo.it/",
+"chiave_places": "roccalumera-me--parco-letterario-salvatore-quasimodo"
+},
+{
+"nome": "castello rufo ruffo e museo",
+"comune_places": "scaletta-zanclea-me",
+"sito": "https://www.cittametropolitana.me.it/il-territorio/i-comuni/scaletta-zanclea/",
+"chiave_places": "scaletta-zanclea-me--castello-rufo-ruffo-e-museo"
+}
+],
+"im": [
+{
+"nome": "castello dei doria",
+"comune_places": "dolceacqua-im",
+"sito": "https://www.visitdolceacqua.it/castello-dei-doria-dolceacqua/",
+"chiave_places": "dolceacqua-im--castello-dei-doria"
+},
+{
+"nome": "museo etnografico e della stregoneria",
+"comune_places": "triora-im",
+"sito": "https://www.museotriora.it",
+"chiave_places": "triora-im--museo-etnografico-e-della-stregoneria"
+},
+{
+"nome": "casa e collezione laura",
+"comune_places": "ospedaletti-im",
+"sito": "https://fondoambiente.it/luoghi/casa-e-collezione-laura",
+"chiave_places": "ospedaletti-im--casa-e-collezione-laura"
+},
+{
+"nome": "museo civico marm",
+"comune_places": "diano-marina-im",
+"sito": "https://turismo.dianomarina.im.it/it/cultura/museo-civico",
+"chiave_places": "diano-marina-im--museo-civico-marm"
+}
+],
+"ge": [
+{
+"nome": "musei di strada nuova palazzo rosso pala",
+"comune_places": "genova-ge",
+"sito": "https://www.visitgenoa.it/it",
+"chiave_places": "genova-ge--musei-di-strada-nuova-palazzo-rosso-pala"
+},
+{
+"nome": "palazzo reale",
+"comune_places": "genova-ge",
+"sito": "https://www.visitgenoa.it/it",
+"chiave_places": "genova-ge--palazzo-reale"
+},
+{
+"nome": "galleria nazionale di palazzo spinola",
+"comune_places": "genova-ge",
+"sito": "https://www.visitgenoa.it/it",
+"chiave_places": "genova-ge--galleria-nazionale-di-palazzo-spinola"
+},
+{
+"nome": "villa del principe",
+"comune_places": "genova-ge",
+"sito": "https://www.doriapamphilj.it/genova/",
+"chiave_places": "genova-ge--villa-del-principe"
+},
+{
+"nome": "complesso di santa maria di castello",
+"comune_places": "genova-ge",
+"sito": "https://www.santamariadicastello.it",
+"chiave_places": "genova-ge--complesso-di-santa-maria-di-castello"
+},
+{
+"nome": "mei museo nazionale dell emigrazione ita",
+"comune_places": "genova-ge",
+"sito": "https://www.visitgenoa.it/it",
+"chiave_places": "genova-ge--mei-museo-nazionale-dell-emigrazione-ita"
+},
+{
+"nome": "museo garibaldino di villa spinola",
+"comune_places": "genova-ge",
+"sito": "https://www.museogaribaldino.it/",
+"chiave_places": "genova-ge--museo-garibaldino-di-villa-spinola"
+},
+{
+"nome": "museo della carta di mele cartiera sbara",
+"comune_places": "mele-ge",
+"sito": "https://www.museocartamele.it/",
+"chiave_places": "mele-ge--museo-della-carta-di-mele-cartiera-sbara"
+},
+{
+"nome": "museo passatempo",
+"comune_places": "rossiglione-ge",
+"sito": "https://www.museopassatempo.it/",
+"chiave_places": "rossiglione-ge--museo-passatempo"
+},
+{
+"nome": "villa durazzo centurione e parco",
+"comune_places": "santa-margherita-ligure-ge",
+"sito": "https://www.villadurazzo.it",
+"chiave_places": "santa-margherita-ligure-ge--villa-durazzo-centurione-e-parco"
+},
+{
+"nome": "abbazia di san girolamo della cervara",
+"comune_places": "santa-margherita-ligure-ge",
+"sito": "https://www.cervara.it/",
+"chiave_places": "santa-margherita-ligure-ge--abbazia-di-san-girolamo-della-cervara"
+},
+{
+"nome": "museo scampoli multimediali camillo sbar",
+"comune_places": "santa-margherita-ligure-ge",
+"sito": "https://www.villadurazzo.it",
+"chiave_places": "santa-margherita-ligure-ge--museo-scampoli-multimediali-camillo-sbar"
+}
+],
+"pr": [
+{
+"nome": "teatro farnese",
+"comune_places": "parma-pr",
+"sito": "https://complessopilotta.it/en/tickets-fares/",
+"chiave_places": "parma-pr--teatro-farnese"
+},
+{
+"nome": "battistero e museo diocesano",
+"comune_places": "parma-pr",
+"sito": "https://www.piazzaduomoparma.com/",
+"chiave_places": "parma-pr--battistero-e-museo-diocesano"
+},
+{
+"nome": "teatro regio",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--teatro-regio"
+},
+{
+"nome": "casa natale e museo arturo toscanini",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--casa-natale-e-museo-arturo-toscanini"
+},
+{
+"nome": "museo glauco lombardi",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--museo-glauco-lombardi"
+},
+{
+"nome": "castello dei burattini museo giordano fe",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--castello-dei-burattini-museo-giordano-fe"
+},
+{
+"nome": "museo bodoni",
+"comune_places": "parma-pr",
+"sito": "https://complessopilotta.it/",
+"chiave_places": "parma-pr--museo-bodoni"
+},
+{
+"nome": "pinacoteca stuard",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--pinacoteca-stuard"
+},
+{
+"nome": "casa della musica e museo dell opera",
+"comune_places": "parma-pr",
+"sito": "https://emiliaromagnaturismo.it/en/towns/parma",
+"chiave_places": "parma-pr--casa-della-musica-e-museo-dell-opera"
+},
+{
+"nome": "museo d arte cinese ed etnografico",
+"comune_places": "parma-pr",
+"sito": "https://www.museocineseparma.org/",
+"chiave_places": "parma-pr--museo-d-arte-cinese-ed-etnografico"
+},
+{
+"nome": "palazzo tarasconi",
+"comune_places": "parma-pr",
+"sito": "https://palazzotarasconi.it/",
+"chiave_places": "parma-pr--palazzo-tarasconi"
+},
+{
+"nome": "castello di torrechiara",
+"comune_places": "langhirano-pr",
+"sito": "https://complessopilotta.it/en/tickets-fares/",
+"chiave_places": "langhirano-pr--castello-di-torrechiara"
+},
+{
+"nome": "museo ettore guatelli",
+"comune_places": "collecchio-pr",
+"sito": "https://museoguatelli.it/",
+"chiave_places": "collecchio-pr--museo-ettore-guatelli"
+},
+{
+"nome": "museo del pomodoro",
+"comune_places": "collecchio-pr",
+"sito": "https://pomodoro.museidelcibo.it/en",
+"chiave_places": "collecchio-pr--museo-del-pomodoro"
+},
+{
+"nome": "museo della pasta",
+"comune_places": "collecchio-pr",
+"sito": "https://pasta.museidelcibo.it/en/",
+"chiave_places": "collecchio-pr--museo-della-pasta"
+},
+{
+"nome": "museo della vasca votiva",
+"comune_places": "noceto-pr",
+"sito": "https://vascavotivadinoceto.it",
+"chiave_places": "noceto-pr--museo-della-vasca-votiva"
+},
+{
+"nome": "fondazione magnani rocca",
+"comune_places": "traversetolo-pr",
+"sito": "https://www.magnanirocca.it/",
+"chiave_places": "traversetolo-pr--fondazione-magnani-rocca"
+}
+],
+"vb": [
+{
+"nome": "giardini botanici di villa taranto",
+"comune_places": "verbania-vb",
+"sito": "https://www.villataranto.it/",
+"chiave_places": "verbania-vb--giardini-botanici-di-villa-taranto"
+},
+{
+"nome": "museo del paesaggio",
+"comune_places": "verbania-vb",
+"sito": "https://www.museodelpaesaggio.it/",
+"chiave_places": "verbania-vb--museo-del-paesaggio"
+},
+{
+"nome": "museo parrocchiale di arte sacra",
+"comune_places": "ornavasso-vb",
+"sito": "https://www.distrettolaghi.it/en/experiences/art-culture-faith/museums/museo-parrocchiale-di-arte-sacra",
+"chiave_places": "ornavasso-vb--museo-parrocchiale-di-arte-sacra"
+},
+{
+"nome": "museo partigiano alfredo di dio",
+"comune_places": "ornavasso-vb",
+"sito": "https://www.distrettolaghi.it/en/experiences/art-culture-faith/museums/alfredo-di-dio-museum-of-resistance",
+"chiave_places": "ornavasso-vb--museo-partigiano-alfredo-di-dio"
+},
+{
+"nome": "isola bella e palazzo borromeo",
+"comune_places": "stresa-vb",
+"sito": "https://terreborromeo.it/",
+"chiave_places": "stresa-vb--isola-bella-e-palazzo-borromeo"
+},
+{
+"nome": "isola madre e palazzo borromeo",
+"comune_places": "stresa-vb",
+"sito": "https://terreborromeo.it/",
+"chiave_places": "stresa-vb--isola-madre-e-palazzo-borromeo"
+},
+{
+"nome": "museo dell ombrello e del parasole",
+"comune_places": "gignese-vb",
+"sito": "https://www.museodellombrello.org/",
+"chiave_places": "gignese-vb--museo-dell-ombrello-e-del-parasole"
+},
+{
+"nome": "museo etnografico di gurro e della valle",
+"comune_places": "gurro-vb",
+"sito": "https://museogurro.wixsite.com/museogurro",
+"chiave_places": "gurro-vb--museo-etnografico-di-gurro-e-della-valle"
+},
+{
+"nome": "museo la ca di feman da la piaza",
+"comune_places": "villette-vb",
+"sito": "https://www.provillette.it/museo",
+"chiave_places": "villette-vb--museo-la-ca-di-feman-da-la-piaza"
+}
+],
+"tv": [
+{
+"nome": "casa museo di giovanni battista cima",
+"comune_places": "conegliano-tv",
+"sito": "https://www.fondazionegbcima.com/index-cima.html",
+"chiave_places": "conegliano-tv--casa-museo-di-giovanni-battista-cima"
+},
+{
+"nome": "museo casa giorgione",
+"comune_places": "castelfranco-veneto-tv",
+"sito": "https://www.museocasagiorgione.it/",
+"chiave_places": "castelfranco-veneto-tv--museo-casa-giorgione"
+},
+{
+"nome": "sentiero natura dei prai",
+"comune_places": "castello-di-godego-tv",
+"sito": "https://www.comune.castellodigodego.tv.it/vivere-il-comune/territorio/tappe-sentiero-natura-prai/",
+"chiave_places": "castello-di-godego-tv--sentiero-natura-dei-prai"
+},
+{
+"nome": "villa di maser villa barbaro",
+"comune_places": "maser-tv",
+"sito": "https://www.villadimaser.it",
+"chiave_places": "maser-tv--villa-di-maser-villa-barbaro"
+},
+{
+"nome": "casa natale e museo di san pio x",
+"comune_places": "riese-pio-x-tv",
+"sito": "https://www.fondazionegiuseppesarto.it/",
+"chiave_places": "riese-pio-x-tv--casa-natale-e-museo-di-san-pio-x"
+},
+{
+"nome": "castello di roncade villa castello giust",
+"comune_places": "roncade-tv",
+"sito": "https://www.castellodironcade.com/",
+"chiave_places": "roncade-tv--castello-di-roncade-villa-castello-giust"
+}
+],
+"sp": [
+{
+"nome": "villa rezzola",
+"comune_places": "lerici-sp",
+"sito": "https://fondoambiente.it/luoghi/villa-rezzola",
+"chiave_places": "lerici-sp--villa-rezzola"
+}
+],
+"cl": [
+{
+"nome": "museo dei relitti greci",
+"comune_places": "gela-cl",
+"sito": "https://parchiarcheologici.regione.sicilia.it/gela/en/",
+"chiave_places": "gela-cl--museo-dei-relitti-greci"
+},
+{
+"nome": "museo archeologico regionale di gela",
+"comune_places": "gela-cl",
+"sito": "https://parchiarcheologici.regione.sicilia.it/gela/en/",
+"chiave_places": "gela-cl--museo-archeologico-regionale-di-gela"
+}
+],
+"va": [
+{
+"nome": "villa e collezione panza",
+"comune_places": "varese-va",
+"sito": "https://fondoambiente.it/luoghi/villa-e-collezione-panza",
+"chiave_places": "varese-va--villa-e-collezione-panza"
+},
+{
+"nome": "fondazione marcello morandini",
+"comune_places": "varese-va",
+"sito": "https://www.fondazionemarcellomorandini.com/",
+"chiave_places": "varese-va--fondazione-marcello-morandini"
+},
+{
+"nome": "mils museo delle industrie e del lavoro ",
+"comune_places": "saronno-va",
+"sito": "https://www.museomils.it/",
+"chiave_places": "saronno-va--mils-museo-delle-industrie-e-del-lavoro-"
+},
+{
+"nome": "fondazione bandera per l arte",
+"comune_places": "busto-arsizio-va",
+"sito": "https://www.fondazionebandera.it/",
+"chiave_places": "busto-arsizio-va--fondazione-bandera-per-l-arte"
+},
+{
+"nome": "villa della porta bozzolo",
+"comune_places": "casalzuigno-va",
+"sito": "https://fondoambiente.it/luoghi/villa-della-porta-bozzolo/visita",
+"chiave_places": "casalzuigno-va--villa-della-porta-bozzolo"
+},
+{
+"nome": "ma ga museo arte gallarate",
+"comune_places": "gallarate-va",
+"sito": "https://www.museomaga.it/",
+"chiave_places": "gallarate-va--ma-ga-museo-arte-gallarate"
+},
+{
+"nome": "civico museo parisi valle",
+"comune_places": "maccagno-con-pino-e-veddasca-va",
+"sito": "https://museoparisivalle.it/",
+"chiave_places": "maccagno-con-pino-e-veddasca-va--civico-museo-parisi-valle"
+},
+{
+"nome": "museo civico dei fossili di besano",
+"comune_places": "besano-va",
+"sito": "https://museodibesano.it/",
+"chiave_places": "besano-va--museo-civico-dei-fossili-di-besano"
+},
+{
+"nome": "museo preistorico dell isolino virginia",
+"comune_places": "biandronno-va",
+"sito": "https://isolinovirginia.it/",
+"chiave_places": "biandronno-va--museo-preistorico-dell-isolino-virginia"
+},
+{
+"nome": "villa cagnola e parco",
+"comune_places": "gazzada-schianno-va",
+"sito": "https://villacagnola.com/",
+"chiave_places": "gazzada-schianno-va--villa-cagnola-e-parco"
+},
+{
+"nome": "collezione d arte di villa cagnola",
+"comune_places": "gazzada-schianno-va",
+"sito": "https://villacagnola.com/",
+"chiave_places": "gazzada-schianno-va--collezione-d-arte-di-villa-cagnola"
+},
+{
+"nome": "museo civico floriano bodini",
+"comune_places": "gemonio-va",
+"sito": "https://www.museobodini.it/",
+"chiave_places": "gemonio-va--museo-civico-floriano-bodini"
+},
+{
+"nome": "civico museo di storia naturale",
+"comune_places": "jerago-con-orago-va",
+"sito": "https://comune.jeragoconorago.va.it/vivere-il-comune/luoghi/civico-museo-di-storia-naturale/",
+"chiave_places": "jerago-con-orago-va--civico-museo-di-storia-naturale"
+},
+{
+"nome": "museo civico di scienze naturali mario r",
+"comune_places": "malnate-va",
+"sito": "https://comune.malnate.va.it/museo-di-scienze-naturali-mario-realini/",
+"chiave_places": "malnate-va--museo-civico-di-scienze-naturali-mario-r"
+},
+{
+"nome": "villa ricci montevecchio",
+"comune_places": "samarate-va",
+"sito": "https://fondoambiente.it/eventi/viaggio-nella-storia-di-villa-ricci-montevecchio",
+"chiave_places": "samarate-va--villa-ricci-montevecchio"
+}
+],
+"mt": [
+{
+"nome": "museo laboratorio della civilta contadin",
+"comune_places": "matera-mt",
+"sito": "https://museolaboratorio.it",
+"chiave_places": "matera-mt--museo-laboratorio-della-civilta-contadin"
+},
+{
+"nome": "museo archeologico nazionale domenico ri",
+"comune_places": "matera-mt",
+"sito": "https://www.museonazionaledimatera.it/",
+"chiave_places": "matera-mt--museo-archeologico-nazionale-domenico-ri"
+}
+]
+}
+}

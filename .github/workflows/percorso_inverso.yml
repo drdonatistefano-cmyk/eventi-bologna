@@ -1,0 +1,35 @@
+name: Percorso inverso
+# 15/12/2026 (Stefano: «fai il percorso inverso: teatri, musei, palazzi, palazzetti, multisale, chiese sconsacrate… usa quelli di
+# Places»): per i luoghi con un sito proprio, le province più povere prima, si cerca un calendario leggibile dal programma.
+# Ogni domenica (prima del giro del lunedì), fino a 900 siti; un sito già visto non si rivede per 60 giorni. Gratis.
+on:
+  schedule:
+    - cron: "23 2 * * 0"   # domenica alle 3:23 ora italiana (inverno)
+  workflow_dispatch:
+    inputs:
+      sigle: { description: "Sigle separate da spazi (vuoto = tutte, le più povere prima)", required: false, default: "" }
+      massimo: { description: "Quanti siti guardare al massimo", required: false, default: "900" }
+  push:   # prova sui rami delle fonti quando cambia il programma
+    branches: ["claude/events-fonti-*"]
+    paths: ["scripts/percorso_inverso.py", ".github/workflows/percorso_inverso.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: percorso-inverso-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  percorso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Percorso inverso
+        run: |
+          A="--massimo ${{ github.event.inputs.massimo || '900' }}"
+          if [ -n "${{ github.event.inputs.sigle }}" ]; then A="$A --sigle '${{ github.event.inputs.sigle }}'"; fi
+          eval python3 -u scripts/percorso_inverso.py $A
+      - name: Salva
+        run: bash scripts/salva.sh "Percorso inverso $(date +%F)" dati/percorso_inverso.json
