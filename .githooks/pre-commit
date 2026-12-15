@@ -5,3 +5,8 @@
 if git diff --cached --name-only | grep -qE '^\.github/workflows/|^scripts/.*\.sh$|^scripts/prova_sintassi_flussi\.py$'; then
   python3 scripts/prova_sintassi_flussi.py || { echo "COMMIT FERMATO: correggere i flussi (python3 scripts/prova_sintassi_flussi.py)"; exit 1; }
 fi
+# 15/12/2026 (Cobra, «fai in modo che non si verifichino più»): la mappa delle fonti è cambiata ma dati/sentinella.json no, e
+# prova_verifica cadeva la notte dopo. Ora la sentinella si rigenera dalla mappa e entra nello stesso commit.
+if git diff --cached --name-only | grep -qE '^dati/fonti\.json$|^scripts/fonti\.py$'; then
+  python3 scripts/fonti.py --scrivi >/dev/null && git add dati/sentinella.json
+fi
