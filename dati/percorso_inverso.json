@@ -1,0 +1,1766 @@
+{
+"province": {
+"bo": [
+{
+"nome": "Museo diocesano di San Petronio",
+"comune": "Bologna",
+"cat": "museo",
+"sito": "http://www.basilicadisanpetronio.org/basilica/museo/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.basilicadisanpetronio.org/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo Cesare Mattei – Sezione Elettromeopatia",
+"comune": "Castel di Casio",
+"cat": "museo",
+"sito": "https://www.gruppostudicesaremattei.com/museo-cesare-mattei/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.gruppostudicesaremattei.com/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Collezione Battilani",
+"comune": "Imola",
+"cat": "museo",
+"sito": "https://www.motorvalley.it/collezioni/collezione-battilani",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.motorvalley.it/wp-json/wp/v2/event",
+"futuri": 0,
+"tipo": "event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo diocesano Pio IX",
+"comune": "Imola",
+"cat": "museo",
+"sito": "https://visitareimola.it/museo-diocesano/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://visitareimola.it/wp-json/wp/v2/event_listing",
+"futuri": 0,
+"tipo": "event_listing"
+},
+{
+"metodo": "jsonld",
+"url": "https://visitareimola.it/stagione/",
+"futuri": 1
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Rocca Sforzesca - Collezioni d'armi e di ceramiche",
+"comune": "Imola",
+"cat": "museo",
+"sito": "https://imolamusei.it/rocca-sforzesca/collezione-darmi/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://imolamusei.it/wp-json/wp/v2/mostre",
+"futuri": 0,
+"tipo": "mostre"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo etnografico \"G. Carpani\"",
+"comune": "Lizzano in Belvedere",
+"cat": "museo",
+"sito": "https://www.cornoallescale.net/musei/museo-di-poggiolforato",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.cornoallescale.net/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+},
+{
+"metodo": "jsonld",
+"url": "https://www.cornoallescale.net/events/",
+"futuri": 5
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Fondazione Massimo e Sonia Cirulli",
+"comune": "San Lazzaro di Savena",
+"cat": "museo",
+"sito": "https://fondazionecirulli.org/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://fondazionecirulli.org/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Collezione di moto Bruno Nigelli",
+"comune": "Zola Predosa",
+"cat": "museo",
+"sito": "http://www.collezionenigelli.com/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.collezionenigelli.com/wp-json/wp/v2/event",
+"futuri": 0,
+"tipo": "event"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"su": [
+{
+"nome": "Museo Sa Corona Arrubia",
+"comune": "Collinas",
+"cat": "museo",
+"sito": "http://www.museosacoronarrubia.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.museosacoronarrubia.it/wp-json/wp/v2/mostra",
+"futuri": 0,
+"tipo": "mostra"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo del Cavallino della Giara",
+"comune": "Genoni",
+"cat": "museo",
+"sito": "https://museocavallinodellagiara.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "tribe",
+"url": "https://museocavallinodellagiara.it/",
+"futuri": 1
+},
+{
+"metodo": "ics",
+"url": "https://museocavallinodellagiara.it/?ical=1",
+"futuri": 5
+},
+{
+"metodo": "jsonld",
+"url": "https://museocavallinodellagiara.it/eventi/",
+"futuri": 2
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Montessu",
+"comune": "Villaperuccio",
+"cat": "museo",
+"sito": "https://www.sistemamuseo.it/ita/2/musei/277/villaperuccio-sardegna-parco-archeologico-di-montessu/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.sistemamuseo.it/wp-json/wp/v2/events",
+"futuri": 0,
+"tipo": "events"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"nu": [
+{
+"nome": "Casa Museo di Grazia Deledda",
+"comune": "Nuoro",
+"cat": "museo",
+"sito": "https://www.mancaspazio.com/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.mancaspazio.com/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo d'arte della provincia di Nuoro",
+"comune": "Nùgoro/Nuoro",
+"cat": "museo",
+"sito": "http://www.museoman.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "ics",
+"url": "http://www.museoman.it/?ical=1",
+"futuri": 4
+},
+{
+"metodo": "jsonld",
+"url": "http://www.museoman.it/eventi/",
+"futuri": 4
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo Costantino Nivola",
+"comune": "Sarule",
+"cat": "museo",
+"sito": "https://www.museonivola.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.museonivola.it/wp-json/wp/v2/wp_events",
+"futuri": 0,
+"tipo": "wp_events"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"pz": [
+{
+"nome": "Cineteatro Don Bosco",
+"comune": "Potenza",
+"cat": "cinema",
+"sito": "http://www.cineteatrodonbosco.com",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "ics",
+"url": "http://www.cineteatrodonbosco.com/?ical=1",
+"futuri": 14
+}
+],
+"visto": "2026-12-15"
+}
+],
+"rg": [
+{
+"nome": "Museo d'Arte Contemporanea del Carmine - MACC",
+"comune": "Scicli",
+"cat": "museo",
+"sito": "https://maccscicli.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://maccscicli.it/wp-json/wp/v2/event",
+"futuri": 0,
+"tipo": "event"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"or": [
+{
+"nome": "nuraghe Losa",
+"comune": "Abbasanta",
+"cat": "museo",
+"sito": "http://www.nuraghelosa.net",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.nuraghelosa.net/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "casa aragonese",
+"comune": "Fordongianus",
+"cat": "museo",
+"sito": "http://www.forumtraiani.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.forumtraiani.it/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo Diocesano Arborense",
+"comune": "Oristano",
+"cat": "museo",
+"sito": "https://www.museodiocesanoarborense.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.museodiocesanoarborense.it/wp-json/wp/v2/tc_events",
+"futuri": 0,
+"tipo": "tc_events"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"ms": [
+{
+"nome": "Museo Gigi Guadagnucci",
+"comune": "",
+"cat": "museo",
+"sito": "https://www.museoguadagnucci.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "tribe",
+"url": "https://www.museoguadagnucci.it/",
+"futuri": 1
+},
+{
+"metodo": "ics",
+"url": "https://www.museoguadagnucci.it/?ical=1",
+"futuri": 1
+}
+],
+"visto": "2026-12-15"
+}
+],
+"bn": [
+{
+"nome": "Museo Padre Pio di Pietrelcina",
+"comune": "Pietrelcina",
+"cat": "museo",
+"sito": "https://www.cappuccinipietrelcina.it/museo/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.cappuccinipietrelcina.it/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Pinacoteca Massimo Rao",
+"comune": "San Salvatore Telesino",
+"cat": "museo",
+"sito": "https://www.massimorao.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.massimorao.it/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"tp": [
+{
+"nome": "Ex stabilimento Florio delle tonnare di Favignana e Formica",
+"comune": "Favignana",
+"cat": "museo",
+"sito": "http://www.visitsicily.info/ex-stabilimento-florio-tonnara-favignana/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.visitsicily.info/wp-json/wp/v2/evento-new",
+"futuri": 0,
+"tipo": "evento-new"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Belice/Epicentro della Memoria Viva",
+"comune": "Gibellina",
+"cat": "museo",
+"sito": "https://www.epicentrobelice.net/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.epicentrobelice.net/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo Regionale Conte Agostino Pepoli Pepoli e Chiostro",
+"comune": "Trapani",
+"cat": "museo",
+"sito": "https://comune.trapani.it/turismo/chiesa-santagostino/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://comune.trapani.it/wp-json/wp/v2/evento",
+"futuri": 0,
+"tipo": "evento"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"ch": [
+{
+"nome": "Di Sipio Wine",
+"comune": "Ripa Teatina",
+"cat": "evento",
+"sito": "https://www.disipiowine.com/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.disipiowine.com/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo dell'artigianato artistico abruzzese",
+"comune": "Guardiagrele",
+"cat": "museo",
+"sito": "https://www.artigianatoabruzzese.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.artigianatoabruzzese.it/wp-json/wp/v2/rassegna-stampa",
+"futuri": 0,
+"tipo": "rassegna-stampa"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"mt": [
+{
+"nome": "La Casa di Ortega - museo d'arti applicate",
+"comune": "Matera",
+"cat": "museo",
+"sito": "http://www.zetema.org/attivita/89-attivita/142-la-casa-di-ortega-la-bottega-delle-arti-applicate",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.zetema.org/wp-json/wp/v2/activity-log-events",
+"futuri": 0,
+"tipo": "jp_act_log_event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo diocesano di Matera",
+"comune": "Matera",
+"cat": "museo",
+"sito": "https://www.chiesadimaterairsina.it/ufficio/museo-diocesano/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.chiesadimaterairsina.it/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+},
+{
+"metodo": "jsonld",
+"url": "https://www.chiesadimaterairsina.it/eventi/",
+"futuri": 12
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "TAM - Tower Art Museum",
+"comune": "Matera",
+"cat": "museo",
+"sito": "https://www.museotam.com",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.museotam.com/wp-json/wp/v2/mostre",
+"futuri": 0,
+"tipo": "mostre"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"av": [
+{
+"nome": "Museo del lavoro",
+"comune": "San Potito Ultra",
+"cat": "museo",
+"sito": "http://www.museodellavoro.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.museodellavoro.it/wp-json/wp/v2/mostra",
+"futuri": 0,
+"tipo": "mostra"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"vb": [
+{
+"nome": "Museo della Funivia di Goglio",
+"comune": "Baceno",
+"cat": "museo",
+"sito": "http://www.amossola.it/musei_ossola/it/museo/museo-della-funivia-di-goglio",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "ics",
+"url": "http://www.amossola.it/?ical=1",
+"futuri": 4
+},
+{
+"metodo": "jsonld",
+"url": "http://www.amossola.it/eventi/",
+"futuri": 1
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo etnografico e della spazzola",
+"comune": "Cannero Riviera",
+"cat": "museo",
+"sito": "http://www.comune.canneroriviera.vb.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.comune.canneroriviera.vb.it/wp-json/wp/v2/evento",
+"futuri": 0,
+"tipo": "evento"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Musei Civici \"Gian Giacomo Galletti\"",
+"comune": "Domodossola",
+"cat": "museo",
+"sito": "https://museicivicidomodossola.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "ics",
+"url": "https://museicivicidomodossola.it/?ical=1",
+"futuri": 4
+}
+],
+"visto": "2026-12-15"
+}
+],
+"aq": [
+{
+"nome": "Teatro Talia",
+"comune": "Tagliacozzo",
+"cat": "teatro",
+"sito": "https://www.teatrotalia.com/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.teatrotalia.com/wp-json/wp/v2/tc_events",
+"futuri": 0,
+"tipo": "tc_events"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo della Luna",
+"comune": "Aielli",
+"cat": "museo",
+"sito": "https://www.torredellestelleaielli.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "ics",
+"url": "https://www.torredellestelleaielli.it/?ical=1",
+"futuri": 3
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Igioland Multisala",
+"comune": "Corfinio",
+"cat": "cinema",
+"sito": "https://www.igioland.com/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "jsonld",
+"url": "https://www.igioland.com/",
+"futuri": 42
+}
+],
+"visto": "2026-12-15"
+}
+],
+"ag": [
+{
+"nome": "Museo della fiducia e del dialogo per il Mediterraneo",
+"comune": "Lampedusa e Linosa",
+"cat": "museo",
+"sito": "https://www.comitatotreottobre.it/museo-della-fiducia-e-del-dialogo-per-il-mediterraneo/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.comitatotreottobre.it/wp-json/wp/v2/events",
+"futuri": 0,
+"tipo": "event"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"bi": [
+{
+"nome": "Casa Zegna",
+"comune": "Valdilana",
+"cat": "museo",
+"sito": "https://www.fondazionezegna.org/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.fondazionezegna.org/wp-json/wp/v2/mostre-temporanee",
+"futuri": 0,
+"tipo": "mostre-temporanee"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"fr": [
+{
+"nome": "Esposizione permanente di costumi teatrali",
+"comune": "Serrone",
+"cat": "museo",
+"sito": "http://www.ciociariaturismo.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.ciociariaturismo.it/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+},
+{
+"metodo": "jsonld",
+"url": "http://www.ciociariaturismo.it",
+"futuri": 32
+}
+],
+"visto": "2026-12-15"
+}
+],
+"vc": [
+{
+"nome": "Antica segheria",
+"comune": "Alagna Valsesia",
+"cat": "museo",
+"sito": "https://www.alagna.it/attivita/passeggiate/la-segheria-della-resiga/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.alagna.it/wp-json/wp/v2/event",
+"futuri": 0,
+"tipo": "event"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo del Tesoro del Duomo",
+"comune": "Vercelli",
+"cat": "museo",
+"sito": "https://www.museoborgogna.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.museoborgogna.it/wp-json/wp/v2/pec-events",
+"futuri": 0,
+"tipo": "pec-events"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo della Subacqua Storica Vercelli",
+"comune": "Villarboit",
+"cat": "museo",
+"sito": "https://visitvalsesiavercelli.it/vivi/arte-e-cultura/museo-della-subacquea-storica-vercelli/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://visitvalsesiavercelli.it/wp-json/wp/v2/eventi",
+"futuri": 0,
+"tipo": "eventi"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"so": [
+{
+"nome": "Museo civico di storia naturale di Morbegno",
+"comune": "Morbegno",
+"cat": "museo",
+"sito": "https://www.museostorianaturale.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "jsonld",
+"url": "https://www.museostorianaturale.it/events/",
+"futuri": 1
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Torchio di Cerido",
+"comune": "Morbegno",
+"cat": "museo",
+"sito": "http://www.morbegno.it",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.morbegno.it/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo Valtellinese della Moto d'Epoca",
+"comune": "Sondrio",
+"cat": "museo",
+"sito": "https://www.visitasondrio.it/site/home/vivi/mvsa.html",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.visitasondrio.it/wp-json/wp/v2/evento",
+"futuri": 0,
+"tipo": "evento"
+}
+],
+"visto": "2026-12-15"
+}
+],
+"pu": [
+{
+"nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
+"comune": "",
+"cat": "museo",
+"sito": "https://parcozolfomarcheromagna.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://parcozolfomarcheromagna.it/wp-json/wp/v2/dt_slideshow",
+"futuri": 0,
+"tipo": "dt_slideshow"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Museo di Scienze Naturali",
+"comune": "Fano",
+"cat": "museo",
+"sito": "http://www.fondazionecarifano.it/Progetti/palazzo_bracci_pagani/palazzo_bracci_pagani_fano.html",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "http://www.fondazionecarifano.it/wp-json/wp/v2/eventi",
+"futuri": 0,
+"tipo": "eventi"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Collezioni d'Arte della Fondazione Cassa di Risparmio di Pesaro",
+"comune": "Pesaro",
+"cat": "museo",
+"sito": "https://www.fondazionecrpesaro.it/fondazione/collezione-arte/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.fondazionecrpesaro.it/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+}
+],
+"visto": "2026-12-15"
+},
+{
+"nome": "Oratorio di San Giovanni Battista e Sant'Antonio abate",
+"comune": "Urbino",
+"cat": "museo",
+"sito": "https://www.teatrosanzio.it/",
+"da": "censimento",
+"trovati": [
+{
+"metodo": "wp",
+"url": "https://www.teatrosanzio.it/wp-json/wp/v2/mec-events",
+"futuri": 0,
+"tipo": "mec-events"
+},
+{
+"metodo": "jsonld",
+"url": "https://www.teatrosanzio.it/events/",
+"futuri": 11
+}
+],
+"visto": "2026-12-15"
+}
+]
+},
+"guardati": {
+"dati.emilia-romagna.it": "2026-12-15",
+"qrphotogallery.it": "2026-12-15",
+"amicidellalemanni.it": "2026-12-15",
+"teatrosansalvatore.it": "2026-12-15",
+"cavaina.it": "2026-12-15",
+"tiltonline.org": "2026-12-15",
+"comunepersiceto.it": "2026-12-15",
+"palazzonadimaggio.it": "2026-12-15",
+"villapalazzetti.com": "2026-12-15",
+"centrobiodiversita-castagnetogranaglione.it": "2026-12-15",
+"castellomanservisi.it": "2026-12-15",
+"museolamborghini.com": "2026-12-15",
+"casamuseorenzosavini.it": "2026-12-15",
+"tper.it": "2026-12-15",
+"ducati.com": "2026-12-15",
+"fabfeatstore.com": "2026-12-15",
+"ambiente.regione.emilia-romagna.it": "2026-12-15",
+"museoindianobologna.com": "2026-12-15",
+"cittametropolitana.bo.it": "2026-12-15",
+"mambo-bologna.org": "2026-12-15",
+"museospaziopubblico.it": "2026-12-15",
+"cavazza.it": "2026-12-15",
+"tilt.it": "2026-12-15",
+"museomadonnasanluca.it": "2026-12-15",
+"museopelagalli.com": "2026-12-15",
+"museodellaresistenzadibologna.it": "2026-12-15",
+"museoillusioneartescienza.com": "2026-12-15",
+"squadro.it": "2026-12-15",
+"santuariosangiuseppesposo.it": "2026-12-15",
+"sma.unibo.it": "2026-12-15",
+"basilicadisanpetronio.org": "2026-12-15",
+"museomemoriaustica.it": "2026-12-15",
+"gsb-usb.it": "2026-12-15",
+"comune.borgotossignano.bo.it": "2026-12-15",
+"comune.budrio.bo.it": "2026-12-15",
+"museodellavalledellidice.it": "2026-12-15",
+"museonena.it": "2026-12-15",
+"comune.medicina.bo.it": "2026-12-15",
+"museolineagoticacasteldaiano.it": "2026-12-15",
+"lineagoticatole.com": "2026-12-15",
+"museodellaguerradicasteldelrio.it": "2026-12-15",
+"gruppostudicesaremattei.com": "2026-12-15",
+"porrettasoulfestival.it": "2026-12-15",
+"palazzocomelli.com": "2026-12-15",
+"prolococasteldicasio.com": "2026-12-15",
+"registrostoricodemm.com": "2026-12-15",
+"collezionemotopoggi.com": "2026-12-15",
+"terredacqua.net": "2026-12-15",
+"comune.crevalcore.bo.it": "2026-12-15",
+"cidra.it": "2026-12-15",
+"archiviogiuseppemengoni.it": "2026-12-15",
+"rocchettacesaremattei.it": "2026-12-15",
+"casamuseomorandi.it": "2026-12-15",
+"motorvalley.it": "2026-12-15",
+"museiciviciimola.it": "2026-12-15",
+"ccimola.com": "2026-12-15",
+"visitareimola.it": "2026-12-15",
+"santuariodelpiratello.it": "2026-12-15",
+"imolamusei.it": "2026-12-15",
+"cornoallescale.net": "2026-12-15",
+"badiadellavino.comune.montesanpietro.bo.it": "2026-12-15",
+"ginopellegrini.it": "2026-12-15",
+"villaclaterna.it": "2026-12-15",
+"comune.bologna.it": "2026-12-15",
+"parcomusealedellavaldizena.it": "2026-12-15",
+"museodiartiemestieri.it": "2026-12-15",
+"museodellestoriedipieve.it": "2026-12-15",
+"ecomuseodellacqua.dragashosting.com": "2026-12-15",
+"fisiclab.it": "2026-12-15",
+"museodelvapore.it": "2026-12-15",
+"enteparchi.bo.it": "2026-12-15",
+"fondazionecirulli.org": "2026-12-15",
+"museodellapreistoria.it": "2026-12-15",
+"museomemoriale.com": "2026-12-15",
+"comune.san-pietro-in-casale.bo.it": "2026-12-15",
+"lamborghini.com": "2026-12-15",
+"fgm.it": "2026-12-15",
+"frb.valsamoggia.bo.it": "2026-12-15",
+"comune.valsamoggia.bo.it": "2026-12-15",
+"museodeitarocchi.com": "2026-12-15",
+"museontani.it": "2026-12-15",
+"ghironda.it": "2026-12-15",
+"collezionenigelli.com": "2026-12-15",
+"arle.arlecchinodisco.it": "2026-12-15",
+"numaclub.com": "2026-12-15",
+"matis-club.business.site": "2026-12-15",
+"vividiscoteca.it": "2026-12-15",
+"museocieloeterra.org": "2026-12-15",
+"antonianobologna.it": "2026-12-15",
+"driveinimola.it": "2026-12-15",
+"museocapitolareatri.it": "2026-12-15",
+"comune.giulianova.te.it": "2026-12-15",
+"stauros.it": "2026-12-15",
+"muvi.org": "2026-12-15",
+"teramomusei.it": "2026-12-15",
+"http:": "2026-12-15",
+"assoculturalebraga.it": "2026-12-15",
+"museodellosplendore.it": "2026-12-15",
+"abruzzomio.it": "2026-12-15",
+"truentum.org": "2026-12-15",
+"comune.castelli.te.it": "2026-12-15",
+"museonina.it": "2026-12-15",
+"arteceramica.it": "2026-12-15",
+"cmgransasso.it": "2026-12-15",
+"oa-teramo.inaf.it": "2026-12-15",
+"polomuseale.comune.giulianova.te.it": "2026-12-15",
+"discoverteramo.it": "2026-12-15",
+"museoarcalabriacastelsilano.it": "2026-12-15",
+"polomusealeciro.it": "2026-12-15",
+"comune.ciro.kr.it": "2026-12-15",
+"parks.it": "2026-12-15",
+"comune.crotone.it": "2026-12-15",
+"museodipitagora.com": "2026-12-15",
+"librandi.it": "2026-12-15",
+"aristippo.it": "2026-12-15",
+"museisantaseverina.it": "2026-12-15",
+"crotonecinema.com": "2026-12-15",
+"parchiarcheologici.regione.sicilia.it": "2026-12-15",
+"garageartsplatform.tumblr.com": "2026-12-15",
+"ancbarrafranca.it": "2026-12-15",
+"museodellamontagna.it": "2026-12-15",
+"villaromanadelcasale.it": "2026-12-15",
+"enteparcofloristella.it": "2026-12-15",
+"castellodisperlinga.it": "2026-12-15",
+"comune.valguarnera.en.it": "2026-12-15",
+"casamuseocaripa.jimdo.com": "2026-12-15",
+"museopalazzoprato.jimdofree.com": "2026-12-15",
+"trenomuseovillarosa.com": "2026-12-15",
+"robertcapatroina.it": "2026-12-15",
+"cinemagrivi.it": "2026-12-15",
+"fondazionemaridacorrenti.it": "2026-12-15",
+"compagniastabiledelmolise.com": "2026-12-15",
+"fondazionecultura.eu": "2026-12-15",
+"museodibaranello.it": "2026-12-15",
+"comune.bojano.cb.it": "2026-12-15",
+"misterietradizioni.com": "2026-12-15",
+"musei.unimol.it": "2026-12-15",
+"https:": "2026-12-15",
+"turismo.provincia.campobasso.it": "2026-12-15",
+"comune.casacalenda.cb.it": "2026-12-15",
+"simolise.com": "2026-12-15",
+"digilander.libero.it": "2026-12-15",
+"mufeg.it": "2026-12-15",
+"museionline.info": "2026-12-15",
+"comune.matrice.cb.it": "2026-12-15",
+"kalenartemaack.com": "2026-12-15",
+"matsepino.it": "2026-12-15",
+"fondazionemacte.com": "2026-12-15",
+"musei.it": "2026-12-15",
+"teatroeschilogela.com": "2026-12-15",
+"villagiocolano.it": "2026-12-15",
+"archiviolibridartista.org": "2026-12-15",
+"diocesicaltanissetta.it": "2026-12-15",
+"comune.niscemi.cl.it": "2026-12-15",
+"regione.sicilia.it": "2026-12-15",
+"serviziocristiano.org": "2026-12-15",
+"sommatinomuseozolfo.wordpress.com": "2026-12-15",
+"comune.sutera.cl.it": "2026-12-15",
+"eplanetcinemas.it": "2026-12-15",
+"cineteatroantidoto.it": "2026-12-15",
+"raixe.it": "2026-12-15",
+"psmuseum.it": "2026-12-15",
+"armungiamusei.it": "2026-12-15",
+"museodelcoltello.it": "2026-12-15",
+"miniereingurtosu.it": "2026-12-15",
+"comune.armungia.ca.it": "2026-12-15",
+"iddocca.it": "2026-12-15",
+"museobuggerru.it": "2026-12-15",
+"mabsantantioco.it": "2026-12-15",
+"fondazionemacc.it": "2026-12-15",
+"museodelcarbone.it": "2026-12-15",
+"museosacoronarrubia.it": "2026-12-15",
+"villasimiusweb.com": "2026-12-15",
+"sardegnacultura.it": "2026-12-15",
+"startuno.it": "2026-12-15",
+"museocavallinodellagiara.it": "2026-12-15",
+"museoartemineraria.it": "2026-12-15",
+"marate.it": "2026-12-15",
+"mahmu.it": "2026-12-15",
+"visitmuravera.it": "2026-12-15",
+"museorosasnarcao.it": "2026-12-15",
+"omuaxiu.it": "2026-12-15",
+"coopvillabbas.sardegna.it": "2026-12-15",
+"madn.it": "2026-12-15",
+"filodimemoria.it": "2026-12-15",
+"museiseui.altervista.org": "2026-12-15",
+"ecomuseoseulo.com": "2026-12-15",
+"museoparcosiddi.it": "2026-12-15",
+"castellodiacquafredda.com": "2026-12-15",
+"comune.tratalias.ca.it": "2026-12-15",
+"gennamaria.it": "2026-12-15",
+"sistemamuseo.it": "2026-12-15",
+"villasimiusturismo.it": "2026-12-15",
+"minieradimontevecchio.it": "2026-12-15",
+"castellosanluri.it": "2026-12-15",
+"museosumulinu.it": "2026-12-15",
+"comunebarumini.it": "2026-12-15",
+"sbis.it": "2026-12-15",
+"bibliotecadisangavino.net": "2026-12-15",
+"comune.santantioco.ca.it": "2026-12-15",
+"comune.serdiana.ca.it": "2026-12-15",
+"teatroeliseonuoro.sardegnateatro.it": "2026-12-15",
+"sapoesiacantada.it": "2026-12-15",
+"aritzomusei.it": "2026-12-15",
+"web.tiscali.it": "2026-12-15",
+"comune.atzara.nu.it": "2026-12-15",
+"coopistelai.com": "2026-12-15",
+"museodelpanerituale.it": "2026-12-15",
+"dorgali.it": "2026-12-15",
+"ghivine.com": "2026-12-15",
+"museomarras.com": "2026-12-15",
+"comune.irgoli.nu.it": "2026-12-15",
+"maclula.com": "2026-12-15",
+"esedraescursioni.it": "2026-12-15",
+"viseras.it": "2026-12-15",
+"museodellemaschere.it": "2026-12-15",
+"archeoetnos.com": "2026-12-15",
+"mancaspazio.com": "2026-12-15",
+"spazioilisso.it": "2026-12-15",
+"isresardegna.it": "2026-12-15",
+"tribunuoro.it": "2026-12-15",
+"museoman.it": "2026-12-15",
+"comune.olzai.nu.it": "2026-12-15",
+"musei.confartigianato.it": "2026-12-15",
+"romanzesu.sardegna.it": "2026-12-15",
+"sutempieru.it": "2026-12-15",
+"comune.ottana.nu.it": "2026-12-15",
+"distrettoculturaledelnuorese.it": "2026-12-15",
+"comune.orani.nu.it": "2026-12-15",
+"museonivola.it": "2026-12-15",
+"casaoggiano.taulara.net": "2026-12-15",
+"puntoinforma.com": "2026-12-15",
+"bibliotecasatta.org": "2026-12-15",
+"sardegnabiblioteche.it": "2026-12-15",
+"villafiorentina-banqueting.it": "2026-12-15",
+"museodelgiocattolopovero.it": "2026-12-15",
+"castellodilagopesole.com": "2026-12-15",
+"comune.laurenzana.pz.it": "2026-12-15",
+"comune.melfi.pz.it": "2026-12-15",
+"melfigasp.it": "2026-12-15",
+"fondazionesinisgalli.eu": "2026-12-15",
+"arcidiocesipotenza.it": "2026-12-15",
+"museodelvulture.polodellacultura-provinciapotenza.it": "2026-12-15",
+"comune.sanpaoloalbanese.pz.it": "2026-12-15",
+"torresatriano.it": "2026-12-15",
+"museoetnograficodisenise.it": "2026-12-15",
+"comunevagliobasilicata.it": "2026-12-15",
+"museidea.basilicata.it": "2026-12-15",
+"comune.genzano.pz.it": "2026-12-15",
+"comune.atella.pz.it": "2026-12-15",
+"museiitaliani.it": "2026-12-15",
+"cineteatrodonbosco.com": "2026-12-15",
+"multicinemaranieri.it": "2026-12-15",
+"columbiamultisala.it": "2026-12-15",
+"bibliotecalucana.it": "2026-12-15",
+"prolocofiliano.it": "2026-12-15",
+"comune.moliterno.pz.it": "2026-12-15",
+"biblioteca.unibas.it": "2026-12-15",
+"provincia.potenza.it": "2026-12-15",
+"crob.it": "2026-12-15",
+"biblioteca.pz.cnr.it": "2026-12-15",
+"museodelrame.it": "2026-12-15",
+"museocampanemarinelli.it": "2026-12-15",
+"comune.frosolone.is.it": "2026-12-15",
+"lerotaie.com": "2026-12-15",
+"monteroduni.eu": "2026-12-15",
+"migm.it": "2026-12-15",
+"museoaltomolise.it": "2026-12-15",
+"regione.molise.it": "2026-12-15",
+"zampogna.org": "2026-12-15",
+"museodellazampogna.it": "2026-12-15",
+"montedimezzo.it": "2026-12-15",
+"campanemarinelli.com": "2026-12-15",
+"salvatoremincioneguarino.com": "2026-12-15",
+"neuromed.it": "2026-12-15",
+"lovevda.it": "2026-12-15",
+"touringclub.it": "2026-12-15",
+"teatrodonnafugata.it": "2026-12-15",
+"villagerosa.it": "2026-12-15",
+"comune.chiaramonte.rg.it": "2026-12-15",
+"museostorianaturalecomiso.it": "2026-12-15",
+"retecivicacomunemo.wixsite.com": "2026-12-15",
+"casaquasimodo.it": "2026-12-15",
+"cavallodispica.it": "2026-12-15",
+"castellodonnafugata.org": "2026-12-15",
+"cattedralesangiovanni.it": "2026-12-15",
+"maccscicli.it": "2026-12-15",
+"comune.vittoria.rg.it": "2026-12-15",
+"museodelcarrettovirgadavola.it": "2026-12-15",
+"madisoncinemas.it": "2026-12-15",
+"comune.comiso.rg.it": "2026-12-15",
+"bibliotecamodica.it": "2026-12-15",
+"bibliotecapozzallo.it": "2026-12-15",
+"sartiglia.info": "2026-12-15",
+"sardegnaforeste.it": "2026-12-15",
+"tacsvt.it": "2026-12-15",
+"comune.norbello.or.it": "2026-12-15",
+"nuraghelosa.net": "2026-12-15",
+"museodelgiocattolosardegna.it": "2026-12-15",
+"comune.arborea.or.it": "2026-12-15",
+"antiquariumarborense.it": "2026-12-15",
+"polisardegna.com": "2026-12-15",
+"casagramscighilarza.org": "2026-12-15",
+"penisoladelsinis.it": "2026-12-15",
+"forumtraiani.it": "2026-12-15",
+"turcusemorus.it": "2026-12-15",
+"menhirmuseum.eu": "2026-12-15",
+"geomuseomontearci.it": "2026-12-15",
+"polomusealemasullas.it": "2026-12-15",
+"castellodibosa.com": "2026-12-15",
+"nuraghecuccurada.it": "2026-12-15",
+"midinorbello.com": "2026-12-15",
+"museocabras.it": "2026-12-15",
+"delacon.it": "2026-12-15",
+"museodiocesanoarborense.it": "2026-12-15",
+"comune.oristano.it": "2026-12-15",
+"museossidiana.it": "2026-12-15",
+"museoatzori.altervista.org": "2026-12-15",
+"archeotour.net": "2026-12-15",
+"muvat.it": "2026-12-15",
+"murats.it": "2026-12-15",
+"sardiniatour.todosmart.net": "2026-12-15",
+"andromeda.sardegna.it": "2026-12-15",
+"casamuseogramsci.it": "2026-12-15",
+"masullas.gov.it": "2026-12-15",
+"biblioteca.oristano.it": "2026-12-15",
+"casaborrelli.it": "2026-12-15",
+"comune.vallelonga.vv.it": "2026-12-15",
+"comune.polia.vv.it": "2026-12-15",
+"mumat.it": "2026-12-15",
+"museocertosa.org": "2026-12-15",
+"comuesorianello.it": "2026-12-15",
+"museorealiferrieremongiana.it": "2026-12-15",
+"francavillaangitola.com": "2026-12-15",
+"museodiocesanotropea.it": "2026-12-15",
+"comune.serrasanbruno.vv.it": "2026-12-15",
+"castellomurat.it": "2026-12-15",
+"comune.vibovalentia.vv.it": "2026-12-15",
+"chiesadipiedigrotta.it": "2026-12-15",
+"comune.carrara.ms.it": "2026-12-15",
+"teatroguglielmi.it": "2026-12-15",
+"comune.pontremoli.ms.it": "2026-12-15",
+"giove.cnuce.cnr.it": "2026-12-15",
+"castellodifosdinovo.it": "2026-12-15",
+"mudac.museodellearticarrara.it": "2026-12-15",
+"museoarchiviodellamemoria.it": "2026-12-15",
+"museodiocesanomassa.it": "2026-12-15",
+"museoguadagnucci.it": "2026-12-15",
+"museodellaresistenza.it": "2026-12-15",
+"pontremoliportaditoscana.it": "2026-12-15",
+"statuestele.org": "2026-12-15",
+"lunigianadantesca.it": "2026-12-15",
+"museogenteditoscana.it": "2026-12-15",
+"museimassacarrara.it": "2026-12-15",
+"sancaprasio.it": "2026-12-15",
+"grottediequi.it": "2026-12-15",
+"istitutovalorizzazionecastelli.it": "2026-12-15",
+"museoetnograficodellalunigiana.it": "2026-12-15",
+"spaziovuoto.com": "2026-12-15",
+"teatrosalvini.com": "2026-12-15",
+"ilteatrodellalbero.it": "2026-12-15",
+"casinosanremo.it": "2026-12-15",
+"fondazionepompeomariani.com": "2026-12-15",
+"visitdianocastello.it": "2026-12-15",
+"palazzodelparco.it": "2026-12-15",
+"dubarie.it": "2026-12-15",
+"culturadolceacqua.it": "2026-12-15",
+"rivieratime.news": "2026-12-15",
+"navale.imperiamusei.it": "2026-12-15",
+"museodellolivo.com": "2026-12-15",
+"museodelleconfraternite.it": "2026-12-15",
+"galleriadelcastelloimperia.com": "2026-12-15",
+"imperiaexperience.it": "2026-12-15",
+"museodelclown.it": "2026-12-15",
+"comune.mendatica.im.it": "2026-12-15",
+"museotriora.it": "2026-12-15",
+"anpi.it": "2026-12-15",
+"astroperinaldo.it": "2026-12-15",
+"comunedipietrabruna.it": "2026-12-15",
+"formaelucis.com": "2026-12-15",
+"comune.pievediteco.im.it": "2026-12-15",
+"comunedipompeiana.net": "2026-12-15",
+"comune.ranzo.im.it": "2026-12-15",
+"comune.rezzo.im.it": "2026-12-15",
+"mirellaperego.it": "2026-12-15",
+"comunedisanremo.it": "2026-12-15",
+"giuliettacalzini.com": "2026-12-15",
+"villanobel.it": "2026-12-15",
+"pinacotecarambaldi.it": "2026-12-15",
+"tuttomat.it": "2026-12-15",
+"fortesantatecla.it": "2026-12-15",
+"comune.seborga.im.it": "2026-12-15",
+"museoferroviarioligure.it": "2026-12-15",
+"museodellacanzone.it": "2026-12-15",
+"marventimiglia.it": "2026-12-15",
+"dancingproject.it": "2026-12-15",
+"paradiseprive.it": "2026-12-15",
+"visitdolceacqua.it": "2026-12-15",
+"fondoambiente.it": "2026-12-15",
+"turismo.dianomarina.im.it": "2026-12-15",
+"cinemaimperia.com": "2026-12-15",
+"aristonsanremo.com": "2026-12-15",
+"bordighera.it": "2026-12-15",
+"visionarium-3d.com": "2026-12-15",
+"cinemacentrale.com": "2026-12-15",
+"museobicknell.com": "2026-12-15",
+"imperia.sebina.it": "2026-12-15",
+"comune.ventimiglia.im.it": "2026-12-15",
+"arcisbig.wordpress.com": "2026-12-15",
+"lecasegiallemelizzano.com": "2026-12-15",
+"tenutalafortezza.com": "2026-12-15",
+"comune.airola.bn.it": "2026-12-15",
+"arecaonlus.it": "2026-12-15",
+"ideasannio.it": "2026-12-15",
+"retemuseale.provincia.benevento.it": "2026-12-15",
+"fondazionebonazzi.it": "2026-12-15",
+"museodelsannio.com": "2026-12-15",
+"comune.cerretosannita.bn.it": "2026-12-15",
+"museofarnetum.com": "2026-12-15",
+"cappuccinipietrelcina.it": "2026-12-15",
+"comune.pontelandolfo.bn.it": "2026-12-15",
+"comune.sanmarcodeicavoti.bn.it": "2026-12-15",
+"massimorao.it": "2026-12-15",
+"prolocosantacrocedelsannio.com": "2026-12-15",
+"gaveli.it": "2026-12-15",
+"torrevillage.it": "2026-12-15",
+"comune.alcamo.tp.it": "2026-12-15",
+"chiesamadrealcamo.it": "2026-12-15",
+"segestawelcome.com": "2026-12-15",
+"annalisabuccellato.it": "2026-12-15",
+"selinunte.net": "2026-12-15",
+"ericelemontagnedelsignore.it": "2026-12-15",
+"trapaniedintorni.altervista.org": "2026-12-15",
+"visitsicily.info": "2026-12-15",
+"giardinodellimpossibile.it": "2026-12-15",
+"grottadelgenovese.it": "2026-12-15",
+"epicentrobelice.net": "2026-12-15",
+"gibellina.siciliana.it": "2026-12-15",
+"orestiadi.it": "2026-12-15",
+"museodelvinomarsala.it": "2026-12-15",
+"museodimozia.it": "2026-12-15",
+"www2.comune.marsala.tp.it": "2026-12-15",
+"museodelsale.it": "2026-12-15",
+"istitutogennaspano.it": "2026-12-15",
+"comune.mazara-del-vallo.tp.it": "2026-12-15",
+"ww.comune.paceco.tp.it": "2026-12-15",
+"salineculcasi.it": "2026-12-15",
+"museodelcappero.it": "2026-12-15",
+"distrettoturisticoselinuntino.it": "2026-12-15",
+"xaipe.it": "2026-12-15",
+"santuariodisanvitolocapo.it": "2026-12-15",
+"lasalerniana.it": "2026-12-15",
+"comune.trapani.it": "2026-12-15",
+"comune.castelvetrano.tp.it": "2026-12-15",
+"cinemapantelleria.it": "2026-12-15",
+"bibliotp.regione.sicilia.it": "2026-12-15",
+"bibliotp.it": "2026-12-15",
+"www.piccoloteatrodelloscalo.it": "2026-12-15",
+"teatrotosti.it": "2026-12-15",
+"zooartortona.it": "2026-12-15",
+"ilconviviodelpensierocritico.it": "2026-12-15",
+"mapio.net": "2026-12-15",
+"guias-viajes.com": "2026-12-15",
+"ristorantenewgilda.it": "2026-12-15",
+"dimoravillaperenich.it": "2026-12-15",
+"tenutaquercegrosse.com": "2026-12-15",
+"turchieventi.it": "2026-12-15",
+"lancianofiera.it": "2026-12-15",
+"lachiavebianca.it": "2026-12-15",
+"disipiowine.com": "2026-12-15",
+"fantasilandiaplayandfun.it": "2026-12-15",
+"ranieribb.it": "2026-12-15",
+"villafloridia.com": "2026-12-15",
+"museoetnograficobomba.it": "2026-12-15",
+"conoscere.abruzzoturismo.it": "2026-12-15",
+"museodellaguerraperlapace": "2026-12-15",
+"museodelmaiale.it": "2026-12-15",
+"casediterra.it": "2026-12-15",
+"museobarbella.it": "2026-12-15",
+"museo.unich.it": "2026-12-15",
+"museoabruzzobizantinoaltomedievale.it": "2026-12-15",
+"parcomajella.it": "2026-12-15",
+"marizarte.it": "2026-12-15",
+"fondazionemichetti.it": "2026-12-15",
+"museomichetti.it": "2026-12-15",
+"comune.gessopalena.ch.gov.it": "2026-12-15",
+"museodelcostumeguardiagrele.it": "2026-12-15",
+"fondazioneurbana.it": "2026-12-15",
+"artigianatoabruzzese.it": "2026-12-15",
+"coopmajella.it": "2026-12-15",
+"diocesilanciano.it": "2026-12-15",
+"comune.lanciano.ch.it": "2026-12-15",
+"iuvanum.it": "2026-12-15",
+"fondazionevastese.it": "2026-12-15",
+"istitutonazionaletostiano.org": "2026-12-15",
+"mab.comune.ortona.ch.it": "2026-12-15",
+"museogeopaleontologicopalena.it": "2026-12-15",
+"museopalmolimuben.it": "2026-12-15",
+"comune.pretoro.ch.it": "2026-12-15",
+"rapino.net": "2026-12-15",
+"castelloroccascalegna.com": "2026-12-15",
+"valdesi-sgl.business.site": "2026-12-15",
+"museoscienzesgt.it": "2026-12-15",
+"comune.sansalvo.ch.it": "2026-12-15",
+"museoletteradamore.it": "2026-12-15",
+"museipalazzodavalos.it": "2026-12-15",
+"villasantamaria.eu": "2026-12-15",
+"turismo.abruzzo.it": "2026-12-15",
+"ucicinemas.it": "2026-12-15",
+"ciakcity.it": "2026-12-15",
+"cittadelcinemavasto.it": "2026-12-15",
+"mablanciano.it": "2026-12-15",
+"bibliotecadonbonifaciomariani.webnode.it": "2026-12-15",
+"centroculturalealdomoro.it": "2026-12-15",
+"opac-bia.nexusit.it": "2026-12-15",
+"benetural.com": "2026-12-15",
+"centrotilt.it": "2026-12-15",
+"teatrodeicalanchi.com": "2026-12-15",
+"aliano.it": "2026-12-15",
+"museialiano.it": "2026-12-15",
+"comune.bernalda.mt.it": "2026-12-15",
+"irsina-arte.com": "2026-12-15",
+"criptadelpeccatooriginale.it": "2026-12-15",
+"zetema.org": "2026-12-15",
+"museolaboratorio.it": "2026-12-15",
+"museodelpanematera.com": "2026-12-15",
+"chiesadimaterairsina.it": "2026-12-15",
+"biblioteca.matera.it": "2026-12-15",
+"museotam.com": "2026-12-15",
+"wikimatera.it": "2026-12-15",
+"essenzalucano.it": "2026-12-15",
+"inviaggioinbasilicata.it": "2026-12-15",
+"angolodellamemoria.eu": "2026-12-15",
+"ceastigliano.org": "2026-12-15",
+"virtual.diocesiditricarico.it": "2026-12-15",
+"albinopierro.it": "2026-12-15",
+"parcomorra.it": "2026-12-15",
+"museonazionaledimatera.it": "2026-12-15",
+"cinemamatera.it": "2026-12-15",
+"comune.ferrandina.mt.it": "2026-12-15",
+"comune.montescaglioso.mt.it": "2026-12-15",
+"teatrogesualdo.it": "2026-12-15",
+"museodellagentesenzastoria.it": "2026-12-15",
+"museomeda.it": "2026-12-15",
+"museobiogeo.it": "2026-12-15",
+"comune.ariano-irpino.av.it": "2026-12-15",
+"museoirpino.it": "2026-12-15",
+"irpinia.info": "2026-12-15",
+"museobisaccia.it": "2026-12-15",
+"calitri.net": "2026-12-15",
+"museofrigento.it": "2026-12-15",
+"comune.greci.av.it": "2026-12-15",
+"santuariodimontevergine.com": "2026-12-15",
+"comunemercogliano.it": "2026-12-15",
+"comune.mirabellaeclano.av.it": "2026-12-15",
+"sanpompilio.it": "2026-12-15",
+"promontemarano.it": "2026-12-15",
+"comune.morradesanctis.av.it": "2026-12-15",
+"diocesisantangelo.it": "2026-12-15",
+"roccasanfelice.av.it": "2026-12-15",
+"museodellavoro.it": "2026-12-15",
+"comune.santangelodeilombardi.av.it": "2026-12-15",
+"comune.summonte.av.it": "2026-12-15",
+"museotaurasi.it": "2026-12-15",
+"studieupliani.it": "2026-12-15",
+"sistemairpinia.provincia.avellino.it": "2026-12-15",
+"goleto.it": "2026-12-15",
+"tonesteatronatura.com": "2026-12-15",
+"ferateatro.it": "2026-12-15",
+"comune.baceno.vb.it": "2026-12-15",
+"amossola.it": "2026-12-15",
+"bavenoturismo.it": "2026-12-15",
+"casadellaresistenza.it": "2026-12-15",
+"comune.canneroriviera.vb.it": "2026-12-15",
+"museonazionaleacqueminerali.it": "2026-12-15",
+"aldoroggiani.it": "2026-12-15",
+"museicivicidomodossola.it": "2026-12-15",
+"universica.it": "2026-12-15",
+"visitossola.it": "2026-12-15",
+"museodellartedelcappello.com": "2026-12-15",
+"museodellombrello.org": "2026-12-15",
+"museogurro.wixsite.com": "2026-12-15",
+"museowalser.com": "2026-12-15",
+"ecomuseomalesco.it": "2026-12-15",
+"ecomuseogranitomontorfano.it": "2026-12-15",
+"museorodari.it": "2026-12-15",
+"lagodorta.net": "2026-12-15",
+"ornavasso.it": "2026-12-15",
+"parrocchiaornavasso.it": "2026-12-15",
+"comune.premia.vb.it": "2026-12-15",
+"museodellequarne.it": "2026-12-15",
+"museospazzacamino.it": "2026-12-15",
+"isoleborromee.it": "2026-12-15",
+"stresaturismo.it": "2026-12-15",
+"distrettolaghi.it": "2026-12-15",
+"comune.valstrona.vb.it": "2026-12-15",
+"comune.vanzoneconsancarlo.vb.it": "2026-12-15",
+"lacasadellago.it": "2026-12-15",
+"villataranto.it": "2026-12-15",
+"terreborromeo.it": "2026-12-15",
+"provillette.it": "2026-12-15",
+"cinemasocialeomegna.it": "2026-12-15",
+"cinelandia.it": "2026-12-15",
+"bibliotechevco.it": "2026-12-15",
+"museodelpaesaggio.it": "2026-12-15",
+"amatrice.net": "2026-12-15",
+"museoconfigno-oasiorieterme.it": "2026-12-15",
+"museoantrodoco.it": "2026-12-15",
+"museoarcheologicocicolano.it": "2026-12-15",
+"abbaziadifarfa.it": "2026-12-15",
+"comune.greccio.ri.it": "2026-12-15",
+"cta.unisi.it": "2026-12-15",
+"leonessa.org": "2026-12-15",
+"regione.lazio.it": "2026-12-15",
+"museomonteleonesabino.it": "2026-12-15",
+"modernautomatamuseum.com": "2026-12-15",
+"diocesisabina.it": "2026-12-15",
+"mubam.it": "2026-12-15",
+"capofarfa.it": "2026-12-15",
+"comune.rieti.it": "2026-12-15",
+"museodiocesanorieti.it": "2026-12-15",
+"comune.maglianosabina.ri.it": "2026-12-15",
+"multisalamoderno.com": "2026-12-15",
+"ucinemittu.it": "2026-12-15",
+"asrieti.it": "2026-12-15",
+"bibliotecasamuseoangelodimario.com": "2026-12-15",
+"musicateatromarsi.it": "2026-12-15",
+"fontecchiointernational.org": "2026-12-15",
+"auditoriumdelparco.it": "2026-12-15",
+"teatrotalia.com": "2026-12-15",
+"comune.villavallelonga.aq.it": "2026-12-15",
+"torredellestelleaielli.it": "2026-12-15",
+"comune.alfedena.aq.it": "2026-12-15",
+"aiadeimusei.it": "2026-12-15",
+"elettroludica.it": "2026-12-15",
+"comune.avezzano.aq.it": "2026-12-15",
+"cult.riqua.eu": "2026-12-15",
+"comune.casteldelmonte.aq.it": "2026-12-15",
+"museoaufidenate.it": "2026-12-15",
+"comune.casteldisangro.aq.it": "2026-12-15",
+"museocivicoartesacraecontadinadicerchio.it": "2026-12-15",
+"portalecultura.egov.regione.abruzzo.it": "2026-12-15",
+"civitellaroveto.org": "2026-12-15",
+"museoarcheologicocollelongo.it": "2026-12-15",
+"museocorfinio.it": "2026-12-15",
+"mubaq.it": "2026-12-15",
+"comune.gaglianoaterno.gov.it": "2026-12-15",
+"h1.ath.cx": "2026-12-15",
+"lagalleriabper.it": "2026-12-15",
+"leonardodavinciaq.it": "2026-12-15",
+"museonazionaledabruzzo.it": "2026-12-15",
+"sharkyartgallery.it": "2026-12-15",
+"istitutocinematografico.org": "2026-12-15",
+"pomaq.it": "2026-12-15",
+"museomuspac.com": "2026-12-15",
+"carabinieri.it": "2026-12-15",
+"schioppo.aq.it": "2026-12-15",
+"giornatafai.it": "2026-12-15",
+"comune.ortona.aq.it": "2026-12-15",
+"telespazio.com": "2026-12-15",
+"fondazionesipari.it": "2026-12-15",
+"parcoabruzzo.it": "2026-12-15",
+"casamuseomazzarino.org": "2026-12-15",
+"abruzzoturismo.it": "2026-12-15",
+"museodeltombolo.it": "2026-12-15",
+"concapeligna.it": "2026-12-15",
+"comune.rivisondoli.aq.it": "2026-12-15",
+"rivistamu6.it": "2026-12-15",
+"gruppospeleologicoaquilano.it": "2026-12-15",
+"comune.santemarie.aq.it": "2026-12-15",
+"regione.abruzzo.it": "2026-12-15",
+"comune.scontrone.aq.it": "2026-12-15",
+"confettimariopelino.com": "2026-12-15",
+"comune.tagliacozzo.aq.it": "2026-12-15",
+"borgofattoriadidattica.eu": "2026-12-15",
+"comune.cocullo.aq.it": "2026-12-15",
+"comune.collelongo.aq.it": "2026-12-15",
+"multicinema.it": "2026-12-15",
+"igioland.com": "2026-12-15",
+"movieplex.it": "2026-12-15",
+"pacifico.corfinio.it": "2026-12-15",
+"cinemaroccaraso.it": "2026-12-15",
+"anagrafe.iccu.sbn.it": "2026-12-15",
+"teatrostabile.abruzzo.it": "2026-12-15",
+"comune.racalmuto.ag.it": "2026-12-15",
+"teatrolidea.com": "2026-12-15",
+"teatroandromeda.it": "2026-12-15",
+"teatroluigipirandello.it": "2026-12-15",
+"parcovalledeitempli.it": "2026-12-15",
+"cammarata.it": "2026-12-15",
+"muceb.it": "2026-12-15",
+"casagiudicelivatino.it": "2026-12-15",
+"coopculture.it": "2026-12-15",
+"farmculturalpark.com": "2026-12-15",
+"comitatotreottobre.it": "2026-12-15",
+"museoarcheologicoravanusa.weebly.com": "2026-12-15",
+"comune.ribera.ag.it": "2026-12-15",
+"museoarcheologicopalazzopanitteri.it": "2026-12-15",
+"gianbecchina.it": "2026-12-15",
+"comunesambucadisicilia.it": "2026-12-15",
+"sciaccamusei.it": "2026-12-15",
+"comune.sciacca.ag.it": "2026-12-15",
+"museodiocesanoag.it": "2026-12-15",
+"unipa.it": "2026-12-15",
+"fondazioneguarinoamella.org": "2026-12-15",
+"comune.luccasicula.ag.it": "2026-12-15",
+"teatrosocialevillani.it": "2026-12-15",
+"vigliano.info": "2026-12-15",
+"birramenabrea.com": "2026-12-15",
+"macist.it": "2026-12-15",
+"mebomuseum.it": "2026-12-15",
+"santuariodioropa.it": "2026-12-15",
+"museodelterritorio.biella.it": "2026-12-15",
+"palazzolamarmora.it": "2026-12-15",
+"museodelcomputer.org": "2026-12-15",
+"comune.candelo.bi.it": "2026-12-15",
+"ecomuseo.cossato.bi.it": "2026-12-15",
+"comune.graglia.bi.it": "2026-12-15",
+"castellomasazza.com": "2026-12-15",
+"bondarte.it": "2026-12-15",
+"comune.mezzanamortigliengo.bi.it": "2026-12-15",
+"atl.biella.it": "2026-12-15",
+"ecomuseo.it": "2026-12-15",
+"docbi.it": "2026-12-15",
+"comune.roncobiellese.bi.it": "2026-12-15",
+"casamuseo-altavalledelcervo.it": "2026-12-15",
+"casadellaresistenzasalabiellese.it": "2026-12-15",
+"museolaboratoriosalussola.org": "2026-12-15",
+"passionedisordevolo.com": "2026-12-15",
+"fondazionezegna.org": "2026-12-15",
+"falseum.it": "2026-12-15",
+"cinemabiella.it": "2026-12-15",
+"comune.biella.it": "2026-12-15",
+"comune.cassino.fr.it": "2026-12-15",
+"oltreloccidente.org": "2026-12-15",
+"museoterrediconfine.it": "2026-12-15",
+"archeoares.it": "2026-12-15",
+"aquinoturismo.it": "2026-12-15",
+"fondazionemastroianni.it": "2026-12-15",
+"menteantica.it": "2026-12-15",
+"museoacademievitti.it": "2026-12-15",
+"comune.atina.fr.it": "2026-12-15",
+"museoatina.com": "2026-12-15",
+"comune.ausonia.fr.it": "2026-12-15",
+"abbaziamontecassino.org": "2026-12-15",
+"camusac.com": "2026-12-15",
+"historialecassino.eu": "2026-12-15",
+"comunecastrodeivolsci.it": "2026-12-15",
+"museovivodellamemoria.it": "2026-12-15",
+"collepardo.it": "2026-12-15",
+"museoarcheologico.comune.frosinone.it": "2026-12-15",
+"comunedifumone.it": "2026-12-15",
+"etnomuseo.it": "2026-12-15",
+"comune.pastena.fr.it": "2026-12-15",
+"comunepofi.fr.it": "2026-12-15",
+"comune.posta-fibreno.fr.it": "2026-12-15",
+"museoenergiaripi.it": "2026-12-15",
+"museo900shoah.it": "2026-12-15",
+"comune.sandonatovaldicomino.fr.it": "2026-12-15",
+"ciociariaturismo.it": "2026-12-15",
+"comune.sora.fr.it": "2026-12-15",
+"casamari.it": "2026-12-15",
+"castellodifumone.it": "2026-12-15",
+"museodellapietra.it": "2026-12-15",
+"comune.castelnuovoparano.fr.it": "2026-12-15",
+"comune.varallo.vc.it": "2026-12-15",
+"castellodidesana.it": "2026-12-15",
+"villaguala.it": "2026-12-15",
+"farm1861.com": "2026-12-15",
+"alagna.it": "2026-12-15",
+"areeprotettevallesesia.it": "2026-12-15",
+"lamedelsesia.vc.it": "2026-12-15",
+"marmoartificiale.com": "2026-12-15",
+"museocarloconti.it": "2026-12-15",
+"comune.civiasco.vc.it": "2026-12-15",
+"valsesialanciastory.com": "2026-12-15",
+"comune.guardabosone.vc.it": "2026-12-15",
+"castellodimoncrivello.it": "2026-12-15",
+"rimellawalser.it": "2026-12-15",
+"museoemigranteroasio.com": "2026-12-15",
+"archaeogate.org": "2026-12-15",
+"tridinum.org": "2026-12-15",
+"museoferroviariovalsesiano.it": "2026-12-15",
+"museodiorologeriaantica.it": "2026-12-15",
+"valsesiapesca.it": "2026-12-15",
+"pinacotecadivarallo.it": "2026-12-15",
+"sacromontedivarallo.it": "2026-12-15",
+"museoleone.it": "2026-12-15",
+"museoborgogna.it": "2026-12-15",
+"ordinefarmacistivcbi.it": "2026-12-15",
+"suorediloreto.it": "2026-12-15",
+"visitvalsesiavercelli.it": "2026-12-15",
+"danzartevercelli.it": "2026-12-15",
+"danceteamvercelli.it": "2026-12-15",
+"leacacievercelli.com": "2026-12-15",
+"newdancecenter.it": "2026-12-15",
+"visitpiemonte.com": "2026-12-15",
+"movieplanetgroup.it": "2026-12-15",
+"comune.tronzanovercellese.vc.it": "2026-12-15",
+"comune.vercelli.it": "2026-12-15",
+"teatrosocialesondrio.it": "2026-12-15",
+"museocivicobormio.it": "2026-12-15",
+"valtellina.it": "2026-12-15",
+"museoviaspluga.it": "2026-12-15",
+"cmvalchiavenna.gov.it": "2026-12-15",
+"cmmorbegno.it": "2026-12-15",
+"protocollocomune.grosio.so.it": "2026-12-15",
+"minieradellabagnada.it": "2026-12-15",
+"museolivigno.it": "2026-12-15",
+"museostorianaturale.it": "2026-12-15",
+"morbegno.it": "2026-12-15",
+"comune.novatemezzola.so.it": "2026-12-15",
+"museodeisanatori.com": "2026-12-15",
+"monterolla.it": "2026-12-15",
+"visitasondrio.it": "2026-12-15",
+"palazzosalis.com": "2026-12-15",
+"museopejo.it": "2026-12-15",
+"villaviscontivenosta.it": "2026-12-15",
+"museovalfurva.it": "2026-12-15",
+"cineteatrovictoria.com": "2026-12-15",
+"cinegest.it": "2026-12-15",
+"sondrio.comperio.it": "2026-12-15",
+"biblioponte.eu": "2026-12-15",
+"popso.bibliotecacredaro.it": "2026-12-15",
+"biblioteche.provinciasondrio.it": "2026-12-15",
+"teatrodicagli.it": "2026-12-15",
+"comune.maceratafeltria.pu.it": "2026-12-15",
+"centroartivisivepescheria.it": "2026-12-15",
+"pesarocultura.it": "2026-12-15",
+"conventinogradara.it": "2026-12-15",
+"cinema.orcianoproloco.it": "2026-12-15",
+"parcozolfomarcheromagna.it": "2026-12-15",
+"comune.acqualagna.ps.it": "2026-12-15",
+"riservagoladelfurlo.it": "2026-12-15",
+"comune.apecchio.ps.it": "2026-12-15",
+"oasisanbenedetto.it": "2026-12-15",
+"turismo.marche.it": "2026-12-15",
+"visitcagli.it": "2026-12-15",
+"musei.marche.it": "2026-12-15",
+"comune.montemaggiore.pu.it": "2026-12-15",
+"museodelbali.it": "2026-12-15",
+"fanodiocesi.it": "2026-12-15",
+"museocivico.comune.fano.pu.it": "2026-12-15",
+"fondazionecarifano.it": "2026-12-15",
+"comune.fossombrone.ps.it": "2026-12-15",
+"comune.frontino.pu.it": "2026-12-15",
+"roccadigradara.org": "2026-12-15",
+"parcosanbartolo.it": "2026-12-15",
+"turismo.pesarourbino.it": "2026-12-15",
+"maceratafeltriaturismo.it": "2026-12-15",
+"museodelmetauro.it": "2026-12-15",
+"cultura.pesarourbino.it": "2026-12-15",
+"comune.mondavio.pu.it": "2026-12-15",
+"bronzidorati.com": "2026-12-15",
+"museomorbidelli.it": "2026-12-15",
+"fondazionecrpesaro.it": "2026-12-15",
+"officinebenelli.it": "2026-12-15",
+"oliveriana.pu.it": "2026-12-15",
+"museomarineriapesaro.it": "2026-12-15",
+"villaimperialepesaro.com": "2026-12-15",
+"pesaromusei.it": "2026-12-15",
+"comune.monteciccardo.pu.it": "2026-12-15",
+"spac.pu.it": "2026-12-15",
+"comune.pietrarubbia.ps.it": "2026-12-15",
+"consorziosuasa.it": "2026-12-15",
+"museoterremarchigiane.it": "2026-12-15",
+"comunesantangeloinvado.it": "2026-12-15",
+"regione.marche.it": "2026-12-15",
+"montefeltro.net": "2026-12-15",
+"comune.orciano.pu.it": "2026-12-15",
+"vallediculture.it": "2026-12-15",
+"comune.san-giorgio.pu.it": "2026-12-15",
+"teatrosanzio.it": "2026-12-15",
+"gallerianazionalemarche.it": "2026-12-15",
+"provincia.pu.it": "2026-12-15",
+"settimocielodancing.it": "2026-12-15",
+"dancingtris.it": "2026-12-15"
+},
+"_nota": "Percorso inverso (scripts/percorso_inverso.py): per provincia, i luoghi con un calendario leggibile dal programma (tribe, ics, wp, jsonld) e quanti eventi futuri; «guardati»: domini già visti (non si rivedono per 60 giorni).",
+"_aggiornato": "2026-12-15"
+}
