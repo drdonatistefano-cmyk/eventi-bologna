@@ -3,7 +3,7 @@ name: Indirizzi dei luoghi
 # eventi: Google mostra un evento nei suoi risultati solo con via e numero del luogo. Mai dati Google. Il 2 del mese.
 on:
   schedule:
-    - cron: '17 3 2 * *'
+    - cron: '47 3 2 * *'   # 15/12/2026 (Cobra): mezz'ora dopo Artribune (3:17 lun e gio), così non si pestano sul push
   workflow_dispatch:
 permissions:
   contents: write
