@@ -12,23 +12,30 @@
 "metodo": "wp",
 "url": "http://www.basilicadisanpetronio.org/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
-}
+"tipo": "mec-events",
+"ultima": "2026-10-28",
+"esempi": [
+[
+"2026-10-28",
+"Campanile e Sottotetto"
 ],
-"visto": "2026-12-15"
-},
-{
-"nome": "Museo Cesare Mattei – Sezione Elettromeopatia",
-"comune": "Castel di Casio",
-"cat": "museo",
-"sito": "https://www.gruppostudicesaremattei.com/museo-cesare-mattei/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.gruppostudicesaremattei.com/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
+[
+"2026-10-28",
+"San Petronio Sotterranea"
+],
+[
+"2026-09-29",
+"Concerto per la Solennità di San Petronio"
+],
+[
+"2026-06-05",
+"Concerti sugli organi storici con gli organisti titolari della Basilica"
+],
+[
+"2026-07-28",
+"Memorare &#8217;26 | Meditazione in San Petronio"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -44,7 +51,30 @@
 "metodo": "wp",
 "url": "https://www.motorvalley.it/wp-json/wp/v2/event",
 "futuri": 0,
-"tipo": "event"
+"tipo": "event",
+"ultima": "2026-10-30",
+"esempi": [
+[
+"2026-10-30",
+"ASI in Pista 2026"
+],
+[
+"2026-09-02",
+"LLCC Lotus and Light Cars Club 2026"
+],
+[
+"2026-09-02",
+"Varano Vintage 2026"
+],
+[
+"2026-09-01",
+"Riding School by Luca Pedersoli 3 ottobre 2026"
+],
+[
+"2026-09-01",
+"Auto e Moto d&#8217;Epoca 2026"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -60,12 +90,41 @@
 "metodo": "wp",
 "url": "https://visitareimola.it/wp-json/wp/v2/event_listing",
 "futuri": 0,
-"tipo": "event_listing"
+"tipo": "event_listing",
+"ultima": "2026-12-15",
+"esempi": [
+[
+"2026-12-15",
+"From here"
+],
+[
+"2026-12-14",
+"Open Days"
+],
+[
+"2026-12-01",
+"Imola on Ice"
+],
+[
+"2026-11-27",
+"Natale Zero Pare"
+],
+[
+"2026-12-11",
+"Mercatini di Natale"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "https://visitareimola.it/stagione/",
-"futuri": 1
+"futuri": 1,
+"esempi": [
+[
+"2027-01-05",
+"Stagione Teatrale 2026/2027"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -81,7 +140,30 @@
 "metodo": "wp",
 "url": "https://imolamusei.it/wp-json/wp/v2/mostre",
 "futuri": 0,
-"tipo": "mostre"
+"tipo": "mostre",
+"ultima": "2026-10-21",
+"esempi": [
+[
+"2026-10-21",
+"Italo Rondinella. Ultima spiaggia"
+],
+[
+"2026-10-09",
+"Natura in posa. Le stagioni di Wolfango"
+],
+[
+"2026-07-10",
+"Giovanni Frangi. Vera da pozzo"
+],
+[
+"2026-03-05",
+"Keita Miyazaki. The garden of vanities"
+],
+[
+"2026-06-18",
+"In bella mostra. Doni d’arte alle collezioni civiche"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -97,28 +179,57 @@
 "metodo": "wp",
 "url": "https://www.cornoallescale.net/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2026-12-06",
+"esempi": [
+[
+"2026-12-06",
+"Babbo Natale a Poggiolforato"
+],
+[
+"2026-12-03",
+"Cine-book lovers &#8211; raduni in Appennino"
+],
+[
+"2026-12-01",
+"82esimo anniversario &#8220;Antonio Giuriolo&#8221;"
+],
+[
+"2026-11-27",
+"Due passi e&#8230; tombola!"
+],
+[
+"2026-11-27",
+"L&#8217;incanto del rifugio"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "https://www.cornoallescale.net/events/",
-"futuri": 5
-}
+"futuri": 5,
+"esempi": [
+[
+"2026-12-19",
+"Ride before Xmas"
 ],
-"visto": "2026-12-15"
-},
-{
-"nome": "Fondazione Massimo e Sonia Cirulli",
-"comune": "San Lazzaro di Savena",
-"cat": "museo",
-"sito": "https://fondazionecirulli.org/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://fondazionecirulli.org/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
+[
+"2026-12-20",
+"Terme trek"
+],
+[
+"2026-12-20",
+"Tramonto del solstizio d&#8217;inverno"
+],
+[
+"2026-12-20",
+"Concerto &#8220;Passa la voce&#8221;"
+],
+[
+"2026-12-26",
+"Luna e polenta"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -134,7 +245,30 @@
 "metodo": "wp",
 "url": "http://www.collezionenigelli.com/wp-json/wp/v2/event",
 "futuri": 0,
-"tipo": "event"
+"tipo": "event",
+"ultima": "2025-11-09",
+"esempi": [
+[
+"2025-11-09",
+"Prossima riapertura del museo ristrutturato"
+],
+[
+"2021-08-27",
+"Motor Valley Fest 2021"
+],
+[
+"2025-11-09",
+"MOTOR VALLEY FEST 2021"
+],
+[
+"2025-11-09",
+"The collection’s “gems” "
+],
+[
+"2025-11-09",
+"Opening of the Renovated MUSEUM 2020"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -152,7 +286,30 @@
 "metodo": "wp",
 "url": "http://www.museosacoronarrubia.it/wp-json/wp/v2/mostra",
 "futuri": 0,
-"tipo": "mostra"
+"tipo": "mostra",
+"ultima": "2024-10-16",
+"esempi": [
+[
+"2024-10-16",
+"L’anima rubata. L’evoluzione della fotografia"
+],
+[
+"2024-02-10",
+"La Via del Samurai. Bushidō"
+],
+[
+"2024-03-09",
+"Avventura tra i ghiacci. Pole Position"
+],
+[
+"2024-03-09",
+"L’ARTE NERA. IMPRIMATUR ET REPRIMATUR"
+],
+[
+"2024-03-09",
+"Da Atene a oggi: le sfide olimpiche"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -167,17 +324,39 @@
 {
 "metodo": "tribe",
 "url": "https://museocavallinodellagiara.it/",
-"futuri": 1
+"futuri": 1,
+"esempi": [
+[
+"2026-12-19",
+"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+]
+]
 },
 {
 "metodo": "ics",
 "url": "https://museocavallinodellagiara.it/?ical=1",
-"futuri": 5
+"futuri": 5,
+"esempi": [
+[
+"2026-12-19",
+"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "https://museocavallinodellagiara.it/eventi/",
-"futuri": 2
+"futuri": 2,
+"esempi": [
+[
+"2026-12-05",
+"Aspettando il Natale 2026 – Mostra mercato dell&#8217;artigianato"
+],
+[
+"2026-12-19",
+"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -193,29 +372,36 @@
 "metodo": "wp",
 "url": "https://www.sistemamuseo.it/wp-json/wp/v2/events",
 "futuri": 0,
-"tipo": "events"
+"tipo": "events",
+"ultima": "2026-12-10",
+"esempi": [
+[
+"2026-12-10",
+"LABORATORIO UBANI 1976-2026"
+],
+[
+"2026-12-09",
+"NATALE AL MUSEO"
+],
+[
+"2026-12-04",
+"AEROFUTURISTA!"
+],
+[
+"2026-12-10",
+"VESTIGIA FRANCISCI"
+],
+[
+"2026-12-03",
+"AVVENTURE AL MUSEO"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
 "nu": [
-{
-"nome": "Casa Museo di Grazia Deledda",
-"comune": "Nuoro",
-"cat": "museo",
-"sito": "https://www.mancaspazio.com/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.mancaspazio.com/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo d'arte della provincia di Nuoro",
 "comune": "Nùgoro/Nuoro",
@@ -226,28 +412,31 @@
 {
 "metodo": "ics",
 "url": "http://www.museoman.it/?ical=1",
-"futuri": 4
+"futuri": 4,
+"esempi": []
 },
 {
 "metodo": "jsonld",
 "url": "http://www.museoman.it/eventi/",
-"futuri": 4
-}
+"futuri": 4,
+"esempi": [
+[
+"2026-09-25",
+"Paolo Cavinato. Hall of Mirrors"
 ],
-"visto": "2026-12-15"
-},
-{
-"nome": "Museo Costantino Nivola",
-"comune": "Sarule",
-"cat": "museo",
-"sito": "https://www.museonivola.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.museonivola.it/wp-json/wp/v2/wp_events",
-"futuri": 0,
-"tipo": "wp_events"
+[
+"2026-09-25",
+"Luigi Mazzarelli. Il Libro Bianco"
+],
+[
+"2026-11-27",
+"Il museo segreto. Opere dalla collezione del MAN con un omaggio a Zaza Calzia"
+],
+[
+"2026-11-27",
+"Ugo La Pietra. Domus, Domo"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -264,7 +453,29 @@
 {
 "metodo": "ics",
 "url": "http://www.cineteatrodonbosco.com/?ical=1",
-"futuri": 14
+"futuri": 14,
+"esempi": [
+[
+"2026-12-28",
+"Christmas Gospel Concert 2026 - Tyree Miller - FlowinGospel"
+],
+[
+"2027-01-15",
+"Laura Morante - INSIEME"
+],
+[
+"2027-01-19",
+"Peppe Iodice - Ho visto Maradona"
+],
+[
+"2027-01-29",
+"Vanessa Gravina\\, Nicola Rignanese - PAZZA"
+],
+[
+"2027-02-06",
+"Gianfelice Imparato - IL MEDICO DEI PAZZI"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -282,62 +493,20 @@
 "metodo": "wp",
 "url": "https://maccscicli.it/wp-json/wp/v2/event",
 "futuri": 0,
-"tipo": "event"
+"tipo": "event",
+"ultima": "2026-07-29",
+"esempi": [
+[
+"2026-07-29",
+"“Giorgio de Chirico. Il sole della Metafisica”"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
-"or": [
-{
-"nome": "nuraghe Losa",
-"comune": "Abbasanta",
-"cat": "museo",
-"sito": "http://www.nuraghelosa.net",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "http://www.nuraghelosa.net/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
-{
-"nome": "casa aragonese",
-"comune": "Fordongianus",
-"cat": "museo",
-"sito": "http://www.forumtraiani.it",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "http://www.forumtraiani.it/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
-{
-"nome": "Museo Diocesano Arborense",
-"comune": "Oristano",
-"cat": "museo",
-"sito": "https://www.museodiocesanoarborense.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.museodiocesanoarborense.it/wp-json/wp/v2/tc_events",
-"futuri": 0,
-"tipo": "tc_events"
-}
-],
-"visto": "2026-12-15"
-}
-],
+"or": [],
 "ms": [
 {
 "nome": "Museo Gigi Guadagnucci",
@@ -349,51 +518,30 @@
 {
 "metodo": "tribe",
 "url": "https://www.museoguadagnucci.it/",
-"futuri": 1
+"futuri": 1,
+"esempi": [
+[
+"2026-12-19",
+"LA FORMA DEL PENSIERO"
+]
+]
 },
 {
 "metodo": "ics",
 "url": "https://www.museoguadagnucci.it/?ical=1",
-"futuri": 1
+"futuri": 1,
+"esempi": [
+[
+"2026-12-19",
+"LA FORMA DEL PENSIERO"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
-"bn": [
-{
-"nome": "Museo Padre Pio di Pietrelcina",
-"comune": "Pietrelcina",
-"cat": "museo",
-"sito": "https://www.cappuccinipietrelcina.it/museo/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.cappuccinipietrelcina.it/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
-{
-"nome": "Pinacoteca Massimo Rao",
-"comune": "San Salvatore Telesino",
-"cat": "museo",
-"sito": "https://www.massimorao.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.massimorao.it/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-}
-],
+"bn": [],
 "tp": [
 {
 "nome": "Ex stabilimento Florio delle tonnare di Favignana e Formica",
@@ -406,23 +554,30 @@
 "metodo": "wp",
 "url": "http://www.visitsicily.info/wp-json/wp/v2/evento-new",
 "futuri": 0,
-"tipo": "evento-new"
-}
+"tipo": "evento-new",
+"ultima": "2026-12-15",
+"esempi": [
+[
+"2026-12-15",
+"Sicilia Jazz Festival Winter 2026"
 ],
-"visto": "2026-12-15"
-},
-{
-"nome": "Belice/Epicentro della Memoria Viva",
-"comune": "Gibellina",
-"cat": "museo",
-"sito": "https://www.epicentrobelice.net/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.epicentrobelice.net/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
+[
+"2026-12-11",
+"Presepe Vivente di Gangi 2026 – Da Nazareth a Betlemme"
+],
+[
+"2026-12-11",
+"Presepe Vivente di Pollina 2026/2027"
+],
+[
+"2026-12-07",
+"Presepe Vivente di Ispica 2026/2027"
+],
+[
+"2026-12-07",
+"Presepe d&#8217;InCanto 2026/2027 a Petralia Soprana"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -438,29 +593,36 @@
 "metodo": "wp",
 "url": "https://comune.trapani.it/wp-json/wp/v2/evento",
 "futuri": 0,
-"tipo": "evento"
+"tipo": "evento",
+"ultima": "2026-12-02",
+"esempi": [
+[
+"2026-12-02",
+"ORO ROSSO LAB Trapani"
+],
+[
+"2026-09-28",
+"Tra cielo e guerra"
+],
+[
+"2026-08-14",
+"Trapani Tour 2.0"
+],
+[
+"2026-08-14",
+"Verbi d&#8217;Amore &#8211; 28ma Stagione Luglio Musicale Trapanese"
+],
+[
+"2026-08-13",
+"Festeggiamenti Patronali 2026"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
 "ch": [
-{
-"nome": "Di Sipio Wine",
-"comune": "Ripa Teatina",
-"cat": "evento",
-"sito": "https://www.disipiowine.com/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.disipiowine.com/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo dell'artigianato artistico abruzzese",
 "comune": "Guardiagrele",
@@ -472,29 +634,32 @@
 "metodo": "wp",
 "url": "https://www.artigianatoabruzzese.it/wp-json/wp/v2/rassegna-stampa",
 "futuri": 0,
-"tipo": "rassegna-stampa"
+"tipo": "rassegna-stampa",
+"ultima": "2026-08-05",
+"esempi": [
+[
+"2026-08-05",
+"Guardiagrele &#8211; 55^ Mostra dell’Artigianato Artistico"
+],
+[
+"2026-08-05",
+"Guardiagrele: la 55esima Mostra dell’Artigianato Artistico Abruzzese"
+],
+[
+"2026-08-05",
+"Guardiagrele celebra l’artigianato artistico: al via la 55ª Mostra"
+],
+[
+"2026-08-05",
+"Mostra dell’Artigianato artistico Abruzzese a Guardiagrele all’insegna dell’armonia"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
 "mt": [
-{
-"nome": "La Casa di Ortega - museo d'arti applicate",
-"comune": "Matera",
-"cat": "museo",
-"sito": "http://www.zetema.org/attivita/89-attivita/142-la-casa-di-ortega-la-bottega-delle-arti-applicate",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "http://www.zetema.org/wp-json/wp/v2/activity-log-events",
-"futuri": 0,
-"tipo": "jp_act_log_event"
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo diocesano di Matera",
 "comune": "Matera",
@@ -506,12 +671,57 @@
 "metodo": "wp",
 "url": "https://www.chiesadimaterairsina.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2026-12-14",
+"esempi": [
+[
+"2026-12-04",
+"TRICARICO ORE 17 SANTA MESSA IN OSPEDALE DI TRICARICO"
+],
+[
+"2026-12-04",
+"SANTA MESSA PRESSO AIAS DI MATERA"
+],
+[
+"2026-12-04",
+"VISITA AL CENTRO MAZZARONE DI MATERA"
+],
+[
+"2026-12-04",
+"SALUTO ALLA COMUNITA&#8217; SOCIALNETWORK DI MATERA"
+],
+[
+"2026-12-14",
+"SALUTO AL MCL PRESSO SAN GIOVANNI BATTISTA DI MATERA"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "https://www.chiesadimaterairsina.it/eventi/",
-"futuri": 12
+"futuri": 12,
+"esempi": [
+[
+"2026-12-17",
+"CEB"
+],
+[
+"2026-12-17",
+"TRICARICO"
+],
+[
+"2026-12-17",
+"INCONTRO CON L&#8217;ASSOCIAZIONE SANLANFRANCO PRESSO SEDE"
+],
+[
+"2026-12-17",
+"CENA PRESSO CASA SANLANFRANCO"
+],
+[
+"2026-12-18",
+"SANTA MESSA PRESSO LA CEMENTERIA DI MATERA"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -527,7 +737,30 @@
 "metodo": "wp",
 "url": "https://www.museotam.com/wp-json/wp/v2/mostre",
 "futuri": 0,
-"tipo": "mostre"
+"tipo": "mostre",
+"ultima": "2026-08-01",
+"esempi": [
+[
+"2026-08-01",
+"Mauro Bubbico. Annodare sorgenti. Supermanifesto."
+],
+[
+"2026-06-06",
+"La forma scavata"
+],
+[
+"2025-04-13",
+"Vite, morti e miracolo"
+],
+[
+"2024-09-06",
+"Paesaggio ignoto"
+],
+[
+"2024-06-20",
+"ALIANO UNCOVERED: DEBUT SHOWCASE OF A CINEMATIC RESIDENCY"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -545,7 +778,18 @@
 "metodo": "wp",
 "url": "http://www.museodellavoro.it/wp-json/wp/v2/mostra",
 "futuri": 0,
-"tipo": "mostra"
+"tipo": "mostra",
+"ultima": "2026-02-19",
+"esempi": [
+[
+"2026-02-19",
+"Lost Labour"
+],
+[
+"2026-02-19",
+"Lavoro a perdere"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -562,28 +806,19 @@
 {
 "metodo": "ics",
 "url": "http://www.amossola.it/?ical=1",
-"futuri": 4
+"futuri": 4,
+"esempi": []
 },
 {
 "metodo": "jsonld",
 "url": "http://www.amossola.it/eventi/",
-"futuri": 1
-}
-],
-"visto": "2026-12-15"
-},
-{
-"nome": "Museo etnografico e della spazzola",
-"comune": "Cannero Riviera",
-"cat": "museo",
-"sito": "http://www.comune.canneroriviera.vb.it",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "http://www.comune.canneroriviera.vb.it/wp-json/wp/v2/evento",
-"futuri": 0,
-"tipo": "evento"
+"futuri": 1,
+"esempi": [
+[
+"2026-11-28",
+"Pinocchio"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -598,7 +833,8 @@
 {
 "metodo": "ics",
 "url": "https://museicivicidomodossola.it/?ical=1",
-"futuri": 4
+"futuri": 4,
+"esempi": []
 }
 ],
 "visto": "2026-12-15"
@@ -616,7 +852,30 @@
 "metodo": "wp",
 "url": "https://www.teatrotalia.com/wp-json/wp/v2/tc_events",
 "futuri": 0,
-"tipo": "tc_events"
+"tipo": "tc_events",
+"ultima": "2021-03-13",
+"esempi": [
+[
+"2021-03-13",
+"Altri spettacoli"
+],
+[
+"2020-12-20",
+"Concerto 1"
+],
+[
+"2021-01-02",
+"Prosa1"
+],
+[
+"2018-05-09",
+"Queen Margot &#8211; 20h"
+],
+[
+"2018-05-09",
+"Queen Margot &#8211; 18h"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -631,7 +890,21 @@
 {
 "metodo": "ics",
 "url": "https://www.torredellestelleaielli.it/?ical=1",
-"futuri": 3
+"futuri": 3,
+"esempi": [
+[
+"2026-12-20",
+"Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI"
+],
+[
+"2026-12-27",
+"Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI"
+],
+[
+"2026-12-27",
+"Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -646,30 +919,35 @@
 {
 "metodo": "jsonld",
 "url": "https://www.igioland.com/",
-"futuri": 42
+"futuri": 42,
+"esempi": [
+[
+"2026-12-15",
+"La Notte Delle Fragole"
+],
+[
+"2026-12-15",
+"Succederà Questa Notte"
+],
+[
+"2026-12-15",
+"Ti Presento I Fotter"
+],
+[
+"2026-12-15",
+"Dune - Parte Tre"
+],
+[
+"2026-12-15",
+"Succederà Questa Notte"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
-"ag": [
-{
-"nome": "Museo della fiducia e del dialogo per il Mediterraneo",
-"comune": "Lampedusa e Linosa",
-"cat": "museo",
-"sito": "https://www.comitatotreottobre.it/museo-della-fiducia-e-del-dialogo-per-il-mediterraneo/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://www.comitatotreottobre.it/wp-json/wp/v2/events",
-"futuri": 0,
-"tipo": "event"
-}
-],
-"visto": "2026-12-15"
-}
-],
+"ag": [],
 "bi": [
 {
 "nome": "Casa Zegna",
@@ -682,7 +960,30 @@
 "metodo": "wp",
 "url": "https://www.fondazionezegna.org/wp-json/wp/v2/mostre-temporanee",
 "futuri": 0,
-"tipo": "mostre-temporanee"
+"tipo": "mostre-temporanee",
+"ultima": "2026-10-12",
+"esempi": [
+[
+"2026-10-12",
+"Luccicanza. Di fiori e di filo, di pietra e di terra, di pelle e di radice"
+],
+[
+"2026-05-15",
+"Racconti di boschi, di fabbriche e di persone"
+],
+[
+"2025-04-29",
+"Mimmo Jodice. Oasi"
+],
+[
+"2025-02-27",
+"Atmosferica. Stagioni e temperamenti"
+],
+[
+"2024-07-09",
+"E il giardino creò l&#8217;uomo. Mostra di Roberto Coda Zabetta"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -700,12 +1001,57 @@
 "metodo": "wp",
 "url": "http://www.ciociariaturismo.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2026-12-14",
+"esempi": [
+[
+"2026-12-14",
+"Il Castello tra misteri e sapori &#8211; Vicalvi(FR)"
+],
+[
+"2026-12-10",
+"Concerto Gospel Act Singers &#8211; Sgurgola(FR)"
+],
+[
+"2026-12-10",
+"Concerto Gospel Act Singers &#8211; Giuliamo di Roma (FR)"
+],
+[
+"2026-12-10",
+"Concerto Gospel Act Singers &#8211; Piglio (FR)"
+],
+[
+"2026-12-09",
+"Concerto Gospel &#8211; Act Singers &#8211; Colli(FR)"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "http://www.ciociariaturismo.it",
-"futuri": 32
+"futuri": 32,
+"esempi": [
+[
+"2026-12-14",
+"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
+],
+[
+"2026-12-15",
+"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
+],
+[
+"2026-12-16",
+"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
+],
+[
+"2026-12-17",
+"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
+],
+[
+"2026-12-18",
+"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -723,7 +1069,30 @@
 "metodo": "wp",
 "url": "https://www.alagna.it/wp-json/wp/v2/event",
 "futuri": 0,
-"tipo": "event"
+"tipo": "event",
+"ultima": "2018-09-02",
+"esempi": [
+[
+"2018-09-02",
+"Convegno R.u.r.a.l.i.a."
+],
+[
+"2018-09-02",
+"Convegno R.u.r.a.l.i.a."
+],
+[
+"2018-09-02",
+"CALENDARIO EVENTI SETTEMBRE - OTTOBRE"
+],
+[
+"2018-09-01",
+"DEEJAY AL PASCOLO"
+],
+[
+"2018-09-01",
+"FRAZIONISSIMA 2018"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -739,7 +1108,30 @@
 "metodo": "wp",
 "url": "https://www.museoborgogna.it/wp-json/wp/v2/pec-events",
 "futuri": 0,
-"tipo": "pec-events"
+"tipo": "pec-events",
+"ultima": "2023-04-12",
+"esempi": [
+[
+"2023-03-02",
+"TEST Visita guidata alla scoperta della nuova pala da Bianzè"
+],
+[
+"2023-03-02",
+"Visita guidata alla scoperta della nuova pala da Bianzè"
+],
+[
+"2023-04-12",
+"Museo aperto"
+],
+[
+"2023-03-02",
+"Visita guidata alla scoperta della nuova pala da Bianzè"
+],
+[
+"2023-02-08",
+"Nuovi ospiti: una pala da Bianzè"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -755,7 +1147,30 @@
 "metodo": "wp",
 "url": "https://visitvalsesiavercelli.it/wp-json/wp/v2/eventi",
 "futuri": 0,
-"tipo": "eventi"
+"tipo": "eventi",
+"ultima": "2026-12-15",
+"esempi": [
+[
+"2026-12-15",
+"Carnevale storico di Santhià"
+],
+[
+"2026-12-15",
+"Natale al Sacro Monte"
+],
+[
+"2026-12-15",
+"Natale al Sacro Monte"
+],
+[
+"2026-12-15",
+"Natale al Sacro Monte"
+],
+[
+"2026-12-15",
+"Natale al Sacro Monte"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -772,7 +1187,13 @@
 {
 "metodo": "jsonld",
 "url": "https://www.museostorianaturale.it/events/",
-"futuri": 1
+"futuri": 1,
+"esempi": [
+[
+"2026-12-19",
+"Aspettando il Natale"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -788,7 +1209,18 @@
 "metodo": "wp",
 "url": "http://www.morbegno.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2024-05-17",
+"esempi": [
+[
+"2024-05-17",
+"Mostra del Bitto"
+],
+[
+"2024-05-17",
+"Morbegno in cantina"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -804,29 +1236,36 @@
 "metodo": "wp",
 "url": "https://www.visitasondrio.it/wp-json/wp/v2/evento",
 "futuri": 0,
-"tipo": "evento"
+"tipo": "evento",
+"ultima": "2026-12-14",
+"esempi": [
+[
+"2026-12-14",
+"Concerto di Natale del Coro C.A.I. Sondrio"
+],
+[
+"2026-12-11",
+"Sondrio Suona Buena Vista Social Club"
+],
+[
+"2026-12-11",
+"Break Free – Queen Tribute Show"
+],
+[
+"2026-12-10",
+"Sondrio Contemporanea 2027"
+],
+[
+"2026-12-09",
+"“Fin dove puoi&#8221;, nuovo libro sulla storia sconosciuta di Mariolo Omodei"
+]
+]
 }
 ],
 "visto": "2026-12-15"
 }
 ],
 "pu": [
-{
-"nome": "Parco museo minerario delle miniere di zolfo delle Marche e dell'Emilia-Romagna",
-"comune": "",
-"cat": "museo",
-"sito": "https://parcozolfomarcheromagna.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://parcozolfomarcheromagna.it/wp-json/wp/v2/dt_slideshow",
-"futuri": 0,
-"tipo": "dt_slideshow"
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo di Scienze Naturali",
 "comune": "Fano",
@@ -838,7 +1277,30 @@
 "metodo": "wp",
 "url": "http://www.fondazionecarifano.it/wp-json/wp/v2/eventi",
 "futuri": 0,
-"tipo": "eventi"
+"tipo": "eventi",
+"ultima": "2026-12-11",
+"esempi": [
+[
+"2026-12-04",
+"Inaugurazione del locale con l&#8217;avvio del progetto &#8220;Proteggi i tuoi reni&#8221;"
+],
+[
+"2026-12-11",
+"Mostra &#8220;Pittura a Fano dal XVIII al XX secolo&#8221;"
+],
+[
+"2026-12-01",
+"&#8220;Milano, Geografie del desiderio&#8221; &#8211; Mostra di fotografie di Maurizio Tom"
+],
+[
+"2026-12-07",
+"Presentazione della rivista scientifica “Vitruvius”"
+],
+[
+"2026-12-01",
+"Le guerre viste da una inviata speciale"
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -854,7 +1316,30 @@
 "metodo": "wp",
 "url": "https://www.fondazionecrpesaro.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2026-10-30",
+"esempi": [
+[
+"2026-10-30",
+"Seminario “Intelligenza Artificiale-Cosa conoscere dell’AI per il proprio futuro”."
+],
+[
+"2026-10-27",
+"Conferenza sulla enciclica papale."
+],
+[
+"2026-10-19",
+"Incontro “San Francesco e il presepe di Greggio”"
+],
+[
+"2026-10-19",
+"Classici per un anno 2026"
+],
+[
+"2026-10-19",
+"Manifestazione “50 anni T41”."
+]
+]
 }
 ],
 "visto": "2026-12-15"
@@ -870,12 +1355,57 @@
 "metodo": "wp",
 "url": "https://www.teatrosanzio.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
-"tipo": "mec-events"
+"tipo": "mec-events",
+"ultima": "2026-09-19",
+"esempi": [
+[
+"2026-09-19",
+"QUAND S’Diç LA COMBINASION"
+],
+[
+"2026-09-19",
+"COSACISARà"
+],
+[
+"2026-09-19",
+"DAJ GIò, BINDULóN"
+],
+[
+"2026-09-19",
+"SULLA VITA SFORTUNATA DEI VERMI"
+],
+[
+"2026-09-19",
+"BUTTERFLY"
+]
+]
 },
 {
 "metodo": "jsonld",
 "url": "https://www.teatrosanzio.it/events/",
-"futuri": 11
+"futuri": 11,
+"esempi": [
+[
+"2027-01-22",
+"LA TIGRE"
+],
+[
+"2027-01-24",
+"SONO SOLO BOLLE DI SAPONE"
+],
+[
+"2027-02-14",
+"IO, CHARLES OMAGGIO A BUKOWSKI"
+],
+[
+"2027-02-21",
+"BUTTERFLY"
+],
+[
+"2027-02-26",
+"COSACISARà"
+]
+]
 }
 ],
 "visto": "2026-12-15"
