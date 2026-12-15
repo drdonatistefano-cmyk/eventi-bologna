@@ -350,4 +350,5 @@ def titolo_mostra(t):
     t = re.sub(r"\s+", " ", html.unescape(t or "")).strip()
     t2 = re.sub(r"(?i)^(proroga( della)?|prorogata|nuova|la|inaugura( la)?)?\s*mostra\s*[:\-–]?\s*", "", t)
     t2 = re.sub(r'^[«"“]\s*(.+?)\s*[»"”]$', r"\1", t2.strip())
-    return t2 if len(t2) >= 4 else t
+    t2 = t2 if len(t2) >= 4 else t
+    return t2[0] + t2[1:].lower() if t2.isupper() and len(t2) > 4 else t2   # «LA FORMA DEL PENSIERO» → «La forma del pensiero»

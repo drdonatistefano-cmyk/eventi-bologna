@@ -654,7 +654,7 @@ def musei_mostre():
             if re.search(r"(?i)laborator|visita guidata|workshop|\bcorso\b", s["titolo"]): continue
             tt = tok(s["titolo"])
             if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
-            cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+            cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), m.get("categoria") or "Pittura")   # 15/12: un museo d'arte contemporanea dà la sua categoria
             al = "all'" if re.match(r"(?i)[aeiou]", m["nome"]) else "a "
             mo.append({"id": "", "titolo": s["titolo"], "sede": m["nome"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
                        "categoria": cat, "descrizione": f"Mostra {al}{m['nome']}.", "ingresso": "da verificare", "orari": "",

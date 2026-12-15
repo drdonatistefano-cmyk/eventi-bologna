@@ -14,4 +14,5 @@ assert RA.jsonld_mostre(ld, "2026-12-15") == [{"titolo": "Luce", "inizio": "2026
 assert RA.tribe_mostre("non json", "2026-12-15") == [] and RA.jsonld_mostre("", "2026-12-15") == []
 assert RA.titolo_mostra('Proroga della mostra "Ornamenta. Tesori d\'eleganza"') == "Ornamenta. Tesori d'eleganza"
 assert RA.titolo_mostra("Mostra: Luce del Nord") == "Luce del Nord" and RA.titolo_mostra("Mostra") == "Mostra"
+assert RA.titolo_mostra("LA FORMA DEL PENSIERO") == "La forma del pensiero"
 print("prova_mostre_musei: riuscita")
