@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -479,10 +479,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1233_avengers-doomsday",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -513,11 +514,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1275_dune-parte-tre",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -527,11 +528,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:00",
-       "20:00",
-       "22:00"
-      ],
       "2026-12-15": [
        "18:00",
        "20:00",
@@ -545,8 +541,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
@@ -637,10 +633,12 @@
     {
      "titolo": "Buddy",
      "orari": [
+      "20:00",
       "22:15"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
+       "20:00",
        "22:15"
       ]
      },
@@ -648,31 +646,11 @@
      "genere": "Horror, Fantascienza",
      "regia": "Casper Kelly",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA",
-     "anno": 2026,
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
      "durata": 95,
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace"
-    },
-    {
-     "titolo": "Dune - Parte due",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-14": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "paese": "Stati Uniti, Canada",
-     "durata": 165,
-     "anno": 2024
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Buddy",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
@@ -680,19 +658,19 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "22:35"
       ]
      },
      "versione": "",
-     "genere": "Horror, Thriller",
+     "genere": "Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
      "durata": 95,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Giappone",
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -701,20 +679,20 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:30",
        "18:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
+     "genere": "Animazione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -722,19 +700,19 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
+     "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
      "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
      "durata": 158,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "I Swear",
@@ -742,19 +720,19 @@
       "18:20"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:20"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il corsetto",
@@ -762,7 +740,7 @@
       "16:25"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:25"
       ]
      },
@@ -770,10 +748,31 @@
      "genere": "Animazione",
      "regia": "Louis Clichy",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "Francia, Belgio",
-     "anno": 2026,
+     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas"
+     "anno": 2026,
+     "paese": "Francia"
+    },
+    {
+     "titolo": "Il mio nemico immaginario",
+     "orari": [
+      "17:00",
+      "18:55"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "17:00",
+       "18:55"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Antonia Liskova",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 97,
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -781,7 +780,7 @@
       "17:45"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:45"
       ]
      },
@@ -789,10 +788,10 @@
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "anno": 2025,
-     "paese": "Corea del sud",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "L'Ultimo Tiziano",
@@ -800,14 +799,42 @@
       "17:05"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:05"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/"
+     "genere": "Documentario",
+     "regia": "Valeria Parisi",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 75,
+     "interpreti": "Toni Servillo"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "18:05",
+      "19:45",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "18:05",
+       "19:45",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
@@ -815,19 +842,19 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:00"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Storico, Drammatico",
+     "genere": "Biografico, Storico",
      "regia": "Roland Joffé",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
      "interpreti": "John Travolta, Mandy Patinkin e Dermot Mulroney",
-     "paese": "Stati Uniti, Canada",
      "durata": 120,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
@@ -835,7 +862,7 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00"
       ]
      },
@@ -843,10 +870,10 @@
      "genere": "Animazione",
      "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "Giappone",
-     "anno": 2026,
+     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
      "durata": 120,
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa"
+     "anno": 2026,
+     "paese": "Giappone"
     },
     {
      "titolo": "Rocky",
@@ -854,19 +881,19 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "22:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Azione",
+     "genere": "Drammatico",
      "regia": "John G. Avildsen",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
      "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "paese": "Stati Uniti",
      "durata": 119,
-     "anno": 1976
+     "anno": 1976,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -874,19 +901,19 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "19:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Se domani non torno",
@@ -894,7 +921,7 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00"
       ]
      },
@@ -902,11 +929,11 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Spider-Man : Brand New Day in Versione Estesa",
@@ -914,7 +941,7 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:30"
       ]
      },
@@ -922,8 +949,8 @@
      "genere": "Azione",
      "regia": "Destin Daniel Cretton",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "USA",
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
@@ -933,21 +960,21 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:15",
        "18:15",
        "20:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Un'altra notte violenta e silenziosa",
@@ -955,7 +982,7 @@
       "20:25"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:25"
       ]
      },
@@ -963,10 +990,10 @@
      "genere": "Azione, Commedia",
      "regia": "Tommy Wirkola",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "USA",
-     "anno": 2026,
+     "interpreti": "Kristen Bell, Joe Pantoliano e David Harbour",
      "durata": 110,
-     "interpreti": "Kristen Bell, Joe Pantoliano e David Harbour"
+     "anno": 2026,
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -989,7 +1016,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30",
        "19:30",
        "21:30"
@@ -999,11 +1026,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true
@@ -1041,42 +1068,23 @@
    "fonte": "https://movieplayer.it/cinema/multisala-lumiere_1134/",
    "film": [
     {
-     "titolo": "Detective Conan - L'angelo ribelle dell'autostrada",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Giallo",
-     "regia": "Takahiro Hasui",
-     "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
-     "durata": 109,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
-     "paese": "Giappone"
-    },
-    {
      "titolo": "Exit 8",
      "orari": [
       "22:35"
      ],
      "versione": "",
-     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
+     "genere": "Thriller",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "22:35"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
+     "paese": "Giappone",
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -1085,19 +1093,19 @@
       "18:30"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:30",
        "18:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
@@ -1105,18 +1113,18 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
+     "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "I Swear",
@@ -1125,19 +1133,19 @@
       "18:20"
      ],
      "versione": "",
-     "genere": "Drammatico, Storico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:15",
        "18:20"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il corsetto",
@@ -1145,17 +1153,17 @@
       "16:25"
      ],
      "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
+     "genere": "Animazione",
      "regia": "Louis Clichy",
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:25"
       ]
      },
-     "paese": "Francia, Belgio"
+     "paese": "Francia"
     },
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
@@ -1163,13 +1171,13 @@
       "17:45"
      ],
      "versione": "",
-     "genere": "Animazione, Ragazzi",
+     "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:45"
       ]
      },
@@ -1191,7 +1199,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00",
        "17:40",
        "19:15",
@@ -1199,8 +1207,8 @@
        "22:35"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
@@ -1208,18 +1216,18 @@
       "20:25"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Biografico, Storico",
      "regia": "Roland Joffé",
      "interpreti": "Riley Davis, John Travolta e Dermot Mulroney",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:25"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Rocky",
@@ -1233,12 +1241,12 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "22:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1246,18 +1254,18 @@
       "19:30"
      ],
      "versione": "",
-     "genere": "Fantastico",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "19:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Se domani non torno",
@@ -1271,12 +1279,12 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Spider-Man: Brand New Day",
@@ -1284,18 +1292,18 @@
       "20:30"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantastico, Fantascienza",
+     "genere": "Azione, Avventura, Fantasy",
      "regia": "Destin Daniel Cretton",
      "interpreti": "Jon Bernthal, Mark Ruffalo e Zendaya",
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1305,20 +1313,20 @@
       "20:15"
      ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:15",
        "18:15",
        "20:15"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -1346,14 +1354,14 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30",
        "19:30",
        "21:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true
@@ -1379,12 +1387,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1393,19 +1401,19 @@
       "20:00"
      ],
      "versione": "",
-     "genere": "Fantastico",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30",
        "20:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true

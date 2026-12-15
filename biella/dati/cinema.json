@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -31,14 +31,17 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:45"
+     ],
      "giorni": {
       "2026-12-15": [
        "20:45"
@@ -68,15 +71,17 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "L'Ultimo Tiziano",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -86,9 +91,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475"
+     "genere": "Documentario",
+     "regia": "Valeria Parisi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "interpreti": "Toni Servillo",
+     "paese": "Italia",
+     "durata": 75,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -167,15 +176,37 @@
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Il labirinto",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror, Fantascienza",
+     "regia": "William Cameron Menzies",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "scheda": "https://it.wikipedia.org/wiki/Il_labirinto_%28film%29",
+     "interpreti": "Richard Carlson, Veronica Hurst e Michael Pate",
+     "paese": "Stati Uniti",
+     "durata": 80,
+     "anno": 1953
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -185,8 +216,8 @@
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "paese": "Francia",
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "SKI - The Greatest Ski Tour of All Time",
@@ -225,128 +256,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/mazzini_176/",
-   "film": [
-    {
-     "titolo": "Detective Conan - L'angelo ribelle dell'autostrada",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Giallo",
-     "regia": "Takahiro Hasui",
-     "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
-     "durata": 109,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Kiki consegne a domicilio",
-     "orari": [
-      "16:00",
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Hayao Miyazaki",
-     "interpreti": "Minami Takayama, Mieko Nobusawa e Rei Sakuma",
-     "durata": 102,
-     "anno": 1989,
-     "giorni": {
-      "2026-12-14": [
-       "16:00",
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio",
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "16:00",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -364,18 +274,18 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
+     "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
@@ -383,13 +293,13 @@
       "16:00"
      ],
      "versione": "",
-     "genere": "Animazione, Ragazzi",
+     "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00"
       ]
      },
@@ -407,12 +317,12 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:35"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky"
     }
    ],
    "auto": true
@@ -425,111 +335,7 @@
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/verdi-d-essai_178/",
-   "film": [
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "10:30",
-      "15:00",
-      "18:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Storico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "10:30",
-       "15:00",
-       "18:45"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "10:30",
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "10:30",
-       "19:00"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
-     "regia": "Louis Clichy",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "17:15"
-      ]
-     },
-     "paese": "Francia, Belgio"
-    },
-    {
-     "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Roland Joffé",
-     "interpreti": "Riley Davis, John Travolta e Dermot Mulroney",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "Stati Uniti, Canada"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "14:45",
-      "16:45",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "14:45",
-       "16:45",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],

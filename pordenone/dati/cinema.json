@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -90,10 +90,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Buddy",
@@ -101,9 +102,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-14": [
-       "22:40"
-      ],
       "2026-12-15": [
        "22:40"
       ]
@@ -119,28 +117,10 @@
      "paese": "USA"
     },
     {
-     "titolo": "Dune - Parte due",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-14": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "paese": "Stati Uniti, Canada",
-     "durata": 165,
-     "anno": 2024
-    },
-    {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -188,11 +168,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
@@ -200,9 +180,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "22:30"
-      ],
       "2026-12-15": [
        "22:30"
       ],
@@ -226,9 +203,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:00"
-      ],
       "2026-12-15": [
        "17:00"
       ],
@@ -245,23 +219,15 @@
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "16:50",
-      "18:15",
-      "19:25",
-      "22:00"
+      "17:45",
+      "19:25"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:50",
-       "18:15",
-       "19:25",
-       "22:00"
-      ],
       "2026-12-15": [
        "17:45",
        "19:25"
@@ -275,7 +241,7 @@
      "durata": 158,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -284,24 +250,20 @@
       "19:55"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:10",
-       "19:55"
-      ],
       "2026-12-15": [
        "17:10",
        "19:55"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -309,9 +271,6 @@
       "18:50"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:50"
-      ],
       "2026-12-15": [
        "18:50"
       ]
@@ -331,9 +290,6 @@
       "20:35"
      ],
      "giorni": {
-      "2026-12-14": [
-       "20:35"
-      ],
       "2026-12-15": [
        "20:35"
       ]
@@ -355,10 +311,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:20",
-       "21:00"
-      ],
       "2026-12-15": [
        "18:20",
        "21:00"
@@ -368,10 +320,10 @@
      "genere": "Animazione",
      "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "paese": "Giappone",
-     "anno": 2026,
+     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
      "durata": 120,
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa"
+     "anno": 2026,
+     "paese": "Giappone"
     },
     {
      "titolo": "Rocky",
@@ -379,9 +331,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ],
       "2026-12-15": [
        "21:00"
       ]
@@ -394,7 +343,7 @@
      "durata": 119,
      "anno": 1976,
      "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -404,11 +353,6 @@
       "22:25"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:15",
-       "19:50",
-       "22:25"
-      ],
       "2026-12-15": [
        "17:15",
        "19:50",
@@ -432,10 +376,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:05",
-       "19:40"
-      ],
       "2026-12-15": [
        "17:05",
        "19:40"
@@ -460,9 +400,6 @@
       "16:45"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:45"
-      ],
       "2026-12-15": [
        "16:45"
       ],
@@ -483,12 +420,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:50",
       "17:55"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:55"
-      ],
       "2026-12-15": [
        "16:50",
        "17:55"
@@ -501,20 +436,16 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "20:05",
-      "22:30"
+      "19:15",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-14": [
-       "20:05",
-       "22:30"
-      ],
       "2026-12-15": [
        "19:15",
        "22:40"
@@ -533,12 +464,10 @@
     {
      "titolo": "Un'altra notte violenta e silenziosa",
      "orari": [
-      "22:35"
+      "21:35",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "22:35"
-      ],
       "2026-12-15": [
        "21:35",
        "22:00"
@@ -569,13 +498,8 @@
    "film": [
     {
      "titolo": "Club Kid",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "19:00"
-      ],
       "2026-12-16": [
        "21:30"
       ]
@@ -591,8 +515,54 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "È andata così",
+     "titolo": "Corto che Passione 12",
      "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/157682"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "16:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/156924",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
+     "titolo": "È andata così",
+     "orari": [
+      "16:15"
+     ],
      "giorni": {
       "2026-12-15": [
        "16:15"
@@ -602,21 +572,18 @@
      "genere": "Commedia",
      "regia": "Gianni Zanasi",
      "biglietti": "https://multisala.cinemazero.18tickets.it/film/150191",
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "paese": "Italia",
-     "anno": 2026,
+     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
      "durata": 120,
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi"
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
     },
     {
      "titolo": "Fjord",
      "orari": [
-      "16:15"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:15"
-      ],
       "2026-12-15": [
        "18:30"
       ]
@@ -628,20 +595,16 @@
      "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
      "durata": 146,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "I Swear",
      "orari": [
-      "16:45",
+      "17:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:45",
-       "21:15"
-      ],
       "2026-12-15": [
        "17:30",
        "21:15"
@@ -649,17 +612,48 @@
       "2026-12-16": [
        "17:00",
        "19:15"
+      ],
+      "2026-12-17": [
+       "16:00",
+       "19:00"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "19:00"
+      ],
+      "2026-12-19": [
+       "14:15",
+       "15:00",
+       "19:15"
+      ],
+      "2026-12-20": [
+       "14:00",
+       "15:00",
+       "18:45"
       ]
      },
-     "versione": "Versione originale (solo ore 21:15)",
-     "genere": "Biografico, Drammatico",
+     "versione": "",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://multisala.cinemazero.18tickets.it/film/152569",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
+     "titolo": "Il canto di Alina",
+     "orari": [],
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/157649"
     },
     {
      "titolo": "Il corsetto",
@@ -667,9 +661,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-12-14": [
-       "19:15"
-      ],
       "2026-12-15": [
        "19:15"
       ],
@@ -684,7 +675,7 @@
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
-     "paese": "Francia, Belgio"
+     "paese": "Francia"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
@@ -693,10 +684,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:15",
-       "21:00"
-      ],
       "2026-12-15": [
        "17:15",
        "21:00"
@@ -704,18 +691,35 @@
       "2026-12-16": [
        "17:00",
        "19:00"
+      ],
+      "2026-12-17": [
+       "17:30"
+      ],
+      "2026-12-18": [
+       "16:45"
+      ],
+      "2026-12-19": [
+       "14:15",
+       "16:15"
+      ],
+      "2026-12-20": [
+       "14:00",
+       "21:15"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://multisala.cinemazero.18tickets.it/film/155375",
-     "paese": "Francia",
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "L'Ultimo Tiziano",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "19:45"
+     ],
      "giorni": {
       "2026-12-15": [
        "16:00",
@@ -727,9 +731,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://multisala.cinemazero.18tickets.it/film/155378"
+     "genere": "Documentario",
+     "regia": "Valeria Parisi",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/155378",
+     "interpreti": "Toni Servillo",
+     "paese": "Italia",
+     "durata": 75,
+     "anno": 2026
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
@@ -737,9 +745,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:15"
-      ],
       "2026-12-15": [
        "21:15"
       ]
@@ -751,26 +756,36 @@
      "interpreti": "Jovanotti",
      "durata": 84,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
-     "titolo": "Mustang",
-     "orari": [
-      "19:00"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "19:00"
+      "2026-12-17": [
+       "16:30",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "16:15",
+       "18:30",
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
-     "biglietti": "https://multisala.cinemazero.18tickets.it/film/142569",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 105
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/155009"
     },
     {
      "titolo": "Succederà questa notte",
@@ -780,11 +795,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ],
       "2026-12-15": [
        "17:00",
        "19:00",
@@ -794,6 +804,24 @@
        "17:00",
        "19:00",
        "21:00"
+      ],
+      "2026-12-17": [
+       "17:00",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "17:00",
+       "18:45"
+      ],
+      "2026-12-19": [
+       "14:45",
+       "17:15",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "14:30",
+       "17:15",
+       "19:15"
       ]
      },
      "versione": "",
@@ -803,8 +831,41 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "19:00",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "19:00",
+       "21:15"
+      ],
+      "2026-12-19": [
+       "16:45",
+       "19:00",
+       "21:15"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/157583",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -832,15 +893,17 @@
      "genere": "Fantasy, Ragazzi, Commedia",
      "regia": "Erica Rivinoja e Alessandro Carloni",
      "biglietti": "https://www.vivaticket.com/it/ticket/il-gatto-col-cappello-the-cat-in-the-hat/326711",
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "Stati Uniti",
+     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry"
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -850,11 +913,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.vivaticket.com/it/ticket/la-notte-delle-fragole/326713",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -868,11 +931,11 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.vivaticket.com/it/ticket/scrooge-e-gli-spiriti-del-natale-ebenezer/326715",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     }
    ],
    "auto": true,
@@ -903,11 +966,11 @@
      "genere": "Fantasy, Ragazzi, Commedia",
      "regia": "Erica Rivinoja e Alessandro Carloni",
      "biglietti": "https://donbosco.cinemazero.18tickets.it/film/149565",
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "Stati Uniti",
+     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry"
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -960,11 +1023,11 @@
      "genere": "Commedia",
      "regia": "Gianni Zanasi",
      "biglietti": "https://www.teatrozancanaro.it/evento/e-andata-cosi/",
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "paese": "Italia",
-     "anno": 2026,
+     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
      "durata": 120,
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi"
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -978,11 +1041,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.teatrozancanaro.it/evento/hexe-il-regno-delle-streghe-4/",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Je so’ pazzo",
@@ -996,10 +1059,10 @@
      "genere": "Biografico, Musicale, Drammatico",
      "regia": "Nicola Prosatore",
      "biglietti": "https://www.teatrozancanaro.it/evento/je-so-pazzo-2/",
-     "scheda": "https://it.wikipedia.org/wiki/Je_so%27_pazzo_%28film_2026%29",
      "interpreti": "Massimiliano Caiazzo, Mariasole Pollio e Giovanni Ludeno",
-     "paese": "Italia",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Je_so%27_pazzo_%28film_2026%29",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -1016,7 +1079,7 @@
     {
      "titolo": "Club Kid",
      "orari": [
-      "18:15"
+      "19:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1025,98 +1088,58 @@
      "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "18:15"
+      "2026-12-15": [
+       "19:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "È andata così",
-     "orari": [
-      "14:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Gianni Zanasi",
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "14:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Fjord",
      "orari": [
-      "20:30"
+      "16:15"
      ],
      "versione": "",
-     "genere": "Drammatico, Thriller",
+     "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "20:30"
+      "2026-12-15": [
+       "16:15"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
-    },
-    {
-     "titolo": "I racconti del giardino incantato",
-     "orari": [
-      "10:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "David Súkup, Patrik Pass, Leon Vidmar, Jean-Claude Rozec",
-     "interpreti": "Mikulas Cizek, Arnost Goldflam e Zuzana Kronerová",
-     "durata": 71,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-14": [
-       "10:30"
-      ]
-     },
-     "paese": "Repubblica Ceca, Slovacchia, Francia, Slovenia"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "I Swear",
      "orari": [
-      "16:30",
-      "18:30",
-      "20:45"
+      "16:45",
+      "21:15"
      ],
-     "versione": "",
-     "genere": "Drammatico, Storico",
+     "versione": "Versione originale (solo ore 21:15)",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:30",
-       "18:30",
-       "20:45"
+      "2026-12-15": [
+       "16:45",
+       "21:15"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "14:30",
-      "18:45",
-      "20:45"
+      "17:15",
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1125,10 +1148,9 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "14:30",
-       "18:45",
-       "20:45"
+      "2026-12-15": [
+       "17:15",
+       "21:00"
       ]
      },
      "paese": "Francia"
@@ -1136,25 +1158,25 @@
     {
      "titolo": "Il corsetto",
      "orari": [
-      "16:30"
+      "19:15"
      ],
      "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
+     "genere": "Animazione",
      "regia": "Louis Clichy",
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:30"
+      "2026-12-15": [
+       "19:15"
       ]
      },
-     "paese": "Francia, Belgio"
+     "paese": "Francia"
     },
     {
      "titolo": "Mustang",
      "orari": [
-      "14:30"
+      "19:00"
      ],
      "versione": "",
      "genere": "Documentario",
@@ -1163,8 +1185,8 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "14:30"
+      "2026-12-15": [
+       "19:00"
       ]
      },
      "paese": "Italia"
@@ -1172,29 +1194,25 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "10:30",
-      "14:00",
-      "16:30",
-      "18:00",
-      "20:00"
+      "17:00",
+      "19:00",
+      "21:00"
      ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "10:30",
-       "14:00",
-       "16:30",
-       "18:00",
-       "20:00"
+      "2026-12-15": [
+       "17:00",
+       "19:00",
+       "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -1231,12 +1249,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1250,7 +1268,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:00"
       ]
      },

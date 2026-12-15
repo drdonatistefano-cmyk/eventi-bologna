@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -27,10 +27,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.cineteatrovictoria.com/schede/view/372",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -53,13 +54,8 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ],
       "2026-12-20": [
        "15:00"
       ]
@@ -71,8 +67,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -89,44 +85,22 @@
    "mymovies": "https://www.mymovies.it/cinema/sondrio/livigno/6154/",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://cineluxlivigno.18tickets.it/film/223817",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-13": [
+      "2026-12-16": [
        "21:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://cineluxlivigno.18tickets.it/film/230879",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://cineluxlivigno.18tickets.it/film/226160",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
      "paese": "Stati Uniti",
-     "durata": 158,
-     "anno": 2026
+     "anno": 2026,
+     "durata": 150
     }
    ],
    "auto": true,
@@ -204,10 +178,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5589",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     }
    ],
    "auto": true,
@@ -225,13 +200,8 @@
    "film": [
     {
      "titolo": "Se domani non torno",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ],
       "2026-12-16": [
        "21:00"
       ]
@@ -239,7 +209,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720139",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720140&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fexcelsiorsondrio",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
@@ -248,7 +218,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -257,12 +229,12 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720136",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720136&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fexcelsiorsondrio",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -319,10 +291,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5443",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Buddy",
@@ -330,9 +303,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:15"
-      ],
       "2026-12-15": [
        "21:15"
       ]
@@ -344,32 +314,14 @@
      "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
      "durata": 95,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune - Parte due",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5443",
-     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "durata": 166,
-     "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Buddy"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:10"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:10"
@@ -383,11 +335,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5443",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -395,9 +347,6 @@
       "18:40"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:40"
-      ],
       "2026-12-15": [
        "18:40"
       ]
@@ -409,8 +358,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -419,10 +368,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:45",
-       "21:00"
-      ],
       "2026-12-15": [
        "18:45",
        "21:00"
@@ -443,9 +388,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:10"
-      ],
       "2026-12-15": [
        "21:10"
       ]
@@ -457,8 +399,8 @@
      "interpreti": "John Travolta, Robert Carlyle, Dermot Mulroney e Mandy Patinkin",
      "durata": 120,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "Stati Uniti, Canada"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -466,9 +408,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:30"
-      ],
       "2026-12-15": [
        "18:30"
       ]
@@ -480,8 +419,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Ti presento i Fotter",
@@ -489,9 +428,6 @@
       "18:40"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:40"
-      ],
       "2026-12-15": [
        "18:40"
       ]
@@ -503,8 +439,8 @@
      "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
      "durata": 105,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
@@ -533,11 +469,11 @@
      "genere": "Commedia, Drammatico, Storico",
      "regia": "Manuel Gómez Pereira",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=719766",
-     "scheda": "https://it.wikipedia.org/wiki/A_cena_con_il_dittatore",
      "interpreti": "Mario Casas e Alberto San Juan",
-     "paese": "Spagna, Francia",
      "durata": 106,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/A_cena_con_il_dittatore",
+     "paese": "Spagna, Francia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -555,10 +491,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=721162",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Venerdi' 13",
@@ -572,11 +509,11 @@
      "genere": "Horror, Giallo, Thriller",
      "regia": "Sean S. Cunningham",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=719827&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fmignontirano",
-     "scheda": "https://it.wikipedia.org/wiki/Venerd%C3%AC_13_%28film_1980%29",
      "interpreti": "Betsy Palmer, Adrienne King e Kevin Bacon",
-     "paese": "Stati Uniti",
      "durata": 91,
-     "anno": 1980
+     "anno": 1980,
+     "scheda": "https://it.wikipedia.org/wiki/Venerd%C3%AC_13_%28film_1980%29",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -593,24 +530,29 @@
    "cinemap": "https://www.cinemap.it/morbegno/cinema/cinema-3-morbegno",
    "film": [
     {
-     "titolo": "Mustang",
-     "orari": [
-      "16:00",
-      "21:00"
-     ],
+     "titolo": "Succederà questa notte",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-18": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "21:00"
+      ],
+      "2026-12-20": [
        "16:00",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/7463",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
+     "durata": 103,
      "anno": 2026,
-     "durata": 105
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -624,7 +566,32 @@
    "sito": "https://www.cinegest.it/programmazione-iris/",
    "fonte": "https://www.cinemap.it/morbegno/cinema/iris-morbegno",
    "cinemap": "https://www.cinemap.it/morbegno/cinema/iris-morbegno",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "20:30"
+      ],
+      "2026-12-18": [
+       "20:30"
+      ],
+      "2026-12-19": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-20": [
+       "17:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5588"
+    }
+   ],
    "auto": true
   },
   {
@@ -659,25 +626,6 @@
    "fonte": "https://movieplayer.it/cinema/cinelux_1370/",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "17:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
       "21:15"
@@ -689,12 +637,12 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -721,7 +669,7 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:00",
        "20:30"
       ]

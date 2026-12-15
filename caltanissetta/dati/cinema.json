@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -46,30 +46,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
-    },
-    {
-     "titolo": "Dio ride",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-14": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
      "anno": 2026,
-     "durata": 114
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -80,31 +61,31 @@
        "20:00"
       ],
       "2026-12-17": [
-       "17:00",
-       "19:45"
+       "17:45",
+       "20:45"
       ],
       "2026-12-18": [
-       "17:00",
-       "19:45"
+       "17:45",
+       "20:45"
       ],
       "2026-12-19": [
-       "17:00",
-       "19:45"
+       "17:45",
+       "20:45"
       ],
       "2026-12-20": [
-       "17:00",
-       "19:45"
+       "17:45",
+       "20:45"
       ]
      },
      "versione": "",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -112,9 +93,6 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-14": [
-       "20:15"
-      ],
       "2026-12-15": [
        "20:15"
       ]
@@ -135,9 +113,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:30"
-      ],
       "2026-12-15": [
        "17:30"
       ]
@@ -159,11 +134,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:30",
-       "19:15",
-       "21:00"
-      ],
       "2026-12-15": [
        "17:30",
        "19:15",
@@ -225,10 +195,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-15": [
        "18:30",
        "20:30"
@@ -271,19 +237,27 @@
        "21:30"
       ],
       "2026-12-17": [
+       "17:15",
        "18:00",
+       "20:15",
        "21:15"
       ],
       "2026-12-18": [
+       "17:15",
        "18:00",
+       "20:15",
        "21:15"
       ],
       "2026-12-19": [
+       "17:15",
        "18:00",
+       "20:15",
        "21:15"
       ],
       "2026-12-20": [
+       "17:15",
        "18:00",
+       "20:15",
        "21:15"
       ]
      },
@@ -291,9 +265,45 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-16": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-17": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "18:30",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
      "anno": 2026
     },
     {
@@ -303,10 +313,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "20:15",
-       "22:30"
-      ],
       "2026-12-15": [
        "20:15",
        "22:30"
@@ -325,12 +331,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:30"
+      "16:45"
      ],
      "giorni": {
-      "2026-12-14": [
-       "17:30"
-      ],
       "2026-12-15": [
        "16:45"
       ]
@@ -343,7 +346,7 @@
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -352,10 +355,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "19:00",
-       "21:30"
-      ],
       "2026-12-15": [
        "19:00",
        "21:30"
@@ -374,14 +373,23 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "16:45"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:45"
-      ],
       "2026-12-15": [
        "18:00"
+      ],
+      "2026-12-17": [
+       "16:45"
+      ],
+      "2026-12-18": [
+       "16:45"
+      ],
+      "2026-12-19": [
+       "16:45"
+      ],
+      "2026-12-20": [
+       "16:45"
       ]
      },
      "versione": "",
@@ -401,19 +409,9 @@
       "18:30",
       "19:30",
       "20:30",
-      "21:30",
-      "22:30"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-14": [
-       "16:30",
-       "17:30",
-       "18:30",
-       "19:30",
-       "20:30",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-15": [
        "16:30",
        "17:30",
@@ -421,6 +419,24 @@
        "19:30",
        "20:30",
        "21:30"
+      ],
+      "2026-12-16": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-17": [
+       "16:30"
+      ],
+      "2026-12-18": [
+       "16:30"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -432,6 +448,32 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "19:00",
+       "21:45"
+      ],
+      "2026-12-18": [
+       "19:00",
+       "21:45"
+      ],
+      "2026-12-19": [
+       "19:00",
+       "21:45"
+      ],
+      "2026-12-20": [
+       "19:00",
+       "21:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224"
     }
    ],
    "auto": true,
@@ -458,7 +500,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:15"
       ]
      },
@@ -477,7 +519,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30"
       ]
      },
@@ -497,7 +539,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30",
        "19:15",
        "21:00"
@@ -519,7 +561,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:30",
        "20:30"
       ]
@@ -552,7 +594,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "20:15",
        "22:30"
       ]
@@ -572,12 +614,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "17:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -592,7 +634,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "19:00",
        "21:30"
       ]
@@ -612,7 +654,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:45"
       ]
      },
@@ -636,7 +678,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "16:30",
        "17:30",
        "18:30",
@@ -662,25 +704,6 @@
    "fonte": "https://movieplayer.it/cinema/multicinema-hollywood_2839/",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "17:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
-    },
-    {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
       "21:00"
@@ -692,7 +715,7 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "21:00"
       ]
      },
@@ -711,7 +734,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "19:00"
       ]
      },

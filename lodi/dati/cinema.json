@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -13,24 +13,30 @@
    "mymovies": "https://www.mymovies.it/cinema/lodi/casalpusterlengo/6564/",
    "film": [
     {
-     "titolo": "Fjord",
-     "orari": [
-      "21:15"
-     ],
+     "titolo": "La notte delle fragole",
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-17": [
+       "21:15"
+      ],
+      "2026-12-19": [
+       "21:15"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "18:30",
        "21:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "biglietti": "https://www.teatrocasalpusterlengo.it/events/fjord-2-2-2-2-2/",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Ellen Dorrit Petersen",
-     "durata": 146,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.teatrocasalpusterlengo.it/events/la-notte-delle-fragole/",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
     },
     {
      "titolo": "Maigret - L'amore e la morte",
@@ -45,8 +51,8 @@
      "genere": "Giallo",
      "regia": "Pascal Bonitzer",
      "biglietti": "https://www.teatrocasalpusterlengo.it/events/maigret-lamore-e-la-morte/",
-     "paese": "Francia, Belgio",
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Francia, Belgio"
     }
    ],
    "auto": true,
@@ -68,9 +74,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ],
       "2026-12-15": [
        "21:00"
       ]
@@ -87,9 +90,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-14": [
-       "21:00"
-      ],
       "2026-12-15": [
        "21:00"
       ]
@@ -100,8 +100,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -119,13 +119,8 @@
    "film": [
     {
      "titolo": "Radio Praga",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "21:15"
-      ],
       "2026-12-16": [
        "21:15"
       ],
@@ -136,10 +131,22 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jirí Mádl",
-     "paese": "Repubblica Ceca",
-     "anno": 2026,
+     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
      "durata": 131,
-     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká"
+     "anno": 2026,
+     "paese": "Repubblica Ceca"
+    },
+    {
+     "titolo": "Rodrigo Sorogoyen",
+     "orari": [],
+     "giorni": {
+      "2026-12-18": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": ""
     }
    ],
    "auto": true,
@@ -172,7 +179,6 @@
       "2026-12-17": [
        "17:00",
        "17:30",
-       "18:00",
        "20:30",
        "21:00",
        "21:30"
@@ -180,7 +186,6 @@
       "2026-12-18": [
        "17:00",
        "17:30",
-       "18:00",
        "20:30",
        "21:00",
        "21:30"
@@ -198,7 +203,6 @@
        "14:00",
        "17:00",
        "17:30",
-       "18:00",
        "20:30",
        "21:00",
        "21:30"
@@ -208,10 +212,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -244,11 +249,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -261,47 +266,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/fanfulla_645/",
-   "film": [
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "16:00",
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Storico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "16:00",
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
-     "regia": "Louis Clichy",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-14": [
-       "20:30"
-      ]
-     },
-     "paese": "Francia, Belgio"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -316,8 +281,6 @@
     {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "16:00",
-      "18:30",
       "21:00"
      ],
      "versione": "",
@@ -327,9 +290,7 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:00",
-       "18:30",
+      "2026-12-15": [
        "21:00"
       ]
      },
@@ -338,25 +299,21 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
-      "18:30",
       "21:00"
      ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:00",
-       "18:30",
+      "2026-12-15": [
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true

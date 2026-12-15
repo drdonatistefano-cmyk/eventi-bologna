@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-14",
- "giorno_orari": "2026-12-14",
+ "aggiornato": "2026-12-15",
+ "giorno_orari": "2026-12-15",
  "sale": [
   {
    "id": "c001",
@@ -18,8 +18,11 @@
      "giorni": {
       "2026-12-16": [
        "17:30",
+       "17:40",
        "18:20",
        "20:30",
+       "20:50",
+       "21:10",
        "21:30"
       ]
      },
@@ -27,14 +30,17 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://prato.multicinema.18tickets.it/film/215831",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-15": [
        "21:00"
@@ -44,31 +50,87 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://prato.multicinema.18tickets.it/film/228767",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "18:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-14": [
-       "18:10"
+      "2026-12-17": [
+       "18:00"
       ]
      },
      "versione": "",
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://prato.multicinema.18tickets.it/film/220979",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/220947",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:15",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/233257"
+    },
+    {
+     "titolo": "Rocky",
+     "orari": [
+      "18:00",
+      "20:45"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "18:00",
+       "20:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "John G. Avildsen",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/224983",
+     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
+     "paese": "USA",
+     "durata": 119,
+     "anno": 1976,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky"
     },
     {
      "titolo": "Se domani non torno",
@@ -76,7 +138,7 @@
       "18:10"
      ],
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:10"
       ]
      },
@@ -84,11 +146,55 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://prato.multicinema.18tickets.it/film/208472",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:20",
+      "20:40"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "18:20",
+       "20:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/224979",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Zustìssia",
+     "orari": [
+      "18:15",
+      "20:50"
+     ],
+     "giorni": {
+      "2026-12-15": [
+       "18:15",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Francesco Piras",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/194351",
+     "interpreti": "Michele Riondino, Fabrizio Ferracane, Paola Giannini e Jacopo Cullin",
+     "paese": "Italia",
+     "durata": 111,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Zust%C3%ACssia"
     }
    ],
    "auto": true,
@@ -133,10 +239,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NU/5268",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Succederà questa notte",
@@ -145,10 +252,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:30",
-       "20:45"
-      ],
       "2026-12-15": [
        "18:30",
        "20:45"
@@ -161,8 +264,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Wild Horse Nine",
@@ -171,10 +274,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-14": [
-       "18:30",
-       "20:45"
-      ],
       "2026-12-15": [
        "18:30",
        "20:45"
@@ -205,7 +304,6 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "15:50",
       "18:10"
      ],
      "versione": "",
@@ -215,18 +313,16 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "15:50",
+      "2026-12-15": [
        "18:10"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:00",
       "18:00",
       "21:00"
      ],
@@ -237,14 +333,13 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:00",
+      "2026-12-15": [
        "18:00",
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Rocky",
@@ -259,18 +354,17 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-15": [
        "18:20",
        "20:45"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky"
     },
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "15:50",
       "18:10"
      ],
      "versione": "",
@@ -280,41 +374,37 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-14": [
-       "15:50",
+      "2026-12-15": [
        "18:10"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
       "18:20",
       "20:40"
      ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "16:00",
+      "2026-12-15": [
        "18:20",
        "20:40"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia, Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Zustissia",
      "orari": [
-      "15:45",
       "18:15",
       "20:50"
      ],
@@ -325,14 +415,13 @@
      "durata": 111,
      "anno": 2026,
      "giorni": {
-      "2026-12-14": [
-       "15:45",
+      "2026-12-15": [
        "18:15",
        "20:50"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Zust%C3%ACssia",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Zust%C3%ACssia"
     }
    ],
    "auto": true
