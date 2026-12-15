@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "17 3 * * 1,4"   # lunedì e giovedì alle 4:17 ora italiana (inverno)
   workflow_dispatch:
+  push:   # prova sui rami delle fonti quando cambia il programma
+    branches: ["claude/events-fonti-*"]
+    paths: ["scripts/artribune_recenti.py", ".github/workflows/artribune.yml"]
 permissions:
   contents: write
 concurrency:
