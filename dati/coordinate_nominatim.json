@@ -135801,5 +135801,153 @@
 "classe": "highway",
 "comune": "Comiso"
 }
+],
+"Piazzale Asia 6, Catania": [
+{
+"lat": 37.5097513,
+"lon": 15.1018884,
+"tipo": "square",
+"nome": "Piazzale Rocco Chinnici",
+"classe": "place",
+"comune": "Catania"
+}
+],
+"Via San Giuseppe alla Rena 30, Catania": [
+{
+"lat": 37.4851795,
+"lon": 15.0789916,
+"tipo": "primary",
+"nome": "Via San Giuseppe alla Rena",
+"classe": "highway",
+"comune": "Catania"
+},
+{
+"lat": 37.4756641,
+"lon": 15.0753365,
+"tipo": "primary",
+"nome": "Via San Giuseppe alla Rena",
+"classe": "highway",
+"comune": "Catania"
+},
+{
+"lat": 37.4876603,
+"lon": 15.0816888,
+"tipo": "primary",
+"nome": "Via San Giuseppe alla Rena",
+"classe": "highway",
+"comune": "Catania"
+}
+],
+"Viale Presidente Kennedy 47, Catania": [
+{
+"lat": 37.4717168,
+"lon": 15.0836857,
+"tipo": "house",
+"nome": "47",
+"classe": "place",
+"comune": "Catania"
+}
+],
+"Via Prati Nuovi 14/1, Marlengo": [
+{
+"lat": 46.6517328,
+"lon": 11.1517647,
+"tipo": "nightclub",
+"nome": "Nörder's Musikantenstadl",
+"classe": "amenity",
+"comune": "Marling - Marlengo"
+},
+{
+"lat": 46.6518721,
+"lon": 11.1517177,
+"tipo": "house",
+"nome": "14/1",
+"classe": "place",
+"comune": "Marling - Marlengo"
+}
+],
+"Via Prati Nuovi, Marlengo": [
+{
+"lat": 46.651295,
+"lon": 11.1518314,
+"tipo": "residential",
+"nome": "Neuwiesenweg - Via Prati Nuovi",
+"classe": "highway",
+"comune": "Marling - Marlengo"
+},
+{
+"lat": 46.6527291,
+"lon": 11.1484478,
+"tipo": "unclassified",
+"nome": "Neuwiesenweg - Via Prati Nuovi",
+"classe": "highway",
+"comune": "Marling - Marlengo"
+},
+{
+"lat": 46.6527038,
+"lon": 11.1500829,
+"tipo": "service",
+"nome": "Neuwiesenweg - Via Prati Nuovi",
+"classe": "highway",
+"comune": "Marling - Marlengo"
+}
+],
+"S2|Via Prati Nuovi|14/1|Marlengo": [
+{
+"lat": 46.6517328,
+"lon": 11.1517647,
+"classe": "amenity",
+"nome": "Nörder's Musikantenstadl",
+"comuni": {
+"village": "Marling - Marlengo",
+"city": "Marling - Marlengo",
+"municipality": "Burggrafenamt - Burgraviato"
+}
+},
+{
+"lat": 46.6518721,
+"lon": 11.1517177,
+"classe": "place",
+"nome": "",
+"comuni": {
+"village": "Marling - Marlengo",
+"city": "Marling - Marlengo",
+"municipality": "Burggrafenamt - Burgraviato"
+}
+}
+],
+"Piazza Goethe 1, Vipiteno": [
+{
+"lat": 46.8973469,
+"lon": 11.4340107,
+"tipo": "house",
+"nome": "1",
+"classe": "place",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"Piazza Goethe, Vipiteno": [
+{
+"lat": 46.897301,
+"lon": 11.4338423,
+"tipo": "pedestrian",
+"nome": "J.-W.-v.-Goethe-Platz - Piazza J. W. v. Goethe",
+"classe": "highway",
+"comune": "Sterzing - Vipiteno"
+}
+],
+"S2|Piazza Goethe|1|Vipiteno": [
+{
+"lat": 46.8973469,
+"lon": 11.4340107,
+"classe": "place",
+"nome": "",
+"comuni": {
+"hamlet": "Vil - Villa",
+"village": "Thuins - Tunes",
+"town": "Sterzing - Vipiteno",
+"municipality": "Wipptal - Alta Vall'Isarco"
+}
+}
 ]
 }
