@@ -20248,7 +20248,12 @@
 "Punto d'incontro: piazza della Repubblica, Venaria Reale": "2026-12-15",
 "Ufficio del turismo, Susa": "2026-12-15",
 "Noto, provincia di Siracusa": "2026-12-15",
-"Noto, città metropolitana di Siracusa": "2026-12-15"
+"Noto, città metropolitana di Siracusa": "2026-12-15",
+"Vogue, Sassari": "2026-12-15",
+"P|Vogue, Sassari": "2026-12-15",
+"Circolo della Stampa Avellino, Avellino": "2026-12-15",
+"P|Circolo della Stampa Avellino, Avellino": "2026-12-15",
+"Fondazione dei Monti Uniti di Foggia, Foggia": "2026-12-15"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -135642,5 +135647,159 @@
 "comune": "Riccione"
 }
 ],
-"W|Canile di Riccione|Riccione": []
+"W|Canile di Riccione|Riccione": [],
+"Auditorium, Casale sul Sile": [
+{
+"lat": 45.5956183,
+"lon": 12.3233658,
+"tipo": "yes",
+"nome": "Auditorium",
+"classe": "building",
+"comune": "Casale sul Sile"
+}
+],
+"W|Auditorium|Casale sul Sile": [],
+"Casale sul Sile, provincia di Treviso": [
+{
+"lat": 45.6054663,
+"lon": 12.3117069,
+"tipo": "administrative",
+"nome": "Casale sul Sile",
+"classe": "boundary",
+"comune": "Casale sul Sile"
+},
+{
+"lat": 45.5977665,
+"lon": 12.3257335,
+"tipo": "town",
+"nome": "Casale sul Sile",
+"classe": "place",
+"comune": "Casale sul Sile"
+}
+],
+"Toirano, Toirano": [
+{
+"lat": 44.1243401,
+"lon": 8.2089249,
+"tipo": "drinking_water",
+"nome": "Toirano",
+"classe": "amenity",
+"comune": "Toirano"
+},
+{
+"lat": 44.137819,
+"lon": 8.2019892,
+"tipo": "cave_entrance",
+"nome": "Grotte di Toirano",
+"classe": "natural",
+"comune": "Toirano"
+},
+{
+"lat": 44.1362816,
+"lon": 8.2027934,
+"tipo": "cave",
+"nome": "Grotte di Toirano",
+"classe": "natural",
+"comune": "Toirano"
+}
+],
+"Toirano, provincia di Savona": [
+{
+"lat": 44.1264478,
+"lon": 8.208862,
+"tipo": "administrative",
+"nome": "Toirano",
+"classe": "boundary",
+"comune": "Toirano"
+}
+],
+"Vogue, Sassari": [],
+"P|Vogue, Sassari": [],
+"W|Vogue|Sassari": [],
+"Circolo della Stampa Avellino, Avellino": [],
+"P|Circolo della Stampa Avellino, Avellino": [],
+"W|Circolo della Stampa Avellino|Avellino": [],
+"Fondazione dei Monti Uniti di Foggia, Foggia": [],
+"P|Fondazione dei Monti Uniti di Foggia, Foggia": [
+{
+"lat": 41.9088111,
+"lon": 15.9344617,
+"tipo": "yes",
+"nome": "Monte Nicola",
+"classe": "tunnel",
+"comune": "Vico del Gargano",
+"fonte": "photon"
+},
+{
+"lat": 41.4630018,
+"lon": 15.5456452,
+"tipo": "bank",
+"nome": "Monte dei Paschi di Siena",
+"classe": "amenity",
+"comune": "Foggia",
+"fonte": "photon"
+},
+{
+"lat": 41.4658718,
+"lon": 15.5481048,
+"tipo": "bank",
+"nome": "Monte dei Paschi di Siena",
+"classe": "amenity",
+"comune": "Foggia",
+"fonte": "photon"
+}
+],
+"W|Fondazione dei Monti Uniti di Foggia|Foggia": [],
+"Novi Ligure, Novi Ligure": [
+{
+"lat": 44.7623731,
+"lon": 8.7871927,
+"tipo": "train_station",
+"nome": "Novi Ligure",
+"classe": "building",
+"comune": "Novi Ligure"
+},
+{
+"lat": 44.7624871,
+"lon": 8.7874478,
+"tipo": "station",
+"nome": "Novi Ligure",
+"classe": "railway",
+"comune": "Novi Ligure"
+},
+{
+"lat": 44.7619218,
+"lon": 8.7888069,
+"tipo": "railway",
+"nome": "Novi Ligure",
+"classe": "landuse",
+"comune": "Novi Ligure"
+}
+],
+"Comiso, Comiso": [
+{
+"lat": 36.9472798,
+"lon": 14.6004397,
+"tipo": "halt",
+"nome": "Comiso",
+"classe": "railway",
+"comune": "Comiso"
+},
+{
+"lat": 36.9447477,
+"lon": 14.6040198,
+"tipo": "post_office",
+"nome": "Comiso",
+"classe": "amenity",
+"comune": "Comiso"
+},
+{
+"lat": 36.9538551,
+"lon": 14.602076,
+"tipo": "bus_stop",
+"nome": "Comiso",
+"classe": "highway",
+"comune": "Comiso"
+}
+]
 }
