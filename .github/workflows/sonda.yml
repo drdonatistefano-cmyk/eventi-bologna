@@ -1,0 +1,22 @@
+name: Sonda delle fonti
+# 15/12/2026 (mostre di Matera): prova moduli con gettone, POST e ajax descritti in dati/sonda.json. Non salva niente.
+on:
+  push:
+    branches: ["claude/events-fonti-*"]
+    paths: ["dati/sonda.json", "scripts/sonda.py", ".github/workflows/sonda.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sonda-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Sonda
+        run: python3 -u scripts/sonda.py dati/sonda.json

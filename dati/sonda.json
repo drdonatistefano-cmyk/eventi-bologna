@@ -1,0 +1,18 @@
+[
+ {"nome": "MiC: modulo di ricerca, mostre in provincia di Matera", "passi": [
+   {"url": "https://cultura.gov.it/eventi/cerca-evento"},
+   {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
+    "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "provincia-matera", "event_type": "mostra", "keyword": "", "view": ""},
+    "cerca": "category text-muted", "volte": 6}]},
+ {"nome": "MiC: modulo di ricerca, mostre in provincia di Bologna", "passi": [
+   {"url": "https://cultura.gov.it/eventi/cerca-evento"},
+   {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
+    "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "provincia-bologna", "event_type": "mostra", "keyword": "", "view": ""},
+    "cerca": "card-title", "volte": 3}]},
+ {"nome": "Artribune: script della pagina delle mostre di Matera", "passi": [
+   {"url": "https://www.artribune.com/mostre/matera/", "cerca": "admin-ajax", "volte": 3}]},
+ {"nome": "Artribune: ricerca WordPress tra gli eventi", "passi": [
+   {"url": "https://www.artribune.com/wp-json/wp/v2/search?search=matera&type=post&subtype=event", "cerca": "url"}]},
+ {"nome": "Artribune: calendario con il periodo", "passi": [
+   {"url": "https://www.artribune.com/calendario-eventi/?period=2026-12", "cerca": "mostre-evento-arte/", "volte": 2}]}
+]
