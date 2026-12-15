@@ -27,4 +27,5 @@ assert _LS.pulisci_titolo("SOLD OUT")[0] != ""
 assert _LS.altra_data("Il 16 dicembre, a Officina Pasolini, Laura Morante presenta il suo libro", "2027-01-15")
 assert not _LS.altra_data("Il 15 gennaio Laura Morante porta in scena Insieme", "2027-01-15")
 assert not _LS.altra_data("Uno spettacolo senza date", "2027-01-15")
+assert _LS.jsonld('<script type="application/ld+json">{"@type":"Event","name":"X","startDate":"2027-02-14","description":"di e con Marco Bocci<br />regia"}</script>')[0]["descrizione"] == "di e con Marco Bocci regia"
 print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

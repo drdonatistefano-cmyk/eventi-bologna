@@ -203,7 +203,7 @@ def jsonld(h):
                 out.append({"titolo": str(x.get("name") or ""), "inizio": str(x.get("startDate")), "fine": str(x.get("endDate") or ""),
                             "url": str(x.get("url") or ""), "biglietti": str((off or {}).get("url") or "") if isinstance(off, dict) else "",
                             "stato": str(x.get("eventStatus") or "") + " " + str((off or {}).get("availability") or "" if isinstance(off, dict) else ""),
-                            "descrizione": str(x.get("description") or ""), "sede": sede_ld(x.get("location")),
+                            "descrizione": testo(html.unescape(str(x.get("description") or ""))), "sede": sede_ld(x.get("location")),
                             "artisti": nomi_ld(x.get("performer"))})   # 8/12/2026: nomi in cartellone (Xceed, Tacco)
             for v in x.values():
                 if isinstance(v, (dict, list)): st.append(v)
