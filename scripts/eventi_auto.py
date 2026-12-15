@@ -561,6 +561,50 @@ def artribune_mostre():
     R["fonti"]["artribune"] = {"schede": len(links), "lette": letti, "aggiunti": n}
 
 
+def mic_mostre():
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera? … almeno 10 metodi»): le mostre dei luoghi della cultura
+    statali, dalla ricerca eventi del Ministero della Cultura (cultura.gov.it). Il modulo chiede il «gettone» di sicurezza della
+    pagina: si legge la pagina, poi si cerca la regione con tipo «Mostra» e si tengono le schede con la sigla della provincia.
+    Inizio e fine dalla scheda; non chiuse, non permanenti (nuovi allestimenti), non già in guida; descrizione nostra."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import http.cookiejar, regole_auto as RA, locali_sito as LS, citta_cfg as CC
+    reg = CC.regione(CITTA)
+    if not reg: return
+    val = "regione-" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", reg.lower()).encode("ascii", "ignore").decode()).strip("-")
+    base = "https://cultura.gov.it/eventi/cerca-evento"
+    if not LS.permesso(base): R["fonti"]["mic"] = {"nota": "robots.txt vieta"}; return
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    def leggi(u, dati=None):
+        rq = urllib.request.Request(u, data=urllib.parse.urlencode(dati).encode() if dati else None,
+                                    headers={"User-Agent": LS.UA, "Accept-Language": "it-IT,it;q=0.9", "Referer": base})
+        try:
+            with op.open(rq, timeout=60) as r: return r.read(4_000_000).decode("utf-8", "replace")
+        except Exception: return ""
+    h = leggi(base)
+    tok_ = re.search(r'name="_token"[^>]*value="([^"]+)"', h)
+    if not tok_ or f'value="{val}"' not in h: R["fonti"]["mic"] = {"nota": f"modulo non letto o regione {val} assente"}; return
+    time.sleep(1.5)
+    h = leggi("https://cultura.gov.it/eventi/cerca/cerca-evento", {"_token": tok_.group(1), "daterange": "", "title": "", "regione": val,
+                                                                   "event_type": "mostra", "keyword": "", "view": ""})
+    schede = [s for s in RA.mic_risultati(h) if s["sigla"] == CITTA and s["categoria"].lower().startswith("mostr")]
+    n = 0
+    for s in schede[:40]:
+        time.sleep(1.5); ini, fin = RA.mic_date(leggi(s["url"]))
+        com = comune(s["comune"])
+        if not (ini and fin and com) or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        tit = re.sub(r"^(Musei nazionali di [^-–]+|Museo [^-–]+)\s[-–]\s", "", s["titolo"]).strip()
+        if re.search(r"(?i)allestiment|apertura straordinaria|riapertura|\bnuova sala", tit): continue
+        tt = tok(tit)
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        sede = re.sub(r"^Musei nazionali di \w+ - ", "", s["sede"]) or s["sede"]
+        cat = next((v for rx, v in CAT if re.search(rx, tit.lower())), "Pittura")
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
+                   "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "", "fonte": s["url"], "sito": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Ministero della Cultura)"); n += 1
+    R["fonti"]["mic"] = {"regione": val, "schede della provincia": len(schede), "aggiunti": n}
+
+
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
 MESI_EN = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 
@@ -862,7 +906,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, mic_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

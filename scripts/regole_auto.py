@@ -254,3 +254,27 @@ def artribune_scheda(h):
             if tit and sede and com and re.match(r"\d{4}-\d{2}-\d{2}$", ini) and re.match(r"\d{4}-\d{2}-\d{2}$", fin):
                 return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
     return None
+
+
+def mic_risultati(h):
+    """15/12/2026 (mostre di Matera): le schede dei risultati della ricerca eventi di cultura.gov.it (Ministero della Cultura):
+    categoria, titolo, indirizzo della scheda, sede, comune e sigla della provincia («Matera (MT)»)."""
+    out = []
+    for b in re.split(r'<span class="category text-muted line-1">', h or "")[1:]:
+        cat = b.split("<", 1)[0].strip()
+        m = re.search(r'card-title[^>]*>\s*<a[^>]+href="(https://cultura\.gov\.it/evento/[^"]+)"[^>]*>(.*?)</a>', b, re.S)
+        sede = re.search(r'<strong class="small d-block[^>]*>\s*(.*?)\s*</strong>', b, re.S)
+        luogo = re.search(r'<small class="neutral-2-color-b4[^>]*>\s*(.*?)\s*\((\w\w)\)\s*</small>', b, re.S)
+        if not (m and luogo): continue
+        out.append({"categoria": html.unescape(cat), "url": m.group(1), "titolo": html.unescape(re.sub(r"\s+", " ", m.group(2))).strip(),
+                    "sede": html.unescape(re.sub(r"\s+", " ", sede.group(1))).strip() if sede else "",
+                    "comune": html.unescape(luogo.group(1)).strip(), "sigla": luogo.group(2).lower()})
+    return out
+
+
+def mic_date(h):
+    """Inizio e fine di una scheda evento di cultura.gov.it (le due date marcate «Inizio evento» e «Fine evento»)."""
+    d = {}
+    for data, cosa in re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})[^"]*"(?:(?!<time ).){0,1500}?(Inizio evento|Fine evento)', h or "", re.S):
+        d.setdefault(cosa, data)
+    return d.get("Inizio evento", ""), d.get("Fine evento", "")
