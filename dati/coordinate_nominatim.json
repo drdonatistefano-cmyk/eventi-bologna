@@ -20253,7 +20253,11 @@
 "P|Vogue, Sassari": "2026-12-15",
 "Circolo della Stampa Avellino, Avellino": "2026-12-15",
 "P|Circolo della Stampa Avellino, Avellino": "2026-12-15",
-"Fondazione dei Monti Uniti di Foggia, Foggia": "2026-12-15"
+"Fondazione dei Monti Uniti di Foggia, Foggia": "2026-12-15",
+"Porto Vecchio, Magazzino 26, Trieste": "2026-12-15",
+"S2|Porto Vecchio, Magazzino 26||Trieste": "2026-12-15",
+"Ex Ospedale di San Rocco, Matera": "2026-12-15",
+"Fondazione Southeritage, Matera": "2026-12-15"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -135948,6 +135952,147 @@
 "town": "Sterzing - Vipiteno",
 "municipality": "Wipptal - Alta Vall'Isarco"
 }
+}
+],
+"Porto Vecchio, Magazzino 26, Trieste": [],
+"P|Porto Vecchio, Magazzino 26, Trieste": [
+{
+"lat": 45.6661251,
+"lon": 13.7606225,
+"tipo": "bus_stop",
+"nome": "Porto Vecchio (magazzino 26)",
+"classe": "highway",
+"comune": "Trieste",
+"fonte": "photon"
+}
+],
+"S2|Porto Vecchio, Magazzino 26||Trieste": [],
+"Via delle Settefontane 66, Trieste": [
+{
+"lat": 45.6411956,
+"lon": 13.7913906,
+"tipo": "house",
+"nome": "66",
+"classe": "place",
+"comune": "Trieste"
+}
+],
+"Via delle Settefontane, Trieste": [
+{
+"lat": 45.6408038,
+"lon": 13.7922654,
+"tipo": "unclassified",
+"nome": "Via delle Settefontane",
+"classe": "highway",
+"comune": "Trieste"
+},
+{
+"lat": 45.6420342,
+"lon": 13.7892007,
+"tipo": "residential",
+"nome": "Via delle Settefontane",
+"classe": "highway",
+"comune": "Trieste"
+},
+{
+"lat": 45.642871,
+"lon": 13.786971,
+"tipo": "tertiary",
+"nome": "Via delle Settefontane",
+"classe": "highway",
+"comune": "Trieste"
+}
+],
+"S2|Via delle Settefontane|66|Trieste": [
+{
+"lat": 45.6411956,
+"lon": 13.7913906,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "San Giacomo / Sveti Jakob",
+"city": "Trieste"
+}
+}
+],
+"Ex Ospedale di San Rocco, Matera": [],
+"P|Ex Ospedale di San Rocco, Matera": [
+{
+"lat": 40.6675891,
+"lon": 16.607761,
+"tipo": "yes",
+"nome": "Ex Ospedale San Rocco",
+"classe": "building",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 40.3772845,
+"lon": 16.4412555,
+"tipo": "yes",
+"nome": "Ex cappella di San Rocco",
+"classe": "building",
+"comune": "Craco",
+"fonte": "photon"
+}
+],
+"Fondazione Southeritage, Matera": [],
+"P|Fondazione Southeritage, Matera": [
+{
+"lat": 40.6680326,
+"lon": 16.609227,
+"tipo": "foundation",
+"nome": "Fondazione Sassi",
+"classe": "office",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 43.287322,
+"lon": 13.4735222,
+"tipo": "university",
+"nome": "Dipartimento di Scienze della formazione, dei beni culturali e del turismo - Polo didattico Luigi Bertelli",
+"classe": "amenity",
+"comune": "Macerata",
+"fonte": "photon"
+},
+{
+"lat": 43.287359,
+"lon": 13.473702,
+"tipo": "library",
+"nome": "Biblioteca di Scienze della Formazione, dei Beni Culturali e del Turismo",
+"classe": "amenity",
+"comune": "Macerata",
+"fonte": "photon"
+}
+],
+"W|Fondazione Southeritage|Matera": [],
+"Ruoti, provincia di Potenza": [
+{
+"lat": 40.7091669,
+"lon": 15.6931225,
+"tipo": "administrative",
+"nome": "Ruoti",
+"classe": "boundary",
+"comune": "Ruoti"
+},
+{
+"lat": 40.7178788,
+"lon": 15.6790066,
+"tipo": "village",
+"nome": "Ruoti",
+"classe": "place",
+"comune": "Ruoti"
+}
+],
+"Chiesa di San Vito Ruoti, Ruoti": [
+{
+"lat": 40.719671,
+"lon": 15.6791139,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Vito",
+"classe": "amenity",
+"comune": "Ruoti"
 }
 ]
 }
