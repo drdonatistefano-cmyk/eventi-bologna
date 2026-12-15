@@ -19,4 +19,9 @@ if "fonti_in_pausa.json" not in src or "TUTTE_LE_FONTI" not in src or "day <= 7"
 src2 = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "resa_fonti.py"), encoding="utf-8").read()
 if '["data"][:10] == data[:10]' not in src2: D.append("più giri nello stesso giorno contano come giri diversi")
 for x in D: print("FALLITA", x)
+# 15/12/2026: «POSTI ESAURITI» in fondo, numeri romani, «50°»
+import locali_sito as _LS
+assert _LS.pulisci_titolo("Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI") == ("Pink Floyd 50° The Dark Side of the Moon", True)
+assert _LS.pulisci_titolo("RICCARDO III")[0] == "Riccardo III"
+assert _LS.pulisci_titolo("SOLD OUT")[0] != ""
 print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

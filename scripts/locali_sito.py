@@ -110,7 +110,7 @@ def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
     t = unicodedata.normalize("NFKC", t or "")
-    t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f"))
+    t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f") or ch == "°")   # 15/12: «50°» resta
     # 14/12/2026: prima si decodifica e poi si tolgono i tag (Pistoia: «&lt;BR/&gt;» diventava «<BR/>» nel titolo)
     t = re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or "")))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
     parti = re.split(r"\s+[|–—-]\s+", t)
@@ -121,12 +121,15 @@ def pulisci_titolo(t, sito=""):
         # di un comune, si tiene anche la seconda
         t = parti[0] + (" – " + parti[1] if len(parti) > 1 and parti[0].strip().lower() in _comuni() else "")
     esaurito = bool(re.match(r"(?i)\s*sold\s*-?\s*out\s*[/:|-]*\s*", t))
+    # 15/12/2026 (Planetario di Aielli: «… POSTI ESAURITI» in fondo al titolo): via dal titolo, resta come «esaurito»
+    if re.search(r"(?i)\S[\s\-–|(]+(posti esauriti|sold\s*-?\s*out|tutto esaurito)\s*\)?\s*$", t):
+        esaurito = True; t = re.sub(r"(?i)[\s\-–|(]*(posti esauriti|sold\s*-?\s*out|tutto esaurito)\s*\)?\s*$", "", t)
     t = re.sub(r"(?i)^\s*(sold\s*-?\s*out|annullato|rinviato|nuova data)\s*[/:|–-]+\s*", "", t).strip()
     sig = {"DJ", "MC", "CCCP", "AC/DC", "USA", "UK", "EP", "LP", "BJF", "TCBO", "ERT", "OCM"}
     parole = t.split()
     if sum(1 for w in parole if w.isupper() and len(w) > 2) >= max(1, len(parole) // 2):
         corte = {"IL", "LA", "LO", "LE", "DI", "DA", "IN", "CON", "PER", "AL", "DEL", "DELLA", "E", "A", "O", "UN", "UNA", "GLI", "I", "DE", "AI", "NEL", "SU", "TRA", "FRA"}
-        t = " ".join((w.lower() if (w in corte and i > 0) else w.capitalize()) if w.isupper() and w not in sig and (len(re.sub(r"\W", "", w)) > 2 or w in corte) else w
+        t = " ".join((w.lower() if (w in corte and i > 0) else w.capitalize()) if w.isupper() and w not in sig and not re.fullmatch(r"[IVXL]{2,5}\W*", w) and (len(re.sub(r"\W", "", w)) > 2 or w in corte) else w
                      for i, w in enumerate(parole))
     return t.strip(" -–|"), esaurito
 

@@ -12,4 +12,6 @@ ld = '<script type="application/ld+json">[{"@type":"ExhibitionEvent","name":"Luc
      '{"@type":"Event","name":"Concerto","startDate":"2026-12-20T21:00"}]</script>'
 assert RA.jsonld_mostre(ld, "2026-12-15") == [{"titolo": "Luce", "inizio": "2026-11-01", "fine": "2027-02-01", "url": "x"}]
 assert RA.tribe_mostre("non json", "2026-12-15") == [] and RA.jsonld_mostre("", "2026-12-15") == []
+assert RA.titolo_mostra('Proroga della mostra "Ornamenta. Tesori d\'eleganza"') == "Ornamenta. Tesori d'eleganza"
+assert RA.titolo_mostra("Mostra: Luce del Nord") == "Luce del Nord" and RA.titolo_mostra("Mostra") == "Mostra"
 print("prova_mostre_musei: riuscita")

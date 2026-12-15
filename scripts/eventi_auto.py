@@ -647,6 +647,7 @@ def musei_mostre():
         time.sleep(1.5); testo = get(m["url"], tent=1) or ""
         # 15/12/2026 (percorso inverso): oltre al calendario ICS, l'elenco eventi WordPress (tribe) e i dati schema.org
         el = {"ics": RA.ics_mostre, "tribe": RA.tribe_mostre, "jsonld": RA.jsonld_mostre}[m["metodo"]](testo, OGGI); letti += len(el)
+        for s in el: s["titolo"] = RA.titolo_mostra(s["titolo"])
         com = comune(m.get("comune") or "")
         for s in el:
             if not com or s["inizio"] > LIMITE or perm(s["inizio"], s["fine"], s["titolo"], m["nome"], com, m.get("pagina") or m["url"]): continue

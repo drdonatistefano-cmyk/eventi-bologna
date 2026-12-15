@@ -343,3 +343,11 @@ def jsonld_mostre(h, oggi):
             if _mostra_si(tit, ini, fin, oggi) and not any(o["titolo"] == tit for o in out):
                 out.append({"titolo": tit, "inizio": ini, "fine": fin, "url": e.get("url", "")})
     return out
+
+
+def titolo_mostra(t):
+    """15/12/2026 (Domodossola: «Proroga della mostra "Ornamenta. …"»): il titolo di una mostra senza «mostra», «proroga» e virgolette."""
+    t = re.sub(r"\s+", " ", html.unescape(t or "")).strip()
+    t2 = re.sub(r"(?i)^(proroga( della)?|prorogata|nuova|la|inaugura( la)?)?\s*mostra\s*[:\-–]?\s*", "", t)
+    t2 = re.sub(r'^[«"“]\s*(.+?)\s*[»"”]$', r"\1", t2.strip())
+    return t2 if len(t2) >= 4 else t
