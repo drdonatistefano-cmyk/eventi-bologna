@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-15","mostre":[{"id":"m001","titolo":"Antoon Van Dyck e Marc Didou - Sguardare","sede":"Museo Giancarlo Vitali","citta":"Bellano","inizio":"2026-12-12","fine":"2027-03-07","categoria":"Arte contemporanea e installazioni","descrizione":"Mostra a Museo Giancarlo Vitali.","ingresso":"da verificare","orari":"","fonte":"https://www.artribune.com/mostre-evento-arte/antoon-van-dyck-e-marc-didou-sguardare/","sito":"","biglietti":"","biglietti_tipo":""}]};

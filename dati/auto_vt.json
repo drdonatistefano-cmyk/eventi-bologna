@@ -1,6 +1,8 @@
 {
- "aggiunti": [],
- "link_biglietti": 0,
+ "aggiunti": [
+  "mostra 2026-12-01→2027-05-25 Flaminia Verdoni - Arrivare all'essenza delle cose ti porta inevitabilmente all'antico – Ex Chiesa Santa Croce (Artribune)"
+ ],
+ "link_biglietti": 1,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -10,10 +12,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 77,
+   "letti": 79,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 77
+    "fuori perimetro": 79
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -29,6 +31,23 @@
   "cosedicasa": {
    "schede": 0,
    "lette": 0,
+   "aggiunti": 0
+  },
+  "artribune": {
+   "schede": 1,
+   "dalla memoria nazionale": 1,
+   "lette": 2,
+   "aggiunti": 1
+  },
+  "mic": {
+   "regione": "regione-lazio",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
+  },
+  "siti dei musei": {
+   "musei": 0,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -49,28 +68,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Xceed – serate e club": {
     "sul_sito": 8,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 16
+    "secondi": 15
    },
    "Giornale – viterbotoday.it": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 37
+    "secondi": 39
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 32,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 47
+    "secondi": 74
    },
    "Teatro dell'Unione": {
     "sul_sito": 0,
@@ -89,13 +108,13 @@
   }
  },
  "errori": [
-  "arte.it: 77 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 77})",
+  "arte.it: 79 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 79})",
   "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T21:45",
+ "data": "2026-12-15T10:17",
  "eventi_totali": 48,
- "mostre_totali": 1
+ "mostre_totali": 2
 }

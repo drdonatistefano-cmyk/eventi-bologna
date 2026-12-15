@@ -29,10 +29,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 379,
+   "letti": 382,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 379
+    "fuori perimetro": 382
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -48,6 +48,23 @@
   "cosedicasa": {
    "schede": 0,
    "lette": 0,
+   "aggiunti": 0
+  },
+  "artribune": {
+   "schede": 0,
+   "dalla memoria nazionale": 0,
+   "lette": 0,
+   "aggiunti": 0
+  },
+  "mic": {
+   "regione": "regione-sardegna",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
+  },
+  "siti dei musei": {
+   "musei": 0,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -131,12 +148,12 @@
     "in_guida": 0,
     "aggiunti": 18,
     "esito": "ok",
-    "secondi": 37
+    "secondi": 36
    }
   }
  },
  "errori": [
-  "arte.it: 379 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 379})",
+  "arte.it: 382 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 382})",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found",
   "convalida: metropolitana)\n  errore: #19 «Bandiera»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #20 «Pupo»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #21 «Il Berretto a Sonagli»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #23 «Alice Non Canta De Andrè»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #24 «Mai Come Ieri»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n",
@@ -144,7 +161,7 @@
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T21:42",
+ "data": "2026-12-15T10:23",
  "eventi_totali": 25,
  "mostre_totali": 0
 }

@@ -10,10 +10,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 66,
+   "letti": 67,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 66
+    "fuori perimetro": 67
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -29,6 +29,23 @@
   "cosedicasa": {
    "schede": 1,
    "lette": 1,
+   "aggiunti": 0
+  },
+  "artribune": {
+   "schede": 12,
+   "dalla memoria nazionale": 0,
+   "lette": 12,
+   "aggiunti": 0
+  },
+  "mic": {
+   "regione": "regione-lombardia",
+   "risultati": 6,
+   "schede della provincia": 0,
+   "aggiunti": 0
+  },
+  "siti dei musei": {
+   "musei": 0,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -63,7 +80,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 0,
@@ -77,7 +94,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 9
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -91,7 +108,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Xceed – serate e club": {
     "sul_sito": 0,
@@ -101,20 +118,20 @@
     "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 15,
+    "sul_sito": 14,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 30
+    "secondi": 28
    }
   }
  },
  "errori": [
-  "arte.it: 66 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 66})"
+  "arte.it: 67 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 67})"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T21:45",
+ "data": "2026-12-15T10:38",
  "eventi_totali": 34,
  "mostre_totali": 1
 }

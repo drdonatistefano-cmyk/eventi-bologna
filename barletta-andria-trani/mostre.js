@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-15","mostre":[{"id":"m001","titolo":"Etz Ha Hayim - L’Albero della Vita","sede":"Palazzo San Domenico","citta":"Barletta","inizio":"2026-11-19","fine":"2027-02-04","categoria":"Arte contemporanea e installazioni","descrizione":"Mostra a Palazzo San Domenico.","ingresso":"da verificare","orari":"","fonte":"https://www.artribune.com/mostre-evento-arte/etz-ha-hayim-lalbero-della-vita/","sito":"","biglietti":"","biglietti_tipo":""}]};

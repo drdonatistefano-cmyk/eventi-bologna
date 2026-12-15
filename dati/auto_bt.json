@@ -1,5 +1,9 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "mostra 2026-11-19→2027-02-04 Etz Ha Hayim - L’Albero della Vita – Palazzo San Domenico (Artribune)",
+  "2026-12-19 Lady of the canyon – Palazzo Vives Frisari (Il Tacco di Bacco – concerti)",
+  "2027-01-05 Quintessenza Project – Palazzo Vives Frisari (Il Tacco di Bacco – concerti)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,10 +14,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 379,
+   "letti": 382,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 379
+    "fuori perimetro": 382
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -31,6 +35,23 @@
    "lette": 0,
    "aggiunti": 0
   },
+  "artribune": {
+   "schede": 0,
+   "dalla memoria nazionale": 1,
+   "lette": 1,
+   "aggiunti": 1
+  },
+  "mic": {
+   "regione": "regione-puglia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
+  },
+  "siti dei musei": {
+   "musei": 0,
+   "letti": 0,
+   "aggiunti": 0
+  },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
@@ -38,11 +59,11 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 51,
+    "sul_sito": 53,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 5
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 38,
@@ -66,7 +87,7 @@
     "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
-    "sul_sito": 1,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -77,7 +98,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 9
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 0,
@@ -91,33 +112,32 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Xceed – serate e club": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 13
    },
    "Villa Ciardi": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 8
    }
   }
  },
  "errori": [
-  "arte.it: 379 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 379})",
+  "arte.it: 382 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 382})",
   "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
+  "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-14T21:48",
- "eventi_totali": 66,
- "mostre_totali": 0
+ "data": "2026-12-15T10:35",
+ "eventi_totali": 68,
+ "mostre_totali": 1
 }

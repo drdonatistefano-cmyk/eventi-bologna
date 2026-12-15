@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"","mostre":[]};
+window.MOSTRE_DATA={"aggiornato":"2026-12-15","mostre":[{"id":"m001","titolo":"Nicolas Bertoux - Axis Mundi","sede":"Piazza Duomo","citta":"Carrara","inizio":"2026-11-30","fine":"2027-01-10","categoria":"Arte contemporanea e installazioni","descrizione":"Mostra a Piazza Duomo.","ingresso":"da verificare","orari":"","fonte":"https://www.artribune.com/mostre-evento-arte/nicolas-bertoux-axis-mundi/","sito":"","biglietti":"","biglietti_tipo":""}]};
