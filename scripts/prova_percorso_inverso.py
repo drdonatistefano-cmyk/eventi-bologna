@@ -15,7 +15,13 @@ assert PI.eventi_ld('<script type="application/ld+json">[{"@type":"Event","start
 assert PI.ics_futuri("BEGIN:VCALENDAR\nDTSTART;VALUE=DATE:20270105\nDTSTART:20250101T100000\nEND:VCALENDAR", "2026-12-15") == 1
 risposte = {"https://www.teatroduni.it/wp-json/tribe/events/v1/events?per_page=20&start_date=2026-12-15": json.dumps({"events": [{}, {}]}),
             "https://www.teatroduni.it/wp-json/wp/v2/types": json.dumps({"post": {"rest_base": "posts"}, "spettacolo": {"rest_base": "spettacoli"}})}
+risposte["https://www.teatroduni.it/wp-json/wp/v2/spettacoli?per_page=5&_fields=title,modified,link"] = json.dumps([{"title": {"rendered": "Amleto"}, "modified": "2026-12-01T10:00:00"}])
 tr = PI.guarda(cen[0], lambda u: (200, risposte.get(u, "")), "2026-12-15")
 assert {t["metodo"] for t in tr} == {"tribe", "wp"} and tr[0]["futuri"] == 2, tr
-assert [t for t in tr if t["metodo"] == "wp"][0]["url"].endswith("/wp-json/wp/v2/spettacoli")
+w = [t for t in tr if t["metodo"] == "wp"][0]
+assert w["url"].endswith("/wp-json/wp/v2/spettacoli") and w["ultima"] == "2026-12-01" and w["esempi"] == [["2026-12-01", "Amleto"]], w
+assert PI.esempi_ics("BEGIN:VEVENT\nDTSTART:20270105T200000\nSUMMARY:Concerto\nEND:VEVENT\nBEGIN:VEVENT\nDTSTART:20250101\nSUMMARY:Vecchio\nEND:VEVENT", "2026-12-15") == [["2027-01-05", "Concerto"]]
+assert PI.esempi_ld('<script type="application/ld+json">{"@type":"Event","name":"Luce","startDate":"2027-01-10"}</script>', "2026-12-15") == [["2027-01-10", "Luce"]]
+# un tipo «evento» senza schede non conta più
+assert {t["metodo"] for t in PI.guarda(cen[0], lambda u: (200, risposte.get(u, "") if "spettacoli?" not in u else "[]"), "2026-12-15")} == {"tribe"}
 print("prova_percorso_inverso: riuscita")

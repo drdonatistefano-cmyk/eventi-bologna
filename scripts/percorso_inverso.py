@@ -13,7 +13,7 @@ calendario che il programma sa leggere da solo ogni lunedì:
   - «jsonld»: dati schema.org «Event» con date future nella pagina principale o nelle pagine eventi/mostre/stagione/agenda.
 Scrive dati/percorso_inverso.json: per provincia, i luoghi guardati e i calendari trovati (metodo, indirizzo, eventi futuri).
 Una memoria evita di riguardare un sito già guardato negli ultimi 60 giorni. Le province più povere passano per prime.
-Uso: python3 scripts/percorso_inverso.py [--sigle "mt aq kr"] [--massimo 900]"""
+Uso: python3 scripts/percorso_inverso.py [--sigle "mt aq kr"] [--massimo 900] [--rivedi: solo i luoghi già trovati, con i titoli]"""
 import concurrent.futures as CF, datetime, json, os, re, sys, time, urllib.parse
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -67,6 +67,30 @@ def eventi_ld(h, oggi):
     return n
 
 
+def esempi_ld(h, oggi):
+    """Fino a cinque (data, titolo) futuri dai dati schema.org di una pagina: per far vedere che cosa c'è davvero."""
+    out = []
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        if isinstance(el, dict): el = [el]
+        for e in el if isinstance(el, list) else []:
+            if isinstance(e, dict) and "Event" in str(e.get("@type", "")):
+                d = str(e.get("startDate") or "")[:10]
+                if max(str(e.get("endDate") or ""), d)[:10] >= oggi: out.append([d, re.sub(r"\s+", " ", str(e.get("name") or ""))[:90]])
+    return out[:5]
+
+
+def esempi_ics(t, oggi):
+    out = []
+    for v in re.findall(r"(?s)BEGIN:VEVENT(.*?)END:VEVENT", t or ""):
+        d = re.search(r"DTSTART[^:\n]*:(\d{8})", v); s = re.search(r"\nSUMMARY[^:\n]*:(.*)", v)
+        if d and d.group(1) >= oggi.replace("-", ""):
+            g = d.group(1); out.append([f"{g[:4]}-{g[4:6]}-{g[6:]}", (s.group(1).strip() if s else "")[:90]])
+    return sorted(out)[:5]
+
+
 def ics_futuri(t, oggi):
     oggi8 = oggi.replace("-", "")
     return sum(1 for d in re.findall(r"DTSTART[^:\n]*:(\d{8})", t or "") if d >= oggi8) if "BEGIN:VCALENDAR" in (t or "") else 0
@@ -79,24 +103,34 @@ def guarda(luogo, get, oggi):
     _, t = get(b + "wp-json/tribe/events/v1/events?per_page=20&start_date=" + oggi)
     try:
         j = json.loads(t or "")
-        n = len(j.get("events", [])) if isinstance(j, dict) else 0
-        if n: trovati.append({"metodo": "tribe", "url": b, "futuri": n})
+        ev = j.get("events", []) if isinstance(j, dict) else []
+        if ev: trovati.append({"metodo": "tribe", "url": b, "futuri": len(ev),
+                               "esempi": [[str(e.get("start_date", ""))[:10], re.sub(r"<[^>]+>", "", str(e.get("title", "")))[:90]] for e in ev[:5]]})
     except ValueError: pass
     for u in (b + "?ical=1", b + "events/?ical=1", b + "eventi/?ical=1"):
         _, t = get(u)
         n = ics_futuri(t, oggi)
-        if n: trovati.append({"metodo": "ics", "url": u, "futuri": n}); break
+        if n: trovati.append({"metodo": "ics", "url": u, "futuri": n, "esempi": esempi_ics(t, oggi)}); break
     _, t = get(b + "wp-json/wp/v2/types")
     try:
         j = json.loads(t or "")
         tipi = [k for k in (j if isinstance(j, dict) else {}) if re.search(r"event|evento|mostr|spettacol|concert|show|rassegn", k, re.I)]
         tipi = [k for k in tipi if k not in ("tribe_events",)]
-        if tipi: trovati.append({"metodo": "wp", "url": b + "wp-json/wp/v2/" + (j[tipi[0]].get("rest_base") or tipi[0]), "futuri": 0, "tipo": tipi[0]})
+        if tipi:
+            # 15/12: un tipo «evento» vuoto o fermo da anni non serve; si guarda la data dell'ultima scheda e i titoli
+            u = b + "wp-json/wp/v2/" + (j[tipi[0]].get("rest_base") or tipi[0])
+            _, t2 = get(u + "?per_page=5&_fields=title,modified,link")
+            try: sch = json.loads(t2 or "[]")
+            except ValueError: sch = []
+            sch = [s for s in sch if isinstance(s, dict)] if isinstance(sch, list) else []
+            ult = max((str(s.get("modified", ""))[:10] for s in sch), default="")
+            if ult: trovati.append({"metodo": "wp", "url": u, "futuri": 0, "tipo": tipi[0], "ultima": ult,
+                                    "esempi": [[str(s.get("modified", ""))[:10], re.sub(r"<[^>]+>", "", str((s.get("title") or {}).get("rendered", "")))[:90]] for s in sch]})
     except (ValueError, AttributeError): pass
     for p in [luogo["sito"]] + [b + x for x in PAGINE[1:]]:
         _, h = get(p)
         n = eventi_ld(h, oggi)
-        if n: trovati.append({"metodo": "jsonld", "url": p, "futuri": n}); break
+        if n: trovati.append({"metodo": "jsonld", "url": p, "futuri": n, "esempi": esempi_ld(h, oggi)}); break
     return trovati
 
 
@@ -105,6 +139,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     sigle = a[a.index("--sigle") + 1].split() if "--sigle" in a else None
     massimo = int(a[a.index("--massimo") + 1]) if "--massimo" in a else 900
+    rivedi = "--rivedi" in a   # 15/12: riguarda solo i luoghi già trovati (con i titoli degli eventi), senza la memoria dei 60 giorni
     oggi = datetime.date.today().isoformat()
     try: memoria = json.load(open(OUT, encoding="utf-8"))
     except (OSError, ValueError): memoria = {"province": {}, "guardati": {}}
@@ -118,7 +153,7 @@ if __name__ == "__main__":
     except (OSError, ValueError): pass
 
     def povertà(s):   # le province più povere prima: mostre + spettacoli già in guida
-        cart = (CC.TUTTE[s][1].strip("./") or "bologna")
+        cart = CC.TUTTE[s][1].strip("./")   # Bologna sta nella cartella principale (15/12: prima risultava «vuota» e passava prima)
         n = 0
         for f in ("mostre.js", "eventi.js"):
             try:
@@ -131,9 +166,11 @@ if __name__ == "__main__":
         try: cen = json.load(open(os.path.join(R, "dati", "censimento_luoghi", s + ".json"), encoding="utf-8")).get("luoghi", [])
         except (OSError, ValueError): cen = []
         for x in candidati(s, cen, places.get(s, []), coperti):
-            if guardati.get(dominio(x["sito"]), "") >= limite: continue
+            if rivedi or guardati.get(dominio(x["sito"]), "") >= limite: continue
             lavoro.append((s, x))
     lavoro = lavoro[:massimo]
+    if rivedi:
+        lavoro = [(s, {k: v for k, v in x.items() if k not in ("trovati", "visto")}) for s, el in memoria["province"].items() for x in el]
     print(f"percorso inverso: {len(lavoro)} siti da guardare ({len(ordine)} province)", flush=True)
 
     def get(u):
@@ -153,7 +190,11 @@ if __name__ == "__main__":
             if tr:
                 el = memoria["province"].setdefault(s, [])
                 el[:] = [y for y in el if dominio(y["sito"]) != dominio(x["sito"])] + [dict(x, trovati=tr, visto=oggi)]
-                print(f"  {s} {x['nome']} ({x['comune']}): " + ", ".join(f"{t['metodo']} {t['futuri']}" for t in tr), flush=True)
+                print(f"  {s} {x['nome']} ({x['comune']}): " + ", ".join(f"{t['metodo']} {t['futuri']}" + (f" (ultima {t['ultima']})" if t.get("ultima") else "") for t in tr), flush=True)
+                for t in tr:
+                    for d, ti in t.get("esempi", []): print(f"      {t['metodo']} {d} {ti}", flush=True)
+            elif rivedi:
+                el = memoria["province"].get(s, []); el[:] = [y for y in el if dominio(y["sito"]) != dominio(x["sito"])]
             if fatti % 100 == 0:
                 print(f"  … {fatti}/{len(lavoro)}", flush=True)
                 json.dump(memoria, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
