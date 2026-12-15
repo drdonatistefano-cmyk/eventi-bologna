@@ -99,6 +99,9 @@ def permanente(inizio, fine, oggi):
         i, f, o = (_d.date.fromisoformat(x) for x in (inizio, fine, oggi))
     except ValueError:
         return False
+    # 15/12/2026 (Armani Privé a Milano, aperta da maggio 2025, chiude il 20 dicembre): una mostra lunga che chiude entro sei
+    # mesi è una mostra vera da vedere adesso, non un allestimento stabile: resta in Events
+    if 0 <= (f - o).days <= 182: return False
     return (f - i).days > 540 or (o - i).days > 365
 
 
