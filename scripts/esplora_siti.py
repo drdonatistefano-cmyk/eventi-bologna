@@ -56,6 +56,9 @@ def collegamenti(base, h):
 def esplora(riga):
     parti = riga.split("|")
     url = parti[-1].strip()
+    # 15/12/2026 (mostre di Matera): «URL ##TESTO» stampa l'HTML intorno alle prime tre volte che compare TESTO in quella pagina
+    cerca_qui = ""
+    if " ##" in url: url, cerca_qui = [x.strip() for x in url.split(" ##", 1)]
     if not url.startswith("http"): url = "https://" + url
     nome = " | ".join(p.strip() for p in parti[:-1])
     print(f"\n=== {nome} {url}", flush=True)
@@ -74,6 +77,12 @@ def esplora(riga):
             if "Event" in blk: print("   LD:", re.sub(r"\s+", " ", blk)[:1500]); break
     if CAMPIONE:
         print("   CAMPIONE", campione(h, CAMPIONE))
+    if cerca_qui:
+        i = 0
+        for _ in range(3):
+            j = h.find(cerca_qui, i)
+            if j < 0: break
+            print("   CAMPIONE", re.sub(r"\s+", " ", h[max(0, j - 700): j + 1800])); i = j + 1800
     if "--moduli" in sys.argv:
         for r in moduli(h): print("   MODULO", r[:400])
     trib = 0
