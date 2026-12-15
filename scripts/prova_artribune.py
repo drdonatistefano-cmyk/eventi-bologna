@@ -7,7 +7,7 @@ ld = {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList"}, 
       "location": {"@type": "Place", "name": "CASA DI ORTEGA",
                    "address": {"@type": "PostalAddress", "streetAddress": "Via S. Nicola del Sole", "addressLocality": "Matera"}}}]}
 s = RA.artribune_scheda(f'<script type="application/ld+json">{json.dumps(ld)}</script>')
-assert s == {"titolo": "Atlanti Babelici", "inizio": "2026-12-01", "fine": "2026-12-18", "sede": "Casa di Ortega", "comune": "Matera"}, s
+assert s == {"titolo": "Atlanti Babelici", "inizio": "2026-12-01", "fine": "2026-12-18", "sede": "Casa di Ortega", "comune": "Matera", "testo": ""}, s
 ld["@graph"][1]["location"]["name"] = "MUSMA - MUSEO DELLA SCULTURA CONTEMPORANEA"
 assert RA.artribune_scheda(f'<script type="application/ld+json">{json.dumps(ld)}</script>')["sede"] == "MUSMA - Museo della Scultura Contemporanea"
 ld["@graph"][1].pop("endDate")

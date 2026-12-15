@@ -389,7 +389,7 @@ def data_it(s):
     return f"{int(m.group(3)):04d}-{MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m and m.group(2).lower() in MESI else ""
 
 CAT = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storic", "Storia e archeologia"),
+       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant", "Storia e archeologia"),
        (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
        (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
        (r"contemporane|installazion|video", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
@@ -558,7 +558,7 @@ def artribune_mostre():
         if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata|\bpremio\b|residenz", s["titolo"]): continue
         tt = tok(s["titolo"])
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
-        cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+        cat = next((v for rx, v in CAT if re.search(rx, (s["titolo"] + " " + s.get("testo", "")).lower())), "Arte contemporanea e installazioni")   # 15/12: Artribune è arte d'oggi
         al = "all'" if re.match(r"(?i)[aeiou]", s["sede"]) else "a "
         mo.append({"id": "", "titolo": s["titolo"], "sede": s["sede"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
                    "categoria": cat, "descrizione": f"Mostra {al}{s['sede']}.", "ingresso": "da verificare", "orari": "",
@@ -609,7 +609,7 @@ def mic_mostre():
         tt = tok(tit)
         if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
         sede = re.sub(r"^Musei nazionali di \w+ - ", "", s["sede"]) or s["sede"]
-        cat = next((v for rx, v in CAT if re.search(rx, tit.lower())), "Pittura")
+        cat = next((v for rx, v in CAT if re.search(rx, tit.lower())), "Storia e archeologia")   # 15/12: musei statali
         al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
         mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
                    "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "", "fonte": s["url"], "sito": ""})

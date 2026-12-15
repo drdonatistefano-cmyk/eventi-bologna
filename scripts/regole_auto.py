@@ -253,7 +253,8 @@ def artribune_scheda(h):
                 sede = re.sub(r"(?i)\b(Musma|Tam|Maxxi|Mart|Mambo|Macro|Mudec|Gam|Mann|Apt)\b", lambda m: m.group(1).upper(), sede)
             tit = html.unescape(e.get("name") or "").strip()
             if tit and sede and com and re.match(r"\d{4}-\d{2}-\d{2}$", ini) and re.match(r"\d{4}-\d{2}-\d{2}$", fin):
-                return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
+                return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com,
+                        "testo": html.unescape(re.sub(r"<[^>]+>", " ", e.get("description") or "")).strip()[:400]}
     return None
 
 
