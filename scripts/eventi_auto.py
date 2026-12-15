@@ -389,7 +389,7 @@ def data_it(s):
     return f"{int(m.group(3)):04d}-{MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m and m.group(2).lower() in MESI else ""
 
 CAT = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storic", "Storia e archeologia"),
+       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant", "Storia e archeologia"),
        (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
        (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
        (r"contemporane|installazion|video", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
@@ -525,6 +525,124 @@ def cosedicasa_mostre():
                    "fonte": u, "sito": ""})
         R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {s['sede']} (Cose di Casa)"); n += 1
     R["fonti"]["cosedicasa"] = {"schede": len(links), "lette": letti, "aggiunti": n}
+
+
+def artribune_mostre():
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera? … almeno 10 metodi»): le schede delle mostre di
+    artribune.com, cercate per nome del capoluogo nell'elenco ufficiale del sito (/wp-json/wp/v2/event, le più nuove prima).
+    Date, sede e comune dai dati schema.org di ogni scheda; solo comuni della provincia, non chiuse, non permanenti, non già in
+    guida; descrizione nostra."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import regole_auto as RA, locali_sito as LS
+    nm = CFG.get("nome") or ""
+    if not nm: return
+    u = "https://www.artribune.com/wp-json/wp/v2/event?" + urllib.parse.urlencode({"search": nm, "per_page": 40, "_fields": "link,modified"})
+    if not LS.permesso(u): R["fonti"]["artribune"] = {"nota": "robots.txt vieta"}; return
+    try: el = json.loads(get(u, tent=1) or "[]")
+    except ValueError: el = []
+    vecchie = (datetime.date.today() - datetime.timedelta(days=400)).isoformat()
+    links = [x["link"] for x in (el if isinstance(el, list) else []) if isinstance(x, dict) and x.get("link") and (x.get("modified") or "") >= vecchie]
+    # 15/12/2026: e le schede nuove di tutta Italia già lette da scripts/artribune_recenti.py (quelle che non nominano la città)
+    try: memoria = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "artribune_recenti.json"), encoding="utf-8")).get("schede", {})
+    except (OSError, ValueError): memoria = {}
+    gia = {l: v for l, v in memoria.items() if not v.get("vuota") and comune(v.get("comune") or "")}
+    n = letti = 0
+    for u in links[:40] + [l for l in gia if l not in links]:
+        if u in gia: s = gia[u]
+        else:
+            time.sleep(1.5); s = RA.artribune_scheda(get(u, tent=1) or "")
+        if not s: continue
+        letti += 1
+        com = comune(s["comune"])
+        if not com or s["fine"] < OGGI or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+        if re.search(r"(?i)\bfestival|mercatin|presepe|presepi|laborator|visita guidata|\bpremio\b|residenz", s["titolo"]): continue
+        tt = tok(s["titolo"])
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        cat = next((v for rx, v in CAT if re.search(rx, (s["titolo"] + " " + s.get("testo", "")).lower())), "Arte contemporanea e installazioni")   # 15/12: Artribune è arte d'oggi
+        al = "all'" if re.match(r"(?i)[aeiou]", s["sede"]) else "a "
+        mo.append({"id": "", "titolo": s["titolo"], "sede": s["sede"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
+                   "categoria": cat, "descrizione": f"Mostra {al}{s['sede']}.", "ingresso": "da verificare", "orari": "",
+                   "fonte": u, "sito": ""})
+        R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {s['sede']} (Artribune)"); n += 1
+    R["fonti"]["artribune"] = {"schede": len(links), "dalla memoria nazionale": len(gia), "lette": letti, "aggiunti": n}
+
+
+def mic_mostre():
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera? … almeno 10 metodi»): le mostre dei luoghi della cultura
+    statali, dalla ricerca eventi del Ministero della Cultura (cultura.gov.it). Il modulo chiede il «gettone» di sicurezza della
+    pagina: si legge la pagina, poi si cerca la regione con tipo «Mostra» e si tengono le schede con la sigla della provincia.
+    Inizio e fine dalla scheda; non chiuse, non permanenti (nuovi allestimenti), non già in guida; descrizione nostra."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import http.cookiejar, regole_auto as RA, locali_sito as LS, citta_cfg as CC
+    reg = CC.regione(CITTA)
+    if not reg: return
+    val = "regione-" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", reg.lower()).encode("ascii", "ignore").decode()).strip("-")
+    base = "https://cultura.gov.it/eventi/cerca-evento"
+    if not LS.permesso(base): R["fonti"]["mic"] = {"nota": "robots.txt vieta"}; return
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    def leggi(u, dati=None):
+        rq = urllib.request.Request(u, data=urllib.parse.urlencode(dati).encode() if dati else None,
+                                    headers={"User-Agent": LS.UA, "Accept-Language": "it-IT,it;q=0.9", "Referer": base})
+        try:
+            with op.open(rq, timeout=60) as r: return r.read(4_000_000).decode("utf-8", "replace")
+        except Exception: return ""
+    h = leggi(base)
+    tok_ = re.search(r'name="_token"[^>]*value="([^"]+)"', h)
+    if not tok_ or f'value="{val}"' not in h: R["fonti"]["mic"] = {"nota": f"modulo non letto o regione {val} assente"}; return
+    time.sleep(1.5)
+    h = leggi("https://cultura.gov.it/eventi/cerca/cerca-evento", {"_token": tok_.group(1), "daterange": "", "title": "", "regione": val,
+                                                                   "event_type": "mostra", "keyword": "", "view": ""})
+    if not RA.mic_risultati(h):   # 15/12/2026: a volte la ricerca risponde senza risultati; si riprova una volta da capo
+        time.sleep(10); h = leggi(base); tok_ = re.search(r'name="_token"[^>]*value="([^"]+)"', h)
+        if tok_:
+            time.sleep(1.5)
+            h = leggi("https://cultura.gov.it/eventi/cerca/cerca-evento", {"_token": tok_.group(1), "daterange": "", "title": "", "regione": val,
+                                                                           "event_type": "mostra", "keyword": "", "view": ""})
+    schede = [s for s in RA.mic_risultati(h) if s["sigla"] == CITTA and s["categoria"].lower().startswith("mostr")]
+    n = 0
+    for s in schede[:40]:
+        time.sleep(1.5); ini, fin = RA.mic_date(leggi(s["url"]))
+        com = comune(s["comune"])
+        if not (ini and fin and com) or fin < OGGI or ini > LIMITE or RA.permanente(ini, fin, OGGI): continue
+        tit = re.sub(r"^(Musei nazionali di [^-–]+|Museo [^-–]+)\s[-–]\s", "", s["titolo"]).strip()
+        if re.search(r"(?i)allestiment|apertura straordinaria|riapertura|\bnuova sala", tit): continue
+        tt = tok(tit)
+        if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+        sede = re.sub(r"^Musei nazionali di \w+ - ", "", s["sede"]) or s["sede"]
+        cat = next((v for rx, v in CAT if re.search(rx, tit.lower())), "Storia e archeologia")   # 15/12: musei statali
+        al = "all'" if re.match(r"(?i)[aeiou]", sede) else "a "
+        mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
+                   "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "", "fonte": s["url"], "sito": ""})
+        R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Ministero della Cultura)"); n += 1
+    R["fonti"]["mic"] = {"regione": val, "risultati": len(RA.mic_risultati(h)), "schede della provincia": len(schede), "aggiunti": n}
+
+
+def musei_mostre():
+    """15/12/2026 (Stefano: «almeno 10 metodi»): il calendario pubblicato dai musei stessi (dati/musei_sito.json, per sigla:
+    nome, comune, url, metodo). Per ora il metodo «ics» (il calendario che si importa nel telefono, es. MUSMA di Matera): entrano
+    gli eventi lunghi almeno tre giorni o col titolo «mostra». Sede = il museo; non permanenti, non già in guida."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import regole_auto as RA, locali_sito as LS
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "musei_sito.json")
+    try: musei = json.load(open(p, encoding="utf-8")).get(CITTA, [])
+    except (OSError, ValueError): musei = []
+    n = letti = 0
+    for m in musei:
+        if m.get("metodo") != "ics" or not LS.permesso(m["url"]): continue
+        time.sleep(1.5); el = RA.ics_mostre(get(m["url"], tent=1) or "", OGGI); letti += len(el)
+        com = comune(m.get("comune") or "")
+        for s in el:
+            if not com or s["inizio"] > LIMITE or RA.permanente(s["inizio"], s["fine"], OGGI): continue
+            if re.search(r"(?i)laborator|visita guidata|workshop|\bcorso\b", s["titolo"]): continue
+            tt = tok(s["titolo"])
+            if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])): continue
+            cat = next((v for rx, v in CAT if re.search(rx, s["titolo"].lower())), "Pittura")
+            al = "all'" if re.match(r"(?i)[aeiou]", m["nome"]) else "a "
+            mo.append({"id": "", "titolo": s["titolo"], "sede": m["nome"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
+                       "categoria": cat, "descrizione": f"Mostra {al}{m['nome']}.", "ingresso": "da verificare", "orari": "",
+                       "fonte": m.get("pagina") or m["url"], "sito": m.get("sito", "")})
+            R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {m['nome']} (calendario del museo)"); n += 1
+    R["fonti"]["siti dei musei"] = {"musei": len(musei), "letti": letti, "aggiunti": n}
 
 
 # ---------- Galleria Wikiarte (Bologna, Galleria Falcone e Borsellino 2/D): una mostra personale ogni 2 settimane ----------
@@ -828,7 +946,7 @@ def visitromagna():
     R["fonti"]["visitromagna"] = {"letti": letti, "aggiunti": n, "schede nuove lette": nuove}
 
 
-for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
+for f in (dice, dice_locali, ticketmaster, portale, arte, tacco_mostre, citynews_mostre, cosedicasa_mostre, artribune_mostre, mic_mostre, musei_mostre, visitromagna, wikiarte, locali_sito, siti_locali):
     try: f()
     except Exception as ex: R["errori"].append(f"{f.__name__}: {type(ex).__name__}: {ex}")
 

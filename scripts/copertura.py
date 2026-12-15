@@ -110,6 +110,23 @@ OTTICHE = [
 ]
 
 
+# 15/12/2026 (Stefano 09:53: «non esiste una singola mostra a Matera? … rimettere in discussione le modalità di ricerca ed
+# introdurre almeno 10 metodi con ottiche e meccanismi diversi»): i canali delle MOSTRE, ognuno con un meccanismo diverso.
+# «acceso» = gira da solo ogni lunedì in eventi_auto.py (accanto, la funzione).
+OTTICHE_MOSTRE = [
+    ("portale d'arte per provincia", "arte.it, calendario per provincia", "acceso: arte"),
+    ("elenco ufficiale di un giornale d'arte", "Artribune, /wp-json/wp/v2/event cercato per città + dati schema.org della scheda", "acceso: artribune_mostre"),
+    ("banca dati dello Stato", "Ministero della Cultura, ricerca eventi dei musei statali per regione (modulo col gettone), tenute le schede della provincia", "acceso: mic_mostre"),
+    ("calendario mensile per provincia", "Cose di Casa, una pagina al mese per provincia + scheda schema.org", "acceso: cosedicasa_mostre"),
+    ("giornale cittadino", "Citynews (55 città), sezione mostre", "acceso: citynews_mostre"),
+    ("agenda regionale", "Il Tacco di Bacco (Puglia, Basilicata), Visit Romagna, Bologna Welcome, Ferrara Info, Visit Modena", "acceso: tacco_mostre, visitromagna, portale"),
+    ("calendario del museo", "il calendario ICS o i dati schema.org pubblicati dal museo stesso (dati/musei_sito.json)", "acceso: musei_mostre"),
+    ("censimento dei musei", "musei e gallerie di OpenStreetMap e del Ministero nella provincia: per ognuno si cerca il calendario (esplora_siti.py) e si aggiunge a musei_sito.json", "mensile: censimento_luoghi.yml"),
+    ("ricerca per nome della sede", "i musei del censimento cercati per nome su Artribune e arte.it (non solo il nome della città)", "da accendere"),
+    ("posta", "lettera approvata a musei e biblioteche: i programmi arrivano per posta e si caricano da soli", "approvata il 14/12 (lettera «3 Events Musei e biblioteche»): la spedisce il giro della posta della coordinazione"),
+]
+
+
 def scrivi(righe, oggi=None):
     oggi = oggi or datetime.date.today()
     seg = {"vuota": "🔴", "debole": "🟠", "ok": "🟢"}
@@ -131,6 +148,8 @@ def scrivi(righe, oggi=None):
             t.append(f"- {seg[c['stato']]} **{r['nome']} · {sez}** ({c['voci']} voci): {causa}")
     t += ["", "## Le dieci ottiche per una casella povera (in ordine di costo)", ""]
     t += [f"{i}. **{n}**: {d}" for i, (n, d) in enumerate(OTTICHE, 1)]
+    t += ["", "## Le dieci ottiche delle mostre (15/12/2026)", ""]
+    t += [f"{i}. **{n}**: {d} — _{s}_" for i, (n, d, s) in enumerate(OTTICHE_MOSTRE, 1)]
     t += ["", "Una casella resta in deroga (`dati/citta_attive.json`) solo dopo aver provato tutte le ottiche: il motivo scrive quali."]
     open(os.path.join(RADICE, "dati", "COPERTURA.md"), "w", encoding="utf-8").write("\n".join(t) + "\n")
     return t

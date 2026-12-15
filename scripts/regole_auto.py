@@ -229,3 +229,79 @@ def cosedicasa_scheda(h):
                 return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com}
     return None
 
+
+def artribune_scheda(h):
+    """15/12/2026 (Stefano: «non esiste una singola mostra a Matera?»): dati schema.org di una scheda delle mostre di
+    artribune.com (blocco @graph con un «Event»): titolo, inizio, fine, sede, comune. La sede arriva in maiuscolo: si rimette
+    in forma normale (CASA DI ORTEGA → Casa di Ortega)."""
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        if isinstance(el, dict): el = [el]   # Artribune: «@graph» con un solo evento, non un elenco
+        for e in el if isinstance(el, list) else []:
+            if not isinstance(e, dict) or e.get("@type") not in ("Event", "ExhibitionEvent"): continue
+            ini, fin = (e.get("startDate") or "")[:10], (e.get("endDate") or "")[:10]
+            loc = e.get("location") or {}
+            if isinstance(loc, list): loc = loc[0] if loc else {}
+            adr = (loc.get("address") or {}) if isinstance(loc, dict) else {}
+            com = (adr.get("addressLocality") or "").strip() if isinstance(adr, dict) else ""
+            sede = html.unescape(loc.get("name") or "").strip() if isinstance(loc, dict) else ""
+            if sede.isupper():
+                piccole = {"di", "del", "della", "dei", "delle", "e", "a", "in", "da", "la", "il", "lo", "per", "con"}
+                sede = " ".join(w if (i and w in piccole) else w.capitalize() for i, w in enumerate(sede.lower().split()))
+                sede = re.sub(r"(?i)\b(Musma|Tam|Maxxi|Mart|Mambo|Macro|Mudec|Gam|Mann|Apt)\b", lambda m: m.group(1).upper(), sede)
+            tit = html.unescape(e.get("name") or "").strip()
+            if tit and sede and com and re.match(r"\d{4}-\d{2}-\d{2}$", ini) and re.match(r"\d{4}-\d{2}-\d{2}$", fin):
+                return {"titolo": tit, "inizio": ini, "fine": fin, "sede": sede, "comune": com,
+                        "testo": html.unescape(re.sub(r"<[^>]+>", " ", e.get("description") or "")).strip()[:400]}
+    return None
+
+
+def mic_risultati(h):
+    """15/12/2026 (mostre di Matera): le schede dei risultati della ricerca eventi di cultura.gov.it (Ministero della Cultura):
+    categoria, titolo, indirizzo della scheda, sede, comune e sigla della provincia («Matera (MT)»)."""
+    out = []
+    for b in re.split(r'<span class="category text-muted line-1">', h or "")[1:]:
+        cat = b.split("<", 1)[0].strip()
+        m = re.search(r'card-title[^>]*>\s*<a[^>]+href="(https://cultura\.gov\.it/evento/[^"]+)"[^>]*>(.*?)</a>', b, re.S)
+        sede = re.search(r'<strong class="small d-block[^>]*>\s*(.*?)\s*</strong>', b, re.S)
+        luogo = re.search(r'<small class="neutral-2-color-b4[^>]*>\s*(.*?)\s*\((\w\w)\)\s*</small>', b, re.S)
+        if not (m and luogo): continue
+        out.append({"categoria": html.unescape(cat), "url": m.group(1), "titolo": html.unescape(re.sub(r"\s+", " ", m.group(2))).strip(),
+                    "sede": html.unescape(re.sub(r"\s+", " ", sede.group(1))).strip() if sede else "",
+                    "comune": html.unescape(luogo.group(1)).strip(), "sigla": luogo.group(2).lower()})
+    return out
+
+
+def mic_date(h):
+    """Inizio e fine di una scheda evento di cultura.gov.it (le due date marcate «Inizio evento» e «Fine evento»)."""
+    d = {}
+    for data, cosa in re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})[^"]*"(?:(?!<time ).){0,1500}?(Inizio evento|Fine evento)', h or "", re.S):
+        d.setdefault(cosa, data)
+    return d.get("Inizio evento", ""), d.get("Fine evento", "")
+
+
+def ics_mostre(testo, oggi):
+    """15/12/2026 (mostre di Matera, siti dei musei): dal calendario ICS di un museo, gli eventi che sono mostre: durano
+    almeno tre giorni oppure il titolo dice «mostra»/«esposizione». Restano solo quelli non ancora chiusi. Date AAAA-MM-GG."""
+    out = []
+    t = re.sub(r"\r?\n[ \t]", "", testo or "")   # righe piegate dell'ICS
+    for b in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", t, re.S):
+        def campo(k):
+            m = re.search(r"^%s(?:;[^:\n]*)?:(.*)$" % k, b, re.M)
+            return m.group(1).strip() if m else ""
+        tit = re.sub(r"\\([,;])", r"\1", campo("SUMMARY")).replace("\\n", " ").strip()
+        ini, fin = campo("DTSTART")[:8], campo("DTEND")[:8]
+        if not (tit and re.match(r"\d{8}$", ini)): continue
+        ini = f"{ini[:4]}-{ini[4:6]}-{ini[6:]}"
+        fin = f"{fin[:4]}-{fin[4:6]}-{fin[6:]}" if re.match(r"\d{8}$", fin) else ini
+        if "VALUE=DATE" in b and fin > ini:   # nei giorni interi DTEND è il giorno dopo l'ultimo
+            import datetime as _d
+            fin = (_d.date.fromisoformat(fin) - _d.timedelta(days=1)).isoformat()
+        import datetime as _d
+        lunga = (_d.date.fromisoformat(fin) - _d.date.fromisoformat(ini)).days >= 2
+        if re.search(r"(?i)inaugurazion|finissage|vernissage|incontro|presentazione|conferenza", tit): continue   # un giorno solo, non la mostra
+        if not (lunga or re.search(r"(?i)\bmostra\b|esposizion|\bexhibition", tit)) or fin < oggi: continue
+        out.append({"titolo": html.unescape(tit), "inizio": ini, "fine": fin})
+    return out
