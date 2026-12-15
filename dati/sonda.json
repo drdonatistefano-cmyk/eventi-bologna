@@ -1,12 +1,6 @@
 [
- {"nome": "MiC: modulo, mostre in Basilicata", "passi": [
-   {"url": "https://cultura.gov.it/eventi/cerca-evento"},
-   {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
-    "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "regione-basilicata", "event_type": "mostra", "keyword": "", "view": ""},
-    "cerca": ">Mostra<", "volte": 5}]},
- {"nome": "MiC: modulo, mostre a Bologna (cerca la sigla)", "passi": [
-   {"url": "https://cultura.gov.it/eventi/cerca-evento"},
-   {"url": "https://cultura.gov.it/eventi/cerca/cerca-evento", "metodo": "POST", "referer": "https://cultura.gov.it/eventi/cerca-evento",
-    "dati": {"_token": "@token", "daterange": "", "title": "", "regione": "provincia-bologna", "event_type": "mostra", "keyword": "", "view": ""},
-    "cerca": "(BO)", "volte": 3}]}
+ {"nome": "Artribune: dati di una scheda", "passi": [
+   {"url": "https://www.artribune.com/mostre-evento-arte/atlanti-babelici-2/", "cerca": "\"Event\"", "volte": 1}]},
+ {"nome": "Artribune: scheda Il potere e il sogno", "passi": [
+   {"url": "https://www.artribune.com/mostre-evento-arte/il-potere-e-il-sogno-storie-di-lucania-nelleta-normanno-sveva/", "cerca": "Event", "volte": 2}]}
 ]
