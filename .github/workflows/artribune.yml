@@ -1,0 +1,26 @@
+name: Mostre di Artribune
+# 15/12/2026 (Stefano: «non esiste una singola mostra a Matera? … almeno 10 metodi»): legge le schede più nuove delle mostre di
+# Artribune in tutta Italia e le tiene in dati/artribune_recenti.json (titolo, date, sede, comune); il giro degli eventi poi ne
+# prende quelle della sua provincia. Prima del giro degli eventi (lunedì e giovedì 5:41). Gratis: repository pubblico.
+on:
+  schedule:
+    - cron: "17 3 * * 1,4"   # lunedì e giovedì alle 4:17 ora italiana (inverno)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: artribune-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  artribune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Schede nuove
+        run: python3 -u scripts/artribune_recenti.py
+      - name: Salva
+        run: bash scripts/salva.sh "Mostre di Artribune $(date +%F)" dati/artribune_recenti.json

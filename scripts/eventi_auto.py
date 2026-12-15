@@ -542,9 +542,15 @@ def artribune_mostre():
     except ValueError: el = []
     vecchie = (datetime.date.today() - datetime.timedelta(days=400)).isoformat()
     links = [x["link"] for x in (el if isinstance(el, list) else []) if isinstance(x, dict) and x.get("link") and (x.get("modified") or "") >= vecchie]
+    # 15/12/2026: e le schede nuove di tutta Italia già lette da scripts/artribune_recenti.py (quelle che non nominano la città)
+    try: memoria = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "artribune_recenti.json"), encoding="utf-8")).get("schede", {})
+    except (OSError, ValueError): memoria = {}
+    gia = {l: v for l, v in memoria.items() if not v.get("vuota") and comune(v.get("comune") or "")}
     n = letti = 0
-    for u in links[:40]:
-        time.sleep(1.5); s = RA.artribune_scheda(get(u, tent=1) or "")
+    for u in links[:40] + [l for l in gia if l not in links]:
+        if u in gia: s = gia[u]
+        else:
+            time.sleep(1.5); s = RA.artribune_scheda(get(u, tent=1) or "")
         if not s: continue
         letti += 1
         com = comune(s["comune"])
@@ -558,7 +564,7 @@ def artribune_mostre():
                    "categoria": cat, "descrizione": f"Mostra {al}{s['sede']}.", "ingresso": "da verificare", "orari": "",
                    "fonte": u, "sito": ""})
         R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {s['sede']} (Artribune)"); n += 1
-    R["fonti"]["artribune"] = {"schede": len(links), "lette": letti, "aggiunti": n}
+    R["fonti"]["artribune"] = {"schede": len(links), "dalla memoria nazionale": len(gia), "lette": letti, "aggiunti": n}
 
 
 def mic_mostre():
@@ -586,6 +592,12 @@ def mic_mostre():
     time.sleep(1.5)
     h = leggi("https://cultura.gov.it/eventi/cerca/cerca-evento", {"_token": tok_.group(1), "daterange": "", "title": "", "regione": val,
                                                                    "event_type": "mostra", "keyword": "", "view": ""})
+    if not RA.mic_risultati(h):   # 15/12/2026: a volte la ricerca risponde senza risultati; si riprova una volta da capo
+        time.sleep(10); h = leggi(base); tok_ = re.search(r'name="_token"[^>]*value="([^"]+)"', h)
+        if tok_:
+            time.sleep(1.5)
+            h = leggi("https://cultura.gov.it/eventi/cerca/cerca-evento", {"_token": tok_.group(1), "daterange": "", "title": "", "regione": val,
+                                                                           "event_type": "mostra", "keyword": "", "view": ""})
     schede = [s for s in RA.mic_risultati(h) if s["sigla"] == CITTA and s["categoria"].lower().startswith("mostr")]
     n = 0
     for s in schede[:40]:
@@ -602,7 +614,7 @@ def mic_mostre():
         mo.append({"id": "", "titolo": tit, "sede": sede, "citta": com, "inizio": ini, "fine": fin, "categoria": cat,
                    "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "", "fonte": s["url"], "sito": ""})
         R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (Ministero della Cultura)"); n += 1
-    R["fonti"]["mic"] = {"regione": val, "schede della provincia": len(schede), "aggiunti": n}
+    R["fonti"]["mic"] = {"regione": val, "risultati": len(RA.mic_risultati(h)), "schede della provincia": len(schede), "aggiunti": n}
 
 
 def musei_mostre():
