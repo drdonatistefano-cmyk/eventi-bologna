@@ -60,6 +60,15 @@ def libreria(altri=None):
     return lib
 
 
+def _altra_data(testo, e):
+    """Il testo da copiare parla di un altro giorno: è un'altra occasione con lo stesso nome, non lo stesso spettacolo."""
+    try:
+        import locali_sito as _LS
+        return _LS.altra_data(testo, e.get("data", ""), e.get("fino", ""))
+    except ImportError:
+        return False
+
+
 def applica(eventi, lib=None):
     """Completa le schede vuote di eventi; restituisce quante."""
     lib = libreria() if lib is None else lib
@@ -68,6 +77,8 @@ def applica(eventi, lib=None):
         if SV.vuota("Spettacoli", e):
             d = lib.get(norm(e.get("artista")))
             if isinstance(d, str): d = (d, None)
+            if d and _altra_data(d[0], e):   # 15/12/2026 (Laura Morante a Potenza col testo della presentazione romana del 16 dicembre)
+                continue
             if d:
                 e["descrizione"] = d[0]; n += 1
                 if d[1] and not e.get("chi"): e["chi"] = d[1]   # chi è in scena: la regola dei nomi vuole il riquadro

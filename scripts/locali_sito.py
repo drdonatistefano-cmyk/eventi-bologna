@@ -151,6 +151,10 @@ def altra_data(testo, data, fino=""):
     sua fine), il testo racconta un'altra occasione e non si usa."""
     m = re.search(r"\b(\d{1,2})\s+(%s)\b" % MRX, (testo or "")[:160], re.I)
     if not m: return False
+    # non contano «dal 18 gennaio», «rinviato dal…», «data recuperata dal…», «biglietti in vendita dalle ore 14 dell'1…»,
+    # «previsto per il…», «fino al…», «anche il…», le date di un tour
+    prima = (testo or "")[max(0, m.start() - 40):m.start()].lower()
+    if re.search(r"\b(dal|dall'|dalle|al|fino|rinviat\w*|recuperat\w*|spostat\w*|posticipat\w*|vendita|previst\w*|programmat\w*|anche|tour|annunci\w*|oltre|tra|e il|e|repliche|recite|esce|uscit\w*|pubblicat\w*|dopo|nel|morte|avvenut\w*)\b[^.]{0,25}$", prima): return False
     try: g, mm = int(m.group(1)), MESI.get(m.group(2).lower().rstrip("."))
     except Exception: return False
     giorni = {(int(x[8:10]), int(x[5:7])) for x in (data, fino) if x and len(x) >= 10}

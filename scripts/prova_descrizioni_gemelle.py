@@ -21,5 +21,8 @@ _lib = {"mostrax": "Trenta opere su materia, tempo ed esperienza, in tre sezioni
 ok = ok and G.applica_sezione(_m, "Mostre", "titolo", _lib) == 1 and _m[0]["descrizione"].startswith("Trenta") and _m[1]["descrizione"].startswith("Una descrizione")
 _c = [{"artista": "Serata Y", "descrizione": ""}]
 ok = ok and G.applica_sezione(_c, "Club", "artista", {"seratay": "Funk brasiliano ogni giovedì."}) == 1
+# 15/12/2026: un testo che parla di un altro giorno non si copia (Laura Morante a Potenza)
+_ev = [{"artista": "Laura Morante", "data": "2027-01-15", "fino": "2027-01-15", "descrizione": "", "luogo": "Cineteatro", "genere": "Teatro"}]
+assert G.applica(_ev, {G.norm("Laura Morante"): ("Il 16 dicembre, a Officina Pasolini, Laura Morante presenta il suo libro.", None)}) == 0
 print("prova_descrizioni_gemelle: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)
