@@ -145,6 +145,18 @@ def sede_ld(loc):
                                  str(ad.get("addressLocality") or "").strip()) if x)
 
 
+def altra_data(testo, data, fino=""):
+    """15/12/2026 (Cineteatro Don Bosco di Potenza: «Laura Morante» del 15 gennaio con il testo «Il 16 dicembre, a Officina
+    Pasolini, Laura Morante presenta…»): se l'inizio della descrizione parla di un giorno che non è quello dell'evento (né la
+    sua fine), il testo racconta un'altra occasione e non si usa."""
+    m = re.search(r"\b(\d{1,2})\s+(%s)\b" % MRX, (testo or "")[:160], re.I)
+    if not m: return False
+    try: g, mm = int(m.group(1)), MESI.get(m.group(2).lower().rstrip("."))
+    except Exception: return False
+    giorni = {(int(x[8:10]), int(x[5:7])) for x in (data, fino) if x and len(x) >= 10}
+    return bool(mm) and (g, mm) not in giorni
+
+
 def data_vecchia(testo, data):
     """Il testo cita lo stesso giorno e mese dell'evento ma di un anno precedente («10 dicembre 2025» per il 10/12/2026):
     pagina della stagione passata. 8/12/2026 (Teatro Massimo, Teatro Apollo di Lecce, Ravenna)."""
@@ -645,6 +657,7 @@ def leggi(c):
         # precedenti a quello dell'evento la pagina è vecchia; e un titolo «Cancellato», «Posticipato» non è uno spettacolo
         if data_vecchia(d, e["data"]): continue
         if re.match(r"(?i)(cancellat|annullat|posticipat|rinviat)[oa]?\b", e["titolo"].strip()): continue
+        if d and altra_data(d, e["data"], e.get("fino", "")): d = ""
         if d and c.get("citta") and testo_di_altro_posto(d, c["citta"]):
             d = ""   # 9/12/2026 (Cagliari, Ale e Franz al Teatro Massimo col testo del Teatro Cavour di Imperia): niente testo
         frase = re.split(r"(?<=[.!?])\s", d)[0] if d else ""

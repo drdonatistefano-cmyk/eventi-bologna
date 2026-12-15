@@ -24,4 +24,7 @@ import locali_sito as _LS
 assert _LS.pulisci_titolo("Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI") == ("Pink Floyd 50° The Dark Side of the Moon", True)
 assert _LS.pulisci_titolo("RICCARDO III")[0] == "Riccardo III"
 assert _LS.pulisci_titolo("SOLD OUT")[0] != ""
+assert _LS.altra_data("Il 16 dicembre, a Officina Pasolini, Laura Morante presenta il suo libro", "2027-01-15")
+assert not _LS.altra_data("Il 15 gennaio Laura Morante porta in scena Insieme", "2027-01-15")
+assert not _LS.altra_data("Uno spettacolo senza date", "2027-01-15")
 print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
