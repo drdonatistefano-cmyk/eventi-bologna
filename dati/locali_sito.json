@@ -9845,6 +9845,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Musei dell'Ossola – eventi",
+   "comune": "",
+   "url": "http://www.amossola.it/?ical=1",
+   "metodo": "ics",
+   "luogo_da_evento": true,
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "sp": [
@@ -10695,6 +10704,17 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Ciociaria Turismo – eventi",
+   "comune": "",
+   "citta": "fr",
+   "url": "http://www.ciociariaturismo.it",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "misto": true,
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "lt": [
@@ -11723,6 +11743,14 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Planetario Torre delle Stelle",
+   "comune": "Aielli",
+   "url": "https://www.torredellestelleaielli.it/?ical=1",
+   "metodo": "ics",
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "pe": [
@@ -13123,6 +13151,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Teatro Sanzio",
+   "comune": "Urbino",
+   "url": "https://www.teatrosanzio.it/events/",
+   "metodo": "jsonld",
+   "genere": "Teatro",
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "mc": [
@@ -14413,6 +14450,14 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Museo del Cavallino della Giara",
+   "comune": "Genoni",
+   "url": "https://museocavallinodellagiara.it/?ical=1",
+   "metodo": "ics",
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "go": [
@@ -17060,6 +17105,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Cineteatro Don Bosco",
+   "comune": "Potenza",
+   "url": "http://www.cineteatrodonbosco.com/?ical=1",
+   "metodo": "ics",
+   "genere": "Teatro",
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "is": [
@@ -17928,6 +17982,14 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Museo civico di storia naturale",
+   "comune": "Morbegno",
+   "url": "https://www.museostorianaturale.it/events/",
+   "metodo": "jsonld",
+   "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "mb": [

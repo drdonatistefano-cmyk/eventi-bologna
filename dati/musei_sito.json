@@ -1,6 +1,43 @@
 {
- "_nota": "15/12/2026: calendari pubblicati dai musei stessi, letti ogni lunedì da eventi_auto.musei_mostre (metodo «ics»). Si aggiunge un museo quando l'esplorazione (scripts/esplora_siti.py) trova il suo calendario.",
+ "_nota": "15/12/2026: calendari pubblicati dai musei stessi, letti ogni lunedì da eventi_auto.musei_mostre (metodi «ics», «tribe», «jsonld»). Si aggiunge un museo quando l'esplorazione (scripts/esplora_siti.py) trova il suo calendario. 15/12: altri dal percorso inverso (scripts/percorso_inverso.py).",
  "mt": [
-  {"nome": "MUSMA – Museo della Scultura Contemporanea", "comune": "Matera", "url": "https://www.musma.it/events/?ical=1", "metodo": "ics", "pagina": "https://www.musma.it/events/", "sito": "https://www.musma.it/"}
+  {
+   "nome": "MUSMA – Museo della Scultura Contemporanea",
+   "comune": "Matera",
+   "url": "https://www.musma.it/events/?ical=1",
+   "metodo": "ics",
+   "pagina": "https://www.musma.it/events/",
+   "sito": "https://www.musma.it/"
+  }
+ ],
+ "nu": [
+  {
+   "nome": "MAN – Museo d'Arte della Provincia di Nuoro",
+   "comune": "Nuoro",
+   "url": "http://www.museoman.it/?ical=1",
+   "metodo": "ics",
+   "pagina": "http://www.museoman.it/eventi/",
+   "sito": "http://www.museoman.it/"
+  }
+ ],
+ "ms": [
+  {
+   "nome": "Museo Gigi Guadagnucci",
+   "comune": "Massa",
+   "url": "https://www.museoguadagnucci.it/?ical=1",
+   "metodo": "ics",
+   "pagina": "https://www.museoguadagnucci.it/",
+   "sito": "https://www.museoguadagnucci.it/"
+  }
+ ],
+ "vb": [
+  {
+   "nome": "Musei Civici Gian Giacomo Galletti",
+   "comune": "Domodossola",
+   "url": "https://museicivicidomodossola.it/?ical=1",
+   "metodo": "ics",
+   "pagina": "https://museicivicidomodossola.it/",
+   "sito": "https://museicivicidomodossola.it/"
+  }
  ]
 }
