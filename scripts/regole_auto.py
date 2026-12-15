@@ -305,3 +305,41 @@ def ics_mostre(testo, oggi):
         if not (lunga or re.search(r"(?i)\bmostra\b|esposizion|\bexhibition", tit)) or fin < oggi: continue
         out.append({"titolo": html.unescape(tit), "inizio": ini, "fine": fin})
     return out
+
+def _mostra_si(tit, ini, fin, oggi):
+    """Regola comune dei calendari dei musei: è una mostra se dura almeno tre giorni o se il titolo dice «mostra»; non le
+    inaugurazioni, gli incontri, le presentazioni (un giorno solo); non già chiusa."""
+    import datetime as _d
+    if not tit or not re.match(r"\d{4}-\d{2}-\d{2}$", ini or "") or not re.match(r"\d{4}-\d{2}-\d{2}$", fin or ""): return False
+    if re.search(r"(?i)inaugurazion|finissage|vernissage|incontro|presentazione|conferenza", tit): return False
+    lunga = (_d.date.fromisoformat(fin) - _d.date.fromisoformat(ini)).days >= 2
+    return (lunga or bool(re.search(r"(?i)\bmostra\b|esposizion|\bexhibition", tit))) and fin >= oggi
+
+
+def tribe_mostre(testo, oggi):
+    """15/12/2026 (percorso inverso): le mostre dall'elenco eventi WordPress di un museo (/wp-json/tribe/events/v1/events)."""
+    try: j = json.loads(testo or "")
+    except ValueError: return []
+    out = []
+    for e in (j.get("events") or []) if isinstance(j, dict) else []:
+        tit = html.unescape(re.sub(r"<[^>]+>", " ", e.get("title") or "")).strip()
+        ini, fin = (e.get("start_date") or "")[:10], (e.get("end_date") or "")[:10]
+        if _mostra_si(tit, ini, fin, oggi): out.append({"titolo": re.sub(r"\s+", " ", tit), "inizio": ini, "fine": fin, "url": e.get("url", "")})
+    return out
+
+
+def jsonld_mostre(h, oggi):
+    """15/12/2026 (percorso inverso): le mostre dai dati schema.org «Event» di una pagina di museo (anche più di una)."""
+    out = []
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        if isinstance(el, dict): el = [el]
+        for e in el if isinstance(el, list) else []:
+            if not isinstance(e, dict) or "Event" not in str(e.get("@type", "")): continue
+            tit = html.unescape(e.get("name") or "").strip()
+            ini, fin = str(e.get("startDate") or "")[:10], str(e.get("endDate") or e.get("startDate") or "")[:10]
+            if _mostra_si(tit, ini, fin, oggi) and not any(o["titolo"] == tit for o in out):
+                out.append({"titolo": tit, "inizio": ini, "fine": fin, "url": e.get("url", "")})
+    return out

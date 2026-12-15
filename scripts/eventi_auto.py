@@ -643,8 +643,10 @@ def musei_mostre():
     except (OSError, ValueError): musei = []
     n = letti = 0
     for m in musei:
-        if m.get("metodo") != "ics" or not LS.permesso(m["url"]): continue
-        time.sleep(1.5); el = RA.ics_mostre(get(m["url"], tent=1) or "", OGGI); letti += len(el)
+        if m.get("metodo") not in ("ics", "tribe", "jsonld") or not LS.permesso(m["url"]): continue
+        time.sleep(1.5); testo = get(m["url"], tent=1) or ""
+        # 15/12/2026 (percorso inverso): oltre al calendario ICS, l'elenco eventi WordPress (tribe) e i dati schema.org
+        el = {"ics": RA.ics_mostre, "tribe": RA.tribe_mostre, "jsonld": RA.jsonld_mostre}[m["metodo"]](testo, OGGI); letti += len(el)
         com = comune(m.get("comune") or "")
         for s in el:
             if not com or s["inizio"] > LIMITE or perm(s["inizio"], s["fine"], s["titolo"], m["nome"], com, m.get("pagina") or m["url"]): continue
@@ -655,7 +657,7 @@ def musei_mostre():
             al = "all'" if re.match(r"(?i)[aeiou]", m["nome"]) else "a "
             mo.append({"id": "", "titolo": s["titolo"], "sede": m["nome"], "citta": com, "inizio": s["inizio"], "fine": s["fine"],
                        "categoria": cat, "descrizione": f"Mostra {al}{m['nome']}.", "ingresso": "da verificare", "orari": "",
-                       "fonte": m.get("pagina") or m["url"], "sito": m.get("sito", "")})
+                       "fonte": s.get("url") or m.get("pagina") or m["url"], "sito": m.get("sito", "")})
             R["aggiunti"].append(f"mostra {s['inizio']}→{s['fine']} {s['titolo']} – {m['nome']} (calendario del museo)"); n += 1
     R["fonti"]["siti dei musei"] = {"musei": len(musei), "letti": letti, "aggiunti": n}
 
