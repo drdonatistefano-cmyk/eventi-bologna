@@ -65,6 +65,20 @@ with tempfile.TemporaryDirectory() as t:
     r, x = gira(t, [ev(i, "Bologna") for i in range(20)] + [ev(f"x{i}", "Atlantide") for i in range(15)], [], "bo2.js")
     prova("tante schede sbagliate (fonte cambiata): niente si scrive", r.returncode == 1 and not x)
 
+# 6. il controllo delle città vede un file che l'ultimo giro automatico non ha riscritto
+sys.path.insert(0, os.path.join(R, "scripts"))
+import controlla_citta as CC
+with tempfile.TemporaryDirectory() as t:
+    os.makedirs(os.path.join(t, "dati")); os.makedirs(os.path.join(t, "milano"))
+    json.dump({"data": "2026-12-15T16:15"}, open(os.path.join(t, "dati", "auto_mi.json"), "w"))
+    open(os.path.join(t, "milano", "eventi.js"), "w").write('window.EVENTI_DATA={"aggiornato":"2026-12-14","eventi":[]};')
+    open(os.path.join(t, "milano", "mostre.js"), "w").write('window.MOSTRE_DATA={"aggiornato":"2026-12-15","mostre":[]};')
+    prova("Milano ferma al 14/12 dopo il giro del 15/12: errore", "fermo al 2026-12-14" in CC.rimasto_indietro(t, "mi", "milano", "eventi.js"))
+    prova("mostre riscritte nello stesso giorno del giro: nessun errore", CC.rimasto_indietro(t, "mi", "milano", "mostre.js") == "")
+    open(os.path.join(t, "milano", "mostre.js"), "w").write('window.MOSTRE_DATA={"aggiornato":"","mostre":[]};')
+    prova("un file mai scritto dal giro automatico: errore", "fermo al mai" in CC.rimasto_indietro(t, "mi", "milano", "mostre.js"))
+    prova("nessun giro automatico ancora: nessun errore", CC.rimasto_indietro(t, "zz", "zeta", "eventi.js") == "")
+
 if F:
     print(f"\n{len(F)} prove fallite"); sys.exit(1)
 print("prova_aggiornamento_mai_fermo: riuscita")

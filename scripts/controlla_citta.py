@@ -74,6 +74,25 @@ def _tutte(f):
     return _TUTTE[chiave]
 
 
+def rimasto_indietro(rad, sigla, cartella, f):
+    """16/12/2026 (Stefano 12:48: «gravissimo che vada male un aggiornamento di Events… non accada mai più»): se l'ultimo
+    giro automatico (dati/auto_<sigla>.json, «data») è più nuovo del file pubblicato, il file non è stato riscritto (Milano e
+    Sud Sardegna ferme al 14/12 senza che nessun controllo lo dicesse). Restituisce la frase dell'errore o ""."""
+    try:
+        giro = (json.loads(_leggi(rad, "dati", f"auto_{sigla}.json") or "{}").get("data") or "")[:10]
+    except ValueError:
+        return f"dati/auto_{sigla}.json non si legge"
+    if not giro:
+        return ""   # muto: nessun giro automatico ancora (copie di prova, province appena accese)
+    t = _leggi(rad, *([cartella] if cartella not in ("", ".") else []), f)
+    m = re.search(r'"aggiornato":"([^"]*)"', t or "")
+    agg = m.group(1) if m else ""
+    if agg >= giro:
+        return ""
+    return (f"{(cartella + '/') if cartella not in ('', '.') else ''}{f}: non riscritto nell'ultimo giro automatico del {giro} "
+            f"(fermo al {agg or 'mai'}); motivo in dati/auto_{sigla}.json, voce «errori»")
+
+
 def controlla(rad="."):
     """Restituisce [(livello, città, che cosa)]; livello «errore» o «avviso». Lista vuota = tutto a posto."""
     out = []
@@ -98,6 +117,9 @@ def controlla(rad="."):
     if 'window.ACH_PAGINA={"citta":"Bologna"}' not in home:
         out.append(("errore", "Bologna", "index.html non è la pagina del sito (scripts/pagine_scorri.py)"))
 
+    for f in ("eventi.js", "mostre.js"):   # 16/12/2026: anche Bologna
+        g = rimasto_indietro(rad, "bo", "", f)
+        if g: out.append(("errore", "Bologna", g))
     for k in att:
         if k == "bo":
             continue
@@ -148,6 +170,9 @@ def controlla(rad="."):
                     (avv if spettacoli_in_deroga(rad, k) else err)(f"{c}/eventi.js ha {n} eventi: la città è accesa ma vuota")
             except ValueError:
                 err(f"{c}/eventi.js non si legge")
+        for f in ("eventi.js", "mostre.js"):   # 16/12/2026: un file che il giro automatico non ha riscritto è un errore
+            g = rimasto_indietro(rad, k, c, f)
+            if g: err(g)
         if not re.search(r'"' + nome + r'"', verifica) and "EV_CITTA" not in verifica:   # dal 28/11 verifica.py le prende da sola
             err("scripts/verifica.py: la città non è nei controlli dei dati di ogni mattina")
         # fonti: senza, la città va avanti solo con i flussi automatici (DICE, arte.it, Ticketmaster, portali)
