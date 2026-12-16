@@ -93,8 +93,10 @@ def rimasto_indietro(rad, sigla, cartella, f):
             f"(fermo al {agg or 'mai'}); motivo in dati/auto_{sigla}.json, voce «errori»")
 
 
-def controlla(rad="."):
-    """Restituisce [(livello, città, che cosa)]; livello «errore» o «avviso». Lista vuota = tutto a posto."""
+def controlla(rad=".", indietro="errore"):
+    """Restituisce [(livello, città, che cosa)]; livello «errore» o «avviso». Lista vuota = tutto a posto.
+    indietro: livello dei file non riscritti dall'ultimo giro automatico (16/12/2026): «errore» nella verifica del mattino,
+    «avviso» nei flussi che salvano pagine e dati (citta.yml, versioni.yml), che non devono fermarsi per questo."""
     out = []
     att = citta_attive(rad)
     if not att:
@@ -119,7 +121,7 @@ def controlla(rad="."):
 
     for f in ("eventi.js", "mostre.js"):   # 16/12/2026: anche Bologna
         g = rimasto_indietro(rad, "bo", "", f)
-        if g: out.append(("errore", "Bologna", g))
+        if g: out.append((indietro, "Bologna", g))
     for k in att:
         if k == "bo":
             continue
@@ -172,7 +174,7 @@ def controlla(rad="."):
                 err(f"{c}/eventi.js non si legge")
         for f in ("eventi.js", "mostre.js"):   # 16/12/2026: un file che il giro automatico non ha riscritto è un errore
             g = rimasto_indietro(rad, k, c, f)
-            if g: err(g)
+            if g: out.append((indietro, nome, g))
         if not re.search(r'"' + nome + r'"', verifica) and "EV_CITTA" not in verifica:   # dal 28/11 verifica.py le prende da sola
             err("scripts/verifica.py: la città non è nei controlli dei dati di ogni mattina")
         # fonti: senza, la città va avanti solo con i flussi automatici (DICE, arte.it, Ticketmaster, portali)
@@ -196,7 +198,7 @@ def controlla(rad="."):
 
 def main():
     rad = sys.argv[1] if len(sys.argv) > 1 else "."
-    r = controlla(rad)
+    r = controlla(rad, indietro="avviso")   # 16/12/2026: nei flussi un file fermo è un avviso, non ferma il salvataggio
     att = citta_attive(rad)
     print("Città attive:", ", ".join(att))
     for liv, c, cosa in r:

@@ -77,6 +77,9 @@ with tempfile.TemporaryDirectory() as t:
     prova("mostre riscritte nello stesso giorno del giro: nessun errore", CC.rimasto_indietro(t, "mi", "milano", "mostre.js") == "")
     open(os.path.join(t, "milano", "mostre.js"), "w").write('window.MOSTRE_DATA={"aggiornato":"","mostre":[]};')
     prova("un file mai scritto dal giro automatico: errore", "fermo al mai" in CC.rimasto_indietro(t, "mi", "milano", "mostre.js"))
+    # 16/12/2026: i flussi che salvano pagine e dati (controlla_citta.py da riga di comando) non si fermano per un file fermo
+    r = subprocess.run([sys.executable, os.path.join(R, "scripts", "controlla_citta.py"), R], capture_output=True, text=True)
+    prova("controlla_citta.py nei flussi: un file fermo è solo AVVISO", "non riscritto" not in "".join(l for l in r.stdout.splitlines() if l.startswith("ERRORE")))
     prova("nessun giro automatico ancora: nessun errore", CC.rimasto_indietro(t, "zz", "zeta", "eventi.js") == "")
 
 if F:
