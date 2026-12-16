@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -29,11 +29,11 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "21:00"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
+      "2026-12-16": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -49,13 +49,13 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:20",
-      "19:10"
+      "17:10",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:20",
-       "19:10"
+      "2026-12-16": [
+       "17:10",
+       "21:00"
       ]
      },
      "versione": "",
@@ -84,7 +84,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:20",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:20",
@@ -116,24 +119,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "19:45"
+      "17:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:45"
-      ],
       "2026-12-16": [
        "17:30",
        "21:30"
@@ -162,26 +163,21 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
      "orari": [
-      "18:30",
       "22:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "22:15"
-      ],
       "2026-12-16": [
        "22:15"
       ]
@@ -197,14 +193,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
+     "titolo": "Hexe: il Regno delle Streghe",
      "orari": [
       "17:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:15"
-      ],
       "2026-12-16": [
        "17:15"
       ]
@@ -220,34 +213,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:10"
+      "19:50"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:10"
-      ],
       "2026-12-16": [
        "19:50"
       ]
@@ -261,26 +231,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "19:40"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -298,7 +248,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "17:15",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "14:00",
@@ -320,14 +274,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.officinema.it/category/ora-in-sala/",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
+     "durata": 150,
      "anno": 2026,
-     "durata": 150
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -341,14 +295,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.officinema.it/category/ora-in-sala/",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Nella Gioia e nel Dolore di F. Ozpetek",
@@ -385,7 +339,7 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "19:50",
+      "18:30",
       "22:15"
      ],
      "versione": "",
@@ -395,8 +349,8 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
-       "19:50",
+      "2026-12-16": [
+       "18:30",
        "22:15"
       ]
      },
@@ -415,7 +369,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:15"
       ]
      },
@@ -425,27 +379,26 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "17:20"
+      "21:00"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
+     "genere": "Azione, Avventura, Fantastico",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "17:20"
+      "2026-12-16": [
+       "21:00"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:10",
-      "22:15"
+      "17:10"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -454,9 +407,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "17:10",
-       "22:15"
+      "2026-12-16": [
+       "17:10"
       ]
      },
      "paese": "Italia",
@@ -468,18 +420,18 @@
       "19:40"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     }
    ],
    "auto": true
@@ -492,7 +444,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/eden-alexander-girardi_2913/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Un weekend artificiale",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Leonardo Pieraccioni",
+     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
+     "durata": 91,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "20:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale",
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {

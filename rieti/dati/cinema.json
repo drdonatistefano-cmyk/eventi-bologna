@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,10 +14,14 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "17:15",
+      "19:15",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "15:45",
        "17:15",
        "19:15",
@@ -25,67 +29,103 @@
       ],
       "2026-12-17": [
        "15:45",
-       "19:15"
+       "18:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "15:45",
+       "18:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:45",
+       "18:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "18:00",
+       "19:15",
+       "21:30"
       ]
      },
      "versione": "Versione originale (solo ore 19:15)",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://modernorieti.18tickets.it/film/159749",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "18:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "15:45",
        "18:30",
        "21:15"
+      ],
+      "2026-12-17": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://modernorieti.18tickets.it/film/175260",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://modernorieti.18tickets.it/film/177305",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:15"
+      "15:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:15"
+      "2026-12-16": [
+       "15:45"
+      ],
+      "2026-12-17": [
+       "15:45"
+      ],
+      "2026-12-18": [
+       "15:45"
+      ],
+      "2026-12-19": [
+       "15:45"
+      ],
+      "2026-12-20": [
+       "15:45"
       ]
      },
      "versione": "",
@@ -99,35 +139,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://modernorieti.18tickets.it/film/167801",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
      "titolo": "I Swear",
      "orari": [
-      "17:15",
-      "19:30"
+      "19:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:15",
-       "19:30"
+      "2026-12-16": [
+       "19:45"
       ]
      },
      "versione": "",
@@ -141,55 +159,43 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:15"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "17:15"
+      "2026-12-17": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://modernorieti.18tickets.it/film/169385",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://modernorieti.18tickets.it/film/175326",
-     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "durata": 119,
-     "anno": 1976,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://modernorieti.18tickets.it/film/178691"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "19:30",
-      "21:45"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:30",
-       "21:45"
+      "2026-12-16": [
+       "22:00"
       ]
      },
      "versione": "",
@@ -205,15 +211,25 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:15",
-      "19:30",
-      "21:45"
+      "17:45",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:15",
-       "19:30",
-       "21:45"
+      "2026-12-16": [
+       "17:45",
+       "22:00"
+      ],
+      "2026-12-17": [
+       "22:00"
+      ],
+      "2026-12-18": [
+       "22:00"
+      ],
+      "2026-12-19": [
+       "22:00"
+      ],
+      "2026-12-20": [
+       "22:00"
       ]
      },
      "versione": "",
@@ -251,7 +267,7 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:45"
       ]
      },
@@ -270,7 +286,7 @@
      "durata": 109,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30"
       ]
      },
@@ -290,7 +306,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:15",
        "19:30"
       ]
@@ -310,12 +326,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
@@ -329,7 +345,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30"
       ]
      },
@@ -348,12 +364,12 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:45"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky"
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "paese": "USA"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -367,7 +383,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:45"
       ]
      },
@@ -386,7 +402,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:15"
       ]
      },
@@ -407,7 +423,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:15",
        "19:30",
        "21:45"

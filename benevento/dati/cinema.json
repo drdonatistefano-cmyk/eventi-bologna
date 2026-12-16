@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,12 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "18:30",
+      "21:00",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:00",
@@ -48,18 +53,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://gavelibenevento.18tickets.it/film/99928",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "19:00",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "16:00",
@@ -88,52 +97,21 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://gavelibenevento.18tickets.it/film/119102",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "16:30",
-      "18:30",
-      "20:30",
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "18:30",
-       "20:30",
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://gavelibenevento.18tickets.it/film/117749",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:30",
-      "19:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "19:00"
-      ],
       "2026-12-16": [
        "16:00"
       ],
@@ -166,9 +144,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00"
-      ],
       "2026-12-16": [
        "17:00"
       ]
@@ -185,16 +160,9 @@
     {
      "titolo": "Il mio nemico immaginario",
      "orari": [
-      "18:30",
-      "20:30",
-      "22:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "20:30",
-       "22:30"
-      ],
       "2026-12-16": [
        "16:00"
       ]
@@ -209,33 +177,11 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://gavelibenevento.18tickets.it/film/115735",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "L'essere amato",
      "orari": [
       "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00"
-      ],
       "2026-12-16": [
        "17:00"
       ],
@@ -269,10 +215,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:30",
-       "21:30"
-      ],
       "2026-12-16": [
        "19:30",
        "21:30"
@@ -336,9 +278,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ],
       "2026-12-16": [
        "21:30"
       ]
@@ -361,11 +300,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:30",
-       "22:00"
-      ],
       "2026-12-16": [
        "17:00",
        "19:30",
@@ -404,9 +338,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:00"
-      ],
       "2026-12-16": [
        "19:00"
       ]
@@ -685,7 +616,7 @@
       "21:15"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac e Josh Brolin",
      "durata": 155,
@@ -827,7 +758,15 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "17:45",
+      "18:30",
+      "19:20",
+      "21:00",
+      "21:30",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-16": [
        "16:30",
@@ -876,44 +815,24 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
-    },
-    {
-     "titolo": "Buddy",
-     "orari": [
-      "20:40"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:15"
+      "17:00",
+      "18:30",
+      "21:30",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ],
       "2026-12-16": [
        "17:00",
        "18:30",
@@ -946,26 +865,36 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
      "orari": [
-      "18:50",
       "20:50",
       "22:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:50",
+      "2026-12-16": [
        "20:50",
+       "22:45"
+      ],
+      "2026-12-17": [
+       "22:45"
+      ],
+      "2026-12-18": [
+       "22:45"
+      ],
+      "2026-12-19": [
+       "22:45"
+      ],
+      "2026-12-20": [
        "22:45"
       ]
      },
@@ -976,19 +905,29 @@
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
      "durata": 95,
      "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:00",
-      "19:15"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:15"
+      "2026-12-16": [
+       "16:30"
+      ],
+      "2026-12-17": [
+       "16:30"
+      ],
+      "2026-12-18": [
+       "16:30"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -1007,7 +946,7 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30"
       ]
      },
@@ -1022,34 +961,25 @@
      "paese": "USA"
     },
     {
-     "titolo": "Il corsetto",
-     "orari": [
-      "18:50"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Francia"
-    },
-    {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "16:45",
-      "18:30"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:45",
-       "18:30"
+      "2026-12-16": [
+       "16:30"
+      ],
+      "2026-12-17": [
+       "16:30"
+      ],
+      "2026-12-18": [
+       "16:30"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -1064,16 +994,28 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:00",
-      "19:00",
-      "20:55",
+      "20:50",
       "22:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:00",
-       "20:55",
+      "2026-12-16": [
+       "20:50",
+       "22:45"
+      ],
+      "2026-12-17": [
+       "20:50",
+       "22:45"
+      ],
+      "2026-12-18": [
+       "20:50",
+       "22:45"
+      ],
+      "2026-12-19": [
+       "20:50",
+       "22:45"
+      ],
+      "2026-12-20": [
+       "20:50",
        "22:45"
       ]
      },
@@ -1118,40 +1060,15 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392"
     },
     {
-     "titolo": "Rocky",
-     "orari": [
-      "21:30",
-      "22:40"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:30",
-       "22:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "21:30",
-      "22:40"
+      "20:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:30",
-       "22:40"
-      ],
       "2026-12-16": [
-       "20:00"
+       "20:00",
+       "21:30"
       ],
       "2026-12-17": [
        "20:00"
@@ -1177,59 +1094,31 @@
      "paese": "USA"
     },
     {
-     "titolo": "Shrek",
-     "orari": [
-      "16:40"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Avventura",
-     "regia": "Andrew Adamson e Vicky Jenson",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "Mike Myers, Eddie Murphy, Cameron Diaz e John Lithgow",
-     "durata": 90,
-     "anno": 2001,
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Spider-Man: Brand New Day",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Fantasy, Azione",
-     "regia": "Destin Cretton",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "Tom Holland, Zendaya e Jacob Batalon",
-     "durata": 145,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
-     "paese": "USA"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "16:30",
-      "18:30",
-      "20:40",
-      "22:45"
+      "18:40"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
-       "18:30",
-       "20:40",
-       "22:45"
+       "18:40"
+      ],
+      "2026-12-17": [
+       "16:30",
+       "18:40"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "18:40"
+      ],
+      "2026-12-19": [
+       "16:30",
+       "18:40"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "18:40"
       ]
      },
      "versione": "",
@@ -1245,11 +1134,13 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "20:35"
+      "16:30",
+      "18:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:35"
+      "2026-12-16": [
+       "16:30",
+       "18:40"
       ]
      },
      "versione": "",
@@ -1263,23 +1154,39 @@
      "paese": "USA"
     },
     {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "16:40"
-     ],
+     "titolo": "Un talento per il crimine",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "16:40"
+      "2026-12-17": [
+       "16:30",
+       "18:40",
+       "20:45"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "18:40",
+       "20:45"
+      ],
+      "2026-12-19": [
+       "16:30",
+       "18:40",
+       "20:45"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "18:40",
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BN/5392",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -1294,25 +1201,6 @@
    "fonte": "https://movieplayer.it/cinema/gaveli-maxicinema_157/",
    "film": [
     {
-     "titolo": "Dune",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Fantascienza, Drammatico, Azione, Avventura",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Rebecca Ferguson e Zendaya",
-     "durata": 155,
-     "anno": 2021,
-     "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29",
-     "paese": "USA"
-    },
-    {
      "titolo": "Exit 8",
      "orari": [
       "16:30",
@@ -1321,21 +1209,21 @@
       "22:30"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "18:30",
        "20:30",
        "22:30"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -1350,7 +1238,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "19:00"
       ]
@@ -1370,7 +1258,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00"
       ]
      },
@@ -1390,7 +1278,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "20:30",
        "22:30"
@@ -1404,13 +1292,13 @@
       "16:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Ragazzi",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30"
       ]
      },
@@ -1428,7 +1316,7 @@
      "durata": 135,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00"
       ]
      },
@@ -1448,7 +1336,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30",
        "21:30"
       ]
@@ -1468,7 +1356,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30"
       ]
      },
@@ -1489,7 +1377,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "19:30",
        "22:00"
@@ -1510,7 +1398,7 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:00"
       ]
      },
@@ -1551,7 +1439,7 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:40"
       ]
      },
@@ -1566,20 +1454,20 @@
       "22:45"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:50",
        "20:50",
        "22:45"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -1594,7 +1482,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "19:15"
       ]
@@ -1614,7 +1502,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30"
       ]
      },
@@ -1633,7 +1521,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:50"
       ]
      },
@@ -1646,13 +1534,13 @@
       "18:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Ragazzi",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:45",
        "18:30"
       ]
@@ -1674,7 +1562,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "19:00",
        "20:55",
@@ -1697,7 +1585,7 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30",
        "22:40"
       ]
@@ -1718,7 +1606,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30",
        "22:40"
       ]
@@ -1738,7 +1626,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:40"
       ]
      },
@@ -1757,7 +1645,7 @@
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15"
       ]
      },
@@ -1779,7 +1667,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "18:30",
        "20:40",
@@ -1801,7 +1689,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:35"
       ]
      },
@@ -1820,7 +1708,7 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:40"
       ]
      },

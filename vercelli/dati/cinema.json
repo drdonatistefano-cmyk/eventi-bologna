@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,12 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "21:00",
+      "21:15",
+      "21:25"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:45",
@@ -23,21 +28,31 @@
        "21:25"
       ],
       "2026-12-17": [
+       "17:30",
        "18:00",
+       "21:00",
        "21:30"
       ],
       "2026-12-18": [
+       "17:30",
        "18:00",
+       "21:00",
        "21:30"
       ],
       "2026-12-19": [
+       "14:20",
        "14:40",
+       "17:45",
        "18:00",
+       "21:00",
        "21:30"
       ],
       "2026-12-20": [
+       "14:20",
        "14:40",
+       "17:45",
        "18:00",
+       "21:00",
        "21:30"
       ]
      },
@@ -46,10 +61,10 @@
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -57,11 +72,36 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "21:00"
+      ],
+      "2026-12-17": [
+       "17:15",
+       "18:20",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-18": [
+       "17:15",
+       "18:20",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-19": [
+       "14:20",
+       "15:15",
+       "17:30",
+       "18:30",
+       "20:40",
+       "21:45"
+      ],
+      "2026-12-20": [
+       "14:20",
+       "15:15",
+       "17:30",
+       "18:30",
+       "20:40",
+       "21:45"
       ]
      },
      "versione": "",
@@ -80,11 +120,26 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30"
-      ],
       "2026-12-16": [
        "18:30"
+      ],
+      "2026-12-17": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-18": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-19": [
+       "14:35",
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-20": [
+       "14:35",
+       "17:10",
+       "19:40"
       ]
      },
      "versione": "",
@@ -100,16 +155,27 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "17:45",
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:45",
-       "21:00"
-      ],
       "2026-12-16": [
        "21:00"
+      ],
+      "2026-12-17": [
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-19": [
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-20": [
+       "17:45",
+       "21:15"
       ]
      },
      "versione": "",
@@ -129,13 +195,21 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:20"
-      ],
       "2026-12-16": [
        "18:30",
        "21:20"
+      ],
+      "2026-12-17": [
+       "22:15"
+      ],
+      "2026-12-18": [
+       "22:15"
+      ],
+      "2026-12-19": [
+       "22:15"
+      ],
+      "2026-12-20": [
+       "22:15"
       ]
      },
      "versione": "",
@@ -149,40 +223,19 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Rocky",
-     "orari": [
-      "18:15",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
-     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "18:30",
-      "21:20"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:20"
-      ],
       "2026-12-16": [
        "18:30"
+      ],
+      "2026-12-19": [
+       "15:10"
+      ],
+      "2026-12-20": [
+       "15:10"
       ]
      },
      "versione": "",
@@ -201,9 +254,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30"
-      ],
       "2026-12-16": [
        "18:30"
       ]
@@ -217,25 +267,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -323,9 +354,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "21:00"
       ]
@@ -341,13 +369,54 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:15"
-     ],
+     "titolo": "Nella Gioia e nel Dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
+      "2026-12-17": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:30",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -357,8 +426,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -385,7 +454,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
@@ -398,18 +467,18 @@
       "21:15"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -424,44 +493,6 @@
    "fonte": "https://movieplayer.it/cinema/movie-planet-borgo-vercelli_2896/",
    "film": [
     {
-     "titolo": "Buddy",
-     "orari": [
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Horror, Fantascienza",
-     "regia": "Casper Kelly",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "21:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune - Parte Due",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Avventura, Drammatico, Azione",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "durata": 166,
-     "anno": 2024,
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "paese": "USA"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
       "18:30"
@@ -473,7 +504,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30"
       ]
      },
@@ -493,7 +524,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:45",
        "21:00"
       ]
@@ -514,7 +545,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "21:20"
       ]
@@ -525,7 +556,8 @@
     {
      "titolo": "Rocky",
      "orari": [
-      "21:20"
+      "18:15",
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -534,8 +566,9 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-15": [
-       "21:20"
+      "2026-12-16": [
+       "18:15",
+       "21:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Rocky",
@@ -554,7 +587,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "21:20"
       ]
@@ -574,7 +607,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30"
       ]
      },
@@ -593,7 +626,7 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:15"
       ]
      },

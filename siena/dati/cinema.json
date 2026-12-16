@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,10 +14,15 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "18:20",
+      "20:40",
+      "21:30",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "17:30",
        "18:20",
        "20:40",
@@ -53,24 +58,22 @@
       ]
      },
      "versione": "Versione originale (solo ore 19:30)",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "17:30",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "17:30",
        "21:15"
@@ -108,13 +111,8 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "19:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ],
       "2026-12-19": [
        "15:20"
       ],
@@ -135,12 +133,9 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "20:45"
+      "17:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:45"
-      ],
       "2026-12-16": [
        "17:40"
       ],
@@ -164,18 +159,15 @@
      "interpreti": "Robert Aramayo e Maxine Peake",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "20:15"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:15"
-      ],
       "2026-12-16": [
        "17:30"
       ]
@@ -188,7 +180,7 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
+     "titolo": "Nella Gioia e nel Dolore",
      "orari": [],
      "giorni": {
       "2026-12-17": [
@@ -207,7 +199,7 @@
       "2026-12-20": [
        "15:10",
        "17:50",
-       "20:30"
+       "20:20"
       ]
      },
      "versione": "",
@@ -217,7 +209,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "20:30"
@@ -230,6 +224,9 @@
       ],
       "2026-12-19": [
        "15:15"
+      ],
+      "2026-12-20": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -241,25 +238,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder, Lance Oppenheim",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -278,17 +256,14 @@
     {
      "titolo": "Kiki - Consegne a domicilio",
      "orari": [
-      "19:30"
+      "17:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ],
       "2026-12-16": [
        "17:45"
       ]
      },
-     "versione": "Versione originale (solo ore 17:45)",
+     "versione": "Versione originale",
      "genere": "Fantasy, Ragazzi, Azione",
      "regia": "Hayao Miyazaki",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=GARI",
@@ -314,7 +289,7 @@
      "durata": 115,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29",
-     "paese": "Italia"
+     "paese": "Italia, Francia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -348,7 +323,9 @@
     },
     {
      "titolo": "Rocky",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "21:15"
@@ -367,12 +344,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:15"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ],
       "2026-12-16": [
        "19:30"
       ]
@@ -403,7 +377,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:30",
@@ -429,14 +406,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5256",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
@@ -488,10 +465,21 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "11:30",
+      "14:40",
+      "15:45",
+      "17:00",
+      "18:00",
+      "19:00",
+      "19:20",
+      "20:30",
+      "21:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "11:00",
        "11:30",
        "14:40",
@@ -505,55 +493,66 @@
        "21:30"
       ],
       "2026-12-17": [
+       "14:40",
+       "15:20",
        "17:00",
        "18:00",
        "19:00",
+       "19:30",
        "20:30",
+       "21:10",
        "21:30"
       ],
       "2026-12-18": [
+       "14:40",
+       "15:20",
        "17:00",
        "18:00",
        "19:00",
+       "19:30",
        "20:30",
+       "21:10",
        "21:30"
       ],
       "2026-12-19": [
        "14:40",
+       "15:20",
        "17:00",
        "18:00",
        "19:00",
+       "19:30",
        "20:30",
+       "21:10",
        "21:30"
       ],
       "2026-12-20": [
        "14:40",
+       "15:20",
        "17:00",
        "18:00",
        "19:00",
+       "19:30",
        "20:30",
+       "21:10",
        "21:30"
       ]
      },
      "versione": "Versione originale (solo ore 19:00)",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Buddy",
      "orari": [
-      "22:45"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-15": [
-       "22:45"
-      ],
       "2026-12-16": [
        "22:10"
       ]
@@ -571,12 +570,16 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "11:15",
+      "14:30",
+      "15:10",
+      "17:30",
+      "18:15",
+      "20:40",
+      "21:15",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "11:15",
        "14:30",
@@ -588,22 +591,36 @@
        "21:45"
       ],
       "2026-12-17": [
+       "14:30",
        "17:30",
-       "20:40"
+       "18:15",
+       "20:40",
+       "21:15",
+       "21:40"
       ],
       "2026-12-18": [
+       "14:30",
        "17:30",
-       "20:40"
+       "18:15",
+       "20:40",
+       "21:15",
+       "21:40"
       ],
       "2026-12-19": [
        "14:30",
        "17:30",
-       "20:40"
+       "18:15",
+       "20:40",
+       "21:15",
+       "21:40"
       ],
       "2026-12-20": [
        "14:30",
        "17:30",
-       "20:40"
+       "18:15",
+       "20:40",
+       "21:15",
+       "21:40"
       ]
      },
      "versione": "Versione originale (solo ore 18:15)",
@@ -622,11 +639,20 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "22:30"
-      ],
       "2026-12-16": [
        "22:30"
+      ],
+      "2026-12-17": [
+       "22:40"
+      ],
+      "2026-12-18": [
+       "22:40"
+      ],
+      "2026-12-19": [
+       "22:40"
+      ],
+      "2026-12-20": [
+       "22:40"
       ]
      },
      "versione": "",
@@ -645,11 +671,24 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00"
-      ],
       "2026-12-16": [
        "17:00"
+      ],
+      "2026-12-17": [
+       "14:35",
+       "17:05"
+      ],
+      "2026-12-18": [
+       "14:35",
+       "17:05"
+      ],
+      "2026-12-19": [
+       "14:35",
+       "17:05"
+      ],
+      "2026-12-20": [
+       "14:35",
+       "17:05"
       ]
      },
      "versione": "",
@@ -665,18 +704,23 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "16:50",
-      "17:45",
       "19:25"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:50",
-       "17:45",
-       "19:25"
-      ],
       "2026-12-16": [
        "19:25"
+      ],
+      "2026-12-17": [
+       "22:10"
+      ],
+      "2026-12-18": [
+       "22:10"
+      ],
+      "2026-12-19": [
+       "22:10"
+      ],
+      "2026-12-20": [
+       "22:10"
       ]
      },
      "versione": "",
@@ -692,16 +736,23 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "16:25",
-      "19:55"
+      "16:05"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:25",
-       "19:55"
-      ],
       "2026-12-16": [
        "16:05"
+      ],
+      "2026-12-17": [
+       "14:30"
+      ],
+      "2026-12-18": [
+       "14:30"
+      ],
+      "2026-12-19": [
+       "14:30"
+      ],
+      "2026-12-20": [
+       "14:30"
       ]
      },
      "versione": "",
@@ -711,20 +762,34 @@
      "interpreti": "Robert Aramayo e Maxine Peake",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "20:35"
+      "11:30",
+      "19:35"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:35"
-      ],
       "2026-12-16": [
        "11:30",
+       "19:35"
+      ],
+      "2026-12-17": [
+       "14:20",
+       "19:35"
+      ],
+      "2026-12-18": [
+       "14:20",
+       "19:35"
+      ],
+      "2026-12-19": [
+       "14:20",
+       "19:35"
+      ],
+      "2026-12-20": [
+       "14:20",
        "19:35"
       ]
      },
@@ -739,41 +804,50 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-     "orari": [
-      "17:10"
-     ],
+     "titolo": "Nella Gioia e nel Dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "17:10"
+      "2026-12-17": [
+       "14:20",
+       "16:40",
+       "19:25",
+       "22:20"
+      ],
+      "2026-12-18": [
+       "14:20",
+       "16:40",
+       "19:25",
+       "22:20"
+      ],
+      "2026-12-19": [
+       "14:20",
+       "16:40",
+       "19:25",
+       "22:20"
+      ],
+      "2026-12-20": [
+       "14:20",
+       "16:40",
+       "19:25",
+       "22:20"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Storico, Drammatico",
-     "regia": "Roland Joffé",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "John Travolta, Mandy Patinkin e Dermot Mulroney",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854"
     },
     {
      "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
      "orari": [
-      "18:20",
-      "21:00"
+      "16:55"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:20",
-       "21:00"
-      ],
       "2026-12-16": [
        "16:55"
       ]
      },
-     "versione": "Versione originale (solo ore 18:20)",
+     "versione": "",
      "genere": "Animazione",
      "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
@@ -783,35 +857,20 @@
      "paese": "Giappone"
     },
     {
-     "titolo": "Rocky",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "19:45",
-      "22:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "19:45",
-       "22:20"
+      "2026-12-17": [
+       "17:05"
+      ],
+      "2026-12-18": [
+       "17:05"
+      ],
+      "2026-12-19": [
+       "17:05"
+      ],
+      "2026-12-20": [
+       "17:05"
       ]
      },
      "versione": "",
@@ -827,17 +886,25 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "17:15",
-      "19:00"
+      "14:40",
+      "16:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:15",
-       "19:00"
-      ],
       "2026-12-16": [
        "14:40",
        "16:45"
+      ],
+      "2026-12-17": [
+       "14:15"
+      ],
+      "2026-12-18": [
+       "14:15"
+      ],
+      "2026-12-19": [
+       "14:15"
+      ],
+      "2026-12-20": [
+       "14:15"
       ]
      },
      "versione": "",
@@ -852,14 +919,27 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "18:15",
-      "21:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "21:20"
+      "2026-12-17": [
+       "14:20",
+       "16:30",
+       "18:50"
+      ],
+      "2026-12-18": [
+       "14:20",
+       "16:30",
+       "18:50"
+      ],
+      "2026-12-19": [
+       "14:20",
+       "16:30",
+       "18:50"
+      ],
+      "2026-12-20": [
+       "14:20",
+       "16:30",
+       "18:50"
       ]
      },
      "versione": "",
@@ -875,14 +955,10 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "20:05",
+      "11:00",
       "22:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:05",
-       "22:40"
-      ],
       "2026-12-16": [
        "11:00",
        "22:40"
@@ -901,18 +977,27 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "16:20",
+      "11:15",
+      "15:05",
       "18:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:20",
-       "18:40"
-      ],
       "2026-12-16": [
        "11:15",
        "15:05",
        "18:40"
+      ],
+      "2026-12-17": [
+       "16:40"
+      ],
+      "2026-12-18": [
+       "16:40"
+      ],
+      "2026-12-19": [
+       "16:40"
+      ],
+      "2026-12-20": [
+       "16:40"
       ]
      },
      "versione": "",
@@ -924,25 +1009,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "22:35"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:35"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -985,28 +1051,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5257"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5257",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -1091,10 +1135,13 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "15:30",
        "18:30",
        "21:30"
@@ -1121,24 +1168,23 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "15:15",
+      "18:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "15:15",
        "18:15",
@@ -1174,66 +1220,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
-    },
-    {
-     "titolo": "È andata così",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Gianni Zanasi",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-     "orari": [
-      "18:45"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Storico, Drammatico",
-     "regia": "Roland Joffé",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
-     "interpreti": "John Travolta, Mandy Patinkin e Dermot Mulroney",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -1260,7 +1246,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:00",
        "21:00"
       ]
@@ -1290,29 +1276,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/metropolitan_1358/",
-   "film": [
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -1327,7 +1291,8 @@
     {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "18:30"
+      "18:30",
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1336,8 +1301,9 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "18:30"
+      "2026-12-16": [
+       "18:30",
+       "20:30"
       ]
      },
      "paese": "Francia"
@@ -1375,7 +1341,101 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/clev-village-multisala_1347/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "00:05"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "00:05"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "19:30"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "19:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Storico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "20:45"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "20:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "20:15"
+      ]
+     },
+     "paese": "Francia"
+    },
+    {
+     "titolo": "You Can See Everything",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Documentario, Commedia, Poliziesco",
+     "regia": "Nathan Fielder e Lance Oppenheim",
+     "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
+     "durata": 174,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "20:30"
+      ]
+     },
+     "paese": "USA"
+    }
+   ],
    "auto": true
   },
   {
@@ -1399,25 +1459,6 @@
    "fonte": "https://movieplayer.it/cinema/multisala-politeama_1353/",
    "film": [
     {
-     "titolo": "Buddy",
-     "orari": [
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Horror, Fantascienza",
-     "regia": "Casper Kelly",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
      "titolo": "È andata così",
      "orari": [
       "21:15"
@@ -1429,7 +1470,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:15"
       ]
      },
@@ -1448,7 +1489,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30"
       ]
      },
@@ -1458,7 +1499,7 @@
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
      "orari": [
-      "19:15"
+      "18:45"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1467,8 +1508,8 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "19:15"
+      "2026-12-16": [
+       "18:45"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",

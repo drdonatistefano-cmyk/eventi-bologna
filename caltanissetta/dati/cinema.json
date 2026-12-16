@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,10 +14,12 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
        "17:30",
        "20:30"
       ],
@@ -47,18 +49,21 @@
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-16": [
-       "17:00",
-       "20:00"
+       "17:45",
+       "20:45"
       ],
       "2026-12-17": [
        "17:45",
@@ -88,57 +93,9 @@
      "paese": "USA"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "20:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "17:30",
-      "19:15",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "17:30",
-       "19:15",
-       "21:00"
-      ],
       "2026-12-17": [
        "17:30"
       ],
@@ -187,28 +144,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5756",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -226,11 +161,14 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "18:30",
+      "21:15",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
-       "00:10",
        "18:00",
        "18:30",
        "21:15",
@@ -266,14 +204,17 @@
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:30",
@@ -300,84 +241,20 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "20:15",
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:15",
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:45"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "19:00",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:00",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CL/5224",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "18:00"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:00"
+      "2026-12-16": [
+       "16:30"
       ],
       "2026-12-17": [
        "16:45"
@@ -404,24 +281,12 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:30",
-      "17:30",
       "18:30",
-      "19:30",
       "20:30",
-      "21:30"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "17:30",
-       "18:30",
-       "19:30",
-       "20:30",
-       "21:30"
-      ],
       "2026-12-16": [
-       "16:30",
        "18:30",
        "20:30",
        "22:30"
@@ -500,7 +365,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:15"
       ]
      },
@@ -519,7 +384,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30"
       ]
      },
@@ -539,7 +404,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30",
        "19:15",
        "21:00"
@@ -561,7 +426,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "20:30"
       ]
@@ -582,6 +447,27 @@
    "fonte": "https://movieplayer.it/cinema/hollywood-multicinema_2935/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "00:01",
+      "00:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "00:01",
+       "00:10"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
+    },
+    {
      "titolo": "Exit 8",
      "orari": [
       "20:15",
@@ -594,7 +480,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:15",
        "22:30"
       ]
@@ -605,7 +491,7 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "17:30"
+      "16:45"
      ],
      "versione": "",
      "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
@@ -614,8 +500,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "17:30"
+      "2026-12-16": [
+       "16:45"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
@@ -634,7 +520,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:00",
        "21:30"
       ]
@@ -645,7 +531,7 @@
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
-      "16:45"
+      "18:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -654,8 +540,8 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
-       "16:45"
+      "2026-12-16": [
+       "18:00"
       ]
      },
      "paese": "Corea del sud"
@@ -668,8 +554,7 @@
       "18:30",
       "19:30",
       "20:30",
-      "21:30",
-      "22:30"
+      "21:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -678,14 +563,13 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "17:30",
        "18:30",
        "19:30",
        "20:30",
-       "21:30",
-       "22:30"
+       "21:30"
       ]
      },
      "paese": "Italia",
@@ -715,7 +599,7 @@
      "durata": 113,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
@@ -734,7 +618,7 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:00"
       ]
      },

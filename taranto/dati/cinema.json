@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -34,54 +34,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
+     "durata": 150,
      "anno": 2026,
-     "durata": 150
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -104,26 +64,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -141,7 +81,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:00",
@@ -165,18 +108,21 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [],
+     "titolo": "Dune - Parte 3",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:00",
@@ -200,14 +146,13 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -231,11 +176,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:30",
-       "19:35",
-       "21:40"
-      ],
       "2026-12-16": [
        "17:30",
        "19:35",
@@ -268,17 +208,29 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "15:45",
+      "17:30",
+      "18:00",
+      "18:30",
+      "18:40",
+      "20:35",
+      "21:00",
+      "21:20",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
        "15:30",
        "15:45",
        "17:30",
        "18:00",
+       "18:30",
        "18:40",
        "20:35",
        "21:00",
+       "21:20",
        "21:45"
       ],
       "2026-12-17": [
@@ -310,60 +262,24 @@
        "21:35"
       ]
      },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "versione": "Versione originale (solo ore 18:30, 21:20)",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/90791",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
-    },
-    {
-     "titolo": "Avengers: Doomsday - Sottotitolata in Italiano",
-     "orari": [],
-     "giorni": {
-      "2026-12-16": [
-       "00:01",
-       "18:30",
-       "21:20"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/90793"
-    },
-    {
-     "titolo": "Buddy",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/106271",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "paese": "USA",
-     "durata": 95,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:45",
+      "18:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ],
       "2026-12-16": [
        "15:45",
        "18:30",
@@ -388,95 +304,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:30)",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/90758",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "È andata così",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Gianni Zanasi",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/105212",
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:10"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/109074",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "18:15",
-      "20:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "20:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/109073",
-     "anno": 2026,
-     "paese": "Francia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/104849",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -516,38 +351,13 @@
      "biglietti": "https://savoia.cinetar.18tickets.it/film/109931"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:15",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/101153",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:15",
-      "20:30"
+      "16:30",
+      "18:35",
+      "20:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "20:30"
-      ],
       "2026-12-16": [
        "16:30",
        "18:35",
@@ -573,28 +383,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "18:20",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:20",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://savoia.cinetar.18tickets.it/film/104816",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
@@ -624,10 +412,26 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "09:40",
+      "12:10",
+      "12:15",
+      "12:50",
+      "15:20",
+      "15:25",
+      "15:45",
+      "16:00",
+      "18:30",
+      "18:35",
+      "18:40",
+      "19:10",
+      "21:40",
+      "21:45",
+      "21:50",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
        "09:40",
        "12:10",
        "12:15",
@@ -719,64 +523,25 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/121469",
      "interpreti": "Chris Hemsworth",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
-    },
-    {
-     "titolo": "Buddy",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/162356",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
+     "durata": 150,
      "anno": 2026,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
-    },
-    {
-     "titolo": "Detective Conan: L'angelo ribelle dell'autostrada",
-     "orari": [
-      "15:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "15:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Giallo",
-     "regia": "Takahiro Hasui",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/172619",
-     "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
-     "durata": 109,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
-     "paese": "Giappone"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:30"
+      "12:35",
+      "15:40",
+      "17:35",
+      "19:35",
+      "22:05"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ],
       "2026-12-16": [
        "12:35",
        "15:40",
@@ -810,24 +575,21 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/137111",
+     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/137111",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
      "orari": [
-      "22:05"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "22:05"
-      ],
       "2026-12-16": [
        "22:30"
       ]
@@ -835,26 +597,24 @@
      "versione": "",
      "genere": "Thriller",
      "regia": "Genki Kawamura",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/171068",
+     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/171068",
      "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
      "durata": 95,
      "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:25",
-      "17:30"
+      "15:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:25",
-       "17:30"
-      ],
       "2026-12-16": [
        "15:20"
+      ],
+      "2026-12-20": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -868,36 +628,11 @@
      "paese": "USA"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/155294",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
      "titolo": "I Swear",
      "orari": [
-      "15:50",
-      "19:55"
+      "15:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:50",
-       "19:55"
-      ],
       "2026-12-16": [
        "15:20"
       ],
@@ -909,15 +644,12 @@
       ],
       "2026-12-19": [
        "14:50"
-      ],
-      "2026-12-20": [
-       "14:50"
       ]
      },
      "versione": "",
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/175589",
+     "biglietti": "https://casablanca.multicine.18tickets.it/film/175589",
      "interpreti": "Robert Aramayo e Maxine Peake",
      "durata": 120,
      "anno": 2025,
@@ -925,54 +657,11 @@
      "paese": "Regno Unito"
     },
     {
-     "titolo": "Il corsetto",
+     "titolo": "L’Affaire Marie-Claire",
      "orari": [
       "15:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/172091",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Francia, Belgio"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "17:25"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/170540",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "15:05",
-      "20:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "15:05",
-       "20:15"
-      ],
       "2026-12-16": [
        "15:30"
       ]
@@ -987,18 +676,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:35",
-      "17:10",
-      "19:40",
-      "22:10"
+      "17:40",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:35",
-       "17:10",
-       "19:40",
-       "22:10"
-      ],
       "2026-12-16": [
        "17:40",
        "20:30"
@@ -1031,8 +712,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Mamma, ho perso l'aereo",
@@ -1092,59 +773,11 @@
      "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/167966"
     },
     {
-     "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
-     "orari": [
-      "17:50"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/177041",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/172421",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "15:20",
-      "17:35",
-      "19:45",
-      "21:50"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:20",
-       "17:35",
-       "19:45",
-       "21:50"
-      ],
       "2026-12-16": [
        "17:30"
       ],
@@ -1168,64 +801,18 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Shrek",
-     "orari": [
-      "17:45"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Avventura",
-     "regia": "Andrew Adamson e Vicky Jenson",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/162983",
-     "interpreti": "Mike Myers, Eddie Murphy, Cameron Diaz e John Lithgow",
-     "durata": 90,
-     "anno": 2001,
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Spider-Man: Brand New Day",
-     "orari": [
-      "17:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Fantasy, Azione",
-     "regia": "Destin Cretton",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/168956",
-     "interpreti": "Tom Holland, Zendaya e Jacob Batalon",
-     "durata": 145,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
       "15:40",
-      "17:40",
-      "19:35",
-      "21:40"
+      "17:45",
+      "19:50",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:40",
-       "17:40",
-       "19:35",
-       "21:40"
-      ],
       "2026-12-16": [
        "15:40",
        "17:45",
@@ -1260,7 +847,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/168263",
+     "biglietti": "https://casablanca.multicine.18tickets.it/film/168263",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1270,18 +857,10 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:45",
-      "18:10",
-      "20:00",
-      "22:00"
+      "19:50",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:45",
-       "18:10",
-       "20:00",
-       "22:00"
-      ],
       "2026-12-16": [
        "19:50",
        "22:20"
@@ -1306,46 +885,8 @@
      "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
      "durata": 105,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "22:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/160476",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "20:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder, Lance Oppenheim",
-     "biglietti": "https://casablanca.multicine.18tickets.it/film/175623",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -1384,7 +925,7 @@
      "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30",
        "19:35",
        "21:40"
@@ -1472,7 +1013,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30"
       ]
      },
@@ -1491,12 +1032,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1510,7 +1051,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30"
       ]
      },

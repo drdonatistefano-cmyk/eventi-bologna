@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -446,10 +446,13 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
        "17:00",
        "18:00",
        "21:00"
@@ -478,16 +481,19 @@
      "versione": "",
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1233_avengers-doomsday",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1274_avengers-doomsday",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "19:30",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "19:30",
@@ -519,30 +525,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:00",
-      "20:00",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00",
-       "20:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1269_la-notte-delle-frago",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
@@ -631,35 +613,13 @@
    "cinemap": "https://www.cinemap.it/reggio-calabria/cinema/multisala-lumiere-reggio-calabria",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Exit 8",
      "orari": [
-      "20:00",
       "22:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:00",
+      "2026-12-16": [
        "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Fantascienza",
-     "regia": "Casper Kelly",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:35"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:35"
       ]
      },
      "versione": "",
@@ -675,13 +635,11 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:30",
-      "18:30"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "18:30"
+      "2026-12-16": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -695,63 +653,19 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
+     "titolo": "Hunger Games – L'Alba della Mietitura",
      "orari": [
-      "21:30"
+      "21:55"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:30"
+      "2026-12-16": [
+       "21:55"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "18:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "16:25"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Francia"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -760,7 +674,7 @@
       "18:55"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "18:55"
       ]
@@ -769,19 +683,19 @@
      "genere": "Commedia",
      "regia": "Antonia Liskova",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "Italia",
-     "anno": 2026,
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo",
      "durata": 97,
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "titolo": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
      "orari": [
-      "17:45"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:45"
+      "2026-12-16": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -796,21 +710,21 @@
     {
      "titolo": "L'Ultimo Tiziano",
      "orari": [
-      "17:05"
+      "16:55"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:05"
+      "2026-12-16": [
+       "16:55"
       ]
      },
      "versione": "",
      "genere": "Documentario",
      "regia": "Valeria Parisi",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "paese": "Italia",
-     "anno": 2026,
+     "interpreti": "Toni Servillo",
      "durata": 75,
-     "interpreti": "Toni Servillo"
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "La notte delle fragole",
@@ -820,7 +734,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:05",
        "19:45",
        "21:30"
@@ -831,30 +745,10 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Storico",
-     "regia": "Roland Joffé",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "John Travolta, Mandy Patinkin e Dermot Mulroney",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy"
     },
     {
      "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
@@ -862,7 +756,7 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:00"
       ]
      },
@@ -876,94 +770,50 @@
      "paese": "Giappone"
     },
     {
-     "titolo": "Rocky",
+     "titolo": "Scrooge e gli Spiriti di Natale",
      "orari": [
-      "22:00"
+      "19:50"
      ],
      "giorni": {
-      "2026-12-15": [
-       "22:00"
+      "2026-12-16": [
+       "19:50"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
+     "titolo": "Spider-Man: Brand New Day",
      "orari": [
-      "19:30"
+      "21:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:30"
+      "2026-12-16": [
+       "21:45"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
-    },
-    {
-     "titolo": "Spider-Man : Brand New Day in Versione Estesa",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione",
+     "genere": "Azione, Avventura, Fantasy",
      "regia": "Destin Daniel Cretton",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "interpreti": "Tom Holland, Zendaya, Sadie Sink e Jacob Batalon",
+     "paese": "USA",
+     "durata": 145,
      "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:15",
-      "18:15",
-      "20:15"
+      "18:40",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:15",
-       "18:15",
-       "20:15"
+      "2026-12-16": [
+       "18:40",
+       "20:30"
       ]
      },
      "versione": "",
@@ -975,25 +825,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "20:25"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Kristen Bell, Joe Pantoliano e David Harbour",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -1009,28 +840,28 @@
    "cinemap": "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria",
    "film": [
     {
-     "titolo": "La notte delle fragole",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
-      "19:30",
-      "21:30"
+      "15:45",
+      "18:55",
+      "22:05"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:30",
-       "19:30",
-       "21:30"
+      "2026-12-16": [
+       "15:45",
+       "18:55",
+       "22:05"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "durata": 150
     }
    ],
    "auto": true
@@ -1079,7 +910,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "22:35"
       ]
      },
@@ -1099,7 +930,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "18:30"
       ]
@@ -1119,7 +950,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30"
       ]
      },
@@ -1139,7 +970,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:15",
        "18:20"
       ]
@@ -1159,7 +990,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:25"
       ]
      },
@@ -1177,7 +1008,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:45"
       ]
      },
@@ -1199,7 +1030,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:00",
        "17:40",
        "19:15",
@@ -1222,7 +1053,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:25"
       ]
      },
@@ -1241,7 +1072,7 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "22:00"
       ]
      },
@@ -1260,7 +1091,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:30"
       ]
      },
@@ -1279,7 +1110,7 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:00"
       ]
      },
@@ -1298,7 +1129,7 @@
      "durata": 145,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:30"
       ]
      },
@@ -1319,7 +1150,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:15",
        "18:15",
        "20:15"
@@ -1354,7 +1185,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30",
        "19:30",
        "21:30"
@@ -1387,7 +1218,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:00"
       ]
      },
@@ -1407,7 +1238,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30",
        "20:00"
       ]

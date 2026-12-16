@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,12 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "17:20",
+      "20:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "16:30",
@@ -42,32 +47,32 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:00"
+      "17:00",
+      "20:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:00"
-      ],
       "2026-12-16": [
        "17:00",
        "20:20"
       ],
       "2026-12-17": [
+       "17:00",
        "20:20"
       ],
       "2026-12-18": [
+       "17:00",
        "20:20"
       ],
       "2026-12-19": [
@@ -82,73 +87,42 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:20"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "20:20"
+      "2026-12-17": [
+       "17:20",
+       "20:30"
+      ],
+      "2026-12-18": [
+       "17:20",
+       "20:30"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303"
     }
    ],
    "auto": true
@@ -165,12 +139,9 @@
    "film": [
     {
      "titolo": "A Qualcuno Piace Caldo",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-17": [
        "18:00",
        "21:00"
       ]
@@ -187,70 +158,99 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "17:00",
        "20:30"
       ],
+      "2026-12-17": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-18": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
       "2026-12-20": [
-       "10:00"
+       "10:00",
+       "15:30",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5349",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:30",
       "20:30"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
+       "17:30",
        "20:30"
       ],
-      "2026-12-16": [
-       "17:00",
+      "2026-12-18": [
+       "17:30",
        "20:30"
+      ],
+      "2026-12-19": [
+       "18:10",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "18:10",
+       "21:15"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5349",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:00"
-     ],
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:00"
+      "2026-12-19": [
+       "16:00"
+      ],
+      "2026-12-20": [
+       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5349",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     }
    ],
    "auto": true
@@ -302,11 +302,11 @@
      "genere": "Commedia",
      "regia": "Charlie Chaplin",
      "biglietti": "https://cinemasocialeomegna.it/cineforum/la-febbre-delloro/",
-     "scheda": "https://it.wikipedia.org/wiki/La_febbre_dell%27oro",
      "interpreti": "Mack Swain, Tom Murray e Charlie Chaplin",
-     "paese": "Stati Uniti",
      "durata": 96,
-     "anno": 1925
+     "anno": 1925,
+     "scheda": "https://it.wikipedia.org/wiki/La_febbre_dell%27oro",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -328,25 +328,10 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://cinemasocialeomegna.it/cinema/la-notte-delle-fragole/",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Mandi Fradis",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "",
-     "biglietti": "https://cinemasocialeomegna.it/cinema/mandi-fradis/"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -361,44 +346,23 @@
    "fonte": "https://movieplayer.it/cinema/cinelandia_2635/",
    "film": [
     {
-     "titolo": "Buddy",
-     "orari": [
-      "20:15",
-      "22:35"
-     ],
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Casper Kelly",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "20:15",
-       "22:35"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
-    },
-    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
       "20:30"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
+     "genere": "Azione, Avventura, Fantastico",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -412,12 +376,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:20"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Un'altra notte violenta e silenziosa",
@@ -431,7 +395,7 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "22:30"
       ]
      },

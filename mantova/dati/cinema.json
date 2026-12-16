@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Fatherland",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "21:00"
@@ -24,11 +26,11 @@
      "genere": "Biografico, Drammatico",
      "regia": "Paweł Pawlikowski",
      "biglietti": "https://castiglioneds.18tickets.it/film/233420",
-     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29",
      "interpreti": "Hanns Zischler, Sandra Hüller e August Diehl",
-     "paese": "Polonia, Germania",
+     "durata": 82,
      "anno": 2026,
-     "durata": 82
+     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -71,61 +73,75 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "18:00",
+      "20:30",
+      "21:10",
+      "21:20",
+      "21:25",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:03",
        "17:45",
        "18:00",
        "20:30",
        "21:10",
        "21:20",
+       "21:25",
        "21:30"
       ],
       "2026-12-17": [
+       "16:45",
        "17:45",
        "18:45",
+       "20:15",
        "21:15"
       ],
       "2026-12-18": [
+       "16:45",
        "17:45",
        "18:45",
+       "20:15",
        "21:15",
        "22:10"
       ],
       "2026-12-19": [
        "15:15",
+       "16:45",
        "17:45",
        "18:45",
+       "20:15",
        "21:15",
        "22:10"
       ],
       "2026-12-20": [
        "15:15",
+       "16:45",
        "17:45",
        "18:45",
+       "20:15",
        "21:15"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:10"
+      "18:20",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:10"
-      ],
       "2026-12-16": [
        "18:20",
        "21:20"
@@ -139,35 +155,68 @@
        "21:20"
       ],
       "2026-12-19": [
+       "15:20",
        "18:20",
        "21:20"
       ],
       "2026-12-20": [
+       "15:20",
        "18:20",
        "21:20"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Exit 8",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "21:20"
+      ],
+      "2026-12-18": [
+       "22:35"
+      ],
+      "2026-12-19": [
+       "20:15",
+       "22:25"
+      ],
+      "2026-12-20": [
+       "21:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Horror, Thriller",
+     "regia": "Genki Kawamura",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
+     "paese": "Giappone",
+     "durata": 95,
+     "anno": 2025
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "18:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30"
-      ],
       "2026-12-16": [
        "18:15"
+      ],
+      "2026-12-19": [
+       "15:15"
+      ],
+      "2026-12-20": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -177,18 +226,15 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "18:05"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:05"
-      ],
       "2026-12-16": [
        "21:00"
       ]
@@ -206,17 +252,20 @@
     {
      "titolo": "Il mio nemico immaginario",
      "orari": [
-      "18:40",
-      "21:00"
+      "18:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:40",
-       "21:00"
-      ],
       "2026-12-16": [
-       "18:40",
-       "21:00"
+       "18:40"
+      ],
+      "2026-12-17": [
+       "16:00"
+      ],
+      "2026-12-18": [
+       "16:00"
+      ],
+      "2026-12-19": [
+       "14:45"
       ]
      },
      "versione": "",
@@ -229,33 +278,11 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "18:55"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:55"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:00"
+      "18:50"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "18:50"
       ]
@@ -271,40 +298,53 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-     "orari": [
-      "18:40",
-      "21:10"
-     ],
+     "titolo": "Nella Gioia e nel Dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:40",
+      "2026-12-17": [
+       "18:25",
+       "21:10"
+      ],
+      "2026-12-18": [
+       "18:25",
+       "21:10"
+      ],
+      "2026-12-19": [
+       "15:40",
+       "18:25",
+       "21:10"
+      ],
+      "2026-12-20": [
+       "15:40",
+       "18:25",
        "21:10"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Storico",
-     "regia": "Roland Joffé",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
-     "interpreti": "John Travolta, Robert Carlyle, Dermot Mulroney e Mandy Patinkin",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "18:15",
-      "20:45"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "20:45"
-      ],
       "2026-12-16": [
        "18:30"
+      ],
+      "2026-12-17": [
+       "16:15"
+      ],
+      "2026-12-18": [
+       "18:00"
+      ],
+      "2026-12-19": [
+       "15:30"
+      ],
+      "2026-12-20": [
+       "16:15"
       ]
      },
      "versione": "",
@@ -318,24 +358,31 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "21:15"
-     ],
+     "titolo": "Se domani non torno",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
+      "2026-12-17": [
+       "18:55"
+      ],
+      "2026-12-18": [
+       "20:25"
+      ],
+      "2026-12-19": [
+       "18:00"
+      ],
+      "2026-12-20": [
+       "18:55"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
+     "genere": "Drammatico",
+     "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "paese": "Italia",
+     "durata": 107,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
     }
    ],
    "auto": true,
@@ -363,11 +410,11 @@
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.cinemamignon.com/",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Succederà questa notte",
@@ -376,11 +423,11 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "21:00"
       ],
-      "2026-12-16": [
+      "2026-12-17": [
        "18:30",
        "21:00"
       ]
@@ -411,10 +458,16 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "18:30",
+      "20:30",
+      "21:00",
+      "21:30",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:01",
        "17:30",
        "18:30",
        "20:30",
@@ -424,72 +477,110 @@
       ],
       "2026-12-17": [
        "17:30",
+       "18:30",
        "20:15",
-       "21:00"
+       "21:00",
+       "21:30"
       ],
       "2026-12-18": [
        "16:30",
        "17:45",
+       "18:45",
        "20:15",
-       "21:15"
+       "20:45",
+       "21:15",
+       "22:15"
       ],
       "2026-12-19": [
        "14:45",
        "16:30",
        "17:45",
+       "18:45",
        "20:15",
-       "21:15"
+       "21:15",
+       "22:15"
       ],
       "2026-12-20": [
        "14:45",
        "16:00",
+       "16:45",
        "17:45",
+       "18:30",
        "20:15",
-       "21:00"
+       "21:00",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5161",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "18:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "18:15",
        "21:15"
+      ],
+      "2026-12-17": [
+       "18:15",
+       "20:00",
+       "21:15"
+      ],
+      "2026-12-18": [
+       "17:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "17:00",
+       "18:30",
+       "20:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:15",
+       "17:30",
+       "19:45",
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5161",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
-     "orari": [
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "21:30"
+      "2026-12-17": [
+       "21:20"
+      ],
+      "2026-12-18": [
+       "22:30"
+      ],
+      "2026-12-19": [
+       "22:30"
+      ],
+      "2026-12-20": [
+       "21:20"
       ]
      },
      "versione": "",
@@ -499,15 +590,29 @@
      "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
      "durata": 95,
      "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:00"
+      ],
+      "2026-12-17": [
+       "18:00"
+      ],
+      "2026-12-18": [
+       "17:40"
+      ],
+      "2026-12-19": [
+       "16:20"
+      ],
+      "2026-12-20": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -517,8 +622,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -526,11 +631,17 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:10"
-      ],
       "2026-12-16": [
        "21:10"
+      ],
+      "2026-12-18": [
+       "18:00"
+      ],
+      "2026-12-19": [
+       "22:30"
+      ],
+      "2026-12-20": [
+       "18:10"
       ]
      },
      "versione": "",
@@ -544,35 +655,48 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
-     "orari": [
-      "20:45"
-     ],
+     "titolo": "La notte delle fragole",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "20:45"
+      "2026-12-19": [
+       "16:10",
+       "18:00"
+      ],
+      "2026-12-20": [
+       "16:10"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5161",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Giappone"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "21:15"
+      "18:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ],
       "2026-12-16": [
        "18:45"
+      ],
+      "2026-12-17": [
+       "21:10"
+      ],
+      "2026-12-18": [
+       "20:00"
+      ],
+      "2026-12-19": [
+       "15:20",
+       "20:00"
+      ],
+      "2026-12-20": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -588,15 +712,27 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:00"
+      "18:20",
+      "20:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "18:20",
        "20:45"
+      ],
+      "2026-12-17": [
+       "18:50"
+      ],
+      "2026-12-18": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "18:10",
+       "20:20"
+      ],
+      "2026-12-20": [
+       "15:40",
+       "17:50"
       ]
      },
      "versione": "",
@@ -612,12 +748,9 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "21:20"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:20"
-      ],
       "2026-12-16": [
        "19:00"
       ]
@@ -647,26 +780,31 @@
    "mymovies": "https://www.mymovies.it/cinema/mantova/20077/",
    "film": [
     {
-     "titolo": "Ghost in the Machine",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
+     "titolo": "Fatherland",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:00"
+      "2026-12-19": [
+       "18:45"
+      ],
+      "2026-12-20": [
+       "20:45"
       ]
      },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://ilcinemadelcarbone.it/film/ghost-in-the-machine",
-     "scheda": "https://it.wikipedia.org/wiki/Ghost_in_the_Machine"
+     "versione": "",
+     "genere": "Biografico, Drammatico",
+     "regia": "Paweł Pawlikowski",
+     "biglietti": "https://ilcinemadelcarbone.it/film/fatherland",
+     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29",
+     "interpreti": "Hanns Zischler, Sandra Hüller e August Diehl",
+     "paese": "Polonia, Germania",
+     "anno": 2026,
+     "durata": 82
     },
     {
      "titolo": "I Roses",
-     "orari": [],
+     "orari": [
+      "16:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "16:15"
@@ -679,24 +817,21 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico",
+     "genere": "Commedia",
      "regia": "Jay Roach",
      "biglietti": "https://ilcinemadelcarbone.it/film/i-roses",
      "interpreti": "Benedict Cumberbatch, Olivia Colman e Andy Samberg",
      "durata": 105,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Roses",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/I_Roses"
     },
     {
      "titolo": "L'essere amato",
      "orari": [
-      "16:00"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:00"
-      ],
       "2026-12-16": [
        "20:45"
       ]
@@ -712,6 +847,27 @@
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
     },
     {
+     "titolo": "L'estranea",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller",
+     "regia": "Paolo Strippoli",
+     "biglietti": "https://ilcinemadelcarbone.it/film/lestranea",
+     "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29",
+     "interpreti": "Jasmine Trinca, Adriano Giannini e Romana Maggiora Vergano",
+     "paese": "Italia, Francia",
+     "durata": 115,
+     "anno": 2026
+    },
+    {
      "titolo": "Trecciolina e la Lettera a Babbo Natale & Storie Coi Fiocchi di Neve",
      "orari": [],
      "giorni": {
@@ -723,6 +879,30 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://ilcinemadelcarbone.it/film/trecciolina-e-la-lettera-a-babbo-natale-storie-coi"
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [],
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
+       "18:15"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:00)",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://ilcinemadelcarbone.it/film/wild-horse-nine-vo",
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
+     "interpreti": "Sam Rockwell, John Malkovich e Steve Buscemi",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 117,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -753,10 +933,18 @@
    "film": [
     {
      "titolo": "Fjord",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "18:00"
+      ],
+      "2026-12-17": [
+       "18:10"
+      ],
+      "2026-12-18": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -766,21 +954,22 @@
      "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
      "durata": 146,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
+      "18:40",
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "18:40",
        "21:00"
+      ],
+      "2026-12-17": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -796,9 +985,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:45"
-      ],
       "2026-12-16": [
        "20:45"
       ]
@@ -808,28 +994,51 @@
      "regia": "Valeria Parisi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5184",
      "interpreti": "Toni Servillo",
-     "paese": "Italia",
      "durata": 75,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "20:30"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "20:30"
+      "2026-12-17": [
+       "18:00",
+       "20:45"
+      ],
+      "2026-12-18": [
+       "18:30",
+       "21:15"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder e Lance Oppenheim",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5184"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:45",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5184",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -856,14 +1065,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://cinemasancarlo.it/",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Mustang",
@@ -1005,37 +1214,24 @@
      "giorni": {
       "2026-12-18": [
        "21:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720280&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcapitol",
-     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "durata": 166,
-     "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "21:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
+      ],
+      "2026-12-19": [
+       "21:20"
+      ],
+      "2026-12-20": [
+       "17:20",
        "21:20"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720275&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcapitol",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720280",
+     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
+     "durata": 166,
+     "anno": 2024,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Ragione e sentimento",
@@ -1054,26 +1250,6 @@
      "anno": 1995,
      "scheda": "https://it.wikipedia.org/wiki/Ragione_e_sentimento_%28film_1995%29",
      "paese": "USA"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720286&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcapitol",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true
@@ -1173,69 +1349,8 @@
    "fonte": "https://movieplayer.it/cinema/ariston_680/",
    "film": [
     {
-     "titolo": "Behemoth! Una Vita. Da Ricomporre.",
-     "orari": [
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Musicale",
-     "regia": "Tony Gilroy",
-     "interpreti": "Olivia Wilde, Pedro Pascal e Matthew Lillard",
-     "durata": 124,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "15:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre.",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
-     "durata": 122,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "20:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "15:45",
-      "18:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "15:45",
-       "18:10"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
-    },
-    {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "16:00",
-      "18:40",
       "21:00"
      ],
      "versione": "",
@@ -1245,32 +1360,11 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "16:00",
-       "18:40",
+      "2026-12-16": [
        "21:00"
       ]
      },
      "paese": "Francia"
-    },
-    {
-     "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Roland Joffé",
-     "interpreti": "Riley Davis, John Travolta e Dermot Mulroney",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "paese": "USA"
     },
     {
      "titolo": "You Can See Everything",
@@ -1278,13 +1372,13 @@
       "20:30"
      ],
      "versione": "",
-     "genere": "Documentario",
+     "genere": "Documentario, Commedia, Poliziesco",
      "regia": "Nathan Fielder e Lance Oppenheim",
      "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
      "durata": 174,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:30"
       ]
      },
@@ -1303,23 +1397,23 @@
    "fonte": "https://movieplayer.it/cinema/cinecity-mantova_2924/",
    "film": [
     {
-     "titolo": "Dune - Parte Due",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:45"
+      "00:05"
      ],
      "versione": "",
-     "genere": "Avventura, Drammatico, Azione",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "durata": 166,
-     "anno": 2024,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "20:45"
+      "2026-12-16": [
+       "00:05"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Exit 8",
@@ -1327,18 +1421,18 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
@@ -1352,7 +1446,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:10"
       ]
      },
@@ -1360,23 +1454,23 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "La notte delle fragole",
+     "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "20:30"
+      "21:15"
      ],
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "20:30"
+      "2026-12-16": [
+       "21:15"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1390,12 +1484,31 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "orari": [
+      "21:20"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "21:20"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true
@@ -1421,29 +1534,10 @@
    "fonte": "https://movieplayer.it/cinema/mignon-cinema-d-essai_683/",
    "film": [
     {
-     "titolo": "Bellissima",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Luchino Visconti",
-     "interpreti": "Anna Magnani, Walter Chiari e Tina Apicella",
-     "durata": 115,
-     "anno": 1951,
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bellissima",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:30",
-      "18:30"
+      "18:30",
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1452,9 +1546,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "18:30"
+      "2026-12-16": [
+       "18:30",
+       "21:00"
       ]
      },
      "paese": "Italia",
@@ -1471,27 +1565,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/san-carlo_676/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -1504,48 +1578,28 @@
    "fonte": "https://movieplayer.it/cinema/starplex_678/",
    "film": [
     {
-     "titolo": "Dune - Parte Due",
-     "orari": [
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Avventura, Drammatico, Azione",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Zendaya e Rebecca Ferguson",
-     "durata": 166,
-     "anno": 2024,
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
-     "paese": "USA"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
       "18:30"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "18:05",
-      "21:10"
+      "18:05"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -1554,9 +1608,8 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "18:05",
-       "21:10"
+      "2026-12-16": [
+       "18:05"
       ]
      },
      "paese": "USA",
@@ -1575,7 +1628,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:40",
        "21:00"
       ]
@@ -1594,7 +1647,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:55"
       ]
      },
@@ -1612,7 +1665,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
@@ -1622,7 +1675,8 @@
     {
      "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
      "orari": [
-      "18:40"
+      "18:40",
+      "21:10"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1631,8 +1685,9 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "18:40"
+      "2026-12-16": [
+       "18:40",
+       "21:10"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
@@ -1651,7 +1706,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15",
        "20:45"
       ]
@@ -1671,7 +1726,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:15"
       ]
      },
@@ -1707,18 +1762,18 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico, Thriller",
+     "genere": "Drammatico",
      "regia": "Cristian Mungiu",
      "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     }
    ],
    "auto": true

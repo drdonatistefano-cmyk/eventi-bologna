@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,14 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "14:30",
+      "15:00",
+      "17:40",
+      "18:30",
+      "20:45",
+      "21:35"
+     ],
      "giorni": {
       "2026-12-16": [
        "14:30",
@@ -25,44 +32,52 @@
        "21:35"
       ],
       "2026-12-17": [
+       "17:40",
        "18:30",
+       "20:40",
        "21:35"
       ],
       "2026-12-18": [
+       "17:40",
        "18:30",
+       "20:40",
        "21:35"
       ],
       "2026-12-19": [
        "14:40",
        "16:25",
+       "18:30",
        "19:45",
+       "21:35",
        "22:50"
       ],
       "2026-12-20": [
+       "14:30",
        "15:15",
+       "17:40",
        "18:30",
+       "20:40",
        "21:35"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:30"
+      "16:00",
+      "18:50",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:30"
-      ],
       "2026-12-16": [
        "16:00",
        "18:50",
@@ -89,26 +104,41 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-19": [
+       "14:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
+      "15:10",
       "18:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "21:30"
-      ],
       "2026-12-16": [
        "15:10",
        "18:15",
@@ -127,7 +157,9 @@
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "15:00"
@@ -141,79 +173,60 @@
      "paese": "Francia"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "19:00"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "19:00"
+      "2026-12-17": [
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-18": [
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-19": [
+       "14:30",
+       "17:15",
+       "20:00",
+       "22:45"
+      ],
+      "2026-12-20": [
+       "14:20",
+       "17:00",
+       "19:00",
+       "21:40"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "NAZA",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Yuval Abraham e Rachel Szor",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
-     "durata": 80,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Naza_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:20",
-      "21:35"
+      "17:15",
+      "19:25",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:20",
-       "21:35"
-      ],
       "2026-12-16": [
        "17:15",
        "19:25",
        "21:40"
+      ],
+      "2026-12-17": [
+       "17:40"
+      ],
+      "2026-12-18": [
+       "17:40"
+      ],
+      "2026-12-19": [
+       "14:20",
+       "18:45"
+      ],
+      "2026-12-20": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -227,43 +240,37 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "18:15"
-     ],
+     "titolo": "Un talento per il crimine",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:15"
+      "2026-12-17": [
+       "19:40",
+       "21:40"
+      ],
+      "2026-12-18": [
+       "19:40",
+       "21:40"
+      ],
+      "2026-12-19": [
+       "16:40",
+       "20:45",
+       "22:50"
+      ],
+      "2026-12-20": [
+       "14:50",
+       "19:40",
+       "21:40"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder e Lance Oppenheim",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5061",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -281,13 +288,22 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:31",
+      "17:45",
+      "20:15",
+      "21:00",
+      "21:01",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "15:00",
        "17:31",
        "17:45",
        "20:15",
+       "21:00",
        "21:01",
        "21:15"
       ],
@@ -323,60 +339,20 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://cremona.spaziocinema.18tickets.it/film/118419",
      "interpreti": "Chris Hemsworth",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
-    },
-    {
-     "titolo": "Behemoth! - Una vita. Da ricomporre.",
-     "orari": [
-      "15:00",
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Tony Gilroy",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/136206",
-     "interpreti": "Pedro Pascal, Olivia Wilde, Eva Victor e Will Arnett",
-     "durata": 124,
+     "durata": 150,
      "anno": 2026,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
-    },
-    {
-     "titolo": "Buddy",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/133304",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Detective Conan: L'angelo ribelle dell'autostrada",
-     "orari": [],
+     "orari": [
+      "15:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "15:15"
@@ -389,18 +365,19 @@
      "interpreti": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara e Rikiya Koyama",
      "durata": 109,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada",
-     "paese": "Giappone"
+     "paese": "Giappone",
+     "scheda": "https://it.wikipedia.org/wiki/Detective_Conan_-_L%27angelo_ribelle_dell%27autostrada"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "15:00",
+      "17:10",
+      "18:10",
+      "20:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "15:00",
        "17:10",
@@ -436,26 +413,21 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/109674",
+     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/137130",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
      "orari": [
-      "20:00",
-      "22:30"
+      "22:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:00",
-       "22:30"
-      ],
       "2026-12-16": [
        "22:15"
       ],
@@ -485,14 +457,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:00",
       "17:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "17:30"
-      ],
       "2026-12-16": [
        "17:30"
       ],
@@ -516,19 +483,11 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "15:00",
-      "18:10",
-      "21:15"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "18:10",
-       "21:15"
-      ],
       "2026-12-16": [
-       "15:00",
-       "21:00"
+       "15:00"
       ],
       "2026-12-17": [
        "21:45"
@@ -558,14 +517,9 @@
     {
      "titolo": "Il corsetto",
      "orari": [
-      "15:00",
-      "17:50"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "17:50"
-      ],
       "2026-12-16": [
        "18:00"
       ]
@@ -580,57 +534,11 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/137031",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Il rumore delle cose nuove",
-     "orari": [
-      "15:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "15:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Paolo Genovese",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/139308",
-     "interpreti": "Emanuela Fanelli e Claudia Pandolfi",
-     "durata": 113,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
-    },
-    {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "15:00",
-      "20:00"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "20:00"
-      ],
       "2026-12-16": [
        "15:00"
       ]
@@ -645,16 +553,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:30",
-      "20:15",
-      "22:30"
+      "15:00",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:30",
-       "20:15",
-       "22:30"
-      ],
       "2026-12-16": [
        "15:00",
        "20:00"
@@ -720,17 +622,9 @@
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "15:00",
-      "17:30",
-      "20:00",
-      "22:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:00",
-       "17:30",
-       "20:00",
-       "22:30"
-      ],
       "2026-12-16": [
        "15:00",
        "18:15"
@@ -765,12 +659,12 @@
     {
      "titolo": "Se domani non torno",
      "orari": [
-      "17:40"
+      "15:00",
+      "17:30",
+      "20:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:40"
-      ],
       "2026-12-16": [
        "15:00",
        "17:30",
@@ -781,32 +675,12 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/125614",
+     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/139309",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
-    },
-    {
-     "titolo": "Shrek",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Vicky Jenson e Andrew Adamson",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/136866",
-     "interpreti": "Mike Myers, Eddie Murphy, Cameron Diaz e John Lithgow",
-     "durata": 90,
-     "anno": 2001,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -817,12 +691,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "15:30",
-       "17:50",
-       "20:15",
-       "22:30"
-      ],
       "2026-12-16": [
        "15:30",
        "17:50",
@@ -863,26 +731,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/131553",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
      "titolo": "Un talento per il crimine",
      "orari": [],
      "giorni": {
@@ -909,30 +757,11 @@
      "genere": "Thriller",
      "regia": "Anton Corbijn",
      "biglietti": "https://cremona.spaziocinema.18tickets.it/film/140364",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "20:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder e Lance Oppenheim",
-     "biglietti": "https://cremona.spaziocinema.18tickets.it/film/137592",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
      "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Regno Unito, Italia"
     }
    ],
    "auto": true,
@@ -950,7 +779,9 @@
    "film": [
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "21:00"
@@ -982,7 +813,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "20:30"
@@ -995,18 +828,13 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "La bambola",
-     "orari": [
-      "20:30"
-     ],
+     "titolo": "La Bambola",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "20:30"
-      ],
       "2026-12-20": [
        "10:00"
       ]
@@ -1018,8 +846,8 @@
      "interpreti": "Deborah Calì, Serena Bennato e Carlo Macaro",
      "durata": 103,
      "anno": 1991,
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/La_bambola_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/La_bambola_%28film%29",
+     "paese": "Francia"
     },
     {
      "titolo": "Se domani non torno",
@@ -1079,26 +907,26 @@
    "mymovies": "https://www.mymovies.it/cinema/cremona/ostiano/20687/",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:30",
-      "21:00"
-     ],
+     "titolo": "La notte delle fragole",
+     "orari": [],
      "giorni": {
-      "2026-12-13": [
+      "2026-12-19": [
+       "21:00"
+      ],
+      "2026-12-20": [
        "15:30",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721066",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722491",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
+     "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
@@ -1123,27 +951,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-chaplin_378/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -1167,25 +975,6 @@
    "fonte": "https://movieplayer.it/cinema/multisala-porta-nova_377/",
    "film": [
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
       "18:15",
@@ -1198,7 +987,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15",
        "21:30"
       ]
@@ -1207,27 +996,9 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "19:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "19:15"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:15"
+      "19:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1236,12 +1007,31 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "19:15"
+      "2026-12-16": [
+       "19:00"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Naza",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Yuval Abraham e Rachel Szor",
+     "interpreti": "",
+     "durata": 80,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Naza_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1255,7 +1045,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:00"
       ]
      },
@@ -1275,7 +1065,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:20",
        "21:35"
       ]
@@ -1286,7 +1076,7 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "21:30"
+      "18:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1295,12 +1085,12 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
-       "21:30"
+      "2026-12-16": [
+       "18:15"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "You Can See Everything",
@@ -1308,13 +1098,13 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Documentario",
+     "genere": "Documentario, Commedia, Poliziesco",
      "regia": "Nathan Fielder e Lance Oppenheim",
      "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
      "durata": 174,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:30"
       ]
      },

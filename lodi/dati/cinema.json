@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -32,15 +32,18 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.teatrocasalpusterlengo.it/events/la-notte-delle-fragole/",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Maigret - L'amore e la morte",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "15:30",
@@ -69,13 +72,38 @@
    "mymovies": "https://www.mymovies.it/cinema/lodi/5492/",
    "film": [
     {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Dune - Parte tre",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-18": [
        "21:00"
+      ],
+      "2026-12-19": [
+       "21:00"
+      ],
+      "2026-12-20": [
+       "18:15",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [],
+     "giorni": {
+      "2026-12-19": [
+       "18:30"
+      ],
+      "2026-12-20": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -85,13 +113,33 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-18": [
        "21:00"
+      ],
+      "2026-12-19": [
+       "21:00"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": ""
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-19": [
+       "18:30"
+      ],
+      "2026-12-20": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -119,7 +167,9 @@
    "film": [
     {
      "titolo": "Radio Praga",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "21:15"
@@ -164,11 +214,16 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "17:30",
+      "18:00",
+      "20:30",
+      "21:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
-       "00:10",
        "17:00",
        "17:30",
        "18:00",
@@ -213,18 +268,23 @@
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:10",
+      "20:20",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:10",
-       "20:20"
+       "20:20",
+       "21:30"
       ],
       "2026-12-17": [
        "17:10",
@@ -254,6 +314,135 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "17:20"
+      ],
+      "2026-12-19": [
+       "15:30"
+      ],
+      "2026-12-20": [
+       "14:50",
+       "17:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "17:30",
+      "20:00",
+      "22:15"
+     ],
+     "giorni": {
+      "2026-12-16": [
+       "17:30",
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-17": [
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-18": [
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-19": [
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-20": [
+       "20:00",
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella Gioia e nel Dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-16": [
+       "18:00"
+      ],
+      "2026-12-17": [
+       "17:20"
+      ],
+      "2026-12-18": [
+       "17:20"
+      ],
+      "2026-12-19": [
+       "14:40",
+       "17:20"
+      ],
+      "2026-12-20": [
+       "14:40",
+       "17:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -290,7 +479,7 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
@@ -308,7 +497,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },

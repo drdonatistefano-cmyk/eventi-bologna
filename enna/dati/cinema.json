@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -64,10 +64,10 @@
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/EN/5612",
-     "anno": 2025,
-     "paese": "Corea del sud",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -87,11 +87,11 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/EN/5612",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     }
    ],
    "auto": true,
@@ -114,10 +114,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-16": [
        "18:30",
        "21:00"
@@ -145,7 +141,47 @@
    "sito": "https://www.cineteatrogaribaldi.it/",
    "fonte": "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina",
    "cinemap": "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-16": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.cineteatrogaribaldi.it/film-cinema-piazza-armerina/avengers-doomsday/",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "anno": 2026,
+     "durata": 150
+    }
+   ],
    "auto": true
   },
   {
@@ -192,7 +228,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:30",
        "21:00"
       ]
@@ -224,7 +260,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:00"
       ]
      },
@@ -243,7 +279,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },

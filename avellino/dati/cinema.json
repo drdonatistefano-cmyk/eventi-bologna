@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -464,9 +464,38 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "18:00",
+      "20:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
+       "17:00",
+       "18:00",
+       "20:00",
+       "21:00"
+      ],
+      "2026-12-17": [
+       "17:00",
+       "18:00",
+       "20:00",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "17:00",
+       "18:00",
+       "20:00",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "17:00",
+       "18:00",
+       "20:00",
+       "21:00"
+      ],
+      "2026-12-20": [
        "17:00",
        "18:00",
        "20:00",
@@ -478,14 +507,17 @@
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.cinemacarmen.it/avengers-doomsday/",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:15",
+      "20:15"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:15",
@@ -512,30 +544,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemacarmen.it/dune-parte-tre/",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
-    },
-    {
-     "titolo": "Hen - Storia di una Gallina",
-     "orari": [
-      "17:00",
-      "19:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "György Pálfi",
-     "biglietti": "https://www.cinemacarmen.it/hen-storia-di-una-gallina/"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -543,9 +556,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00"
-      ],
       "2026-12-16": [
        "17:00"
       ]
@@ -567,10 +577,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "19:15",
-       "21:15"
-      ],
       "2026-12-16": [
        "19:15",
        "21:15"
@@ -587,7 +593,7 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
+     "titolo": "Nella Gioia e nel Dolore",
      "orari": [],
      "giorni": {
       "2026-12-17": [
@@ -613,48 +619,6 @@
      "biglietti": "https://www.cinemacarmen.it/nella-gioia-e-nel-dolore/"
     },
     {
-     "titolo": "Rocky",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://www.cinemacarmen.it/rocky/",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.cinemacarmen.it/scrooge-e-gli-spiriti-del-natale/",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "17:00",
@@ -662,11 +626,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ],
       "2026-12-16": [
        "17:00",
        "19:00",
@@ -699,7 +658,14 @@
    "film": [
     {
      "titolo": "Avengers",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "18:00",
+      "18:30",
+      "20:30",
+      "21:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:30",
@@ -727,135 +693,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemanuovo.it/film/55"
-    },
-    {
-     "titolo": "Godzilla",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione",
-     "regia": "Gareth Edwards",
-     "biglietti": "https://cinemanuovo.it/film/64",
-     "interpreti": "Aaron Taylor-Johnson, Ken Watanabe e Elizabeth Olsen",
-     "durata": 123,
-     "anno": 2014,
-     "scheda": "https://it.wikipedia.org/wiki/Godzilla_%28film_2014%29",
-     "paese": "Stati Uniti, Giappone"
-    },
-    {
-     "titolo": "Il fuoco che ti porti dentro",
-     "orari": [
-      "17:30",
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30",
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Edoardo De Angelis",
-     "biglietti": "https://cinemanuovo.it/film/65",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://cinemanuovo.it/film/55",
+     "paese": "USA",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il re dei re",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Biografico",
-     "regia": "Nicholas Ray",
-     "biglietti": "https://cinemanuovo.it/film/63",
-     "interpreti": "Jeffrey Hunter, Robert Ryan e Ron Randell",
-     "durata": 164,
-     "anno": 1961,
-     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://cinemanuovo.it/film/53",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Shrek",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Avventura",
-     "regia": "Andrew Adamson e Vicky Jenson",
-     "biglietti": "https://cinemanuovo.it/film/59",
-     "interpreti": "Mike Myers, Eddie Murphy e Cameron Diaz",
-     "durata": 90,
-     "anno": 2001,
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30",
-      "19:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://cinemanuovo.it/film/49",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby"
     }
    ],
    "auto": true
@@ -872,10 +716,14 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "18:30",
+      "21:15",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-16": [
-       "00:05",
        "17:45",
        "18:30",
        "21:15",
@@ -906,6 +754,7 @@
        "22:15"
       ],
       "2026-12-20": [
+       "11:00",
        "17:15",
        "17:45",
        "18:30",
@@ -917,12 +766,12 @@
      "versione": "",
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/168626",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/147935",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
@@ -931,10 +780,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-16": [
        "18:00",
        "21:00"
@@ -956,9 +801,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "22:00"
-      ],
       "2026-12-16": [
        "22:00"
       ]
@@ -976,14 +818,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:00"
-      ],
       "2026-12-16": [
-       "00:05",
        "21:00"
       ],
       "2026-12-17": [
@@ -999,6 +837,7 @@
        "21:00"
       ],
       "2026-12-20": [
+       "11:00",
        "18:00",
        "21:00"
       ]
@@ -1006,7 +845,7 @@
      "versione": "",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/168627",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/168659",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -1020,10 +859,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:30"
-      ],
       "2026-12-16": [
        "17:00",
        "19:30"
@@ -1040,19 +875,49 @@
      "paese": "Giappone"
     },
     {
+     "titolo": "Frozen - Il regno di ghiaccio",
+     "orari": [],
+     "giorni": {
+      "2026-12-20": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Musicale, Commedia",
+     "regia": "Chris Buck e Jennifer Lee",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179096",
+     "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
+     "paese": "Stati Uniti",
+     "durata": 101,
+     "anno": 2013
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "16:10",
       "18:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:10",
-       "18:45"
-      ],
       "2026-12-16": [
        "16:10",
        "18:45"
+      ],
+      "2026-12-17": [
+       "16:20",
+       "19:00"
+      ],
+      "2026-12-18": [
+       "16:20",
+       "19:00"
+      ],
+      "2026-12-19": [
+       "16:20",
+       "19:00"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "16:20",
+       "19:00"
       ]
      },
      "versione": "",
@@ -1068,15 +933,27 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
+       "21:00"
+      ],
+      "2026-12-17": [
        "17:30",
        "21:00"
       ],
-      "2026-12-16": [
+      "2026-12-18": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "17:30",
        "21:00"
       ]
      },
@@ -1091,40 +968,50 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "Il fuoco che ti porti dentro",
-     "orari": [
-      "19:15"
-     ],
+     "titolo": "Inside Out",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "19:15"
+      "2026-12-20": [
+       "11:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Edoardo De Angelis",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/167341",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
-     "paese": "Italia"
+     "genere": "Commedia, Fantasy, Avventura",
+     "regia": "Pete Docter e Ronnie del Carmen",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179098",
+     "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
+     "paese": "Stati Uniti",
+     "durata": 94,
+     "anno": 2015
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:00",
-      "19:20",
-      "21:50"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "17:00",
-       "19:20",
-       "21:50"
-      ],
       "2026-12-16": [
        "17:00"
+      ],
+      "2026-12-17": [
+       "16:45",
+       "19:05",
+       "21:25"
+      ],
+      "2026-12-18": [
+       "16:45",
+       "21:25"
+      ],
+      "2026-12-19": [
+       "16:45",
+       "19:05",
+       "21:25"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "16:45",
+       "19:05",
+       "21:25"
       ]
      },
      "versione": "",
@@ -1138,14 +1025,42 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "16:30",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179089"
+    },
+    {
      "titolo": "Novembre 1963 - L’assassinio di J.F. Kennedy",
      "orari": [
       "18:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:45"
-      ],
       "2026-12-16": [
        "18:45"
       ]
@@ -1168,15 +1083,27 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:20",
-       "19:10",
-       "22:00"
-      ],
       "2026-12-16": [
        "16:20",
        "19:10",
        "22:00"
+      ],
+      "2026-12-17": [
+       "18:20",
+       "21:10"
+      ],
+      "2026-12-18": [
+       "18:20",
+       "21:10"
+      ],
+      "2026-12-19": [
+       "18:20",
+       "21:10"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "18:20",
+       "21:10"
       ]
      },
      "versione": "",
@@ -1197,15 +1124,31 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-16": [
        "16:30",
        "19:00",
        "21:30"
+      ],
+      "2026-12-17": [
+       "16:30",
+       "19:10",
+       "21:50"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "19:10",
+       "21:50"
+      ],
+      "2026-12-19": [
+       "16:30",
+       "19:10",
+       "21:50"
+      ],
+      "2026-12-20": [
+       "11:00",
+       "16:30",
+       "19:10",
+       "21:50"
       ]
      },
      "versione": "",
@@ -1221,16 +1164,23 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "16:30",
-      "21:45"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "16:30",
-       "21:45"
-      ],
       "2026-12-16": [
        "21:30"
+      ],
+      "2026-12-17": [
+       "21:40"
+      ],
+      "2026-12-18": [
+       "21:40"
+      ],
+      "2026-12-19": [
+       "21:40"
+      ],
+      "2026-12-20": [
+       "21:40"
       ]
      },
      "versione": "",
@@ -1249,9 +1199,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:45"
-      ],
       "2026-12-16": [
        "21:45"
       ]
@@ -1262,25 +1209,6 @@
      "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/173084",
      "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
      "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "21:20"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder, Lance Oppenheim",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/177701",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
      "anno": 2026,
      "paese": "USA"
     }
@@ -1308,6 +1236,25 @@
    "fonte": "https://movieplayer.it/cinema/cineplex_99/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "00:05"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "00:05"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
+    },
+    {
      "titolo": "Behemoth! Una Vita. Da Ricomporre.",
      "orari": [
       "18:00",
@@ -1320,7 +1267,7 @@
      "durata": 124,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:00",
        "21:00"
       ]
@@ -1340,7 +1287,7 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "22:00"
       ]
      },
@@ -1360,7 +1307,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "19:30"
       ]
@@ -1381,7 +1328,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:10",
        "18:45"
       ]
@@ -1402,7 +1349,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:30",
        "21:00"
       ]
@@ -1422,7 +1369,7 @@
      "durata": 93,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "19:15"
       ]
      },
@@ -1443,7 +1390,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "17:00",
        "19:20",
        "21:50"
@@ -1464,7 +1411,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:45"
       ]
      },
@@ -1485,7 +1432,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:20",
        "19:10",
        "22:00"
@@ -1508,7 +1455,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "19:00",
        "21:30"
@@ -1530,7 +1477,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "16:30",
        "21:45"
       ]
@@ -1550,8 +1497,26 @@
      "durata": 110,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:45"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "You Can See Everything",
+     "orari": [
+      "21:20"
+     ],
+     "versione": "",
+     "genere": "Documentario, Commedia, Poliziesco",
+     "regia": "Nathan Fielder e Lance Oppenheim",
+     "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
+     "durata": 174,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "21:20"
       ]
      },
      "paese": "USA"

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -185,7 +185,13 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "17:30",
+      "18:00",
+      "20:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:00",
@@ -193,90 +199,101 @@
        "18:00",
        "20:30",
        "21:00"
+      ],
+      "2026-12-17": [
+       "17:30",
+       "18:15",
+       "18:30",
+       "20:30",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "17:30",
+       "18:15",
+       "18:30",
+       "20:30",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "17:30",
+       "18:15",
+       "18:30",
+       "20:30",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:30",
+       "17:30",
+       "18:15",
+       "18:30",
+       "20:30",
+       "21:15",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
      "interpreti": "Chris Hemsworth",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
-    },
-    {
-     "titolo": "Buddy",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Casper Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
+     "durata": 150,
      "anno": 2026,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "18:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "18:15",
        "21:15"
+      ],
+      "2026-12-17": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "18:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "18:00"
+      "2026-12-19": [
+       "16:00"
+      ],
+      "2026-12-20": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -286,22 +303,23 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-16": [
        "21:30"
+      ],
+      "2026-12-19": [
+       "15:30"
+      ],
+      "2026-12-20": [
+       "15:30"
       ]
      },
      "versione": "",
@@ -315,38 +333,59 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
-     "titolo": "Spider-Man: Brand New Day - Extra",
-     "orari": [
-      "20:30"
-     ],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
-       "20:30"
+      "2026-12-17": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "16:00",
+       "18:30",
+       "21:00"
       ]
      },
-     "versione": "Versione originale",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Destin Daniel Cretton",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "anno": 2026,
-     "interpreti": "Tom Holland, Zendaya, Sadie Sink e Jacob Batalon",
-     "paese": "USA",
-     "durata": 145
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:15",
-      "21:00"
+      "17:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-15": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-16": [
        "17:30",
        "19:30"
+      ],
+      "2026-12-17": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-18": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "18:15",
+       "21:00"
       ]
      },
      "versione": "",
@@ -358,26 +397,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
@@ -394,44 +413,56 @@
    "cinemap": "https://www.cinemap.it/silvi/cinema/universo-silvi",
    "film": [
     {
-     "titolo": "Buddy",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:00"
+      "17:30",
+      "18:20",
+      "20:30",
+      "21:00",
+      "21:30",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
+      "2026-12-16": [
+       "17:30",
+       "18:20",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:00"
       ]
      },
      "versione": "",
-     "genere": "Horror",
-     "regia": "Casper Kelly",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/224906",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/223124",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:50",
       "20:50"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
+       "17:50",
        "20:50"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://universo.multicinema.18tickets.it/film/228834",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -439,7 +470,7 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15"
       ]
      },
@@ -450,91 +481,8 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "18:10"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/224973",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:10",
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:10",
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/221047",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "18:00",
-      "20:40"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00",
-       "20:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione",
-     "regia": "John G. Avildsen",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/224984",
-     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/212437",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Succederà questa notte",
@@ -543,7 +491,7 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15",
        "20:45"
       ]
@@ -564,7 +512,7 @@
       "20:50"
      ],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:50"
       ]
      },
@@ -584,7 +532,145 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/smeraldo_1396/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Buddy",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Horror, Fantascienza",
+     "regia": "Casper Kelly",
+     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
+     "durata": 95,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Buddy",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Exit 8",
+     "orari": [
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
+     "regia": "Genki Kawamura",
+     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
+     "durata": 95,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-16": [
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "18:00"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "18:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "18:30",
+       "21:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Spider-Man: Brand New Day",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantastico, Fantascienza",
+     "regia": "Destin Daniel Cretton",
+     "interpreti": "Jon Bernthal, Mark Ruffalo e Zendaya",
+     "durata": 145,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "20:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:15",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "18:15",
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "orari": [
+      "18:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "18:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
+    }
+   ],
    "auto": true
   },
   {
@@ -624,18 +710,18 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Horror",
+     "genere": "Horror, Fantascienza",
      "regia": "Casper Kelly",
      "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "21:00"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
+     "scheda": "https://it.wikipedia.org/wiki/Buddy",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
@@ -643,18 +729,18 @@
       "20:50"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "20:50"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -662,18 +748,18 @@
       "18:15"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -688,7 +774,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:10",
        "21:10"
       ]
@@ -709,7 +795,7 @@
      "durata": 119,
      "anno": 1976,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:00",
        "20:40"
       ]
@@ -729,7 +815,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:00"
       ]
      },
@@ -748,7 +834,7 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:20"
       ]
      },
@@ -768,7 +854,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-15": [
+      "2026-12-16": [
        "18:15",
        "20:45"
       ]

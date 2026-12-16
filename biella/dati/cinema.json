@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15",
- "giorno_orari": "2026-12-15",
+ "aggiornato": "2026-12-16",
+ "giorno_orari": "2026-12-16",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "17:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "17:00",
@@ -28,24 +32,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
+     "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
      "interpreti": "Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:45"
+      "18:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-15": [
-       "20:45"
-      ],
       "2026-12-16": [
        "18:00",
        "21:15"
@@ -68,14 +70,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "L'Ultimo Tiziano",
@@ -83,9 +85,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ],
       "2026-12-16": [
        "21:00"
       ]
@@ -95,9 +94,9 @@
      "regia": "Valeria Parisi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
      "interpreti": "Toni Servillo",
-     "paese": "Italia",
      "durata": 75,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -165,14 +164,41 @@
    "mymovies": "https://www.mymovies.it/cinema/biella/candelo/5207/",
    "film": [
     {
-     "titolo": "I Swear",
+     "titolo": "Hundreds of Beavers",
      "orari": [],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:00"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-16": [
+       "21:00"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "18:45"
+      ],
+      "2026-12-19": [
+       "16:45",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "10:30",
+       "19:00"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
@@ -183,45 +209,56 @@
      "paese": "Regno Unito"
     },
     {
-     "titolo": "Il labirinto",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Il corsetto",
+     "orari": [],
      "giorni": {
-      "2026-12-15": [
+      "2026-12-20": [
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Louis Clichy",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "paese": "Francia, Belgio",
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas"
+    },
+    {
+     "titolo": "Nella Gioia e nel Dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ],
+      "2026-12-18": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-19": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-20": [
+       "10:30",
+       "15:30",
+       "18:15",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Horror, Fantascienza",
-     "regia": "William Cameron Menzies",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "scheda": "https://it.wikipedia.org/wiki/Il_labirinto_%28film%29",
-     "interpreti": "Richard Carlson, Veronica Hurst e Michael Pate",
-     "paese": "Stati Uniti",
-     "durata": 80,
-     "anno": 1953
-    },
-    {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "anno": 2026,
-     "paese": "Francia"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330"
     },
     {
      "titolo": "SKI - The Greatest Ski Tour of All Time",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-16": [
        "21:00"
@@ -231,6 +268,48 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "19:00"
+      ],
+      "2026-12-20": [
+       "15:15",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "paese": "Italia, Francia",
+     "durata": 103,
+     "anno": 2026
+    },
+    {
+     "titolo": "Un Topolino Sotto L’albero",
+     "orari": [],
+     "giorni": {
+      "2026-12-19": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Henrik Martin Dahlsbakken",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "scheda": "https://it.wikipedia.org/wiki/Un_topolino_sotto_l%27albero",
+     "paese": "Norvegia",
+     "durata": 80,
+     "anno": 2025
     }
    ],
    "auto": true,
@@ -267,64 +346,7 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/odeon_1645/",
-   "film": [
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-15": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-15": [
-       "16:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "18:35"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "interpreti": "Sylvester Stallone, Talia Shire e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "giorni": {
-      "2026-12-15": [
-       "18:35"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -335,7 +357,26 @@
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/verdi-d-essai_178/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-16": [
+       "21:00"
+      ]
+     },
+     "paese": "Francia"
+    }
+   ],
    "auto": true
   }
  ],
