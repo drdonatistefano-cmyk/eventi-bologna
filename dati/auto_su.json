@@ -17,7 +17,8 @@
   "2027-04-10 Il Berretto a Sonagli – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
   "2027-04-15 L'Avaro Immaginario – Teatro Comunale (Mentelocale – agenda della provincia)",
   "2027-04-18 Alice Non Canta De Andrè – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)",
-  "2027-05-08 Mai Come Ieri – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)"
+  "2027-05-08 Mai Come Ieri – Teatro Comunale di S. Gavino Monreale (Mentelocale – agenda della provincia)",
+  "2026-12-19 Weekend solidale 19 e 20 dicembre – Museo del Cavallino della Giara (Museo del Cavallino della Giara)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -53,7 +54,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 0,
+   "risultati": 2,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -80,27 +81,35 @@
     "in_guida": 0,
     "aggiunti": 18,
     "esito": "ok",
-    "secondi": 33
+    "secondi": 32
    },
    "Museo del Cavallino della Giara": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
+    "sul_sito": 1,
+    "in_guida": 1,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 5
    }
   }
  },
  "errori": [
   "arte.it: 386 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 386})",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "convalida: metropolitana)\n  errore: #19 «Bandiera»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #20 «Pupo»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #21 «Il Berretto a Sonagli»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #23 «Alice Non Canta De Andrè»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n  errore: #24 «Mai Come Ieri»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)\n"
+  "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "scartate": [],
- "data": "2026-12-16T12:04",
- "eventi_totali": 25,
+ "scartate": [
+  "#8 «Geografie Mistiche»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#11 «La Magnifica Imperfezione- Giro nel Mondo di una Palla in Volo»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#13 «Troilo e Cressida»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#16 «Contratto- Dialogo per un Rapporto di Coppia»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#18 «Resourding Concept»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#19 «Bandiera»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#21 «Il Berretto a Sonagli»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)",
+  "#23 «Alice Non Canta De Andrè»: comune sconosciuto 'Sud Sardegna' (deve essere uno dei 55 della Città metropolitana)"
+ ],
+ "data": "2026-12-16T12:20",
+ "eventi_totali": 26,
  "mostre_totali": 0
 }
