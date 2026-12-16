@@ -10,10 +10,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 6,
+   "letti": 7,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 6
+    "fuori perimetro": 7
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -39,7 +39,7 @@
   },
   "mic": {
    "regione": "regione-campania",
-   "risultati": 6,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -66,7 +66,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -80,33 +80,33 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Giornale – avellinotoday.it": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 254
+    "secondi": 242
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 5
    }
   }
  },
  "errori": [
-  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "arte.it: 7 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 7})",
   "https://www.cosedicasa.com/mostre/provincia/avellino/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/avellino/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
+  "https://www.cosedicasa.com/mostre/provincia/avellino/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:45",
+ "scartate": [],
+ "data": "2026-12-16T12:07",
  "eventi_totali": 20,
  "mostre_totali": 0
 }

@@ -10,10 +10,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 79,
+   "letti": 80,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 79
+    "fuori perimetro": 80
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -39,7 +39,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 15,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -66,28 +66,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Giornale – frosinonetoday.it": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 132
+    "secondi": 116
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 69
+    "secondi": 40
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 2,
@@ -106,14 +106,14 @@
   }
  },
  "errori": [
-  "arte.it: 79 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 79})",
+  "arte.it: 80 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 80})",
   "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "convalida: Mostre valide: 0 · tolte perché chiuse: 0 · doppioni tolti: 0\n\nERRORE: meno di 1 mostre, elenco probabilmente incompleto – niente è stato scritto.\n"
+  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:44",
+ "scartate": [],
+ "data": "2026-12-16T12:05",
  "eventi_totali": 26,
  "mostre_totali": 0
 }
