@@ -45,31 +45,13 @@
    "mymovies": "https://www.mymovies.it/cinema/matera/5355/",
    "film": [
     {
-     "titolo": "165' Mineurs",
-     "orari": [],
-     "giorni": {
-      "2026-12-17": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Fulvio Wetzl",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493",
-     "interpreti": "Franco Nero, Valeria Vaiano, Antonino Iuorio e Cosimo Fusco",
-     "durata": 165,
-     "anno": 2026
-    },
-    {
      "titolo": "Santiago - Un Cammino per Ricominciare",
      "orari": [
-      "17:30",
       "19:35",
       "21:40"
      ],
      "giorni": {
       "2026-12-16": [
-       "17:30",
        "19:35",
        "21:40"
       ]
@@ -79,9 +61,9 @@
      "regia": "Yann Samuell",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493",
      "interpreti": "Alexandra Lamy, Julien Le Berre, Maëlle Vidou e Eric Métayer",
-     "paese": "Francia",
      "durata": 102,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Francia"
     }
    ],
    "auto": true,
@@ -98,7 +80,7 @@
    "mymovies": "https://www.mymovies.it/cinema/matera/20762/",
    "film": [
     {
-     "titolo": "Nella Gioia e nel Dolore",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [],
      "giorni": {
       "2026-12-17": [
@@ -117,9 +99,11 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5357"
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5357",
+     "anno": 2026,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -467,12 +451,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
       "21:15"
      ],
      "giorni": {
       "2026-12-16": [
-       "18:00",
        "21:15"
       ],
       "2026-12-17": [
@@ -519,12 +501,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
       "21:00"
      ],
      "giorni": {
       "2026-12-16": [
-       "18:00",
        "21:00"
       ],
       "2026-12-17": [
