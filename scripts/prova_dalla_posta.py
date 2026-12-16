@@ -65,6 +65,7 @@ with tempfile.TemporaryDirectory() as d:
     ok(ms2 == [], "la mostra di Varese non entra a Milano")
 ok("applica_mostre" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica le mostre dalla posta")
 ok(D.cartella_di(os.path.join(D.CASA, "eventi.js")) == "bologna", "Bologna sta nella radice")
+ok(D.cartella_di("/tmp/qualsiasi/eventi.js") == "", "un file fuori dalla copia (prove) non è di nessuna città: la posta di Bologna non ci entra")
 ok("dalla_posta" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica gli aggiornamenti a ogni giro")
 print("TUTTO OK" if not errori else f"{len(errori)} prove fallite")
 sys.exit(1 if errori else 0)

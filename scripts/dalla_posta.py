@@ -58,6 +58,10 @@ def salva(d, f=FILE):
 def cartella_di(out):
     """«…/eventi-bologna/eventi.js» → «bologna», «…/milano/eventi.js» → «milano» (Bologna sta nella radice)."""
     d = os.path.dirname(os.path.abspath(out or "eventi.js"))
+    # 16/12/2026 (Cobra): un file scritto FUORI dalla copia (cartella temporanea delle prove) non è di nessuna città:
+    # prima contava come Bologna e gli eventi arrivati per posta (Scott Hamilton, 15/12) facevano cadere prova_verifica
+    if os.path.commonpath([os.path.normpath(d), os.path.normpath(CASA)]) != os.path.normpath(CASA):
+        return ""
     if os.path.normpath(d) == os.path.normpath(CASA) or not os.path.exists(os.path.join(CASA, os.path.basename(d))):
         return "bologna"
     return os.path.basename(d)
