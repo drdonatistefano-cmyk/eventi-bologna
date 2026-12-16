@@ -7589,6 +7589,16 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Teatro Sociale di Como",
+   "luogo": "Teatro Sociale",
+   "comune": "Como",
+   "url": "https://teatrosocialecomo.it/",
+   "metodo": "tribe",
+   "genere": "Teatro",
+   "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): cartellone ufficiale (già in guida da TicketOne, Tacco e Mentelocale: i doppioni si uniscono)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "im": [
@@ -10286,6 +10296,15 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Filatoio di Caraglio",
+   "comune": "Caraglio",
+   "url": "https://www.filatoiocaraglio.it/eventi/",
+   "metodo": "jsonld",
+   "misto": true,
+   "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): museo del setificio, concerti rari: entrano solo gli spettacoli riconoscibili",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "no": [
@@ -12989,6 +13008,16 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Fondazione Pergolesi Spontini (Jesi)",
+   "comune": "Jesi",
+   "url": "http://www.fondazionepergolesispontini.com/?ical=1",
+   "metodo": "ics",
+   "genere": "Teatro",
+   "luogo_da_evento": true,
+   "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): Teatro Pergolesi e Teatro studio Moriconi, prima nessuno spettacolo in guida",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "pu": [
@@ -13728,6 +13757,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Villa Bertelli",
+   "comune": "Forte dei Marmi",
+   "url": "https://www.villabertelli.it/",
+   "metodo": "tribe",
+   "misto": true,
+   "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): agenda mista (concerti, incontri): entrano solo gli spettacoli riconoscibili (regole_auto.genere_evento)",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
   }
  ],
  "gr": [

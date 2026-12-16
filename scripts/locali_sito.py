@@ -651,7 +651,7 @@ def leggi(c):
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
         st = (e.get("stato") or "").lower()
-        if "cancel" in st or re.search(r"(?i)\bannullat", e["titolo"]): continue
+        if "cancel" in st or "postpon" in st or "reschedul" in st or re.search(r"(?i)\bannullat", e["titolo"]): continue   # 16/12/2026: anche rinviati (schema.org EventPostponed)
         if "soldout" in st.replace(" ", "") or "sold out" in st: esaurito = True
         k = (e["data"], tit.lower())
         if k in visti: continue

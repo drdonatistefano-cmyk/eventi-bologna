@@ -60,6 +60,7 @@ STESSO_LUOGO = {
     "Teatro San Leonardo (Centro di Ricerca Musicale)": "Teatro San Leonardo",
     "Gate": "Gate Milano", "Teatro dal Verme": "Teatro Dal Verme", "EcoTeatro": "Ecoteatro",
     "Teatro Nazionale": "Teatro Nazionale Italiana Assicurazioni",
+    "Teatro Sociale di Como Como": "Teatro Sociale", "Teatro Sociale di Como": "Teatro Sociale",   # 16/12/2026: un luogo solo a Como
 }
 def unici_ok_nuova_provincia(ora, prima):
     """Un calo piccolo da pochi eventi (prima meno del doppio del minimo) non è una fonte rotta."""
@@ -114,6 +115,10 @@ def comune_dal_luogo(luogo, comuni):
     t = " " + norm(re.sub(r"\bS\.\s*ta\b", "Santa", re.sub(r"\bS\.\s*(?=[A-Z])", "San ", luogo or ""))) + " "
     trovati = [c for c in comuni if len(norm(c)) >= 4 and f" {norm(c)} " in t]
     return max(trovati, key=len) if trovati else ""
+_ROMANI = re.compile(r"(?<=\w )(Ii|Iii|Iv|Vii|Viii|Ix|Xii|Xiii|Xiv|Xv|Xvi|Xvii|Xviii|Xix|Xx|Xxi|Xxii|Xxiii)\b")
+def numeri_romani(t):
+    """16/12/2026 (Teatro Sanzio: «Riccardo Iii»): numeri romani scritti con la sola iniziale maiuscola → «Riccardo III»."""
+    return _ROMANI.sub(lambda m: m.group(1).upper(), t or "")
 
 def troppe_scartate(n_scartate, n_totale):
     """Vero se le schede scartate fanno pensare a una fonte rotta: più di 10 e più di un quarto del totale."""
@@ -183,6 +188,7 @@ def mostre(src, oggi, out):
         c = ALIAS.get((m.get("citta") or "Bologna").lower(), m.get("citta") or "Bologna")
         if c not in COMUNE: errori.append(f"{rif}: comune sconosciuto '{c}'")
         m["citta"] = c
+        m["titolo"] = numeri_romani(m.get("titolo"))   # 16/12/2026
         m["categoria"] = categoria_giusta(m.get("categoria"))
         if m.get("categoria") not in CATEGORIE: errori.append(f"{rif}: categoria '{m.get('categoria')}' non ammessa {sorted(CATEGORIE)}")
         m["ingresso"] = (m.get("ingresso") or "da verificare").lower()
@@ -290,6 +296,7 @@ def main():
         if not e.get("luogo"): errori.append(f"{rif}: manca il luogo")
         for _k in ("luogo", "artista", "descrizione", "chi"):   # 12/12/2026: «Teatro&amp;#x20;Pirandello» (Balarm, Mentelocale)
             if e.get(_k): e[_k] = _LSe.senza_entita(e[_k])
+        if e.get("artista"): e["artista"] = numeri_romani(e["artista"])   # 16/12/2026
         if e.get("luogo"): e["luogo"] = _LSe.senza_maiuscolo(e["luogo"])   # 12/12/2026: «TEATRO ZANCANARO» → «Teatro Zancanaro»
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
         e["disp"] = (e.get("disp") or "da verificare").lower()
