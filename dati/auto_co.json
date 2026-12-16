@@ -39,7 +39,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 0,
+   "risultati": 6,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,7 +55,7 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 8,
+    "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -69,7 +69,7 @@
     "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
-    "sul_sito": 5,
+    "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -80,28 +80,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Giornale – quicomo.it": {
-    "sul_sito": 3,
+    "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 31
    },
    "Club Modà": {
     "sul_sito": 6,
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 36
+    "secondi": 23
    },
    "Teatro di S. Teodoro (ex)": {
-    "sul_sito": 7,
+    "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 88
+    "secondi": 36
    },
    "Joshua Blues Club": {
     "sul_sito": 0,
@@ -115,14 +115,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 59
+    "secondi": 58
+   },
+   "Teatro Sociale di Como": {
+    "sul_sito": 0,
+    "in_guida": 20,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
    }
   }
  },
  "errori": [],
+ "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Cedric Shannon Rives & The Unlimited Praise (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
+  "Giornale – quicomo.it: Capodanno al Casinò di Campione, arriva Mietta: musica, magia e cena di gala vis (non è uno spettacolo)",
+  "Mentelocale – agenda della provincia: Musei Civici di Como (genere non riconoscibile)"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:38",
+ "scartate": [],
+ "data": "2026-12-16T12:28",
  "eventi_totali": 51,
  "mostre_totali": 6
 }
