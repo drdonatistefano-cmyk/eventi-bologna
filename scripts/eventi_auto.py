@@ -792,22 +792,14 @@ def siti_locali():
         t0 = time.time() - dt
         luogo = c.get("luogo") or c["nome"]; com = c.get("comune") or CFG["nome"]      # nome esatto della guida, non quello «più corto» simile
         n = 0
+        # 16/12/2026 (Stefano 12:48: «vedi bene la classificazione tra spettacoli mostre club ed incontri»): un teatro che
+        # ospita concerti (Don Bosco di Potenza: Piovani, Soul Legacy) li metteva fra il «Teatro»; un'agenda mista (Ciociaria
+        # Turismo) metteva l'accensione delle luci di Montecassino fra la «Pop e altra musica». Le regole della musica valgono
+        # anche per i teatri, e in un'agenda mista ciò che non si riconosce come spettacolo non entra.
         for e in evs:
-            low = (e["titolo"] + " " + e.get("categorie", "")).lower()
-            if re.search(r"stand[- ]?up|comedy|comic|cabaret", low): g, t = "Teatro", "Comicità"
-            elif re.search(r"\bdj\b|dj set|party|clubbing|\bnight\b|serata", low) and c.get("genere") != "Teatro": g, t = "Serate e club", "Serata"
-            elif re.search(r"danza|balletto|dance company", low) and c.get("genere") == "Teatro": g, t = "Teatro", "Danza"
-            elif re.search(r"\bopera\b|lirica", low) and c.get("genere") in ("Teatro", "Classica"): g, t = "Teatro", "Opera"
-            elif c.get("misto") and re.search(r"musical", low): g, t = "Teatro", "Musical"
-            elif c.get("misto") and re.search(r"gospel|tribut|cover band|zampogn", low): g, t = "Pop e altra musica", TIPO_G.get("Pop e altra musica", "")   # 7/12: non è classica
-            elif c.get("misto") and re.search(r"pianofort|violin|violoncell|orchestra|filarmonic|quartett|\btrio\b|ensemble|sinfoni|concerto|musicisti|academy|conservatorio", low): g, t = "Classica", TIPO_G.get("Classica", "")
-            elif c.get("misto") and re.search(r"\bballett|schiaccianoci", low + " " + (e.get("descrizione") or "")[:200].lower()): g, t = "Teatro", "Danza"   # 14/12/2026: agende miste (mentelocale); anche la prima frase della scheda
-            elif c.get("misto") and re.search(r"\bspettacol|commedi|monolog|\bregia\b|\bprosa\b|teatral", low + " " + (e.get("descrizione") or "")[:200].lower()): g, t = "Teatro", "Prosa"   # 14/12/2026: idem, le commedie non sono «musica»
-            elif c.get("misto") and re.search(r"pink floyd|tribute|queen|beatles|rock", low): g, t = "Rock", TIPO_G.get("Rock", "")
-            elif e.get("genere"): g = e["genere"]; t = e.get("tipo_genere") or TIPO_G.get(g, "")   # 14/12/2026: genere scritto dalla fonte (tipo delle schede Citynews)
-            elif c.get("genere"): g = c["genere"]; t = c.get("tipo") or TIPO_G.get(g, "")
-            elif (e["ora"] or "") >= "23:00": g, t = "Serate e club", "Serata"
-            else: g = genere_mb(e["titolo"]) or "Pop e altra musica"; t = TIPO_G[g]
+            gt = RA.genere_evento(c, e, TIPO_G, genere_mb)   # 16/12/2026: regole in regole_auto.genere_evento (con la prova)
+            if isinstance(gt, str): R.setdefault("non_spettacoli", []).append(f"{c['nome']}: {e['titolo'][:80]} ({gt})"); continue
+            g, t = gt
             bl = e["biglietti"]
             x = nuovo(e["titolo"], e["data"], e["fino"], e["ora"] or "n.d.", e.get("luogo") or luogo, e.get("comune") or com, g, t, bl,
                       "sold out" if e["esaurito"] else ("disponibile" if bl else "da verificare"), e["fonte"] or (c["url"] if isinstance(c["url"], str) else c["url"][0]))

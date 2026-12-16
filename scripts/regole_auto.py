@@ -355,3 +355,52 @@ def titolo_mostra(t):
     t2 = re.sub(r'^[«"“]\s*(.+?)\s*[»"”]$', r"\1", t2.strip())
     t2 = t2 if len(t2) >= 4 else t
     return t2[0] + t2[1:].lower() if t2.isupper() and len(t2) > 4 else t2   # «LA FORMA DEL PENSIERO» → «La forma del pensiero»
+
+
+# 16/12/2026 (Stefano 12:48: «vedi bene la classificazione tra spettacoli mostre club ed incontri, fai un supplemento di
+# verifiche»): nei calendari dei luoghi trovati col percorso inverso ci sono anche cose che non sono spettacoli né mostre:
+# luci di Natale (Montecassino «si illumina»), campi per bambini, gite, laboratori, corsi, turni di ingresso al museo,
+# giorni di chiusura, biglietti in vendita, escursioni. Non entrano negli Spettacoli.
+NON_SPETTACOLO = re.compile(
+    r"(?i)\bsi illumin|\billuminazion|luminari[ae]|luci d.artista|natale di luce|presep[ei]|villaggio di babbo|mercatin|"
+    r"mostra[- ]mercato|\bcamp(?:us|i|o) (?:natalizi|estiv|invernal)|campi natalizi|\bgita\b|gita scolastica|laborator|"
+    r"\bcors[oi]\b|prenotazione ingresso|\bè chius[oa]\b|museo chiuso|acquista (?:il )?bigliett|\bescursion|\btrek\b|"
+    r"glacier tour|degustazion|\bcena\b|\bpranzo\b|colazione al museo|visit[ae] guidat|\bmessa\b|assemblea|riunione")
+
+
+def non_spettacolo(titolo, descrizione=""):
+    """Vero se il titolo dice che non è uno spettacolo (concerto, teatro, danza, serata)."""
+    t = titolo or ""
+    if re.search(r"(?i)\bconcert|\bspettacol|\bteatr|\bdanza\b|\bballetto|\bmusical\b|\bgospel\b", t):
+        return False   # «Concerto di Natale», «Spettacolo per le scuole» restano spettacoli
+    return bool(NON_SPETTACOLO.search(t))
+
+
+def genere_evento(c, e, TIPO_G, genere_mb):
+    """16/12/2026 (Stefano 12:48: «vedi bene la classificazione»): genere e tipo di uno spettacolo letto dal calendario di un
+    luogo (dati/locali_sito.json, scripts/locali_sito.py). Restituisce (genere, tipo), oppure una stringa col motivo se non è
+    uno spettacolo. Un teatro che ospita concerti li mette nella musica (prima: «Teatro»); un'agenda mista non indovina il
+    genere di ciò che non si riconosce (prima: «Pop e altra musica» per le luci di Montecassino)."""
+    mus = c.get("misto") or c.get("genere") == "Teatro"
+    low = (e["titolo"] + " " + e.get("categorie", "")).lower()
+    d200 = low + " " + (e.get("descrizione") or "")[:200].lower()
+    dlow = low + " " + (e.get("descrizione") or "")[:300].lower()
+    if non_spettacolo(e["titolo"], e.get("descrizione") or ""): return "non è uno spettacolo"
+    if re.search(r"stand[- ]?up|comedy|comic|cabaret", low): return "Teatro", "Comicità"
+    if re.search(r"\bdj\b|dj set|party|clubbing|\bnight\b|serata", low) and c.get("genere") != "Teatro": return "Serate e club", "Serata"
+    if re.search(r"danza|balletto|dance company", low) and c.get("genere") == "Teatro": return "Teatro", "Danza"
+    if re.search(r"\bopera\b|lirica", low) and c.get("genere") in ("Teatro", "Classica"): return "Teatro", "Opera"
+    if mus and re.search(r"musical", low): return "Teatro", "Musical"
+    if mus and re.search(r"gospel|tribut|cover band|zampogn", low): return "Pop e altra musica", TIPO_G.get("Pop e altra musica", "")   # 7/12: non è classica
+    if mus and re.search(r"pianofort|violin|violoncell|orchestra|filarmonic|quartett|\btrio\b|ensemble|sinfoni|concerto|musicisti|academy|conservatorio", low): return "Classica", TIPO_G.get("Classica", "")
+    if c.get("misto") and re.search(r"\bballett|schiaccianoci", d200): return "Teatro", "Danza"   # 14/12/2026: agende miste (mentelocale)
+    if c.get("misto") and re.search(r"\bspettacol|commedi|monolog|\bregia\b|\bprosa\b|teatral", d200): return "Teatro", "Prosa"   # 14/12/2026: le commedie non sono «musica»
+    if mus and re.search(r"pink floyd|tribute|queen|beatles|rock", low): return "Rock", TIPO_G.get("Rock", "")
+    if mus and re.search(r"\bjazz\b|\bblues\b|\bsoul\b|\bfunk\b|swing", low): return "Jazz", TIPO_G.get("Jazz", "")
+    if e.get("genere"): return e["genere"], e.get("tipo_genere") or TIPO_G.get(e["genere"], "")   # 14/12/2026: genere scritto dalla fonte (Citynews)
+    if c.get("misto") and not re.search(r"\blive\b|dal vivo|in concerto|\bband\b|cantautor|cantant|musica|music\b|\bdj\b|serata|tour\b|recital", dlow):
+        return "genere non riconoscibile"   # 16/12/2026: agenda mista, nessun segno di spettacolo: fuori, e si scrive
+    if c.get("genere"): return c["genere"], c.get("tipo") or TIPO_G.get(c["genere"], "")
+    if (e.get("ora") or "") >= "23:00": return "Serate e club", "Serata"
+    g = genere_mb(e["titolo"]) or "Pop e altra musica"
+    return g, TIPO_G[g]
