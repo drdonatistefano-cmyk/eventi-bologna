@@ -103,6 +103,42 @@ def pulisci_url(u):
     u = re.sub(r"[?&]utm_[^#]*", "", u)
     return u if re.match(r"^https://", u) else ""
 
+# 16/12/2026 (Stefano 12:48: «è gravissimo che vada male un aggiornamento di Events… affinché non accada mai più»): una
+# scheda sbagliata (comune fuori perimetro, categoria scritta in altro modo) fermava TUTTA la provincia: Milano e Sud Sardegna
+# ferme dal 14/12 per una scheda ciascuna, Imperia e Sassari per una categoria. Ora la scheda sbagliata si scarta e si scrive
+# («scartata: …»), il resto si pubblica. Si ferma tutto solo se le scartate sono tante (la fonte è cambiata davvero).
+def troppe_scartate(n_scartate, n_totale):
+    """Vero se le schede scartate fanno pensare a una fonte rotta: più di 10 e più di un quarto del totale."""
+    return n_scartate > 10 and n_scartate * 4 > max(1, n_totale)
+
+CAT_ALIAS = {"installazioni": "Arte contemporanea e installazioni", "installazione": "Arte contemporanea e installazioni",
+             "arte contemporanea": "Arte contemporanea e installazioni", "contemporanea": "Arte contemporanea e installazioni",
+             "archeologia": "Storia e archeologia", "storia": "Storia e archeologia", "storia e archeologia": "Storia e archeologia",
+             "design": "Design e moda", "moda": "Design e moda", "disegno": "Disegno, grafica e illustrazione",
+             "grafica": "Disegno, grafica e illustrazione", "illustrazione": "Disegno, grafica e illustrazione",
+             "fumetto": "Disegno, grafica e illustrazione", "scienza": "Scienza e tecnica", "tecnica": "Scienza e tecnica",
+             "cinema": "Cinema e spettacolo", "foto": "Fotografia", "fotografia": "Fotografia", "pittura": "Pittura",
+             "scultura": "Scultura", "immersiva": "Esperienze immersive", "esperienze immersive": "Esperienze immersive"}
+
+def categoria_giusta(c):
+    """La categoria ammessa che corrisponde a quella scritta dalla fonte («Installazioni» → «Arte contemporanea e
+    installazioni»); se non corrisponde a nessuna resta com'è (e la scheda si scarta)."""
+    c = (c or "").strip()
+    if c in CATEGORIE: return c
+    return CAT_ALIAS.get(c.lower(), c)
+
+def aperte_prima(out, campo):
+    """Quante schede ancora aperte oggi c'erano nel file pubblicato (per riconoscere un crollo della fonte)."""
+    try:
+        t = open(out, encoding="utf-8").read().strip()
+        t = t[t.index("{"): t.rindex("}") + 1].replace("<\\/", "</")
+        lst = json.loads(t).get("eventi" if campo == "fino" else "mostre", [])
+    except Exception:   # muto: file assente o illeggibile = nessuna scheda di prima
+        return 0
+    oggi = datetime.date.today().isoformat()
+    if "--oggi" in sys.argv: oggi = sys.argv[sys.argv.index("--oggi") + 1]
+    return sum(1 for x in lst if isinstance(x, dict) and ((x.get(campo) or x.get("data") or "") >= oggi))
+
 CATEGORIE = {"Pittura", "Scultura", "Fotografia", "Arte contemporanea e installazioni", "Disegno, grafica e illustrazione", "Design e moda", "Cinema e spettacolo", "Storia e archeologia", "Scienza e tecnica", "Esperienze immersive"}
 CAMPI_M = ["id","titolo","sede","citta","inizio","fine","categoria","descrizione","ingresso","orari","fonte","sito","biglietti","biglietti_tipo"]
 
@@ -121,7 +157,10 @@ def mostre(src, oggi, out):
         ev = _POSTA.applica_mostre(ev, out)
     except Exception as _e:
         print(f"  avviso: mostre dalla posta non applicate ({type(_e).__name__})")
+    scarti, n_scartate = [], 0
     for i, m in enumerate(ev):
+        if errori:   # 16/12/2026: la scheda di prima aveva errori: si scarta lei sola
+            scarti += errori; errori.clear(); n_scartate += 1
         m = {k: (v.strip() if isinstance(v, str) else v) for k, v in m.items() if k in CAMPI_M}
         rif = f"{m.get('id') or '#'+str(i)} «{m.get('titolo','?')}»"
         if not m.get("titolo"): errori.append(f"{rif}: manca il titolo")
@@ -136,6 +175,7 @@ def mostre(src, oggi, out):
         c = ALIAS.get((m.get("citta") or "Bologna").lower(), m.get("citta") or "Bologna")
         if c not in COMUNE: errori.append(f"{rif}: comune sconosciuto '{c}'")
         m["citta"] = c
+        m["categoria"] = categoria_giusta(m.get("categoria"))
         if m.get("categoria") not in CATEGORIE: errori.append(f"{rif}: categoria '{m.get('categoria')}' non ammessa {sorted(CATEGORIE)}")
         m["ingresso"] = (m.get("ingresso") or "da verificare").lower()
         if m["ingresso"] not in ("gratuito", "a pagamento", "da verificare"): avvisi.append(f"{rif}: ingresso '{m['ingresso']}' → da verificare"); m["ingresso"] = "da verificare"
@@ -149,7 +189,10 @@ def mostre(src, oggi, out):
         m["descrizione"] = _TX.chiudi(m.get("descrizione"))   # 8/12/2026: mai a metà frase (scripts/testi.py)
         if not m.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         for k in CAMPI_M: m.setdefault(k, "")
+        if errori: continue   # 16/12/2026: scartata al giro dopo (sopra), non entra
         ok.append({k: m[k] for k in CAMPI_M})
+    if errori: scarti += errori; errori.clear(); n_scartate += 1
+    if troppe_scartate(n_scartate, len(ev)): errori = scarti
     visti, unici = set(), []
     for m in ok:
         k = (norm(m["titolo"]), norm(m["sede"]))
@@ -164,10 +207,14 @@ def mostre(src, oggi, out):
     for x in avvisi[:40]: print("  avviso:", x)
     if errori:
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:"); [print("  errore:", x) for x in errori]; sys.exit(1)
+    for x in scarti: print("  scartata:", x)
+    if scarti: print(f"Mostre scartate: {n_scartate} (le altre si scrivono)")
     # 28/11/2026: --minimo N per le province nuove con poche mostre vere (Forlì-Cesena ne ha 3): si scrive solo a mano, mai nei flussi
     # 9/12/2026 (Stefano 19:06: «nessun numero minimo, cerca quelli che ci sono»): basta una mostra valida per scrivere
     min_m = int(sys.argv[sys.argv.index("--minimo") + 1]) if "--minimo" in sys.argv else 1
-    if len(unici) < min_m: print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
+    # 16/12/2026: Brindisi mostrava dall'11/12 una «mostra» già chiusa perché, chiuse tutte, il file non si riscriveva più. Il
+    # minimo ferma solo un crollo (c'erano mostre aperte e ora nessuna); se sono solo chiuse si scrive l'elenco vuoto.
+    if len(unici) < min_m and ("--minimo" in sys.argv or aperte_prima(out, "fine") >= 1): print(f"\nERRORE: meno di {min_m} mostre, elenco probabilmente incompleto – niente è stato scritto."); sys.exit(1)
     import descrizioni_gemelle as _GMm   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le mostre
     print(f"Mostre completate a mano: {_GMm.applica_sezione(unici, 'Mostre', 'titolo')}")
     blob = json.dumps({"aggiornato": oggi, "mostre": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -193,7 +240,10 @@ def main():
         print(f"  avviso: aggiornamenti dalla posta non applicati ({type(_e).__name__})")
     errori, avvisi = [], []
     puliti, passati, privati = [], 0, 0
+    scarti, n_scartate = [], 0
     for i, e in enumerate(ev):
+        if errori:   # 16/12/2026: la scheda di prima aveva errori: si scarta lei sola, non la provincia
+            scarti += errori; errori.clear(); n_scartate += 1
         if not isinstance(e, dict): errori.append(f"riga {i}: non è un oggetto"); continue
         e = {k: (v.strip() if isinstance(v, str) else v) for k, v in e.items() if k in CAMPI or k == "giorno"}
         e.pop("giorno", None)
@@ -264,7 +314,10 @@ def main():
         if not e.get("descrizione"): avvisi.append(f"{rif}: senza descrizione")
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
+        if errori: continue   # 16/12/2026: scartata al giro dopo (sopra)
         puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
+    if errori: scarti += errori; errori.clear(); n_scartate += 1
+    if troppe_scartate(n_scartate, len(ev)): errori = scarti
     # doppioni: stesso inizio + stesso titolo + stesso luogo
     visti, unici, doppi = {}, [], 0
     stessi = {}   # (data, luogo) → schede già tenute, per i titoli scritti in modo diverso
@@ -325,6 +378,8 @@ def main():
         print(f"\n{len(errori)} ERRORI – niente è stato scritto:")
         for x in errori: print("  errore:", x)
         sys.exit(1)
+    for x in scarti: print("  scartata:", x)
+    if scarti: print(f"Eventi scartati: {n_scartate} (gli altri si scrivono)")
     # 9/12/2026 (Stefano 19:06: nessun numero minimo): il minimo protegge solo da una fonte rotta, cioè da un crollo rispetto
     # a quello che c'era (Bologna da 400 a 12). Una provincia nuova con pochi spettacoli veri (Siena: 4) si scrive.
     try:
@@ -333,7 +388,7 @@ def main():
         _prima = 0
     if len(unici) < MINIMO and _prima >= MINIMO and not unici_ok_nuova_provincia(len(unici), _prima):
         print(f"\nERRORE: meno di {MINIMO} eventi (prima {_prima}), probabilmente l'elenco è incompleto – niente è stato scritto."); sys.exit(1)
-    if not unici and _prima:
+    if not unici and aperte_prima(out, "fino"):   # 16/12/2026: solo se c'erano eventi ancora da venire
         print("\nERRORE: nessun evento (prima ce n'erano): fonte probabilmente rotta – niente è stato scritto."); sys.exit(1)
     blob = json.dumps({"aggiornato": oggi, "eventi": unici}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     open(out, "w", encoding="utf-8").write("window.EVENTI_DATA=" + blob + ";\n")

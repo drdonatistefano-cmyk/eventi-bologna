@@ -110,4 +110,6 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           F=$(cat /tmp/citta_fallite.txt 2>/dev/null || true)
-          case " $F " in *" bo "*|*" mi "*) bash scripts/allarme.sh "Eventi automatici: errore" "La lettura automatica non ha completato: $F (vedi il flusso «Eventi e mostre automatici» e dati/auto_<sigla>.json). I dati già pubblicati restano invariati.";; esac
+          # 16/12/2026 (Stefano 12:48: «gravissimo… non accada mai più»): l'allarme vale per ogni provincia accesa, non solo
+          # Bologna e Milano (Sud Sardegna, Imperia, Sassari, Brindisi erano ferme in silenzio)
+          if [ -n "$(echo $F)" ]; then bash scripts/allarme.sh "Eventi automatici: provincia non aggiornata" "Non aggiornate in questo giro: $F (vedi il flusso «Eventi e mostre automatici» e dati/auto_<sigla>.json, voce «errori»). I dati già pubblicati di queste province restano quelli di prima: correggere prima del giro successivo."; fi

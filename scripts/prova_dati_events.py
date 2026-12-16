@@ -70,7 +70,10 @@ with tempfile.TemporaryDirectory() as t:
     json.dump({"eventi": futuri + [dict(base, id="", data="2026-13-45", artista="Data sbagliata ZZ")]}, open(src, "w"), ensure_ascii=False)
     r2 = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py"), src, "--oggi", OGGI, "--out", out2],
                         cwd=t, capture_output=True, text=True, timeout=300)
-    prova("aggiorna: con un errore esce con 1 e non scrive niente", r2.returncode == 1 and not os.path.exists(out2))
+    # 16/12/2026 (Stefano 12:48, prova_aggiornamento_mai_fermo.py): una scheda sbagliata si scarta da sola, il resto si scrive
+    prova("aggiorna: una scheda con un errore si scarta, le altre si scrivono", r2.returncode == 0 and os.path.exists(out2)
+          and "Data sbagliata ZZ" not in open(out2, encoding="utf-8").read() and "scartata:" in r2.stdout)
+    out2 = os.path.join(t, "nuova.js")   # la provincia nuova qui sotto parte da un file che non c'è
     prova("aggiorna: l'errore si legge", "data non valida" in r2.stdout)
     # troppo pochi eventi (elenco incompleto) → niente scritto
     # 11/12/2026: dal 9/12 (Stefano 19:06, «nessun numero minimo») il freno vale solo per un CROLLO rispetto alla guida che

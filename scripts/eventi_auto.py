@@ -1003,6 +1003,8 @@ if not PROVA:
             json.dump([e for e in ev if not any(e is x for x in DAI_CARTELLONI)], open(tmp_e, "w"), ensure_ascii=False)
             p = subprocess.run([sys.executable, os.path.join(QUI, "aggiorna.py")] + args + cc, capture_output=True, text=True)
         print(p.stdout[-1500:])
+        # 16/12/2026: le schede scartate una per una (fuori perimetro, categoria sconosciuta) restano scritte qui, da guardare
+        R.setdefault("scartate", []).extend(x.strip()[len("scartata: "):][:300] for x in p.stdout.splitlines() if x.strip().startswith("scartata: "))
         if p.returncode: ok = False; R["errori"].append("convalida: " + p.stdout[-600:])
     os.chdir(RADICE)
     if GEN_NUOVI[0]: json.dump(GEN, open(GFILE, "w"), ensure_ascii=False, indent=1)
