@@ -1830,10 +1830,11 @@ function dintorni(comune,x0){
      mangiare riduci il filtro a 3 km per entrambi»): se il luogo ha il suo punto preciso, Dinners e Places aprono quello che
      c'è entro 3 km da lì, in ordine di distanza (#vicino=lat,lon,3,nome); se no, il comune */
   if(x0)setTimeout(function(){coordinate().then(function(){var q=puntoLuogo(x0);if(!q)return;
-    var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",3,"+encodeURIComponent(x0.luogo);
-    [["ddin","https://achdinners.com/","Dove mangiare"],["dpla","https://achplaces.com/","Cosa vedere"]].forEach(function(v){
-      var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro 3 km";
-      a.setAttribute("aria-label",v[2]+" entro 3 km da "+x0.luogo)})}).catch(function(){})},0);
+    /* 16/12/2026 (Stefano 15/12 21:40, chat Dinners: «riduci a 2 km»): «Dove mangiare» entro 2 km, «Cosa vedere» resta a 3 km */
+    [["ddin","https://achdinners.com/","Dove mangiare",2],["dpla","https://achplaces.com/","Cosa vedere",3]].forEach(function(v){
+      var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+"#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+","+v[3]+","+encodeURIComponent(x0.luogo);
+      var sm=a.querySelector("small");if(sm)sm.textContent="entro "+v[3]+" km";
+      a.setAttribute("aria-label",v[2]+" entro "+v[3]+" km da "+x0.luogo)})}).catch(function(){})},0);
   return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
   var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];

@@ -240,7 +240,11 @@ def centro(comune, prov):
         # risponde col comune vero (confine o centro abitato), non la prima che risponde
         r = []
         for q in (f"{comune}, provincia di {prov}", f"{comune}, città metropolitana di {prov}", f"{comune}, {prov}", f"{comune}, Italia"):
-            r = [x for x in (nominatim(q) or []) if x["classe"] in ("boundary", "place")]
+            # 16/12/2026 (chat Dinners): «Trieste, città metropolitana di Trieste» rispondeva col quartiere Trieste di Roma e il
+            # centro di Trieste finiva a Roma (tutti i luoghi di Trieste «fuori dal comune»): un risultato che dice un altro
+            # comune non è il centro di questo
+            r = [x for x in (nominatim(q) or []) if x["classe"] in ("boundary", "place")
+                 and (not x.get("comune") or stesso_comune(x["comune"], comune))]
             if r:
                 break
         _centri[k] = (r[0]["lat"], r[0]["lon"]) if r else None
@@ -250,6 +254,13 @@ def centro(comune, prov):
 def dentro(p, comune, prov):
     c = centro(comune, prov)
     return c is None or km(p, c) <= RAGGIO.get(comune, 9)
+
+
+def vecchio_buono(p, comune, prov):
+    """16/12/2026 (chat Dinners): un punto di un giro di prima si tiene solo se cade ancora dentro il comune. Prima si teneva
+    sempre, e un errore restava per sempre: «Chiesa del Carmine Alessandria» stava ad Alessandria della Rocca (Sicilia,
+    911 km), presa una volta perché «alessandria della rocca» comincia con «alessandria»."""
+    return dentro((p[0], p[1]), comune, prov)
 
 
 TIPI_SPETTACOLO = {"theatre", "cinema", "arts_centre", "museum", "gallery", "library", "concert_hall"}
@@ -604,7 +615,7 @@ def main():
                 p = overture(luogo, comune, prov, k)         # 9/12/2026: altra strada, Overture Maps
             if p is None:
                 p = punto_cercato(chiave, comune, prov)      # 9/12/2026: altra strada, il punto letto sulla mappa
-            if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo":
+            if p is None and (vecchio.get(chiave) or [None, None, ""])[2] == "luogo" and vecchio_buono(vecchio[chiave], comune, prov):
                 p = vecchio[chiave]                          # il punto preciso trovato in un giro di prima
             if p is None:
                 cc = centro(comune, prov)
