@@ -360,12 +360,14 @@ def titolo_mostra(t):
 # 16/12/2026 (Stefano 12:48: «vedi bene la classificazione tra spettacoli mostre club ed incontri, fai un supplemento di
 # verifiche»): nei calendari dei luoghi trovati col percorso inverso ci sono anche cose che non sono spettacoli né mostre:
 # luci di Natale (Montecassino «si illumina»), campi per bambini, gite, laboratori, corsi, turni di ingresso al museo,
-# giorni di chiusura, biglietti in vendita, escursioni. Non entrano negli Spettacoli.
+# giorni di chiusura, biglietti in vendita, escursioni, sfilate di carnevale. Non entrano negli Spettacoli.
+# 16/12/2026 (lettura di prova): «cena» da sola toglieva due commedie dell'ATCL («Indovina chi viene a cena», «Cena con
+# sorpresa»): restano solo «cena di gala» e «cena a buffet»; «corso» solo se è un corso di qualcosa.
 NON_SPETTACOLO = re.compile(
     r"(?i)\bsi illumin|\billuminazion|luminari[ae]|luci d.artista|natale di luce|presep[ei]|villaggio di babbo|mercatin|"
     r"mostra[- ]mercato|\bcamp(?:us|i|o) (?:natalizi|estiv|invernal)|campi natalizi|\bgita\b|gita scolastica|laborator|"
-    r"\bcors[oi]\b|prenotazione ingresso|\bè chius[oa]\b|museo chiuso|acquista (?:il )?bigliett|\bescursion|\btrek\b|"
-    r"glacier tour|degustazion|\bcena\b|\bpranzo\b|colazione al museo|visit[ae] guidat|\bmessa\b|assemblea|riunione")
+    r"\bcors[oi] (?:di|base|avanzat|intensiv|online)\b|\bcorso mascherato|prenotazione ingresso|\bè chius[oa]\b|museo chiuso|acquista (?:il )?bigliett|\bescursion|\btrek\b|"
+    r"glacier tour|degustazion|cena di gala|cena a buffet|colazione al museo|visit[ae] guidat|\bmessa\b|assemblea|riunione")
 
 
 def non_spettacolo(titolo, descrizione=""):

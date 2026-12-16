@@ -29,7 +29,7 @@ misto = {"nome": "Agenda", "misto": True}
 for t in ["Montecassino si illumina: torna “Natale di luce”", "Campi natalizi 2026", "Gita scolastica Agenzia VIC",
           "ACQUISTA BIGLIETTO SAB 19/12/2026", "25 dicembre: il Museo è chiuso", "Ötzi Glacier Tour im Vorwinter",
           "Prenotazione ingresso Museo Villa Bernasconi - ore 10", "Aspettando il Natale 2026 – Mostra mercato dell'artigianato",
-          "42° Corso Alpinismo 2027", "CENA PRESSO CASA SANLANFRANCO"]:
+          "42° Corso di Alpinismo 2027", "Capodanno al Casinò, cena di gala"]:
     prova(f"non è uno spettacolo: «{t}»", isinstance(g(t, misto), str) and isinstance(g(t, teatro), str))
 # restano spettacoli
 prova("«Concerto di Natale» resta uno spettacolo", g("Concerto di Natale", teatro) == ("Classica", "Concerto"))
@@ -40,6 +40,9 @@ prova("«Pink Floyd 50°» al planetario è rock", g("Pink Floyd 50° The Dark S
 prova("agenda mista: un titolo senza segni di spettacolo non entra", g("Dialoghi d'anima", misto) == "genere non riconoscibile")
 prova("agenda mista: «concerto dal vivo» nella descrizione entra", not isinstance(g("Silvana Arata", misto, "Concerto dal vivo per voce e pianoforte."), str))
 prova("agenda mista: una commedia entra come Teatro", g("La locandiera", misto, "Commedia in due atti.")[0] == "Teatro")
+prova("«Indovina Chi Viene a Cena» (ATCL) resta uno spettacolo", not RA.non_spettacolo("Indovina Chi Viene a Cena"))
+prova("«Cena con Sorpresa» (ATCL) resta uno spettacolo", not RA.non_spettacolo("Cena con Sorpresa"))
+prova("una sfilata di carnevale non è uno spettacolo", RA.non_spettacolo("3° corso mascherato del Carnevale di Viareggio"))
 # numeri romani
 prova("«Riccardo Iii» → «Riccardo III»", A.numeri_romani("Riccardo Iii") == "Riccardo III")
 prova("«Vi aspettiamo» resta com'è", A.numeri_romani("Vi aspettiamo") == "Vi aspettiamo")
