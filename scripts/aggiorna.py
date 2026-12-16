@@ -107,6 +107,14 @@ def pulisci_url(u):
 # scheda sbagliata (comune fuori perimetro, categoria scritta in altro modo) fermava TUTTA la provincia: Milano e Sud Sardegna
 # ferme dal 14/12 per una scheda ciascuna, Imperia e Sassari per una categoria. Ora la scheda sbagliata si scarta e si scrive
 # («scartata: …»), il resto si pubblica. Si ferma tutto solo se le scartate sono tante (la fonte è cambiata davvero).
+def comune_dal_luogo(luogo, comuni):
+    """16/12/2026 (Sud Sardegna ferma: Mentelocale scrive come comune il nome della provincia, «Sud Sardegna», che non è un
+    comune): se il nome del luogo contiene il nome di un comune della provincia («Teatro Comunale di S. Gavino Monreale»),
+    vale quello. «S.» e «S.ta» si leggono «San» e «Santa»; vince il nome più lungo. Altrimenti stringa vuota."""
+    t = " " + norm(re.sub(r"\bS\.\s*ta\b", "Santa", re.sub(r"\bS\.\s*(?=[A-Z])", "San ", luogo or ""))) + " "
+    trovati = [c for c in comuni if len(norm(c)) >= 4 and f" {norm(c)} " in t]
+    return max(trovati, key=len) if trovati else ""
+
 def troppe_scartate(n_scartate, n_totale):
     """Vero se le schede scartate fanno pensare a una fonte rotta: più di 10 e più di un quarto del totale."""
     return n_scartate > 10 and n_scartate * 4 > max(1, n_totale)
@@ -274,7 +282,7 @@ def main():
         if _lu in _CDL.get("fuori", ()): avvisi.append(f"{rif}: luogo fuori provincia ({_lu}), tolto"); continue
         c = _CDL.get("comune", {}).get(_lu, c)
         if c not in COMUNE:
-            m = [x for x in COMUNE if norm(x) == norm(c)]
+            m = [x for x in COMUNE if norm(x) == norm(c)] or [x for x in [comune_dal_luogo(_lu, COMUNE)] if x]   # 16/12/2026
             if m: c = m[0]
             else: errori.append(f"{rif}: comune sconosciuto '{c}' (fuori dal perimetro: {', '.join(COMUNE)})" if ZONE is ZONE_MI else f"{rif}: comune sconosciuto '{c}' (deve essere uno dei 55 della Città metropolitana)")
         e["citta"] = c

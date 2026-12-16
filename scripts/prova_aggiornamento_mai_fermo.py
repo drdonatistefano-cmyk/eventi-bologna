@@ -65,6 +65,14 @@ with tempfile.TemporaryDirectory() as t:
     r, x = gira(t, [ev(i, "Bologna") for i in range(20)] + [ev(f"x{i}", "Atlantide") for i in range(15)], [], "bo2.js")
     prova("tante schede sbagliate (fonte cambiata): niente si scrive", r.returncode == 1 and not x)
 
+# 7. Sud Sardegna (16/12): comune scritto come «Sud Sardegna»; il comune giusto si legge nel nome del luogo
+with tempfile.TemporaryDirectory() as t:
+    e1 = dict(ev("Pupo", "Sud Sardegna"), luogo="Teatro Comunale di S. Gavino Monreale")
+    e2 = dict(ev("Bandiera", "Sud Sardegna"), luogo="Auditorium Senza Comune")
+    r, x = gira(t, [e1, e2] + [ev(i, "Carbonia") for i in range(5)], ["--citta", "su"], "su.js")
+    prova("«Teatro Comunale di S. Gavino Monreale» → comune San Gavino Monreale", r.returncode == 0 and '"citta":"San Gavino Monreale"' in x)
+    prova("un luogo senza comune riconoscibile si scarta da solo", "Concerto Bandiera" not in x and "Concerto 4" in x)
+
 # 6. il controllo delle città vede un file che l'ultimo giro automatico non ha riscritto
 sys.path.insert(0, os.path.join(R, "scripts"))
 import controlla_citta as CC
