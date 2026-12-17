@@ -1,376 +1,111 @@
 [
  {
-  "nome": "TicketOne teatro Crotone",
-  "passi": [
-   {
-    "url": "https://www.ticketone.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.ticketone.it/cityd/crotone-1341/teatro-58/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Vivaticket ricerca Campobasso",
-  "passi": [
-   {
-    "url": "https://www.vivaticket.com/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.vivaticket.com/it/ricerca?q=campobasso",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "teatro.it Crotone",
-  "passi": [
-   {
-    "url": "https://www.teatro.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.teatro.it/spettacoli/crotone",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Eventbrite Teramo",
+  "nome": "Eventbrite robots /d/",
   "passi": [
    {
     "url": "https://www.eventbrite.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
+    "cerca": "/d/",
+    "volte": 4
+   }
+  ]
+ },
+ {
+  "nome": "Eventbrite Crotone arti",
+  "passi": [
    {
-    "url": "https://www.eventbrite.it/d/italy--teramo/events/",
-    "cerca": "\"@type\"",
+    "url": "https://www.eventbrite.it/d/italy--crotone/arts--events/",
+    "cerca": "\"startDate\"",
     "volte": 2
    }
   ]
  },
  {
-  "nome": "Rockol concerti Campobasso",
+  "nome": "Eventbrite Campobasso tutti",
   "passi": [
    {
-    "url": "https://www.rockol.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.rockol.it/concerti-campobasso-p-79zdg4mkd0b",
-    "cerca": "\"@type\"",
+    "url": "https://www.eventbrite.it/d/italy--campobasso/all-events/",
+    "cerca": "\"startDate\"",
     "volte": 2
    }
   ]
  },
  {
-  "nome": "Mentelocale Campobasso",
+  "nome": "Mentelocale Campobasso struttura",
   "passi": [
-   {
-    "url": "https://www.mentelocale.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
    {
     "url": "https://www.mentelocale.it/campobasso/",
-    "cerca": "\"@type\"",
-    "volte": 2
+    "cerca": "dicembre",
+    "volte": 3
    }
   ]
  },
  {
-  "nome": "Comune Teramo eventi (Municipium)",
+  "nome": "Visit Molise eventi struttura",
   "passi": [
-   {
-    "url": "https://www.comune.teramo.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.teramo.it/eventi",
-    "cerca": "evento",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Love VdA eventi Aosta",
-  "passi": [
-   {
-    "url": "https://www.lovevda.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.lovevda.it/it/risultati-di-ricerca/eventi-e-manifestazioni-53/aosta/362",
-    "cerca": "Aosta |",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Calabria Straordinaria eventi",
-  "passi": [
-   {
-    "url": "https://calabriastraordinaria.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://calabriastraordinaria.it/eventi",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Fondazione Toscana Spettacolo calendario",
-  "passi": [
-   {
-    "url": "https://www.toscanaspettacolo.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.toscanaspettacolo.it/calendario/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "AMAT Marche calendario",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.amatmarche.net/calendario/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "ATER Emilia-Romagna",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.ater.emr.it/it/calendario",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Teatro Pubblico Pugliese",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicopugliese.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.teatropubblicopugliese.it/calendario/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Piemonte dal Vivo",
-  "passi": [
-   {
-    "url": "https://www.piemontedalvivo.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.piemontedalvivo.it/calendario/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Teatro Pubblico Campano",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicocampano.com/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.teatropubblicocampano.com/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "CEDAC Sardegna",
-  "passi": [
-   {
-    "url": "https://www.cedacsardegna.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.cedacsardegna.it/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Arteven Veneto",
-  "passi": [
-   {
-    "url": "https://www.arteven.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.arteven.it/calendario/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Feltrinelli eventi",
-  "passi": [
-   {
-    "url": "https://www.lafeltrinelli.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.lafeltrinelli.it/eventi",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mondadori Store eventi",
-  "passi": [
-   {
-    "url": "https://www.mondadoristore.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.mondadoristore.it/eventi/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Visit Sicily eventi",
-  "passi": [
-   {
-    "url": "https://www.visitsicily.info/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.visitsicily.info/eventi/",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Sardegna Turismo eventi",
-  "passi": [
-   {
-    "url": "https://www.sardegnaturismo.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://www.sardegnaturismo.it/it/eventi",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Abruzzo turismo eventi",
-  "passi": [
-   {
-    "url": "https://abruzzoturismo.it/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://abruzzoturismo.it/it/eventi",
-    "cerca": "\"@type\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Molise eventi (iltaccodibacco già letto) - Molise turismo",
-  "passi": [
-   {
-    "url": "https://www.visitmolise.eu/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
    {
     "url": "https://www.visitmolise.eu/eventi",
-    "cerca": "\"@type\"",
-    "volte": 2
+    "cerca": "2026",
+    "volte": 3
    }
   ]
  },
  {
-  "nome": "allevents Crotone",
+  "nome": "Calabria Straordinaria date",
   "passi": [
    {
-    "url": "https://allevents.in/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
-   {
-    "url": "https://allevents.in/crotone",
-    "cerca": "\"@type\"",
-    "volte": 2
+    "url": "https://calabriastraordinaria.it/eventi",
+    "cerca": "\"date",
+    "volte": 3
    }
   ]
  },
  {
-  "nome": "2night / zero.eu - Zero",
+  "nome": "Love VdA lista",
   "passi": [
    {
-    "url": "https://zero.eu/robots.txt",
-    "cerca": "User-agent: *",
-    "volte": 1
-   },
+    "url": "https://www.lovevda.it/it/risultati-di-ricerca/eventi-e-manifestazioni-53/aosta/362",
+    "cerca": "dicembre",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Comune Teramo sitemap",
+  "passi": [
    {
-    "url": "https://zero.eu/it/eventi/",
-    "cerca": "\"@type\"",
-    "volte": 1
+    "url": "https://www.comune.teramo.it/sitemap.xml",
+    "cerca": "event",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "CEDAC Sardegna home",
+  "passi": [
+   {
+    "url": "https://www.cedacsardegna.it/",
+    "cerca": "2026",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Visit Sicily eventi struttura",
+  "passi": [
+   {
+    "url": "https://www.visitsicily.info/eventi/",
+    "cerca": "dicembre",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Sardegna Turismo eventi struttura",
+  "passi": [
+   {
+    "url": "https://www.sardegnaturismo.it/it/eventi",
+    "cerca": "2026",
+    "volte": 3
    }
   ]
  }
