@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:00",
+      "17:00",
       "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-17": [
        "17:00",
        "20:30",
@@ -61,12 +56,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:10",
       "20:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:20"
-      ],
       "2026-12-17": [
        "17:10",
        "20:20"
@@ -98,7 +91,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30"
@@ -127,7 +122,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:00",
@@ -149,11 +147,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5687",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -172,18 +172,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:00",
+      "15:30",
+      "16:30",
+      "17:30",
       "20:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-17": [
        "14:00",
        "15:30",
@@ -231,12 +228,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:20"
+      "14:00",
+      "17:10",
+      "20:20",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:20"
-      ],
       "2026-12-17": [
        "14:00",
        "17:10",
@@ -301,7 +298,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:00"
@@ -323,34 +322,16 @@
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:30",
-      "22:40"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:30",
-       "22:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5297",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "19:00",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "16:00",
@@ -374,15 +355,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5297",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:00"
@@ -404,8 +389,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -422,23 +407,29 @@
    "mymovies": "https://www.mymovies.it/cinema/varese/gavirate/5506/",
    "film": [
     {
-     "titolo": "L'Ultimo Tiziano",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Il rumore delle cose nuove",
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-18": [
+       "21:00"
+      ],
+      "2026-12-19": [
+       "21:00"
+      ],
+      "2026-12-20": [
+       "15:30",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Valeria Parisi",
+     "genere": "Commedia",
+     "regia": "Paolo Genovese",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5680",
-     "interpreti": "Toni Servillo",
-     "durata": 75,
+     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove",
+     "interpreti": "Emanuela Fanelli e Claudia Pandolfi",
+     "paese": "Italia",
      "anno": 2026,
-     "paese": "Italia"
+     "durata": 113
     }
    ],
    "auto": true,
@@ -457,22 +448,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:40",
+      "17:00",
+      "18:00",
+      "20:00",
       "20:25",
-      "20:45",
-      "21:00",
-      "21:10",
       "21:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:25",
-       "20:45",
-       "21:00",
-       "21:10",
-       "21:20"
-      ],
       "2026-12-17": [
-       "10:30",
        "14:40",
        "17:00",
        "18:00",
@@ -521,12 +505,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:35"
+      "17:00",
+      "18:45",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:35"
-      ],
       "2026-12-17": [
        "17:00",
        "18:45",
@@ -563,7 +546,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:30"
@@ -588,18 +573,15 @@
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:40"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:40"
-      ],
       "2026-12-17": [
        "16:30"
       ],
@@ -626,7 +608,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "17:15",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:20",
@@ -653,15 +639,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://electric.multisalaelectric.it/film/177635",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:35"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:00",
@@ -687,12 +678,14 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "15:45"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:45"
@@ -719,7 +712,10 @@
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "19:20",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "19:20",
@@ -744,14 +740,14 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://electric.multisalaelectric.it/film/178725",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Regno Unito, Italia"
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -801,7 +797,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -828,27 +826,10 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "L'Ultimo Tiziano",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Valeria Parisi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5347",
-     "interpreti": "Toni Servillo",
-     "durata": 75,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:30"
@@ -866,11 +847,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5347",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -923,20 +906,20 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "13:50",
+      "14:30",
+      "15:00",
+      "16:20",
+      "17:30",
+      "18:00",
+      "18:30",
       "20:10",
-      "20:40",
       "21:10",
+      "21:30",
       "22:10"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:10",
-       "20:40",
-       "21:10",
-       "22:10"
-      ],
       "2026-12-17": [
-       "10:10",
        "13:50",
        "14:30",
        "15:00",
@@ -1002,16 +985,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:20",
+      "15:20",
+      "18:20",
+      "21:00",
       "21:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:20",
-       "21:40"
-      ],
       "2026-12-17": [
-       "10:15",
        "15:20",
        "18:20",
        "21:00",
@@ -1047,28 +1027,10 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://multisala.impero.18tickets.it/film/175920",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:40"
@@ -1092,26 +1054,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://multisala.impero.18tickets.it/film/159815",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1138,7 +1080,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:30",
@@ -1170,7 +1115,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:10",
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:10",
@@ -1195,15 +1144,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://multisala.impero.18tickets.it/film/177833",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "14:50"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:50"
@@ -1225,20 +1178,17 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "17:30",
       "20:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:40"
-      ],
       "2026-12-17": [
-       "10:15",
        "17:30",
        "20:40"
       ],
@@ -1267,7 +1217,10 @@
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "17:40",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:40",
@@ -1289,14 +1242,14 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://multisala.impero.18tickets.it/film/178196",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Regno Unito, Italia"
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -1415,26 +1368,6 @@
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "paese": "Regno Unito"
-    },
-    {
-     "titolo": "The Social: Il prezzo della verità",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Aaron Sorkin",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5650",
-     "interpreti": "Jeremy Strong, Mikey Madison, Jeremy Allen White e Bill Burr",
-     "durata": 114,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/The_Social_-_Il_prezzo_della_verit%C3%A0"
     }
    ],
    "auto": true
@@ -1509,7 +1442,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -1584,27 +1517,10 @@
    "cinemap": "https://www.cinemap.it/busto-arsizio/cinema/manzoni-busto-arsizio",
    "film": [
     {
-     "titolo": "NAZA",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Yuval Abraham e Rachel Szor",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5273",
-     "durata": 80,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Naza_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:15"
@@ -1620,11 +1536,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5273",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -1774,7 +1692,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:30"
@@ -1793,11 +1713,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5632",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -1812,26 +1734,6 @@
    "fonte": "https://www.cinemap.it/luino/cinema/sociale-luino",
    "cinemap": "https://www.cinemap.it/luino/cinema/sociale-luino",
    "film": [
-    {
-     "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Dario Zonta e Carlo Zoratti",
-     "biglietti": "https://cineteatroforame.18tickets.it/film/109370",
-     "interpreti": "Jovanotti",
-     "durata": 84,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti",
-     "paese": "Italia"
-    },
     {
      "titolo": "Ti presento i Fotter",
      "orari": [],
@@ -1854,7 +1756,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -1924,8 +1826,8 @@
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true
@@ -1942,18 +1844,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "00:00",
-      "00:05",
       "10:10",
       "13:50",
+      "14:30",
       "15:00",
       "16:20",
-      "17:00",
       "17:30",
+      "18:00",
       "18:30",
       "20:10",
-      "20:40",
       "21:10",
+      "21:30",
       "22:10"
      ],
      "versione": "",
@@ -1963,19 +1864,18 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "00:00",
-       "00:05",
+      "2026-12-17": [
        "10:10",
        "13:50",
+       "14:30",
        "15:00",
        "16:20",
-       "17:00",
        "17:30",
+       "18:00",
        "18:30",
        "20:10",
-       "20:40",
        "21:10",
+       "21:30",
        "22:10"
       ]
      },
@@ -1983,28 +1883,9 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:10"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-16": [
-       "21:10"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "18:40"
+      "15:40"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -2013,77 +1894,18 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:40"
+      "2026-12-17": [
+       "15:40"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "20:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "Il mio nemico immaginario",
-     "orari": [
-      "10:15",
-      "10:20",
-      "18:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi, Fabio Volo e Luigi Cortese",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "10:15",
-       "10:20",
-       "18:40"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:20"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-16": [
-       "16:20"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:30",
-      "18:40"
+      "15:30",
+      "18:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -2092,37 +1914,60 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "16:30",
-       "18:40"
+      "2026-12-17": [
+       "15:30",
+       "18:30"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
-     "titolo": "Se domani non torno",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:20"
+      "15:10",
+      "18:00",
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "durata": 107,
-     "anno": 2027,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "16:20"
+      "2026-12-17": [
+       "15:10",
+       "18:00",
+       "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "14:50"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "14:50"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:10",
+      "10:15",
+      "17:30",
       "20:40"
      ],
      "versione": "",
@@ -2132,13 +1977,35 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:10",
+      "2026-12-17": [
+       "10:15",
+       "17:30",
        "20:40"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "17:40",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:40",
+       "20:30"
+      ]
+     },
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true
@@ -2151,29 +2018,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/nuovo_1543/",
-   "film": [
-    {
-     "titolo": "The Social: Il prezzo della verità",
-     "orari": [
-      "15:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Aaron Sorkin",
-     "interpreti": "Mikey Madison, Jeremy Allen White e Jeremy Strong",
-     "durata": 114,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "15:30",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/The_Social_-_Il_prezzo_della_verit%C3%A0"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -2232,17 +2077,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "00:05",
-      "00:10",
       "14:00",
       "15:30",
       "16:30",
       "17:30",
-      "18:00",
       "20:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -2251,81 +2092,78 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "00:05",
-       "00:10",
+      "2026-12-17": [
        "14:00",
        "15:30",
        "16:30",
        "17:30",
-       "18:00",
        "20:00",
        "20:30",
-       "21:00",
-       "21:30"
+       "21:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "15:10"
+      "18:00"
      ],
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Azione, Avventura, Fantastico",
+     "regia": "Francis Lawrence",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "15:10"
+      "2026-12-17": [
+       "18:00"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
-     "titolo": "La notte delle fragole",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:30",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "20:30",
-       "22:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "17:15"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "durata": 107,
-     "anno": 2027,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:15"
+      "2026-12-17": [
+       "16:00",
+       "19:00",
+       "22:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "15:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "15:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true
@@ -2343,31 +2181,27 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "10:30",
-      "14:00",
       "14:40",
       "17:00",
       "18:00",
-      "18:40",
+      "20:00",
       "20:25",
-      "21:00",
       "21:20"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "10:30",
-       "14:00",
        "14:40",
        "17:00",
        "18:00",
-       "18:40",
+       "20:00",
        "20:25",
-       "21:00",
        "21:20"
       ]
      },
@@ -2375,86 +2209,28 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:20"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "16:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "17:50",
-      "21:00"
+      "18:30"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
+     "genere": "Azione, Avventura, Fantastico",
      "regia": "Francis Lawrence",
      "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:50",
-       "21:00"
+      "2026-12-17": [
+       "18:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Storico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
-     "regia": "Louis Clichy",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "15:00"
-      ]
-     },
-     "paese": "Francia, Belgio"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:40"
+      "16:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -2463,18 +2239,60 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "21:40"
+      "2026-12-17": [
+       "16:30"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "14:20",
+      "17:15",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "14:20",
+       "17:15",
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "17:00",
+      "21:35"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:00",
+       "21:35"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:45",
-      "21:30"
+      "15:45"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2483,13 +2301,33 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:45",
-       "21:30"
+      "2026-12-17": [
+       "15:45"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "19:20",
+      "21:40"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "19:20",
+       "21:40"
+      ]
+     },
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true
@@ -2524,7 +2362,26 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-prealpi_3002/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:30"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {
@@ -2546,27 +2403,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-paolo-grassi_1540/",
-   "film": [
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {

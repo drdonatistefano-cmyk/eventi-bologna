@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -47,12 +47,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "18:00",
        "21:00"
@@ -335,12 +333,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:00"
+      "16:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "16:00",
        "21:15"
@@ -370,7 +366,9 @@
     },
     {
      "titolo": "Nella Gioia e nel Dolore",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:45"
@@ -386,11 +384,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22534/7430?settore=C",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -412,27 +412,13 @@
       "17:00",
       "17:15",
       "18:15",
-      "18:45",
       "19:00",
-      "20:00",
+      "19:45",
       "20:30",
       "21:30",
-      "21:45",
       "22:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "17:00",
-       "17:15",
-       "18:15",
-       "18:45",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:30",
-       "21:45",
-       "22:00"
-      ],
       "2026-12-17": [
        "17:00",
        "17:15",
@@ -481,8 +467,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -491,10 +477,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-17": [
        "18:00",
        "21:00"
@@ -528,9 +510,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "17:00"
-      ],
       "2026-12-17": [
        "17:00"
       ],
@@ -556,7 +535,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:30"
@@ -582,25 +563,10 @@
      "paese": "Regno Unito"
     },
     {
-     "titolo": "L’Affaire Marie-Claire",
+     "titolo": "La notte delle fragole",
      "orari": [
       "17:00"
      ],
-     "giorni": {
-      "2026-12-16": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PZ/5428",
-     "anno": 2026,
-     "paese": "Francia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [],
      "giorni": {
       "2026-12-17": [
        "17:00"
@@ -626,8 +592,12 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
-     "titolo": "Nella Gioia e nel Dolore",
-     "orari": [],
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:00",
+      "19:30",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:00",
@@ -651,23 +621,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PZ/5428",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:15",
-      "22:35"
+      "19:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:15",
-       "22:35"
-      ],
       "2026-12-17": [
        "19:15"
       ],
@@ -688,12 +655,14 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "22:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "22:30"
@@ -756,7 +725,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "18:30",
        "20:30"
       ]
@@ -779,8 +748,8 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:00"
+      "16:00",
+      "21:15"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -789,13 +758,31 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:00",
-       "21:00"
+      "2026-12-17": [
+       "16:00",
+       "21:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:45"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:45"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -812,7 +799,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "00:10"
+      "20:30"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -821,8 +808,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "00:10"
+      "2026-12-17": [
+       "20:30"
       ]
      },
      "paese": "USA",
@@ -840,7 +827,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "20:30"
       ]
      },
@@ -865,12 +852,10 @@
       "17:00",
       "17:15",
       "18:15",
-      "18:45",
       "19:00",
-      "20:00",
+      "19:45",
       "20:30",
       "21:30",
-      "21:45",
       "22:00"
      ],
      "versione": "",
@@ -880,16 +865,14 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:00",
        "17:15",
        "18:15",
-       "18:45",
        "19:00",
-       "20:00",
+       "19:45",
        "20:30",
        "21:30",
-       "21:45",
        "22:00"
       ]
      },
@@ -908,7 +891,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:00"
       ]
      },
@@ -916,28 +899,69 @@
      "paese": "USA"
     },
     {
-     "titolo": "Il caso Marie-Claire",
+     "titolo": "I Swear",
+     "orari": [
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Storico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
+    },
+    {
+     "titolo": "La notte delle fragole",
      "orari": [
       "17:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:00"
       ]
      },
-     "paese": "Francia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:00",
+      "19:30",
+      "22:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:00",
+       "19:30",
+       "22:00"
+      ]
+     },
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:15",
-      "22:35"
+      "19:15"
      ],
      "versione": "",
      "genere": "Commedia, Drammatico, Romantico",
@@ -946,13 +970,31 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "19:15",
-       "22:35"
+      "2026-12-17": [
+       "19:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "22:30"
+     ],
+     "versione": "",
+     "genere": "Poliziesco, Drammatico, Thriller",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "22:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Regno Unito, Italia"
     }
    ],
    "auto": true

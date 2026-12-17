@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:00",
-      "21:00"
+      "16:30",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:00",
-       "21:00"
-      ],
       "2026-12-17": [
        "16:30",
        "20:00"
@@ -55,12 +51,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:00",
       "20:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:20"
-      ],
       "2026-12-17": [
        "17:00",
        "20:20"
@@ -92,7 +86,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:20",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:20",
@@ -114,11 +111,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -135,7 +134,10 @@
    "film": [
     {
      "titolo": "A Qualcuno Piace Caldo",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:00",
@@ -155,12 +157,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
       "20:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "17:30",
        "20:30"
@@ -193,13 +193,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-18": [
        "17:30",
        "20:30"
@@ -225,8 +220,13 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
+      "2026-12-17": [
+       "15:30"
+      ],
       "2026-12-19": [
        "16:00"
       ],
@@ -284,7 +284,9 @@
     },
     {
      "titolo": "La Febbre Dell'oro",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -341,9 +343,7 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "16:30",
-      "17:20",
-      "20:00",
-      "21:00"
+      "20:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -352,15 +352,33 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:30",
-       "17:20",
-       "20:00",
-       "21:00"
+       "20:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:20",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:20",
+       "20:30"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true

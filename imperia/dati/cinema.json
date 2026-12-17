@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -47,14 +47,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "21:00"
-      ],
       "2026-12-17": [
        "21:00"
       ],
@@ -80,7 +75,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "18:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:45",
@@ -107,18 +106,15 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5287",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-18": [
        "16:15",
        "18:45"
@@ -159,12 +155,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
+      "16:30",
+      "18:00",
+      "18:30",
+      "20:00",
+      "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:30"
-      ],
       "2026-12-17": [
        "15:30",
        "16:30",
@@ -213,34 +212,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Buddy",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:30",
+      "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:30"
-      ],
       "2026-12-17": [
        "15:30",
        "18:30",
@@ -273,34 +251,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "19:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00"
-      ],
       "2026-12-17": [
        "16:00"
       ],
@@ -325,28 +280,10 @@
      "paese": "USA"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:45"
@@ -374,16 +311,16 @@
     {
      "titolo": "Mike Bongiorno - L'Uomo il Mito",
      "orari": [
+      "11:05",
+      "12:10",
+      "16:00",
+      "17:05",
+      "18:10",
       "19:15",
       "20:25"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:15",
-       "20:25"
-      ],
       "2026-12-17": [
-       "10:00",
        "11:05",
        "12:10",
        "16:00",
@@ -409,28 +346,11 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074"
     },
     {
-     "titolo": "Ti presento i Fotter",
+     "titolo": "Un talento per il crimine",
      "orari": [
+      "16:15",
       "21:00"
      ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [],
      "giorni": {
       "2026-12-17": [
        "16:15",
@@ -457,7 +377,7 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Regno Unito, Italia"
+     "paese": "Australia"
     }
    ],
    "auto": true,
@@ -479,9 +399,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "21:00"
       ],
@@ -527,10 +444,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30",
-       "21:00"
-      ],
       "2026-12-17": [
        "20:30",
        "21:00"
@@ -598,7 +511,10 @@
    "film": [
     {
      "titolo": "3 Km alla Fine del Mondo",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:00",
@@ -634,8 +550,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemabordighera.it/programmazione-ordinaria/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -652,7 +570,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:30"
@@ -674,14 +594,16 @@
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemabordighera.it/multisala-zeni-1/",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:30"
@@ -703,9 +625,9 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemabordighera.it/multisala-zeni-1/",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
@@ -723,7 +645,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -745,8 +669,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5699",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -772,7 +698,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:00"
       ]
      },
@@ -801,7 +727,27 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-zeni_2781/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "20:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    }
+   ],
    "auto": true
   },
   {
@@ -814,23 +760,24 @@
    "fonte": "https://movieplayer.it/cinema/olimpia_570/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Tre chilometri alla fine del mondo",
      "orari": [
-      "16:30"
+      "18:00",
+      "21:00"
      ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
+     "versione": "Versione originale (solo ore 18:00)",
+     "genere": "Drammatico, Thriller",
+     "regia": "Emanuel Parvu",
+     "interpreti": "Bogdan Dumitrache, Ciprian Chiujdea e Laura Vasiliu",
+     "durata": 105,
+     "anno": 2024,
      "giorni": {
-      "2026-12-16": [
-       "16:30"
+      "2026-12-17": [
+       "18:00",
+       "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "scheda": "https://it.wikipedia.org/wiki/Tre_chilometri_alla_fine_del_mondo"
     }
    ],
    "auto": true
@@ -843,7 +790,26 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/dianese_571/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {

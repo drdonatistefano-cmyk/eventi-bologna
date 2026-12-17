@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,20 +15,24 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:20",
+      "17:00",
+      "17:40",
+      "18:30",
       "19:20",
       "20:30",
       "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
+       "16:20",
+       "17:00",
+       "17:40",
+       "18:30",
        "19:20",
        "20:30",
        "21:00",
-       "21:30"
-      ],
-      "2026-12-17": [
-       "18:30",
        "21:30"
       ],
       "2026-12-18": [
@@ -57,12 +61,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:00",
       "18:40",
       "20:40",
       "21:40"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
+       "17:00",
        "18:40",
        "20:40",
        "21:40"
@@ -84,7 +90,7 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "22:10"
       ]
      },
@@ -99,12 +105,53 @@
      "paese": "Giappone"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:40"
+     ],
+     "giorni": {
+      "2026-12-17": [
+       "16:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AP/5332",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:40"
+     ],
+     "giorni": {
+      "2026-12-17": [
+       "16:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AP/5332",
+     "anno": 2025,
+     "paese": "Corea del sud",
+     "durata": 103,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
+      "17:30",
       "19:30"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
+       "17:30",
        "19:30"
       ]
      },
@@ -119,12 +166,33 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:10",
+      "21:40"
+     ],
+     "giorni": {
+      "2026-12-17": [
+       "18:10",
+       "21:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AP/5332",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "19:00"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:00"
       ]
      },
@@ -136,7 +204,7 @@
      "durata": 116,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
@@ -145,7 +213,7 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:00",
        "21:20"
       ]
@@ -166,7 +234,7 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:40"
       ]
      },
@@ -178,7 +246,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -196,12 +264,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
+      "18:20",
       "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "15:30",
        "18:20",
@@ -236,12 +303,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:30",
+      "18:20",
       "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "15:30",
        "18:20",
@@ -275,7 +341,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:40",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "16:00",
@@ -302,8 +372,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://palariviera.18tickets.it/film/107589",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
@@ -320,11 +392,11 @@
      "genere": "Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://palariviera.18tickets.it/film/107225",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -343,9 +415,11 @@
      "orari": [
       "16:20",
       "17:00",
+      "17:40",
       "18:30",
       "19:20",
       "20:30",
+      "21:00",
       "21:30"
      ],
      "versione": "Versione originale (solo ore 19:20)",
@@ -355,12 +429,14 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:20",
        "17:00",
+       "17:40",
        "18:30",
        "19:20",
        "20:30",
+       "21:00",
        "21:30"
       ]
      },
@@ -379,7 +455,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "22:00"
       ]
      },
@@ -398,7 +474,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:40"
       ]
      },
@@ -417,7 +493,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:40"
       ]
      },
@@ -426,8 +502,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:00",
-      "20:00"
+      "17:30",
+      "19:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -436,12 +512,32 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:00",
-       "20:00"
+      "2026-12-17": [
+       "17:30",
+       "19:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:10",
+      "21:40"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:10",
+       "21:40"
+      ]
+     },
      "paese": "Italia"
     },
     {
@@ -449,24 +545,24 @@
      "orari": [
       "19:00"
      ],
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Fantastico",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30",
+      "19:00",
       "21:20"
      ],
      "versione": "",
@@ -476,8 +572,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:30",
+      "2026-12-17": [
+       "19:00",
        "21:20"
       ]
      },
@@ -496,12 +592,12 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:40"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true

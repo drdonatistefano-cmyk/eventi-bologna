@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "16:30",
@@ -45,7 +48,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "19:15"
@@ -61,11 +66,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -84,12 +91,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "18:00",
        "21:00"
@@ -120,12 +125,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "18:00",
        "21:00"
@@ -148,9 +151,9 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
@@ -206,20 +209,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:40",
-      "20:35",
-      "21:00",
-      "21:20",
-      "21:45"
+      "16:00",
+      "17:25",
+      "18:30",
+      "20:30",
+      "21:35"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:40",
-       "20:35",
-       "21:00",
-       "21:20",
-       "21:45"
-      ],
       "2026-12-17": [
        "16:00",
        "17:25",
@@ -249,7 +245,7 @@
        "21:35"
       ]
      },
-     "versione": "Versione originale (solo ore 21:20)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/90791",
@@ -262,12 +258,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:15"
+      "16:00",
+      "18:10",
+      "21:15",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "16:00",
        "18:10",
@@ -298,7 +294,12 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:45",
+      "19:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "16:00",
@@ -329,39 +330,42 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/109931",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/101747",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:00",
+      "18:35",
       "20:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:40"
-      ],
       "2026-12-17": [
        "16:00",
        "18:35",
@@ -412,26 +416,24 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "12:10",
+      "12:15",
+      "12:50",
+      "15:20",
+      "15:25",
+      "16:00",
+      "17:10",
+      "18:20",
+      "18:30",
       "18:35",
-      "18:40",
       "19:10",
-      "21:30",
+      "20:30",
+      "21:15",
       "21:40",
       "21:45",
-      "21:50",
-      "22:00"
+      "22:25"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:35",
-       "18:40",
-       "19:10",
-       "21:30",
-       "21:40",
-       "21:45",
-       "21:50",
-       "22:00"
-      ],
       "2026-12-17": [
        "12:10",
        "12:15",
@@ -508,7 +510,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/121469",
+     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/147539",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -518,14 +520,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:00",
+      "17:10",
       "19:35",
       "22:05"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:35",
-       "22:05"
-      ],
       "2026-12-17": [
        "15:00",
        "17:10",
@@ -562,26 +562,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/171068",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [],
      "giorni": {
@@ -601,7 +581,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "14:50"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:50"
@@ -626,12 +608,11 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "20:30"
+      "15:45",
+      "17:40",
+      "20:05"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "15:45",
        "17:40",
@@ -660,8 +641,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Mamma, ho perso l'aereo",
@@ -688,7 +669,12 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "17:50",
+      "19:50",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:45",
@@ -716,15 +702,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/167966",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "14:50"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:50"
@@ -746,18 +736,18 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:50"
+      "15:40",
+      "17:45",
+      "20:05",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:50"
-      ],
       "2026-12-17": [
        "15:40",
        "17:45",
@@ -796,14 +786,9 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "19:50",
-      "22:20"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:50",
-       "22:20"
-      ],
       "2026-12-17": [
        "22:30"
       ],
@@ -825,7 +810,7 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -849,31 +834,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/ariston_1385/",
-   "film": [
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "17:30",
-      "19:35",
-      "21:40"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
-     "durata": 122,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "17:30",
-       "19:35",
-       "21:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -917,7 +878,48 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/teatro-orfeo_1390/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "18:00",
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:00",
+       "21:15"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "19:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "19:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    }
+   ],
    "auto": true
   },
   {
@@ -939,7 +941,47 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/teatro-verdi_1382/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "16:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "16:30",
+       "21:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "19:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "19:15"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {
@@ -963,84 +1005,25 @@
    "fonte": "https://movieplayer.it/cinema/multisala-vittoria_1384/",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30"
+      "18:00",
+      "21:00"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:30"
+      "2026-12-17": [
+       "18:00",
+       "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "19:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "19:30",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "interpreti": "Sylvester Stallone, Talia Shire e Burt Young",
-     "durata": 119,
-     "anno": 1976,
-     "giorni": {
-      "2026-12-16": [
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Zustissia",
-     "orari": [
-      "17:30",
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Francesco Piras",
-     "interpreti": "Michele Riondino, Fabrizio Ferracane, Paola Giannini e Jacopo Cullin",
-     "durata": 111,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "17:30",
-       "19:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Zust%C3%ACssia",
-     "paese": "Italia"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -185,27 +185,23 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:20",
+      "17:15",
+      "17:40",
+      "18:30",
       "19:30",
-      "20:30",
       "20:45",
       "21:40",
-      "22:30"
+      "22:00",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:30",
-       "20:30",
-       "20:45",
-       "21:40",
-       "22:30"
-      ],
       "2026-12-17": [
        "16:20",
        "17:15",
        "17:40",
        "18:30",
        "19:30",
-       "20:15",
        "20:45",
        "21:40",
        "22:00",
@@ -217,7 +213,6 @@
        "17:40",
        "18:30",
        "19:30",
-       "20:15",
        "20:45",
        "21:40",
        "22:00",
@@ -227,11 +222,9 @@
        "14:30",
        "15:20",
        "16:20",
-       "17:15",
        "17:40",
        "18:30",
        "19:30",
-       "20:15",
        "20:45",
        "21:40",
        "22:00",
@@ -241,18 +234,16 @@
        "14:30",
        "15:20",
        "16:20",
-       "17:15",
        "17:40",
        "18:30",
        "19:30",
-       "20:15",
        "20:45",
        "21:40",
        "22:00",
        "22:40"
       ]
      },
-     "versione": "Versione originale (solo ore 20:15)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
@@ -265,16 +256,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:30",
+      "16:30",
+      "18:40",
+      "19:30",
       "21:30",
       "22:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-17": [
        "16:30",
        "18:40",
@@ -319,12 +307,10 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "22:30"
+      "20:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "22:30"
-      ],
       "2026-12-17": [
        "20:00",
        "22:00"
@@ -354,7 +340,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "16:30",
@@ -387,7 +376,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -415,34 +406,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "20:30"
+      "16:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "16:30",
        "19:30"
@@ -472,7 +441,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:30",
@@ -494,34 +466,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
-    },
-    {
-     "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
-     "orari": [
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Giappone"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:15"
@@ -551,12 +508,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:40"
+      "16:30",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:40"
-      ],
       "2026-12-17": [
        "16:30",
        "20:00"
@@ -587,12 +542,9 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "22:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "22:00"
-      ],
       "2026-12-17": [
        "17:30"
       ],
@@ -620,11 +572,6 @@
      "titolo": "Un talento per il crimine",
      "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "17:50",
-       "20:15",
-       "22:30"
-      ],
       "2026-12-18": [
        "17:50",
        "20:15",
@@ -656,12 +603,10 @@
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "20:30"
+      "17:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "17:00",
        "21:30"
@@ -760,7 +705,9 @@
     },
     {
      "titolo": "Fjord",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -773,18 +720,15 @@
      "interpreti": "Sebastian Stan, Renate Reinsve e Ellen Dorrit Petersen",
      "durata": 146,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "I Swear",
      "orari": [
-      "21:15"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "18:30"
       ],
@@ -839,14 +783,16 @@
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "19:00",
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "21:15"
+      "2026-12-18": [
+       "19:00"
+      ],
+      "2026-12-19": [
+       "17:00"
+      ],
+      "2026-12-20": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -855,6 +801,34 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
      "anno": 2026,
      "paese": "Francia"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-18": [
+       "10:30",
+       "17:00",
+       "21:15"
+      ],
+      "2026-12-19": [
+       "19:00",
+       "21:15"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "21:15"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:15)",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -880,27 +854,26 @@
    "fonte": "https://movieplayer.it/cinema/eden_1097/",
    "film": [
     {
-     "titolo": "Il fuoco che ti porti dentro",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:00",
-      "18:15",
+      "18:00",
       "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:00",
-       "18:15",
+       "18:00",
        "21:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -916,7 +889,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:00",
        "18:15",
        "21:00"
@@ -940,16 +913,16 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:30",
-      "15:20",
       "16:20",
+      "17:15",
       "17:40",
       "18:30",
       "19:30",
-      "20:30",
+      "20:15",
       "20:45",
       "21:40",
-      "22:30"
+      "22:00",
+      "22:40"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -958,17 +931,17 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:30",
-       "15:20",
+      "2026-12-17": [
        "16:20",
+       "17:15",
        "17:40",
        "18:30",
        "19:30",
-       "20:30",
+       "20:15",
        "20:45",
        "21:40",
-       "22:30"
+       "22:00",
+       "22:40"
       ]
      },
      "paese": "USA",
@@ -977,7 +950,8 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "22:30"
+      "20:00",
+      "22:00"
      ],
      "versione": "",
      "genere": "Thriller",
@@ -986,36 +960,19 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-16": [
-       "22:30"
+      "2026-12-17": [
+       "20:00",
+       "22:00"
       ]
      },
      "paese": "Giappone",
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
-     "titolo": "Godzilla e Kong - Il Nuovo Impero",
-     "orari": [
-      "20:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza, Avventura, Drammatico",
-     "regia": "Adam Wingard",
-     "interpreti": "Rebecca Hall, Brian Tyree Henry e Dan Stevens",
-     "durata": 115,
-     "anno": 2024,
-     "giorni": {
-      "2026-12-16": [
-       "20:10"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Godzilla_e_Kong_-_Il_nuovo_impero"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "16:00",
-      "18:15"
+      "16:30",
+      "18:40"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1024,9 +981,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "16:00",
-       "18:15"
+      "2026-12-17": [
+       "16:30",
+       "18:40"
       ]
      },
      "paese": "USA",
@@ -1035,8 +992,7 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "14:30",
-      "17:30"
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -1045,57 +1001,18 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:30",
-       "17:30"
+      "2026-12-17": [
+       "21:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "17:15",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "17:15",
-       "22:30"
-      ]
-     },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il mio nemico immaginario",
-     "orari": [
-      "14:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi, Fabio Volo e Luigi Cortese",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "14:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "20:30"
+      "16:30",
+      "19:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1104,17 +1021,38 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "20:30"
+      "2026-12-17": [
+       "16:30",
+       "19:30"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:30",
+       "21:30"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "15:00"
+      "17:15"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -1123,8 +1061,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "15:00"
+      "2026-12-17": [
+       "17:15"
       ]
      },
      "paese": "USA",
@@ -1133,8 +1071,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:10",
-      "19:40"
+      "16:30",
+      "20:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1143,9 +1081,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:10",
-       "19:40"
+      "2026-12-17": [
+       "16:30",
+       "20:00"
       ]
      },
      "paese": "Italia",
@@ -1154,8 +1092,7 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "15:00",
-      "22:00"
+      "17:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1164,20 +1101,41 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "15:00",
-       "22:00"
+      "2026-12-17": [
+       "17:30"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     },
     {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "17:50",
+      "20:15",
+      "22:30"
+     ],
+     "versione": "",
+     "genere": "Poliziesco, Drammatico, Thriller",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:50",
+       "20:15",
+       "22:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Regno Unito, Italia"
+    },
+    {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "16:30",
-      "18:30",
-      "20:30"
+      "17:00",
+      "21:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1186,10 +1144,9 @@
      "durata": 91,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "16:30",
-       "18:30",
-       "20:30"
+      "2026-12-17": [
+       "17:00",
+       "21:30"
       ]
      },
      "paese": "Italia",
@@ -1206,32 +1163,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/terminale-cinema_2987/",
-   "film": [
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "05:00",
-      "17:00",
-      "19:00",
-      "21:11"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "05:00",
-       "17:00",
-       "19:00",
-       "21:11"
-      ]
-     },
-     "paese": "Francia"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {

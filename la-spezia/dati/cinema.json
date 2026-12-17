@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -69,12 +69,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:20",
+      "20:10",
       "20:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:50"
-      ],
       "2026-12-17": [
        "17:20",
        "20:10",
@@ -108,36 +107,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Buddy",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:30",
       "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30",
-       "21:00"
-      ],
       "2026-12-17": [
        "17:30",
        "20:30",
@@ -172,34 +148,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "20:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "17:30"
       ],
@@ -227,12 +180,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "17:30",
       "21:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:20"
-      ],
       "2026-12-17": [
        "17:30",
        "21:20"
@@ -261,7 +212,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:45",
@@ -282,15 +236,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30",
@@ -311,14 +270,14 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Regno Unito, Italia"
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -421,12 +380,14 @@
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://www.acecliguria.it/?page_id=801",
-     "paese": "Francia",
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "L'infernale Quinlan",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:15"
@@ -436,11 +397,11 @@
      "genere": "Giallo, Drammatico, Poliziesco",
      "regia": "Orson Welles",
      "biglietti": "https://www.acecliguria.it/?page_id=801",
-     "scheda": "https://it.wikipedia.org/wiki/L%27infernale_Quinlan",
      "interpreti": "Orson Welles, Charlton Heston e Janet Leigh",
-     "paese": "Stati Uniti",
      "durata": 93,
-     "anno": 1958
+     "anno": 1958,
+     "scheda": "https://it.wikipedia.org/wiki/L%27infernale_Quinlan",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Parallel Tales",
@@ -480,13 +441,9 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "20:10",
-      "21:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:10",
-       "21:00"
-      ],
       "2026-12-17": [
        "20:10",
        "21:30"
@@ -519,12 +476,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:10"
+      "20:10",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:10"
-      ],
       "2026-12-17": [
        "20:10",
        "21:30"
@@ -555,48 +510,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
-     "durata": 158,
-     "anno": 2026
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "20:05",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:05",
@@ -617,31 +535,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
@@ -650,10 +550,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:10",
-       "22:30"
-      ],
       "2026-12-17": [
        "20:10",
        "22:30"
@@ -679,8 +575,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -715,39 +611,28 @@
     },
     {
      "titolo": "Nella Gioia e nel Dolore",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/232331",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
-    },
-    {
-     "titolo": "No Other Land",
-     "orari": [],
-     "giorni": {
-      "2026-12-17": [
-       "09:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Basel Adra e Yuval Abraham",
-     "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/41379",
-     "durata": 95,
-     "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/No_Other_Land",
-     "paese": "Norvegia"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Nomadland",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -760,12 +645,14 @@
      "interpreti": "Frances McDormand, David Strathairn e Peter Spears",
      "durata": 107,
      "anno": 2020,
-     "scheda": "https://it.wikipedia.org/wiki/Nomadland",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Nomadland"
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30"
@@ -778,17 +665,15 @@
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "19:00"
+      "2026-12-18": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -798,27 +683,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "You Can See Everything",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder, Lance Oppenheim",
-     "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/228536",
-     "interpreti": "Nathan Fielder, Elizabeth Holmes e Amanda Seyfried",
-     "durata": 174,
-     "anno": 2026,
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -846,27 +712,10 @@
    "cinemap": "https://www.cinemap.it/lerici/cinema/astoria-lerici",
    "film": [
     {
-     "titolo": "L'Ultimo Tiziano",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Valeria Parisi",
-     "biglietti": "https://astoria.nuovospezia.18tickets.it/film/228569",
-     "interpreti": "Toni Servillo",
-     "durata": 75,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -907,41 +756,79 @@
    "fonte": "https://movieplayer.it/cinema/il-nuovo_588/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:00"
+      "15:15"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "19:00"
+      "2026-12-17": [
+       "15:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "paese": "Italia"
     },
     {
-     "titolo": "You Can See Everything",
+     "titolo": "No Other Land",
+     "orari": [
+      "09:30"
+     ],
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Yuval Abraham , Basel Adra , Hamdan Ballal e Rachel Szor",
+     "interpreti": "Yuval Abraham, Basel Adra e Hamdan Ballal",
+     "durata": 92,
+     "anno": 2024,
+     "giorni": {
+      "2026-12-17": [
+       "09:30"
+      ]
+     },
+     "paese": "Palestina",
+     "scheda": "https://it.wikipedia.org/wiki/No_Other_Land"
+    },
+    {
+     "titolo": "Nomadland",
      "orari": [
       "21:00"
      ],
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Nathan Fielder e Lance Oppenheim",
-     "interpreti": "Billy Evans, Nathan Fielder e Elizabeth Holmes",
-     "durata": 174,
-     "anno": 2026,
+     "genere": "Drammatico",
+     "regia": "Chloe Zhao",
+     "interpreti": "Frances McDormand, Gay DeForest e Patricia Grier",
+     "durata": 108,
+     "anno": 2020,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:00"
       ]
      },
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Nomadland"
+    },
+    {
+     "titolo": "Se domani non torno",
+     "orari": [
+      "17:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Paola Randi",
+     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
+     "durata": 107,
+     "anno": 2027,
+     "giorni": {
+      "2026-12-17": [
+       "17:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
    ],
    "auto": true
@@ -959,6 +846,7 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "17:20",
+      "20:10",
       "20:50"
      ],
      "versione": "",
@@ -968,8 +856,9 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:20",
+       "20:10",
        "20:50"
       ]
      },
@@ -977,52 +866,9 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Buddy",
-     "orari": [
-      "17:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Casper Kelly",
-     "interpreti": "Michael Shannon, Cristin Milioti e Topher Grace",
-     "durata": 95,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "17:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "17:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-16": [
-       "17:45",
-       "21:30"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "17:30",
-      "20:30"
+      "17:30"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1031,9 +877,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:30",
-       "20:30"
+      "2026-12-17": [
+       "17:30"
       ]
      },
      "paese": "USA",
@@ -1052,13 +897,54 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:30",
        "21:20"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:45",
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:45",
+       "21:15"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:30",
+       "21:30"
+      ]
+     },
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true
@@ -1093,7 +979,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/italia_594/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "L'infernale Quinlan",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "Versione originale",
+     "genere": "Noir, Poliziesco, Thriller",
+     "regia": "Orson Welles",
+     "interpreti": "Charlton Heston, Janet Leigh e Orson Welles",
+     "durata": 95,
+     "anno": 1958,
+     "giorni": {
+      "2026-12-17": [
+       "21:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/L%27infernale_Quinlan",
+     "paese": "Stati Uniti"
+    }
+   ],
    "auto": true
   },
   {
@@ -1104,7 +1010,70 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/moderno_595/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "20:10",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "20:10",
+       "21:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "20:05",
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "20:05",
+       "22:15"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "20:10",
+      "22:30"
+     ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "20:10",
+       "22:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   }
  ],

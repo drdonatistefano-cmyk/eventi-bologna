@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,20 +15,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:30",
+      "17:30",
       "19:00",
       "20:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-17": [
        "16:30",
        "17:30",
@@ -80,14 +74,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:20",
-      "22:00"
+      "17:10",
+      "20:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:20",
-       "22:00"
-      ],
       "2026-12-17": [
        "17:10",
        "20:20"
@@ -122,7 +112,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30"
@@ -140,24 +132,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
+     "genere": "Animazione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:50"
+      "20:30",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:50"
-      ],
       "2026-12-17": [
        "20:30",
        "22:40"
@@ -187,7 +177,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30",
@@ -209,11 +202,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -318,14 +313,11 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "16:30",
-      "17:00",
       "17:30",
-      "18:00",
       "19:00",
       "20:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -334,26 +326,42 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "16:30",
-       "17:00",
        "17:30",
-       "18:00",
        "19:00",
        "20:00",
        "20:30",
-       "21:00",
-       "21:30"
+       "21:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "17:30"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:40",
-      "19:50"
+      "20:30",
+      "22:40"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -362,13 +370,33 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:40",
-       "19:50"
+      "2026-12-17": [
+       "20:30",
+       "22:40"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:30",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "17:30",
+       "20:30"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -394,7 +422,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:15"
       ]
      },
@@ -423,7 +451,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sociale_91/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    }
+   ],
    "auto": true
   }
  ],

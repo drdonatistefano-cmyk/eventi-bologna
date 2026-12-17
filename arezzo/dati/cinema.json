@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -242,15 +242,10 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "19:00",
-      "20:15",
-      "21:15"
+      "20:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "20:15",
-       "21:15"
-      ],
       "2026-12-17": [
        "19:00",
        "20:00",
@@ -291,16 +286,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "19:00",
-      "20:15",
+      "20:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "20:15",
-       "21:00"
-      ],
       "2026-12-17": [
        "20:00",
        "21:00"
@@ -338,9 +327,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00"
-      ],
       "2026-12-17": [
        "19:00"
       ],
@@ -388,14 +374,9 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "19:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "21:30"
-      ],
       "2026-12-17": [
        "21:30"
       ],
@@ -421,7 +402,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "19:00",
@@ -443,11 +427,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AR/5045",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
@@ -456,10 +442,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "21:10"
-      ],
       "2026-12-17": [
        "19:00",
        "21:10"
@@ -530,7 +512,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -549,15 +533,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://cinemaeden.ticka.it/prenota-map.php?negozio_evento_id=12199",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -598,22 +586,23 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:30",
+      "16:10",
+      "17:20",
+      "18:20",
       "20:00",
       "20:40",
       "21:20",
-      "22:20"
+      "22:20",
+      "23:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:00",
-       "20:40",
-       "21:20",
-       "22:20"
-      ],
       "2026-12-17": [
        "14:30",
+       "16:10",
        "17:20",
        "18:20",
+       "20:00",
        "20:40",
        "21:20",
        "22:20",
@@ -621,8 +610,10 @@
       ],
       "2026-12-18": [
        "14:30",
+       "16:10",
        "17:20",
        "18:20",
+       "20:00",
        "20:40",
        "21:20",
        "22:20",
@@ -632,8 +623,10 @@
        "10:40",
        "13:30",
        "14:30",
+       "16:10",
        "17:20",
        "18:20",
+       "20:00",
        "20:40",
        "21:20",
        "22:20",
@@ -643,8 +636,10 @@
        "10:40",
        "13:30",
        "14:30",
+       "16:10",
        "17:20",
        "18:20",
+       "20:00",
        "20:40",
        "21:20",
        "22:20"
@@ -663,14 +658,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
+      "16:30",
+      "17:45",
       "20:15",
-      "22:45"
+      "21:00",
+      "23:45"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:15",
-       "22:45"
-      ],
       "2026-12-17": [
        "14:00",
        "16:30",
@@ -716,7 +711,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:00"
@@ -745,7 +742,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "14:45"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:45"
@@ -772,7 +771,9 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "14:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:15"
@@ -819,7 +820,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "14:15",
+      "18:40",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:15",
@@ -843,11 +848,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AR/5125",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -873,26 +880,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:40"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "19:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AR/5125",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -913,9 +900,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "21:15"
       ],
@@ -935,7 +919,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722263",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722264",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -1004,9 +988,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "21:15"
       ]
@@ -1015,9 +996,9 @@
      "genere": "Drammatico",
      "regia": "Shai Carmeli-Pollak",
      "biglietti": "https://www.acectoscana.it/aurora-nuova/",
-     "anno": 2025,
+     "interpreti": "Khalifa Natour, Muhammad Gazawi e Marlene Bajali",
      "durata": 93,
-     "interpreti": "Khalifa Natour, Muhammad Gazawi e Marlene Bajali"
+     "anno": 2025
     }
    ],
    "auto": true
@@ -1030,7 +1011,45 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/eden_61/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    }
+   ],
    "auto": true
   },
   {
@@ -1050,7 +1069,8 @@
       "18:20",
       "20:40",
       "21:20",
-      "22:20"
+      "22:20",
+      "23:30"
      ],
      "versione": "Versione originale (solo ore 20:40)",
      "genere": "Azione, Fantascienza",
@@ -1059,13 +1079,14 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "14:30",
        "17:20",
        "18:20",
        "20:40",
        "21:20",
-       "22:20"
+       "22:20",
+       "23:30"
       ]
      },
      "paese": "USA",
@@ -1074,7 +1095,7 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "14:15"
+      "17:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1083,8 +1104,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:15"
+      "2026-12-17": [
+       "17:00"
       ]
      },
      "paese": "USA",
@@ -1093,7 +1114,7 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "15:30"
+      "14:45"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -1102,49 +1123,71 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "15:30"
+      "2026-12-17": [
+       "14:45"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
-      "16:50"
+      "14:15"
      ],
      "versione": "",
      "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
+     "regia": "Seong-ho Jang",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
      "giorni": {
-      "2026-12-16": [
-       "16:50"
+      "2026-12-17": [
+       "14:15"
       ]
      },
-     "paese": "Giappone"
+     "paese": "Corea del sud"
     },
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:40"
+      "14:15",
+      "18:40",
+      "22:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "19:40"
+      "2026-12-17": [
+       "14:15",
+       "18:40",
+       "22:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "00:10"
+     ],
+     "versione": "",
+     "genere": "Fantastico",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "00:10"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -1172,10 +1215,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
       "19:00",
-      "20:15",
-      "21:15"
+      "20:00",
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1184,11 +1226,10 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:00",
+      "2026-12-17": [
        "19:00",
-       "20:15",
-       "21:15"
+       "20:00",
+       "21:00"
       ]
      },
      "paese": "USA",
@@ -1206,7 +1247,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:00"
       ]
      },
@@ -1216,7 +1257,6 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "19:00",
       "21:30"
      ],
      "versione": "",
@@ -1226,13 +1266,32 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "19:00",
+      "2026-12-17": [
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "19:00",
+       "21:30"
+      ]
+     },
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1247,7 +1306,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:00",
        "21:10"
       ]
@@ -1290,7 +1349,7 @@
      "durata": 93,
      "anno": 2025,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:15"
       ]
      }

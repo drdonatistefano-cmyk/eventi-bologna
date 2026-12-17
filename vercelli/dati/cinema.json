@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
+      "18:00",
       "21:00",
-      "21:15",
-      "21:25"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00",
-       "21:15",
-       "21:25"
-      ],
       "2026-12-17": [
        "17:30",
        "18:00",
@@ -67,12 +63,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "17:15",
+      "18:20",
+      "20:30",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "17:15",
        "18:20",
@@ -114,7 +110,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:10",
+      "19:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:10",
@@ -148,12 +147,10 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "21:00"
+      "17:45",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "17:45",
        "21:15"
@@ -184,12 +181,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:20"
+      "22:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:20"
-      ],
       "2026-12-17": [
        "22:15"
       ],
@@ -232,7 +226,7 @@
      "durata": 116,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -296,14 +290,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.cinemasottoriva.com/succedera-questa-notte/",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -320,28 +314,11 @@
    "mymovies": "https://www.mymovies.it/cinema/vercelli/5216/",
    "film": [
     {
-     "titolo": "I Swear",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:00",
       "21:00"
      ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [],
      "giorni": {
       "2026-12-17": [
        "18:00",
@@ -363,15 +340,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "18:30",
@@ -399,8 +381,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -416,23 +398,45 @@
    "fonte": "https://movieplayer.it/cinema/italia_1570/",
    "film": [
     {
-     "titolo": "I Swear",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
+       "18:00",
        "21:00"
       ]
      },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "18:30",
+       "21:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -449,10 +453,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:45",
+      "17:30",
+      "18:00",
       "21:00",
-      "21:15",
-      "21:25"
+      "21:30"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -461,11 +465,11 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "17:45",
+      "2026-12-17": [
+       "17:30",
+       "18:00",
        "21:00",
-       "21:15",
-       "21:25"
+       "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -474,7 +478,8 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "18:30"
+      "17:10",
+      "19:40"
      ],
      "versione": "",
      "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
@@ -483,8 +488,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:30"
+      "2026-12-17": [
+       "17:10",
+       "19:40"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
@@ -493,7 +499,8 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "21:00"
+      "17:45",
+      "21:15"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantastico",
@@ -502,8 +509,9 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "21:00"
+      "2026-12-17": [
+       "17:45",
+       "21:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
@@ -512,8 +520,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:30",
-      "21:20"
+      "22:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -522,51 +529,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:30",
-       "21:20"
+      "2026-12-17": [
+       "22:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "18:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
-     "durata": 105,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "18:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true

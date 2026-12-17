@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -15,12 +15,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:00",
+      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "17:00",
        "17:30",
@@ -40,12 +39,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:15"
-      ],
       "2026-12-17": [
        "18:00",
        "21:15"
@@ -92,11 +89,11 @@
      "genere": "Horror, Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
      "durata": 95,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -113,11 +110,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -134,33 +131,16 @@
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "anno": 2025,
-     "paese": "Corea del sud",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
-    },
-    {
-     "titolo": "L'Ultimo Tiziano",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Valeria Parisi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "interpreti": "Toni Servillo",
-     "durata": 75,
-     "anno": 2026,
-     "paese": "Italia"
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -181,11 +161,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Up",
@@ -199,10 +181,10 @@
      "genere": "Avventura, Commedia, Fantasy",
      "regia": "Pete Docter e Bob Peterson",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Up_%28film_2009%29",
-     "paese": "Stati Uniti",
      "durata": 96,
-     "anno": 2009
+     "anno": 2009,
+     "scheda": "https://it.wikipedia.org/wiki/Up_%28film_2009%29",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -271,7 +253,9 @@
    "film": [
     {
      "titolo": "Hundreds of Beavers",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -284,13 +268,8 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-18": [
        "16:30",
        "18:45"
@@ -304,7 +283,7 @@
        "19:00"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
@@ -333,7 +312,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -356,26 +337,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
-    },
-    {
-     "titolo": "SKI - The Greatest Ski Tour of All Time",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
@@ -458,7 +426,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:00",
        "17:30",
        "21:00"
@@ -466,6 +434,24 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -491,23 +477,22 @@
    "fonte": "https://movieplayer.it/cinema/verdi-d-essai_178/",
    "film": [
     {
-     "titolo": "I Swear",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
       "21:00"
      ],
-     "versione": "Versione originale",
-     "genere": "Drammatico, Storico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Italia"
     }
    ],
    "auto": true

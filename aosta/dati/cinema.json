@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -194,15 +194,10 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "20:00",
-      "20:30",
-      "21:00"
+      "21:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-17": [
        "20:00",
        "21:00",
@@ -243,14 +238,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:20",
-      "22:00"
+      "20:20"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:20",
-       "22:00"
-      ],
       "2026-12-17": [
        "20:20"
       ],
@@ -295,35 +285,17 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "19:50"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "19:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:30"
@@ -346,8 +318,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -369,9 +343,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ],
       "2026-12-17": [
        "21:00"
       ],
@@ -400,7 +371,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "17:30"
@@ -454,11 +427,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
+     "durata": 150,
      "anno": 2026,
-     "durata": 150
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Detective Conan: L'angelo ribelle dell'autostrada",
@@ -496,11 +469,11 @@
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
@@ -558,8 +531,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true
@@ -572,47 +547,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-de-la-ville_49/",
-   "film": [
-    {
-     "titolo": "Il caso 137",
-     "orari": [
-      "15:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Dominik Moll",
-     "interpreti": "Léa Drucker, Jonathan Turnbull e Mathilde Roehrich",
-     "durata": 115,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-16": [
-       "15:30",
-       "21:00"
-      ]
-     },
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_caso_137"
-    },
-    {
-     "titolo": "Rebuilding",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Max Walker-Silverman",
-     "interpreti": "Josh O'Connor, Eli Malouff e Meghann Fahy",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-16": [
-       "18:30"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -660,7 +595,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "20:00",
        "20:30",
        "21:00"
@@ -681,7 +616,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "19:50"
       ]
      },

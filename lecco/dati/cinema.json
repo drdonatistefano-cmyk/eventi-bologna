@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -50,7 +50,10 @@
    "film": [
     {
      "titolo": "Look Back",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "15:00",
@@ -142,7 +145,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -159,11 +164,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5601",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     }
    ],
    "auto": true,
@@ -256,7 +263,9 @@
    "film": [
     {
      "titolo": "Gospel Night",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -341,23 +350,6 @@
      "durata": 72,
      "anno": 2024,
      "paese": "Francia"
-    },
-    {
-     "titolo": "Maigret - L'amore e la morte",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Giallo",
-     "regia": "Pascal Bonitzer",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
-     "anno": 2026,
-     "paese": "Francia, Belgio"
     },
     {
      "titolo": "Succederà questa notte",
@@ -483,21 +475,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA"
-    },
-    {
-     "titolo": "The Madmen Coach",
-     "orari": [
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://cinemabellano.it/the-madmen-coach/"
     }
    ],
    "auto": true
@@ -518,7 +495,7 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "21:00"
       ]
      },
@@ -545,7 +522,9 @@
    "film": [
     {
      "titolo": "Il rumore delle cose nuove",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -605,7 +584,29 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cine-teatro-c-ferrari_1676/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Look Back",
+     "orari": [
+      "15:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico",
+     "regia": "Kore-eda",
+     "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
+     "durata": 100,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "15:00",
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29",
+     "paese": "Giappone"
+    }
+   ],
    "auto": true
   },
   {

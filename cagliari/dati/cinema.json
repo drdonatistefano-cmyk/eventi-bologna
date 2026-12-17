@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16",
- "giorno_orari": "2026-12-16",
+ "aggiornato": "2026-12-17",
+ "giorno_orari": "2026-12-17",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Club Kid",
-     "orari": [],
+     "orari": [
+      "20:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "20:15"
@@ -34,21 +36,18 @@
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=722895",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
      "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "20:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-16": [
-       "20:30"
-      ],
       "2026-12-17": [
        "18:15"
       ],
@@ -62,19 +61,17 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720523",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722894",
      "anno": 2026,
      "paese": "Francia"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30"
+      "18:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:30"
-      ],
       "2026-12-17": [
        "18:30",
        "20:30"
@@ -96,7 +93,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720506",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722873",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -118,44 +115,70 @@
    "mymovies": "https://www.mymovies.it/cinema/cagliari/5864/",
    "film": [
     {
-     "titolo": "Behemoth! - Una vita. Da ricomporre.",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Tony Gilroy",
-     "biglietti": "https://www.cinemaodissea.it/booking-calendar/behemoth-v-o",
-     "interpreti": "Pedro Pascal, Olivia Wilde, Eva Victor e Will Arnett",
-     "durata": 124,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
-    },
-    {
      "titolo": "L'essere amato",
      "orari": [
+      "17:30",
       "20:15"
      ],
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
+       "17:30",
+       "20:15"
+      ],
+      "2026-12-18": [
+       "17:30",
+       "20:15"
+      ],
+      "2026-12-20": [
+       "17:30",
        "20:15"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Rodrigo Sorogoyen",
-     "biglietti": "https://www.cinemaodissea.it/booking-calendar/l-essere-amato-in-v-o",
+     "biglietti": "https://www.cinemaodissea.it/booking-calendar/l-essere-amato",
      "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
      "durata": 135,
      "anno": 2026,
      "paese": "Spagna",
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:15",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-17": [
+       "16:30",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-18": [
+       "16:30",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-19": [
+       "16:30"
+      ],
+      "2026-12-20": [
+       "16:30",
+       "19:15",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.cinemaodissea.it/booking-calendar/nella-gioia-e-nel-dolore",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -174,18 +197,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:10",
+      "11:20",
+      "14:40",
+      "15:00",
+      "17:00",
+      "18:00",
+      "18:40",
       "19:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:30",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:00",
-       "20:30",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-17": [
        "11:10",
        "11:20",
@@ -251,38 +275,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Buddy",
-     "orari": [
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Buddy"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:15",
+      "11:30",
+      "11:45",
+      "14:30",
+      "17:30",
+      "18:10",
       "20:40",
-      "21:15"
+      "21:10",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:15",
-       "20:40",
-       "21:15"
-      ],
       "2026-12-17": [
        "11:30",
        "11:45",
@@ -324,7 +328,7 @@
        "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 11:15, 11:45, 17:40, 18:10, 18:15)",
+     "versione": "Versione originale (solo ore 11:15, 11:45, 17:40, 18:10)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
@@ -336,7 +340,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:30",
@@ -368,12 +375,9 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "19:20"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:20"
-      ],
       "2026-12-17": [
        "22:10"
       ],
@@ -399,7 +403,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "14:20"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:20"
@@ -427,12 +433,11 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "22:10"
+      "11:10",
+      "14:20",
+      "16:30"
      ],
      "giorni": {
-      "2026-12-16": [
-       "22:10"
-      ],
       "2026-12-17": [
        "11:10",
        "14:20",
@@ -466,7 +471,13 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:15",
+      "17:00",
+      "19:45",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:30",
@@ -498,11 +509,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -538,12 +551,16 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "11:50",
+      "14:30",
+      "16:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:50",
@@ -577,12 +594,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:25"
+      "16:50",
+      "19:10"
      ],
      "giorni": {
-      "2026-12-16": [
-       "19:25"
-      ],
       "2026-12-17": [
        "16:50",
        "19:10"
@@ -609,25 +624,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Un'altra notte violenta e silenziosa",
-     "orari": [
-      "22:40"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "22:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Commedia",
-     "regia": "Tommy Wirkola",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
-     "interpreti": "David Harbour, Kristen Bell, Jared Harris e Joe Pantoliano",
-     "durata": 110,
-     "anno": 2026,
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -1014,40 +1010,32 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:10",
+      "14:35",
+      "14:40",
+      "15:20",
+      "15:30",
+      "16:10",
+      "16:20",
+      "16:50",
+      "17:20",
       "17:50",
-      "18:10",
+      "18:00",
       "18:20",
-      "18:40",
+      "18:50",
       "19:00",
       "19:30",
       "20:00",
-      "20:25",
+      "20:30",
       "21:00",
-      "21:20",
+      "21:25",
       "21:30",
-      "21:45",
       "22:00",
-      "22:15",
-      "22:40"
+      "22:25",
+      "22:40",
+      "22:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "17:50",
-       "18:10",
-       "18:20",
-       "18:40",
-       "19:00",
-       "19:30",
-       "20:00",
-       "20:25",
-       "21:00",
-       "21:20",
-       "21:30",
-       "21:45",
-       "22:00",
-       "22:15",
-       "22:40"
-      ],
       "2026-12-17": [
        "14:10",
        "14:35",
@@ -1139,13 +1127,20 @@
        "18:05",
        "18:20",
        "18:45",
-       "19:00"
+       "19:00",
+       "20:00",
+       "20:30",
+       "21:00",
+       "21:30",
+       "21:45",
+       "22:00",
+       "22:20"
       ]
      },
      "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/70393",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/70659",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -1155,16 +1150,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
+      "15:00",
+      "17:30",
       "18:30",
       "20:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-17": [
        "14:00",
        "15:00",
@@ -1202,7 +1195,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71075",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71099",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -1249,7 +1242,7 @@
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
-     "paese": "Francia"
+     "paese": "Francia, Belgio"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1296,7 +1289,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "14:10",
+      "17:30",
+      "20:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "14:10",
@@ -1322,11 +1319,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003592/73266",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -1347,12 +1346,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:45"
+      "14:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:45"
-      ],
       "2026-12-17": [
        "14:50"
       ],
@@ -1370,7 +1366,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003495/73213",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003495/73267",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1421,7 +1417,9 @@
     },
     {
      "titolo": "Dal nulla",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-17": [
        "19:15"
@@ -1434,32 +1432,14 @@
      "interpreti": "Anna Baches, Ryan Bommarito, Giuseppe Boy e Teresa Campus",
      "durata": 100,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dal_nulla_%28film_2026%29",
-     "paese": "Italia, Canada"
-    },
-    {
-     "titolo": "Possible Love",
-     "orari": [
-      "19:45"
-     ],
-     "giorni": {
-      "2026-12-16": [
-       "19:45"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Lee Chang-dong",
-     "biglietti": "https://teatroalkestis.sumupstore.com/prodotto/possible-love",
-     "interpreti": "Jeon Do-yeon, Seol Gyeong-gu e Zo In-sung",
-     "durata": 165,
-     "anno": 2026,
-     "paese": "Corea del sud",
-     "scheda": "https://it.wikipedia.org/wiki/Possible_Love"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Dal_nulla_%28film_2026%29"
     },
     {
      "titolo": "Sisters – le Due Sorelle",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-17": [
        "21:00"
@@ -1486,42 +1466,41 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:40",
+      "11:00",
+      "11:20",
+      "11:40",
+      "12:20",
+      "12:40",
+      "13:20",
+      "13:40",
+      "14:10",
+      "14:25",
+      "14:40",
+      "15:00",
+      "15:10",
+      "15:20",
+      "15:50",
+      "16:20",
+      "16:50",
+      "17:10",
+      "17:20",
       "17:50",
       "18:20",
+      "18:25",
       "19:00",
-      "19:30",
       "20:00",
       "20:15",
-      "20:30",
-      "20:45",
       "21:00",
       "21:15",
       "21:30",
+      "21:50",
       "22:00",
+      "22:30",
       "22:40",
-      "23:10",
-      "23:40"
+      "23:40",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "17:40",
-       "17:50",
-       "18:20",
-       "19:00",
-       "19:30",
-       "20:00",
-       "20:15",
-       "20:30",
-       "20:45",
-       "21:00",
-       "21:15",
-       "21:30",
-       "22:00",
-       "22:40",
-       "23:10",
-       "23:40"
-      ],
       "2026-12-17": [
        "11:00",
        "11:20",
@@ -1608,13 +1587,31 @@
        "20:00",
        "20:30",
        "21:00",
-       "21:30"
+       "21:30",
+       "21:45",
+       "22:00",
+       "22:40",
+       "22:50",
+       "23:40"
+      ],
+      "2026-12-20": [
+       "10:00",
+       "11:00",
+       "11:40",
+       "12:40",
+       "13:40",
+       "14:30",
+       "14:40",
+       "15:00",
+       "15:20",
+       "16:00",
+       "16:20"
       ]
      },
      "versione": "Versione originale (solo ore 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/75685",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/72611",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -1624,18 +1621,16 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:15",
+      "13:30",
+      "15:00",
+      "17:00",
       "18:30",
-      "20:40",
-      "21:10",
-      "22:10"
+      "20:30",
+      "21:50",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:30",
-       "20:40",
-       "21:10",
-       "22:10"
-      ],
       "2026-12-17": [
        "11:15",
        "13:30",
@@ -1683,7 +1678,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73380",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73409",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -1715,7 +1710,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "11:30"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:30"
@@ -1758,7 +1755,7 @@
      "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 90,
      "anno": 2026,
-     "paese": "Francia"
+     "paese": "Francia, Belgio"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1810,7 +1807,12 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "14:00",
+      "19:15",
+      "20:40"
+     ],
      "giorni": {
       "2026-12-17": [
        "11:00",
@@ -1840,11 +1842,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75675",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 90
     },
     {
      "titolo": "Oceania",
@@ -1883,12 +1887,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:10"
+      "11:15",
+      "18:35"
      ],
      "giorni": {
-      "2026-12-16": [
-       "18:10"
-      ],
       "2026-12-17": [
        "11:15",
        "18:35"
@@ -1908,7 +1910,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003495/75626",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003495/75680",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1928,9 +1930,28 @@
    "fonte": "https://movieplayer.it/cinema/greenwich_275/",
    "film": [
     {
+     "titolo": "Club Kid",
+     "orari": [
+      "20:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Jordan Firstman",
+     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
+     "durata": 122,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "20:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
+    },
+    {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "20:30"
+      "18:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1939,8 +1960,8 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "20:30"
+      "2026-12-17": [
+       "18:15"
       ]
      },
      "paese": "Francia"
@@ -1948,7 +1969,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30"
+      "18:30",
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1957,8 +1979,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:30"
+      "2026-12-17": [
+       "18:30",
+       "20:30"
       ]
      },
      "paese": "Italia",
@@ -1977,63 +2000,47 @@
    "fonte": "https://movieplayer.it/cinema/spazio-odissea_276/",
    "film": [
     {
-     "titolo": "Behemoth! Una Vita. Da Ricomporre.",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Tony Gilroy",
-     "interpreti": "Olivia Wilde, Pedro Pascal e Matthew Lillard",
-     "durata": 124,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
-    },
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "18:00"
-      ]
-     },
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
-    },
-    {
      "titolo": "L'essere amato",
      "orari": [
       "17:30",
       "20:15"
      ],
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Rodrigo Sorogoyen",
      "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
      "durata": 135,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "17:30",
        "20:15"
       ]
      },
      "paese": "Spagna",
      "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:15",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-17": [
+       "16:30",
+       "19:15",
+       "21:30"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -2062,38 +2069,38 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
+      "11:20",
       "11:40",
-      "12:10",
+      "12:20",
       "12:40",
-      "13:10",
+      "13:20",
       "13:40",
-      "14:00",
       "14:10",
+      "14:25",
       "14:40",
-      "14:45",
+      "15:00",
+      "15:10",
       "15:20",
       "15:50",
       "16:20",
-      "16:30",
       "16:50",
-      "17:00",
+      "17:10",
       "17:20",
-      "17:40",
       "17:50",
       "18:20",
+      "18:25",
       "19:00",
-      "19:30",
       "20:00",
       "20:15",
-      "20:30",
-      "20:45",
       "21:00",
       "21:15",
       "21:30",
+      "21:50",
       "22:00",
+      "22:30",
       "22:40",
-      "23:10",
-      "23:40"
+      "23:40",
+      "23:50"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -2102,123 +2109,93 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "11:00",
+       "11:20",
        "11:40",
-       "12:10",
+       "12:20",
        "12:40",
-       "13:10",
+       "13:20",
        "13:40",
-       "14:00",
        "14:10",
+       "14:25",
        "14:40",
-       "14:45",
+       "15:00",
+       "15:10",
        "15:20",
        "15:50",
        "16:20",
-       "16:30",
        "16:50",
-       "17:00",
+       "17:10",
        "17:20",
-       "17:40",
        "17:50",
        "18:20",
+       "18:25",
        "19:00",
-       "19:30",
        "20:00",
        "20:15",
-       "20:30",
-       "20:45",
        "21:00",
        "21:15",
        "21:30",
+       "21:50",
        "22:00",
+       "22:30",
        "22:40",
-       "23:10",
-       "23:40"
+       "23:40",
+       "23:50"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "11:15"
+      "11:30"
      ],
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Azione, Avventura, Fantasy",
+     "regia": "Francis Lawrence",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "11:15"
+      "2026-12-17": [
+       "11:30"
       ]
      },
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il corsetto",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:15"
+      "11:00",
+      "14:00",
+      "19:15",
+      "20:40"
      ],
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "11:15"
+      "2026-12-17": [
+       "11:00",
+       "14:00",
+       "19:15",
+       "20:40"
       ]
      },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-     "orari": [
-      "11:20"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "11:20"
-      ]
-     },
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "11:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "11:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:10"
+      "11:15",
+      "18:35"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2227,8 +2204,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:10"
+      "2026-12-17": [
+       "11:15",
+       "18:35"
       ]
      },
      "paese": "Italia",
@@ -2250,29 +2228,29 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:10",
-      "14:30",
+      "14:35",
       "14:40",
-      "15:00",
       "15:20",
-      "16:00",
+      "15:30",
+      "16:10",
       "16:20",
-      "17:00",
+      "16:50",
       "17:20",
       "17:50",
-      "18:10",
+      "18:00",
       "18:20",
-      "18:40",
+      "18:50",
       "19:00",
       "19:30",
       "20:00",
-      "20:25",
+      "20:30",
       "21:00",
-      "21:20",
+      "21:25",
       "21:30",
-      "21:45",
       "22:00",
-      "22:15",
-      "22:40"
+      "22:25",
+      "22:40",
+      "22:50"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -2281,96 +2259,62 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
+      "2026-12-17": [
        "14:10",
-       "14:30",
+       "14:35",
        "14:40",
-       "15:00",
        "15:20",
-       "16:00",
+       "15:30",
+       "16:10",
        "16:20",
-       "17:00",
+       "16:50",
        "17:20",
        "17:50",
-       "18:10",
+       "18:00",
        "18:20",
-       "18:40",
+       "18:50",
        "19:00",
        "19:30",
        "20:00",
-       "20:25",
+       "20:30",
        "21:00",
-       "21:20",
+       "21:25",
        "21:30",
-       "21:45",
        "22:00",
-       "22:15",
-       "22:40"
+       "22:25",
+       "22:40",
+       "22:50"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:40"
+      "14:10",
+      "17:30",
+      "20:40"
      ],
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "14:40"
+      "2026-12-17": [
+       "14:10",
+       "17:30",
+       "20:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "14:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "14:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-     "orari": [
-      "16:05"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Akiyuki Shinbo e Yukihiro Miyamoto",
-     "interpreti": "Kana Asumi, Emiri Katou, Kitamura Eri e Tomoyo Kurosawa",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "16:05"
-      ]
-     },
-     "paese": "Giappone"
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:45"
+      "14:50"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2379,31 +2323,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-16": [
-       "18:45"
+      "2026-12-17": [
+       "14:50"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Zustissia",
-     "orari": [
-      "14:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Francesco Piras",
-     "interpreti": "Michele Riondino, Fabrizio Ferracane, Paola Giannini e Jacopo Cullin",
-     "durata": 111,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-16": [
-       "14:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Zust%C3%ACssia",
-     "paese": "Italia"
     }
    ],
    "auto": true
