@@ -1,41 +1,19 @@
 [
  {
-  "nome": "Mentelocale sitemap 0",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/sitemap/0.xml",
-    "cerca": "<url>",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale sitemap 1",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/sitemap/1.xml",
-    "cerca": "<url>",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale sitemap 2",
+  "nome": "Mentelocale: province nelle mappe",
   "passi": [
    {
     "url": "https://www.mentelocale.it/sitemap/2.xml",
-    "cerca": "<url>",
-    "volte": 2
+    "trova": "mentelocale\\.it/([a-z0-9-]+)/\\d+-"
    }
   ]
  },
  {
-  "nome": "Mentelocale scheda Eliseo Nuoro",
+  "nome": "Mentelocale: province nella mappa 0",
   "passi": [
    {
-    "url": "https://www.mentelocale.it/nuoro/143097-diva-scala.htm",
-    "cerca": "\"@type\"",
-    "volte": 3
+    "url": "https://www.mentelocale.it/sitemap/0.xml",
+    "trova": "mentelocale\\.it/([a-z0-9-]+)/</loc>"
    }
   ]
  }
