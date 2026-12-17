@@ -60,5 +60,19 @@ O.porta(rr, co, {}, im5, {}, oggi="2026-12-17", prefissi=pref, comuni=comuni)
 prova("CAP di Roma per un teatro di Noceto (Parma): scartato", "Teatro Moruzzi|Noceto" not in im5)
 prova("comune diverso da quello del luogo: scartato", "Altro|Roma" not in im4)
 
+# seconda passata reale del 17/12: luoghi generici, CAP di un altro comune, provincia senza CAP noti
+co6 = {"Borghi e chiese dei Municipi di Milano|Milano": [45.46, 9.19, "comune"], "Abbazia dei Benedettini|Palermo": [38.1, 13.3, "comune"],
+       "ANTEAS OdV|Martina Franca": [40.7, 17.3, "comune"]}
+r6 = [{"tipo": "indirizzo", "domanda": "Borghi e chiese dei Municipi di Milano @ Milano", "indirizzo": {"via": "Via Solferino", "civico": "28", "cap": "", "comune": "Milano"},
+       "punto": {"lat": 45.476, "lon": 9.187}},
+      {"tipo": "indirizzo", "domanda": "Abbazia dei Benedettini @ Palermo", "indirizzo": {"via": "Piazza Platani", "civico": "11", "cap": "90046", "comune": "Palermo"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "ANTEAS OdV @ Martina Franca", "indirizzo": {"via": "Via Firenze", "civico": "38", "cap": "80142", "comune": "Martina Franca"}, "punto": None}]
+cm6, im6 = {}, {}
+O.porta(r6, co6, cm6, im6, {}, oggi="2026-12-17", prefissi={"PA": {"90"}, "MI": {"20"}}, comuni={"Palermo": "PA", "Milano": "MI", "Martina Franca": "TA"},
+        capc={"90046": {"monreale"}})
+prova("luogo generico: niente punto né indirizzo", not cm6 and "Borghi e chiese dei Municipi di Milano|Milano" not in im6)
+prova("CAP di un altro comune (90046 Monreale): scartato", "Abbazia dei Benedettini|Palermo" not in im6)
+prova("provincia senza CAP noti: si aspetta", "ANTEAS OdV|Martina Franca" not in im6)
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_da_orchestra: riuscita")
