@@ -20863,7 +20863,9 @@
 "Via Montanelli 31, Curtatone": "2026-12-17",
 "Via Montanelli, Curtatone": "2026-12-17",
 "S2|Via Montanelli|31|Curtatone": "2026-12-17",
-"Via A. Ceccano 11, Caserta": "2026-12-17"
+"Via A. Ceccano 11, Caserta": "2026-12-17",
+"Via Santa Maria delle Selve 17, Biassono": "2026-12-17",
+"Via Rampari di Belfiore 167, Ferrara": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149675,6 +149677,121 @@
 "nome": "Via Arenile Demaniale",
 "classe": "highway",
 "comune": "Cervia"
+}
+],
+"Via Santa Maria delle Selve 17, Biassono": [],
+"P|Via Santa Maria delle Selve 17, Biassono": [
+{
+"lat": 45.6206323,
+"lon": 9.2768226,
+"tipo": "place_of_worship",
+"nome": "Oratorio di Santa Maria delle Selve",
+"classe": "amenity",
+"comune": "Biassono",
+"fonte": "photon"
+},
+{
+"lat": 45.622833,
+"lon": 9.2763519,
+"tipo": "residential",
+"nome": "Via Santa Maria alle Selve",
+"classe": "highway",
+"comune": "Biassono",
+"fonte": "photon"
+},
+{
+"lat": 43.7715539,
+"lon": 11.0825932,
+"tipo": "place_of_worship",
+"nome": "Santa Maria delle Selve",
+"classe": "amenity",
+"comune": "Lastra a Signa",
+"fonte": "photon"
+}
+],
+"Via Rampari di Belfiore 167, Ferrara": [],
+"P|Via Rampari di Belfiore 167, Ferrara": [
+{
+"lat": 44.8409052,
+"lon": 11.63451,
+"tipo": "arts_centre",
+"nome": "Jazz Club Ferrara",
+"classe": "amenity",
+"comune": "Ferrara",
+"fonte": "photon"
+}
+],
+"Strada Statale 16, Teramo": [
+{
+"lat": 42.5703269,
+"lon": 14.099783,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Silvi"
+},
+{
+"lat": 42.6969808,
+"lon": 13.999487,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Roseto degli Abruzzi"
+},
+{
+"lat": 42.5318737,
+"lon": 14.1313512,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Silvi"
+}
+],
+"Strada Statale, Teramo": [
+{
+"lat": 42.6934029,
+"lon": 14.0022425,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Roseto degli Abruzzi"
+},
+{
+"lat": 42.5302274,
+"lon": 14.1332775,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Silvi"
+},
+{
+"lat": 42.6649946,
+"lon": 14.0238724,
+"tipo": "primary",
+"nome": "Strada Statale 16 Adriatica",
+"classe": "highway",
+"comune": "Roseto degli Abruzzi"
+}
+],
+"S2|Strada Statale|16|Teramo": [
+{
+"lat": 42.6934029,
+"lon": 14.0022425,
+"classe": "highway",
+"nome": "Strada Statale 16 Adriatica",
+"comuni": {
+"village": "Montepagano",
+"town": "Roseto degli Abruzzi"
+}
+},
+{
+"lat": 42.6976621,
+"lon": 13.9989667,
+"classe": "highway",
+"nome": "Strada Statale 16 Adriatica",
+"comuni": {
+"town": "Roseto degli Abruzzi"
+}
 }
 ]
 }
