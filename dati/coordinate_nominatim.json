@@ -149503,5 +149503,127 @@
 "fonte": "photon"
 }
 ],
-"S2|Via Montanelli|31|Curtatone": []
+"S2|Via Montanelli|31|Curtatone": [],
+"Piazzale Lazzaretto 1, Cagliari": [
+{
+"lat": 39.1907299,
+"lon": 9.1394812,
+"tipo": "square",
+"nome": "Piazzale Lazzaretto",
+"classe": "place",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.1909001,
+"lon": 9.1395686,
+"tipo": "footway",
+"nome": "Piazzale Lazzaretto",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+}
+],
+"Piazzale Lazzaretto, Cagliari": [
+{
+"lat": 39.1907299,
+"lon": 9.1394812,
+"tipo": "square",
+"nome": "Piazzale Lazzaretto",
+"classe": "place",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.1909001,
+"lon": 9.1395686,
+"tipo": "footway",
+"nome": "Piazzale Lazzaretto",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.1904412,
+"lon": 9.1398193,
+"tipo": "parking",
+"nome": "Piazzale Lazzaretto",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+}
+],
+"S2|Piazzale Lazzaretto|1|Cagliari": [
+{
+"lat": 39.1909001,
+"lon": 9.1395686,
+"classe": "highway",
+"nome": "Piazzale Lazzaretto",
+"comuni": {
+"suburb": "Borgo Sant'Elia",
+"city": "Casteddu/Cagliari"
+}
+}
+],
+"Via Goffredo Mameli 164, Cagliari": [
+{
+"lat": 39.2216582,
+"lon": 9.1046501,
+"tipo": "pub",
+"nome": "Sette Vizi",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2208979,
+"lon": 9.1049068,
+"tipo": "house",
+"nome": "164",
+"classe": "place",
+"comune": "Casteddu/Cagliari"
+}
+],
+"Via Goffredo Mameli, Cagliari": [
+{
+"lat": 39.2197212,
+"lon": 9.1070309,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.217397,
+"lon": 9.1112809,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2212611,
+"lon": 9.1045966,
+"tipo": "residential",
+"nome": "Via Goffredo Mameli",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+}
+],
+"S2|Via Goffredo Mameli|164|Cagliari": [
+{
+"lat": 39.2216582,
+"lon": 9.1046501,
+"classe": "amenity",
+"nome": "Sette Vizi",
+"comuni": {
+"suburb": "Sant'Avendrace-Santa Gilla",
+"city": "Casteddu/Cagliari"
+}
+},
+{
+"lat": 39.2208979,
+"lon": 9.1049068,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Sant'Avendrace-Santa Gilla",
+"city": "Casteddu/Cagliari"
+}
+}
+]
 }
