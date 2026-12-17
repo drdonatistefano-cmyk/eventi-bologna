@@ -1,71 +1,91 @@
 [
  {
-  "nome": "Teramo events: schede",
+  "nome": "Mentelocale robots",
   "passi": [
    {
-    "url": "https://www.comune.teramo.it/it/events",
-    "cerca": "href=\"/it/events/",
+    "url": "https://www.mentelocale.it/robots.txt",
+    "cerca": "User",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale sitemap",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/sitemap.xml",
+    "cerca": "<loc>",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb eventi/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/eventi/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb eventi/teatro/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/eventi/teatro/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb eventi/concerti/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/eventi/concerti/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb teatro/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/teatro/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb eventi/prossimi/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/eventi/prossimi/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb eventi/mese/",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/eventi/mese/",
+    "cerca": ".htm",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale cb home: link schede",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/campobasso/",
+    "cerca": "/campobasso/1",
     "volte": 4
-   }
-  ]
- },
- {
-  "nome": "Teramo events: api",
-  "passi": [
-   {
-    "url": "https://www.comune.teramo.it/it/events",
-    "cerca": "municipiumapp",
-    "volte": 3
-   }
-  ]
- },
- {
-  "nome": "Enna eventi pagina",
-  "passi": [
-   {
-    "url": "https://www.comune.enna.it/vivere-enna/eventi",
-    "cerca": "api",
-    "volte": 3
-   }
-  ]
- },
- {
-  "nome": "Pescara events (Municipium?)",
-  "passi": [
-   {
-    "url": "https://www.comune.pescara.it/it/events",
-    "cerca": "href=\"/it/events/",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Isernia events",
-  "passi": [
-   {
-    "url": "https://www.comune.isernia.it/it/events",
-    "cerca": "href=\"/it/events/",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Rieti events",
-  "passi": [
-   {
-    "url": "https://www.comune.rieti.it/it/events",
-    "cerca": "href=\"/it/events/",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Vibo events",
-  "passi": [
-   {
-    "url": "https://www.comune.vibovalentia.vv.it/it/events",
-    "cerca": "href=\"/it/events/",
-    "volte": 2
    }
   ]
  }
