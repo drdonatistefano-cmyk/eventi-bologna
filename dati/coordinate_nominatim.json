@@ -20777,7 +20777,34 @@
 "P|Palazzo Zacco Armeni - Circolo Unificato dell'Esercito, Padova": "2026-12-17",
 "Museo Civico Sebastiano Ricci, Belluno": "2026-12-17",
 "P|Museo Civico Sebastiano Ricci, Belluno": "2026-12-17",
-"Pesaro e Urbino, città metropolitana di Pesaro e Urbino": "2026-12-17"
+"Pesaro e Urbino, città metropolitana di Pesaro e Urbino": "2026-12-17",
+"Birrificio San Gimignano, Barberino Tavarnelle": "2026-12-17",
+"SATURA - Palazzo Stella, Genova": "2026-12-17",
+"Palazzo Stella, Genova": "2026-12-17",
+"Wolfsoniana Genova Nervi, Genova": "2026-12-17",
+"Santa Spazio Culturale / Biblioteca del Vicolo Brindisi, Brindisi": "2026-12-17",
+"P|Santa Spazio Culturale / Biblioteca del Vicolo Brindisi, Brindisi": "2026-12-17",
+"Fondazione ITS ICT Campus Benevento, Benevento": "2026-12-17",
+"P|Fondazione ITS ICT Campus Benevento, Benevento": "2026-12-17",
+"Museo Civico Gipsoteca Savigliano, Savigliano": "2026-12-17",
+"piazza del Teatro Comunale, L'Aquila": "2026-12-17",
+"Dimora dell'attore, Messina": "2026-12-17",
+"Biblioteca Aldo Luppi, Ferrara": "2026-12-17",
+"Cattedrale di San Leucio, Atessa": "2026-12-17",
+"Partenza dalla chiesa di San Benedetto, Livorno": "2026-12-17",
+"Centro Comunale di Cultura “G. Capurro” Novi Ligure, Novi Ligure": "2026-12-17",
+"P|Centro Comunale di Cultura “G. Capurro” Novi Ligure, Novi Ligure": "2026-12-17",
+"Auditorium Polo Culturale Scolopi, Sanluri": "2026-12-17",
+"P|Auditorium Polo Culturale Scolopi, Sanluri": "2026-12-17",
+"Sanluri, provincia di Sud Sardegna": "2026-12-17",
+"Sanluri, città metropolitana di Sud Sardegna": "2026-12-17",
+"Sanluri, Sud Sardegna": "2026-12-17",
+"Auditorium Polo Culturale Scolopi, Sud Sardegna": "2026-12-17",
+"P|Auditorium Polo Culturale Scolopi, Sud Sardegna": "2026-12-17",
+"Sud Sardegna, città metropolitana di Sud Sardegna": "2026-12-17",
+"AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": "2026-12-17",
+"Biblioteca \"Giuseppe Panzeri\" di Galbiate, Galbiate": "2026-12-17",
+"P|Biblioteca \"Giuseppe Panzeri\" di Galbiate, Galbiate": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -147124,6 +147151,426 @@
 "nome": "Palacongressi",
 "classe": "building",
 "comune": "Agrigento"
+}
+],
+"Birrificio San Gimignano, Barberino Tavarnelle": [],
+"P|Birrificio San Gimignano, Barberino Tavarnelle": [
+{
+"lat": 43.4778954,
+"lon": 11.1303623,
+"tipo": "secondary",
+"nome": "Strada Provinciale di San Gimignano",
+"classe": "highway",
+"comune": "Barberino Tavarnelle",
+"fonte": "photon"
+},
+{
+"lat": 43.4787438,
+"lon": 11.1310508,
+"tipo": "secondary",
+"nome": "Strada Provinciale 63 di San Gimignano",
+"classe": "highway",
+"comune": "Barberino Tavarnelle",
+"fonte": "photon"
+}
+],
+"W|Birrificio San Gimignano|Barberino Tavarnelle": [],
+"SATURA - Palazzo Stella, Genova": [],
+"P|SATURA - Palazzo Stella, Genova": [
+{
+"lat": 44.4106184,
+"lon": 8.9344113,
+"tipo": "yes",
+"nome": "Palazzo Pantaleo Spinola",
+"classe": "building",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"Palazzo Stella, Genova": [],
+"P|Palazzo Stella, Genova": [
+{
+"lat": 44.4106184,
+"lon": 8.9344113,
+"tipo": "yes",
+"nome": "Palazzo Pantaleo Spinola",
+"classe": "building",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|SATURA - Palazzo Stella|Genova": [],
+"Wolfsoniana Genova Nervi, Genova": [],
+"P|Wolfsoniana Genova Nervi, Genova": [
+{
+"lat": 44.3812645,
+"lon": 9.0399213,
+"tipo": "station",
+"nome": "Genova Nervi",
+"classe": "railway",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 44.3833121,
+"lon": 9.0391295,
+"tipo": "suburb",
+"nome": "Nervi",
+"classe": "place",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 44.4105502,
+"lon": 8.9926129,
+"tipo": "motorway",
+"nome": "A12 dir. Livorno - Genova Est/Genova Nervi",
+"classe": "highway",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|Wolfsoniana Genova Nervi|Genova": [],
+"Santa Spazio Culturale / Biblioteca del Vicolo Brindisi, Brindisi": [],
+"P|Santa Spazio Culturale / Biblioteca del Vicolo Brindisi, Brindisi": [],
+"W|Santa Spazio Culturale / Biblioteca del Vicolo Brindisi|Brindisi": [],
+"Fondazione ITS ICT Campus Benevento, Benevento": [],
+"P|Fondazione ITS ICT Campus Benevento, Benevento": [],
+"W|Fondazione ITS ICT Campus Benevento|Benevento": [],
+"Museo Civico Gipsoteca Savigliano, Savigliano": [],
+"P|Museo Civico Gipsoteca Savigliano, Savigliano": [
+{
+"lat": 44.6462743,
+"lon": 7.660917,
+"tipo": "museum",
+"nome": "Museo civico Olmo",
+"classe": "tourism",
+"comune": "Savigliano",
+"fonte": "photon"
+}
+],
+"W|Museo Civico Gipsoteca Savigliano|Savigliano": [],
+"piazza del Teatro Comunale, L'Aquila": [],
+"P|piazza del Teatro Comunale, L'Aquila": [
+{
+"lat": 42.3513532,
+"lon": 13.4018002,
+"tipo": "theatre",
+"nome": "Ridotto del teatro comunale Vittorio Antonellini",
+"classe": "amenity",
+"comune": "L'Aquila",
+"fonte": "photon"
+}
+],
+"W|piazza del Teatro Comunale|L'Aquila": [],
+"Palazzo Gallo, Osimo": [
+{
+"lat": 43.4862506,
+"lon": 13.4841863,
+"tipo": "building",
+"nome": "Palazzo Gallo",
+"classe": "historic",
+"comune": "Osimo"
+}
+],
+"Dimora dell'attore, Messina": [],
+"P|Dimora dell'attore, Messina": [
+{
+"lat": 38.2065978,
+"lon": 15.503561,
+"tipo": "picnic_site",
+"nome": "Area attrezzata ABC",
+"classe": "tourism",
+"comune": "Messina",
+"fonte": "photon"
+}
+],
+"W|Dimora dell'attore|Messina": [],
+"Biblioteca Aldo Luppi, Ferrara": [],
+"P|Biblioteca Aldo Luppi, Ferrara": [
+{
+"lat": 44.8002165,
+"lon": 11.6947326,
+"tipo": "library",
+"nome": "Biblioteca Interaziendale di Scienze della Salute - Azienda Ospedaliero-Universitaria di Ferrara",
+"classe": "amenity",
+"comune": "Cona",
+"fonte": "photon"
+}
+],
+"W|Biblioteca Aldo Luppi|Ferrara": [],
+"Museo Archeologico La Civitella, Chieti": [
+{
+"lat": 42.3451822,
+"lon": 14.162296,
+"tipo": "museum",
+"nome": "Museo Archeologico Nazionale d'Abruzzo - La Civitella",
+"classe": "tourism",
+"comune": "Chieti"
+}
+],
+"W|Museo Archeologico La Civitella|Chieti": [
+[
+42.345096,
+14.162026
+]
+],
+"Cattedrale di San Leucio, Atessa": [],
+"P|Cattedrale di San Leucio, Atessa": [
+{
+"lat": 42.0672385,
+"lon": 14.443555,
+"tipo": "place_of_worship",
+"nome": "Duomo di San Leucio",
+"classe": "amenity",
+"comune": "Atessa",
+"fonte": "photon"
+}
+],
+"W|Cattedrale di San Leucio|Atessa": [
+[
+42.06718,
+14.443583
+]
+],
+"Atessa, provincia di Chieti": [
+{
+"lat": 42.0718059,
+"lon": 14.4489025,
+"tipo": "administrative",
+"nome": "Atessa",
+"classe": "boundary",
+"comune": "Atessa"
+}
+],
+"Università degli Studi di Enna “Kore” Enna, Enna": [
+{
+"lat": 37.5398728,
+"lon": 14.2841321,
+"tipo": "university",
+"nome": "Università degli Studi di Enna Kore",
+"classe": "amenity",
+"comune": "Enna"
+}
+],
+"Piazza Garibaldi, Parma": [
+{
+"lat": 44.9300095,
+"lon": 10.3758385,
+"tipo": "square",
+"nome": "Piazza Garibaldi",
+"classe": "place",
+"comune": "Colorno"
+},
+{
+"lat": 44.8158054,
+"lon": 9.9773665,
+"tipo": "unclassified",
+"nome": "Piazza Garibaldi",
+"classe": "highway",
+"comune": "Salsomaggiore Terme"
+},
+{
+"lat": 44.9279944,
+"lon": 10.1238672,
+"tipo": "residential",
+"nome": "Piazza Garibaldi",
+"classe": "highway",
+"comune": "Soragna"
+}
+],
+"W|Piazza Garibaldi|Parma": [
+[
+19.44056,
+-99.13889
+],
+[
+40.852563,
+14.269631
+],
+[
+41.12559,
+16.86184
+],
+[
+45.61217,
+8.85478
+],
+[
+42.893413,
+11.537634
+]
+],
+"Partenza dalla chiesa di San Benedetto, Livorno": [],
+"P|Partenza dalla chiesa di San Benedetto, Livorno": [
+{
+"lat": 43.5503196,
+"lon": 10.3150558,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Benedetto",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 42.7627666,
+"lon": 10.1416874,
+"tipo": "ruins",
+"nome": "Chiesa di San Benedetto",
+"classe": "historic",
+"comune": "Campo nell'Elba",
+"fonte": "photon"
+},
+{
+"lat": 42.9404859,
+"lon": 13.8851153,
+"tipo": "pedestrian",
+"nome": "Piazza Carlo Alberto Dalla Chiesa",
+"classe": "highway",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+}
+],
+"W|Partenza dalla chiesa di San Benedetto|Livorno": [],
+"Centro Comunale di Cultura “G. Capurro” Novi Ligure, Novi Ligure": [],
+"P|Centro Comunale di Cultura “G. Capurro” Novi Ligure, Novi Ligure": [],
+"W|Centro Comunale di Cultura “G. Capurro” Novi Ligure|Novi Ligure": [],
+"Auditorium Polo Culturale Scolopi, Sanluri": [],
+"P|Auditorium Polo Culturale Scolopi, Sanluri": [],
+"W|Auditorium Polo Culturale Scolopi|Sanluri": [],
+"Sanluri, provincia di Sud Sardegna": [],
+"P|Sanluri, provincia di Sud Sardegna": [
+{
+"lat": 46.0631331,
+"lon": 11.096654,
+"tipo": "village",
+"nome": "Sardagna",
+"classe": "place",
+"comune": "Trento",
+"fonte": "photon"
+},
+{
+"lat": 40.9106185,
+"lon": 9.5047585,
+"tipo": "primary",
+"nome": "Strada Maggiore Pietro Bonacossa",
+"classe": "highway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"Sanluri, città metropolitana di Sud Sardegna": [],
+"P|Sanluri, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Sanluri, Sud Sardegna": [],
+"P|Sanluri, Sud Sardegna": [
+{
+"lat": 39.5402007,
+"lon": 8.9213521,
+"tipo": "motorway_junction",
+"nome": "Sanluri Sud",
+"classe": "highway",
+"comune": "Seddori/Sanluri",
+"fonte": "photon"
+},
+{
+"lat": 39.5458184,
+"lon": 8.9162224,
+"tipo": "secondary",
+"nome": "Svincolo Sanluri Sud",
+"classe": "highway",
+"comune": "Seddori/Sanluri",
+"fonte": "photon"
+}
+],
+"Sanluri, Italia": [
+{
+"lat": 39.562642,
+"lon": 8.898636,
+"tipo": "administrative",
+"nome": "Seddori/Sanluri",
+"classe": "boundary",
+"comune": "Seddori/Sanluri"
+}
+],
+"Auditorium Polo Culturale Scolopi, Sud Sardegna": [],
+"P|Auditorium Polo Culturale Scolopi, Sud Sardegna": [],
+"W|Auditorium Polo Culturale Scolopi|Sud Sardegna": [],
+"Sud Sardegna, provincia di Sud Sardegna": [
+{
+"lat": 40.5722617,
+"lon": 9.6835771,
+"tipo": "yes",
+"nome": "Siniscola Sud",
+"classe": "tunnel",
+"comune": "Thiniscole/Siniscola"
+}
+],
+"Sud Sardegna, città metropolitana di Sud Sardegna": [],
+"P|Sud Sardegna, città metropolitana di Sud Sardegna": [
+{
+"lat": 39.2238753,
+"lon": 9.103339,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Cagliari e le province di Oristano e Sud Sardegna",
+"classe": "office",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+}
+],
+"Sud Sardegna, Sud Sardegna": [
+{
+"lat": 39.113767,
+"lon": 8.5126488,
+"tipo": "administrative",
+"nome": "Consorzio di bonifica della Sardegna Meridionale",
+"classe": "office",
+"comune": "Santu Giuanni Suèrgiu/San Giovanni Suergiu"
+}
+],
+"Sud Sardegna, Italia": [
+{
+"lat": 39.5040428,
+"lon": 8.9895602,
+"tipo": "province",
+"nome": "Sud Sardegna",
+"classe": "place",
+"comune": ""
+}
+],
+"AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": [],
+"P|AUDITORIUM COMUNALE FILADELFIA, Vibo Valentia": [
+{
+"lat": 38.5980032,
+"lon": 16.0029097,
+"tipo": "conference_centre",
+"nome": "Auditorium Comunale",
+"classe": "amenity",
+"comune": "Rombiolo",
+"fonte": "photon"
+}
+],
+"W|AUDITORIUM COMUNALE FILADELFIA|Vibo Valentia": [],
+"Biblioteca \"Giuseppe Panzeri\" di Galbiate, Galbiate": [],
+"P|Biblioteca \"Giuseppe Panzeri\" di Galbiate, Galbiate": [],
+"W|Biblioteca \"Giuseppe Panzeri\" di Galbiate|Galbiate": [],
+"Archivio di Stato di Asti, Asti": [
+{
+"lat": 44.8956708,
+"lon": 8.1979944,
+"tipo": "government",
+"nome": "Archivio di Stato di Asti",
+"classe": "office",
+"comune": "Asti"
 }
 ]
 }
