@@ -1,19 +1,53 @@
 [
  {
-  "nome": "Mentelocale: province nelle mappe",
+  "nome": "Guglielmi tribe",
   "passi": [
    {
-    "url": "https://www.mentelocale.it/sitemap/2.xml",
-    "trova": "mentelocale\\.it/([a-z0-9-]+)/\\d+-"
+    "url": "https://www.teatroguglielmi.it/wp-json/tribe/events/v1/events?per_page=3",
+    "cerca": "\"title\"",
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "Mentelocale: province nella mappa 0",
+  "nome": "Guglielmi home",
   "passi": [
    {
-    "url": "https://www.mentelocale.it/sitemap/0.xml",
-    "trova": "mentelocale\\.it/([a-z0-9-]+)/</loc>"
+    "url": "https://www.teatroguglielmi.it/",
+    "cerca": "\"@type\"",
+    "volte": 2,
+    "trova": "href=\"(https://www\\.teatroguglielmi\\.it/[a-z0-9/_-]+)\""
+   }
+  ]
+ },
+ {
+  "nome": "Guglielmi ics",
+  "passi": [
+   {
+    "url": "https://www.teatroguglielmi.it/?ical=1",
+    "cerca": "BEGIN:VEVENT",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Saison VdA",
+  "passi": [
+   {
+    "url": "https://www.saisonculturellevda.it/",
+    "cerca": "\"@type\"",
+    "volte": 1,
+    "trova": "href=\"(https?://[^\"]*saison[^\"]*)\""
+   }
+  ]
+ },
+ {
+  "nome": "Teatro Savoia",
+  "passi": [
+   {
+    "url": "https://www.teatrosavoia.it/",
+    "cerca": "2027",
+    "volte": 2
    }
   ]
  }

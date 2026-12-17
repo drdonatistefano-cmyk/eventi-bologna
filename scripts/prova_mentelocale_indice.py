@@ -54,5 +54,12 @@ prova("giro degli spettacoli: l'indice va alle province", "mentelocale_indice.js
 y = yaml.safe_load(open(os.path.join(R, ".github", "workflows", "incontri.yml"), encoding="utf-8"))
 prova("giro degli incontri: indice prima delle province", "mentelocale_indice.py" in str(y["jobs"]["incontri"]["steps"][2].get("run")))
 
+import json, re
+LOC = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
+sbagliate = sorted({f"{k}:{m.group(1)}" for k, v in LOC.items() for c in v if str(c.get("nome", "")).startswith("Mentelocale")
+                    for m in [re.search(r"mentelocale\.it/([a-z0-9-]+)/", str(c.get("url")))] if m and m.group(1) not in MI.PROVINCE_ML})
+prova("fonti Mentelocale: nome di provincia giusto (" + (", ".join(sbagliate) or "tutte") + ")", not sbagliate)
+prova("Crotone: niente Mentelocale (non c'è)", not any(str(c.get("nome", "")).startswith("Mentelocale") for c in LOC.get("kr", [])))
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_mentelocale_indice: riuscita")

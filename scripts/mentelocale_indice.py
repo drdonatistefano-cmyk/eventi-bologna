@@ -66,6 +66,18 @@ def leggi(oggi=None, giorni=GIORNI, prendi=prendi, quante=2):
     return {"aggiornato": oggi.isoformat(), "giorni": giorni, "mappe_lette": lette, "province": prov}
 
 
+# 17/12/2026: i nomi di provincia che Mentelocale usa negli indirizzi, letti dalle sue mappe (sonda «trova» su sitemap/2.xml).
+# Cinque nostre fonti avevano il nome sbagliato (massa, l-aquila, pesaro-e-urbino, monza-e-brianza, verbano): leggevano
+# pagine vuote. Crotone non c'è. La prova controlla che ogni fonte Mentelocale di dati/locali_sito.json usi uno di questi.
+PROVINCE_ML = set("""agrigento alessandria ancona aosta arezzo ascoli-piceno asti avellino bari barletta-andria-trani belluno
+benevento bergamo biella bologna bolzano brescia brindisi cagliari caltanissetta campobasso caserta catania catanzaro chieti
+como cosenza cremona cuneo enna fermo ferrara firenze foggia forli-cesena frosinone genova gorizia grosseto imperia isernia
+la-spezia laquila latina lecce lecco livorno lodi lucca macerata mantova massa-carrara matera messina milano modena
+monza-brianza napoli novara nuoro oristano padova palermo parma pavia perugia pesaro-urbino pescara piacenza pisa pistoia
+pordenone potenza prato ragusa ravenna reggio-calabria reggio-emilia rieti rimini roma rovigo salerno sassari savona siena
+siracusa sondrio sud-sardegna taranto teramo terni torino trapani trento treviso trieste udine varese venezia
+verbano-cusio-ossola vercelli verona vibo-valentia vicenza viterbo""".split())
+
 SLUG_INCONTRO = re.compile(r"presentazion|-libro|-libri-|incontr|conferenz|dialog|lectio|convegn|tavola-rotonda|intervist|"
                            r"firmacopie|reading|-talk|seminari|scrittor|autore|autrice|romanzo|saggio|giornalist", re.I)
 
