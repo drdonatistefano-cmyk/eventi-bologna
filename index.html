@@ -1105,7 +1105,7 @@ f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k
 else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
 if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
 var gf=(f.genere||"").split(/\s*,\s*/).filter(Boolean),vo=/orig|v\.?o|sottotit|lingua/i.test(f.versione||"");
-l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:f.orari||[],ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
+l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:Object.keys(f.giorni||{}).length?((f.giorni||{})[oggi]||[]):(f.orari||[]),ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
 genere:"Cinema",regia:f.regia||"",interpreti:f.interpreti||"",durata:f.durata||"",anno:f.anno||"",paese:f.paese||"",generiFilm:gf,versione:f.versione||"",sala:s.tipo||"",indirizzo:s.indirizzo||"",sitoLuogo:s.sito||"",
 descr:f.descrizione||"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
 f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
@@ -1526,7 +1526,10 @@ var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ach's Events//IT","BEGIN:VEV
 var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="evento.ics";a.click()}
 function chiudiScorri(){var V=document.getElementById("schermo");if(V.hidden)return;V.hidden=true;V.innerHTML="";document.body.classList.remove("aperto")}
 function giornoDi(x){if(x.sez==="m")return x.inizio<=oggi?oggi:x.inizio;
-if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();return g[0]||oggi}return x.inizio<oggi?oggi:x.inizio}
+if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort(),r=rangoQuando(stato.quando);   // 17/12/2026 (Stefano: «i filtri domani, oggi, weekend su cinema non funzionano»): il giorno della scheda è il primo del periodo scelto, non sempre oggi
+var gp=g.filter(function(d){return d>=r[0]&&d<=r[1]});return gp[0]||g[0]||oggi}return x.inizio<oggi?oggi:x.inizio}
+function rangoQuando(q){if(q==="domani")return [domani,domani];if(q==="weekend")return [venerdi<oggi?oggi:venerdi,domenica];if(q==="sette")return [oggi,fra7];
+var mm=meseDa(q);return mm||[oggi,"9999-12-31"]}
 function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
 function oraDi(x){if(x.sale&&x._prossima)return x._prossima;if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
 var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
