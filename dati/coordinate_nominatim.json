@@ -16729,22 +16729,22 @@
 "Teatro Comunale C. Abbado, Ferrara": "2026-12-03",
 "Musei nazionali di Ferrara, Ferrara": "2026-12-03",
 "Viale Ugo Bassi sino al Bagno Paradiso, Comacchio": "2026-12-17",
-"Piazza Roma in Modena on 18, Modena": "2026-12-03",
+"Piazza Roma in Modena on 18, Modena": "2026-12-17",
 "Piazza Roma in Modena on, Modena": "2026-12-03",
 "S2|Piazza Roma in Modena on|18|Modena": "2026-12-03",
 "Viale Carlo Sigonio 382, Modena": "2026-12-03",
 "Viale Carlo Sigonio, Modena": "2026-12-03",
 "S2|Viale Carlo Sigonio|382|Modena": "2026-12-03",
 "Teatro delle Passioni, Modena": "2026-12-03",
-"Cinema Teatro Franca Valeri, Bomporto": "2026-12-03",
+"Cinema Teatro Franca Valeri, Bomporto": "2026-12-17",
 "Museo della Figurina – Palazzo Santa Margherita, Modena": "2026-12-03",
 "Musei di Palazzo dei Pio - Sala dei Mori, Carpi": "2026-12-03",
-"Cinema Teatro Ariston, Carpi": "2026-12-03",
-"Arena Habitat, Soliera": "2026-12-03",
-"Nuovo Cinema Teatro Italia, Soliera": "2026-12-03",
-"Nuovo Cinema Corso, Finale Emilia": "2026-12-03",
-"Cinema Teatro Ariston, Castelnuovo Rangone": "2026-12-03",
-"Cinema Teatro Walter Mac Mazzieri, Pavullo nel Frignano": "2026-12-03",
+"Cinema Teatro Ariston, Carpi": "2026-12-17",
+"Arena Habitat, Soliera": "2026-12-17",
+"Nuovo Cinema Teatro Italia, Soliera": "2026-12-17",
+"Nuovo Cinema Corso, Finale Emilia": "2026-12-17",
+"Cinema Teatro Ariston, Castelnuovo Rangone": "2026-12-17",
+"Cinema Teatro Walter Mac Mazzieri, Pavullo nel Frignano": "2026-12-17",
 "Via G. Ambrosini 99, Cesena": "2026-12-03",
 "Via G. Ambrosini, Cesena": "2026-12-03",
 "S2|Via G. Ambrosini|99|Cesena": "2026-12-03",
@@ -16821,11 +16821,11 @@
 "P|Libreria la Feltrinelli, (Via Garibaldi 20/30), Ferrara": "2026-12-03",
 "P|Teatro Comunale \"Claudio Abbado\", Ferrara": "2026-12-03",
 "P|Viale Ugo Bassi sino al Bagno Paradiso, Comacchio": "2026-12-17",
-"P|Cinema Teatro Franca Valeri, Bomporto": "2026-12-03",
+"P|Cinema Teatro Franca Valeri, Bomporto": "2026-12-17",
 "P|Museo della Figurina – Palazzo Santa Margherita, Modena": "2026-12-03",
-"P|Nuovo Cinema Corso, Finale Emilia": "2026-12-03",
-"P|Cinema Teatro Ariston, Castelnuovo Rangone": "2026-12-03",
-"P|Cinema Teatro Walter Mac Mazzieri, Pavullo nel Frignano": "2026-12-03",
+"P|Nuovo Cinema Corso, Finale Emilia": "2026-12-17",
+"P|Cinema Teatro Ariston, Castelnuovo Rangone": "2026-12-17",
+"P|Cinema Teatro Walter Mac Mazzieri, Pavullo nel Frignano": "2026-12-17",
 "P|Cinema Don Bosco, Borgo San Lorenzo": "2026-12-17",
 "P|Cinema D.O.P. — Sala Don Otello Puccetti, Firenzuola": "2026-12-17",
 "P|Sala Don Otello Puccetti, Firenzuola": "2026-12-17",
@@ -20707,7 +20707,9 @@
 "Teatro De La Salle San Giorgio del Sannio, San Giorgio del Sannio": "2026-12-17",
 "Teatro del Cuscino, Novara": "2026-12-17",
 "Mamaloca, Vicenza": "2026-12-17",
-"P|Mamaloca, Vicenza": "2026-12-17"
+"P|Mamaloca, Vicenza": "2026-12-17",
+"Megamuseo, Aosta": "2026-12-17",
+"P|Megamuseo, Aosta": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -145672,5 +145674,106 @@
 "W|Teatro del Cuscino|Novara": [],
 "Mamaloca, Vicenza": [],
 "P|Mamaloca, Vicenza": [],
-"W|Mamaloca|Vicenza": []
+"W|Mamaloca|Vicenza": [],
+"Megamuseo, Aosta": [],
+"P|Megamuseo, Aosta": [],
+"W|Megamuseo|Aosta": [
+[
+45.735077,
+7.2983
+]
+],
+"Associazione Porta Aperta Modena, Modena": [
+{
+"lat": 44.6592893,
+"lon": 10.9109327,
+"tipo": "yes",
+"nome": "Associazione Porta Aperta",
+"classe": "building",
+"comune": "Modena"
+}
+],
+"EX Ippodromo, Trieste": [
+{
+"lat": 45.639643,
+"lon": 13.7914031,
+"tipo": "tertiary",
+"nome": "Viale dell'Ippodromo",
+"classe": "highway",
+"comune": "Trieste"
+},
+{
+"lat": 45.6397573,
+"lon": 13.7936835,
+"tipo": "tertiary",
+"nome": "Viale dell'Ippodromo",
+"classe": "highway",
+"comune": "Trieste"
+},
+{
+"lat": 45.6394914,
+"lon": 13.7893524,
+"tipo": "tertiary_link",
+"nome": "Viale dell'Ippodromo",
+"classe": "highway",
+"comune": "Trieste"
+}
+],
+"W|EX Ippodromo|Trieste": [],
+"Archivio di Stato di Trieste, Trieste": [
+{
+"lat": 45.640144,
+"lon": 13.7971788,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Trieste"
+}
+],
+"Teatro Vertigo, Livorno": [
+{
+"lat": 43.5557289,
+"lon": 10.3090128,
+"tipo": "theatre",
+"nome": "Centro culturale teatro Vertigo",
+"classe": "amenity",
+"comune": "Livorno"
+}
+],
+"O'connors, Verbania": [
+{
+"lat": 45.9396555,
+"lon": 8.5735792,
+"tipo": "pub",
+"nome": "O'Connors",
+"classe": "amenity",
+"comune": "Verbania"
+}
+],
+"Villa Comunale, Chieti": [
+{
+"lat": 42.3437287,
+"lon": 14.1654855,
+"tipo": "park",
+"nome": "Villa Comunale",
+"classe": "leisure",
+"comune": "Chieti"
+},
+{
+"lat": 42.2280743,
+"lon": 14.397065,
+"tipo": "park",
+"nome": "Villa Comunale",
+"classe": "leisure",
+"comune": "Lanciano"
+},
+{
+"lat": 42.1927558,
+"lon": 14.2227786,
+"tipo": "park",
+"nome": "Villa Comunale",
+"classe": "leisure",
+"comune": "Guardiagrele"
+}
+]
 }
