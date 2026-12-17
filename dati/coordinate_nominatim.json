@@ -20862,7 +20862,8 @@
 "Via Campo Marzio 14, Arzignano": "2026-12-17",
 "Via Montanelli 31, Curtatone": "2026-12-17",
 "Via Montanelli, Curtatone": "2026-12-17",
-"S2|Via Montanelli|31|Curtatone": "2026-12-17"
+"S2|Via Montanelli|31|Curtatone": "2026-12-17",
+"Via A. Ceccano 11, Caserta": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149624,6 +149625,56 @@
 "suburb": "Sant'Avendrace-Santa Gilla",
 "city": "Casteddu/Cagliari"
 }
+}
+],
+"Via A. Ceccano 11, Caserta": [],
+"P|Via A. Ceccano 11, Caserta": [
+{
+"lat": 41.0757012,
+"lon": 14.3377596,
+"tipo": "residential",
+"nome": "Via Annibale Ceccano",
+"classe": "highway",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 41.0757943,
+"lon": 14.3385781,
+"tipo": "arts_centre",
+"nome": "Auditorium \"Ceccano\" di Caserta",
+"classe": "amenity",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 41.075863,
+"lon": 14.3380632,
+"tipo": "office",
+"nome": "Ufficio Scolastico Provinciale di Caserta (ex Provveditorato agli Studi)",
+"classe": "building",
+"comune": "Caserta",
+"fonte": "photon"
+}
+],
+"Via Arenile Demaniale 99, Cervia": [
+{
+"lat": 44.2224211,
+"lon": 12.3849196,
+"tipo": "beach_resort",
+"nome": "Bagno Mundial 82",
+"classe": "leisure",
+"comune": "Cesenatico"
+}
+],
+"Via Arenile Demaniale, Cervia": [
+{
+"lat": 44.2350134,
+"lon": 12.3754921,
+"tipo": "service",
+"nome": "Via Arenile Demaniale",
+"classe": "highway",
+"comune": "Cervia"
 }
 ]
 }
