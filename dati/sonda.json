@@ -1,91 +1,41 @@
 [
  {
-  "nome": "Mentelocale robots",
+  "nome": "Mentelocale sitemap 0",
   "passi": [
    {
-    "url": "https://www.mentelocale.it/robots.txt",
-    "cerca": "User",
-    "volte": 1
+    "url": "https://www.mentelocale.it/sitemap/0.xml",
+    "cerca": "<url>",
+    "volte": 2
    }
   ]
  },
  {
-  "nome": "Mentelocale sitemap",
+  "nome": "Mentelocale sitemap 1",
   "passi": [
    {
-    "url": "https://www.mentelocale.it/sitemap.xml",
-    "cerca": "<loc>",
+    "url": "https://www.mentelocale.it/sitemap/1.xml",
+    "cerca": "<url>",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale sitemap 2",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/sitemap/2.xml",
+    "cerca": "<url>",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Mentelocale scheda Eliseo Nuoro",
+  "passi": [
+   {
+    "url": "https://www.mentelocale.it/nuoro/143097-diva-scala.htm",
+    "cerca": "\"@type\"",
     "volte": 3
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb eventi/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/eventi/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb eventi/teatro/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/eventi/teatro/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb eventi/concerti/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/eventi/concerti/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb teatro/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/teatro/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb eventi/prossimi/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/eventi/prossimi/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb eventi/mese/",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/eventi/mese/",
-    "cerca": ".htm",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Mentelocale cb home: link schede",
-  "passi": [
-   {
-    "url": "https://www.mentelocale.it/campobasso/",
-    "cerca": "/campobasso/1",
-    "volte": 4
    }
   ]
  }
