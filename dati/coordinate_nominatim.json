@@ -20709,7 +20709,49 @@
 "Mamaloca, Vicenza": "2026-12-17",
 "P|Mamaloca, Vicenza": "2026-12-17",
 "Megamuseo, Aosta": "2026-12-17",
-"P|Megamuseo, Aosta": "2026-12-17"
+"P|Megamuseo, Aosta": "2026-12-17",
+"Scenario, Roma": "2026-12-17",
+"Galleria Antonacci Lapiccirella Fine Art, Roma": "2026-12-17",
+"P|Galleria Antonacci Lapiccirella Fine Art, Roma": "2026-12-17",
+"Galleria La Nuvola, Roma": "2026-12-17",
+"Sedi varie, Roma": "2026-12-17",
+"Pastificio Cerere, Roma": "2026-12-17",
+"MEM – Mediateca del Mediterraneo, Cagliari": "2026-12-17",
+"Aula Magna del Dipartimento di Studi Umanistici dell’Università degli Studi di Napoli…, Napoli": "2026-12-17",
+"MISHEL’S WELLNESS Giugliano in Campania, Giugliano in Campania": "2026-12-17",
+"Sala Aurora, Palazzo Albicini, Forlì": "2026-12-17",
+"P|Sala Aurora, Palazzo Albicini, Forlì": "2026-12-17",
+"sede Anpi, Forlì": "2026-12-17",
+"sala polivalente della parrocchia, Predappio": "2026-12-17",
+"P|sala polivalente della parrocchia, Predappio": "2026-12-17",
+"Fumettoteca Alessandro Callegati \"Calle\", Forlì": "2026-12-17",
+"P|Fumettoteca Alessandro Callegati \"Calle\", Forlì": "2026-12-17",
+"Cra San Vincenzo De Paoli, Santa Sofia": "2026-12-17",
+"Istituto Gramsci Siciliano - ETS (Cantieri culturali alla Zisa), Palermo": "2026-12-17",
+"P|Istituto Gramsci Siciliano - ETS (Cantieri culturali alla Zisa), Palermo": "2026-12-17",
+"Istituto Gramsci Siciliano - ETS, Palermo": "2026-12-17",
+"Istituto Gramsci Siciliano, Palermo": "2026-12-17",
+"Sciara, provincia di Palermo": "2026-12-17",
+"Centro Internazionale di Fotografia “Letizia Battaglia”, Palermo": "2026-12-17",
+"GióMARCONI, Milano": "2026-12-17",
+"P|GióMARCONI, Milano": "2026-12-17",
+"ex Convitto Palmieri, Lecce": "2026-12-17",
+"Associazione Culturale Jazz Bud Powell, Maglie": "2026-12-17",
+"P|Associazione Culturale Jazz Bud Powell, Maglie": "2026-12-17",
+"Il cantiere delle idee, Nardò": "2026-12-17",
+"P|Il cantiere delle idee, Nardò": "2026-12-17",
+"Seminario Diocesano, Nardò": "2026-12-17",
+"Ex Cinema Oriente Maglie, Maglie": "2026-12-17",
+"P|Ex Cinema Oriente Maglie, Maglie": "2026-12-17",
+"Palazzo Luce Lecce, Lecce": "2026-12-17",
+"Vedi programma completo, Verona": "2026-12-17",
+"P|Vedi programma completo, Verona": "2026-12-17",
+"Centro culturale La stazione, Lonato del Garda": "2026-12-17",
+"Archivio di Stato di Bergamo, Bergamo": "2026-12-17",
+"Pro Loco Soligo, Farra di Soligo": "2026-12-17",
+"Fondazione Benetton Studi Ricerche, Treviso": "2026-12-17",
+"P|Fondazione Benetton Studi Ricerche, Treviso": "2026-12-17",
+"Centro culturale Skholè, San Biagio di Callalta": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -145774,6 +145816,924 @@
 "nome": "Villa Comunale",
 "classe": "leisure",
 "comune": "Guardiagrele"
+}
+],
+"Biblioteca Renato Nicolini, Roma": [
+{
+"lat": 41.8501037,
+"lon": 12.4140277,
+"tipo": "library",
+"nome": "Biblioteca Renato Nicolini",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"Scenario, Roma": [],
+"P|Scenario, Roma": [
+{
+"lat": 41.9292681,
+"lon": 12.5696856,
+"tipo": "residential",
+"nome": "Via Giovanni Battista Scanaroli",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 45.3842915,
+"lon": 9.1549344,
+"tipo": "residential",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Rozzano",
+"fonte": "photon"
+},
+{
+"lat": 45.3898413,
+"lon": 9.1570684,
+"tipo": "unclassified",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Rozzano",
+"fonte": "photon"
+}
+],
+"W|Scenario|Roma": [],
+"Cesano, Roma": [
+{
+"lat": 42.0776348,
+"lon": 12.3419109,
+"tipo": "suburb",
+"nome": "Cesano",
+"classe": "place",
+"comune": "Roma"
+}
+],
+"W|Cesano|Roma": [
+[
+42.080322,
+12.351208
+],
+[
+43.44853,
+12.71978
+],
+[
+43.75051,
+13.17231
+],
+[
+42.80428,
+13.53568
+]
+],
+"Musei Civici di Roma, Roma": [
+{
+"lat": 41.8849561,
+"lon": 12.4897076,
+"tipo": "office",
+"nome": "Sistema Musei Civici",
+"classe": "information",
+"comune": "Roma"
+},
+{
+"lat": 46.1401529,
+"lon": 12.217632,
+"tipo": "museum",
+"nome": "Musei Civici di Belluno Palazzo Fulcis",
+"classe": "tourism",
+"comune": "Belluno"
+}
+],
+"W|Musei Civici di Roma|Roma": [],
+"Galleria Antonacci Lapiccirella Fine Art, Roma": [],
+"P|Galleria Antonacci Lapiccirella Fine Art, Roma": [],
+"W|Galleria Antonacci Lapiccirella Fine Art|Roma": [],
+"Palazzo Caffarelli, Roma": [
+{
+"lat": 41.8961795,
+"lon": 12.4750257,
+"tipo": "yes",
+"nome": "Palazzo Vidoni",
+"classe": "building",
+"comune": "Roma"
+},
+{
+"lat": 41.8926441,
+"lon": 12.4818739,
+"tipo": "attraction",
+"nome": "Palazzo Caffarelli",
+"classe": "tourism",
+"comune": "Roma"
+}
+],
+"Galleria La Nuvola, Roma": [],
+"P|Galleria La Nuvola, Roma": [
+{
+"lat": 41.830872,
+"lon": 12.4715943,
+"tipo": "conference_centre",
+"nome": "Roma Convention Center La Nuvola",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9172359,
+"lon": 12.4825309,
+"tipo": "museum",
+"nome": "Galleria Nazionale d'Arte Moderna e Contemporanea",
+"classe": "tourism",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9678143,
+"lon": 12.4025794,
+"tipo": "yes",
+"nome": "Galleria Villa Romana",
+"classe": "tunnel",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Galleria La Nuvola|Roma": [],
+"Sedi varie, Roma": [],
+"P|Sedi varie, Roma": [
+{
+"lat": 41.8964496,
+"lon": 12.5209587,
+"tipo": "university",
+"nome": "Università La Sapienza - Sede Marco Polo",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9122853,
+"lon": 12.495141,
+"tipo": "government",
+"nome": "Autorità per le garanzie nelle comunicazioni – Sede di Roma",
+"classe": "office",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8889745,
+"lon": 12.4780269,
+"tipo": "government",
+"nome": "Ministero della Salute – Sede del Ministro",
+"classe": "office",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Sedi varie|Roma": [],
+"Pastificio Cerere, Roma": [],
+"P|Pastificio Cerere, Roma": [
+{
+"lat": 41.8904652,
+"lon": 12.5179991,
+"tipo": "residential",
+"nome": "Ex Pastificio Pantanella",
+"classe": "landuse",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8987056,
+"lon": 12.4665913,
+"tipo": "restaurant",
+"nome": "Labottega Pastificio con Cucina Roma",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.7386581,
+"lon": 12.9415564,
+"tipo": "industrial",
+"nome": "Pastificio Paolini",
+"classe": "landuse",
+"comune": "Artena",
+"fonte": "photon"
+}
+],
+"W|Pastificio Cerere|Roma": [],
+"Palazzo Barberini, Roma": [
+{
+"lat": 41.9034733,
+"lon": 12.4901355,
+"tipo": "yes",
+"nome": "Palazzo Barberini",
+"classe": "building",
+"comune": "Roma"
+}
+],
+"MEM – Mediateca del Mediterraneo, Cagliari": [],
+"P|MEM – Mediateca del Mediterraneo, Cagliari": [
+{
+"lat": 39.2215499,
+"lon": 9.1046154,
+"tipo": "library",
+"nome": "Mediateca del Mediterraneo",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 39.2216582,
+"lon": 9.1046501,
+"tipo": "pub",
+"nome": "Sette Vizi",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 39.2537287,
+"lon": 9.1704065,
+"tipo": "library",
+"nome": "Biblioteca dei ragazzi e mediateca",
+"classe": "amenity",
+"comune": "Ceraxus/Selargius",
+"fonte": "photon"
+}
+],
+"Mediateca del Mediterraneo, Cagliari": [
+{
+"lat": 39.2215499,
+"lon": 9.1046154,
+"tipo": "library",
+"nome": "Mediateca del Mediterraneo",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2216582,
+"lon": 9.1046501,
+"tipo": "pub",
+"nome": "Sette Vizi",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+}
+],
+"W|MEM – Mediateca del Mediterraneo|Cagliari": [],
+"Aula Magna del Dipartimento di Studi Umanistici dell’Università degli Studi di Napoli…, Napoli": [],
+"P|Aula Magna del Dipartimento di Studi Umanistici dell’Università degli Studi di Napoli…, Napoli": [
+{
+"lat": 40.8388865,
+"lon": 14.2428255,
+"tipo": "university",
+"nome": "Università degli Studi \"Suor Orsola Benincasa\" - Dipartimento di Scienze umanistiche",
+"classe": "amenity",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"W|Aula Magna del Dipartimento di Studi Umanistici dell’Università degli Studi di Napoli…|Napoli": [],
+"MISHEL’S WELLNESS Giugliano in Campania, Giugliano in Campania": [],
+"P|MISHEL’S WELLNESS Giugliano in Campania, Giugliano in Campania": [
+{
+"lat": 40.9288609,
+"lon": 14.1963549,
+"tipo": "hospital",
+"nome": "ASL Napoli 2 Nord - Distretto Sanitario 37 di Giugliano in Campania",
+"classe": "amenity",
+"comune": "Giugliano in Campania",
+"fonte": "photon"
+},
+{
+"lat": 40.9225598,
+"lon": 14.1712979,
+"tipo": "yes",
+"nome": "U.O.C. Centro Salute Mentale di Giugliano in Campania",
+"classe": "building",
+"comune": "Giugliano in Campania",
+"fonte": "photon"
+},
+{
+"lat": 40.9349765,
+"lon": 14.1037346,
+"tipo": "station",
+"nome": "Giugliano-Qualiano",
+"classe": "railway",
+"comune": "Giugliano in Campania",
+"fonte": "photon"
+}
+],
+"W|MISHEL’S WELLNESS Giugliano in Campania|Giugliano in Campania": [],
+"Comune di Grottaglie Grottaglie, Grottaglie": [
+{
+"lat": 40.5338886,
+"lon": 17.4273449,
+"tipo": "government",
+"nome": "Anagrafe Comune di Grottaglie",
+"classe": "office",
+"comune": "Grottaglie"
+},
+{
+"lat": 40.5336408,
+"lon": 17.4275902,
+"tipo": "government",
+"nome": "Ufficio Tecnico Comune di Grottaglie",
+"classe": "office",
+"comune": "Grottaglie"
+},
+{
+"lat": 40.5339534,
+"lon": 17.4273445,
+"tipo": "bicycle_rental",
+"nome": "Vadorent Comune",
+"classe": "amenity",
+"comune": "Grottaglie"
+}
+],
+"Archivio di Stato di Taranto, Taranto": [
+{
+"lat": 46.0883896,
+"lon": 11.1096146,
+"tipo": "library",
+"nome": "Archivio di Stato - Trento",
+"classe": "amenity",
+"comune": "Trento"
+}
+],
+"W|Archivio di Stato di Taranto|Taranto": [
+[
+40.47115,
+17.24369
+]
+],
+"Sala Aurora, Palazzo Albicini, Forlì": [],
+"P|Sala Aurora, Palazzo Albicini, Forlì": [],
+"Palazzo Albicini, Forlì": [
+{
+"lat": 44.2239436,
+"lon": 12.0365923,
+"tipo": "yes",
+"nome": "Palazzo Albicini",
+"classe": "building",
+"comune": "Forlì"
+}
+],
+"sede Anpi, Forlì": [],
+"P|sede Anpi, Forlì": [
+{
+"lat": 44.9576651,
+"lon": 7.1897388,
+"tipo": "museum",
+"nome": "Sede ANPI",
+"classe": "tourism",
+"comune": "Perosa Argentina",
+"fonte": "photon"
+},
+{
+"lat": 45.0711302,
+"lon": 7.5139254,
+"tipo": "veterans",
+"nome": "Sede ANPI",
+"classe": "club",
+"comune": "Rivoli",
+"fonte": "photon"
+},
+{
+"lat": 44.2132461,
+"lon": 12.0491333,
+"tipo": "association",
+"nome": "ARCI - Sede di Forlì",
+"classe": "office",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"W|sede Anpi|Forlì": [],
+"sala polivalente della parrocchia, Predappio": [],
+"P|sala polivalente della parrocchia, Predappio": [],
+"W|sala polivalente della parrocchia|Predappio": [],
+"Predappio, provincia di Forlì-Cesena": [
+{
+"lat": 44.0949955,
+"lon": 11.9592993,
+"tipo": "administrative",
+"nome": "Predappio",
+"classe": "boundary",
+"comune": "Predappio"
+},
+{
+"lat": 44.0993482,
+"lon": 11.9619667,
+"tipo": "village",
+"nome": "Predappio Alta",
+"classe": "place",
+"comune": "Predappio"
+},
+{
+"lat": 44.1022154,
+"lon": 11.9816196,
+"tipo": "village",
+"nome": "Predappio",
+"classe": "place",
+"comune": "Predappio"
+}
+],
+"Fumettoteca Alessandro Callegati \"Calle\", Forlì": [],
+"P|Fumettoteca Alessandro Callegati \"Calle\", Forlì": [],
+"W|Fumettoteca Alessandro Callegati \"Calle\"|Forlì": [],
+"Cra San Vincenzo De Paoli, Santa Sofia": [],
+"P|Cra San Vincenzo De Paoli, Santa Sofia": [
+{
+"lat": 41.8870179,
+"lon": 12.4808678,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Vincenzo de Paoli all'Aventino",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 39.4891998,
+"lon": 8.6591574,
+"tipo": "park",
+"nome": "Parco giochi San Vincenzo de Paoli",
+"classe": "leisure",
+"comune": "Gonnos/Gonnosfanadiga",
+"fonte": "photon"
+},
+{
+"lat": 45.0795454,
+"lon": 7.6808686,
+"tipo": "place_of_worship",
+"nome": "Chiesa Sant'Antonio Abate e San Vincenzo de’ Paoli",
+"classe": "amenity",
+"comune": "Torino",
+"fonte": "photon"
+}
+],
+"W|Cra San Vincenzo De Paoli|Santa Sofia": [],
+"Istituto Gramsci Siciliano - ETS (Cantieri culturali alla Zisa), Palermo": [],
+"P|Istituto Gramsci Siciliano - ETS (Cantieri culturali alla Zisa), Palermo": [],
+"Istituto Gramsci Siciliano - ETS, Palermo": [],
+"P|Istituto Gramsci Siciliano - ETS, Palermo": [
+{
+"lat": 37.7879316,
+"lon": 14.0359617,
+"tipo": "school",
+"nome": "Istituto Comprensivo di Castellana Sicula - Polizzi Generosa",
+"classe": "amenity",
+"comune": "Castellana Sicula",
+"fonte": "photon"
+}
+],
+"Istituto Gramsci Siciliano, Palermo": [],
+"P|Istituto Gramsci Siciliano, Palermo": [
+{
+"lat": 38.1756165,
+"lon": 13.2341331,
+"tipo": "school",
+"nome": "Istituto Comprensivo Biagio Siciliano",
+"classe": "amenity",
+"comune": "Capaci",
+"fonte": "photon"
+},
+{
+"lat": 38.0775962,
+"lon": 13.5128715,
+"tipo": "school",
+"nome": "Plesso Gramsci dell'Istituto Comprensivo Carducci - Gramsci",
+"classe": "amenity",
+"comune": "Bagheria",
+"fonte": "photon"
+},
+{
+"lat": 38.140915,
+"lon": 13.3485711,
+"tipo": "research",
+"nome": "Istat - Ufficio Regionale Sicilia",
+"classe": "office",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Istituto Gramsci Siciliano - ETS (Cantieri culturali alla Zisa)|Palermo": [],
+"Sciara, provincia di Palermo": [],
+"P|Sciara, provincia di Palermo": [
+{
+"lat": 37.8255067,
+"lon": 13.8989836,
+"tipo": "peak",
+"nome": "Rocca di Sciara",
+"classe": "natural",
+"comune": "Caltavuturo",
+"fonte": "photon"
+},
+{
+"lat": 37.9158838,
+"lon": 13.7674929,
+"tipo": "cemetery",
+"nome": "Cimitero di Sciara",
+"classe": "landuse",
+"comune": "Sciara",
+"fonte": "photon"
+},
+{
+"lat": 37.9148724,
+"lon": 13.760966,
+"tipo": "residential",
+"nome": "Via Principe di Sciara",
+"classe": "highway",
+"comune": "Sciara",
+"fonte": "photon"
+}
+],
+"Sciara, città metropolitana di Palermo": [
+{
+"lat": 37.9148918,
+"lon": 13.7623432,
+"tipo": "administrative",
+"nome": "Sciara",
+"classe": "boundary",
+"comune": "Sciara"
+}
+],
+"Chiesa madre, Sciara": [
+{
+"lat": 37.9150324,
+"lon": 13.7628801,
+"tipo": "place_of_worship",
+"nome": "Sant'Anna (chiesa madre)",
+"classe": "amenity",
+"comune": "Sciara"
+}
+],
+"W|Chiesa madre|Sciara": [
+[
+38.036731,
+12.583936
+],
+[
+37.567222,
+14.2825
+],
+[
+37.64548,
+14.86385
+],
+[
+37.31364,
+13.65997
+]
+],
+"Centro Internazionale di Fotografia “Letizia Battaglia”, Palermo": [],
+"P|Centro Internazionale di Fotografia “Letizia Battaglia”, Palermo": [
+{
+"lat": 38.118333,
+"lon": 13.3391539,
+"tipo": "exhibition_centre",
+"nome": "CIF - Centro Internazionale di Fotografia",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+},
+{
+"lat": 38.1184384,
+"lon": 13.3387399,
+"tipo": "school",
+"nome": "Centro Sperimentale di Cinematografia",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Centro Internazionale di Fotografia “Letizia Battaglia”|Palermo": [],
+"GióMARCONI, Milano": [],
+"P|GióMARCONI, Milano": [],
+"W|GióMARCONI|Milano": [],
+"Musei reali di Torino, Torino": [
+{
+"lat": 45.14547,
+"lon": 7.6011729,
+"tipo": "museum",
+"nome": "Appartamenti Reali",
+"classe": "tourism",
+"comune": "Venaria Reale"
+}
+],
+"W|Musei reali di Torino|Torino": [
+[
+45.135303,
+7.709656
+],
+[
+45.072917,
+7.686194
+]
+],
+"ex Convitto Palmieri, Lecce": [],
+"P|ex Convitto Palmieri, Lecce": [
+{
+"lat": 40.34971,
+"lon": 18.1692138,
+"tipo": "yes",
+"nome": "Convitto Palmieri",
+"classe": "building",
+"comune": "Lecce",
+"fonte": "photon"
+},
+{
+"lat": 40.3539906,
+"lon": 18.1687059,
+"tipo": "yes",
+"nome": "Ex Istituto Margherita",
+"classe": "building",
+"comune": "Lecce",
+"fonte": "photon"
+},
+{
+"lat": 40.3527839,
+"lon": 18.1692745,
+"tipo": "yes",
+"nome": "Ex Convento Teatini",
+"classe": "building",
+"comune": "Lecce",
+"fonte": "photon"
+}
+],
+"Associazione Culturale Jazz Bud Powell, Maglie": [],
+"P|Associazione Culturale Jazz Bud Powell, Maglie": [],
+"W|Associazione Culturale Jazz Bud Powell|Maglie": [],
+"Il cantiere delle idee, Nardò": [],
+"P|Il cantiere delle idee, Nardò": [],
+"W|Il cantiere delle idee|Nardò": [],
+"Seminario Diocesano, Nardò": [],
+"P|Seminario Diocesano, Nardò": [
+{
+"lat": 40.9701192,
+"lon": 17.1162803,
+"tipo": "residential",
+"nome": "Seminario Vescovile Diocesano",
+"classe": "landuse",
+"comune": "Conversano",
+"fonte": "photon"
+}
+],
+"W|Seminario Diocesano|Nardò": [
+[
+44.31577,
+9.323912
+],
+[
+44.3873,
+7.82975
+],
+[
+41.073858,
+14.332861
+],
+[
+44.3563,
+11.68485
+]
+],
+"Ex Cinema Oriente Maglie, Maglie": [],
+"P|Ex Cinema Oriente Maglie, Maglie": [],
+"W|Ex Cinema Oriente Maglie|Maglie": [],
+"Hotel Best Western Plus Leone di Messapia Lecce, Lecce": [
+{
+"lat": 40.3211647,
+"lon": 18.1891502,
+"tipo": "hotel",
+"nome": "Best Western Plus Leone di Messapia",
+"classe": "tourism",
+"comune": "Lecce"
+}
+],
+"W|Hotel Best Western Plus Leone di Messapia Lecce|Lecce": [],
+"Palazzo Luce Lecce, Lecce": [],
+"P|Palazzo Luce Lecce, Lecce": [
+{
+"lat": 40.3274249,
+"lon": 18.0958779,
+"tipo": "castle",
+"nome": "Palazzo Baronale",
+"classe": "historic",
+"comune": "Monteroni di Lecce",
+"fonte": "photon"
+},
+{
+"lat": 39.8917521,
+"lon": 18.3288113,
+"tipo": "building",
+"nome": "Palazzo Ducale",
+"classe": "historic",
+"comune": "Alessano",
+"fonte": "photon"
+},
+{
+"lat": 40.3551724,
+"lon": 18.1735771,
+"tipo": "yes",
+"nome": "Palazzo dei Celestini",
+"classe": "building",
+"comune": "Lecce",
+"fonte": "photon"
+}
+],
+"W|Palazzo Luce Lecce|Lecce": [],
+"Vedi programma completo, Verona": [],
+"P|Vedi programma completo, Verona": [],
+"W|Vedi programma completo|Verona": [],
+"Libreria Giunti al Punto, Verona": [
+{
+"lat": 45.4058561,
+"lon": 10.9777961,
+"tipo": "books",
+"nome": "Giunti al Punto",
+"classe": "shop",
+"comune": "Verona"
+},
+{
+"lat": 45.4291344,
+"lon": 10.982602,
+"tipo": "books",
+"nome": "Giunti al Punto",
+"classe": "shop",
+"comune": "San Giovanni Lupatoto"
+},
+{
+"lat": 45.4400241,
+"lon": 11.0002433,
+"tipo": "books",
+"nome": "Giunti al Punto",
+"classe": "shop",
+"comune": "Verona"
+}
+],
+"Centro culturale La stazione, Lonato del Garda": [],
+"P|Centro culturale La stazione, Lonato del Garda": [
+{
+"lat": 45.4183553,
+"lon": 10.5357699,
+"tipo": "sports_centre",
+"nome": "Centro sportivo La fornasetta",
+"classe": "leisure",
+"comune": "Lonato del Garda",
+"fonte": "photon"
+},
+{
+"lat": 41.5977864,
+"lon": 14.2368013,
+"tipo": "museum",
+"nome": "leRotaie - Officina della Cultura - Molise",
+"classe": "tourism",
+"comune": "Isernia",
+"fonte": "photon"
+}
+],
+"W|Centro culturale La stazione|Lonato del Garda": [],
+"Parco archeologico di Lilibeo Marsala Marsala, Marsala": [
+{
+"lat": 37.8024217,
+"lon": 12.4293382,
+"tipo": "archaeological_site",
+"nome": "Parco Archeologico di Lilibeo",
+"classe": "historic",
+"comune": "Marsala"
+},
+{
+"lat": 37.8021561,
+"lon": 12.4301786,
+"tipo": "ticket",
+"nome": "Parco archeologico di Lilibeo",
+"classe": "shop",
+"comune": "Marsala"
+}
+],
+"Archivio di Stato di Bergamo, Bergamo": [],
+"P|Archivio di Stato di Bergamo, Bergamo": [
+{
+"lat": 45.9740908,
+"lon": 10.0806768,
+"tipo": "school",
+"nome": "Scuole Elementari di Stato Giacomo Piantoni",
+"classe": "amenity",
+"comune": "Colere",
+"fonte": "photon"
+},
+{
+"lat": 45.5212772,
+"lon": 9.5889171,
+"tipo": "police",
+"nome": "Polizia di Stato - Uffici amministrativi",
+"classe": "amenity",
+"comune": "Treviglio",
+"fonte": "photon"
+},
+{
+"lat": 45.5997362,
+"lon": 9.5779853,
+"tipo": "boundary_stone",
+"nome": "Stato di Milano",
+"classe": "historic",
+"comune": "Boltiere",
+"fonte": "photon"
+}
+],
+"W|Archivio di Stato di Bergamo|Bergamo": [
+[
+45.702747,
+9.687128
+]
+],
+"Sol.Co., Treviso": [
+{
+"lat": 45.9002103,
+"lon": 11.8299497,
+"tipo": "isolated_dwelling",
+"nome": "Casòn del Sol",
+"classe": "place",
+"comune": "Pieve del Grappa"
+},
+{
+"lat": 45.8136652,
+"lon": 11.9778006,
+"tipo": "residential",
+"nome": "Via Costa del Sol",
+"classe": "highway",
+"comune": "Maser"
+},
+{
+"lat": 45.8151421,
+"lon": 11.9762681,
+"tipo": "service",
+"nome": "Via Costa del Sol",
+"classe": "highway",
+"comune": "Maser"
+}
+],
+"W|Sol.Co.|Treviso": [],
+"Pro Loco Soligo, Farra di Soligo": [],
+"P|Pro Loco Soligo, Farra di Soligo": [
+{
+"lat": 45.9037113,
+"lon": 12.1185034,
+"tipo": "administrative",
+"nome": "Farra di Soligo",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 45.9053812,
+"lon": 12.1254301,
+"tipo": "village",
+"nome": "Farra di Soligo",
+"classe": "place",
+"comune": "Farra di Soligo",
+"fonte": "photon"
+},
+{
+"lat": 45.9127925,
+"lon": 12.1550612,
+"tipo": "village",
+"nome": "Soligo",
+"classe": "place",
+"comune": "Farra di Soligo",
+"fonte": "photon"
+}
+],
+"W|Pro Loco Soligo|Farra di Soligo": [],
+"Fondazione Benetton Studi Ricerche, Treviso": [],
+"P|Fondazione Benetton Studi Ricerche, Treviso": [],
+"W|Fondazione Benetton Studi Ricerche|Treviso": [],
+"Centro culturale Skholè, San Biagio di Callalta": [],
+"P|Centro culturale Skholè, San Biagio di Callalta": [
+{
+"lat": 45.6849091,
+"lon": 12.3761904,
+"tipo": "arts_centre",
+"nome": "Skholè",
+"classe": "amenity",
+"comune": "San Biagio di Callalta",
+"fonte": "photon"
+},
+{
+"lat": 45.6842771,
+"lon": 12.376047,
+"tipo": "bus_stop",
+"nome": "San Biagio di Callata",
+"classe": "highway",
+"comune": "San Biagio di Callalta",
+"fonte": "photon"
+},
+{
+"lat": 45.6867486,
+"lon": 12.3860321,
+"tipo": "primary",
+"nome": "Via Postumia Centro",
+"classe": "highway",
+"comune": "San Biagio di Callalta",
+"fonte": "photon"
 }
 ]
 }
