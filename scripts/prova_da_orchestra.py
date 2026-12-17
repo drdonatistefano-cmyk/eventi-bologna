@@ -74,5 +74,15 @@ prova("luogo generico: niente punto né indirizzo", not cm6 and "Borghi e chiese
 prova("CAP di un altro comune (90046 Monreale): scartato", "Abbazia dei Benedettini|Palermo" not in im6)
 prova("provincia senza CAP noti: si aspetta", "ANTEAS OdV|Martina Franca" not in im6)
 
+# terza passata (17/12 sera): un CAP di un paese della provincia dato a un luogo del capoluogo
+co7 = {"Chiesa di San Martino di Tours|Verona": [45.4, 11.0, "comune"], "Cinema Kappa Due|Verona": [45.4, 11.0, "comune"]}
+r7 = [{"tipo": "indirizzo", "domanda": "Chiesa di San Martino di Tours @ Verona", "indirizzo": {"via": "Via Don A. Sempreboni", "civico": "6", "cap": "37024", "comune": "Verona"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Cinema Kappa Due @ Verona", "indirizzo": {"via": "Via Sabotino", "civico": "2/B", "cap": "37124", "comune": "Verona"}, "punto": None}]
+im7 = {}
+O.porta(r7, co7, {}, im7, {}, oggi="2026-12-17", prefissi={"VR": {"37"}}, comuni={"Verona": "VR"},
+        capc={"37121": {"verona"}, "37122": {"verona"}, "37124": {"verona"}, "37135": {"verona"}})
+prova("CAP non del comune (37024 Negrar per Verona): scartato", "Chiesa di San Martino di Tours|Verona" not in im7)
+prova("CAP del comune: tenuto", "Cinema Kappa Due|Verona" in im7)
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_da_orchestra: riuscita")

@@ -67,6 +67,8 @@ def indirizzo_credibile(k, i, prefissi, comuni, capc=None):
     if cap and cap[:2] not in prefissi[sig]: return False
     visti = (capc or {}).get(cap)
     if cap and visti and com.strip().lower() not in visti: return False   # 90046 è Monreale, non Palermo
+    del_comune = {c for c, cc in (capc or {}).items() if com.strip().lower() in cc}
+    if cap and len(del_comune) >= 3 and cap not in del_comune: return False   # Verona ha i suoi CAP 371xx: 37024 è Negrar
     return True
 
 
