@@ -20751,7 +20751,33 @@
 "Pro Loco Soligo, Farra di Soligo": "2026-12-17",
 "Fondazione Benetton Studi Ricerche, Treviso": "2026-12-17",
 "P|Fondazione Benetton Studi Ricerche, Treviso": "2026-12-17",
-"Centro culturale Skholè, San Biagio di Callalta": "2026-12-17"
+"Centro culturale Skholè, San Biagio di Callalta": "2026-12-17",
+"Palazzo delle Esposizioni, Lucca": "2026-12-17",
+"Auditorium Fondazione di Piacenza e Vigevano, Piacenza": "2026-12-17",
+"Archivio di Stato di Caserta, Caserta": "2026-12-17",
+"L'Avvelenata -vini e vinili, Pisa": "2026-12-17",
+"Torre Piezometrica Porta Pacis, Pisa": "2026-12-17",
+"P|Torre Piezometrica Porta Pacis, Pisa": "2026-12-17",
+"Arsenali Repubblicani, Pisa": "2026-12-17",
+"Sala Falcone e Borsellino Palazzo Provincia di Perugia, Perugia": "2026-12-17",
+"P|Sala Falcone e Borsellino Palazzo Provincia di Perugia, Perugia": "2026-12-17",
+"Atrio dell'Ospedale di Sassuolo, Sassuolo": "2026-12-17",
+"P|Atrio dell'Ospedale di Sassuolo, Sassuolo": "2026-12-17",
+"Piazzale Redecocca (concerto) e Via Tre Re 64/66 (PortaGioie), Modena": "2026-12-17",
+"P|Piazzale Redecocca (concerto) e Via Tre Re 64/66 (PortaGioie), Modena": "2026-12-17",
+"Piazzale Redecocca   e Via Tre Re 64/66, Modena": "2026-12-17",
+"P|Piazzale Redecocca   e Via Tre Re 64/66, Modena": "2026-12-17",
+"Ritrovo a Pozza, sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": "2026-12-17",
+"P|Ritrovo a Pozza, sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": "2026-12-17",
+"Ritrovo a Pozza, Maranello": "2026-12-17",
+"sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": "2026-12-17",
+"P|sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": "2026-12-17",
+"Palazzo Zacco Armeni, Padova": "2026-12-17",
+"Palazzo Zacco Armeni - Circolo Unificato dell'Esercito, Padova": "2026-12-17",
+"P|Palazzo Zacco Armeni - Circolo Unificato dell'Esercito, Padova": "2026-12-17",
+"Museo Civico Sebastiano Ricci, Belluno": "2026-12-17",
+"P|Museo Civico Sebastiano Ricci, Belluno": "2026-12-17",
+"Pesaro e Urbino, città metropolitana di Pesaro e Urbino": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -146734,6 +146760,370 @@
 "classe": "highway",
 "comune": "San Biagio di Callalta",
 "fonte": "photon"
+}
+],
+"W|Centro culturale Skholè|San Biagio di Callalta": [],
+"Palazzo delle Esposizioni, Lucca": [],
+"P|Palazzo delle Esposizioni, Lucca": [
+{
+"lat": 41.8995261,
+"lon": 12.4901928,
+"tipo": "museum",
+"nome": "Palazzo delle Esposizioni",
+"classe": "tourism",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 45.0485304,
+"lon": 7.6819952,
+"tipo": "public",
+"nome": "Palazzo delle Esposizioni",
+"classe": "building",
+"comune": "Torino",
+"fonte": "photon"
+},
+{
+"lat": 45.3152941,
+"lon": 8.8492883,
+"tipo": "commercial",
+"nome": "Palazzo delle Esposizioni",
+"classe": "building",
+"comune": "Vigevano",
+"fonte": "photon"
+}
+],
+"W|Palazzo delle Esposizioni|Lucca": [
+[
+41.899444,
+12.49
+],
+[
+44.496372,
+11.342353
+],
+[
+45.177922,
+9.167052
+],
+[
+44.288138,
+11.87726
+],
+[
+44.288203,
+11.877184
+]
+],
+"Villa Bottini, Lucca": [
+{
+"lat": 43.8433898,
+"lon": 10.5102773,
+"tipo": "manor",
+"nome": "Villa Bottini",
+"classe": "historic",
+"comune": "Lucca"
+},
+{
+"lat": 43.8436516,
+"lon": 10.5102639,
+"tipo": "park",
+"nome": "Villa Bottini",
+"classe": "leisure",
+"comune": "Lucca"
+}
+],
+"Palazzo Guinigi, Lucca": [
+{
+"lat": 43.8437846,
+"lon": 10.5072283,
+"tipo": "building",
+"nome": "Palazzo Guinigi",
+"classe": "historic",
+"comune": "Lucca"
+}
+],
+"Ex Chiesa di San Cristoforo, Piacenza": [
+{
+"lat": 44.748222,
+"lon": 9.3467933,
+"tipo": "path",
+"nome": "Strada vicinale per la Chiesa Vecchia ed il Cimitero di S. Cristoforo di Bobbio",
+"classe": "highway",
+"comune": "Bobbio"
+}
+],
+"W|Ex Chiesa di San Cristoforo|Piacenza": [
+[
+44.474128,
+12.088619
+],
+[
+44.47431,
+12.08876
+]
+],
+"Auditorium Fondazione di Piacenza e Vigevano, Piacenza": [],
+"P|Auditorium Fondazione di Piacenza e Vigevano, Piacenza": [
+{
+"lat": 44.9114143,
+"lon": 9.7883237,
+"tipo": "social_facility",
+"nome": "Casa di Riposo Fondazione Aride Breviglieri",
+"classe": "amenity",
+"comune": "Carpaneto Piacentino",
+"fonte": "photon"
+},
+{
+"lat": 44.8512277,
+"lon": 9.8674461,
+"tipo": "townhall",
+"nome": "Municipio di Castell'Arquato",
+"classe": "amenity",
+"comune": "Castell'Arquato",
+"fonte": "photon"
+},
+{
+"lat": 44.8342475,
+"lon": 9.534803,
+"tipo": "hamlet",
+"nome": "Chiesa di Viserano",
+"classe": "place",
+"comune": "Travo",
+"fonte": "photon"
+}
+],
+"W|Auditorium Fondazione di Piacenza e Vigevano|Piacenza": [],
+"Roccasecca, provincia di Frosinone": [
+{
+"lat": 41.5523208,
+"lon": 13.6672577,
+"tipo": "administrative",
+"nome": "Roccasecca",
+"classe": "boundary",
+"comune": "Roccasecca"
+}
+],
+"Archivio di Stato di Caserta, Caserta": [],
+"P|Archivio di Stato di Caserta, Caserta": [
+{
+"lat": 41.0755472,
+"lon": 14.3307272,
+"tipo": "police",
+"nome": "Polizia di Stato - Questura di Caserta",
+"classe": "amenity",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 41.0814818,
+"lon": 14.3323756,
+"tipo": "police",
+"nome": "Polizia di Stato - Scuola Allievi Agenti",
+"classe": "amenity",
+"comune": "Caserta",
+"fonte": "photon"
+},
+{
+"lat": 43.8155667,
+"lon": 11.2024864,
+"tipo": "yes",
+"nome": "Polo Archivistico dell’Archivio di Stato di Firenze",
+"classe": "building",
+"comune": "Sesto Fiorentino",
+"fonte": "photon"
+}
+],
+"W|Archivio di Stato di Caserta|Caserta": [
+[
+41.072514,
+14.327669
+]
+],
+"L'Avvelenata -vini e vinili, Pisa": [],
+"P|L'Avvelenata -vini e vinili, Pisa": [
+{
+"lat": 43.6271024,
+"lon": 10.6247684,
+"tipo": "fire_station",
+"nome": "Vigili del Fuoco - Distaccamento Volontari di Ponsacco",
+"classe": "amenity",
+"comune": "Ponsacco",
+"fonte": "photon"
+}
+],
+"W|L'Avvelenata -vini e vinili|Pisa": [],
+"Torre Piezometrica Porta Pacis, Pisa": [],
+"P|Torre Piezometrica Porta Pacis, Pisa": [],
+"W|Torre Piezometrica Porta Pacis|Pisa": [],
+"Arsenali Repubblicani, Pisa": [],
+"P|Arsenali Repubblicani, Pisa": [
+{
+"lat": 43.7139356,
+"lon": 10.3890959,
+"tipo": "yes",
+"nome": "Arsenali della Repubblica",
+"classe": "building",
+"comune": "Pisa",
+"fonte": "photon"
+},
+{
+"lat": 43.7148583,
+"lon": 10.3921763,
+"tipo": "yes",
+"nome": "Arsenali medicei",
+"classe": "building",
+"comune": "Pisa",
+"fonte": "photon"
+},
+{
+"lat": 43.7143271,
+"lon": 10.3924772,
+"tipo": "bus_stop",
+"nome": "Simonelli - Arsenali",
+"classe": "highway",
+"comune": "Pisa",
+"fonte": "photon"
+}
+],
+"W|Arsenali Repubblicani|Pisa": [],
+"Sala Falcone e Borsellino Palazzo Provincia di Perugia, Perugia": [],
+"P|Sala Falcone e Borsellino Palazzo Provincia di Perugia, Perugia": [],
+"W|Sala Falcone e Borsellino Palazzo Provincia di Perugia|Perugia": [],
+"Atrio dell'Ospedale di Sassuolo, Sassuolo": [],
+"P|Atrio dell'Ospedale di Sassuolo, Sassuolo": [],
+"W|Atrio dell'Ospedale di Sassuolo|Sassuolo": [],
+"Piazzale Redecocca (concerto) e Via Tre Re 64/66 (PortaGioie), Modena": [],
+"P|Piazzale Redecocca (concerto) e Via Tre Re 64/66 (PortaGioie), Modena": [],
+"Piazzale Redecocca   e Via Tre Re 64/66, Modena": [],
+"P|Piazzale Redecocca   e Via Tre Re 64/66, Modena": [],
+"W|Piazzale Redecocca (concerto) e Via Tre Re 64/66 (PortaGioie)|Modena": [],
+"Palazzo Santa Margherita, Modena": [
+{
+"lat": 44.6473484,
+"lon": 10.930394,
+"tipo": "civic",
+"nome": "Palazzo Santa Margherita",
+"classe": "building",
+"comune": "Modena"
+}
+],
+"Ritrovo a Pozza, sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": [],
+"P|Ritrovo a Pozza, sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": [],
+"Ritrovo a Pozza, Maranello": [],
+"P|Ritrovo a Pozza, Maranello": [
+{
+"lat": 44.5260813,
+"lon": 10.8929551,
+"tipo": "sports_centre",
+"nome": "Associazione Calcio Pozza",
+"classe": "leisure",
+"comune": "Maranello",
+"fonte": "photon"
+},
+{
+"lat": 40.9946603,
+"lon": 17.2227305,
+"tipo": "fast_food",
+"nome": "Pizzeria Il ritrovo",
+"classe": "amenity",
+"comune": "Polignano a Mare",
+"fonte": "photon"
+},
+{
+"lat": 45.5836802,
+"lon": 8.7093619,
+"tipo": "ice_cream",
+"nome": "Il ritrovo dei golosi",
+"classe": "amenity",
+"comune": "Lonate Pozzolo",
+"fonte": "photon"
+}
+],
+"sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": [],
+"P|sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà, Maranello": [],
+"W|Ritrovo a Pozza, sfilata nel centro di Maranello con arrivo e partenza da Piazza Libertà|Maranello": [],
+"Palazzo Zacco Armeni, Padova": [],
+"P|Palazzo Zacco Armeni, Padova": [
+{
+"lat": 45.3981969,
+"lon": 11.874404,
+"tipo": "yes",
+"nome": "Palazzo Zacco",
+"classe": "building",
+"comune": "Padova",
+"fonte": "photon"
+}
+],
+"Palazzo Zacco Armeni - Circolo Unificato dell'Esercito, Padova": [],
+"P|Palazzo Zacco Armeni - Circolo Unificato dell'Esercito, Padova": [],
+"Museo Civico Sebastiano Ricci, Belluno": [],
+"P|Museo Civico Sebastiano Ricci, Belluno": [],
+"W|Museo Civico Sebastiano Ricci|Belluno": [],
+"Pesaro e Urbino, provincia di Pesaro e Urbino": [
+{
+"lat": 43.9080295,
+"lon": 12.9136595,
+"tipo": "government",
+"nome": "Provincia di Pesaro e Urbino",
+"classe": "office",
+"comune": "Pesaro"
+}
+],
+"Pesaro e Urbino, città metropolitana di Pesaro e Urbino": [],
+"P|Pesaro e Urbino, città metropolitana di Pesaro e Urbino": [
+{
+"lat": 43.9080295,
+"lon": 12.9136595,
+"tipo": "government",
+"nome": "Provincia di Pesaro e Urbino",
+"classe": "office",
+"comune": "Pesaro",
+"fonte": "photon"
+},
+{
+"lat": 43.686661,
+"lon": 12.963161,
+"tipo": "village",
+"nome": "Orciano di Pesaro",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 43.717362,
+"lon": 12.978961,
+"tipo": "village",
+"nome": "San Giorgio di Pesaro",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+}
+],
+"Teatro Bramante, Pesaro e Urbino": [
+{
+"lat": 43.6678961,
+"lon": 12.5216017,
+"tipo": "theatre",
+"nome": "Teatro Bramante",
+"classe": "amenity",
+"comune": "Urbania"
+}
+],
+"W|Teatro Bramante|Pesaro e Urbino": [
+[
+43.6678,
+12.52173
+]
+],
+"PalaCongressi, Agrigento": [
+{
+"lat": 37.2724578,
+"lon": 13.6186028,
+"tipo": "yes",
+"nome": "Palacongressi",
+"classe": "building",
+"comune": "Agrigento"
 }
 ]
 }
