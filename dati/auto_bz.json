@@ -1,6 +1,6 @@
 {
  "aggiunti": [],
- "link_biglietti": 1,
+ "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -69,7 +69,7 @@
     "secondi": 3
    },
    "Il Tacco di Bacco – cabaret": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -94,14 +94,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 485
+    "secondi": 510
    },
    "Nörder's Musikantenstadl": {
     "sul_sito": 3,
     "in_guida": 3,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 10
    }
   }
  },
@@ -110,9 +110,14 @@
   "https://www.cosedicasa.com/mostre/provincia/bolzano/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/bolzano/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
+ "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Dire Straits (genere non riconoscibile)"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:42",
+ "scartate": [],
+ "data": "2026-12-17T07:29",
  "eventi_totali": 58,
  "mostre_totali": 7
 }

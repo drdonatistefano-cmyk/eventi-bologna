@@ -10,10 +10,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 5,
+   "letti": 6,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 5
+    "fuori perimetro": 6
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -66,25 +66,66 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 66,
+    "sul_sito": 65,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 119
+    "secondi": 109
    }
   }
  },
  "errori": [
-  "arte.it: 5 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 5})",
+  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
   "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
+ "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Volare con Domenico Modugno (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Toren (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Rudolph. Operazione Natale al Teatro Verdi di Gorizia (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Freevoices (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: GeGè Telesforo (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Assassinio sull'Orient Express (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: IL Campiello (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Officina Prometeo (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Novecento (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Fantasie in Aria (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Il Malato Immaginario (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Lebensraum (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Berlin String Quintet al Teatro Comunale di Monfalcone (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Le Allegre Historie del Decamerone (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Fradeo Sol Comare Luna (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Nuova Barberia Carloni (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: La Favola di Peter (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Chotto Desh (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: L'Italia nel Cuore (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: 35 Anni Senza Battere Ciglio (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: L'Uomo, la Bestia e la Virtu' (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Drum Brothers Les Frères Colle (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Mica Millar (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Reviere (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Vassilissa e la Babaracca (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Eumenidi (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Falstaff (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Argo (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Dialoghi in Mi Bemolle (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Area Jeune Ballet de Geneve (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: L'Ultimo Sole (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Talich Quartet e Ľubomír Gašpar (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Romeo e Giulietta (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Voce Umana (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Hans Zimmer (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Echi della Memoria (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Omaggio a Henry Mancini (genere non riconoscibile)"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:50",
+ "scartate": [],
+ "data": "2026-12-17T07:32",
  "eventi_totali": 67,
  "mostre_totali": 1
 }

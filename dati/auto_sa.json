@@ -10,10 +10,10 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 6,
+   "letti": 7,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 6
+    "fuori perimetro": 7
    }
   },
   "Il Tacco di Bacco – mostre": {
@@ -39,7 +39,7 @@
   },
   "mic": {
    "regione": "regione-campania",
-   "risultati": 0,
+   "risultati": 6,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,14 +55,14 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 13,
+    "sul_sito": 12,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 22,
+    "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -94,7 +94,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 55
+    "secondi": 56
    },
    "Teatro Centro Sociale": {
     "sul_sito": 0,
@@ -106,13 +106,19 @@
   }
  },
  "errori": [
-  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "arte.it: 7 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 7})",
   "https://www.cosedicasa.com/mostre/provincia/salerno/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/salerno/mese/gennaio-2027: HTTP Error 404: Not Found"
  ],
+ "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Buonasera a tutti (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Emilia Zamuner Quartet (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Nello Daniele (genere non riconoscibile)"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "data": "2026-12-15T15:47",
+ "scartate": [],
+ "data": "2026-12-17T07:38",
  "eventi_totali": 53,
  "mostre_totali": 4
 }
