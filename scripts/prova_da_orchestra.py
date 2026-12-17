@@ -84,5 +84,17 @@ O.porta(r7, co7, {}, im7, {}, oggi="2026-12-17", prefissi={"VR": {"37"}}, comuni
 prova("CAP non del comune (37024 Negrar per Verona): scartato", "Chiesa di San Martino di Tours|Verona" not in im7)
 prova("CAP del comune: tenuto", "Cinema Kappa Due|Verona" in im7)
 
+# quinta passata: tolti a mano, nome uguale al comune, via che è una frase
+r8 = [{"tipo": "indirizzo", "domanda": "Musei Civici di Roma @ Roma", "indirizzo": {"via": "Piazza di Porta Capena", "civico": "", "cap": "", "comune": "Roma"}, "punto": {"lat": 41.88, "lon": 12.49}},
+      {"tipo": "indirizzo", "domanda": "Museo X @ Gallipoli", "indirizzo": None, "punto": {"lat": 40.0, "lon": 18.0}},
+      {"tipo": "indirizzo", "domanda": "Trapani @ Trapani", "indirizzo": {"via": "Piazza del Municipio", "civico": "1", "cap": "", "comune": "Trapani"}, "punto": {"lat": 38.0, "lon": 12.5}},
+      {"tipo": "indirizzo", "domanda": "Torre Piezometrica @ Pisa", "indirizzo": {"via": "Piazza dei Miracoli. Biglietti a", "civico": "10", "cap": "", "comune": "Pisa"}, "punto": None}]
+co8 = {"Musei Civici di Roma|Roma": [41.9, 12.5, "comune"], "Museo X|Gallipoli": [40.05, 17.99, "comune"], "Trapani|Trapani": [37.9, 12.7, "comune"], "Torre Piezometrica|Pisa": [43.7, 10.4, "comune"]}
+cm8, im8 = {}, {}
+O.porta(r8, co8, cm8, im8, {}, oggi="2026-12-17", prefissi={}, comuni={}, capc={}, esclusi={"Museo X|Gallipoli"})
+prova("tolti a mano: non tornano", "Museo X|Gallipoli" not in cm8)
+prova("generici (Musei Civici, nome uguale al comune): niente", not any(k in cm8 or k in im8 for k in ("Musei Civici di Roma|Roma", "Trapani|Trapani")))
+prova("via che è una frase: scartata", "Torre Piezometrica|Pisa" not in im8)
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_da_orchestra: riuscita")

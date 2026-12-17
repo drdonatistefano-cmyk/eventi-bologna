@@ -40,7 +40,18 @@ def prefissi_cap(*fonti, comuni=None):
     return out
 
 
-GENERICO = __import__("re").compile(r"(?i)\b(sedi|vari[ei]?|diversi|chiese|borghi|piazze|luoghi|itinerant|online|da definire)\b|^\S+ e \S+$")
+GENERICO = __import__("re").compile(r"(?i)\b(sedi|vari[ei]?|diversi|chiese|borghi|piazze|luoghi|itinerant|online|da definire)\b|^\S+ e \S+$|^(sistema museale|musei civici)\b")
+ESCLUSI = "orchestra_esclusi.json"   # 17/12/2026: luoghi tolti a mano dopo il controllo: non si rimettono ai giri dopo
+
+
+def generico(k):
+    nome, _, com = k.partition("|")
+    return bool(GENERICO.search(nome)) or nome.strip().lower() == com.strip().lower()   # «Trapani|Trapani» → il municipio
+
+
+def via_strana(v):
+    """«Piazza dei Miracoli. Biglietti a» (Torre Piezometrica di Pisa): una frase presa dalla pagina, non una via."""
+    return ". " in v or len(v.split()) > 7 or any(c.isdigit() for c in v.split()[0])
 
 
 def cap_comuni(*fonti):
@@ -58,7 +69,8 @@ def indirizzo_credibile(k, i, prefissi, comuni, capc=None):
     24122 di Bergamo; Teatro Moruzzi di Noceto con 00175 di Roma; Bagno Mundial con 47042 di Cesenatico sotto Bologna).
     Si tiene un indirizzo solo se il comune è quello del luogo e il CAP, se c'è, è di quella provincia."""
     com = k.split("|", 1)[1]
-    if GENERICO.search(k.split("|", 1)[0]): return False   # «Borghi e chiese dei Municipi di Milano», «Caraglio e Saluzzo»
+    if generico(k): return False   # «Borghi e chiese dei Municipi di Milano», «Caraglio e Saluzzo», «Trapani|Trapani»
+    if via_strana(i.get("via") or ""): return False
     if (i.get("comune") or com).strip().lower() != com.strip().lower(): return False
     cap = str(i.get("cap") or "")
     sig = comuni.get(com)
@@ -72,7 +84,7 @@ def indirizzo_credibile(k, i, prefissi, comuni, capc=None):
     return True
 
 
-def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi=None, comuni=None, capc=None):
+def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi=None, comuni=None, capc=None, esclusi=None):
     """Aggiorna coord_man e ind_man (dizionari) con le risposte «indirizzo» di Orchestra. Torna i conti."""
     oggi = oggi or datetime.date.today().isoformat()
     ind_osm = ind_osm or {}
@@ -86,7 +98,9 @@ def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi
         p = r.get("punto")
         prima = coord.get(k)
         preciso = bool(prima) and (len(prima) < 3 or prima[2] != "comune")
-        if p and GENERICO.search(k.split("|", 1)[0]):
+        if k in (esclusi or ()):
+            conti["tolti a mano"] = conti.get("tolti a mano", 0) + 1; continue
+        if p and generico(k):
             conti["generici (sedi varie…)"] = conti.get("generici (sedi varie…)", 0) + 1; continue
         if p and not preciso and k not in coord_man:
             coord_man[k] = [round(float(p["lat"]), 5), round(float(p["lon"]), 5)]
@@ -120,7 +134,8 @@ def main(argv):
     dp = carica("indirizzi_dal_punto.json") if os.path.exists(os.path.join(D, "indirizzi_dal_punto.json")) else {}
     prefissi = prefissi_cap(io, im, dp if isinstance(dp, dict) else {}, comuni=comuni)
     capc = cap_comuni(io, im, dp if isinstance(dp, dict) else {})
-    conti = porta(risposte, coord, cm, im, io, prefissi=prefissi, comuni=comuni, capc=capc)
+    esclusi = set(carica(ESCLUSI)["luoghi"]) if os.path.exists(os.path.join(D, ESCLUSI)) else set()
+    conti = porta(risposte, coord, cm, im, io, prefissi=prefissi, comuni=comuni, capc=capc, esclusi=esclusi)
     print("Orchestra → guida:", conti)
     if not prova:
         json.dump(cm, open(os.path.join(D, "coordinate_manuali.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
