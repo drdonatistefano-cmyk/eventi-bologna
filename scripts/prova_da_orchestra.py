@@ -39,5 +39,26 @@ cm3 = {"Teatro Savoia|Campobasso": [1.0, 2.0]}
 O.porta(risposte, coord, cm3, {}, {}, oggi="2026-12-17")
 prova("un punto scritto a mano non si sovrascrive", cm3["Teatro Savoia|Campobasso"] == [1.0, 2.0])
 
+# CAP di un'altra provincia (prima passata reale del 17/12: Santa Cecilia a Roma con 24122 di Bergamo)
+comuni = {"Roma": "RM", "Noceto": "PR", "Bologna": "BO"}
+pref = O.prefissi_cap({"X|Roma": {"cap": "00186", "comune": "Roma"}, "Y|Bologna": {"cap": "40124", "comune": "Bologna"}}, comuni=comuni)
+prova("prefissi dei CAP per provincia", pref == {"RM": {"00"}, "BO": {"40"}})
+rr = [{"tipo": "indirizzo", "domanda": "Accademia di Santa Cecilia @ Roma", "indirizzo": {"via": "Via S. Alessandro", "civico": "49", "cap": "24122", "comune": "Roma"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Spazio Rossellini @ Roma", "indirizzo": {"via": "Via della Vasca Navale", "civico": "58", "cap": "00146", "comune": "Roma"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Bagno Mundial @ Bologna", "indirizzo": {"via": "Viale dei pini", "civico": "57", "cap": "47042", "comune": "Bologna"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Teatro Moruzzi @ Noceto", "indirizzo": {"via": "Viale dei Salesiani", "civico": "12a", "cap": "00175", "comune": "Noceto"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Altro @ Roma", "indirizzo": {"via": "Via X", "civico": "1", "cap": "", "comune": "Fiumicino"}, "punto": None}]
+co = {"Accademia di Santa Cecilia|Roma": [41.9, 12.5, "comune"], "Spazio Rossellini|Roma": [41.9, 12.5, "comune"],
+      "Bagno Mundial|Bologna": [44.5, 11.3, "comune"], "Teatro Moruzzi|Noceto": [44.8, 10.2, "comune"], "Altro|Roma": [41.9, 12.5, "comune"]}
+im4 = {}
+O.porta(rr, co, {}, im4, {}, oggi="2026-12-17", prefissi=pref, comuni=comuni)
+prova("CAP di un'altra provincia: scartato (Santa Cecilia, Bagno Mundial)", "Accademia di Santa Cecilia|Roma" not in im4 and "Bagno Mundial|Bologna" not in im4)
+prova("CAP giusto: tenuto (Spazio Rossellini)", "Spazio Rossellini|Roma" in im4)
+pref["PR"] = {"43"}
+im5 = {}
+O.porta(rr, co, {}, im5, {}, oggi="2026-12-17", prefissi=pref, comuni=comuni)
+prova("CAP di Roma per un teatro di Noceto (Parma): scartato", "Teatro Moruzzi|Noceto" not in im5)
+prova("comune diverso da quello del luogo: scartato", "Altro|Roma" not in im4)
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_da_orchestra: riuscita")

@@ -28,7 +28,32 @@ def chiave(domanda):
     return f"{nome.strip()}|{comune.strip()}" if comune.strip() else ""
 
 
-def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None):
+def prefissi_cap(*fonti, comuni=None):
+    """{sigla provincia: {prime due cifre dei CAP}} dagli indirizzi già certi (OpenStreetMap, a mano, dal punto)."""
+    comuni = comuni or {}
+    out = {}
+    for f in fonti:
+        for k, v in (f or {}).items():
+            if not isinstance(v, dict) or not str(v.get("cap") or "").isdigit(): continue
+            sig = comuni.get(v.get("comune") or k.split("|", 1)[-1])
+            if sig: out.setdefault(sig, set()).add(str(v["cap"])[:2])
+    return out
+
+
+def indirizzo_credibile(k, i, prefissi, comuni):
+    """17/12/2026: nella prima passata Orchestra aveva dato CAP di un'altra provincia (Accademia di Santa Cecilia, Roma, con
+    24122 di Bergamo; Teatro Moruzzi di Noceto con 00175 di Roma; Bagno Mundial con 47042 di Cesenatico sotto Bologna).
+    Si tiene un indirizzo solo se il comune è quello del luogo e il CAP, se c'è, è di quella provincia."""
+    com = k.split("|", 1)[1]
+    if (i.get("comune") or com).strip().lower() != com.strip().lower(): return False
+    cap = str(i.get("cap") or "")
+    sig = comuni.get(com)
+    if cap and sig and len(prefissi.get(sig, ())) >= 1 and cap[:2] not in prefissi[sig]: return False
+    if cap and not sig: return False
+    return True
+
+
+def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi=None, comuni=None):
     """Aggiorna coord_man e ind_man (dizionari) con le risposte «indirizzo» di Orchestra. Torna i conti."""
     oggi = oggi or datetime.date.today().isoformat()
     ind_osm = ind_osm or {}
@@ -50,6 +75,9 @@ def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None):
         else:
             conti["senza punto"] += 1
         i = r.get("indirizzo")
+        if i and i.get("via") and k not in ind_man and k not in ind_osm and prefissi is not None and not indirizzo_credibile(k, i, prefissi, comuni or {}):
+            conti["indirizzi scartati (comune o CAP di un'altra provincia)"] = conti.get("indirizzi scartati (comune o CAP di un'altra provincia)", 0) + 1
+            continue
         if i and i.get("via") and k not in ind_man and k not in ind_osm:
             ind_man[k] = {"via": i["via"], "civico": i.get("civico") or "", "cap": i.get("cap") or "",
                           "comune": i.get("comune") or k.split("|", 1)[1],
@@ -67,7 +95,10 @@ def main(argv):
         risposte += d if isinstance(d, list) else d.get("risposte", [])
     coord, cm, im = carica("coordinate_luoghi.json"), carica("coordinate_manuali.json"), carica("indirizzi_manuali.json")
     io = carica("indirizzi_luoghi.json")
-    conti = porta(risposte, coord, cm, im, io)
+    comuni = carica("comuni_italia.json")["comuni"]
+    dp = carica("indirizzi_dal_punto.json") if os.path.exists(os.path.join(D, "indirizzi_dal_punto.json")) else {}
+    prefissi = prefissi_cap(io, im, dp if isinstance(dp, dict) else {}, comuni=comuni)
+    conti = porta(risposte, coord, cm, im, io, prefissi=prefissi, comuni=comuni)
     print("Orchestra → guida:", conti)
     if not prova:
         json.dump(cm, open(os.path.join(D, "coordinate_manuali.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
