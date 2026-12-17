@@ -17,7 +17,20 @@
    "mentelocale": "barletta-andria-trani"
   },
   "vb": {
-   "xceed": "verbania"
+   "xceed": "verbania",
+   "mentelocale": "verbano-cusio-ossola"
+  },
+  "aq": {
+   "mentelocale": "laquila"
+  },
+  "pu": {
+   "mentelocale": "pesaro-urbino"
+  },
+  "ms": {
+   "mentelocale": "massa-carrara"
+  },
+  "mb": {
+   "mentelocale": "monza-brianza"
   }
  },
  "senza": {
@@ -44,11 +57,15 @@
   ],
   "pc": [
    "xceed"
+  ],
+  "kr": [
+   "mentelocale"
   ]
  },
  "nota_senza": "8/12/2026: Xceed provato per tutte le città accese: 0 eventi (la città non c'è su Xceed) a Ravenna, Ferrara, Modena, Forlì-Cesena, Rimini, Parma, Reggio Emilia, Piacenza. Si riprova quando Xceed le aggiunge.",
  "spente": {
   "mentelocale": "12/12/2026: descrizioni generiche e luoghi senza punto; si riaccende quando passano descrizioni.py e completezza",
   "balarm": "12/12/2026: come Mentelocale"
- }
+ },
+ "nota_mentelocale_nomi": "17/12/2026: nomi di provincia di Mentelocale letti dalle sue mappe (sitemap/2.xml): massa-carrara, laquila, pesaro-urbino, monza-brianza, verbano-cusio-ossola; Crotone non c'è."
 }

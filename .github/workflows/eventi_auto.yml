@@ -50,15 +50,23 @@ jobs:
   # pagine nazionali di arte.it dei prossimi 90 giorni, una volta sola per giro; ogni provincia prende le sue (arte()).
   aperture:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: scripts }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: mkdir -p dati && python3 scripts/arte_aperture.py
+      # 17/12/2026 (Stefano 09:50: spettacoli e incontri): indice delle schede di Mentelocale degli ultimi mesi
+      - run: python3 scripts/mentelocale_indice.py
+        continue-on-error: true
       - uses: actions/upload-artifact@v4
-        with: { name: aperture, path: dati/arte_aperture.json, retention-days: 2 }
+        with:
+          name: aperture
+          path: |
+            dati/arte_aperture.json
+            dati/mentelocale_indice.json
+          retention-days: 2
   leggi:
     needs: [elenco, aperture]
     # le province si leggono anche se il passo «aperture» non riesce (restano le pagine della provincia)

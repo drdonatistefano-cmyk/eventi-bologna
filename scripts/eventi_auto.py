@@ -808,11 +808,28 @@ def locali_sito():
 
 
 # ---------- programmi completi dei locali (dal 14/11/2026): dati/locali_sito.json, lettore in scripts/locali_sito.py ----------
+def mentelocale_schede(conf):
+    """17/12/2026 (Stefano 09:50: «fai la stessa cosa con le 10 ottiche per spettacoli ed incontri»): oltre alla pagina della
+    provincia (solo i prossimi giorni), le schede di Mentelocale degli ultimi mesi dall'indice del giro (passo «aperture»,
+    scripts/mentelocale_indice.py): così entrano gli spettacoli annunciati in anticipo (Campobasso, Teatro Savoia; Nuoro,
+    Teatro Eliseo). Stesse regole della pagina della provincia; il luogo e il comune vengono dalla scheda."""
+    import mentelocale_indice as MI
+    base = next((c for c in conf if c.get("nome", "").startswith("Mentelocale")), None)
+    if not base: return []
+    u0 = base["url"][0] if isinstance(base["url"], list) else base["url"]
+    m = re.search(r"mentelocale\.it/([a-z0-9-]+)/", u0)
+    pagine = MI.di_provincia(MI.carica(), m.group(1)) if m else []
+    if not pagine: return []
+    c = {k: v for k, v in base.items() if k not in ("link", "max", "url")}
+    c.update({"nome": "Mentelocale – schede degli ultimi mesi", "metodo": "jsonld", "url": pagine, "misto": True})
+    return [c]
+
+
 def siti_locali():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import locali_sito as LS
     rep = {}
-    conf = LS.config(CITTA)
+    conf = LS.config(CITTA) + mentelocale_schede(LS.config(CITTA, tutte=True))
     for c, (evs, esito, dt) in zip(conf, LS.leggi_tutti(conf)):   # 7/12/2026: i siti si leggono insieme (prima uno alla volta)
         t0 = time.time() - dt
         luogo = c.get("luogo") or c["nome"]; com = c.get("comune") or CFG["nome"]      # nome esatto della guida, non quello «più corto» simile

@@ -31,6 +31,9 @@ def esegui(prova, stampa=print):
         except Exception as ex:
             stampa(f"   {p.get('metodo','GET')} {u[:120]} → errore {str(ex)[:120]}"); ultimo = ""; continue
         stampa(f"   {p.get('metodo','GET')} {u[:120]} → {stato}, {len(ultimo)} caratteri")
+        if p.get("trova"):   # 17/12/2026: tutte le corrispondenze diverse di un'espressione (es. le province di un sito)
+            tutte = sorted(set(re.findall(p["trova"], ultimo)))
+            stampa(f"   TROVATI {len(tutte)}: " + " ".join(tutte)[:20000])
         cerca, i = p.get("cerca"), 0
         for _ in range(p.get("volte", 3)):
             if not cerca: break
