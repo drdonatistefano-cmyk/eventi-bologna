@@ -257,6 +257,10 @@ def sospetti(e):
         # 14/12/2026 (Cobra): un nome dentro un indirizzo è una strada, non una persona («corso Vittorio Emanuele II 52»,
         # «via Edoardo De Magistris 12»: 8 dei 19 sospetti del 14/12, perché via e corso sono scritti in minuscolo)
         if STRADA.search(d[max(0, m.start() - 25):m.start()]): continue
+        # 17/12/2026 (Cobra): il nome è nel nome del luogo («Teatro Diego Fabbri» = il teatro, non chi va in scena) o è un santo
+        # di calendario o di paese («nel giorno di Santo Stefano»): né l'uno né l'altro è una persona in scena
+        if n in unicodedata.normalize("NFC", e.get("luogo") or ""): continue
+        if w[0] in ("Santo", "Santa", "San") and re.search(r"\bdi\s+$", d[max(0, m.start() - 6):m.start()]): continue
         out.append(n)
     return out
 

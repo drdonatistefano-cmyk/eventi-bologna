@@ -511,6 +511,10 @@ prova("regola dei nomi: un nome dentro un indirizzo è una strada, non un sospet
 prova("riquadro: il nome della via del locale non diventa chi va in scena (Genova e207, 14/12)",
       PR.chi({"artista": "UnigeParty", "chi": "Gabriele D'Annunzio",
               "descrizione": "Giovedì 31 Dicembre Tao Disco Club — Via Gabriele D'Annunzio, 19, Genova. La notte di Capodanno a ritmo reggaeton!"}) == "")
+# 17/12/2026 (Cobra): «Teatro Diego Fabbri» (il luogo) e «nel giorno di Santo Stefano» (la festa) non sono chi va in scena
+prova("regola dei nomi: il nome dentro il nome del luogo, o un santo di calendario, non è un sospetto",
+      PR.sospetti({"artista": "X", "luogo": "Teatro Diego Fabbri", "descrizione": "Venerdì il teatro Diego Fabbri di Forlì ospita il concerto."}) == []
+      and PR.sospetti({"artista": "X", "luogo": "Castello", "descrizione": "Nel giorno di Santo Stefano Carovigno riscopre le sue radici."}) == [])
 prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
       PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
 

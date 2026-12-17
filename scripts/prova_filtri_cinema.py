@@ -56,7 +56,15 @@ def giro(pg, base, cartella):
 def main():
     from playwright.sync_api import sync_playwright
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=RADICE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(1)
+    # si aspetta che il server risponda (fino a 30 s), non un tempo fisso: nel giro notturno con altre prove in corso
+    # un secondo non basta (come prova_scorri di Dinners, 7/12/2026)
+    import urllib.request
+    for _ in range(60):
+        try:
+            urllib.request.urlopen(f"http://localhost:{PORTA}/", timeout=2).close()
+            break
+        except Exception:
+            time.sleep(0.5)
     try:
         with sync_playwright() as p:
             kw = {"args": ["--no-sandbox"]}
