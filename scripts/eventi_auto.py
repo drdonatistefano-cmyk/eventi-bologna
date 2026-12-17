@@ -4,7 +4,7 @@ uso: python3 scripts/eventi_auto.py bo|mi [--prova]
 Fonti (tutte lette nel rispetto dei robots.txt):
   - DICE (dice.fm/browse/<città>): concerti, club, comicità, teatro, con link ai biglietti
   - Ticketmaster Discovery API, solo se c'è il segreto TICKETMASTER_KEY
-  - arte.it (calendario mostre del mese corrente e del prossimo) per le mostre
+  - arte.it (calendario mostre del mese corrente e dei due successivi) per le mostre
   - portali turistici ufficiali (Ferrara: ferrarainfo.com, API Plone) per le mostre
   - Galleria Wikiarte (wikiarte.com, solo Bologna): mostre in corso e prossime della prima pagina
 Regole: non toglie mai eventi o mostre (lo fa aggiorna.py solo per quelli finiti),
@@ -408,11 +408,15 @@ def perm(ini, fin, tit, sede, com, fonte):
     return True
 
 def arte():
-    """Mostre dal calendario di arte.it (mese corrente e successivo). Lettura dei riquadri in regole_auto.arte_blocchi:
+    """Mostre dal calendario di arte.it (mese corrente e i due successivi, 17/12/2026). Lettura dei riquadri in regole_auto.arte_blocchi:
     23/11/2026 corretto l'errore per cui nessuna mostra entrava mai (sede non letta)."""
     import regole_auto as RA
-    oggi = datetime.date.today(); mesi = [(oggi.year, oggi.month)]
-    mesi.append((oggi.year + (oggi.month == 12), 1 if oggi.month == 12 else oggi.month + 1))
+    # 17/12/2026 (Stefano: la mostra su Raffaella Carrà, annunciata il 15/12 per il 26/01, non c'era): tre mesi, non due,
+    # così le mostre «in arrivo» entrano appena arte.it le pubblica, anche se aprono fra sei-otto settimane
+    oggi = datetime.date.today(); mesi = []
+    for k in range(3):
+        mm = oggi.month - 1 + k
+        mesi.append((oggi.year + mm // 12, mm % 12 + 1))
     letti, n, visti, scarti = 0, 0, set(), {}
     def scarta(motivo): scarti[motivo] = scarti.get(motivo, 0) + 1
     for y, m in mesi:

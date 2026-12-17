@@ -5,11 +5,21 @@ name: Riserva eventi e cinema
 #  - eventi, incontri, serate, sport (lunedì e giovedì): se il giro dell'ultimo lunedì/giovedì
 #    non è riuscito, lo rilancia (anche il martedì e il venerdì, per recuperare).
 # Non legge siti e non modifica i dati: lancia solo i flussi che li aggiornano.
+# 17/12/2026 (Stefano: «a Roma non vedo la mostra… com'è possibile?»): gli orari di GitHub su questo repository partono
+# con 9-17 ore di ritardo (il giro di lunedì 14/12 delle 5:41 è partito alle 22:32; quello di giovedì 17/12 alle 8 non era
+# ancora partito, e anche questa riserva delle 11:07 è partita alle 23:36). Ora la riserva parte anche alla fine di ogni
+# «Versioni dei dati», che il timer di Cloudflare sveglia ogni 2 ore senza ritardi: un giro saltato si recupera entro 2 ore.
 on:
   schedule:
     - cron: "7 10 * * *"    # 11:07 ora italiana (inverno)
     - cron: "7 15 * * *"    # 16:07 ora italiana (inverno)
+  workflow_run:
+    workflows: ["Versioni dei dati"]
+    types: [completed]
   workflow_dispatch:
+concurrency:
+  group: riserva
+  cancel-in-progress: false
 permissions:
   contents: read
   actions: write
@@ -88,7 +98,8 @@ jobs:
               d -= datetime.timedelta(days=1)
           giorni = (ora.date() - d).days
           inizio = datetime.datetime.combine(d, datetime.time(0, 0), rome)
-          if giorni <= 1 and not (giorni == 0 and ora.hour < 9):
+          # 17/12/2026: dalle 7 (il giro è alle 5:41 e dura meno di un'ora), non più dalle 9
+          if giorni <= 1 and not (giorni == 0 and ora.hour < 7):
               for wf in ["eventi_auto.yml", "incontri.yml", "serate.yml"]:
                   ok = [x for x in runs(wf, 15) if x["conclusion"] == "success"
                         and datetime.datetime.fromisoformat(x["createdAt"].replace("Z", "+00:00")) >= inizio]
