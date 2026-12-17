@@ -20858,7 +20858,11 @@
 "Piazza E. De Nicola 49, Napoli": "2026-12-17",
 "Via Mazzini 12, Esine": "2026-12-17",
 "Via Mazzini, Esine": "2026-12-17",
-"S2|Via Mazzini|12|Esine": "2026-12-17"
+"S2|Via Mazzini|12|Esine": "2026-12-17",
+"Via Campo Marzio 14, Arzignano": "2026-12-17",
+"Via Montanelli 31, Curtatone": "2026-12-17",
+"Via Montanelli, Curtatone": "2026-12-17",
+"S2|Via Montanelli|31|Curtatone": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149344,5 +149348,160 @@
 "village": "Roccasecca"
 }
 }
-]
+],
+"Via Monsignor Berruti 2, Pavia": [
+{
+"lat": 45.3173803,
+"lon": 8.8505441,
+"tipo": "residential",
+"nome": "Via Monsignor Pietro Berruti",
+"classe": "highway",
+"comune": "Vigevano"
+}
+],
+"Via Monsignor Berruti, Pavia": [
+{
+"lat": 45.3173803,
+"lon": 8.8505441,
+"tipo": "residential",
+"nome": "Via Monsignor Pietro Berruti",
+"classe": "highway",
+"comune": "Vigevano"
+}
+],
+"S2|Via Monsignor Berruti|2|Pavia": [
+{
+"lat": 45.3173803,
+"lon": 8.8505441,
+"classe": "highway",
+"nome": "Via Monsignor Pietro Berruti",
+"comuni": {
+"village": "Piccolini",
+"town": "Vigevano"
+}
+}
+],
+"Via Campo Marzio 14, Arzignano": [],
+"P|Via Campo Marzio 14, Arzignano": [
+{
+"lat": 45.5197358,
+"lon": 11.3316268,
+"tipo": "residential",
+"nome": "Piazza Campo Marzio",
+"classe": "highway",
+"comune": "Arzignano",
+"fonte": "photon"
+},
+{
+"lat": 45.519457,
+"lon": 11.3311772,
+"tipo": "footway",
+"nome": "Piazza Campo Marzio",
+"classe": "highway",
+"comune": "Arzignano",
+"fonte": "photon"
+},
+{
+"lat": 44.6947102,
+"lon": 10.6327902,
+"tipo": "house",
+"nome": "Via Campo Marzio 14",
+"classe": "place",
+"comune": "Reggio Emilia",
+"fonte": "photon"
+}
+],
+"Via Flavio Giugno 6, Barletta": [
+{
+"lat": 41.2242422,
+"lon": 16.2956113,
+"tipo": "residential",
+"nome": "Via Flavio Giugno",
+"classe": "highway",
+"comune": "Andria"
+}
+],
+"Via Flavio Giugno, Barletta": [
+{
+"lat": 41.2242422,
+"lon": 16.2956113,
+"tipo": "residential",
+"nome": "Via Flavio Giugno",
+"classe": "highway",
+"comune": "Andria"
+}
+],
+"S2|Via Flavio Giugno|6|Barletta": [
+{
+"lat": 41.2242422,
+"lon": 16.2956113,
+"classe": "highway",
+"nome": "Via Flavio Giugno",
+"comuni": {
+"village": "San Valentino",
+"city": "Andria"
+}
+}
+],
+"Via Montanelli 31, Curtatone": [],
+"P|Via Montanelli 31, Curtatone": [
+{
+"lat": 45.5653555,
+"lon": 11.5434512,
+"tipo": "house",
+"nome": "Via Curtatone 31",
+"classe": "place",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 39.9338472,
+"lon": 18.3220075,
+"tipo": "house",
+"nome": "Via Curtatone 31",
+"classe": "place",
+"comune": "Tricase",
+"fonte": "photon"
+},
+{
+"lat": 44.8866152,
+"lon": 11.0665378,
+"tipo": "house",
+"nome": "Via Curtatone 31",
+"classe": "place",
+"comune": "Mirandola",
+"fonte": "photon"
+}
+],
+"Via Montanelli, Curtatone": [],
+"P|Via Montanelli, Curtatone": [
+{
+"lat": 45.4734898,
+"lon": 9.1962243,
+"tipo": "artwork",
+"nome": "Monumento a Indro Montanelli",
+"classe": "tourism",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.7089074,
+"lon": 11.3676367,
+"tipo": "park",
+"nome": "Parco di Via Curtatone",
+"classe": "leisure",
+"comune": "Schio",
+"fonte": "photon"
+},
+{
+"lat": 43.8850257,
+"lon": 11.0937638,
+"tipo": "park",
+"nome": "Giardini di Via Curtatone",
+"classe": "leisure",
+"comune": "Prato",
+"fonte": "photon"
+}
+],
+"S2|Via Montanelli|31|Curtatone": []
 }
