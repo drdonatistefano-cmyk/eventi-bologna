@@ -9,4 +9,15 @@ assert I.da_nominatim({**a, "house_number": "2an01"}, "Roma")["civico"] == ""
 assert I.da_nominatim(a, "Napoli") is None
 assert I.da_nominatim({"house_number": "3", "city": "Roma"}, "Roma") is None
 assert I.da_nominatim({"road": "Corso Italia", "village": "Pallanza", "town": "Verbania"}, "Verbania")["via"] == "Corso Italia"
+# 17/12/2026: nel flusso l'indirizzo dal punto viene per primo ed è salvato subito, anche se un passo dopo si ferma
+import yaml
+y = yaml.safe_load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github", "workflows", "indirizzi_luoghi.yml"), encoding="utf-8"))
+passi = y["jobs"]["indirizzi"]["steps"]
+testo = [str(p.get("run", "")) for p in passi]
+i_punto = next(i for i, t in enumerate(testo) if "indirizzi_dal_punto.py" in t)
+i_prov = next(i for i, t in enumerate(testo) if "indirizzi_luoghi.py" in t)
+assert i_punto < i_prov, "l'indirizzo dal punto deve venire prima di Overpass"
+assert any("git push" in testo[j] for j in range(i_punto + 1, i_prov)), "si salva subito dopo l'indirizzo dal punto"
+assert all(p.get("if") == "always()" for p in passi if "git push" in str(p.get("run", ""))), "i salvataggi valgono anche se un passo si ferma"
+assert passi[i_punto].get("timeout-minutes") and passi[i_prov].get("timeout-minutes"), "ogni passo lungo ha un tempo massimo"
 print("prova_indirizzi_dal_punto: riuscita")

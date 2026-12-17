@@ -11,19 +11,38 @@ concurrency: { group: indirizzi, cancel-in-progress: false }
 jobs:
   indirizzi:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/indirizzi_luoghi.py
+      # 17/12/2026 (Stefano 22:10 «vai avanti con il lavoro dei 5000»): il giro del 17/12 è stato fermato dopo 330 minuti
+      # senza salvare niente: il primo passo (Overpass per 107 province) aveva preso tutto il tempo e l'indirizzo dal punto
+      # non era mai partito. Ora prima l'indirizzo dal punto (i luoghi senza indirizzo), salvato subito; poi Overpass con un
+      # tempo massimo, salvato anche se si ferma. Prova: scripts/prova_indirizzi_dal_punto.py
       - name: "Indirizzo dal punto per i luoghi che ancora non lo hanno (12/12/2026, tutto su mappa con indirizzo)"
         continue-on-error: true
-        run: python3 scripts/indirizzi_dal_punto.py --minuti 290
-      - name: Salva
+        timeout-minutes: 200
+        run: python3 scripts/indirizzi_dal_punto.py --minuti 185
+      - name: Salva 1
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dati/osm_luoghi_*.json dati/indirizzi_luoghi.json dati/indirizzi_da_vedere.json dati/osm_indirizzi_dal_punto.json dati/indirizzi_dal_punto.json 2>/dev/null || git add dati/osm_luoghi_*.json dati/indirizzi_luoghi.json dati/indirizzi_da_vedere.json
+          git add dati/osm_luoghi_*.json dati/indirizzi_luoghi.json dati/indirizzi_da_vedere.json dati/indirizzi_dal_punto.json 2>/dev/null || true
           git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
-          git commit -q -m "Indirizzi dei luoghi da OpenStreetMap: $(date +%d/%m/%Y)"
+          git commit -q -m "Indirizzi dei luoghi da OpenStreetMap (dal punto): $(date +%d/%m/%Y)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 7; done
+          echo "non salvato"; exit 1
+      - name: Indirizzi di OpenStreetMap per provincia
+        continue-on-error: true
+        timeout-minutes: 110
+        run: python3 scripts/indirizzi_luoghi.py
+      - name: Salva 2
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dati/osm_luoghi_*.json dati/indirizzi_luoghi.json dati/indirizzi_da_vedere.json dati/indirizzi_dal_punto.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
+          git commit -q -m "Indirizzi dei luoghi da OpenStreetMap (per provincia): $(date +%d/%m/%Y)"
           for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 7; done
           echo "non salvato"; exit 1
