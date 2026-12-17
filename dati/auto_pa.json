@@ -1,8 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2026-12-18→2027-01-14 ANSIA (quando) il mondo è troppo reale – Centro Internazionale di Fotografia “Letizia Battaglia” (arte.it)",
-  "mostra 2027-01-03→2027-01-07 Dalle crepe, la luce – Palazzo Butera (Citynews)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -14,9 +11,9 @@
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
    "letti": 430,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "scartate": {
-    "già in guida": 1,
+    "già in guida": 2,
     "fuori perimetro": 428
    },
    "pagine nazionali (tutta Italia)": 430
@@ -27,9 +24,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 42,
-   "aggiunti": 1,
-   "esito": "42 schede, 42 con dati"
+   "letti": 40,
+   "aggiunti": 0,
+   "esito": "42 schede, 40 con dati"
   },
   "cosedicasa": {
    "schede": 3,
@@ -99,7 +96,7 @@
     "in_guida": 28,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 137
+    "secondi": 92
    },
    "Teatro Al Massimo": {
     "sul_sito": 12,
@@ -120,18 +117,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 249
+    "secondi": 247
    },
    "Opera dei Pupi teatro Carlo Magno Enzo Mancuso": {
     "sul_sito": 8,
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 5
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.palermotoday.it/eventi/mostra-maiolica-siciliana-antiquari-tortorici.html: HTTP Error 503: Backend fetch failed",
+  "https://www.palermotoday.it/eventi/inaugurazione-mostra-ansia-centro-fotografia-zisa.html: Remote end closed connection without response"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
@@ -149,7 +149,7 @@
  "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T09:03",
+ "data": "2026-12-17T10:18",
  "eventi_totali": 189,
  "mostre_totali": 19
 }
