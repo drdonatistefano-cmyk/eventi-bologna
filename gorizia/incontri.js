@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-17","incontri":[{"id":"i001","data":"2027-03-12","fino":"2027-03-12","ora":"","artista":"Dialoghi in Mi Bemolle","luogo":"KULTURNI CENTER LOJZE BRATUZ","citta":"Gorizia","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"","fonte":"https://www.mentelocale.it/gorizia/142008-dialoghi-mi-bemolle.htm","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"mentelocale"}]};

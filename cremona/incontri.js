@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-17","incontri":[{"id":"i001","data":"2027-01-25","fino":"2027-01-25","ora":"","artista":"Talk: \"Omero. Istruzioni per l'Uso\"","luogo":"Teatro Ponchielli","citta":"Cremona","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"","fonte":"https://www.mentelocale.it/cremona/149850-talk-omero-istruzioni-uso.htm","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"mentelocale"}]};

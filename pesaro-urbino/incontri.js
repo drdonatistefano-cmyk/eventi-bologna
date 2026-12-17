@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-17","incontri":[{"id":"i001","data":"2027-03-14","fino":"2027-03-14","ora":"","artista":"Il Libro della Giungla","luogo":"Teatro Bramante","citta":"Pesaro e Urbino","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"","fonte":"https://www.mentelocale.it/pesaro-urbino/145006-libro-giungla.htm","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"mentelocale"}]};

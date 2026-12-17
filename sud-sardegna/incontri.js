@@ -1,1 +1,1 @@
-window.INCONTRI_DATA={"aggiornato":"","incontri":[]};
+window.INCONTRI_DATA={"aggiornato":"2026-12-17","incontri":[{"id":"i001","data":"2027-03-14","fino":"2027-03-14","ora":"","artista":"Contratto- Dialogo per un Rapporto di Coppia","luogo":"Auditorium Polo Culturale Scolopi","citta":"Sud Sardegna","genere":"Incontri e conferenze","tipo":"","rassegna":"","descrizione":"","fonte":"https://www.mentelocale.it/sud-sardegna/144844-contratto-dialogo-rapporto-coppia.htm","biglietti":"","biglietti_tipo":"","disp":"","sito_luogo":"","_f":"mentelocale"}]};
