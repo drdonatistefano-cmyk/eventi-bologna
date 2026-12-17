@@ -20848,7 +20848,11 @@
 "Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
 "P|Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
 "Museo Civico Ex Convento di Santa Chiara, Noto": "2026-12-17",
-"P|Museo Civico Ex Convento di Santa Chiara, Noto": "2026-12-17"
+"P|Museo Civico Ex Convento di Santa Chiara, Noto": "2026-12-17",
+"Chiesa di San Ruggero, Barletta": "2026-12-17",
+"Sala 2000, Bondeno": "2026-12-17",
+"Varie location, Reggio di Calabria": "2026-12-17",
+"Nuova Sala Garibaldi, Carrara": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -148816,5 +148820,156 @@
 "classe": "boundary",
 "comune": "Torchiarolo"
 }
+],
+"Teatro romano di Benevento, Benevento": [
+{
+"lat": 41.1306594,
+"lon": 14.7718088,
+"tipo": "theatre",
+"nome": "Teatro Romano",
+"classe": "amenity",
+"comune": "Benevento"
+},
+{
+"lat": 41.1299133,
+"lon": 14.7706557,
+"tipo": "bus_stop",
+"nome": "Teatro Romano",
+"classe": "highway",
+"comune": "Benevento"
+}
+],
+"Chiesa di San Ruggero, Barletta": [],
+"P|Chiesa di San Ruggero, Barletta": [
+{
+"lat": 41.2896605,
+"lon": 16.1439329,
+"tipo": "place_of_worship",
+"nome": "Santuario di San Ruggero",
+"classe": "amenity",
+"comune": "Barletta",
+"fonte": "photon"
+},
+{
+"lat": 41.2919399,
+"lon": 16.1503353,
+"tipo": "yes",
+"nome": "Fontana di San Ruggero",
+"classe": "building",
+"comune": "Barletta",
+"fonte": "photon"
+},
+{
+"lat": 41.3200617,
+"lon": 16.2773152,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Giacomo",
+"classe": "amenity",
+"comune": "Barletta",
+"fonte": "photon"
+}
+],
+"W|Chiesa di San Ruggero|Barletta": [
+[
+41.321526,
+16.280821
 ]
+],
+"Sala 2000, Bondeno": [],
+"P|Sala 2000, Bondeno": [
+{
+"lat": 44.0007207,
+"lon": 12.6628429,
+"tipo": "amusement_arcade",
+"nome": "Sala Giochi 2000",
+"classe": "leisure",
+"comune": "Riccione",
+"fonte": "photon"
+}
+],
+"W|Sala 2000|Bondeno": [],
+"Varie location, Reggio di Calabria": [],
+"P|Varie location, Reggio di Calabria": [
+{
+"lat": 40.1147097,
+"lon": 16.5762336,
+"tipo": "guest_house",
+"nome": "Reggio di Sole",
+"classe": "tourism",
+"comune": "Rocca Imperiale",
+"fonte": "photon"
+},
+{
+"lat": 37.9231401,
+"lon": 15.983684,
+"tipo": "construction",
+"nome": "Variante di Palizzi Marina",
+"classe": "highway",
+"comune": "Palizzi",
+"fonte": "photon"
+},
+{
+"lat": 37.9229314,
+"lon": 15.9814542,
+"tipo": "trunk",
+"nome": "Variante di Palizzi Marina",
+"classe": "highway",
+"comune": "Palizzi",
+"fonte": "photon"
+}
+],
+"W|Varie location|Reggio di Calabria": [],
+"Centro Commerciale Fonti del Corallo, Livorno": [
+{
+"lat": 43.551089,
+"lon": 10.3399653,
+"tipo": "mall",
+"nome": "Centro Commerciale \"Fonti del Corallo\"",
+"classe": "shop",
+"comune": "Livorno"
+}
+],
+"Colico, provincia di Lecco": [
+{
+"lat": 46.1363111,
+"lon": 9.3738195,
+"tipo": "administrative",
+"nome": "Colico",
+"classe": "boundary",
+"comune": "Colico"
+}
+],
+"Teatro Comunale Guglielmi, Carrara": [
+{
+"lat": 44.0358879,
+"lon": 10.1410327,
+"tipo": "theatre",
+"nome": "Teatro Comunale \"Pier Alessandro Guglielmi\"",
+"classe": "amenity",
+"comune": "Massa"
+}
+],
+"W|Teatro Comunale Guglielmi|Carrara": [],
+"Nuova Sala Garibaldi, Carrara": [],
+"P|Nuova Sala Garibaldi, Carrara": [
+{
+"lat": 44.0770911,
+"lon": 10.1009524,
+"tipo": "cinema",
+"nome": "Nuovo Cinema Garibaldi",
+"classe": "amenity",
+"comune": "Carrara",
+"fonte": "photon"
+},
+{
+"lat": 44.4761912,
+"lon": 11.6380954,
+"tipo": "events_venue",
+"nome": "Sala Don Bosco",
+"classe": "amenity",
+"comune": "Medicina",
+"fonte": "photon"
+}
+],
+"W|Nuova Sala Garibaldi|Carrara": []
 }
