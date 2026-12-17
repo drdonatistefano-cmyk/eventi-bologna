@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 3,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 3
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -22,8 +23,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 3,
+   "lette": 2,
    "aggiunti": 0
   },
   "artribune": {
@@ -55,18 +56,26 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
    }
   }
  },
  "errori": [
-  "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/teramo/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/teramo/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/teramo/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:26",
+ "data": "2026-12-17T09:32",
  "eventi_totali": 4,
  "mostre_totali": 0
 }

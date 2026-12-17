@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -39,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-calabria",
-   "risultati": 0,
+   "risultati": 3,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -60,13 +61,24 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
    }
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/crotone/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/crotone/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/crotone/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)"
@@ -74,7 +86,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:29",
+ "data": "2026-12-17T09:29",
  "eventi_totali": 4,
  "mostre_totali": 0
 }
