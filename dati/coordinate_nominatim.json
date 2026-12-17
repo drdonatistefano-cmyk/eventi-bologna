@@ -20852,7 +20852,11 @@
 "Chiesa di San Ruggero, Barletta": "2026-12-17",
 "Sala 2000, Bondeno": "2026-12-17",
 "Varie location, Reggio di Calabria": "2026-12-17",
-"Nuova Sala Garibaldi, Carrara": "2026-12-17"
+"Nuova Sala Garibaldi, Carrara": "2026-12-17",
+"Viale dei Salesiani 12a, Noceto": "2026-12-17",
+"P|Viale dei Salesiani 12a, Noceto": "2026-12-17",
+"Viale dei Salesiani, Noceto": "2026-12-17",
+"S2|Viale dei Salesiani|12a|Noceto": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149050,5 +149054,38 @@
 "fonte": "photon"
 }
 ],
-"W|Nuova Sala Garibaldi|Carrara": []
+"W|Nuova Sala Garibaldi|Carrara": [],
+"Viale dei Salesiani 12a, Noceto": [],
+"P|Viale dei Salesiani 12a, Noceto": [],
+"Viale dei Salesiani, Noceto": [],
+"P|Viale dei Salesiani, Noceto": [
+{
+"lat": 41.8576117,
+"lon": 12.5665145,
+"tipo": "residential",
+"nome": "Viale dei Salesiani",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8576928,
+"lon": 12.5659655,
+"tipo": "bus_stop",
+"nome": "Salesiani/Pedio",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.8563923,
+"lon": 12.5677074,
+"tipo": "bus_stop",
+"nome": "Salesiani/Curzio",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"S2|Viale dei Salesiani|12a|Noceto": []
 }
