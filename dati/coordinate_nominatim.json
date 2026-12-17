@@ -20865,7 +20865,8 @@
 "S2|Via Montanelli|31|Curtatone": "2026-12-17",
 "Via A. Ceccano 11, Caserta": "2026-12-17",
 "Via Santa Maria delle Selve 17, Biassono": "2026-12-17",
-"Via Rampari di Belfiore 167, Ferrara": "2026-12-17"
+"Via Rampari di Belfiore 167, Ferrara": "2026-12-17",
+"Piazza della Libertà 1, Bertinoro": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149791,6 +149792,167 @@
 "nome": "Strada Statale 16 Adriatica",
 "comuni": {
 "town": "Roseto degli Abruzzi"
+}
+}
+],
+"Via Santa Gilla 18, Cagliari": [
+{
+"lat": 39.2272644,
+"lon": 9.0977525,
+"tipo": "cinema",
+"nome": "Notorious Cinemas Cagliari",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2265762,
+"lon": 9.0992241,
+"tipo": "supermarket",
+"nome": "Super Pan",
+"classe": "shop",
+"comune": "Casteddu/Cagliari"
+}
+],
+"Via Santa Gilla, Cagliari": [
+{
+"lat": 39.2281299,
+"lon": 9.0981446,
+"tipo": "tertiary",
+"nome": "Via Santa Gilla",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+}
+],
+"S2|Via Santa Gilla|18|Cagliari": [
+{
+"lat": 39.2272644,
+"lon": 9.0977525,
+"classe": "amenity",
+"nome": "Notorious Cinemas Cagliari",
+"comuni": {
+"suburb": "Sant'Avendrace-Santa Gilla",
+"city": "Casteddu/Cagliari"
+}
+},
+{
+"lat": 39.2265762,
+"lon": 9.0992241,
+"classe": "shop",
+"nome": "Super Pan",
+"comuni": {
+"suburb": "Sant'Avendrace-Santa Gilla",
+"city": "Casteddu/Cagliari"
+}
+}
+],
+"Via Giuseppe De Martini 13, Sassari": [
+{
+"lat": 40.7536877,
+"lon": 8.5158147,
+"tipo": "house",
+"nome": "13",
+"classe": "place",
+"comune": "Tàttari/Sassari"
+}
+],
+"Via Giuseppe De Martini, Sassari": [
+{
+"lat": 40.7846097,
+"lon": 8.494872,
+"tipo": "unclassified",
+"nome": "Via Giuseppe De Martini",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.7580072,
+"lon": 8.5156696,
+"tipo": "residential",
+"nome": "Via Giuseppe De Martini",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+},
+{
+"lat": 40.766663,
+"lon": 8.5120209,
+"tipo": "unclassified",
+"nome": "Via Giuseppe De Martini",
+"classe": "highway",
+"comune": "Tàttari/Sassari"
+}
+],
+"S2|Via Giuseppe De Martini|13|Sassari": [
+{
+"lat": 40.7536877,
+"lon": 8.5158147,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Li Punti",
+"village": "San Giovanni",
+"city": "Tàttari/Sassari"
+}
+}
+],
+"Piazza della Libertà 1, Bertinoro": [],
+"P|Piazza della Libertà 1, Bertinoro": [
+{
+"lat": 44.1493358,
+"lon": 12.1336039,
+"tipo": "residential",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Bertinoro",
+"fonte": "photon"
+},
+{
+"lat": 45.6759218,
+"lon": 9.1684426,
+"tipo": "station",
+"nome": "Cabiate",
+"classe": "railway",
+"comune": "Cabiate",
+"fonte": "photon"
+},
+{
+"lat": 45.5432929,
+"lon": 10.3234301,
+"tipo": "townhall",
+"nome": "Municipio di Botticino",
+"classe": "amenity",
+"comune": "Botticino",
+"fonte": "photon"
+}
+],
+"Via Guido Bocchini 5, Longiano": [
+{
+"lat": 44.0981274,
+"lon": 12.356097,
+"tipo": "studio",
+"nome": "Woodoo Sound Labs",
+"classe": "amenity",
+"comune": "Ponte Ospedaletto"
+}
+],
+"Via Guido Bocchini, Longiano": [
+{
+"lat": 44.0991662,
+"lon": 12.3559473,
+"tipo": "residential",
+"nome": "Via Guido Bocchini",
+"classe": "highway",
+"comune": "Ponte Ospedaletto"
+}
+],
+"S2|Via Guido Bocchini|5|Longiano": [
+{
+"lat": 44.0981274,
+"lon": 12.356097,
+"classe": "amenity",
+"nome": "Woodoo Sound Labs",
+"comuni": {
+"village": "Ponte Ospedaletto",
+"municipality": "Unione Rubicone e mare"
 }
 }
 ]
