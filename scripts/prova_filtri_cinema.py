@@ -66,6 +66,7 @@ def main():
             for cart, sig in (("", "bo"), ("milano", "mi"), ("roma", "rm")):
                 if os.path.exists(os.path.join(RADICE, cart, "cinema.js")):
                     giro(pg, f"http://localhost:{PORTA}/?citta={sig}", cart or ".")
+                    if cart: giro(pg, f"http://localhost:{PORTA}/{cart}/", cart + " (pagina)")   # 17/12/2026: anche la pagina della provincia
             b.close()
     finally:
         srv.terminate()

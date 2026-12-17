@@ -1048,6 +1048,8 @@ if(stato.q||nFiltri()||/^(mappa|luoghi|luogo|cerca|salvati)$/.test(stato.vista))
 var q=[];if(DIFFERIBILI[stato.sez])q.push(stato.sez);
 if((stato.sez==="s"||stato.sez==="k")&&!/^(incorso|oggi|domani|weekend|sette|tutto)$/.test(stato.quando))q.push("resto");   // «Tutto»: il resto arriva in fondo all'elenco
 if(q.length)serve(c,q)}
+function numTesta(l){   // 17/12/2026 (prova_filtri_sezioni): in Tutta Italia con «Tutto» o un mese gli spettacoli oltre i
+var n=(stato.sez==="s"||stato.sez==="k")?daConteggi(stato.sez):null;return n&&n>l.length?n:l.length}
 function daConteggi(k){   // numero di una sezione dai conteggi, finché i suoi dati non sono arrivati tutti
 var C=CONT[stato.citta];if(!C||COMPLETO[stato.citta]||!C[k]||stato.quando==="incorso"||(k===stato.sez&&(nFiltri()||stato.q)))return null;
 var q=k==="m"&&k!==stato.sez&&!QUANDO_M[stato.quando]?"tutto":stato.quando;
@@ -1105,7 +1107,7 @@ f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k
 else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
 if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
 var gf=(f.genere||"").split(/\s*,\s*/).filter(Boolean),vo=/orig|v\.?o|sottotit|lingua/i.test(f.versione||"");
-l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:f.orari||[],ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
+l.push({id:s.id+"-"+j,sez:k,inizio:g[0],fine:g[g.length-1],giorni:f.giorni||{},orariOggi:Object.keys(f.giorni||{}).length?((f.giorni||{})[oggi]||[]):(f.orari||[]),ora:"",titolo:f.titolo,luogo:s.nome,citta:s.citta||citta,
 genere:"Cinema",regia:f.regia||"",interpreti:f.interpreti||"",durata:f.durata||"",anno:f.anno||"",paese:f.paese||"",generiFilm:gf,versione:f.versione||"",sala:s.tipo||"",indirizzo:s.indirizzo||"",sitoLuogo:s.sito||"",
 descr:f.descrizione||"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?"Lingua originale":"",gratis:false,
 f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
@@ -1245,9 +1247,10 @@ var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
 [/azione/i,'M13 2L4 14h7l-1 8 9-12h-7z'],
 [/avventur/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z'],
 [/fantasy|fantastic|fiabesc|fiaba/i,'M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z'],
-[/thriller|giallo|noir|crim|polizi/i,'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5'],
+[/thriller|giallo|noir|crim|polizi|spionagg/i,'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5'],
 [/horror|paura/i,'M12 3a7 7 0 0 0-7 7v11l2.5-2 2.5 2 2-2 2 2 2.5-2 2.5 2V10a7 7 0 0 0-7-7zM9 10h.01M15 10h.01'],
 [/documentar/i,'M3 7h13v10H3zM16 10l5-3v10l-5-3'],
+[/cortometragg/i,'M4 6h16v12H4zM4 10h16M8 6v4M12 6v4M16 6v4'],   // 17/12/2026: i film «Cortometraggio» e «Spionaggio» (con i gialli) avevano l'icona di riserva
 [/fantascienz/i,'M12 2c3 3 4 7 4 11l-4 3-4-3c0-4 1-8 4-11zM8 13l-3 4h4M16 13l3 4h-4M12 9h.01'],
 [/storic|guerra/i,'M4 21h16M6 18V9M10 18V9M14 18V9M18 18V9M3 9l9-5 9 5z'],
 [/biografic/i,'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0'],
@@ -1526,7 +1529,12 @@ var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ach's Events//IT","BEGIN:VEV
 var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="evento.ics";a.click()}
 function chiudiScorri(){var V=document.getElementById("schermo");if(V.hidden)return;V.hidden=true;V.innerHTML="";document.body.classList.remove("aperto")}
 function giornoDi(x){if(x.sez==="m")return x.inizio<=oggi?oggi:x.inizio;
-if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();return g[0]||oggi}return x.inizio<oggi?oggi:x.inizio}
+var q=rangoQuando(stato.quando);
+if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();
+var gp=g.filter(function(d){return d>=q[0]&&d<=q[1]});return gp[0]||g[0]||oggi}
+var d0=x.inizio<oggi?oggi:x.inizio;return d0<q[0]&&x.fine&&x.fine>=q[0]?q[0]:d0}
+function rangoQuando(q){if(q==="domani")return [domani,domani];if(q==="weekend")return [venerdi<oggi?oggi:venerdi,domenica];
+if(q==="sette")return [oggi,fra7];var mm=meseDa(q);return mm||[oggi,"9999-12-31"]}
 function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
 function oraDi(x){if(x.sale&&x._prossima)return x._prossima;if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
 var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
@@ -1592,7 +1600,7 @@ if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(
 (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
 var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
 var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
-if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):lista.length)+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</span></div>";
+if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):numTesta(lista))+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</span></div>";
 var corr="",PEZZO=40;
 function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
 if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
@@ -1626,10 +1634,10 @@ vie.forEach(function(v){if(!v[2])return;var t=document.querySelector('.guide .to
 h+='<a class="dtondo"'+(v[0]==="d"?' id="ddin"':' id="dpla"')+' href="'+esc(v[2])+'" target="_blank" rel="noopener" aria-label="'+esc(v[1]+" a "+comune)+'">'+
 (t?t.outerHTML:"")+'<b>'+v[1]+'</b><small>a '+esc(comune)+'</small></a>'});
 if(x0)setTimeout(function(){coordinate().then(function(){var q=puntoLuogo(x0);if(!q)return;
-var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+",3,"+encodeURIComponent(x0.luogo);
-[["ddin","https://achdinners.com/","Dove mangiare"],["dpla","https://achplaces.com/","Cosa vedere"]].forEach(function(v){
-var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro 3 km";
-a.setAttribute("aria-label",v[2]+" entro 3 km da "+x0.luogo)})}).catch(function(){})},0);
+[["ddin","https://achdinners.com/","Dove mangiare",2],["dpla","https://achplaces.com/","Cosa vedere",3]].forEach(function(v){
+var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+","+v[3]+","+encodeURIComponent(x0.luogo);
+var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro "+v[3]+" km";
+a.setAttribute("aria-label",v[2]+" entro "+v[3]+" km da "+x0.luogo)})}).catch(function(){})},0);
 return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
 function vistaLuogo(){
 var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
