@@ -419,11 +419,24 @@ def arte():
         mesi.append((oggi.year + mm // 12, mm % 12 + 1))
     letti, n, visti, scarti = 0, 0, set(), {}
     def scarta(motivo): scarti[motivo] = scarti.get(motivo, 0) + 1
+    blocchi = []
     for y, m in mesi:
         s = get(f"https://www.arte.it/calendario-arte/{CFG['arte']}/{y}/{m:02d}/")
         if not s: continue
-        blocchi, motivi = RA.arte_blocchi(s)
+        bl, motivi = RA.arte_blocchi(s)
         for k, v in motivi.items(): scarta(k)
+        blocchi += bl
+        time.sleep(1.5)
+    # 17/12/2026 (Stefano: «rifai una ricerca su tutta Italia… gli aggiornamenti settimanali recepiscano le nuove fonti»): le
+    # pagine nazionali di arte.it dei prossimi 90 giorni, lette una volta per giro da scripts/arte_aperture.py (passo
+    # «aperture» del flusso): la pagina della provincia non le ha tutte (Lucca: «GIAPPONE», Palazzo Guinigi, dal 16/01/2027)
+    naz = 0
+    try:
+        for b in json.load(open(os.path.join(RADICE, "dati", "arte_aperture.json"), encoding="utf-8")).get("mostre", []):
+            blocchi.append(b); naz += 1
+    except (OSError, ValueError):
+        pass   # muto: senza il file del passo «aperture» restano le pagine della provincia
+    if True:
         for b in blocchi:
             if b["href"] in visti: continue
             visti.add(b["href"]); letti += 1
@@ -434,7 +447,8 @@ def arte():
             if perm(ini, fin, tit, sede, c, b["href"]): scarta("permanente o di anni"); continue
             if re.search(r"(?i)\bfestival\b", tit): scarta("festival, non mostra"); continue
             tt = tok(tit)
-            if any((len(tt & tok(x["titolo"])) / max(1, min(len(tt), len(tok(x["titolo"])))) >= 0.6) for x in mo if tok(x["titolo"])):
+            if any(RA.stessa_mostra(tt, tok(x["titolo"]), (sede, ini, fin), (x.get("sede"), x.get("inizio"), x.get("fine")))
+                   for x in mo if tok(x["titolo"])):
                 scarta("già in guida"); continue
             testo = (tit + " " + b["sommario"]).lower()
             cat = next((v for rx, v in CAT if re.search(rx, testo)), "Pittura")
@@ -443,10 +457,9 @@ def arte():
                        "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "",
                        "fonte": "https://www.arte.it" + urllib.parse.quote(b["href"], safe="/-"), "sito": ""})
             R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (arte.it)"); n += 1
-        time.sleep(1.5)
     if letti and not n and not scarti.get("già in guida"):
         R["errori"].append(f"arte.it: {letti} mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({scarti})")
-    R["fonti"]["arte.it"] = {"letti": letti, "aggiunti": n, "scartate": scarti}
+    R["fonti"]["arte.it"] = {"letti": letti, "aggiunti": n, "scartate": scarti, "pagine nazionali (tutta Italia)": naz}
 
 
 # ---------- mostre dal Tacco di Bacco (8/12/2026, Stefano: «quante più mostre possibili» nelle province nuove) ----------
@@ -517,10 +530,18 @@ def cosedicasa_mostre():
     if not slug: return
     oggi = datetime.date.today(); mesi = [(oggi.year, oggi.month), (oggi.year + (oggi.month == 12), oggi.month % 12 + 1)]
     links = []
+    # 17/12/2026: da dicembre molte pagine per provincia rispondono 404 (125 errori nel giro del 15/12); il sito ora ordina le
+    # mostre per regione (/mostre/regione/lazio): se la pagina della provincia non c'è si legge quella della regione, e le
+    # schede fuori provincia le scarta il controllo del comune qui sotto
+    import citta_cfg as CC
+    reg = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", (CC.regione(CITTA) or "").lower()).encode("ascii", "ignore").decode()).strip("-")
     for y, m in mesi:
         u = f"https://www.cosedicasa.com/mostre/provincia/{slug}/mese/{MESI_NOMI[m - 1]}-{y}"
         if not LS.permesso(u): R["fonti"]["cosedicasa"] = {"nota": "robots.txt vieta"}; return
         h = get(u, tent=1) or ""
+        if not h and reg:
+            h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1) or \
+                get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1) or ""
         for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!provincia/)[a-z0-9][a-z0-9-]+)/?"?', h):
             if l not in links: links.append(l)
         time.sleep(1.5)

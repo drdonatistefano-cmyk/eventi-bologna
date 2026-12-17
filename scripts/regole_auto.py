@@ -406,3 +406,16 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     if (e.get("ora") or "") >= "23:00": return "Serate e club", "Serata"
     g = genere_mb(e["titolo"]) or "Pop e altra musica"
     return g, TIPO_G[g]
+
+
+def stessa_mostra(t1, t2, dove1, dove2):
+    """Due mostre sono la stessa se i titoli (insiemi di parole) coincidono per il 60%, oppure, nella stessa sede con le
+    stesse date, per il 40%. 17/12/2026: arte.it ha due schede per il MAXXI, «Il Villaggio Olimpico di Roma. Il mondo in
+    300.000 mq» e «… in trecentomila metri quadri» (57%), entrate due volte nella prova del giro."""
+    if not t1 or not t2:
+        return False
+    q = len(t1 & t2) / max(1, min(len(t1), len(t2)))
+    if q >= 0.6:
+        return True
+    norm = lambda d: tuple((x or "").strip().lower() for x in d)
+    return q >= 0.4 and norm(dove1) == norm(dove2) and all(dove1)
