@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -39,7 +41,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 6,
+   "risultati": 15,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,11 +57,11 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 8,
+    "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 2,
@@ -80,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Giornale – quicomo.it": {
     "sul_sito": 3,
@@ -94,32 +96,25 @@
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 25
+    "secondi": 23
    },
    "Teatro di S. Teodoro (ex)": {
     "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 59
-   },
-   "Joshua Blues Club": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 58
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 11,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 60
+    "secondi": 59
    },
    "Teatro Sociale di Como": {
     "sul_sito": 0,
-    "in_guida": 19,
+    "in_guida": 23,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
@@ -129,6 +124,7 @@
  "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Cedric Shannon Rives & The Unlimited Praise (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Sulutumana in Canzoni Bellissime (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
   "Giornale – quicomo.it: Capodanno al Casinò di Campione, arriva Mietta: musica, magia e cena di gala vis (non è uno spettacolo)",
   "Mentelocale – agenda della provincia: Musei Civici di Como (genere non riconoscibile)"
@@ -136,7 +132,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:08",
- "eventi_totali": 51,
+ "data": "2026-12-17T09:05",
+ "eventi_totali": 48,
  "mostre_totali": 6
 }

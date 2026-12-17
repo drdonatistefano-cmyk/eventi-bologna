@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 4,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 4
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -22,8 +23,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 8,
+   "lette": 7,
    "aggiunti": 0
   },
   "artribune": {
@@ -59,9 +60,10 @@
   }
  },
  "errori": [
-  "arte.it: 4 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 4})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/enna/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/enna/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/enna/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Racconti di Ispirazione (genere non riconoscibile)",
@@ -70,7 +72,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:32",
+ "data": "2026-12-17T09:30",
  "eventi_totali": 3,
  "mostre_totali": 1
 }

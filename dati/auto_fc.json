@@ -1,16 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2026-11-14→2027-01-10 L'arte di Idilio Galeotti celebra il bicentenario di Silvestro Lega – ex Chiesa di San Rocco (Citynews)",
-  "2026-12-18 Dall'armonia della musica a quella della convivenza: 500 studenti al concerto per la cultura della pace – Teatro Diego Fabbri (Giornale – forlitoday.it)",
-  "2026-12-20 Concerto di chiusura d’anno per “Genio e Gioventù”: alla sala Sangiorgi il pianoforte di Marco Ottaviani – Sala Sangiorgi dell’Istituto Masini (Giornale – forlitoday.it)",
-  "2027-01-06 Epifania a teatro, al Diego Fabbri va in scena lo spettacolo gratuito “Enrichetta dal ciuffo” – Teatro Diego Fabbri (Giornale – forlitoday.it)",
-  "2027-01-10 Al Teatro Diego Fabbri arriva \"Le Volpi\", il dramma sui piccoli poteri della provincia italiana – Teatro Diego Fabbri (Giornale – forlitoday.it)",
-  "2027-01-10 Al Teatro Piccolo va in scena “Naso d’Argento”, la fiaba di Calvino tra attori e pupazzi – Teatro Il Piccolo (Giornale – forlitoday.it)",
-  "2027-01-12 Maria Pia Timo conquista il Diego Fabbri: sold out per il nuovo spettacolo \"In tutti i sensi\" – Teatro Diego Fabbri (Giornale – forlitoday.it)",
-  "2026-12-18 Dal gospel ai canti natalizi: una serata di musica e festa con il coro Voices of Joy – Cineteatro Victor (Giornale – cesenatoday.it)",
-  "2026-12-19 Nel piccolo borgo si apre un fine settimana all'insegna della musica: due i concerti attesi – sedi varie (Giornale – cesenatoday.it)",
-  "2027-01-08 Oltre la leggenda, a teatro si viaggia nel mondo del reggae con l'omaggio a Bob Marley – Teatro Bogart (Giornale – cesenatoday.it)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -21,12 +10,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 3,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 2,
-    "permanente o di anni": 1
-   }
+    "già in guida": 3,
+    "permanente o di anni": 1,
+    "fuori perimetro": 426
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -35,12 +26,12 @@
   },
   "Citynews – mostre": {
    "letti": 21,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "esito": "23 schede, 21 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 29,
+   "lette": 28,
    "aggiunti": 0
   },
   "artribune": {
@@ -51,7 +42,7 @@
   },
   "mic": {
    "regione": "regione-emilia-romagna",
-   "risultati": 2,
+   "risultati": 15,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -90,36 +81,37 @@
    "Giornale – forlitoday.it": {
     "sul_sito": 17,
     "in_guida": 0,
-    "aggiunti": 6,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 301
+    "secondi": 261
    },
    "Giornale – cesenatoday.it": {
     "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 233
+    "secondi": 212
    },
    "Teatro Verdi (discoteca)": {
     "sul_sito": 26,
     "in_guida": 26,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 46
+    "secondi": 52
    },
    "Auditorium Conad Città di Forlì": {
     "sul_sito": 9,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 16
+    "secondi": 17
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/forli/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/forli/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/forli/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "permanenti": [
   {
@@ -137,7 +129,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:16",
- "eventi_totali": 104,
+ "data": "2026-12-17T09:13",
+ "eventi_totali": 96,
  "mostre_totali": 15
 }

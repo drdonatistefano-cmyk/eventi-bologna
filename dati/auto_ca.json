@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 2,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 2
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +28,8 @@
    "esito": "3 schede, 2 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 2,
+   "lette": 1,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -101,14 +102,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 8
    },
    "Giornale – cagliaritoday.it": {
     "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 402
+    "secondi": 122
    },
    "Lazzaretto di Cagliari": {
     "sul_sito": 0,
@@ -117,26 +118,20 @@
     "esito": "ok",
     "secondi": 2
    },
-   "Teatro Lirico di Cagliari": {
-    "sul_sito": 0,
-    "in_guida": 6,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 41
-   },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 37,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 75
+    "secondi": 74
    }
   }
  },
  "errori": [
-  "arte.it: 2 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 2})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/cagliari/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/cagliari/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/cagliari/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Gianmarco Carroccia (genere non riconoscibile)",
@@ -173,7 +168,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:13",
- "eventi_totali": 80,
+ "data": "2026-12-17T09:17",
+ "eventi_totali": 79,
  "mostre_totali": 4
 }

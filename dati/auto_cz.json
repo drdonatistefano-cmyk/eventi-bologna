@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -39,7 +41,7 @@
   },
   "mic": {
    "regione": "regione-calabria",
-   "risultati": 0,
+   "risultati": 3,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -73,20 +75,17 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
-   },
-   "Cinema Teatro Comunale": {
-    "sul_sito": 0,
-    "in_guida": 8,
-    "aggiunti": 0,
-    "esito": "ok",
     "secondi": 2
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/catanzaro/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/catanzaro/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/catanzaro/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Nemici come prima (genere non riconoscibile)",
@@ -104,7 +103,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:33",
+ "data": "2026-12-17T09:31",
  "eventi_totali": 40,
  "mostre_totali": 2
 }

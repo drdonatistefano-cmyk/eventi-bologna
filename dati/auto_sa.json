@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 7,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 7
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 4,
@@ -27,8 +28,8 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 4,
+   "lette": 3,
    "aggiunti": 0
   },
   "artribune": {
@@ -87,28 +88,15 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
-   },
-   "Giornale – salernotoday.it": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 56
-   },
-   "Teatro Centro Sociale": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 9
+    "secondi": 4
    }
   }
  },
  "errori": [
-  "arte.it: 7 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 7})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/salerno/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/salerno/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/salerno/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Buonasera a tutti (genere non riconoscibile)",
@@ -118,7 +106,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:38",
- "eventi_totali": 53,
+ "data": "2026-12-17T09:21",
+ "eventi_totali": 50,
  "mostre_totali": 4
 }

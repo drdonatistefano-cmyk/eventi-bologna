@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-19 La Dimora dell’Attore: in scena “La Canzone di Orlando” – Dimora dell'attore (Giornale – messinatoday.it)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,11 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +30,8 @@
    "esito": "1 schede, 1 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 8,
+   "lette": 7,
    "aggiunti": 0
   },
   "artribune": {
@@ -66,7 +69,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 1,
@@ -76,18 +79,18 @@
     "secondi": 4
    },
    "Giornale – messinatoday.it": {
-    "sul_sito": 6,
+    "sul_sito": 7,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 105
+    "secondi": 119
    },
    "Teatro Vittorio Emanuele II": {
     "sul_sito": 18,
     "in_guida": 18,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 64
+    "secondi": 67
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 39,
@@ -99,9 +102,10 @@
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/messina/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/messina/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/messina/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Piji 4et (genere non riconoscibile)",
@@ -140,7 +144,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:31",
- "eventi_totali": 64,
+ "data": "2026-12-17T09:27",
+ "eventi_totali": 65,
  "mostre_totali": 0
 }

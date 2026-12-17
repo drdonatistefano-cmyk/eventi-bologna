@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 3,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 3
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -27,8 +28,8 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 5,
+   "lette": 4,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-puglia",
-   "risultati": 0,
+   "risultati": 3,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -80,7 +81,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 14,
@@ -88,13 +89,6 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 7
-   },
-   "Giornale – foggiatoday.it": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 43
    },
    "Teatro comunale Umberto Giordano": {
     "sul_sito": 23,
@@ -108,19 +102,20 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 26
+    "secondi": 29
    }
   }
  },
  "errori": [
-  "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/foggia/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/foggia/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/foggia/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:32",
- "eventi_totali": 73,
+ "data": "2026-12-17T09:21",
+ "eventi_totali": 72,
  "mostre_totali": 2
 }

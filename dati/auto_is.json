@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 7,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 7
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -78,9 +79,13 @@
   }
  },
  "errori": [
-  "arte.it: 7 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 7})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/isernia/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/isernia/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/molise/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/isernia/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Canto Libero Omaggio a Battisti e Mogol (genere non riconoscibile)",
@@ -90,7 +95,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:33",
+ "data": "2026-12-17T09:23",
  "eventi_totali": 10,
  "mostre_totali": 0
 }

@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 6,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 6
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 4,
+   "lette": 3,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-friuli-venezia-giulia",
-   "risultati": 0,
+   "risultati": 2,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -78,9 +79,10 @@
   }
  },
  "errori": [
-  "arte.it: 6 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 6})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/gorizia/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)",
@@ -125,7 +127,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:32",
- "eventi_totali": 67,
+ "data": "2026-12-17T09:19",
+ "eventi_totali": 66,
  "mostre_totali": 1
 }

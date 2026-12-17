@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2024-07-24→2026-12-31 A cì appartjn? Vicinati. Etnografie di oggetti – Ex Ospedale San Rocco (Ministero della Cultura)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -12,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 3,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 3
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -41,9 +40,9 @@
   },
   "mic": {
    "regione": "regione-basilicata",
-   "risultati": 3,
-   "schede della provincia": 3,
-   "aggiunti": 1
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 1,
@@ -68,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 4,
@@ -90,30 +89,17 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 7
-   },
-   "Conservatorio Egidio Romualdo Duni": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 15
    }
   }
  },
  "errori": [
-  "arte.it: 3 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 3})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/matera/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/matera/mese/gennaio-2027: HTTP Error 404: Not Found"
- ],
- "permanenti": [
-  {
-   "titolo": "Apertura nuovo allestimento \"Giuliana degli Abissi\"",
-   "sede": "Musei nazionali di Matera - Museo Domenico Ridola",
-   "comune": "Matera",
-   "inizio": "2022-12-23",
-   "fine": "2026-12-31",
-   "fonte": "https://cultura.gov.it/evento/apertura-nuovo-allestimento-giuliana-degli-abissi"
-  }
+  "https://www.cosedicasa.com/mostre/regione/basilicata/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/basilicata: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/matera/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/basilicata/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/basilicata: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Masterclass di alto perfezionamento con Alessandro Deljavan e Cecilia Ziano (genere non riconoscibile)",
@@ -128,7 +114,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:06",
+ "data": "2026-12-17T09:15",
  "eventi_totali": 16,
  "mostre_totali": 4
 }

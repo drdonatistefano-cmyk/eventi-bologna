@@ -1,9 +1,7 @@
 {
  "aggiunti": [
-  "mostra 2026-10-11→2027-01-29 Giuseppe Zanardelli. Una nuova visione dell'Italia – Archivio di Stato di Brescia (Ministero della Cultura)",
   "2026-12-18 Evento Privato – Der Mast (Der Mast)",
-  "2026-12-28 Evento Privato – Der Mast (Der Mast)",
-  "2026-12-31 Musica Arte Spazio Teatro – Der Mast (Der Mast)"
+  "2026-12-28 Evento Privato – Der Mast (Der Mast)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -15,12 +13,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 5,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 4,
-    "permanente o di anni": 1
-   }
+    "già in guida": 5,
+    "permanente o di anni": 1,
+    "fuori perimetro": 424
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 6,
@@ -45,9 +45,9 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 6,
-   "schede della provincia": 1,
-   "aggiunti": 1
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -72,7 +72,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 1,
@@ -95,40 +95,19 @@
     "esito": "ok",
     "secondi": 7
    },
-   "Giornale – bresciatoday.it": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 24
-   },
-   "Brixia Forum": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 68
-   },
    "Cieli Vibranti": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 93
+    "secondi": 95
    },
    "Der Mast": {
     "sul_sito": 16,
     "in_guida": 19,
-    "aggiunti": 3,
+    "aggiunti": 2,
     "esito": "ok",
     "secondi": 62
-   },
-   "Teatro Sociale": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
    },
    "Teatro Stabile di Brescia": {
     "sul_sito": 1,
@@ -137,23 +116,9 @@
     "esito": "ok",
     "secondi": 63
    },
-   "Teatro Sicomoro": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 6
-   },
    "Teatro Comunale": {
-    "sul_sito": 2,
-    "in_guida": 2,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 19
-   },
-   "Teatro di Psicodramma": {
     "sul_sito": 0,
-    "in_guida": 0,
+    "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
@@ -189,7 +154,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:26",
- "eventi_totali": 118,
+ "data": "2026-12-17T08:59",
+ "eventi_totali": 117,
  "mostre_totali": 16
 }

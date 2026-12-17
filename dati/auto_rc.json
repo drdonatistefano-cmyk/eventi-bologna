@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -66,14 +67,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 3,
@@ -94,14 +95,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 140
-   },
-   "Arena dello Stretto": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 15
+    "secondi": 141
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 25,
@@ -113,9 +107,13 @@
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/reggio-calabria/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/reggio-calabria/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/reggio-calabria/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: I Musici di Francesco Guccini (genere non riconoscibile)",
@@ -137,7 +135,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:27",
+ "data": "2026-12-17T09:12",
  "eventi_totali": 53,
  "mostre_totali": 1
 }

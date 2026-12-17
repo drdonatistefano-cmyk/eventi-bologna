@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 5,
+   "lette": 4,
    "aggiunti": 0
   },
   "artribune": {
@@ -78,9 +79,10 @@
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Heidi Vogel Quintet (genere non riconoscibile)",
@@ -113,7 +115,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:24",
- "eventi_totali": 56,
+ "data": "2026-12-17T09:00",
+ "eventi_totali": 55,
  "mostre_totali": 2
 }

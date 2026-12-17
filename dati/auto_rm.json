@@ -4,14 +4,19 @@
   "mostra 2026-12-17→2027-02-21 Paesaggi dell’anima, tra Rinascimento e Novecento – Palazzo Caffarelli (arte.it)",
   "mostra 2026-12-17→2027-02-27 Toti Scialoja. Le forme del tempo tra Roma e New York – Accademia Nazionale di San Luca (arte.it)",
   "mostra 2026-12-16→2027-05-16 Le sacre fanciulle del rito. Una straordinaria ri-scoperta archeologica dalla Sabina – Museo di Scultura Antica Giovanni Barracco (arte.it)",
+  "mostra 2026-12-18→2027-04-25 La Geopolitica dell’Architettura Gli avamposti del progetto – MAXXI Museo nazionale delle arti del XXI secolo (arte.it)",
+  "mostra 2026-12-18→2027-04-25 Il Villaggio Olimpico di Roma. Il mondo in 300.000 mq – MAXXI Museo nazionale delle arti del XXI secolo (arte.it)",
+  "mostra 2026-12-18→2027-01-18 Getulio Alviani. Assoluto – Galleria La Nuvola (arte.it)",
+  "mostra 2026-12-19→2027-01-31 Cosa è successo? Disegni di Sophie Taricone per il romanzo di Nicolo Bressan Degli Antoni – Palazzo Merulana (arte.it)",
+  "mostra 2026-12-21→2026-12-21 NEGOTIVM. Roma e il mercato del mondo – Sedi varie (arte.it)",
+  "mostra 2027-01-08→2027-01-31 Interferenze. Tracce coloniali a Roma. Fotografie di Isabella Balena – La Vaccheria (arte.it)",
+  "mostra 2027-01-20→2027-02-27 The air was soft, the stars so fine – Pastificio Cerere (arte.it)",
+  "mostra 2027-03-11→2027-07-11 Velázquez e l'Italia – Palazzo Barberini (arte.it)",
+  "mostra 2027-03-13→2027-06-20 Rembrandt. Nero assoluto - La rivoluzione dell’incisione – Museo Storico della Fanteria (arte.it)",
   "mostra 2026-12-15→2027-01-06 museo game – Musei Civici di Roma (Citynews)",
   "mostra 2026-12-18→2027-04-25 Il Villaggio Olimpico di Roma, il mondo in trecentomila metri quadri: la mostra al MAXXI – MAXXI - Museo nazionale delle arti del XXI secolo (Citynews)",
-  "mostra 2026-12-17→2027-04-25 Frontiere. La Geopolitica dell’Architettura | Il Villaggio Olimpico di Roma – MAXXI - Museo delle Arti del Xxi Secolo (Artribune)",
-  "2026-12-26 Concerto di Santo Stefano con Luigi Cinque e la Hypertext O’rchestra – Basilica di Santa Maria in Ara Coeli Roma (Il Tacco di Bacco – concerti)",
-  "2026-12-17 Appunti per il futuro – Teatro Argot Studio (Il Tacco di Bacco – spettacoli)",
-  "2026-12-18 A casa loro – Associazione Centofiori Roma (Il Tacco di Bacco – spettacoli)",
-  "2026-12-21 Ben Hur – Teatro dei Servi (Il Tacco di Bacco – spettacoli)",
-  "2026-12-20 Grand Christmas Concert – Chiesa di San Paolo entro le Mura Roma (Il Tacco di Bacco – classica-lirica-sinfonica)",
+  "mostra 2026-12-15→2027-01-29 Artisti nelle pieghe dell'arte – Galleria Antonacci Lapiccirella Fine Art (Artribune)",
+  "2026-12-14 Roma racconta il Natale ai bambini – Biblioteca Renato Nicolini (Il Tacco di Bacco – spettacoli)",
   "2026-12-17 Don Chisciotte – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
   "2026-12-17 Raymonda – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
   "2027-01-17 I due Foscari – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
@@ -20,12 +25,7 @@
   "2027-01-17 La rondine – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
   "2027-01-17 Lucia di Lammermoor – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
   "2027-01-23 Andrea Chénier – Teatro dell'Opera di Roma (Teatro dell'Opera di Roma)",
-  "2027-01-19 MarteDìMUSA – Accademia di Santa Cecilia (Accademia di Santa Cecilia)",
-  "2026-12-18 Ice One – Palazzo (Xceed – serate e club)",
-  "2026-12-19 Disco Express – Alcazar (Xceed – serate e club)",
-  "2027-02-08 Margherita Vicario in concerto all'Auditorium Conciliazione – Auditorium della Conciliazione (Giornale – romatoday.it)",
-  "2026-12-17 Accordi – Teatro Palladium (Teatro Palladium)",
-  "2027-03-07 Accordi – Teatro Palladium (Teatro Palladium)"
+  "2027-03-06 Margherita, la regina musicista – Accademia di Santa Cecilia (Accademia di Santa Cecilia)"
  ],
  "link_biglietti": 6,
  "fonti": {
@@ -37,12 +37,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 81,
-   "aggiunti": 4,
+   "letti": 432,
+   "aggiunti": 13,
    "scartate": {
-    "già in guida": 75,
-    "permanente o di anni": 2
-   }
+    "già in guida": 78,
+    "permanente o di anni": 2,
+    "fuori perimetro": 339
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 35,
@@ -50,9 +52,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 54,
+   "letti": 55,
    "aggiunti": 2,
-   "esito": "77 schede, 54 con dati"
+   "esito": "77 schede, 55 con dati"
   },
   "cosedicasa": {
    "schede": 22,
@@ -85,30 +87,30 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 53,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 52,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 37,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Auditorium Parco della Musica": {
     "sul_sito": 6,
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 14
+    "secondi": 13
    },
    "Teatro di Roma": {
     "sul_sito": 9,
@@ -122,14 +124,14 @@
     "in_guida": 54,
     "aggiunti": 8,
     "esito": "ok",
-    "secondi": 38
+    "secondi": 35
    },
    "Accademia di Santa Cecilia": {
     "sul_sito": 12,
-    "in_guida": 8,
+    "in_guida": 9,
     "aggiunti": 1,
     "esito": "ok",
-    "secondi": 102
+    "secondi": 103
    },
    "Teatro Olimpico": {
     "sul_sito": 41,
@@ -143,28 +145,28 @@
     "in_guida": 61,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 101
+    "secondi": 95
    },
    "Teatro Quirino": {
     "sul_sito": 2,
     "in_guida": 3,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 39
+    "secondi": 33
    },
    "Spazio Rossellini": {
     "sul_sito": 9,
     "in_guida": 15,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 7
    },
    "Casa del Jazz": {
     "sul_sito": 20,
     "in_guida": 20,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 87
+    "secondi": 56
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 1,
@@ -199,60 +201,32 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 3
    },
    "Xceed – serate e club": {
     "sul_sito": 41,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 70
+    "secondi": 68
    },
    "Zero – agenda": {
     "sul_sito": 10,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 25
+    "secondi": 12
    },
    "Giornale – romatoday.it": {
     "sul_sito": 37,
     "in_guida": 0,
-    "aggiunti": 1,
-    "esito": "ok",
-    "secondi": 282
-   },
-   "Il fantastico mondo del fantastico": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
-   },
-   "Orion": {
-    "sul_sito": 0,
-    "in_guida": 1,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 267
    },
    "Olimpo Club": {
     "sul_sito": 24,
     "in_guida": 21,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 9
-   },
-   "Largo Venue": {
-    "sul_sito": 0,
-    "in_guida": 14,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Relevé Danza": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
@@ -262,7 +236,7 @@
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 9
    },
    "Trenta Formiche": {
     "sul_sito": 7,
@@ -276,160 +250,67 @@
     "in_guida": 20,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
-   },
-   "Amici Del Teatro Di Documenti": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 7
+    "secondi": 3
    },
    "Auditorium Conciliazione": {
     "sul_sito": 12,
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 21
-   },
-   "Galleria Umberto Mastroianni": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 55
-   },
-   "Il Mitreo - Arte contemporanea": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Motori... Ciak, Azione !": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Museo Nazionale Romano - Terme di Diocleziano": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
+    "secondi": 22
    },
    "Officine Fotografiche": {
     "sul_sito": 1,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 30
-   },
-   "Tavola Rotonda": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Teatro Ambra Jovinelli": {
-    "sul_sito": 0,
-    "in_guida": 9,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
+    "secondi": 29
    },
    "Teatro Eduardo De Filippo": {
     "sul_sito": 1,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 36
-   },
-   "Teatro Garbatella": {
-    "sul_sito": 0,
-    "in_guida": 1,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 27
    },
    "Teatro Le Maschere": {
     "sul_sito": 4,
     "in_guida": 4,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 43
+    "secondi": 54
    },
    "Teatro Palladium": {
     "sul_sito": 14,
     "in_guida": 19,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 59
+    "secondi": 56
    },
    "Teatro Petrolini": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 109
+    "secondi": 101
    },
    "Teatro Salone Margherita": {
     "sul_sito": 1,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
-   },
-   "Teatro Sette": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro Sistina": {
-    "sul_sito": 0,
-    "in_guida": 3,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 15
+    "secondi": 6
    },
    "Teatro Verde": {
     "sul_sito": 17,
     "in_guida": 17,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 47
-   },
-   "Teatro de' Servi": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 24
-   },
-   "basilica sotterranea di Porta Maggiore": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
-   },
-   "Baia incantata": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 48
    }
   }
  },
- "errori": [
-  "https://www.romatoday.it/eventi/goethe-dialogo-guercino-raffaello-poerio-museo-casa-di-goe: Remote end closed connection without response"
- ],
+ "errori": [],
  "permanenti": [
   {
    "titolo": "Casa Balla",
@@ -479,7 +360,7 @@
  "link_ticketone": 2,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:23",
- "eventi_totali": 843,
- "mostre_totali": 166
+ "data": "2026-12-17T09:14",
+ "eventi_totali": 826,
+ "mostre_totali": 176
 }

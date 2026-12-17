@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 7,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 7
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -48,25 +49,21 @@
    "aggiunti": 0,
    "schede nuove lette": 3
   },
-  "siti dei locali": {
-   "Teatro del Loto": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 10
-   }
-  }
+  "siti dei locali": {}
  },
  "errori": [
-  "arte.it: 7 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 7})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/campobasso/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/campobasso/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/molise/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/campobasso/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/molise: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:21",
+ "data": "2026-12-17T09:11",
  "eventi_totali": 3,
  "mostre_totali": 2
 }

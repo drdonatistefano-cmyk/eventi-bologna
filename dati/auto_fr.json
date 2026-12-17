@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 81,
+   "letti": 432,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 81
-   }
+    "fuori perimetro": 432
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +28,8 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 23,
+   "lette": 22,
    "aggiunti": 0
   },
   "artribune": {
@@ -80,7 +81,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 125
+    "secondi": 128
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 13,
@@ -101,14 +102,15 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 6
    }
   }
  },
  "errori": [
-  "arte.it: 81 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 81})",
+  "arte.it: 432 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 432})",
   "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Rocca Janula (genere non riconoscibile)",
@@ -117,7 +119,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:37",
+ "data": "2026-12-17T09:20",
  "eventi_totali": 26,
  "mostre_totali": 0
 }

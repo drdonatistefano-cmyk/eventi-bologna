@@ -1,10 +1,11 @@
 {
  "aggiunti": [
-  "mostra 2026-12-17→2027-01-12 Nomenclature dello scarto – Zerouno (Tacco di Bacco)",
-  "2026-12-18 Concerti a Corte – Officina San Domenico (Il Tacco di Bacco – concerti)",
-  "2026-12-20 Il flauto magico e la notte di Natale con Pantaleo Annese e SOUNDiff Ensemble – Auditorium GOS Barletta (Il Tacco di Bacco – concerti)",
-  "2027-01-22 Italian tribute night – Auditorium Mons. G. Di Donna Via Saliceti (Il Tacco di Bacco – concerti)",
-  "2026-12-25 Luma Club presents la Casa del Perreo – Luma Club (Xceed – serate e club)"
+  "2027-01-09 Roots – Palazzo Vives Frisari (Il Tacco di Bacco – concerti)",
+  "2026-12-16 I Promessi Sposi – Spazio Duende (Il Tacco di Bacco – spettacoli)",
+  "2026-12-21 Apparati Effimeri P.o.v. – Officina San Domenico (Il Tacco di Bacco – spettacoli)",
+  "2027-01-16 La Foule – Palazzo Vives Frisari (Il Tacco di Bacco – jazz)",
+  "2027-02-13 Vozes da Terra – Palazzo Vives Frisari (Il Tacco di Bacco – jazz)",
+  "2027-02-20 Note oltre confine – Palazzo Vives Frisari (Il Tacco di Bacco – jazz)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -16,15 +17,16 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 391,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 391
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "esito": "ok"
   },
   "Citynews – mostre": {
@@ -33,8 +35,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 5,
+   "lette": 4,
    "aggiunti": 0
   },
   "artribune": {
@@ -45,7 +47,7 @@
   },
   "mic": {
    "regione": "regione-puglia",
-   "risultati": 3,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -63,14 +65,14 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 56,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 5
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 39,
+    "sul_sito": 40,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
     "secondi": 3
    },
@@ -86,12 +88,12 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
-    "sul_sito": 3,
+    "sul_sito": 7,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 3,
     "esito": "ok",
     "secondi": 7
    },
@@ -100,7 +102,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
@@ -112,23 +114,17 @@
    "Xceed – serate e club": {
     "sul_sito": 7,
     "in_guida": 0,
-    "aggiunti": 1,
-    "esito": "ok",
-    "secondi": 14
-   },
-   "Villa Ciardi": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 14
    }
   }
  },
  "errori": [
-  "arte.it: 391 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 391})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/barletta-andria-trani/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Sere d’Incanto XII edizione (genere non riconoscibile)",
@@ -143,12 +139,15 @@
   "Il Tacco di Bacco – concerti: Quintessenza Project (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: L'arte dell'incontro (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: La Foule (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Il cuore ribelle di Carmen (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Solo (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Arvo Pärt vs David Bowie (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Fisicamente mi piacciono tutti (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Vozes da Terra (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Dark Matter (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Note oltre confine (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: La sposa fantasma (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Un cielo da guardà. Il sogno di Fellini (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Questione di Feeling (genere non riconoscibile)",
@@ -159,14 +158,12 @@
   "Il Tacco di Bacco – concerti: Stato contro Nolan (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: L’arte della truffa (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Pieranunzi plays Morricone (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Danilo Rossi & The New Gipsy Project (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Preludi di Danza (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Danilo Rossi & The New Gipsy Project (genere non riconoscibile)"
  ],
- "link_ticketone": 0,
+ "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:27",
- "eventi_totali": 71,
+ "data": "2026-12-17T09:18",
+ "eventi_totali": 75,
  "mostre_totali": 2
 }

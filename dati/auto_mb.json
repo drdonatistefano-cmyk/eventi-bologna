@@ -10,12 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 391,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 389,
+    "fuori perimetro": 428,
     "già in guida": 2
-   }
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 1,
@@ -23,8 +24,8 @@
    "esito": "1 schede, 1 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 58,
+   "lette": 57,
    "aggiunti": 0
   },
   "artribune": {
@@ -35,7 +36,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 0,
+   "risultati": 6,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,60 +56,19 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 65
-   },
-   "M'Ama Danza Arte Terapia": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro Antonio Belloni": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro comunale di Limbiate": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Teatro Binario 7": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 14
-   },
-   "Teatro Binario Nova": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 5
+    "secondi": 169
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:33",
+ "data": "2026-12-17T09:33",
  "eventi_totali": 29,
  "mostre_totali": 5
 }

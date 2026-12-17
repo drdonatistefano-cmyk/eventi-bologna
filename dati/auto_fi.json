@@ -1,12 +1,8 @@
 {
  "aggiunti": [
-  "2026-12-26 La meccanica della fedeltà – Teatro di Fiesole (Il Tacco di Bacco – spettacoli)",
-  "2026-12-19 Ciclo Mendelssohn: Elias – Opera di Firenze (Il Tacco di Bacco – classica-lirica-sinfonica)",
-  "2026-12-19 Il Collettivo Synthesis in concerto al PARC di Firenze, special guest il sassofonista Chico Freeman – PARC- Performing Art Research Cente (Giornale – firenzetoday.it)",
-  "2026-12-31 Capodanno 2027 a Firenze: Deborah De Luca al Piazzale Michelangelo, musica e spettacoli gratuiti in cinque piazze – varie (Giornale – firenzetoday.it)",
-  "2027-02-27 Candlelight: Stranger Things arriva in Italia: le musiche della celebre serie Netflix Stranger Things dal vivo alla luce delle candele – Sala Vanni (Giornale – firenzetoday.it)",
-  "2027-03-05 Folkstone a Teatro – Viper Theatre (Viper Theatre)",
-  "2027-01-14 Cari spettatori – Teatro della Pergola (Teatro della Pergola)"
+  "mostra 2026-12-21→2027-03-21 Ai piedi del Perseo. I dettagli invisibili del basamento di Benvenuto Cellini al Bargello – Museo Nazionale del Bargello (arte.it)",
+  "2026-12-20 Fuori scena – Teatro Garibaldi (Teatro Garibaldi)",
+  "2027-11-04 Dal 1854 nel cuore di Firenze – Teatro Verdi (Teatro Verdi)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,12 +14,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 31,
-   "aggiunti": 0,
+   "letti": 431,
+   "aggiunti": 1,
    "scartate": {
     "già in guida": 30,
-    "permanente o di anni": 1
-   }
+    "permanente o di anni": 1,
+    "fuori perimetro": 399
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 3,
@@ -48,8 +46,8 @@
   },
   "mic": {
    "regione": "regione-toscana",
-   "risultati": 0,
-   "schede della provincia": 0,
+   "risultati": 9,
+   "schede della provincia": 5,
    "aggiunti": 0
   },
   "siti dei musei": {
@@ -73,14 +71,14 @@
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 40,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
    },
@@ -108,23 +106,16 @@
    "Giornale – firenzetoday.it": {
     "sul_sito": 28,
     "in_guida": 0,
-    "aggiunti": 3,
-    "esito": "ok",
-    "secondi": 251
-   },
-   "Auditorium FLOG": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 241
    },
    "Viper Theatre": {
     "sul_sito": 11,
     "in_guida": 12,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Nuovo Teatro Comunale": {
     "sul_sito": 0,
@@ -134,18 +125,18 @@
     "secondi": 3
    },
    "Teatro Garibaldi": {
-    "sul_sito": 10,
-    "in_guida": 11,
-    "aggiunti": 0,
+    "sul_sito": 11,
+    "in_guida": 12,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 139
+    "secondi": 146
    },
    "Teatro Cartiere Carrara": {
     "sul_sito": 4,
     "in_guida": 68,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 65
+    "secondi": 64
    },
    "Teatro Lumière": {
     "sul_sito": 7,
@@ -154,40 +145,19 @@
     "esito": "ok",
     "secondi": 62
    },
-   "Teatro Niccolini": {
-    "sul_sito": 0,
-    "in_guida": 3,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 6
-   },
    "Teatro Verdi": {
-    "sul_sito": 35,
-    "in_guida": 78,
-    "aggiunti": 0,
+    "sul_sito": 1,
+    "in_guida": 79,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 72
-   },
-   "Teatro dell'Affratellamento": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 51
    },
    "Teatro della Pergola": {
     "sul_sito": 13,
     "in_guida": 14,
-    "aggiunti": 1,
-    "esito": "ok",
-    "secondi": 28
-   },
-   "Teatro C'art": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 14
+    "secondi": 28
    }
   }
  },
@@ -225,7 +195,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:22",
- "eventi_totali": 441,
- "mostre_totali": 57
+ "data": "2026-12-17T09:01",
+ "eventi_totali": 436,
+ "mostre_totali": 58
 }

@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "2027-07-16 Tosca – Arena Sferisterio (Mentelocale – agenda della provincia)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -12,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -61,7 +61,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 1,
@@ -82,28 +82,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Museo del Santuario di San Nicola": {
     "sul_sito": 7,
     "in_guida": 7,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 21
+    "secondi": 18
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 76,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 126
+    "secondi": 124
    }
   }
  },
@@ -138,7 +138,6 @@
   "Mentelocale – agenda della provincia: I Fiati Concertati nel Settecento (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: La Magnolia e il Giardiniere (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Otello (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Il berretto a sonagli al Teatro Vaccaj di Tolentino (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Odissea per Giovani Eroi (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Oggi Voglio Essere Me Stesso (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: L'uomo, la bestia e la virtù al Teatro Lauro Rossi di Macerata (genere non riconoscibile)",
@@ -162,7 +161,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:16",
- "eventi_totali": 84,
+ "data": "2026-12-17T09:16",
+ "eventi_totali": 82,
  "mostre_totali": 2
 }

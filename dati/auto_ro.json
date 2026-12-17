@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 2,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 2
-   }
+    "già in guida": 2,
+    "fuori perimetro": 428
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -27,8 +29,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 13,
+   "lette": 12,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,8 +41,8 @@
   },
   "mic": {
    "regione": "regione-veneto",
-   "risultati": 0,
-   "schede della provincia": 0,
+   "risultati": 7,
+   "schede della provincia": 1,
    "aggiunti": 0
   },
   "siti dei musei": {
@@ -79,7 +81,8 @@
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/rovigo/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/rovigo/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/rovigo/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
@@ -117,7 +120,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:27",
- "eventi_totali": 61,
+ "data": "2026-12-17T09:06",
+ "eventi_totali": 58,
  "mostre_totali": 3
 }

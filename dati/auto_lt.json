@@ -1,9 +1,5 @@
 {
- "aggiunti": [
-  "mostra 2026-12-19→2026-12-19 Il Parco del Mito, della Storia e della Natura – Porta del Parco San Felice Circeo (Tacco di Bacco)",
-  "2026-12-18 Il Natale in musica a Latina con i Giovani Filarmonici Pontini e il Coro Ana – Circolo cittadino Sante Palumbo (Giornale – latinatoday.it)",
-  "2026-12-31 Capodanno a teatro: spettacoli, musica e brindisi a Latina e provincia – teatri a Latina e provincia (Giornale – latinatoday.it)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -14,15 +10,16 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 81,
+   "letti": 432,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 81
-   }
+    "fuori perimetro": 432
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "esito": "ok"
   },
   "Citynews – mostre": {
@@ -31,8 +28,8 @@
    "esito": "2 schede, 2 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 23,
+   "lette": 22,
    "aggiunti": 0
   },
   "artribune": {
@@ -89,30 +86,24 @@
    "Giornale – latinatoday.it": {
     "sul_sito": 5,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 153
+    "secondi": 146
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 50,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 42
-   },
-   "Teatro Amilcare Ponchielli": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 38
    }
   }
  },
  "errori": [
-  "arte.it: 81 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 81})",
+  "arte.it: 432 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 432})",
   "https://www.cosedicasa.com/mostre/provincia/latina/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/latina/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/latina/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Nomadi (genere non riconoscibile)",
@@ -123,7 +114,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:31",
- "eventi_totali": 99,
+ "data": "2026-12-17T09:19",
+ "eventi_totali": 98,
  "mostre_totali": 3
 }

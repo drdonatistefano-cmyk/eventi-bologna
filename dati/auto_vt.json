@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 81,
+   "letti": 432,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 81
-   }
+    "fuori perimetro": 432
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -27,8 +28,8 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 23,
+   "lette": 22,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 15,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -59,7 +60,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 2,
@@ -73,47 +74,27 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 15
-   },
-   "Giornale – viterbotoday.it": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 41
+    "secondi": 14
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 32,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 59
-   },
-   "Teatro dell'Unione": {
-    "sul_sito": 0,
-    "in_guida": 17,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "area archeologica antica città di Ferento": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 37
    }
   }
  },
  "errori": [
-  "arte.it: 81 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 81})",
+  "arte.it: 432 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 432})",
   "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:23",
+ "data": "2026-12-17T09:09",
  "eventi_totali": 48,
  "mostre_totali": 2
 }

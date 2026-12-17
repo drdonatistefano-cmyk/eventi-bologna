@@ -1,22 +1,6 @@
 {
- "aggiunti": [
-  "2026-12-18 Calendario Spettacoli – Teatro Filarmonico (Teatro Filarmonico)",
-  "2026-12-18 Musei in musica: i concerti da camera di Fondazione Arena – Teatro Filarmonico (Teatro Filarmonico)",
-  "2027-05-14 Dion Lunadon – Cà Bottona (Songkick – concerti)",
-  "2027-10-01 Luca Carboni – Arena di Verona (Songkick – concerti)",
-  "2026-12-23 “Magie d’Inverno”: la musica accende il Natale al Teatro Nuovo San Michele – cinema teatro nuovo San Michele Via Vincenzo Monti 7c 37132 Verona (veronaevents – concerti)",
-  "2026-12-20 “Il Teatro Verde artificiale” alla Fucina Culturale Machiavelli – Fucina Culturale Machiavelli (veronaevents – teatro)",
-  "2027-06-26 Opera Concert in Verona Lirica Sala Girelli with welcome drink – Lirica Sala Girelli / Verona Opera & Musica (veronaevents – opera)",
-  "2026-12-17 Il Concerto di Natale de I Virtuosi Italiani con il sassofonista Federico Mondelci – Spazio San Pietro in Monastero (Giornale – veronasera.it)",
-  "2026-12-18 Al Teatro Modus lo spettacolo “Un bravo ragazzo” – Teatro Modus (Giornale – veronasera.it)",
-  "2026-12-18 Christmas Party – Due Torri Hotel di Verona (Giornale – veronasera.it)",
-  "2026-12-19 Concerto gospel – Chiesa di S. Lorenzo (Giornale – veronasera.it)",
-  "2026-12-19 I Dea Diva tornano allo Stone Rose – Stone Rose (Giornale – veronasera.it)",
-  "2026-12-20 “Wonder Christmas” al Teatro Camploy – Teatro Camploy (Giornale – veronasera.it)",
-  "2027-03-19 Antonio Dikele Distefano al Teatro alle Stimate – Teatro Stimate (Giornale – veronasera.it)",
-  "2026-12-25 80issima – Dorian Gray (Dorian Gray)"
- ],
- "link_biglietti": 2,
+ "aggiunti": [],
+ "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -26,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 2,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 2
-   }
+    "già in guida": 2,
+    "fuori perimetro": 428
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -43,8 +29,8 @@
    "esito": "10 schede, 10 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 13,
+   "lette": 12,
    "aggiunti": 0
   },
   "artribune": {
@@ -82,7 +68,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -96,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 8,
@@ -110,104 +96,84 @@
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 28
+    "secondi": 23
    },
    "Teatro Filarmonico": {
     "sul_sito": 8,
     "in_guida": 10,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 28
+    "secondi": 30
    },
    "Teatro Camploy": {
     "sul_sito": 13,
-    "in_guida": 14,
+    "in_guida": 15,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 43
+    "secondi": 40
    },
    "Songkick – concerti": {
     "sul_sito": 26,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
    "veronaevents – concerti": {
     "sul_sito": 44,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 271
+    "secondi": 272
    },
    "veronaevents – teatro": {
     "sul_sito": 34,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 271
+    "secondi": 273
    },
    "veronaevents – opera": {
     "sul_sito": 57,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 265
+    "secondi": 264
    },
    "Giornale – veronasera.it": {
     "sul_sito": 42,
     "in_guida": 0,
-    "aggiunti": 7,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 262
+    "secondi": 271
    },
    "Dorian Gray": {
     "sul_sito": 5,
     "in_guida": 5,
-    "aggiunti": 1,
-    "esito": "ok",
-    "secondi": 9
-   },
-   "CEA - centro educazione artistica": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
-   },
-   "ValART - Valpantena arts centre": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
+    "secondi": 5
    },
    "Modus": {
     "sul_sito": 11,
     "in_guida": 11,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 134
+    "secondi": 131
    },
    "Teatro Filarmonico (2)": {
     "sul_sito": 3,
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 50
-   },
-   "Teatro Santa Teresa": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
+    "secondi": 55
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/verona/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/verona/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/verona/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
@@ -309,7 +275,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:12",
- "eventi_totali": 286,
+ "data": "2026-12-17T09:02",
+ "eventi_totali": 281,
  "mostre_totali": 17
 }

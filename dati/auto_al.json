@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -27,8 +29,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 20,
+   "lette": 19,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +41,7 @@
   },
   "mic": {
    "regione": "regione-piemonte",
-   "risultati": 4,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -93,7 +95,8 @@
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/alessandria/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/alessandria/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/alessandria/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)",
@@ -105,7 +108,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:14",
- "eventi_totali": 67,
+ "data": "2026-12-17T09:12",
+ "eventi_totali": 66,
  "mostre_totali": 4
 }

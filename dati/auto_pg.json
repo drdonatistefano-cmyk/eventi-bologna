@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "2026-12-19 La pace si fa voce, musica e coscienza: appuntamento sabato 19 dicembre al Teatro Tieffeu di Perugia – Teatro Tieffeu (Giornale – perugiatoday.it)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -12,12 +10,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 4,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 3,
-    "festival, non mostra": 1
-   }
+    "già in guida": 4,
+    "festival, non mostra": 1,
+    "fuori perimetro": 425
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 4,
@@ -69,7 +69,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 3,
@@ -83,7 +83,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 2,
@@ -102,35 +102,37 @@
    "Giornale – perugiatoday.it": {
     "sul_sito": 2,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 99
+    "secondi": 100
    },
    "Teatro Excelsior": {
     "sul_sito": 4,
     "in_guida": 4,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Teatro della Concordia": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Teatro Morlacchi": {
     "sul_sito": 2,
     "in_guida": 7,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 28
    }
   }
  },
  "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/perugia/mese/dicembre-2026: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/perugia/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/umbria/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione/umbria: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Riverberi. La materia in dialogo con lo spazio (genere non riconoscibile)",
@@ -147,7 +149,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:13",
- "eventi_totali": 116,
+ "data": "2026-12-17T09:10",
+ "eventi_totali": 114,
  "mostre_totali": 7
 }

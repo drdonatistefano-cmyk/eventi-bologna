@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 2,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 2
-   }
+    "già in guida": 2,
+    "fuori perimetro": 428
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +29,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 2,
-   "lette": 2,
+   "schede": 52,
+   "lette": 51,
    "aggiunti": 0
   },
   "artribune": {
@@ -39,7 +41,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 6,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -94,35 +96,7 @@
     "in_guida": 4,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
-   },
-   "Discoteca Picasso": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 24
-   },
-   "Teatro Blu": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
-   },
-   "Teatro Comunale": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Cine-Teatro Sala della Comunità San Pio": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Giuditta Pasta": {
     "sul_sito": 3,
@@ -136,19 +110,20 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 55
+    "secondi": 53
    },
    "Teatro di Varese": {
     "sul_sito": 49,
     "in_guida": 7,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 9
    }
   }
  },
  "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/varese/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/varese/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Paolo Ruffini (genere non riconoscibile)",
@@ -174,7 +149,7 @@
  "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:11",
- "eventi_totali": 163,
+ "data": "2026-12-17T09:11",
+ "eventi_totali": 162,
  "mostre_totali": 11
 }

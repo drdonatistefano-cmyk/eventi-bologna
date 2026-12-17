@@ -10,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -27,8 +28,8 @@
    "esito": "2 schede, 2 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 58,
+   "lette": 57,
    "aggiunti": 0
   },
   "artribune": {
@@ -66,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Giornale – leccotoday.it": {
     "sul_sito": 1,
@@ -74,13 +75,6 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 58
-   },
-   "Teatro della Società": {
-    "sul_sito": 0,
-    "in_guida": 4,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 9
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 26,
@@ -92,9 +86,10 @@
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/lecco/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/lecco/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/lecco/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: La sera dei Miracoli (genere non riconoscibile)",
@@ -111,7 +106,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:34",
+ "data": "2026-12-17T09:19",
  "eventi_totali": 32,
  "mostre_totali": 1
 }

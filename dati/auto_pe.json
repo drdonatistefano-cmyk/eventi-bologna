@@ -10,11 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -27,8 +29,8 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 3,
+   "lette": 2,
    "aggiunti": 0
   },
   "artribune": {
@@ -88,33 +90,13 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 8
-   },
-   "Giornale – ilpescara.it": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Il Dollaro": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Spazio Matta": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 21
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/pescara/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/pescara/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/pescara/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
@@ -129,7 +111,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:32",
- "eventi_totali": 69,
+ "data": "2026-12-17T09:29",
+ "eventi_totali": 68,
  "mostre_totali": 3
 }

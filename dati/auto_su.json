@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-04-10 Il berretto a sonagli – Auditorium Polo Culturale Scolopi (Mentelocale – agenda della provincia)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,11 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 391,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 391
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -22,8 +25,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 2,
+   "lette": 1,
    "aggiunti": 0
   },
   "artribune": {
@@ -34,7 +37,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -59,7 +62,7 @@
    "Mentelocale – agenda della provincia": {
     "sul_sito": 18,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 31
    },
@@ -68,14 +71,15 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    }
   }
  },
  "errori": [
-  "arte.it: 391 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 391})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Sardegna Turismo – eventi: Il Villaggio di Babbo Natale a Tratalias (non è uno spettacolo)",
@@ -92,14 +96,13 @@
   "Mentelocale – agenda della provincia: Resourding Concept (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Bandiera (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Pupo (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Il Berretto a Sonagli (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Alice Non Canta De Andrè (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Mai Come Ieri (genere non riconoscibile)"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:23",
- "eventi_totali": 18,
+ "data": "2026-12-17T09:16",
+ "eventi_totali": 19,
  "mostre_totali": 0
 }

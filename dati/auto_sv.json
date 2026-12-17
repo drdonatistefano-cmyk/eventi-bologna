@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "2026-12-30 Concerto di Fine Anno – Teatro Chiabrera (Mentelocale – agenda della provincia)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -12,11 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 1
-   }
+    "fuori perimetro": 430
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -29,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 5,
+   "lette": 4,
    "aggiunti": 0
   },
   "artribune": {
@@ -71,11 +70,11 @@
     "secondi": 5
    },
    "Teatro Chiabrera": {
-    "sul_sito": 21,
-    "in_guida": 22,
+    "sul_sito": 0,
+    "in_guida": 23,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 41
    },
    "Teatro Guido Moretti": {
     "sul_sito": 6,
@@ -87,16 +86,17 @@
    "Mentelocale – agenda della provincia": {
     "sul_sito": 21,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 45
+    "secondi": 44
    }
   }
  },
  "errori": [
-  "arte.it: 1 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 1})",
+  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
   "https://www.cosedicasa.com/mostre/provincia/savona/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/savona/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/savona/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Premio Nazionale per la Canzone d’Autore Emergente Filippo Graziani (genere non riconoscibile)",
@@ -111,7 +111,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:34",
+ "data": "2026-12-17T09:23",
  "eventi_totali": 34,
  "mostre_totali": 2
 }

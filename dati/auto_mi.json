@@ -1,16 +1,13 @@
 {
  "aggiunti": [
-  "2027-01-08 ROMA COMEDY CLUB in trasferta – SALONE 14 @ Yellowsquare (DICE)",
-  "2027-01-15 ACCAPPELLA | Comedy Show – SALONE 14 @ Yellowsquare (DICE)",
-  "2026-12-26 Il Dopo Natale del Bache // Post Xmas party – Bachelite cLab (DICE)",
-  "2026-12-19 hi-fi dining: rendez-vous électronique – Lost Bar (DICE)",
-  "2026-12-19 Christmas Circus – La Cripta Club (DICE)",
-  "2027-04-10 Schranz Movement: Luciid – Gate Milano (Gate Milano)",
-  "2026-12-31 Ciacci Live – Teatro Fontana (Il Tacco di Bacco – spettacoli)",
-  "2027-04-20 Raffaele Magliuolo – Teatro San Babila (Il Tacco di Bacco – classica-lirica-sinfonica)",
-  "2027-04-26 Max Angioni – Cinema Teatro Galleria (Il Tacco di Bacco – cabaret)",
-  "2026-12-19 Gospel “Maledictis” – Arci Bellezza (Zero – agenda)",
-  "2027-01-03 Il gatto con gli stivali • 2 – Teatro Franco Parenti (Teatro Franco Parenti)",
+  "2026-12-19 PROG MI — A night with PHOENIX AGAIN - Circolo Agorà – Circolo Agorà (DICE)",
+  "2026-12-19 EVO X Altrove – Altrove (DICE)",
+  "mostra 2027-01-14→2027-03-13 André Butzer – GióMARCONI (arte.it)",
+  "mostra 2027-01-21→2027-03-23 Michele Ciacciofera. Pathosformel – Biblioteca Nazionale Braidense (arte.it)",
+  "mostra 2027-01-21→2027-11-08 Wade Guyton: 3 Exhibitions – Fondazione Prada (arte.it)",
+  "mostra 2027-01-21→2027-03-21 SOIL. Il mondo sotto i nostri piedi – Mudec – Museo delle Culture (arte.it)",
+  "2027-04-18 Don Pero – Magazzini Generali (Magazzini Generali)",
+  "2026-12-15 Vincenzo Salemme – Teatro Manzoni (Il Tacco di Bacco – spettacoli)",
   "2026-12-20 Addio al Nubilato – Le cave del ceppo (Le cave del ceppo)",
   "2026-12-20 Caccia Alle Uova 2026 – Le cave del ceppo (Le cave del ceppo)",
   "2026-12-20 Carnevale in Maschera – Le cave del ceppo (Le cave del ceppo)",
@@ -20,14 +17,13 @@
   "2026-12-20 Informativa Covid-19 – Le cave del ceppo (Le cave del ceppo)",
   "2026-12-20 Pizzoccheri Porchetta e Grigliata – Le cave del ceppo (Le cave del ceppo)",
   "2026-12-20 San Valentino 2026 – Le cave del ceppo (Le cave del ceppo)",
-  "2026-12-20 Sua Maestà la Cassoeula – Le cave del ceppo (Le cave del ceppo)",
-  "2027-02-10 One Two – The Club (The Club)"
+  "2026-12-20 Sua Maestà la Cassoeula – Le cave del ceppo (Le cave del ceppo)"
  ],
- "link_biglietti": 0,
+ "link_biglietti": 1,
  "fonti": {
   "DICE": {
    "letti": 149,
-   "aggiunti": 5
+   "aggiunti": 2
   },
   "DICE locali": {
    "locali": 0,
@@ -37,13 +33,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 67,
-   "aggiunti": 0,
+   "letti": 430,
+   "aggiunti": 4,
    "scartate": {
-    "già in guida": 61,
-    "fuori perimetro": 2,
+    "già in guida": 64,
+    "fuori perimetro": 358,
     "permanente o di anni": 4
-   }
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 18,
@@ -84,11 +81,11 @@
   },
   "siti dei locali": {
    "Magazzini Generali": {
-    "sul_sito": 32,
-    "in_guida": 48,
-    "aggiunti": 0,
+    "sul_sito": 33,
+    "in_guida": 49,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 7
    },
    "Teatro Principe": {
     "sul_sito": 3,
@@ -102,12 +99,12 @@
     "in_guida": 67,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 10
    },
    "Gate Milano": {
     "sul_sito": 39,
     "in_guida": 42,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 5
    },
@@ -116,14 +113,14 @@
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 13
    },
    "Circolo Magnolia": {
     "sul_sito": 21,
     "in_guida": 46,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 45
+    "secondi": 56
    },
    "Santeria Toscana 31": {
     "sul_sito": 13,
@@ -137,10 +134,10 @@
     "in_guida": 22,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 23
+    "secondi": 24
    },
    "Teatro Elfo Puccini": {
-    "sul_sito": 46,
+    "sul_sito": 45,
     "in_guida": 56,
     "aggiunti": 0,
     "esito": "ok",
@@ -158,54 +155,54 @@
     "in_guida": 28,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 90
+    "secondi": 100
    },
    "Auditorium di Milano": {
     "sul_sito": 6,
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 21
+    "secondi": 22
    },
    "Teatro Filodrammatici": {
-    "sul_sito": 22,
+    "sul_sito": 23,
     "in_guida": 25,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 281
+    "secondi": 240
    },
    "Teatro della Cooperativa": {
     "sul_sito": 11,
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 39
+    "secondi": 41
    },
    "Teatro Gerolamo": {
-    "sul_sito": 0,
+    "sul_sito": 25,
     "in_guida": 24,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 61
+    "secondi": 140
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 50,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 45,
     "in_guida": 0,
     "aggiunti": 1,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 4,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
@@ -214,19 +211,19 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 13,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
@@ -254,16 +251,16 @@
    "Zero – agenda": {
     "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 22
    },
    "Giornale – milanotoday.it": {
     "sul_sito": 5,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 255
+    "secondi": 245
    },
    "Blue Note": {
     "sul_sito": 6,
@@ -284,28 +281,28 @@
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Elfo Puccini Teatro D'arte Contemporanea": {
     "sul_sito": 2,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 71
+    "secondi": 64
    },
    "Lab Arca": {
     "sul_sito": 11,
     "in_guida": 11,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 64
+    "secondi": 63
    },
    "Pacta Salone": {
     "sul_sito": 42,
     "in_guida": 41,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 9
    },
    "Rosetum": {
     "sul_sito": 4,
@@ -319,7 +316,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 26
    },
    "Teatro Dal Verme": {
     "sul_sito": 6,
@@ -333,14 +330,14 @@
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 18
+    "secondi": 19
    },
    "Teatro Franco Parenti": {
     "sul_sito": 7,
     "in_guida": 7,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 16
+    "secondi": 17
    },
    "Teatro Ringhiera": {
     "sul_sito": 6,
@@ -356,19 +353,12 @@
     "esito": "ok",
     "secondi": 21
    },
-   "civico museo-studio Francesco Messina": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 8
-   },
    "Della Quattordicesima": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 115
+    "secondi": 138
    },
    "Le cave del ceppo": {
     "sul_sito": 10,
@@ -389,12 +379,12 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "The Club": {
     "sul_sito": 8,
     "in_guida": 7,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 62
    }
@@ -436,6 +426,7 @@
   }
  ],
  "non_spettacoli": [
+  "Teatro Filodrammatici: Visite Guidate (non è uno spettacolo)",
   "Il Tacco di Bacco – concerti: Christmas Wonderland Il Natale delle Favole (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Carolina Deslandes (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Piano Love Milano (genere non riconoscibile)",
@@ -454,21 +445,21 @@
   "Il Tacco di Bacco – concerti: Qui città di M. (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Tosca (genere non riconoscibile)"
  ],
- "link_ticketone": 8,
+ "link_ticketone": 9,
  "dai_cartelloni": 0,
  "scartate": [
-  "#1352 «Addio al Nubilato»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giu",
-  "#1353 «Caccia Alle Uova 2026»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San",
-  "#1354 «Carnevale in Maschera»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San",
-  "#1355 «Chiusura»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giuliano Mil",
-  "#1356 «Festa della Donna»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giu",
-  "#1357 «Halloween»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giuliano Mi",
-  "#1358 «Informativa Covid-19»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San ",
-  "#1359 «Pizzoccheri Porchetta e Grigliata»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato M",
-  "#1360 «San Valentino 2026»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Gi",
-  "#1361 «Sua Maestà la Cassoeula»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, S"
+  "#1336 «Addio al Nubilato»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giu",
+  "#1337 «Caccia Alle Uova 2026»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San",
+  "#1338 «Carnevale in Maschera»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San",
+  "#1339 «Chiusura»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giuliano Mil",
+  "#1340 «Festa della Donna»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giu",
+  "#1341 «Halloween»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Giuliano Mi",
+  "#1342 «Informativa Covid-19»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San ",
+  "#1343 «Pizzoccheri Porchetta e Grigliata»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato M",
+  "#1344 «San Valentino 2026»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, San Gi",
+  "#1345 «Sua Maestà la Cassoeula»: comune sconosciuto 'Trezzo sull'Adda' (fuori dal perimetro: Milano, Rho, Pero, Arese, Bollate, Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Legnano, Paderno Dugnano, Cusano Milanino, Novate Milanese, Cormano, Bresso, Assago, Rozzano, San Donato Milanese, S"
  ],
- "data": "2026-12-17T07:14",
- "eventi_totali": 1363,
- "mostre_totali": 158
+ "data": "2026-12-17T09:04",
+ "eventi_totali": 1346,
+ "mostre_totali": 162
 }

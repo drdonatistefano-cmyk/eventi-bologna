@@ -1,15 +1,6 @@
 {
  "aggiunti": [
-  "2026-12-19 Serata Luna e Saturno – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2026-12-20 Il Sole – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2026-12-20 Il Planetario – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2026-12-26 Il Sole – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2026-12-27 Il Planetario – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2026-12-29 Planetario – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2027-01-10 Pink Floyd 50° The Dark Side of the Moon – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2027-01-24 Pink Floyd 50° The Dark Side of the Moon – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2027-02-07 Pink Floyd 50° The Dark Side of the Moon – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
-  "2027-02-21 Pink Floyd 50° The Dark Side of the Moon – Planetario Torre delle Stelle (Planetario Torre delle Stelle)"
+  "mostra 2026-12-17→2027-12-30 In forma di luce – piazza del Teatro Comunale (Cose di Casa)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -21,11 +12,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 3,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 3
-   }
+    "già in guida": 3,
+    "fuori perimetro": 427
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -33,9 +26,9 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
-   "aggiunti": 0
+   "schede": 3,
+   "lette": 2,
+   "aggiunti": 1
   },
   "artribune": {
    "schede": 3,
@@ -67,37 +60,24 @@
     "esito": "ok",
     "secondi": 6
    },
-   "Spazio Nobelperlapace": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
-   },
    "Planetario Torre delle Stelle": {
     "sul_sito": 12,
     "in_guida": 12,
-    "aggiunti": 10,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 5
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:30",
+ "data": "2026-12-17T09:26",
  "eventi_totali": 31,
- "mostre_totali": 3
+ "mostre_totali": 4
 }
