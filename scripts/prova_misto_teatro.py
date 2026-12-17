@@ -1,20 +1,21 @@
-"""Prova (14/12/2026): nelle fonti «miste» (agende come mentelocale.it) commedie, spettacoli e balletti vanno in Teatro, non in «Pop».
+"""Prova (14/12/2026, aggiornata il 17/12 alle regole in regole_auto.genere_evento): nelle fonti «miste» (agende come mentelocale.it) commedie, spettacoli e balletti vanno in Teatro, non in «Pop».
 Legge le regole da eventi_auto.py (che non si importa) e le applica a titoli veri visti nella prova del 14/12."""
 import os, re, sys
-T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "eventi_auto.py"), encoding="utf-8").read()
-righe = [l for l in T.splitlines() if 'c.get("misto") and re.search(' in l]
-regole = [(re.search(r're\.search\(r"(.+?)", low[ )]', l).group(1), re.search(r'g, t = "([^"]+)"', l).group(1)) for l in righe]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import regole_auto as RA
+T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "regole_auto.py"), encoding="utf-8").read()
+# 17/12/2026: dal 16/12 le regole stanno in regole_auto.genere_evento (prima erano righe di eventi_auto.py che questa prova
+# leggeva come testo): la prova chiama la funzione vera; ciò che non è riconoscibile in un'agenda mista resta fuori («altro»)
+TIPO_G = {"Rock": "Concerto rock", "Jazz": "Concerto jazz", "Classica": "Concerto di musica classica", "Pop e altra musica": "Concerto"}
 def genere(titolo):
-    low = titolo.lower()
-    for rx, g in regole:
-        if re.search(rx, low): return g
-    return "altro"
+    r = RA.genere_evento({"misto": True}, {"titolo": titolo, "descrizione": "", "ora": "21:00"}, TIPO_G, lambda n: None)
+    return "altro" if isinstance(r, str) else r[0]
 casi = {"Baby Reindeer, spettacolo con Francesco Mandelli": "Teatro", "Gli innamorati, commedia di Carlo Goldoni": "Teatro",
         "Lo schiaccianoci, balletto del Balletto di Milano": "Teatro", "Dopo la prova, di e con Gabriele Lavia": "altro",
         "Concerto per il Nuovo Anno": "Classica", "Concerto Tributo a Zucchero Fornaciari": "Pop e altra musica",
         "Il musical di Natale": "Teatro", "Brezmejni Rock": "Rock"}
 casi["Alfabeto delle emozioni Lo spettacolo teatrale per famiglie"] = "Teatro"   # titolo + prima frase della scheda (14/12/2026)
-assert 'e.get("descrizione") or ""' in T, "le agende miste devono guardare anche la prima frase della scheda"
+assert '(e.get("descrizione") or "")[:200]' in T, "le agende miste devono guardare anche la prima frase della scheda"
 sbagli = [(t, genere(t), g) for t, g in casi.items() if genere(t) != g]
 for x in sbagli: print("SBAGLIATO:", x)
 print("tutto giusto" if not sbagli else f"{len(sbagli)} sbagliati"); sys.exit(1 if sbagli else 0)
