@@ -20853,7 +20853,9 @@
 "Sala 2000, Bondeno": "2026-12-17",
 "Varie location, Reggio di Calabria": "2026-12-17",
 "Nuova Sala Garibaldi, Carrara": "2026-12-17",
-"S2|Piazza Ennio Porrino|1|Cagliari": "2026-12-17"
+"S2|Piazza Ennio Porrino|1|Cagliari": "2026-12-17",
+"Via Filippo Turati 5, Velletri": "2026-12-17",
+"Piazza E. De Nicola 49, Napoli": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149014,5 +149016,166 @@
 "comune": "Angera"
 }
 ],
-"W|Borgo di Angera (via Greppi)|Angera": []
+"W|Borgo di Angera (via Greppi)|Angera": [],
+"Via Filippo Turati 5, Velletri": [],
+"P|Via Filippo Turati 5, Velletri": [
+{
+"lat": 41.6894061,
+"lon": 12.7889412,
+"tipo": "cinema",
+"nome": "Ambra Multiplex",
+"classe": "amenity",
+"comune": "Velletri",
+"fonte": "photon"
+}
+],
+"Via Loru, Cagliari": [
+{
+"lat": 39.2138927,
+"lon": 9.1272322,
+"tipo": "residential",
+"nome": "Via Antioco Loru",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2868459,
+"lon": 9.0022901,
+"tipo": "residential",
+"nome": "Via Antonio Loru",
+"classe": "highway",
+"comune": "Assèmini/Assemini"
+}
+],
+"S2|Via Loru|31|Cagliari": [
+{
+"lat": 39.2138482,
+"lon": 9.1270927,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Bonaria",
+"city": "Casteddu/Cagliari"
+}
+}
+],
+"Viale Trieste 84, Cagliari": [
+{
+"lat": 39.2196446,
+"lon": 9.1042767,
+"tipo": "cinema",
+"nome": "Cinema Odissea",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari"
+}
+],
+"Viale Trieste, Cagliari": [
+{
+"lat": 39.2206368,
+"lon": 9.1031673,
+"tipo": "secondary",
+"nome": "Viale Trieste",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+},
+{
+"lat": 39.2174826,
+"lon": 9.1080563,
+"tipo": "secondary",
+"nome": "Viale Trieste",
+"classe": "highway",
+"comune": "Casteddu/Cagliari"
+}
+],
+"S2|Viale Trieste|84|Cagliari": [
+{
+"lat": 39.2196446,
+"lon": 9.1042767,
+"classe": "amenity",
+"nome": "Cinema Odissea",
+"comuni": {
+"suburb": "Stampaxi/Stampace",
+"city": "Casteddu/Cagliari"
+}
+}
+],
+"Piazza E. De Nicola 49, Napoli": [],
+"P|Piazza E. De Nicola 49, Napoli": [
+{
+"lat": 40.8543814,
+"lon": 14.2646252,
+"tipo": "house",
+"nome": "Piazza Enrico De Nicola 49",
+"classe": "place",
+"comune": "Napoli",
+"fonte": "photon"
+}
+],
+"Via Maroncelli 13, Milano": [
+{
+"lat": 45.4221926,
+"lon": 9.0516182,
+"tipo": "house",
+"nome": "13",
+"classe": "place",
+"comune": "Trezzano sul Naviglio"
+},
+{
+"lat": 45.5565326,
+"lon": 9.1710316,
+"tipo": "house",
+"nome": "13",
+"classe": "place",
+"comune": "Paderno Dugnano"
+}
+],
+"Via Maroncelli, Milano": [
+{
+"lat": 45.5567585,
+"lon": 9.1712763,
+"tipo": "residential",
+"nome": "Via Pietro Maroncelli",
+"classe": "highway",
+"comune": "Paderno Dugnano"
+},
+{
+"lat": 45.5339859,
+"lon": 9.1452454,
+"tipo": "residential",
+"nome": "Via Piero Maroncelli",
+"classe": "highway",
+"comune": "Novate Milanese"
+},
+{
+"lat": 45.4227087,
+"lon": 9.0506034,
+"tipo": "residential",
+"nome": "Via Pietro Maroncelli",
+"classe": "highway",
+"comune": "Trezzano sul Naviglio"
+}
+],
+"S2|Via Maroncelli|13|Milano": [
+{
+"lat": 45.4221926,
+"lon": 9.0516182,
+"classe": "place",
+"nome": "",
+"comuni": {
+"town": "Trezzano sul Naviglio"
+}
+},
+{
+"lat": 45.5565326,
+"lon": 9.1710316,
+"classe": "place",
+"nome": "",
+"comuni": {
+"suburb": "Paderno",
+"town": "Paderno Dugnano",
+"city": "Paderno Dugnano",
+"municipality": "Zona Omogenea Milano Nord"
+}
+}
+]
 }
