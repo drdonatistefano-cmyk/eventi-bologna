@@ -1,271 +1,71 @@
 [
  {
-  "nome": "CEDAC Sardegna tribe",
-  "passi": [
-   {
-    "url": "https://www.cedacsardegna.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "CEDAC Sardegna ics",
-  "passi": [
-   {
-    "url": "https://www.cedacsardegna.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "AMAT Marche tribe",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "AMAT Marche ics",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Arteven tribe",
-  "passi": [
-   {
-    "url": "https://www.arteven.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Arteven ics",
-  "passi": [
-   {
-    "url": "https://www.arteven.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Visit Sicily tribe",
-  "passi": [
-   {
-    "url": "https://www.visitsicily.info/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Visit Sicily ics",
-  "passi": [
-   {
-    "url": "https://www.visitsicily.info/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Circuito CLAPS tribe",
-  "passi": [
-   {
-    "url": "https://www.circuitoclaps.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Circuito CLAPS ics",
-  "passi": [
-   {
-    "url": "https://www.circuitoclaps.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "TSA Abruzzo tribe",
-  "passi": [
-   {
-    "url": "https://www.teatrostabileabruzzo.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "TSA Abruzzo ics",
-  "passi": [
-   {
-    "url": "https://www.teatrostabileabruzzo.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "ATER Fondazione tribe",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "ATER Fondazione ics",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Fondazione Molise Cultura tribe",
-  "passi": [
-   {
-    "url": "https://www.fondazionemolisecultura.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Fondazione Molise Cultura ics",
-  "passi": [
-   {
-    "url": "https://www.fondazionemolisecultura.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Teatro Pubblico Ligure tribe",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicoligure.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Teatro Pubblico Ligure ics",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicoligure.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Circuito Lombardia Circuito tribe",
-  "passi": [
-   {
-    "url": "https://www.circuitolombardia.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Circuito Lombardia Circuito ics",
-  "passi": [
-   {
-    "url": "https://www.circuitolombardia.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Calabria Straordinaria tribe",
-  "passi": [
-   {
-    "url": "https://calabriastraordinaria.it/wp-json/tribe/events/v1/events?per_page=3",
-    "cerca": "\"title\"",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Calabria Straordinaria ics",
-  "passi": [
-   {
-    "url": "https://calabriastraordinaria.it/?ical=1",
-    "cerca": "BEGIN:VEVENT",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "Teramo Municipium eventi",
+  "nome": "Teramo events: schede",
   "passi": [
    {
     "url": "https://www.comune.teramo.it/it/events",
-    "cerca": "event",
-    "volte": 2
+    "cerca": "href=\"/it/events/",
+    "volte": 4
    }
   ]
  },
  {
-  "nome": "Campobasso Municipium eventi",
+  "nome": "Teramo events: api",
   "passi": [
    {
-    "url": "https://www.comune.campobasso.it/it/events",
-    "cerca": "event",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Enna eventi comune",
-  "passi": [
-   {
-    "url": "https://www.comune.enna.it/it/events",
-    "cerca": "event",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Crotone eventi comune",
-  "passi": [
-   {
-    "url": "https://www.comune.crotone.it/it/events",
-    "cerca": "event",
-    "volte": 2
-   }
-  ]
- },
- {
-  "nome": "Love VdA eventi Aosta pagina",
-  "passi": [
-   {
-    "url": "https://www.lovevda.it/it/risultati-di-ricerca/eventi-e-manifestazioni-53/aosta/362",
-    "cerca": "Aosta |",
+    "url": "https://www.comune.teramo.it/it/events",
+    "cerca": "municipiumapp",
     "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Enna eventi pagina",
+  "passi": [
+   {
+    "url": "https://www.comune.enna.it/vivere-enna/eventi",
+    "cerca": "api",
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Pescara events (Municipium?)",
+  "passi": [
+   {
+    "url": "https://www.comune.pescara.it/it/events",
+    "cerca": "href=\"/it/events/",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Isernia events",
+  "passi": [
+   {
+    "url": "https://www.comune.isernia.it/it/events",
+    "cerca": "href=\"/it/events/",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Rieti events",
+  "passi": [
+   {
+    "url": "https://www.comune.rieti.it/it/events",
+    "cerca": "href=\"/it/events/",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Vibo events",
+  "passi": [
+   {
+    "url": "https://www.comune.vibovalentia.vv.it/it/events",
+    "cerca": "href=\"/it/events/",
+    "volte": 2
    }
   ]
  }
