@@ -20830,7 +20830,25 @@
 "P|Monkey Pub, Pesaro": "2026-12-17",
 "RistòContatto, Fano": "2026-12-17",
 "P|RistòContatto, Fano": "2026-12-17",
-"Ten Bistrot, Pesaro": "2026-12-17"
+"Ten Bistrot, Pesaro": "2026-12-17",
+"Manuel Zoia Gallery, Milano": "2026-12-17",
+"Swann Art Gallery, Torino": "2026-12-17",
+"Sixteen Aperifood, Porto Cesareo": "2026-12-17",
+"P|Sixteen Aperifood, Porto Cesareo": "2026-12-17",
+"Big Red Machine Southernland, Ruffano": "2026-12-17",
+"P|Big Red Machine Southernland, Ruffano": "2026-12-17",
+"Palazzo Ducale dei Castromediano Cavallino, Cavallino": "2026-12-17",
+"Artpoetry, Lecce": "2026-12-17",
+"P|Artpoetry, Lecce": "2026-12-17",
+"Oasi Arcobaleno Riccione, Riccione": "2026-12-17",
+"Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
+"P|Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
+"Parchi archeologici di Paestum e Velia, Capaccio Paestum": "2026-12-17",
+"P|Parchi archeologici di Paestum e Velia, Capaccio Paestum": "2026-12-17",
+"Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
+"P|Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": "2026-12-17",
+"Museo Civico Ex Convento di Santa Chiara, Noto": "2026-12-17",
+"P|Museo Civico Ex Convento di Santa Chiara, Noto": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -148363,5 +148381,380 @@
 "fonte": "photon"
 }
 ],
-"W|Ten Bistrot|Pesaro": []
+"W|Ten Bistrot|Pesaro": [],
+"P|Via Valenza 16, Milano": [
+{
+"lat": 45.450619,
+"lon": 9.1678922,
+"tipo": "house",
+"nome": "Via Valenza 16",
+"classe": "place",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"P|Manuel Zoia Gallery, Milano": [
+{
+"lat": 45.5592732,
+"lon": 9.1697209,
+"tipo": "tunnel",
+"nome": "Galleria fonica",
+"classe": "man_made",
+"comune": "Paderno Dugnano",
+"fonte": "photon"
+},
+{
+"lat": 45.5354631,
+"lon": 9.2373019,
+"tipo": "pedestrian",
+"nome": "Galleria Dante Alighieri",
+"classe": "highway",
+"comune": "Sesto San Giovanni",
+"fonte": "photon"
+},
+{
+"lat": 45.5552969,
+"lon": 9.239675,
+"tipo": "motorway_link",
+"nome": "Galleria dei Gracchi",
+"classe": "highway",
+"comune": "Cinisello Balsamo",
+"fonte": "photon"
+}
+],
+"Manuel Zoia Gallery, Milano": [],
+"W|Manuel Zoia Gallery|Milano": [],
+"Corso Massimo d’Azeglio 11, Torino": [
+{
+"lat": 45.4674223,
+"lon": 7.881291,
+"tipo": "fast_food",
+"nome": "Tacosfull",
+"classe": "amenity",
+"comune": "Ivrea"
+}
+],
+"Corso Massimo d’Azeglio, Torino": [
+{
+"lat": 45.0490616,
+"lon": 7.6805414,
+"tipo": "primary",
+"nome": "Corso Massimo D'Azeglio",
+"classe": "highway",
+"comune": "Torino"
+},
+{
+"lat": 45.0480046,
+"lon": 7.6794168,
+"tipo": "residential",
+"nome": "Corso Massimo D'Azeglio",
+"classe": "highway",
+"comune": "Torino"
+},
+{
+"lat": 45.0450575,
+"lon": 7.6780744,
+"tipo": "primary",
+"nome": "Corso Massimo D'Azeglio",
+"classe": "highway",
+"comune": "Torino"
+}
+],
+"Via Trieste 43, Rivarolo Canavese": [
+{
+"lat": 45.3383885,
+"lon": 7.7206782,
+"tipo": "unclassified",
+"nome": "Via Trieste",
+"classe": "highway",
+"comune": "Rivarolo Canavese"
+},
+{
+"lat": 45.3334209,
+"lon": 7.7245102,
+"tipo": "unclassified",
+"nome": "Via Trieste",
+"classe": "highway",
+"comune": "Rivarolo Canavese"
+}
+],
+"Archivio di Stato di Torino, Torino": [
+{
+"lat": 45.0709527,
+"lon": 7.6884271,
+"tipo": "yes",
+"nome": "Archivio di Stato di Torino - Sezione Corte",
+"classe": "building",
+"comune": "Torino"
+}
+],
+"W|Archivio di Stato di Torino|Torino": [
+[
+45.070824,
+7.687118
+],
+[
+45.070824,
+7.687118
+]
+],
+"Swann Art Gallery, Torino": [],
+"P|Swann Art Gallery, Torino": [
+{
+"lat": 45.011005,
+"lon": 6.9396319,
+"tipo": "gallery",
+"nome": "Tinber Art Gallery",
+"classe": "tourism",
+"comune": "Pragelato",
+"fonte": "photon"
+}
+],
+"W|Swann Art Gallery|Torino": [],
+"Via Stradella 10, Torino": [
+{
+"lat": 45.0910171,
+"lon": 7.6795,
+"tipo": "house",
+"nome": "10",
+"classe": "place",
+"comune": "Torino"
+}
+],
+"Biblioteca Universitaria di Sassari, Sassari": [
+{
+"lat": 40.7228752,
+"lon": 8.5629328,
+"tipo": "library",
+"nome": "Biblioteca Universitaria di Sassari",
+"classe": "amenity",
+"comune": "Tàttari/Sassari"
+}
+],
+"W|Biblioteca Universitaria di Sassari|Sassari": [
+[
+40.722702,
+8.563728
+]
+],
+"Sixteen Aperifood, Porto Cesareo": [],
+"P|Sixteen Aperifood, Porto Cesareo": [],
+"W|Sixteen Aperifood|Porto Cesareo": [],
+"Big Red Machine Southernland, Ruffano": [],
+"P|Big Red Machine Southernland, Ruffano": [],
+"W|Big Red Machine Southernland|Ruffano": [],
+"Ruffano, provincia di Lecce": [
+{
+"lat": 39.9840916,
+"lon": 18.2474756,
+"tipo": "administrative",
+"nome": "Ruffano",
+"classe": "boundary",
+"comune": "Ruffano"
+}
+],
+"Living Discoteca, Maglie": [
+{
+"lat": 40.1365903,
+"lon": 18.2942979,
+"tipo": "nightclub",
+"nome": "Living",
+"classe": "amenity",
+"comune": "Maglie"
+}
+],
+"W|Living Discoteca|Maglie": [],
+"Palazzo Ducale dei Castromediano Cavallino, Cavallino": [],
+"P|Palazzo Ducale dei Castromediano Cavallino, Cavallino": [
+{
+"lat": 40.3127266,
+"lon": 18.2021947,
+"tipo": "yes",
+"nome": "Palazzo Ducale",
+"classe": "building",
+"comune": "Cavallino",
+"fonte": "photon"
+}
+],
+"W|Palazzo Ducale dei Castromediano Cavallino|Cavallino": [],
+"Cavallino, provincia di Lecce": [
+{
+"lat": 40.312527,
+"lon": 18.200425,
+"tipo": "administrative",
+"nome": "Cavallino",
+"classe": "boundary",
+"comune": "Cavallino"
+}
+],
+"Artpoetry, Lecce": [],
+"P|Artpoetry, Lecce": [],
+"W|Artpoetry|Lecce": [],
+"Via dei Mutilati 6, Verona": [
+{
+"lat": 45.4381349,
+"lon": 10.9900907,
+"tipo": "house",
+"nome": "6",
+"classe": "place",
+"comune": "Verona"
+}
+],
+"Istituto Salesiano San Bernardino Chiari, Chiari": [
+{
+"lat": 45.543693,
+"lon": 9.9211725,
+"tipo": "school",
+"nome": "Istituto Salesiano San Bernardino",
+"classe": "amenity",
+"comune": "Chiari"
+}
+],
+"Oasi Arcobaleno Riccione, Riccione": [],
+"P|Oasi Arcobaleno Riccione, Riccione": [
+{
+"lat": 43.9889482,
+"lon": 12.6138779,
+"tipo": "water",
+"nome": "Lago Arcobaleno",
+"classe": "natural",
+"comune": "Riccione",
+"fonte": "photon"
+},
+{
+"lat": 44.0001753,
+"lon": 12.6651048,
+"tipo": "apartment",
+"nome": "Arcobaleno",
+"classe": "tourism",
+"comune": "Riccione",
+"fonte": "photon"
+},
+{
+"lat": 43.9925172,
+"lon": 12.6180364,
+"tipo": "laundry",
+"nome": "Lavasecco Arcobaleno",
+"classe": "shop",
+"comune": "Riccione",
+"fonte": "photon"
+}
+],
+"W|Oasi Arcobaleno Riccione|Riccione": [],
+"Studio 5.4, Riccione": [
+{
+"lat": 44.0014208,
+"lon": 12.6601364,
+"tipo": "bar",
+"nome": "Studio 5.4",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"Caffè Grand Italia - Novafeltria, Novafeltria": [
+{
+"lat": 43.895892,
+"lon": 12.2904651,
+"tipo": "cafe",
+"nome": "Caffè Grand'Italia",
+"classe": "amenity",
+"comune": "Novafeltria"
+}
+],
+"Mammamia, Riccione": [
+{
+"lat": 44.0019114,
+"lon": 12.6592488,
+"tipo": "restaurant",
+"nome": "Mammamia",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"Via Casanola 2, Castel Bolognese": [
+{
+"lat": 44.3207722,
+"lon": 11.8136498,
+"tipo": "residential",
+"nome": "Via Casanola",
+"classe": "highway",
+"comune": "Castel Bolognese"
+},
+{
+"lat": 44.3207905,
+"lon": 11.8142582,
+"tipo": "unclassified",
+"nome": "Via Casanola",
+"classe": "highway",
+"comune": "Castel Bolognese"
+}
+],
+"Via Renato Serra 17, Ravenna": [
+{
+"lat": 44.4116219,
+"lon": 12.202362,
+"tipo": "house",
+"nome": "17",
+"classe": "place",
+"comune": "Ravenna"
+}
+],
+"Teatro Goldoni di Bagnacavallo, Bagnacavallo": [
+{
+"lat": 44.4165471,
+"lon": 11.9780011,
+"tipo": "theatre",
+"nome": "Teatro Carlo Goldoni",
+"classe": "amenity",
+"comune": "Bagnacavallo"
+}
+],
+"Piazza della Libertà 40, Bagnacavallo": [
+{
+"lat": 44.4159051,
+"lon": 11.9772251,
+"tipo": "house",
+"nome": "40",
+"classe": "place",
+"comune": "Bagnacavallo"
+}
+],
+"Via Granarolo 17, Faenza": [
+{
+"lat": 44.2987321,
+"lon": 11.889228,
+"tipo": "pub",
+"nome": "La Birreria",
+"classe": "amenity",
+"comune": "Faenza"
+},
+{
+"lat": 44.2988902,
+"lon": 11.8881876,
+"tipo": "house",
+"nome": "17",
+"classe": "place",
+"comune": "Faenza"
+}
+],
+"Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": [],
+"P|Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": [],
+"Parchi archeologici di Paestum e Velia, Capaccio Paestum": [],
+"P|Parchi archeologici di Paestum e Velia, Capaccio Paestum": [],
+"Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": [],
+"P|Area archeologica del Santuario di Hera alla Foce del Sele, Capaccio Paestum": [],
+"W|Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce del Sele|Capaccio Paestum": [],
+"Capaccio Paestum, provincia di Salerno": [
+{
+"lat": 40.424407,
+"lon": 15.080854,
+"tipo": "administrative",
+"nome": "Capaccio Paestum",
+"classe": "boundary",
+"comune": "Capaccio Paestum"
+}
+],
+"Museo Civico Ex Convento di Santa Chiara, Noto": [],
+"P|Museo Civico Ex Convento di Santa Chiara, Noto": [],
+"W|Museo Civico Ex Convento di Santa Chiara|Noto": []
 }
