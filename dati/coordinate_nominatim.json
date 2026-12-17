@@ -20855,7 +20855,10 @@
 "Nuova Sala Garibaldi, Carrara": "2026-12-17",
 "S2|Piazza Ennio Porrino|1|Cagliari": "2026-12-17",
 "Via Filippo Turati 5, Velletri": "2026-12-17",
-"Piazza E. De Nicola 49, Napoli": "2026-12-17"
+"Piazza E. De Nicola 49, Napoli": "2026-12-17",
+"Via Mazzini 12, Esine": "2026-12-17",
+"Via Mazzini, Esine": "2026-12-17",
+"S2|Via Mazzini|12|Esine": "2026-12-17"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -149175,6 +149178,170 @@
 "town": "Paderno Dugnano",
 "city": "Paderno Dugnano",
 "municipality": "Zona Omogenea Milano Nord"
+}
+}
+],
+"Via Mazzini 12, Esine": [],
+"P|Via Mazzini 12, Esine": [
+{
+"lat": 43.3121304,
+"lon": 13.7158728,
+"tipo": "house",
+"nome": "Via Esine 12",
+"classe": "place",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+},
+{
+"lat": 37.601029,
+"lon": 12.9684141,
+"tipo": "service",
+"nome": "Via Giuseppe Mazzini Cortile 12",
+"classe": "highway",
+"comune": "Menfi",
+"fonte": "photon"
+},
+{
+"lat": 45.5337172,
+"lon": 10.3007336,
+"tipo": "bus_stop",
+"nome": "1 Via Mazzini n 12",
+"classe": "highway",
+"comune": "Botticino",
+"fonte": "photon"
+}
+],
+"Via Mazzini, Esine": [],
+"P|Via Mazzini, Esine": [
+{
+"lat": 43.7115725,
+"lon": 10.3983265,
+"tipo": "museum",
+"nome": "Domus Mazziniana",
+"classe": "tourism",
+"comune": "Pisa",
+"fonte": "photon"
+},
+{
+"lat": 44.412561,
+"lon": 8.9294189,
+"tipo": "museum",
+"nome": "Museo Risorgimento - Casa Mazzini",
+"classe": "tourism",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 43.3126078,
+"lon": 13.7161936,
+"tipo": "residential",
+"nome": "Via Esine",
+"classe": "highway",
+"comune": "Civitanova Marche",
+"fonte": "photon"
+}
+],
+"S2|Via Mazzini|12|Esine": [],
+"Via Fabio Glisenti, Vestone": [
+{
+"lat": 45.7091655,
+"lon": 10.4034423,
+"tipo": "residential",
+"nome": "Via Fabio Glisenti",
+"classe": "highway",
+"comune": "Nozza"
+}
+],
+"S2|Via Fabio Glisenti|23|Vestone": [
+{
+"lat": 45.7091655,
+"lon": 10.4034423,
+"classe": "highway",
+"nome": "Via Fabio Glisenti",
+"comuni": {
+"hamlet": "Promo",
+"village": "Nozza",
+"municipality": "Comunità montana della Valle Sabbia"
+}
+}
+],
+"Via Rovato 44, Erbusco": [
+{
+"lat": 45.5797913,
+"lon": 10.0019198,
+"tipo": "perfumery",
+"nome": "Equivalenza",
+"classe": "shop",
+"comune": "Villa"
+}
+],
+"Via Rovato, Erbusco": [
+{
+"lat": 45.580537,
+"lon": 10.0008437,
+"tipo": "secondary",
+"nome": "Via Rovato",
+"classe": "highway",
+"comune": "Villa"
+}
+],
+"S2|Via Rovato|44|Erbusco": [
+{
+"lat": 45.5797913,
+"lon": 10.0019198,
+"classe": "shop",
+"nome": "Equivalenza",
+"comuni": {
+"hamlet": "Pedergnano",
+"village": "Villa"
+}
+}
+],
+"Via Roma 2, Frosinone": [
+{
+"lat": 41.5494306,
+"lon": 13.6699241,
+"tipo": "house",
+"nome": "2",
+"classe": "place",
+"comune": "Roccasecca"
+}
+],
+"Via Roma, Frosinone": [
+{
+"lat": 41.7271483,
+"lon": 13.3443694,
+"tipo": "residential",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Alatri"
+},
+{
+"lat": 41.7185805,
+"lon": 13.6190746,
+"tipo": "secondary",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Sora"
+},
+{
+"lat": 41.6922249,
+"lon": 13.2539272,
+"tipo": "residential",
+"nome": "Via Roma",
+"classe": "highway",
+"comune": "Ferentino"
+}
+],
+"S2|Via Roma|2|Frosinone": [
+{
+"lat": 41.5494306,
+"lon": 13.6699241,
+"classe": "place",
+"nome": "",
+"comuni": {
+"hamlet": "Borgo Castello",
+"village": "Roccasecca"
 }
 }
 ]
