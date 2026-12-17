@@ -1,25 +1,15 @@
 {
  "aggiunti": [
-  "2027-01-16 Firecracker + Chow – Covo Club (DICE)",
-  "2027-01-22 Milanosport + Slow Nerve – Covo Club (DICE)",
-  "2027-03-04 Rancore – Locomotiv Club (Locomotiv Club)",
   "2026-12-17 Serata Privata – Bravo Caffè (Bravo Caffè)",
   "2027-01-13 Serata Privata – Bravo Caffè (Bravo Caffè)",
   "2027-03-11 Serata Privata – Bravo Caffè (Bravo Caffè)",
-  "2027-01-27 Concerto della Memoria – Auditorium Manzoni (Auditorium Manzoni)",
-  "2027-02-05 Marshall, Turbil, Zhang – Teatro Comunale (Auditorium Manzoni)",
-  "2027-04-23 Shokhakimov, Petrova – Teatro Comunale (Auditorium Manzoni)",
-  "2027-05-28 Lyniv, Ovcharenko – Teatro Comunale (Auditorium Manzoni)",
-  "2027-06-15 Nánási, Winters – Teatro Comunale (Auditorium Manzoni)",
-  "2027-01-09 Allerta! Pubblicità Progresso Tour live – Freakout Club (Xceed – serate e club)",
-  "2027-10-01 Robot Festival #18 – DumBO (Xceed – serate e club)",
   "2026-12-20 La Fiera dell’Est – Baumhaus (nuova sede) (Zero – agenda)"
  ],
  "link_biglietti": 0,
  "fonti": {
   "DICE": {
    "letti": 66,
-   "aggiunti": 2
+   "aggiunti": 0
   },
   "DICE locali": {
    "locali": 0,
@@ -29,11 +19,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 22,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 22
-   }
+    "già in guida": 23,
+    "fuori perimetro": 407
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 10,
@@ -82,7 +74,7 @@
   },
   "Locomotiv Club": {
    "letti": 112,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "pagine_evento": 112,
    "ultima_data": "2027-04-23"
   },
@@ -92,7 +84,7 @@
     "in_guida": 19,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Bravo Caffè": {
     "sul_sito": 40,
@@ -104,7 +96,7 @@
    "Auditorium Manzoni": {
     "sul_sito": 45,
     "in_guida": 48,
-    "aggiunti": 5,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 85
    },
@@ -113,21 +105,21 @@
     "in_guida": 25,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 26
+    "secondi": 29
    },
    "Teatro Ebe Stignani": {
     "sul_sito": 6,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 34
+    "secondi": 40
    },
    "Estragon Club": {
     "sul_sito": 24,
     "in_guida": 26,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 48
+    "secondi": 49
    },
    "Auditorium Manzoni (2)": {
     "sul_sito": 17,
@@ -135,13 +127,6 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 36
-   },
-   "Accademia Filarmonica": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 20
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 58,
@@ -155,21 +140,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – nightlife": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 1
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
@@ -181,58 +166,44 @@
    "Xceed – serate e club": {
     "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 22
+    "secondi": 14
    },
    "ViviBO – locali": {
     "sul_sito": 29,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 77
+    "secondi": 78
    },
    "Zero – agenda": {
     "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 1,
     "esito": "ok",
-    "secondi": 22
+    "secondi": 12
    },
    "Giornale – bolognatoday.it": {
     "sul_sito": 16,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 243
+    "secondi": 248
    },
    "Acque Minerali": {
     "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 49
-   },
-   "Camere D'Aria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 51
    },
    "Dispositivo Arti Sperimentali": {
     "sul_sito": 12,
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 69
-   },
-   "Scuola di teatro Alessandra Galante Garrone": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 20
+    "secondi": 89
    },
    "Circolo Red": {
     "sul_sito": 1,
@@ -260,35 +231,7 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 39
-   },
-   "Teatro Dehon": {
-    "sul_sito": 0,
-    "in_guida": 60,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 10
-   },
-   "Cinema Teatro Palazzo Minerva": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "errore: 'list' object has no attribute 'get'",
-    "secondi": 4
-   },
-   "Teatro Comunale Ferdinando Bibiena": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro delle Ariette": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
+    "secondi": 40
    }
   }
  },
@@ -330,7 +273,7 @@
  "link_ticketone": 3,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T07:18",
- "eventi_totali": 840,
+ "data": "2026-12-17T08:21",
+ "eventi_totali": 824,
  "mostre_totali": 54
 }
