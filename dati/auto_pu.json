@@ -1,6 +1,26 @@
 {
  "aggiunti": [
-  "2026-12-18 Seguici su – Museo Nazionale Rossini (Museo Nazionale Rossini)"
+  "2026-12-20 Form, Giuseppe Andaloro Pianoforte, Nicola Valentini Direttore – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-08 Motta Piano Solo – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-10 Ilya Gringolts Violino, Peter Laul Piano – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-12 La città dei vivi – Teatro Sperimentale (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-22 Il Carnevale degli Animali Concerto Musical – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-23 Lostatobrado + Pianura – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-24 Ettore Pagano Violoncello, Maximilian Kromer Pianoforte – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-05 Alberto Fortis in Concerto – Teatro Sperimentale (Pesaro) (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-10 Satantango + Yuma Birch – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-20 Claudio Simonetti's Goblin – Teatro Sperimentale (Pesaro) (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-01 Banff Centre Mountain Film Festival World Tour Italia 2027 – Teatro Loreto (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-13 Luzai in Concerto – Chiesa dell'Annunziata (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-20 Sogni di Rock and Roll – Teatro Comunale (Mombaroccio) (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-25 Sophia Liu Pianoforte – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-03 Cristina Donà – Teatro Sperimentale (Pesaro) (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-16 Serata Finale Giovani in Crescendo – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-18 Beatrice & Eleonora Dallagnese Duo Pianoforte – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-22 Quando il Rock Mette il Frac – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-23 Eugenio Finardi in Voce Umana – Teatro Gioachino Rossini (Mentelocale – schede degli ultimi mesi)",
+  "2027-05-07 L'angelo del focolare – Teatro Comunale (Mentelocale – schede degli ultimi mesi)",
+  "2027-05-09 Italian Saxophone Orchestra, Alessio Falciani Pianoforte, Federico Mondelci Direttore e Sassofono Solista – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -12,11 +32,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 1,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "già in guida": 1
-   }
+    "già in guida": 1,
+    "fuori perimetro": 429
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -52,47 +74,107 @@
   },
   "siti dei locali": {
    "Teatro della Fortuna": {
-    "sul_sito": 0,
+    "sul_sito": 15,
     "in_guida": 15,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 41
-   },
-   "Baia Imperiale": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
+    "secondi": 60
    },
    "Museo Nazionale Rossini": {
     "sul_sito": 2,
     "in_guida": 2,
-    "aggiunti": 1,
-    "esito": "ok",
-    "secondi": 9
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 0,
-    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 10
    },
    "Teatro Sanzio": {
     "sul_sito": 11,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 72,
+    "in_guida": 0,
+    "aggiunti": 21,
+    "esito": "ok",
+    "secondi": 155
    }
   }
  },
  "errori": [],
+ "non_spettacoli": [
+  "Mentelocale – schede degli ultimi mesi: The Christmas Piano (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Abracadabra, la Notte dei Miracoli (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: The Little Christmas in New York (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: The Most Incredible Christmas (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Oh No! È Natale! (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Romeo e Giulietta. L'Amore e' Saltimbanco (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Woodstock 1969 (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Vorrei una Voce (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Quando Scende la Notte (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Spettinati (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Totemtango (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: L'Amico Ritrovato (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Sting & the Police (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Una Ragazza di Nome Foglia (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Gin Game (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Kalinka (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Cappelletti in Broadway (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Una Città per Cantare (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Doors (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Form, Manlio Benzi Direttore, Luisa Prandina Arpa (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Notte di Follia (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Buon (Non) Compleanno Gioachino Rossini (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Casa di bambola (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: The Barnard Loop (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Venerdì 13 (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: 50 Vasco (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Tutti Bene, ma Non Benissimo (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Paura (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Sharazade (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Moby Dick (Sebbene Molti Abbiano Tentato) (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Baccanti (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: La Bella Addormentata? (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Basta un Filo di Rossetto! (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Fabrizio Bosso Tromba, Fabio Petretti Sax Tenore (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Prometeo (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Il Libro della Giungla (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: La Difficilissima Storia della Vita di Ciccio Speranza (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Le Fuggitive (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Teresa la Notte (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Lucia di Lammermoor (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Biancaneve (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Tosca e le Altre Due (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Cappuccetto, una Fiaba a Colori (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Form, David Crescenzi Direttore, Coro Regionale Arcom (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Glaam \"Love, Hate, Love\" (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Elmer (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Coppia Aperta Quasi Spalancata (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Bagatella (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Ai ai ai Pinocchio (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Tex Perkins & Marr Walker Opening Act Louie Perkins (genere non riconoscibile)"
+ ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "scartate": [],
- "data": "2026-12-17T07:12",
- "eventi_totali": 38,
+ "scartate": [
+  "#36 «Form, Giuseppe Andaloro Pianoforte, Nicola Valentini Direttore»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#37 «Motta Piano Solo»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#38 «Ilya Gringolts Violino, Peter Laul Piano»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#40 «Il Carnevale degli Animali Concerto Musical»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#41 «Lostatobrado + Pianura»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#42 «Ettore Pagano Violoncello, Maximilian Kromer Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#44 «Satantango + Yuma Birch»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#46 «Banff Centre Mountain Film Festival World Tour Italia 2027»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#47 «Luzai in Concerto»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#49 «Sophia Liu Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#51 «Serata Finale Giovani in Crescendo»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#52 «Beatrice & Eleonora Dallagnese Duo Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#53 «Quando il Rock Mette il Frac»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
+  "#56 «Italian Saxophone Orchestra, Alessio Falciani Pianoforte, Federico Mondelci Direttore e Sassofono Solista»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)"
+ ],
+ "data": "2026-12-17T09:54",
+ "eventi_totali": 57,
  "mostre_totali": 3
 }

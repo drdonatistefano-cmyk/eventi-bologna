@@ -1,5 +1,22 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-20 Rock Symphony Night – Teatro Manzoni (Mentelocale – schede degli ultimi mesi)",
+  "2026-12-20 Brrr!: Roberto Colombo e Adriano Sangineto in concerto – Teatro Binario 7 (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-19 Malinconico (moderatamente felice) – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-31 Il Giro del Mondo in 80 Giorni – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-01-31 Long Live the Queen – Teatro Manzoni (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-10 Jannacci, il Tessa e alter duu s'ciopàa – Teatro Binario 7 (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-10 Le Fuggitive – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-12 Entrava luce – Teatro Binario 7 (Mentelocale – schede degli ultimi mesi)",
+  "2027-02-19 Smile, omaggio a Michael Jackson – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-07 Rapunzel – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-11 Sinceramente bugiardi – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-24 I Mercoledì della Poesia (In Musica): Dino Campana e Sibilla Aleramo in “Marcia Film” – Teatro Binario 7 (Mentelocale – schede degli ultimi mesi)",
+  "2027-03-25 A Mirror (uno spettacolo falso e non autorizzato), con Ninni Bruschetta e Claudio Greg Gregori – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-02 Contrazioni pericolose – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-11 Hakuna Matata – Teatro San Rocco (Mentelocale – schede degli ultimi mesi)",
+  "2027-04-21 I Mercoledi della Poesia (In Musica) i Pasolini: Nel Corpo di Pier Paolo il Militante – Teatro Binario 7 (Mentelocale – schede degli ultimi mesi)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,12 +27,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 391,
+   "letti": 430,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 389,
+    "fuori perimetro": 428,
     "già in guida": 2
-   }
+   },
+   "pagine nazionali (tutta Italia)": 430
   },
   "Citynews – mostre": {
    "letti": 1,
@@ -23,8 +41,8 @@
    "esito": "1 schede, 1 con dati"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 58,
+   "lette": 57,
    "aggiunti": 0
   },
   "artribune": {
@@ -35,7 +53,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 0,
+   "risultati": 6,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,60 +73,55 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 65
+    "secondi": 62
    },
-   "M'Ama Danza Arte Terapia": {
-    "sul_sito": 0,
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 39,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 16,
     "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro Antonio Belloni": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro comunale di Limbiate": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Teatro Binario 7": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 14
-   },
-   "Teatro Binario Nova": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Mentelocale – agenda della provincia": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 5
+    "secondi": 156
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/gennaio-2027: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/provincia/monza-e-brianza/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
+ ],
+ "non_spettacoli": [
+  "Mentelocale – schede degli ultimi mesi: Un Natale d'Incanto (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Apertura straordinaria della Saletta Reale della stazione di Monza (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Il Re dei Re. La Più Grande Storia Mai Raccontata (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Nella Gioia e nel Dolore (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Christmatch: non dovevamo essere soli? (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Quando la vita ti limona (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Wild Horse Nine (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: I Figli della Scimmia (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Il Segreto di Lady W. (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: La Torta del Presidente (The President's Cake) (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: E' Andata Cosi' (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Succedera' Questa Notte (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Mio Fratello e' un Vichingo (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Oltre il Rosso: Le Figlie del Domani (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Fjord (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Father Mother Sister Brother (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: L'Essere Amato (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Minotaur nel Labirinto del Potere (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Fatherland (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Storie Parallele (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Look Back (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: L'Estranea (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Gran Premio d'Italia 2027 di Formula 1 (genere non riconoscibile)"
  ],
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "scartate": [],
- "data": "2026-12-17T07:33",
- "eventi_totali": 29,
+ "scartate": [
+  "#29 «Rock Symphony Night»: comune sconosciuto 'Monza e Brianza' (deve essere uno dei 55 della Città metropolitana)",
+  "#40 «I Mercoledì della Poesia (In Musica): Dino Campana e Sibilla Aleramo in “Marcia Film”»: comune sconosciuto 'Monza e Brianza' (deve essere uno dei 55 della Città metropolitana)",
+  "#44 «I Mercoledi della Poesia (In Musica) i Pasolini: Nel Corpo di Pier Paolo il Militante»: comune sconosciuto 'Monza e Brianza' (deve essere uno dei 55 della Città metropolitana)"
+ ],
+ "data": "2026-12-17T09:57",
+ "eventi_totali": 45,
  "mostre_totali": 5
 }
