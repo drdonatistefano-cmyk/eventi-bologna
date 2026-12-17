@@ -126,9 +126,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5532",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/empoli/6575/"
@@ -187,9 +187,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaadriano.it/programmazione.html",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 90,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/5036/"
@@ -573,9 +573,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://fiorella.ccroma.18tickets.it/film/100970",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -963,9 +963,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5049",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1203,9 +1203,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5506",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/5049/"
@@ -1392,6 +1392,25 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Francia, Belgio"
+    },
+    {
+     "titolo": "Mary Anning - Cacciatrice di fossili",
+     "orari": [],
+     "giorni": {
+      "2026-12-19": [
+       "15:00"
+      ],
+      "2026-12-20": [
+       "15:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Marcel Barelli",
+     "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/235235",
+     "paese": "Svizzera",
+     "anno": 2025,
+     "durata": 72
     },
     {
      "titolo": "Wild Horse Nine",
@@ -1653,9 +1672,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003592/51211",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Oceania",
@@ -1720,20 +1739,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:40",
-      "11:40",
-      "12:20",
-      "13:30",
       "14:30",
       "15:30",
       "16:10",
       "16:50",
       "17:20",
+      "17:50",
       "18:20",
       "19:20",
       "20:00",
+      "20:30",
       "20:40",
       "21:20",
+      "21:45",
       "22:20",
       "22:40",
       "22:50",
@@ -1742,20 +1760,19 @@
      ],
      "giorni": {
       "2026-12-17": [
-       "10:40",
-       "11:40",
-       "12:20",
-       "13:30",
        "14:30",
        "15:30",
        "16:10",
        "16:50",
        "17:20",
+       "17:50",
        "18:20",
        "19:20",
        "20:00",
+       "20:30",
        "20:40",
        "21:20",
+       "21:45",
        "22:20",
        "22:40",
        "22:50",
@@ -1775,6 +1792,7 @@
        "18:20",
        "19:20",
        "20:00",
+       "20:30",
        "20:40",
        "21:20",
        "21:50",
@@ -1797,6 +1815,7 @@
        "18:20",
        "19:20",
        "20:00",
+       "20:30",
        "20:40",
        "21:20",
        "22:20",
@@ -1819,6 +1838,7 @@
        "18:20",
        "19:20",
        "20:00",
+       "20:30",
        "20:40",
        "21:20",
        "22:00",
@@ -1826,7 +1846,7 @@
        "23:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:40, 13:30, 20:40)",
+     "versione": "Versione originale (solo ore 11:40, 20:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5135",
@@ -1839,10 +1859,6 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "10:30",
-      "11:20",
-      "13:00",
-      "14:00",
       "16:30",
       "17:40",
       "19:01",
@@ -1850,10 +1866,6 @@
      ],
      "giorni": {
       "2026-12-17": [
-       "10:30",
-       "11:20",
-       "13:00",
-       "14:00",
        "16:30",
        "17:40",
        "19:01",
@@ -1957,13 +1969,8 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "13:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "13:10"
-      ],
       "2026-12-18": [
        "13:10"
       ],
@@ -2018,9 +2025,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5135",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -2037,21 +2044,19 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5135",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:10",
       "20:10"
      ],
      "giorni": {
       "2026-12-17": [
-       "14:10",
        "20:10"
       ],
       "2026-12-18": [
@@ -2138,9 +2143,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5543",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -2305,9 +2310,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5555",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -2418,14 +2423,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "09:40",
-      "10:10",
-      "10:40",
-      "11:00",
-      "11:40",
-      "12:20",
-      "13:30",
-      "14:00",
       "14:30",
       "14:40",
       "15:30",
@@ -2435,11 +2432,13 @@
       "18:00",
       "18:20",
       "19:20",
+      "19:30",
       "20:00",
       "20:40",
       "21:20",
       "21:40",
       "22:00",
+      "22:10",
       "22:20",
       "22:40",
       "23:10",
@@ -2447,14 +2446,6 @@
      ],
      "giorni": {
       "2026-12-17": [
-       "09:40",
-       "10:10",
-       "10:40",
-       "11:00",
-       "11:40",
-       "12:20",
-       "13:30",
-       "14:00",
        "14:30",
        "14:40",
        "15:30",
@@ -2464,11 +2455,13 @@
        "18:00",
        "18:20",
        "19:20",
+       "19:30",
        "20:00",
        "20:40",
        "21:20",
        "21:40",
        "22:00",
+       "22:10",
        "22:20",
        "22:40",
        "23:10",
@@ -2552,7 +2545,13 @@
        "18:00",
        "18:20",
        "18:45",
-       "19:20"
+       "19:20",
+       "20:00",
+       "20:40",
+       "21:20",
+       "21:40",
+       "22:00",
+       "22:20"
       ]
      },
      "versione": "Versione originale (solo ore 11:40, 20:40)",
@@ -2589,10 +2588,6 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "09:20",
-      "10:30",
-      "11:20",
-      "13:10",
       "14:20",
       "15:10",
       "16:30",
@@ -2605,10 +2600,6 @@
      ],
      "giorni": {
       "2026-12-17": [
-       "09:20",
-       "10:30",
-       "11:20",
-       "13:10",
        "14:20",
        "15:10",
        "16:30",
@@ -2678,12 +2669,10 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "10:20",
       "17:50"
      ],
      "giorni": {
       "2026-12-17": [
-       "10:20",
        "17:50"
       ],
       "2026-12-18": [
@@ -2711,15 +2700,8 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "10:15",
-      "13:50"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "10:15",
-       "13:50"
-      ],
       "2026-12-18": [
        "10:15",
        "13:50"
@@ -2745,13 +2727,8 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "13:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "13:00"
-      ],
       "2026-12-18": [
        "13:00"
       ],
@@ -2773,13 +2750,8 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "09:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "09:30"
-      ],
       "2026-12-18": [
        "09:30"
       ],
@@ -2802,15 +2774,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "09:45",
-      "14:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "09:45",
-       "14:10"
-      ],
       "2026-12-18": [
        "09:45",
        "14:10"
@@ -2830,19 +2795,14 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5124",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "13:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "13:20"
-      ],
       "2026-12-18": [
        "13:20"
       ],
@@ -2863,16 +2823,18 @@
      "durata": 116,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:20"
+      "16:20",
+      "19:10"
      ],
      "giorni": {
       "2026-12-17": [
-       "16:20"
+       "16:20",
+       "19:10"
       ],
       "2026-12-18": [
        "16:20"
@@ -2894,13 +2856,11 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "16:00",
-      "19:30"
+      "16:00"
      ],
      "giorni": {
       "2026-12-17": [
-       "16:00",
-       "19:30"
+       "16:00"
       ],
       "2026-12-18": [
        "16:00",
@@ -2927,13 +2887,8 @@
     },
     {
      "titolo": "Un weekend artificiale",
-     "orari": [
-      "11:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "11:10"
-      ],
       "2026-12-18": [
        "11:10"
       ],
@@ -3407,9 +3362,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=BOCC",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -3451,9 +3406,9 @@
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5925",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
@@ -4410,7 +4365,7 @@
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
