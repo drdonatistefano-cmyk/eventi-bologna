@@ -15,13 +15,17 @@ concurrency: { group: eventi-auto, cancel-in-progress: false }
 jobs:
   incontri:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     env:
       PROVA: ${{ inputs.prova && '--prova' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # 17/12/2026 (Stefano 09:50: incontri in tutte le province): indice delle schede di Mentelocale degli ultimi mesi
+      - name: Indice di Mentelocale
+        run: python3 scripts/mentelocale_indice.py
+        continue-on-error: true
       - name: Bologna
         id: bo
         run: python3 scripts/incontri_auto.py bo $PROVA

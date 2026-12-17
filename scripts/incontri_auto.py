@@ -444,10 +444,10 @@ def agende():
         tutti = json.load(open(os.path.join(RADICE, "dati", "locali_sito.json"), encoding="utf-8")).get(CITTA, [])
     except Exception as ex:
         R["errori"].append(f"agende: {ex}"); return out
+    import locali_sito as LS
     base = next((c for c in tutti if c.get("nome", "").startswith("Il Tacco di Bacco") and isinstance(c.get("url"), str)), None)
-    if not base: return out
-    radice = base["url"].rstrip("/").rsplit("/", 1)[0]
-    for cat in ("incontri", "libri"):
+    radice = base["url"].rstrip("/").rsplit("/", 1)[0] if base else ""
+    for cat in (("incontri", "libri") if base else ()):
         c = dict(base); c["url"] = f"{radice}/{cat}/"; c["nome"] = f"Il Tacco di Bacco – {cat}"
         c.pop("genere", None); c.pop("misto", None)
         c["escludi"] = r"(?i)mercatin|sagra|escursion|laborator|corso di|degustazion|concerto|spettacolo teatrale|tombola|cena"
@@ -460,6 +460,31 @@ def agende():
             gen = "Libri" if cat == "libri" else genere("", e["titolo"], "", e.get("luogo") or "")
             out.append(voce("tacco", a, b, e.get("ora") or "", e["titolo"], e.get("luogo") or "", e.get("comune") or CAPO, gen,
                             e.get("descrizione") or "", e.get("fonte") or c["url"], ingresso(e.get("descrizione") or "")))
+    # 17/12/2026 (Stefano 09:50: «la stessa cosa con le 10 ottiche per spettacoli ed incontri»; 46 province senza incontri):
+    # le schede di Mentelocale degli ultimi mesi col nome da incontro (presentazione, libro, conferenza…), dall'indice del giro
+    try:
+        import mentelocale_indice as MI
+        ml = next((c for c in tutti if c.get("nome", "").startswith("Mentelocale")), None)
+        m = re.search(r"mentelocale\.it/([a-z0-9-]+)/", str(ml.get("url"))) if ml else None
+        pagine = MI.di_provincia(MI.carica(), m.group(1), solo_incontri=True, quante=10) if m else []
+    except Exception as ex:
+        R["errori"].append(f"mentelocale: {ex}"); pagine = []
+    n0 = len(out)
+    if pagine:
+        c = {k: v for k, v in ml.items() if k not in ("link", "max", "url", "genere", "misto")}
+        c.update({"nome": "Mentelocale – incontri", "metodo": "jsonld", "url": pagine,
+                  "escludi": r"(?i)concerto|spettacolo|commedia|musical|balletto|dj set|mercatin|sagra|laborator|degustazion|cena|tombola"})
+        try: righe, _ = LS.leggi(c)
+        except Exception as ex:
+            R["errori"].append(f"mentelocale incontri: {ex}"); righe = []
+        for e in righe:
+            try: a = datetime.date.fromisoformat(e["data"]); b = datetime.date.fromisoformat(e.get("fino") or e["data"])
+            except Exception: continue
+            if not MI.SLUG_INCONTRO.search(e.get("fonte") or "") and not re.search(r"(?i)presentazion|libro|incontro|conferenz|dialog|lectio", e["titolo"]): continue
+            gen = genere("", e["titolo"], "", e.get("luogo") or "")
+            out.append(voce("mentelocale", a, b, e.get("ora") or "", e["titolo"], e.get("luogo") or "", e.get("comune") or CAPO, gen,
+                            e.get("descrizione") or "", e.get("fonte") or "", ingresso(e.get("descrizione") or "")))
+    R["fonti"]["Mentelocale – incontri"] = {"schede": len(pagine), "aggiunti": len(out) - n0}
     R["fonti"]["agende"] = len(out)
     return out
 
