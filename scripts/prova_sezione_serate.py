@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Prova della sezione «Serate» (Stefano 18/12/2026 18:56: tornei, karaoke, quiz, degustazioni, cene a tema e con delitto
 «al rango di categoria al pari di club, spettacoli, mostre e visite guidate»).
-1. serataDi() del modello riconosce i casi veri e lascia stare spettacoli e club;
-2. nella pagina di Rimini il tasto «Serate» c'è, ha schede e nessuna scheda compare due volte (Serate + Spettacoli/Club);
+19:31: per ora SOLO le serate concordate coi locali (genere «Serate» o elenco SERATE_CONCORDATE); karaoke e tombole dei
+siti dei club restano nei Club; il tasto compare solo dove ci sono serate.
+1. serataDi() prende solo le concordate;
+2. Taranto ha il tasto «Serate» con la cena con delitto, senza doppioni; Rimini e Aosta non hanno il tasto;
 3. tutte le pagine generate hanno la sezione."""
 import glob, json, os, re, subprocess, sys, time, urllib.request
 RAD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,16 +15,15 @@ def prova(n, ok):
 MOD = open(os.path.join(RAD, "scorri/index.html"), encoding="utf-8").read()
 def pezzo(nome):
     i = MOD.index("var " + nome + "=") if ("var " + nome + "=") in MOD else MOD.index("function " + nome + "(")
-    j = MOD.index("\n", MOD.index("return \"\"}", i)) if nome == "serataDi" else MOD.index(";\n", i)
+    j = (MOD.index("\n", MOD.index("return \"Serate\"}", i)) if nome == "serataDi"
+         else MOD.index("\n", i) if nome in ("norm", "SERATE_CONCORDATE") else MOD.index(";\n", i))
     return MOD[i:j + 1]
-js = "\n".join(pezzo(n) for n in ("SERATA_T", "SERATA_D", "serataDi")) + """
-const C=[["Karaoke Night con Kj Nicolas","Bounty Rimini","","Karaoke"],["Pub quiz di Natale","Birreria Bancone","","Quiz"],
-["Torneo di burraco","Circolo Arci Pianoro","","Tornei"],["Cena con delitto","Osteria Quattroventi","","Cene con delitto"],
-["Degustazione di Lambrusco","Enoteca Italiana","","Degustazioni"],["Tombolata di Natale","Bar Centrale","","Tombole e bingo"],
-["Valerio Lundini - Tombolata musicale","Teatro Goldoni","",""],["Match di improvvisazione, torneo","Teatro del Vigentino","",""],
-["Peggy Gou","Fabrique","",""],["Amleto","Arena del Sole","",""],["Serata jazz","Cantina Bentivoglio","una serata di musica dal vivo",""],
-["Natale al pub","Pub Celtico","serata con torneo di freccette e birra","Tornei"]];
-const r=C.map(c=>[c[0],serataDi({artista:c[0],luogo:c[1],descrizione:c[2]}),c[3]]);console.log(JSON.stringify(r));"""
+js = "\n".join(pezzo(n) for n in ("norm", "SERATA_T", "SERATA_D", "SERATE_CONCORDATE", "serataDi")) + """
+const C=[["Cena con delitto","Osteria Quattroventi","","Cene con delitto"],["Karaoke Night con Kj Nicolas","Bounty Rimini","",""],
+["Stomboliamo - 26 Dicembre","Podere Bianchi","",""],["Pub quiz di Natale","Birreria Bancone","",""],
+["Degustazione di Lambrusco","Enoteca Italiana","Serate","Degustazioni"],["Torneo di burraco","Circolo Arci","Serate","Tornei"],
+["Serata a sorpresa","Bar Centrale","Serate","Serate"],["Peggy Gou","Fabrique","",""]];
+const r=C.map(c=>[c[0],serataDi({artista:c[0],luogo:c[1],genere:c[2]}),c[3]]);console.log(JSON.stringify(r));"""
 out = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
 for t, g, atteso in out:
     prova(f"«{t}» → {g or 'resta dov era'}", g == atteso)
@@ -39,20 +40,23 @@ try:
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None, args=["--no-sandbox"])
         pg = b.new_page(viewport={"width": 390, "height": 844})
-        pg.goto(f"http://localhost:{PORTA}/rimini/index.html?provaleggera")
-        pg.wait_for_function("window.ACH_PROVA&&ACH_PROVA.completo('Rimini')", timeout=90000)
-        r = pg.evaluate("""()=>{const d=ACH_PROVA.dati().Rimini;const ids=k=>(d[k]||[]).map(x=>x.id);
-          const z=ids('z'),altri=new Set(ids('s').concat(ids('k')));
-          const tab=[...document.querySelectorAll('[role=tab]')].map(b=>b.textContent.replace(/\\d+\\+?/g,'').trim());
-          return {z:z.length,doppie:z.filter(i=>altri.has(i)).length,tab,generi:[...new Set((d.z||[]).map(x=>x.genere))]}}""")
-        prova(f"Rimini: tasto «Serate» fra le sezioni ({r['tab']})", "Serate" in r["tab"])
-        prova(f"Rimini: le Serate hanno schede ({r['z']}, generi {r['generi']})", r["z"] > 0)
-        prova("Rimini: nessuna serata compare anche fra spettacoli o club", r["doppie"] == 0)
+        def apri(cart, nome):
+            pg.goto(f"http://localhost:{PORTA}/{cart}/index.html?provaleggera")
+            pg.wait_for_function(f"window.ACH_PROVA&&ACH_PROVA.completo('{nome}')", timeout=90000)
+            return pg.evaluate("""(c)=>{const d=ACH_PROVA.dati()[c];const ids=k=>(d[k]||[]).map(x=>x.id);
+              const z=ids('z'),altri=new Set(ids('s').concat(ids('k')));
+              return {z:z.length,doppie:z.filter(i=>altri.has(i)).length,titoli:(d.z||[]).map(x=>x.titolo+' @ '+x.luogo),
+                tab:[...document.querySelectorAll('[role=tab]')].some(b=>/Serate/.test(b.textContent))}}""", nome)
+        r = apri("taranto", "Taranto")
+        prova(f"Taranto: tasto «Serate» con la cena con delitto ({r['titoli']})", r["tab"] and any("Quattroventi" in t for t in r["titoli"]))
+        prova("Taranto: la serata non compare anche fra spettacoli o club", r["doppie"] == 0)
         err = []; pg.on("pageerror", lambda e: err.append(str(e)))
         pg.evaluate("""()=>{const b=[...document.querySelectorAll('[role=tab]')].find(b=>/Serate/.test(b.textContent));b.click()}""")
         pg.wait_for_timeout(1500)
-        prova(f"Rimini: aprendo «Serate» si vedono le schede e i filtri, senza errori ({err[:1]})",
+        prova(f"Taranto: aprendo «Serate» si vedono la scheda e i filtri, senza errori ({err[:1]})",
               pg.locator(".voce h4").count() > 0 and not err and "Tipo di serata" in pg.evaluate("()=>document.body.innerHTML"))
+        r = apri("rimini", "Rimini")
+        prova(f"Rimini: il karaoke dei club resta nei Club, niente tasto «Serate» ({r['z']} serate)", r["z"] == 0 and not r["tab"])
         pg.goto(f"http://localhost:{PORTA}/aosta/index.html?provaleggera")
         pg.wait_for_function("window.ACH_PROVA&&ACH_PROVA.completo('Aosta')", timeout=90000)
         nz = pg.evaluate("()=>(ACH_PROVA.dati().Aosta.z||[]).length")

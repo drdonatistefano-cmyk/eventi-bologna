@@ -1069,10 +1069,15 @@ var SERATA_T=[[/cena con delitto|delitto a cena|cena[- ]delitto|murder (party|my
  [/\bbingo\b|tombol/i,"Tombole e bingo"],[/degustazion|wine tasting|\btasting\b|verticale di/i,"Degustazioni"],
  [/cena (a tema|spettacolo|con show|medievale|di gala)|cene a tema|cena tematica/i,"Cene a tema"]];
 var SERATA_D=/cena con delitto|delitto a cena|degustazione guidata|wine tasting|torneo di (burraco|briscola|poker|freccette|carte)/i;
-function serataDi(e){if(/\bteatr|cineteatr|auditorium/i.test(e.luogo||""))return "";
-  var t=e.artista||"";for(var i=0;i<SERATA_T.length;i++)if(SERATA_T[i][0].test(t))return SERATA_T[i][1];
-  var d=(e.descrizione||"").slice(0,400);if(SERATA_D.test(d))for(i=0;i<SERATA_T.length;i++)if(SERATA_T[i][0].test(d))return SERATA_T[i][1];
-  return ""}
+/* 18/12/2026 19:31 (Stefano: «le toglierei in questo momento e lascio solo quella che abbiamo concordato … queste serate le
+   riprendiamo con calma quando mandiamo l'altra lettera»): nelle Serate vanno SOLO le serate concordate coi locali, cioè
+   quelle messe in guida col genere «Serate» (dalla posta) e quelle di questo elenco [titolo, locale]. Il karaoke e le
+   tombole che arrivano dai siti dei club restano nei Club. SERATA_T dà solo il tipo di serata per i filtri. */
+var SERATE_CONCORDATE=[["cena con delitto","osteria quattroventi"]];   // Osteria Quattroventi, Fragagnano (Stefano 18/12 16:27-17:14)
+function serataDi(e){var t=norm(e.artista||""),l=norm(e.luogo||"");
+  if(e.genere!=="Serate"&&!SERATE_CONCORDATE.some(function(c){return t.indexOf(c[0])===0&&l.indexOf(c[1])===0}))return "";
+  for(var i=0;i<SERATA_T.length;i++)if(SERATA_T[i][0].test(e.artista||""))return SERATA_T[i][1];
+  return "Serate"}
 function isClub(e){
   if(/\bteatr/i.test(e.luogo||""))return false;   // 11/12/2026 10:35 (Stefano: «i teatri stanno negli spettacoli»): tutto ciò che è in un teatro
   if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;

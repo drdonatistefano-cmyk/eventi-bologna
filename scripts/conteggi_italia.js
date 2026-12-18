@@ -34,7 +34,7 @@ function pezzo(nome) {
 }
 
 const NOMI = ["pianoT", "norm", "ltS", "BALLO", "BALLO2", "SPET_T", "isClub", "vkey", "VISITA_SP", "GCLUB", "CORTO",
-  "ULT", "corto", "accorcia", "genereClub", "SERATA_T", "SERATA_D", "serataDi", "dispDi", "tipoLuogo", "chiaveSala", "unisciSale", "normalizza"];
+  "ULT", "corto", "accorcia", "genereClub", "SERATA_T", "SERATA_D", "SERATE_CONCORDATE", "serataDi", "dispDi", "tipoLuogo", "chiaveSala", "unisciSale", "normalizza"];
 function oggiRoma() { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(new Date()) }
 
 function leggiJs(f, campo) {
