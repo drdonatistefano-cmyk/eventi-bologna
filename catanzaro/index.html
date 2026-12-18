@@ -1188,7 +1188,8 @@ var n=d.toLocaleDateString("it-IT",{month:"long"});o[k]=n.charAt(0).toUpperCase(
 function meseDa(q){var m=/^mese:(\d{4})-(\d{2})$/.exec(q);if(!m)return null;var a=m[1]+"-"+m[2]+"-01",ul=new Date(+m[1],+m[2],0).getDate();return [a<oggi?oggi:a,m[1]+"-"+m[2]+"-"+String(ul).padStart(2,"0")]}
 var QUANDO=Object.assign({tutto:"Tutto",incorso:"In corso",oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI);
 var QUANDO_M=Object.assign({tutto:"Tutte",oggi:"Aperte oggi",weekend:"Weekend",ultimi:"Ultimi giorni",arrivo:"In arrivo"},MESI);
-function quandoDi(){return stato.sez==="m"?QUANDO_M:QUANDO}
+var QUANDO_C={oggi:"Oggi",weekend:"Weekend",sette:"7 giorni"};
+function quandoDi(){return stato.sez==="m"?QUANDO_M:stato.sez==="c"?QUANDO_C:QUANDO}
 var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Teatro o locale"],["tipo","Tipo"],["rassegna","Rassegna"],["disp","Disponibilità"]],
 k:[["genere","Genere"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
 m:[["genere","Categoria"],["dove","Dove"],["tipoLuogo","Tipo di sede"],["luogo","Museo o sede"],["ingresso","Ingresso"]],
@@ -1290,7 +1291,7 @@ function disegnaFiltri(){
 var T=document.getElementById("tempo"),el=document.getElementById("filtri");T.innerHTML="";el.innerHTML="";
 el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
 function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
-var Q=quandoDi();if(!Q[stato.quando])stato.quando="tutto";
+var Q=quandoDi();if(!Q[stato.quando])stato.quando=stato.sez==="c"?"sette":"tutto";
 var mesiQ=Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0});
 Object.keys(Q).forEach(function(k){
 if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&!MESI_APERTI&&stato.quando!==k&&k!==mesiQ[0])return;
