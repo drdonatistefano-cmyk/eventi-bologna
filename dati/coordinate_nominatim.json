@@ -20871,7 +20871,9 @@
 "S2|Via Salvatore Rebecchini|3|Roma": "2026-12-18",
 "Via Vallassina 30, Arosio": "2026-12-18",
 "Via dell'Incoronata 8, Valmadrera": "2026-12-18",
-"Via dell'Incoronata, Valmadrera": "2026-12-18"
+"Via dell'Incoronata, Valmadrera": "2026-12-18",
+"Controsenso Club, Forlì": "2026-12-18",
+"Cinema Arena Eliseo, Forlì": "2026-12-18"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -150396,6 +150398,391 @@
 "comuni": {
 "village": "Butera"
 }
+}
+],
+"Venaria Reale, Venaria Reale": [
+{
+"lat": 45.1314636,
+"lon": 7.6089382,
+"tipo": "airfield",
+"nome": "Aeroporto di Venaria Reale",
+"classe": "military",
+"comune": "Venaria Reale"
+},
+{
+"lat": 45.132313,
+"lon": 7.6348337,
+"tipo": "train_station",
+"nome": "Stazione di Venaria Reale Reggia",
+"classe": "building",
+"comune": "Venaria Reale"
+},
+{
+"lat": 45.1320437,
+"lon": 7.6348063,
+"tipo": "station",
+"nome": "Venaria Reale Reggia",
+"classe": "railway",
+"comune": "Venaria Reale"
+}
+],
+"Teatro Verdi (discoteca), Cesena": [
+{
+"lat": 44.1352526,
+"lon": 12.2485037,
+"tipo": "theatre",
+"nome": "Teatro Verdi (discoteca)",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Auditorium Conad Città di Forlì, Forlì": [
+{
+"lat": 44.2193422,
+"lon": 12.0515081,
+"tipo": "theatre",
+"nome": "Auditorium Conad Città di Forlì",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Teatro Diego Fabbri, Forlì": [
+{
+"lat": 44.2210413,
+"lon": 12.0391938,
+"tipo": "theatre",
+"nome": "Teatro \"Diego Fabbri\"",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Vidia Club, Cesena": [
+{
+"lat": 44.1095917,
+"lon": 12.2001855,
+"tipo": "nightclub",
+"nome": "Vidia Club",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Auditorium Conad Citta di Forli, Forlì": [
+{
+"lat": 44.2193422,
+"lon": 12.0515081,
+"tipo": "theatre",
+"nome": "Auditorium Conad Città di Forlì",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Teatro Alessandro Bonci, Cesena": [
+{
+"lat": 44.1357417,
+"lon": 12.2482015,
+"tipo": "theatre",
+"nome": "Teatro Alessandro Bonci",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Controsenso Club, Forlì": [],
+"P|Controsenso Club, Forlì": [
+{
+"lat": 44.2235748,
+"lon": 12.0428257,
+"tipo": "nightclub",
+"nome": "Controsenso",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.2185294,
+"lon": 12.0411632,
+"tipo": "square",
+"nome": "Piazza Forlì Football Club 1919",
+"classe": "place",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.202137,
+"lon": 12.0291437,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Forli'",
+"classe": "office",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"Teatro Giovanni Testori, Forlì": [
+{
+"lat": 44.2266939,
+"lon": 12.0510056,
+"tipo": "theatre",
+"nome": "Teatro Giovanni Testori",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Fabbrica delle Candele, Forlì": [
+{
+"lat": 44.2221314,
+"lon": 12.0320334,
+"tipo": "theatre",
+"nome": "Fabbrica delle Candele",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Teatro Testori, Forlì": [
+{
+"lat": 44.2266939,
+"lon": 12.0510056,
+"tipo": "theatre",
+"nome": "Teatro Giovanni Testori",
+"classe": "amenity",
+"comune": "Forlì"
+},
+{
+"lat": 44.2267405,
+"lon": 12.0516296,
+"tipo": "bus_stop",
+"nome": "Teatro Testori",
+"classe": "highway",
+"comune": "Forlì"
+}
+],
+"San Biagio, Forlì": [
+{
+"lat": 41.0068044,
+"lon": 14.0739873,
+"tipo": "residential",
+"nome": "Via Forlì",
+"classe": "highway",
+"comune": "Villa Literno"
+},
+{
+"lat": 43.9052128,
+"lon": 11.8205546,
+"tipo": "isolated_dwelling",
+"nome": "San Biagio",
+"classe": "place",
+"comune": "Santa Sofia"
+},
+{
+"lat": 44.2275427,
+"lon": 12.0374529,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Biagio",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Teatro Petrella, Longiano": [
+{
+"lat": 44.0746566,
+"lon": 12.3269094,
+"tipo": "theatre",
+"nome": "Teatro Petrella",
+"classe": "amenity",
+"comune": "Massa"
+}
+],
+"W|Teatro Petrella|Longiano": [
+[
+44.075935,
+12.328627
+],
+[
+44.074537,
+12.326777
+]
+],
+"Abbazia di San Mercuriale, Forlì": [
+{
+"lat": 44.2226726,
+"lon": 12.0423875,
+"tipo": "place_of_worship",
+"nome": "Abbazia di San Mercuriale",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Cinema Eliseo Multisala, Cesena": [
+{
+"lat": 44.1395335,
+"lon": 12.2468393,
+"tipo": "cinema",
+"nome": "Cinema Eliseo Multisala",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Biblioteca Comunale “Pellegrino Artusi”, Forlimpopoli": [
+{
+"lat": 44.1883706,
+"lon": 12.1263889,
+"tipo": "library",
+"nome": "Biblioteca comunale Pellegrino Artusi",
+"classe": "amenity",
+"comune": "Forlimpopoli"
+}
+],
+"Biblioteca Malatestiana, Cesena": [
+{
+"lat": 44.1388386,
+"lon": 12.243707,
+"tipo": "library",
+"nome": "Biblioteca Malatestiana",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"chiesa del Suffragio, Forlì": [
+{
+"lat": 44.2216967,
+"lon": 12.040926,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria della Visitazione",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"W|chiesa del Suffragio|Forlì": [
+[
+44.062422,
+12.567186
+],
+[
+44.062699,
+12.567627
+],
+[
+43.842897,
+10.506386
+],
+[
+44.07985,
+10.10097
+],
+[
+44.092853,
+12.395654
+],
+[
+45.46666,
+7.87525
+]
+],
+"Multisala Astoria, Forlì": [
+{
+"lat": 44.2042261,
+"lon": 12.0289953,
+"tipo": "cinema",
+"nome": "Multisala Astoria",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Cinema Saffi, Forlì": [
+{
+"lat": 44.1869835,
+"lon": 12.0350612,
+"tipo": "cinema",
+"nome": "Cinema Saffi D'Essai",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Cinema Teatro Verdi, Forlimpopoli": [
+{
+"lat": 44.1871253,
+"lon": 12.1265115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Verdi",
+"classe": "amenity",
+"comune": "Forlimpopoli"
+}
+],
+"Multisala Abbondanza, Gambettola": [
+{
+"lat": 44.1181933,
+"lon": 12.3388188,
+"tipo": "cinema",
+"nome": "Multisala Abbondanza",
+"classe": "amenity",
+"comune": "Gambettola"
+}
+],
+"P|Cinema Arena Eliseo, Forlì": [
+{
+"lat": 44.2189504,
+"lon": 12.0454738,
+"tipo": "cinema",
+"nome": "Cinema Eliseo",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.1395335,
+"lon": 12.2468393,
+"tipo": "cinema",
+"nome": "Cinema Eliseo Multisala",
+"classe": "amenity",
+"comune": "Cesena",
+"fonte": "photon"
+},
+{
+"lat": 44.1871253,
+"lon": 12.1265115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Verdi",
+"classe": "amenity",
+"comune": "Forlimpopoli",
+"fonte": "photon"
+}
+],
+"Cinema Saffi D'Essai, Forlì": [
+{
+"lat": 44.1869835,
+"lon": 12.0350612,
+"tipo": "cinema",
+"nome": "Cinema Saffi D'Essai",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Cinema Astra, Cesena": [
+{
+"lat": 44.1329278,
+"lon": 12.2441133,
+"tipo": "cinema",
+"nome": "Cinema Astra",
+"classe": "amenity",
+"comune": "Cesena"
+}
+],
+"Cinema Arena Verdi, Forlimpopoli": [
+{
+"lat": 44.1871253,
+"lon": 12.1265115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Verdi",
+"classe": "amenity",
+"comune": "Forlimpopoli"
+}
+],
+"Cinema Verdi, Forlimpopoli": [
+{
+"lat": 44.1871253,
+"lon": 12.1265115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Verdi",
+"classe": "amenity",
+"comune": "Forlimpopoli"
 }
 ]
 }
