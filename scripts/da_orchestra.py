@@ -51,7 +51,8 @@ def generico(k):
 
 def via_strana(v):
     """«Piazza dei Miracoli. Biglietti a» (Torre Piezometrica di Pisa): una frase presa dalla pagina, non una via."""
-    return ". " in v or len(v.split()) > 7 or any(c.isdigit() for c in v.split()[0])
+    if not v.strip(): return True
+    return ". " in v or "\n" in v or "(" in v or len(v.split()) > 7 or any(c.isdigit() for c in v.split()[0])
 
 
 def cap_comuni(*fonti):
@@ -64,7 +65,17 @@ def cap_comuni(*fonti):
     return out
 
 
-def indirizzo_credibile(k, i, prefissi, comuni, capc=None):
+def quanti_per_comune(*fonti):
+    """{comune: numero di indirizzi certi con CAP}: con tanti indirizzi i CAP del comune sono tutti noti."""
+    out = {}
+    for f in fonti:
+        for k, v in (f or {}).items():
+            if isinstance(v, dict) and str(v.get("cap") or "").isdigit():
+                c = (v.get("comune") or k.split("|", 1)[-1]).strip().lower(); out[c] = out.get(c, 0) + 1
+    return out
+
+
+def indirizzo_credibile(k, i, prefissi, comuni, capc=None, quanti=None):
     """17/12/2026: nella prima passata Orchestra aveva dato CAP di un'altra provincia (Accademia di Santa Cecilia, Roma, con
     24122 di Bergamo; Teatro Moruzzi di Noceto con 00175 di Roma; Bagno Mundial con 47042 di Cesenatico sotto Bologna).
     Si tiene un indirizzo solo se il comune è quello del luogo e il CAP, se c'è, è di quella provincia."""
@@ -81,10 +92,13 @@ def indirizzo_credibile(k, i, prefissi, comuni, capc=None):
     if cap and visti and com.strip().lower() not in visti: return False   # 90046 è Monreale, non Palermo
     del_comune = {c for c, cc in (capc or {}).items() if com.strip().lower() in cc}
     if cap and len(del_comune) >= 3 and cap not in del_comune: return False   # Verona ha i suoi CAP 371xx: 37024 è Negrar
+    # 18/12/2026: Siena ha un solo CAP (53100): con almeno 5 indirizzi certi un CAP mai visto è di un altro comune
+    # (Fortezza di Montalcino 53024 sotto Siena, Teatro Verdi di Pollenza 62010 sotto Macerata)
+    if cap and del_comune and cap not in del_comune and (quanti or {}).get(com.strip().lower(), 0) >= 5: return False
     return True
 
 
-def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi=None, comuni=None, capc=None, esclusi=None):
+def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi=None, comuni=None, capc=None, esclusi=None, quanti=None):
     """Aggiorna coord_man e ind_man (dizionari) con le risposte «indirizzo» di Orchestra. Torna i conti."""
     oggi = oggi or datetime.date.today().isoformat()
     ind_osm = ind_osm or {}
@@ -110,7 +124,7 @@ def porta(risposte, coord, coord_man, ind_man, ind_osm=None, oggi=None, prefissi
         else:
             conti["senza punto"] += 1
         i = r.get("indirizzo")
-        if i and i.get("via") and k not in ind_man and k not in ind_osm and prefissi is not None and not indirizzo_credibile(k, i, prefissi, comuni or {}, capc):
+        if i and i.get("via") and k not in ind_man and k not in ind_osm and prefissi is not None and not indirizzo_credibile(k, i, prefissi, comuni or {}, capc, quanti):
             conti["indirizzi scartati (comune o CAP di un'altra provincia)"] = conti.get("indirizzi scartati (comune o CAP di un'altra provincia)", 0) + 1
             continue
         if i and i.get("via") and k not in ind_man and k not in ind_osm:
@@ -135,7 +149,8 @@ def main(argv):
     prefissi = prefissi_cap(io, im, dp if isinstance(dp, dict) else {}, comuni=comuni)
     capc = cap_comuni(io, im, dp if isinstance(dp, dict) else {})
     esclusi = set(carica(ESCLUSI)["luoghi"]) if os.path.exists(os.path.join(D, ESCLUSI)) else set()
-    conti = porta(risposte, coord, cm, im, io, prefissi=prefissi, comuni=comuni, capc=capc, esclusi=esclusi)
+    quanti = quanti_per_comune(io, im, dp if isinstance(dp, dict) else {})
+    conti = porta(risposte, coord, cm, im, io, prefissi=prefissi, comuni=comuni, capc=capc, esclusi=esclusi, quanti=quanti)
     print("Orchestra → guida:", conti)
     if not prova:
         json.dump(cm, open(os.path.join(D, "coordinate_manuali.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

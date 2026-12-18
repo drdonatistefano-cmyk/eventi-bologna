@@ -96,5 +96,18 @@ prova("tolti a mano: non tornano", "Museo X|Gallipoli" not in cm8)
 prova("generici (Musei Civici, nome uguale al comune): niente", not any(k in cm8 or k in im8 for k in ("Musei Civici di Roma|Roma", "Trapani|Trapani")))
 prova("via che è una frase: scartata", "Torre Piezometrica|Pisa" not in im8)
 
+# sesta passata (18/12): città con un solo CAP, via con a capo o parentesi
+r9 = [{"tipo": "indirizzo", "domanda": "Fortezza di Montalcino @ Siena", "indirizzo": {"via": "Piazzale Fortezza", "civico": "9", "cap": "53024", "comune": "Siena"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Cinema Arena Corso @ Latina", "indirizzo": {"via": "Corso\nCorso della Repubblica", "civico": "148", "cap": "04100", "comune": "Latina"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Parrocchia @ Taranto", "indirizzo": {"via": "Via Santissimi Angeli Custodi (pista ciclabile)", "civico": "", "cap": "74123", "comune": "Taranto"}, "punto": None},
+      {"tipo": "indirizzo", "domanda": "Teatro dei Rinnovati @ Siena", "indirizzo": {"via": "Piazza del Campo", "civico": "1", "cap": "53100", "comune": "Siena"}, "punto": None}]
+co9 = {k: [0, 0, "comune"] for k in ("Fortezza di Montalcino|Siena", "Cinema Arena Corso|Latina", "Parrocchia|Taranto", "Teatro dei Rinnovati|Siena")}
+im9 = {}
+O.porta(r9, co9, {}, im9, {}, oggi="2026-12-18", prefissi={"SI": {"53"}, "LT": {"04"}, "TA": {"74"}}, comuni={"Siena": "SI", "Latina": "LT", "Taranto": "TA"},
+        capc={"53100": {"siena"}, "04100": {"latina"}, "74123": {"taranto"}}, quanti={"siena": 40, "latina": 20, "taranto": 30})
+prova("CAP mai visto in un comune con molti indirizzi (Montalcino sotto Siena): scartato", "Fortezza di Montalcino|Siena" not in im9)
+prova("via con a capo o parentesi: scartata", "Cinema Arena Corso|Latina" not in im9 and "Parrocchia|Taranto" not in im9)
+prova("CAP del comune: tenuto", "Teatro dei Rinnovati|Siena" in im9)
+
 if F: print(f"{len(F)} prove fallite"); sys.exit(1)
 print("prova_da_orchestra: riuscita")
