@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17",
- "giorno_orari": "2026-12-17",
+ "aggiornato": "2026-12-18",
+ "giorno_orari": "2026-12-18",
  "sale": [
   {
    "id": "c001",
@@ -21,12 +21,6 @@
       "21:35"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:40",
-       "18:30",
-       "20:40",
-       "21:35"
-      ],
       "2026-12-18": [
        "17:40",
        "18:30",
@@ -67,10 +61,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:50",
-       "21:30"
-      ],
       "2026-12-18": [
        "18:50",
        "21:30"
@@ -122,10 +112,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:00",
-       "21:40"
-      ],
       "2026-12-18": [
        "19:00",
        "21:40"
@@ -158,9 +144,6 @@
       "17:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:40"
-      ],
       "2026-12-18": [
        "17:40"
       ],
@@ -189,10 +172,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:40",
-       "21:40"
-      ],
       "2026-12-18": [
        "19:40",
        "21:40"
@@ -242,13 +221,6 @@
       "21:01"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00",
-       "17:30",
-       "20:00",
-       "20:30",
-       "21:01"
-      ],
       "2026-12-18": [
        "17:00",
        "17:30",
@@ -292,12 +264,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30",
-       "18:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-18": [
        "17:30",
        "18:00",
@@ -335,9 +301,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "22:30"
-      ],
       "2026-12-18": [
        "22:30"
       ],
@@ -385,9 +348,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:45"
-      ],
       "2026-12-18": [
        "21:45"
       ],
@@ -416,9 +376,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30"
-      ],
       "2026-12-18": [
        "17:30"
       ],
@@ -449,11 +406,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:20",
-       "20:00",
-       "22:40"
-      ],
       "2026-12-18": [
        "17:20",
        "20:00",
@@ -488,10 +440,6 @@
       "20:10"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:50",
-       "20:10"
-      ],
       "2026-12-18": [
        "17:50",
        "20:10"
@@ -523,11 +471,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:50",
-       "20:15",
-       "22:30"
-      ],
       "2026-12-18": [
        "17:50",
        "20:15",
@@ -563,10 +506,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30",
-       "19:30"
-      ],
       "2026-12-18": [
        "17:30",
        "19:30"
@@ -608,7 +547,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:00"
@@ -683,28 +624,10 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Se domani non torno",
+     "titolo": "Un talento per il crimine",
      "orari": [
       "20:30"
      ],
-     "giorni": {
-      "2026-12-17": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CR/5784",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [],
      "giorni": {
       "2026-12-18": [
        "20:30"
@@ -786,7 +709,26 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-chaplin_378/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {
@@ -799,23 +741,23 @@
    "fonte": "https://movieplayer.it/cinema/filo_379/",
    "film": [
     {
-     "titolo": "Se domani non torno",
+     "titolo": "Un talento per il crimine",
      "orari": [
       "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "durata": 107,
-     "anno": 2027,
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "20:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true
@@ -844,7 +786,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:40",
        "18:30",
        "20:40",
@@ -867,7 +809,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "19:00",
        "21:40"
       ]
@@ -886,7 +828,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:40"
       ]
      },
@@ -906,7 +848,7 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "19:40",
        "21:40"
       ]

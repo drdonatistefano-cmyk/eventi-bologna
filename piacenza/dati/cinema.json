@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17",
- "giorno_orari": "2026-12-17",
+ "aggiornato": "2026-12-18",
+ "giorno_orari": "2026-12-18",
  "sale": [
   {
    "id": "c001",
@@ -39,9 +39,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ],
       "2026-12-18": [
        "21:00"
       ],
@@ -154,9 +151,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ],
       "2026-12-18": [
        "21:00"
       ],
@@ -183,7 +177,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:00"
@@ -208,9 +204,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ],
       "2026-12-18": [
        "21:00"
       ],
@@ -236,13 +229,8 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ],
       "2026-12-19": [
        "18:30",
        "21:00"
@@ -280,17 +268,10 @@
       "18:50",
       "19:45",
       "21:00",
+      "21:40",
       "22:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "15:30",
-       "17:30",
-       "18:50",
-       "19:45",
-       "21:00",
-       "22:30"
-      ],
       "2026-12-18": [
        "15:30",
        "17:30",
@@ -342,12 +323,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "15:30",
-       "18:25",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-18": [
        "15:30",
        "18:25",
@@ -383,9 +358,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:20"
-      ],
       "2026-12-18": [
        "17:20"
       ],
@@ -414,9 +386,6 @@
       "21:55"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:55"
-      ],
       "2026-12-18": [
        "21:55"
       ],
@@ -443,9 +412,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:15"
-      ],
       "2026-12-18": [
        "17:15"
       ],
@@ -494,10 +460,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:15",
-       "19:40"
-      ],
       "2026-12-18": [
        "17:15",
        "19:40"
@@ -531,11 +493,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00",
-       "19:30",
-       "21:40"
-      ],
       "2026-12-18": [
        "17:00",
        "19:30",
@@ -570,10 +527,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:15",
-       "22:15"
-      ],
       "2026-12-18": [
        "19:15",
        "22:15"
@@ -604,10 +557,6 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:15",
-       "19:45"
-      ],
       "2026-12-18": [
        "17:15",
        "19:45"
@@ -666,7 +615,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/nuovo-jolly-2_2980/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
+     "durata": 105,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    }
+   ],
    "auto": true
   },
   {
@@ -690,12 +659,31 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "21:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -709,30 +697,11 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "21:00"
       ]
      },
      "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true
@@ -778,7 +747,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/capitol_1053/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "20:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    }
+   ],
    "auto": true
   }
  ],

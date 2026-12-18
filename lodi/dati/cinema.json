@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17",
- "giorno_orari": "2026-12-17",
+ "aggiornato": "2026-12-18",
+ "giorno_orari": "2026-12-18",
  "sale": [
   {
    "id": "c001",
@@ -14,13 +14,8 @@
    "film": [
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-17": [
-       "21:15"
-      ],
       "2026-12-19": [
        "21:15"
       ],
@@ -33,7 +28,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.teatrocasalpusterlengo.it/events/la-notte-delle-fragole/",
+     "biglietti": "https://www.teatrocasalpusterlengo.it/events/la-notte-delle-fragole-2/",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
      "durata": 91,
      "anno": 2026,
@@ -56,7 +51,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:00"
@@ -70,13 +67,13 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
@@ -97,7 +94,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:00"
@@ -111,7 +110,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
@@ -154,18 +153,22 @@
    "film": [
     {
      "titolo": "L'essere amato",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:15"
       ],
       "2026-12-19": [
        "17:00",
+       "19:10",
        "21:30"
       ],
       "2026-12-20": [
        "16:00",
-       "18:30"
+       "18:30",
+       "21:00"
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
@@ -174,26 +177,8 @@
      "interpreti": "Javier Bardem, Victoria Luengo e Raúl Arévalo",
      "durata": 135,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
-     "paese": "Spagna"
-    },
-    {
-     "titolo": "Radio Praga",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-17": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jirí Mádl",
-     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
-     "durata": 131,
-     "anno": 2026,
-     "paese": "Repubblica Ceca"
+     "paese": "Spagna",
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
     }
    ],
    "auto": true,
@@ -219,13 +204,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00",
-       "17:30",
-       "20:30",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-18": [
        "17:00",
        "17:30",
@@ -268,10 +246,6 @@
       "20:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:10",
-       "20:20"
-      ],
       "2026-12-18": [
        "17:10",
        "20:20"
@@ -288,14 +262,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -303,7 +277,7 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:20"
       ],
       "2026-12-19": [
@@ -331,10 +305,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-17": [
-       "20:00",
-       "22:15"
-      ],
       "2026-12-18": [
        "20:00",
        "22:15"
@@ -366,11 +336,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-18": [
        "16:00",
        "19:00",
@@ -388,7 +353,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -402,9 +367,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:20"
-      ],
       "2026-12-18": [
        "17:20"
       ],
@@ -438,7 +400,27 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/fanfulla_645/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "L'essere amato",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Rodrigo Sorogoyen",
+     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
+     "durata": 135,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:15"
+      ]
+     },
+     "paese": "Spagna",
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    }
+   ],
    "auto": true
   },
   {
@@ -449,7 +431,26 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/moderno-multisala_646/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17",
- "giorno_orari": "2026-12-17",
+ "aggiornato": "2026-12-18",
+ "giorno_orari": "2026-12-18",
  "sale": [
   {
    "id": "c001",
@@ -167,7 +167,9 @@
    "film": [
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "21:00"
@@ -209,7 +211,9 @@
    "film": [
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-18": [
        "18:30"
@@ -251,9 +255,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "21:00"
-      ],
       "2026-12-18": [
        "21:00"
       ],
@@ -265,10 +266,10 @@
        "18:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
-     "biglietti": "https://ticket.cinebot.it/dazeglio/titolo/366_un-talento-per-il-cr",
+     "biglietti": "https://ticket.cinebot.it/dazeglio/titolo/367_un-talento-per-il-cr",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
@@ -292,34 +293,33 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:00",
+      "11:40",
+      "12:35",
+      "13:10",
+      "13:40",
+      "14:10",
+      "14:40",
+      "15:20",
+      "16:20",
+      "16:50",
+      "17:20",
+      "17:50",
+      "18:00",
+      "18:20",
+      "18:50",
       "19:00",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
-      "21:45",
       "22:00",
-      "22:20",
+      "22:15",
       "22:40",
-      "23:20",
-      "23:40",
-      "23:45"
+      "23:05",
+      "23:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "21:45",
-       "22:00",
-       "22:20",
-       "22:40",
-       "23:20",
-       "23:40",
-       "23:45"
-      ],
       "2026-12-18": [
        "11:00",
        "11:40",
@@ -409,13 +409,15 @@
        "20:40",
        "21:00",
        "21:30",
-       "22:00"
+       "22:00",
+       "22:30",
+       "22:45"
       ]
      },
      "versione": "Versione originale (solo ore 16:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/79081",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/79049",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -425,18 +427,17 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:30",
+      "11:30",
+      "14:00",
+      "15:00",
+      "17:30",
+      "18:25",
+      "19:45",
       "20:45",
-      "21:50",
-      "23:50"
+      "21:45",
+      "22:55"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:30",
-       "20:45",
-       "21:50",
-       "23:50"
-      ],
       "2026-12-18": [
        "11:30",
        "14:00",
@@ -446,8 +447,7 @@
        "19:45",
        "20:45",
        "21:45",
-       "22:55",
-       "23:45"
+       "22:55"
       ],
       "2026-12-19": [
        "10:00",
@@ -473,7 +473,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/80017",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/80011",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -505,7 +505,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "16:15"
+     ],
      "giorni": {
       "2026-12-18": [
        "16:15"
@@ -529,7 +531,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "12:20"
+     ],
      "giorni": {
       "2026-12-18": [
        "12:20"
@@ -542,12 +546,15 @@
      "interpreti": "Robert Aramayo e Maxine Peake",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il corsetto",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "13:20"
+     ],
      "giorni": {
       "2026-12-18": [
        "11:00",
@@ -588,7 +595,9 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "13:50"
+     ],
      "giorni": {
       "2026-12-18": [
        "13:50"
@@ -612,14 +621,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:10",
+      "11:00",
+      "13:10",
+      "15:40",
+      "19:45",
       "21:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "20:10",
-       "21:20"
-      ],
       "2026-12-18": [
        "11:00",
        "13:10",
@@ -643,7 +651,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/82631",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/82683",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -669,7 +677,9 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-18": [
        "11:00"
@@ -694,12 +704,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:45"
+      "11:20",
+      "15:15"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:45"
-      ],
       "2026-12-18": [
        "11:20",
        "15:15"
@@ -717,7 +725,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003495/82625",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003495/82746",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -794,12 +802,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30"
-      ],
       "2026-12-18": [
        "18:00"
       ],
@@ -826,9 +831,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-17": [
-       "20:45"
-      ],
       "2026-12-18": [
        "20:45"
       ],
@@ -867,9 +869,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:40",
-      "15:15",
-      "15:50",
+      "15:00",
       "16:20",
       "17:20",
       "18:20",
@@ -877,22 +877,9 @@
       "20:00",
       "21:00",
       "22:00",
-      "22:35"
+      "22:40"
      ],
      "giorni": {
-      "2026-12-17": [
-       "14:40",
-       "15:15",
-       "15:50",
-       "16:20",
-       "17:20",
-       "18:20",
-       "19:15",
-       "20:00",
-       "21:00",
-       "22:00",
-       "22:35"
-      ],
       "2026-12-18": [
        "15:00",
        "16:20",
@@ -932,7 +919,7 @@
      "versione": "Versione originale (solo ore 16:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/42781",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/42822",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -942,16 +929,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
       "17:30",
       "20:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-18": [
        "14:00",
        "17:30",
@@ -974,7 +957,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/41516",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/41512",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -1001,7 +984,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "15:20",
+      "23:25"
+     ],
      "giorni": {
       "2026-12-18": [
        "15:20",
@@ -1027,14 +1013,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "14:10",
+      "15:30",
       "18:40",
       "20:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:40",
-       "20:30"
-      ],
       "2026-12-18": [
        "14:10",
        "15:30",
@@ -1057,7 +1041,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/42777",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/42842",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1066,21 +1050,17 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:45",
-      "23:25"
+      "17:50",
+      "23:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:45",
-       "23:25"
-      ],
       "2026-12-18": [
        "17:50",
-       "23:40"
+       "23:20"
       ],
       "2026-12-19": [
        "17:55",
-       "23:40"
+       "23:25"
       ],
       "2026-12-20": [
        "19:00"
@@ -1089,7 +1069,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003495/42779",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003495/42819",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1107,7 +1087,27 @@
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/astra-d-essai_1002/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    }
+   ],
    "auto": true
   },
   {
@@ -1120,18 +1120,36 @@
    "fonte": "https://movieplayer.it/cinema/d-azeglio-d-essai_1003/",
    "film": [
     {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "18:30"
+      ]
+     },
+     "paese": "Francia"
+    },
+    {
      "titolo": "Un talento per il crimine",
      "orari": [
       "21:00"
      ],
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "21:00"
       ]
      },
@@ -1153,10 +1171,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:10",
-      "14:40",
-      "15:15",
-      "15:50",
+      "15:00",
       "16:20",
       "17:20",
       "18:20",
@@ -1173,11 +1188,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "14:10",
-       "14:40",
-       "15:15",
-       "15:50",
+      "2026-12-18": [
+       "15:00",
        "16:20",
        "17:20",
        "18:20",
@@ -1194,7 +1206,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:00"
+      "15:20",
+      "23:25"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1203,8 +1216,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "14:00"
+      "2026-12-18": [
+       "15:20",
+       "23:25"
       ]
      },
      "paese": "Italia",
@@ -1213,7 +1227,8 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:05",
+      "14:10",
+      "15:30",
       "18:40",
       "20:30"
      ],
@@ -1224,8 +1239,9 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "14:05",
+      "2026-12-18": [
+       "14:10",
+       "15:30",
        "18:40",
        "20:30"
       ]
@@ -1235,7 +1251,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:45",
+      "17:50",
       "23:40"
      ],
      "versione": "",
@@ -1245,8 +1261,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "17:45",
+      "2026-12-18": [
+       "17:50",
        "23:40"
       ]
      },
@@ -1268,36 +1284,31 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:10",
-      "12:00",
+      "11:00",
+      "11:40",
       "12:35",
-      "12:50",
       "13:10",
       "13:40",
-      "14:05",
-      "14:35",
+      "14:10",
       "14:40",
-      "14:55",
       "15:20",
-      "16:10",
       "16:20",
-      "16:45",
       "16:50",
       "17:20",
       "17:50",
+      "18:00",
       "18:20",
+      "18:50",
       "19:00",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
-      "21:45",
       "22:00",
-      "22:20",
+      "22:15",
       "22:40",
-      "23:20",
-      "23:40",
-      "23:45"
+      "23:05",
+      "23:40"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1306,37 +1317,32 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:10",
-       "12:00",
+      "2026-12-18": [
+       "11:00",
+       "11:40",
        "12:35",
-       "12:50",
        "13:10",
        "13:40",
-       "14:05",
-       "14:35",
+       "14:10",
        "14:40",
-       "14:55",
        "15:20",
-       "16:10",
        "16:20",
-       "16:45",
        "16:50",
        "17:20",
        "17:50",
+       "18:00",
        "18:20",
+       "18:50",
        "19:00",
        "20:00",
        "20:30",
        "21:00",
        "21:30",
-       "21:45",
        "22:00",
-       "22:20",
+       "22:15",
        "22:40",
-       "23:20",
-       "23:40",
-       "23:45"
+       "23:05",
+       "23:40"
       ]
      },
      "paese": "USA",
@@ -1345,7 +1351,7 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "13:20"
+      "16:15"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -1354,17 +1360,37 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "13:20"
+      "2026-12-18": [
+       "16:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
+     "titolo": "I Swear",
+     "orari": [
+      "12:20"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "12:20"
+      ]
+     },
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
      "titolo": "Il corsetto",
      "orari": [
-      "11:00"
+      "11:00",
+      "13:20"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1373,17 +1399,39 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:00"
+      "2026-12-18": [
+       "11:00",
+       "13:20"
       ]
      },
      "paese": "Francia"
     },
     {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "13:50"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "13:50"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:05",
-      "20:10",
+      "11:00",
+      "13:10",
+      "15:40",
+      "19:45",
       "21:20"
      ],
      "versione": "",
@@ -1393,9 +1441,11 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "18:05",
-       "20:10",
+      "2026-12-18": [
+       "11:00",
+       "13:10",
+       "15:40",
+       "19:45",
        "21:20"
       ]
      },
@@ -1404,7 +1454,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "11:20"
+      "11:00"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -1413,8 +1463,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:20"
+      "2026-12-18": [
+       "11:00"
       ]
      },
      "paese": "USA",
@@ -1423,8 +1473,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "12:15",
-      "19:45"
+      "00:20",
+      "11:20",
+      "15:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1433,9 +1484,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "12:15",
-       "19:45"
+      "2026-12-18": [
+       "00:20",
+       "11:20",
+       "15:15"
       ]
      },
      "paese": "Italia",
@@ -1465,22 +1517,23 @@
    "fonte": "https://movieplayer.it/cinema/san-martino_1001/",
    "film": [
     {
-     "titolo": "Mustang",
+     "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "21:00"
      ],
      "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
-     "interpreti": "",
-     "durata": 105,
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "21:00"
       ]
      },
-     "paese": "Italia"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true
@@ -1508,7 +1561,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30"
+      "18:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1517,8 +1570,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "17:30"
+      "2026-12-18": [
+       "18:00"
       ]
      },
      "paese": "USA",

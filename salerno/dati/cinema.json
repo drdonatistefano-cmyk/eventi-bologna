@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17",
- "giorno_orari": "2026-12-17",
+ "aggiornato": "2026-12-18",
+ "giorno_orari": "2026-12-18",
  "sale": [
   {
    "id": "c001",
@@ -139,10 +139,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30",
-       "21:00"
-      ],
       "2026-12-18": [
        "17:30",
        "21:00"
@@ -187,10 +183,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-18": [
        "18:00",
        "21:00"
@@ -216,7 +208,10 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-18": [
        "19:00",
@@ -247,9 +242,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00"
-      ],
       "2026-12-18": [
        "17:00"
       ],
@@ -276,10 +268,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:00",
-       "21:20"
-      ],
       "2026-12-18": [
        "19:00",
        "21:20"
@@ -397,10 +385,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:00",
-       "21:00"
-      ],
       "2026-12-18": [
        "19:00",
        "21:00"
@@ -430,9 +414,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00"
-      ],
       "2026-12-18": [
        "17:00"
       ],
@@ -476,12 +457,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:00",
-       "17:30",
-       "20:00",
-       "20:30"
-      ],
       "2026-12-18": [
        "17:00",
        "17:30",
@@ -518,10 +493,6 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:15",
-       "20:15"
-      ],
       "2026-12-18": [
        "17:15",
        "20:15"
@@ -552,10 +523,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-18": [
        "17:30",
        "20:30"
@@ -668,48 +635,38 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:40",
+      "11:00",
+      "11:15",
+      "11:40",
+      "12:00",
+      "12:40",
+      "13:10",
+      "13:40",
+      "14:10",
       "14:40",
-      "14:45",
       "15:20",
-      "15:45",
+      "15:35",
+      "16:00",
       "16:20",
       "16:50",
       "17:20",
       "17:50",
+      "17:55",
       "18:20",
       "19:00",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
-      "21:45",
       "22:00",
+      "22:10",
+      "22:25",
       "22:40",
-      "23:25",
-      "23:40"
+      "23:40",
+      "23:55"
      ],
      "giorni": {
-      "2026-12-17": [
-       "14:40",
-       "14:45",
-       "15:20",
-       "15:45",
-       "16:20",
-       "16:50",
-       "17:20",
-       "17:50",
-       "18:20",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "21:45",
-       "22:00",
-       "22:40",
-       "23:25",
-       "23:40"
-      ],
       "2026-12-18": [
        "10:40",
        "11:00",
@@ -745,6 +702,7 @@
       "2026-12-19": [
        "10:00",
        "10:30",
+       "10:50",
        "11:00",
        "11:20",
        "11:40",
@@ -756,11 +714,13 @@
        "14:40",
        "14:45",
        "15:20",
+       "15:30",
        "16:20",
        "16:50",
        "17:20",
        "17:50",
        "18:20",
+       "18:55",
        "19:00",
        "20:00",
        "20:30",
@@ -768,6 +728,7 @@
        "21:30",
        "22:00",
        "22:10",
+       "22:20",
        "22:40",
        "23:40"
       ],
@@ -776,6 +737,7 @@
        "10:30",
        "11:00",
        "11:15",
+       "11:25",
        "11:40",
        "12:40",
        "13:10",
@@ -783,24 +745,30 @@
        "14:10",
        "14:40",
        "14:45",
+       "15:10",
        "15:20",
        "16:20",
        "16:50",
        "17:20",
        "17:50",
        "18:20",
+       "18:50",
        "19:00",
        "20:00",
        "20:30",
        "21:00",
        "21:15",
-       "21:30"
+       "21:30",
+       "22:00",
+       "22:20",
+       "22:30",
+       "22:40"
       ]
      },
      "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/72396",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/75820",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -810,6 +778,8 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:30",
+      "14:00",
       "15:00",
       "17:30",
       "18:30",
@@ -817,13 +787,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-17": [
-       "15:00",
-       "17:30",
-       "18:30",
-       "20:45",
-       "21:50"
-      ],
       "2026-12-18": [
        "11:30",
        "14:00",
@@ -854,7 +817,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003598/73290",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003598/73864",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -863,7 +826,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "10:30"
+     ],
      "giorni": {
       "2026-12-18": [
        "10:30"
@@ -882,8 +847,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -907,7 +872,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "13:30"
+     ],
      "giorni": {
       "2026-12-18": [
        "11:00",
@@ -933,16 +901,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:10",
-      "20:20",
+      "14:35",
+      "19:00",
       "21:20"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:10",
-       "20:20",
-       "21:20"
-      ],
       "2026-12-18": [
        "14:35",
        "19:00",
@@ -964,7 +927,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003592/75712",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003592/75749",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -990,7 +953,9 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "11:10"
+     ],
      "giorni": {
       "2026-12-18": [
        "11:10"
@@ -1015,12 +980,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:10"
+      "11:00",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-17": [
-       "19:10"
-      ],
       "2026-12-18": [
        "11:00",
        "19:30"
@@ -1036,7 +999,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003495/75707",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003495/75713",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1076,10 +1039,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-18": [
        "18:00",
        "21:00"
@@ -1123,10 +1082,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-17": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-18": [
        "18:00",
        "21:00"
@@ -1198,9 +1153,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:45",
-      "20:00",
-      "22:00"
+      "16:00",
+      "18:00",
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1209,10 +1164,10 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "17:45",
-       "20:00",
-       "22:00"
+      "2026-12-18": [
+       "16:00",
+       "18:00",
+       "20:30"
       ]
      },
      "paese": "Italia"
@@ -1242,7 +1197,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:00",
        "20:30"
       ]
@@ -1265,34 +1220,36 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:20",
+      "10:40",
       "11:00",
-      "11:20",
+      "11:15",
       "11:40",
-      "12:10",
+      "12:00",
       "12:40",
       "13:10",
       "13:40",
       "14:10",
       "14:40",
-      "14:45",
       "15:20",
-      "15:45",
+      "15:35",
+      "16:00",
       "16:20",
       "16:50",
       "17:20",
       "17:50",
+      "17:55",
       "18:20",
       "19:00",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
-      "21:45",
       "22:00",
+      "22:10",
+      "22:25",
       "22:40",
-      "23:25",
-      "23:40"
+      "23:40",
+      "23:55"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1301,44 +1258,66 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "10:20",
+      "2026-12-18": [
+       "10:40",
        "11:00",
-       "11:20",
+       "11:15",
        "11:40",
-       "12:10",
+       "12:00",
        "12:40",
        "13:10",
        "13:40",
        "14:10",
        "14:40",
-       "14:45",
        "15:20",
-       "15:45",
+       "15:35",
+       "16:00",
        "16:20",
        "16:50",
        "17:20",
        "17:50",
+       "17:55",
        "18:20",
        "19:00",
        "20:00",
        "20:30",
        "21:00",
        "21:30",
-       "21:45",
        "22:00",
+       "22:10",
+       "22:25",
        "22:40",
-       "23:25",
-       "23:40"
+       "23:40",
+       "23:55"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "10:30"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "10:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "11:20"
+      "11:00",
+      "13:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1347,8 +1326,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:20"
+      "2026-12-18": [
+       "11:00",
+       "13:30"
       ]
      },
      "paese": "Italia",
@@ -1357,9 +1337,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:00",
-      "18:10",
-      "20:20",
+      "00:05",
+      "14:35",
+      "19:00",
       "21:20"
      ],
      "versione": "",
@@ -1369,10 +1349,10 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:00",
-       "18:10",
-       "20:20",
+      "2026-12-18": [
+       "00:05",
+       "14:35",
+       "19:00",
        "21:20"
       ]
      },
@@ -1381,7 +1361,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "13:50"
+      "11:10"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -1390,8 +1370,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "13:50"
+      "2026-12-18": [
+       "11:10"
       ]
      },
      "paese": "USA",
@@ -1400,8 +1380,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "11:20",
-      "19:10"
+      "00:25",
+      "11:00",
+      "19:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1410,9 +1391,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
-       "11:20",
-       "19:10"
+      "2026-12-18": [
+       "00:25",
+       "11:00",
+       "19:30"
       ]
      },
      "paese": "Italia",
@@ -1429,7 +1411,46 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/bolivar_1309/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-18": [
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Shrek",
+     "orari": [
+      "19:00"
+     ],
+     "versione": "",
+     "genere": "Animazione, Ragazzi",
+     "regia": "Andrew Adamson , Vicky Jenson e Scott Marshall",
+     "interpreti": "Mike Myers, Eddie Murphy e Cameron Diaz",
+     "durata": 90,
+     "anno": 2001,
+     "giorni": {
+      "2026-12-18": [
+       "19:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
+     "paese": "Stati Uniti"
+    }
+   ],
    "auto": true
   },
   {
@@ -1454,7 +1475,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "18:00",
        "21:00"
       ]
@@ -1491,18 +1512,18 @@
       "17:30"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1517,7 +1538,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "19:45",
        "22:00"
       ]
@@ -1539,7 +1560,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:30",
        "19:45",
        "22:00"
@@ -1584,7 +1605,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "18:00",
        "21:00"
       ]
@@ -1618,7 +1639,7 @@
      "durata": 111,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "18:00",
        "20:00",
        "22:00"
@@ -1639,7 +1660,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:15"
       ]
      }
@@ -1657,7 +1678,7 @@
      "durata": 127,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "19:00",
        "21:30"
       ]
@@ -1692,7 +1713,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:00",
        "17:30",
        "20:00",
@@ -1715,7 +1736,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-17": [
+      "2026-12-18": [
        "17:30",
        "20:30"
       ]
