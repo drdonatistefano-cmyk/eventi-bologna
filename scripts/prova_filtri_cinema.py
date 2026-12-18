@@ -13,7 +13,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTA = 8898
 DIFETTI = []
 
-CLIC = """(n)=>{const b=[...document.querySelectorAll('button,a,[role=tab]')].find(b=>b.offsetParent&&b.textContent.replace(/^\\d+\\+?|\\d+\\+?$/g,'').trim()===n);if(b)b.click();return !!b}"""
+CLIC = """(n)=>{const b=[...document.querySelectorAll('button,a,[role=tab]')].find(b=>b.offsetParent&&b.textContent.replace(/^\\d+\\+?(?! giorni)|\\d+\\+?$/g,'').trim()===n);if(b)b.click();return !!b}"""
 GIORNI = """()=>[...document.querySelectorAll('.elenco-pag h3.giorno')].map(h=>h.textContent.trim())"""
 DATE_VOCI = """()=>[...document.querySelectorAll('.elenco-pag .voce')].slice(0,60).map(v=>(v.querySelector('.data,.vdata,time')||v).textContent.replace(/\\s+/g,' ').trim().slice(0,40))"""
 
@@ -36,7 +36,11 @@ def giro(pg, base, cartella):
     pg.goto(base, wait_until="load"); pg.wait_for_timeout(2500)
     if not pg.evaluate(CLIC, "Cinema"): DIFETTI.append(f"{cartella}: sezione Cinema non trovata"); return
     pg.wait_for_timeout(900)
-    for q in ("Oggi", "Domani", "Weekend"):
+    tasti = pg.evaluate("()=>[...document.querySelectorAll('#tempo .chip')].filter(b=>b.offsetParent).map(b=>b.textContent.replace(/^\\d+\\+?(?! giorni)|\\d+\\+?$/g,'').trim())")
+    acceso = pg.evaluate("()=>{const b=document.querySelector('#tempo .chip.on');return b?b.textContent.replace(/^\\d+\\+?(?! giorni)|\\d+\\+?$/g,'').trim():''}")
+    if [t for t in tasti if t] != ["Oggi", "Weekend", "7 giorni"]: DIFETTI.append(f"{cartella}: periodi del Cinema {tasti} (devono essere solo Oggi, Weekend, 7 giorni)")
+    if acceso != "7 giorni": DIFETTI.append(f"{cartella}: all'apertura del Cinema è acceso «{acceso}», non «7 giorni»")
+    for q in ("Oggi", "Weekend", "7 giorni"):
         if not pg.evaluate(CLIC, q): DIFETTI.append(f"{cartella}: tasto {q} non trovato"); continue
         pg.wait_for_timeout(900)
         g = pg.evaluate(GIORNI)

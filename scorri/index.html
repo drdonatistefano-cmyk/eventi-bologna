@@ -1342,7 +1342,9 @@ function meseDa(q){var m=/^mese:(\d{4})-(\d{2})$/.exec(q);if(!m)return null;var 
 /* 12/12/2026 (Stefano 18:34): «Tutto» è il primo periodo ed è quello acceso all'apertura, in ogni provincia e sezione */
 var QUANDO=Object.assign({tutto:"Tutto",incorso:"In corso",oggi:"Oggi",domani:"Domani",weekend:"Weekend",sette:"7 giorni"},MESI);
 var QUANDO_M=Object.assign({tutto:"Tutte",oggi:"Aperte oggi",weekend:"Weekend",ultimi:"Ultimi giorni",arrivo:"In arrivo"},MESI);
-function quandoDi(){return stato.sez==="m"?QUANDO_M:QUANDO}
+/* 18/12/2026 (Stefano 13:02): nel Cinema solo Oggi, Weekend e 7 giorni («togli tutto il resto»); si apre su 7 giorni */
+var QUANDO_C={oggi:"Oggi",weekend:"Weekend",sette:"7 giorni"};
+function quandoDi(){return stato.sez==="m"?QUANDO_M:stato.sez==="c"?QUANDO_C:QUANDO}
 /* i sottomenu dei filtri, gli stessi della guida, sezione per sezione */
 var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Teatro o locale"],["tipo","Tipo"],["rassegna","Rassegna"],["disp","Disponibilità"]],
  k:[["genere","Genere"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
@@ -1454,7 +1456,7 @@ function disegnaFiltri(){
   var T=document.getElementById("tempo"),el=document.getElementById("filtri");T.innerHTML="";el.innerHTML="";
   el.classList.toggle("fa",MODO_FILTRI==="airbnb");el.classList.toggle("fc",MODO_FILTRI==="compatto");
   function chip(dove,t,on,fn,cls){var b=document.createElement("button");b.className="chip"+(on?" on":"")+(cls?" "+cls:"");b.innerHTML=t;b.onclick=fn;dove.appendChild(b);return b}
-  var Q=quandoDi();if(!Q[stato.quando])stato.quando="tutto";
+  var Q=quandoDi();if(!Q[stato.quando])stato.quando=stato.sez==="c"?"sette":"tutto";
   var mesiQ=Object.keys(Q).filter(function(z){return z.indexOf("mese:")===0});
   Object.keys(Q).forEach(function(k){
     if(PROTO_FILTRI()&&k.indexOf("mese:")===0&&!MESI_APERTI&&stato.quando!==k&&k!==mesiQ[0])return;

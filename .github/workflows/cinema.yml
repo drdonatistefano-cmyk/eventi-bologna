@@ -2,6 +2,7 @@ name: Cinema (aggiornamento automatico)
 on:
   schedule:
     - cron: "41 8 * * *"   # ogni giorno alle 9:41 ora italiana (inverno), 10:41 d'estate
+    - cron: "41 17 * * *"  # 18/12/2026 (Stefano: «fino a dove arrivano gli aggiornamenti?»): anche alle 18:41, così i programmi da lunedì in poi, che i cinema pubblicano nel pomeriggio, entrano lo stesso giorno
   workflow_dispatch:
     inputs:
       scopri:
