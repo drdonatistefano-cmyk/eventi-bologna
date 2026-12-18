@@ -920,10 +920,11 @@ var CITTA=window.ACH_CITTA||[["Bologna","..","Emilia-Romagna"],["Ferrara","/ferr
 var SEZ=[{k:"s",nome:"Spettacoli",em:"🎭",file:"eventi.js",dato:"EVENTI_DATA",lista:"eventi"},
 {k:"m",nome:"Mostre",em:"🖼️",file:"mostre.js",dato:"MOSTRE_DATA",lista:"mostre"},
 {k:"k",nome:"Clubs",em:"🪩",file:"serate.js",dato:"SERATE_DATA",lista:"serate"},
+{k:"z",nome:"Serate",em:"🎲",file:null},   // 18/12/2026 18:56 (Stefano): tornei, karaoke, quiz, degustazioni, cene a tema e con delitto, presi da spettacoli e club
 {k:"v",nome:"Visite guidate",em:"🧭",file:"visite.js",dato:"VISITE_DATA",lista:"visite"},
 {k:"c",nome:"Cinema",em:"🎬",file:"cinema.js",dato:"CINEMA_DATA",lista:"sale"},
 {k:"i",nome:"Incontri",em:"📚",file:"incontri.js",dato:"INCONTRI_DATA",lista:"incontri"}];   // 10/12/2026 (prototipo approvato): spettacoli, mostre, club, visite, cinema, sport, incontri
-var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Indie":"--pop","Punk e metal":"--rock","Serate":"--club",
+var GC={"Techno":"--club","House":"--pop","Hip hop":"--basket","Day party":"--visite","Revival":"--libri","Bass":"--rock","Balli":"--teatro","Live":"--rock","Queer":"--club","Elettronica":"--jazz","Capodanno":"--mostra","Indie":"--pop","Punk e metal":"--rock","Club":"--club","Karaoke":"--pop","Quiz":"--libri","Tornei":"--basket","Tombole e bingo":"--visite","Degustazioni":"--teatro","Cene a tema":"--rock","Cene con delitto":"--jazz",
 "Rock":"--rock","Jazz":"--jazz","Pop":"--pop","Teatro":"--teatro","Classica":"--classica","Serate e club":"--club",
 "Libri":"--libri","Conferenze":"--confer","Visite":"--visite","Visite guidate":"--visite","Calcio":"--calcio","Basket":"--basket","Volley":"--volley",
 "Cinema":"--cinema"};
@@ -959,6 +960,16 @@ return "Altri luoghi"};
 var BALLO=/\bdj\b|dj ?set|djset|consoll|techno|tekno|\bhouse\b|clubbing|\brave\b|\bb2b\b|drum ?(and|&|n) ?bass|\bdnb\b|dubstep|trance|\bedm\b|after ?party|discotec|reggaeton|baile|amapiano/i;
 var BALLO2=/elettronic|electronic|day ?party|\bparty\b|\bdisco ?(music|party|night|dance|inferno)|serata disco|\bperreo\b/i;   // solo fuori da teatri e arene (7/12: hip hop, rap e trap sono concerti → Spettacoli)
 var SPET_T=/musical|orchestra|\bcoro\b|choir|gospel|liric[oa]|cabaret|\bspettacolo\b|commedia|balletto|recital/i;
+var SERATA_T=[[/cena con delitto|delitto a cena|cena[- ]delitto|murder (party|mystery)|cena (in )?giall/i,"Cene con delitto"],
+[/karaoke|karaparty/i,"Karaoke"],[/\bquiz\b|quiz ?night|trivia|karaquiz/i,"Quiz"],
+[/\btorne[oi]\b|burraco|briscola|scopone|tressette|\bpoker\b|freccette|beer ?pong|biliardino|calcio balilla/i,"Tornei"],
+[/\bbingo\b|tombol/i,"Tombole e bingo"],[/degustazion|wine tasting|\btasting\b|verticale di/i,"Degustazioni"],
+[/cena (a tema|spettacolo|con show|medievale|di gala)|cene a tema|cena tematica/i,"Cene a tema"]];
+var SERATA_D=/cena con delitto|delitto a cena|degustazione guidata|wine tasting|torneo di (burraco|briscola|poker|freccette|carte)/i;
+function serataDi(e){if(/\bteatr|cineteatr|auditorium/i.test(e.luogo||""))return "";
+var t=e.artista||"";for(var i=0;i<SERATA_T.length;i++)if(SERATA_T[i][0].test(t))return SERATA_T[i][1];
+var d=(e.descrizione||"").slice(0,400);if(SERATA_D.test(d))for(i=0;i<SERATA_T.length;i++)if(SERATA_T[i][0].test(d))return SERATA_T[i][1];
+return ""}
 function isClub(e){
 if(/\bteatr/i.test(e.luogo||""))return false;   // 11/12/2026 10:35 (Stefano: «i teatri stanno negli spettacoli»): tutto ciò che è in un teatro
 if(/^(Teatro|Classica|Jazz)$/.test(e.genere)||/^(Comicità|Comico|Opera|Musical|Danza|Prosa|Family|Dialettale|Concerto jazz)$/.test(e.tipo||""))return false;
@@ -994,22 +1005,23 @@ var gia={};ev0.forEach(function(e){(gia[e.data]=gia[e.data]||[]).push(vkey(e.luo
 function doppio(e){var v=vkey(e.luogo);return (gia[e.data]||[]).some(function(k){return k===v||(k.length>=4&&v.length>=4&&(k.indexOf(v)===0||v.indexOf(k)===0))})}
 var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!doppio(e)}));
 tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")});
-var club=tutti.filter(isClub),spet=tutti.filter(function(e){return !isClub(e)});
-M=R._sk={ev:R.eventi,se:R.serate,s:normalizza("s",spet,citta),k:normalizza("k",club,citta)}}
-SEZ.forEach(function(s){d[s.k]=s.k==="s"||s.k==="k"?M[s.k].slice():normalizza(s.k,R[s.k]||[],citta)});
-if(SV&&citta===stato.citta)d.k.unshift(SV);
+var ser=[],resto=[];tutti.forEach(function(e){var g=serataDi(e);if(g)ser.push(Object.assign({},e,{genere:g,tipo:""}));else resto.push(e)});
+var club=resto.filter(isClub),spet=resto.filter(function(e){return !isClub(e)});
+M=R._sk={ev:R.eventi,se:R.serate,s:normalizza("s",spet,citta),k:normalizza("k",club,citta),z:normalizza("z",ser,citta)}}
+SEZ.forEach(function(s){d[s.k]=s.k==="s"||s.k==="k"||s.k==="z"?M[s.k].slice():normalizza(s.k,R[s.k]||[],citta)});
+if(SV&&citta===stato.citta)d.z.unshift(SV);
 D[citta]=d;
 }
 function sezioniSubito(){var p={k:1,s:1};p[stato.sez]=1;
-var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimvcp]-/.test(a))p[a[0]]=1;return p}
+var a=(new URLSearchParams(location.search).get("apri")||"").trim();if(/^[skimvcpz]-/.test(a))p[a[0]==="z"?"k":a[0]]=1;return p}
 function leggiSez(cart,v,s,R,f){return carica(conImpronta(cart,f||s.file,v)).then(function(){var o=window[s.dato];R[s.k]=(o&&o[s.lista])||[];window[s.dato]=null})}
 function prepara(citta){   // i «Serate e club» che stanno fra gli spettacoli vanno nei Clubs
 if(D[citta])return Promise.resolve();
 var cart=CITTA.find(function(c){return c[0]===citta})[1];
 return Promise.all([versioni(cart),guideVicine()]).then(function(x){var v=x[0],R={},pr=sezioniSubito();
 var leggera=LEGGERA(citta)&&!!v.conteggi;   // 12/12/2026: pagina Italia, alcuni file arrivano solo quando servono
-if(leggera&&stato.sez!=="k"&&!/^k-/.test(new URLSearchParams(location.search).get("apri")||""))delete pr.k;   // i club solo se si guardano
-var subito=SEZ.filter(function(s){return pr[s.k]}),dopo=SEZ.filter(function(s){return !pr[s.k]&&!(leggera&&DIFFERIBILI[s.k])});
+if(leggera&&stato.sez!=="k"&&stato.sez!=="z"&&!/^[kz]-/.test(new URLSearchParams(location.search).get("apri")||""))delete pr.k;   // i club solo se si guardano
+var subito=SEZ.filter(function(s){return s.file&&pr[s.k]}),dopo=SEZ.filter(function(s){return s.file&&!pr[s.k]&&!(leggera&&DIFFERIBILI[s.k])});
 SEZ.forEach(function(s){R[s.k]=[]});
 var cont=leggera?carica(conImpronta(cart,"conteggi.js",v)).then(function(){CONT[citta]=window.ACH_CONTEGGI||null;window.ACH_CONTEGGI=null}).catch(function(){}):null;
 return Promise.all(subito.map(function(s){return leggiSez(cart,v,s,R,s.k==="s"?"eventi-presto.js":null)}).concat(cont?[cont]:[])).then(function(){
@@ -1045,11 +1057,11 @@ if(!Object.keys(d).some(function(q){return q!=="inCorso"&&d[q]}))return (ATTESA[
 function bisogni(){   // che cosa serve per quello che si sta guardando
 var c=stato.citta,d=DIFF[c];if(!d)return;
 if(stato.q||nFiltri()||/^(mappa|luoghi|luogo|cerca|salvati)$/.test(stato.vista))return serve(c,null);
-var q=[];if(DIFFERIBILI[stato.sez])q.push(stato.sez);
-if((stato.sez==="s"||stato.sez==="k")&&!/^(incorso|oggi|domani|weekend|sette|tutto)$/.test(stato.quando))q.push("resto");   // «Tutto»: il resto arriva in fondo all'elenco
+var q=[];if(DIFFERIBILI[stato.sez])q.push(stato.sez);if(stato.sez==="z"&&d.k)q.push("k");   // le Serate vengono da spettacoli e club
+if((stato.sez==="s"||stato.sez==="k"||stato.sez==="z")&&!/^(incorso|oggi|domani|weekend|sette|tutto)$/.test(stato.quando))q.push("resto");   // «Tutto»: il resto arriva in fondo all'elenco
 if(q.length)serve(c,q)}
 function numTesta(l){   // 17/12/2026 (prova_filtri_sezioni): in Tutta Italia con «Tutto» o un mese gli spettacoli oltre i
-var n=(stato.sez==="s"||stato.sez==="k")?daConteggi(stato.sez):null;return n&&n>l.length?n:l.length}
+var n=(stato.sez==="s"||stato.sez==="k"||stato.sez==="z")?daConteggi(stato.sez):null;return n&&n>l.length?n:l.length}
 function daConteggi(k){   // numero di una sezione dai conteggi, finché i suoi dati non sono arrivati tutti
 var C=CONT[stato.citta];if(!C||COMPLETO[stato.citta]||!C[k]||stato.quando==="incorso"||(k===stato.sez&&(nFiltri()||stato.q)))return null;
 var q=k==="m"&&k!==stato.sez&&!QUANDO_M[stato.quando]?"tutto":stato.quando;
@@ -1084,11 +1096,11 @@ var CORTO={"Pop e altra musica":"Pop","Serate e club":"Club","Disegno, grafica e
 "Cinema e spettacolo":"Cinema","Scienza e tecnica":"Scienza","Storia e archeologia":"Storia","Design e moda":"Design","Esperienze immersive":"Immersive",
 "Incontri e conferenze":"Conferenze","Visite guidate":"Visite","Altri sport":"Altri","Concerto di musica classica":"Concerto","Concerto jazz":"Concerto",
 "Concerto rock":"Concerto","Comico":"Comicità","Fantastico":"Fantasy","Giallo":"Poliziesco","Altri film":"Altri","Ingresso gratuito":"Gratis","Lingua originale":"Originale"};
-function ULT(v){return /^(Altri|Altro|Serate)$/.test(v)?1:0}   // «Altri» sempre in fondo
+function ULT(v){return /^(Altri|Altro|Club)$/.test(v)?1:0}   // «Altri» sempre in fondo
 function corto(v){return Array.isArray(v)?v.map(corto):(typeof v==="string"&&CORTO[v])||v}
 function accorcia(l){l.forEach(function(x){x.genere=corto(x.genere);x.tipo=corto(x.tipo);if(x.generiFilm)x.generiFilm=corto(x.generiFilm);
 for(var k in x.f)x.f[k]=corto(x.f[k])});return l}
-function genereClub(e){var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||"");for(var i=0;i<GCLUB.length;i++)if(GCLUB[i][0].test(s))return GCLUB[i][1];return "Serate"}
+function genereClub(e){var s=(e.artista||"")+" "+(e.descrizione||"")+" "+(e.tipo||"");for(var i=0;i<GCLUB.length;i++)if(GCLUB[i][0].test(s))return GCLUB[i][1];return "Club"}
 function dispDi(e){var s=pianoT((e.disp||"")+" "+(e.disp_nota||""));
 if(/esaur|sold/.test(s))return "Esaurito";if(/ultimi/.test(s))return "Ultimi posti";if(/gratu|libero/.test(s))return "Ingresso gratuito";
 if(/disponib/.test(s))return "Biglietti disponibili";if(/€|eur/.test(s))return "A pagamento";return ""}
@@ -1113,7 +1125,7 @@ descr:f.descrizione||"",link:f.biglietti||f.scheda||s.sito||s.fonte||"",nota:vo?
 f:{genereFilm:gf.length?gf:["Altri film"],sala:s.tipo||"Sala",dove:s.citta||citta,luogo:s.nome,lingua:vo?"Lingua originale":"Italiano"}})})});
 else raw.forEach(function(e0){var dt=e0.date&&typeof e0.date==="object"?Object.keys(e0.date).sort():[];
 (dt.length?dt.map(function(g){return Object.assign({},e0,{data:g,fino:g,ora:e0.date[g]||e0.ora})}):[e0]).forEach(function(e){
-var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Serate"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,indirizzo:e.indirizzo||"",
+var dp=dispDi(e);if(k==="k"){var gc=genereClub(e);e=Object.assign({},e,{genere:gc==="Club"&&e.genere!=="Serate e club"?"Live":gc})}l.push({id:e.id,sez:k,inizio:e.data,fine:e.fino||e.data,ora:e.ora||"",titolo:e.artista,luogo:e.luogo,citta:e.citta||citta,indirizzo:e.indirizzo||"",
 genere:e.genere||e.tipo||"",tipo:e.tipo||"",rassegna:e.rassegna||"",descr:e.descrizione||"",link:e.biglietti||e.fonte||"",haBigl:!!e.biglietti,scheda:e._scheda||"",bigliettiTipo:e.biglietti_tipo||"",sitoLuogo:e.sito_luogo||"",
 nota:e.disp_nota||dp,disp:dp,gratis:dp==="Ingresso gratuito",
 f:{genere:e.genere||e.tipo||"Altro",dove:e.citta||citta,tipoLuogo:tipoLuogo(e.luogo,k),luogo:e.luogo,tipo:e.tipo||"",rassegna:e.rassegna||"",disp:dp,ingresso:dp==="Ingresso gratuito"?"Ingresso gratuito":(dp?"A pagamento":"")}})})});
@@ -1192,6 +1204,7 @@ var QUANDO_C={oggi:"Oggi",weekend:"Weekend",sette:"7 giorni"};
 function quandoDi(){return stato.sez==="m"?QUANDO_M:stato.sez==="c"?QUANDO_C:QUANDO}
 var GRUPPI={s:[["genere","Genere"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Teatro o locale"],["tipo","Tipo"],["rassegna","Rassegna"],["disp","Disponibilità"]],
 k:[["genere","Genere"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
+z:[["genere","Tipo di serata"],["dove","Dove"],["luogo","Locale"],["disp","Disponibilità"]],
 m:[["genere","Categoria"],["dove","Dove"],["tipoLuogo","Tipo di sede"],["luogo","Museo o sede"],["ingresso","Ingresso"]],
 i:[["genere","Tipo"],["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
 v:[["dove","Dove"],["tipoLuogo","Tipo di luogo"],["luogo","Luogo"],["ingresso","Ingresso"]],
@@ -1226,7 +1239,7 @@ return l.filter(function(x){return passa(x)}).sort(function(a,b){if(a.id==="sv"|
 function nFiltri(){var n=0;for(var c in stato.f)n+=stato.f[c].length;return n}
 function nFilm(l){var f={};l.forEach(function(x){f[pianoT(x.titolo)]=1});return Object.keys(f).length}
 function nSale(l){var f={};l.forEach(function(x){f[x.luogo]=1});return Object.keys(f).length}
-var ICS={k:'<path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+var ICS={z:'<path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v6M9 21h6"/>',k:'<path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
 s:'<path d="M4 5h16v5a3 3 0 0 0 0 4v5H4v-5a3 3 0 0 0 0-4z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/>',
 i:'<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>',
 m:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/>',
@@ -1235,7 +1248,9 @@ c:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9
 p:'<circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/><path d="M12 3v4M21 10l-5 0M16.5 20l-2-5M7.5 20l2-5M3 10h5"/>'};
 function disegnaSezioni(){
 var el=document.getElementById("sezioni");el.innerHTML="";
-SEZ.forEach(function(s){var b=document.createElement("button");b.setAttribute("role","tab");b.className=s.k===stato.sez?"on":"";
+SEZ.forEach(function(s){
+if(s.k==="z"&&stato.sez!=="z"&&!((D[stato.citta]||{}).z||[]).length&&!(CONT[stato.citta]&&(CONT[stato.citta].z||[]).length))return;
+var b=document.createElement("button");b.setAttribute("role","tab");b.className=s.k===stato.sez?"on":"";
 var l=elenco(s.k),nc=daConteggi(s.k),n=nc!=null?nc:s.k==="c"?nFilm(l):l.length;b.innerHTML='<span class="ic"><svg viewBox="0 0 24 24">'+ICS[s.k]+"</svg>"+(n?"<small>"+(n>999?"999+":n)+"</small>":"")+"</span><span>"+s.nome+"</span>";
 b.onclick=function(){stato.sez=s.k;stato.f={};ricorda();if(stato.vista!=="mappa"&&stato.vista!=="luoghi")stato.vista="elenco";tutto()};el.appendChild(b)});
 }
@@ -1831,6 +1846,7 @@ I.oninput=cerca;cerca();caricaDove().then(function(){if(document.getElementById(
 }
 function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista||(stato.vista==="luogo"&&b.dataset.v==="luoghi"))})}
 function tutto(){
+if(stato.sez==="z"&&!SV&&D[stato.citta]&&(COMPLETO[stato.citta]||!LEGGERA(stato.citta))&&!(D[stato.citta].z||[]).length)stato.sez="s";
 bisogni();
 compatta(false);scEl=null;
 document.getElementById("cittab").textContent=stato.citta+" ▾";tondiniGuide();
@@ -1922,7 +1938,7 @@ if(lab==="biglietti")track(sz+"/clic-biglietti/"+domBigl(a)+"/"+tit.trim().slice
 var SV=null;
 if(Q.get("sv")==="1"&&(Q.get("n")||"").trim()){
 var la=parseFloat(Q.get("lat")),lo=parseFloat(Q.get("lon")),si=(Q.get("s")||"").trim();
-SV={id:"sv",sez:"k",inizio:oggi,fine:oggi,ora:"",titolo:"Happy hour o serata: qui la vostra",luogo:Q.get("n").trim().slice(0,80),citta:(Q.get("c")||"").trim().slice(0,60)||stato.citta,
+SV={id:"sv",sez:"z",inizio:oggi,fine:oggi,ora:"",titolo:"Happy hour o serata: qui la vostra",luogo:Q.get("n").trim().slice(0,80),citta:(Q.get("c")||"").trim().slice(0,60)||stato.citta,
 genere:"Serate speciali",tipo:"",rassegna:"",descr:"Aperitivo, degustazione, cena, musica, serata a tema: quella che organizzate già, con giorno, orario e prezzo scelti da voi.",
 link:/^https:/.test(si)?si:"",sitoLuogo:/^https?:/.test(si)?si:"",nota:"",disp:"",gratis:false,scheda:"",f:{genere:"Serate speciali"},
 _lat:isFinite(la)&&la>35&&la<48?la:null,_lon:isFinite(lo)&&lo>6&&lo<19?lo:null};
@@ -1933,7 +1949,7 @@ document.body.prepend(avv);
 contaSalvati();
 prepara(stato.citta).then(function(){return new Promise(function(ok){setTimeout(ok,0)})}).then(function(){
 mappaConCalma();   // la carta arriva con calma, dopo il primo disegno
-if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
+if(SV){stato.sez="z";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
 var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");
 function ceLuogo(){var c=D[stato.citta];return SEZ.some(function(s){return (c[s.k]||[]).some(function(x){return x.luogo===lq})})}
 if(lq){if(/^[skimvcp]$/.test(mq||""))stato.sez=mq;

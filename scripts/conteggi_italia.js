@@ -34,7 +34,7 @@ function pezzo(nome) {
 }
 
 const NOMI = ["pianoT", "norm", "ltS", "BALLO", "BALLO2", "SPET_T", "isClub", "vkey", "VISITA_SP", "GCLUB", "CORTO",
-  "ULT", "corto", "accorcia", "genereClub", "dispDi", "tipoLuogo", "chiaveSala", "unisciSale", "normalizza"];
+  "ULT", "corto", "accorcia", "genereClub", "SERATA_T", "SERATA_D", "serataDi", "dispDi", "tipoLuogo", "chiaveSala", "unisciSale", "normalizza"];
 function oggiRoma() { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(new Date()) }
 
 function leggiJs(f, campo) {
@@ -55,7 +55,10 @@ function conta(cart, oggi) {
   const doppio = e => { const v = ctx.vkey(e.luogo); return (gia[e.data] || []).some(k => k === v || (k.length >= 4 && v.length >= 4 && (k.indexOf(v) === 0 || v.indexOf(k) === 0))) };
   let tutti = ev0.concat(leggiJs(path.join(cart, "serate.js"), "serate").filter(e => e && ISO.test(e.data || "") && e.artista && e.luogo && !doppio(e)));
   tutti = tutti.filter(e => !ctx.VISITA_SP.test(e.artista || ""));
-  const club = tutti.filter(e => ctx.isClub(e)), spet = tutti.filter(e => !ctx.isClub(e));
+  // 18/12/2026: le Serate (tornei, karaoke, quiz, degustazioni, cene a tema e con delitto) escono da spettacoli e club
+  const ser = [], resto = [];
+  tutti.forEach(e => { const g = ctx.serataDi(e); if (g) ser.push(Object.assign({}, e, { genere: g, tipo: "" })); else resto.push(e) });
+  const club = resto.filter(e => ctx.isClub(e)), spet = resto.filter(e => !ctx.isClub(e));
   const coppie = l => { const m = {}; l.forEach(x => { const k = x.inizio + "|" + x.fine; m[k] = (m[k] || 0) + 1 }); return Object.keys(m).sort().map(k => k.split("|").concat([m[k]])) };
   const film = {};
   ctx.normalizza("c", leggiJs(path.join(cart, "cinema.js"), "sale"), "Italia").forEach(x => {
@@ -69,6 +72,7 @@ function conta(cart, oggi) {
     aggiornato: oggi,
     s: coppie(ctx.normalizza("s", spet, "Italia")),
     k: coppie(ctx.normalizza("k", club, "Italia")),
+    z: coppie(ctx.normalizza("z", ser, "Italia")),
     v: coppie(ctx.normalizza("v", leggiJs(path.join(cart, "visite.js"), "visite"), "Italia")),
     m: coppie(ctx.normalizza("m", leggiJs(path.join(cart, "mostre.js"), "mostre"), "Italia")),
     p: coppie(ctx.normalizza("p", leggiJs(path.join(cart, "sport.js"), "eventi"), "Italia")),
