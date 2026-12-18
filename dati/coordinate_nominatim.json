@@ -20866,7 +20866,9 @@
 "Via A. Ceccano 11, Caserta": "2026-12-17",
 "Via Santa Maria delle Selve 17, Biassono": "2026-12-17",
 "Via Rampari di Belfiore 167, Ferrara": "2026-12-17",
-"Piazza della Libertà 1, Bertinoro": "2026-12-17"
+"Piazza della Libertà 1, Bertinoro": "2026-12-17",
+"Via Salvatore Rebecchini 3, Roma": "2026-12-18",
+"S2|Via Salvatore Rebecchini|3|Roma": "2026-12-18"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -150102,5 +150104,28 @@
 "city": "Grottammare"
 }
 }
-]
+],
+"Via Salvatore Rebecchini 3, Roma": [],
+"P|Via Salvatore Rebecchini 3, Roma": [
+{
+"lat": 41.815153,
+"lon": 12.41132,
+"tipo": "cinema",
+"nome": "The Space Cinema",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"Via Salvatore Rebecchini, Roma": [
+{
+"lat": 41.8140122,
+"lon": 12.4064732,
+"tipo": "archaeological_site",
+"nome": "Villa di via della Magliana",
+"classe": "historic",
+"comune": "Roma"
+}
+],
+"S2|Via Salvatore Rebecchini|3|Roma": []
 }
