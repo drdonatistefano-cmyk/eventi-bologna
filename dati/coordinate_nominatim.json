@@ -20869,7 +20869,9 @@
 "Piazza della Libertà 1, Bertinoro": "2026-12-17",
 "Via Salvatore Rebecchini 3, Roma": "2026-12-18",
 "S2|Via Salvatore Rebecchini|3|Roma": "2026-12-18",
-"Via Vallassina 30, Arosio": "2026-12-18"
+"Via Vallassina 30, Arosio": "2026-12-18",
+"Via dell'Incoronata 8, Valmadrera": "2026-12-18",
+"Via dell'Incoronata, Valmadrera": "2026-12-18"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -150148,6 +150150,252 @@
 "classe": "shop",
 "comune": "Arosio",
 "fonte": "photon"
+}
+],
+"Piazza Municipio 4, Vercelli": [
+{
+"lat": 45.4820051,
+"lon": 8.2684953,
+"tipo": "townhall",
+"nome": "Municipio di Buronzo",
+"classe": "amenity",
+"comune": "Buronzo"
+}
+],
+"Piazza Municipio, Vercelli": [
+{
+"lat": 45.2357823,
+"lon": 8.0115388,
+"tipo": "square",
+"nome": "Piazza Municipio",
+"classe": "place",
+"comune": "Saluggia"
+},
+{
+"lat": 45.4819553,
+"lon": 8.2681605,
+"tipo": "residential",
+"nome": "Piazza Municipio",
+"classe": "highway",
+"comune": "Buronzo"
+},
+{
+"lat": 45.2359124,
+"lon": 8.0118308,
+"tipo": "tertiary",
+"nome": "Piazza Municipio",
+"classe": "highway",
+"comune": "Saluggia"
+}
+],
+"S2|Piazza Municipio|4|Vercelli": [
+{
+"lat": 45.4820051,
+"lon": 8.2684953,
+"classe": "amenity",
+"nome": "Municipio di Buronzo",
+"comuni": {
+"village": "Buronzo"
+}
+}
+],
+"Via Emilio Alessandrini 4, Galbiate": [
+{
+"lat": 45.8145293,
+"lon": 9.3771753,
+"tipo": "residential",
+"nome": "Via Emilio Alessandrini",
+"classe": "highway",
+"comune": "Bartesate"
+},
+{
+"lat": 45.8141372,
+"lon": 9.3765751,
+"tipo": "service",
+"nome": "Via Emilio Alessandrini",
+"classe": "highway",
+"comune": "Bartesate"
+}
+],
+"Via Emilio Alessandrini, Galbiate": [
+{
+"lat": 45.8145293,
+"lon": 9.3771753,
+"tipo": "residential",
+"nome": "Via Emilio Alessandrini",
+"classe": "highway",
+"comune": "Bartesate"
+},
+{
+"lat": 45.8141372,
+"lon": 9.3765751,
+"tipo": "service",
+"nome": "Via Emilio Alessandrini",
+"classe": "highway",
+"comune": "Bartesate"
+}
+],
+"S2|Via Emilio Alessandrini|4|Galbiate": [
+{
+"lat": 45.8145293,
+"lon": 9.3771753,
+"classe": "highway",
+"nome": "Via Emilio Alessandrini",
+"comuni": {
+"hamlet": "Taccolino",
+"village": "Bartesate"
+}
+},
+{
+"lat": 45.8141372,
+"lon": 9.3765751,
+"classe": "highway",
+"nome": "Via Emilio Alessandrini",
+"comuni": {
+"hamlet": "Taccolino",
+"village": "Bartesate"
+}
+}
+],
+"Via dell'Incoronata 8, Valmadrera": [],
+"P|Via dell'Incoronata 8, Valmadrera": [
+{
+"lat": 40.8128889,
+"lon": 14.804227,
+"tipo": "place_of_worship",
+"nome": "santuario dell'incoronata",
+"classe": "amenity",
+"comune": "Torchiati",
+"fonte": "photon"
+},
+{
+"lat": 41.4226032,
+"lon": 15.0391146,
+"tipo": "place_of_worship",
+"nome": "Cappella dell'Incoronata",
+"classe": "amenity",
+"comune": "San Bartolomeo in Galdo",
+"fonte": "photon"
+},
+{
+"lat": 40.6954601,
+"lon": 14.7110878,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria Incoronata dell'Olmo",
+"classe": "amenity",
+"comune": "Cava de' Tirreni",
+"fonte": "photon"
+}
+],
+"Via dell'Incoronata, Valmadrera": [],
+"P|Via dell'Incoronata, Valmadrera": [
+{
+"lat": 45.8468912,
+"lon": 9.3590214,
+"tipo": "residential",
+"nome": "Via Incoronata",
+"classe": "highway",
+"comune": "Valmadrera",
+"fonte": "photon"
+},
+{
+"lat": 45.5641299,
+"lon": 9.7621017,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santa Maria dell'Incoronata",
+"classe": "amenity",
+"comune": "Martinengo",
+"fonte": "photon"
+},
+{
+"lat": 45.3148239,
+"lon": 9.5017195,
+"tipo": "museum",
+"nome": "Museo dell'Incoronata",
+"classe": "tourism",
+"comune": "Lodi",
+"fonte": "photon"
+}
+],
+"Piazza Gabriele Pepe, Campobasso": [
+{
+"lat": 41.5604132,
+"lon": 14.6600359,
+"tipo": "pedestrian",
+"nome": "Piazza Gabriele Pepe",
+"classe": "highway",
+"comune": "Campobasso"
+},
+{
+"lat": 41.5596582,
+"lon": 14.6600391,
+"tipo": "tertiary",
+"nome": "Piazza Gabriele Pepe",
+"classe": "highway",
+"comune": "Campobasso"
+},
+{
+"lat": 41.5595457,
+"lon": 14.6596501,
+"tipo": "residential",
+"nome": "Piazza Gabriele Pepe",
+"classe": "highway",
+"comune": "Campobasso"
+}
+],
+"Via Vincenzo Bellini, Caltanissetta": [
+{
+"lat": 37.0638363,
+"lon": 14.2509288,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Gela"
+},
+{
+"lat": 37.2812646,
+"lon": 14.0835757,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Riesi"
+},
+{
+"lat": 37.1930497,
+"lon": 14.1808785,
+"tipo": "residential",
+"nome": "Via Vincenzo Bellini",
+"classe": "highway",
+"comune": "Butera"
+}
+],
+"S2|Via Vincenzo Bellini||Caltanissetta": [
+{
+"lat": 37.0638363,
+"lon": 14.2509288,
+"classe": "highway",
+"nome": "Via Vincenzo Bellini",
+"comuni": {
+"town": "Gela"
+}
+},
+{
+"lat": 37.2812646,
+"lon": 14.0835757,
+"classe": "highway",
+"nome": "Via Vincenzo Bellini",
+"comuni": {
+"town": "Riesi"
+}
+},
+{
+"lat": 37.1930497,
+"lon": 14.1808785,
+"classe": "highway",
+"nome": "Via Vincenzo Bellini",
+"comuni": {
+"village": "Butera"
+}
 }
 ]
 }
