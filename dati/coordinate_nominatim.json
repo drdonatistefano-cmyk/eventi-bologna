@@ -20873,7 +20873,9 @@
 "Via dell'Incoronata 8, Valmadrera": "2026-12-18",
 "Via dell'Incoronata, Valmadrera": "2026-12-18",
 "Controsenso Club, Forlì": "2026-12-18",
-"Cinema Arena Eliseo, Forlì": "2026-12-18"
+"Cinema Arena Eliseo, Forlì": "2026-12-18",
+"Cinema Astra d'essai, Parma": "2026-12-18",
+"Cinema D'Azeglio D'Essai, Parma": "2026-12-18"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -150783,6 +150785,107 @@
 "nome": "Cinema Teatro Verdi",
 "classe": "amenity",
 "comune": "Forlimpopoli"
+}
+],
+"Teatro Regio, Parma": [
+{
+"lat": 44.8032338,
+"lon": 10.3268079,
+"tipo": "theatre",
+"nome": "Teatro Regio",
+"classe": "amenity",
+"comune": "Parma"
+},
+{
+"lat": 44.8037404,
+"lon": 10.3277704,
+"tipo": "bus_stop",
+"nome": "Teatro Regio",
+"classe": "highway",
+"comune": "Parma"
+}
+],
+"Campus Industry, Parma": [
+{
+"lat": 44.7664981,
+"lon": 10.3267947,
+"tipo": "nightclub",
+"nome": "Campus Music Industry",
+"classe": "amenity",
+"comune": "Parma"
+}
+],
+"Teatro al Parco, Parma": [
+{
+"lat": 44.8075993,
+"lon": 10.3185069,
+"tipo": "theatre",
+"nome": "Teatro al Parco",
+"classe": "amenity",
+"comune": "Parma"
+}
+],
+"Teatro Due, Parma": [
+{
+"lat": 44.7964535,
+"lon": 10.3252438,
+"tipo": "theatre",
+"nome": "Teatro Due",
+"classe": "amenity",
+"comune": "Parma"
+}
+],
+"Cinema Astra d'essai, Parma": [],
+"P|Cinema Astra d'essai, Parma": [
+{
+"lat": 44.7773741,
+"lon": 10.3136542,
+"tipo": "cinema",
+"nome": "Cinema Edison d'essai",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+}
+],
+"W|Cinema Astra d'essai|Parma": [],
+"Cinema D'Azeglio D'Essai, Parma": [],
+"P|Cinema D'Azeglio D'Essai, Parma": [
+{
+"lat": 44.8033325,
+"lon": 10.3205244,
+"tipo": "cinema",
+"nome": "Cinema D'Azeglio",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+},
+{
+"lat": 44.7773741,
+"lon": 10.3136542,
+"tipo": "cinema",
+"nome": "Cinema Edison d'essai",
+"classe": "amenity",
+"comune": "Parma",
+"fonte": "photon"
+},
+{
+"lat": 44.8033838,
+"lon": 10.3192351,
+"tipo": "government",
+"nome": "Videoteca Comunale - Centro Cinema",
+"classe": "office",
+"comune": "Parma",
+"fonte": "photon"
+}
+],
+"Cinema Grand'Italia, Traversetolo": [
+{
+"lat": 44.6384106,
+"lon": 10.3816362,
+"tipo": "cinema",
+"nome": "Grand'Italia",
+"classe": "amenity",
+"comune": "Traversetolo"
 }
 ]
 }
