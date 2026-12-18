@@ -1931,7 +1931,7 @@ avv.textContent="Anteprima per "+SV.luogo+": così apparirebbe una vostra serata
 document.body.prepend(avv);
 }
 contaSalvati();
-prepara(stato.citta).then(function(){
+prepara(stato.citta).then(function(){return new Promise(function(ok){setTimeout(ok,0)})}).then(function(){
 mappaConCalma();   // la carta arriva con calma, dopo il primo disegno
 if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
 var cq=(Q.get("cerca")||"").trim(),lq=(Q.get("luogo")||"").trim(),mq=Q.get("modo");

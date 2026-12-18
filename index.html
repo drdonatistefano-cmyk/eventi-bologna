@@ -1931,8 +1931,6 @@ avv.textContent="Anteprima per "+SV.luogo+": così apparirebbe una vostra serata
 document.body.prepend(avv);
 }
 contaSalvati();
-/* 18/12/2026 (Cobra, indice di efficienza: «blocco» giallo all'apertura): una pausa fra la preparazione dei dati e il primo
-   disegno, così non sono un solo compito lungo. Stesso risultato. */
 prepara(stato.citta).then(function(){return new Promise(function(ok){setTimeout(ok,0)})}).then(function(){
 mappaConCalma();   // la carta arriva con calma, dopo il primo disegno
 if(SV){stato.sez="k";stato.quando="oggi";stato.f={}}   // la serata d'anteprima la mette costruisci() in cima ai Clubs
