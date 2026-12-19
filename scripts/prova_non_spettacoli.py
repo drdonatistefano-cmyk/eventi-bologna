@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prova: negli Spettacoli non entrano mostre, mercatini, laboratori e visite guidate.
+"""Prova: negli Spettacoli non restano mostre, mercatini, laboratori e visite guidate: mostre in Mostre, visite in Visite guidate.
 
 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»): in Tutta Italia, Spettacoli, c'erano mostre e mercatini segnati
 «Pop · Concerto» (Eppen di Bergamo, zero.eu, Visit Pistoia…) e una descrizione fatta di nomi di icone (Club Modà).
@@ -35,10 +35,40 @@ atteso("descrizione di icone", RA.sporca("clock-o facebook-square phone location
 atteso("descrizione vera", RA.sporca("La voce dei CCCP e dei CSI, in un concerto in basilica."), False)
 
 src = open(os.path.join(R, "scripts", "eventi_auto.py"), encoding="utf-8").read()
-atteso("il giro automatico toglie i non spettacoli", "fuori_spettacoli(" in src, True)
+atteso("il giro automatico smista i non spettacoli", "tipo_non_spettacolo(" in src and "come_mostra(" in src and 'e["sezione"] = "v"' in src, True)
+atteso("tipo: mostra", RA.tipo_non_spettacolo("Segno e colore", "La mostra «segno e colore» riunisce"), "mostra")
+atteso("tipo: visita", RA.tipo_non_spettacolo("Musica da vedere", "propone una visita guidata alle collezioni"), "visita")
+atteso("tipo: altro", RA.tipo_non_spettacolo("Rail Market", ""), "altro")
+atteso("come_mostra", {k: RA.come_mostra({"artista": "Acque fragili", "luogo": "Moon Gallery", "citta": "Pistoia", "data": "2026-12-19", "fino": "2027-03-23",
+       "descrizione": "Una mostra fotografica"}, [(r"fotograf", "Fotografia")])[k] for k in ("titolo", "sede", "inizio", "fine", "categoria")},
+       {"titolo": "Acque fragili", "sede": "Moon Gallery", "inizio": "2026-12-19", "fine": "2027-03-23", "categoria": "Fotografia"})
+pag = open(os.path.join(R, "scorri", "index.html"), encoding="utf-8").read()
+atteso("la pagina toglie le visite segnate dagli Spettacoli", 'e.sezione!=="v"' in pag, True)
+vs = open(os.path.join(R, "scripts", "visite.py"), encoding="utf-8").read()
+atteso("visite.py prende le visite segnate", '"sezione") if e.get(k)}' in vs and 'v.get("sezione") == "v"' in vs, True)
+ag = open(os.path.join(R, "scripts", "aggiorna.py"), encoding="utf-8").read()
+atteso("aggiorna.py tiene il campo sezione", '"sezione"]' in ag, True)
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
 ep = [x for x in L.get("bg", []) if "Eppen" in x.get("nome", "")]
 atteso("Eppen: solo musica e spettacoli", bool(ep) and "musica|spettacoli" in ep[0].get("link", ""), True)
+
+# Incontri (19/12/2026): mostre e visite fuori, incontri veri dentro
+atteso("incontro: mostra", RA.tipo_non_incontro("Cleopatra: The Truth", "è una mostra immersiva dove storia e tecnologia si incontrano"), "mostra")
+atteso("incontro: visita", RA.tipo_non_incontro("Musica da vedere", "propone una visita guidata alle collezioni"), "visita")
+atteso("incontro: resta", RA.tipo_non_incontro("Public Program «Allenare lo sguardo»", "ciclo di incontri. Con la mostra"), "")
+atteso("incontro: presentazione", RA.tipo_non_incontro("Presentazione del libro X", "in mostra le illustrazioni"), "")
+atteso("doppione di mostra (Klimt al Muvec)", RA.mostra_gia({"titolo": "Klimt, Schiele, Kokoschka e il corpo nell’arte contemporanea", "sede": "Muvec"},
+       [{"titolo": "Klimt, Schiele e Kokoschka: il corpo diventa protagonista nella nuova mostra del MUVEC", "sede": "MUVEC – Casa delle Contemporaneità"}]), True)
+ia = open(os.path.join(R, "scripts", "incontri_auto.py"), encoding="utf-8").read()
+atteso("incontri_auto smista mostre e visite", "tipo_non_incontro(" in ia and "mostra_gia(" in ia, True)
+atteso("il giro degli incontri salva le mostre", "*/mostre.js" in open(os.path.join(R, ".github", "workflows", "incontri.yml"), encoding="utf-8").read(), True)
+for f in [f for f in subprocess.check_output(["git", "ls-files", "*incontri.js"], cwd=R).decode().split() if not f.startswith("italia/")]:
+    p = os.path.join(R, f)
+    if not os.path.exists(p): continue
+    t2 = open(p, encoding="utf-8").read(); d2 = json.loads(t2[t2.index("=") + 1:].strip().rstrip(";"))
+    for e in d2.get("incontri", []):
+        k = RA.tipo_non_incontro(e.get("artista", ""), e.get("descrizione", ""))
+        if k: err.append(f"{f}: «{e.get('artista')}» è {k}, non un incontro")
 
 # i file pubblicati delle province
 fs = [f for f in subprocess.check_output(["git", "ls-files", "*eventi.js"], cwd=R).decode().split() if not f.startswith("italia/")]
@@ -51,8 +81,9 @@ for f in fs:
     d = json.loads(t[len("window.EVENTI_DATA="):].rstrip().rstrip(";"))
     for e in d["eventi"]:
         n += 1
-        if RA.fuori_spettacoli(e.get("artista", ""), e.get("descrizione", "")):
-            err.append(f"{f}: «{e.get('artista')}» non è uno spettacolo")
+        k = RA.tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
+        if k and not (k == "visita" and e.get("sezione") == "v"):
+            err.append(f"{f}: «{e.get('artista')}» è {k}, non uno spettacolo")
         if "clock-o" in (e.get("descrizione") or ""):
             err.append(f"{f}: «{e.get('artista')}» ha una descrizione di icone")
 

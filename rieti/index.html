@@ -1005,7 +1005,7 @@ ev0.forEach(function(e){var q=sigScheda(citta,e.id);if(q&&(e.fino||e.data)>=MARG
 var gia={};ev0.forEach(function(e){(gia[e.data]=gia[e.data]||[]).push(vkey(e.luogo))});
 function doppio(e){var v=vkey(e.luogo);return (gia[e.data]||[]).some(function(k){return k===v||(k.length>=4&&v.length>=4&&(k.indexOf(v)===0||v.indexOf(k)===0))})}
 var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!doppio(e)}));
-tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")});
+tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")&&e.sezione!=="v"});   // 19/12/2026: «sezione»:"v" = visita guidata riconosciuta dal giro (regole_auto.tipo_non_spettacolo)
 var ser=[],resto=[];tutti.forEach(function(e){var g=serataDi(e);if(g)ser.push(Object.assign({},e,{genere:g,tipo:""}));else resto.push(e)});
 var club=resto.filter(isClub),spet=resto.filter(function(e){return !isClub(e)});
 M=R._sk={ev:R.eventi,se:R.serate,s:normalizza("s",spet,citta),k:normalizza("k",club,citta),z:normalizza("z",ser,citta)}}

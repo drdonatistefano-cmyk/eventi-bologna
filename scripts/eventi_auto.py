@@ -388,11 +388,7 @@ def data_it(s):
     m = re.match(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", s.strip())
     return f"{int(m.group(3)):04d}-{MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m and m.group(2).lower() in MESI else ""
 
-CAT = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant|colosso|costantino|imperator", "Storia e archeologia"),
-       (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
-       (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
-       (r"contemporane|installazion|video", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
+CAT = RA.CAT_MOSTRE   # 19/12/2026: spostata in regole_auto (la usano anche gli Incontri)
 
 
 
@@ -1019,14 +1015,27 @@ try:
     R["aggiunti"] += [f"spettacolo {x['data']} {x.get('artista', '')} – {x.get('luogo', '')} (cartelloni, TicketOne)" for x in DAI_CARTELLONI]
 except Exception as ex: R["errori"].append(f"cartelloni pronti: {type(ex).__name__}: {ex}")
 
-# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»): mostre, mercatini, laboratori e visite guidate non sono spettacoli
+# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»; «sì, sposta mostre e visite… fai in modo che non accada più»):
+# una scheda delle agende miste che non è uno spettacolo va nella sua sezione: mostra → Mostre (se non c'è già), visita guidata →
+# resta qui con «sezione»: "v" (la pagina la toglie dagli Spettacoli, scripts/visite.py la mette nelle Visite), mercatini e
+# laboratori fuori. Regola in regole_auto.tipo_non_spettacolo (prova_non_spettacoli.py).
 try:
-    import regole_auto as _RAf
-    _via = [e for e in ev if _RAf.fuori_spettacoli(e.get("artista", ""), e.get("descrizione", ""))]
-    if _via:
-        ev[:] = [e for e in ev if not any(e is x for x in _via)]
-        R["non_spettacoli_tolti"] = [f"{x.get('data', '')} {x.get('artista', '')} – {x.get('luogo', '')}" for x in _via]
-except Exception as ex: R["errori"].append(f"fuori_spettacoli: {type(ex).__name__}: {ex}")
+    _spostate = {"mostra": [], "visita": [], "altro": []}
+    _tieni = []
+    for e in ev:
+        k = RA.tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
+        if k == "visita": e["sezione"] = "v"
+        if k: _spostate[k].append(f"{e.get('data', '')} {e.get('artista', '')} – {e.get('luogo', '')}")
+        if k == "mostra":
+            m = RA.come_mostra(e, CAT)
+            if not RA.mostra_gia(m, mo) and not any(RA.stessa_mostra(tok(m["titolo"]), tok(x["titolo"]), (m["sede"], m["inizio"], m["fine"]), (x.get("sede"), x.get("inizio"), x.get("fine"))) for x in mo):
+                mo.append(m)
+            continue
+        if k == "altro": continue
+        _tieni.append(e)
+    ev[:] = _tieni
+    if any(_spostate.values()): R["non_spettacoli"] = _spostate
+except Exception as ex: R["errori"].append(f"tipo_non_spettacolo: {type(ex).__name__}: {ex}")
 
 # ---------- convalida e scrittura ----------
 os.makedirs(os.path.join(RADICE, "dati"), exist_ok=True)
