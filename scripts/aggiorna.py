@@ -68,7 +68,7 @@ def unici_ok_nuova_provincia(ora, prima):
 
 
 CAMPI = ["id","data","fino","ora","artista","chi","luogo","citta","genere","tipo","rassegna","descrizione","fonte","biglietti",
-         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date"]
+         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date","sezione"]   # «sezione» (19/12/2026): "v" = visita guidata, solo se c'è
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 def norm(s):
@@ -330,7 +330,7 @@ def main():
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
         if errori: continue   # 16/12/2026: scartata al giro dopo (sopra)
-        puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
+        puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date", "sezione") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
     if errori: scarti += errori; errori.clear(); n_scartate += 1
     if troppe_scartate(n_scartate, len(ev)): errori = scarti
     # doppioni: stesso inizio + stesso titolo + stesso luogo

@@ -54,7 +54,7 @@ function conta(cart, oggi) {
   ev0.forEach(e => (gia[e.data] = gia[e.data] || []).push(ctx.vkey(e.luogo)));
   const doppio = e => { const v = ctx.vkey(e.luogo); return (gia[e.data] || []).some(k => k === v || (k.length >= 4 && v.length >= 4 && (k.indexOf(v) === 0 || v.indexOf(k) === 0))) };
   let tutti = ev0.concat(leggiJs(path.join(cart, "serate.js"), "serate").filter(e => e && ISO.test(e.data || "") && e.artista && e.luogo && !doppio(e)));
-  tutti = tutti.filter(e => !ctx.VISITA_SP.test(e.artista || ""));
+  tutti = tutti.filter(e => !ctx.VISITA_SP.test(e.artista || "") && e.sezione !== "v");   // 19/12/2026: come la pagina
   // 18/12/2026: le Serate (tornei, karaoke, quiz, degustazioni, cene a tema e con delitto) escono da spettacoli e club
   const ser = [], resto = [];
   tutti.forEach(e => { const g = ctx.serataDi(e); if (g) ser.push(Object.assign({}, e, { genere: g, tipo: "" })); else resto.push(e) });

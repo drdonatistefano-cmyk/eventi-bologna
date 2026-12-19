@@ -120,8 +120,9 @@ def da_spettacoli(sigla):
         return []
     out = []
     for e in ev:
-        if not VISITA_IN_SPETTACOLI.search(e.get("artista") or ""): continue
-        v = {k: e.get(k) for k in ("data", "fino", "ora", "artista", "luogo", "citta", "descrizione", "fonte", "biglietti") if e.get(k)}
+        # 19/12/2026: anche le visite riconosciute dal giro (regole_auto.tipo_non_spettacolo → «sezione»: "v")
+        if not VISITA_IN_SPETTACOLI.search(e.get("artista") or "") and e.get("sezione") != "v": continue
+        v = {k: e.get(k) for k in ("data", "fino", "ora", "artista", "luogo", "citta", "descrizione", "fonte", "biglietti", "sezione") if e.get(k)}
         if re.fullmatch(r"(?i)\s*visit[ae] guidat[ae]\s*", v["artista"]) and v.get("luogo"): v["artista"] = f"Visite guidate: {v['luogo']}"
         if re.search(r"(?i)compila il form|newsletter|cookie", v.get("descrizione") or ""): v.pop("descrizione")
         out.append(v)
@@ -165,9 +166,9 @@ def prepara(sigla, auto, oggi=None, mostre=None):
     spett = luoghi_di_spettacolo(sigla) if sigla in CC.TUTTE else set()
     SCARTATE[sigla] = []
     for v in list(auto) + siti(sigla) + (da_spettacoli(sigla) if sigla in CC.TUTTE else []) + [dict(x, _f="a mano") for x in a_mano(sigla)] + VG.schede(sigla, oggi):
-        fidata = v.get("_f") in ("a mano", "Ministero della Cultura")
+        fidata = v.get("_f") in ("a mano", "Ministero della Cultura") or v.get("sezione") == "v"   # 19/12/2026: visita riconosciuta dal giro (la pagina la toglie dagli Spettacoli: se qui si scartasse, sparirebbe)
         partner = v.get("_f") in ("GetYourGuide", "Tiqets", "TicketOne")   # già scelte da visite_partner.py («tour» lì non è un concerto)
-        v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k != "_f"}
+        v = {k: (sciogli(x) if isinstance(x, str) else x) for k, x in v.items() if k not in ("_f", "sezione")}
         if not partner and not e_visita(v, spett, fidata): SCARTATE.setdefault(sigla, []).append(v.get("artista")); continue
         v["genere"] = GENERE; v["artista"] = CODA_TITOLO.sub("", v.get("artista") or "").strip(); v.setdefault("citta", nome); v.setdefault("fino", v.get("data"))
         if isinstance(v.get("date"), dict):

@@ -9,7 +9,7 @@
      riconosce dal testo della pagina (sala_da_testo) e, se non basta, un evento con lo stesso titolo,
      date che si toccano e la fonte sullo stesso sito è considerato già in guida (stesso_organizzatore).
 """
-import html, json, re, urllib.parse
+import html, json, re, unicodedata, urllib.parse
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
@@ -380,19 +380,82 @@ def non_spettacolo(titolo, descrizione=""):
     return bool(NON_SPETTACOLO.search(t))
 
 
-# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»): in Tutta Italia, Spettacoli, c'erano mostre, mercatini,
-# laboratori e visite guidate segnati «Pop · Concerto» (agende miste: Eppen, zero.eu, il Tacco di Bacco, Visit Pistoia…)
-NON_SP_TESTO = re.compile(r"(?i)\b(?:una|la|questa|nuova|grande) mostra\b(?! mercato)|\bmostra (?:fotografica|personale|collettiva|itinerante|culturale)|"
-    r"\bin mostra (?:un|una|le|i|gli|opere)\b|\besposizione (?:natalizia|di|del|della|dei|delle)\b|^l.esposizione\b|"
-    r"\blaboratorio (?:per bambini|di (?:scoperta|magia|decorazion)|permanente|creativo)|\blettura e laboratorio|\bmercatin|\bmarket\b|"
-    r"visit[ae] guidat|\bpercorso tematico|\bcollettiva di natale")
+# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»; poi «sì, sposta mostre e visite, ma verifica accurata e fai in modo
+# che non accada più»): in Tutta Italia, Spettacoli, c'erano mostre, visite guidate, mercatini e laboratori segnati «Pop · Concerto»
+# (agende miste: Eppen, zero.eu, il Tacco di Bacco, Visit Pistoia, Museo della Musica…). Ognuno va nella sua sezione: le mostre in
+# Mostre (eventi_auto.come_mostra), le visite in Visite guidate (campo «sezione»: "v", lo leggono la pagina e scripts/visite.py),
+# mercatini e laboratori fuori (la guida non li raccoglie).
+NON_SP_VISITA = re.compile(r"(?i)visit[ae] guidat|percorso tematico")
+NON_SP_MOSTRA = re.compile(r"(?i)\b(?:una|la|questa|nuova|grande) mostra\b(?! mercato)|\bmostra (?:fotografica|personale|collettiva|itinerante|culturale)|"
+    r"\bin mostra (?:un|una|le|i|gli|opere)\b|\besposizione (?:natalizia|di|del|della|dei|delle)\b|^l.esposizione\b|\bcollettiva di natale")
+NON_SP_ALTRO = re.compile(r"(?i)\blaboratorio (?:per bambini|di (?:scoperta|magia|decorazion)|permanente|creativo)|\blettura e laboratorio|"
+    r"\bmercatin|\bmarket\b")
 SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bdanza\b|\bballett|\bmusical\b|\brecital|\borchestr|\bcoro\b|"
     r"\bdal vivo\b|\blive\b|\bin scena\b|\blirica\b|\bdj\b|\bband\b|\bcantautor|drammatizzat|\bteatral|\bshow\b|comedy|stand[- ]?up|"
     r"\bsaggio\b|\bpianist|\bumorismo|quadri di un|\bsinfoni|\bquartett|\btrio\b")
-def fuori_spettacoli(titolo, descr=""):
+
+
+def tipo_non_spettacolo(titolo, descr=""):
+    """«mostra», «visita», «altro» (mercatini, laboratori) o "" se è uno spettacolo. Guarda il titolo e l'inizio della descrizione;
+    una parola da spettacolo (concerto, commedia, show, regia…) lo lascia sempre negli Spettacoli."""
     t = titolo or ""; d = (descr or "")[:220]
-    if SI_SP.search(t) or SI_SP.search(d): return False
-    return bool(NON_SP_TESTO.search(t) or NON_SP_TESTO.search(d))
+    if SI_SP.search(t) or SI_SP.search(d): return ""
+    for rx, k in ((NON_SP_ALTRO, "altro"), (NON_SP_VISITA, "visita"), (NON_SP_MOSTRA, "mostra")):
+        if rx.search(t) or rx.search(d): return k
+    return ""
+
+
+# categorie delle mostre dalle parole del titolo e della descrizione (prima in eventi_auto.py)
+CAT_MOSTRE = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil|architett", "Design e moda"),
+       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant|colosso|costantino|imperator", "Storia e archeologia"),
+       (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
+       (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
+       (r"contemporane|installazion|video|\bneon\b", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
+
+
+def come_mostra(e, CAT=None):
+    """Una scheda degli Spettacoli che è una mostra, nel formato di mostre.js (19/12/2026)."""
+    testo = ((e.get("artista") or "") + " " + (e.get("descrizione") or "")).lower()
+    cat = next((k for rx, k in (CAT_MOSTRE if CAT is None else CAT) if re.search(rx, testo)), "Pittura")
+    return {"id": "", "titolo": e.get("artista", ""), "sede": e.get("luogo", ""), "citta": e.get("citta", ""), "inizio": e.get("data", ""),
+            "fine": e.get("fino") or e.get("data", ""), "categoria": cat, "descrizione": e.get("descrizione", ""), "ingresso": "da verificare",
+            "orari": "", "fonte": e.get("fonte", ""), "sito": e.get("sito_luogo", ""), "biglietti": e.get("biglietti", ""),
+            "biglietti_tipo": e.get("biglietti_tipo", ""), **({"indirizzo": e["indirizzo"]} if e.get("indirizzo") else {})}
+
+
+SI_INCONTRO = re.compile(r"(?i)\bincontr[oi]\b|\bconferenz|\bpresentazion|\btalk\b|\bdialog|\bconversazion|\blezion|\bconvegn|\bseminari|"
+    r"\bciclo di\b|tavola rotonda|\breading\b|presentazione del libro|\bautor[ei]\b|\bintervist|\bdibattit|\bpublic program")
+
+
+def tipo_non_incontro(titolo, descr=""):
+    """19/12/2026: negli Incontri c'erano mostre e visite guidate (Musica da vedere, «la mostra fotografica…»). «mostra», «visita»,
+    «altro» o "" se è un incontro; una parola da incontro (incontro, conferenza, presentazione, lezione, libro…) lo lascia lì."""
+    t = titolo or ""; d = (descr or "")[:220]
+    if SI_INCONTRO.search(t) or SI_INCONTRO.search(d): return ""
+    return tipo_non_spettacolo(titolo, descr)
+
+
+def _parole(s):
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return {w for w in re.findall(r"[a-z0-9]+", s) if len(w) > 3 and w not in ("mostra", "della", "delle", "dello", "nella", "nelle", "museo")}
+
+
+def mostra_gia(m, elenco):
+    """La mostra m (formato mostre.js) c'è già nell'elenco? Stesso criterio di stessa_mostra, più: stessa sede (inizio del nome)
+    e almeno tre parole del titolo in comune («Klimt, Schiele, Kokoschka e il corpo…» al Muvec = «Klimt, Schiele e Kokoschka:
+    il corpo diventa protagonista…» al MUVEC – Casa delle Contemporaneità)."""
+    a = _parole(m.get("titolo"))
+    sa = _parole(m.get("sede"))
+    for x in elenco:
+        b = _parole(x.get("titolo"))
+        if stessa_mostra(a, b, (m.get("sede"), m.get("inizio"), m.get("fine")), (x.get("sede"), x.get("inizio"), x.get("fine"))): return True
+        if len(a & b) >= 3 and (sa & _parole(x.get("sede"))): return True
+    return False
+
+
+def fuori_spettacoli(titolo, descr=""):
+    return bool(tipo_non_spettacolo(titolo, descr))
 
 
 def genere_evento(c, e, TIPO_G, genere_mb):

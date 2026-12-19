@@ -534,6 +534,29 @@ def main():
         if not (re.match(r"^\d{4}-\d{2}-\d{2}$", v["data"]) and v["artista"] and v["luogo"] and v["fonte"].startswith("https://")): continue
         ok.append(v)
     ok.sort(key=lambda v: (v["data"], v["ora"] or "99", v["artista"]))
+    # 19/12/2026 (Stefano: «sposta mostre e visite… fai in modo che non accada più»): negli Incontri c'erano mostre e visite
+    # guidate (Museo della Musica, «la mostra fotografica…»). Visita → Visite guidate (qui sotto); mostra → Mostre della provincia
+    # se non c'è già; mercatini e laboratori fuori. Regola: regole_auto.tipo_non_incontro (prova_non_spettacoli.py).
+    import regole_auto as _RA
+    _mostre_nuove, _tieni = [], []
+    for v in ok:
+        k = _RA.tipo_non_incontro(v.get("artista", ""), v.get("descrizione", ""))
+        if k == "visita": v["genere"] = "Visite guidate"
+        if k == "mostra": _mostre_nuove.append(_RA.come_mostra(v)); continue
+        if k == "altro": continue
+        _tieni.append(v)
+    ok = _tieni
+    R["mostre_dagli_incontri"] = [m["titolo"] for m in _mostre_nuove]
+    if _mostre_nuove and not PROVA:
+        try:
+            pm = os.path.join(RADICE, _CC.file_di(CITTA, "mostre.js"))
+            s = open(pm, encoding="utf-8").read(); dm = json.loads(s[s.index("=") + 1:].strip().rstrip(";"))
+            n = max([int(x["id"][1:]) for x in dm["mostre"] if re.fullmatch(r"m\d+", x.get("id") or "")] or [0])
+            for m in _mostre_nuove:
+                if (m.get("fine") or "") < OGGI.isoformat() or _RA.mostra_gia(m, dm["mostre"]): continue
+                n += 1; m["id"] = f"m{n:03d}"; dm["mostre"].append(m)
+            open(pm, "w", encoding="utf-8").write("window.MOSTRE_DATA=" + json.dumps(dm, ensure_ascii=False, separators=(",", ":")) + ";\n")
+        except Exception as ex: R.setdefault("errori", []).append(f"mostre dagli incontri: {type(ex).__name__}: {ex}")
     # 8/12/2026 (Stefano: sezione «Visite guidate» dopo le Mostre): le visite guidate vanno in visite.js, non negli Incontri
     visite_trovate = [v for v in ok if v["genere"] == "Visite guidate"]
     ok = [v for v in ok if v["genere"] != "Visite guidate"]

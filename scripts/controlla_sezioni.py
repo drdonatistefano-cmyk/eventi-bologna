@@ -67,7 +67,7 @@ def controlla_scheda(sez, x, oggi):
     """Restituisce l'elenco dei problemi di una scheda: [(gravità, tipo, spiegazione)]."""
     P, t = [], titolo(x)
     tl = t.lower()
-    if sez == "eventi" and re.match(r"(?i)^\s*visit[ae] guidat", t): return P   # la pagina la sposta nelle Visite (VISITA_SP)
+    if sez == "eventi" and (re.match(r"(?i)^\s*visit[ae] guidat", t) or x.get("sezione") == "v"): return P   # la pagina la sposta nelle Visite (VISITA_SP; «sezione» "v" dal 19/12/2026)
     for nome, rx in SBAGLIATO.get(sez, []):
         if re.search(rx, tl) and not re.search(ECCEZIONI[sez], tl):
             P.append(("grave", "sezione", f"parola da «{nome}» fra {FILE[sez]}"))

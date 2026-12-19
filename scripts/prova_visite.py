@@ -12,6 +12,8 @@ auto = [{"data": "2026-12-10", "ora": "10:30", "artista": "Visita guidata alla m
         {"data": "2026-12-11", "artista": "Natura in nummis", "luogo": "Museo", "descrizione": "Visita guidata. È visitabile l'esposizione."},
         {"data": "2026-12-11", "artista": "Casa Carducci | Appuntamenti dicembre 2026", "luogo": "Casa Carducci", "descrizione": "Visite guidate alla casa."}]
 V.a_mano = lambda s: []
+_da_sp = V.da_spettacoli
+V.da_spettacoli = lambda s: []   # 19/12/2026: la prova non dipende dagli spettacoli veri di Bologna (ora ci sono visite segnate «sezione»: "v")
 V.siti = lambda s: [{"data": "2026-12-20", "ora": "11:00", "artista": "Discover Bologna", "luogo": "Piazza Maggiore", "descrizione": "Walking tour con guida turistica.", "_f": "bw"}]
 out, tolte = V.prepara("bo", auto, oggi="2026-12-08", mostre=mostre)
 tit = [v["artista"] for v in out]
@@ -37,5 +39,11 @@ _pag = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 if not (V.VISITA_IN_SPETTACOLI.search("Visite Guidate") and V.VISITA_IN_SPETTACOLI.search("Visita guidata al teatro")
         and not V.VISITA_IN_SPETTACOLI.search("Concerto e visita guidata") and "var VISITA_SP=/^\\s*visit[ae] guidat/i;" in _pag):
     ok = False; print("FALLITA le visite fra gli Spettacoli non passano nelle Visite")
+# 19/12/2026: una visita segnata dal giro («sezione»: "v") passa nelle Visite anche in un luogo di concerti
+V.da_spettacoli = lambda s: [{"data": "2026-12-20", "artista": "Musica da vedere", "luogo": "Museo della Musica", "descrizione": "propone una visita guidata", "sezione": "v"}]
+_o, _ = V.prepara("bo", [], oggi="2026-12-08", mostre=[])
+if not any(v["artista"] == "Musica da vedere" and "sezione" not in v for v in _o):
+    ok = False; print("FALLITA una visita segnata «sezione» v non passa nelle Visite")
+V.da_spettacoli = _da_sp
 print("prova_visite: " + ("riuscita" if ok else "FALLITA"))
 sys.exit(0 if ok else 1)

@@ -1135,7 +1135,7 @@ function costruisci(citta){
   function doppio(e){var v=vkey(e.luogo);return (gia[e.data]||[]).some(function(k){return k===v||(k.length>=4&&v.length>=4&&(k.indexOf(v)===0||v.indexOf(k)===0))})}
   var tutti=ev0.concat((R.serate||[]).filter(function(e){return e&&ISO.test(e.data||"")&&e.artista&&e.luogo&&!doppio(e)}));
   // 8/12/2026 21:23: «Visite guidate» al teatro non è uno spettacolo: sta nelle Visite guidate (scripts/visite.py, da_spettacoli)
-  tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")});
+  tutti=tutti.filter(function(e){return !VISITA_SP.test(e.artista||"")&&e.sezione!=="v"});   // 19/12/2026: «sezione»:"v" = visita guidata riconosciuta dal giro (regole_auto.tipo_non_spettacolo)
   var ser=[],resto=[];tutti.forEach(function(e){var g=serataDi(e);if(g)ser.push(Object.assign({},e,{genere:g,tipo:""}));else resto.push(e)});
   var club=resto.filter(isClub),spet=resto.filter(function(e){return !isClub(e)});
   M=R._sk={ev:R.eventi,se:R.serate,s:normalizza("s",spet,citta),k:normalizza("k",club,citta),z:normalizza("z",ser,citta)}}
