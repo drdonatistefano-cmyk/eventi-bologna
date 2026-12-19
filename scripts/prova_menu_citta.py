@@ -95,7 +95,9 @@ try:
         # la provincia non ne ha (lunedì Modena era vuota) in testa va la provincia più vicina (Bologna, 37 km), non è un errore
         luoghi = pg.evaluate("""()=>{const L=[...document.querySelectorAll('.giorno,.voce')];let out=[],g=0;
           for(const x of L){if(x.classList.contains('giorno')){if(++g>1)break;continue}out.push(((x.querySelector('.vcom')||{}).textContent||''))}return out}""")
-        mod = [i for i, x in enumerate(luoghi) if "Modena" in x]
+        # 19/12/2026: si guarda la sigla della provincia (MO), non la parola «Modena»: «Castelvetro di Modena» dopo Bomporto e
+        # Carpi (tutti MO) sembrava un evento di Modena fuori posto
+        mod = [i for i, x in enumerate(luoghi) if x.strip().endswith("MO")]
         if not luoghi:
             errori.append("con la posizione a Modena l'elenco di Tutta Italia è vuoto")
         elif mod and mod != list(range(len(mod))):
