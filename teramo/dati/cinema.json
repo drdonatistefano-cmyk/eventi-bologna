@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -186,18 +186,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
+      "17:30",
+      "18:15",
       "18:30",
       "20:30",
       "21:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:30",
-       "20:30",
-       "21:15",
-       "21:30"
-      ],
       "2026-12-19": [
        "15:30",
        "17:30",
@@ -230,14 +227,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:45",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-19": [
        "15:45",
        "18:30",
@@ -261,7 +255,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "16:00"
@@ -277,12 +273,14 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "15:30"
@@ -298,20 +296,17 @@
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
      "durata": 91,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-19": [
        "16:00",
        "18:30",
@@ -335,12 +330,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "18:15",
       "21:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:00"
-      ],
       "2026-12-19": [
        "18:15",
        "21:00"
@@ -377,12 +370,16 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
+      "18:30",
       "20:30",
       "20:50",
       "22:00"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "17:30",
+       "18:30",
        "20:30",
        "20:50",
        "22:00"
@@ -401,11 +398,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:20",
       "21:10",
       "22:10"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "18:20",
        "21:10",
        "22:10"
       ]
@@ -421,12 +420,32 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-19": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/221079",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "20:40"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "20:40"
       ]
      },
@@ -437,16 +456,18 @@
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
      "durata": 91,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:15",
       "21:00"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "18:15",
        "21:00"
       ]
      },
@@ -458,6 +479,26 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:10"
+     ],
+     "giorni": {
+      "2026-12-19": [
+       "18:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/224939",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -474,6 +515,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
       "17:30",
       "18:15",
       "18:30",
@@ -488,7 +530,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:30",
        "17:30",
        "18:15",
        "18:30",
@@ -501,8 +544,70 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:45",
+      "18:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "16:00"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "16:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "15:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
@@ -510,10 +615,11 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "16:00",
        "18:30",
        "21:00"
       ]
@@ -533,7 +639,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "18:15",
        "21:00"
       ]
@@ -578,6 +684,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:00",
       "17:30",
       "18:30",
       "20:30",
@@ -591,7 +698,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "16:00",
        "17:30",
        "18:30",
        "20:30",
@@ -603,23 +711,50 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:30",
+      "18:20",
+      "21:10",
+      "22:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:30",
+       "18:20",
+       "21:10",
+       "22:10"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "15:45",
       "18:00"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:45",
        "18:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
@@ -633,16 +768,17 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "20:40"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:40",
       "18:15",
       "21:00"
      ],
@@ -650,10 +786,11 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:40",
        "18:15",
        "21:00"
       ]
@@ -663,6 +800,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "15:50",
       "18:10"
      ],
      "versione": "",
@@ -672,7 +810,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:50",
        "18:10"
       ]
      },

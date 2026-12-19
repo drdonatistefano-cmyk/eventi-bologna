@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -15,10 +15,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:50",
       "21:00"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "16:50",
        "21:00"
       ]
      },
@@ -33,7 +35,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "19:10"
+     ],
      "giorni": {
       "2026-12-19": [
        "19:10"
@@ -66,14 +70,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:40",
-      "21:40"
+      "14:50",
+      "15:40",
+      "19:00",
+      "21:30",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:40",
-       "21:40"
-      ],
       "2026-12-19": [
        "14:50",
        "15:40",
@@ -102,12 +105,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:30"
+      "14:50",
+      "18:15",
+      "19:00",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:30"
-      ],
       "2026-12-19": [
        "14:50",
        "18:15",
@@ -148,12 +151,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:30"
+      "20:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:30"
-      ],
       "2026-12-19": [
        "20:00",
        "22:30"
@@ -175,7 +176,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "14:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:00"
@@ -196,7 +199,9 @@
     },
     {
      "titolo": "Nella Gioia e nel Dolore di F. Ozpetek",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "17:30"
@@ -226,9 +231,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:15",
-      "20:40",
-      "21:40"
+      "14:50",
+      "15:40",
+      "19:00",
+      "21:30",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -237,14 +244,41 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:15",
-       "20:40",
-       "21:40"
+      "2026-12-19": [
+       "14:50",
+       "15:40",
+       "19:00",
+       "21:30",
+       "22:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "14:50",
+      "18:15",
+      "19:00",
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "14:50",
+       "18:15",
+       "19:00",
+       "22:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true
@@ -257,46 +291,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/eden-alexander-girardi_2913/",
-   "film": [
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-18": [
-       "17:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-18": [
-       "20:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -333,7 +328,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "19:50"
+      "17:00",
+      "21:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -342,8 +338,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "19:50"
+      "2026-12-19": [
+       "17:00",
+       "21:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:30",
-      "20:45",
-      "22:00"
+      "15:30",
+      "17:30",
+      "18:30",
+      "20:30",
+      "21:45",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:30",
-       "20:45",
-       "22:00"
-      ],
       "2026-12-19": [
        "15:30",
        "17:30",
@@ -54,12 +52,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:15"
+      "15:15",
+      "18:00",
+      "19:45",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:15"
-      ],
       "2026-12-19": [
        "15:15",
        "18:00",
@@ -85,7 +83,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:20"
+     ],
      "giorni": {
       "2026-12-19": [
        "15:20"
@@ -106,7 +106,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "17:30"
@@ -128,12 +130,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "21:15"
+      "15:10",
+      "17:50",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:15"
-      ],
       "2026-12-19": [
        "15:10",
        "17:50",
@@ -156,7 +157,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "15:15"
+     ],
      "giorni": {
       "2026-12-19": [
        "15:15"
@@ -192,12 +195,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:30",
+      "19:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:30"
-      ],
       "2026-12-19": [
        "16:30",
        "19:00",
@@ -236,12 +238,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:00"
+      "15:30",
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:00"
-      ],
       "2026-12-19": [
        "15:30",
        "18:30",
@@ -253,7 +254,7 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5256",
@@ -314,6 +315,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:40",
+      "15:20",
+      "17:00",
+      "18:00",
       "19:00",
       "19:30",
       "20:30",
@@ -321,13 +326,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:00",
-       "19:30",
-       "20:30",
-       "21:10",
-       "21:30"
-      ],
       "2026-12-19": [
        "14:40",
        "15:20",
@@ -340,6 +338,7 @@
        "21:30"
       ],
       "2026-12-20": [
+       "00:05",
        "14:40",
        "15:10",
        "17:00",
@@ -364,23 +363,23 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:30",
+      "17:30",
+      "18:15",
       "20:40",
       "21:15",
-      "21:40"
+      "21:40",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:40",
-       "21:15",
-       "21:40"
-      ],
       "2026-12-19": [
        "14:30",
        "17:30",
        "18:15",
        "20:40",
        "21:15",
-       "21:40"
+       "21:40",
+       "23:50"
       ],
       "2026-12-20": [
        "14:30",
@@ -407,13 +406,11 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "22:40"
-      ],
       "2026-12-19": [
        "22:40"
       ],
       "2026-12-20": [
+       "00:55",
        "22:40"
       ]
      },
@@ -429,7 +426,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "14:35",
+      "17:05"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:35",
@@ -456,9 +456,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-18": [
-       "22:10"
-      ],
       "2026-12-19": [
        "22:10"
       ],
@@ -474,11 +471,13 @@
      "durata": 158,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "14:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:30"
@@ -500,12 +499,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "14:20",
       "19:35"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:35"
-      ],
       "2026-12-19": [
        "14:20",
        "19:35"
@@ -528,14 +525,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "14:20",
+      "16:40",
       "19:25",
       "22:20"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:25",
-       "22:20"
-      ],
       "2026-12-19": [
        "14:20",
        "16:40",
@@ -543,6 +538,7 @@
        "22:20"
       ],
       "2026-12-20": [
+       "00:20",
        "14:20",
        "16:40",
        "19:25",
@@ -560,7 +556,9 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "17:05"
+     ],
      "giorni": {
       "2026-12-19": [
        "17:05"
@@ -581,7 +579,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "14:15"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:15"
@@ -603,18 +603,18 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "14:20",
+      "16:30",
       "18:50"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:50"
-      ],
       "2026-12-19": [
        "14:20",
        "16:30",
        "18:50"
       ],
       "2026-12-20": [
+       "00:40",
        "14:20",
        "16:30",
        "18:50"
@@ -632,7 +632,9 @@
     },
     {
      "titolo": "Un weekend artificiale",
-     "orari": [],
+     "orari": [
+      "16:40"
+     ],
      "giorni": {
       "2026-12-19": [
        "16:40"
@@ -668,12 +670,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
+      "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:00"
-      ],
       "2026-12-19": [
        "16:00",
        "18:30",
@@ -710,12 +711,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "17:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:30"
-      ],
       "2026-12-19": [
        "17:30",
        "21:30"
@@ -749,7 +748,9 @@
    "film": [
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "21:30"
@@ -784,12 +785,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
+      "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:30"
-      ],
       "2026-12-19": [
        "15:30",
        "18:30",
@@ -814,12 +814,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:15",
+      "18:15",
       "21:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:15"
-      ],
       "2026-12-19": [
        "15:15",
        "18:15",
@@ -856,18 +855,20 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
+      "16:00",
+      "18:30",
       "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "18:00",
+      "2026-12-19": [
+       "16:00",
+       "18:30",
        "21:00"
       ]
      },
@@ -899,19 +900,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
-      "21:00"
+      "15:30",
+      "18:30",
+      "21:30"
      ],
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:30",
-       "21:00"
+      "2026-12-19": [
+       "15:30",
+       "18:30",
+       "21:30"
       ]
      },
      "paese": "USA",
@@ -930,6 +933,25 @@
    "fonte": "https://movieplayer.it/cinema/nuovo-pendola_1360/",
    "film": [
     {
+     "titolo": "Dickens - L'uomo che inventò il Natale",
+     "orari": [
+      "10:30"
+     ],
+     "versione": "",
+     "genere": "Biografico",
+     "regia": "Bharat Nalluri",
+     "interpreti": "Dan Stevens, Christopher Plummer e Jonathan Pryce",
+     "durata": 104,
+     "anno": 2017,
+     "giorni": {
+      "2026-12-19": [
+       "10:30"
+      ]
+     },
+     "paese": "Irlanda",
+     "scheda": "https://it.wikipedia.org/wiki/Dickens_-_L%27uomo_che_invent%C3%B2_il_Natale"
+    },
+    {
      "titolo": "Il caso Marie-Claire",
      "orari": [
       "16:30"
@@ -941,32 +963,30 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "16:30"
       ]
      },
      "paese": "Francia"
     },
     {
-     "titolo": "Un talento per il crimine",
+     "titolo": "Switzerland",
      "orari": [
       "18:30",
       "20:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "",
      "regia": "Anton Corbijn",
-     "interpreti": "Olivia Cooke, Helen Mirren e Alden Ehrenreich",
-     "durata": 105,
+     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
+     "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "18:30",
        "20:30"
       ]
-     },
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     }
     }
    ],
    "auto": true
@@ -1005,10 +1025,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
       "17:30",
-      "19:30",
-      "20:45",
-      "22:00"
+      "18:30",
+      "20:30",
+      "21:45",
+      "22:30"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1017,15 +1039,61 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:30",
        "17:30",
-       "19:30",
-       "20:45",
-       "22:00"
+       "18:30",
+       "20:30",
+       "21:45",
+       "22:30"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:15",
+      "18:00",
+      "19:45",
+      "22:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:15",
+       "18:00",
+       "19:45",
+       "22:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "15:20"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:20"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -1039,7 +1107,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "17:30"
       ]
      },
@@ -1049,19 +1117,21 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:30",
-      "21:15"
+      "15:10",
+      "17:50",
+      "21:30"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:30",
-       "21:15"
+      "2026-12-19": [
+       "15:10",
+       "17:50",
+       "21:30"
       ]
      },
      "paese": "Italia"
@@ -1069,7 +1139,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:30"
+      "15:15"
      ],
      "versione": "",
      "genere": "Commedia, Drammatico, Romantico",
@@ -1078,8 +1148,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:30"
+      "2026-12-19": [
+       "15:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
@@ -1122,7 +1192,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "15:30",
        "18:30",
        "21:30"
@@ -1130,6 +1200,29 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:15",
+      "18:15",
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:15",
+       "18:15",
+       "21:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true

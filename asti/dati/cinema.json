@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -15,18 +15,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:00",
+      "15:00",
+      "16:30",
+      "17:30",
       "19:00",
       "20:00",
       "20:30",
-      "21:00"
+      "21:00",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-19": [
        "14:00",
        "15:00",
@@ -62,14 +61,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:20",
-      "22:15"
+      "15:30",
+      "16:00",
+      "19:00",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:20",
-       "22:15"
-      ],
       "2026-12-19": [
        "15:30",
        "16:00",
@@ -96,7 +93,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "15:00",
@@ -124,10 +124,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:30",
-       "22:40"
-      ],
       "2026-12-19": [
        "20:30",
        "22:40"
@@ -150,12 +146,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:30"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:30"
-      ],
       "2026-12-19": [
        "16:00",
        "19:00",
@@ -278,12 +273,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:00",
+      "15:00",
       "16:30",
       "17:30",
       "19:00",
       "20:00",
       "20:30",
-      "21:00"
+      "21:00",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -292,21 +290,50 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "14:00",
+       "15:00",
        "16:30",
        "17:30",
        "19:00",
        "20:00",
        "20:30",
-       "21:00"
+       "21:00",
+       "22:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:30",
+      "16:00",
+      "19:00",
+      "22:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:30",
+       "16:00",
+       "19:00",
+       "22:10"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "15:00",
       "17:30"
      ],
      "versione": "",
@@ -316,7 +343,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "15:00",
        "17:30"
       ]
      },
@@ -336,7 +364,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "20:30",
        "22:40"
       ]
@@ -347,19 +375,21 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:30",
-      "20:30"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:30",
-       "20:30"
+      "2026-12-19": [
+       "16:00",
+       "19:00",
+       "22:00"
       ]
      },
      "paese": "Italia"
@@ -388,11 +418,30 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "21:15"
       ]
      },
      "paese": "Francia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "19:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "19:15"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -405,7 +454,31 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sala-pastrone_87/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "15:30",
+      "18:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    }
+   ],
    "auto": true
   },
   {
@@ -430,7 +503,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "17:30",
        "21:00"
       ]

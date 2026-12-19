@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:00",
       "19:00",
       "21:45"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:00",
-       "21:45"
-      ],
       "2026-12-19": [
        "16:00",
        "19:00",
@@ -47,14 +44,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "16:30",
       "19:15",
       "22:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:15",
-       "22:00"
-      ],
       "2026-12-19": [
        "16:30",
        "19:15",
@@ -78,7 +72,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "15:30"
@@ -100,12 +96,9 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "21:45"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "21:45"
-      ],
       "2026-12-19": [
        "22:00"
       ],
@@ -126,14 +119,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:30",
-      "22:00"
+      "17:30",
+      "19:45",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:30",
-       "22:00"
-      ],
       "2026-12-19": [
        "17:30",
        "19:45",
@@ -156,7 +146,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2026-12-19": [
        "17:15"
@@ -168,18 +160,13 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/OR/5335",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "19:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-18": [
-       "19:30"
-      ],
       "2026-12-20": [
        "19:30"
       ]
@@ -191,12 +178,14 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "20:00"
@@ -242,7 +231,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "16:00",
        "19:00",
        "21:45"
@@ -250,6 +239,29 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "16:30",
+      "19:15",
+      "22:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "16:30",
+       "19:15",
+       "22:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -263,7 +275,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "15:30"
       ]
      },
@@ -273,7 +285,7 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "21:45"
+      "22:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -282,8 +294,8 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "21:45"
+      "2026-12-19": [
+       "22:00"
       ]
      },
      "paese": "USA",
@@ -292,48 +304,48 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:45",
-      "19:30",
-      "22:00"
+      "17:30",
+      "19:45",
+      "22:10"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "16:45",
-       "19:30",
-       "22:00"
+      "2026-12-19": [
+       "17:30",
+       "19:45",
+       "22:10"
       ]
      },
      "paese": "Italia"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
+     "titolo": "Salute!",
      "orari": [
-      "19:30"
+      "17:15"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "19:30"
+      "2026-12-19": [
+       "17:15"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:30"
+      "20:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -342,8 +354,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "17:30"
+      "2026-12-19": [
+       "20:00"
       ]
      },
      "paese": "Italia",

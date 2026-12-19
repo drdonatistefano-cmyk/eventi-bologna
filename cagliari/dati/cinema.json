@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18",
- "giorno_orari": "2026-12-18",
+ "aggiornato": "2026-12-19",
+ "giorno_orari": "2026-12-19",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Club Kid",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "17:00",
@@ -36,7 +39,9 @@
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-19": [
        "21:15"
@@ -55,14 +60,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30",
-      "20:30"
+      "17:00",
+      "19:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-19": [
        "17:00",
        "19:15",
@@ -76,7 +78,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722875",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722877",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -99,13 +101,8 @@
    "film": [
     {
      "titolo": "L'essere amato",
-     "orari": [
-      "20:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-18": [
-       "20:15"
-      ],
       "2026-12-20": [
        "17:30",
        "20:15"
@@ -118,20 +115,15 @@
      "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
      "durata": 135,
      "anno": 2026,
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
+     "paese": "Spagna"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:15",
-      "21:30"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:15",
-       "21:30"
-      ],
       "2026-12-19": [
        "16:30"
       ],
@@ -167,20 +159,20 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:10",
+      "11:20",
+      "14:15",
+      "14:40",
+      "17:00",
+      "18:00",
       "18:40",
       "19:00",
       "20:30",
       "21:30",
-      "21:50"
+      "21:50",
+      "23:45"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:40",
-       "19:00",
-       "20:30",
-       "21:30",
-       "21:50"
-      ],
       "2026-12-19": [
        "11:10",
        "11:20",
@@ -222,16 +214,15 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:15",
+      "11:30",
+      "14:30",
+      "17:30",
+      "17:40",
       "20:40",
-      "21:10",
       "21:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:40",
-       "21:10",
-       "21:40"
-      ],
       "2026-12-19": [
        "11:15",
        "11:30",
@@ -265,7 +256,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:30"
+     ],
      "giorni": {
       "2026-12-19": [
        "11:30",
@@ -292,9 +286,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-18": [
-       "22:10"
-      ],
       "2026-12-19": [
        "22:10"
       ],
@@ -314,7 +305,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "14:20"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:20"
@@ -335,17 +328,18 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "11:10",
+      "14:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "11:10",
-       "14:00",
-       "16:30"
+       "14:00"
       ],
       "2026-12-20": [
        "11:10",
-       "14:00",
-       "16:30"
+       "14:00"
       ]
      },
      "versione": "",
@@ -361,24 +355,28 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "11:30",
+      "14:15",
+      "16:00",
+      "17:00",
+      "18:45",
       "19:45",
       "22:30"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:45",
-       "22:30"
-      ],
       "2026-12-19": [
        "11:30",
        "14:15",
+       "16:00",
        "17:00",
+       "18:45",
        "19:45",
        "22:30"
       ],
       "2026-12-20": [
        "11:30",
        "14:15",
+       "16:00",
        "17:00",
        "19:45",
        "22:30"
@@ -395,7 +393,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "20:43"
+     ],
      "giorni": {
       "2026-12-19": [
        "20:43"
@@ -407,12 +407,14 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "16:40"
+     ],
      "giorni": {
       "2026-12-19": [
        "16:40"
@@ -428,20 +430,23 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "11:40",
+      "14:00"
+     ],
      "giorni": {
       "2026-12-19": [
-       "11:50",
-       "14:30"
+       "11:40",
+       "14:00"
       ],
       "2026-12-20": [
-       "11:50",
-       "14:30"
+       "11:40",
+       "14:00"
       ]
      },
      "versione": "",
@@ -457,15 +462,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:10"
+      "16:20"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:10"
-      ],
       "2026-12-19": [
-       "16:50",
-       "19:10"
+       "16:20"
       ],
       "2026-12-20": [
        "16:50",
@@ -867,38 +868,30 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:05",
+      "14:10",
+      "14:40",
+      "15:20",
+      "15:35",
+      "16:20",
+      "16:50",
+      "17:20",
       "17:50",
-      "18:00",
+      "18:10",
       "18:20",
       "19:00",
-      "19:20",
-      "19:30",
+      "19:35",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
       "21:45",
       "22:00",
+      "22:15",
       "22:40",
-      "22:50"
+      "23:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "17:50",
-       "18:00",
-       "18:20",
-       "19:00",
-       "19:20",
-       "19:30",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "21:45",
-       "22:00",
-       "22:40",
-       "22:50"
-      ],
       "2026-12-19": [
        "14:05",
        "14:10",
@@ -957,7 +950,7 @@
      "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/70665",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/73332",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -967,18 +960,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
+      "15:00",
       "17:30",
-      "18:30",
+      "18:50",
       "20:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-18": [
-       "17:30",
-       "18:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-19": [
        "14:00",
        "15:00",
@@ -1001,7 +990,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71097",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71093",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -1010,7 +999,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "14:35"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:35"
@@ -1032,7 +1023,9 @@
     },
     {
      "titolo": "Il corsetto",
-     "orari": [],
+     "orari": [
+      "14:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "14:00"
@@ -1067,12 +1060,10 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "23:20"
+      "17:10",
+      "23:25"
      ],
      "giorni": {
-      "2026-12-18": [
-       "23:20"
-      ],
       "2026-12-19": [
        "17:10",
        "23:25"
@@ -1084,7 +1075,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003833/73316",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003833/73349",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
@@ -1094,14 +1085,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "14:00",
       "17:30",
       "20:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "17:30",
-       "20:40"
-      ],
       "2026-12-19": [
        "14:00",
        "17:30",
@@ -1117,7 +1105,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003592/73335",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003592/73348",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1125,7 +1113,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "19:00"
@@ -1137,18 +1127,15 @@
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003800/73284",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "22:50"
+      "14:15"
      ],
      "giorni": {
-      "2026-12-18": [
-       "22:50"
-      ],
       "2026-12-19": [
        "14:15"
       ],
@@ -1159,7 +1146,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003495/73304",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003495/73288",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1183,14 +1170,12 @@
     {
      "titolo": "Cagliari Essay Festival",
      "orari": [
+      "16:00",
+      "17:30",
       "20:00"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:00"
-      ],
       "2026-12-19": [
-       "10:00",
        "16:00",
        "17:30",
        "20:00"
@@ -1224,36 +1209,36 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:00",
+      "11:00",
+      "11:40",
+      "12:10",
+      "12:40",
+      "13:40",
+      "14:05",
+      "14:40",
+      "15:20",
+      "15:40",
+      "16:00",
+      "16:20",
+      "17:00",
+      "17:20",
       "18:00",
       "18:20",
-      "18:50",
+      "18:45",
       "19:00",
-      "19:30",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
+      "21:45",
       "22:00",
+      "22:15",
       "22:40",
-      "23:25",
+      "22:50",
       "23:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:00",
-       "18:20",
-       "18:50",
-       "19:00",
-       "19:30",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00",
-       "22:40",
-       "23:25",
-       "23:40"
-      ],
       "2026-12-19": [
        "10:00",
        "11:00",
@@ -1317,7 +1302,7 @@
      "versione": "Versione originale (solo ore 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/75797",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/74541",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -1327,20 +1312,17 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:15",
-      "19:10",
-      "20:45",
-      "21:45",
-      "22:30"
+      "11:10",
+      "13:30",
+      "14:30",
+      "17:00",
+      "18:00",
+      "20:30",
+      "21:30",
+      "22:25",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-18": [
-       "18:15",
-       "19:10",
-       "20:45",
-       "21:45",
-       "22:30"
-      ],
       "2026-12-19": [
        "11:10",
        "13:30",
@@ -1366,7 +1348,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73407",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73401",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -1375,7 +1357,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "13:25",
+      "15:15"
+     ],
      "giorni": {
       "2026-12-19": [
        "13:25",
@@ -1400,12 +1385,9 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "19:55"
+      "11:20"
      ],
      "giorni": {
-      "2026-12-18": [
-       "19:55"
-      ],
       "2026-12-19": [
        "11:20"
       ],
@@ -1416,7 +1398,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003465/75776",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003465/75717",
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
@@ -1425,7 +1407,9 @@
     },
     {
      "titolo": "Il corsetto",
-     "orari": [],
+     "orari": [
+      "10:20"
+     ],
      "giorni": {
       "2026-12-19": [
        "10:20"
@@ -1442,7 +1426,9 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "10:45"
+     ],
      "giorni": {
       "2026-12-19": [
        "10:45"
@@ -1462,10 +1448,12 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "23:55"
+     ],
      "giorni": {
       "2026-12-19": [
-       "00:05",
        "11:00",
        "23:55"
       ],
@@ -1477,7 +1465,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003833/75733",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003833/75768",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
@@ -1487,14 +1475,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:30",
-      "22:10"
+      "10:50",
+      "16:05",
+      "17:30",
+      "19:15",
+      "20:40"
      ],
      "giorni": {
-      "2026-12-18": [
-       "20:30",
-       "22:10"
-      ],
       "2026-12-19": [
        "10:50",
        "16:05",
@@ -1512,7 +1499,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75585",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75745",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1538,7 +1525,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2026-12-19": [
        "20:00"
@@ -1550,12 +1539,14 @@
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003800/75697",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "19:05"
+     ],
      "giorni": {
       "2026-12-19": [
        "19:05"
@@ -1590,27 +1581,48 @@
     {
      "titolo": "Club Kid",
      "orari": [
-      "18:15"
+      "17:00",
+      "19:00"
      ],
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
      "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "18:15"
+      "2026-12-19": [
+       "17:00",
+       "19:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "21:15"
+      ]
+     },
+     "paese": "Francia"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30",
-      "20:30"
+      "17:00",
+      "19:15",
+      "21:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1619,9 +1631,10 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "18:30",
-       "20:30"
+      "2026-12-19": [
+       "17:00",
+       "19:15",
+       "21:15"
       ]
      },
      "paese": "Italia",
@@ -1652,32 +1665,28 @@
      "durata": 135,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "17:30",
        "20:15"
       ]
      },
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
+     "paese": "Spagna"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
-      "19:15",
-      "21:30"
+      "16:30"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "16:30",
-       "19:15",
-       "21:30"
+      "2026-12-19": [
+       "16:30"
       ]
      },
      "paese": "Italia"
@@ -1708,33 +1717,33 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:00",
       "11:00",
       "11:40",
-      "12:00",
+      "12:10",
       "12:40",
-      "13:10",
       "13:40",
-      "14:20",
+      "14:05",
       "14:40",
       "15:20",
-      "15:30",
+      "15:40",
       "16:00",
       "16:20",
-      "16:40",
       "17:00",
       "17:20",
       "18:00",
       "18:20",
-      "18:50",
+      "18:45",
       "19:00",
-      "19:30",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
+      "21:45",
       "22:00",
+      "22:15",
       "22:40",
-      "23:25",
+      "22:50",
       "23:40"
      ],
      "versione": "",
@@ -1744,34 +1753,34 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "10:00",
        "11:00",
        "11:40",
-       "12:00",
+       "12:10",
        "12:40",
-       "13:10",
        "13:40",
-       "14:20",
+       "14:05",
        "14:40",
        "15:20",
-       "15:30",
+       "15:40",
        "16:00",
        "16:20",
-       "16:40",
        "17:00",
        "17:20",
        "18:00",
        "18:20",
-       "18:50",
+       "18:45",
        "19:00",
-       "19:30",
        "20:00",
        "20:30",
        "21:00",
        "21:30",
+       "21:45",
        "22:00",
+       "22:15",
        "22:40",
-       "23:25",
+       "22:50",
        "23:40"
       ]
      },
@@ -1779,9 +1788,65 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "11:10",
+      "13:30",
+      "14:30",
+      "17:00",
+      "18:00",
+      "20:30",
+      "21:30",
+      "22:25",
+      "23:50"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "11:10",
+       "13:30",
+       "14:30",
+       "17:00",
+       "18:00",
+       "20:30",
+       "21:30",
+       "22:25",
+       "23:50"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "13:25",
+      "15:15"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "13:25",
+       "15:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "19:55"
+      "11:20"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantasy",
@@ -1790,8 +1855,8 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "19:55"
+      "2026-12-19": [
+       "11:20"
       ]
      },
      "paese": "USA",
@@ -1800,7 +1865,7 @@
     {
      "titolo": "Il corsetto",
      "orari": [
-      "11:15"
+      "10:20"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -1809,18 +1874,35 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "11:15"
+      "2026-12-19": [
+       "10:20"
       ]
      },
      "paese": "Francia"
     },
     {
+     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
+     "orari": [
+      "10:45"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-19": [
+       "10:45"
+      ]
+     },
+     "paese": "Corea del sud"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
-      "00:05",
-      "11:25",
-      "14:20"
+      "11:00",
+      "23:55"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1829,10 +1911,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "00:05",
-       "11:25",
-       "14:20"
+      "2026-12-19": [
+       "11:00",
+       "23:55"
       ]
      },
      "paese": "Italia",
@@ -1841,34 +1922,52 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:10",
-      "13:35",
-      "16:45",
-      "20:30",
-      "22:10"
+      "10:50",
+      "16:05",
+      "17:30",
+      "19:15",
+      "20:40"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "11:10",
-       "13:35",
-       "16:45",
-       "20:30",
-       "22:10"
+      "2026-12-19": [
+       "10:50",
+       "16:05",
+       "17:30",
+       "19:15",
+       "20:40"
       ]
      },
      "paese": "Italia"
     },
     {
+     "titolo": "Salute!",
+     "orari": [
+      "20:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": null,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "20:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "11:00",
-      "16:40"
+      "19:05"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1877,9 +1976,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "11:00",
-       "16:40"
+      "2026-12-19": [
+       "19:05"
       ]
      },
      "paese": "Italia",
@@ -1900,28 +1998,28 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:05",
       "14:10",
-      "14:30",
       "14:40",
+      "15:20",
       "15:35",
-      "16:00",
       "16:20",
       "16:50",
       "17:20",
       "17:50",
-      "18:00",
+      "18:10",
       "18:20",
       "19:00",
-      "19:20",
-      "19:30",
+      "19:35",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
       "21:45",
       "22:00",
+      "22:15",
       "22:40",
-      "22:50"
+      "23:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -1930,33 +2028,81 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
+       "14:05",
        "14:10",
-       "14:30",
        "14:40",
+       "15:20",
        "15:35",
-       "16:00",
        "16:20",
        "16:50",
        "17:20",
        "17:50",
-       "18:00",
+       "18:10",
        "18:20",
        "19:00",
-       "19:20",
-       "19:30",
+       "19:35",
        "20:00",
        "20:30",
        "21:00",
        "21:30",
        "21:45",
        "22:00",
+       "22:15",
        "22:40",
-       "22:50"
+       "23:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "14:00",
+      "15:00",
+      "17:30",
+      "18:50",
+      "20:50",
+      "21:50"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "14:00",
+       "15:00",
+       "17:30",
+       "18:50",
+       "20:50",
+       "21:50"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "14:35"
+     ],
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "14:35"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il corsetto",
@@ -1970,7 +2116,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
+      "2026-12-19": [
        "14:00"
       ]
      },
@@ -1979,8 +2125,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:20",
-      "23:20"
+      "17:10",
+      "23:25"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -1989,9 +2135,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "14:20",
-       "23:20"
+      "2026-12-19": [
+       "17:10",
+       "23:25"
       ]
      },
      "paese": "Italia",
@@ -2000,8 +2146,7 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:10",
-      "16:10",
+      "14:00",
       "17:30",
       "20:40"
      ],
@@ -2009,12 +2154,11 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "14:10",
-       "16:10",
+      "2026-12-19": [
+       "14:00",
        "17:30",
        "20:40"
       ]
@@ -2022,10 +2166,28 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Salute!",
+     "orari": [
+      "19:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": null,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-19": [
+       "19:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:00",
-      "22:50"
+      "14:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2034,9 +2196,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "15:00",
-       "22:50"
+      "2026-12-19": [
+       "14:15"
       ]
      },
      "paese": "Italia",
