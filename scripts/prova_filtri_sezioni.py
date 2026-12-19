@@ -36,7 +36,8 @@ def data_di(testo, oggi):
 
 def periodo(q, oggi):
     dow = oggi.weekday()   # lunedì 0
-    ven = oggi + datetime.timedelta(days=(4 - dow) % 7) if dow != 6 else oggi - datetime.timedelta(days=2)
+    # 19/12/2026: di sabato il venerdì è ieri (prima era quello dopo, come nella pagina: «Weekend» dal 25 al 20)
+    ven = oggi - datetime.timedelta(days=dow - 4) if dow in (5, 6) else oggi + datetime.timedelta(days=(4 - dow) % 7)
     dom = oggi + datetime.timedelta(days=(6 - dow) % 7)
     if q == "Oggi": return oggi, oggi
     if q == "Domani": d = oggi + datetime.timedelta(days=1); return d, d
