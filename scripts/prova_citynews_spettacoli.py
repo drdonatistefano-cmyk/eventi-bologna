@@ -38,6 +38,8 @@ atteso("luogo dal JSON-LD", "Teatro Verdi" in (g.get("Concerto A") or ("", "", "
 atteso("metodo registrato", "citynews" in LS.METODI, True)
 src = open(LS.__file__).read()
 atteso("leggi() passa il genere", '"genere": e.get("genere", "")' in src, True)
-atteso("eventi_auto usa il genere della fonte", 'elif e.get("genere"): g = e["genere"]' in open(os.path.join(os.path.dirname(LS.__file__), "eventi_auto.py")).read(), True)
+# 19/12/2026: dal 16/12 la regola sta in regole_auto.genere_evento (eventi_auto la chiama), non più in eventi_auto.py
+atteso("eventi_auto usa il genere della fonte", 'if e.get("genere"): return e["genere"]' in open(os.path.join(os.path.dirname(LS.__file__), "regole_auto.py")).read()
+       and "RA.genere_evento(" in open(os.path.join(os.path.dirname(LS.__file__), "eventi_auto.py")).read(), True)
 print("\n".join(DIFETTI) if DIFETTI else "prova_citynews_spettacoli: tutto giusto")
 sys.exit(1 if DIFETTI else 0)
