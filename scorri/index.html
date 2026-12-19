@@ -995,7 +995,7 @@ var OGGI=new Date();OGGI.setHours(0,0,0,0);
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function piu(n){return iso(new Date(OGGI.getTime()+n*864e5))}
 var oggi=iso(OGGI),domani=piu(1),fra7=piu(7);
-var dow=OGGI.getDay(),venerdi=piu(dow===0?-2:(5-dow+7)%7),domenica=piu(dow===0?0:7-dow);   // il weekend in corso o il prossimo
+var dow=OGGI.getDay(),venerdi=piu(dow===0?-2:dow===6?-1:5-dow)/* 19/12/2026: di sabato il venerdì era quello dopo (25 dic), e «Weekend» andava dal 25 al 20 */,domenica=piu(dow===0?0:7-dow);   // il weekend in corso o il prossimo
 function giorno(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"})}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pianoT(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
@@ -1399,7 +1399,10 @@ function elenco(sez){
   var d=D[stato.citta];if(!d)return [];
   var s=sez||stato.sez,l=d[s]||[];
   if(s!==stato.sez)return l.filter(function(x){return nelPeriodo(x,s==="m"&&!QUANDO_M[stato.quando]?"tutto":stato.quando)});
-  return l.filter(function(x){return passa(x)}).sort(function(a,b){if(a.id==="sv"||b.id==="sv")return a.id==="sv"?(b.id==="sv"?0:-1):1;/* 3/12/2026: la serata d'anteprima della lettera P6 resta la prima, come dice l'avviso */var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
+  /* 19/12/2026 (Stefano: «in Tutta Italia cerco Picasso, tocco la mostra di Bari e mi porta a una mostra di Bologna»):
+     il risultato toccato nella ricerca resta il primo dell'elenco, finché la ricerca è quella */
+  var P=stato.primo&&stato.primo.q===stato.q&&stato.q?stato.primo.x:null;
+  return l.filter(function(x){return passa(x)}).sort(function(a,b){if(P&&(a===P||b===P))return a===P?(b===P?0:-1):1;if(a.id==="sv"||b.id==="sv")return a.id==="sv"?(b.id==="sv"?0:-1):1;/* 3/12/2026: la serata d'anteprima della lettera P6 resta la prima, come dice l'avviso */var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
 }
 function nFiltri(){var n=0;for(var c in stato.f)n+=stato.f[c].length;return n}
 /* ---------- testata: sezioni con i numeri, filtri rapidi ---------- */
@@ -1525,7 +1528,7 @@ function apriFiltri(){
       h+='<section class="fgr'+(aperto?" aperto":"")+'" data-g="'+c+'"><h5 class="fapri" data-g="'+c+'">'+esc(g[1])+'<span class="fsel">'+(sel.length?esc(sel.join(", ")):ks.length+" scelte")+'</span><span class="fcaret">▾</span></h5>'+
         '<div class="fchips">'+ks.map(function(v){return '<button class="chip'+(sel.indexOf(v)>=0?" on":"")+'" data-c="'+c+'" data-v="'+esc(v)+'">'+esc(v)+' <small>'+conta[v]+"</small></button>"}).join("")+
         (sel.length?'<button class="fz" data-c="'+c+'">azzera</button>':"")+"</div></section>"});
-    var n=l.filter(function(x){return passa(x)}).length;
+    var n=numTesta(l.filter(function(x){return passa(x)}));
     h+='</div><div class="fpiede"><button class="fazz" data-azz>Azzera tutto</button><button class="fvedi" data-chiudi>Mostra '+n+"</button></div>";
     var sc=F.querySelector(".fcorpo"),pos=sc?sc.scrollTop:0;
     F.firstElementChild.innerHTML=h;F.querySelector(".fcorpo").scrollTop=pos;
@@ -1534,7 +1537,7 @@ function apriFiltri(){
     var l=(D[stato.citta]&&D[stato.citta][stato.sez])||[],sez=SEZ.find(function(s){return s.k===stato.sez});
     var Q=quandoDi(),giorni=Object.keys(Q).filter(function(k){return k.indexOf("mese:")<0}),mesi=Object.keys(Q).filter(function(k){return k.indexOf("mese:")===0});
     function nq(k){return l.filter(function(x){return passa(x,null,k)}).length}
-    var n=l.filter(function(x){return passa(x)}).length,get="";
+    /* 19/12/2026 (prova_velocita_events): in Tutta Italia con «Tutto» il foglio dei filtri diceva «Mostra i 1482 risultati» e la testata 10333; senza filtri vale lo stesso numero della testata */var n=numTesta(l.filter(function(x){return passa(x)})),get="";
     GRUPPI[stato.sez].forEach(function(g){(stato.f[g[0]]||[]).forEach(function(v){get+='<button data-c="'+g[0]+'" data-v="'+esc(v)+'">'+esc(v)+' <span>✕</span></button>'})});
     var h='<div class="x2testa"><div><small>'+esc(sez.nome)+" · "+esc(stato.citta)+'</small><b>'+n+' <i>'+(n===1?"risultato":"risultati")+'</i></b></div><button class="x2chiudi" data-chiudi aria-label="Chiudi">✕</button></div>'+
       (get?'<div class="x2get">'+get+"</div>":"")+'<div class="fcorpo">';
@@ -2095,8 +2098,10 @@ function vistaCerca(){
   function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
     var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&corrispondeQ(I.value,x.titolo+" "+x.luogo+" "+x.citta+" "+doveDi(x)+" "+x.genere+" "+(x.interpreti||"")))r.push(x)})});
     R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b><i class="rpal" style="background:'+col(x.genere,x.sez)+'"></i>'+esc(x.titolo)+'</b><span>'+esc(s.nome)+" · "+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
-    R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.vista="elenco";tutto()}})}
+    R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.primo={x:x,q:stato.q};stato.vista="elenco";tutto();window.scrollTo(0,0)}})}
   I.oninput=cerca;cerca();caricaDove().then(function(){if(document.getElementById("q")===I)cerca()});
+  /* 19/12/2026: i risultati si rifanno quando arrivano i dati rimandati (in Tutta Italia arrivano dopo) */
+  serve(stato.citta,null).then(function(){if(document.getElementById("q")===I)cerca()});
 }
 /* ---------- tutto insieme ---------- */
 function segnaBasso(){document.querySelectorAll("nav.basso button").forEach(function(b){b.classList.toggle("on",b.dataset.v===stato.vista||(stato.vista==="luogo"&&b.dataset.v==="luoghi"))})}

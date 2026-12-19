@@ -17,7 +17,7 @@ for f in ["index.html", "milano/index.html", "modena/index.html", "firenze/index
         err.append(f"{f}: la serata d'anteprima deve restare la prima dell'elenco")
     if "seguici su TikTok" not in t:   # 2/12/2026 «pubblica» di Stefano; perso il 3/12 col passaggio alla pagina nuova
         err.append(f"{f}: manca il link TikTok nel piede")
-    if t.count("d.k.unshift(SV)") != 1:   # 3/12/2026: la mette costruisci() (anche dopo il resto dei dati)
+    if t.count("d.z.unshift(SV)") != 1:   # 3/12/2026: la mette costruisci() (anche dopo il resto dei dati); dal 18/12 (Serate, «pubblica» di Stefano 20:45) va nella sezione Serate
         err.append(f"{f}: la scheda dell'anteprima deve entrare una volta sola")
 s = (R / "serate-speciali/index.html").read_text(encoding="utf-8")
 paths = dict(re.findall(r'(BO|MI|RA|FE|MO|FC|FI):"([^"]+)"', s))
