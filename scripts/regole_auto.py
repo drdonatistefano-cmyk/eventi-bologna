@@ -133,6 +133,8 @@ def sporca(t):
     t = _pulito(t)
     if not t or re.match(r"Serata nel club\s|(Concerto[\w ]* dal vivo|Comicità|Spettacolo|Prosa|Concerto)\s+(al|all'|alla|allo|ai|nel|nella)\b", t):
         return False                                                # la frase generica scritta dal giro automatico
+    # 19/12/2026: nomi delle icone della pagina presi come testo (Club Modà: «clock-o facebook-square phone location-arrow…»)
+    if len(re.findall(r"\b(?:clock-o|facebook-square|location-arrow|calendar-o|map-marker|envelope-o|instagram|tiktok|dollar)\b", t)) >= 3: return True
     return bool(len(_MENU.findall(t)) >= 2 or _CONTATTI.search(t) or re.match(r"(?i)\s*(dettagli a breve|informazioni\b|indirizzo\b)", t)
                 or re.search(r"\|[^|]{0,40}(\d{4}|\bore\b)", t[:200], re.I) or (len(t) > 25 and _maiuscole(t) > 0.5)
                 or re.match(r"\s*(?:[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9'’&.®!\-]+\s+){2,}", t)
@@ -376,6 +378,21 @@ def non_spettacolo(titolo, descrizione=""):
     if re.search(r"(?i)\bconcert|\bspettacol|\bteatr|\bdanza\b|\bballetto|\bmusical\b|\bgospel\b", t):
         return False   # «Concerto di Natale», «Spettacolo per le scuole» restano spettacoli
     return bool(NON_SPETTACOLO.search(t))
+
+
+# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»): in Tutta Italia, Spettacoli, c'erano mostre, mercatini,
+# laboratori e visite guidate segnati «Pop · Concerto» (agende miste: Eppen, zero.eu, il Tacco di Bacco, Visit Pistoia…)
+NON_SP_TESTO = re.compile(r"(?i)\b(?:una|la|questa|nuova|grande) mostra\b(?! mercato)|\bmostra (?:fotografica|personale|collettiva|itinerante|culturale)|"
+    r"\bin mostra (?:un|una|le|i|gli|opere)\b|\besposizione (?:natalizia|di|del|della|dei|delle)\b|^l.esposizione\b|"
+    r"\blaboratorio (?:per bambini|di (?:scoperta|magia|decorazion)|permanente|creativo)|\blettura e laboratorio|\bmercatin|\bmarket\b|"
+    r"visit[ae] guidat|\bpercorso tematico|\bcollettiva di natale")
+SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bdanza\b|\bballett|\bmusical\b|\brecital|\borchestr|\bcoro\b|"
+    r"\bdal vivo\b|\blive\b|\bin scena\b|\blirica\b|\bdj\b|\bband\b|\bcantautor|drammatizzat|\bteatral|\bshow\b|comedy|stand[- ]?up|"
+    r"\bsaggio\b|\bpianist|\bumorismo|quadri di un|\bsinfoni|\bquartett|\btrio\b")
+def fuori_spettacoli(titolo, descr=""):
+    t = titolo or ""; d = (descr or "")[:220]
+    if SI_SP.search(t) or SI_SP.search(d): return False
+    return bool(NON_SP_TESTO.search(t) or NON_SP_TESTO.search(d))
 
 
 def genere_evento(c, e, TIPO_G, genere_mb):

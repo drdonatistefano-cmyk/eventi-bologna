@@ -1841,7 +1841,7 @@ var V=document.getElementById("vista");
 V.innerHTML='<div class="pagina"><label class="cerca">🔎<input id="q" type="search" placeholder="Artista, spettacolo, luogo…" value="'+esc(stato.q)+'" autocomplete="off"></label><div id="ris"></div></div>';
 var I=document.getElementById("q");I.focus();
 function cerca(){stato.q=I.value;var t=pianoT(I.value),R=document.getElementById("ris");if(t.length<2){R.innerHTML='<p style="color:var(--mute)">In tutte le sezioni di '+stato.citta+".</p>";return}
-var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&corrispondeQ(I.value,x.titolo+" "+x.luogo+" "+x.citta+" "+doveDi(x)+" "+x.genere+" "+(x.interpreti||"")))r.push(x)})});
+var d=D[stato.citta],r=[];SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.fine>=oggi&&corrispondeQ(I.value,x.titolo+" "+x.luogo+" "+x.citta+" "+(x.frazione||"")+" "+doveDi(x)+" "+(x.descr||"")+" "+x.genere+" "+(x.regia||"")+" "+(x.interpreti||"")))r.push(x)})});
 R.innerHTML=r.slice(0,60).map(function(x,i){var s=SEZ.find(function(z){return z.k===x.sez});return '<button class="risultato" data-i="'+i+'"><b><i class="rpal" style="background:'+col(x.genere,x.sez)+'"></i>'+esc(x.titolo)+'</b><span>'+esc(s.nome)+" · "+esc(x.luogo)+" · "+(x.inizio<=oggi?"da oggi":giorno(x.inizio))+"</span></button>"}).join("")||"<p>Nessun risultato.</p>";
 R.querySelectorAll(".risultato").forEach(function(b){b.onclick=function(){var x=r[+b.dataset.i];stato.sez=x.sez;stato.quando="tutto";stato.q=I.value;stato.primo={x:x,q:stato.q};stato.vista="elenco";tutto();window.scrollTo(0,0)}})}
 I.oninput=cerca;cerca();caricaDove().then(function(){if(document.getElementById("q")===I)cerca()});
