@@ -1019,6 +1019,15 @@ try:
     R["aggiunti"] += [f"spettacolo {x['data']} {x.get('artista', '')} – {x.get('luogo', '')} (cartelloni, TicketOne)" for x in DAI_CARTELLONI]
 except Exception as ex: R["errori"].append(f"cartelloni pronti: {type(ex).__name__}: {ex}")
 
+# 19/12/2026 (Stefano: «riverifica tutta la guida e sistema»): mostre, mercatini, laboratori e visite guidate non sono spettacoli
+try:
+    import regole_auto as _RAf
+    _via = [e for e in ev if _RAf.fuori_spettacoli(e.get("artista", ""), e.get("descrizione", ""))]
+    if _via:
+        ev[:] = [e for e in ev if not any(e is x for x in _via)]
+        R["non_spettacoli_tolti"] = [f"{x.get('data', '')} {x.get('artista', '')} – {x.get('luogo', '')}" for x in _via]
+except Exception as ex: R["errori"].append(f"fuori_spettacoli: {type(ex).__name__}: {ex}")
+
 # ---------- convalida e scrittura ----------
 os.makedirs(os.path.join(RADICE, "dati"), exist_ok=True)
 tmp_e, tmp_m = f"/tmp/auto_{CITTA}_eventi.json", f"/tmp/auto_{CITTA}_mostre.json"
