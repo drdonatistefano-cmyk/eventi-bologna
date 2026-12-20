@@ -2085,11 +2085,14 @@ else VG.textContent="Elenco"}
 var GRANDI=["Bologna","Milano","Roma","Napoli","Torino","Firenze","Venezia","Palermo","Bari","Genova"].filter(function(n){return CITTA.some(function(c){return c[0]===n})});
 var aperte={};
 function provDiReg(r){return CITTA.filter(function(c){return c[0]!=="Italia"&&c[2]===r}).map(function(c){return c[0]}).sort(function(a,b){return a.localeCompare(b,"it")})}
+function capoluogoVicino(la,lo){var b=null,bd=1e9;
+for(var n in LL){var dx=(LL[n][1]-lo)*Math.cos(la*Math.PI/180),dy=LL[n][0]-la,d=dx*dx+dy*dy;
+if(d<bd&&CITTA.some(function(c){return c[0]===n})){bd=d;b=n}}return b}
+function provinciaDove(la,lo){return window.PM_DOVE(la,lo).then(function(r){return r&&r.prov?r.prov:capoluogoVicino(la,lo)})}
 function vicino(btn){var t=btn.querySelector("small");if(!navigator.geolocation){t.textContent="Il telefono non dà la posizione";return}
-t.textContent="Cerco dove sei…";navigator.geolocation.getCurrentPosition(function(p){var b=null,bd=1e9;
-for(var n in LL){var dx=(LL[n][1]-p.coords.longitude)*Math.cos(p.coords.latitude*Math.PI/180),dy=LL[n][0]-p.coords.latitude,d=dx*dx+dy*dy;
-if(d<bd&&CITTA.some(function(c){return c[0]===n})){bd=d;b=n}}
-if(b)scegli(b);else t.textContent="Nessuna provincia vicina"},function(){t.textContent="Posizione non concessa: scrivi la città"},{timeout:8000,maximumAge:600000})}
+t.textContent="Cerco dove sei…";navigator.geolocation.getCurrentPosition(function(p){
+provinciaDove(p.coords.latitude,p.coords.longitude).then(function(b){if(b)scegli(b);else t.textContent="Nessuna provincia vicina"})},
+function(){t.textContent="Posizione non concessa: scrivi la città"},{timeout:8000,maximumAge:600000})}
 function riga(n,sotto){var b=document.createElement("button");b.className="mvR"+(n===stato.citta?" on":"");
 b.innerHTML='<span class="mvS"></span><span class="mvT"><b></b><small></small></span><i>›</i>';
 b.querySelector(".mvS").textContent=n==="Italia"?"IT":sg(n);if(n!=="Italia")b.querySelector(".mvS").style.background=colReg((CITTA.find(function(c){return c[0]===n})||[])[2]);
@@ -2156,9 +2159,18 @@ aggiorna();
 (function(){
 var MIA=null;   // la posizione resta nel telefono
 function km(a,b){var R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,s=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)*Math.sin(dg/2);return 2*R*Math.asin(Math.sqrt(s))}
+if(!window.PM_DOVE)window.PM_DOVE=function(la,lo){
+if(!window.PM_DOVE.p)window.PM_DOVE.p=fetch("/dati/comuni_punti.json").then(function(r){return r.json()}).catch(function(){window.PM_DOVE.p=null;return null});
+return window.PM_DOVE.p.then(function(J){if(!J)return null;
+var P=J.p||J,c=Math.cos(la*Math.PI/180),bs=null,bd=1e9;
+for(var s in P){var a=P[s];for(var i=0;i<a.length;i+=2){var dx=(a[i+1]-lo)*c,dy=a[i]-la,d=dx*dx+dy*dy;if(d<bd){bd=d;bs=s}}}
+var n=null;for(var k in SIGLA)if(SIGLA[k]===String(bs).toLowerCase())n=k;
+if(!n||!CITTA.some(function(x){return x[0]===n}))return null;
+return {prov:n,km:Math.sqrt(bd)*111.2}})};
 var QUI=null,SLUG={};CITTA.forEach(function(c){SLUG[c[1]===".."?"bologna":c[1].replace(/^[.\/]+/,"")]=c[0]});   // il prefisso degli id di Italia (italia.py)
 function provDi(x){var m=/^([a-z-]+)-[a-z]?\d/.exec(x.id||"");return m?SLUG[m[1]]:null}window.PM_PROVDI=provDi;
-function trovaQui(){var LL=window.PM_LL||{},best=null,bd=1e9;for(var n in LL){var d=km(MIA,LL[n]);if(d<bd){bd=d;best=n}}QUI=bd<90?best:null}
+function trovaQuiVecchio(){var LL=window.PM_LL||{},best=null,bd=1e9;for(var n in LL){var d=km(MIA,LL[n]);if(d<bd){bd=d;best=n}}QUI=bd<90?best:null}
+function trovaQui(){return window.PM_DOVE(MIA[0],MIA[1]).then(function(r){if(r)QUI=r.km<40?r.prov:null;else trovaQuiVecchio()})}
 var vistaElenco0=vistaElenco;
 vistaElenco=function(lista,salvatiPag){
 var ord=stato.ordine||"data";
@@ -2211,11 +2223,11 @@ function allinea(){var b=Fl.querySelector('.filtrib')||Fl;O.style.paddingLeft=Ma
 addEventListener('resize',allinea);setTimeout(allinea,300);
 function posizione(avvisa){
 if(!navigator.geolocation){stato.ordine="data";disegna();if(avvisa)avvisoM("Questo dispositivo non dà la posizione.");return}
-navigator.geolocation.getCurrentPosition(function(p){MIA=[p.coords.latitude,p.coords.longitude];trovaQui();
+navigator.geolocation.getCurrentPosition(function(p){MIA=[p.coords.latitude,p.coords.longitude];trovaQui().then(function(){
 if(window.ACH_AUTO_QUI&&!avvisa&&QUI&&stato.citta==="Italia"){window.ACH_AUTO_QUI=false;stato.citta=QUI;stato.f={};
 return prepara(QUI).then(function(){tutto()})}
 window.ACH_AUTO_QUI=false;
-coordinate().then(function(){stato.ordine="vicino";tutto()})},
+coordinate().then(function(){stato.ordine="vicino";tutto()})})},
 function(){stato.ordine="data";disegna();if(avvisa)avvisoM("Posizione non disponibile: consenti la posizione al browser e riprova.");else tutto()},
 {enableHighAccuracy:false,timeout:10000,maximumAge:600000})}
 var tutto1=tutto;tutto=function(){var r=tutto1.apply(this,arguments);
