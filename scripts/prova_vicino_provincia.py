@@ -18,6 +18,13 @@ J = json.load(open(os.path.join(R, "dati", "comuni_punti.json"), encoding="utf-8
 mancano = sorted({k.upper() for k in CC.TUTTE} - set(J["p"]))
 if mancano: err.append(f"comuni_punti.json: mancano le province {mancano}")
 if sum(len(v) for v in J["p"].values()) // 2 < 7500: err.append("comuni_punti.json: meno di 7.500 comuni")
+# nessun comune lontano dalla sua provincia (omonimi finiti nella provincia sbagliata); Lampedusa e Linosa sono lontane davvero
+import math
+for s, a in J["p"].items():
+    pts = [(a[i], a[i + 1]) for i in range(0, len(a), 2)]
+    cla = sum(p[0] for p in pts) / len(pts); clo = sum(p[1] for p in pts) / len(pts)
+    for p in pts:
+        if math.hypot(p[0] - cla, (p[1] - clo) * 0.72) > 1.3 and not (s == "AG" and p[0] < 36): err.append(f"comuni_punti.json: {s} ha un comune in {p}, lontano dalla provincia")
 
 srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORTA)], cwd=R, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 for _ in range(60):
@@ -26,7 +33,9 @@ for _ in range(60):
     except Exception:
         time.sleep(0.5)
 LUOGHI=[("Solarolo",44.3602,11.8438,"Ravenna"),("Faenza",44.2856,11.8834,"Ravenna"),("Lugo",44.4206,11.9097,"Ravenna"),("Castel Bolognese",44.3197,11.7990,"Ravenna"),
-        ("Imola",44.3530,11.7146,"Bologna"),("Cesena",44.1391,12.2431,"Forlì-Cesena"),("Rolo",44.8868,10.8582,"Reggio Emilia"),("Bologna",44.4949,11.3426,"Bologna"),("Cervia",44.2600,12.3560,"Ravenna")]
+        ("Imola",44.3530,11.7146,"Bologna"),("Cesena",44.1391,12.2431,"Forlì-Cesena"),("Rolo",44.8868,10.8582,"Reggio Emilia"),("Bologna",44.4949,11.3426,"Bologna"),("Cervia",44.2600,12.3560,"Ravenna"),
+        # comuni omonimi (20/12/2026): Livo e Peglio esistono in due province
+        ("Livo (Como)",46.168,9.304,"Como"),("Livo (Trento)",46.405,11.019,"Trento"),("Peglio (Como)",46.16,9.295,"Como"),("Peglio (Pesaro)",43.696,12.496,"Pesaro")]
 try:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
