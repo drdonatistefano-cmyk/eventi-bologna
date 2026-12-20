@@ -9,7 +9,7 @@ Per ogni mostra il cui titolo, descrizione e sede non hanno nessuna parola guida
   2. WIKIDATA: se la pagina non basta, l'artista del titolo («Carol Rama», «Jack Vettriano. …») si cerca su Wikidata: solo
      una persona (Q5) col nome identico; la sua professione (fotografo, pittore, scultore, illustratore, designer, regista…)
      dà la categoria. Wikidata è libero (CC0).
-Il risultato, anche vuoto, resta in dati/categorie_fonti.json: ogni pagina e ogni nome si guardano una volta sola (i vuoti
+Il risultato, anche vuoto (con gli indizi grezzi della pagina e il sito), resta in dati/categorie_fonti.json: ogni pagina e ogni nome si guardano una volta sola (i vuoti
 si riprovano dopo 30 giorni). aggiorna.py lo usa a ogni giro (regole_auto.categoria_da_fonti), così la categoria non si perde
 quando le mostre si rigenerano. Qui si applica subito anche ai file delle mostre.
 
