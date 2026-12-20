@@ -406,17 +406,59 @@ def tipo_non_spettacolo(titolo, descr=""):
 
 
 # categorie delle mostre dalle parole del titolo e della descrizione (prima in eventi_auto.py)
-CAT_MOSTRE = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil|architett", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant|colosso|costantino|imperator", "Storia e archeologia"),
-       (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
-       (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
-       (r"contemporane|installazion|video|\bneon\b", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
+# 20/12/2026 (Stefano 12:32: «Il mare d'inverno», «gli scatti di Giampiero Corelli», era «Pittura»; «rivedi i criteri»):
+# parole con i confini (prima «tele» prendeva «telefono», «carta» e «storia» quasi tutto, «moda» «comoda»), le parole della
+# fotografia che mancavano (scatti, gigantografie, reportage, photo), il fumetto col disegno come in aggiorna.CAT_ALIAS.
+# L'ordine conta solo a parità di indizi: categoria_mostra conta gli indizi (il titolo vale tre volte la descrizione).
+CAT_MOSTRE = [
+    (r"fotograf|\bfoto\b|\bfotogramm|\bscatt[oi]\b|\bscattat[ei]\b|gigantograf|reportage|fotogiornal|\bpolaroid|"
+     r"\bistantane|camera oscura|\bphoto|\bpress photo|wildlife photographer|\bbianco e nero\b|\bobiettivo fotograf", "Fotografia"),
+    (r"scultur|scultor|\bstatu[ae]\b|\bbronzi\b|\bterrecotte\b", "Scultura"),
+    (r"\bdesign|\bmoda\b|fashion|\babiti\b|tessil|architett|\bgioiell|\bcostumi di scena|\babiti di scena", "Design e moda"),
+    (r"\bcinema\b|\bfilm\b|cinematograf|\bregist[ai] cinem|\bset\b", "Cinema e spettacolo"),
+    (r"archeolog|\begizi|etrusc|(?:età|epoca|villa|antica) romana|antica roma|\bantichi romani|medioev|normann|bizant|\breperti|risorgiment|preistor|necropol|"
+     r"grande guerra|(?:prima|seconda) guerra mondiale|partigian|\bmostra (?:storica|documentaria)|colosso|costantino|imperator", "Storia e archeologia"),
+    (r"immersiv|\bexperience\b|multimedial|realtà virtuale", "Esperienze immersive"),
+    (r"\bscienz|\btecnolog|\bdinosaur|\bfossil|planetari|astronom|invenzion|\bminerali\b", "Scienza e tecnica"),
+    (r"\bdisegn[oi]\b|\bgrafic|illustr|\bstamp[ae]\b|incision|acquafort|xilograf|litograf|fumett|\bmanifesti\b|\bcartoon", "Disegno, grafica e illustrazione"),
+    (r"contemporane|installazion|videoart|\bvideo\b|\bneon\b|\bperformance|site.specific", "Arte contemporanea e installazioni"),
+    (r"pittur|pittor|dipint|\btele\b|\btela\b|\bolio su|acquerell|affresc|\bquadri\b", "Pittura")]
+_CAT_RX = [(re.compile(rx), k) for rx, k in CAT_MOSTRE]
+
+
+def indizi_categoria(titolo, descr="", sede=""):
+    """{categoria: punti}: ogni parola guida del titolo vale 3, della descrizione 1."""
+    t, d, p = (titolo or "").lower(), (descr or "").lower(), {}
+    if sede: d = d.replace(sede.lower(), " ")   # «Mostra a Cinema Capitol»: il nome della sede non dice la categoria
+    for rx, k in _CAT_RX:
+        n = 3 * len(rx.findall(t)) + len(rx.findall(d))
+        if n: p[k] = p.get(k, 0) + n
+    return p
+
+
+def categoria_mostra(titolo, descr="", attuale="", sede=""):
+    """La categoria di una mostra dai fatti scritti. Se la categoria attuale (della fonte o di un giro di prima) non ha
+    nessun indizio nel testo e un'altra sì, vince quella con più indizi; se l'attuale ha indizi resta (la fonte sa di più).
+    Senza nessun indizio resta l'attuale; se non c'è, "" (chi chiama decide)."""
+    p = indizi_categoria(titolo, descr, sede)
+    if attuale and p.get(attuale): return attuale
+    if not p: return attuale or ""
+    ordine = [k for _, k in CAT_MOSTRE]
+    meglio = max(p, key=lambda k: (p[k], -ordine.index(k)))
+    # una categoria precisa data dalla fonte (Fotografia, Scultura…) cede solo a indizi chiari: una parola nel titolo o due
+    # nella descrizione; «Pittura» e «Arte contemporanea» erano spesso solo il ripiego dei programmi e cedono a un indizio
+    if attuale and attuale not in CAT_RIPIEGO and p[meglio] < 2: return attuale
+    return meglio
+
+
+CAT_RIPIEGO = {"Pittura", "Arte contemporanea e installazioni"}
 
 
 def come_mostra(e, CAT=None):
     """Una scheda degli Spettacoli che è una mostra, nel formato di mostre.js (19/12/2026)."""
     testo = ((e.get("artista") or "") + " " + (e.get("descrizione") or "")).lower()
-    cat = next((k for rx, k in (CAT_MOSTRE if CAT is None else CAT) if re.search(rx, testo)), "Pittura")
+    cat = categoria_mostra(e.get("artista"), e.get("descrizione"), "", e.get("luogo")) or "Pittura" if CAT is None else \
+        next((k for rx, k in CAT if re.search(rx, testo)), "Pittura")
     return {"id": "", "titolo": e.get("artista", ""), "sede": e.get("luogo", ""), "citta": e.get("citta", ""), "inizio": e.get("data", ""),
             "fine": e.get("fino") or e.get("data", ""), "categoria": cat, "descrizione": e.get("descrizione", ""), "ingresso": "da verificare",
             "orari": "", "fonte": e.get("fonte", ""), "sito": e.get("sito_luogo", ""), "biglietti": e.get("biglietti", ""),
