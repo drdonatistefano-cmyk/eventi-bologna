@@ -10,6 +10,11 @@ out = sys.argv[2] if len(sys.argv) > 2 else "cinema.js"
 d = json.load(open(src, encoding="utf-8"))
 ERR, AVV = [], []
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+try:
+    from zoneinfo import ZoneInfo
+    OGGI = datetime.datetime.now(ZoneInfo("Europe/Rome")).date().isoformat()
+except Exception:
+    OGGI = datetime.date.today().isoformat()
 TIPI = {"Multisala", "D'essai", "Cineteca", "Sala di comunità", "Arena"}
 for k in ("aggiornato", "giorno_orari"):
     if not ISO.match(d.get(k, "")): ERR.append(f"{k} mancante o non AAAA-MM-GG")
@@ -32,6 +37,8 @@ for s in d.get("sale", []):
         if bad: ERR.append(f"{n} / {f.get('titolo')}: orari non validi {bad}")
         f["orari"] = sorted(set(x for x in o if x not in bad), key=lambda x: (int(x.split(':')[0]), x))
         g = f.get("giorni") or {}
+        if isinstance(g, dict):   # 20/12/2026: i giorni passati non restano (a Bologna c'erano ancora proiezioni del 6/12)
+            for k in [k for k in g if ISO.match(k) and k < OGGI]: del g[k]
         if not isinstance(g, dict): ERR.append(f"{n} / {f.get('titolo')}: giorni deve essere un oggetto data → orari")
         else:
             for k, v in list(g.items()):

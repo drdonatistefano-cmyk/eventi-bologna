@@ -263,6 +263,7 @@ border:1px solid var(--line);box-shadow:0 6px 16px rgba(0,0,0,.08);text-decorati
 .avvia{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:6px;background:var(--terra);color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 6px 20px rgba(47,77,104,.45)}
 .avvia svg{width:20px;height:20px;fill:#fff}
 .vuoto.chiaro{color:var(--mute);height:auto;padding:60px 20px}
+.avvisoC{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.45;margin:2px 4px 12px}
 #schermo{position:fixed;inset:0;z-index:30;background:#111}
 #schermo[hidden]{display:none}
 #schermo .carta{height:100dvh}
@@ -1553,6 +1554,7 @@ var gp=g.filter(function(d){return d>=q[0]&&d<=q[1]});return gp[0]||g[0]||oggi}
 var d0=x.inizio<oggi?oggi:x.inizio;return d0<q[0]&&x.fine&&x.fine>=q[0]?q[0]:d0}
 function rangoQuando(q){if(q==="domani")return [domani,domani];if(q==="weekend")return [venerdi<oggi?oggi:venerdi,domenica];
 if(q==="sette")return [oggi,fra7];var mm=meseDa(q);return mm||[oggi,"9999-12-31"]}
+var AVVISO_C="I cinema pubblicano gli orari giorno per giorno, di solito la mattina stessa: quelli di domani arrivano domattina. Qui ci sono solo le sale che li hanno già dati.";
 function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
 function oraDi(x){if(x.sale&&x._prossima)return x._prossima;if(x.sez==="c"){var d=giornoDi(x),o=(x.giorni&&x.giorni[d])||x.orariOggi||[];return o[0]||""}
 var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
@@ -1614,11 +1616,12 @@ return '<article class="voce" data-i="'+i+'">'+
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
 function vistaElenco(lista,salvatiPag){
 var V=document.getElementById("vista");
-if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":"Nessun appuntamento con questi filtri.")+
+if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":stato.sez==="c"&&rangoQuando(stato.quando)[0]>oggi?AVVISO_C:"Nessun appuntamento con questi filtri.")+
 (salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
 var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
 var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
 if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):numTesta(lista))+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</span></div>";
+if(!salvatiPag&&stato.sez==="c"&&rangoQuando(stato.quando)[0]>oggi)h+='<p class="avvisoC">'+AVVISO_C+"</p>";
 var corr="",PEZZO=40;
 function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
 if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
