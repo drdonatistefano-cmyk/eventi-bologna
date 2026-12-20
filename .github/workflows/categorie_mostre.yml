@@ -1,0 +1,35 @@
+name: Categorie delle mostre dalle fonti
+# 20/12/2026 (Stefano: «usa Orchestra e trova tutto, poi crea i presupposti perché d'ora innanzi tutto sia ben catalogato»):
+# per le mostre la cui scheda non dice la categoria (nessuna parola guida in titolo, descrizione e sede) legge una volta la
+# pagina della fonte (robots.txt rispettato, mai social né biglietterie) e, se non basta, l'artista su Wikidata (CC0).
+# Memoria in dati/categorie_fonti.json, che aggiorna.py usa a ogni giro. Ogni giorno, dopo i giri che portano mostre nuove.
+on:
+  schedule:
+    - cron: "37 8 * * *"   # ogni giorno alle 9:37 ora italiana (inverno)
+  push:
+    branches: ["claude/events-categorie-*"]
+    paths: ["scripts/categorie_fonti.py", ".github/workflows/categorie_mostre.yml"]
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Pagine e nomi al massimo per giro"
+        default: "400"
+permissions:
+  contents: write
+concurrency: { group: eventi-auto, cancel-in-progress: false }
+jobs:
+  categorie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Pagine delle fonti e Wikidata
+        run: python3 -u scripts/categorie_fonti.py --max ${{ inputs.max || '400' }}
+      - name: Mostre di tutta Italia
+        run: python3 scripts/italia.py
+      - name: Prova
+        run: python3 scripts/prova_categorie_mostre.py
+      - name: Salva
+        run: bash scripts/salva.sh "Categorie delle mostre dalle fonti $(date +%F)" dati/categorie_fonti.json mostre.js */mostre.js

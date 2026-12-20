@@ -192,6 +192,8 @@ def mostre(src, oggi, out):
         m["categoria"] = categoria_giusta(m.get("categoria"))
         # 20/12/2026 (Stefano: «Il mare d'inverno», foto, era «Pittura»): la categoria si riguarda sui fatti scritti a ogni giro
         m["categoria"] = _RA.categoria_mostra(m.get("titolo"), m.get("descrizione"), m.get("categoria"), m.get("sede"))
+        if not _RA.indizi_categoria(m.get("titolo"), m.get("descrizione"), m.get("sede")):   # niente nella scheda: la fonte o Wikidata
+            m["categoria"] = _RA.categoria_da_fonti(m) or m["categoria"]
         if m.get("categoria") not in CATEGORIE: errori.append(f"{rif}: categoria '{m.get('categoria')}' non ammessa {sorted(CATEGORIE)}")
         m["ingresso"] = (m.get("ingresso") or "da verificare").lower()
         if m["ingresso"] not in ("gratuito", "a pagamento", "da verificare"): avvisi.append(f"{rif}: ingresso '{m['ingresso']}' → da verificare"); m["ingresso"] = "da verificare"

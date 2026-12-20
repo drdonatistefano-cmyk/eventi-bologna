@@ -40,6 +40,19 @@ atteso("vuota", C("Geografie minime", "", ""), "")
 atteso("come_mostra", RA.come_mostra({"artista": "Acque fragili", "descrizione": "Una mostra fotografica sul fiume", "luogo": "X"})["categoria"],
        "Fotografia")
 
+# la memoria delle fonti (categorie_fonti.py): nomi nel titolo, frasi di servizio tolte, chiave stabile
+import categorie_fonti as CF
+atteso("nomi Carol Rama", "Carol Rama" in CF.nomi_artista("In Visita - Carol Rama"), True)
+atteso("nomi maiuscolo", CF.nomi_artista("LUIGI CONCONI E LA SCAPIGLIATURA"), ["Luigi Conconi"])
+atteso("nessun nome", CF.nomi_artista("Il mare d’inverno"), [])
+t = CF.testo_pagina("<nav>Foto</nav><article><p>Gli orari di apertura, il costo dei biglietti, le foto e il comunicato stampa.</p>"
+                    "<p>Venti dipinti a olio.</p></article>", "X")
+atteso("servizio tolto", ("foto" in t.lower(), "dipinti" in t), (False, True))
+atteso("chiave", RA.chiave_fonti({"fonte": "https://a.it/x", "titolo": "Il Mare, d'inverno"}), "https://a.it/x#il mare d inverno")
+RA._MEM_FONTI = {RA.chiave_fonti({"fonte": "u", "titolo": "T"}): {"categoria": "Fotografia"}}
+atteso("dalla memoria", RA.categoria_da_fonti({"fonte": "u", "titolo": "T"}), "Fotografia")
+RA._MEM_FONTI = None
+
 # tutte le mostre pubblicate (dopo il giro di aggiorna.py): nessuna fotografia rimasta in un ripiego
 for p in sorted(glob.glob(os.path.join(R, "*", "mostre.js"))):
     t = open(p, encoding="utf-8").read()

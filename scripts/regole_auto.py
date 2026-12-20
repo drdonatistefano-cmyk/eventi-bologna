@@ -9,7 +9,7 @@
      riconosce dal testo della pagina (sala_da_testo) e, se non basta, un evento con lo stesso titolo,
      date che si toccano e la fonte sullo stesso sito è considerato già in guida (stesso_organizzatore).
 """
-import html, json, re, unicodedata, urllib.parse
+import html, json, os, re, unicodedata, urllib.parse
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
@@ -474,6 +474,26 @@ def categoria_mostra(titolo, descr="", attuale="", sede=""):
 
 
 CAT_RIPIEGO = {"Pittura", "Arte contemporanea e installazioni"}
+
+# 20/12/2026 (Stefano: «crea i presupposti perché d'ora innanzi tutto sia ben catalogato»): per le mostre senza nessuna
+# parola guida nella scheda, scripts/categorie_fonti.py legge una volta la pagina della fonte e, se non basta, l'artista su
+# Wikidata; il risultato resta qui e vale a ogni giro di aggiorna.py.
+CAT_FONTI = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "categorie_fonti.json")
+_MEM_FONTI = None
+
+
+def chiave_fonti(m):
+    t = re.sub(r"[^a-z0-9]+", " ", (m.get("titolo") or "").lower()).strip()[:80]
+    return f"{(m.get('fonte') or '').strip()}#{t}"
+
+
+def categoria_da_fonti(m):
+    """la categoria trovata da categorie_fonti.py per questa mostra, o "" """
+    global _MEM_FONTI
+    if _MEM_FONTI is None:
+        try: _MEM_FONTI = json.load(open(CAT_FONTI, encoding="utf-8"))
+        except (OSError, ValueError): _MEM_FONTI = {}
+    return (_MEM_FONTI.get(chiave_fonti(m)) or {}).get("categoria", "")
 
 
 def come_mostra(e, CAT=None):
