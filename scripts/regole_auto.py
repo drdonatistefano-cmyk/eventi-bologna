@@ -9,7 +9,7 @@
      riconosce dal testo della pagina (sala_da_testo) e, se non basta, un evento con lo stesso titolo,
      date che si toccano e la fonte sullo stesso sito è considerato già in guida (stesso_organizzatore).
 """
-import html, json, re, unicodedata, urllib.parse
+import html, json, os, re, unicodedata, urllib.parse
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
@@ -406,17 +406,101 @@ def tipo_non_spettacolo(titolo, descr=""):
 
 
 # categorie delle mostre dalle parole del titolo e della descrizione (prima in eventi_auto.py)
-CAT_MOSTRE = [(r"fotograf", "Fotografia"), (r"scultur|scultor", "Scultura"), (r"\bdesign|moda|fashion|tessil|architett", "Design e moda"),
-       (r"cinema|film|fumett", "Cinema e spettacolo"), (r"archeolog|egizi|etrusc|romani|storia|storie|storic|medioev|normann|bizant|colosso|costantino|imperator", "Storia e archeologia"),
-       (r"immersiv|experience|multimedial", "Esperienze immersive"), (r"scienz|tecnolog|leonardo", "Scienza e tecnica"),
-       (r"disegn|grafic|illustr|stamp|incision|carta", "Disegno, grafica e illustrazione"),
-       (r"contemporane|installazion|video|\bneon\b", "Arte contemporanea e installazioni"), (r"pittur|pittor|dipint|tele|capolavor", "Pittura")]
+# 20/12/2026 (Stefano 12:32: «Il mare d'inverno», «gli scatti di Giampiero Corelli», era «Pittura»; «rivedi i criteri»):
+# parole con i confini (prima «tele» prendeva «telefono», «carta» e «storia» quasi tutto, «moda» «comoda»), le parole della
+# fotografia che mancavano (scatti, gigantografie, reportage, photo), il fumetto col disegno come in aggiorna.CAT_ALIAS.
+# L'ordine conta solo a parità di indizi: categoria_mostra conta gli indizi (il titolo vale tre volte la descrizione).
+CAT_MOSTRE = [
+    (r"fotograf|\bfoto\b|\bfotogramm|\bscatt[oi]\b|\bscattat[ei]\b|gigantograf|reportage|fotogiornal|\bpolaroid|"
+     r"\bistantane|camera oscura|\bphoto|\bpress photo|wildlife photographer|\bbianco e nero\b|\bobiettivo fotograf|"
+     r"\bpellicol|\banalogic|\bimmagini fotografiche", "Fotografia"),
+    (r"scultur|scultor|\bstatu[ae]\b|\bbronzi\b|\bterrecotte\b|\bceramic|\bmaiolic|\bporcellan|\bmarmo\b|\bmarmi\b|"
+     r"\blegno scolpit|\bpresepi|presepial", "Scultura"),
+    (r"\bdesign|\bmoda\b|fashion|\babiti\b|tessil|architett|\bgioiell|\bcostumi di scena|\babiti di scena|\bmaglieri|"
+     r"\btessut|\bricam|\bmerletti|\barredi|\boggetti d'uso|\bvetri\b|\bvetro\b", "Design e moda"),
+    (r"\bcinema\b|\bfilm\b|cinematograf|\bregist[ai] cinem|\bset\b", "Cinema e spettacolo"),
+    (r"archeolog|\begizi|etrusc|(?:età|epoca|villa|antica) romana|antica roma|\bantichi romani|medioev|normann|bizant|\breperti|"
+     r"risorgiment|preistor|necropol|grande guerra|\b(?:prima|seconda|ii|i) guerra|guerra mondiale|partigian|"
+     r"\bmostra (?:storica|documentaria)|colosso|costantino|imperator|\bcartograf|\bmappe antiche|manoscritt|\bdocumenti\b|"
+     r"\bcimeli|\barchivio storico|\bebraism|\bebraic|\btradizion[ei] popolar|\bmonete\b|\bnumismat|\bantiaere", "Storia e archeologia"),
+    (r"immersiv|\bexperience\b|multimedial|realtà virtuale", "Esperienze immersive"),
+    (r"\bscienz|\btecnolog|\bdinosaur|\bfossil|planetari|astronom|invenzion|\bminerali\b|\bnaturalist|\bbotanic|\binsetti|"
+     r"\bfarfalle|\bmacchin[ae]\b|\bmotori\b|\bautomobil", "Scienza e tecnica"),
+    (r"\bdisegn[oi]\b|\bgrafic|illustr|\bstamp[ae]\b|incision|acquafort|xilograf|litograf|fumett|\bmanifesti\b|\bcartoon|"
+     r"\bsu carta\b|\blibr[oi] d'artista|\btavole\b|\bcalligraf|\bcartoline|\bex libris", "Disegno, grafica e illustrazione"),
+    (r"contemporane|installazion|videoart|\bvideo\b|\bneon\b|\bperformance|site.specific|street art|\bmurales|\bgraffit|"
+     r"\bregistrazioni sonore|\bsound art|\bdigitale\b|\bmateriali di recupero|\bconcettual", "Arte contemporanea e installazioni"),
+    (r"pittur|pittor|dipint|\btele\b|\btela\b|\bolio su|acquerell|affresc|\bquadri\b|\bacrilic|\ba olio\b|\btempera\b|"
+     r"\bsmalt[oi]\b|\bpigment|\bsu tavola\b|\bsu lino\b|\bpala d'altare|\bannunciazion|\bnature morte|\bpittric|"
+     r"\bcaravagg|\bgentileschi|\bmacchiaiol|\bimpressionis|\bfuturis|\bmetafisic|\bastratt", "Pittura")]
+_CAT_RX = [(re.compile(rx), k) for rx, k in CAT_MOSTRE]
+# 20/12/2026 (Stefano: «guarda altre parole deducenti»): il nome della sede dice qualcosa solo con poche parole chiare
+# (museo archeologico, archivio di Stato, galleria della fotografia…); vale 1, come una parola della descrizione
+_SEDE_RX = [(re.compile(rx), k) for rx, k in [
+    (r"\bfoto|\bphoto|fotograf", "Fotografia"),
+    (r"archeolog|archivio di stato|archivio storico|museo storico|risorgimento|etrusc|ebraismo|museo della guerra", "Storia e archeologia"),
+    (r"scultur|gipsoteca|\bceramic", "Scultura"), (r"\bdesign\b|\bmoda\b|tessil|\bvetro\b", "Design e moda"),
+    (r"\bscienz|storia naturale|\bnatural[ei]\b|museo della tecnica|planetario", "Scienza e tecnica"),
+    (r"\bfumetto|illustrazion|museo della stampa|grafica", "Disegno, grafica e illustrazione"),
+    (r"arte contemporanea|\bcontemporary|\bmacro\b|\bpac\b|\bmaxxi\b|\bmart\b", "Arte contemporanea e installazioni"),
+    (r"pinacoteca|quadreria|galleria nazionale d'arte antica", "Pittura")]]
+
+
+def indizi_categoria(titolo, descr="", sede=""):
+    """{categoria: punti}: ogni parola guida del titolo vale 3, della descrizione 1."""
+    t, d, p = (titolo or "").lower(), (descr or "").lower(), {}
+    if sede: d = d.replace(sede.lower(), " ")   # «Mostra a Cinema Capitol»: il nome della sede non dice la categoria…
+    for rx, k in _SEDE_RX:   # …salvo le parole chiare di _SEDE_RX
+        if rx.search((sede or "").lower()): p[k] = p.get(k, 0) + 1
+    for rx, k in _CAT_RX:
+        n = 3 * len(rx.findall(t)) + len(rx.findall(d))
+        if n: p[k] = p.get(k, 0) + n
+    return p
+
+
+def categoria_mostra(titolo, descr="", attuale="", sede=""):
+    """La categoria di una mostra dai fatti scritti. Se la categoria attuale (della fonte o di un giro di prima) non ha
+    nessun indizio nel testo e un'altra sì, vince quella con più indizi; se l'attuale ha indizi resta (la fonte sa di più).
+    Senza nessun indizio resta l'attuale; se non c'è, "" (chi chiama decide)."""
+    p = indizi_categoria(titolo, descr, sede)
+    if attuale and p.get(attuale): return attuale
+    if not p: return attuale or ""
+    ordine = [k for _, k in CAT_MOSTRE]
+    meglio = max(p, key=lambda k: (p[k], -ordine.index(k)))
+    # una categoria precisa data dalla fonte (Fotografia, Scultura…) cede solo a indizi chiari: una parola nel titolo o due
+    # nella descrizione; «Pittura» e «Arte contemporanea» erano spesso solo il ripiego dei programmi e cedono a un indizio
+    if attuale and attuale not in CAT_RIPIEGO and p[meglio] < 2: return attuale
+    return meglio
+
+
+CAT_RIPIEGO = {"Pittura", "Arte contemporanea e installazioni"}
+
+# 20/12/2026 (Stefano: «crea i presupposti perché d'ora innanzi tutto sia ben catalogato»): per le mostre senza nessuna
+# parola guida nella scheda, scripts/categorie_fonti.py legge una volta la pagina della fonte e, se non basta, l'artista su
+# Wikidata; il risultato resta qui e vale a ogni giro di aggiorna.py.
+CAT_FONTI = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "categorie_fonti.json")
+_MEM_FONTI = None
+
+
+def chiave_fonti(m):
+    t = re.sub(r"[^a-z0-9]+", " ", (m.get("titolo") or "").lower()).strip()[:80]
+    return f"{(m.get('fonte') or '').strip()}#{t}"
+
+
+def categoria_da_fonti(m):
+    """la categoria trovata da categorie_fonti.py per questa mostra, o "" """
+    global _MEM_FONTI
+    if _MEM_FONTI is None:
+        try: _MEM_FONTI = json.load(open(CAT_FONTI, encoding="utf-8"))
+        except (OSError, ValueError): _MEM_FONTI = {}
+    return (_MEM_FONTI.get(chiave_fonti(m)) or {}).get("categoria", "")
 
 
 def come_mostra(e, CAT=None):
     """Una scheda degli Spettacoli che è una mostra, nel formato di mostre.js (19/12/2026)."""
     testo = ((e.get("artista") or "") + " " + (e.get("descrizione") or "")).lower()
-    cat = next((k for rx, k in (CAT_MOSTRE if CAT is None else CAT) if re.search(rx, testo)), "Pittura")
+    cat = categoria_mostra(e.get("artista"), e.get("descrizione"), "", e.get("luogo")) or "Pittura" if CAT is None else \
+        next((k for rx, k in CAT if re.search(rx, testo)), "Pittura")
     return {"id": "", "titolo": e.get("artista", ""), "sede": e.get("luogo", ""), "citta": e.get("citta", ""), "inizio": e.get("data", ""),
             "fine": e.get("fino") or e.get("data", ""), "categoria": cat, "descrizione": e.get("descrizione", ""), "ingresso": "da verificare",
             "orari": "", "fonte": e.get("fonte", ""), "sito": e.get("sito_luogo", ""), "biglietti": e.get("biglietti", ""),
