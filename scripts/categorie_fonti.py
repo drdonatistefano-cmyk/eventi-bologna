@@ -28,12 +28,13 @@ MAI = ("ticketone.", "eventim.", "dice.fm", "facebook.", "instagram.", "vivatick
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 600
 RETE = "--senza-rete" not in sys.argv
 OGGI = date.today().isoformat()
+SENZA = os.path.join(RADICE, "dati", "categorie_senza.txt")
 # frasi di servizio delle pagine: non dicono di che mostra si tratta
 SERVIZIO = re.compile(r"(?i)orari|bigliett|cookie|newsletter|privacy|iscriviti|calcola il percorso|comunicato stampa|"
                       r"le foto e|gallery|seguici|condividi|accedi|registrati|tutti i diritti|p\.\s?iva|credits?\b")
 # professioni di Wikidata (etichetta italiana) → categoria
 PROFESSIONI = [(r"fotograf", "Fotografia"), (r"pittor|pittric", "Pittura"), (r"scultor|scultric|ceramist", "Scultura"),
-               (r"illustrat|fumettist|disegnat|incisor|grafic|vignettist|cartoonist", "Disegno, grafica e illustrazione"),
+               (r"illustrat|fumettist|disegnat|incisor|\bgrafic|vignettist|cartoonist", "Disegno, grafica e illustrazione"),
                (r"design|stilist|architett|orafo|sart", "Design e moda"), (r"regist", "Cinema e spettacolo"),
                (r"installazion|videoartist|artista concettuale|performer|street artist|artista digitale", "Arte contemporanea e installazioni")]
 
@@ -125,10 +126,14 @@ def da_wikidata(nome):
         occ = [o for o in occ if o][:12]
         if not occ: return "", ""
         lab = wd({"action": "wbgetentities", "ids": "|".join(occ), "props": "labels", "languages": "it|en"}).get("entities", {})
-        for o in occ:   # la prima professione riconosciuta, nell'ordine di Wikidata
+        trovate = []   # (categoria, professione) nell'ordine di Wikidata
+        for o in occ:
             l = (lab.get(o, {}).get("labels", {}).get("it") or lab.get(o, {}).get("labels", {}).get("en") or {}).get("value", "").lower()
             for rx, k in PROFESSIONI:
-                if re.search(rx, l): return k, f"wikidata {q} ({l})"
+                if re.search(rx, l): trovate.append((k, l)); break
+        # la prima professione d'arte; «regista» solo se non ce n'è un'altra (Ruth Orkin, Man Ray: fotografi, prima registi)
+        arte = [x for x in trovate if x[0] != "Cinema e spettacolo"] or trovate
+        if arte: return arte[0][0], f"wikidata {q} ({arte[0][1]})"
     except Exception as x:
         print("  wikidata non letto", nome, x)
     return "", ""
@@ -160,15 +165,18 @@ def netti(mem):
 def decidi(v, base, titolo, sede):
     """la categoria di una voce della memoria: prima Wikidata (la professione dell'artista), poi la pagina al netto dei riquadri
     fissi del sito, con almeno 2 indizi e un vantaggio netto sulla seconda categoria"""
-    if v.get("wikidata"): return v["wikidata"], v.get("come_wd", "")
+    if v.get("a_mano"): return v["a_mano"], "a mano"   # corretta da una chat dopo averla guardata
     p = dict(v.get("punti") or {})
     for k, x in base.get(v.get("host"), {}).items():
         p[k] = p.get(k, 0) - x
     p = {k: x for k, x in p.items() if x > 0}
-    if not p: return "", ""
     o = sorted(p.items(), key=lambda x: -x[1])
-    if o[0][1] < 2 or (len(o) > 1 and o[0][1] < 2 * o[1][1]): return "", ""   # pochi indizi o due categorie alla pari
-    return o[0][0], "pagina: " + ", ".join(f"{a} {b}" for a, b in o[:3])
+    netta = o and o[0][1] >= 2 and (len(o) == 1 or o[0][1] >= 2 * o[1][1])   # almeno 2 indizi e il doppio della seconda
+    pag = (o[0][0], "pagina: " + ", ".join(f"{a} {b}" for a, b in o[:3])) if netta else ("", "")
+    # la pagina che ne parla molto (4 indizi netti) vince su Wikidata (Riccardo Cordero: «pittore» su Wikidata, sculture qui)
+    if netta and o[0][1] >= 4: return pag
+    if v.get("wikidata"): return v["wikidata"], v.get("come_wd", "")
+    return pag
 
 
 def main():
@@ -202,7 +210,7 @@ def main():
                     print("  non letto", u[:80], x)
             mem[k] = v
     # 2. decisione, al netto dei riquadri fissi di ogni sito, e applicazione ai file
-    base = netti(mem)
+    base = netti(mem); restano = []
     for v in mem.values():
         if "punti" in v: v["categoria"], v["come"] = decidi(v, base, "", "")
     for p, d, s, i, j in mostre:
@@ -213,12 +221,15 @@ def main():
             if c:
                 if m.get("categoria") != c: m["categoria"] = c; n0 += 1
             else:
-                senza += 1
+                senza += 1; restano.append(f"{m.get('titolo')} | {m.get('sede')} | {os.path.basename(os.path.dirname(p)) or 'bologna'} | {m.get('fonte') or ''}")
         if n0:
             open(p, "w", encoding="utf-8").write(s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j:])
             print(f"{os.path.relpath(p, RADICE)}: {n0} categorie dalle fonti")
         cambiate += n0
     json.dump(mem, open(RA.CAT_FONTI, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    # quelle che né la scheda né la fonte né Wikidata dicono: elenco per la chat di Events (ricerca con Xweb, poi «a_mano»)
+    open(SENZA, "w", encoding="utf-8").write("# mostre senza categoria trovata: titolo | sede | città | fonte (scritto da categorie_fonti.py)\n"
+                                             + "".join(r + "\n" for r in sorted(set(restano))))
     print(f"pagine lette ora: {letti} · nomi cercati su Wikidata: {nomi} · categorie cambiate: {cambiate} · "
           f"in memoria: {len(mem)} (con categoria {sum(1 for x in mem.values() if x.get('categoria'))}) · "
           f"mostre ancora senza nessun indizio: {senza}")

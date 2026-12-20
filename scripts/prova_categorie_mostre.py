@@ -52,6 +52,11 @@ atteso("chiave", RA.chiave_fonti({"fonte": "https://a.it/x", "titolo": "Il Mare,
 RA._MEM_FONTI = {RA.chiave_fonti({"fonte": "u", "titolo": "T"}): {"categoria": "Fotografia"}}
 atteso("dalla memoria", RA.categoria_da_fonti({"fonte": "u", "titolo": "T"}), "Fotografia")
 RA._MEM_FONTI = None
+base = {"a.it": {"Fotografia": 2}}
+atteso("a mano vince", CF.decidi({"a_mano": "Pittura", "wikidata": "Scultura", "punti": {}}, base, "", ""), ("Pittura", "a mano"))
+atteso("riquadri tolti", CF.decidi({"punti": {"Fotografia": 2, "Pittura": 1}, "host": "a.it"}, base, "", "")[0], "")
+atteso("pagina forte su wikidata", CF.decidi({"punti": {"Scultura": 5}, "host": "b.it", "wikidata": "Pittura"}, base, "", "")[0], "Scultura")
+atteso("wikidata su pagina debole", CF.decidi({"punti": {"Scultura": 2}, "host": "b.it", "wikidata": "Pittura"}, base, "", "")[0], "Pittura")
 
 # tutte le mostre pubblicate (dopo il giro di aggiorna.py): nessuna fotografia rimasta in un ripiego
 for p in sorted(glob.glob(os.path.join(R, "*", "mostre.js"))):

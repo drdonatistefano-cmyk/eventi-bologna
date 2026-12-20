@@ -32,4 +32,4 @@ jobs:
       - name: Prova
         run: python3 scripts/prova_categorie_mostre.py
       - name: Salva
-        run: bash scripts/salva.sh "Categorie delle mostre dalle fonti $(date +%F)" dati/categorie_fonti.json mostre.js */mostre.js
+        run: bash scripts/salva.sh "Categorie delle mostre dalle fonti $(date +%F)" dati/categorie_fonti.json dati/categorie_senza.txt mostre.js */mostre.js
