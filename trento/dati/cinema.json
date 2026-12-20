@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-19",
- "giorno_orari": "2026-12-19",
+ "aggiornato": "2026-12-20",
+ "giorno_orari": "2026-12-20",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "17:00"
@@ -32,7 +34,9 @@
     },
     {
      "titolo": "Il rumore delle cose nuove",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "20:30"
@@ -161,34 +165,13 @@
    "mymovies": "https://www.mymovies.it/cinema/trento/5571/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [],
-     "giorni": {
-      "2026-12-20": [
-       "10:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://modena.cineworld.18tickets.it/film/92309",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "19:10",
-      "22:00"
+      "15:20",
+      "18:10",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:10",
-       "22:00"
-      ],
       "2026-12-20": [
        "15:20",
        "18:10",
@@ -211,9 +194,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "22:00"
-      ],
       "2026-12-20": [
        "22:00"
       ]
@@ -231,12 +211,9 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "18:10"
+      "10:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:10"
-      ],
       "2026-12-20": [
        "10:30"
       ]
@@ -253,7 +230,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:00"
@@ -271,7 +250,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "19:30"
@@ -284,18 +265,17 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:10"
+      "10:30",
+      "17:45",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:10"
-      ],
       "2026-12-20": [
        "10:30",
        "17:45",
@@ -314,12 +294,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "21:20"
+      "15:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:20"
-      ],
       "2026-12-20": [
        "15:15"
       ]
@@ -336,7 +313,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "17:20"
+     ],
      "giorni": {
       "2026-12-20": [
        "17:20"
@@ -369,14 +348,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:20",
-      "21:40"
+      "14:30",
+      "17:50",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:20",
-       "21:40"
-      ],
       "2026-12-20": [
        "14:30",
        "17:50",
@@ -441,7 +417,10 @@
    "film": [
     {
      "titolo": "Fuori di cresta",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-20": [
        "18:00",
@@ -457,26 +436,6 @@
      "anno": 1998,
      "scheda": "https://it.wikipedia.org/wiki/Fuori_di_cresta",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Parenti serpenti",
-     "orari": [
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-19": [
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Mario Monicelli",
-     "biglietti": "https://harpolab.it/parenti-serpenti/",
-     "interpreti": "Marina Confalone, Alessandro Haber e Tommaso Bianco",
-     "durata": 105,
-     "anno": 1992,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Parenti_serpenti"
     }
    ],
    "auto": true
@@ -493,7 +452,9 @@
    "film": [
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "16:00"
@@ -509,28 +470,10 @@
      "paese": "Corea del sud"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://ticket.cinebot.it/arco/titolo/454_la-notte-delle-frago",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "18:30"
@@ -562,12 +505,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "17:00"
       ]
@@ -597,7 +537,9 @@
    "film": [
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "20:30"
@@ -629,12 +571,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:30",
       "20:45"
      ],
      "giorni": {
-      "2026-12-19": [
-       "20:45"
-      ],
       "2026-12-20": [
        "16:30",
        "20:45"
@@ -666,12 +606,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "17:30"
       ]
@@ -733,28 +670,10 @@
    "cinemap": "https://www.cinemap.it/ledro/cinema/locca-ledro",
    "film": [
     {
-     "titolo": "Odissea",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Avventura, Azione",
-     "regia": "Christopher Nolan",
-     "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490211",
-     "interpreti": "Matt Damon, Anne Hathaway e Tom Holland",
-     "durata": 172,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Odissea_%28film%29",
-     "paese": "USA"
-    },
-    {
      "titolo": "Ti presento i Fotter",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "16:00"
@@ -797,7 +716,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "17:00"
@@ -828,7 +749,9 @@
    "film": [
     {
      "titolo": "Il re dei re",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "17:30"
@@ -860,12 +783,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:00"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "20:00"
       ]
@@ -923,12 +843,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:40",
+      "17:50",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "14:40",
        "17:50",
@@ -948,12 +867,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:00",
       "20:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "20:30"
-      ],
       "2026-12-20": [
        "15:00",
        "20:30"
@@ -971,7 +888,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "18:00"
@@ -1089,11 +1008,30 @@
    "fonte": "https://movieplayer.it/cinema/multisala-g-modena_1486/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "10:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-20": [
+       "10:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "16:20",
-      "19:10",
-      "22:00"
+      "15:20",
+      "18:10",
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -1102,10 +1040,10 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "16:20",
-       "19:10",
-       "22:00"
+      "2026-12-20": [
+       "15:20",
+       "18:10",
+       "21:00"
       ]
      },
      "paese": "USA",
@@ -1123,7 +1061,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "22:00"
       ]
      },
@@ -1133,7 +1071,7 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "18:10"
+      "10:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1142,18 +1080,38 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "18:10"
+      "2026-12-20": [
+       "10:30"
       ]
      },
      "paese": "Norvegia",
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
+     "titolo": "I Swear",
+     "orari": [
+      "19:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-20": [
+       "19:30"
+      ]
+     },
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:20",
-      "19:10"
+      "10:30",
+      "17:45",
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1162,9 +1120,10 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "16:20",
-       "19:10"
+      "2026-12-20": [
+       "10:30",
+       "17:45",
+       "20:30"
       ]
      },
      "paese": "Italia"
@@ -1172,7 +1131,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "21:20"
+      "15:15"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -1181,8 +1140,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "21:20"
+      "2026-12-20": [
+       "15:15"
       ]
      },
      "paese": "USA",
@@ -1191,7 +1150,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00"
+      "17:20"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1200,8 +1159,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "16:00"
+      "2026-12-20": [
+       "17:20"
       ]
      },
      "paese": "Italia",
@@ -1222,21 +1181,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:00",
-      "18:20",
-      "21:40"
+      "14:30",
+      "17:50",
+      "21:20"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "15:00",
-       "18:20",
-       "21:40"
+      "2026-12-20": [
+       "14:30",
+       "17:50",
+       "21:20"
       ]
      },
      "paese": "USA",
@@ -1301,7 +1260,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "14:40",
        "17:50",
        "21:00"
@@ -1323,7 +1282,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:00",
        "20:30"
       ]
@@ -1343,7 +1302,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "18:00"
       ]
      },

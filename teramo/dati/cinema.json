@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-19",
- "giorno_orari": "2026-12-19",
+ "aggiornato": "2026-12-20",
+ "giorno_orari": "2026-12-20",
  "sale": [
   {
    "id": "c001",
@@ -186,18 +186,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
+      "17:30",
+      "18:15",
       "18:30",
       "20:30",
       "21:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "20:30",
-       "21:15",
-       "21:30"
-      ],
       "2026-12-20": [
        "15:30",
        "17:30",
@@ -221,14 +218,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:45",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-20": [
        "15:45",
        "18:30",
@@ -247,7 +241,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "16:00"
@@ -265,7 +261,9 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -284,14 +282,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-20": [
        "16:00",
        "18:30",
@@ -310,12 +305,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "18:15",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "18:15",
        "21:00"
@@ -348,15 +341,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:00",
+      "17:30",
+      "18:30",
       "20:30",
-      "20:50",
-      "22:00"
+      "20:50"
      ],
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
+       "16:00",
+       "17:30",
+       "18:30",
        "20:30",
-       "20:50",
-       "22:00"
+       "20:50"
       ]
      },
      "versione": "",
@@ -372,13 +369,15 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:10",
-      "22:10"
+      "15:30",
+      "18:20",
+      "21:10"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:10",
-       "22:10"
+      "2026-12-20": [
+       "15:30",
+       "18:20",
+       "21:10"
       ]
      },
      "versione": "",
@@ -392,12 +391,34 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:45",
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:45",
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/221079",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "20:40"
      ],
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "20:40"
       ]
      },
@@ -414,10 +435,14 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:40",
+      "18:15",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
+       "15:40",
+       "18:15",
        "21:00"
       ]
      },
@@ -429,6 +454,28 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "15:50",
+      "18:10"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:50",
+       "18:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/224939",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
@@ -460,7 +507,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30",
        "17:30",
        "18:15",
@@ -487,7 +534,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:45",
        "18:30",
        "21:30"
@@ -508,7 +555,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00"
       ]
      },
@@ -527,7 +574,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30"
       ]
      },
@@ -548,7 +595,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:30",
        "21:00"
@@ -569,7 +616,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "18:15",
        "21:00"
       ]
@@ -628,7 +675,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "17:30",
        "18:30",
@@ -655,7 +702,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30",
        "18:20",
        "21:10",
@@ -678,7 +725,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:45",
        "18:00"
       ]
@@ -698,7 +745,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "20:40"
       ]
      },
@@ -719,7 +766,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:40",
        "18:15",
        "21:00"
@@ -740,7 +787,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:50",
        "18:10"
       ]

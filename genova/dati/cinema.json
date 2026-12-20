@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-19",
- "giorno_orari": "2026-12-19",
+ "aggiornato": "2026-12-20",
+ "giorno_orari": "2026-12-20",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,11 @@
     {
      "titolo": "I Swear",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-20": [
        "16:00",
        "18:30",
@@ -42,14 +39,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:30",
       "19:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:00",
-       "21:15"
-      ],
       "2026-12-20": [
        "16:30",
        "19:00",
@@ -84,14 +78,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:00",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-20": [
        "16:00",
        "18:30",
@@ -111,14 +102,11 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
+      "16:00",
       "18:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:15"
-      ],
       "2026-12-20": [
        "16:00",
        "18:30",
@@ -152,7 +140,9 @@
    "film": [
     {
      "titolo": "Dio ride",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -174,9 +164,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "21:00"
       ]
@@ -193,7 +180,9 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "18:00"
@@ -226,35 +215,33 @@
    "film": [
     {
      "titolo": "Arrivederci in Francia",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-20": [
        "11:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Commedia",
+     "genere": "Avventura",
      "regia": "Mitchell Leisen",
      "biglietti": "https://sivori.ccgenova.18tickets.it/film/110427",
      "interpreti": "Claudette Colbert, Ray Milland e Dennis O'Keefe",
      "durata": 113,
      "anno": 1940,
-     "scheda": "https://it.wikipedia.org/wiki/Arrivederci_in_Francia",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Arrivederci_in_Francia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "10:45",
       "15:30",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "15:30",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-20": [
        "10:45",
        "15:30",
@@ -265,7 +252,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://sivori.ccgenova.18tickets.it/film/110360",
+     "biglietti": "https://sivori.ccgenova.18tickets.it/film/110361",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -279,11 +266,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-20": [
        "16:15",
        "18:45",
@@ -318,12 +300,9 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "21:00"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "18:30"
       ]
@@ -338,27 +317,10 @@
      "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     },
     {
-     "titolo": "Fatherland",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-19": [
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paweł Pawlikowski",
-     "interpreti": "Hanns Zischler, Sandra Hüller e August Diehl",
-     "durata": 82,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29"
-    },
-    {
      "titolo": "I racconti del giardino incantato",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -370,7 +332,7 @@
      "interpreti": "Mikulas Cizek, Arnost Goldflam e Zuzana Kronerová",
      "durata": 71,
      "anno": 2025,
-     "paese": "Repubblica Ceca, Slovacchia, Francia, Slovenia"
+     "paese": "Repubblica Ceca"
     }
    ],
    "auto": true,
@@ -390,12 +352,9 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "18:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30"
-      ],
       "2026-12-20": [
        "16:00"
       ]
@@ -403,7 +362,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722933",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722934&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon",
      "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
      "durata": 114,
      "anno": 2026,
@@ -412,7 +371,9 @@
     },
     {
      "titolo": "Minotaur",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "18:30"
@@ -427,26 +388,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Minotaur",
      "paese": "Francia"
-    },
-    {
-     "titolo": "Nightmare Before Christmas",
-     "orari": [
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-19": [
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Musicale, Fantasy, Commedia",
-     "regia": "Henry Selick",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=716430&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon",
-     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara",
-     "durata": 73,
-     "anno": 1993,
-     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -466,12 +407,9 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "21:15"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ],
       "2026-12-20": [
        "18:15"
       ]
@@ -503,7 +441,9 @@
    "film": [
     {
      "titolo": "Coyote vs. Acme",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -516,18 +456,15 @@
      "interpreti": "John Cena, Lana Condor, Will Forte e P.J. Byrne",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Coyote_vs._Acme",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Coyote_vs._Acme"
     },
     {
      "titolo": "Fatherland",
      "orari": [
-      "21:15"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ],
       "2026-12-20": [
        "18:00"
       ]
@@ -560,36 +497,32 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "18:10",
+      "10:00",
+      "10:20",
+      "11:00",
+      "12:25",
+      "12:45",
+      "13:30",
+      "13:40",
+      "14:40",
+      "15:05",
+      "15:55",
+      "16:30",
+      "17:00",
+      "17:20",
+      "17:45",
       "18:20",
-      "18:50",
-      "19:00",
-      "19:45",
+      "19:10",
+      "19:25",
       "20:00",
+      "20:15",
+      "20:30",
       "21:00",
-      "21:40",
-      "21:50",
+      "21:45",
       "22:00",
-      "22:30",
-      "23:25"
+      "22:50"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:00",
-       "18:10",
-       "18:20",
-       "18:50",
-       "19:00",
-       "19:45",
-       "20:00",
-       "21:00",
-       "21:40",
-       "21:50",
-       "22:00",
-       "22:30",
-       "23:25"
-      ],
       "2026-12-20": [
        "10:00",
        "10:20",
@@ -617,10 +550,10 @@
        "22:50"
       ]
      },
-     "versione": "Versione originale (solo ore 10:20, 14:40, 20:15, 21:50)",
+     "versione": "Versione originale (solo ore 10:20, 14:40, 20:15)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60434",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/59679",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -630,31 +563,25 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:05",
+      "14:30",
+      "16:40",
       "18:00",
-      "21:30",
-      "22:15",
-      "23:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:00",
-       "21:30",
-       "22:15",
-       "23:15"
-      ],
       "2026-12-20": [
        "11:05",
        "14:30",
        "16:40",
        "18:00",
-       "21:30",
-       "22:25"
+       "21:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59271",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59265",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -663,7 +590,10 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:15",
+      "13:35"
+     ],
      "giorni": {
       "2026-12-20": [
        "11:15",
@@ -682,7 +612,9 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "10:40"
+     ],
      "giorni": {
       "2026-12-20": [
        "10:40"
@@ -700,14 +632,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:10",
-      "21:20"
+      "11:50",
+      "14:25",
+      "18:35",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:10",
-       "21:20"
-      ],
       "2026-12-20": [
        "11:50",
        "14:25",
@@ -718,7 +648,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60241",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60190",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -726,25 +656,30 @@
     },
     {
      "titolo": "Oceania",
-     "orari": [],
+     "orari": [
+      "10:10"
+     ],
      "giorni": {
       "2026-12-20": [
        "10:10"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Musicale, Avventura",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Thomas Kail",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003471/59678",
      "interpreti": "Dwayne Johnson e John Tui",
      "durata": 115,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "16:35"
+     ],
      "giorni": {
       "2026-12-20": [
        "14:00",
@@ -779,6 +714,18 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:40",
+      "11:10",
+      "11:40",
+      "12:20",
+      "13:30",
+      "14:30",
+      "14:45",
+      "15:30",
+      "16:10",
+      "16:50",
+      "17:20",
+      "18:00",
       "18:20",
       "19:20",
       "20:00",
@@ -791,21 +738,7 @@
       "23:50"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:20",
-       "19:20",
-       "20:00",
-       "20:40",
-       "21:20",
-       "21:50",
-       "22:00",
-       "22:20",
-       "23:10",
-       "23:50"
-      ],
       "2026-12-20": [
-       "00:10",
-       "09:40",
        "10:40",
        "11:10",
        "11:40",
@@ -841,38 +774,20 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Buddy",
-     "orari": [],
-     "giorni": {
-      "2026-12-20": [
-       "01:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Chris 'Casper' Kelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/GE/5107",
-     "interpreti": "Delaney Quinn, Caleb Williams, Eric Bauza e Patton Oswalt",
-     "durata": 95,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Buddy",
-     "paese": "USA"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "10:20",
+      "11:20",
+      "13:10",
+      "14:00",
+      "16:30",
+      "17:40",
       "20:20",
       "21:00",
       "23:40"
      ],
      "giorni": {
-      "2026-12-19": [
-       "20:20",
-       "21:00",
-       "23:40"
-      ],
       "2026-12-20": [
-       "09:20",
        "10:20",
        "11:20",
        "13:10",
@@ -895,29 +810,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [],
-     "giorni": {
-      "2026-12-20": [
-       "00:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/GE/5107",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:20"
+     ],
      "giorni": {
       "2026-12-20": [
-       "09:30",
        "16:20"
       ]
      },
@@ -933,7 +831,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "12:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "12:30"
@@ -950,35 +850,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
-     "giorni": {
-      "2026-12-20": [
-       "10:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/GE/5107",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:00",
+      "18:10",
+      "18:50",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:30"
-      ],
       "2026-12-20": [
-       "09:10",
        "15:00",
        "18:10",
+       "18:50",
        "21:30"
       ]
      },
@@ -992,32 +875,11 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
-     "giorni": {
-      "2026-12-20": [
-       "00:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/GE/5107",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:00"
+      "14:10"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:00"
-      ],
       "2026-12-20": [
        "14:10"
       ]
@@ -1049,7 +911,10 @@
    "film": [
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:15",
@@ -1069,9 +934,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-19": [
-       "20:45"
-      ],
       "2026-12-20": [
        "20:45"
       ]
@@ -1136,12 +998,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:45",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ],
       "2026-12-20": [
        "16:45",
        "21:15"
@@ -1160,12 +1020,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "16:30",
        "21:00"
@@ -1264,12 +1122,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "16:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ],
       "2026-12-20": [
        "16:30",
        "21:15"
@@ -1303,12 +1159,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ],
       "2026-12-20": [
        "16:30",
        "21:15"
@@ -1327,12 +1181,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "16:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:30"
-      ],
       "2026-12-20": [
        "16:30",
        "21:30"
@@ -1366,12 +1218,10 @@
     {
      "titolo": "I Swear",
      "orari": [
+      "15:00",
       "19:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:00"
-      ],
       "2026-12-20": [
        "15:00",
        "19:00"
@@ -1390,12 +1240,10 @@
     {
      "titolo": "L'estranea",
      "orari": [
+      "17:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "17:00",
        "21:00"
@@ -1414,12 +1262,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
+      "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "16:00",
        "18:30",
@@ -1451,14 +1298,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:30",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-20": [
        "15:30",
        "18:30",
@@ -1478,14 +1322,11 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "16:15",
       "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-20": [
        "16:15",
        "18:30",
@@ -1518,14 +1359,11 @@
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
+      "16:15",
       "19:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "19:00",
-       "21:15"
-      ],
       "2026-12-20": [
        "16:15",
        "19:00",
@@ -1542,14 +1380,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "16:00",
       "18:45",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:45",
-       "21:30"
-      ],
       "2026-12-20": [
        "16:00",
        "18:45",
@@ -1584,9 +1419,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:45"
-      ],
       "2026-12-20": [
        "18:45"
       ]
@@ -1607,9 +1439,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "21:00"
       ]
@@ -1626,7 +1455,9 @@
     },
     {
      "titolo": "Il corsetto",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -1643,7 +1474,10 @@
     },
     {
      "titolo": "Mary Anning - Cacciatrice di fossili",
-     "orari": [],
+     "orari": [
+      "10:30",
+      "17:15"
+     ],
      "giorni": {
       "2026-12-20": [
        "10:30",
@@ -1674,14 +1508,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:30",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-20": [
        "15:30",
        "18:30",
@@ -1700,7 +1531,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-20": [
        "15:30"
@@ -1723,10 +1556,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-19": [
-       "18:45",
-       "21:15"
-      ],
       "2026-12-20": [
        "18:45",
        "21:15"
@@ -1770,14 +1599,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30",
-      "18:30"
+      "18:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-19": [
-       "15:30",
-       "18:30"
-      ],
       "2026-12-20": [
        "18:30",
        "21:00"
@@ -1795,12 +1620,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:00"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-19": [
-       "21:00"
-      ],
       "2026-12-20": [
        "15:30"
       ]
@@ -1892,7 +1714,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:00",
        "19:00"
       ]
@@ -1913,7 +1735,7 @@
      "durata": 115,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "17:00",
        "21:00"
       ]
@@ -1935,7 +1757,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:30",
        "21:00"
@@ -2006,14 +1828,14 @@
       "18:30",
       "21:30"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30",
        "18:30",
        "21:30"
@@ -2036,7 +1858,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:15",
        "18:30",
        "21:00"
@@ -2064,14 +1886,14 @@
       "18:30",
       "21:00"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:30",
        "21:00"
@@ -2094,7 +1916,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:30",
        "19:00",
        "21:15"
@@ -2122,14 +1944,14 @@
       "19:00",
       "21:15"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre e Yvo Muller",
      "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:15",
        "19:00",
        "21:15"
@@ -2151,7 +1973,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:45",
        "21:30"
@@ -2185,7 +2007,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:30",
        "21:00"
@@ -2201,14 +2023,14 @@
       "18:30",
       "21:15"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "",
      "regia": "Anton Corbijn",
      "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "18:30",
        "21:15"
@@ -2234,14 +2056,14 @@
       "18:30",
       "21:30"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30",
        "18:30",
        "21:30"
@@ -2262,7 +2084,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:30"
       ]
      },
@@ -2275,14 +2097,14 @@
       "18:45",
       "21:15"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "18:45",
        "21:15"
       ]
@@ -2303,8 +2125,28 @@
    "fonte": "https://movieplayer.it/cinema/circuito-sivori_2948/",
    "film": [
     {
+     "titolo": "Arrivederci in Francia",
+     "orari": [
+      "11:00"
+     ],
+     "versione": "Versione originale",
+     "genere": "Avventura",
+     "regia": "Mitchell Leisen",
+     "interpreti": "Claudette Colbert, Ray Milland e Dennis O'Keefe",
+     "durata": 110,
+     "anno": 1940,
+     "giorni": {
+      "2026-12-20": [
+       "11:00"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Arrivederci_in_Francia"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "10:45",
       "15:30",
       "18:30",
       "21:00"
@@ -2316,7 +2158,8 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
+       "10:45",
        "15:30",
        "18:30",
        "21:00"
@@ -2331,14 +2174,14 @@
       "18:45",
       "21:15"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "durata": 118,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:15",
        "18:45",
        "21:15"
@@ -2373,7 +2216,7 @@
     {
      "titolo": "Dio ride",
      "orari": [
-      "18:30"
+      "16:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -2382,31 +2225,12 @@
      "durata": 114,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "18:30"
+      "2026-12-20": [
+       "16:00"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
-    },
-    {
-     "titolo": "Nightmare Before Christmas",
-     "orari": [
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Animazione, Horror, Musicale, Ragazzi",
-     "regia": "Henry Selick",
-     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara",
-     "durata": 76,
-     "anno": 1993,
-     "giorni": {
-      "2026-12-19": [
-       "21:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -2447,25 +2271,23 @@
      "orari": [
       "10:00",
       "11:00",
-      "11:30",
-      "12:00",
-      "13:00",
+      "12:25",
+      "13:30",
       "13:40",
       "14:40",
-      "14:45",
-      "15:30",
-      "16:30",
+      "15:05",
+      "15:55",
+      "17:00",
       "17:20",
-      "18:10",
+      "17:45",
       "18:20",
-      "18:50",
-      "19:00",
-      "20:00",
+      "19:10",
+      "19:25",
+      "20:30",
       "21:00",
-      "21:40",
+      "21:45",
       "22:00",
-      "22:30",
-      "23:25"
+      "22:50"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -2474,28 +2296,26 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "10:00",
        "11:00",
-       "11:30",
-       "12:00",
-       "13:00",
+       "12:25",
+       "13:30",
        "13:40",
        "14:40",
-       "14:45",
-       "15:30",
-       "16:30",
+       "15:05",
+       "15:55",
+       "17:00",
        "17:20",
-       "18:10",
+       "17:45",
        "18:20",
-       "18:50",
-       "19:00",
-       "20:00",
+       "19:10",
+       "19:25",
+       "20:30",
        "21:00",
-       "21:40",
+       "21:45",
        "22:00",
-       "22:30",
-       "23:25"
+       "22:50"
       ]
      },
      "paese": "USA",
@@ -2508,7 +2328,7 @@
       "14:30",
       "18:00",
       "21:30",
-      "22:15"
+      "22:25"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -2517,12 +2337,12 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "11:05",
        "14:30",
        "18:00",
        "21:30",
-       "22:15"
+       "22:25"
       ]
      },
      "paese": "USA",
@@ -2531,8 +2351,8 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "10:20",
-      "13:30"
+      "11:15",
+      "13:35"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -2541,9 +2361,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "10:20",
-       "13:30"
+      "2026-12-20": [
+       "11:15",
+       "13:35"
       ]
      },
      "paese": "USA",
@@ -2552,7 +2372,7 @@
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
-      "12:10"
+      "10:40"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -2561,8 +2381,8 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-19": [
-       "12:10"
+      "2026-12-20": [
+       "10:40"
       ]
      },
      "paese": "Corea del sud"
@@ -2570,9 +2390,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:10",
-      "21:20"
+      "11:50",
+      "14:25",
+      "18:35",
+      "21:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2581,19 +2402,38 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "15:00",
-       "18:10",
-       "21:20"
+      "2026-12-20": [
+       "11:50",
+       "14:25",
+       "18:35",
+       "21:15"
       ]
      },
      "paese": "Italia"
     },
     {
+     "titolo": "Oceania",
+     "orari": [
+      "10:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Thomas Kail",
+     "interpreti": "Dwayne Johnson, Frankie Adams e Catherine Laga'aia",
+     "durata": 115,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-20": [
+       "10:10"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "11:00",
-      "16:15"
+      "16:35"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2602,9 +2442,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "11:00",
-       "16:15"
+      "2026-12-20": [
+       "16:35"
       ]
      },
      "paese": "Italia",
@@ -2657,7 +2496,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "00:10",
        "09:40",
        "10:40",
@@ -2699,7 +2538,7 @@
      "durata": 95,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "01:00"
       ]
      },
@@ -2727,7 +2566,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "09:20",
        "10:20",
        "11:20",
@@ -2746,23 +2585,21 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "00:45",
-      "15:00"
+      "00:45"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-19": [
-       "00:45",
-       "15:00"
+      "2026-12-20": [
+       "00:45"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -2777,7 +2614,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "09:30",
        "16:20"
       ]
@@ -2797,7 +2634,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "12:30"
       ]
      },
@@ -2816,7 +2653,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "10:00"
       ]
      },
@@ -2826,7 +2663,7 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "09:10",
-      "14:00",
+      "15:00",
       "18:10",
       "21:30"
      ],
@@ -2837,9 +2674,9 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "09:10",
-       "14:00",
+       "15:00",
        "18:10",
        "21:30"
       ]
@@ -2858,7 +2695,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "00:30"
       ]
      },
@@ -2868,7 +2705,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:00"
+      "14:10"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2877,8 +2714,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "19:00"
+      "2026-12-20": [
+       "14:10"
       ]
      },
      "paese": "Italia",
@@ -2931,7 +2768,7 @@
      "durata": 102,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "15:15",
        "17:30"
       ]
@@ -2950,7 +2787,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "20:45"
       ]
      },
@@ -2981,7 +2818,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:00",
        "21:00"
       ]
@@ -3001,7 +2838,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "18:30"
       ]
      },
@@ -3032,7 +2869,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:45",
        "21:15"
       ]
@@ -3053,7 +2890,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:30",
        "21:00"
       ]
@@ -3075,7 +2912,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:30"
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -3084,8 +2921,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
-       "21:30"
+      "2026-12-20": [
+       "21:00"
       ]
      },
      "paese": "USA",
@@ -3116,7 +2953,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:30",
        "21:15"
       ]
@@ -3149,7 +2986,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:30",
        "21:15"
       ]
@@ -3170,7 +3007,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-19": [
+      "2026-12-20": [
        "16:45",
        "21:30"
       ]
