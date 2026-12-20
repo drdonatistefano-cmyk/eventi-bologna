@@ -13,7 +13,7 @@ Il risultato, anche vuoto, resta in dati/categorie_fonti.json: ogni pagina e ogn
 si riprovano dopo 30 giorni). aggiorna.py lo usa a ogni giro (regole_auto.categoria_da_fonti), così la categoria non si perde
 quando le mostre si rigenerano. Qui si applica subito anche ai file delle mostre.
 
-uso: python3 scripts/categorie_fonti.py [--max 400] [--senza-rete]   (--senza-rete: applica solo la memoria)
+uso: python3 scripts/categorie_fonti.py [--max 600] [--senza-rete] [--rifai]   (--senza-rete: solo la memoria; --rifai: rilegge tutto)
 """
 import html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 from datetime import date, timedelta
@@ -25,7 +25,7 @@ import regole_auto as RA  # noqa: E402
 
 UA = "Mozilla/5.0 (compatible; AchEventsGuide/1.0; +https://achevents.com)"
 MAI = ("ticketone.", "eventim.", "dice.fm", "facebook.", "instagram.", "vivaticket.", "ticketmaster.", "fever", "tiktok.", "x.com")
-MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 400
+MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 600
 RETE = "--senza-rete" not in sys.argv
 OGGI = date.today().isoformat()
 # frasi di servizio delle pagine: non dicono di che mostra si tratta
@@ -70,7 +70,7 @@ def testo_pagina(h, titolo):
     corpo = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form)[^>]*>.*?</\1>", " ", h)
     m = re.search(r"(?is)<(article|main)[^>]*>(.*?)</\1>", corpo)
     corpo = m.group(2) if m else corpo
-    parti += [re.sub(r"<[^>]+>", " ", p) for p in re.findall(r"(?is)<(?:p|h1|h2|li)[^>]*>(.*?)</(?:p|h1|h2|li)>", corpo)[:60]]
+    parti += [re.sub(r"<[^>]+>", " ", p) for p in re.findall(r"(?is)<(?:p|h1|h2)[^>]*>(.*?)</(?:p|h1|h2)>", corpo)[:60]]
     frasi = [f for p in parti for f in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", html.unescape(p))) if f and not SERVIZIO.search(f)]
     t = " ".join(frasi)
     k = norm(titolo)[:30]
@@ -142,43 +142,82 @@ def file_mostre():
     return out
 
 
+def netti(mem):
+    """20/12/2026 (prima prova: Matisse, Schiele e Klimt in «Fotografia», Ligabue in «Design»): molte pagine dello stesso sito
+    hanno le stesse parole nei riquadri fissi («foto», «stampa», «moda»). Per ogni sito con almeno 4 pagine lette si toglie a
+    ogni categoria il valore che ha la metà delle sue pagine (la mediana): resta solo ciò che è proprio di quella mostra."""
+    per_host = {}
+    for v in mem.values():
+        if v.get("punti") is not None and v.get("host"): per_host.setdefault(v["host"], []).append(v["punti"])
+    base = {}
+    for h, L in per_host.items():
+        if len(L) < 4: continue
+        cats = {k for d in L for k in d}
+        base[h] = {k: sorted(d.get(k, 0) for d in L)[len(L) // 2] for k in cats}
+    return base
+
+
+def decidi(v, base, titolo, sede):
+    """la categoria di una voce della memoria: prima Wikidata (la professione dell'artista), poi la pagina al netto dei riquadri
+    fissi del sito, con almeno 2 indizi e un vantaggio netto sulla seconda categoria"""
+    if v.get("wikidata"): return v["wikidata"], v.get("come_wd", "")
+    p = dict(v.get("punti") or {})
+    for k, x in base.get(v.get("host"), {}).items():
+        p[k] = p.get(k, 0) - x
+    p = {k: x for k, x in p.items() if x > 0}
+    if not p: return "", ""
+    o = sorted(p.items(), key=lambda x: -x[1])
+    if o[0][1] < 2 or (len(o) > 1 and o[0][1] < 2 * o[1][1]): return "", ""   # pochi indizi o due categorie alla pari
+    return o[0][0], "pagina: " + ", ".join(f"{a} {b}" for a, b in o[:3])
+
+
 def main():
     mem = json.load(open(RA.CAT_FONTI, encoding="utf-8")) if os.path.exists(RA.CAT_FONTI) else {}
+    rifai = "--rifai" in sys.argv
     letti = nomi = cambiate = senza = 0
     scaduto = (date.today() - timedelta(days=30)).isoformat()
+    mostre = []   # (file, dati, testo, i, j)
     for f in file_mostre():
         p = os.path.join(RADICE, f); s = open(p, encoding="utf-8").read()
-        i, j = s.index("{"), s.rindex("}") + 1; d = json.loads(s[i:j]); n0 = 0
+        i, j = s.index("{"), s.rindex("}") + 1; mostre.append((p, json.loads(s[i:j]), s, i, j))
+    # 1. letture (una volta per mostra; i vuoti dopo 30 giorni; --rifai: tutto da capo)
+    for p, d, s, i, j in mostre:
         for m in d.get("mostre", []):
             if RA.indizi_categoria(m.get("titolo"), m.get("descrizione"), m.get("sede")): continue
             k = RA.chiave_fonti(m); v = mem.get(k)
-            if RETE and (not v or (not v.get("categoria") and v.get("quando", "") < scaduto)):
-                v = {"categoria": "", "come": "", "quando": OGGI}
-                u = m.get("fonte") or ""
-                if u.startswith("http") and not any(x in u for x in MAI) and letti < MAX:
-                    try:
-                        if permesso(u):
-                            letti += 1; time.sleep(1)
-                            t = testo_pagina(get(u), m.get("titolo"))
-                            pt = RA.indizi_categoria(m.get("titolo"), t, m.get("sede"))
-                            if pt and max(pt.values()) >= 2:
-                                v["categoria"] = RA.categoria_mostra(m.get("titolo"), t, "", m.get("sede"))
-                                v["come"] = "pagina: " + ", ".join(f"{a} {b}" for a, b in sorted(pt.items(), key=lambda x: -x[1])[:3])
-                    except Exception as x:
-                        print("  non letto", u[:80], x)
-                for a in (nomi_artista(m.get("titolo")) if not v["categoria"] and nomi < MAX else []):
-                    nomi += 1; time.sleep(0.5)
-                    v["categoria"], v["come"] = da_wikidata(a)
-                    if v["categoria"]: break
-                mem[k] = v
-            if v and v.get("categoria"):
-                if m.get("categoria") != v["categoria"]: m["categoria"] = v["categoria"]; n0 += 1
+            if not RETE or (v and "punti" in v and not rifai and (v.get("categoria") or v.get("quando", "") >= scaduto)): continue
+            v = {"categoria": "", "come": "", "quando": OGGI, "punti": None, "host": ""}
+            for a in (nomi_artista(m.get("titolo")) if nomi < MAX else []):
+                nomi += 1; time.sleep(0.5)
+                c, come = da_wikidata(a)
+                if c: v["wikidata"], v["come_wd"] = c, come; break
+            u = m.get("fonte") or ""
+            if u.startswith("http") and not any(x in u for x in MAI) and letti < MAX:
+                try:
+                    if permesso(u):
+                        letti += 1; time.sleep(1)
+                        t = testo_pagina(get(u), m.get("titolo"))
+                        v["punti"] = RA.indizi_categoria(m.get("titolo"), t, m.get("sede")); v["host"] = urlsplit(u).netloc
+                except Exception as x:
+                    print("  non letto", u[:80], x)
+            mem[k] = v
+    # 2. decisione, al netto dei riquadri fissi di ogni sito, e applicazione ai file
+    base = netti(mem)
+    for v in mem.values():
+        if "punti" in v: v["categoria"], v["come"] = decidi(v, base, "", "")
+    for p, d, s, i, j in mostre:
+        n0 = 0
+        for m in d.get("mostre", []):
+            if RA.indizi_categoria(m.get("titolo"), m.get("descrizione"), m.get("sede")): continue
+            c = (mem.get(RA.chiave_fonti(m)) or {}).get("categoria")
+            if c:
+                if m.get("categoria") != c: m["categoria"] = c; n0 += 1
             else:
                 senza += 1
         if n0:
             open(p, "w", encoding="utf-8").write(s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j:])
+            print(f"{os.path.relpath(p, RADICE)}: {n0} categorie dalle fonti")
         cambiate += n0
-        print(f"{f}: {n0} categorie dalle fonti")
     json.dump(mem, open(RA.CAT_FONTI, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"pagine lette ora: {letti} · nomi cercati su Wikidata: {nomi} · categorie cambiate: {cambiate} · "
           f"in memoria: {len(mem)} (con categoria {sum(1 for x in mem.values() if x.get('categoria'))}) · "
