@@ -33,6 +33,28 @@
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "17:00",
+      "19:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "17:00",
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722883",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
       "17:00"
@@ -48,28 +70,6 @@
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=722905",
      "anno": 2026,
      "paese": "Francia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722882",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -200,7 +200,7 @@
        "22:00"
       ]
      },
-     "versione": "Versione originale (solo ore 18:10)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
@@ -209,26 +209,6 @@
      "anno": 2024,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "14:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -249,26 +229,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "14:20"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "14:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -298,6 +258,46 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:30"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "14:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "14:20"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "14:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "durata": 120,
+     "anno": 2025,
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -356,9 +356,7 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
-      "18:15",
-      "20:50"
+      "18:20"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -372,6 +370,9 @@
        "16:00",
        "18:15",
        "20:50"
+      ],
+      "2026-12-20": [
+       "18:20"
       ]
      },
      "paese": "Italia"
@@ -498,9 +499,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:15",
-      "16:05",
-      "22:50"
+      "23:25"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -514,6 +513,9 @@
        "14:15",
        "16:05",
        "22:50"
+      ],
+      "2026-12-20": [
+       "23:25"
       ]
      },
      "paese": "Italia"
@@ -589,9 +591,8 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:15",
-      "15:35",
-      "17:45"
+      "14:00",
+      "15:10"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -605,6 +606,10 @@
        "14:15",
        "15:35",
        "17:45"
+      ],
+      "2026-12-20": [
+       "14:00",
+       "15:10"
       ]
      },
      "paese": "USA"
@@ -707,6 +712,125 @@
       ]
      },
      "paese": "Giappone"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "13:40",
+      "14:30",
+      "14:40",
+      "15:00",
+      "15:20",
+      "16:00",
+      "16:20",
+      "16:40",
+      "17:00",
+      "17:20",
+      "17:50",
+      "18:00",
+      "18:20",
+      "19:00",
+      "19:30",
+      "20:00",
+      "20:30",
+      "20:50",
+      "21:00",
+      "21:15",
+      "21:30",
+      "22:00",
+      "22:40"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "13:40",
+       "14:30",
+       "14:40",
+       "15:00",
+       "15:20",
+       "16:00",
+       "16:20",
+       "16:40",
+       "17:00",
+       "17:20",
+       "17:50",
+       "18:00",
+       "18:20",
+       "19:00",
+       "19:30",
+       "20:00",
+       "20:30",
+       "20:50",
+       "21:00",
+       "21:15",
+       "21:30",
+       "22:00",
+       "22:40"
+      ]
+     },
+     "versione": "Versione originale (solo ore 18:20)",
+     "genere": "Azione, Fantascienza",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/72577",
+     "interpreti": "Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "13:50",
+      "15:00",
+      "17:10",
+      "18:30",
+      "20:45",
+      "21:50",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "13:50",
+       "15:00",
+       "17:10",
+       "18:30",
+       "20:45",
+       "21:50",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73425",
+     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
+     "durata": 166,
+     "anno": 2024,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "15:50",
+      "19:15",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:50",
+       "19:15",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75765",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -780,7 +904,7 @@
      "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/73287",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003467/70346",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -810,7 +934,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71090",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003598/71091",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -834,7 +958,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003592/73345",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003592/73331",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -965,7 +1089,7 @@
      "versione": "Versione originale (solo ore 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/72577",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/75911",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -997,34 +1121,12 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73425",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/73399",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:00",
-      "15:10"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "14:00",
-       "15:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003604/75742",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1063,7 +1165,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75765",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003592/75766",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1088,6 +1190,28 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:00",
+      "15:10"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "14:00",
+       "15:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003604/75742",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true

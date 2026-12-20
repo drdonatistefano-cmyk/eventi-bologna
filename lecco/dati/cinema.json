@@ -266,24 +266,6 @@
    "mymovies": "https://www.mymovies.it/cinema/lecco/osnago/6228/",
    "film": [
     {
-     "titolo": "Il grande Natale degli animali",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Camille Alméras e Ceylan Beyoglu e Natalia Chernysheva e Haruna Kishi e Caroline Attia Larivière e Olesya Shchukina",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
-     "durata": 72,
-     "anno": 2024,
-     "paese": "Francia"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "18:15",
@@ -304,6 +286,24 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Il grande Natale degli animali",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Camille Alméras e Ceylan Beyoglu e Natalia Chernysheva e Haruna Kishi e Caroline Attia Larivière e Olesya Shchukina",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
+     "durata": 72,
+     "anno": 2024,
+     "paese": "Francia"
     }
    ],
    "auto": true,
@@ -516,7 +516,29 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/auditorium_2497/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "16:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-20": [
+       "16:00",
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    }
+   ],
    "auto": true
   },
   {

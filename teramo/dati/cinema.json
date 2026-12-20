@@ -15,8 +15,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:15",
-      "20:45"
+      "15:50",
+      "18:10"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -29,6 +29,10 @@
       "2026-12-15": [
        "18:15",
        "20:45"
+      ],
+      "2026-12-20": [
+       "15:50",
+       "18:10"
       ]
      },
      "paese": "Italia"
@@ -36,8 +40,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:10",
-      "21:10"
+      "20:40"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -50,6 +53,9 @@
       "2026-12-15": [
        "18:10",
        "21:10"
+      ],
+      "2026-12-20": [
+       "20:40"
       ]
      },
      "paese": "Italia"
@@ -133,7 +139,8 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "18:15"
+      "15:45",
+      "18:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -145,6 +152,10 @@
      "giorni": {
       "2026-12-15": [
        "18:15"
+      ],
+      "2026-12-20": [
+       "15:45",
+       "18:00"
       ]
      },
      "paese": "USA"
@@ -169,6 +180,79 @@
       ]
      },
      "paese": "USA"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "16:00",
+      "17:30",
+      "18:30",
+      "20:30",
+      "20:50"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "16:00",
+       "17:30",
+       "18:30",
+       "20:30",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/223124",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "durata": 150,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "18:20",
+      "21:10"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "18:20",
+       "21:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/228834",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "durata": 150,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "15:40",
+      "18:15",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:40",
+       "18:15",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/233222",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -240,46 +324,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:00",
@@ -323,6 +367,46 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "15:30"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TE/5625",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "durata": 91,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
@@ -389,28 +473,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:45",
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://universo.multicinema.18tickets.it/film/221079",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
       "20:40"
@@ -452,6 +514,28 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:45",
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:45",
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://universo.multicinema.18tickets.it/film/221079",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Succederà questa notte",

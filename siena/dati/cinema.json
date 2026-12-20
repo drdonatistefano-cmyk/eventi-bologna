@@ -67,6 +67,29 @@
      "paese": "USA"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "15:10",
+      "17:50",
+      "20:20"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "15:10",
+       "17:50",
+       "20:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "15:20"
@@ -105,29 +128,6 @@
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:10",
-      "17:50",
-      "20:20"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:10",
-       "17:50",
-       "20:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -241,7 +241,6 @@
     {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "18:30",
       "20:30"
      ],
      "versione": "",
@@ -254,9 +253,31 @@
       "2026-12-10": [
        "18:30",
        "20:30"
+      ],
+      "2026-12-20": [
+       "20:30"
       ]
      },
      "paese": "Francia"
+    },
+    {
+     "titolo": "Switzerland",
+     "orari": [
+      "16:30",
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "",
+     "regia": "Anton Corbijn",
+     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
+     "durata": null,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-20": [
+       "16:30",
+       "18:30"
+      ]
+     }
     }
    ],
    "auto": true,
@@ -326,7 +347,7 @@
        "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 18:15)",
+     "versione": "",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
@@ -355,28 +376,6 @@
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "paese": "Giappone"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:35",
-      "17:05"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "14:35",
-       "17:05"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -442,26 +441,6 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "17:05"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:05"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "16:30",
@@ -482,6 +461,48 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:35",
+      "17:05"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "14:35",
+       "17:05"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "17:05"
+     ],
+     "giorni": {
+      "2026-12-20": [
+       "17:05"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
+     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "durata": 116,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Un weekend artificiale",
@@ -556,12 +577,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:30",
       "21:30"
      ],
      "giorni": {
       "2026-12-20": [
-       "17:30",
        "21:30"
       ]
      },
