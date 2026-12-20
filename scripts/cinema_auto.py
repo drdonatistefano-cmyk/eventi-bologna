@@ -385,6 +385,33 @@ def leggi_cinemap(h, pagina, oggi):
     return out
 
 
+def unisci_oggi(vecchie, sale, oggi):
+    """20/12/2026 (Stefano: «a Bologna domani solo 3 film?… cambia la regola in modo che sia sempre aggiornato»): CineMap e
+    MyMovies, letti la sera, danno solo le proiezioni che devono ancora cominciare, e il giro della sera cancellava quelle
+    del pomeriggio lette la mattina. Ora un giro dello stesso giorno AGGIUNGE: le proiezioni di oggi (e dei giorni dopo) già
+    lette restano, quelle nuove si aggiungono; i giorni passati non restano mai. `vecchie`: le sale del giro prima, con
+    giorno_orari == oggi (altrimenti niente da unire). Restituisce quante proiezioni sono state tenute."""
+    o = oggi.isoformat(); tenute = 0
+    prima = {s["nome"]: s for s in vecchie}
+    for s in sale:
+        v = prima.get(s["nome"])
+        if not v: continue
+        nuovi = {chiave(f["titolo"]): f for f in s["film"]}
+        for fv in v.get("film", []):
+            gv = {k: x for k, x in (fv.get("giorni") or {}).items() if k >= o}
+            if not gv: continue
+            f = nuovi.get(chiave(fv["titolo"]))
+            if not f:   # film letto prima oggi, che il giro di ora non vede più (spettacoli già cominciati)
+                f = dict(fv, giorni={}); f["orari"] = []; s["film"].append(f); nuovi[chiave(fv["titolo"])] = f
+            g = f.setdefault("giorni", {})
+            for k, x in gv.items():
+                prima_n = len(g.get(k, []))
+                g[k] = sorted(set(g.get(k, [])) | set(x), key=lambda h: (int(h.split(":")[0]), h))
+                tenute += len(g[k]) - prima_n
+            f["orari"] = g.get(o, [])
+    return tenute
+
+
 def permesso(url):
     import urllib.robotparser
     from urllib.parse import urlsplit
@@ -487,6 +514,7 @@ def main():
     oggi = datetime.datetime.now(ZoneInfo("Europe/Rome")).date()
     d = json.load(open(DATI, encoding="utf-8"))
     log, lette, fallite = [], [], []
+    vecchie = json.loads(json.dumps(d["sale"])) if d.get("giorno_orari") == oggi.isoformat() else []   # per unisci_oggi
     if "--scopri" in sys.argv or oggi.weekday() == 0 or not d["sale"]:
         try:
             n = scopri(d, log)
@@ -668,6 +696,8 @@ def main():
             log.append(f"biglietteria {b}: {len(tk)} film in vendita, {n} abbinati")
         except Exception as e:
             log.append(f"biglietteria {b} non letta: {e}")
+    if vecchie:
+        log.append(f"proiezioni di oggi già lette e tenute: {unisci_oggi(vecchie, d['sale'], oggi)}")
     nmp = len(lette) - (1 if ct_ok and CITTA == "bo" else 0)
     tot_mp = nmp + sum(1 for f in fallite if not f.startswith("Cineteca"))
     film = {f["titolo"].lower() for s in d["sale"] for f in s["film"]}

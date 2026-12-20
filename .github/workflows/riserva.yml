@@ -30,19 +30,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # 20/12/2026: lo stato del Cinema di tutte le province (prima solo 12)
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            dati
-            milano/dati
-            ferrara/dati
-            modena/dati
-            forli-cesena/dati
-            firenze/dati
-            ravenna/dati
-            rimini/dati
-            torino/dati
-            parma/dati
-            reggio-emilia/dati
-            piacenza/dati
+            /dati/cinema_stato.json
+            /*/dati/cinema_stato.json
       - name: Controlla e rilancia
         env:
           GH_TOKEN: ${{ github.token }}
@@ -77,17 +69,25 @@ jobs:
 
           # Cinema: ogni città deve avere gli orari di oggi
           vecchie = []
-          for c in ["dati", "milano/dati", "ferrara/dati", "ravenna/dati", "modena/dati", "forli-cesena/dati", "firenze/dati", "rimini/dati", "torino/dati", "parma/dati", "reggio-emilia/dati", "piacenza/dati"]:
-              p = f"{c}/cinema_stato.json"
+          import glob
+          for p in sorted(["dati/cinema_stato.json"] + glob.glob("*/dati/cinema_stato.json")):
+              c = os.path.dirname(p)
               if not os.path.exists(p):
                   continue
               try:
                   s = json.load(open(p))
               except Exception:
                   vecchie.append(c); continue
-              if s.get("giorno") != oggi or not s.get("ok"):
+              # le province piccole hanno ok=false ogni giorno (meno di 8 film): per loro conta solo il giorno, niente giri a vuoto;
+              # «ok» si guarda solo nelle 12 città grandi di prima
+              grandi = {"dati", "milano/dati", "ferrara/dati", "ravenna/dati", "modena/dati", "forli-cesena/dati", "firenze/dati",
+                        "rimini/dati", "torino/dati", "parma/dati", "reggio-emilia/dati", "piacenza/dati"}
+              if s.get("giorno") != oggi or (not s.get("ok") and c in grandi):
                   vecchie.append(f"{c} ({s.get('giorno')}, ok={s.get('ok')})")
-          if vecchie and ora.hour >= 10:
+          # 20/12/2026 (Stefano: «a Bologna domani solo 3 film… cambia la regola in modo che sia sempre aggiornato»): il giro
+          # delle 9:41 parte con 5-6 ore di ritardo e la riserva aspettava le 10: fino a mezzogiorno restavano gli orari di
+          # ieri. Ora dalle 6, quando i siti dei cinema hanno già il programma del giorno.
+          if vecchie and ora.hour >= 6:
               lancia("cinema.yml", "orari non di oggi: " + ", ".join(vecchie))
           else:
               print("cinema: aggiornato a oggi" if not vecchie else "cinema: troppo presto per rilanciare")
