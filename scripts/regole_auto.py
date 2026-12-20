@@ -412,24 +412,46 @@ def tipo_non_spettacolo(titolo, descr=""):
 # L'ordine conta solo a parità di indizi: categoria_mostra conta gli indizi (il titolo vale tre volte la descrizione).
 CAT_MOSTRE = [
     (r"fotograf|\bfoto\b|\bfotogramm|\bscatt[oi]\b|\bscattat[ei]\b|gigantograf|reportage|fotogiornal|\bpolaroid|"
-     r"\bistantane|camera oscura|\bphoto|\bpress photo|wildlife photographer|\bbianco e nero\b|\bobiettivo fotograf", "Fotografia"),
-    (r"scultur|scultor|\bstatu[ae]\b|\bbronzi\b|\bterrecotte\b", "Scultura"),
-    (r"\bdesign|\bmoda\b|fashion|\babiti\b|tessil|architett|\bgioiell|\bcostumi di scena|\babiti di scena", "Design e moda"),
+     r"\bistantane|camera oscura|\bphoto|\bpress photo|wildlife photographer|\bbianco e nero\b|\bobiettivo fotograf|"
+     r"\bpellicol|\banalogic|\bimmagini fotografiche", "Fotografia"),
+    (r"scultur|scultor|\bstatu[ae]\b|\bbronzi\b|\bterrecotte\b|\bceramic|\bmaiolic|\bporcellan|\bmarmo\b|\bmarmi\b|"
+     r"\blegno scolpit|\bpresepi|presepial", "Scultura"),
+    (r"\bdesign|\bmoda\b|fashion|\babiti\b|tessil|architett|\bgioiell|\bcostumi di scena|\babiti di scena|\bmaglieri|"
+     r"\btessut|\bricam|\bmerletti|\barredi|\boggetti d'uso|\bvetri\b|\bvetro\b", "Design e moda"),
     (r"\bcinema\b|\bfilm\b|cinematograf|\bregist[ai] cinem|\bset\b", "Cinema e spettacolo"),
-    (r"archeolog|\begizi|etrusc|(?:età|epoca|villa|antica) romana|antica roma|\bantichi romani|medioev|normann|bizant|\breperti|risorgiment|preistor|necropol|"
-     r"grande guerra|(?:prima|seconda) guerra mondiale|partigian|\bmostra (?:storica|documentaria)|colosso|costantino|imperator", "Storia e archeologia"),
+    (r"archeolog|\begizi|etrusc|(?:età|epoca|villa|antica) romana|antica roma|\bantichi romani|medioev|normann|bizant|\breperti|"
+     r"risorgiment|preistor|necropol|grande guerra|\b(?:prima|seconda|ii|i) guerra|guerra mondiale|partigian|"
+     r"\bmostra (?:storica|documentaria)|colosso|costantino|imperator|\bcartograf|\bmappe antiche|manoscritt|\bdocumenti\b|"
+     r"\bcimeli|\barchivio storico|\bebraism|\bebraic|\btradizion[ei] popolar|\bmonete\b|\bnumismat|\bantiaere", "Storia e archeologia"),
     (r"immersiv|\bexperience\b|multimedial|realtà virtuale", "Esperienze immersive"),
-    (r"\bscienz|\btecnolog|\bdinosaur|\bfossil|planetari|astronom|invenzion|\bminerali\b", "Scienza e tecnica"),
-    (r"\bdisegn[oi]\b|\bgrafic|illustr|\bstamp[ae]\b|incision|acquafort|xilograf|litograf|fumett|\bmanifesti\b|\bcartoon", "Disegno, grafica e illustrazione"),
-    (r"contemporane|installazion|videoart|\bvideo\b|\bneon\b|\bperformance|site.specific", "Arte contemporanea e installazioni"),
-    (r"pittur|pittor|dipint|\btele\b|\btela\b|\bolio su|acquerell|affresc|\bquadri\b", "Pittura")]
+    (r"\bscienz|\btecnolog|\bdinosaur|\bfossil|planetari|astronom|invenzion|\bminerali\b|\bnaturalist|\bbotanic|\binsetti|"
+     r"\bfarfalle|\bmacchin[ae]\b|\bmotori\b|\bautomobil", "Scienza e tecnica"),
+    (r"\bdisegn[oi]\b|\bgrafic|illustr|\bstamp[ae]\b|incision|acquafort|xilograf|litograf|fumett|\bmanifesti\b|\bcartoon|"
+     r"\bsu carta\b|\blibr[oi] d'artista|\btavole\b|\bcalligraf|\bcartoline|\bex libris", "Disegno, grafica e illustrazione"),
+    (r"contemporane|installazion|videoart|\bvideo\b|\bneon\b|\bperformance|site.specific|street art|\bmurales|\bgraffit|"
+     r"\bregistrazioni sonore|\bsound art|\bdigitale\b|\bmateriali di recupero|\bconcettual", "Arte contemporanea e installazioni"),
+    (r"pittur|pittor|dipint|\btele\b|\btela\b|\bolio su|acquerell|affresc|\bquadri\b|\bacrilic|\ba olio\b|\btempera\b|"
+     r"\bsmalt[oi]\b|\bpigment|\bsu tavola\b|\bsu lino\b|\bpala d'altare|\bannunciazion|\bnature morte|\bpittric|"
+     r"\bcaravagg|\bgentileschi|\bmacchiaiol|\bimpressionis|\bfuturis|\bmetafisic|\bastratt", "Pittura")]
 _CAT_RX = [(re.compile(rx), k) for rx, k in CAT_MOSTRE]
+# 20/12/2026 (Stefano: «guarda altre parole deducenti»): il nome della sede dice qualcosa solo con poche parole chiare
+# (museo archeologico, archivio di Stato, galleria della fotografia…); vale 1, come una parola della descrizione
+_SEDE_RX = [(re.compile(rx), k) for rx, k in [
+    (r"\bfoto|\bphoto|fotograf", "Fotografia"),
+    (r"archeolog|archivio di stato|archivio storico|museo storico|risorgimento|etrusc|ebraismo|museo della guerra", "Storia e archeologia"),
+    (r"scultur|gipsoteca|\bceramic", "Scultura"), (r"\bdesign\b|\bmoda\b|tessil|\bvetro\b", "Design e moda"),
+    (r"\bscienz|storia naturale|\bnatural[ei]\b|museo della tecnica|planetario", "Scienza e tecnica"),
+    (r"\bfumetto|illustrazion|museo della stampa|grafica", "Disegno, grafica e illustrazione"),
+    (r"arte contemporanea|\bcontemporary|\bmacro\b|\bpac\b|\bmaxxi\b|\bmart\b", "Arte contemporanea e installazioni"),
+    (r"pinacoteca|quadreria|galleria nazionale d'arte antica", "Pittura")]]
 
 
 def indizi_categoria(titolo, descr="", sede=""):
     """{categoria: punti}: ogni parola guida del titolo vale 3, della descrizione 1."""
     t, d, p = (titolo or "").lower(), (descr or "").lower(), {}
-    if sede: d = d.replace(sede.lower(), " ")   # «Mostra a Cinema Capitol»: il nome della sede non dice la categoria
+    if sede: d = d.replace(sede.lower(), " ")   # «Mostra a Cinema Capitol»: il nome della sede non dice la categoria…
+    for rx, k in _SEDE_RX:   # …salvo le parole chiare di _SEDE_RX
+        if rx.search((sede or "").lower()): p[k] = p.get(k, 0) + 1
     for rx, k in _CAT_RX:
         n = 3 * len(rx.findall(t)) + len(rx.findall(d))
         if n: p[k] = p.get(k, 0) + n
