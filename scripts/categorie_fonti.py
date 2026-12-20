@@ -194,7 +194,7 @@ def main():
             if RA.indizi_categoria(m.get("titolo"), m.get("descrizione"), m.get("sede")): continue
             k = RA.chiave_fonti(m); v = mem.get(k)
             if not RETE or (v and "punti" in v and not rifai and (v.get("categoria") or v.get("quando", "") >= scaduto)): continue
-            v = {"categoria": "", "come": "", "quando": OGGI, "punti": None, "host": ""}
+            v = {"categoria": "", "come": "", "quando": OGGI, "punti": None, "host": "", **({"a_mano": v["a_mano"]} if v and v.get("a_mano") else {})}
             for a in (nomi_artista(m.get("titolo")) if nomi < MAX else []):
                 nomi += 1; time.sleep(0.5)
                 c, come = da_wikidata(a)
