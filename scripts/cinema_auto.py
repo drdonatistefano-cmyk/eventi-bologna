@@ -20,6 +20,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITTA = sys.argv[sys.argv.index("--citta") + 1] if "--citta" in sys.argv else "bo"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as CC   # Ravenna e Ferrara (dal 15/11/2026)
+import sale_cinema as SC   # 21/12/2026: una sala = una scheda, con indirizzo
 CART = os.path.join(RADICE, "milano") if CITTA == "mi" else os.path.join(RADICE, CC.CITTA[CITTA]["cartella"]) if CITTA in CC.CITTA else RADICE
 DATI = os.path.join(CART, "dati", "cinema.json")
 STATO = os.path.join(CART, "dati", "cinema_stato.json")
@@ -503,6 +504,16 @@ def scopri(d, log):
                 continue
             note.add(url)
             nome = html.unescape(nome).strip()
+            # 21/12/2026 (Stefano, sale Pop Up): la sala c'è già con un altro nome o da un'altra fonte («Pop Up Cinema Bristol»
+            # = «Cinema Bristol»): niente scheda nuova, la pagina va fra le sue fonti
+            gia = next((x for x in d["sale"] if SC.stessa_sala(x, {"nome": nome, "citta": comune, "indirizzo": ""})), None)
+            if gia:
+                if "movieplayer.it" not in (gia.get("fonte") or ""):
+                    gia.setdefault("fonti_altre", []).append(gia.get("fonte")); gia["fonte"] = url
+                elif url != gia.get("fonte"):
+                    gia.setdefault("fonti_altre", []).append(url)
+                gia["fonti_altre"] = sorted(set(x for x in gia["fonti_altre"] if x and x != gia["fonte"]))
+                continue
             nid = "c%03d" % (1 + max([int(s["id"][1:]) for s in d["sale"]] or [0]))
             d["sale"].append({"id": nid, "nome": nome if nome.lower().startswith("cinema") or "uci" in nome.lower() else "Cinema " + nome,
                               "citta": comune, "indirizzo": "", "tipo": tipo_da_nome(nome), "sito": "", "fonte": url, "film": [], "auto": True})
@@ -514,8 +525,32 @@ def main():
     oggi = datetime.datetime.now(ZoneInfo("Europe/Rome")).date()
     d = json.load(open(DATI, encoding="utf-8"))
     log, lette, fallite = [], [], []
+    # 21/12/2026: le schede doppie della stessa sala diventano una (sale_cinema.py); l'indirizzo che manca dal censimento
+    for n in SC.completa_citta(d["sale"]):
+        log.append(f"comune preso dall'indirizzo: {n}")
+    for tenuta, unite in SC.unisci_doppioni(d["sale"], set(CT_SALE.values())):
+        log.append(f"schede unite: {tenuta} ← {', '.join(unite)}")
+    try:
+        cens = json.load(open(os.path.join(RADICE, "dati", "censimento_luoghi", f"{CITTA}.json"), encoding="utf-8"))
+        for n in SC.indirizzi_dal_censimento(d["sale"], cens.get("luoghi", [])):
+            log.append(f"indirizzo dal censimento: {n}")
+    except (OSError, ValueError):
+        pass
+    try:   # l'indirizzo dal punto sulla mappa (OpenStreetMap), per le schede che hanno il punto ma non l'indirizzo
+        punti = {}
+        for f in ("coordinate_luoghi.json", "coordinate_manuali.json"):
+            punti.update({k.lower(): v for k, v in json.load(open(os.path.join(RADICE, "dati", f), encoding="utf-8")).items()})
+        # solo nel giro lento del lunedì pomeriggio (quello della scoperta), per non allungare quello del mattino
+        lento = "--scopri" in sys.argv or (oggi.weekday() == 0 and datetime.datetime.now(ZoneInfo("Europe/Rome")).hour >= 14)
+        for n in SC.indirizzi_dal_punto(d["sale"], punti, scarica, massimo=40 if lento else 0):
+            log.append(f"indirizzo dal punto: {n}")
+    except (OSError, ValueError):
+        pass
     vecchie = json.loads(json.dumps(d["sale"])) if d.get("giorno_orari") == oggi.isoformat() else []   # per unisci_oggi
-    if "--scopri" in sys.argv or oggi.weekday() == 0 or not d["sale"]:
+    # 21/12/2026: la scoperta delle sale nuove il lunedì faceva durare il giro del mattino più di 4 ore (orari di ieri
+    # in guida fino al pomeriggio): ora la fa solo il giro del lunedì dopo le 14
+    ora_it = datetime.datetime.now(ZoneInfo("Europe/Rome")).hour
+    if "--scopri" in sys.argv or (oggi.weekday() == 0 and ora_it >= 14) or not d["sale"]:
         try:
             n = scopri(d, log)
             log.append(f"sale nuove trovate: {n}")
