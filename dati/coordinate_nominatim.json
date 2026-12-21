@@ -16861,8 +16861,8 @@
 "MOVIE CLUB DESIO (MI), Milano": "2026-12-07",
 "P|MOVIE CLUB DESIO (MI), Milano": "2026-12-07",
 "MOVIE CLUB DESIO, Milano": "2026-12-07",
-"Cinema Palazzo Vecchio, Bagnacavallo": "2026-12-07",
-"Cinema Moderno, Castel Bolognese": "2026-12-07",
+"Cinema Palazzo Vecchio, Bagnacavallo": "2026-12-21",
+"Cinema Moderno, Castel Bolognese": "2026-12-21",
 "Centro Culturale Mercato, Argenta": "2026-12-21",
 "Teatro Arena, Codigoro": "2026-12-21",
 "Viale Vittorio Veneto, 5, 41121 Modena, MO, Italia, Modena": "2026-12-21",
@@ -16914,8 +16914,8 @@
 "Piazza Castello 9 - Galleria Subalpina - Torino": "2026-12-21",
 "P|Piazza Castello 9 - Galleria Subalpina - Torino": "2026-12-21",
 "Capodoglio Murazzi, Torino": "2026-12-07",
-"APE Parma Museo, Parma": "2026-12-07",
-"Lux, Fornovo di Taro": "2026-12-07",
+"APE Parma Museo, Parma": "2026-12-21",
+"Lux, Fornovo di Taro": "2026-12-21",
 "Oratorio S.G.Bosco, Campagnola Emilia": "2026-12-07",
 "P.zza Don Gino Fiaccadori, 1 - Campagnola Emilia (Reggio Emilia)": "2026-12-07",
 "Via Giacomo Matteotti, 4 - Fabbrico (Reggio Emilia)": "2026-12-07",
@@ -16923,7 +16923,7 @@
 "Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-07",
 "P|Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-07",
 "Nuovo Jolly, Piacenza": "2026-12-07",
-"Politeama Multisala, Piacenza": "2026-12-07",
+"Politeama Multisala, Piacenza": "2026-12-21",
 "The Screen Cinemas, Piacenza": "2026-12-07",
 "Via Visconti, 1 - Piacenza. Sito ufficiale ❯ Facebook ❯": "2026-12-07",
 "P|Via Visconti, 1 - Piacenza. Sito ufficiale ❯ Facebook ❯": "2026-12-07",
@@ -20971,7 +20971,19 @@
 "Chiesa parrocchiale di San Nicola e San Lorenzo, Gandino": "2026-12-21",
 "NXT Station, Bergamo": "2026-12-21",
 "Teatro delle Voci, Treviso": "2026-12-21",
-"Teatro J. Antiga Miane, Miane": "2026-12-21"
+"Teatro J. Antiga Miane, Miane": "2026-12-21",
+"P|Teatro J. Antiga Miane, Miane": "2026-12-21",
+"Polo Espositivo Chiesa di Santo Stefano, Mondovì": "2026-12-21",
+"Teatro Comunale Vittoria, Frosinone": "2026-12-21",
+"Santuario di San Giuseppe, Agrigento": "2026-12-21",
+"Iat-R Piacenza e La Ragazzetta, Piacenza": "2026-12-21",
+"Area Spalto Bresciani, Sabbioneta": "2026-12-21",
+"Teatro dei Vigilanti Renato Cioni, Portoferraio": "2026-12-21",
+"P|Teatro dei Vigilanti Renato Cioni, Portoferraio": "2026-12-21",
+"Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": "2026-12-21",
+"Sala Ridotto, Vicenza": "2026-12-21",
+"Musei Civici di Pistoia, Pistoia": "2026-12-21",
+"Saint Patrick Irish Pub, Barletta": "2026-12-21"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -153509,5 +153521,469 @@
 }
 ],
 "W|Teatro delle Voci|Treviso": [],
-"Teatro J. Antiga Miane, Miane": []
+"Teatro J. Antiga Miane, Miane": [],
+"P|Teatro J. Antiga Miane, Miane": [],
+"W|Teatro J. Antiga Miane|Miane": [],
+"Miane, provincia di Treviso": [
+{
+"lat": 45.9434189,
+"lon": 12.0799327,
+"tipo": "administrative",
+"nome": "Miane",
+"classe": "boundary",
+"comune": "Miane"
+},
+{
+"lat": 45.9443206,
+"lon": 12.0938559,
+"tipo": "village",
+"nome": "Miane",
+"classe": "place",
+"comune": "Miane"
+}
+],
+"Polo Espositivo Chiesa di Santo Stefano, Mondovì": [],
+"P|Polo Espositivo Chiesa di Santo Stefano, Mondovì": [
+{
+"lat": 45.8065279,
+"lon": 13.0792204,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Santo Stefano Protomartire",
+"classe": "amenity",
+"comune": "Palazzolo dello Stella",
+"fonte": "photon"
+},
+{
+"lat": 40.9381305,
+"lon": 14.2608668,
+"tipo": "church",
+"nome": "Chiesa di Santo Stefano",
+"classe": "building",
+"comune": "Grumo Nevano",
+"fonte": "photon"
+}
+],
+"W|Polo Espositivo Chiesa di Santo Stefano|Mondovì": [],
+"Mondovì, provincia di Cuneo": [
+{
+"lat": 44.4086682,
+"lon": 7.807938,
+"tipo": "administrative",
+"nome": "Mondovì",
+"classe": "boundary",
+"comune": "Mondovì"
+},
+{
+"lat": 44.3900282,
+"lon": 7.8204718,
+"tipo": "town",
+"nome": "Mondovì",
+"classe": "place",
+"comune": "Mondovì"
+}
+],
+"Teatro Comunale Vittoria, Frosinone": [],
+"P|Teatro Comunale Vittoria, Frosinone": [
+{
+"lat": 41.6125436,
+"lon": 13.426677,
+"tipo": "theatre",
+"nome": "Teatro Comunale Vittorio Gasman",
+"classe": "amenity",
+"comune": "Ripi",
+"fonte": "photon"
+},
+{
+"lat": 41.6388481,
+"lon": 13.3516536,
+"tipo": "theatre",
+"nome": "Teatro Vittoria",
+"classe": "amenity",
+"comune": "Frosinone",
+"fonte": "photon"
+},
+{
+"lat": 41.4908214,
+"lon": 13.8289998,
+"tipo": "theatre",
+"nome": "Cinema Teatro Comunale Alessandro Manzoni",
+"classe": "amenity",
+"comune": "Cassino",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Vittoria|Frosinone": [
+[
+42.35354,
+14.40404
+],
+[
+36.950544,
+14.535437
+]
+],
+"Ceccano, provincia di Frosinone": [
+{
+"lat": 41.567717,
+"lon": 13.333301,
+"tipo": "administrative",
+"nome": "Ceccano",
+"classe": "boundary",
+"comune": "Ceccano"
+}
+],
+"Santuario di San Giuseppe, Agrigento": [],
+"P|Santuario di San Giuseppe, Agrigento": [
+{
+"lat": 37.5191444,
+"lon": 13.1139023,
+"tipo": "place_of_worship",
+"nome": "Santuario di San Calogero",
+"classe": "amenity",
+"comune": "Sciacca",
+"fonte": "photon"
+},
+{
+"lat": 38.1124091,
+"lon": 14.9603274,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 127 del Santuario di San Giuseppe",
+"classe": "highway",
+"comune": "Montagnareale",
+"fonte": "photon"
+},
+{
+"lat": 37.4036776,
+"lon": 13.5332743,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Giuseppe",
+"classe": "amenity",
+"comune": "Raffadali",
+"fonte": "photon"
+}
+],
+"W|Santuario di San Giuseppe|Agrigento": [
+[
+44.489377,
+11.325813
+],
+[
+44.4896,
+11.32558
+],
+[
+37.31117,
+13.57798
+],
+[
+44.898821,
+8.198024
+],
+[
+40.62875,
+14.400036
+],
+[
+43.722972,
+13.008161
+]
+],
+"ospedale di Faenza, Faenza": [
+{
+"lat": 44.2892685,
+"lon": 11.8746628,
+"tipo": "bus_stop",
+"nome": "Ospedale (Corso Mazzini)",
+"classe": "highway",
+"comune": "Faenza"
+},
+{
+"lat": 44.2891243,
+"lon": 11.8752415,
+"tipo": "bus_stop",
+"nome": "Ospedale (Corso Mazzini)",
+"classe": "highway",
+"comune": "Faenza"
+}
+],
+"W|ospedale di Faenza|Faenza": [
+[
+44.288708,
+11.874596
+]
+],
+"Iat-R Piacenza e La Ragazzetta, Piacenza": [],
+"P|Iat-R Piacenza e La Ragazzetta, Piacenza": [
+{
+"lat": 45.052306,
+"lon": 9.6924323,
+"tipo": "office",
+"nome": "URP e IAT",
+"classe": "information",
+"comune": "Piacenza",
+"fonte": "photon"
+},
+{
+"lat": 45.027282,
+"lon": 9.6881015,
+"tipo": "trunk",
+"nome": "Tangenziale di Piacenza",
+"classe": "highway",
+"comune": "Piacenza",
+"fonte": "photon"
+},
+{
+"lat": 45.0240619,
+"lon": 9.6880192,
+"tipo": "government",
+"nome": "Coordinamento Provinciale del Volontariato di Protezione Civile di Piacenza",
+"classe": "office",
+"comune": "Piacenza",
+"fonte": "photon"
+}
+],
+"W|Iat-R Piacenza e La Ragazzetta|Piacenza": [],
+"Area Spalto Bresciani, Sabbioneta": [],
+"P|Area Spalto Bresciani, Sabbioneta": [
+{
+"lat": 44.9990853,
+"lon": 10.4927092,
+"tipo": "viewpoint",
+"nome": "Spalto Bresciani",
+"classe": "tourism",
+"comune": "Sabbioneta",
+"fonte": "photon"
+}
+],
+"Teatro dei Vigilanti Renato Cioni, Portoferraio": [],
+"P|Teatro dei Vigilanti Renato Cioni, Portoferraio": [],
+"W|Teatro dei Vigilanti Renato Cioni|Portoferraio": [],
+"Archivio di Stato di Imperia, Imperia": [
+{
+"lat": 43.8876441,
+"lon": 8.0250554,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Imperia"
+}
+],
+"Palazzo Viceconte Matera, Matera": [
+{
+"lat": 40.6665801,
+"lon": 16.6122157,
+"tipo": "hotel",
+"nome": "Palazzo Viceconte",
+"classe": "tourism",
+"comune": "Matera"
+}
+],
+"Piazza Libertà, Azzano Decimo": [
+{
+"lat": 45.8815312,
+"lon": 12.7144179,
+"tipo": "pedestrian",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.881584,
+"lon": 12.7143643,
+"tipo": "pedestrian",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.8804185,
+"lon": 12.7130178,
+"tipo": "residential",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+}
+],
+"Azzano Decimo, provincia di Pordenone": [
+{
+"lat": 45.8774201,
+"lon": 12.7065784,
+"tipo": "administrative",
+"nome": "Azzano Decimo",
+"classe": "boundary",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.8814199,
+"lon": 12.7143145,
+"tipo": "town",
+"nome": "Azzano Decimo",
+"classe": "place",
+"comune": "Azzano Decimo"
+}
+],
+"Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": [],
+"P|Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": [
+{
+"lat": 41.7245225,
+"lon": 15.0453301,
+"tipo": "secondary",
+"nome": "Strada Provinciale 166 dir/C dei Tre Titoli",
+"classe": "highway",
+"comune": "Santa Croce di Magliano",
+"fonte": "photon"
+},
+{
+"lat": 41.7074056,
+"lon": 14.9773,
+"tipo": "secondary_link",
+"nome": "Strada Provinciale 166 dir/B dei Tre Titoli",
+"classe": "highway",
+"comune": "Santa Croce di Magliano",
+"fonte": "photon"
+},
+{
+"lat": 41.7003498,
+"lon": 14.9150338,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 166 dir/A dei Tre Titoli",
+"classe": "highway",
+"comune": "Bonefro",
+"fonte": "photon"
+}
+],
+"W|Collegio provinciale dei Geometri di Campobasso Campobasso|Campobasso": [],
+"Porto Turistico di Pescara Pescara, Pescara": [
+{
+"lat": 42.4664028,
+"lon": 14.2285454,
+"tipo": "theatre",
+"nome": "Anfiteatro del Porto Turistico",
+"classe": "amenity",
+"comune": "Pescara"
+},
+{
+"lat": 42.4641014,
+"lon": 14.2292928,
+"tipo": "pitch",
+"nome": "Porto Turistico Skatepark",
+"classe": "leisure",
+"comune": "Pescara"
+}
+],
+"Sala Ridotto, Vicenza": [],
+"P|Sala Ridotto, Vicenza": [
+{
+"lat": 45.5586782,
+"lon": 11.5310269,
+"tipo": "church",
+"nome": "Sala del Regno dei Testimoni di Geova",
+"classe": "building",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.7159324,
+"lon": 11.3466758,
+"tipo": "museum",
+"nome": "Sala espositiva \"Tito Caporali\"",
+"classe": "tourism",
+"comune": "Schio",
+"fonte": "photon"
+},
+{
+"lat": 45.5406709,
+"lon": 11.5093169,
+"tipo": "lawyer",
+"nome": "Studio Legale Associato Sala De Gaspari Bassanese Grendene",
+"classe": "office",
+"comune": "Vicenza",
+"fonte": "photon"
+}
+],
+"W|Sala Ridotto|Vicenza": [],
+"Musei Civici di Pistoia, Pistoia": [],
+"P|Musei Civici di Pistoia, Pistoia": [
+{
+"lat": 43.926718,
+"lon": 10.9107218,
+"tipo": "museum",
+"nome": "Museo Rotabili Storici di Pistoia",
+"classe": "tourism",
+"comune": "Pistoia",
+"fonte": "photon"
+},
+{
+"lat": 44.0383799,
+"lon": 10.8672076,
+"tipo": "museum",
+"nome": "Ecomuseo della Montagna Pistoiese - Museo Naturalistico Archeologico dell'Appennino Pistoiese",
+"classe": "tourism",
+"comune": "San Marcello Piteglio",
+"fonte": "photon"
+},
+{
+"lat": 44.0451815,
+"lon": 10.7539161,
+"tipo": "museum",
+"nome": "Ecomuseo della Montagna Pistoiese - Museo Diocesano d'Arte Sacra e Polo Didattico della Religiosità Popolare di Popiglio",
+"classe": "tourism",
+"comune": "San Marcello Piteglio",
+"fonte": "photon"
+}
+],
+"W|Musei Civici di Pistoia|Pistoia": [],
+"Pergola, provincia di Pesaro e Urbino": [
+{
+"lat": 43.5632097,
+"lon": 12.8363174,
+"tipo": "administrative",
+"nome": "Pergola",
+"classe": "boundary",
+"comune": "Pergola"
+}
+],
+"Palazzo dei Congressi, Taormina": [
+{
+"lat": 37.8536296,
+"lon": 15.2891586,
+"tipo": "yes",
+"nome": "Palazzo dei Congressi",
+"classe": "building",
+"comune": "Taormina"
+}
+],
+"Caffè Letterario, Barletta": [
+{
+"lat": 41.3183445,
+"lon": 16.2826829,
+"tipo": "cafe",
+"nome": "Caffè Letterario",
+"classe": "amenity",
+"comune": "Barletta"
+}
+],
+"Saint Patrick Irish Pub, Barletta": [],
+"P|Saint Patrick Irish Pub, Barletta": [
+{
+"lat": 45.539703,
+"lon": 10.2213761,
+"tipo": "pub",
+"nome": "Saint Patrick Irish Pub",
+"classe": "amenity",
+"comune": "Brescia",
+"fonte": "photon"
+}
+],
+"W|Saint Patrick Irish Pub|Barletta": [],
+"Parco Cittadella, Parma": [
+{
+"lat": 44.7920377,
+"lon": 10.3322646,
+"tipo": "park",
+"nome": "Parco della Cittadella",
+"classe": "leisure",
+"comune": "Parma"
+}
+]
 }
