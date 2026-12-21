@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Prova: una sala del cinema = una scheda, con comune e indirizzo (sale_cinema.py; 21/12/2026, Stefano: «a Bologna mancano
+le sale Pop Up… trova perché sfuggono, sistemalo alla radice»)."""
+import json, os, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(R, "scripts")); sys.argv = sys.argv[:1]
+import sale_cinema as SC
+err = []
+def atteso(nome, v, a):
+    if v != a: err.append(f"{nome}: {v!r} (atteso {a!r})")
+
+def s(nome, citta="Bologna", ind="", **k):
+    return dict(nome=nome, citta=citta, indirizzo=ind, film=k.pop("film", []), **k)
+
+# la stessa sala da fonti diverse: una scheda, con i film di tutte e due
+sale = [s("Cinema Bristol", ind="Via Toscana 146, 40141 Bologna", fonte="https://movieplayer.it/cinema/bristol_2370/",
+          film=[{"titolo": "Scrooge", "orari": ["15:00"], "giorni": {"2026-12-21": ["15:00"]}}]),
+        s("Pop Up Cinema Bristol", fonte="https://movieplayer.it/cinema/pop-up-cinema-bristol_2890/", cinemap="https://www.cinemap.it/b",
+          film=[{"titolo": "Scrooge", "orari": ["17:30"], "giorni": {"2026-12-21": ["17:30"]}}, {"titolo": "Altro", "orari": ["20:00"]}], auto=True)]
+f = SC.unisci_doppioni(sale)
+atteso("Bristol: una scheda", len(sale), 1)
+b = sale[0]
+atteso("Bristol: indirizzo e CineMap", (b["indirizzo"][:13], b.get("cinemap")), ("Via Toscana 1", "https://www.cinemap.it/b"))
+atteso("Bristol: film uniti", sorted((x["titolo"], tuple(x["orari"])) for x in b["film"]), [("Altro", ("20:00",)), ("Scrooge", ("15:00", "17:30"))])
+atteso("Bristol: altro nome", "Cinema Bristol" in [b["nome"]] + b.get("altri_nomi", []) and "Pop Up Cinema Bristol" in [b["nome"]] + b.get("altri_nomi", []), True)
+# sale diverse restano diverse (prime prove del 21/12)
+for a_, b_, c in [("The Space Cinema", "The Space Cinema Torino - Parco Dora", "Torino"),
+                  ("Cinema Centrale Arthouse", "Cinema Due Giardini Arthouse - University Friendly", "Torino"),
+                  ("Cineteatro Baretti", "Cineteatro Monterosa", "Torino"),
+                  ("Cinema Ariosto", "Anteo Palazzo del Cinema", "Milano"),
+                  ("Cineteca Milano MIC", "Cineteca Milano Arlecchino", "Milano"),
+                  ("Cinema Vittoria", "Cinema Villa Vittoria Posillipo", "Napoli"),
+                  ("Cinema Teatro Verdi", "Cinema Arena Verdi", "Cesena"),
+                  ("Cinema Giulio Cesare", "Cinema Greenwich", "Roma")]:
+    x = [s(a_, c), s(b_, c)]
+    SC.unisci_doppioni(x)
+    atteso(f"{a_} ≠ {b_}", len(x), 2)
+x = [s("Cinema Giulio Cesare", "Roma", "Viale Giulio Cesare, 229 - Prati - Roma"), s("Cinema Greenwich", "Roma", "Via Giovan Battista Bodoni, 59 - Roma")]
+SC.unisci_doppioni(x); atteso("vie diverse", len(x), 2)
+x = [s("UCI Cinemas", "Reggio Emilia", "Piazzale Atleti Azzurri d'Italia 1"), s("Uci Cinemas Reggio Emilia", "Reggio Emilia", "Piazzale Atleti Azzurri d'Italia 1")]
+SC.unisci_doppioni(x); atteso("stesso indirizzo, nome generico", len(x), 1)
+atteso("via", SC.via_civico("Viale Giulio Cesare, 229 - Prati - Roma"), ("giulio cesare", "229"))
+# comune e indirizzo dall'indirizzo grezzo di MyMovies
+x = [s("Olimpia", "", "Via Alessandro Tassoni, 4 - Reggio Emilia"), s("Garden", "", "Piazzale Medaglie d'Oro, 2 - Darfo (Brescia)")]
+SC.completa_citta(x)
+atteso("comune Olimpia", (x[0]["citta"], x[0]["indirizzo"]), ("Reggio Emilia", "Via Alessandro Tassoni 4, Reggio Emilia"))
+atteso("comune Garden", x[1]["citta"], "Darfo Boario Terme")
+# indirizzo dal censimento
+x = [s("Pop Up Cinema Medica")]
+SC.indirizzi_dal_censimento(x, [{"cat": "cinema", "nome": "Pop Up Cinema Medica 4K", "comune": "Bologna", "indirizzo": "Via Montegrappa, 9/B - Bologna"}])
+atteso("indirizzo dal censimento", x[0]["indirizzo"], "Via Montegrappa 9/B, Bologna")
+# indirizzo dal punto (senza rete: risposta finta di Nominatim)
+x = [s("Cinema X", "Roma")]
+SC.indirizzi_dal_punto(x, {"cinema x|roma": [41.9, 12.5]}, lambda u: json.dumps({"address": {"road": "Via Appia", "house_number": "7"}}), pausa=0)
+atteso("indirizzo dal punto", x[0]["indirizzo"], "Via Appia 7, Roma")
+# il giro del Cinema salva a metà strada
+y = open(os.path.join(R, ".github", "workflows", "cinema.yml")).read()
+atteso("salvataggi del giro", y.count("bash scripts/salva.sh"), 3)
+c = open(os.path.join(R, "scripts", "cinema_auto.py")).read()
+for k in ("SC.unisci_doppioni", "SC.stessa_sala", "SC.completa_citta", "SC.indirizzi_dal_censimento"):
+    if k not in c: err.append(f"cinema_auto.py non usa {k}")
+if err:
+    print(f"PROVA SALE CINEMA: {len(err)} errori"); [print("  " + e) for e in err]; sys.exit(1)
+print("PROVA SALE CINEMA: tutto ok")
