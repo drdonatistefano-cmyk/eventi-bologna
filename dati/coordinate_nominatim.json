@@ -20986,7 +20986,17 @@
 "Saint Patrick Irish Pub, Barletta": "2026-12-21",
 "Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
 "P|Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
-"diverse location Bellano, Bellano": "2026-12-21"
+"diverse location Bellano, Bellano": "2026-12-21",
+"La Rumba Concept Pub, Vallefoglia": "2026-12-21",
+"P|La Rumba Concept Pub, Vallefoglia": "2026-12-21",
+"Civico 59, Carpegna": "2026-12-21",
+"Discoteca Accademia, Sassocorvaro Auditore": "2026-12-21",
+"P|Discoteca Accademia, Sassocorvaro Auditore": "2026-12-21",
+"Nu Caracas, Riccione": "2026-12-21",
+"Maki Flores, Rimini": "2026-12-21",
+"Rosso Bistrot, Santa Sofia": "2026-12-21",
+"Home Cesena, Cesena": "2026-12-21",
+"P|Home Cesena, Cesena": "2026-12-21"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -154059,5 +154069,166 @@
 "fonte": "photon"
 }
 ],
-"W|diverse location Bellano|Bellano": []
+"W|diverse location Bellano|Bellano": [],
+"La Rumba Concept Pub, Vallefoglia": [],
+"P|La Rumba Concept Pub, Vallefoglia": [],
+"W|La Rumba Concept Pub|Vallefoglia": [],
+"Teatro Rossini - Pesaro, Pesaro": [
+{
+"lat": 43.9078818,
+"lon": 12.9087047,
+"tipo": "theatre",
+"nome": "Teatro Rossini",
+"classe": "amenity",
+"comune": "Pesaro"
+}
+],
+"Civico 59, Carpegna": [],
+"P|Civico 59, Carpegna": [
+{
+"lat": 45.090933,
+"lon": 10.4715317,
+"tipo": "bus_stop",
+"nome": "Rivarolo Mantovano, S.P. 64, civico 59",
+"classe": "highway",
+"comune": "Bozzolo",
+"fonte": "photon"
+}
+],
+"W|Civico 59|Carpegna": [],
+"Discoteca Accademia, Sassocorvaro Auditore": [],
+"P|Discoteca Accademia, Sassocorvaro Auditore": [],
+"W|Discoteca Accademia|Sassocorvaro Auditore": [],
+"Maliabianca - Pesaro, Pesaro": [
+{
+"lat": 43.9073181,
+"lon": 12.8650806,
+"tipo": "restaurant",
+"nome": "Malìabianca",
+"classe": "amenity",
+"comune": "Pesaro"
+}
+],
+"W|Maliabianca - Pesaro|Pesaro": [],
+"Nu Caracas, Riccione": [],
+"P|Nu Caracas, Riccione": [
+{
+"lat": 43.9955825,
+"lon": 12.6691696,
+"tipo": "cafe",
+"nome": "Caracas",
+"classe": "amenity",
+"comune": "Riccione",
+"fonte": "photon"
+}
+],
+"W|Nu Caracas|Riccione": [],
+"Maki Flores, Rimini": [],
+"P|Maki Flores, Rimini": [
+{
+"lat": 44.0140768,
+"lon": 12.6428568,
+"tipo": "hotel",
+"nome": "Flores",
+"classe": "tourism",
+"comune": "Riccione",
+"fonte": "photon"
+}
+],
+"W|Maki Flores|Rimini": [],
+"Aurah, Riccione": [
+{
+"lat": 44.0028845,
+"lon": 12.6578942,
+"tipo": "bar",
+"nome": "Aurah",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"La Voglia Ristorante, Riccione": [
+{
+"lat": 44.0220242,
+"lon": 12.6334244,
+"tipo": "restaurant",
+"nome": "La voglia",
+"classe": "amenity",
+"comune": "Riccione"
+}
+],
+"W|La Voglia Ristorante|Riccione": [],
+"Bagno Mundial 82, Cesenatico": [
+{
+"lat": 44.2224211,
+"lon": 12.3849196,
+"tipo": "beach_resort",
+"nome": "Bagno Mundial 82",
+"classe": "leisure",
+"comune": "Cesenatico"
+}
+],
+"Rosso Bistrot, Santa Sofia": [],
+"P|Rosso Bistrot, Santa Sofia": [
+{
+"lat": 43.9562151,
+"lon": 11.8793179,
+"tipo": "isolated_dwelling",
+"nome": "Monte Rosso",
+"classe": "place",
+"comune": "Santa Sofia",
+"fonte": "photon"
+},
+{
+"lat": 44.4103499,
+"lon": 8.9355021,
+"tipo": "restaurant",
+"nome": "Rollipop Bistrot",
+"classe": "amenity",
+"comune": "Genova",
+"fonte": "photon"
+},
+{
+"lat": 44.402721,
+"lon": 8.9351405,
+"tipo": "restaurant",
+"nome": "Mellon Bistrot",
+"classe": "amenity",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|Rosso Bistrot|Santa Sofia": [],
+"Home Cesena, Cesena": [],
+"P|Home Cesena, Cesena": [],
+"W|Home Cesena|Cesena": [],
+"Le Chateau Club, Castrocaro Terme e Terra del Sole": [
+{
+"lat": 44.1842933,
+"lon": 11.9584668,
+"tipo": "nightclub",
+"nome": "LE CHATEAU club",
+"classe": "amenity",
+"comune": "Castrocaro Terme e Terra del Sole"
+}
+],
+"Sunset Beach - Cervia, Cervia": [
+{
+"lat": 44.252304,
+"lon": 12.364737,
+"tipo": "beach_resort",
+"nome": "Bagno Sunset Beach",
+"classe": "leisure",
+"comune": "Cervia"
+}
+],
+"Sunset Beach, Cervia": [
+{
+"lat": 44.252304,
+"lon": 12.364737,
+"tipo": "beach_resort",
+"nome": "Bagno Sunset Beach",
+"classe": "leisure",
+"comune": "Cervia"
+}
+]
 }
