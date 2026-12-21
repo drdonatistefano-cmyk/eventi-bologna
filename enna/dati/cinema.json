@@ -160,7 +160,7 @@
    "id": "c005",
    "nome": "Cinema Multisala Grivi",
    "citta": "Enna",
-   "indirizzo": "",
+   "indirizzo": "Via Sant'Agrippina, Enna",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-grivi_2083/",
@@ -171,7 +171,7 @@
    "id": "c006",
    "nome": "Cinema Galilei",
    "citta": "Barrafranca",
-   "indirizzo": "",
+   "indirizzo": "Via Galileo Galilei, Barrafranca",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/galilei_402/",
@@ -179,5 +179,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Barrafranca": "2026-12-21",
+  "Enna": "2026-12-21",
+  "Leonforte": "2026-12-21"
+ }
 }

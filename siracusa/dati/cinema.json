@@ -59,10 +59,12 @@
    "auto": true,
    "cinemap": "https://www.cinemap.it/avola/cinema/odeon-avola",
    "fonti_altre": [
+    "https://movieplayer.it/cinema/odeon_2292/",
     "https://www.mymovies.it/cinema/siracusa/avola/6404/"
    ],
    "altri_nomi": [
-    "Cinema Arena Odeon"
+    "Cinema Arena Odeon",
+    "Cinema Odeon"
    ]
   },
   {
@@ -227,11 +229,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://cineteatroking.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Il gatto col cappello",
@@ -266,11 +268,11 @@
      "genere": "Musicale",
      "regia": "Enzo D'Alò",
      "biglietti": "https://cineteatroking.it/",
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
-     "paese": "Italia",
+     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo",
      "durata": 76,
      "anno": 1998,
-     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo"
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -651,9 +653,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ],
       "2026-12-22": [
        "16:30"
       ],
@@ -662,6 +661,9 @@
       ],
       "2026-12-24": [
        "17:15"
+      ],
+      "2026-12-21": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -685,21 +687,10 @@
    ]
   },
   {
-   "id": "c011",
-   "nome": "Cinema Odeon",
-   "citta": "Avola",
-   "indirizzo": "Corso Garibaldi 95, Avola",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/odeon_2292/",
-   "film": [],
-   "auto": true
-  },
-  {
    "id": "c012",
    "nome": "Cinema Cineteatro Odeon",
    "citta": "Lentini",
-   "indirizzo": "",
+   "indirizzo": "Via Murganzio 133, Lentini",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cineteatro-odeon_1364/",
@@ -751,5 +742,9 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Lentini": "2026-12-21",
+  "Siracusa": "2026-12-21"
+ }
 }

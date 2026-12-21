@@ -9,7 +9,7 @@
    "indirizzo": "Via Mirabella, 6 - Montebello Della Battaglia (Pavia). Sito ufficiale ❯ Facebook ❯",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/pavia/montebellodellabattaglia/5867/",
+   "fonte": "https://movieplayer.it/cinema/multiplex-the-space-cinema_1011/",
    "mymovies": "https://www.mymovies.it/cinema/pavia/montebellodellabattaglia/5867/",
    "film": [
     {
@@ -120,15 +120,15 @@
        "22:20"
       ]
      },
-     "versione": "Versione originale (solo ore 11:00, 11:10, 16:20, 16:40, 17:00)",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003467/56167",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "versione": "Versione originale (solo ore 16:20, 16:40, 17:00)",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003467/54231",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -211,10 +211,10 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003598/54509",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -235,11 +235,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003604/56152",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -308,8 +308,8 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003833/56226",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
@@ -361,11 +361,11 @@
      "versione": "",
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003592/56183",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003592/56065",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Oceania",
@@ -416,9 +416,6 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00"
-      ],
       "2026-12-22": [
        "16:00"
       ],
@@ -428,12 +425,15 @@
       ],
       "2026-12-24": [
        "22:30"
+      ],
+      "2026-12-21": [
+       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Romantico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003495/56138",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1002/HO00003495/56166",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -442,7 +442,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/montebello-della-battaglia/cinema/thespace-montebello"
+   "cinemap": "https://www.cinemap.it/montebello-della-battaglia/cinema/thespace-montebello",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/pavia/montebellodellabattaglia/5867/"
+   ],
+   "altri_nomi": [
+    "Cinema Multiplex The Space Cinema"
+   ]
   },
   {
    "id": "c002",
@@ -451,13 +457,12 @@
    "indirizzo": "Strada per la Cattanea 106 - Parona (Pavia)",
    "tipo": "D'essai",
    "sito": "https://www.movieplanetgroup.it/mp_parona/",
-   "fonte": "https://www.mymovies.it/cinema/pavia/parona/6037/",
+   "fonte": "https://movieplayer.it/cinema/movie-planet-parona_2975/",
    "mymovies": "https://www.mymovies.it/cinema/pavia/parona/6037/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
       "18:00",
       "20:30",
       "21:00",
@@ -465,7 +470,6 @@
      ],
      "giorni": {
       "2026-12-21": [
-       "17:30",
        "18:00",
        "20:30",
        "21:00",
@@ -474,31 +478,34 @@
       "2026-12-22": [
        "17:30",
        "18:00",
+       "20:30",
        "21:00",
        "21:30"
       ],
       "2026-12-23": [
        "17:30",
        "18:00",
+       "20:30",
        "21:00",
        "21:30"
       ],
       "2026-12-24": [
        "17:30",
        "18:00",
+       "20:30",
        "21:00",
        "21:30"
       ]
      },
      "versione": "Versione originale (solo ore 20:30)",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -535,10 +542,10 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -547,31 +554,34 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ],
       "2026-12-22": [
-       "17:00"
+       "17:00",
+       "17:30"
       ],
       "2026-12-23": [
-       "17:00"
+       "17:00",
+       "17:30"
       ],
       "2026-12-24": [
-       "17:00"
+       "17:00",
+       "17:30"
+      ],
+      "2026-12-21": [
+       "17:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 103
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -591,11 +601,11 @@
      "genere": "Drammatico, Azione, Avventura",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "durata": 158,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
+     "paese": "Stati Uniti",
+     "durata": 158,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -615,11 +625,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -655,9 +665,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -679,24 +689,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116
     },
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "17:20",
       "19:45"
      ],
      "giorni": {
       "2026-12-21": [
-       "17:20",
        "19:45"
       ],
       "2026-12-22": [
@@ -713,18 +721,24 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5167",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Australia"
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/parona/cinema/movie-planet-parona"
+   "cinemap": "https://www.cinemap.it/parona/cinema/movie-planet-parona",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/pavia/parona/6037/"
+   ],
+   "altri_nomi": [
+    "Cinema Movie Planet Parona"
+   ]
   },
   {
    "id": "c003",
@@ -895,7 +909,7 @@
    "indirizzo": "Via Cascina Madonna - San Martino Siccomario (Pavia)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/pavia/sanmartinosiccomario/21388/",
+   "fonte": "https://movieplayer.it/cinema/movie-planet-centro-commerciale-bennet_2732/",
    "mymovies": "https://www.mymovies.it/cinema/pavia/sanmartinosiccomario/21388/",
    "film": [
     {
@@ -928,14 +942,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5170",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -972,10 +986,10 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5170",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -987,9 +1001,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30"
-      ],
       "2026-12-22": [
        "17:30"
       ],
@@ -998,17 +1009,20 @@
       ],
       "2026-12-24": [
        "17:30"
+      ],
+      "2026-12-21": [
+       "17:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5170",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 103
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1044,13 +1058,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PV/5170",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/san-martino-siccomario/cinema/movie-planet-san-martino"
+   "cinemap": "https://www.cinemap.it/san-martino-siccomario/cinema/movie-planet-san-martino",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/pavia/sanmartinosiccomario/21388/"
+   ],
+   "altri_nomi": [
+    "Cinema Movie Planet Centro Commerciale Bennet"
+   ]
   },
   {
    "id": "c005",
@@ -1081,7 +1101,7 @@
      "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "I Swear",
@@ -1175,7 +1195,7 @@
      "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1241,387 +1261,8 @@
    "altri_nomi": [
     "Cinema Odeon"
    ]
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Multiplex The Space Cinema",
-   "citta": "Montebello della Battaglia",
-   "indirizzo": "Via Mirabella 6, Montebello Della Battaglia",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-the-space-cinema_1011/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:05",
-      "16:20",
-      "17:20",
-      "17:50",
-      "18:20",
-      "18:40",
-      "19:30",
-      "20:00",
-      "21:00",
-      "21:30",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:05",
-       "16:20",
-       "17:20",
-       "17:50",
-       "18:20",
-       "18:40",
-       "19:30",
-       "20:00",
-       "21:00",
-       "21:30",
-       "22:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30",
-      "18:30",
-      "20:50",
-      "21:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "18:30",
-       "20:50",
-       "21:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "22:50"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "22:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:10",
-      "20:30",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:10",
-       "20:30",
-       "22:10"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c010",
-   "nome": "Cinema Movie Planet Parona",
-   "citta": "Parona",
-   "indirizzo": "Strada per la Cattanea 106, Parona",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/movie-planet-parona_2975/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "18:00",
-      "20:30",
-      "21:00",
-      "21:30"
-     ],
-     "versione": "Versione originale (solo ore 20:30)",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "18:00",
-       "20:30",
-       "21:00",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:15",
-      "18:20",
-      "20:30",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:15",
-       "18:20",
-       "20:30",
-       "21:45"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:20",
-      "19:15",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "19:15",
-       "22:10"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "22:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "17:20",
-      "19:45"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:20",
-       "19:45"
-      ]
-     }
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c011",
-   "nome": "Cinema Movie Planet Centro Commerciale Bennet",
-   "citta": "San Martino Siccomario",
-   "indirizzo": "Via Cascina Madonna, San Martino Siccomario",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/movie-planet-centro-commerciale-bennet_2732/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00",
-      "21:30"
-     ],
-     "versione": "Versione originale (solo ore 21:00)",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:15",
-      "18:20",
-      "20:30",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:15",
-       "18:20",
-       "20:30",
-       "21:45"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:20",
-      "19:15",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "19:15",
-       "22:10"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {}
 }

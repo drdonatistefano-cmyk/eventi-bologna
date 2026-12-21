@@ -13,6 +13,89 @@
    "mymovies": "https://www.mymovies.it/cinema/sondrio/chiavenna/6345/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-27": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cineteatrovictoria.com/schede/view/377",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "15:00"
+      ],
+      "2026-12-27": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.cineteatrovictoria.com/schede/view/375",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.cineteatrovictoria.com/schede/view/373",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "17:00"
+      ],
+      "2026-12-27": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.cineteatrovictoria.com/schede/view/376",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00"
@@ -31,25 +114,6 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.cineteatrovictoria.com/schede/view/373",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
     }
    ],
    "auto": true,
@@ -126,6 +190,21 @@
       "2026-12-23": [
        "17:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "20:00"
+      ],
+      "2026-12-25": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -137,6 +216,27 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "14:30"
+      ],
+      "2026-12-27": [
+       "14:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5589",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -190,9 +290,9 @@
      "genere": "Documentario",
      "regia": "Kasia Smutniak",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=720298",
-     "paese": "Italia",
+     "durata": 105,
      "anno": 2026,
-     "durata": 105
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -361,11 +461,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=721171",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -381,6 +481,58 @@
    "fonte": "https://www.cinemap.it/morbegno/cinema/cinema-3-morbegno",
    "cinemap": "https://www.cinemap.it/morbegno/cinema/cinema-3-morbegno",
    "film": [
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00"
+      ],
+      "2026-12-26": [
+       "17:00"
+      ],
+      "2026-12-27": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/7463",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-24": [
+       "20:00"
+      ],
+      "2026-12-25": [
+       "20:30"
+      ],
+      "2026-12-26": [
+       "14:30",
+       "20:30"
+      ],
+      "2026-12-27": [
+       "14:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/7463",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
+    },
     {
      "titolo": "Succederà questa notte",
      "orari": [
@@ -422,6 +574,35 @@
    "cinemap": "https://www.cinemap.it/morbegno/cinema/iris-morbegno",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "17:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SO/5588",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "20:30"
@@ -456,7 +637,7 @@
    "id": "c011",
    "nome": "Cinema Bernina",
    "citta": "Chiesa in Valmalenco",
-   "indirizzo": "",
+   "indirizzo": "Piazzale del Santuario, Chiesa in Valmalenco",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-bernina_1732/",
@@ -464,5 +645,8 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Chiesa in Valmalenco": "2026-12-21"
+ }
 }

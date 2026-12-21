@@ -9,7 +9,7 @@
    "indirizzo": "Via Elisabetta Noto, 50 - Amantea (Cosenza)",
    "tipo": "Arena",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/amantea/4937/",
+   "fonte": "https://movieplayer.it/cinema/sicoli_1655/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/amantea/4937/",
    "film": [
     {
@@ -30,9 +30,9 @@
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://cinemateatrosicoli.18tickets.it/film/203591",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -67,7 +67,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/amantea/cinema/sicoli-amantea"
+   "cinemap": "https://www.cinemap.it/amantea/cinema/sicoli-amantea",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/amantea/4937/"
+   ],
+   "altri_nomi": [
+    "Cinema Sicoli"
+   ]
   },
   {
    "id": "c002",
@@ -186,11 +192,11 @@
      "genere": "Biografico, Drammatico",
      "regia": "Ken Russell",
      "biglietti": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/121081",
-     "scheda": "https://it.wikipedia.org/wiki/I_diavoli",
      "interpreti": "Oliver Reed, Vanessa Redgrave e Gemma Jones",
-     "paese": "Regno Unito",
      "durata": 111,
-     "anno": 1971
+     "anno": 1971,
+     "scheda": "https://it.wikipedia.org/wiki/I_diavoli",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -413,11 +419,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CS/5452",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -581,7 +587,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/120059",
+     "biglietti": "https://praiaamare.cinemaloren.cinemaloren.com/film/120059",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
      "durata": 90,
@@ -624,7 +630,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/120058",
+     "biglietti": "https://praiaamare.cinemaloren.cinemaloren.com/film/120058",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -794,13 +800,13 @@
       "15:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:50"
-      ],
       "2026-12-22": [
        "15:50"
       ],
       "2026-12-23": [
+       "15:50"
+      ],
+      "2026-12-21": [
        "15:50"
       ]
      },
@@ -904,7 +910,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://zumpano.andromeda.andromedacinema.it/film/99023",
+     "biglietti": "https://zumpano.andromeda.18tickets.it/film/99023",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
      "durata": 90,
@@ -938,7 +944,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://zumpano.andromeda.andromedacinema.it/film/99650",
+     "biglietti": "https://zumpano.andromeda.18tickets.it/film/99650",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -984,13 +990,13 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00"
-      ],
       "2026-12-22": [
        "16:00"
       ],
       "2026-12-23": [
+       "16:00"
+      ],
+      "2026-12-21": [
        "16:00"
       ]
      },
@@ -1066,7 +1072,7 @@
      "versione": "Versione originale (solo ore 17:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://unical.cosenzacinema.18tickets.it/film/120388",
+     "biglietti": "https://unical.cosenzacinema.18tickets.it/film/118441",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -1155,24 +1161,18 @@
    "id": "c016",
    "nome": "Cinema Sirenetta",
    "citta": "Acquappesa",
-   "indirizzo": "",
+   "indirizzo": "Strada A Terme Luigiane, Acquappesa",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sirenetta_366/",
    "film": [],
    "auto": true
-  },
-  {
-   "id": "c017",
-   "nome": "Cinema Sicoli",
-   "citta": "Amantea",
-   "indirizzo": "Via Elisabetta Noto 50, Amantea",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/sicoli_1655/",
-   "film": [],
-   "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Acquappesa": "2026-12-21",
+  "Castrovillari": "2026-12-21",
+  "Mormanno": "2026-12-21"
+ }
 }
