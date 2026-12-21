@@ -1,39 +1,7 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
-  {
-   "id": "c001",
-   "nome": "Museo di arte contemporanea di Imperia",
-   "citta": "Imperia",
-   "indirizzo": "Via Unione, 9 - Imperia",
-   "tipo": "D'essai",
-   "sito": "https://cinemaimperia.com/",
-   "fonte": "https://www.mymovies.it/cinema/imperia/4922/",
-   "mymovies": "https://www.mymovies.it/cinema/imperia/4922/",
-   "film": [
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "09:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "giorni": {
-      "2026-12-10": [
-       "09:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
   {
    "id": "c002",
    "nome": "Cinema Teatro Centrale",
@@ -50,7 +18,13 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
        "21:00"
       ]
      },
@@ -72,7 +46,17 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:45",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "15:45",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-23": [
        "15:45",
        "18:30",
        "21:15"
@@ -88,13 +72,39 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "10:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5287",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
       "16:15",
       "18:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:15",
+       "18:45"
+      ],
+      "2026-12-22": [
+       "16:15",
+       "18:45"
+      ],
+      "2026-12-23": [
        "16:15",
        "18:45"
       ]
@@ -106,8 +116,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -135,7 +145,34 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "16:30",
+       "18:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "16:30",
+       "18:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "15:30",
+       "16:30",
+       "18:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-24": [
        "15:30",
        "16:30",
        "18:00",
@@ -145,7 +182,7 @@
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
@@ -163,13 +200,28 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-24": [
        "15:30",
        "18:30",
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
@@ -180,34 +232,21 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "16:15",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "paese": "Australia"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "16:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00"
+      ],
+      "2026-12-22": [
+       "16:00"
+      ],
+      "2026-12-23": [
+       "16:00"
+      ],
+      "2026-12-24": [
        "16:00"
       ]
      },
@@ -227,7 +266,16 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:45"
+      ],
+      "2026-12-22": [
+       "18:45"
+      ],
+      "2026-12-23": [
+       "18:45"
+      ],
+      "2026-12-24": [
        "18:45"
       ]
      },
@@ -240,6 +288,40 @@
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "16:15",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:15",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "16:15",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "16:15",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "16:15",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5074",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Australia"
     }
    ],
    "auto": true,
@@ -252,33 +334,52 @@
    "indirizzo": "Via Felice Cascione 52 (Porto Maurizio), Imperia",
    "tipo": "D'essai",
    "sito": "https://cinemacentrale.com/",
-   "fonte": "https://www.cinemap.it/imperia/cinema/centrale-imperia",
+   "fonte": "https://movieplayer.it/cinema/centrale_573/",
    "cinemap": "https://www.cinemap.it/imperia/cinema/centrale-imperia",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00",
       "20:45"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:00",
+      "2026-12-21": [
        "20:45"
+      ],
+      "2026-12-22": [
+       "20:45"
+      ],
+      "2026-12-23": [
+       "20:45"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5700",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/imperia/cinema/centrale-imperia"
+   ]
   },
   {
    "id": "c005",
@@ -293,12 +394,16 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:00",
+      "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:00",
+      "2026-12-21": [
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "20:30",
        "21:00"
       ]
      },
@@ -311,31 +416,16 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:30",
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5465",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/imperia/4922/",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/imperia/4922/"
+   ],
+   "altri_nomi": [
+    "Museo di arte contemporanea di Imperia"
+   ]
   },
   {
    "id": "c006",
@@ -344,21 +434,21 @@
    "indirizzo": "Via Luigi Cadorna 3, Bordighera",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemabordighera.it/programmazione-ordinaria/",
-   "fonte": "https://www.cinemap.it/bordighera/cinema/olimpia-bordighera",
+   "fonte": "https://movieplayer.it/cinema/olimpia_570/",
    "cinemap": "https://www.cinemap.it/bordighera/cinema/olimpia-bordighera",
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "18:30",
-      "21:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00"
+      ],
+      "2026-12-23": [
        "16:00",
-       "18:30",
-       "21:00"
+       "18:30"
       ]
      },
      "versione": "",
@@ -366,12 +456,18 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemabordighera.it/programmazione-ordinaria/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/bordighera/cinema/olimpia-bordighera"
+   ],
+   "altri_nomi": [
+    "Cinema Olimpia"
+   ]
   },
   {
    "id": "c007",
@@ -380,18 +476,17 @@
    "indirizzo": "Via Sant'Ampelio 4, Bordighera",
    "tipo": "Multisala",
    "sito": "https://www.cinemabordighera.it/multisala-zeni-1/",
-   "fonte": "https://www.cinemap.it/bordighera/cinema/zeni-bordighera",
+   "fonte": "https://movieplayer.it/cinema/multisala-zeni_2781/",
    "cinemap": "https://www.cinemap.it/bordighera/cinema/zeni-bordighera",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:30",
+      "2026-12-22": [
+       "20:30"
+      ],
+      "2026-12-23": [
        "20:30"
       ]
      },
@@ -400,20 +495,19 @@
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemabordighera.it/multisala-zeni-1/",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:30",
+      "2026-12-22": [
+       "20:30"
+      ],
+      "2026-12-23": [
        "20:30"
       ]
      },
@@ -422,13 +516,19 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemabordighera.it/multisala-zeni-1/",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/bordighera/cinema/zeni-bordighera"
+   ],
+   "altri_nomi": [
+    "Cinema Multisala Zeni"
+   ]
   },
   {
    "id": "c008",
@@ -437,20 +537,22 @@
    "indirizzo": "Diano Marina, Via Cairoli 35, Diano Marina",
    "tipo": "Sala di comunità",
    "sito": "https://www.webtic.it/local/5699",
-   "fonte": "https://www.cinemap.it/diano-marina/cinema/politeama-dianese",
+   "fonte": "https://movieplayer.it/cinema/dianese_571/",
    "cinemap": "https://www.cinemap.it/diano-marina/cinema/politeama-dianese",
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30",
-      "18:00",
       "20:45"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:00",
+      "2026-12-21": [
+       "20:45"
+      ],
+      "2026-12-22": [
+       "20:45"
+      ],
+      "2026-12-23": [
        "20:45"
       ]
      },
@@ -459,45 +561,18 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/IM/5699",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Centrale",
-   "citta": "Imperia",
-   "indirizzo": "",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/centrale_573/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "20:45"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/diano-marina/cinema/politeama-dianese"
    ],
-   "auto": true
+   "altri_nomi": [
+    "Cinema Dianese"
+   ]
   },
   {
    "id": "c010",
@@ -508,128 +583,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/dante_2174/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c011",
-   "nome": "Cinema Multisala Zeni",
-   "citta": "Bordighera",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-zeni_2781/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Olimpia",
-   "citta": "Bordighera",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/olimpia_570/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c013",
-   "nome": "Cinema Dianese",
-   "citta": "Diano Marina",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/dianese_571/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:45",
-      "18:15",
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:15",
-       "20:45"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
    "auto": true
   },
   {

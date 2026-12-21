@@ -1,39 +1,7 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
-  {
-   "id": "c001",
-   "nome": "Auditorium Accettura",
-   "citta": "Accettura",
-   "indirizzo": "Via Matteo Miraglia, 5 - Accettura (Matera)",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/matera/accettura/24677/",
-   "mymovies": "https://www.mymovies.it/cinema/matera/accettura/24677/",
-   "film": [
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "giorni": {
-      "2026-12-10": [
-       "17:30"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
-   "auto": true
-  },
   {
    "id": "c002",
    "nome": "CineTeatro Comunale \"Gerardo Guerrieri\"",
@@ -41,33 +9,66 @@
    "indirizzo": "Piazza Vittorio Veneto, 23 - Matera",
    "tipo": "D'essai",
    "sito": "https://www.comingsoon.it/cinema/matera/cinema-comunale-guerrieri/2635/",
-   "fonte": "https://www.mymovies.it/cinema/matera/5355/",
+   "fonte": "https://movieplayer.it/cinema/cinema-comunale-guerrieri_2930/",
    "mymovies": "https://www.mymovies.it/cinema/matera/5355/",
    "film": [
     {
-     "titolo": "Santiago - Un Cammino per Ricominciare",
-     "orari": [
-      "19:35",
-      "21:40"
-     ],
+     "titolo": "Bentornati al Sud",
+     "orari": [],
      "giorni": {
-      "2026-12-16": [
-       "19:35",
-       "21:40"
+      "2026-12-25": [
+       "17:30",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "17:30",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "17:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Yann Samuell",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493",
-     "interpreti": "Alexandra Lamy, Julien Le Berre, Maëlle Vidou e Eric Métayer",
-     "durata": 102,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Francia"
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:30"
+      ],
+      "2026-12-26": [
+       "19:30"
+      ],
+      "2026-12-27": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493",
+     "paese": "Francia",
+     "anno": 2026
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/matera/cinema/guerrieri-matera"
+   "cinemap": "https://www.cinemap.it/matera/cinema/guerrieri-matera",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/5355/"
+   ],
+   "altri_nomi": [
+    "Cinema Comunale Guerrieri"
+   ]
   },
   {
    "id": "c003",
@@ -76,21 +77,27 @@
    "indirizzo": "Via XX Settembre, 14 - Matera",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/matera/20762/",
+   "fonte": "https://movieplayer.it/cinema/il-piccolo_2015/",
    "mymovies": "https://www.mymovies.it/cinema/matera/20762/",
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
-      "19:00",
-      "21:30"
+      "18:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "19:00",
-       "21:30"
+      "2026-12-21": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -98,13 +105,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5357",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/matera/cinema/il-piccolo-matera"
+   "cinemap": "https://www.cinemap.it/matera/cinema/il-piccolo-matera",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/20762/"
+   ],
+   "altri_nomi": [
+    "Cinema Il piccolo"
+   ]
   },
   {
    "id": "c004",
@@ -113,36 +126,90 @@
    "indirizzo": "Via Enzo Ferrari - Matera. Sito ufficiale ❯",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/matera/22326/",
+   "fonte": "https://movieplayer.it/cinema/uci-cinemas-red-carpet_2931/",
    "mymovies": "https://www.mymovies.it/cinema/matera/22326/",
    "film": [
     {
-     "titolo": "I Swear - È più forte di me",
+     "titolo": "Avengers - Doomsday",
      "orari": [
+      "16:30",
+      "17:30",
+      "18:30",
       "18:40",
-      "21:10"
+      "20:00",
+      "21:30",
+      "22:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "giorni": {
+      "2026-12-21": [
+       "16:30",
+       "17:30",
+       "18:30",
+       "18:40",
+       "20:00",
+       "21:30",
+       "22:00"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "Dune - Parte Tre",
+     "orari": [
+      "16:10",
+      "19:10",
+      "22:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "giorni": {
+      "2026-12-21": [
+       "16:10",
+       "19:10",
+       "22:10"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:20",
+      "19:00",
+      "21:40"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2026-12-10": [
-       "18:40",
-       "21:10"
+      "2026-12-21": [
+       "16:20",
+       "19:00",
+       "21:40"
       ]
      },
-     "paese": "Gran Bretagna"
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:10",
-      "19:30",
-      "21:40"
+      "16:40",
+      "21:20"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -152,10 +219,9 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "giorni": {
-      "2026-12-10": [
-       "17:10",
-       "19:30",
-       "21:40"
+      "2026-12-21": [
+       "16:40",
+       "21:20"
       ]
      },
      "paese": "Italia"
@@ -163,9 +229,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:30",
-      "19:40",
-      "21:50"
+      "17:10",
+      "19:20"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -175,60 +240,36 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "giorni": {
-      "2026-12-10": [
-       "17:30",
-       "19:40",
-       "21:50"
+      "2026-12-21": [
+       "17:10",
+       "19:20"
       ]
      },
      "paese": "Italia"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
+     "titolo": "I Swear - È più forte di me",
      "orari": [
-      "17:50",
-      "21:00"
+      "18:50"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "giorni": {
-      "2026-12-10": [
-       "17:50",
-       "21:00"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
      "giorni": {
-      "2026-12-10": [
-       "22:00"
+      "2026-12-21": [
+       "18:50"
       ]
      },
-     "paese": "Giappone"
+     "paese": "Gran Bretagna"
     },
     {
      "titolo": "Scrooge e gli Spiriti del Natale",
      "orari": [
-      "17:20",
-      "19:50",
-      "22:10"
+      "21:50"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -238,79 +279,16 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "giorni": {
-      "2026-12-10": [
-       "17:20",
-       "19:50",
-       "22:10"
+      "2026-12-21": [
+       "21:50"
       ]
      },
      "paese": "USA"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "16:50",
-      "19:10",
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "giorni": {
-      "2026-12-10": [
-       "16:50",
-       "19:10",
-       "21:20"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Shrek",
-     "orari": [
-      "16:55"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Vicky Jenson e Andrew Adamson",
-     "interpreti": "Mike Myers, Eddie Murphy, Cameron Diaz e John Lithgow",
-     "durata": 90,
-     "anno": 2001,
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "giorni": {
-      "2026-12-10": [
-       "16:55"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Il Re dei Re - La più grande storia mai raccontata",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-10": [
-       "16:30"
-      ]
-     },
-     "paese": "Corea del sud"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:00",
-      "19:00"
+      "16:25"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -320,54 +298,58 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "giorni": {
-      "2026-12-10": [
-       "17:00",
-       "19:00"
+      "2026-12-21": [
+       "16:25"
       ]
      },
      "paese": "USA"
     },
     {
-     "titolo": "Dune",
+     "titolo": "Exit 8",
      "orari": [
-      "21:30"
+      "23:05"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac e Josh Brolin",
-     "durata": 155,
-     "anno": 2021,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29",
+     "genere": "Thriller",
+     "regia": "Genki Kawamura",
+     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
+     "durata": 95,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "giorni": {
-      "2026-12-10": [
-       "21:30"
+      "2026-12-21": [
+       "23:05"
       ]
      },
-     "paese": "USA"
+     "paese": "Giappone"
     },
     {
-     "titolo": "Rocky",
+     "titolo": "Il Re dei Re - La più grande storia mai raccontata",
      "orari": [
-      "19:20"
+      "16:15"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "genere": "Animazione",
+     "regia": "Seongho Jang",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "durata": 103,
+     "anno": 2025,
      "giorni": {
-      "2026-12-10": [
-       "19:20"
+      "2026-12-21": [
+       "16:15"
       ]
      },
-     "paese": "USA"
+     "paese": "Corea del sud"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/matera/cinema/uci-red-carpet-matera"
+   "cinemap": "https://www.cinemap.it/matera/cinema/uci-red-carpet-matera",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/22326/"
+   ],
+   "altri_nomi": [
+    "UCI Cinemas Red Carpet"
+   ]
   },
   {
    "id": "c005",
@@ -376,30 +358,38 @@
    "indirizzo": "Via Bellini, 6 - Montescaglioso (Matera)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/matera/montescaglioso/5392/",
+   "fonte": "https://movieplayer.it/cinema/andrisani_697/",
    "mymovies": "https://www.mymovies.it/cinema/matera/montescaglioso/5392/",
    "film": [
     {
-     "titolo": "165' Mineurs",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:00"
+      "18:30",
+      "21:15"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Fulvio Wetzl",
-     "interpreti": "Franco Nero, Valeria Vaiano, Antonino Iuorio e Cosimo Fusco",
-     "durata": 165,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-10": [
-       "18:00",
-       "21:00"
+      "2026-12-21": [
+       "18:30",
+       "21:15"
       ]
-     }
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/montescaglioso/5392/"
+   ],
+   "altri_nomi": [
+    "Cinema Andrisani"
+   ]
   },
   {
    "id": "c006",
@@ -442,32 +432,38 @@
    "indirizzo": "Via Pitagora - Policoro (Matera)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/matera/policoro/6301/",
+   "fonte": "https://movieplayer.it/cinema/hollywood_2351/",
    "mymovies": "https://www.mymovies.it/cinema/matera/policoro/6301/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "18:00",
        "21:15"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://cinemahollywoodpoli2.wixsite.com/cinemapolicoro/page2",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/policoro/cinema/hollywood-policoro"
+   "cinemap": "https://www.cinemap.it/policoro/cinema/hollywood-policoro",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/policoro/6301/"
+   ]
   },
   {
    "id": "c008",
@@ -500,107 +496,35 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Comunale Guerrieri",
-   "citta": "Matera",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-comunale-guerrieri_2930/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c010",
-   "nome": "Cinema Il piccolo",
-   "citta": "Matera",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/il-piccolo_2015/",
-   "film": [
+    },
     {
-     "titolo": "Nella gioia e nel dolore",
+     "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "18:00",
-      "21:00"
+      "17:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "21:00"
+      "2026-12-10": [
+       "17:30"
       ]
      },
-     "paese": "Italia"
+     "paese": "USA"
     }
    ],
-   "auto": true
-  },
-  {
-   "id": "c011",
-   "nome": "UCI Cinemas Red Carpet",
-   "citta": "Matera",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/uci-cinemas-red-carpet_2931/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Andrisani",
-   "citta": "Montescaglioso",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/andrisani_697/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:30",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/matera/accettura/24677/",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/matera/accettura/24677/"
    ],
-   "auto": true
-  },
-  {
-   "id": "c013",
-   "nome": "Cinema Hollywood",
-   "citta": "Policoro",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/hollywood_2351/",
-   "film": [],
-   "auto": true
+   "altri_nomi": [
+    "Auditorium Accettura"
+   ]
   }
  ],
  "fonte_aggiornamento": "automatico (GitHub)"

@@ -1,61 +1,7 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
-  {
-   "id": "c001",
-   "nome": "Il Nuovo",
-   "citta": "La Spezia",
-   "indirizzo": "Via Colombo, 99 - La Spezia",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/laspezia/4897/",
-   "mymovies": "https://www.mymovies.it/cinema/laspezia/4897/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:15",
-      "19:15",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "giorni": {
-      "2026-12-12": [
-       "17:15",
-       "19:15",
-       "21:15"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il Re dei Re - La più grande storia mai raccontata",
-     "orari": [
-      "15:15"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-12": [
-       "15:15"
-      ]
-     },
-     "paese": "Corea del sud"
-    }
-   ],
-   "auto": true
-  },
   {
    "id": "c002",
    "nome": "Megacine",
@@ -63,37 +9,11 @@
    "indirizzo": "Via del Canaletto 140 - Uscita autostrada direzione \"centro città\" - La Spezia",
    "tipo": "D'essai",
    "sito": "https://www.megacine.it/",
-   "fonte": "https://www.mymovies.it/cinema/laspezia/6765/",
+   "fonte": "https://movieplayer.it/cinema/megacine_589/",
    "mymovies": "https://www.mymovies.it/cinema/laspezia/6765/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "17:20",
-      "20:10",
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "17:20",
-       "20:10",
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune - Parte tre",
      "orari": [
       "15:00",
       "16:30",
@@ -102,7 +22,21 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:00",
+       "16:30",
+       "18:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "16:30",
+       "18:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-23": [
        "15:00",
        "16:30",
        "18:00",
@@ -111,14 +45,82 @@
       ]
      },
      "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "16:00",
+      "17:30",
+      "20:15",
+      "20:45"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:00",
+       "17:30",
+       "20:15",
+       "20:45"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "17:30",
+       "20:15",
+       "20:45"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "17:30",
+       "20:15",
+       "20:45"
+      ]
+     },
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:00",
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-23": [
+       "15:00",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
@@ -126,7 +128,13 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "21:20"
+      ],
+      "2026-12-22": [
+       "21:20"
+      ],
+      "2026-12-23": [
        "21:20"
       ]
      },
@@ -134,7 +142,7 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
@@ -148,7 +156,17 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:00",
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-23": [
        "15:00",
        "17:45",
        "21:15"
@@ -159,9 +177,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Un talento per il crimine",
@@ -171,7 +189,17 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:15",
+       "17:30",
+       "21:20"
+      ],
+      "2026-12-22": [
+       "15:15",
+       "17:30",
+       "21:20"
+      ],
+      "2026-12-23": [
        "15:15",
        "17:30",
        "21:20"
@@ -181,37 +209,21 @@
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
      "durata": 106,
      "anno": 2026,
-     "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5083",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/la-spezia/cinema/megacine-la-spezia"
+   "cinemap": "https://www.cinemap.it/la-spezia/cinema/megacine-la-spezia",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/laspezia/6765/"
+   ],
+   "altri_nomi": [
+    "Cinema Megacine"
+   ]
   },
   {
    "id": "c003",
@@ -255,7 +267,7 @@
    "citta": "Lerici",
    "indirizzo": "Via Nino Gerini, 40 - Lerici (La Spezia)",
    "tipo": "D'essai",
-   "sito": "",
+   "sito": "https://astoria.nuovospezia.18tickets.it/",
    "fonte": "https://www.mymovies.it/cinema/laspezia/lerici/6199/",
    "mymovies": "https://www.mymovies.it/cinema/laspezia/lerici/6199/",
    "film": [
@@ -283,246 +295,7 @@
       ]
      },
      "paese": "Italia"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/lerici/cinema/arena-astoria-lerici"
-  },
-  {
-   "id": "c005",
-   "nome": "Cinema Italia",
-   "citta": "Sarzana",
-   "indirizzo": "Piazza Niccolo V, 2 - Sarzana (La Spezia)",
-   "tipo": "D'essai",
-   "sito": "https://www.cattedraledisarzana.it/main.php?m=9&s=200&l=0",
-   "fonte": "https://www.mymovies.it/cinema/laspezia/sarzana/4904/",
-   "mymovies": "https://www.mymovies.it/cinema/laspezia/sarzana/4904/",
-   "film": [
-    {
-     "titolo": "Parallel Tales",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.acecliguria.it/?page_id=801"
     },
-    {
-     "titolo": "Storie parallele",
-     "orari": [
-      "15:30",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Giallo, Thriller",
-     "regia": "Asghar Farhadi",
-     "interpreti": "Isabelle Huppert, Virginie Efira e Vincent Cassel",
-     "durata": 139,
-     "anno": 2027,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "20:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele",
-     "paese": "Francia"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/sarzana/cinema/italia-sarzana"
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema Moderno",
-   "citta": "Sarzana",
-   "indirizzo": "Via Del Carmine, 35 - Sarzana (La Spezia)",
-   "tipo": "D'essai",
-   "sito": "https://www.moderno.it/",
-   "fonte": "https://www.mymovies.it/cinema/laspezia/sarzana/4901/",
-   "mymovies": "https://www.mymovies.it/cinema/laspezia/sarzana/4901/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:05"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:05"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/sarzana/cinema/moderno-sarzana"
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Il Nuovo",
-   "citta": "La Spezia",
-   "indirizzo": "Via Cristoforo Colombo 99, La Spezia",
-   "tipo": "Sala di comunità",
-   "sito": "https://ilnuovo.nuovospezia.18tickets.it/",
-   "fonte": "https://www.cinemap.it/la-spezia/cinema/ilnuovo-la-spezia",
-   "cinemap": "https://www.cinemap.it/la-spezia/cinema/ilnuovo-la-spezia",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:15",
-      "18:45",
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "18:45",
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/232331",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "11:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Arena Porto Mirabello",
-   "citta": "La Spezia",
-   "indirizzo": "Viale Italia (Porto Mirabello), La Spezia",
-   "tipo": "Arena",
-   "sito": "https://mirabello.nuovospezia.18tickets.it/",
-   "fonte": "https://www.cinemap.it/la-spezia/cinema/mirabello-la-spezia",
-   "cinemap": "https://www.cinemap.it/la-spezia/cinema/mirabello-la-spezia",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Astoria",
-   "citta": "Lerici",
-   "indirizzo": "Lerici, Via Nino Gerini 40, Lerici",
-   "tipo": "Sala di comunità",
-   "sito": "https://astoria.nuovospezia.18tickets.it/",
-   "fonte": "https://www.cinemap.it/lerici/cinema/astoria-lerici",
-   "cinemap": "https://www.cinemap.it/lerici/cinema/astoria-lerici",
-   "film": [
     {
      "titolo": "Wild Horse Nine",
      "orari": [
@@ -548,6 +321,272 @@
      "paese": "Regno Unito"
     }
    ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/lerici/cinema/arena-astoria-lerici",
+   "fonti_altre": [
+    "https://www.cinemap.it/lerici/cinema/astoria-lerici"
+   ],
+   "altri_nomi": [
+    "Cinema Astoria"
+   ]
+  },
+  {
+   "id": "c005",
+   "nome": "Cinema Italia",
+   "citta": "Sarzana",
+   "indirizzo": "Piazza Niccolo V, 2 - Sarzana (La Spezia)",
+   "tipo": "D'essai",
+   "sito": "https://www.cattedraledisarzana.it/main.php?m=9&s=200&l=0",
+   "fonte": "https://movieplayer.it/cinema/italia_594/",
+   "mymovies": "https://www.mymovies.it/cinema/laspezia/sarzana/4904/",
+   "film": [
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.acecliguria.it/?page_id=801",
+     "paese": "Francia",
+     "anno": 2026
+    }
+   ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/sarzana/cinema/italia-sarzana",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/laspezia/sarzana/4904/"
+   ]
+  },
+  {
+   "id": "c006",
+   "nome": "Cinema Moderno",
+   "citta": "Sarzana",
+   "indirizzo": "Via Del Carmine, 35 - Sarzana (La Spezia)",
+   "tipo": "D'essai",
+   "sito": "https://www.moderno.it/",
+   "fonte": "https://movieplayer.it/cinema/moderno_595/",
+   "mymovies": "https://www.mymovies.it/cinema/laspezia/sarzana/4901/",
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "20:10",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "20:10",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "20:10",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "20:10",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "20:10",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "20:05",
+      "22:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "20:05",
+       "22:15"
+      ],
+      "2026-12-22": [
+       "20:05",
+       "22:15"
+      ],
+      "2026-12-23": [
+       "20:05",
+       "22:15"
+      ],
+      "2026-12-24": [
+       "20:05",
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "20:10",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "20:10",
+       "22:30"
+      ],
+      "2026-12-22": [
+       "20:10",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "20:10",
+       "22:30"
+      ],
+      "2026-12-24": [
+       "20:10",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SP/5157",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    }
+   ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/sarzana/cinema/moderno-sarzana",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/laspezia/sarzana/4901/"
+   ]
+  },
+  {
+   "id": "c007",
+   "nome": "Cinema Il Nuovo",
+   "citta": "La Spezia",
+   "indirizzo": "Via Cristoforo Colombo 99, La Spezia",
+   "tipo": "Sala di comunità",
+   "sito": "https://ilnuovo.nuovospezia.18tickets.it/",
+   "fonte": "https://www.cinemap.it/la-spezia/cinema/ilnuovo-la-spezia",
+   "cinemap": "https://www.cinemap.it/la-spezia/cinema/ilnuovo-la-spezia",
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "15:00",
+      "17:30",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "15:00",
+       "17:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/232331",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://ilnuovo.nuovospezia.18tickets.it/film/224477",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    }
+   ],
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/laspezia/4897/",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/laspezia/4897/"
+   ],
+   "altri_nomi": [
+    "Il Nuovo"
+   ]
+  },
+  {
+   "id": "c008",
+   "nome": "Arena Porto Mirabello",
+   "citta": "La Spezia",
+   "indirizzo": "Viale Italia (Porto Mirabello), La Spezia",
+   "tipo": "Arena",
+   "sito": "https://mirabello.nuovospezia.18tickets.it/",
+   "fonte": "https://www.cinemap.it/la-spezia/cinema/mirabello-la-spezia",
+   "cinemap": "https://www.cinemap.it/la-spezia/cinema/mirabello-la-spezia",
+   "film": [],
    "auto": true
   },
   {
@@ -572,191 +611,44 @@
    "fonte": "https://movieplayer.it/cinema/il-nuovo_588/",
    "film": [
     {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "11:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:15",
-      "18:45",
-      "21:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "18:45",
-       "21:10"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Megacine",
-   "citta": "La Spezia",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/megacine_589/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "17:20",
-      "20:10",
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "17:20",
-       "20:10",
-       "20:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
       "15:00",
-      "16:30",
-      "18:00",
-      "20:30",
+      "17:30",
       "21:00"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "16:30",
-       "18:00",
-       "20:30",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:20"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "17:45",
-      "21:15"
-     ],
-     "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:00",
-       "17:45",
-       "21:15"
+       "17:30",
+       "21:00"
       ]
      },
      "paese": "Italia"
     },
     {
-     "titolo": "Switzerland",
+     "titolo": "No Other Land",
      "orari": [
-      "15:15",
-      "17:30",
-      "21:20"
+      "09:30"
      ],
      "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
+     "genere": "Documentario",
+     "regia": "Yuval Abraham , Basel Adra , Hamdan Ballal e Rachel Szor",
+     "interpreti": "Yuval Abraham, Basel Adra e Hamdan Ballal",
+     "durata": 92,
+     "anno": 2024,
      "giorni": {
-      "2026-12-20": [
-       "15:15",
-       "17:30",
-       "21:20"
+      "2026-12-21": [
+       "09:30"
       ]
-     }
+     },
+     "scheda": "https://it.wikipedia.org/wiki/No_Other_Land"
     }
    ],
    "auto": true
@@ -769,27 +661,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/nuovo-roma_592/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -801,142 +673,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-estiva_2133/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema Italia",
-   "citta": "Sarzana",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/italia_594/",
-   "film": [
-    {
-     "titolo": "Storie parallele",
-     "orari": [
-      "15:30",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Giallo, Thriller",
-     "regia": "Asghar Farhadi",
-     "interpreti": "Isabelle Huppert, Virginie Efira e Vincent Cassel",
-     "durata": 139,
-     "anno": 2027,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "20:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele",
-     "paese": "Francia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c016",
-   "nome": "Cinema Moderno",
-   "citta": "Sarzana",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/moderno_595/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:05"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:05"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:10"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
    "auto": true
   }
  ],

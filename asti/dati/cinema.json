@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,46 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:00",
       "16:30",
+      "17:00",
       "17:30",
       "19:00",
       "20:00",
+      "20:15",
       "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:30",
+       "17:00",
+       "17:30",
+       "19:00",
+       "20:00",
+       "20:15",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "17:30",
+       "19:00",
+       "20:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "14:00",
+       "15:00",
+       "16:30",
+       "17:30",
+       "19:00",
+       "20:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "14:00",
        "15:00",
        "16:30",
        "17:30",
@@ -34,7 +64,7 @@
        "21:00"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 17:00, 20:15)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
@@ -45,19 +75,56 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:00",
+       "17:30",
+       "20:10",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:30",
       "17:10",
       "20:20",
       "22:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:10",
+       "20:20",
+       "22:15"
+      ],
+      "2026-12-22": [
+       "17:10",
+       "20:20",
+       "22:15"
+      ],
+      "2026-12-23": [
+       "14:00",
        "15:30",
        "17:10",
        "20:20",
        "22:15"
+      ],
+      "2026-12-24": [
+       "14:00",
+       "15:30",
+       "17:10",
+       "20:20"
       ]
      },
      "versione": "",
@@ -71,15 +138,72 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:30",
-      "22:40"
-     ],
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:30"
+      ],
+      "2026-12-23": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-24": [
+       "15:00",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "14:10",
+       "17:00",
+       "20:00",
+       "22:45"
+      ],
+      "2026-12-26": [
+       "14:10",
+       "17:00",
+       "20:00",
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
        "20:30",
        "22:40"
+      ],
+      "2026-12-23": [
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-24": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -89,18 +213,30 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-24": [
        "15:00",
        "18:00",
        "21:00"
@@ -116,26 +252,22 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
+     "titolo": "Salute!",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30"
+      "2026-12-25": [
+       "14:50",
+       "17:20",
+       "20:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "",
+     "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -148,33 +280,37 @@
    "indirizzo": "Corso Dante, 188 - Asti",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/asti/6120/",
+   "fonte": "https://movieplayer.it/cinema/lumiere_82/",
    "mymovies": "https://www.mymovies.it/cinema/asti/6120/",
    "film": [
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:15",
       "21:15"
      ],
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "giorni": {
-      "2026-12-12": [
-       "19:15",
+      "2026-12-21": [
        "21:15"
       ]
      },
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/asti/cinema/lumiere-asti"
+   "cinemap": "https://www.cinemap.it/asti/cinema/lumiere-asti",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/asti/6120/"
+   ],
+   "altri_nomi": [
+    "Cinema Lumiere"
+   ]
   },
   {
    "id": "c003",
@@ -183,55 +319,44 @@
    "indirizzo": "Via Al Teatro,2 - Asti",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/asti/6183/",
+   "fonte": "https://movieplayer.it/cinema/sala-pastrone_87/",
    "mymovies": "https://www.mymovies.it/cinema/asti/6183/",
    "film": [
     {
-     "titolo": "Il mio nemico immaginario",
+     "titolo": "Dune: Parte Tre",
      "orari": [
-      "19:30",
-      "21:30"
+      "17:00",
+      "21:00"
      ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo",
-     "durata": 97,
+     "versione": "Versione originale",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-12": [
-       "19:30",
-       "21:30"
+      "2026-12-21": [
+       "17:00",
+       "21:00"
       ]
      },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il Re dei Re - La più grande storia mai raccontata",
-     "orari": [
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-12": [
-       "17:15"
-      ]
-     },
-     "paese": "Corea del sud"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/asti/6183/"
+   ],
+   "altri_nomi": [
+    "Cinema Sala Pastrone"
+   ]
   },
   {
    "id": "c004",
    "nome": "Cinema Cinelandia",
    "citta": "Asti",
-   "indirizzo": "",
+   "indirizzo": "Corso Alessandria 250, Asti",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinelandia_83/",
@@ -246,7 +371,8 @@
       "19:00",
       "20:00",
       "20:30",
-      "21:00"
+      "21:00",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -255,7 +381,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:00",
        "15:00",
        "16:30",
@@ -263,7 +389,8 @@
        "19:00",
        "20:00",
        "20:30",
-       "21:00"
+       "21:00",
+       "22:15"
       ]
      },
      "paese": "USA",
@@ -272,11 +399,10 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:00",
       "15:30",
-      "17:10",
-      "20:20",
-      "22:15"
+      "16:00",
+      "19:00",
+      "22:10"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -285,12 +411,11 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:00",
+      "2026-12-21": [
        "15:30",
-       "17:10",
-       "20:20",
-       "22:15"
+       "16:00",
+       "19:00",
+       "22:10"
       ]
      },
      "paese": "USA",
@@ -303,19 +428,19 @@
       "17:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:00",
        "17:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -330,20 +455,20 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "20:30",
        "22:40"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -352,99 +477,13 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:00"
+      "2026-12-21": [
+       "16:00",
+       "19:00",
+       "22:00"
       ]
      },
      "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c005",
-   "nome": "Cinema Lumiere",
-   "citta": "Asti",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/lumiere_82/",
-   "film": [
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:15"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:15",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "19:15",
-       "21:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema Sala Pastrone",
-   "citta": "Asti",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/sala-pastrone_87/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true
@@ -461,7 +500,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
       "21:00"
      ],
      "versione": "",
@@ -471,8 +509,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "17:30",
+      "2026-12-21": [
        "21:00"
       ]
      },

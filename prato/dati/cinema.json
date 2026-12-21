@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
    "nome": "TerminaleCinema - Casa del Cinema",
-   "citta": "",
-   "indirizzo": "Via Carbonaia, 31 - Prato",
+   "citta": "Prato",
+   "indirizzo": "Via Carbonaia 31, Prato",
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/prato/6542/",
@@ -62,32 +62,36 @@
    "indirizzo": "Via Ambra, 1 - Poggio a Caiano (Prato)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/prato/poggioacaiano/6262/",
+   "fonte": "https://movieplayer.it/cinema/ambra_1095/",
    "mymovies": "https://www.mymovies.it/cinema/prato/poggioacaiano/6262/",
    "film": [
     {
-     "titolo": "È andata così",
+     "titolo": "Succederà questa notte",
      "orari": [
-      "17:30",
       "21:30"
      ],
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Gianni Zanasi",
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
-     "durata": 120,
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
      "giorni": {
-      "2026-12-13": [
-       "17:30",
+      "2026-12-21": [
        "21:30"
       ]
      },
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/prato/poggioacaiano/6262/"
+   ],
+   "altri_nomi": [
+    "Cinema Ambra"
+   ]
   },
   {
    "id": "c003",
@@ -96,81 +100,17 @@
    "indirizzo": "Via Benedetto Cairoli, 24 - Prato",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/prato/5056/",
+   "fonte": "https://movieplayer.it/cinema/eden_1097/",
    "mymovies": "https://www.mymovies.it/cinema/prato/5056/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "giorni": {
-      "2026-12-13": [
-       "16:00",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il fuoco che ti porti dentro",
-     "orari": [
-      "16:00",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
-     "interpreti": "Vanessa Scalera, Lino Musella, Elena Radonicich e Ivana Lotito",
-     "durata": 94,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
-     "giorni": {
-      "2026-12-13": [
-       "16:00",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Dio Ride",
-     "orari": [
-      "16:00",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Giovanni Veronesi",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
-     "durata": 114,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "giorni": {
-      "2026-12-13": [
-       "16:00",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/prato/cinema/eden-prato"
+   "cinemap": "https://www.cinemap.it/prato/cinema/eden-prato",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/prato/5056/"
+   ],
+   "altri_nomi": [
+    "Cinema Eden"
+   ]
   },
   {
    "id": "c004",
@@ -179,33 +119,55 @@
    "indirizzo": "Via delle Pleiadi, 16 - Prato",
    "tipo": "Multisala",
    "sito": "https://www.giomettirealestatecinema.it/cinema/multiplex-omnia-center-prato/programmazione",
-   "fonte": "https://www.mymovies.it/cinema/prato/21195/",
+   "fonte": "https://movieplayer.it/cinema/multiplex-omnia-center_2587/",
    "mymovies": "https://www.mymovies.it/cinema/prato/21195/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:20",
       "16:20",
-      "17:20",
+      "17:15",
       "17:40",
       "18:30",
       "19:30",
-      "20:20",
+      "20:15",
       "20:45",
       "21:40",
       "22:00",
       "22:40"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:20",
+      "2026-12-21": [
        "16:20",
-       "17:20",
+       "17:15",
        "17:40",
        "18:30",
        "19:30",
-       "20:20",
+       "20:15",
+       "20:45",
+       "21:40",
+       "22:00",
+       "22:40"
+      ],
+      "2026-12-22": [
+       "16:20",
+       "17:15",
+       "17:40",
+       "18:30",
+       "19:30",
+       "20:15",
+       "20:45",
+       "21:40",
+       "22:00",
+       "22:40"
+      ],
+      "2026-12-23": [
+       "16:20",
+       "17:15",
+       "17:40",
+       "18:30",
+       "19:30",
+       "20:15",
        "20:45",
        "21:40",
        "22:00",
@@ -214,18 +176,17 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:40",
       "16:30",
       "18:40",
       "19:30",
@@ -233,8 +194,21 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:40",
+      "2026-12-21": [
+       "16:30",
+       "18:40",
+       "19:30",
+       "21:30",
+       "22:30"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "18:40",
+       "19:30",
+       "21:30",
+       "22:30"
+      ],
+      "2026-12-23": [
        "16:30",
        "18:40",
        "19:30",
@@ -246,7 +220,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -259,7 +233,15 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-22": [
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-23": [
        "20:00",
        "22:00"
       ]
@@ -268,21 +250,55 @@
      "genere": "Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
+     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "paese": "Giappone",
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:30",
+      "18:40"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30",
+       "18:40"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "18:40"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "18:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "14:50",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "14:50",
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
        "21:00"
       ]
      },
@@ -290,7 +306,7 @@
      "genere": "Azione, Avventura, Fantasy",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "paese": "USA",
@@ -299,10 +315,20 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
+      "16:30",
       "19:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:30",
+       "19:30"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "19:30"
+      ],
+      "2026-12-23": [
+       "16:30",
        "19:30"
       ]
      },
@@ -310,7 +336,7 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
@@ -319,14 +345,20 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
+      "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
+      "2026-12-21": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "18:30",
        "21:30"
       ]
      },
@@ -335,19 +367,53 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "17:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:15"
+      ],
+      "2026-12-22": [
+       "17:15"
+      ],
+      "2026-12-23": [
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 116,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:00",
+      "16:30",
       "20:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
+      "2026-12-21": [
+       "16:30",
+       "20:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "20:00"
+      ],
+      "2026-12-23": [
+       "16:30",
        "20:00"
       ]
      },
@@ -355,23 +421,57 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
+     "titolo": "Ti presento i Fotter",
+     "orari": [
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:30"
+      ],
+      "2026-12-22": [
+       "17:30"
+      ],
+      "2026-12-23": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
+     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
+     "durata": 105,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "15:30",
       "17:50",
       "20:15",
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
+      "2026-12-21": [
+       "17:50",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-22": [
+       "17:50",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-23": [
        "17:50",
        "20:15",
        "22:30"
@@ -381,22 +481,28 @@
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
      "durata": 106,
      "anno": 2026,
-     "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     },
     {
      "titolo": "Un weekend artificiale",
      "orari": [
-      "15:00",
       "17:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
+      "2026-12-21": [
+       "17:00",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "21:30"
+      ],
+      "2026-12-23": [
        "17:00",
        "21:30"
       ]
@@ -405,79 +511,21 @@
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
-     "durata": 91,
+     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
      "anno": 2026,
      "paese": "Italia",
+     "durata": 91,
      "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:30",
-      "18:40"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "18:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "15:00",
-      "17:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/prato/cinema/omnia-prato"
+   "cinemap": "https://www.cinemap.it/prato/cinema/omnia-prato",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/prato/21195/"
+   ],
+   "altri_nomi": [
+    "Cinema Multiplex Omnia Center"
+   ]
   },
   {
    "id": "c005",
@@ -502,13 +550,28 @@
    "cinemap": "https://www.cinemap.it/prato/cinema/pecci-prato",
    "film": [
     {
-     "titolo": "Club Kid",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Alice nel paese delle meraviglie",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "21:00"
+      "2026-12-27": [
+       "10:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Musicale, Avventura",
+     "regia": "Clyde Geronimi e Wilfred Jackson",
+     "biglietti": "https://centropecci.18tickets.it/film/81005",
+     "scheda": "https://it.wikipedia.org/wiki/Alice_nel_Paese_delle_Meraviglie_%28film_1951%29",
+     "paese": "Stati Uniti",
+     "durata": 75,
+     "anno": 1951
+    },
+    {
+     "titolo": "Club Kid",
+     "orari": [],
+     "giorni": {
+      "2026-12-23": [
+       "18:30"
       ]
      },
      "versione": "Versione originale",
@@ -518,30 +581,8 @@
      "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
      "durata": 121,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "16:10",
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:10",
-       "18:30"
-      ]
-     },
-     "versione": "Versione originale (solo ore 16:10)",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://centropecci.18tickets.it/",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -553,50 +594,101 @@
    "indirizzo": "Via Carbonaia 31, Prato",
    "tipo": "Sala di comunità",
    "sito": "https://www.terminalecinema.com/",
-   "fonte": "https://www.cinemap.it/prato/cinema/terminale-prato",
+   "fonte": "https://movieplayer.it/cinema/terminale-cinema_2987/",
    "cinemap": "https://www.cinemap.it/prato/cinema/terminale-prato",
    "film": [
     {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "16:30",
-      "21:15"
-     ],
+     "titolo": "Cinefilante: Pesciolino & Superverme",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "21:15"
+      "2026-12-27": [
+       "10:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "genere": "Evento",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "18:30"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:30"
+      "2026-12-21": [
+       "17:00"
+      ],
+      "2026-12-22": [
+       "19:00"
+      ],
+      "2026-12-23": [
+       "17:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
+     "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "L'essere amato",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Rodrigo Sorogoyen",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
+     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
      "anno": 2026,
-     "paese": "Francia"
+     "paese": "Spagna",
+     "durata": 135,
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "19:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "19:00"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "19:00",
+       "21:15"
+      ]
+     },
+     "versione": "Versione originale (solo ore 19:00)",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/prato/cinema/terminale-prato"
+   ],
+   "altri_nomi": [
+    "Cinema Terminale Cinema"
+   ]
   },
   {
    "id": "c008",
@@ -607,463 +699,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/castello-dell-imperatore_1749/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Eden",
-   "citta": "Prato",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/eden_1097/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "20:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "18:00",
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:00",
-       "20:45"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c010",
-   "nome": "Cinema Multiplex Omnia Center",
-   "citta": "Prato",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-omnia-center_2587/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:30",
-      "15:20",
-      "16:20",
-      "17:20",
-      "17:40",
-      "18:30",
-      "19:30",
-      "20:20",
-      "20:45",
-      "21:40",
-      "22:00",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:30",
-       "15:20",
-       "16:20",
-       "17:20",
-       "17:40",
-       "18:30",
-       "19:30",
-       "20:20",
-       "20:45",
-       "21:40",
-       "22:00",
-       "22:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:40",
-      "16:30",
-      "18:40",
-      "19:30",
-      "21:30",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:40",
-       "16:30",
-       "18:40",
-       "19:30",
-       "21:30",
-       "22:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "20:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "20:00",
-       "22:00"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "14:20",
-      "16:30",
-      "18:40"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:20",
-       "16:30",
-       "18:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "14:50",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:50",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "14:30",
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:30",
-       "19:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "18:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "15:00",
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "20:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
-     "durata": 105,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "15:30",
-      "17:50",
-      "20:15",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "17:50",
-       "20:15",
-       "22:30"
-      ]
-     }
-    },
-    {
-     "titolo": "Un weekend artificiale",
-     "orari": [
-      "15:00",
-      "17:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Leonardo Pieraccioni",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
-     "durata": 91,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:00",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c011",
-   "nome": "Cinema Terminale Cinema",
-   "citta": "Prato",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/terminale-cinema_2987/",
-   "film": [
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "16:30",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "21:15"
-      ]
-     }
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Ambra",
-   "citta": "Poggio a Caiano",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/ambra_1095/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
    "auto": true
   }
  ],

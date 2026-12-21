@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,76 +9,227 @@
    "indirizzo": "Via Bozzano 1 - Brindisi",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/brindisi/20725/",
+   "fonte": "https://movieplayer.it/cinema/andromeda-maxicinema_2067/",
    "mymovies": "https://www.mymovies.it/cinema/brindisi/20725/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:00",
       "16:00",
       "17:15",
-      "17:30",
       "18:15",
       "18:30",
       "19:00",
       "20:30",
       "20:45",
-      "21:00",
       "21:30",
       "21:40",
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
+      "2026-12-21": [
        "16:00",
        "17:15",
-       "17:30",
        "18:15",
        "18:30",
        "19:00",
        "20:30",
        "20:45",
-       "21:00",
        "21:30",
        "21:40",
        "22:00"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "17:15",
+       "18:15",
+       "18:30",
+       "19:00",
+       "20:30",
+       "20:45",
+       "21:30",
+       "21:40",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "17:15",
+       "18:15",
+       "18:30",
+       "19:00",
+       "20:30",
+       "20:45",
+       "21:30",
+       "21:40",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "16:30",
+       "17:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/81401",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/99023",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:45",
+      "17:15",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "17:45",
+      "2026-12-21": [
+       "17:15",
        "18:30",
        "21:30"
+      ],
+      "2026-12-22": [
+       "17:15",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "17:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/99650",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:30"
+      ],
+      "2026-12-22": [
+       "17:30"
+      ],
+      "2026-12-23": [
+       "17:30"
+      ],
+      "2026-12-24": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/95592",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ],
+      "2026-12-24": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/96682",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/93908",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -89,21 +240,36 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:15",
        "19:00",
        "20:30",
        "21:45"
+      ],
+      "2026-12-22": [
+       "16:15",
+       "19:00",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-23": [
+       "16:15",
+       "19:00",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://brindisi.andromeda.andromedacinema.it/film/98759",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/98759",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
@@ -113,106 +279,44 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "19:30",
        "21:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/95624",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:30",
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/95592",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/93876",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "15:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/96682",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/93908",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/brindisi/cinema/andromeda-brindisi"
+   "cinemap": "https://www.cinemap.it/brindisi/cinema/andromeda-brindisi",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/brindisi/20725/"
+   ],
+   "altri_nomi": [
+    "Cinema Andromeda maxicinema"
+   ]
   },
   {
    "id": "c002",
@@ -352,49 +456,38 @@
    "indirizzo": "Via Santa Cesarea, 16 - Francavilla Fontana (Brindisi)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/brindisi/francavillafontana/6019/",
+   "fonte": "https://movieplayer.it/cinema/teatro-italia_266/",
    "mymovies": "https://www.mymovies.it/cinema/brindisi/francavillafontana/6019/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:00"
+      "18:30",
+      "21:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "giorni": {
-      "2026-12-10": [
-       "20:00"
+      "2026-12-21": [
+       "18:30",
+       "21:30"
       ]
      },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "giorni": {
-      "2026-12-10": [
-       "18:00"
-      ]
-     },
-     "paese": "Italia"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/brindisi/francavillafontana/6019/"
+   ],
+   "altri_nomi": [
+    "Cinema Teatro Italia"
+   ]
   },
   {
    "id": "c004",
@@ -403,31 +496,39 @@
    "indirizzo": "Via Tanzarella Vitale, 41 - Ostuni (Brindisi)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/brindisi/ostuni/5378/",
+   "fonte": "https://movieplayer.it/cinema/roma_270/",
    "mymovies": "https://www.mymovies.it/cinema/brindisi/ostuni/5378/",
    "film": [
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
      "giorni": {
-      "2026-12-10": [
-       "16:30"
+      "2026-12-23": [
+       "18:00",
+       "20:15"
+      ],
+      "2026-12-25": [
+       "18:00"
       ]
      },
-     "paese": "Italia"
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.palazzoromaostuni.com/cinema-teatro/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/ostuni/cinema/palazzo-roma-ostuni"
+   "cinemap": "https://www.cinemap.it/ostuni/cinema/palazzo-roma-ostuni",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/brindisi/ostuni/5378/"
+   ],
+   "altri_nomi": [
+    "Cinema Roma"
+   ]
   },
   {
    "id": "c005",
@@ -436,53 +537,56 @@
    "indirizzo": "Via Cairoli, 14 - San Pietro Vernotico (Brindisi)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/brindisi/sanpietrovernotico/6482/",
+   "fonte": "https://movieplayer.it/cinema/massimo-circuito-dautore_2998/",
    "mymovies": "https://www.mymovies.it/cinema/brindisi/sanpietrovernotico/6482/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:15",
-      "18:00",
-      "18:10"
+      "17:00",
+      "20:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "giorni": {
-      "2026-12-10": [
-       "16:15",
-       "18:00",
-       "18:10"
+      "2026-12-21": [
+       "17:00",
+       "20:00"
       ]
      },
      "paese": "Italia"
     },
     {
-     "titolo": "Scrooge e gli Spiriti del Natale",
+     "titolo": "Succederà questa notte",
      "orari": [
-      "20:00"
+      "15:30"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "giorni": {
-      "2026-12-10": [
-       "20:00"
+      "2026-12-21": [
+       "15:30"
       ]
      },
-     "paese": "USA"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/brindisi/sanpietrovernotico/6482/"
+   ],
+   "altri_nomi": [
+    "Cinema Massimo - Circuito d'Autore"
+   ]
   },
   {
    "id": "c006",
@@ -528,220 +632,24 @@
    "cinemap": "https://www.cinemap.it/san-vito-dei-normanni/cinema/la-saletta-san-vito-dei-normanni",
    "film": [
     {
-     "titolo": "Kissing Gorbaciov",
+     "titolo": "Love Actually - L'amore davvero",
      "orari": [
       "20:30"
      ],
      "giorni": {
-      "2026-12-18": [
+      "2026-12-21": [
        "20:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.postoriservato.it/biglietti/kissing-gorbaciov-18-dicembre-2026-la-saletta-san-vito-dei-normanni-33595.html",
-     "durata": 96,
-     "scheda": "https://it.wikipedia.org/wiki/Kissing_Gorbaciov",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Andromeda maxicinema",
-   "citta": "Brindisi",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/andromeda-maxicinema_2067/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "16:00",
-      "17:15",
-      "17:30",
-      "18:15",
-      "18:30",
-      "19:00",
-      "20:30",
-      "20:45",
-      "21:30",
-      "21:40",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "16:00",
-       "17:15",
-       "17:30",
-       "18:15",
-       "18:30",
-       "19:00",
-       "20:30",
-       "20:45",
-       "21:30",
-       "21:40",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:45",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:45",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:30",
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "16:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "20:00"
-      ]
-     },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "15:30"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
      "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:15",
-      "19:00",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "19:00",
-       "21:45"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30",
-      "19:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "regia": "Richard Curtis",
+     "biglietti": "https://www.postoriservato.it/biglietti/love-actually-21-dicembre-2026-la-saletta-san-vito-dei-normanni-34959.html",
+     "scheda": "https://it.wikipedia.org/wiki/Love_Actually_-_L%27amore_davvero",
+     "interpreti": "Hugh Grant, Liam Neeson e Colin Firth",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 135,
+     "anno": 2003
     }
    ],
    "auto": true
@@ -780,7 +688,8 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:00"
+      "17:00",
+      "19:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -789,44 +698,12 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "19:00"
+      "2026-12-21": [
+       "17:00",
+       "19:15"
       ]
      },
      "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Teatro Italia",
-   "citta": "Francavilla Fontana",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/teatro-italia_266/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true
@@ -840,89 +717,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-salerno_2052/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c014",
-   "nome": "Cinema Roma",
-   "citta": "Ostuni",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/roma_270/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "20:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "20:15"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema Massimo - Circuito d'Autore",
-   "citta": "San Pietro Vernotico",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/massimo-circuito-dautore_2998/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:00",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "20:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
    "auto": true
   }
  ],

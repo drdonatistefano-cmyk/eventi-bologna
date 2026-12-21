@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -13,35 +13,17 @@
    "mymovies": "https://www.mymovies.it/cinema/belluno/5429/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://italiabelluno.18tickets.it/film/149927",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:20",
-      "18:40"
+      "18:40",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:20",
-       "18:40"
+       "18:40",
+       "21:00"
       ]
      },
      "versione": "",
@@ -64,20 +46,24 @@
    "indirizzo": "Via degli Agricoltori, 9 - Belluno",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/belluno/5813/",
+   "fonte": "https://movieplayer.it/cinema/la-petit-lumiere_2886/",
    "mymovies": "https://www.mymovies.it/cinema/belluno/5813/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:50",
-      "15:45",
-      "18:15",
-      "21:30",
-      "22:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:15",
+       "20:40",
+       "21:40"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "20:40",
+       "21:40"
+      ],
+      "2026-12-24": [
        "14:50",
        "15:45",
        "18:15",
@@ -85,37 +71,42 @@
        "22:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 17:15, 21:40)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "15:00",
-      "18:15",
-      "19:00",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:30",
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-24": [
        "15:00",
        "18:15",
        "19:00",
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 18:15, 21:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BL/5185",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -123,7 +114,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/belluno/cinema/petite-lumiere-belluno"
+   "cinemap": "https://www.cinemap.it/belluno/cinema/petite-lumiere-belluno",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/belluno/5813/"
+   ],
+   "altri_nomi": [
+    "Cinema La Petit Lumiere"
+   ]
   },
   {
    "id": "c003",
@@ -132,111 +129,101 @@
    "indirizzo": "Piazza Cambruzzi, 4 - Feltre (Belluno)",
    "tipo": "D'essai",
    "sito": "https://www.officinema.it/",
-   "fonte": "https://www.mymovies.it/cinema/belluno/feltre/21387/",
+   "fonte": "https://movieplayer.it/cinema/cinema-teatro-officinema_154/",
    "mymovies": "https://www.mymovies.it/cinema/belluno/feltre/21387/",
    "film": [
     {
-     "titolo": "Nella Gioia e nel Dolore di F. Ozpetek",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:45"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "20:45"
+      "2026-12-21": [
+       "20:30"
+      ],
+      "2026-12-22": [
+       "20:30"
+      ],
+      "2026-12-23": [
+       "14:30"
+      ],
+      "2026-12-24": [
+       "19:30"
+      ],
+      "2026-12-25": [
+       "14:30"
+      ],
+      "2026-12-26": [
+       "20:30"
+      ],
+      "2026-12-27": [
+       "14:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.officinema.it/category/ora-in-sala/",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-23": [
+       "17:30"
+      ],
+      "2026-12-24": [
+       "14:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.officinema.it/category/ora-in-sala/",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Nella Gioia e nel Dolore di F. Ozpetek",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "18:00"
+      ],
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "20:30"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
      "genere": "",
      "regia": "",
      "biglietti": "https://www.officinema.it/category/ora-in-sala/"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.officinema.it/category/ora-in-sala/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/feltre/cinema/officinema-feltre"
-  },
-  {
-   "id": "c004",
-   "nome": "Cinema La Petit Lumiere",
-   "citta": "Belluno",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/la-petit-lumiere_2886/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:50",
-      "15:45",
-      "18:15",
-      "21:30",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:50",
-       "15:45",
-       "18:15",
-       "21:30",
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:00",
-      "18:15",
-      "19:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:15",
-       "19:00",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    }
+   "cinemap": "https://www.cinemap.it/feltre/cinema/officinema-feltre",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/belluno/feltre/21387/"
    ],
-   "auto": true
+   "altri_nomi": [
+    "Cinema Teatro Officinema"
+   ]
   },
   {
    "id": "c005",
@@ -261,17 +248,6 @@
    "auto": true
   },
   {
-   "id": "c007",
-   "nome": "Cinema Teatro Officinema",
-   "citta": "Feltre",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-teatro-officinema_154/",
-   "film": [],
-   "auto": true
-  },
-  {
    "id": "c008",
    "nome": "Cinema Piave",
    "citta": "Santo Stefano di Cadore",
@@ -279,29 +255,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/piave_156/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:00",
-      "19:50"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "19:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],

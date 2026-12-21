@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,7 +9,7 @@
    "indirizzo": "Via Tommaso Natale, 177 - Palermo",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/5198/",
+   "fonte": "https://movieplayer.it/cinema/aurora-multisala_970/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/5198/",
    "film": [
     {
@@ -19,7 +19,15 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:40",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:40",
+       "21:00"
+      ],
+      "2026-12-23": [
        "18:40",
        "21:00"
       ]
@@ -28,7 +36,7 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://aurora.auroramultisalapalermo.it/film/97820",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
@@ -39,13 +47,23 @@
      "orari": [
       "16:00",
       "18:40",
-      "21:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "18:40",
-       "21:15"
+       "21:00"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:40",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "18:40",
+       "21:00"
       ]
      },
      "versione": "",
@@ -53,9 +71,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://aurora.auroramultisalapalermo.it/film/92739",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
@@ -65,7 +83,17 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:30",
+       "18:40",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "18:40",
+       "21:00"
+      ],
+      "2026-12-23": [
        "16:30",
        "18:40",
        "21:00"
@@ -75,36 +103,22 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://aurora.auroramultisalapalermo.it/film/103991",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://aurora.auroramultisalapalermo.it/film/92672",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/palermo/cinema/aurora-palermo"
+   "cinemap": "https://www.cinemap.it/palermo/cinema/aurora-palermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/5198/"
+   ],
+   "altri_nomi": [
+    "Cinema Aurora Multisala"
+   ]
   },
   {
    "id": "c002",
@@ -113,56 +127,223 @@
    "indirizzo": "Viale Strasburgo, 358 - Palermo",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/5624/",
+   "fonte": "https://movieplayer.it/cinema/metropolitan-cityplex_986/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/5624/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
+      "15:45",
+      "17:30",
       "18:55",
-      "22:20"
+      "21:15",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
+      "2026-12-21": [
+       "15:45",
+       "17:30",
        "18:55",
+       "21:15",
+       "22:10"
+      ],
+      "2026-12-22": [
+       "15:45",
+       "17:30",
+       "18:55",
+       "21:15",
+       "22:10"
+      ],
+      "2026-12-23": [
+       "15:45",
+       "17:30",
+       "18:55",
+       "21:15",
+       "22:10"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "19:10",
        "22:20"
+      ],
+      "2026-12-26": [
+       "15:40",
+       "18:55",
+       "22:10"
+      ],
+      "2026-12-27": [
+       "15:40",
+       "18:55",
+       "22:10"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/100244",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/68267",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:15",
+       "20:30",
+       "22:45"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "18:05",
+       "20:25",
+       "22:45"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "18:05",
+       "20:25",
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/93380",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
       "15:40",
       "18:45",
-      "21:50"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:40",
        "18:45",
-       "21:50"
+       "22:00"
+      ],
+      "2026-12-22": [
+       "15:40",
+       "18:45",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "15:40",
+       "18:45",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "15:40",
+       "18:45",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "15:40",
+       "18:45",
+       "22:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://metropolitan.cityplex.18tickets.it/film/76319",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:20"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:20"
+      ],
+      "2026-12-22": [
+       "16:20"
+      ],
+      "2026-12-23": [
+       "16:20"
+      ],
+      "2026-12-24": [
+       "16:30"
+      ],
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/87638",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:10",
+       "18:50",
+       "21:50"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:45"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/90179",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -173,47 +354,48 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "18:10",
        "20:20",
        "22:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-24": [
+       "16:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://metropolitan.cityplex.18tickets.it/film/89189",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:20"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://metropolitan.cityplex.18tickets.it/film/87638",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/palermo/cinema/cityplex-metropolitan-palermo"
+   "cinemap": "https://www.cinemap.it/palermo/cinema/cityplex-metropolitan-palermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/5624/"
+   ],
+   "altri_nomi": [
+    "Cinema Metropolitan Cityplex"
+   ]
   },
   {
    "id": "c003",
@@ -222,77 +404,9 @@
    "indirizzo": "Via Damiani Almeyda, 32 - Palermo",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/6505/",
+   "fonte": "https://movieplayer.it/cinema/gaudium_976/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/6505/",
    "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00",
-      "19:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "giorni": {
-      "2026-12-08": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ],
-      "2026-12-20": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "È andata così",
-     "orari": [
-      "18:45",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Gianni Zanasi",
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "giorni": {
-      "2026-12-08": [
-       "18:45",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il fuoco che ti porti dentro",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
-     "interpreti": "Vanessa Scalera, Lino Musella, Elena Radonicich e Ivana Lotito",
-     "durata": 94,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
-     "giorni": {
-      "2026-12-08": [
-       "16:30"
-      ]
-     },
-     "paese": "Italia"
-    },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
@@ -306,94 +420,42 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "20:30"
       ]
      },
      "paese": "Italia"
-    }
-   ],
-   "auto": true,
-   "censimento": "2026-12-07"
-  },
-  {
-   "id": "c004",
-   "nome": "Cinema Lux",
-   "citta": "Palermo",
-   "indirizzo": "Via Francesco Paolo Di Blasi, 25/27 - Palermo",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/5625/",
-   "mymovies": "https://www.mymovies.it/cinema/palermo/5625/",
-   "film": [
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "18:30",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "interpreti": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
-     "durata": 121,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
-     "giorni": {
-      "2026-12-08": [
-       "18:30",
-       "22:30"
-      ]
-     },
-     "paese": "USA"
     },
     {
-     "titolo": "Novembre 1963 - L'assassinio di J. F. Kennedy",
+     "titolo": "Succederà questa notte",
      "orari": [
-      "16:30",
-      "20:35"
-     ],
-     "versione": "",
-     "genere": "Biografico, Storico",
-     "regia": "Roland Joffé",
-     "interpreti": "John Travolta, Robert Carlyle, Dermot Mulroney e Mandy Patinkin",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
-     "giorni": {
-      "2026-12-08": [
-       "16:30",
-       "20:35"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
+      "17:00",
       "19:00",
-      "21:20"
+      "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "16:30",
+      "2026-12-21": [
+       "17:00",
        "19:00",
-       "21:20"
+       "21:00"
       ]
      },
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
-   "censimento": "2026-12-07"
+   "censimento": "2026-12-07",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/6505/"
+   ]
   },
   {
    "id": "c005",
@@ -402,7 +464,7 @@
    "indirizzo": "Via Cuba 12 - Palermo",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/5683/",
+   "fonte": "https://movieplayer.it/cinema/marconi_985/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/5683/",
    "film": [
     {
@@ -414,22 +476,133 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "19:15",
        "21:20",
+       "22:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "19:15",
+       "21:20",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "19:15",
+       "21:20",
+       "22:30"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "17:00",
+       "19:45",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "19:15",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "19:15",
        "22:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5515",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "18:10",
+       "20:00",
+       "21:50"
+      ],
+      "2026-12-27": [
+       "18:10",
+       "20:00",
+       "21:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5515",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:00"
+      ],
+      "2026-12-22": [
+       "16:00"
+      ],
+      "2026-12-23": [
+       "16:00"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seongho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5515",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "paese": "Corea del sud",
+     "durata": 103,
+     "anno": 2025
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5515",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -438,9 +611,20 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:50",
        "19:40"
+      ],
+      "2026-12-22": [
+       "17:50",
+       "19:40"
+      ],
+      "2026-12-23": [
+       "17:50",
+       "19:40"
+      ],
+      "2026-12-24": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -448,33 +632,18 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5515",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "paese": "Corea del sud"
     }
    ],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/palermo/cinema/marconi-palermo"
+   "cinemap": "https://www.cinemap.it/palermo/cinema/marconi-palermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/5683/"
+   ]
   },
   {
    "id": "c006",
@@ -483,38 +652,76 @@
    "indirizzo": "Piazza Giuseppe Verdi, 8 - Palermo",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/5618/",
+   "fonte": "https://movieplayer.it/cinema/rouge-et-noir_988/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/5618/",
    "film": [
     {
-     "titolo": "L’Affaire Marie-Claire",
+     "titolo": "Danton",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "18:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Biografico, Storico, Drammatico",
+     "regia": "Andrzej Wajda",
+     "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/120916",
+     "scheda": "https://it.wikipedia.org/wiki/Danton_%28film_1983%29",
+     "interpreti": "Gérard Depardieu, Wojciech Pszoniak e Anne Alvaro",
+     "paese": "Polonia, Francia",
+     "durata": 136,
+     "anno": 1983
+    },
+    {
+     "titolo": "Forrest Gump",
      "orari": [
-      "15:45",
-      "19:40"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "19:40"
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ]
+     },
+     "versione": "Versione originale (solo ore 20:30)",
+     "genere": "Commedia",
+     "regia": "Robert Zemeckis",
+     "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/120454",
+     "interpreti": "Tom Hanks, Robin Wright e Gary Sinise",
+     "durata": 142,
+     "anno": 1994,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Forrest_Gump"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "17:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/117914",
-     "anno": 2026,
-     "paese": "Francia"
+     "paese": "Francia",
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "17:45",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:45",
-       "21:30"
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -522,23 +729,29 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/113260",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:50",
-      "18:30",
-      "21:00"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "18:30",
-       "21:00"
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "20:31"
       ]
      },
      "versione": "",
@@ -546,14 +759,35 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/119992",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Nightmare Before Christmas",
+     "orari": [],
+     "giorni": {
+      "2026-12-23": [
+       "21:01"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Musicale, Fantasy, Commedia",
+     "regia": "Henry Selick",
+     "biglietti": "https://rougeetnoirpalermo.18tickets.it/film/120784",
+     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
+     "paese": "Stati Uniti",
+     "durata": 73,
+     "anno": 1993,
+     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara"
     }
    ],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/palermo/cinema/rouge-et-noir-palermo"
+   "cinemap": "https://www.cinemap.it/palermo/cinema/rouge-et-noir-palermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/5618/"
+   ]
   },
   {
    "id": "c007",
@@ -562,35 +796,9 @@
    "indirizzo": "Piazza Francesco Crispi, 9 - Termini Imerese (Palermo)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/terminiimerese/6021/",
+   "fonte": "https://movieplayer.it/cinema/supercinema_995/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/terminiimerese/6021/",
    "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "giorni": {
-      "2026-12-08": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
-      "2026-12-20": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
@@ -604,17 +812,41 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "20:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-21": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
-   "censimento": "2026-12-07"
+   "censimento": "2026-12-07",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/terminiimerese/6021/"
+   ]
   },
   {
    "id": "c008",
@@ -623,12 +855,18 @@
    "indirizzo": "Corso Vittorio Emanuele, 442 - Villabate (Palermo)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/palermo/villabate/6525/",
+   "fonte": "https://movieplayer.it/cinema/ambassador_2266/",
    "mymovies": "https://www.mymovies.it/cinema/palermo/villabate/6525/",
    "film": [],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/villabate/cinema/ambassador-villabate"
+   "cinemap": "https://www.cinemap.it/villabate/cinema/ambassador-villabate",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/palermo/villabate/6525/"
+   ],
+   "altri_nomi": [
+    "Cinema Ambassador"
+   ]
   },
   {
    "id": "c009",
@@ -637,16 +875,21 @@
    "indirizzo": "Via Luigi Pirandello 5, Palermo",
    "tipo": "Sala di comunità",
    "sito": "https://ariston.terzomillennio.18tickets.it/",
-   "fonte": "https://www.cinemap.it/palermo/cinema/ariston-palermo",
+   "fonte": "https://movieplayer.it/cinema/ariston_967/",
    "cinemap": "https://www.cinemap.it/palermo/cinema/ariston-palermo",
    "film": [
     {
      "titolo": "Un talento per il crimine",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "16:10",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "16:10",
+       "18:30",
        "21:00"
       ]
      },
@@ -655,34 +898,16 @@
      "regia": "Anton Corbijn",
      "biglietti": "https://ariston.terzomillennio.18tickets.it/film/158177",
      "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
      "durata": 106,
      "anno": 2026,
-     "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "16:15",
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "18:30",
-       "21:00"
-      ]
-     }
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/palermo/cinema/ariston-palermo"
+   ]
   },
   {
    "id": "c010",
@@ -703,74 +928,153 @@
    "indirizzo": "Viale Boris Giuliano 34/36/38, Palermo",
    "tipo": "Sala di comunità",
    "sito": "https://tiffany.cityplex.18tickets.it/",
-   "fonte": "https://www.cinemap.it/palermo/cinema/cityplex-tiffany-palermo",
+   "fonte": "https://movieplayer.it/cinema/tiffany_990/",
    "cinemap": "https://www.cinemap.it/palermo/cinema/cityplex-tiffany-palermo",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
+      "15:45",
       "18:55",
-      "22:20"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
+      "2026-12-21": [
+       "15:45",
        "18:55",
+       "22:10"
+      ],
+      "2026-12-22": [
+       "15:45",
+       "18:55",
+       "22:10"
+      ],
+      "2026-12-23": [
+       "15:45",
+       "18:55",
+       "22:10"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "19:10",
        "22:20"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "18:55",
+       "22:10"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "18:55",
+       "22:10"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://tiffany.cityplex.18tickets.it/film/68267",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:50"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "21:50"
+      "2026-12-21": [
+       "22:00"
+      ],
+      "2026-12-22": [
+       "22:00"
+      ],
+      "2026-12-23": [
+       "22:00"
+      ],
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "22:00"
+      ],
+      "2026-12-26": [
+       "22:00"
+      ],
+      "2026-12-27": [
+       "22:00"
       ]
      },
      "versione": "Versione originale",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://tiffany.cityplex.18tickets.it/film/100640",
-     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "durata": 166,
-     "anno": 2024,
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "15:30",
-      "17:30",
-      "19:35",
-      "22:00"
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "17:30",
-       "19:35",
-       "22:00"
+      "2026-12-21": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:20"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:20"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:20"
+      ],
+      "2026-12-24": [
+       "15:30"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://tiffany.cityplex.18tickets.it/film/89189",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
@@ -779,15 +1083,43 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:45",
-      "18:35",
-      "21:30"
+      "16:00",
+      "18:45",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:35",
-       "21:30"
+      "2026-12-21": [
+       "16:00",
+       "18:45",
+       "21:40"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:45",
+       "21:40"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "18:45",
+       "21:40"
+      ],
+      "2026-12-24": [
+       "16:10"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:50",
+       "21:40"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:45",
+       "21:40"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:45",
+       "21:40"
       ]
      },
      "versione": "",
@@ -795,36 +1127,70 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://tiffany.cityplex.18tickets.it/film/91004",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:30",
-      "17:40",
-      "19:50"
+      "15:50",
+      "18:00",
+      "20:10"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "17:40",
-       "19:50"
+      "2026-12-21": [
+       "15:50",
+       "18:00",
+       "20:10"
+      ],
+      "2026-12-22": [
+       "15:50",
+       "18:00",
+       "20:10"
+      ],
+      "2026-12-23": [
+       "15:50",
+       "18:00",
+       "20:10"
+      ],
+      "2026-12-24": [
+       "17:30"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:10",
+       "20:20"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:10",
+       "20:20"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:10",
+       "20:20"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://tiffany.cityplex.18tickets.it/film/91202",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/palermo/cinema/cityplex-tiffany-palermo"
+   ],
+   "altri_nomi": [
+    "Cinema Tiffany"
+   ]
   },
   {
    "id": "c012",
@@ -845,11 +1211,27 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:15",
        "18:00",
        "20:15",
        "21:15"
+      ],
+      "2026-12-22": [
+       "17:15",
+       "18:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "18:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-24": [
+       "17:00",
+       "18:00"
       ]
      },
      "versione": "",
@@ -869,9 +1251,20 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:45",
        "20:45"
+      ],
+      "2026-12-22": [
+       "17:45",
+       "20:45"
+      ],
+      "2026-12-23": [
+       "17:45",
+       "20:45"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
@@ -892,10 +1285,23 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00",
        "19:15",
        "21:30"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -915,9 +1321,20 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-22": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -939,7 +1356,7 @@
    "indirizzo": "Via Assoro 25 bis (C.C. La Torre), Palermo",
    "tipo": "Sala di comunità",
    "sito": "https://www.webtic.it/local/5320",
-   "fonte": "https://www.cinemap.it/palermo/cinema/eplanet-la-torre-palermo",
+   "fonte": "https://movieplayer.it/cinema/multiplex-planet-la-torre_2862/",
    "cinemap": "https://www.cinemap.it/palermo/cinema/eplanet-la-torre-palermo",
    "film": [
     {
@@ -952,22 +1369,39 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:15",
        "18:00",
        "19:00",
        "20:15",
        "21:15"
+      ],
+      "2026-12-22": [
+       "17:15",
+       "18:00",
+       "19:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "18:00",
+       "19:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -977,9 +1411,20 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:45",
        "21:00"
+      ],
+      "2026-12-22": [
+       "17:45",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "17:45",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
@@ -987,10 +1432,39 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:45"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:45"
+      ],
+      "2026-12-22": [
+       "16:45"
+      ],
+      "2026-12-23": [
+       "16:45"
+      ],
+      "2026-12-24": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1000,10 +1474,23 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00",
        "19:15",
        "21:30"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -1011,9 +1498,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
@@ -1023,19 +1510,30 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "20:45"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-24": [
+       "17:45"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1043,8 +1541,17 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "22:00"
+      ],
+      "2026-12-22": [
+       "22:00"
+      ],
+      "2026-12-23": [
+       "22:00"
+      ],
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -1052,33 +1559,19 @@
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "paese": "USA",
      "durata": 116,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:45"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5320",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/palermo/cinema/eplanet-la-torre-palermo"
+   ],
+   "altri_nomi": [
+    "Cinema Multiplex Planet La Torre"
+   ]
   },
   {
    "id": "c014",
@@ -1087,26 +1580,41 @@
    "indirizzo": "Via Francesco Paolo Di Blasi 25, Palermo",
    "tipo": "Sala di comunità",
    "sito": "https://www.liveticket.it/luxpalermo",
-   "fonte": "https://www.cinemap.it/palermo/cinema/lux-palermo",
+   "fonte": "https://movieplayer.it/cinema/lux_983/",
    "cinemap": "https://www.cinemap.it/palermo/cinema/lux-palermo",
    "film": [
     {
-     "titolo": "Meravigliosa...mente",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "21:00"
+      "16:30",
+      "19:00",
+      "21:15"
      ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2026-12-18": [
-       "21:00"
+      "2026-12-21": [
+       "16:30",
+       "19:00",
+       "21:15"
       ]
      },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=713792&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fluxpalermo"
+     "paese": "Italia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/palermo/5625/",
+   "fonti_altre": [
+    "https://www.cinemap.it/palermo/cinema/lux-palermo",
+    "https://www.mymovies.it/cinema/palermo/5625/"
+   ],
+   "altri_nomi": [
+    "Cinema Lux"
+   ]
   },
   {
    "id": "c015",
@@ -1131,7 +1639,7 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:30",
        "16:10",
        "17:20",
@@ -1140,6 +1648,53 @@
        "20:40",
        "21:20",
        "22:20"
+      ],
+      "2026-12-22": [
+       "14:30",
+       "16:10",
+       "17:20",
+       "18:20",
+       "20:00",
+       "20:40",
+       "21:20",
+       "22:20"
+      ],
+      "2026-12-23": [
+       "14:30",
+       "16:10",
+       "17:20",
+       "18:20",
+       "20:00",
+       "20:40",
+       "21:20",
+       "22:20"
+      ],
+      "2026-12-24": [
+       "14:30",
+       "16:10",
+       "17:20",
+       "18:20",
+       "20:00",
+       "20:40",
+       "21:20",
+       "22:20",
+       "23:50"
+      ],
+      "2026-12-25": [
+       "17:20",
+       "21:20"
+      ],
+      "2026-12-26": [
+       "09:40",
+       "13:30",
+       "17:20",
+       "21:20"
+      ],
+      "2026-12-27": [
+       "09:40",
+       "13:30",
+       "17:20",
+       "21:20"
       ]
      },
      "versione": "Versione originale (solo ore 20:40)",
@@ -1153,19 +1708,70 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "20:00",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
       "17:40",
       "19:00",
       "21:00",
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "14:00",
        "17:40",
        "19:00",
        "21:00",
        "22:30"
+      ],
+      "2026-12-22": [
+       "14:00",
+       "17:40",
+       "19:00",
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "14:00",
+       "17:40",
+       "19:00",
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-24": [
+       "14:00",
+       "17:40",
+       "21:00"
       ]
      },
      "versione": "",
@@ -1179,55 +1785,22 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "23:51"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "23:51"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "14:45",
-      "18:10",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "14:45",
-       "18:10",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "14:15",
       "16:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "14:15",
+       "16:20"
+      ],
+      "2026-12-22": [
+       "14:15",
+       "16:20"
+      ],
+      "2026-12-23": [
+       "14:15",
        "16:20"
       ]
      },
@@ -1242,13 +1815,54 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-26": [
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-27": [
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
      "titolo": "La notte delle fragole",
      "orari": [
       "15:30",
       "18:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "18:00"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "18:00"
+      ],
+      "2026-12-23": [
        "15:30",
        "18:00"
       ]
@@ -1262,6 +1876,61 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "14:50",
+      "18:10",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "14:50",
+       "18:10",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "14:50",
+       "18:10",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "14:50",
+       "18:10",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "22:20"
+      ],
+      "2026-12-26": [
+       "22:20"
+      ],
+      "2026-12-27": [
+       "22:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5087",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true
@@ -1273,7 +1942,7 @@
    "indirizzo": "Bagheria, Via Roma 10, Bagheria",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemabagheria.it/",
-   "fonte": "https://www.cinemap.it/bagheria/cinema/capitol-bagheria",
+   "fonte": "https://movieplayer.it/cinema/nuovo-cinema-capitol_957/",
    "cinemap": "https://www.cinemap.it/bagheria/cinema/capitol-bagheria",
    "film": [
     {
@@ -1284,20 +1953,42 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "19:15",
        "22:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "19:15",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "19:15",
+       "22:30"
+      ],
+      "2026-12-25": [
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "19:00",
+       "22:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5627",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -1307,7 +1998,15 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
        "18:30",
        "21:30"
       ]
@@ -1316,9 +2015,9 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5627",
-     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "durata": 166,
-     "anno": 2024,
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
@@ -1328,7 +2027,13 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
        "16:30"
       ]
      },
@@ -1340,9 +2045,39 @@
      "durata": 104,
      "anno": 2025,
      "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:40"
+      ],
+      "2026-12-26": [
+       "16:40"
+      ],
+      "2026-12-27": [
+       "16:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5627",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/bagheria/cinema/capitol-bagheria"
+   ],
+   "altri_nomi": [
+    "Cinema Nuovo Cinema Capitol"
+   ]
   },
   {
    "id": "c017",
@@ -1363,33 +2098,48 @@
    "indirizzo": "Cefalù, Corso Ruggero 65, Cefalù",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemadifrancesca.it/",
-   "fonte": "https://www.cinemap.it/cefalu/cinema/di-francesca-cefalu",
+   "fonte": "https://movieplayer.it/cinema/di-francesca_961/",
    "cinemap": "https://www.cinemap.it/cefalu/cinema/di-francesca-cefalu",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:00",
       "18:45",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00",
+       "18:45",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:45",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "16:00",
        "18:45",
        "21:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5739",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/cefalu/cinema/di-francesca-cefalu"
+   ]
   },
   {
    "id": "c019",
@@ -1404,13 +2154,25 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:30"
+      "16:30",
+      "19:15",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "21:30"
+      "2026-12-21": [
+       "16:30",
+       "19:15",
+       "22:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "19:15",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "19:15",
+       "22:00"
       ]
      },
      "versione": "",
@@ -1430,7 +2192,15 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "18:15",
+       "21:30"
+      ],
+      "2026-12-23": [
        "18:15",
        "21:30"
       ]
@@ -1451,7 +2221,13 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
        "16:30"
       ]
      },
@@ -1475,7 +2251,7 @@
    "indirizzo": "Partinico, Viale della Regione Siciliana (SP1 km 25), Partinico",
    "tipo": "Sala di comunità",
    "sito": "https://www.empirecinemas.it/",
-   "fonte": "https://www.cinemap.it/partinico/cinema/empire-partinico",
+   "fonte": "https://movieplayer.it/cinema/empire-cinemas_2786/",
    "cinemap": "https://www.cinemap.it/partinico/cinema/empire-partinico",
    "film": [
     {
@@ -1489,46 +2265,243 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00",
        "18:00",
        "20:10",
        "21:30",
        "22:20",
        "22:40"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "18:00",
+       "20:10",
+       "21:30",
+       "22:20",
+       "22:40"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "18:00",
+       "20:10",
+       "21:30",
+       "22:20",
+       "22:40"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-26": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-27": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:10",
-      "21:00"
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:10",
-       "21:00"
+      "2026-12-21": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "22:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
-     "durata": 166,
-     "anno": 2024,
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "18:30"
+      ],
+      "2026-12-22": [
+       "18:30"
+      ],
+      "2026-12-23": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Storico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -1539,18 +2512,42 @@
       "23:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30",
        "18:30",
        "20:30",
        "23:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "23:00"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "23:00"
+      ],
+      "2026-12-25": [
+       "18:30",
+       "20:20"
+      ],
+      "2026-12-26": [
+       "18:30",
+       "20:20"
+      ],
+      "2026-12-27": [
+       "18:30",
+       "20:20"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
@@ -1564,9 +2561,34 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:50",
        "19:10",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "16:50",
+       "19:10",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "16:50",
+       "19:10",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "19:00",
        "21:30"
       ]
      },
@@ -1574,10 +2596,38 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
@@ -1585,7 +2635,13 @@
       "20:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "20:20"
+      ],
+      "2026-12-22": [
+       "20:20"
+      ],
+      "2026-12-23": [
        "20:20"
       ]
      },
@@ -1594,72 +2650,19 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PA/5188",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/partinico/cinema/empire-partinico"
+   ],
+   "altri_nomi": [
+    "Cinema Empire Cinemas"
+   ]
   },
   {
    "id": "c021",
@@ -1668,10 +2671,16 @@
    "indirizzo": "Corso Paolo Agliata 108, Petralia Sottana",
    "tipo": "Sala di comunità",
    "sito": "https://ticket.cinebot.it/grifeo/",
-   "fonte": "https://www.cinemap.it/petralia-sottana/cinema/grifeo-petralia-sottana",
+   "fonte": "https://movieplayer.it/cinema/grifeo_992/",
    "cinemap": "https://www.cinemap.it/petralia-sottana/cinema/grifeo-petralia-sottana",
    "film": [],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/petralia-sottana/cinema/grifeo-petralia-sottana"
+   ],
+   "altri_nomi": [
+    "Cinema Grifeo"
+   ]
   },
   {
    "id": "c022",
@@ -1680,7 +2689,7 @@
    "indirizzo": "Largo Eden 1, Termini Imerese",
    "tipo": "Sala di comunità",
    "sito": "https://cineteatroeden.arenare.18tickets.it/",
-   "fonte": "https://www.cinemap.it/termini-imerese/cinema/eden-termini-imerese",
+   "fonte": "https://movieplayer.it/cinema/eden_994/",
    "cinemap": "https://www.cinemap.it/termini-imerese/cinema/eden-termini-imerese",
    "film": [
     {
@@ -1690,19 +2699,23 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-22": [
        "17:30",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://cineteatroeden.arenare.18tickets.it/film/95945",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -1712,7 +2725,11 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
        "18:30",
        "21:30"
       ]
@@ -1722,12 +2739,18 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://cineteatroeden.arenare.18tickets.it/film/116108",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/termini-imerese/cinema/eden-termini-imerese"
+   ],
+   "altri_nomi": [
+    "Cinema Eden"
+   ]
   },
   {
    "id": "c023",
@@ -1752,191 +2775,6 @@
    "auto": true
   },
   {
-   "id": "c025",
-   "nome": "Cinema Ariston",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/ariston_967/",
-   "film": [
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "16:15",
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:15",
-       "18:30",
-       "21:00"
-      ]
-     }
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c026",
-   "nome": "Cinema Aurora Multisala",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/aurora-multisala_970/",
-   "film": [
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:40",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:40",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "18:40",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:40",
-       "21:15"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:30",
-      "18:40",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "18:40",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c027",
-   "nome": "Cinema Gaudium",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/gaudium_976/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00",
-      "19:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c028",
    "nome": "Cinema King",
    "citta": "Palermo",
@@ -1948,470 +2786,10 @@
    "auto": true
   },
   {
-   "id": "c029",
-   "nome": "Cinema Lux",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/lux_983/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "19:00",
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "19:00",
-       "21:20"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c030",
-   "nome": "Cinema Marconi",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/marconi_985/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "19:15",
-      "21:20",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "19:15",
-       "21:20",
-       "22:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:50",
-      "19:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:50",
-       "19:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c031",
-   "nome": "Cinema Metropolitan Cityplex",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/metropolitan-cityplex_986/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:30",
-      "18:55",
-      "22:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:55",
-       "22:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:40",
-      "18:45",
-      "21:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:40",
-       "18:45",
-       "21:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:20"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:00",
-      "18:10",
-      "20:20",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:10",
-       "20:20",
-       "22:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c032",
-   "nome": "Cinema Multiplex Planet La Torre",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-planet-la-torre_2862/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c033",
-   "nome": "Cinema Rouge et Noir",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/rouge-et-noir_988/",
-   "film": [
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "10:30"
-     ],
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
-     "durata": 122,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "10:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    },
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "15:45",
-      "19:40"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "19:40"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:45",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:50",
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "10:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "10:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c034",
-   "nome": "Cinema Tiffany",
-   "citta": "Palermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/tiffany_990/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:30",
-      "18:55",
-      "22:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:55",
-       "22:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "21:50"
-     ],
-     "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:30",
-      "17:30",
-      "19:35",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "17:30",
-       "19:35",
-       "22:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:50",
-      "18:35",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "18:35",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:30",
-      "17:40",
-      "19:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "17:40",
-       "19:50"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c035",
    "nome": "Uci Cinemas Palermo",
    "citta": "Palermo",
-   "indirizzo": "",
+   "indirizzo": "Forum Palermo Via Pecoraino, snc, Palermo",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-palermo_2637/",
@@ -2430,7 +2808,8 @@
       "20:00",
       "20:40",
       "21:20",
-      "22:20"
+      "22:20",
+      "23:50"
      ],
      "versione": "Versione originale (solo ore 20:40)",
      "genere": "Azione, Fantascienza",
@@ -2439,7 +2818,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "09:40",
        "10:40",
        "12:20",
@@ -2451,7 +2830,8 @@
        "20:00",
        "20:40",
        "21:20",
-       "22:20"
+       "22:20",
+       "23:50"
       ]
      },
      "paese": "USA",
@@ -2460,6 +2840,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
+      "00:10",
       "10:20",
       "14:00",
       "17:40",
@@ -2473,7 +2854,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "00:10",
        "10:20",
        "14:00",
        "17:40",
@@ -2483,25 +2865,6 @@
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "23:51"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "23:51"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -2517,7 +2880,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "11:30",
        "13:15",
        "16:20"
@@ -2538,7 +2901,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "09:30"
       ]
      },
@@ -2558,7 +2921,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "10:00",
        "15:30",
        "18:00"
@@ -2582,7 +2945,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "11:15",
        "14:45",
        "18:10",
@@ -2615,7 +2978,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30"
       ]
      },
@@ -2635,86 +2998,12 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:30",
        "21:00"
       ]
      },
      "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c037",
-   "nome": "Cinema Nuovo Cinema Capitol",
-   "citta": "Bagheria",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/nuovo-cinema-capitol_957/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "19:15",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "19:15",
-       "22:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "paese": "Corea del sud"
     }
    ],
    "auto": true
@@ -2742,17 +3031,6 @@
    "auto": true
   },
   {
-   "id": "c040",
-   "nome": "Cinema Di Francesca",
-   "citta": "Cefalù",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/di-francesca_961/",
-   "film": [],
-   "auto": true
-  },
-  {
    "id": "c041",
    "nome": "Cinema Alba",
    "citta": "Cinisi",
@@ -2764,8 +3042,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:30"
+      "16:30",
+      "19:15",
+      "22:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -2774,9 +3053,10 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "21:30"
+      "2026-12-21": [
+       "16:30",
+       "19:15",
+       "22:00"
       ]
      },
      "paese": "USA",
@@ -2795,7 +3075,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:15",
        "21:30"
       ]
@@ -2815,7 +3095,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30"
       ]
      },
@@ -2823,154 +3103,6 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
-   "auto": true
-  },
-  {
-   "id": "c042",
-   "nome": "Cinema Empire Cinemas",
-   "citta": "Partinico",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/empire-cinemas_2786/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "18:00",
-      "20:30",
-      "21:30",
-      "22:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "18:00",
-       "20:30",
-       "21:30",
-       "22:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "18:10",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:10",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "18:30",
-      "20:40"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Storico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "20:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "22:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c043",
-   "nome": "Cinema Grifeo",
-   "citta": "Petralia Sottana",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/grifeo_992/",
-   "film": [],
    "auto": true
   },
   {
@@ -2981,124 +3113,6 @@
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-paradiso_1802/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c045",
-   "nome": "Cinema Eden",
-   "citta": "Termini Imerese",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/eden_994/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c046",
-   "nome": "Cinema Supercinema",
-   "citta": "Termini Imerese",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/supercinema_995/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c047",
-   "nome": "Cinema Ambassador",
-   "citta": "Villabate",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/ambassador_2266/",
    "film": [],
    "auto": true
   }

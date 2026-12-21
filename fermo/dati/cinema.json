@@ -1,41 +1,7 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
-  {
-   "id": "c001",
-   "nome": "Teatro Nuovo",
-   "citta": "",
-   "indirizzo": "Piazza della Libertà, 1 Contrada Capodarco di Fermo - Fermo",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/fermo/22402/",
-   "mymovies": "https://www.mymovies.it/cinema/fermo/22402/",
-   "film": [
-    {
-     "titolo": "I Swear - È più forte di me",
-     "orari": [
-      "17:00",
-      "19:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
-     "giorni": {
-      "2026-12-13": [
-       "17:00",
-       "19:15"
-      ]
-     },
-     "paese": "Gran Bretagna"
-    }
-   ],
-   "auto": true
-  },
   {
    "id": "c002",
    "nome": "Cinema Sala degli Artisti",
@@ -43,51 +9,76 @@
    "indirizzo": "Via Goffredo Mameli, 2 - Fermo",
    "tipo": "D'essai",
    "sito": "https://cinema27.wixsite.com/saladegliartisti/",
-   "fonte": "https://www.mymovies.it/cinema/fermo/5766/",
+   "fonte": "https://movieplayer.it/cinema/sala-degli-artisti-cinema_74/",
    "mymovies": "https://www.mymovies.it/cinema/fermo/5766/",
    "film": [
     {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "19:15",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "19:15",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722380",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "17:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:15"
+      "2026-12-22": [
+       "21:30"
+      ],
+      "2026-12-23": [
+       "19:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722376",
-     "anno": 2026,
-     "paese": "Francia"
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722377",
+     "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "Metropolis - Sonorizzazione dal Vivo",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Drammatico",
+     "regia": "Fritz Lang",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=710083&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fsaladegliartisti",
+     "interpreti": "Gustav Fröhlich, Brigitte Helm, Alfred Abel e Rudolf Klein-Rogge",
+     "paese": "Germania",
+     "durata": 149,
+     "anno": 1927
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "19:15"
+      ],
+      "2026-12-23": [
+       "21:30"
+      ]
+     },
+     "versione": "Versione originale (solo ore 19:15)",
+     "genere": "Thriller, Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722386&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fsaladegliartisti",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/fermo/cinema/sala-degli-artisti-fermo"
+   "cinemap": "https://www.cinemap.it/fermo/cinema/sala-degli-artisti-fermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/fermo/5766/"
+   ],
+   "altri_nomi": [
+    "Cinema Sala degli Artisti cinema"
+   ]
   },
   {
    "id": "c003",
@@ -96,77 +87,143 @@
    "indirizzo": "Contrada Campiglione di Fermo - Fermo",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/fermo/21279/",
+   "fonte": "https://movieplayer.it/cinema/multiplex-super-8_2648/",
    "mymovies": "https://www.mymovies.it/cinema/fermo/21279/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:40",
-      "16:30",
       "17:10",
-      "17:30",
-      "20:00",
+      "18:00",
       "20:30",
-      "22:00"
+      "21:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:40",
-       "16:30",
+      "2026-12-21": [
        "17:10",
-       "17:30",
-       "20:00",
+       "18:00",
        "20:30",
-       "22:00"
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "17:10",
+       "18:00",
+       "20:31",
+       "20:41",
+       "21:01",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:10",
+       "18:00",
+       "20:30",
+       "21:00",
+       "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:41)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:00",
-      "18:00",
-      "20:00",
-      "21:00"
+      "17:50",
+      "21:10"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "20:00",
-       "21:00"
+      "2026-12-21": [
+       "17:50",
+       "21:10"
+      ],
+      "2026-12-22": [
+       "17:50",
+       "20:31",
+       "21:10"
+      ],
+      "2026-12-23": [
+       "17:50",
+       "21:10"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:31)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "20:30"
+      ],
+      "2026-12-23": [
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
       "17:30",
       "20:50"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
+      "2026-12-21": [
+       "17:30",
+       "20:50"
+      ],
+      "2026-12-22": [
+       "17:31",
+       "20:50"
+      ],
+      "2026-12-23": [
        "17:30",
        "20:50"
       ]
@@ -176,20 +233,26 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:20",
       "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:20",
+      "2026-12-21": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-23": [
        "17:30",
        "21:00"
       ]
@@ -198,57 +261,21 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:50",
-      "17:50"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "17:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FM/5222",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/fermo/cinema/super-8-fermo"
+   "cinemap": "https://www.cinemap.it/fermo/cinema/super-8-fermo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/fermo/21279/"
+   ],
+   "altri_nomi": [
+    "Cinema Multiplex Super 8"
+   ]
   },
   {
    "id": "c004",
@@ -263,19 +290,17 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:00",
+      "2026-12-21": [
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722711",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722712&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineteatromanzoni",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "durata": 150,
      "anno": 2026,
@@ -331,7 +356,8 @@
        "15:20"
       ]
      },
-     "paese": "Francia"
+     "paese": "Francia",
+     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     },
     {
      "titolo": "Succederà questa notte",
@@ -592,46 +618,52 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [
-      "19:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "19:30"
+      "2026-12-23": [
+       "19:15"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722349",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722350&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fsaladegliartisti",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "L'essere amato",
-     "orari": [
-      "17:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:00"
+      "2026-12-22": [
+       "19:00"
+      ],
+      "2026-12-23": [
+       "21:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Rodrigo Sorogoyen",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722343",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722344",
      "interpreti": "Javier Bardem, Victoria Luengo e Raúl Arévalo",
      "durata": 135,
      "anno": 2026,
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
+     "paese": "Spagna"
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/fermo/22402/",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/fermo/22402/"
+   ],
+   "altri_nomi": [
+    "Teatro Nuovo"
+   ]
   },
   {
    "id": "c007",
@@ -643,208 +675,6 @@
    "fonte": "https://www.cinemap.it/porto-san-giorgio/cinema/arena-bazzani-porto-san-giorgio",
    "cinemap": "https://www.cinemap.it/porto-san-giorgio/cinema/arena-bazzani-porto-san-giorgio",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Multiplex Super 8",
-   "citta": "Fermo",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-super-8_2648/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:40",
-      "16:30",
-      "17:10",
-      "17:30",
-      "20:00",
-      "20:30",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:40",
-       "16:30",
-       "17:10",
-       "17:30",
-       "20:00",
-       "20:30",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:00",
-      "18:00",
-      "20:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "20:00",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:50",
-      "17:50"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "17:50"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "17:30",
-       "20:50"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:20",
-      "17:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:20",
-       "17:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Sala degli Artisti cinema",
-   "citta": "Fermo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/sala-degli-artisti-cinema_74/",
-   "film": [
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:15"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "19:15",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "19:15",
-       "21:30"
-      ]
-     }
-    }
-   ],
    "auto": true
   },
   {
@@ -862,7 +692,7 @@
    "id": "c011",
    "nome": "Cinema Multiplex Giometti Cinema Porto Sant'Elipdio",
    "citta": "Porto Sant'Elpidio",
-   "indirizzo": "",
+   "indirizzo": "Via Fratte 41, Porto Sant'Elpidio",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multiplex-giometti-cinema-porto-santelipdio_2985/",

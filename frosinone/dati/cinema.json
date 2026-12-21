@@ -1,65 +1,7 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
-  {
-   "id": "c001",
-   "nome": "Cinema Teatro Mangoni",
-   "citta": "",
-   "indirizzo": "Via Roma, 2 - Isola del Liri e Superiore (Frosinone)",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/",
-   "mymovies": "https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00",
-      "18:00",
-      "20:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "giorni": {
-      "2026-12-12": [
-       "16:00",
-       "18:00",
-       "20:00",
-       "22:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il mio nemico immaginario",
-     "orari": [
-      "16:00",
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-12": [
-       "16:00",
-       "18:00"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
   {
    "id": "c002",
    "nome": "Supercinema",
@@ -103,34 +45,17 @@
    "indirizzo": "Via Pierluigi da Palestrina, 12 - Frosinone",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/frosinone/21220/",
+   "fonte": "https://movieplayer.it/cinema/cinema-arci_2689/",
    "mymovies": "https://www.mymovies.it/cinema/frosinone/21220/",
-   "film": [
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "18:00",
-      "20:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "20:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "biglietti": "https://www.arcifrosinone.it/",
-     "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    }
-   ],
+   "film": [],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/frosinone/cinema/arci-frosinone"
+   "cinemap": "https://www.cinemap.it/frosinone/cinema/arci-frosinone",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/frosinone/21220/"
+   ],
+   "altri_nomi": [
+    "Cinema ARCI"
+   ]
   },
   {
    "id": "c004",
@@ -139,7 +64,7 @@
    "indirizzo": "Via Gaeta, 2 c/o Fornaci Cinema Village - Frosinone",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/frosinone/21204/",
+   "fonte": "https://movieplayer.it/cinema/dream-cinema_2932/",
    "mymovies": "https://www.mymovies.it/cinema/frosinone/21204/",
    "film": [
     {
@@ -154,7 +79,25 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:00",
+       "16:00",
+       "17:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "22:00"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "16:00",
+       "17:00",
+       "18:30",
+       "20:00",
+       "21:00",
+       "22:00"
+      ],
+      "2026-12-23": [
        "15:00",
        "16:00",
        "17:00",
@@ -166,12 +109,12 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/98213",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -182,7 +125,17 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "18:45",
+       "22:15"
+      ],
+      "2026-12-23": [
        "15:30",
        "18:45",
        "22:15"
@@ -192,7 +145,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/90589",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -204,7 +157,13 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "22:30"
+      ],
+      "2026-12-22": [
+       "22:30"
+      ],
+      "2026-12-23": [
        "22:30"
       ]
      },
@@ -212,11 +171,63 @@
      "genere": "Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/118078",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
+     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "paese": "Giappone",
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:00"
+      ],
+      "2026-12-22": [
+       "16:00"
+      ],
+      "2026-12-23": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/110719",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/114646",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -226,7 +237,17 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
        "15:30",
        "18:30",
        "21:30"
@@ -237,9 +258,35 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/120190",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "17:50"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:50"
+      ],
+      "2026-12-22": [
+       "17:50"
+      ],
+      "2026-12-23": [
+       "17:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://dreamcinema.dreamcinema.net/film/109861",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 116,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -248,7 +295,15 @@
       "20:10"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30",
+       "20:10"
+      ],
+      "2026-12-22": [
+       "15:30",
+       "20:10"
+      ],
+      "2026-12-23": [
        "15:30",
        "20:10"
       ]
@@ -257,75 +312,21 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/116033",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://dreamcinema.dreamcinema.net/film/110719",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://dreamcinema.dreamcinema.net/film/114646",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "17:50"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://dreamcinema.dreamcinema.net/film/109861",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/frosinone/cinema/dream-cinema-frosinone"
+   "cinemap": "https://www.cinemap.it/frosinone/cinema/dream-cinema-frosinone",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/frosinone/21204/"
+   ],
+   "altri_nomi": [
+    "Cinema Dream Cinema"
+   ]
   },
   {
    "id": "c005",
@@ -334,33 +335,40 @@
    "indirizzo": "Piazza Diamare, Cassino",
    "tipo": "Sala di comunità",
    "sito": "https://manzoni.18tickets.it/",
-   "fonte": "https://www.cinemap.it/cassino/cinema/manzoni-cassino",
+   "fonte": "https://movieplayer.it/cinema/sala-manzoni_2785/",
    "cinemap": "https://www.cinemap.it/cassino/cinema/manzoni-cassino",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-23": [
        "17:00",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://manzoni.18tickets.it/film/86120",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/cassino/cinema/manzoni-cassino"
+   ],
+   "altri_nomi": [
+    "Cinema Sala Manzoni"
+   ]
   },
   {
    "id": "c006",
@@ -369,7 +377,7 @@
    "indirizzo": "Via Roma 2, Isola del Liri",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemaisola.com/",
-   "fonte": "https://www.cinemap.it/isola-del-liri/cinema/mangoni-isola-del-liri",
+   "fonte": "https://movieplayer.it/cinema/multisala-mangoni_1667/",
    "cinemap": "https://www.cinemap.it/isola-del-liri/cinema/mangoni-isola-del-liri",
    "film": [
     {
@@ -380,7 +388,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "19:00",
        "22:00"
@@ -388,12 +396,12 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemaisola.com/spettacolo/avengers-doomsday/",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -404,7 +412,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "19:00",
        "22:00"
@@ -415,230 +423,21 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaisola.com/spettacolo/nella-gioia-e-nel-dolore/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema ARCI",
-   "citta": "Frosinone",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-arci_2689/",
-   "film": [
-    {
-     "titolo": "Club Kid",
-     "orari": [
-      "18:00",
-      "20:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
-     "durata": 122,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "20:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Dream Cinema",
-   "citta": "Frosinone",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/dream-cinema_2932/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "16:00",
-      "17:00",
-      "18:30",
-      "20:00",
-      "21:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "16:00",
-       "17:00",
-       "18:30",
-       "20:00",
-       "21:00",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:30",
-      "18:45",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:45",
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "22:30"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:30",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "17:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:30",
-      "20:10"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "20:10"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "anno": 2026
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/",
+   "fonti_altre": [
+    "https://www.cinemap.it/isola-del-liri/cinema/mangoni-isola-del-liri",
+    "https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/"
+   ],
+   "altri_nomi": [
+    "Cinema Teatro Mangoni",
+    "Cinema Multisala Mangoni"
+   ]
   },
   {
    "id": "c009",
@@ -663,17 +462,6 @@
    "auto": true
   },
   {
-   "id": "c011",
-   "nome": "Cinema Sala Manzoni",
-   "citta": "Cassino",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/sala-manzoni_2785/",
-   "film": [],
-   "auto": true
-  },
-  {
    "id": "c012",
    "nome": "Cinema Teatro",
    "citta": "Isola del Liri",
@@ -681,17 +469,6 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro_2021/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c013",
-   "nome": "Cinema Multisala Mangoni",
-   "citta": "Isola del Liri",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-mangoni_1667/",
    "film": [],
    "auto": true
   }

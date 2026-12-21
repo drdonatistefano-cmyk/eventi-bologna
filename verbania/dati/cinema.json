@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,30 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
-      "21:00"
+      "16:30",
+      "20:00",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "21:00"
+      "2026-12-21": [
+       "16:30",
+       "20:00",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "20:00"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "20:00"
+      ],
+      "2026-12-24": [
+       "16:30",
+       "20:00"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5303",
@@ -37,12 +51,24 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:10",
+      "17:00",
       "20:20"
      ],
      "giorni": {
-      "2026-12-20": [
-       "17:10",
+      "2026-12-21": [
+       "17:00",
+       "20:20"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "20:20"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "20:20"
+      ],
+      "2026-12-24": [
+       "17:00",
        "20:20"
       ]
      },
@@ -59,15 +85,24 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "17:20"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:00"
+      "2026-12-21": [
+       "17:20"
+      ],
+      "2026-12-22": [
+       "17:20",
+       "20:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "17:00",
+       "20:30"
       ]
      },
      "versione": "",
@@ -95,15 +130,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
-      "18:30",
-      "21:30"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:30",
-       "21:30"
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -119,13 +160,21 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:10",
-      "21:15"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:10",
-       "21:15"
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -137,26 +186,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VB/5349",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -168,10 +197,16 @@
    "indirizzo": "Corso Paolo Ferraris 50, Domodossola",
    "tipo": "Sala di comunità",
    "sito": "https://cinemacorso.it/",
-   "fonte": "https://www.cinemap.it/domodossola/cinema/corso-domodossola",
+   "fonte": "https://movieplayer.it/cinema/corso-multisala_2312/",
    "cinemap": "https://www.cinemap.it/domodossola/cinema/corso-domodossola",
    "film": [],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/domodossola/cinema/corso-domodossola"
+   ],
+   "altri_nomi": [
+    "Cinema Corso Multisala"
+   ]
   },
   {
    "id": "c004",
@@ -180,33 +215,16 @@
    "indirizzo": "Via Giosuè Carducci 2, Omegna",
    "tipo": "Sala di comunità",
    "sito": "https://cinemasocialeomegna.it/",
-   "fonte": "https://www.cinemap.it/omegna/cinema/cinema-teatro-sociale-omegna",
+   "fonte": "https://movieplayer.it/cinema/sociale_2311/",
    "cinemap": "https://www.cinemap.it/omegna/cinema/cinema-teatro-sociale-omegna",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://cinemasocialeomegna.it/cinema/la-notte-delle-fragole/",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
+   "film": [],
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/omegna/cinema/cinema-teatro-sociale-omegna"
    ],
-   "auto": true
+   "altri_nomi": [
+    "Cinema Sociale"
+   ]
   },
   {
    "id": "c005",
@@ -220,21 +238,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:00",
-      "17:30",
-      "21:00"
+      "16:30",
+      "20:00",
+      "20:30"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:00",
-       "17:30",
-       "21:00"
+      "2026-12-21": [
+       "16:30",
+       "20:00",
+       "20:30"
       ]
      },
      "paese": "USA",
@@ -243,8 +261,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:00",
-      "17:10",
+      "17:00",
       "20:20"
      ],
      "versione": "",
@@ -254,9 +271,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:00",
-       "17:10",
+      "2026-12-21": [
+       "17:00",
        "20:20"
       ]
      },
@@ -266,9 +282,7 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "17:20"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -277,37 +291,13 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:00"
+      "2026-12-21": [
+       "17:20"
       ]
      },
      "paese": "Italia"
     }
    ],
-   "auto": true
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema Corso Multisala",
-   "citta": "Domodossola",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/corso-multisala_2312/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Sociale",
-   "citta": "Omegna",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/sociale_2311/",
-   "film": [],
    "auto": true
   }
  ],

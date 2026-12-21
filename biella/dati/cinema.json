@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,114 +9,85 @@
    "indirizzo": "Via Mazzini, 20 - Biella",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/biella/5205/",
+   "fonte": "https://movieplayer.it/cinema/mazzini_176/",
    "mymovies": "https://www.mymovies.it/cinema/biella/5205/",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "17:00",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
+       "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:45",
-      "18:45",
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:45",
-       "21:15"
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "paese": "Italia",
      "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "paese": "Corea del sud"
+     "durata": 136,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/biella/cinema/mazzini-biella"
+   "cinemap": "https://www.cinemap.it/biella/cinema/mazzini-biella",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/biella/5205/"
+   ]
   },
   {
    "id": "c002",
@@ -125,279 +96,8 @@
    "indirizzo": "Via Torino, 69 - Biella",
    "tipo": "D'essai",
    "sito": "https://www.cinemabiella.it/",
-   "fonte": "https://www.mymovies.it/cinema/biella/6481/",
-   "mymovies": "https://www.mymovies.it/cinema/biella/6481/",
-   "film": [
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "giorni": {
-      "2026-12-12": [
-       "21:00"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Rocky",
-     "orari": [
-      "18:35"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "John G. Avildsen",
-     "interpreti": "Sylvester Stallone, Talia Shire, Burt Young e Carl Weathers",
-     "durata": 119,
-     "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
-     "giorni": {
-      "2026-12-12": [
-       "18:35"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c003",
-   "nome": "Cinema Verdi",
-   "citta": "Candelo",
-   "indirizzo": "Via Senatore Marco Pozzo, 2 - Candelo (Biella)",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/biella/candelo/5207/",
-   "mymovies": "https://www.mymovies.it/cinema/biella/candelo/5207/",
-   "film": [
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:30",
-      "18:15",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:15",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:15",
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:15",
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "17:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Francia, Belgio"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/candelo/cinema/verdi-candelo"
-  },
-  {
-   "id": "c004",
-   "nome": "Cinema Teatro Giletti",
-   "citta": "Valdilana",
-   "indirizzo": "Piazza XXV Aprile, Fraz. Ponzone, Valdilana",
-   "tipo": "Sala di comunità",
-   "sito": "https://www.liveticket.it/cinemagiletti",
-   "fonte": "https://www.cinemap.it/valdilana/cinema/giletti-valdilana",
-   "cinemap": "https://www.cinemap.it/valdilana/cinema/giletti-valdilana",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c005",
-   "nome": "Cinema Mazzini",
-   "citta": "Biella",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/mazzini_176/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "21:00"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:45",
-      "18:45",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:45",
-       "21:15"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema Odeon",
-   "citta": "Biella",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
    "fonte": "https://movieplayer.it/cinema/odeon_1645/",
+   "mymovies": "https://www.mymovies.it/cinema/biella/6481/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
@@ -412,7 +112,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00",
        "21:00"
       ]
@@ -421,100 +121,120 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/biella/6481/"
+   ],
+   "altri_nomi": [
+    "Cinema Odeon"
+   ]
   },
   {
-   "id": "c007",
-   "nome": "Cinema Verdi d'essai",
+   "id": "c003",
+   "nome": "Cinema Verdi",
    "citta": "Candelo",
-   "indirizzo": "",
+   "indirizzo": "Via Senatore Marco Pozzo, 2 - Candelo (Biella)",
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/verdi-d-essai_178/",
+   "mymovies": "https://www.mymovies.it/cinema/biella/candelo/5207/",
    "film": [
     {
+     "titolo": "Bellissima",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Luchino Visconti",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "scheda": "https://it.wikipedia.org/wiki/Bellissima",
+     "interpreti": "Anna Magnani, Walter Chiari e Tina Apicella",
+     "paese": "Italia",
+     "durata": 116,
+     "anno": 1951
+    },
+    {
      "titolo": "I Swear",
-     "orari": [
-      "10:30",
-      "19:00"
-     ],
+     "orari": [],
+     "giorni": {
+      "2026-12-23": [
+       "21:00"
+      ]
+     },
      "versione": "",
      "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "10:30",
-       "19:00"
-      ]
-     },
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "paese": "Regno Unito"
     },
     {
-     "titolo": "Il corsetto",
-     "orari": [
-      "17:15"
-     ],
-     "versione": "",
-     "genere": "Animazione, Drammatico, Ragazzi",
-     "regia": "Louis Clichy",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:15"
-      ]
-     },
-     "paese": "Francia, Belgio"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "10:30",
-      "15:30",
-      "18:15",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "10:30",
-       "15:30",
-       "18:15",
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
        "21:00"
       ]
      },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:15",
-      "21:15"
-     ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    }
+   ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/candelo/cinema/verdi-candelo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/biella/candelo/5207/"
+   ],
+   "altri_nomi": [
+    "Cinema Verdi d'essai"
+   ]
+  },
+  {
+   "id": "c004",
+   "nome": "Cinema Teatro Giletti",
+   "citta": "Valdilana",
+   "indirizzo": "Piazza XXV Aprile, Fraz. Ponzone, Valdilana",
+   "tipo": "Sala di comunità",
+   "sito": "https://www.liveticket.it/cinemagiletti",
+   "fonte": "https://www.cinemap.it/valdilana/cinema/giletti-valdilana",
+   "cinemap": "https://www.cinemap.it/valdilana/cinema/giletti-valdilana",
+   "film": [
+    {
+     "titolo": "Il rumore delle cose nuove",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "15:15",
-       "21:15"
+      "2026-12-26": [
+       "21:05"
+      ],
+      "2026-12-27": [
+       "16:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Paolo Genovese",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=716997",
+     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove",
+     "interpreti": "Emanuela Fanelli e Claudia Pandolfi",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 113
     }
    ],
    "auto": true

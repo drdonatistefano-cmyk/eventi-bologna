@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,50 +9,53 @@
    "indirizzo": "Via Cigno, 259 - Badia Polesine (Rovigo)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/rovigo/badiapolesine/5284/",
+   "fonte": "https://movieplayer.it/cinema/multisala-politeama_1293/",
    "mymovies": "https://www.mymovies.it/cinema/rovigo/badiapolesine/5284/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:00",
-      "18:00",
-      "20:45"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "20:45"
+      "2026-12-21": [
+       "20:30"
+      ],
+      "2026-12-22": [
+       "20:30"
+      ],
+      "2026-12-23": [
+       "20:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.multisalapoliteama.it/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:15",
-      "20:45"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:15",
-       "20:45"
+      "2026-12-21": [
+       "20:30"
+      ],
+      "2026-12-23": [
+       "20:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.multisalapoliteama.it/",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -60,26 +63,30 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "17:45"
+      "2026-12-22": [
+       "20:45"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multisalapoliteama.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/badia-polesine/cinema/politeama-badia-polesine"
+   "cinemap": "https://www.cinemap.it/badia-polesine/cinema/politeama-badia-polesine",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/rovigo/badiapolesine/5284/"
+   ],
+   "altri_nomi": [
+    "Cinema Multisala Politeama"
+   ]
   },
   {
    "id": "c002",
@@ -88,38 +95,19 @@
    "indirizzo": "Vicolo Duomo, 5 - Rovigo",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/rovigo/5426/",
+   "fonte": "https://movieplayer.it/cinema/teatro-al-duomo_1296/",
    "mymovies": "https://www.mymovies.it/cinema/rovigo/5426/",
    "film": [
     {
-     "titolo": "I Swear",
-     "orari": [
-      "16:30",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://ticket.cinebot.it/duomo/titolo/873_i-swear-pi-forte-di",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
      "titolo": "Fjord",
      "orari": [
-      "18:30"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "20:30"
+      ],
+      "2026-12-23": [
        "18:30"
       ]
      },
@@ -128,14 +116,135 @@
      "regia": "Cristian Mungiu",
      "biglietti": "https://ticket.cinebot.it/duomo/titolo/872_fjord",
      "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
+     "paese": "Norvegia",
      "durata": 146,
      "anno": 2026,
-     "paese": "Norvegia",
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ],
+      "2026-12-22": [
+       "18:30"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "21:00"
+      ],
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "19:00"
+      ],
+      "2026-12-27": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://ticket.cinebot.it/duomo/titolo/873_i-swear-pi-forte-di",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
+     "durata": 120,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
+     "titolo": "Il Clan del Destino",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://ticket.cinebot.it/duomo/evento/2888_il-clan-del-destino"
+    },
+    {
+     "titolo": "La Gabbianella e il Gatto",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Enzo D'Alò",
+     "biglietti": "https://ticket.cinebot.it/duomo/evento/2967_la-gabbianella-e-il",
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+     "paese": "Italia",
+     "durata": 76,
+     "anno": 1998,
+     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "18:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://ticket.cinebot.it/duomo/titolo/877_nella-gioia-e-nel-do",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "18:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://ticket.cinebot.it/duomo/titolo/876_wild-horse-nine",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/rovigo/cinema/duomo-rovigo"
+   "cinemap": "https://www.cinemap.it/rovigo/cinema/duomo-rovigo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/rovigo/5426/"
+   ],
+   "altri_nomi": [
+    "Cinema teatro al duomo"
+   ]
   },
   {
    "id": "c003",
@@ -160,7 +269,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:40",
        "17:00",
        "18:00",
@@ -169,6 +278,53 @@
        "20:30",
        "21:30",
        "22:00"
+      ],
+      "2026-12-22": [
+       "14:40",
+       "17:00",
+       "18:00",
+       "19:00",
+       "19:30",
+       "20:30",
+       "21:30",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "14:40",
+       "17:00",
+       "18:00",
+       "19:00",
+       "19:30",
+       "20:30",
+       "21:30",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "14:35",
+       "17:00",
+       "18:00",
+       "19:25",
+       "19:35",
+       "20:30",
+       "21:30",
+       "22:00"
+      ],
+      "2026-12-25": [
+       "14:35",
+       "18:00",
+       "21:20",
+       "23:45"
+      ],
+      "2026-12-26": [
+       "14:35",
+       "18:00",
+       "21:20",
+       "23:45"
+      ],
+      "2026-12-27": [
+       "14:35",
+       "18:00",
+       "21:20"
       ]
      },
      "versione": "Versione originale (solo ore 19:00)",
@@ -182,8 +338,44 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "10:40",
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "10:40",
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:30",
       "16:00",
       "17:30",
       "18:15",
@@ -192,16 +384,61 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "14:30",
        "16:00",
        "17:30",
        "18:15",
        "19:00",
        "20:40",
        "21:15"
+      ],
+      "2026-12-22": [
+       "14:30",
+       "16:00",
+       "17:30",
+       "18:15",
+       "19:00",
+       "20:40",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "14:30",
+       "16:00",
+       "17:30",
+       "18:15",
+       "19:00",
+       "20:40",
+       "21:15"
+      ],
+      "2026-12-24": [
+       "14:30",
+       "15:45",
+       "17:30",
+       "18:20",
+       "18:50",
+       "20:40",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "14:30",
+       "17:30",
+       "20:40"
+      ],
+      "2026-12-26": [
+       "11:10",
+       "14:30",
+       "17:30",
+       "20:40"
+      ],
+      "2026-12-27": [
+       "11:10",
+       "14:30",
+       "17:30",
+       "20:40"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 18:15)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
@@ -212,15 +449,52 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "14:30"
+      ],
+      "2026-12-22": [
+       "14:30"
+      ],
+      "2026-12-23": [
+       "14:30"
+      ],
+      "2026-12-24": [
+       "14:30",
+       "16:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "16:10",
       "22:15"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:10",
+      "2026-12-21": [
        "22:15"
+      ],
+      "2026-12-22": [
+       "22:15"
+      ],
+      "2026-12-23": [
+       "22:15"
+      ],
+      "2026-12-24": [
+       "16:10"
       ]
      },
      "versione": "",
@@ -234,6 +508,71 @@
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "14:20",
+       "17:00",
+       "19:40",
+       "22:20"
+      ],
+      "2026-12-26": [
+       "00:40",
+       "14:20",
+       "17:00",
+       "19:40",
+       "22:20"
+      ],
+      "2026-12-27": [
+       "00:40",
+       "14:20",
+       "17:00",
+       "19:40",
+       "22:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "14:30",
+      "17:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "14:30",
+       "17:15"
+      ],
+      "2026-12-22": [
+       "14:30",
+       "17:15"
+      ],
+      "2026-12-23": [
+       "14:30",
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:35",
@@ -241,10 +580,40 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:35",
        "19:25",
        "22:20"
+      ],
+      "2026-12-22": [
+       "16:35",
+       "19:25",
+       "22:20"
+      ],
+      "2026-12-23": [
+       "16:35",
+       "19:25",
+       "22:20"
+      ],
+      "2026-12-24": [
+       "15:10",
+       "18:10",
+       "21:10"
+      ],
+      "2026-12-25": [
+       "16:55",
+       "19:45",
+       "22:35"
+      ],
+      "2026-12-26": [
+       "16:55",
+       "19:45",
+       "22:35"
+      ],
+      "2026-12-27": [
+       "16:55",
+       "19:45",
+       "22:35"
       ]
      },
      "versione": "",
@@ -257,24 +626,35 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "22:45"
-     ],
+     "titolo": "Salute!",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "22:45"
+      "2026-12-25": [
+       "15:15",
+       "17:35",
+       "20:00",
+       "22:25"
+      ],
+      "2026-12-26": [
+       "15:15",
+       "17:35",
+       "20:00",
+       "22:25"
+      ],
+      "2026-12-27": [
+       "15:15",
+       "17:35",
+       "20:00",
+       "22:25"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
+     "genere": "",
+     "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
-     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -282,8 +662,17 @@
       "15:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:40"
+      ],
+      "2026-12-22": [
+       "15:40"
+      ],
+      "2026-12-23": [
+       "15:40"
+      ],
+      "2026-12-24": [
+       "15:35"
       ]
      },
      "versione": "",
@@ -302,8 +691,23 @@
       "16:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:40"
+      ],
+      "2026-12-22": [
+       "16:40"
+      ],
+      "2026-12-23": [
+       "16:40"
+      ],
+      "2026-12-25": [
+       "14:20"
+      ],
+      "2026-12-26": [
+       "14:20"
+      ],
+      "2026-12-27": [
+       "14:20"
       ]
      },
      "versione": "",
@@ -315,6 +719,32 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "orari": [
+      "22:45"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "22:45"
+      ],
+      "2026-12-22": [
+       "22:45"
+      ],
+      "2026-12-23": [
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
+     "durata": 105,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
@@ -332,37 +762,33 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:30",
-      "15:30",
-      "16:30",
-      "16:40",
-      "17:40",
-      "18:20",
-      "18:40",
-      "19:20",
+      "17:00",
+      "17:45",
+      "18:00",
+      "19:00",
       "20:00",
+      "20:15",
       "21:00",
-      "21:10"
+      "21:15",
+      "21:50"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 17:45)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:30",
-       "15:30",
-       "16:30",
-       "16:40",
-       "17:40",
-       "18:20",
-       "18:40",
-       "19:20",
+      "2026-12-21": [
+       "17:00",
+       "17:45",
+       "18:00",
+       "19:00",
        "20:00",
+       "20:15",
        "21:00",
-       "21:10"
+       "21:15",
+       "21:50"
       ]
      },
      "paese": "USA",
@@ -371,62 +797,35 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:40",
-      "15:30",
-      "17:00",
-      "17:45",
-      "18:20",
-      "20:50",
-      "21:10"
+      "19:00",
+      "19:30",
+      "21:00",
+      "21:50"
      ],
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:40",
-       "15:30",
-       "17:00",
-       "17:45",
-       "18:20",
-       "20:50",
-       "21:10"
+      "2026-12-21": [
+       "19:00",
+       "19:30",
+       "21:00",
+       "21:50"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "14:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:15"
-      ]
-     },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "15:30",
-      "17:45",
-      "18:05",
-      "20:30",
-      "20:40"
+      "17:20",
+      "19:00",
+      "20:10",
+      "21:35"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -435,34 +834,13 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "15:30",
-       "17:45",
-       "18:05",
-       "20:30",
-       "20:40"
+      "2026-12-21": [
+       "17:20",
+       "19:00",
+       "20:10",
+       "21:35"
       ]
      },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:40"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
     }
    ],
@@ -472,7 +850,7 @@
    "id": "c005",
    "nome": "Cinema Notorious Cinemas Rovigo",
    "citta": "Rovigo",
-   "indirizzo": "",
+   "indirizzo": "Viale Porta Po 209, Rovigo",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/notorious-cinemas-rovigo_2990/",
@@ -480,8 +858,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "00:05",
-      "11:00",
       "14:40",
       "17:00",
       "18:00",
@@ -498,9 +874,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "00:05",
-       "11:00",
+      "2026-12-21": [
        "14:40",
        "17:00",
        "18:00",
@@ -517,7 +891,6 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "11:15",
       "14:30",
       "16:00",
       "17:30",
@@ -533,8 +906,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "11:15",
+      "2026-12-21": [
        "14:30",
        "16:00",
        "17:30",
@@ -550,7 +922,6 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "11:00",
       "14:30"
      ],
      "versione": "",
@@ -560,8 +931,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "11:00",
+      "2026-12-21": [
        "14:30"
       ]
      },
@@ -571,7 +941,6 @@
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "16:10",
       "22:15"
      ],
      "versione": "",
@@ -581,8 +950,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "16:10",
+      "2026-12-21": [
        "22:15"
       ]
      },
@@ -592,7 +960,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:30"
+      "14:30",
+      "17:15"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -601,8 +970,9 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
-       "14:30"
+      "2026-12-21": [
+       "14:30",
+       "17:15"
       ]
      },
      "paese": "Italia",
@@ -622,7 +992,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:35",
        "19:25",
        "22:20"
@@ -642,7 +1012,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:40"
       ]
      },
@@ -661,7 +1031,7 @@
      "durata": 107,
      "anno": 2027,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:40"
       ]
      },
@@ -680,97 +1050,12 @@
      "durata": 105,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "22:45"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema teatro al duomo",
-   "citta": "Rovigo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/teatro-al-duomo_1296/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Multisala Politeama",
-   "citta": "Badia Polesine",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-politeama_1293/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "18:00",
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "20:45"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:15",
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:15",
-       "20:45"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:45"
-      ]
-     },
-     "paese": "Italia"
     }
    ],
    "auto": true

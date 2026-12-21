@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,21 +9,38 @@
    "indirizzo": "Viale Umberto I, 18 - Sassari",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/sassari/5165/",
+   "fonte": "https://movieplayer.it/cinema/moderno_1332/",
    "mymovies": "https://www.mymovies.it/cinema/sassari/5165/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
-      "16:00",
+      "15:30",
+      "18:10",
       "18:20",
-      "18:50",
-      "21:40",
-      "22:15"
+      "20:15",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:00",
+       "15:30",
+       "18:10",
+       "18:20",
+       "20:15",
+       "21:20"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "16:00",
+       "18:20",
+       "18:50",
+       "21:40",
+       "22:15"
+      ],
+      "2026-12-23": [
+       "10:30",
        "15:00",
        "16:00",
        "18:20",
@@ -34,23 +51,34 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://cityplex.sassarimoderno.cityplexmoderno.it/film/98146",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:00",
-      "18:45",
-      "21:45"
+      "15:45",
+      "18:30",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:45",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:45",
+       "21:45"
+      ],
+      "2026-12-23": [
+       "10:30",
        "16:00",
        "18:45",
        "21:45"
@@ -60,21 +88,57 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://cityplex.sassarimoderno.cityplexmoderno.it/film/90359",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
+     "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:05",
-      "19:40",
-      "21:30"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:30"
+      ],
+      "2026-12-22": [
+       "15:00"
+      ],
+      "2026-12-23": [
+       "10:30",
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://cityplex.sassarimoderno.cityplexmoderno.it/film/114877",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:40",
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:40",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "17:05",
+       "19:40",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "10:30",
        "17:05",
        "19:40",
        "21:30"
@@ -85,33 +149,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://cityplex.sassarimoderno.cityplexmoderno.it/film/118870",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://cityplex.sassarimoderno.cityplexmoderno.it/film/114877",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/sassari/cinema/moderno-sassari"
+   "cinemap": "https://www.cinemap.it/sassari/cinema/moderno-sassari",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/sassari/5165/"
+   ],
+   "altri_nomi": [
+    "Cinema Moderno"
+   ]
   },
   {
    "id": "c002",
@@ -120,7 +170,7 @@
    "indirizzo": "Via Giosuè Carducci 1, Alghero",
    "tipo": "Sala di comunità",
    "sito": "https://www.liveticket.it/cinemamiramarealghero",
-   "fonte": "https://www.cinemap.it/alghero/cinema/miramare-alghero",
+   "fonte": "https://movieplayer.it/cinema/miramare_1720/",
    "cinemap": "https://www.cinemap.it/alghero/cinema/miramare-alghero",
    "film": [
     {
@@ -130,23 +180,34 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
        "17:30",
        "20:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:30)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721759",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721760",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/alghero/cinema/miramare-alghero"
+   ]
   },
   {
    "id": "c003",
@@ -160,12 +221,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
        "17:30",
        "21:00"
       ]
@@ -182,12 +240,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:00",
-      "20:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
        "17:00",
        "20:00"
       ]
@@ -218,19 +273,23 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:20",
-      "21:30"
+      "20:15"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:20",
-       "21:30"
+      "2026-12-21": [
+       "20:15"
+      ],
+      "2026-12-22": [
+       "20:15"
+      ],
+      "2026-12-23": [
+       "20:15"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://cinetempio.cinetempio.it/film/158111",
+     "biglietti": "https://cinetempio.18tickets.it/film/158111",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
@@ -240,11 +299,17 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:00"
+      "2026-12-21": [
+       "18:00"
+      ],
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -287,146 +352,6 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c006",
-   "nome": "Cinema Moderno",
-   "citta": "Sassari",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/moderno_1332/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "10:30",
-      "15:00",
-      "16:00",
-      "18:20",
-      "18:50",
-      "21:40",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "10:30",
-       "15:00",
-       "16:00",
-       "18:20",
-       "18:50",
-       "21:40",
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00",
-      "18:45",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:45",
-       "21:45"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:05",
-      "19:40",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:05",
-       "19:40",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Miramare",
-   "citta": "Alghero",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/miramare_1720/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }

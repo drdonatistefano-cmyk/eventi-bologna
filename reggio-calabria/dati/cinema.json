@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
    "nome": "La Nuova Pergola",
-   "citta": "",
-   "indirizzo": "Via Reggio Campi - Piazza della Rotonda - Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "indirizzo": "Via Reggio Campi - Piazza della Rotonda, Reggio Calabria",
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/reggiocalabria/5835/",
@@ -41,8 +41,8 @@
   {
    "id": "c002",
    "nome": "Multisala Lumiere",
-   "citta": "",
-   "indirizzo": "Viale La Boccetta Angolo Via Ciccarello - Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "indirizzo": "Viale La Boccetta Angolo Via Ciccarello, Reggio Calabria",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/reggiocalabria/20324/",
@@ -85,7 +85,8 @@
        "16:25"
       ]
      },
-     "paese": "Francia"
+     "paese": "Francia",
+     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     },
     {
      "titolo": "Succederà questa notte",
@@ -353,8 +354,8 @@
   {
    "id": "c003",
    "nome": "Odeon",
-   "citta": "",
-   "indirizzo": "VIA F. Cananzi (ex Via 3 Settembre) n° 30 - Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "indirizzo": "VIA F. Cananzi (ex Via 3 Settembre) n° 30, Reggio Calabria",
    "tipo": "D'essai",
    "sito": "",
    "fonte": "https://www.mymovies.it/cinema/reggiocalabria/5836/",
@@ -441,7 +442,7 @@
    "indirizzo": "Via Trieste,21 - Locri (Reggio Calabria)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/reggiocalabria/locri/6509/",
+   "fonte": "https://movieplayer.it/cinema/vittoria_2045/",
    "mymovies": "https://www.mymovies.it/cinema/reggiocalabria/locri/6509/",
    "film": [
     {
@@ -452,20 +453,33 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00",
        "18:00",
        "21:00"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "16:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1233_avengers-doomsday",
-     "interpreti": "Chris Hemsworth",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/evento/12072_avengers-doomsday",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -475,24 +489,44 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "19:30",
        "22:00"
+      ],
+      "2026-12-22": [
+       "17:00",
+       "19:30",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "19:30",
+       "22:00"
+      ],
+      "2026-12-24": [
+       "17:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1275_dune-parte-tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/locri/cinema/vittoria-locri"
+   "cinemap": "https://www.cinemap.it/locri/cinema/vittoria-locri",
+   "fonti_altre": [
+    "https://movieplayer.it/cinema/vittoria-sala-rossa_2916/",
+    "https://www.mymovies.it/cinema/reggiocalabria/locri/6509/"
+   ],
+   "altri_nomi": [
+    "Cinema Vittoria"
+   ]
   },
   {
    "id": "c006",
@@ -573,7 +607,7 @@
    "indirizzo": "Viale La Boccetta ang. Ciccarello 13, Reggio Calabria",
    "tipo": "Multisala",
    "sito": "https://www.cinemamultisalalumiere.it/now-playing/",
-   "fonte": "https://www.cinemap.it/reggio-calabria/cinema/multisala-lumiere-reggio-calabria",
+   "fonte": "https://movieplayer.it/cinema/multisala-lumiere_1134/",
    "cinemap": "https://www.cinemap.it/reggio-calabria/cinema/multisala-lumiere-reggio-calabria",
    "film": [
     {
@@ -587,7 +621,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:30",
        "15:45",
        "18:40",
@@ -600,10 +634,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -614,7 +648,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "19:00",
        "22:00"
@@ -624,7 +658,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -636,19 +670,39 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "22:15"
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Thriller",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
      "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "durata": 95,
+     "anno": 2025
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -656,7 +710,7 @@
       "18:55"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:55"
       ]
      },
@@ -664,10 +718,29 @@
      "genere": "Commedia",
      "regia": "Antonia Liskova",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo",
-     "durata": 97,
      "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi, Fabio Volo e Luigi Cortese",
+     "paese": "Italia",
+     "durata": 97
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "16:15"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "anno": 2025,
+     "paese": "Corea del sud",
+     "durata": 103,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
     },
     {
      "titolo": "La notte delle fragole",
@@ -677,7 +750,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:05",
        "19:45",
        "21:30"
@@ -687,11 +760,29 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Mary Anning - Cacciatrice di fossili",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Marcel Barelli",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "paese": "Svizzera",
+     "durata": 72,
+     "anno": 2025
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -701,7 +792,7 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:15",
        "19:30",
        "21:45"
@@ -711,10 +802,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
@@ -722,7 +813,7 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "20:30"
       ]
      },
@@ -735,66 +826,15 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Mary Anning - Cacciatrice di fossili",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Marcel Barelli",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "durata": 72,
-     "anno": 2025,
-     "paese": "Svizzera"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/reggio-calabria/cinema/multisala-lumiere-reggio-calabria"
+   ],
+   "altri_nomi": [
+    "Cinema Multisala Lumiere"
+   ]
   },
   {
    "id": "c008",
@@ -803,7 +843,7 @@
    "indirizzo": "Via Reggio Campi (P.zza Rotonda), Reggio Calabria",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemamultisalalumiere.it/now-playing/",
-   "fonte": "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria",
+   "fonte": "https://movieplayer.it/cinema/nuova-pergola_1135/",
    "cinemap": "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria",
    "film": [
     {
@@ -814,7 +854,7 @@
       "22:05"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:45",
        "18:55",
        "22:05"
@@ -822,16 +862,22 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria"
+   ],
+   "altri_nomi": [
+    "Cinema Nuova Pergola"
+   ]
   },
   {
    "id": "c009",
@@ -857,249 +903,10 @@
    "auto": true
   },
   {
-   "id": "c011",
-   "nome": "Cinema Multisala Lumiere",
-   "citta": "Reggio di Calabria",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-lumiere_1134/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:45",
-      "15:30",
-      "18:40",
-      "19:00",
-      "21:45",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "14:45",
-       "15:30",
-       "18:40",
-       "19:00",
-       "21:45",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "22:15"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il mio nemico immaginario",
-     "orari": [
-      "18:55"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi, Fabio Volo e Luigi Cortese",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:55"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-20": [
-       "18:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:05",
-      "19:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:05",
-       "19:45",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:15",
-      "19:30",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:40",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:40",
-       "20:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c012",
-   "nome": "Cinema Nuova Pergola",
-   "citta": "Reggio di Calabria",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/nuova-pergola_1135/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:45",
-      "18:55",
-      "22:05"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "18:55",
-       "22:05"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c013",
    "nome": "Cinema Politeama",
    "citta": "Gioia Tauro",
-   "indirizzo": "",
+   "indirizzo": "Via Piria 5, Gioia Tauro",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/politeama_1131/",
@@ -1116,7 +923,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "19:00"
       ]
      },
@@ -1135,75 +942,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:00"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c014",
-   "nome": "Cinema Vittoria",
-   "citta": "Locri",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/vittoria_2045/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema Vittoria sala Rossa",
-   "citta": "Locri",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/vittoria-sala-rossa_2916/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "19:30",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "19:30",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true

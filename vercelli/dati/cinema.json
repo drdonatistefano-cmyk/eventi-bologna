@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -15,16 +15,40 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
+      "18:00",
       "21:00",
+      "21:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "18:00",
+       "21:00",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "18:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "18:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "17:30",
+       "18:00",
        "21:00",
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:15)",
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
@@ -37,12 +61,34 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:40",
+      "17:15",
+      "18:20",
+      "20:30",
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
-       "20:40",
+      "2026-12-21": [
+       "17:15",
+       "18:20",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-22": [
+       "17:15",
+       "18:20",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "18:20",
+       "20:30",
+       "21:45"
+      ],
+      "2026-12-24": [
+       "17:15",
+       "18:20",
+       "20:30",
        "21:45"
       ]
      },
@@ -59,10 +105,24 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "17:10",
       "19:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-22": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-23": [
+       "17:10",
+       "19:40"
+      ],
+      "2026-12-24": [
+       "17:10",
        "19:40"
       ]
      },
@@ -79,10 +139,22 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "21:15"
+      "17:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:45"
+      ],
+      "2026-12-22": [
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "17:45",
+       "21:15"
+      ],
+      "2026-12-24": [
+       "17:45",
        "21:15"
       ]
      },
@@ -102,7 +174,16 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "22:15"
+      ],
+      "2026-12-22": [
+       "22:15"
+      ],
+      "2026-12-23": [
+       "22:15"
+      ],
+      "2026-12-24": [
        "22:15"
       ]
      },
@@ -115,53 +196,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:30",
-      "18:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "15:30",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -174,68 +208,13 @@
    "indirizzo": "Via Alberto Giordano, 32 - Borgosesia (Vercelli)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/",
+   "fonte": "https://movieplayer.it/cinema/lux_1566/",
    "mymovies": "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "giorni": {
-      "2026-12-12": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nightmare Before Christmas",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Horror, Musicale, Ragazzi",
-     "regia": "Henry Selick",
-     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara",
-     "durata": 76,
-     "anno": 1993,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
+   "film": [],
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/"
+   ]
   },
   {
    "id": "c003",
@@ -250,12 +229,13 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "18:00",
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-22": [
        "21:00"
       ]
      },
@@ -286,13 +266,23 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
       "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:00",
+      "2026-12-21": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
        "18:00",
        "21:00"
       ]
@@ -309,13 +299,23 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:30",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:30",
+      "2026-12-21": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-24": [
        "18:30",
        "21:30"
       ]
@@ -357,7 +357,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:00",
        "18:00",
        "21:00"
@@ -379,7 +379,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:30",
        "18:30",
        "21:30"
@@ -395,7 +395,7 @@
    "id": "c006",
    "nome": "Cinema Movie Planet Borgo Vercelli",
    "citta": "Borgo Vercelli",
-   "indirizzo": "",
+   "indirizzo": "Strada Statale 11, Regione mondine, Borgo Vercelli",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/movie-planet-borgo-vercelli_2896/",
@@ -417,7 +417,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:20",
        "14:40",
        "17:45",
@@ -446,7 +446,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:20",
        "15:15",
        "17:30",
@@ -472,7 +472,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "14:35",
        "17:10",
        "19:40"
@@ -494,7 +494,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:45",
        "21:15"
       ]
@@ -514,7 +514,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "22:15"
       ]
      },
@@ -533,62 +533,12 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "15:10"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Lux",
-   "citta": "Borgosesia",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/lux_1566/",
-   "film": [
-    {
-     "titolo": "Nightmare Before Christmas",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Horror, Musicale, Ragazzi",
-     "regia": "Henry Selick",
-     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara",
-     "durata": 76,
-     "anno": 1993,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "paese": "USA"
     }
    ],
    "auto": true

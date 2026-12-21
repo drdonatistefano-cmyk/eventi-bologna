@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -215,65 +215,115 @@
    "auto": true
   },
   {
-   "id": "c002",
-   "nome": "Lux",
-   "citta": "Millesimo",
-   "indirizzo": "Via Fiume, 56 - Millesimo (Savona)",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/savona/millesimo/22467/",
-   "mymovies": "https://www.mymovies.it/cinema/savona/millesimo/22467/",
-   "film": [
-    {
-     "titolo": "Scrooge e gli Spiriti del Natale",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "giorni": {
-      "2026-12-12": [
-       "21:00"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c003",
    "nome": "Cinema Teatro Guido Moretti",
    "citta": "Pietra Ligure",
    "indirizzo": "Via IV Novembre/Piazza Castello - Pietra Ligure (Savona)",
    "tipo": "D'essai",
    "sito": "https://www.teatromorettipietra.it/",
-   "fonte": "https://www.mymovies.it/cinema/savona/pietraligure/20578/",
+   "fonte": "https://movieplayer.it/cinema/cinema-teatro-comunale_1964/",
    "mymovies": "https://www.mymovies.it/cinema/savona/pietraligure/20578/",
    "film": [
     {
-     "titolo": "(In English with Italian Subtitles) Aven",
+     "titolo": "Avengers: Doomsday",
      "orari": [
       "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "20:30"
+      ],
+      "2026-12-23": [
+       "20:30"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
+       "17:30"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "18:30"
+      ],
+      "2026-12-27": [
+       "15:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Mustang",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-21": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Kasia Smutniak",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 105
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:00"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "21:15"
+      ]
+     },
+     "versione": "",
      "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236"
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/pietra-ligure/cinema/moretti-pietra-ligure"
+   "cinemap": "https://www.cinemap.it/pietra-ligure/cinema/moretti-pietra-ligure",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/savona/pietraligure/20578/"
+   ]
   },
   {
    "id": "c004",
@@ -282,143 +332,200 @@
    "indirizzo": "Via Giuseppe Brignoni, 1 - Savona",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/savona/6565/",
+   "fonte": "https://movieplayer.it/cinema/diana-multisala_1344/",
    "mymovies": "https://www.mymovies.it/cinema/savona/6565/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:45",
-      "17:00",
-      "17:15",
-      "20:30",
-      "21:00"
+      "19:45",
+      "20:00",
+      "20:20"
      ],
      "giorni": {
-      "2026-12-20": [
-       "16:45",
-       "17:00",
-       "17:15",
+      "2026-12-21": [
+       "19:45",
+       "20:00",
+       "20:20"
+      ],
+      "2026-12-22": [
+       "17:45",
+       "18:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "17:45",
+       "18:00",
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:45",
+       "18:00",
        "20:30",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://reposi.multisaladiana.com/film/109998",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://reposi.18tickets.it/film/109998",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:00",
-      "21:00"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "17:00",
+      "2026-12-21": [
+       "20:00"
+      ],
+      "2026-12-22": [
+       "17:45",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "17:45",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:45",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://reposi.multisaladiana.com/film/110030",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "biglietti": "https://reposi.18tickets.it/film/110030",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:30"
-     ],
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "18:00"
+      ],
+      "2026-12-24": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://reposi.18tickets.it/film/103859",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA",
+     "durata": 103
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "21:30"
+      ],
+      "2026-12-23": [
+       "21:30"
+      ],
+      "2026-12-24": [
        "21:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://reposi.multisaladiana.com/film/103860",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "biglietti": "https://reposi.18tickets.it/film/103860",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:00",
-      "21:00"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "17:00",
+      "2026-12-21": [
+       "20:00"
+      ],
+      "2026-12-22": [
+       "17:50",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "17:50",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:50",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://reposi.multisaladiana.com/film/110063",
+     "biglietti": "https://reposi.18tickets.it/film/110063",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-22": [
+       "21:30"
+      ],
+      "2026-12-23": [
+       "21:30"
+      ],
+      "2026-12-24": [
        "21:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://reposi.multisaladiana.com/film/105675",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "biglietti": "https://reposi.18tickets.it/film/105675",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://reposi.multisaladiana.com/film/103859",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/savona/cinema/diana-savona"
+   "cinemap": "https://www.cinemap.it/savona/cinema/diana-savona",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/savona/6565/"
+   ],
+   "altri_nomi": [
+    "Cinema Diana Multisala"
+   ]
   },
   {
    "id": "c005",
@@ -427,33 +534,57 @@
    "indirizzo": "Piazza Pippo Rebagliati, 6a - Savona",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/savona/4885/",
+   "fonte": "https://movieplayer.it/cinema/nuovofilmstudio_1345/",
    "mymovies": "https://www.mymovies.it/cinema/savona/4885/",
    "film": [
     {
-     "titolo": "Il caso Marie-Claire",
+     "titolo": "Un Talento per il Crimine",
      "orari": [
-      "15:30",
       "18:00",
       "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
+     "regia": "Anton Corbijn",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "durata": 106,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
      "giorni": {
-      "2026-12-12": [
-       "15:30",
+      "2026-12-21": [
        "18:00",
        "21:00"
       ]
      },
-     "paese": "Francia"
+     "paese": "Australia"
+    },
+    {
+     "titolo": "I Swear - È più forte di me",
+     "orari": [
+      "15:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "durata": 120,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
+     "giorni": {
+      "2026-12-21": [
+       "15:30"
+      ]
+     },
+     "paese": "Gran Bretagna"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/savona/4885/"
+   ],
+   "altri_nomi": [
+    "Cinema NuovoFilmstudio"
+   ]
   },
   {
    "id": "c006",
@@ -474,7 +605,19 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:20",
+       "18:30",
+       "20:30",
+       "21:20"
+      ],
+      "2026-12-22": [
+       "17:20",
+       "18:30",
+       "20:30",
+       "21:20"
+      ],
+      "2026-12-23": [
        "17:20",
        "18:30",
        "20:30",
@@ -498,7 +641,15 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "21:15"
+      ],
+      "2026-12-23": [
        "17:30",
        "21:15"
       ]
@@ -520,7 +671,15 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "21:15"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "21:15"
+      ],
+      "2026-12-23": [
        "17:30",
        "21:15"
       ]
@@ -542,7 +701,17 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:20",
+       "19:30",
+       "21:40"
+      ],
+      "2026-12-22": [
+       "17:20",
+       "19:30",
+       "21:40"
+      ],
+      "2026-12-23": [
        "17:20",
        "19:30",
        "21:40"
@@ -572,12 +741,42 @@
    "cinemap": "https://www.cinemap.it/cairo-montenotte/cinema/chebello-cairo-montenotte",
    "film": [
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://cinemacairomontenotte.com/",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "21:00"
+      ],
+      "2026-12-24": [
+       "21:00"
+      ],
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-27": [
        "21:00"
       ]
      },
@@ -591,24 +790,23 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Salute!",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
        "16:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "",
+     "regia": "Riccardo Milani",
      "biglietti": "https://cinemacairomontenotte.com/",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true
@@ -624,46 +822,58 @@
    "cinemap": "https://www.cinemap.it/millesimo/cinema/lux-millesimo",
    "film": [
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Jumanji: Open World",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.cinemaluxmillesimo.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
+     "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaluxmillesimo.it/",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Il canto della foresta",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Vincent Munier",
-     "biglietti": "https://www.cinemaluxmillesimo.it/",
-     "interpreti": "Vincent Munier, Simon Munier e Michel Munier",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Francia"
+     "durata": 136,
+     "anno": 2026
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/savona/millesimo/22467/",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/savona/millesimo/22467/"
+   ],
+   "altri_nomi": [
+    "Lux"
+   ]
   },
   {
    "id": "c009",
@@ -672,179 +882,16 @@
    "indirizzo": "Via Don Paseri 5, Varazze",
    "tipo": "Sala di comunità",
    "sito": "https://www.cineteatrodonbosco.eu/prgmz.asp",
-   "fonte": "https://www.cinemap.it/varazze/cinema/don-bosco-varazze",
+   "fonte": "https://movieplayer.it/cinema/cinema-teatro-don-bosco_2717/",
    "cinemap": "https://www.cinemap.it/varazze/cinema/don-bosco-varazze",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.cineteatrodonbosco.eu/prgmz.asp",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c010",
-   "nome": "Cinema Diana Multisala",
-   "citta": "Savona",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/diana-multisala_1344/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:45",
-      "17:15",
-      "20:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:45",
-       "17:15",
-       "20:30",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "16:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:45",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:00",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c011",
-   "nome": "Cinema NuovoFilmstudio",
-   "citta": "Savona",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/nuovofilmstudio_1345/",
    "film": [],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/varazze/cinema/don-bosco-varazze"
+   ],
+   "altri_nomi": [
+    "Cinema Teatro Don Bosco"
+   ]
   },
   {
    "id": "c012",
@@ -870,7 +917,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:20",
        "18:30",
        "20:30",
@@ -893,7 +940,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "21:15"
       ]
@@ -914,7 +961,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:30",
        "21:15"
       ]
@@ -935,7 +982,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:20",
        "19:30",
        "21:40"
@@ -955,27 +1002,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-leone_1339/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {
@@ -1019,28 +1046,6 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/ondina_1696/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c018",
-   "nome": "Cinema Teatro Guido Moretti",
-   "citta": "Pietra Ligure",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-teatro-comunale_1964/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c019",
-   "nome": "Cinema Teatro Don Bosco",
-   "citta": "Varazze",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-teatro-don-bosco_2717/",
    "film": [],
    "auto": true
   }
