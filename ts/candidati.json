@@ -1,0 +1,127 @@
+{
+ "citta": "Trieste",
+ "quando": "2026-12-21 01:04 UTC",
+ "pagine": [
+  {
+   "nome": "Mediateca La Cappella Underground (Trieste) – incontri",
+   "url": "https://www.lacappellaunderground.org/",
+   "file": "pagine/mediateca-la-cappella-underground-trieste-incontri.txt",
+   "esito": "ok",
+   "caratteri": 1909,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Civico Museo d'Antichità J. J. Winckelmann (Trieste) – mostre",
+   "url": "https://museoantichitawinckelmann.it/",
+   "file": "pagine/civico-museo-d-antichita-j-j-winckelmann-trieste-mostre.txt",
+   "esito": "ok",
+   "caratteri": 3598,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Petrarchesco Piccolomineo (Trieste) – mostre",
+   "url": "https://museopetrarchesco.it/category/eventi/",
+   "file": "pagine/museo-petrarchesco-piccolomineo-trieste-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5618,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ribiški muzej tržaškega primorja / Museo della Pesca del Litorale Triestino (Trieste) – mostre",
+   "url": "https://museodelmaretrieste.it/category/mostre/",
+   "file": "pagine/ribiski-muzej-trzaskega-primorja-museo-della-pesca-del-litor.txt",
+   "esito": "ok",
+   "caratteri": 4166,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Hangar teatri (Trieste) – programma",
+   "url": "https://www.hangarteatri.com/eventi/mese/",
+   "file": "pagine/hangar-teatri-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 2252,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Stazione Ernesto Nathan Rogers (Trieste) – programma",
+   "url": "https://www.stazionerogers.org/attivita/archivio-eventi.html",
+   "file": "pagine/stazione-ernesto-nathan-rogers-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 3775,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Lirico Giuseppe Verdi (Trieste) – programma",
+   "url": "https://www.teatroverdi-trieste.com/it/calendario-spettacoli/",
+   "file": "pagine/teatro-lirico-giuseppe-verdi-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 3455,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Miela Bonawentura (Trieste) – programma",
+   "url": "https://www.miela.it/calendario/",
+   "file": "pagine/teatro-miela-bonawentura-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 1864,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Rojan (Trieste) – programma",
+   "url": "https://www.parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1",
+   "file": "pagine/teatro-rojan-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 2668,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 10,
+  "ricerca": "per nome «['Trieste', 'Duino Aurisina', 'San Dorligo della Valle', 'Muggia', 'Monrupino', 'Sgonico']», provincia TS: 10 gruppi",
+  "abbinamento": "eventi con TicketOne: 12 su 105\neventi con TicketOne dopo i controlli: 12\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 6,
+  "coperte": 6,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "Jack Vettriano",
+    "id": "m002",
+    "url": "https://www.ticketone.it/artist/jack-vettriano/jack-vettriano-trieste-4262832/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 8
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

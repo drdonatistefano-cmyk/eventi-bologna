@@ -1,0 +1,38 @@
+{
+ "citta": "Teramo",
+ "quando": "2026-12-21 02:16 UTC",
+ "pagine": [
+  {
+   "nome": "Museo civico della cultura materiale () – mostre",
+   "url": "https://aevo.com/ardig/",
+   "file": "pagine/museo-civico-della-cultura-materiale-mostre.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Museo delle ceramiche di Castelli () – mostre",
+   "url": "https://www.comune.castelli.te.it/novita/avvisi/novita_201.html",
+   "file": "pagine/museo-delle-ceramiche-di-castelli-mostre.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 0,
+  "ricerca": "per nome «['Teramo']», provincia TE: 0 gruppi"
+ },
+ "songkick": {},
+ "errori": [],
+ "schede_povere": {
+  "scelte": 0,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

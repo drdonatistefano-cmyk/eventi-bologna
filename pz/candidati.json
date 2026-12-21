@@ -1,0 +1,108 @@
+{
+ "citta": "Potenza",
+ "quando": "2026-12-21 02:15 UTC",
+ "pagine": [
+  {
+   "nome": "Cineteatro Don Bosco (Potenza) – eventi dal vivo",
+   "url": "https://www.cineteatrodonbosco.com/concerti-ed-eventi/",
+   "file": "pagine/cineteatro-don-bosco-potenza-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 1330,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca centralizzata CNR dell'Area della ricerca di Potenza (Tito) – incontri",
+   "url": "https://www.biblioteca.pz.cnr.it/index.php/cde-cnr/eventi",
+   "file": "pagine/biblioteca-centralizzata-cnr-dell-area-della-ricerca-di-pote.txt",
+   "esito": "ok",
+   "caratteri": 1457,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo archeologico nazionale del melfese (Melfi) – mostre",
+   "url": "https://melfivenosa.cultura.gov.it/eventi/",
+   "file": "pagine/museo-archeologico-nazionale-del-melfese-melfi-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://melfivenosa.cultura.gov.it/eventi/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Casa delle Muse di Sinisgalli - Fondazione Leonardo Sinisgalli (Montemurro) – mostre",
+   "url": "https://www.fondazionesinisgalli.eu",
+   "file": "pagine/casa-delle-muse-di-sinisgalli-fondazione-leonardo-sinisgalli.txt",
+   "esito": "ok",
+   "caratteri": 7488,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 4,
+  "ricerca": "per nome «['Potenza', 'Moliterno', 'Melfi', 'San Severino Lucano', 'Tito', 'Latronico']», provincia PZ: 4 gruppi",
+  "abbinamento": "eventi con TicketOne: 3 su 17\neventi con TicketOne dopo i controlli: 3\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 3,
+  "coperte": 2,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-28",
+   "fino": "2027-01-28",
+   "ora": "21:00",
+   "titolo": "Rassegna Suoni e Sogni 2026",
+   "luogo": "Cecilia per la Musica",
+   "comune": "Tito",
+   "url": "https://www.ticketone.it/event/rassegna-suoni-e-sogni-2026-cecilia-per-la-musica-22494725/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-28",
+    "fino": "2027-01-28",
+    "ora": "21:00",
+    "artista": "Rassegna Suoni e Sogni 2026",
+    "luogo": "Cecilia per la Musica",
+    "citta": "Tito",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/rassegna-suoni-e-sogni-2026-4303923/",
+    "biglietti": "https://www.ticketone.it/event/rassegna-suoni-e-sogni-2026-cecilia-per-la-musica-22494725/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "citta": "Asti",
+ "quando": "2026-12-21 01:54 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca del Seminario Vescovile di Asti (Asti) – incontri",
+   "url": "https://biblioteca.sicdat.it/eventi",
+   "file": "pagine/biblioteca-del-seminario-vescovile-di-asti-asti-incontri.txt",
+   "esito": "ok",
+   "caratteri": 4589,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Istituto per la Storia della Resistenza (Asti) – incontri",
+   "url": "https://www.sangiuseppemarello.it/",
+   "file": "pagine/istituto-per-la-storia-della-resistenza-asti-incontri.txt",
+   "esito": "ok",
+   "caratteri": 4973,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Diocesano San Giovanni (Asti) – eventi dal vivo",
+   "url": "https://museo.sicdat.it/eventi",
+   "file": "pagine/museo-diocesano-san-giovanni-asti-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 1337,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Torre Troyana (Asti) – mostre",
+   "url": "https://www.comune.asti.it/vivere-comune/eventi",
+   "file": "pagine/torre-troyana-asti-mostre.txt",
+   "esito": "ok",
+   "caratteri": 3652,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Vittorio Alfieri (Asti) – programma",
+   "url": "https://www.teatroalfieriasti.it/events/",
+   "file": "pagine/teatro-vittorio-alfieri-asti-programma.txt",
+   "esito": "ok",
+   "caratteri": 6090,
+   "cambiata": true,
+   "eventi_strutturati": 10
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 20,
+  "ricerca": "per nome «['Asti', 'Castelnuovo Don Bosco', 'Nizza Monferrato', 'Canelli', \"Costigliole d'Asti\", 'Monastero Bormida']», provincia AT: 20 gruppi",
+  "abbinamento": "eventi con TicketOne: 20 su 41\neventi con TicketOne dopo i controlli: 20\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 10,
+  "coperte": 9,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 2,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-02-20",
+   "fino": "2027-02-20",
+   "ora": "21:00",
+   "titolo": "AbbaTime - ABBA EXPERIENCE SHOW",
+   "luogo": "Teatro Alfieri",
+   "comune": "Asti",
+   "url": "https://www.ticketone.it/event/abbatime-abba-experience-show-teatro-alfieri-22527511/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Un vero e proprio viaggio nel tempo.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-20",
+    "fino": "2027-02-20",
+    "ora": "21:00",
+    "artista": "AbbaTime - ABBA EXPERIENCE SHOW",
+    "luogo": "Teatro Alfieri",
+    "citta": "Asti",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Un vero e proprio viaggio nel tempo.",
+    "fonte": "https://www.ticketone.it/artist/abbatime-abba-experience-show/",
+    "biglietti": "https://www.ticketone.it/event/abbatime-abba-experience-show-teatro-alfieri-22527511/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

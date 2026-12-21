@@ -1,0 +1,84 @@
+{
+ "citta": "Oristano",
+ "quando": "2026-12-21 01:23 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca Sede Decentrata di Donigala Fenughedu (Oristano) – incontri",
+   "url": "https://www.biblioteca.oristano.it/it/index.html",
+   "file": "pagine/biblioteca-sede-decentrata-di-donigala-fenughedu-oristano-in.txt",
+   "esito": "ok",
+   "caratteri": 1745,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo dell'immagine e del design interattivo (Norbello) – mostre",
+   "url": "https://midinorbello.com",
+   "file": "pagine/museo-dell-immagine-e-del-design-interattivo-norbello-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5385,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo archeologico comunale Giovanni Marongiu (Nurachi) – mostre",
+   "url": "https://www.museocabras.it/esposizione/",
+   "file": "pagine/museo-archeologico-comunale-giovanni-marongiu-nurachi-mostre.txt",
+   "esito": "ok",
+   "caratteri": 7890,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museum Antiquarium Arborese (Oristano) – mostre",
+   "url": "https://www.antiquariumarborense.it/",
+   "file": "pagine/museum-antiquarium-arborese-oristano-mostre.txt",
+   "esito": "ok",
+   "caratteri": 51652,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Comune di Oristano – eventi",
+   "url": "https://comune.oristano.it/it/vivere-il-comune/eventi/",
+   "file": "pagine/comune-di-oristano-eventi.txt",
+   "esito": "ok",
+   "caratteri": 5144,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 1,
+  "ricerca": "per nome «['Oristano', 'Bosa', 'Nurachi', 'Masullas', 'Boroneddu', 'Fordongianus']», provincia OR: 1 gruppi",
+  "abbinamento": "eventi con TicketOne: 1 su 15\neventi con TicketOne dopo i controlli: 1\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 0,
+  "coperte": 0,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

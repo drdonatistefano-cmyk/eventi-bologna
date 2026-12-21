@@ -1,0 +1,57 @@
+{
+ "citta": "Benevento",
+ "quando": "2026-12-21 01:04 UTC",
+ "pagine": [
+  {
+   "nome": "Le Case Gialle (Melizzano) – programma",
+   "url": "https://www.lecasegiallemelizzano.com/eventi-1",
+   "file": "pagine/le-case-gialle-melizzano-programma.txt",
+   "esito": "ok",
+   "caratteri": 6461,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "MUSA - Polo museale della tecnica e del lavoro in agricoltura (Benevento) – mostre",
+   "url": "https://retemuseale.provincia.benevento.it/musa",
+   "file": "pagine/musa-polo-museale-della-tecnica-e-del-lavoro-in-agricoltura-.txt",
+   "esito": "ok",
+   "caratteri": 2725,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 1,
+  "ricerca": "per nome «['Benevento', \"Sant'Agata de' Goti\", 'Torrecuso', 'Airola', 'Cerreto Sannita', 'Montefalcone di Val Fortore']», provincia BN: 1 gruppi",
+  "abbinamento": "eventi con TicketOne: 1 su 15\neventi con TicketOne dopo i controlli: 1\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 0,
+  "coperte": 0,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

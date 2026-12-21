@@ -1,0 +1,336 @@
+{
+ "citta": "Bari",
+ "quando": "2026-12-21 01:23 UTC",
+ "pagine": [
+  {
+   "nome": "Teatro Petruzzelli (Bari) – stagione",
+   "url": "https://www.fondazionepetruzzelli.it/",
+   "file": "pagine/teatro-petruzzelli-bari-stagione.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Area archeologica di San Pietro (Bari) – visite guidate",
+   "url": "https://www.italia.it/en/puglia/bari",
+   "file": "pagine/area-archeologica-di-san-pietro-bari-visite-guidate.txt",
+   "esito": "ok",
+   "caratteri": 6398,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» (Bitonto) – visite guidate",
+   "url": "https://cultura.gov.it/luogo/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna",
+   "file": "pagine/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna-b.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/luogo/galleria-nazionale-della-pu",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Castello normanno-svevo e Museo archeologico nazionale (Gioia del Colle) – visite guidate",
+   "url": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-e-castello",
+   "file": "pagine/castello-normanno-svevo-e-museo-archeologico-nazionale-gioia.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/luogo/museo-archeologico-nazional",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Fondazione Museo Pino Pascali (Polignano a Mare) – visite guidate",
+   "url": "https://www.fondazionepascali.it/it",
+   "file": "pagine/fondazione-museo-pino-pascali-polignano-a-mare-visite-guidat.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Chiesa della Maddalena (Sammichele di Bari) – visite guidate",
+   "url": "https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/",
+   "file": "pagine/chiesa-della-maddalena-sammichele-di-bari-visite-guidate.txt",
+   "esito": "ok",
+   "caratteri": 6692,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – itinerari",
+   "url": "https://www.mentelocale.it/bari/itinerari/",
+   "file": "pagine/mentelocale-bari-itinerari.txt",
+   "esito": "ok",
+   "caratteri": 1164,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – itinerari",
+   "url": "https://www.mentelocale.it/bari/argomenti/itinerari/",
+   "file": "pagine/mentelocale-bari-itinerari.txt",
+   "esito": "ok",
+   "caratteri": 9958,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 9932,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/eventi/oggi/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10219,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/eventi/weekend/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10218,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/mostre/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 1164,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 85,
+  "ricerca": "per nome «['Bari']», provincia BA: 85 gruppi",
+  "abbinamento": "eventi con TicketOne: 96 su 305\neventi con TicketOne dopo i controlli: 96\nnuovi da TicketOne: 5 Counter({'Pop e altra musica/': 3, 'Teatro/Prosa': 1, 'Jazz/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 5
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 54,
+  "coperte": 53,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 4,
+  "da_controllare": [
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "Picasso. Lo sguardo rivoluzionario",
+    "id": "m004",
+    "url": "https://www.ticketone.it/artist/picasso-sguardo-rivoluzionario/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Completa - ITALIANO",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-completa-italiano-4072592/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Completa - INGLESE",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-completa-inglese-4072593/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Parziale - INGLESE",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-parziale-inglese-4075605/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Museo del Territorio \"CASA PEZZOLLA\"",
+    "luogo": "Museo del Territorio",
+    "url": "https://www.ticketone.it/eventseries/museo-del-territorio-casa-pezzolla-3574523/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 40,
+  "lette": 36
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-04",
+   "fino": "2027-01-04",
+   "ora": "21:00",
+   "titolo": "Neoprimitivi",
+   "luogo": "Officina degli Esordi",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/neoprimitivi-officina-degli-esordi-22516106/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-04",
+    "fino": "2027-01-04",
+    "ora": "21:00",
+    "artista": "Neoprimitivi",
+    "luogo": "Officina degli Esordi",
+    "citta": "Bari",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/neoprimitivi-4308655/",
+    "biglietti": "https://www.ticketone.it/event/neoprimitivi-officina-degli-esordi-22516106/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-04-07",
+   "fino": "2027-04-07",
+   "ora": "21:00",
+   "titolo": "Dikele a Teatro",
+   "luogo": "Teatro Forma",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/dikele-a-teatro-teatro-forma-22449503/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Spettacolo di prosa.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-07",
+    "fino": "2027-04-07",
+    "ora": "21:00",
+    "artista": "Dikele a Teatro",
+    "luogo": "Teatro Forma",
+    "citta": "Bari",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Spettacolo di prosa.",
+    "fonte": "https://www.ticketone.it/artist/dikele/",
+    "biglietti": "https://www.ticketone.it/event/dikele-a-teatro-teatro-forma-22449503/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-04-08",
+   "fino": "2027-04-08",
+   "ora": "21:00",
+   "titolo": "Gianni Celeste - Oltre le Note",
+   "luogo": "Multisala Uci Showville",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/gianni-celeste-oltre-le-note-multisala-uci-showville-22508733/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-08",
+    "fino": "2027-04-08",
+    "ora": "21:00",
+    "artista": "Gianni Celeste - Oltre le Note",
+    "luogo": "Multisala Uci Showville",
+    "citta": "Bari",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/gianni-celeste/",
+    "biglietti": "https://www.ticketone.it/event/gianni-celeste-oltre-le-note-multisala-uci-showville-22508733/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-04-18",
+   "fino": "2027-04-18",
+   "ora": "19:00",
+   "titolo": "Gnut - Tour 2027",
+   "luogo": "Eremo Club",
+   "comune": "Molfetta",
+   "url": "https://www.ticketone.it/event/gnut-tour-2027-eremo-club-22549405/",
+   "genere": "Jazz",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-18",
+    "fino": "2027-04-18",
+    "ora": "19:00",
+    "artista": "Gnut - Tour 2027",
+    "luogo": "Eremo Club",
+    "citta": "Molfetta",
+    "genere": "Jazz",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/gnut-tour-2027-4297725/",
+    "biglietti": "https://www.ticketone.it/event/gnut-tour-2027-eremo-club-22549405/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-07-08",
+   "fino": "2027-07-08",
+   "ora": "21:00",
+   "titolo": "Louis Tomlinson",
+   "luogo": "Fiera del Levante",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/louis-tomlinson-fiera-del-levante-22529042/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Il cantautore britannico torna in Italia per due concerti nell'estate 2027.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-08",
+    "fino": "2027-07-08",
+    "ora": "21:00",
+    "artista": "Louis Tomlinson",
+    "luogo": "Fiera del Levante",
+    "citta": "Bari",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Il cantautore britannico torna in Italia per due concerti nell'estate 2027.",
+    "fonte": "https://www.ticketone.it/artist/louis-tomlinson/",
+    "biglietti": "https://www.ticketone.it/event/louis-tomlinson-fiera-del-levante-22529042/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

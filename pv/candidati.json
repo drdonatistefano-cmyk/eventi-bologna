@@ -1,0 +1,124 @@
+{
+ "citta": "Pavia",
+ "quando": "2026-12-21 02:13 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca comunale \"Gianni Rodari\" (Bressana Bottarone) – incontri",
+   "url": "https://www.sboltrepo.it/category/eventi/",
+   "file": "pagine/biblioteca-comunale-gianni-rodari-bressana-bottarone-incontr.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.sboltrepo.it/category/eventi/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Civico museo archeologico di Casteggio e Oltrepò pavese (Casteggio) – mostre",
+   "url": "https://www.museocasteggio.it/eventi/",
+   "file": "pagine/civico-museo-archeologico-di-casteggio-e-oltrepo-pavese-cast.txt",
+   "esito": "ok",
+   "caratteri": 9341,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo della Certosa di Pavia (Certosa di Pavia) – mostre",
+   "url": "https://museilombardia.cultura.gov.it/musei/museo-della-certosa-di-pavia/",
+   "file": "pagine/museo-della-certosa-di-pavia-certosa-di-pavia-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://museilombardia.cultura.gov.it/musei/museo-della-",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Fraschini (Pavia) – programma",
+   "url": "https://www.teatrofraschini.it/",
+   "file": "pagine/teatro-fraschini-pavia-programma.txt",
+   "esito": "ok",
+   "caratteri": 4795,
+   "cambiata": true,
+   "eventi_strutturati": 2
+  },
+  {
+   "nome": "Teatro Sociale di Stradella (Stradella) – programma",
+   "url": "https://www.teatrosocialestradella.it/",
+   "file": "pagine/teatro-sociale-di-stradella-stradella-programma.txt",
+   "esito": "ok",
+   "caratteri": 3891,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ridotto del Teatro Valentino Garavani (Voghera) – programma",
+   "url": "https://www.teatrovalentinogaravani.it/eventi/",
+   "file": "pagine/ridotto-del-teatro-valentino-garavani-voghera-programma.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 28,
+  "ricerca": "per nome «['Pavia', 'Voghera', 'Vigevano', 'Casteggio', 'Godiasco Salice Terme', 'Zavattarello']», provincia PV: 28 gruppi",
+  "abbinamento": "eventi con TicketOne: 31 su 133\neventi con TicketOne dopo i controlli: 31\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 20,
+  "coperte": 19,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 6
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-03-18",
+   "fino": "2027-03-18",
+   "ora": "21:00",
+   "titolo": "La sera dei miracoli - Omaggio a Lucio Dalla",
+   "luogo": "Teatro Fraschini",
+   "comune": "Pavia",
+   "url": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-fraschini-21953046/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-18",
+    "fino": "2027-03-18",
+    "ora": "21:00",
+    "artista": "La sera dei miracoli - Omaggio a Lucio Dalla",
+    "luogo": "Teatro Fraschini",
+    "citta": "Pavia",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/la-sera-dei-miracoli/",
+    "biglietti": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-fraschini-21953046/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "citta": "Ascoli Piceno",
+ "quando": "2026-12-21 01:41 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca Comunale Mario Rivosecchi (Grottammare) – incontri",
+   "url": "https://www.comune.grottammare.ap.it/vivere-il-comune/eventi/",
+   "file": "pagine/biblioteca-comunale-mario-rivosecchi-grottammare-incontri.txt",
+   "esito": "ok",
+   "caratteri": 4197,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Galleria d'arte contemporanea Osvaldo Licini (Ascoli Piceno) – mostre",
+   "url": "https://www.ascolimusei.it/siti-museali/galleria-darte-contemporanea-o-licini/",
+   "file": "pagine/galleria-d-arte-contemporanea-osvaldo-licini-ascoli-piceno-m.txt",
+   "esito": "ok",
+   "caratteri": 2549,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "EventiOK – Teatro Ventidio Basso",
+   "url": "https://eventiok.it/eventi/stagione-teatrale-teatro-ventidio-basso",
+   "file": "pagine/eventiok-teatro-ventidio-basso.txt",
+   "esito": "ok",
+   "caratteri": 9112,
+   "cambiata": true,
+   "eventi_strutturati": 14
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 8,
+  "ricerca": "per nome «['Ascoli Piceno', 'San Benedetto del Tronto', 'Ripatransone', 'Grottammare', 'Cupra Marittima', 'Offida']», provincia AP: 8 gruppi",
+  "abbinamento": "eventi con TicketOne: 10 su 55\neventi con TicketOne dopo i controlli: 10\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 3,
+  "coperte": 3,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 3,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,124 @@
+{
+ "citta": "Rovigo",
+ "quando": "2026-12-21 01:04 UTC",
+ "pagine": [
+  {
+   "nome": "Pinacoteca dell'Accademia dei Concordi e del Seminario Vescovile a Roverella (Rovigo) – incontri",
+   "url": "https://www.concordi.it/",
+   "file": "pagine/pinacoteca-dell-accademia-dei-concordi-e-del-seminario-vesco.txt",
+   "esito": "ok",
+   "caratteri": 1829,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo etnografico della civiltà e del lavoro in Polesine (Fratta Polesine) – mostre",
+   "url": "https://www.casamuseogiacomomatteotti.it/eventi/",
+   "file": "pagine/museo-etnografico-della-civilta-e-del-lavoro-in-polesine-fra.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Palazzo Roverella (Rovigo) – mostre",
+   "url": "https://www.palazzoroverella.com/",
+   "file": "pagine/palazzo-roverella-rovigo-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.palazzoroverella.com/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Sociale (Rovigo) – programma",
+   "url": "https://www.comune.rovigo.it/teatro",
+   "file": "pagine/teatro-sociale-rovigo-programma.txt",
+   "esito": "ok",
+   "caratteri": 7318,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Polesine – eventi",
+   "url": "https://www.polesine.it/",
+   "file": "pagine/polesine-eventi.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatro Sociale Rovigo – stagione",
+   "url": "https://www.rovigoinfocitta.it/il-teatro-sociale-di-rovigo-presenta-la-nuova-stagione-2026-27",
+   "file": "pagine/teatro-sociale-rovigo-stagione.txt",
+   "esito": "ok",
+   "caratteri": 25996,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 11,
+  "ricerca": "per nome «['Rovigo', 'Adria', 'Porto Viro', 'Badia Polesine', 'Rosolina', 'Ariano nel Polesine']», provincia RO: 11 gruppi",
+  "abbinamento": "eventi con TicketOne: 12 su 58\neventi con TicketOne dopo i controlli: 12\nnuovi da TicketOne: 1 Counter({'Teatro/Musical': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 8,
+  "coperte": 8,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 7,
+  "lette": 6
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-04-24",
+   "fino": "2027-04-24",
+   "ora": "15:30",
+   "titolo": "L'Ape Maia - Il musical",
+   "luogo": "Teatro Duomo",
+   "comune": "Rovigo",
+   "url": "https://www.ticketone.it/event/lape-maia-il-musical-teatro-duomo-22486735/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Musical.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-24",
+    "fino": "2027-04-24",
+    "ora": "15:30",
+    "artista": "L'Ape Maia - Il musical",
+    "luogo": "Teatro Duomo",
+    "citta": "Rovigo",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Musical.",
+    "fonte": "https://www.ticketone.it/artist/ape-maia-musical/",
+    "biglietti": "https://www.ticketone.it/event/lape-maia-il-musical-teatro-duomo-22486735/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

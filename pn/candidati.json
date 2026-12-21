@@ -1,0 +1,174 @@
+{
+ "citta": "Pordenone",
+ "quando": "2026-12-21 01:14 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca civica (Meduno) – incontri",
+   "url": "https://www.peraulis.net/",
+   "file": "pagine/biblioteca-civica-meduno-incontri.txt",
+   "esito": "ok",
+   "caratteri": 3083,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca dell'Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della provincia di Pordenone (Pordenone) – incontri",
+   "url": "https://www.architettipordenone.it/",
+   "file": "pagine/biblioteca-dell-ordine-degli-architetti-pianificatori-paesag.txt",
+   "esito": "ok",
+   "caratteri": 5150,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mulino di Ampiano (Pinzano al Tagliamento) – mostre",
+   "url": "https://www.ecomuseolisaganis.it/it/f/16mt14c/eventi.html",
+   "file": "pagine/mulino-di-ampiano-pinzano-al-tagliamento-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2243,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Palazzo del fumetto (Pordenone) – mostre",
+   "url": "https://palazzodelfumetto.it/esposizioni/",
+   "file": "pagine/palazzo-del-fumetto-pordenone-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://palazzodelfumetto.it/esposizioni/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 26,
+  "ricerca": "per nome «['Pordenone', 'San Vito al Tagliamento', 'Sacile', 'Fiume Veneto', 'Aviano', 'Porcia']», provincia PN: 26 gruppi",
+  "abbinamento": "eventi con TicketOne: 24 su 104\neventi con TicketOne dopo i controlli: 24\nnuovi da TicketOne: 3 Counter({'Pop e altra musica/': 3})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 3
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 14,
+  "coperte": 13,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-02-12",
+   "fino": "2027-02-12",
+   "ora": "20:00",
+   "titolo": "Alva Noto - Live Performance",
+   "luogo": "Mercati Culturali Pordenone",
+   "comune": "Pordenone",
+   "url": "https://www.ticketone.it/event/alva-noto-live-performance-mercati-culturali-pordenone-22525738/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-12",
+    "fino": "2027-02-12",
+    "ora": "20:00",
+    "artista": "Alva Noto - Live Performance",
+    "luogo": "Mercati Culturali Pordenone",
+    "citta": "Pordenone",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/alva-noto/",
+    "biglietti": "https://www.ticketone.it/event/alva-noto-live-performance-mercati-culturali-pordenone-22525738/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-07-02",
+   "fino": "2027-07-02",
+   "ora": "21:15",
+   "titolo": "Sexto 'Nplugged 2027",
+   "luogo": "Piazza Castello",
+   "comune": "Sesto al Reghena",
+   "url": "https://www.ticketone.it/event/sexto-nplugged-2027-piazza-castello-22541615/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-02",
+    "fino": "2027-07-02",
+    "ora": "21:15",
+    "artista": "Sexto 'Nplugged 2027",
+    "luogo": "Piazza Castello",
+    "citta": "Sesto al Reghena",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/sexto-nplugged-2027-4315318/",
+    "biglietti": "https://www.ticketone.it/event/sexto-nplugged-2027-piazza-castello-22541615/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-07-18",
+   "fino": "2027-07-18",
+   "ora": "21:00",
+   "titolo": "The Darkness",
+   "luogo": "Piazza Libertà",
+   "comune": "Azzano Decimo",
+   "url": "https://www.ticketone.it/event/the-darkness-piazza-liberta-22418361/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Biglietti in vedita dalle ore 11 del 18 dicembre!.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-18",
+    "fino": "2027-07-18",
+    "ora": "21:00",
+    "artista": "The Darkness",
+    "luogo": "Piazza Libertà",
+    "citta": "Azzano Decimo",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Biglietti in vedita dalle ore 11 del 18 dicembre!.",
+    "fonte": "https://www.ticketone.it/artist/the-darkness/",
+    "biglietti": "https://www.ticketone.it/event/the-darkness-piazza-liberta-22418361/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

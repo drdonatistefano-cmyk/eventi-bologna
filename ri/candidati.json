@@ -1,0 +1,157 @@
+{
+ "citta": "Rieti",
+ "quando": "2026-12-21 02:03 UTC",
+ "pagine": [
+  {
+   "nome": "Museo della citta' Lin Delija e Carlo Cesidi Antrodoco (Antrodoco) – mostre",
+   "url": "https://www.museoantrodoco.it/news-ed-eventi/",
+   "file": "pagine/museo-della-citta-lin-delija-e-carlo-cesidi-antrodoco-antrod.txt",
+   "esito": "ok",
+   "caratteri": 27059,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Internazionale del Presepe (Greccio) – mostre",
+   "url": "https://www.comune.greccio.ri.it/",
+   "file": "pagine/museo-internazionale-del-presepe-greccio-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10743,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 15,
+  "ricerca": "per nome «['Rieti', 'Amatrice', 'Fara in Sabina', 'Leonessa', 'Poggio Mirteto', 'Antrodoco']», provincia RI: 15 gruppi",
+  "abbinamento": "eventi con TicketOne: 12 su 21\neventi con TicketOne dopo i controlli: 12\nnuovi da TicketOne: 3 Counter({'Pop e altra musica/': 1, 'Teatro/Comicità': 1, 'Teatro/Musical': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 3
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 12,
+  "coperte": 9,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 3,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-01",
+   "fino": "2027-01-01",
+   "ora": "18:00",
+   "titolo": "Musica da Ripostiglio – Italian Bazar - Versione Capodan",
+   "luogo": "Teatro Flavio Vespasiano",
+   "comune": "Rieti",
+   "url": "https://www.ticketone.it/event/musica-da-ripostiglio-italian-bazar-versione-capodan-teatro-flavio-vespasiano-22458801/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-01",
+    "fino": "2027-01-01",
+    "ora": "18:00",
+    "artista": "Musica da Ripostiglio – Italian Bazar - Versione Capodan",
+    "luogo": "Teatro Flavio Vespasiano",
+    "citta": "Rieti",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/musica-da-ripostiglio-italian-bazar-versione-capodan-4297853/",
+    "biglietti": "https://www.ticketone.it/event/musica-da-ripostiglio-italian-bazar-versione-capodan-teatro-flavio-vespasiano-22458801/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-05",
+   "fino": "2027-02-05",
+   "ora": "21:00",
+   "titolo": "Filippo Caccamo - Fuori di Tela",
+   "luogo": "Cinema Teatro Moderno",
+   "comune": "Rieti",
+   "url": "https://www.ticketone.it/event/filippo-caccamo-fuori-di-tela-cinema-teatro-moderno-21857878/",
+   "genere": "Teatro/Comicità",
+   "descrizione": "Spettacolo comico.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-05",
+    "fino": "2027-02-05",
+    "ora": "21:00",
+    "artista": "Filippo Caccamo - Fuori di Tela",
+    "luogo": "Cinema Teatro Moderno",
+    "citta": "Rieti",
+    "genere": "Teatro",
+    "tipo": "Comicità",
+    "rassegna": "",
+    "descrizione": "Spettacolo comico.",
+    "fonte": "https://www.ticketone.it/artist/filippo-caccamo/filippo-caccamo-fuori-di-tela-3904600/",
+    "biglietti": "https://www.ticketone.it/event/filippo-caccamo-fuori-di-tela-cinema-teatro-moderno-21857878/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-20",
+   "fino": "2027-03-20",
+   "ora": "21:00",
+   "titolo": "Se permettete parliamo d'amore",
+   "luogo": "Teatro Flavio Vespasiano",
+   "comune": "Rieti",
+   "url": "https://www.ticketone.it/event/se-permettete-parliamo-damore-teatro-flavio-vespasiano-22130011/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Musical.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-20",
+    "fino": "2027-03-20",
+    "ora": "21:00",
+    "artista": "Se permettete parliamo d'amore",
+    "luogo": "Teatro Flavio Vespasiano",
+    "citta": "Rieti",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Musical.",
+    "fonte": "https://www.ticketone.it/eventseries/se-permettete-parliamo-damore-4241750/",
+    "biglietti": "https://www.ticketone.it/event/se-permettete-parliamo-damore-teatro-flavio-vespasiano-22130011/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

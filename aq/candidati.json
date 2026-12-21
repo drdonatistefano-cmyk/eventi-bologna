@@ -1,0 +1,112 @@
+{
+ "citta": "L'Aquila",
+ "quando": "2026-12-21 02:09 UTC",
+ "pagine": [
+  {
+   "nome": "Pinacoteca Patiniana (Castel di Sangro) – mostre",
+   "url": "https://www.comune.casteldisangro.aq.it/vivere-il-comune/eventi/",
+   "file": "pagine/pinacoteca-patiniana-castel-di-sangro-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2733,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Galleria BPER L'Aquila (L'Aquila) – mostre",
+   "url": "https://www.lagalleriabper.it/mostre-ed-eventi",
+   "file": "pagine/galleria-bper-l-aquila-l-aquila-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2057,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "museo naturalistico del parco nazionale d'Abruzzo, Lazio e Molise (Pescasseroli) – mostre",
+   "url": "https://www.parcoabruzzo.it/cen_dettaglio.php?id=10",
+   "file": "pagine/museo-naturalistico-del-parco-nazionale-d-abruzzo-lazio-e-mo.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Museo delle tecniche fotografiche (Sulmona) – mostre",
+   "url": "https://aevo.com/ardig/",
+   "file": "pagine/museo-delle-tecniche-fotografiche-sulmona-mostre.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Teatro dei Marsi (Avezzano) – programma",
+   "url": "https://www.harmonianovissima.it/stagionemusicale/",
+   "file": "pagine/teatro-dei-marsi-avezzano-programma.txt",
+   "esito": "ok",
+   "caratteri": 1228,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 12,
+  "ricerca": "per nome «[\"L'Aquila\", 'Avezzano', 'Sulmona', 'Castel di Sangro', 'Pescasseroli', 'Fontecchio']», provincia AQ: 12 gruppi",
+  "abbinamento": "eventi con TicketOne: 11 su 32\neventi con TicketOne dopo i controlli: 11\nnuovi da TicketOne: 1 Counter({'Teatro/Musical': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 8,
+  "coperte": 7,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-03-07",
+   "fino": "2027-03-07",
+   "ora": "17:00",
+   "titolo": "La Sirenetta - La voce dell'Oceano - Musical",
+   "luogo": "Teatro Caniglia",
+   "comune": "Sulmona",
+   "url": "https://www.ticketone.it/event/la-sirenetta-la-voce-delloceano-musical-teatro-caniglia-21659609/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Musical.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-07",
+    "fino": "2027-03-07",
+    "ora": "17:00",
+    "artista": "La Sirenetta - La voce dell'Oceano - Musical",
+    "luogo": "Teatro Caniglia",
+    "citta": "Sulmona",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Musical.",
+    "fonte": "https://www.ticketone.it/artist/la-sirenetta-il-musical/",
+    "biglietti": "https://www.ticketone.it/event/la-sirenetta-la-voce-delloceano-musical-teatro-caniglia-21659609/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

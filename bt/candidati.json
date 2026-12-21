@@ -1,0 +1,48 @@
+{
+ "citta": "Barletta-Andria-Trani",
+ "quando": "2026-12-21 02:14 UTC",
+ "pagine": [
+  {
+   "nome": "Pinacoteca Giuseppe De Nittis (Barletta) – mostre",
+   "url": "https://barlettamusei.it//denittis.html",
+   "file": "pagine/pinacoteca-giuseppe-de-nittis-barletta-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2284,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 5,
+  "ricerca": "per nome «['Barletta-Andria-Trani', 'Barletta', 'Bisceglie', 'Trani', 'Canosa di Puglia', 'Andria', 'Spinazzola']», provincia BT: 5 gruppi",
+  "abbinamento": "eventi con TicketOne: 8 su 76\neventi con TicketOne dopo i controlli: 8\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 3,
+  "coperte": 3,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 20,
+  "lette": 19
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

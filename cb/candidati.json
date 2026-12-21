@@ -1,0 +1,48 @@
+{
+ "citta": "Campobasso",
+ "quando": "2026-12-21 01:45 UTC",
+ "pagine": [
+  {
+   "nome": "Galleria Civica di Arte Moderna e Contemporanea (Campobasso) – mostre",
+   "url": "https://www.misterietradizioni.com/",
+   "file": "pagine/galleria-civica-di-arte-moderna-e-contemporanea-campobasso-m.txt",
+   "esito": "ok",
+   "caratteri": 46988,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 3,
+  "ricerca": "per nome «['Campobasso', 'Termoli', 'Bojano', 'Casacalenda', 'Larino', 'Sepino']», provincia CB: 3 gruppi",
+  "abbinamento": "eventi con TicketOne: 3 su 3\neventi con TicketOne dopo i controlli: 3\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 2,
+  "coperte": 2,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 0,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

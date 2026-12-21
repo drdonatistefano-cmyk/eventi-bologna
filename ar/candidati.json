@@ -1,0 +1,191 @@
+{
+ "citta": "Arezzo",
+ "quando": "2026-12-21 01:18 UTC",
+ "pagine": [
+  {
+   "nome": "Munacs - Museo Nazionale del Collezionismo Storico (Arezzo) – mostre",
+   "url": "https://www.comune.arezzo.it/eventi-al-mumec-museo-dei-mezzi-di-comunicazione",
+   "file": "pagine/munacs-museo-nazionale-del-collezionismo-storico-arezzo-most.txt",
+   "esito": "ok",
+   "caratteri": 37698,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo diocesano d'arte sacra (Arezzo) (Arezzo) – mostre",
+   "url": "https://diocesi.arezzo.it/category/mostre-ed-eventi/",
+   "file": "pagine/museo-diocesano-d-arte-sacra-arezzo-arezzo-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5849,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ecomuseo del Casentino - Raccolta Rurale Casa Rossi (Bibbiena) – mostre",
+   "url": "https://arcamuseocasentino.it/eventi/",
+   "file": "pagine/ecomuseo-del-casentino-raccolta-rurale-casa-rossi-bibbiena-m.txt",
+   "esito": "ok",
+   "caratteri": 3433,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "MAEC - Museo dell'Accademia Etrusca e della Città di Cortona (Cortona) – mostre",
+   "url": "https://cortonamaec.org/eventi/",
+   "file": "pagine/maec-museo-dell-accademia-etrusca-e-della-citta-di-cortona-c.txt",
+   "esito": "ok",
+   "caratteri": 18093,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo diocesano di Cortona (Cortona) – mostre",
+   "url": "https://www.cortonamia.com/en/museum-diocesano-cortona/",
+   "file": "pagine/museo-diocesano-di-cortona-cortona-mostre.txt",
+   "esito": "ok",
+   "caratteri": 4670,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Oratorio della Misericordia e Mostra Religiosa della Carità (Lucignano) – mostre",
+   "url": "https://comune.lucignano.ar.it/eventi/3691536/mostra-250-anni-nascita-giovanni-rosini-1776-2026",
+   "file": "pagine/oratorio-della-misericordia-e-mostra-religiosa-della-carita-.txt",
+   "esito": "ok",
+   "caratteri": 2695,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo dell'Arte della Lana (Pratovecchio Stia) – mostre",
+   "url": "https://www.museodellalana.it/mostre-al-museo",
+   "file": "pagine/museo-dell-arte-della-lana-pratovecchio-stia-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5189,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Dante (Sansepolcro) – programma",
+   "url": "https://www.cinemateatrodante.net/",
+   "file": "pagine/teatro-dante-sansepolcro-programma.txt",
+   "esito": "ok",
+   "caratteri": 2043,
+   "cambiata": true,
+   "eventi_strutturati": 1
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 29,
+  "ricerca": "per nome «['Arezzo', 'Sansepolcro', 'Castiglion Fiorentino', 'Cortona', 'Pratovecchio Stia', 'Poppi']», provincia AR: 29 gruppi",
+  "abbinamento": "eventi con TicketOne: 32 su 48\neventi con TicketOne dopo i controlli: 32\nnuovi da TicketOne: 2 Counter({'Pop e altra musica/': 2})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 2
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 29,
+  "coperte": 29,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 1,
+  "da_controllare": [
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "L’immagine di Francesco - Dal Medioevo al Novecento",
+    "id": "m001",
+    "url": "https://www.ticketone.it/artist/immagine-francesco-medioevo-novecento/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Natale a Cortona 2026/27",
+    "luogo": "Centro Convegni SantAgostino",
+    "url": "https://www.ticketone.it/eventseries/natale-a-cortona-202627-4294305/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 2,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-07-06",
+   "fino": "2027-07-06",
+   "ora": "21:00",
+   "titolo": "Tony Pitony - EstaTony 2",
+   "luogo": "Parco Il Prato",
+   "comune": "Arezzo",
+   "url": "https://www.ticketone.it/event/tony-pitony-estatony-2-parco-il-prato-22549404/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Annunciato il nuovo tour estivo.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-06",
+    "fino": "2027-07-06",
+    "ora": "21:00",
+    "artista": "Tony Pitony - EstaTony 2",
+    "luogo": "Parco Il Prato",
+    "citta": "Arezzo",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Annunciato il nuovo tour estivo.",
+    "fonte": "https://www.ticketone.it/artist/tony-pitony/",
+    "biglietti": "https://www.ticketone.it/event/tony-pitony-estatony-2-parco-il-prato-22549404/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-07-11",
+   "fino": "2027-07-11",
+   "ora": "21:00",
+   "titolo": "Mannarino - Primo Amore Tour 2027",
+   "luogo": "Parco Il Prato",
+   "comune": "Arezzo",
+   "url": "https://www.ticketone.it/event/mannarino-primo-amore-tour-2027-parco-il-prato-22543782/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Annunciato il nuovo tour.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-11",
+    "fino": "2027-07-11",
+    "ora": "21:00",
+    "artista": "Mannarino - Primo Amore Tour 2027",
+    "luogo": "Parco Il Prato",
+    "citta": "Arezzo",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Annunciato il nuovo tour.",
+    "fonte": "https://www.ticketone.it/artist/mannarino/mannarino-primo-amore-tour-2027-4110967/",
+    "biglietti": "https://www.ticketone.it/event/mannarino-primo-amore-tour-2027-parco-il-prato-22543782/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

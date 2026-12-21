@@ -1,0 +1,84 @@
+{
+ "citta": "Terni",
+ "quando": "2026-12-21 02:10 UTC",
+ "pagine": [
+  {
+   "nome": "antiquarium comunale di Baschi (Baschi) – mostre",
+   "url": "https://sistemamuseo.it/",
+   "file": "pagine/antiquarium-comunale-di-baschi-baschi-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5390,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Sociale (Amelia) – programma",
+   "url": "https://teatrostabile.umbria.it/calendario/",
+   "file": "pagine/teatro-sociale-amelia-programma.txt",
+   "esito": "ok",
+   "caratteri": 2867,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro degli occhi (Calvi dell'Umbria) – programma",
+   "url": "https://teatrodegliocchi.com/spettacoli/",
+   "file": "pagine/teatro-degli-occhi-calvi-dell-umbria-programma.txt",
+   "esito": "ok",
+   "caratteri": 4004,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Umbria Tourism – eventi",
+   "url": "https://www.umbriatourism.it/it/eventi",
+   "file": "pagine/umbria-tourism-eventi.txt",
+   "esito": "ok",
+   "caratteri": 7873,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Secci – Teatro Stabile dell'Umbria",
+   "url": "https://teatrostabile.umbria.it/teatro/teatro-secci-terni",
+   "file": "pagine/teatro-secci-teatro-stabile-dell-umbria.txt",
+   "esito": "ok",
+   "caratteri": 2015,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 5,
+  "ricerca": "per nome «['Terni', 'Orvieto', 'Amelia', 'Narni', 'San Gemini', 'Castel Viscardo']», provincia TR: 5 gruppi",
+  "abbinamento": "eventi con TicketOne: 5 su 41\neventi con TicketOne dopo i controlli: 5\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 3,
+  "coperte": 3,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 9
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

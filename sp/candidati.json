@@ -1,0 +1,100 @@
+{
+ "citta": "La Spezia",
+ "quando": "2026-12-21 01:58 UTC",
+ "pagine": [
+  {
+   "nome": "Museo civico archeologico Ubaldo Formentini (La Spezia) – mostre",
+   "url": "https://museilaspezia.it/mostra-permanente-agostino-fossati/",
+   "file": "pagine/museo-civico-archeologico-ubaldo-formentini-la-spezia-mostre.txt",
+   "esito": "ok",
+   "caratteri": 8903,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Oratorio della Misericordia (Sarzana) – mostre",
+   "url": "https://www.museodiocesanolaspeziasarzanabrugnato.com/category/mostre/",
+   "file": "pagine/oratorio-della-misericordia-sarzana-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2746,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro degli Impavidi (Sarzana) – programma",
+   "url": "https://www.teatroimpavidisarzana.it/",
+   "file": "pagine/teatro-degli-impavidi-sarzana-programma.txt",
+   "esito": "ok",
+   "caratteri": 4311,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 17,
+  "ricerca": "per nome «['La Spezia', 'Sarzana', 'Calice al Cornoviglio', 'Lerici', 'Levanto', 'Bonassola']», provincia SP: 17 gruppi",
+  "abbinamento": "eventi con TicketOne: 16 su 70\neventi con TicketOne dopo i controlli: 16\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 9,
+  "coperte": 9,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 9
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-04-18",
+   "fino": "2027-04-18",
+   "ora": "21:00",
+   "titolo": "Roberto Vecchioni - \"Ancora sogni...\"",
+   "luogo": "Teatro Civico",
+   "comune": "La Spezia",
+   "url": "https://www.ticketone.it/event/roberto-vecchioni-ancora-sogni-teatro-civico-22556930/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Annunciato il nuovo tour di Roberto Vecchioni, mette al centro il sogno come atto di resistenza.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-18",
+    "fino": "2027-04-18",
+    "ora": "21:00",
+    "artista": "Roberto Vecchioni - \"Ancora sogni...\"",
+    "luogo": "Teatro Civico",
+    "citta": "La Spezia",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Annunciato il nuovo tour di Roberto Vecchioni, mette al centro il sogno come atto di resistenza.",
+    "fonte": "https://www.ticketone.it/artist/roberto-vecchioni/",
+    "biglietti": "https://www.ticketone.it/event/roberto-vecchioni-ancora-sogni-teatro-civico-22556930/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

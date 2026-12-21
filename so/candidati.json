@@ -1,0 +1,91 @@
+{
+ "citta": "Sondrio",
+ "quando": "2026-12-21 02:00 UTC",
+ "pagine": [
+  {
+   "nome": "Cineteatro Victoria (Chiavenna) – eventi dal vivo",
+   "url": "https://www.cineteatrovictoria.com/",
+   "file": "pagine/cineteatro-victoria-chiavenna-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 1368,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Sociale Sondrio – programmazione",
+   "url": "https://www.visitasondrio.it/site/home/vivi/teatro-sociale-sondrio/programmazione/visualizza-tutta-la-programmazione.html",
+   "file": "pagine/teatro-sociale-sondrio-programmazione.txt",
+   "esito": "ok",
+   "caratteri": 524,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 12,
+  "ricerca": "per nome «['Sondrio', 'Morbegno', 'Chiavenna', 'Tirano', 'Livigno', 'Ponte in Valtellina']», provincia SO: 12 gruppi",
+  "abbinamento": "eventi con TicketOne: 12 su 28\neventi con TicketOne dopo i controlli: 12\nnuovi da TicketOne: 1 Counter({'Teatro/Prosa': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 6,
+  "coperte": 5,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-04-28",
+   "fino": "2027-04-28",
+   "ora": "20:30",
+   "titolo": "Ale e Franz - Capitol'Ho",
+   "luogo": "Teatro Sociale",
+   "comune": "Sondrio",
+   "url": "https://www.ticketone.it/event/ale-e-franz-capitolho-teatro-sociale-22549733/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Il duo comico torna a teatro.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-28",
+    "fino": "2027-04-28",
+    "ora": "20:30",
+    "artista": "Ale e Franz - Capitol'Ho",
+    "luogo": "Teatro Sociale",
+    "citta": "Sondrio",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Il duo comico torna a teatro.",
+    "fonte": "https://www.ticketone.it/artist/ale-e-franz/ale-e-franz-capitolho-3873417/",
+    "biglietti": "https://www.ticketone.it/event/ale-e-franz-capitolho-teatro-sociale-22549733/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

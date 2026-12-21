@@ -1,0 +1,66 @@
+{
+ "citta": "Foggia",
+ "quando": "2026-12-21 02:02 UTC",
+ "pagine": [
+  {
+   "nome": "Museo dell'Arte e delle Tradizioni Popolari (San Giovanni Rotondo) – mostre",
+   "url": "https://www.museocapuano.it/",
+   "file": "pagine/museo-dell-arte-e-delle-tradizioni-popolari-san-giovanni-rot.txt",
+   "esito": "ok",
+   "caratteri": 4909,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro comunale Umberto Giordano (Foggia) – programma",
+   "url": "https://www.teatrogiordano.it/",
+   "file": "pagine/teatro-comunale-umberto-giordano-foggia-programma.txt",
+   "esito": "ok",
+   "caratteri": 3726,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Anfiteatro Marina Del Gargano (Manfredonia) – programma",
+   "url": "https://www.bottegadegliapocrifi.it/stagione-2026-27/",
+   "file": "pagine/anfiteatro-marina-del-gargano-manfredonia-programma.txt",
+   "esito": "ok",
+   "caratteri": 3549,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 5,
+  "ricerca": "per nome «['Foggia', 'San Severo', 'Manfredonia', 'Cerignola', 'Lucera', \"Monte Sant'Angelo\"]», provincia FG: 5 gruppi",
+  "abbinamento": "eventi con TicketOne: 7 su 72\neventi con TicketOne dopo i controlli: 7\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 2,
+  "coperte": 2,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 7,
+  "lette": 7
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

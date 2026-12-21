@@ -1,0 +1,57 @@
+{
+ "citta": "Enna",
+ "quando": "2026-12-21 02:10 UTC",
+ "pagine": [
+  {
+   "nome": "Cine Teatro Grivi (Enna) – eventi dal vivo",
+   "url": "https://cinemagrivi.it/",
+   "file": "pagine/cine-teatro-grivi-enna-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 617,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo regionale e Area archeologica della Villa romana del Casale (Piazza Armerina) – mostre",
+   "url": "https://www.villaromanadelcasale.it/",
+   "file": "pagine/museo-regionale-e-area-archeologica-della-villa-romana-del-c.txt",
+   "esito": "ok",
+   "caratteri": 8923,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 1,
+  "ricerca": "per nome «['Enna', 'Piazza Armerina', 'Troina', 'Leonforte', 'Agira', 'Aidone']», provincia EN: 1 gruppi",
+  "abbinamento": "eventi con TicketOne: 1 su 3\neventi con TicketOne dopo i controlli: 1\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 1,
+  "coperte": 1,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 0,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

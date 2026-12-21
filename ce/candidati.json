@@ -1,0 +1,166 @@
+{
+ "citta": "Caserta",
+ "quando": "2026-12-21 02:00 UTC",
+ "pagine": [
+  {
+   "nome": "FromCaserta (Caserta) – programma",
+   "url": "https://www.fromcaserta.it/",
+   "file": "pagine/fromcaserta-caserta-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.fromcaserta.it/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Museo Michelangelo (Caserta) – mostre",
+   "url": "https://musemichelangelo.altervista.org/sullo-schermo-e-oltre-videogiochi-dal-passato-mostra/",
+   "file": "pagine/museo-michelangelo-caserta-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2154,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "C'era Una Volta in America (Caserta) – programma",
+   "url": "https://ceraunavolta.fastera.net/eventi.aspx",
+   "file": "pagine/c-era-una-volta-in-america-caserta-programma.txt",
+   "esito": "ok",
+   "caratteri": 1112,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Storico Ricciardi (Capua) – programma",
+   "url": "https://teatroricciardi.it/programma/",
+   "file": "pagine/teatro-storico-ricciardi-capua-programma.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Aperia (Caserta) – programma",
+   "url": "https://reggiadicaserta.cultura.gov.it/concerti/",
+   "file": "pagine/aperia-caserta-programma.txt",
+   "esito": "ok",
+   "caratteri": 1344,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Civico 14 (Caserta) – programma",
+   "url": "https://teatrocivico14.org/programma/",
+   "file": "pagine/teatro-civico-14-caserta-programma.txt",
+   "esito": "ok",
+   "caratteri": 1679,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cinema Teatro Lendi (Sant'Arpino) – programma",
+   "url": "https://teatrolendi.it/",
+   "file": "pagine/cinema-teatro-lendi-sant-arpino-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://teatrolendi.it/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 10,
+  "ricerca": "per nome «['Caserta', 'Aversa', 'Santa Maria Capua Vetere', 'Piedimonte Matese', 'Maddaloni', 'Capua']», provincia CE: 10 gruppi",
+  "abbinamento": "eventi con TicketOne: 16 su 47\neventi con TicketOne dopo i controlli: 16\nnuovi da TicketOne: 1 Counter({'Pop e altra musica/': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 12,
+  "coperte": 11,
+  "date_mancanti": 1,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 8,
+  "lette": 5
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-22",
+   "fino": "2027-01-22",
+   "ora": "21:00",
+   "titolo": "Rassegna Teatro Bachelet",
+   "luogo": "Teatro Bachelet",
+   "comune": "Santa Maria a Vico",
+   "url": "https://www.ticketone.it/event/rassegna-teatro-bachelet-teatro-bachelet-22079017/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Spettacolo di prosa.",
+   "fonte": "TicketOne (data in più di uno spettacolo già in guida)",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-22",
+    "fino": "2027-01-22",
+    "ora": "21:00",
+    "artista": "Rassegna Teatro Bachelet",
+    "luogo": "Teatro Bachelet",
+    "citta": "Santa Maria a Vico",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Spettacolo di prosa.",
+    "fonte": "https://www.ticketone.it/eventseries/rassegna-teatro-bachelet-4233239/",
+    "biglietti": "https://www.ticketone.it/event/rassegna-teatro-bachelet-teatro-bachelet-22079017/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-04-02",
+   "fino": "2027-04-02",
+   "ora": "21:00",
+   "titolo": "Ciro Rigione",
+   "luogo": "Teatro Ariston",
+   "comune": "Mondragone",
+   "url": "https://www.ticketone.it/event/ciro-rigione-teatro-ariston-22557384/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-02",
+    "fino": "2027-04-02",
+    "ora": "21:00",
+    "artista": "Ciro Rigione",
+    "luogo": "Teatro Ariston",
+    "citta": "Mondragone",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/ciro-rigione-3985557/",
+    "biglietti": "https://www.ticketone.it/event/ciro-rigione-teatro-ariston-22557384/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

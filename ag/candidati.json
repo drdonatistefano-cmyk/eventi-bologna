@@ -1,0 +1,109 @@
+{
+ "citta": "Agrigento",
+ "quando": "2026-12-21 01:51 UTC",
+ "pagine": [
+  {
+   "nome": "Eplanet Le Vigne (Castrofilippo) – eventi dal vivo",
+   "url": "https://www.eplanetcinemas.it/",
+   "file": "pagine/eplanet-le-vigne-castrofilippo-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 6049,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Casa museo Carmelo Cammarata (Bivona) – mostre",
+   "url": "https://cammarata.it/",
+   "file": "pagine/casa-museo-carmelo-cammarata-bivona-mostre.txt",
+   "esito": "ok",
+   "caratteri": 12001,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Antiquarium di Eraclea Minoa (Cattolica Eraclea) – mostre",
+   "url": "https://www.coopculture.it/it/poi/area-archeologica-e-antiquarium-eraclea-minoa/",
+   "file": "pagine/antiquarium-di-eraclea-minoa-cattolica-eraclea-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2957,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Pirandello Agrigento",
+   "url": "https://fondazioneteatropirandello.it/blog",
+   "file": "pagine/teatro-pirandello-agrigento.txt",
+   "esito": "ok",
+   "caratteri": 48825,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 12,
+  "ricerca": "per nome «['Agrigento', 'Sciacca', 'Canicattì', 'Sambuca di Sicilia', 'Licata', 'Racalmuto']», provincia AG: 12 gruppi",
+  "abbinamento": "eventi con TicketOne: 13 su 16\neventi con TicketOne dopo i controlli: 13\nnuovi da TicketOne: 1 Counter({'Teatro/Musical': 1})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 11,
+  "coperte": 11,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-04-02",
+   "fino": "2027-04-02",
+   "ora": "20:30",
+   "titolo": "Camicette bianche",
+   "luogo": "Palacongressi",
+   "comune": "Agrigento",
+   "url": "https://www.ticketone.it/event/camicette-bianche-palacongressi-22203351/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Musical.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-02",
+    "fino": "2027-04-02",
+    "ora": "20:30",
+    "artista": "Camicette bianche",
+    "luogo": "Palacongressi",
+    "citta": "Agrigento",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Musical.",
+    "fonte": "https://www.ticketone.it/eventseries/camicette-bianche-4253079/",
+    "biglietti": "https://www.ticketone.it/event/camicette-bianche-palacongressi-22203351/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

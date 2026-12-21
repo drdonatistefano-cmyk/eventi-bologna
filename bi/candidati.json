@@ -1,0 +1,175 @@
+{
+ "citta": "Biella",
+ "quando": "2026-12-21 01:53 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca Civica - sez. ragazzi Rosalia Aglietta Anderi (Biella) – incontri",
+   "url": "https://comune.biella.it/vivere-il-comune/eventi/",
+   "file": "pagine/biblioteca-civica-sez-ragazzi-rosalia-aglietta-anderi-biella.txt",
+   "esito": "ok",
+   "caratteri": 3128,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Casa Zegna (Valdilana) – mostre",
+   "url": "https://www.fondazionezegna.org/mostre-temporanee/luccicanza/",
+   "file": "pagine/casa-zegna-valdilana-mostre.txt",
+   "esito": "ok",
+   "caratteri": 7677,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Sociale Villani (Biella) – programma",
+   "url": "https://www.ilcontato.it/calendario-spettacoli",
+   "file": "pagine/teatro-sociale-villani-biella-programma.txt",
+   "esito": "ok",
+   "caratteri": 25047,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cineteatro Erios (Vigliano Biellese) – programma",
+   "url": "https://comune.vigliano.bi.it/it-it/avvisi/2026/cultura-eventi-e-manifestazioni",
+   "file": "pagine/cineteatro-erios-vigliano-biellese-programma.txt",
+   "esito": "ok",
+   "caratteri": 7859,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 15,
+  "ricerca": "per nome «['Biella', 'Valdilana', 'Cossato', 'Candelo', 'Pray', 'Sordevolo']», provincia BI: 15 gruppi",
+  "abbinamento": "eventi con TicketOne: 16 su 20\neventi con TicketOne dopo i controlli: 16\nnuovi da TicketOne: 3 Counter({'Pop e altra musica/': 3})",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 3
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 9,
+  "coperte": 6,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 1,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-11",
+   "fino": "2027-01-11",
+   "ora": "20:45",
+   "titolo": "Diego Basso Plays Queen",
+   "luogo": "Teatro Odeon",
+   "comune": "Biella",
+   "url": "https://www.ticketone.it/event/diego-basso-plays-queen-teatro-odeon-22340363/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-11",
+    "fino": "2027-01-11",
+    "ora": "20:45",
+    "artista": "Diego Basso Plays Queen",
+    "luogo": "Teatro Odeon",
+    "citta": "Biella",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/diego-basso/",
+    "biglietti": "https://www.ticketone.it/event/diego-basso-plays-queen-teatro-odeon-22340363/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-11",
+   "fino": "2027-03-11",
+   "ora": "20:45",
+   "titolo": "Reginella",
+   "luogo": "Teatro Comunale",
+   "comune": "Cossato",
+   "url": "https://www.ticketone.it/event/reginella-teatro-comunale-22332361/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-11",
+    "fino": "2027-03-11",
+    "ora": "20:45",
+    "artista": "Reginella",
+    "luogo": "Teatro Comunale",
+    "citta": "Cossato",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/eventseries/reginella-4272501/",
+    "biglietti": "https://www.ticketone.it/event/reginella-teatro-comunale-22332361/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-17",
+   "fino": "2027-03-17",
+   "ora": "20:45",
+   "titolo": "La sera dei miracoli - Omaggio a Lucio Dalla",
+   "luogo": "Teatro Odeon",
+   "comune": "Biella",
+   "url": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-odeon-22285306/",
+   "genere": "Pop e altra musica",
+   "descrizione": "Concerto.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-17",
+    "fino": "2027-03-17",
+    "ora": "20:45",
+    "artista": "La sera dei miracoli - Omaggio a Lucio Dalla",
+    "luogo": "Teatro Odeon",
+    "citta": "Biella",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Concerto.",
+    "fonte": "https://www.ticketone.it/artist/la-sera-dei-miracoli/",
+    "biglietti": "https://www.ticketone.it/event/la-sera-dei-miracoli-omaggio-a-lucio-dalla-teatro-odeon-22285306/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-21",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

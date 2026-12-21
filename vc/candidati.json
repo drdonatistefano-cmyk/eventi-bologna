@@ -1,0 +1,75 @@
+{
+ "citta": "Vercelli",
+ "quando": "2026-12-21 01:51 UTC",
+ "pagine": [
+  {
+   "nome": "Museo Ferroviario Valsesiano (Varallo) – mostre",
+   "url": "https://www.museoferroviariovalsesiano.it/",
+   "file": "pagine/museo-ferroviario-valsesiano-varallo-mostre.txt",
+   "esito": "ok",
+   "caratteri": 6254,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo del Tesoro del Duomo (Vercelli) – mostre",
+   "url": "https://www.museoborgogna.it/",
+   "file": "pagine/museo-del-tesoro-del-duomo-vercelli-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10039,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo della Subacqua Storica Vercelli (Villarboit) – mostre",
+   "url": "https://visitvalsesiavercelli.it/partecipa/eventi-e-news/aggiornamenti/",
+   "file": "pagine/museo-della-subacqua-storica-vercelli-villarboit-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10183,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Studio 10 (Vercelli) – programma",
+   "url": "https://studiodiecivercelli.org/eventi/",
+   "file": "pagine/studio-10-vercelli-programma.txt",
+   "esito": "ok",
+   "caratteri": 1544,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 7,
+  "ricerca": "per nome «['Vercelli', 'Varallo', 'Alagna Valsesia', 'Borgosesia', 'Livorno Ferraris', 'Guardabosone']», provincia VC: 7 gruppi",
+  "abbinamento": "eventi con TicketOne: 7 su 24\neventi con TicketOne dopo i controlli: 7\nnuovi da TicketOne: 0 Counter()",
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "controllo_ticketone": {
+  "date_in_vendita": 6,
+  "coperte": 6,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 0,
+  "lette": 0
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}
