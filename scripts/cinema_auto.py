@@ -433,6 +433,37 @@ def tipo_da_nome(n):
     return "Sala di comunità"
 
 
+def cinemap_mancanti(d, log, oggi, scarica=None, massimo=80):
+    """21/12/2026 (Stefano: «sei sicuro che domani non ci sia Dune a Bologna?… riverifica tutte le sale e fai in modo che
+    questo errore non accada mai più»): CineMap dà il programma di tutta la settimana, MoviePlayer e MyMovies solo quello di
+    oggi. Le sale senza la loro pagina di CineMap (UCI Meridiana, Century, Astra/Star e molte dei comuni: la scoperta
+    guardava solo il capoluogo di Bologna) avevano quindi solo oggi. Ora a ogni giro, per le sale che non l'hanno, si apre la
+    pagina dei cinema del loro comune su CineMap e si abbina la sala con le regole di sale_cinema (nome e indirizzo); un
+    comune senza abbinamenti si riprova dopo 14 giorni (d["cinemap_cercati"]). Restituisce le sale abbinate."""
+    scarica = scarica or globals()["scarica"]
+    cercati = d.setdefault("cinemap_cercati", {})
+    limite = (oggi - datetime.timedelta(days=14)).isoformat()
+    note = {s.get("cinemap") for s in d["sale"] if s.get("cinemap")}
+    fatti, aperti = [], 0
+    for comune in sorted({s.get("citta") for s in d["sale"] if not s.get("cinemap") and s.get("citta")}):
+        if cercati.get(comune, "") > limite or aperti >= massimo: continue
+        cs = slug(comune); aperti += 1
+        try:
+            hc = scarica(f"https://www.cinemap.it/{cs}/cinema")
+        except Exception:
+            cercati[comune] = oggi.isoformat(); continue
+        for sl in sorted(set(re.findall(rf'/{re.escape(cs)}/cinema/([a-z0-9-]+)', hc))):
+            url = f"https://www.cinemap.it/{cs}/cinema/{sl}"
+            if url in note: continue
+            finto = {"nome": sl.replace("-", " "), "citta": comune, "indirizzo": ""}
+            s = next((x for x in d["sale"] if not x.get("cinemap") and SC.stessa_sala(x, finto)), None)
+            if s:
+                s["cinemap"] = url; note.add(url); fatti.append(s["nome"])
+        cercati[comune] = oggi.isoformat()
+    for n in fatti: log.append(f"pagina CineMap trovata: {n}")
+    return fatti
+
+
 def scopri(d, log):
     """Cerca sale nuove nelle pagine dei comuni della provincia su movieplayer."""
     h = scarica(f"https://movieplayer.it/cinema/{MP_CITTA}/")
@@ -462,7 +493,9 @@ def scopri(d, log):
     # 22/11/2026: per Bologna UFFICIALI sono i comuni della provincia (il primo è Casalecchio), quindi le sale del capoluogo
     # lette da cinemap non trovavano la loro gemella e finivano due volte (Lumière, Modernissimo, Sala Cervi).
     capo = "Bologna" if CITTA == "bo" else UFFICIALI[0]
-    comuni_cm = [(capo, MP_CITTA)] + ([] if CITTA == "bo" else [(c, slug(c)) for c in UFFICIALI[1:]])
+    # 21/12/2026: anche i comuni della provincia di Bologna (UCI Meridiana a Casalecchio non aveva mai la sua pagina): i
+    # doppioni ora li unisce sale_cinema.unisci_doppioni
+    comuni_cm = [(capo, MP_CITTA)] + [(c, slug(c)) for c in UFFICIALI[1:] if c != capo]
     cm_note = {s.get("cinemap") for s in d["sale"]}
     for comune, cs in comuni_cm:
         try:
@@ -546,6 +579,10 @@ def main():
             log.append(f"indirizzo dal punto: {n}")
     except (OSError, ValueError):
         pass
+    try:
+        cinemap_mancanti(d, log, oggi)
+    except Exception as e:
+        log.append(f"pagine CineMap mancanti non cercate: {e}")
     vecchie = json.loads(json.dumps(d["sale"])) if d.get("giorno_orari") == oggi.isoformat() else []   # per unisci_oggi
     # 21/12/2026: la scoperta delle sale nuove il lunedì faceva durare il giro del mattino più di 4 ore (orari di ieri
     # in guida fino al pomeriggio): ora la fa solo il giro del lunedì dopo le 14
@@ -740,7 +777,10 @@ def main():
     stato = {"quando": datetime.datetime.now(ZoneInfo("Europe/Rome")).isoformat(timespec="minutes"),
              "giorno": oggi.isoformat(), "ok": ok, "film": len(film),
              "sale_con_film": sum(1 for s in d["sale"] if s["film"]), "pagine_lette": len(lette),
-             "pagine_fallite": fallite, "note": log}
+             "pagine_fallite": fallite, "note": log,
+             # 21/12/2026: le sale con film ma solo per oggi (senza la settimana di CineMap): da tenere a zero
+             "sale_solo_oggi": sorted(s["nome"] for s in d["sale"] if s["film"] and not s.get("cinemap")
+                                      and not any(k > oggi.isoformat() for f in s["film"] for k in (f.get("giorni") or {})))}
     for s in d["sale"]:
         s.pop("_cm", None)
     if len(film) > 0:
