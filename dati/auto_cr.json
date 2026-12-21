@@ -1,5 +1,10 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-01-17 Héritage – Teatro Ponchielli (Teatro Ponchielli)",
+  "spettacolo 2027-04-10 Roberto Vecchioni - \"Ancora sogni...\" – Teatro Ponchielli (cartelloni, TicketOne)",
+  "spettacolo 2027-12-04 Symphonika on the Rock – Arena Infinity 1 (cartelloni, TicketOne)",
+  "spettacolo 2028-02-26 Innuendo Experience – Arena Infinity 1 (cartelloni, TicketOne)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +15,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 430,
+   "letti": 447,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 429
+    "fuori perimetro": 446
    },
-   "pagine nazionali (tutta Italia)": 430
+   "pagine nazionali (tutta Italia)": 447
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -40,7 +45,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 6,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -54,7 +62,7 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 10,
+    "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -65,10 +73,10 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
-    "sul_sito": 2,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -79,34 +87,33 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Ponchielli": {
-    "sul_sito": 0,
-    "in_guida": 57,
-    "aggiunti": 0,
+    "sul_sito": 18,
+    "in_guida": 54,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 63
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 59,
+    "sul_sito": 54,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 189
+    "secondi": 172
    },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 58,
+    "sul_sito": 54,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 237
+    "secondi": 229
    }
   }
  },
  "errori": [],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Natale in Casa Ponchielli (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Nomadi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
@@ -114,8 +121,6 @@
   "Il Tacco di Bacco – concerti: Canto Libero: Omaggio a Battisti e Mogol (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Monteverdi Festival IN LOVE / anteprima programma (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Stradivari Memorial Day 2026 (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Natale in Casa Ponchielli (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il pipistrello, operetta di Johann Strauss con la Compagnia Corrado Abbati (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Pollicino Show (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Talk: \"Omero. Istruzioni per l'Uso\" (genere non riconoscibile)",
@@ -139,7 +144,6 @@
   "Mentelocale – agenda della provincia: Ottetto D'Archi Berliner Philharmoniker (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Umbo' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Le Quattro Stagioni (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Natale in Casa Ponchielli (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il pipistrello, operetta di Johann Strauss con la Compagnia Corrado Abbati (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Pollicino Show (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Talk: \"Omero. Istruzioni per l'Uso\" (genere non riconoscibile)",
@@ -165,9 +169,9 @@
   "Mentelocale – schede degli ultimi mesi: Le Quattro Stagioni (genere non riconoscibile)"
  ],
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 3,
  "scartate": [],
- "data": "2026-12-17T11:55",
- "eventi_totali": 115,
+ "data": "2026-12-21T06:53",
+ "eventi_totali": 119,
  "mostre_totali": 5
 }

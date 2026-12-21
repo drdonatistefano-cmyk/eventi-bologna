@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 430,
+   "letti": 447,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 430
+    "fuori perimetro": 447
    },
-   "pagine nazionali (tutta Italia)": 430
+   "pagine nazionali (tutta Italia)": 447
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -28,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 5,
-   "lette": 4,
+   "schede": 6,
+   "lette": 5,
    "aggiunti": 0
   },
   "artribune": {
@@ -63,11 +63,11 @@
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 2,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 49,
@@ -77,7 +77,7 @@
     "secondi": 160
    },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 47,
+    "sul_sito": 46,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -86,13 +86,12 @@
   }
  },
  "errori": [
-  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
+  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
   "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
-  "Mentelocale – agenda della provincia: Heidi Vogel Quintet (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Peppe Iodice 'Ho Visto Maradona' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Falstaff. L'arte di Farla Franca (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Otello con Giorgio Pasotti al Ventidio Basso (genere non riconoscibile)",
@@ -106,6 +105,7 @@
   "Mentelocale – agenda della provincia: In Nomine Faber (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Frida Kahlo: La Morte Dovrà Aspettare (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Lucia di Lammermoor (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Naturale Sconosciuto (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Arianna Porcelli Safonov 'Odiario' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Platonov al Teatro Ventidio Basso di Ascoli Piceno (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Stefano dall'Anna Quartet (genere non riconoscibile)",
@@ -115,10 +115,12 @@
   "Mentelocale – agenda della provincia: Metadietro (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Bosso/Mazzariello Tandem (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Fra Luna e Mare (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Monica Calcagni (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Ablazione (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Io Sono Verticale (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il Padrone (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Or Bareket Quartet (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il teorema di Ines (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Heidi Vogel Quintet (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Peppe Iodice 'Ho Visto Maradona' (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Falstaff. L'arte di Farla Franca (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Otello con Giorgio Pasotti al Ventidio Basso (genere non riconoscibile)",
@@ -132,6 +134,7 @@
   "Mentelocale – schede degli ultimi mesi: In Nomine Faber (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Frida Kahlo: La Morte Dovrà Aspettare (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Lucia di Lammermoor (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Naturale Sconosciuto (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Arianna Porcelli Safonov 'Odiario' (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Platonov al Teatro Ventidio Basso di Ascoli Piceno (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Stefano dall'Anna Quartet (genere non riconoscibile)",
@@ -141,6 +144,9 @@
   "Mentelocale – schede degli ultimi mesi: Metadietro (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Bosso/Mazzariello Tandem (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Fra Luna e Mare (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Monica Calcagni (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Ablazione (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Io Sono Verticale (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il Padrone (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Or Bareket Quartet (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il teorema di Ines (genere non riconoscibile)"
@@ -148,7 +154,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T11:49",
+ "data": "2026-12-21T06:38",
  "eventi_totali": 55,
  "mostre_totali": 2
 }

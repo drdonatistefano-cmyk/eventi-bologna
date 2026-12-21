@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 430,
+   "letti": 447,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 430
+    "fuori perimetro": 447
    },
-   "pagine nazionali (tutta Italia)": 430
+   "pagine nazionali (tutta Italia)": 447
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -35,7 +35,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 0,
+   "risultati": 2,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -51,44 +51,42 @@
   },
   "siti dei locali": {
    "Sardegna Turismo – eventi": {
-    "sul_sito": 8,
+    "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 8
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 18,
+    "sul_sito": 17,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 60
+    "secondi": 58
    },
    "Museo del Cavallino della Giara": {
-    "sul_sito": 1,
-    "in_guida": 1,
+    "sul_sito": 0,
+    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 18,
+    "sul_sito": 17,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 69
+    "secondi": 67
    }
   }
  },
  "errori": [
-  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
+  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/sud-sardegna/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
-  "Sardegna Turismo – eventi: Il Villaggio di Babbo Natale a Tratalias (non è uno spettacolo)",
-  "Mentelocale – agenda della provincia: Basta Poco (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Geografie Mistiche (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Onora i Padri e Paga la Psicologa- una Nuova Operaccia Satirica (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Sos Sinnos (genere non riconoscibile)",
@@ -103,7 +101,6 @@
   "Mentelocale – agenda della provincia: Pupo (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Alice Non Canta De Andrè (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Mai Come Ieri (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Basta Poco (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Geografie Mistiche (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Onora i Padri e Paga la Psicologa- una Nuova Operaccia Satirica (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Sos Sinnos (genere non riconoscibile)",
@@ -122,7 +119,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T11:50",
+ "data": "2026-12-21T06:41",
  "eventi_totali": 19,
  "mostre_totali": 0
 }

@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 430,
+   "letti": 447,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 430
+    "fuori perimetro": 447
    },
-   "pagine nazionali (tutta Italia)": 430
+   "pagine nazionali (tutta Italia)": 447
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-liguria",
-   "risultati": 1,
+   "risultati": 2,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -56,7 +56,7 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -70,47 +70,47 @@
     "secondi": 5
    },
    "Teatro Chiabrera": {
-    "sul_sito": 21,
-    "in_guida": 23,
+    "sul_sito": 19,
+    "in_guida": 21,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 6
    },
    "Teatro Guido Moretti": {
     "sul_sito": 6,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 21
+    "secondi": 22
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 21,
+    "sul_sito": 20,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 87
+    "secondi": 85
    },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 21,
+    "sul_sito": 20,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 196
+    "secondi": 194
    }
   }
  },
  "errori": [
-  "arte.it: 430 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 430})",
+  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
   "https://www.cosedicasa.com/mostre/provincia/savona/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/savona/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Premio Nazionale per la Canzone d’Autore Emergente Filippo Graziani (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il bar sotto il mare (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: La Sonata a Kreutzer (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Hospitality Suite, pièce di Roger Rueff con Francesco Scianna (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Pink Sonic (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Eric Lu (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dr. Nest (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dances (genere non riconoscibile)",
@@ -118,6 +118,7 @@
   "Mentelocale – schede degli ultimi mesi: Il bar sotto il mare (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: La Sonata a Kreutzer (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Hospitality Suite, pièce di Roger Rueff con Francesco Scianna (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Pink Sonic (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Eric Lu (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dr. Nest (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dances (genere non riconoscibile)"
@@ -125,7 +126,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-17T12:04",
+ "data": "2026-12-21T06:51",
  "eventi_totali": 34,
  "mostre_totali": 2
 }
