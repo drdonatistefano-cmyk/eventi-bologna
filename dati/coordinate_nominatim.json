@@ -16914,8 +16914,8 @@
 "Piazza Castello 9 - Galleria Subalpina - Torino": "2026-12-21",
 "P|Piazza Castello 9 - Galleria Subalpina - Torino": "2026-12-21",
 "Capodoglio Murazzi, Torino": "2026-12-07",
-"APE Parma Museo, Parma": "2026-12-07",
-"Lux, Fornovo di Taro": "2026-12-07",
+"APE Parma Museo, Parma": "2026-12-21",
+"Lux, Fornovo di Taro": "2026-12-21",
 "Oratorio S.G.Bosco, Campagnola Emilia": "2026-12-07",
 "P.zza Don Gino Fiaccadori, 1 - Campagnola Emilia (Reggio Emilia)": "2026-12-07",
 "Via Giacomo Matteotti, 4 - Fabbrico (Reggio Emilia)": "2026-12-07",
@@ -20979,7 +20979,15 @@
 "Santuario di San Giuseppe, Agrigento": "2026-12-21",
 "Iat-R Piacenza e La Ragazzetta, Piacenza": "2026-12-21",
 "Area Spalto Bresciani, Sabbioneta": "2026-12-21",
-"Teatro dei Vigilanti Renato Cioni, Portoferraio": "2026-12-21"
+"Teatro dei Vigilanti Renato Cioni, Portoferraio": "2026-12-21",
+"P|Teatro dei Vigilanti Renato Cioni, Portoferraio": "2026-12-21",
+"Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": "2026-12-21",
+"Sala Ridotto, Vicenza": "2026-12-21",
+"Musei Civici di Pistoia, Pistoia": "2026-12-21",
+"Saint Patrick Irish Pub, Barletta": "2026-12-21",
+"Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
+"P|Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
+"diverse location Bellano, Bellano": "2026-12-21"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -153762,5 +153770,306 @@
 "fonte": "photon"
 }
 ],
-"Teatro dei Vigilanti Renato Cioni, Portoferraio": []
+"Teatro dei Vigilanti Renato Cioni, Portoferraio": [],
+"P|Teatro dei Vigilanti Renato Cioni, Portoferraio": [],
+"W|Teatro dei Vigilanti Renato Cioni|Portoferraio": [],
+"Archivio di Stato di Imperia, Imperia": [
+{
+"lat": 43.8876441,
+"lon": 8.0250554,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Imperia"
+}
+],
+"Palazzo Viceconte Matera, Matera": [
+{
+"lat": 40.6665801,
+"lon": 16.6122157,
+"tipo": "hotel",
+"nome": "Palazzo Viceconte",
+"classe": "tourism",
+"comune": "Matera"
+}
+],
+"Piazza Libertà, Azzano Decimo": [
+{
+"lat": 45.881315,
+"lon": 12.7140616,
+"tipo": "residential",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.8818772,
+"lon": 12.7140185,
+"tipo": "pedestrian",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.8822858,
+"lon": 12.7133814,
+"tipo": "unclassified",
+"nome": "Piazza Libertà",
+"classe": "highway",
+"comune": "Azzano Decimo"
+}
+],
+"Azzano Decimo, provincia di Pordenone": [
+{
+"lat": 45.8774201,
+"lon": 12.7065784,
+"tipo": "administrative",
+"nome": "Azzano Decimo",
+"classe": "boundary",
+"comune": "Azzano Decimo"
+},
+{
+"lat": 45.8814199,
+"lon": 12.7143145,
+"tipo": "town",
+"nome": "Azzano Decimo",
+"classe": "place",
+"comune": "Azzano Decimo"
+}
+],
+"Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": [],
+"P|Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": [
+{
+"lat": 41.7245225,
+"lon": 15.0453301,
+"tipo": "secondary",
+"nome": "Strada Provinciale 166 dir/C dei Tre Titoli",
+"classe": "highway",
+"comune": "Santa Croce di Magliano",
+"fonte": "photon"
+},
+{
+"lat": 41.7074056,
+"lon": 14.9773,
+"tipo": "secondary_link",
+"nome": "Strada Provinciale 166 dir/B dei Tre Titoli",
+"classe": "highway",
+"comune": "Santa Croce di Magliano",
+"fonte": "photon"
+},
+{
+"lat": 41.7003498,
+"lon": 14.9150338,
+"tipo": "tertiary",
+"nome": "Strada Provinciale 166 dir/A dei Tre Titoli",
+"classe": "highway",
+"comune": "Bonefro",
+"fonte": "photon"
+}
+],
+"W|Collegio provinciale dei Geometri di Campobasso Campobasso|Campobasso": [],
+"Porto Turistico di Pescara Pescara, Pescara": [
+{
+"lat": 42.4664028,
+"lon": 14.2285454,
+"tipo": "theatre",
+"nome": "Anfiteatro del Porto Turistico",
+"classe": "amenity",
+"comune": "Pescara"
+},
+{
+"lat": 42.4641014,
+"lon": 14.2292928,
+"tipo": "pitch",
+"nome": "Porto Turistico Skatepark",
+"classe": "leisure",
+"comune": "Pescara"
+}
+],
+"Sala Ridotto, Vicenza": [],
+"P|Sala Ridotto, Vicenza": [
+{
+"lat": 45.5586782,
+"lon": 11.5310269,
+"tipo": "church",
+"nome": "Sala del Regno dei Testimoni di Geova",
+"classe": "building",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.7159324,
+"lon": 11.3466758,
+"tipo": "museum",
+"nome": "Sala espositiva \"Tito Caporali\"",
+"classe": "tourism",
+"comune": "Schio",
+"fonte": "photon"
+},
+{
+"lat": 45.5406709,
+"lon": 11.5093169,
+"tipo": "lawyer",
+"nome": "Studio Legale Associato Sala De Gaspari Bassanese Grendene",
+"classe": "office",
+"comune": "Vicenza",
+"fonte": "photon"
+}
+],
+"W|Sala Ridotto|Vicenza": [],
+"Musei Civici di Pistoia, Pistoia": [],
+"P|Musei Civici di Pistoia, Pistoia": [
+{
+"lat": 43.926718,
+"lon": 10.9107218,
+"tipo": "museum",
+"nome": "Museo Rotabili Storici di Pistoia",
+"classe": "tourism",
+"comune": "Pistoia",
+"fonte": "photon"
+},
+{
+"lat": 44.0383799,
+"lon": 10.8672076,
+"tipo": "museum",
+"nome": "Ecomuseo della Montagna Pistoiese - Museo Naturalistico Archeologico dell'Appennino Pistoiese",
+"classe": "tourism",
+"comune": "San Marcello Piteglio",
+"fonte": "photon"
+},
+{
+"lat": 44.0451815,
+"lon": 10.7539161,
+"tipo": "museum",
+"nome": "Ecomuseo della Montagna Pistoiese - Museo Diocesano d'Arte Sacra e Polo Didattico della Religiosità Popolare di Popiglio",
+"classe": "tourism",
+"comune": "San Marcello Piteglio",
+"fonte": "photon"
+}
+],
+"W|Musei Civici di Pistoia|Pistoia": [],
+"Pergola, provincia di Pesaro e Urbino": [
+{
+"lat": 43.5632097,
+"lon": 12.8363174,
+"tipo": "administrative",
+"nome": "Pergola",
+"classe": "boundary",
+"comune": "Pergola"
+}
+],
+"Palazzo dei Congressi, Taormina": [
+{
+"lat": 37.8536296,
+"lon": 15.2891586,
+"tipo": "yes",
+"nome": "Palazzo dei Congressi",
+"classe": "building",
+"comune": "Taormina"
+}
+],
+"Caffè Letterario, Barletta": [
+{
+"lat": 41.3183445,
+"lon": 16.2826829,
+"tipo": "cafe",
+"nome": "Caffè Letterario",
+"classe": "amenity",
+"comune": "Barletta"
+}
+],
+"Saint Patrick Irish Pub, Barletta": [],
+"P|Saint Patrick Irish Pub, Barletta": [
+{
+"lat": 45.539703,
+"lon": 10.2213761,
+"tipo": "pub",
+"nome": "Saint Patrick Irish Pub",
+"classe": "amenity",
+"comune": "Brescia",
+"fonte": "photon"
+}
+],
+"W|Saint Patrick Irish Pub|Barletta": [],
+"Parco Cittadella, Parma": [
+{
+"lat": 44.7920377,
+"lon": 10.3322646,
+"tipo": "park",
+"nome": "Parco della Cittadella",
+"classe": "leisure",
+"comune": "Parma"
+}
+],
+"Ex Taglieria del Pelo Alessandria, Alessandria": [],
+"P|Ex Taglieria del Pelo Alessandria, Alessandria": [],
+"W|Ex Taglieria del Pelo Alessandria|Alessandria": [],
+"Biblioteca Comunale di Terni, Terni": [
+{
+"lat": 42.5618545,
+"lon": 12.6476236,
+"tipo": "library",
+"nome": "Biblioteca Comunale",
+"classe": "amenity",
+"comune": "Terni"
+}
+],
+"Archivio di Stato di Cosenza, Cosenza": [
+{
+"lat": 39.2925038,
+"lon": 16.2603445,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Cosenza"
+},
+{
+"lat": 39.3145225,
+"lon": 16.2455625,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "building",
+"comune": "Cosenza"
+},
+{
+"lat": 39.8091326,
+"lon": 16.2070996,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "building",
+"comune": "Castrovillari"
+}
+],
+"Chiesa del Purgatorio Cerignola, Cerignola": [
+{
+"lat": 41.2652854,
+"lon": 15.8947771,
+"tipo": "place_of_worship",
+"nome": "Chiesa del Purgatorio",
+"classe": "amenity",
+"comune": "Cerignola"
+}
+],
+"diverse location Bellano, Bellano": [],
+"P|diverse location Bellano, Bellano": [
+{
+"lat": 46.0230707,
+"lon": 11.9024489,
+"tipo": "hotel",
+"nome": "LOC.ALE Locazione turistica",
+"classe": "tourism",
+"comune": "Feltre",
+"fonte": "photon"
+},
+{
+"lat": 46.2481482,
+"lon": 12.0350042,
+"tipo": "canal",
+"nome": "Galleria di diversione idrica Toso",
+"classe": "waterway",
+"comune": "Rivamonte Agordino",
+"fonte": "photon"
+}
+],
+"W|diverse location Bellano|Bellano": []
 }
