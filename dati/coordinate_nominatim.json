@@ -16916,12 +16916,12 @@
 "Capodoglio Murazzi, Torino": "2026-12-07",
 "APE Parma Museo, Parma": "2026-12-21",
 "Lux, Fornovo di Taro": "2026-12-21",
-"Oratorio S.G.Bosco, Campagnola Emilia": "2026-12-07",
-"P.zza Don Gino Fiaccadori, 1 - Campagnola Emilia (Reggio Emilia)": "2026-12-07",
+"Oratorio S.G.Bosco, Campagnola Emilia": "2026-12-21",
+"P.zza Don Gino Fiaccadori, 1 - Campagnola Emilia (Reggio Emilia)": "2026-12-21",
 "Via Giacomo Matteotti, 4 - Fabbrico (Reggio Emilia)": "2026-12-07",
-"Cinecentrum Gualtieri, Gualtieri": "2026-12-07",
-"Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-07",
-"P|Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-07",
+"Cinecentrum Gualtieri, Gualtieri": "2026-12-21",
+"Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-21",
+"P|Via Matteotti - Gualtieri (Reggio Emilia). Sito ufficiale ❯ Facebook ❯": "2026-12-21",
 "Nuovo Jolly, Piacenza": "2026-12-07",
 "Politeama Multisala, Piacenza": "2026-12-21",
 "The Screen Cinemas, Piacenza": "2026-12-07",
@@ -20983,7 +20983,10 @@
 "Collegio provinciale dei Geometri di Campobasso Campobasso, Campobasso": "2026-12-21",
 "Sala Ridotto, Vicenza": "2026-12-21",
 "Musei Civici di Pistoia, Pistoia": "2026-12-21",
-"Saint Patrick Irish Pub, Barletta": "2026-12-21"
+"Saint Patrick Irish Pub, Barletta": "2026-12-21",
+"Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
+"P|Ex Taglieria del Pelo Alessandria, Alessandria": "2026-12-21",
+"diverse location Bellano, Bellano": "2026-12-21"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -153985,5 +153988,76 @@
 "classe": "leisure",
 "comune": "Parma"
 }
-]
+],
+"Ex Taglieria del Pelo Alessandria, Alessandria": [],
+"P|Ex Taglieria del Pelo Alessandria, Alessandria": [],
+"W|Ex Taglieria del Pelo Alessandria|Alessandria": [],
+"Biblioteca Comunale di Terni, Terni": [
+{
+"lat": 42.5618545,
+"lon": 12.6476236,
+"tipo": "library",
+"nome": "Biblioteca Comunale",
+"classe": "amenity",
+"comune": "Terni"
+}
+],
+"Archivio di Stato di Cosenza, Cosenza": [
+{
+"lat": 39.2925038,
+"lon": 16.2603445,
+"tipo": "government",
+"nome": "Archivio di Stato",
+"classe": "office",
+"comune": "Cosenza"
+},
+{
+"lat": 39.3145225,
+"lon": 16.2455625,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "building",
+"comune": "Cosenza"
+},
+{
+"lat": 39.8091326,
+"lon": 16.2070996,
+"tipo": "yes",
+"nome": "Archivio di Stato",
+"classe": "building",
+"comune": "Castrovillari"
+}
+],
+"Chiesa del Purgatorio Cerignola, Cerignola": [
+{
+"lat": 41.2652854,
+"lon": 15.8947771,
+"tipo": "place_of_worship",
+"nome": "Chiesa del Purgatorio",
+"classe": "amenity",
+"comune": "Cerignola"
+}
+],
+"diverse location Bellano, Bellano": [],
+"P|diverse location Bellano, Bellano": [
+{
+"lat": 46.0230707,
+"lon": 11.9024489,
+"tipo": "hotel",
+"nome": "LOC.ALE Locazione turistica",
+"classe": "tourism",
+"comune": "Feltre",
+"fonte": "photon"
+},
+{
+"lat": 46.2481482,
+"lon": 12.0350042,
+"tipo": "canal",
+"nome": "Galleria di diversione idrica Toso",
+"classe": "waterway",
+"comune": "Rivamonte Agordino",
+"fonte": "photon"
+}
+],
+"W|diverse location Bellano|Bellano": []
 }
