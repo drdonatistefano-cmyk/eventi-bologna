@@ -1,10 +1,7 @@
 {
  "aggiunti": [
-  "mostra 2027-01-01→2027-01-01 Capodanno ai Musei di Palazzo dei Pio – Musei di Palazzo dei Pio Carpi (Tacco di Bacco)",
-  "mostra 2026-12-12→2027-01-31 Un merlo visita il mio giardino – CRAC (Citynews)",
-  "2026-12-31 Peppe Servillo & Solis String Quartet – Teatro delle Passioni (Il Tacco di Bacco – concerti)",
-  "2026-12-21 Prima del temporale con Umberto Orsini – Teatro Comunale (Il Tacco di Bacco – spettacoli)",
-  "spettacolo 2027-01-29 Febbre a 90 – VOX CLUB (cartelloni, TicketOne)"
+  "2026-12-21 Flexus Archestra in concerto alla Basilica di San Cesario sul Panaro – Basilica di San Cesario sul Panaro (Giornale – modenatoday.it)",
+  "2026-12-26 ArmoniosaMente chiude in Duomo: il concerto di Natale che saluta un anno di musica – Duomo di Modena (Giornale – modenatoday.it)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -15,6 +12,10 @@
    "aggiunti": 0
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
+  "portale turistico": {
+   "letti": 18,
+   "aggiunti": 0
+  },
   "arte.it": {
    "letti": 447,
    "aggiunti": 0,
@@ -26,12 +27,12 @@
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "esito": "ok"
   },
   "Citynews – mostre": {
    "letti": 13,
-   "aggiunti": 1,
+   "aggiunti": 0,
    "esito": "14 schede, 13 con dati"
   },
   "cosedicasa": {
@@ -47,7 +48,7 @@
   },
   "mic": {
    "regione": "regione-emilia-romagna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -65,14 +66,14 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 11,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 15,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -88,7 +89,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Il Tacco di Bacco – danza": {
     "sul_sito": 7,
@@ -102,7 +103,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 9
    },
    "Vibra Club": {
     "sul_sito": 6,
@@ -112,38 +113,36 @@
     "secondi": 12
    },
    "Giornale – modenatoday.it": {
-    "sul_sito": 3,
+    "sul_sito": 5,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
-    "secondi": 491
+    "secondi": 146
    },
    "Teatro Comunale di Carpi": {
     "sul_sito": 36,
     "in_guida": 34,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 63
+    "secondi": 81
    },
    "Teatro Carani": {
-    "sul_sito": 0,
+    "sul_sito": 32,
     "in_guida": 35,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 55
    },
    "Teatro Ermanno Fabbri": {
-    "sul_sito": 0,
+    "sul_sito": 6,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 14
    }
   }
  },
- "errori": [
-  "https://www.visitmodena.it/++api++/@search?portal_type=Event&b_size=300&end.query=2026-12-: <urlopen error timed out>"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: De Andrè la Storia (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
@@ -156,9 +155,9 @@
   "Vibra Club: Bob Marley Celebration Day ft:BUNNA,VITOWAR (genere non riconoscibile)"
  ],
  "link_ticketone": 0,
- "dai_cartelloni": 1,
+ "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T06:33",
- "eventi_totali": 161,
+ "data": "2026-12-21T12:28",
+ "eventi_totali": 149,
  "mostre_totali": 27
 }

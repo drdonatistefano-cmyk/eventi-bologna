@@ -42,7 +42,7 @@
   },
   "siti dei musei": {
    "musei": 1,
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -56,7 +56,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 9,
@@ -64,13 +64,6 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 55
-   },
-   "Musei dell'Ossola – eventi": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 5
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 7,
@@ -84,7 +77,8 @@
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found",
+  "https://museicivicidomodossola.it/?ical=1: <urlopen error timed out>"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Lunga Vita Agli Alberi (genere non riconoscibile)",
@@ -98,7 +92,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T06:54",
- "eventi_totali": 26,
+ "data": "2026-12-21T12:55",
+ "eventi_totali": 23,
  "mostre_totali": 4
 }
