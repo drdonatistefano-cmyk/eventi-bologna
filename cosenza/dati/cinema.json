@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -14,12 +14,13 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-23": [
        "17:30",
        "21:00"
       ]
@@ -33,6 +34,36 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:00",
+       "21:00",
+       "23:00"
+      ],
+      "2026-12-26": [
+       "19:00",
+       "21:00",
+       "23:00"
+      ],
+      "2026-12-27": [
+       "19:00",
+       "21:00",
+       "23:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://cinemateatrosicoli.18tickets.it/film/232298",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     }
    ],
    "auto": true,
@@ -45,34 +76,38 @@
    "indirizzo": "Via Roma, 2 - Castrovillari (Cosenza)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/castrovillari/4946/",
+   "fonte": "https://movieplayer.it/cinema/ciminelli_2221/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/castrovillari/4946/",
    "film": [
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "17:30",
-      "19:30",
-      "21:30"
+      "19:00",
+      "21:00"
      ],
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "giorni": {
-      "2026-12-13": [
-       "17:30",
-       "19:30",
-       "21:30"
+      "2026-12-21": [
+       "19:00",
+       "21:00"
       ]
      },
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/castrovillari/4946/"
+   ],
+   "altri_nomi": [
+    "Cinema Ciminelli"
+   ]
   },
   {
    "id": "c003",
@@ -91,7 +126,26 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "21:00"
+      ],
+      "2026-12-25": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-27": [
        "18:15",
        "21:00"
       ]
@@ -121,14 +175,46 @@
    "mymovies": "https://www.mymovies.it/cinema/cosenza/24679/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:00",
-      "19:30",
-      "21:45"
-     ],
+     "titolo": "I diavoli",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Biografico, Drammatico",
+     "regia": "Ken Russell",
+     "biglietti": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/121081",
+     "scheda": "https://it.wikipedia.org/wiki/I_diavoli",
+     "interpreti": "Oliver Reed, Vanessa Redgrave e Gemma Jones",
+     "paese": "Regno Unito",
+     "durata": 111,
+     "anno": 1971
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "17:00"
+      ],
+      "2026-12-23": [
+       "17:00",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-25": [
+       "17:00",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-27": [
        "17:00",
        "19:30",
        "21:45"
@@ -154,7 +240,7 @@
    "indirizzo": "Via Adige, 16 - Cosenza",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/4925/",
+   "fonte": "https://movieplayer.it/cinema/citrigno_367/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/4925/",
    "film": [
     {
@@ -164,20 +250,52 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
        "18:00",
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://citrigno.cosenzacinema.18tickets.it/film/98245",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:30"
+      ],
+      "2026-12-26": [
+       "19:30"
+      ],
+      "2026-12-27": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://citrigno.cosenzacinema.18tickets.it/film/121246",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -186,7 +304,15 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-23": [
        "17:30",
        "20:30"
       ]
@@ -195,7 +321,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://citrigno.cosenzacinema.18tickets.it/film/118441",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -203,7 +329,10 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/cosenza/cinema/citrigno-cosenza"
+   "cinemap": "https://www.cinemap.it/cosenza/cinema/citrigno-cosenza",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/4925/"
+   ]
   },
   {
    "id": "c006",
@@ -222,9 +351,32 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "16:15"
+      ],
+      "2026-12-25": [
+       "18:55",
+       "21:40"
+      ],
+      "2026-12-26": [
+       "18:55",
+       "21:40"
+      ],
+      "2026-12-27": [
+       "18:55",
+       "21:40"
       ]
      },
      "versione": "",
@@ -238,6 +390,36 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "19:15",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CS/5452",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:30",
@@ -245,10 +427,32 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30",
        "19:00",
        "21:30"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-24": [
+       "16:30"
+      ],
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -305,7 +509,7 @@
    "indirizzo": "Via Aieta, 21 - Praia a Mare (Cosenza)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/praiaamare/4944/",
+   "fonte": "https://movieplayer.it/cinema/loren_372/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/praiaamare/4944/",
    "film": [
     {
@@ -315,20 +519,74 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:00",
        "21:30"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "18:30",
+       "21:35"
+      ],
+      "2026-12-26": [
+       "18:30",
+       "21:35"
+      ],
+      "2026-12-27": [
+       "18:30",
+       "21:35"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/98939",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/115439",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00",
+       "19:15",
+       "21:35",
+       "23:45"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "17:00",
+       "19:15",
+       "21:35",
+       "23:45"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "17:00",
+       "19:15",
+       "21:35"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/120059",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -338,10 +596,29 @@
       "21:35"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30",
        "19:00",
        "21:35"
+      ],
+      "2026-12-22": [
+       "16:30",
+       "19:00",
+       "21:35"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "19:00",
+       "21:35"
+      ],
+      "2026-12-25": [
+       "16:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -349,13 +626,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://praiaamare.cinemaloren.18tickets.it/film/120058",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/praia-a-mare/cinema/loren-praia-a-mare"
+   "cinemap": "https://www.cinemap.it/praia-a-mare/cinema/loren-praia-a-mare",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/praiaamare/4944/"
+   ],
+   "altri_nomi": [
+    "Cinema Loren"
+   ]
   },
   {
    "id": "c009",
@@ -364,7 +647,7 @@
    "indirizzo": "Via Torino,8/20 - Rende (Cosenza)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/rende/4945/",
+   "fonte": "https://movieplayer.it/cinema/garden_373/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/rende/4945/",
    "film": [
     {
@@ -377,7 +660,21 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00",
+       "17:45",
+       "18:45",
+       "20:45",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "17:45",
+       "18:45",
+       "20:45",
+       "21:30"
+      ],
+      "2026-12-23": [
        "16:00",
        "17:45",
        "18:45",
@@ -387,12 +684,12 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cinemagarden.net/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -404,7 +701,43 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-23": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-24": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-27": [
        "16:00",
        "18:10",
        "20:20",
@@ -415,11 +748,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.cinemagarden.net/",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -429,7 +762,17 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:50",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "15:50",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
        "15:50",
        "18:30",
        "21:30"
@@ -439,7 +782,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemagarden.net/",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -451,7 +794,13 @@
       "15:50"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:50"
+      ],
+      "2026-12-22": [
+       "15:50"
+      ],
+      "2026-12-23": [
        "15:50"
       ]
      },
@@ -459,15 +808,21 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.cinemagarden.net/",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
+     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
+     "anno": 2027,
      "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 107
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/rende/cinema/garden-rende"
+   "cinemap": "https://www.cinemap.it/rende/cinema/garden-rende",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/rende/4945/"
+   ],
+   "altri_nomi": [
+    "Cinema Garden"
+   ]
   },
   {
    "id": "c010",
@@ -476,7 +831,7 @@
    "indirizzo": "c/o Centro Commerciale River Village - Zumpano (Cosenza)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cosenza/zumpano/21355/",
+   "fonte": "https://movieplayer.it/cinema/multisala-andromeda-river_2720/",
    "mymovies": "https://www.mymovies.it/cinema/cosenza/zumpano/21355/",
    "film": [
     {
@@ -491,7 +846,25 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:45",
+       "16:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "21:30",
+       "21:45"
+      ],
+      "2026-12-22": [
+       "15:45",
+       "16:00",
+       "18:15",
+       "18:30",
+       "18:45",
+       "21:30",
+       "21:45"
+      ],
+      "2026-12-23": [
        "15:45",
        "16:00",
        "18:15",
@@ -503,13 +876,40 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://zumpano.andromeda.18tickets.it/film/81401",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:10",
+       "20:20",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://zumpano.andromeda.andromedacinema.it/film/99023",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -519,7 +919,17 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "15:45",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-22": [
+       "15:45",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-23": [
        "15:45",
        "19:00",
        "22:00"
@@ -528,8 +938,8 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://zumpano.andromeda.18tickets.it/film/99650",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "biglietti": "https://zumpano.andromeda.andromedacinema.it/film/99650",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -543,7 +953,17 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00",
+       "19:00",
+       "21:45"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "19:00",
+       "21:45"
+      ],
+      "2026-12-23": [
        "16:00",
        "19:00",
        "21:45"
@@ -554,9 +974,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://zumpano.andromeda.18tickets.it/film/98759",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
@@ -564,15 +984,21 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00"
+      ],
+      "2026-12-22": [
+       "16:00"
+      ],
+      "2026-12-23": [
        "16:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://zumpano.andromeda.18tickets.it/film/95624",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
@@ -580,7 +1006,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/zumpano/cinema/andromeda-river-zumpano"
+   "cinemap": "https://www.cinemap.it/zumpano/cinema/andromeda-river-zumpano",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cosenza/zumpano/21355/"
+   ],
+   "altri_nomi": [
+    "Cinema Multisala Andromeda River"
+   ]
   },
   {
    "id": "c011",
@@ -589,10 +1021,13 @@
    "indirizzo": "Vico San Nicola, Cosenza",
    "tipo": "Sala di comunità",
    "sito": "https://sannicola.cosenzacinema.18tickets.it/",
-   "fonte": "https://www.cinemap.it/cosenza/cinema/san-nicola-cosenza",
+   "fonte": "https://movieplayer.it/cinema/san-nicola_368/",
    "cinemap": "https://www.cinemap.it/cosenza/cinema/san-nicola-cosenza",
    "film": [],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/cosenza/cinema/san-nicola-cosenza"
+   ]
   },
   {
    "id": "c012",
@@ -612,16 +1047,26 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "19:00",
+       "20:30"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "19:00",
+       "20:30"
+      ],
+      "2026-12-23": [
        "17:30",
        "19:00",
        "20:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 17:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://unical.cosenzacinema.18tickets.it/film/118441",
+     "biglietti": "https://unical.cosenzacinema.18tickets.it/film/120388",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -634,7 +1079,13 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "21:45"
+      ],
+      "2026-12-22": [
+       "21:45"
+      ],
+      "2026-12-23": [
        "21:45"
       ]
      },
@@ -658,96 +1109,47 @@
    "indirizzo": "Via Prima Piana 34, Trebisacce",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemateatrogatto.it/",
-   "fonte": "https://www.cinemap.it/trebisacce/cinema/gatto-trebisacce",
+   "fonte": "https://movieplayer.it/cinema/cinemateatro-gatto_376/",
    "cinemap": "https://www.cinemap.it/trebisacce/cinema/gatto-trebisacce",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
+       "18:30"
+      ],
+      "2026-12-23": [
        "21:00"
+      ],
+      "2026-12-25": [
+       "17:30"
+      ],
+      "2026-12-26": [
+       "17:30"
+      ],
+      "2026-12-27": [
+       "17:30"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.cinemateatrogatto.it/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c014",
-   "nome": "Cinema Citrigno",
-   "citta": "Cosenza",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/citrigno_367/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "biglietti": "https://www.cinemateatrogatto.it/",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema San Nicola",
-   "citta": "Cosenza",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/san-nicola_368/",
-   "film": [],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/trebisacce/cinema/gatto-trebisacce"
+   ],
+   "altri_nomi": [
+    "Cinemateatro Gatto"
+   ]
   },
   {
    "id": "c016",
@@ -764,294 +1166,11 @@
    "id": "c017",
    "nome": "Cinema Sicoli",
    "citta": "Amantea",
-   "indirizzo": "",
+   "indirizzo": "Via Elisabetta Noto 50, Amantea",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sicoli_1655/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c018",
-   "nome": "Cinema Ciminelli",
-   "citta": "Castrovillari",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/ciminelli_2221/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "19:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "19:00",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c019",
-   "nome": "Cinema Loren",
-   "citta": "Praia a Mare",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/loren_372/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:00",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "19:00",
-      "21:35"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:30",
-       "19:00",
-       "21:35"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c020",
-   "nome": "Cinema Garden",
-   "citta": "Rende",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/garden_373/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "17:45",
-      "18:45",
-      "20:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "17:45",
-       "18:45",
-       "20:45",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:50",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:50",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "15:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "durata": 107,
-     "anno": 2027,
-     "giorni": {
-      "2026-12-20": [
-       "15:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c021",
-   "nome": "Cinemateatro Gatto",
-   "citta": "Trebisacce",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinemateatro-gatto_376/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c022",
-   "nome": "Cinema Multisala Andromeda River",
-   "citta": "Zumpano",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-andromeda-river_2720/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:45",
-      "16:00",
-      "18:15",
-      "18:30",
-      "18:45",
-      "21:30",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "16:00",
-       "18:15",
-       "18:30",
-       "18:45",
-       "21:30",
-       "21:45"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:45",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "15:45",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "21:45"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    }
-   ],
    "auto": true
   }
  ],

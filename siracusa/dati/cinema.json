@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,49 +9,61 @@
    "indirizzo": "Corso Garibaldi, 95 - Avola (Siracusa)",
    "tipo": "Arena",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/siracusa/avola/6404/",
+   "fonte": "https://movieplayer.it/cinema/arena-odeon_1363/",
    "mymovies": "https://www.mymovies.it/cinema/siracusa/avola/6404/",
    "film": [
     {
-     "titolo": "La notte delle fragole",
+     "titolo": "Avengers - Doomsday",
      "orari": [
-      "19:00",
+      "16:00",
+      "18:00",
       "21:00"
      ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "giorni": {
-      "2026-12-14": [
-       "19:00",
+      "2026-12-21": [
+       "16:00",
+       "18:00",
        "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "USA"
     },
     {
-     "titolo": "Succedera' Questa Notte Oslo, Matteo Sta per Avere un Figlio da un",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
       "19:00",
-      "21:00"
+      "21:30"
      ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2026-12-14": [
+      "2026-12-21": [
        "19:00",
-       "21:00"
+       "21:30"
       ]
      },
-     "versione": "",
-     "genere": "",
-     "regia": ""
+     "paese": "Italia"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/avola/cinema/odeon-avola"
+   "cinemap": "https://www.cinemap.it/avola/cinema/odeon-avola",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/siracusa/avola/6404/"
+   ],
+   "altri_nomi": [
+    "Cinema Arena Odeon"
+   ]
   },
   {
    "id": "c002",
@@ -60,43 +72,42 @@
    "indirizzo": "SS114 / Uscita Augusta - Brucoli - Melilli (Siracusa)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/siracusa/melilli/20770/",
+   "fonte": "https://movieplayer.it/cinema/multisala-citta-della-notte_2102/",
    "mymovies": "https://www.mymovies.it/cinema/siracusa/melilli/20770/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:45",
-      "19:20",
-      "21:50"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-23": [
        "16:45",
        "19:20",
        "21:50"
+      ],
+      "2026-12-24": [
+       "16:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5485",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:30",
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-23": [
        "17:30",
        "20:45"
+      ],
+      "2026-12-24": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -104,23 +115,22 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5485",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:45",
-      "19:10",
-      "21:35"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-23": [
        "16:45",
        "19:10",
        "21:35"
+      ],
+      "2026-12-24": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -128,13 +138,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5485",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/melilli/cinema/citta-della-notte-melilli"
+   "cinemap": "https://www.cinemap.it/melilli/cinema/citta-della-notte-melilli",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/siracusa/melilli/20770/"
+   ],
+   "altri_nomi": [
+    "Cinema Multisala città della notte"
+   ]
   },
   {
    "id": "c003",
@@ -149,13 +165,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:15",
       "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
-       "15:15",
+      "2026-12-21": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
        "18:00",
        "21:00"
       ]
@@ -185,33 +207,37 @@
    "mymovies": "https://www.mymovies.it/cinema/siracusa/palazzoloacreide/6794/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
+     "titolo": "Bentornati al Sud",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:00"
+      "2026-12-25": [
+       "16:00",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "20:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "20:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
      "biglietti": "https://cineteatroking.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Il gatto col cappello",
-     "orari": [
-      "16:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-22": [
        "16:30"
       ]
      },
@@ -224,6 +250,53 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
      "paese": "USA"
+    },
+    {
+     "titolo": "La Gabbianella e il Gatto",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "11:00"
+      ],
+      "2026-12-27": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Enzo D'Alò",
+     "biglietti": "https://cineteatroking.it/",
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+     "paese": "Italia",
+     "durata": 76,
+     "anno": 1998,
+     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-22": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-25": [
+       "17:30",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "17:30",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://cineteatroking.it/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -236,7 +309,7 @@
    "indirizzo": "Via Goito - Belvedere, 2/14 - Siracusa",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/siracusa/5185/",
+   "fonte": "https://movieplayer.it/cinema/aurora_1366/",
    "mymovies": "https://www.mymovies.it/cinema/siracusa/5185/",
    "film": [
     {
@@ -246,7 +319,27 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-22": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-25": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "17:30",
+       "20:00"
+      ],
+      "2026-12-27": [
        "17:30",
        "20:00"
       ]
@@ -256,13 +349,19 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5714",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/siracusa/cinema/aurora-belvedere-siracusa"
+   "cinemap": "https://www.cinemap.it/siracusa/cinema/aurora-belvedere-siracusa",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/siracusa/5185/"
+   ],
+   "altri_nomi": [
+    "Cinema Aurora"
+   ]
   },
   {
    "id": "c006",
@@ -400,7 +499,7 @@
    "indirizzo": "Via Filisto, 5/17 - Siracusa",
    "tipo": "D'essai",
    "sito": "https://www.eplanetcinemas.it/",
-   "fonte": "https://www.mymovies.it/cinema/siracusa/5187/",
+   "fonte": "https://movieplayer.it/cinema/vasquez_1368/",
    "mymovies": "https://www.mymovies.it/cinema/siracusa/5187/",
    "film": [
     {
@@ -412,21 +511,36 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "17:15",
        "18:00",
        "20:15",
        "21:15"
+      ],
+      "2026-12-22": [
+       "17:15",
+       "18:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-23": [
+       "17:15",
+       "18:00",
+       "20:15",
+       "21:15"
+      ],
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5637",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -436,19 +550,30 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5637",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -459,10 +584,23 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:45",
        "20:45",
        "22:45"
+      ],
+      "2026-12-22": [
+       "18:45",
+       "20:45",
+       "22:45"
+      ],
+      "2026-12-23": [
+       "18:45",
+       "20:45",
+       "22:45"
+      ],
+      "2026-12-24": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -470,9 +608,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5637",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
@@ -482,19 +620,30 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-22": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "17:45"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5637",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
@@ -502,8 +651,17 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:30"
+      ],
+      "2026-12-22": [
+       "16:30"
+      ],
+      "2026-12-23": [
+       "16:30"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
@@ -511,74 +669,26 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5637",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/siracusa/cinema/eplanet-vasquez-siracusa"
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Aurora",
-   "citta": "Siracusa",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/aurora_1366/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:30",
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "17:30",
-       "20:00"
-      ]
-     },
-     "paese": "Italia"
-    }
+   "cinemap": "https://www.cinemap.it/siracusa/cinema/eplanet-vasquez-siracusa",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/siracusa/5187/"
    ],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Vasquez",
-   "citta": "Siracusa",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/vasquez_1368/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c010",
-   "nome": "Cinema Arena Odeon",
-   "citta": "Avola",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/arena-odeon_1363/",
-   "film": [],
-   "auto": true
+   "altri_nomi": [
+    "Cinema Vasquez"
+   ]
   },
   {
    "id": "c011",
    "nome": "Cinema Odeon",
    "citta": "Avola",
-   "indirizzo": "",
+   "indirizzo": "Corso Garibaldi 95, Avola",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/odeon_2292/",
@@ -608,7 +718,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "16:00",
        "18:00",
        "21:00"
@@ -630,66 +740,9 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
        "19:00",
        "21:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c013",
-   "nome": "Cinema Multisala città della notte",
-   "citta": "Melilli",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-citta-della-notte_2102/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:45",
-      "19:20",
-      "21:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:45",
-       "19:20",
-       "21:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:45",
-      "19:10",
-      "21:35"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:45",
-       "19:10",
-       "21:35"
       ]
      },
      "paese": "Italia"

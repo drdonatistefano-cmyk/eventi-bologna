@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20",
- "giorno_orari": "2026-12-20",
+ "aggiornato": "2026-12-21",
+ "giorno_orari": "2026-12-21",
  "sale": [
   {
    "id": "c001",
@@ -9,7 +9,7 @@
    "indirizzo": "Via Leonardo Sciascia snc (ex teatro Tenda) - Leonforte (Enna)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/enna/leonforte/20703/",
+   "fonte": "https://movieplayer.it/cinema/cinevolution_2230/",
    "mymovies": "https://www.mymovies.it/cinema/enna/leonforte/20703/",
    "film": [
     {
@@ -21,20 +21,26 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "giorni": {
-      "2026-12-13": [
+      "2026-12-21": [
        "18:30",
        "21:00"
       ]
      },
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/enna/leonforte/20703/"
+   ],
+   "altri_nomi": [
+    "Cinema Cinevolution"
+   ]
   },
   {
    "id": "c002",
@@ -47,43 +53,18 @@
    "mymovies": "https://www.mymovies.it/cinema/enna/troina/24174/",
    "film": [
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "20:00"
-     ],
+     "titolo": "La Rutta 'Ncantata",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "20:00"
+      "2026-12-27": [
+       "18:30",
+       "20:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/EN/5612",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-20": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/EN/5612",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/EN/5612"
     }
    ],
    "auto": true,
@@ -129,7 +110,7 @@
    "indirizzo": "Piazza Umberto I, Piazza Armerina",
    "tipo": "Sala di comunità",
    "sito": "https://www.cineteatrogaribaldi.it/",
-   "fonte": "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina",
+   "fonte": "https://movieplayer.it/cinema/garibaldi_2231/",
    "cinemap": "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina",
    "film": [
     {
@@ -140,24 +121,40 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-22": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-23": [
        "16:00",
        "18:30",
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.cineteatrogaribaldi.it/film-cinema-piazza-armerina/avengers-doomsday/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina"
+   ],
+   "altri_nomi": [
+    "Cinema Garibaldi"
+   ]
   },
   {
    "id": "c005",
@@ -179,74 +176,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/galilei_402/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Cinevolution",
-   "citta": "Leonforte",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinevolution_2230/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Garibaldi",
-   "citta": "Piazza Armerina",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/garibaldi_2231/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    }
-   ],
    "auto": true
   }
  ],
