@@ -71,11 +71,11 @@
      "genere": "Commedia",
      "regia": "Gianni Zanasi",
      "biglietti": "https://cinemateatroariston.wordpress.com/",
-     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
-     "paese": "Italia",
-     "anno": 2026,
+     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi",
      "durata": 120,
-     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -366,7 +366,9 @@
        "22:30"
       ],
       "2026-12-27": [
-       "22:30"
+       "20:15",
+       "22:30",
+       "22:45"
       ]
      },
      "versione": "",
@@ -962,7 +964,7 @@
        "22:30"
       ]
      },
-     "versione": "Versione originale (solo ore 10:00, 17:00, 20:30)",
+     "versione": "Versione originale (solo ore 10:00, 20:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5103",
@@ -1121,10 +1123,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:20",
-       "17:30"
-      ],
       "2026-12-22": [
        "15:20",
        "17:30"
@@ -1145,6 +1143,10 @@
       ],
       "2026-12-27": [
        "15:00"
+      ],
+      "2026-12-21": [
+       "15:20",
+       "17:30"
       ]
      },
      "versione": "",
@@ -1187,9 +1189,6 @@
       "15:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:10"
-      ],
       "2026-12-22": [
        "15:10"
       ],
@@ -1197,6 +1196,9 @@
        "15:10"
       ],
       "2026-12-24": [
+       "15:10"
+      ],
+      "2026-12-21": [
        "15:10"
       ]
      },
@@ -1226,6 +1228,7 @@
        "22:45"
       ],
       "2026-12-27": [
+       "10:30",
        "10:40",
        "15:00",
        "17:40",
@@ -1249,9 +1252,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00"
-      ],
       "2026-12-22": [
        "15:00"
       ],
@@ -1262,6 +1262,9 @@
       "2026-12-24": [
        "15:00",
        "19:40"
+      ],
+      "2026-12-21": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -1382,6 +1385,16 @@
       "2026-12-24": [
        "15:00",
        "20:15"
+      ],
+      "2026-12-25": [
+       "17:10"
+      ],
+      "2026-12-26": [
+       "17:10"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "17:10"
       ]
      },
      "versione": "",
@@ -1400,9 +1413,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00"
-      ],
       "2026-12-22": [
        "15:00",
        "19:40"
@@ -1414,6 +1424,9 @@
       "2026-12-24": [
        "15:00",
        "19:40"
+      ],
+      "2026-12-21": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -2214,7 +2227,7 @@
    "id": "c020",
    "nome": "Cinema Arena",
    "citta": "Modena",
-   "indirizzo": "",
+   "indirizzo": "Viale Alessandro Tassoni 8, Modena",
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena_1729/",
@@ -2237,7 +2250,7 @@
    "id": "c023",
    "nome": "Cinema Nuovo Odeon Multisala",
    "citta": "Modena",
-   "indirizzo": "",
+   "indirizzo": "Viale Alessandro Tassoni 12, Modena",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/nuovo-odeon-multisala_849/",
@@ -2248,7 +2261,7 @@
    "id": "c026",
    "nome": "Cinema Supercinema estivo",
    "citta": "Modena",
-   "indirizzo": "",
+   "indirizzo": "Via Carlo Sigonio 386, Modena",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/supercinema-estivo_1756/",
@@ -2259,7 +2272,7 @@
    "id": "c031",
    "nome": "Cinema Nuovo",
    "citta": "Castelfranco Emilia",
-   "indirizzo": "",
+   "indirizzo": "Via Don Luigi Roncagli 11, Castelfranco Emilia",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/nuovo_834/",
@@ -2310,7 +2323,7 @@
    "id": "c034",
    "nome": "Cinema Belvedere",
    "citta": "Sestola",
-   "indirizzo": "",
+   "indirizzo": "Corso Umberto I 109, Sestola",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/belvedere_863/",
@@ -2318,5 +2331,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Castelfranco Emilia": "2026-12-21",
+  "Modena": "2026-12-21",
+  "Sestola": "2026-12-21"
+ }
 }

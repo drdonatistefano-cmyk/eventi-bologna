@@ -144,9 +144,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30"
-      ],
       "2026-12-22": [
        "18:30"
       ],
@@ -154,6 +151,9 @@
        "18:30"
       ],
       "2026-12-24": [
+       "18:30"
+      ],
+      "2026-12-21": [
        "18:30"
       ]
      },
@@ -173,9 +173,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30"
-      ],
       "2026-12-22": [
        "18:30"
       ],
@@ -183,6 +180,9 @@
        "18:30"
       ],
       "2026-12-24": [
+       "18:30"
+      ],
+      "2026-12-21": [
        "18:30"
       ]
      },
@@ -202,9 +202,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30"
-      ],
       "2026-12-22": [
        "18:30"
       ],
@@ -212,6 +209,9 @@
        "18:30"
       ],
       "2026-12-24": [
+       "18:30"
+      ],
+      "2026-12-21": [
        "18:30"
       ]
      },
@@ -906,6 +906,7 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "00:01",
        "16:30",
        "20:00",
        "22:40"
@@ -932,24 +933,6 @@
      "durata": 90,
      "anno": 2026,
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
-    },
-    {
-     "titolo": "Benvenuti al sud",
-     "orari": [],
-     "giorni": {
-      "2026-12-25": [
-       "00:01"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
-     "scheda": "https://it.wikipedia.org/wiki/Benvenuti_al_Sud",
-     "interpreti": "Claudio Bisio, Alessandro Siani e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 105,
-     "anno": 2010
     },
     {
      "titolo": "Buddy",
@@ -1067,13 +1050,13 @@
       "17:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:50"
-      ],
       "2026-12-22": [
        "17:50"
       ],
       "2026-12-23": [
+       "17:50"
+      ],
+      "2026-12-21": [
        "17:50"
       ]
      },
@@ -1093,13 +1076,13 @@
       "15:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:20"
-      ],
       "2026-12-22": [
        "15:20"
       ],
       "2026-12-23": [
+       "15:20"
+      ],
+      "2026-12-21": [
        "15:20"
       ]
      },
@@ -1301,13 +1284,13 @@
       "14:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:30"
-      ],
       "2026-12-22": [
        "14:30"
       ],
       "2026-12-23": [
+       "14:30"
+      ],
+      "2026-12-21": [
        "14:30"
       ]
      },
@@ -1350,6 +1333,24 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Benvenuti al sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "00:01"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
+     "scheda": "https://it.wikipedia.org/wiki/Benvenuti_al_Sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 105,
+     "anno": 2010
     },
     {
      "titolo": "Il gatto col cappello",
@@ -1603,10 +1604,12 @@
        "17:30"
       ],
       "2026-12-25": [
-       "15:00"
+       "15:00",
+       "17:30"
       ],
       "2026-12-26": [
-       "15:00"
+       "15:00",
+       "17:30"
       ],
       "2026-12-27": [
        "15:00",
@@ -1769,6 +1772,17 @@
        "17:30",
        "20:20",
        "22:30"
+      ],
+      "2026-12-25": [
+       "15:00",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "20:00"
+      ],
+      "2026-12-27": [
+       "20:45"
       ]
      },
      "versione": "",
@@ -2092,7 +2106,7 @@
    "id": "c014",
    "nome": "Cinema Arena Eliseo",
    "citta": "Forlì",
-   "indirizzo": "",
+   "indirizzo": "Piazzale Igino Lega, Forlì",
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-eliseo_1775/",
@@ -2103,7 +2117,7 @@
    "id": "c015",
    "nome": "Cinema Ariston",
    "citta": "Forlì",
-   "indirizzo": "",
+   "indirizzo": "Via Tevere 26, Forlì",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/ariston_501/",
@@ -2114,7 +2128,7 @@
    "id": "c019",
    "nome": "Cinema Arena S. Biagio",
    "citta": "Cesena",
-   "indirizzo": "",
+   "indirizzo": "Viale Giosuè Carducci, Cesena",
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-s-biagio_1758/",
@@ -2157,7 +2171,7 @@
    "id": "c025",
    "nome": "Cinema Arena Verdi",
    "citta": "Forlimpopoli",
-   "indirizzo": "",
+   "indirizzo": "Piazza Fratti 7, Forlimpopoli",
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-verdi_1905/",
@@ -2165,5 +2179,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Cesena": "2026-12-21",
+  "Forlimpopoli": "2026-12-21",
+  "Forlì": "2026-12-21"
+ }
 }
