@@ -59,6 +59,16 @@ atteso("salvataggi del giro", y.count("bash scripts/salva.sh"), 3)
 c = open(os.path.join(R, "scripts", "cinema_auto.py")).read()
 for k in ("SC.unisci_doppioni", "SC.stessa_sala", "SC.completa_citta", "SC.indirizzi_dal_censimento"):
     if k not in c: err.append(f"cinema_auto.py non usa {k}")
+# le sale senza la pagina CineMap la cercano nel loro comune a ogni giro (21/12: UCI Meridiana aveva solo oggi, niente Dune domani)
+import datetime, cinema_auto as CA
+dd = {"sale": [s("UCI Cinemas Meridiana", "Casalecchio di Reno", film=[{"titolo": "Dune"}]), s("Cinema Italia", "Castenaso")]}
+pg = lambda u: '<a href="/casalecchio-di-reno/cinema/uci-meridiana-casalecchio">' if "casalecchio-di-reno/cinema" in u else (_ for _ in ()).throw(IOError())
+atteso("CineMap del comune", CA.cinemap_mancanti(dd, [], datetime.date(2026, 12, 21), scarica=pg), ["UCI Cinemas Meridiana"])
+atteso("CineMap: indirizzo", dd["sale"][0].get("cinemap"), "https://www.cinemap.it/casalecchio-di-reno/cinema/uci-meridiana-casalecchio")
+atteso("CineMap: comune ricordato", sorted(dd["cinemap_cercati"]), ["Casalecchio di Reno", "Castenaso"])
+atteso("CineMap: non si riprova prima di 14 giorni", CA.cinemap_mancanti(dd, [], datetime.date(2026, 12, 22), scarica=pg), [])
+for k in ("cinemap_mancanti(d, log, oggi)", '"sale_solo_oggi"', "for c in UFFICIALI[1:] if c != capo"):
+    if k not in c: err.append(f"cinema_auto.py: manca «{k}»")
 if err:
     print(f"PROVA SALE CINEMA: {len(err)} errori"); [print("  " + e) for e in err]; sys.exit(1)
 print("PROVA SALE CINEMA: tutto ok")
