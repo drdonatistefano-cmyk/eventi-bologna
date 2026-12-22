@@ -16,6 +16,11 @@ def gettone(h):
     return m.group(1) if m else ""
 
 
+def _uno(x):
+    """Un'espressione con più gruppi (a|b) dà una tupla: vale il primo gruppo pieno."""
+    return x if isinstance(x, str) else next((g for g in x if g), "")
+
+
 def esegui(prova, stampa=print):
     cj = http.cookiejar.CookieJar()
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
@@ -34,7 +39,7 @@ def esegui(prova, stampa=print):
         stampa(f"   {p.get('metodo','GET')} {u[:120]} → {stato}, {len(ultimo)} caratteri")
         lungo = int(p.get("lungo", 1500))   # 22/12/2026: quanto testo mostrare dopo il punto trovato
         if p.get("trova"):   # 17/12/2026: tutte le corrispondenze diverse di un'espressione (es. le province di un sito)
-            tutte = sorted(set(re.findall(p["trova"], ultimo)))
+            tutte = sorted(set(_uno(x) for x in re.findall(p["trova"], ultimo)))
             stampa(f"   TROVATI {len(tutte)}: " + " ".join(tutte)[:int(p.get("trovati_max", 20000))])
         cerca, i = p.get("cerca"), 0
         for _ in range(p.get("volte", 3)):
@@ -47,7 +52,8 @@ def esegui(prova, stampa=print):
         if p.get("segui") and p.get("trova"):
             ordine = []
             for x in re.findall(p["trova"], ultimo):
-                if x not in ordine: ordine.append(x)
+                x = _uno(x)
+                if x and x not in ordine: ordine.append(x)
             for x in ordine[:int(p["segui"])]:
                 u2 = urllib.parse.urljoin(u, x.replace("\\/", "/"))
                 try:
