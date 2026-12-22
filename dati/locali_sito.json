@@ -6228,17 +6228,6 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
-  },
-  {
-   "nome": "Agenda – knjiznica.it",
-   "comune": "Trieste",
-   "url": "https://www.knjiznica.it/",
-   "metodo": "jsonld",
-   "misto": true,
-   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
-   "nota": "2026-12-22: acceso da solo dal percorso inverso (11 eventi futuri)",
-   "citta": "ts",
-   "luogo_da_evento": true
   }
  ],
  "va": [
@@ -13244,11 +13233,11 @@
    "comune": "Ancona",
    "url": "http://www.teatrodellemuse.org/?ical=1",
    "metodo": "ics",
-   "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (34 eventi futuri)",
    "citta": "an",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "genere": "Teatro"
   }
  ],
  "pu": [

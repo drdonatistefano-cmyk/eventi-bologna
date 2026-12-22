@@ -57,6 +57,8 @@ assert "senza lettore" in PI.voce_lettore("nu", man, tr(metodo="wp"), OGGI)[1]
 muse = {"nome": "Teatro Sperimentale Lirio Arena", "comune": "Ancona", "cat": "teatro", "da": "censimento"}
 v, _ = PI.voce_lettore("an", muse, tr(metodo="tribe", url="https://www.teatrodellemuse.org/", sedi=["Teatro delle Muse, Ancona", "Teatro Sperimentale, Ancona"]), OGGI, ["Ancona", "Jesi"])
 assert v["nome"] == "Agenda – teatrodellemuse.org" and v["luogo_da_evento"] and v["comune"] == "Ancona" and not v.get("comune_obbligatorio") and v["url"] == "https://www.teatrodellemuse.org", v
+assert v.get("genere") == "Teatro" and "misto" not in v, "il calendario di un teatro: ciò che non è musica è Teatro"
+assert PI.voce_lettore("ts", dict(man, cat="biblioteca"), tr(titolo_sito="MAN Museo Provincia", esempi=[["2027-01-10", "Razstava Aline Likar – leplj"], ["2027-01-11", "Onkraj obzorja, več"]]), OGGI)[1] == "titoli non in italiano"
 v, _ = PI.voce_lettore("an", muse, tr(sedi=["Teatro delle Muse, Ancona", "Teatro Pergolesi, Jesi"]), OGGI, ["Ancona", "Jesi"])
 assert v["comune"] == "" and v["comune_obbligatorio"] and v["citta"] == "an", v
 # sito condiviso da più luoghi: agenda se gli eventi dicono dove, altrimenti niente

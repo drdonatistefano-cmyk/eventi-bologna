@@ -567,16 +567,20 @@ def tipo_fonte(categorie):
     return ""
 
 
-def tipo_agenda(titolo, descr=""):
+def tipo_agenda(titolo, descr="", corpo=""):
     """Per le agende pubbliche che NON scrivono il tipo (siti dei comuni col tema nazionale): il tipo dalle parole. Oltre
     alle regole prudenti di tipo_non_spettacolo, qui è «mostra» anche se il titolo dice mostra o esposizione, o se la
-    descrizione COMINCIA così («Mostra antologica dedicata al pittore», «Reportage fotografico…»); «incontro» se il titolo
-    ha una parola da incontro. Una parola da spettacolo (concerto, commedia…) lo lascia agli Spettacoli."""
+    descrizione COMINCIA così («Mostra antologica dedicata al pittore», «Reportage fotografico…»), o se il testo lungo
+    della scheda («corpo») lo dice chiaramente («la mostra…», «in esposizione»); «incontro» se il titolo ha una parola da incontro. Una parola da spettacolo (concerto, commedia…) lo lascia agli Spettacoli."""
     k = tipo_non_spettacolo(titolo, descr)
     if k: return k
     t, d = titolo or "", descr or ""
     if SI_SP.search(t) or SI_SP.search(d[:220]): return ""
     if re.search(r"(?i)\bmostra\b|\besposizione\b", t) or re.match(r"(?i)\W*(?:mostra|esposizione|reportage fotografico|rassegna fotografica|personale di|collettiva)\b", d):
+        return "mostra"
+    # il testo lungo della scheda («Cos'è»): solo frasi che dicono chiaramente che è una mostra
+    if re.search(r"(?i)\b(?:la|una|questa) mostra\b|\bmostra (?:antologica|fotografica|personale|collettiva|dedicata|di pittura|d'arte)\b|\binaugurazione della mostra\b|\bin esposizione\b", (corpo or "")[:500]) \
+            and not SI_SP.search((corpo or "")[:220]):
         return "mostra"
     if SI_INCONTRO.search(t): return "incontro"
     return ""
@@ -591,6 +595,13 @@ def genere_con_tipo(c, e, TIPO_G, genere_mb):
     if tf in ("altro", "incontro"): return f"{tf}, tipo scritto dalla fonte"
     if tf in ("mostra", "visita"): return "Pop e altra musica", ""
     if tf == "spettacolo":
+        # una «stagione» o una rassegna di mesi (Trentino Cultura: «Teatro comunale di Pergine», da settembre a maggio) non è
+        # uno spettacolo con la sua data: fuori. Uno spettacolo dura una sera o pochi giorni di repliche.
+        try:
+            import datetime as _dt
+            if (_dt.date.fromisoformat(str(e.get("fino") or e["data"])[:10]) - _dt.date.fromisoformat(str(e["data"])[:10])).days > 14:
+                return "rassegna o stagione intera, non uno spettacolo con la sua data"
+        except (KeyError, ValueError): pass   # muto: senza date leggibili decide il resto della catena
         gt = genere_evento(c, dict(e, categorie=""), TIPO_G, genere_mb)
         if gt == "genere non riconoscibile": gt = genere_da_tipo(e.get("categorie", ""), e["titolo"], TIPO_G, genere_mb) or gt
         return gt

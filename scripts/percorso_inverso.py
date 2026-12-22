@@ -241,10 +241,13 @@ def voce_lettore(sigla, luogo, tr, oggi, comuni=()):
     if int(tr.get("futuri") or 0) < MIN_FUTURI: return None, f"solo {tr.get('futuri', 0)} eventi futuri (ne servono {MIN_FUTURI})"
     titoli = [t for _, t in tr.get("esempi", []) if t]
     if titoli and all(RA.NON_SPETTACOLO.search(t) or RUMORE.search(t) for t in titoli): return None, "negli esempi solo chiusure, corsi, gite o visite"
+    if titoli and sum(1 for t in titoli if re.search(r"[čšžćđČŠŽ]", t)) * 2 >= len(titoli): return None, "titoli non in italiano"
     url = base(tr["url"]).rstrip("/") if tr["metodo"] == "tribe" else tr["url"]
     sedi = [x for x in tr.get("sedi", []) if _norm(x)]
     v = {"nome": luogo.get("nome", ""), "comune": luogo.get("comune", ""), "url": url, "metodo": tr["metodo"], "misto": True, "escludi": ESCLUDI_MISTA,
          "nota": f"{oggi}: acceso da solo dal percorso inverso ({tr.get('futuri')} eventi futuri)"}
+    if luogo.get("cat") == "teatro":   # il calendario di un teatro: ciò che non è musica è «Teatro», come i lettori dei teatri del 14/12
+        v.pop("misto"); v["genere"] = "Teatro"   # (prova del 22/12: «Sei vivo, cretino!» al Teatro delle Muse cadeva come «genere non riconoscibile»)
     diversi = {_norm(x.split(",")[0]) for x in sedi}
     if len(diversi) >= 2 or (int(luogo.get("quanti") or 1) >= 2 and sedi):
         mio = _norm(luogo.get("comune", ""))

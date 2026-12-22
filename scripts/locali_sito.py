@@ -734,6 +734,7 @@ def m_opencity(c):
             x = (hit.get("data") or {}).get("ita-IT") or {}
             ini, fin = str(x.get("from_time") or ""), str(x.get("to_time") or "")
             if not x.get("titolo") or not re.match(r"\d{4}-\d{2}-\d{2}", ini): continue
+            if str(x.get("rassegna") or "0") not in ("0", "False", ""): continue   # la fonte la segna come rassegna (contenitore di più eventi)
             ora = ini[11:16] if ini[11:16] not in ("", "00:00") else ""
             if not ora:   # l'ora sta nel testo «ore 17.00»
                 mo = re.search(r"\bore\s+([01]?\d|2[0-3])[.:]([0-5]\d)", testo(x.get("orario_svolgimento") or ""))
@@ -767,14 +768,16 @@ def _sezione(h, ident):
     i = h.find(f'id="{ident}"')
     if i < 0: return ""
     j = re.search(_SEZIONI, h[i + 12:])
-    return h[i: i + 12 + j.start()] if j else h[i: i + 6000]
+    if not j: return h[i: i + 6000]
+    fine = h.rfind("<", i, i + 12 + j.start())   # fino all'inizio del marcatore che apre la sezione dopo
+    return h[i: fine if fine > i else i + 12 + j.start()]
 
 
 def scheda_comune(h):
     """Titolo, date, ora, luogo, indirizzo, descrizione e ingresso dalla scheda di un evento del modello nazionale dei
     comuni. Le date dal collegamento «aggiungi al calendario» (certe) o dalla riga sotto il titolo («dal 8 Dicembre 2026
     al 6 Gennaio 2027»); il luogo dalla sezione «Luogo» (nome e via). Campi vuoti se la pagina non li ha."""
-    out = {"titolo": "", "data": "", "fino": "", "ora": "", "luogo": "", "indirizzo": "", "descrizione": "", "ingresso": ""}
+    out = {"titolo": "", "data": "", "fino": "", "ora": "", "luogo": "", "indirizzo": "", "descrizione": "", "ingresso": "", "corpo": ""}
     m = re.search(r'(?is)<h1[^>]*data-element="event-title"[^>]*>(.*?)</h1>', h)
     if not m:
         for mm in re.finditer(r"(?is)<h1([^>]*)>(.*?)</h1>", h):
@@ -805,6 +808,10 @@ def scheda_comune(h):
     if ma: out["indirizzo"] = re.sub(r"\s+", " ", testo(ma.group(1))).strip()
     md = re.search(r'(?is)<p[^>]*data-element="event-description"[^>]*>(.*?)</p>', h) or re.search(r"(?is)<p[^>]*>(.*?)</p>", h[m.end(): m.end() + 1500])
     if md: out["descrizione"] = re.sub(r"\s+", " ", testo(md.group(1))).strip().replace("[…]", "…")
+    for ident in ("cos-e", "descrizione"):   # il testo lungo, solo per capire il tipo (regole_auto.tipo_agenda)
+        corpo = re.sub(r"\s+", " ", testo(re.sub(r"(?is)^.*?</h2>", "", _sezione(h, ident), count=1))).strip()
+        if corpo:
+            out["corpo"] = corpo[:500]; break
     costi = testo(_sezione(h, "costi"))[:500].lower()
     if re.search(r"\bgratuit|\bgratis\b|ingresso libero", costi): out["ingresso"] = "gratuito"
     return out
@@ -842,9 +849,12 @@ def m_comune(c):
         ini, fin = (s["data"], s["fino"]) if s["data"] else v["date"]
         if not s["titolo"] or not ini: continue
         ricorda_data(u, ini)
-        tf = RA.tipo_fonte(v["cat"]) or RA.tipo_agenda(s["titolo"], s["descrizione"])   # tipo scritto nell'elenco, o dalle parole
+        tf = RA.tipo_fonte(v["cat"]) or RA.tipo_agenda(s["titolo"], s["descrizione"], s["corpo"])   # tipo scritto nell'elenco, o dalle parole
+        cat = v["cat"]
+        if not tf and re.match(r"(?i)(?:cine[- ]?)?teatro\b", s["luogo"]) and s["ora"] >= "16:00":
+            tf, cat = "spettacolo", "Teatro"   # 22/12/2026 (Biella, Teatro Odeon alle 20:45): di sera in un teatro è uno spettacolo
         e = {"titolo": s["titolo"], "data": ini, "fino": fin or ini, "ora": s["ora"], "fonte": f, "biglietti": "", "descrizione": s["descrizione"][:300],
-             "categorie": v["cat"], "tipo_fonte": tf, "sede": ", ".join(x for x in (s["luogo"], com) if x), "ingresso": s["ingresso"]}
+             "categorie": cat, "tipo_fonte": tf, "sede": ", ".join(x for x in (s["luogo"], com) if x), "ingresso": s["ingresso"]}
         if s["luogo"] and com and s["luogo"].strip().lower() == com.strip().lower():   # «Luogo: Sondrio»: il comune fa da luogo
             e["sede"], e["solo_comune"] = com, True
         out.append(e)

@@ -19,7 +19,9 @@ def scheda_wp(titolo, riga, luogo, via, ora="21:00", corto="Una serata in piazza
 <article id="costi" class="it-page-section mb-5"> <h2>Costi</h2> {costi} </article> <article id="contatti"> <h2>Contatti</h2> <h3 class="card-title">Ufficio cultura</h3> </article>'''
 s = LS.scheda_comune(scheda_wp("Tributo a Stevie Wonder con la Nasty Big Band", it(fra), "Centro storico", "corso Marrucino"))
 assert s == {"titolo": "Tributo a Stevie Wonder con la Nasty Big Band", "data": fra.isoformat(), "fino": fra.isoformat(), "ora": "21:00", "luogo": "Centro storico",
-             "indirizzo": "corso Marrucino", "descrizione": "Una serata in piazza.", "ingresso": "gratuito"}, s
+             "indirizzo": "corso Marrucino", "descrizione": "Una serata in piazza.", "ingresso": "gratuito", "corpo": ""}, s
+lunga = scheda_wp("Luigi Bracchi", it(fra), "Museo", "Via Quadrio 27").replace('<article id="destinatari"', '<article id="cos-e" class="it-page-section"> <h2>Cos\'è</h2> <p>La mostra antologica ripercorre la carriera del pittore.</p> </article> <article id="destinatari"')
+assert LS.scheda_comune(lunga)["corpo"] == "La mostra antologica ripercorre la carriera del pittore.", LS.scheda_comune(lunga)["corpo"]
 s = LS.scheda_comune(scheda_wp("Presepe di Fratel Amilcare", f"dal {it(ieri)} al {it(poi)}", "Belletti Bona", "Via Belletti Bona, 20", ora="00:00", costi="<p>5 euro</p>"))
 assert (s["data"], s["fino"], s["ora"], s["luogo"], s["ingresso"]) == (ieri.isoformat(), poi.isoformat(), "", "Belletti Bona", ""), s
 # il collegamento «aggiungi al calendario» vale più della riga sotto il titolo (anche in UTC)
@@ -75,6 +77,12 @@ PAG.update({W + "/vivere-il-comune/eventi/": f'<a href="{W}/eventi/luigi-bracchi
 cw = {"nome": "Comune di Sondrio – agenda", "comune": "Sondrio", "citta": "so", "url": W + "/vivere-il-comune/eventi/", "metodo": "comune", "luogo_da_evento": True, "misto": True, "tipi": True}
 g = {x["titolo"]: x for x in LS.m_comune(dict(cw))}
 assert len(g) == 3 and g["Luigi Bracchi. L'eleganza discreta del Novecento"]["tipo_fonte"] == "mostra" and g["Incontro con l'autore: Paolo Cognetti"]["tipo_fonte"] == "incontro" and g["Consiglio comunale"]["tipo_fonte"] == "", g
+# di sera in un teatro è uno spettacolo, anche se il sito non scrive il tipo (Biella: «L'illusionista», Teatro Odeon, 20:45); di mattina al palazzetto no
+PAG.update({W + "/vivere-il-comune/eventi/": f'<a href="{W}/eventi/lillusionista/">a</a> <a href="{W}/eventi/bear-wool-volley/">b</a>',
+            W + "/eventi/lillusionista/": scheda_wp("L'illusionista", it(fra), "Teatro Odeon", "Via Torino 69", ora="20:45", corto="Con Luca Bono."),
+            W + "/eventi/bear-wool-volley/": scheda_wp("Bear Wool Volley", it(fra), "Biella Forum", "Via Pajetta", ora="08:00", corto="Torneo giovanile.")})
+g = {x["titolo"]: x for x in LS.m_comune(dict(cw))}
+assert (g["L'illusionista"]["tipo_fonte"], g["L'illusionista"]["categorie"]) == ("spettacolo", "Teatro") and g["Bear Wool Volley"]["tipo_fonte"] == "", g
 
 # ---------- 5. io-Comune (Plone): API, ore da UTC, tipo, luogo collegato, ripetizioni saltate ----------
 def ev_plone(titolo, giorno, tipo, luogo, **altro):

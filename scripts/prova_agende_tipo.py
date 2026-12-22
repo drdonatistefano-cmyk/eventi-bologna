@@ -26,6 +26,13 @@ assert RA.genere_con_tipo(c, ev("Il malato immaginario", "spettacolo", "Teatro")
 assert RA.genere_con_tipo(c, ev("Trio Debussy", "spettacolo", "Concerti"), TG, mb)[0] == "Classica", "dal titolo, se si riconosce"
 assert RA.genere_con_tipo(c, ev("Notte bianca", "spettacolo", "Concerti"), TG, mb) == ("Pop e altra musica", "Concerto"), "«Concerti» della fonte non vuol dire classica"
 assert RA.genere_con_tipo(c, ev("Laboratorio di ceramica", "spettacolo", "Teatro"), TG, mb) == "non è uno spettacolo"
+# una stagione intera non è uno spettacolo con la sua data; tre giorni di repliche sì
+assert "rassegna" in RA.genere_con_tipo(c, dict(ev("Teatro comunale di Pergine", "spettacolo", "Teatro"), data="2026-09-19", fino="2027-05-10"), TG, mb)
+assert RA.genere_con_tipo(c, dict(ev("Il malato immaginario", "spettacolo", "Teatro"), data="2027-01-08", fino="2027-01-10"), TG, mb) == ("Teatro", "Prosa")
+# il testo lungo della scheda dice che è una mostra (Sondrio: «Luigi Bracchi», la parola non è né nel titolo né nella riga breve)
+assert RA.tipo_agenda("Luigi Bracchi. L'eleganza discreta del Novecento", "Fino al 31 gennaio", "La mostra antologica ripercorre la carriera del pittore valtellinese.") == "mostra"
+assert RA.tipo_agenda("Concerto di Natale", "", "Durante la serata sarà visitabile la mostra dei presepi.") == "", "una parola da spettacolo nel titolo vince"
+assert RA.tipo_agenda("Sondrio Natale 2026", "", "Il programma delle feste in città.") == ""
 assert RA.genere_con_tipo(c, ev("Serata danzante", ""), TG, mb) == RA.genere_evento(c, ev("Serata danzante", ""), TG, mb), "senza tipo: come prima"
 assert RA.genere_con_tipo(c, dict(ev("Titolo qualsiasi", ""), genere="Teatro", tipo_genere=""), TG, mb)[0] == "Teatro", "il genere scritto dalla fonte (Citynews) vale come prima"
 
@@ -46,7 +53,8 @@ def hit(nodo, titolo, tipo, ini, fin, luogo, comune, **altro):
          "luogo_della_cultura": nome(luogo) if luogo else [], "comune": nome(comune) if comune else [], "informazioni": "<p>Una serata di musica.</p>", "costi": ""}
     d.update(altro)
     return {"metadata": {"mainNodeId": nodo}, "data": {"ita-IT": d}}
-P1 = {"searchHits": [hit(747996, "Spazi cólti", "Mostra", ieri + "T00:00:00+02:00", fra + "T00:00:00+01:00", "Parco delle Terme di Levico", "Levico Terme", costi="<p>Ingresso libero</p>"),
+RASSEGNA = hit(900000, "Generi misti 2026-2027", "Teatro", fra + "T18:30:00+01:00", None, "Teatro Comunale di Pergine", "Pergine Valsugana", rassegna=1)
+P1 = {"searchHits": [RASSEGNA, hit(747996, "Spazi cólti", "Mostra", ieri + "T00:00:00+02:00", fra + "T00:00:00+01:00", "Parco delle Terme di Levico", "Levico Terme", costi="<p>Ingresso libero</p>"),
                      hit(756518, "Vulnerabili beni in Biblioteca", "Incontri e convegni", fra + "T00:00:00+01:00", None, "Biblioteca comunale", "Trento", orario_svolgimento="<p>ore 17.00</p>"),
                      {"metadata": {"mainNodeId": 1}, "data": {"ger-DE": {"titolo": "Nur Deutsch"}}}],
       "nextPageQuery": "http://www.cultura.trentino.it/api/opendata/v2/content/search/pagina2"}

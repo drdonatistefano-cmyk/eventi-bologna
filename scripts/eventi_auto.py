@@ -242,6 +242,9 @@ def mostra_da_scheda(e, ingresso=""):
     """Una scheda che è una mostra entra nelle Mostre se non c'è già (19/12/2026; dal 22/12 anche per le agende che scrivono
     il tipo). Vero se è stata aggiunta."""
     m = RA.come_mostra(e, CAT)
+    try:   # più di due anni: è una collezione permanente, o la fonte ha sbagliato l'anno (Sondrio: «dal 10 Dicembre 2006»)
+        if (datetime.date.fromisoformat(m["fine"]) - datetime.date.fromisoformat(m["inizio"])).days > 730: return False
+    except ValueError: return False
     if ingresso in ("gratuito", "a pagamento"): m["ingresso"] = ingresso
     if RA.mostra_gia(m, mo) or any(RA.stessa_mostra(tok(m["titolo"]), tok(x["titolo"]), (m["sede"], m["inizio"], m["fine"]), (x.get("sede"), x.get("inizio"), x.get("fine"))) for x in mo):
         return False
