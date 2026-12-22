@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-02-26 Echoes of Pink Floyd – Teatro Moretti (Mentelocale – agenda della provincia)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 447
+    "fuori perimetro": 453
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -39,10 +41,7 @@
    "aggiunti": 0
   },
   "mic": {
-   "regione": "regione-liguria",
-   "risultati": 2,
-   "schede della provincia": 0,
-   "aggiunti": 0
+   "nota": "modulo non letto o regione regione-liguria assente"
   },
   "siti dei musei": {
    "musei": 0,
@@ -52,7 +51,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -74,33 +73,40 @@
     "in_guida": 21,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Guido Moretti": {
     "sul_sito": 6,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 24
+    "secondi": 17
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 20,
     "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 85
+   },
+   "Comune di Savona – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 88
+    "secondi": 14
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 20,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 196
+    "secondi": 167
    }
   }
  },
  "errori": [
-  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
+  "arte.it: 453 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 453})",
   "https://www.cosedicasa.com/mostre/provincia/savona/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/savona/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
@@ -110,23 +116,28 @@
   "Mentelocale – agenda della provincia: Il bar sotto il mare (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: La Sonata a Kreutzer (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Hospitality Suite, pièce di Roger Rueff con Francesco Scianna (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Pink Sonic (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Eric Lu (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dr. Nest (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dances (genere non riconoscibile)",
+  "Comune di Savona – agenda: Polo Musicale Savonese: stagione 2026 (rassegna o stagione intera, non uno spettacolo con la sua data)",
+  "Comune di Savona – agenda: I pomeriggi della Mozart nei quartieri (rassegna o stagione intera, non uno spettacolo con la sua data)",
   "Mentelocale – schede degli ultimi mesi: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il bar sotto il mare (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: La Sonata a Kreutzer (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Hospitality Suite, pièce di Roger Rueff con Francesco Scianna (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Pink Sonic (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Eric Lu (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dr. Nest (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dances (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 124,
+  "memoria": 23,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:52",
- "eventi_totali": 31,
+ "data": "2026-12-22T12:47",
+ "eventi_totali": 32,
  "mostre_totali": 2
 }

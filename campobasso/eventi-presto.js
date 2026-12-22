@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"2026-12-21","parziale":true,"fino_a":"2027-01-04","eventi":[]};
+window.EVENTI_DATA={"aggiornato":"2026-12-22","parziale":true,"fino_a":"2027-01-04","eventi":[{"id":"e004","data":"2026-12-28","fino":"2026-12-28","ora":"20:30","artista":"Mal’anni","luogo":"Teatro del Loto","citta":"Ferrazzano","genere":"Teatro","descrizione":"«Mal’anni» al Teatro del Loto (Ferrazzano), lunedì 28 dicembre alle 20.30.","fonte":"https://www.teatrodelloto.it/events/mal-anni/","disp":"da verificare"}]};

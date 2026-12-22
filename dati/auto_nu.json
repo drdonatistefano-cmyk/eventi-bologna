@@ -10,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 445
+    "fuori perimetro": 451
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -36,7 +36,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -48,7 +48,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Sardegna Turismo – eventi": {
@@ -58,20 +58,38 @@
     "esito": "ok",
     "secondi": 8
    },
+   "Museo d'arte della provincia di Nuoro": {
+    "sul_sito": 4,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 26
    }
   }
  },
  "errori": [],
+ "non_spettacoli": [
+  "Museo d'arte della provincia di Nuoro: Luigi Mazzarelli. Il Libro Bianco (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Paolo Cavinato. Hall of Mirrors (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Il museo segreto. Opere dalla collezione del MAN con un omaggio a Zaza Calzia (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Ugo La Pietra. Domus, Domo (genere non riconoscibile)"
+ ],
+ "memoria_pagine": {
+  "rete": 17,
+  "memoria": 0,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:37",
+ "data": "2026-12-22T12:21",
  "eventi_totali": 6,
  "mostre_totali": 8
 }

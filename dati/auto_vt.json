@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-26 after Xmas – Hit Discoteca (Xceed – serate e club)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 448,
+   "letti": 454,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 448
+    "fuori perimetro": 454
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -52,7 +54,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – spettacoli": {
@@ -67,34 +69,96 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Xceed – serate e club": {
-    "sul_sito": 7,
+    "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 18
+    "secondi": 28
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 30,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 41
+    "secondi": 59
+   },
+   "Visit Lazio – eventi della regione": {
+    "sul_sito": 48,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 10
    }
   }
  },
  "errori": [
-  "arte.it: 448 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 448})",
+  "arte.it: 454 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 454})",
   "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/viterbo/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
+ "non_spettacoli": [
+  "Visit Lazio – eventi della regione: È Natale a Grotte di Castro (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale 2026 ad Acquapendente (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Canepina: le iniziative delle festività natalizie (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Il Natale 2026 a Onano (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale a Orte (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Civitella d’Agliano (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: A San Lorenzo Nuovo si accende per il Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La magia del Natale a Caprarola (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Fabrica di Roma (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Latera (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Tarquinia da vivere a Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Farnese’s Christmas 2026 (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Una Cometa sul Lago di Bolsena (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Viterbo Christmas Experience (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: A Viterbo un mese di Magia (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Arlena Christmas Village 2026 (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: A Barbarano Romano la magia del Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Aspettando il Natale a Bagnoregio (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Ed è di nuovo Natale a Grotte S. Stefano (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Il Natale di Sutri: Tradizione e Atmosfere senza Tempo (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Proceno (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Montefiascone (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel Borgo di Ronciglione (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale Vetrallase 2026 (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Accendiamo il Natale a Celleno (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Magia del Natale a Tuscania (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale 2026 ad Acquapendente (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Latera (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Tarquinia da vivere a Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Incanto di Natale a Montalto di Castro (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: A Barbarano Romano la magia del Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Canepina: le iniziative delle festività natalizie (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Il Natale 2026 a Onano (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Una Cometa sul Lago di Bolsena (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: È Natale a Grotte di Castro (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Arlena Christmas Village 2026 (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Aspettando il Natale a Bagnoregio (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Latera (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel borgo di Montefiascone (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale nel Borgo di Ronciglione (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Ed è di nuovo Natale a Grotte S. Stefano (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale a Orte (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Accendiamo il Natale a Celleno (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La magia del Natale a Caprarola (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Proceno (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Le luci del Natale a Vasanello (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Magia del Natale a Tuscania (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale Vetrallase 2026 (genere non riconoscibile)"
+ ],
+ "memoria_pagine": {
+  "rete": 8,
+  "memoria": 0,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:32",
- "eventi_totali": 43,
+ "data": "2026-12-22T12:34",
+ "eventi_totali": 44,
  "mostre_totali": 2
 }

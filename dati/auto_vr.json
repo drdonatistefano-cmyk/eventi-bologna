@@ -1,10 +1,13 @@
 {
  "aggiunti": [
-  "2027-01-01 Sold Out – Teatro Ristori (Teatro Ristori)",
-  "2026-12-26 Apres Ski – Dorian Gray (Dorian Gray)",
-  "2026-12-27 Fiesta Latina – Dorian Gray (Dorian Gray)"
+  "2026-12-24 Musica in Festa – Pub Ai Portici (veronaevents – concerti)",
+  "2026-12-22 La Jazzset Orchestra porta il Natale in musica a Verona – Teatro David (Giornale – veronasera.it)",
+  "2026-12-23 Auguri di Natale allo Stone Rose: Touch & Soul – Stone Rose (Giornale – veronasera.it)",
+  "2026-12-23 Concerto gospel – Chiesa di S Martino (Giornale – veronasera.it)",
+  "2027-01-01 La musica di Antonio Vivaldi per il concerto di Capodanno al Teatro Centrale di San Bonifacio – Teatro Centrale di San Bonifacio (Giornale – veronasera.it)",
+  "2027-01-05 “Concerto di Buon Anno” a San Martino Buon Albergo – Chiesa di San Martino Vescovo (Giornale – veronasera.it)"
  ],
- "link_biglietti": 0,
+ "link_biglietti": 2,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -14,13 +17,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 445
+    "fuori perimetro": 451
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -38,16 +41,13 @@
    "aggiunti": 0
   },
   "artribune": {
-   "schede": 16,
+   "schede": 15,
    "dalla memoria nazionale": 5,
-   "lette": 19,
+   "lette": 18,
    "aggiunti": 0
   },
   "mic": {
-   "regione": "regione-veneto",
-   "risultati": 7,
-   "schede della provincia": 0,
-   "aggiunti": 0
+   "nota": "modulo non letto o regione regione-veneto assente"
   },
   "siti dei musei": {
    "musei": 0,
@@ -57,11 +57,11 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – musical": {
-    "sul_sito": 1,
+    "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -72,7 +72,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 5,
@@ -98,23 +98,23 @@
    "Teatro Ristori": {
     "sul_sito": 10,
     "in_guida": 12,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 28
+    "secondi": 23
    },
    "Teatro Filarmonico": {
-    "sul_sito": 7,
+    "sul_sito": 4,
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 28
+    "secondi": 17
    },
    "Teatro Camploy": {
-    "sul_sito": 13,
+    "sul_sito": 0,
     "in_guida": 14,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 45
+    "secondi": 60
    },
    "Songkick – concerti": {
     "sul_sito": 31,
@@ -124,14 +124,14 @@
     "secondi": 2
    },
    "veronaevents – concerti": {
-    "sul_sito": 46,
+    "sul_sito": 47,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 274
+    "secondi": 273
    },
    "veronaevents – teatro": {
-    "sul_sito": 27,
+    "sul_sito": 29,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -142,28 +142,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 269
+    "secondi": 270
    },
    "Giornale – veronasera.it": {
-    "sul_sito": 28,
+    "sul_sito": 36,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 5,
     "esito": "ok",
-    "secondi": 246
+    "secondi": 637
    },
    "Dorian Gray": {
-    "sul_sito": 5,
-    "in_guida": 6,
-    "aggiunti": 2,
+    "sul_sito": 0,
+    "in_guida": 5,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 41
    },
    "Modus": {
     "sul_sito": 11,
     "in_guida": 11,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 146
+    "secondi": 138
    },
    "Teatro Filarmonico (2)": {
     "sul_sito": 3,
@@ -188,7 +188,6 @@
   "Il Tacco di Bacco – concerti: Giordana Angi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Inno alla fratellanza (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
-  "Teatro Filarmonico: Aspettando Beethoven (genere non riconoscibile)",
   "veronaevents – concerti: Piazza Brass Quintet (genere non riconoscibile)",
   "veronaevents – concerti: South Carolina Mass Choir (genere non riconoscibile)",
   "veronaevents – concerti: Candlelight: Disney Journeys (genere non riconoscibile)",
@@ -210,9 +209,9 @@
   "veronaevents – teatro: CAPODANNO 2027 PIPER Restaurant & Club • Verona (genere non riconoscibile)",
   "veronaevents – teatro: A Christmas Carol (genere non riconoscibile)",
   "veronaevents – teatro: Luca Bono (genere non riconoscibile)",
-  "veronaevents – teatro: IL Lago Dei Cigni (genere non riconoscibile)",
-  "veronaevents – teatro: Misurare IL Salto Delle Rane (genere non riconoscibile)",
-  "veronaevents – teatro: SE MI Lasci Non Vale (genere non riconoscibile)",
+  "veronaevents – teatro: IL Lago dei Cigni (genere non riconoscibile)",
+  "veronaevents – teatro: Misurare IL Salto delle Rane (genere non riconoscibile)",
+  "veronaevents – teatro: Se mi Lasci non Vale (genere non riconoscibile)",
   "veronaevents – teatro: Shamzy (genere non riconoscibile)",
   "veronaevents – teatro: Meno di Due (genere non riconoscibile)",
   "veronaevents – teatro: Lo Zar (genere non riconoscibile)",
@@ -221,7 +220,7 @@
   "veronaevents – teatro: IL Fuoco Era la Cura (genere non riconoscibile)",
   "veronaevents – teatro: Mezzalira, Panni Sporchi Fritti in Casa (genere non riconoscibile)",
   "veronaevents – opera: Il ladro di sole (genere non riconoscibile)",
-  "veronaevents – opera: Delitto Sul Treno Express (genere non riconoscibile)",
+  "veronaevents – opera: Delitto sul Treno Express (genere non riconoscibile)",
   "veronaevents – opera: Riccardo Muti (genere non riconoscibile)",
   "veronaevents – opera: Aida ed. 1913 (genere non riconoscibile)",
   "veronaevents – opera: Romeo e Giulietta (genere non riconoscibile)",
@@ -274,10 +273,15 @@
   "veronaevents – opera: Carmen (genere non riconoscibile)",
   "veronaevents – opera: La Traviata (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 347,
+  "memoria": 75,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:42",
- "eventi_totali": 266,
+ "data": "2026-12-22T12:24",
+ "eventi_totali": 272,
  "mostre_totali": 15
 }

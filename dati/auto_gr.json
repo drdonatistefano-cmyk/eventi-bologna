@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 447
+    "fuori perimetro": 453
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -52,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -81,33 +81,33 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Moderno": {
     "sul_sito": 28,
     "in_guida": 24,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 50
+    "secondi": 48
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 63
+    "secondi": 40
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 89
+    "secondi": 64
    }
   }
  },
  "errori": [
-  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
+  "arte.it: 453 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 453})",
   "https://www.cosedicasa.com/mostre/provincia/grosseto/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
@@ -120,10 +120,15 @@
   "Mentelocale – schede degli ultimi mesi: Mi Separo (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Duettango in Tre (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 69,
+  "memoria": 16,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:35",
+ "data": "2026-12-22T12:34",
  "eventi_totali": 50,
  "mostre_totali": 1
 }

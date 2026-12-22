@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 448,
+   "letti": 454,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 448
+    "fuori perimetro": 454
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -52,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – spettacoli": {
@@ -67,35 +67,35 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Giornale – frosinonetoday.it": {
     "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 105
+    "secondi": 66
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 20,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 43
+    "secondi": 75
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 19
+    "secondi": 14
    },
    "Ciociaria Turismo – eventi": {
     "sul_sito": 0,
@@ -104,29 +104,44 @@
     "esito": "ok",
     "secondi": 22
    },
+   "Visit Lazio – eventi della regione": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 11
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 35
+    "secondi": 28
    }
   }
  },
  "errori": [
-  "arte.it: 448 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 448})",
+  "arte.it: 454 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 454})",
   "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Rocca Janula (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Villaggio di Natale L’incanto a Villa Santa Lucia (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Supino Identità viva (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Villaggio di Natale L’incanto a Villa Santa Lucia (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Rocca Janula (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 48,
+  "memoria": 32,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:54",
+ "data": "2026-12-22T12:53",
  "eventi_totali": 33,
  "mostre_totali": 0
 }

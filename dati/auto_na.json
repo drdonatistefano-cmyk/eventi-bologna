@@ -1,9 +1,8 @@
 {
  "aggiunti": [
-  "mostra 2026-12-18→2027-09-30 Napoli Continente Africa – Villa Campolieto (arte.it)",
-  "mostra 2026-12-21→2026-12-21 Mani di luce nella volta del Corenzio – Basilica Monumentale di San Paolo Maggiore (Artribune)",
-  "mostra 2026-12-18→2027-04-30 Fratelli. Nave Asilo Caracciolo. Storia di un’utopia possibile – Real Albergo dei Poveri (Artribune)",
-  "2026-12-26 Mariglianella Street Art, spettacoli e musica con artisti di strada – Centro storico di Mariglianella Mariglianella (Il Tacco di Bacco – concerti)",
+  "mostra 2026-12-11→2027-01-29 Alfabeti dell’astrazione e scritture asignificanti – JUS Museum / Galleria d'Arte (Tacco di Bacco)",
+  "2027-01-05 Epiphany Day w/ Silvie Loto – Club Partenopeo (Xceed – serate e club)",
+  "2026-12-25 Il tradizionale Concerto di Natale al Duomo con i Cantori di Posillipo – Duomo di Napoli (Giornale – napolitoday.it)",
   "2027-01-23 Family Circus – Teatro Bellini (Teatro Bellini)"
  ],
  "link_biglietti": 0,
@@ -16,18 +15,18 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
-   "aggiunti": 1,
+   "letti": 453,
+   "aggiunti": 0,
    "scartate": {
-    "già in guida": 5,
+    "già in guida": 6,
     "permanente o di anni": 1,
-    "fuori perimetro": 440
+    "fuori perimetro": 446
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 17,
-   "aggiunti": 0,
+   "aggiunti": 1,
    "esito": "ok"
   },
   "Citynews – mostre": {
@@ -43,8 +42,8 @@
   "artribune": {
    "schede": 40,
    "dalla memoria nazionale": 25,
-   "lette": 59,
-   "aggiunti": 2
+   "lette": 58,
+   "aggiunti": 0
   },
   "mic": {
    "regione": "regione-campania",
@@ -60,11 +59,11 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – musical": {
-    "sul_sito": 12,
+    "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -85,11 +84,11 @@
     "secondi": 4
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
-    "sul_sito": 18,
+    "sul_sito": 17,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 30,
@@ -101,51 +100,51 @@
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 50,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 13
+    "secondi": 29
    },
    "Teatro di San Carlo": {
     "sul_sito": 6,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 39
+    "secondi": 43
    },
    "Teatro di Napoli (Mercadante, San Ferdinando)": {
     "sul_sito": 25,
     "in_guida": 25,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 72
+    "secondi": 62
    },
    "Teatro Nuovo": {
     "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 48
+    "secondi": 47
    },
    "Xceed – serate e club": {
-    "sul_sito": 27,
+    "sul_sito": 28,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 45
+    "secondi": 47
    },
    "Giornale – napolitoday.it": {
-    "sul_sito": 18,
+    "sul_sito": 19,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 244
+    "secondi": 144
    },
    "Centro culturale «Domus Ars»": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 64
+    "secondi": 63
    },
    "Teatro Bellini": {
     "sul_sito": 24,
@@ -156,14 +155,16 @@
    },
    "Teatro Cilea": {
     "sul_sito": 9,
-    "in_guida": 11,
+    "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.artribune.com/mostre-evento-arte/ada-marino-nico-mingozzi/: HTTP Error 504: Gateway Timeout"
+ ],
  "permanenti": [
   {
    "titolo": "Chi è devoto a San Gennaro?",
@@ -181,10 +182,15 @@
    "2027-01-23 Family Circus – Teatro Bellini"
   ]
  },
+ "memoria_pagine": {
+  "rete": 228,
+  "memoria": 75,
+  "salvagente": 0
+ },
  "link_ticketone": 3,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:30",
- "eventi_totali": 307,
+ "data": "2026-12-22T12:36",
+ "eventi_totali": 309,
  "mostre_totali": 42
 }

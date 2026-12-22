@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 447
+    "fuori perimetro": 453
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -52,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -81,14 +81,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Fraschini": {
     "sul_sito": 42,
     "in_guida": 61,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 14
+    "secondi": 13
    },
    "Teatro Sociale di Stradella": {
     "sul_sito": 18,
@@ -98,30 +98,30 @@
     "secondi": 5
    },
    "Ridotto del Teatro Valentino Garavani": {
-    "sul_sito": 0,
+    "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 76,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 245
+    "secondi": 174
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 62,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 272
+    "secondi": 180
    }
   }
  },
  "errori": [
-  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
+  "arte.it: 453 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 453})",
   "https://www.cosedicasa.com/mostre/provincia/pavia/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/pavia/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
@@ -198,10 +198,15 @@
   "Mentelocale – schede degli ultimi mesi: Sonorizzazione Cinema Muto (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Gala della Lirica (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 118,
+  "memoria": 62,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:52",
+ "data": "2026-12-22T12:58",
  "eventi_totali": 128,
  "mostre_totali": 1
 }
