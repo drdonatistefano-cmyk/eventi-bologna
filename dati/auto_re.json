@@ -1,5 +1,25 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-27 Reggia Aperta 27 Dicembre – Reggia di Rivalta (Comune di Reggio Emilia – agenda)",
+  "2026-12-27 Passeggiata d'inverno a Reggio Emilia – Reggio Emilia Welcome (Comune di Reggio Emilia – agenda)",
+  "2026-12-27 Coro Santa Cecilia di Firenze – Chiesa di Sant'Agostino (Comune di Reggio Emilia – agenda)",
+  "2027-01-06 Stelle – Teatro Piccolo Orologio (Comune di Reggio Emilia – agenda)",
+  "2027-01-06 La mappa magica della befana – Reggio Emilia Welcome (Comune di Reggio Emilia – agenda)",
+  "2027-01-10 Lo Schiaccianoci. Danza 2026-27 – Teatro Municipale Romolo Valli (Comune di Reggio Emilia – agenda)",
+  "2027-01-14 Giallo Blues – Biblioteca Santa Croce (Comune di Reggio Emilia – agenda)",
+  "2027-01-15 La mia banda legge il Rock – Biblioteca Rosta Nuova (Comune di Reggio Emilia – agenda)",
+  "2027-01-16 Il pipistrello. Stagione Musical 2026-27. – Teatro Ariosto (Comune di Reggio Emilia – agenda)",
+  "2027-01-17 Les Cris de Paris. Stagione concerti 2026-27 – Teatro Municipale Romolo Valli (Comune di Reggio Emilia – agenda)",
+  "2027-01-17 Il Ballo di Irene – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-01-21 Il bambino, un camice e altre storie minime – Teatro Municipale Romolo Valli (Comune di Reggio Emilia – agenda)",
+  "2027-01-23 Buono come il Pane – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-02-06 Il Vecchio e il Mare – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-02-21 Anna Karenina – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-03-06 Breviario di situazione in cui occorrerebbe avere qualche fondamento di TAO – Teatro Piccolo Orologio (Comune di Reggio Emilia – agenda)",
+  "2027-03-06 Il Posto dove Nascono le Idee – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-04-04 Arte in Battito – Teatro San Prospero (Comune di Reggio Emilia – agenda)",
+  "2027-04-10 Macbeth – Teatro San Prospero (Comune di Reggio Emilia – agenda)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +30,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 5,
-    "fuori perimetro": 442
+    "fuori perimetro": 448
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -40,7 +60,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-emilia-romagna assente"
+   "regione": "regione-emilia-romagna",
+   "risultati": 2,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -50,7 +73,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Teatro Municipale Valli": {
@@ -58,35 +81,35 @@
     "in_guida": 7,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 156
+    "secondi": 178
    },
    "Teatro Asioli": {
-    "sul_sito": 0,
+    "sul_sito": 20,
     "in_guida": 20,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 41
+    "secondi": 62
    },
    "Teatro Novellara": {
     "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 3
    },
    "Teatro Bismantova": {
-    "sul_sito": 0,
+    "sul_sito": 5,
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 11
    },
    "Teatro Sociale": {
-    "sul_sito": 3,
+    "sul_sito": 0,
     "in_guida": 3,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 3
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 3,
@@ -100,14 +123,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Arena Bosco dell'Impero": {
     "sul_sito": 3,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 7
+   },
+   "Comune di Reggio Emilia – agenda": {
+    "sul_sito": 60,
+    "in_guida": 0,
+    "aggiunti": 19,
+    "esito": "ok",
+    "secondi": 22
    }
   }
  },
@@ -116,10 +146,57 @@
   "https://www.cosedicasa.com/mostre/provincia/reggio-emilia/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
+ "non_spettacoli": [
+  "Comune di Reggio Emilia – agenda: Reggia Aperta. Novembre e Dicembre 2026 (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Il gusto della tradizione (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Presepe della Ghiara XXVII edizione\" (non è uno spettacolo)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Un talento per il crimine (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Le torte reggiane e le bollicine dolci del territorio (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Pancette del territorio e Spergola (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Mustang (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Il Prosciutto reggiano: tra stagionature, tre abbinamenti (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Anteprima (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: The Debut (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Vini passiti reggiani e cioccolato (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Viaggio tra le tavole Reggiane di altri tempi (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Il canto segreto (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Arriva la Befana (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Il sacco delle Meraviglie. Storie aspettando la Befana! (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: A scuola dalla Befana (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Mani in pasta con la Befana (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Ascoltando i suoni della Natura (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca Rosta Nuova (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Magia della neve (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: La sala delle storie (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: La magia delle prime storie (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Un codino arricciolato (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Di che colore hai gli occhi tu? La bellezza della diversità (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata. Incontro del 23 gennaio (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Coccole di voce (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca San Pellegrino (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Uli Uli Oh, Ninna Oh. Sonno dove sei? (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Un nuovo giallo per Gatto Gnao (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata. Incontro del 30 gennaio (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca delle Arti (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca Ospizio (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)"
+ ],
+ "memoria_pagine": {
+  "rete": 97,
+  "memoria": 0,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:27",
- "eventi_totali": 61,
+ "data": "2026-12-22T11:43",
+ "eventi_totali": 80,
  "mostre_totali": 8
 }

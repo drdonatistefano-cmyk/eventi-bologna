@@ -1,5 +1,12 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-12-23 La magia del Natale a Casperia – Casperia (Visit Lazio – eventi della regione)",
+  "2026-12-25 Natale a Salisano: musica, tradizioni e magia in Sabina – Salisano (Visit Lazio – eventi della regione)",
+  "2026-12-26 Natale a Montasola tra natura, sapori e grande musica – Montasola (Visit Lazio – eventi della regione)",
+  "2026-12-30 La magia del Natale a Casperia – Casperia (Visit Lazio – eventi della regione)",
+  "2026-12-30 La Sabina Commedia in tour a dicembre in Sabina – Rieti (Visit Lazio – eventi della regione)",
+  "2027-01-01 Natale a Rieti, tra luci, sapori e musica – Rieti (Visit Lazio – eventi della regione)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,12 +17,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 447,
+   "letti": 453,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 447
+    "fuori perimetro": 453
    },
-   "pagine nazionali (tutta Italia)": 447
+   "pagine nazionali (tutta Italia)": 453
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -40,7 +47,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 15,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -52,18 +59,18 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 2,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 2,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -81,7 +88,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 39
+    "secondi": 38
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
@@ -90,29 +97,56 @@
     "esito": "ok",
     "secondi": 10
    },
+   "Visit Lazio – eventi della regione": {
+    "sul_sito": 22,
+    "in_guida": 0,
+    "aggiunti": 6,
+    "esito": "ok",
+    "secondi": 19
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 25
    }
   }
  },
  "errori": [
-  "arte.it: 447 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 447})",
+  "arte.it: 453 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 453})",
   "https://www.cosedicasa.com/mostre/provincia/rieti/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/rieti/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Suoni di Comunità (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Magia delle feste a Montopoli di Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Poggio Moiano: magia, tradizioni e sapori del Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale a Magliano Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale tra la Gente a Casaprota (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Un Natale di gusto e tradizioni tra Rieti e Viterbo (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Poggio Moiano: magia, tradizioni e sapori del Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Indossare la Storia, la mostra a Rieti (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Un Natale di gusto e tradizioni tra Rieti e Viterbo (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale a Torri in Sabina: con le tradizioni francescane (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)"
  ],
+ "memoria_pagine": {
+  "rete": 13,
+  "memoria": 1,
+  "salvagente": 0
+ },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-21T12:46",
- "eventi_totali": 21,
+ "data": "2026-12-22T11:38",
+ "eventi_totali": 27,
  "mostre_totali": 0
 }
