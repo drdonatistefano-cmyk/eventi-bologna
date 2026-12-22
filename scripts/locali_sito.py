@@ -773,7 +773,34 @@ def m_opencity(c):
 # legge l'elenco e le schede (sonde del 22/12 su Sondrio, Biella, Chieti, Benevento: tema WordPress nazionale; Monza,
 # Savona: Municipium). I comuni sulla piattaforma io-Comune (Plone: Reggio Emilia, Imola…) hanno un'API pubblica: lettore
 # «plone». Chi li trova e li accende: scripts/percorso_inverso.py --comuni.
-EV_COMUNE = r"/(?:eventi|events|evento)/[^/?#]{3,}/?$"
+# indirizzo della scheda di un evento: …/eventi/<nome>, …/evento/<nome>/, …/Eventi/<NOME> (OpenCity), …/appuntamenti/<nome>-<numero>,
+# …/eventi/<numero>/<nome>; mai le pagine-filtro dell'elenco («storico», «oggi», «eventi-principali»)
+EV_COMUNE = r"(?i)/(?:eventi|events|evento|appuntamenti|manifestazioni)/(?:\d+/)?(?!(?:storico|oggi|domani|passati|prossimi|eventi-principali|settimana|mese|archivio|calendario)/?$)[^/?#]{3,}/?$"
+_MESI3 = {m: i + 1 for i, m in enumerate("gen feb mar apr mag giu lug ago set ott nov dic".split())}
+
+
+def date_punti(h, oggi=None):
+    """Le date dai «punti» della sezione «Date e orari» del modello nazionale (giorno, mese abbreviato, a volte l'anno):
+    (inizio, fine). Senza l'anno vale l'anno in cui la pagina è stata pubblicata (se la pagina lo dice): un evento di
+    agosto letto a dicembre NON diventa dell'agosto dopo. Vuote se non si può sapere l'anno."""
+    punti = []
+    for blk in re.findall(r"(?is)point-list-aside[^>]*>(.*?)</h\d>", _sezione(h, "date-e-orari") or h):
+        g = re.search(r"point-date[^>]*>\s*(\d{1,2})\s*<", blk); me = re.search(r">\s*([A-Za-zà]{3})[A-Za-zà]*\.?\s*<", blk); an = re.search(r">\s*(20\d\d)\s*<", blk)
+        if g and me and me.group(1).lower() in _MESI3: punti.append((int(an.group(1)) if an else 0, _MESI3[me.group(1).lower()], int(g.group(1))))
+    if not punti: return "", ""
+    pub = re.search(r'(?:article:published_time"\s+content="|"datePublished"\s*:\s*")(20\d\d)-(\d\d)-(\d\d)', h)
+    out = []
+    for an, me, gi in (punti[0], punti[-1]):
+        try:
+            if an: d = datetime.date(an, me, gi)
+            elif pub:
+                p0 = datetime.date(int(pub.group(1)), int(pub.group(2)), int(pub.group(3)))
+                d = datetime.date(p0.year, me, gi)
+                if (p0 - d).days > 45: d = datetime.date(p0.year + 1, me, gi)   # pubblicato a novembre per gennaio
+            else: return "", ""
+        except ValueError: return "", ""
+        out.append(d.isoformat())
+    return out[0], max(out)
 _SEZIONI = r'id="(?:luogo|date-e-orari|costi|contatti|punti-di-contatto|ulteriori-informazioni|contenuti-correlati|a-chi-rivolto|destinatari|cos-e|descrizione)"'
 
 
@@ -796,7 +823,9 @@ def scheda_comune(h):
     if not m:
         for mm in re.finditer(r"(?is)<h1([^>]*)>(.*?)</h1>", h):
             if re.search(r"card-title|header-separator", mm.group(1)): continue
-            if len(re.sub(r"\W", "", testo(mm.group(2)))) >= 3:
+            tx = re.sub(r"\s+", " ", testo(mm.group(2))).strip()
+            if re.match(r"(?i)(?:comune|citt[àa]|municipio) d(?:i|ell[ao']|el)\b", tx): continue   # il nome del sito in testa alla pagina (Crotone, 22/12), non il titolo
+            if len(re.sub(r"\W", "", tx)) >= 3:
                 m = mm; break
     if not m: return out
     out["titolo"] = re.sub(r"\s+", " ", testo(m.group(m.lastindex))).strip()
@@ -811,6 +840,7 @@ def scheda_comune(h):
     else:
         r = re.search(r"(?is)<h2[^>]*>(.*?)</h2>", h[m.end(): m.end() + 700])
         if r: out["data"], out["fino"], _ = date_testo(testo(r.group(1)))
+        if not out["data"]: out["data"], out["fino"] = date_punti(h)   # 22/12/2026 (Grosio): scheda senza la riga della data sotto il titolo
     if out["fino"] and out["fino"] < out["data"]: out["fino"] = out["data"]
     if not out["ora"]:
         mo = re.search(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\s*-\s*Inizio evento", h)
@@ -869,7 +899,7 @@ def m_comune(c):
             tf, cat = "spettacolo", "Teatro"   # 22/12/2026 (Biella, Teatro Odeon alle 20:45): di sera in un teatro è uno spettacolo
         e = {"titolo": s["titolo"], "data": ini, "fino": fin or ini, "ora": s["ora"], "fonte": f, "biglietti": "", "descrizione": s["descrizione"][:300],
              "categorie": cat, "tipo_fonte": tf, "sede": ", ".join(x for x in (s["luogo"], com) if x), "ingresso": s["ingresso"]}
-        if s["luogo"] and com and s["luogo"].strip().lower() == com.strip().lower():   # «Luogo: Sondrio»: il comune fa da luogo
+        if com and (not s["luogo"] or s["luogo"].strip().lower() == com.strip().lower()):   # «Luogo: Sondrio», o nessun luogo scritto (Sorgono): il comune fa da luogo
             e["sede"], e["solo_comune"] = com, True
         out.append(e)
     return out

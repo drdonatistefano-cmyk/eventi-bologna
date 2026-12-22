@@ -125,8 +125,17 @@ SITO = {"https://comune.x.it/": '<a href="/vivere-il-comune/eventi/">Eventi</a>'
 SCHEDE = {"UNO": scheda("Concerto di Natale", "2026-12-26", "Teatro Sociale"), "DUE": scheda("Vecchio", "2026-07-30", "Piazza"), "TRE": scheda("Senza luogo", "2027-01-05", ""), "": scheda("", "", "")}
 rete = lambda u: (u, SITO.get(u, ""))
 r = PI.guarda_comune("https://comune.x.it/", rete, OGGI, el, lambda h: SCHEDE.get(h, SCHEDE[""]))
-assert r == {"metodo": "comune", "url": "https://comune.x.it/vivere-il-comune/eventi/", "schede": 3, "futuri": 1, "esempi": [["2026-12-26", "Concerto di Natale", "Teatro Sociale"]]}, r
+assert r == {"metodo": "comune", "url": "https://comune.x.it/vivere-il-comune/eventi/", "schede": 3, "futuri": 2,
+             "esempi": [["2026-12-26", "Concerto di Natale", "Teatro Sociale"], ["2027-01-05", "Senza luogo", ""]]}, r   # senza luogo scritto il comune fa da luogo
 assert PI.guarda_comune("https://giu.it/", lambda u: (u, ""), OGGI, el, None) is None
+# l'elenco con gli eventi schema.org (siti «it-it/appuntamenti»): lettore «jsonld»; il collegamento della prima pagina vale anche con le maiuscole
+ldc = '<script type="application/ld+json">[{"@type":"Event","name":"Concerto di Capodanno","startDate":"2027-01-01","location":{"name":"Salone"}}]</script>'
+r = PI.guarda_comune("https://www.comune.y.it/", lambda u: (u, '<a href="/it-it/appuntamenti">Appuntamenti</a>' if u.endswith(".it/") else (ldc if u.endswith("/it-it/appuntamenti") else "")), OGGI, el, None)
+assert r["metodo"] == "jsonld" and r["url"] == "https://www.comune.y.it/it-it/appuntamenti" and r["futuri"] == 1, r
+oc = {"https://www.comune.z.it/": '<a href="/Vivere-il-comune/Eventi">Eventi</a>', "https://www.comune.z.it/Vivere-il-comune/Eventi": "ELENCO"}
+r = PI.guarda_comune("https://www.comune.z.it/", lambda u: (u, oc.get(u, "")), OGGI, lambda f, h: {"https://www.comune.z.it/Vivere-il-comune/Eventi/DRONE-SHOW": {"cat": "", "date": ("", "")}} if h == "ELENCO" else {},
+                     lambda h: scheda("Drone show", "2026-12-31", ""))
+assert r["metodo"] == "comune" and r["url"].endswith("/Vivere-il-comune/Eventi") and r["futuri"] == 1, r
 assert PI.guarda_comune("https://comune.x.it/", lambda u: (u, "<html>benvenuti</html>" if u == "https://comune.x.it/" else ""), OGGI, el, None) is None
 plone = lambda u: (u.replace("comune.re.it", "comune.reggioemilia.it") if u == "https://www.comune.re.it/" else u,
                    '<div id="app" class="plone">io-comune</div>' if "++api++" not in u else json.dumps({"items_total": 108, "items": [{"title": "Macbeth"}]}))

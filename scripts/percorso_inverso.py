@@ -335,7 +335,7 @@ COMUNI_SITI = os.path.join(R, "dati", "comuni_siti.json")
 AGENDE_COMUNI = os.path.join(R, "dati", "agende_comuni.json")
 WIKIDATA = ("https://query.wikidata.org/sparql?format=json&query=" +
             "SELECT%20%3Fistat%20%3Fnome%20%3Fsito%20WHERE%20%7B%20%3Fc%20wdt%3AP635%20%3Fistat%20%3B%20wdt%3AP856%20%3Fsito%20%3B%20rdfs%3Alabel%20%3Fnome%20.%20FILTER(LANG(%3Fnome)%20%3D%20%22it%22)%20%7D")
-ELENCHI_COMUNE = ("vivere-il-comune/eventi/", "it/events", "eventi/", "novita/eventi/", "it/vivere-il-comune/eventi/")
+ELENCHI_COMUNE = ("vivere-il-comune/eventi/", "it/events", "Vivere-il-comune/Eventi", "it-it/appuntamenti", "eventi/", "it/vivere/eventi")
 
 
 def siti_dei_comuni(risposta, comuni_italia):
@@ -370,13 +370,16 @@ def guarda_comune(sito, get, oggi, leggi_elenco, leggi_scheda, schede=6):
                         "esempi": [["", str(x.get("title", ""))[:80], ""] for x in (j.get("items") or [])[:3] if isinstance(x, dict)]}
         except ValueError: pass   # muto: non è l'API di Plone, si prova l'elenco delle pagine
     # l'elenco: prima il collegamento scritto in prima pagina, poi gli indirizzi del modello
-    scritti = [m for m in re.findall(r'href="([^"#]+)"', h0) if re.search(r"/(?:vivere-[a-z-]+/eventi|it/events|eventi)/?$", m)]
+    scritti = [m for m in re.findall(r'href="([^"#?]+)"', h0) if re.search(r"(?i)(?:^|/)(?:eventi|events|appuntamenti|manifestazion[ei](?:-ed-eventi)?)/?$", m)]
     visti = []
     for p in [urllib.parse.urljoin(f0 or b, x) for x in scritti[:2]] + [b + x for x in ELENCHI_COMUNE]:
-        if p.rstrip("/") in visti or dominio(p) != dominio(b): continue
-        visti.append(p.rstrip("/"))
-        if len(visti) > 4: break
+        if p.rstrip("/").lower() in visti or dominio(p) != dominio(b): continue
+        visti.append(p.rstrip("/").lower())
+        if len(visti) > 5: break
         f, h = get(p)
+        n_ld = eventi_ld(h, oggi)
+        if n_ld:   # 22/12/2026: l'elenco ha già gli eventi schema.org (siti «it-it/appuntamenti»): li legge il lettore «jsonld»
+            return {"metodo": "jsonld", "url": f or p, "schede": n_ld, "futuri": n_ld, "esempi": [[d, t, ""] for d, t in esempi_ld(h, oggi)[:4]]}
         voci = leggi_elenco(f or p, h or "")
         if not voci: continue
         fut, es = 0, []
@@ -384,7 +387,7 @@ def guarda_comune(sito, get, oggi, leggi_elenco, leggi_scheda, schede=6):
             _, h2 = get(u)
             sc = leggi_scheda(h2 or "")
             ini, fin = (sc["data"], sc["fino"]) if sc["data"] else v["date"]
-            if sc["titolo"] and ini and sc["luogo"] and (fin or ini) >= oggi:
+            if sc["titolo"] and ini and (fin or ini) >= oggi:   # senza luogo scritto il comune fa da luogo (locali_sito.m_comune)
                 fut += 1; es.append([ini, sc["titolo"][:80], sc["luogo"][:50]])
         return {"metodo": "comune", "url": f or p, "schede": len(voci), "futuri": fut, "esempi": es[:4]}
     return None
@@ -404,6 +407,7 @@ def accendi_comuni(agende, letti, oggi, minimo=1):
             if any(v.get("nome") == nome for v in letti.get(sigla, [])): continue
             v = {"nome": nome, "comune": x["comune"], "citta": sigla, "url": x["url"], "metodo": x["metodo"], "luogo_da_evento": True, "misto": True, "tipi": True,
                  "escludi": ESCLUDI_MISTA, "nota": f"{oggi}: agenda del sito del comune, accesa da sola ({x['futuri']} eventi in arrivo)"}
+            if x["metodo"] == "jsonld": v.pop("tipi")   # gli eventi schema.org non dicono il tipo: resta agenda mista
             letti.setdefault(sigla, []).append(v); coperti.add(dominio(x["url"])); accesi.append((sigla, v))
     return accesi, saltati
 

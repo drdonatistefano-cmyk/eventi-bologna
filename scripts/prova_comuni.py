@@ -29,6 +29,28 @@ cal = f'<a href="https://calendar.google.com/calendar/r/eventedit?text=X&dates={
 s = LS.scheda_comune(scheda_wp("Concerto", it(fra), "Teatro", "Via Roma 1", calendario=cal))
 assert s["data"] == poi.isoformat() and s["ora"] in ("21:00", "22:00"), s     # 20:00 UTC = 21:00 d'inverno, 22:00 d'estate
 assert LS.scheda_comune("<html><h1 class='header-separator'> | </h1></html>")["titolo"] == "", "pagina senza scheda: niente"
+# il nome del sito scritto come titolo di testa non è il titolo dell'evento (Crotone, censimento del 22/12)
+assert LS.scheda_comune("<h1>Comune di Crotone</h1>" + scheda_wp("Lo Schiaccianoci", it(fra), "Teatro Comunale Vincenzo Scaramuzza", "Via Firenze").split("</header>")[1])["titolo"] == "Lo Schiaccianoci"
+
+# scheda senza la riga della data sotto il titolo (Grosio): le date dai «punti»; senza anno vale quello di pubblicazione
+def punti(*voci, sotto="h3"):
+    return '<article id="date-e-orari"><h2>Date e orari</h2>' + "".join(
+        f'<div class="point-list"> <{sotto} class="point-list-aside point-list-primary">' + (f'<div class="point-month">{a}</div>' if a else "") +
+        f'<div class="point-date font-monospace">{g}</div> <div class="point-month font-monospace">{m}</div> </{sotto}> <h3 class="card-title h5 m-0"> 11:10 - Inizio evento </h3></div>' for a, g, m in voci) + '</article><article id="costi"></article>'
+assert LS.date_punti(punti((2026, 27, "Dic"), (2027, 6, "Gen"))) == ("2026-12-27", "2027-01-06")
+assert LS.date_punti(punti((0, 30, "Lug"))) == ("", ""), "senza anno e senza data di pubblicazione non si indovina"
+pub = '<meta property="article:published_time" content="2026-11-20T10:00:00+00:00" />'
+assert LS.date_punti(pub + punti((0, 27, "dic"), (0, 6, "gen"), sotto="h2")) == ("2026-12-27", "2027-01-06"), "pubblicato a novembre: dicembre di quest'anno, gennaio del prossimo"
+assert LS.date_punti('<script>{"datePublished":"2025-08-01T10:00"}</script>' + punti((0, 22, "Ago"))) == ("2025-08-22", "2025-08-22"), "un evento vecchio resta vecchio"
+grosio = f'<div class="row"><div><h1 data-audio>Serata in&#8230;cantata con I Mòt</h1> <p data-audio> presso il cantinone della Villa Visconti Venosta </p></div></div>' + pub + punti((0, 27, "Dic"))
+sg = LS.scheda_comune(grosio)
+assert (sg["titolo"], sg["data"], sg["ora"]) == ("Serata in…cantata con I Mòt", "2026-12-27", "11:10"), sg
+# indirizzi delle schede: maiuscole (OpenCity), «appuntamenti», numero in mezzo; mai le pagine-filtro
+import re as _re
+for u, vale in (("/Vivere-il-comune/Eventi/DRONE-SHOW", True), ("/it-it/appuntamenti/apertura-scuola-di-musica-130267-1-0f9c", True), ("/eventi/3701771/concerto-di-natale", True),
+                ("/evento/san-mauro-2026/", True), ("/it-it/vivere-il-comune/eventi/storico", False), ("/it-it/vivere-il-comune/eventi/oggi", False),
+                ("/vivere-il-comune/eventi/", False), ("/eventi/eventi-principali", False), ("/notizie/3701771/calendario-raccolta", False)):
+    assert bool(_re.search(LS.EV_COMUNE, u)) == vale, u
 
 # ---------- 2. Municipium (Monza, Savona): elenco con tipo e date, scheda con luogo ----------
 def carta(indirizzo, titolo, tipo, da, a):
@@ -63,6 +85,12 @@ assert [(g["titolo"], g["tipo_fonte"], g["sede"]) for g in grezzi] == [("Ecosist
                                                                     ("Mercatino in piazza", "altro", "Monza")], grezzi
 assert grezzi[0]["data"] == ieri.isoformat() and grezzi[0]["fino"] == poi.isoformat(), "Municipium: le date con l'anno vengono dall'elenco"
 assert grezzi[2].get("solo_comune") is True
+# nessun luogo scritto nella scheda (Sorgono): il comune fa da luogo
+PAG[B + "/it/eventi/senza-luogo"] = scheda_mu("Festa in piazza", "", "").replace('<a id="luogo"', '<a id="altro"')
+PAG[B + "/it/events"] = elenco + carta(B + "/it/eventi/senza-luogo", "Festa in piazza", "Concerto", fra, fra)
+g4 = [g for g in LS.m_comune(dict(conf)) if g["titolo"] == "Festa in piazza"][0]
+assert g4["sede"] == "Monza" and g4.get("solo_comune") is True, g4
+PAG[B + "/it/events"] = elenco
 ev, esito = LS.leggi(dict(conf))
 per = {e["titolo"]: e for e in ev}
 assert esito == "ok" and per["Concerto di Capodanno"]["luogo"] == "Teatro Manzoni" and per["Concerto di Capodanno"]["comune"] == "Monza" and per["Concerto di Capodanno"]["ora"] == "17:30", per
