@@ -398,17 +398,6 @@
    "genere": "Teatro"
   },
   {
-   "nome": "Agenda – basilicadisanpetronio.org",
-   "comune": "Bologna",
-   "url": "http://www.basilicadisanpetronio.org/eventi/",
-   "metodo": "jsonld",
-   "misto": true,
-   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
-   "nota": "2026-12-22: acceso da solo dal percorso inverso (22 eventi futuri)",
-   "citta": "bo",
-   "luogo_da_evento": true
-  },
-  {
    "nome": "Comune di Imola – agenda",
    "comune": "Imola",
    "citta": "bo",
@@ -7984,17 +7973,6 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
-  },
-  {
-   "nome": "Agenda – chiesadimaterairsina.it",
-   "comune": "Matera",
-   "url": "https://www.chiesadimaterairsina.it/eventi/",
-   "metodo": "jsonld",
-   "misto": true,
-   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
-   "nota": "2026-12-22: acceso da solo dal percorso inverso (12 eventi futuri)",
-   "citta": "mt",
-   "luogo_da_evento": true
   }
  ],
  "bs": [

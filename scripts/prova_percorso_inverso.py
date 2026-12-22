@@ -53,6 +53,7 @@ assert PI.voce_lettore("nu", dict(man, cat="cinema"), tr(), OGGI)[0] is None
 assert "eventi futuri" in PI.voce_lettore("nu", man, tr(futuri=2), OGGI)[1]
 assert "chiusure" in PI.voce_lettore("nu", man, tr(esempi=[["2027-01-01", "Museo chiuso"], ["2027-01-02", "Corso di ceramica"]]), OGGI)[1]
 assert "senza lettore" in PI.voce_lettore("nu", man, tr(metodo="wp"), OGGI)[1]
+assert "chiusure" in PI.voce_lettore("mt", man, tr(esempi=[["2026-12-24", "Santa Messa"], ["2026-12-25", "Santa Messa di Natale"]]), OGGI)[1], "il calendario delle messe non è un cartellone"
 # calendario di più luoghi dello stesso comune → agenda, col comune del sito; con altri comuni → il comune deve essere scritto
 muse = {"nome": "Teatro Sperimentale Lirio Arena", "comune": "Ancona", "cat": "teatro", "da": "censimento"}
 v, _ = PI.voce_lettore("an", muse, tr(metodo="tribe", url="https://www.teatrodellemuse.org/", sedi=["Teatro delle Muse, Ancona", "Teatro Sperimentale, Ancona"]), OGGI, ["Ancona", "Jesi"])

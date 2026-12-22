@@ -159,7 +159,8 @@ SALUTE = os.path.join(R, "dati", "salute_fonti.json")    # perché una fonte in 
 STANDARD = ("Il Tacco di Bacco", "Xceed", "Mentelocale", "Giornale –", "Sardegna Turismo", "Songkick", "Zero –", "ATCL", "ERT ")
 GENERICHE = set("""museo musei teatro teatri cinema biblioteca galleria comunale civico civica nazionale provinciale diocesano
 palazzo centro sala auditorium associazione fondazione circolo club arte della delle degli dello nazionali casa villa""".split())
-RUMORE = re.compile(r"(?i)\bchius|riapertur|orari[oe]? di apertura|gita scolastica|\bcors[oi]\b|tesserament|\bscuol[ae]\b")
+RUMORE = re.compile(r"(?i)\bchius|riapertur|orari[oe]? di apertura|gita scolastica|\bcors[oi]\b|tesserament|\bscuol[ae]\b|"
+                    r"\bmessa\b|\brosario\b|adorazione|catechesi|\bvespri\b|\bnovena\b")   # 22/12: il calendario di una diocesi non è un cartellone
 ESCLUDI_MISTA = r"(?i)\bcors[oi] (?:di|base|online)\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar"
 
 
