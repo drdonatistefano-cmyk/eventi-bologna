@@ -1,6 +1,181 @@
 [
- {"nome": "Artribune: dati di una scheda", "passi": [
-   {"url": "https://www.artribune.com/mostre-evento-arte/atlanti-babelici-2/", "cerca": "\"Event\"", "volte": 1}]},
- {"nome": "Artribune: scheda Il potere e il sogno", "passi": [
-   {"url": "https://www.artribune.com/mostre-evento-arte/il-potere-e-il-sogno-storie-di-lucania-nelleta-normanno-sveva/", "cerca": "Event", "volte": 2}]}
+ {
+  "nome": "ER Turismo: pagina open data (link alla documentazione)",
+  "passi": [
+   {
+    "url": "https://emiliaromagnaturismo.it/it/open-data",
+    "trova": "href=\"([^\"]*(?:opendata|open-data|github|swagger|apidoc|/api/|docs)[^\"]*)\""
+   }
+  ]
+ },
+ {
+  "nome": "ER Turismo: indirizzi provati",
+  "passi": [
+   {
+    "url": "https://emiliaromagnaturismo.it/opendata/v1/events?limit=3",
+    "cerca": "title",
+    "volte": 1
+   },
+   {
+    "url": "https://emiliaromagnaturismo.it/opendata/events?limit=3",
+    "cerca": "title",
+    "volte": 1
+   },
+   {
+    "url": "https://emiliaromagnaturismo.it/api/opendata/v1/events",
+    "cerca": "title",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Open Data Hub Alto Adige: eventi",
+  "passi": [
+   {
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=2&begindate=2026-12-22&language=it&active=true&odhactive=true",
+    "cerca": "TotalResults",
+    "volte": 1
+   },
+   {
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=2&begindate=2026-12-22&language=it&fields=Id,Detail.it.Title,DateBegin,DateEnd,LocationInfo.MunicipalityInfo.Name.it,LicenseInfo,Topics,EventDate,ContactInfos.it.CompanyName,Latitude,Longitude",
+    "cerca": "LicenseInfo",
+    "volte": 2
+   }
+  ]
+ },
+ {
+  "nome": "Plone io-Comune: API degli eventi",
+  "passi": [
+   {
+    "url": "https://www.comune.modena.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.re.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.ferrara.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.imola.bo.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.cesena.fc.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.carpi.mo.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.bologna.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.piacenza.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.ravenna.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.rimini.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
+    "cerca": "items_total",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "OpenCity (Opencontent): API degli eventi",
+  "passi": [
+   {
+    "url": "https://www.comune.trento.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
+    "cerca": "searchHits",
+    "volte": 1
+   },
+   {
+    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
+    "cerca": "searchHits",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.rovereto.tn.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
+    "cerca": "searchHits",
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.riva.tn.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
+    "cerca": "searchHits",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "WordPress dei circuiti teatrali: tipi di contenuto",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.cedacsardegna.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.arteven.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.toscanaspettacolo.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://piemontedalvivo.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.teatropubblicocampano.com/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.teatrostabile.abruzzo.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://teatrostabile.umbria.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.visitlazio.com/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\""
+   }
+  ]
+ },
+ {
+  "nome": "Wikidata: siti ufficiali dei comuni (codice ISTAT)",
+  "passi": [
+   {
+    "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fistat%20%3Fsito%20WHERE%20%7B%20%3Fc%20wdt%3AP635%20%3Fistat%20%3B%20wdt%3AP856%20%3Fsito%20.%20%7D%20LIMIT%2020000",
+    "cerca": "\"sito\"",
+    "volte": 1
+   }
+  ]
+ }
 ]
