@@ -7,38 +7,72 @@
 "cat": "museo",
 "sito": "http://www.basilicadisanpetronio.org/basilica/museo/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "http://www.basilicadisanpetronio.org/wp-json/wp/v2/mec-events",
 "futuri": 0,
 "tipo": "mec-events",
-"ultima": "2026-10-28",
+"ultima": "2026-12-21",
 "esempi": [
 [
-"2026-10-28",
+"2026-12-21",
 "Campanile e Sottotetto"
 ],
 [
-"2026-10-28",
+"2026-12-21",
 "San Petronio Sotterranea"
 ],
 [
-"2026-09-29",
-"Concerto per la Solennità di San Petronio"
+"2026-12-16",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
 ],
 [
-"2026-06-05",
-"Concerti sugli organi storici con gli organisti titolari della Basilica"
+"2026-12-16",
+"Inaugurazione «Ed io che sono?» &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORK"
 ],
 [
-"2026-07-28",
-"Memorare &#8217;26 | Meditazione in San Petronio"
+"2026-10-28",
+"Campanile e Sottotetto"
 ]
+],
+"titolo_sito": ""
+},
+{
+"metodo": "jsonld",
+"url": "http://www.basilicadisanpetronio.org/eventi/",
+"futuri": 22,
+"sedi": [
+"Basilica di San Petronio",
+"Palazzo Comunale, sotto il portico vicino all’URP e alla Farmacia, Piazza Maggio"
+],
+"esempi": [
+[
+"2026-12-21",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
+],
+[
+"2026-12-22",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
+],
+[
+"2026-12-23",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
+],
+[
+"2026-12-24",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
+],
+[
+"2026-12-25",
+"Ed io che sono? &#8211; Helios | Gaia | Museum of the Moon &#8211; ARTWORKS by Luke Jerram"
 ]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Collezione Battilani",
@@ -46,6 +80,7 @@
 "cat": "museo",
 "sito": "https://www.motorvalley.it/collezioni/collezione-battilani",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -74,10 +109,11 @@
 "2026-09-01",
 "Auto e Moto d&#8217;Epoca 2026"
 ]
-]
+],
+"titolo_sito": "Collezione Battilani » Motor Valley"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo diocesano Pio IX",
@@ -85,20 +121,17 @@
 "cat": "museo",
 "sito": "https://visitareimola.it/museo-diocesano/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://visitareimola.it/wp-json/wp/v2/event_listing",
 "futuri": 0,
 "tipo": "event_listing",
-"ultima": "2026-12-15",
+"ultima": "2026-12-21",
 "esempi": [
 [
-"2026-12-15",
-"From here"
-],
-[
-"2026-12-14",
+"2026-12-21",
 "Open Days"
 ],
 [
@@ -106,28 +139,35 @@
 "Imola on Ice"
 ],
 [
-"2026-11-27",
+"2026-12-21",
 "Natale Zero Pare"
 ],
 [
-"2026-12-11",
+"2026-12-21",
 "Mercatini di Natale"
+],
+[
+"2026-12-09",
+"Aperture straordinarie Musei"
 ]
-]
+],
+"titolo_sito": "Museo e Pinacoteca Diocesani &#8211; Visitare Imola"
 },
 {
 "metodo": "jsonld",
 "url": "https://visitareimola.it/stagione/",
 "futuri": 1,
+"sedi": [],
 "esempi": [
 [
 "2027-01-05",
 "Stagione Teatrale 2026/2027"
 ]
-]
+],
+"titolo_sito": "Museo e Pinacoteca Diocesani &#8211; Visitare Imola"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Rocca Sforzesca - Collezioni d'armi e di ceramiche",
@@ -135,6 +175,7 @@
 "cat": "museo",
 "sito": "https://imolamusei.it/rocca-sforzesca/collezione-darmi/",
 "da": "censimento",
+"quanti": 4,
 "trovati": [
 {
 "metodo": "wp",
@@ -163,10 +204,11 @@
 "2026-06-18",
 "In bella mostra. Doni d’arte alle collezioni civiche"
 ]
-]
+],
+"titolo_sito": "Collezione d’armi &#8212; Imola Musei"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo etnografico \"G. Carpani\"",
@@ -174,65 +216,59 @@
 "cat": "museo",
 "sito": "https://www.cornoallescale.net/musei/museo-di-poggiolforato",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.cornoallescale.net/wp-json/wp/v2/mec-events",
 "futuri": 0,
 "tipo": "mec-events",
-"ultima": "2026-12-06",
+"ultima": "2026-12-20",
 "esempi": [
 [
-"2026-12-06",
-"Babbo Natale a Poggiolforato"
+"2026-12-20",
+"Incontri con l&#8217;autore presso la Biblioteca Comunale E. Raimondi"
 ],
 [
-"2026-12-03",
-"Cine-book lovers &#8211; raduni in Appennino"
+"2026-12-19",
+"Appennino Cross (Mon-Liz-Fan)"
 ],
 [
-"2026-12-01",
-"82esimo anniversario &#8220;Antonio Giuriolo&#8221;"
+"2026-12-19",
+"Stralizzano"
 ],
 [
-"2026-11-27",
-"Due passi e&#8230; tombola!"
+"2026-12-19",
+"Sui Trails di Appenninica"
 ],
 [
-"2026-11-27",
-"L&#8217;incanto del rifugio"
+"2026-12-19",
+"Senators Kids (Gaggio Montano)"
 ]
-]
+],
+"titolo_sito": "Museo etnografico Giovanni Carpani * Corno alle Scale"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.cornoallescale.net/events/",
-"futuri": 5,
+"futuri": 2,
+"sedi": [
+"Corno alle Scale"
+],
 "esempi": [
-[
-"2026-12-19",
-"Ride before Xmas"
-],
-[
-"2026-12-20",
-"Terme trek"
-],
-[
-"2026-12-20",
-"Tramonto del solstizio d&#8217;inverno"
-],
-[
-"2026-12-20",
-"Concerto &#8220;Passa la voce&#8221;"
-],
 [
 "2026-12-26",
 "Luna e polenta"
+],
+[
+"2026-12-27",
+"Polenta al Corno alle Scale"
 ]
-]
+],
+"titolo_sito": "Museo etnografico Giovanni Carpani * Corno alle Scale"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Collezione di moto Bruno Nigelli",
@@ -240,6 +276,7 @@
 "cat": "museo",
 "sito": "http://www.collezionenigelli.com/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -268,10 +305,11 @@
 "2025-11-09",
 "Opening of the Renovated MUSEUM 2020"
 ]
-]
+],
+"titolo_sito": "Nigelli"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "su": [
@@ -281,6 +319,7 @@
 "cat": "museo",
 "sito": "http://www.museosacoronarrubia.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -309,10 +348,11 @@
 "2024-03-09",
 "Da Atene a oggi: le sfide olimpiche"
 ]
-]
+],
+"titolo_sito": "Museo Naturalistico Sa Corona Arrubia | Homepage"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo del Cavallino della Giara",
@@ -320,46 +360,59 @@
 "cat": "museo",
 "sito": "https://museocavallinodellagiara.it",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://museocavallinodellagiara.it/",
 "futuri": 1,
+"sedi": [
+"Civico Museo del Cavallino della Giara, Genoni"
+],
 "esempi": [
 [
-"2026-12-19",
-"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+"2027-01-02",
+"RINVIATO: Weekend solidale 2 e 3 gennaio 2027 – Aspettando il Natale 2026"
 ]
-]
+],
+"titolo_sito": "Home - Museo del Cavallino della Giara"
 },
 {
 "metodo": "ics",
 "url": "https://museocavallinodellagiara.it/?ical=1",
 "futuri": 5,
+"sedi": [
+"Civico Museo del Cavallino della Giara, via Chiesa, 7, Genoni, OR, 08030"
+],
 "esempi": [
 [
-"2026-12-19",
-"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+"2027-01-02",
+"RINVIATO: Weekend solidale 2 e 3 gennaio 2027 – Aspettando il Natale 2026"
 ]
-]
+],
+"titolo_sito": "Home - Museo del Cavallino della Giara"
 },
 {
 "metodo": "jsonld",
 "url": "https://museocavallinodellagiara.it/eventi/",
 "futuri": 2,
+"sedi": [
+"Civico Museo del Cavallino della Giara"
+],
 "esempi": [
 [
 "2026-12-05",
 "Aspettando il Natale 2026 – Mostra mercato dell&#8217;artigianato"
 ],
 [
-"2026-12-19",
-"Weekend solidale 19 e 20 dicembre – Aspettando il Natale 2026"
+"2027-01-02",
+"RINVIATO: Weekend solidale 2 e 3 gennaio 2027 – Aspettando il Natale 2026"
 ]
-]
+],
+"titolo_sito": "Home - Museo del Cavallino della Giara"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Montessu",
@@ -367,14 +420,19 @@
 "cat": "museo",
 "sito": "https://www.sistemamuseo.it/ita/2/musei/277/villaperuccio-sardegna-parco-archeologico-di-montessu/",
 "da": "censimento",
+"quanti": 5,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.sistemamuseo.it/wp-json/wp/v2/events",
 "futuri": 0,
 "tipo": "events",
-"ultima": "2026-12-10",
+"ultima": "2026-12-15",
 "esempi": [
+[
+"2026-12-15",
+"ATTIVITÀ PER PICCOLI E GRANDI"
+],
 [
 "2026-12-10",
 "LABORATORIO UBANI 1976-2026"
@@ -390,15 +448,12 @@
 [
 "2026-12-10",
 "VESTIGIA FRANCISCI"
+]
 ],
-[
-"2026-12-03",
-"AVVENTURE AL MUSEO"
-]
-]
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "nu": [
@@ -408,17 +463,23 @@
 "cat": "museo",
 "sito": "http://www.museoman.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.museoman.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": "Museo MAN - Museo d&#039;arte provincia di Nuoro"
 },
 {
 "metodo": "jsonld",
 "url": "http://www.museoman.it/eventi/",
 "futuri": 4,
+"sedi": [
+"MAN"
+],
 "esempi": [
 [
 "2026-09-25",
@@ -436,10 +497,11 @@
 "2026-11-27",
 "Ugo La Pietra. Domus, Domo"
 ]
-]
+],
+"titolo_sito": "Museo MAN - Museo d&#039;arte provincia di Nuoro"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "pz": [
@@ -449,15 +511,21 @@
 "cat": "cinema",
 "sito": "http://www.cineteatrodonbosco.com",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.cineteatrodonbosco.com/?ical=1",
-"futuri": 14,
+"futuri": 16,
+"sedi": [],
 "esempi": [
 [
 "2026-12-28",
 "Christmas Gospel Concert 2026 - Tyree Miller - FlowinGospel"
+],
+[
+"2026-12-29",
+"Piccoli Passi\\, Grandi Visioni. Evento speciale"
 ],
 [
 "2027-01-15",
@@ -470,15 +538,12 @@
 [
 "2027-01-29",
 "Vanessa Gravina\\, Nicola Rignanese - PAZZA"
+]
 ],
-[
-"2027-02-06",
-"Gianfelice Imparato - IL MEDICO DEI PAZZI"
-]
-]
+"titolo_sito": "Cineteatro don Bosco - Potenza"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "rg": [
@@ -488,6 +553,7 @@
 "cat": "museo",
 "sito": "https://maccscicli.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -500,47 +566,15 @@
 "2026-07-29",
 "“Giorgio de Chirico. Il sole della Metafisica”"
 ]
-]
+],
+"titolo_sito": "MACC Museo del Carmine Scicli"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "or": [],
-"ms": [
-{
-"nome": "Museo Gigi Guadagnucci",
-"comune": "",
-"cat": "museo",
-"sito": "https://www.museoguadagnucci.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "tribe",
-"url": "https://www.museoguadagnucci.it/",
-"futuri": 1,
-"esempi": [
-[
-"2026-12-19",
-"LA FORMA DEL PENSIERO"
-]
-]
-},
-{
-"metodo": "ics",
-"url": "https://www.museoguadagnucci.it/?ical=1",
-"futuri": 1,
-"esempi": [
-[
-"2026-12-19",
-"LA FORMA DEL PENSIERO"
-]
-]
-}
-],
-"visto": "2026-12-15"
-}
-],
+"ms": [],
 "bn": [],
 "tp": [
 {
@@ -549,14 +583,23 @@
 "cat": "museo",
 "sito": "http://www.visitsicily.info/ex-stabilimento-florio-tonnara-favignana/",
 "da": "censimento",
+"quanti": 6,
 "trovati": [
 {
 "metodo": "wp",
 "url": "http://www.visitsicily.info/wp-json/wp/v2/evento-new",
 "futuri": 0,
 "tipo": "evento-new",
-"ultima": "2026-12-15",
+"ultima": "2026-12-17",
 "esempi": [
+[
+"2026-12-17",
+"Magico Natale a Cefalù 2026"
+],
+[
+"2026-12-15",
+"Mascali a Natale 2026/27"
+],
 [
 "2026-12-15",
 "Sicilia Jazz Festival Winter 2026"
@@ -568,19 +611,12 @@
 [
 "2026-12-11",
 "Presepe Vivente di Pollina 2026/2027"
-],
-[
-"2026-12-07",
-"Presepe Vivente di Ispica 2026/2027"
-],
-[
-"2026-12-07",
-"Presepe d&#8217;InCanto 2026/2027 a Petralia Soprana"
 ]
-]
+],
+"titolo_sito": "Ex Stabilimento Florio della Tonnara di Favignana"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo Regionale Conte Agostino Pepoli Pepoli e Chiostro",
@@ -588,38 +624,40 @@
 "cat": "museo",
 "sito": "https://comune.trapani.it/turismo/chiesa-santagostino/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://comune.trapani.it/wp-json/wp/v2/evento",
 "futuri": 0,
 "tipo": "evento",
-"ultima": "2026-12-02",
+"ultima": "2026-12-18",
 "esempi": [
 [
-"2026-12-02",
-"ORO ROSSO LAB Trapani"
+"2026-12-18",
+"IX edizione di TrapanIncontra – Itinerari e Libri (2027)"
 ],
 [
-"2026-09-28",
-"Tra cielo e guerra"
+"2026-12-16",
+"Natalè Trapani"
 ],
 [
-"2026-08-14",
-"Trapani Tour 2.0"
+"2026-12-16",
+"Natale in Centro, Bambini e famiglie in festa"
 ],
 [
-"2026-08-14",
-"Verbi d&#8217;Amore &#8211; 28ma Stagione Luglio Musicale Trapanese"
+"2026-12-16",
+"Storie a sorpresa.. Aspettando il Natale"
 ],
 [
-"2026-08-13",
-"Festeggiamenti Patronali 2026"
+"2026-12-16",
+"Natale 2026 a cura del Luglio Musicale Trapanese"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "ch": [
@@ -629,6 +667,7 @@
 "cat": "museo",
 "sito": "https://www.artigianatoabruzzese.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -653,10 +692,11 @@
 "2026-08-05",
 "Mostra dell’Artigianato artistico Abruzzese a Guardiagrele all’insegna dell’armonia"
 ]
-]
+],
+"titolo_sito": "Ente Mostra Artigianato Artistico Abruzzese"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "mt": [
@@ -666,14 +706,19 @@
 "cat": "museo",
 "sito": "https://www.chiesadimaterairsina.it/ufficio/museo-diocesano/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.chiesadimaterairsina.it/wp-json/wp/v2/mec-events",
 "futuri": 0,
 "tipo": "mec-events",
-"ultima": "2026-12-14",
+"ultima": "2026-12-17",
 "esempi": [
+[
+"2026-12-17",
+"SANTA MESSA"
+],
 [
 "2026-12-04",
 "TRICARICO ORE 17 SANTA MESSA IN OSPEDALE DI TRICARICO"
@@ -689,42 +734,44 @@
 [
 "2026-12-04",
 "SALUTO ALLA COMUNITA&#8217; SOCIALNETWORK DI MATERA"
+]
 ],
-[
-"2026-12-14",
-"SALUTO AL MCL PRESSO SAN GIOVANNI BATTISTA DI MATERA"
-]
-]
+"titolo_sito": "Museo diocesano - Chiesa di Matera-Irsina"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.chiesadimaterairsina.it/eventi/",
 "futuri": 12,
+"sedi": [
+"Basilica Cattedrale - Matera",
+"Parrocchia \"S. Antonio da Padova\" - Matera"
+],
 "esempi": [
 [
-"2026-12-17",
-"CEB"
+"2026-12-22",
+"SANTA MESSA PRESSO VILLA ANNA DI MATERA"
 ],
 [
-"2026-12-17",
-"TRICARICO"
+"2026-12-22",
+"SALUTO AL MCL PRESSO SAN GIOVANNI BATTISTA DI MATERA"
 ],
 [
-"2026-12-17",
-"INCONTRO CON L&#8217;ASSOCIAZIONE SANLANFRANCO PRESSO SEDE"
+"2026-12-23",
+"SANTA MESSA PRESSO AIAS DI MATERA"
 ],
 [
-"2026-12-17",
-"CENA PRESSO CASA SANLANFRANCO"
+"2026-12-23",
+"TRICARICO ORE 17 SANTA MESSA IN OSPEDALE DI TRICARICO"
 ],
 [
-"2026-12-18",
-"SANTA MESSA PRESSO LA CEMENTERIA DI MATERA"
+"2026-12-23",
+"VISITA AL CENTRO MAZZARONE DI MATERA"
 ]
-]
+],
+"titolo_sito": "Museo diocesano - Chiesa di Matera-Irsina"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "TAM - Tower Art Museum",
@@ -732,6 +779,7 @@
 "cat": "museo",
 "sito": "https://www.museotam.com",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -760,10 +808,11 @@
 "2024-06-20",
 "ALIANO UNCOVERED: DEBUT SHOWCASE OF A CINEMATIC RESIDENCY"
 ]
-]
+],
+"titolo_sito": "TAM &#8211; Tower Art Museum"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "av": [
@@ -773,6 +822,7 @@
 "cat": "museo",
 "sito": "http://www.museodellavoro.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -789,10 +839,11 @@
 "2026-02-19",
 "Lavoro a perdere"
 ]
-]
+],
+"titolo_sito": "Home - Museo Multimediale della Cultura del Lavoro - Leverano"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "vb": [
@@ -802,26 +853,33 @@
 "cat": "museo",
 "sito": "http://www.amossola.it/musei_ossola/it/museo/museo-della-funivia-di-goglio",
 "da": "censimento",
+"quanti": 4,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.amossola.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": ""
 },
 {
 "metodo": "jsonld",
 "url": "http://www.amossola.it/eventi/",
 "futuri": 1,
+"sedi": [
+"Domodossola"
+],
 "esempi": [
 [
 "2026-11-28",
 "Pinocchio"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Musei Civici \"Gian Giacomo Galletti\"",
@@ -829,15 +887,18 @@
 "cat": "museo",
 "sito": "https://museicivicidomodossola.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://museicivicidomodossola.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": "Musei Civici Gian Giacomo Galletti &#8211; Palazzo San Francesco Domodossola &#8211; Credits PrincipeMorici"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "aq": [
@@ -847,6 +908,7 @@
 "cat": "teatro",
 "sito": "https://www.teatrotalia.com/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -875,10 +937,11 @@
 "2018-05-09",
 "Queen Margot &#8211; 18h"
 ]
-]
+],
+"titolo_sito": "TEATRO TALIA &#8211; Città di Tagliacozzo"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo della Luna",
@@ -886,15 +949,27 @@
 "cat": "museo",
 "sito": "https://www.torredellestelleaielli.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.torredellestelleaielli.it/?ical=1",
-"futuri": 3,
+"futuri": 10,
+"sedi": [
+"Torre delle Stelle, Torre delle Stelle, Aielli, AQ, 67041"
+],
 "esempi": [
 [
-"2026-12-20",
-"Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI"
+"2026-12-26",
+"Il Sole - Osservazione astronomica"
+],
+[
+"2026-12-27",
+"Il Planetario - Spettacolo immersivo"
+],
+[
+"2026-12-27",
+"Il Sole - Osservazione astronomica"
 ],
 [
 "2026-12-27",
@@ -904,10 +979,11 @@
 "2026-12-27",
 "Pink Floyd 50° The Dark Side of the Moon POSTI ESAURITI"
 ]
-]
+],
+"titolo_sito": "Torre delle Stelle &#8211; L&#039;Universo a portata di mano"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Igioland Multisala",
@@ -915,36 +991,43 @@
 "cat": "cinema",
 "sito": "https://www.igioland.com/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://www.igioland.com/",
-"futuri": 42,
+"futuri": 12,
+"sedi": [
+"Multisala Igioland - Sala 1",
+"Multisala Igioland - Sala 2",
+"Multisala Igioland - Sala 3"
+],
 "esempi": [
 [
-"2026-12-15",
-"La Notte Delle Fragole"
+"2026-12-22",
+"Avengers: Doomsday (It)"
 ],
 [
-"2026-12-15",
-"Succederà Questa Notte"
+"2026-12-22",
+"Avengers: Doomsday (It)"
 ],
 [
-"2026-12-15",
-"Ti Presento I Fotter"
-],
-[
-"2026-12-15",
+"2026-12-22",
 "Dune - Parte Tre"
 ],
 [
-"2026-12-15",
-"Succederà Questa Notte"
+"2026-12-22",
+"Avengers: Doomsday (It)"
+],
+[
+"2026-12-22",
+"Avengers: Doomsday (It)"
 ]
-]
+],
+"titolo_sito": "Multisala Igioland"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "ag": [],
@@ -955,6 +1038,7 @@
 "cat": "museo",
 "sito": "https://www.fondazionezegna.org/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -983,80 +1067,14 @@
 "2024-07-09",
 "E il giardino creò l&#8217;uomo. Mostra di Roberto Coda Zabetta"
 ]
-]
+],
+"titolo_sito": "Homepage - Fondazione Zegna"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
-"fr": [
-{
-"nome": "Esposizione permanente di costumi teatrali",
-"comune": "Serrone",
-"cat": "museo",
-"sito": "http://www.ciociariaturismo.it",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "http://www.ciociariaturismo.it/wp-json/wp/v2/mec-events",
-"futuri": 0,
-"tipo": "mec-events",
-"ultima": "2026-12-14",
-"esempi": [
-[
-"2026-12-14",
-"Il Castello tra misteri e sapori &#8211; Vicalvi(FR)"
-],
-[
-"2026-12-10",
-"Concerto Gospel Act Singers &#8211; Sgurgola(FR)"
-],
-[
-"2026-12-10",
-"Concerto Gospel Act Singers &#8211; Giuliamo di Roma (FR)"
-],
-[
-"2026-12-10",
-"Concerto Gospel Act Singers &#8211; Piglio (FR)"
-],
-[
-"2026-12-09",
-"Concerto Gospel &#8211; Act Singers &#8211; Colli(FR)"
-]
-]
-},
-{
-"metodo": "jsonld",
-"url": "http://www.ciociariaturismo.it",
-"futuri": 32,
-"esempi": [
-[
-"2026-12-14",
-"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
-],
-[
-"2026-12-15",
-"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
-],
-[
-"2026-12-16",
-"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
-],
-[
-"2026-12-17",
-"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
-],
-[
-"2026-12-18",
-"Montecassino si illumina: torna “Natale di luce” &#8211; Abbazia di Motecassino (FR)"
-]
-]
-}
-],
-"visto": "2026-12-15"
-}
-],
+"fr": [],
 "vc": [
 {
 "nome": "Antica segheria",
@@ -1064,6 +1082,7 @@
 "cat": "museo",
 "sito": "https://www.alagna.it/attivita/passeggiate/la-segheria-della-resiga/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -1092,10 +1111,11 @@
 "2018-09-01",
 "FRAZIONISSIMA 2018"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo del Tesoro del Duomo",
@@ -1103,6 +1123,7 @@
 "cat": "museo",
 "sito": "https://www.museoborgogna.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1131,10 +1152,11 @@
 "2023-02-08",
 "Nuovi ospiti: una pala da Bianzè"
 ]
-]
+],
+"titolo_sito": "Home (ufficiale) - Museo Borgogna"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo della Subacqua Storica Vercelli",
@@ -1142,38 +1164,40 @@
 "cat": "museo",
 "sito": "https://visitvalsesiavercelli.it/vivi/arte-e-cultura/museo-della-subacquea-storica-vercelli/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://visitvalsesiavercelli.it/wp-json/wp/v2/eventi",
 "futuri": 0,
 "tipo": "eventi",
-"ultima": "2026-12-15",
+"ultima": "2026-12-22",
 "esempi": [
 [
-"2026-12-15",
-"Carnevale storico di Santhià"
+"2026-12-22",
+"Cena e veglia dello standardo"
 ],
 [
-"2026-12-15",
-"Natale al Sacro Monte"
+"2026-12-22",
+"Festa del compatrono Santo Stefano"
 ],
 [
-"2026-12-15",
-"Natale al Sacro Monte"
+"2026-12-22",
+"Concerto di Natale"
 ],
 [
-"2026-12-15",
-"Natale al Sacro Monte"
+"2026-12-21",
+"Carnevale a Cervatto &#8211; Paniccia"
 ],
 [
-"2026-12-15",
-"Natale al Sacro Monte"
+"2026-12-21",
+"Carnevale a Fobello e Cervatto"
 ]
-]
+],
+"titolo_sito": "Museo della Subacquea storica Vercelli - Visit Valsesia Vercelli"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "so": [
@@ -1183,20 +1207,25 @@
 "cat": "museo",
 "sito": "https://www.museostorianaturale.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://www.museostorianaturale.it/events/",
 "futuri": 1,
+"sedi": [
+"Museo civico di Storia naturale di Morbegno"
+],
 "esempi": [
 [
-"2026-12-19",
-"Aspettando il Natale"
+"2027-01-31",
+"Così, eravamo"
 ]
-]
+],
+"titolo_sito": "SMV"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Torchio di Cerido",
@@ -1204,6 +1233,7 @@
 "cat": "museo",
 "sito": "http://www.morbegno.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1220,10 +1250,11 @@
 "2024-05-17",
 "Morbegno in cantina"
 ]
-]
+],
+"titolo_sito": "Cose da vedere e fare a Morbegno - Luoghi, Cultura, Arte, Eventi"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo Valtellinese della Moto d'Epoca",
@@ -1231,14 +1262,23 @@
 "cat": "museo",
 "sito": "https://www.visitasondrio.it/site/home/vivi/mvsa.html",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.visitasondrio.it/wp-json/wp/v2/evento",
 "futuri": 0,
 "tipo": "evento",
-"ultima": "2026-12-14",
+"ultima": "2026-12-15",
 "esempi": [
+[
+"2026-12-15",
+"L&#8217;essenza del Natale. Il presepe napoletano del Museo del Presepio di Dalmine"
+],
+[
+"2026-12-15",
+"Scultura picta. Arti figurative del Rinascimento in Valtellina e Valchiavenna."
+],
 [
 "2026-12-14",
 "Concerto di Natale del Coro C.A.I. Sondrio"
@@ -1250,19 +1290,12 @@
 [
 "2026-12-11",
 "Break Free – Queen Tribute Show"
-],
-[
-"2026-12-10",
-"Sondrio Contemporanea 2027"
-],
-[
-"2026-12-09",
-"“Fin dove puoi&#8221;, nuovo libro sulla storia sconosciuta di Mariolo Omodei"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "pu": [
@@ -1272,21 +1305,22 @@
 "cat": "museo",
 "sito": "http://www.fondazionecarifano.it/Progetti/palazzo_bracci_pagani/palazzo_bracci_pagani_fano.html",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "http://www.fondazionecarifano.it/wp-json/wp/v2/eventi",
 "futuri": 0,
 "tipo": "eventi",
-"ultima": "2026-12-11",
+"ultima": "2026-12-18",
 "esempi": [
 [
 "2026-12-04",
 "Inaugurazione del locale con l&#8217;avvio del progetto &#8220;Proteggi i tuoi reni&#8221;"
 ],
 [
-"2026-12-11",
-"Mostra &#8220;Pittura a Fano dal XVIII al XX secolo&#8221;"
+"2026-12-18",
+"Mostra &#8220;Pittura a Fano dal XVIII al XX secolo nelle collezioni del Museo del Palazzo"
 ],
 [
 "2026-12-01",
@@ -1300,10 +1334,11 @@
 "2026-12-01",
 "Le guerre viste da una inviata speciale"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Collezioni d'Arte della Fondazione Cassa di Risparmio di Pesaro",
@@ -1311,6 +1346,7 @@
 "cat": "museo",
 "sito": "https://www.fondazionecrpesaro.it/fondazione/collezione-arte/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1339,10 +1375,11 @@
 "2026-10-19",
 "Manifestazione “50 anni T41”."
 ]
-]
+],
+"titolo_sito": "Collezione d&#039;arte &#187; Fondazione Cassa di Risparmio di Pesaro"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Oratorio di San Giovanni Battista e Sant'Antonio abate",
@@ -1350,6 +1387,7 @@
 "cat": "museo",
 "sito": "https://www.teatrosanzio.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -1378,12 +1416,14 @@
 "2026-09-19",
 "BUTTERFLY"
 ]
-]
+],
+"titolo_sito": "Teatro Sanzio Urbino"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.teatrosanzio.it/events/",
 "futuri": 11,
+"sedi": [],
 "esempi": [
 [
 "2027-01-22",
@@ -1405,10 +1445,11 @@
 "2027-02-26",
 "COSACISARà"
 ]
-]
+],
+"titolo_sito": "Teatro Sanzio Urbino"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "sr": [
@@ -1418,20 +1459,25 @@
 "cat": "cinema",
 "sito": "https://www.cinemalaferla.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://www.cinemalaferla.it/",
 "futuri": 1,
+"sedi": [
+"Cinema La Ferla"
+],
 "esempi": [
 [
 "2026-12-27",
 "UN TOPOLINO SOTTO L'ALBERO"
 ]
-]
+],
+"titolo_sito": "Cinema Augusta | Cinema La Ferla - Programmazione Film"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "lc": [
@@ -1441,20 +1487,25 @@
 "cat": "museo",
 "sito": "https://valsassinacultura.it/cosa-vedere/museo-la-fornace-in-barzio/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://valsassinacultura.it/events/",
 "futuri": 1,
+"sedi": [
+"Museo La Fornace &#8211; Barzio"
+],
 "esempi": [
 [
 "2026-12-08",
 "Aspettando il Natale e l’Anno Nuovo…Museo La Fornace"
 ]
-]
+],
+"titolo_sito": "Museo la FornaceBarzio &#8211; Valsassina Cultura"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Galleria comunale d'arte di Lecco",
@@ -1462,31 +1513,40 @@
 "cat": "museo",
 "sito": "http://www.museilecco.org/museomanzoniano.htm",
 "da": "censimento",
+"quanti": 4,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "http://www.museilecco.org/",
 "futuri": 1,
+"sedi": [
+"Palazzo Belgiojoso, Lecco"
+],
 "esempi": [
 [
-"2026-12-20",
-"Lecco, un Natale fa"
+"2026-12-27",
+"Impronte fossili: laboratorio per bambini al Museo di Storia Naturale"
 ]
-]
+],
+"titolo_sito": ""
 },
 {
 "metodo": "ics",
 "url": "http://www.museilecco.org/?ical=1",
 "futuri": 1,
+"sedi": [
+"Palazzo Belgiojoso, Corso Giacomo Matteotti, 32,, Lecco, Italy"
+],
 "esempi": [
 [
-"2026-12-20",
-"Lecco\\, un Natale fa"
+"2026-12-27",
+"Impronte fossili: laboratorio per bambini al Museo di Storia Naturale"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "mb": [
@@ -1496,6 +1556,7 @@
 "cat": "cinema",
 "sito": "https://www.cineteatrolentate.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1524,10 +1585,11 @@
 "2026-11-17",
 "Giovanni chiamato Francesco"
 ]
-]
+],
+"titolo_sito": "Cinema Teatro Sant&#039;Angelo – Lentate sul Seveso (MB)"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "br": [
@@ -1537,6 +1599,7 @@
 "cat": "museo",
 "sito": "http://www.comune.mesagne.br.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1549,10 +1612,11 @@
 "2025-11-18",
 "Negli anni dell&#8217;Impressionismo da Monet a Boldini: artisti in cerca di libertà"
 ]
-]
+],
+"titolo_sito": "Comune di Mesagne"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "castello normanno svevo",
@@ -1560,6 +1624,7 @@
 "cat": "places",
 "sito": "https://www.turismo.comune.mesagne.br.it/",
 "da": "places",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1588,10 +1653,11 @@
 "2026-09-22",
 "Katalia Fashion Show – Presentazione Collezione 2027"
 ]
-]
+],
+"titolo_sito": "Mesagne: Turismo in città &#8211; Vivi al 100% gli eventi nella nostra città"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "cz": [
@@ -1601,6 +1667,7 @@
 "cat": "museo",
 "sito": "https://www.parcosila.it/it/",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -1629,10 +1696,11 @@
 "2026-07-18",
 "Apertura di Info-Point turistici presso la Sede dell&#8217;Ente, presso la Pro-Loco di Cam"
 ]
-]
+],
+"titolo_sito": "Itinerari Storico Religiosi &#8211; Parco Nazionale della Sila"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "cn": [
@@ -1642,6 +1710,7 @@
 "cat": "museo",
 "sito": "https://www.filatoiocaraglio.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -1670,21 +1739,40 @@
 "2026-08-31",
 "Presentazione del volume “I Galleani di Canelli e Barbaresco. Pionieri dell’industria dell"
 ]
-]
+],
+"titolo_sito": "Home - Filatoio Rosso di Caraglio - Cuneo"
 },
 {
 "metodo": "jsonld",
-"url": "https://www.filatoiocaraglio.it/eventi/",
-"futuri": 1,
+"url": "https://www.filatoiocaraglio.it/calendario/",
+"futuri": 19,
+"sedi": [],
 "esempi": [
 [
-"2026-12-20",
-"Concerto per il solstizio d’inverno al Filatoio di Caraglio"
+"2026-12-03",
+"AL FILATOIO DI CARAGLIO DAL 22 OTTOBRE 2026 AL 29 MARZO 2027 LA MOSTRA MARC RIBOUD. VERSO "
+],
+[
+"2026-12-04",
+"AL FILATOIO DI CARAGLIO DAL 22 OTTOBRE 2026 AL 29 MARZO 2027 LA MOSTRA MARC RIBOUD. VERSO "
+],
+[
+"2026-12-05",
+"AL FILATOIO DI CARAGLIO DAL 22 OTTOBRE 2026 AL 29 MARZO 2027 LA MOSTRA MARC RIBOUD. VERSO "
+],
+[
+"2026-12-06",
+"AL FILATOIO DI CARAGLIO DAL 22 OTTOBRE 2026 AL 29 MARZO 2027 LA MOSTRA MARC RIBOUD. VERSO "
+],
+[
+"2026-12-07",
+"AL FILATOIO DI CARAGLIO DAL 22 OTTOBRE 2026 AL 29 MARZO 2027 LA MOSTRA MARC RIBOUD. VERSO "
 ]
-]
+],
+"titolo_sito": "Home - Filatoio Rosso di Caraglio - Cuneo"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Associazione Museo della Magia",
@@ -1692,24 +1780,16 @@
 "cat": "museo",
 "sito": "https://www.museomagia.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.museomagia.it/",
 "futuri": 20,
+"sedi": [
+"MUSEO DELLA MAGIA – CHERASCO (CN) – ITALIA, CHERASCO"
+],
 "esempi": [
-[
-"2026-12-15",
-"Gita scolastica Agenzia VIC"
-],
-[
-"2026-12-19",
-"ACQUISTA BIGLIETTO SAB 19/12/2026"
-],
-[
-"2026-12-20",
-"ACQUISTA BIGLIETTO DOM 20/12/2026"
-],
 [
 "2026-12-25",
 "25 dicembre: il Museo è chiuso"
@@ -1717,26 +1797,30 @@
 [
 "2026-12-26",
 "ACQUISTA BIGLIETTO SAB 26/12/2026"
+],
+[
+"2026-12-27",
+"ACQUISTA BIGLIETTO DOM 27/12/2026 MATTINO"
+],
+[
+"2026-12-27",
+"ACQUISTA BIGLIETTO DOM 27/12/2026 POMERIGGIO"
+],
+[
+"2027-01-01",
+"ACQUISTA BIGLIETTO VEN 01/01/2027"
 ]
-]
+],
+"titolo_sito": "Museo della Magia: museo per famiglie e gita scolastica in Piemonte"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.museomagia.it/eventi/",
 "futuri": 12,
+"sedi": [
+"MUSEO DELLA MAGIA &#8211; CHERASCO (CN) &#8211; ITALIA"
+],
 "esempi": [
-[
-"2026-12-15",
-"Gita scolastica Agenzia VIC"
-],
-[
-"2026-12-19",
-"ACQUISTA BIGLIETTO SAB 19/12/2026"
-],
-[
-"2026-12-20",
-"ACQUISTA BIGLIETTO DOM 20/12/2026"
-],
 [
 "2026-12-25",
 "25 dicembre: il Museo è chiuso"
@@ -1744,11 +1828,24 @@
 [
 "2026-12-26",
 "ACQUISTA BIGLIETTO SAB 26/12/2026"
+],
+[
+"2026-12-27",
+"ACQUISTA BIGLIETTO DOM 27/12/2026 MATTINO"
+],
+[
+"2026-12-27",
+"ACQUISTA BIGLIETTO DOM 27/12/2026 POMERIGGIO"
+],
+[
+"2027-01-01",
+"ACQUISTA BIGLIETTO VEN 01/01/2027"
 ]
-]
+],
+"titolo_sito": "Museo della Magia: museo per famiglie e gita scolastica in Piemonte"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Centro Pavesiano - casa Cesare Pavese",
@@ -1756,6 +1853,7 @@
 "cat": "museo",
 "sito": "https://fondazionecesarepavese.it",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -1784,10 +1882,11 @@
 "2024-10-30",
 "INCONTRI CON GLI AUTORI"
 ]
-]
+],
+"titolo_sito": "Fondazione Cesare Pavese 2026 - Fondazione Cesare Pavese"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "castello degli alfieri",
@@ -1795,6 +1894,7 @@
 "cat": "places",
 "sito": "https://www.castellodimaglianoalfieri.com/",
 "da": "places",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -1823,10 +1923,11 @@
 "2023-08-19",
 "Declinazioni dell&#8217;Anima"
 ]
-]
+],
+"titolo_sito": "Castello di Magliano Alfieri &#8211; Il Castello delle Meraviglie"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Biblioteca Alberto Borsi",
@@ -1834,11 +1935,15 @@
 "cat": "biblioteca",
 "sito": "https://caicuneo.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://caicuneo.it/",
 "futuri": 2,
+"sedi": [
+"Sede CAI Cuneo, Cuneo"
+],
 "esempi": [
 [
 "2027-04-04",
@@ -1848,12 +1953,16 @@
 "2027-09-04",
 "Corso Roccia 2027"
 ]
-]
+],
+"titolo_sito": "CAI Cuneo"
 },
 {
 "metodo": "ics",
 "url": "https://caicuneo.it/?ical=1",
 "futuri": 6,
+"sedi": [
+"Sede CAI Cuneo, Via Porta Mondovì, 5, Cuneo, CN, 12100, Italia"
+],
 "esempi": [
 [
 "2027-04-04",
@@ -1863,12 +1972,16 @@
 "2027-09-04",
 "Corso Roccia 2027"
 ]
-]
+],
+"titolo_sito": "CAI Cuneo"
 },
 {
 "metodo": "jsonld",
 "url": "https://caicuneo.it/events/",
 "futuri": 2,
+"sedi": [
+"Sede CAI Cuneo"
+],
 "esempi": [
 [
 "2027-04-04",
@@ -1878,10 +1991,11 @@
 "2027-09-04",
 "Corso Roccia 2027"
 ]
-]
+],
+"titolo_sito": "CAI Cuneo"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "gr": [
@@ -1891,6 +2005,7 @@
 "cat": "places",
 "sito": "https://www.museidimaremma.it/museo/museo-della-focarazza-di-santa-caterina/",
 "da": "places",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -1919,10 +2034,11 @@
 "2026-01-21",
 "Alle Clarisse la mostra “Angeli– Espressioni d’arte in mostra”"
 ]
-]
+],
+"titolo_sito": "Museo della Focarazza di Santa Caterina - Musei di Maremma"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "vt": [
@@ -1932,6 +2048,7 @@
 "cat": "museo",
 "sito": "https://www.museobrigantaggiocellere.org",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -1948,10 +2065,11 @@
 "2021-08-24",
 "Dante Brigante"
 ]
-]
+],
+"titolo_sito": "Museo del brigantaggio di Cellere - Museo del Brigantaggio di Cellere"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "museo archeologico nazionale palazzo vit",
@@ -1959,36 +2077,45 @@
 "cat": "places",
 "sito": "https://www.visitlazio.com/en/tarquinia/",
 "da": "places",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://www.visitlazio.com/eventi/",
-"futuri": 49,
+"futuri": 5,
+"sedi": [
+"Boville Ernica (FR)",
+"Capodimonte (VT)",
+"Corchiano (VT)",
+"Sutri (VT)",
+"Vejano (VT)"
+],
 "esempi": [
 [
-"2026-12-19",
+"2026-12-25",
+"Presepe Vivente nelle forre di Corchiano"
+],
+[
+"2026-12-26",
 "Il presepe più antico del mondo a Boville Ernica"
 ],
 [
-"2026-12-19",
+"2026-12-26",
 "Natale 2026 a Capodimonte e il Presepe Subacqueo"
 ],
 [
-"2026-12-19",
-"Sol Invictus il solstizio nella Basilica di Sant’Elia"
+"2026-12-26",
+"Il Presepe vivente di Vejano"
 ],
 [
-"2026-12-19",
-"Presepi e artigianato nel cuore di Greccio"
+"2026-12-26",
+"Il Presepe prende vita nell&#8217;Antichissima Città di Sutri"
+]
 ],
-[
-"2026-12-19",
-"Il Magico Natale nel Borgo di Maenza"
-]
-]
+"titolo_sito": "Tarquinia – Villages and Cities –VisitLazio"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "ce": [
@@ -1998,6 +2125,7 @@
 "cat": "teatro",
 "sito": "http://www.teatrocivico14.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -2026,10 +2154,11 @@
 "2026-09-22",
 "Script #4: Biagio Di Carlo / L&#8217;educazione dei cani"
 ]
-]
+],
+"titolo_sito": "Teatro Civico 14"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Cinema Vittoria",
@@ -2037,16 +2166,14 @@
 "cat": "cinema",
 "sito": "https://www.cinemavittoriaaversa.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.cinemavittoriaaversa.it/",
-"futuri": 9,
+"futuri": 8,
+"sedi": [],
 "esempi": [
-[
-"2026-12-16",
-"Avengers Doomsday (Laser 4K)"
-],
 [
 "2027-01-01",
 "Dune &#8211; Parte Tre (Laser 4K)"
@@ -2062,18 +2189,20 @@
 [
 "2027-02-04",
 "L&#8217;era glaciale: punto di ebollizione (Laser 4K)"
+],
+[
+"2027-02-04",
+"Rimani ancora (Laser 4K)"
 ]
-]
+],
+"titolo_sito": "Home - Cinema Vittoria di Aversa"
 },
 {
 "metodo": "ics",
 "url": "https://www.cinemavittoriaaversa.it/?ical=1",
-"futuri": 9,
+"futuri": 8,
+"sedi": [],
 "esempi": [
-[
-"2026-12-16",
-"Avengers Doomsday (Laser 4K)"
-],
 [
 "2027-01-01",
 "Dune - Parte Tre (Laser 4K)"
@@ -2089,13 +2218,19 @@
 [
 "2027-02-04",
 "L'era glaciale: punto di ebollizione (Laser 4K)"
+],
+[
+"2027-02-04",
+"Rimani ancora (Laser 4K)"
 ]
-]
+],
+"titolo_sito": "Home - Cinema Vittoria di Aversa"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.cinemavittoriaaversa.it/events/",
 "futuri": 9,
+"sedi": [],
 "esempi": [
 [
 "2026-12-16",
@@ -2117,10 +2252,11 @@
 "2027-02-04",
 "L&#8217;era glaciale: punto di ebollizione (Laser 4K)"
 ]
-]
+],
+"titolo_sito": "Home - Cinema Vittoria di Aversa"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "cs": [
@@ -2130,6 +2266,7 @@
 "cat": "museo",
 "sito": "http://www.parcosila.it",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -2158,10 +2295,11 @@
 "2026-07-18",
 "Apertura di Info-Point turistici presso la Sede dell&#8217;Ente, presso la Pro-Loco di Cam"
 ]
-]
+],
+"titolo_sito": "Parco Nazionale della Sila &#8211; Sito Ufficiale"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "lu": [
@@ -2171,6 +2309,7 @@
 "cat": "museo",
 "sito": "http://www.gamc.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -2199,10 +2338,11 @@
 "2026-10-28",
 "Proiezione cortometraggio S.M. II Re a Viareggio"
 ]
-]
+],
+"titolo_sito": "Home - Galleria Di arte Moderna di Viareggio"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Villa Reale di Marlia",
@@ -2210,18 +2350,15 @@
 "cat": "museo",
 "sito": "https://villarealedimarlia.it/en/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://villarealedimarlia.it/wp-json/wp/v2/villr_event",
 "futuri": 0,
 "tipo": "villr_event",
-"ultima": "2026-11-27",
+"ultima": "2026-10-29",
 "esempi": [
-[
-"2026-11-27",
-"Magico Natale 2026"
-],
 [
 "2026-07-24",
 "2° Mercatino Vintage 2024"
@@ -2238,10 +2375,11 @@
 "2026-10-29",
 "Halloween Celebration Carnival 2026"
 ]
-]
+],
+"titolo_sito": "Villa Reale di Marlia: History, Nature, Art, and Wonder"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "villa bertelli",
@@ -2249,63 +2387,72 @@
 "cat": "places",
 "sito": "https://www.villabertelli.it/",
 "da": "places",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.villabertelli.it/",
-"futuri": 9,
+"futuri": 11,
+"sedi": [
+"Villa Bertelli, Forte dei Marmi"
+],
 "esempi": [
-[
-"2026-12-17",
-"SILVANA ARATA"
-],
-[
-"2026-12-18",
-"REBECCA BESSI"
-],
-[
-"2026-12-19",
-"ROBERTO RICCARDI E SIMONE UNGARO"
-],
-[
-"2026-12-20",
-"DIALOGHI D&#8217;ANIMA"
-],
 [
 "2026-12-23",
 "ELIA E BETSABEA FACCINI"
+],
+[
+"2026-12-27",
+"EMILIANO GENNARI ED ANNA CANTAGALLI"
+],
+[
+"2026-12-31",
+"Mostra &#8220;Intelligenza artigianale&#8221;"
+],
+[
+"2027-01-02",
+"DAVIDE PUGNANA"
+],
+[
+"2027-01-08",
+"NATACHA FABBRI"
 ]
-]
+],
+"titolo_sito": "Home - Fondazione Villa Bertelli - Forte dei Marmi"
 },
 {
 "metodo": "ics",
 "url": "https://www.villabertelli.it/?ical=1",
-"futuri": 9,
+"futuri": 11,
+"sedi": [
+"Villa Bertelli, Via Giuseppe Mazzini 200, Forte dei Marmi, Italia"
+],
 "esempi": [
-[
-"2026-12-17",
-"SILVANA ARATA"
-],
-[
-"2026-12-18",
-"REBECCA BESSI"
-],
-[
-"2026-12-19",
-"ROBERTO RICCARDI E SIMONE UNGARO"
-],
-[
-"2026-12-20",
-"DIALOGHI D'ANIMA"
-],
 [
 "2026-12-23",
 "ELIA E BETSABEA FACCINI"
+],
+[
+"2026-12-27",
+"EMILIANO GENNARI ED ANNA CANTAGALLI"
+],
+[
+"2026-12-31",
+"Mostra \"Intelligenza artigianale\""
+],
+[
+"2027-01-02",
+"DAVIDE PUGNANA"
+],
+[
+"2027-01-08",
+"NATACHA FABBRI"
 ]
-]
+],
+"titolo_sito": "Home - Fondazione Villa Bertelli - Forte dei Marmi"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "si": [
@@ -2315,6 +2462,7 @@
 "cat": "teatro",
 "sito": "https://www.fondazionecantiere.it/it/teatro-poliziano",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -2343,10 +2491,11 @@
 "2026-11-07",
 "L&#8217;attrice"
 ]
-]
+],
+"titolo_sito": "Teatro Poliziano - Fondazione Cantiere d'Arte"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo Civico e Pinacotaca Crociani",
@@ -2354,26 +2503,31 @@
 "cat": "museo",
 "sito": "https://www.museocivicomontepulciano.it/it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.museocivicomontepulciano.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": ""
 },
 {
 "metodo": "jsonld",
 "url": "https://www.museocivicomontepulciano.it/events/",
 "futuri": 1,
+"sedi": [],
 "esempi": [
 [
 "2026-12-04",
 "La perfezione di Agnese &#8211; La leggenda, i luoghi e le opere"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo archeologico, Speziera di Santa Fina, Galleria d'arte moderna e contemporanea \"Raffaele De Garda\"",
@@ -2381,6 +2535,7 @@
 "cat": "museo",
 "sito": "https://www.sangimignanomusei.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -2397,10 +2552,11 @@
 "2025-04-09",
 "All eyes on celebrities "
 ]
-]
+],
+"titolo_sito": "Home - Musei San Gimignano"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "pt": [
@@ -2410,16 +2566,17 @@
 "cat": "museo",
 "sito": "http://www.pistoiamusei.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "http://www.pistoiamusei.it/wp-json/wp/v2/eventi",
 "futuri": 0,
 "tipo": "eventi",
-"ultima": "2026-12-03",
+"ultima": "2026-12-22",
 "esempi": [
 [
-"2026-12-03",
+"2026-12-22",
 "Parole d&#8217;arte"
 ],
 [
@@ -2427,7 +2584,7 @@
 "Umberto Buscioni: un libro e un film"
 ],
 [
-"2026-11-24",
+"2026-12-22",
 "Parole d&#8217;arte"
 ],
 [
@@ -2438,10 +2595,11 @@
 "2026-11-24",
 "Classico è pop"
 ]
-]
+],
+"titolo_sito": "Home - Pistoia Musei"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "ar": [
@@ -2451,38 +2609,40 @@
 "cat": "museo",
 "sito": "https://www.fondazioneivanbruschi.it/fondazione/la-vita-ivan-bruschi/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.fondazioneivanbruschi.it/wp-json/wp/v2/evento",
 "futuri": 0,
 "tipo": "evento",
-"ultima": "2026-12-12",
+"ultima": "2026-12-20",
 "esempi": [
 [
-"2026-12-12",
+"2026-12-20",
+"SAVE THE DATE &#8211; concerto dell’Accademia dei Broccioni XII edizione"
+],
+[
+"2026-12-20",
 "Campi Museali Natalizi"
+],
+[
+"2026-12-20",
+"L’Antiquario di Babbo Natale"
+],
+[
+"2026-12-18",
+"Pomeriggi per Ragazzi 2026"
 ],
 [
 "2026-12-09",
 "#INMOSTRA &#8211; incontro con Arturo Galansino"
-],
-[
-"2026-11-25",
-"L’Antiquario di Babbo Natale"
-],
-[
-"2026-12-01",
-"Pomeriggi per Ragazzi 2026"
-],
-[
-"2026-11-13",
-"Viaggio intorno all&#8217;oggetto &#8211; Ivan Bruschi, antiquario e collezionista"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "MAEC - Museo dell'Accademia Etrusca e della Città di Cortona",
@@ -2490,16 +2650,17 @@
 "cat": "museo",
 "sito": "https://www.cortonamaec.org/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.cortonamaec.org/",
-"futuri": 3,
-"esempi": [
-[
-"2026-12-18",
-"Aspettando il 2027"
+"futuri": 2,
+"sedi": [
+"Area archeologica del Sodo, Cortona",
+"MAEC | Museo dell’Accademia Etrusca e della Città di Cortona, Cortona"
 ],
+"esempi": [
 [
 "2026-12-28",
 "ArcheoJunior – Campus natalizi all’Area archeologica del Sodo"
@@ -2508,25 +2669,26 @@
 "2027-01-01",
 "Colazione al Museo 2027 | Il Sapore del Sapere"
 ]
-]
+],
+"titolo_sito": "Home MAEC - MAEC Cortona | Museo dell'Accademia Etrusca e della Città di Cortona"
 },
 {
 "metodo": "ics",
 "url": "https://www.cortonamaec.org/?ical=1",
-"futuri": 6,
-"esempi": [
-[
-"2026-12-18",
-"Aspettando il 2027"
+"futuri": 5,
+"sedi": [
+"Area archeologica del Sodo, MAEC Area archeologica, Cortona, 52044, Italy"
 ],
+"esempi": [
 [
 "2026-12-28",
 "ArcheoJunior – Campus natalizi all’Area archeologica del Sodo"
 ]
-]
+],
+"titolo_sito": "Home MAEC - MAEC Cortona | Museo dell'Accademia Etrusca e della Città di Cortona"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Il Cassero Per La Scultura Italiana dell'Ottocento e del Novecento",
@@ -2534,6 +2696,7 @@
 "cat": "museo",
 "sito": "https://www.museopaleontologicomontevarchi.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -2562,25 +2725,26 @@
 "2026-11-11",
 "Prenotazioni cena Premio Italiano di Paleoarte 2026"
 ]
-]
+],
+"titolo_sito": "Home - Museo Paleontologico di Montevarchi"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.museopaleontologicomontevarchi.it/",
-"futuri": 2,
-"esempi": [
-[
-"2026-12-19",
-"Sotto l&#8217;albero di Natale, cosa c&#8217;é?"
+"futuri": 1,
+"sedi": [
+"Museo Paleontologico"
 ],
+"esempi": [
 [
 "2026-12-28",
 "Campi natalizi 2026"
 ]
-]
+],
+"titolo_sito": "Home - Museo Paleontologico di Montevarchi"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Aboca Museum Erbe e Salute nei Secoli",
@@ -2588,16 +2752,17 @@
 "cat": "museo",
 "sito": "https://www.abocamuseum.it/en/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.abocamuseum.it/?ical=1",
-"futuri": 8,
-"esempi": [
-[
-"2026-12-19",
-"Aboca Day"
+"futuri": 7,
+"sedi": [
+"Aboca Museum, Via Niccolò Aggiunti 75, Sansepolcro, AR, 52037, Italy",
+"Località Aboca, 20, Località Aboca, 20, Sansepolcro, Arezzo, 52037, Italy"
 ],
+"esempi": [
 [
 "2026-12-29",
 "Campi natalizi ad Aboca Museum"
@@ -2610,17 +2775,18 @@
 "2027-01-16",
 "Aboca Day"
 ]
-]
+],
+"titolo_sito": "Aboca Museum Tuscany – Herbal Culture and Tours"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.abocamuseum.it/events/",
-"futuri": 4,
-"esempi": [
-[
-"2026-12-19",
-"Aboca Day"
+"futuri": 3,
+"sedi": [
+"Aboca Museum",
+"Località Aboca, 20"
 ],
+"esempi": [
 [
 "2026-12-29",
 "Campi natalizi ad Aboca Museum"
@@ -2633,10 +2799,11 @@
 "2027-01-16",
 "Aboca Day"
 ]
-]
+],
+"titolo_sito": "Aboca Museum Tuscany – Herbal Culture and Tours"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "mn": [
@@ -2646,6 +2813,7 @@
 "cat": "museo",
 "sito": "https://www.museogorni.it",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -2674,140 +2842,53 @@
 "2025-03-03",
 "NUVOLATOUR"
 ]
-]
+],
+"titolo_sito": "Museo Diffuso Giuseppe Gorni &#8211; Esposizione Opere a Nuvolato di Quistello"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "co": [
-{
-"nome": "Teatro Sociale",
-"comune": "Como",
-"cat": "teatro",
-"sito": "https://teatrosocialecomo.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "tribe",
-"url": "https://teatrosocialecomo.it/",
-"futuri": 20,
-"esempi": [
-[
-"2026-12-15",
-"Concerto di Natale"
-],
-[
-"2026-12-16",
-"Neri Marcorè in Gaber &#8211; Mi fa male il mondo"
-],
-[
-"2026-12-17",
-"GIUSEPPE GIACOBAZZI in Osteria Giacobazzi"
-],
-[
-"2026-12-19",
-"Concerto Gospel &#8211; Cedric Shannon Rives &#038; The Unlimited Praise"
-],
-[
-"2026-12-20",
-"Il Paese dei Campanelli"
-]
-]
-},
-{
-"metodo": "ics",
-"url": "https://teatrosocialecomo.it/?ical=1",
-"futuri": 11,
-"esempi": [
-[
-"2026-12-15",
-"Concerto di Natale"
-],
-[
-"2026-12-16",
-"Neri Marcorè in Gaber - Mi fa male il mondo"
-],
-[
-"2026-12-17",
-"GIUSEPPE GIACOBAZZI in Osteria Giacobazzi"
-],
-[
-"2026-12-19",
-"Concerto Gospel - Cedric Shannon Rives & The Unlimited Praise"
-],
-[
-"2026-12-20",
-"Il Paese dei Campanelli"
-]
-]
-},
-{
-"metodo": "jsonld",
-"url": "https://teatrosocialecomo.it/calendario/",
-"futuri": 9,
-"esempi": [
-[
-"2026-12-15",
-"Concerto di Natale"
-],
-[
-"2026-12-16",
-"Neri Marcorè in Gaber &#8211; Mi fa male il mondo"
-],
-[
-"2026-12-17",
-"GIUSEPPE GIACOBAZZI in Osteria Giacobazzi"
-],
-[
-"2026-12-19",
-"Concerto Gospel &#8211; Cedric Shannon Rives &#038; The Unlimited Praise"
-],
-[
-"2026-12-20",
-"Il Paese dei Campanelli"
-]
-]
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo di Villa Bernasconi",
 "comune": "Maslianico",
 "cat": "museo",
 "sito": "https://www.villabernasconi.eu/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.villabernasconi.eu/?ical=1",
-"futuri": 656,
+"futuri": 620,
+"sedi": [],
 "esempi": [
 [
-"2026-12-17",
-"IL CENTRO TAVOLA DI NATALE"
+"2026-12-24",
+"Prenotazione ingresso Museo Villa Bernasconi - VIGILIA DI NATALE or"
 ],
 [
-"2026-12-17",
-"IL MIO LIBRO"
+"2026-12-24",
+"Prenotazione ingresso Museo Villa Bernasconi - VIGILIA DI NATALE or"
 ],
 [
-"2026-12-18",
-"Prenotazione ingresso Museo Villa Bernasconi - ore 10"
+"2026-12-24",
+"Prenotazione ingresso Museo Villa Bernasconi - VIGILIA DI NATALE or"
 ],
 [
-"2026-12-18",
-"Prenotazione ingresso Museo Villa Bernasconi - ore 11"
+"2026-12-24",
+"Prenotazione ingresso Museo Villa Bernasconi - VIGILIA DI NATALE or"
 ],
 [
-"2026-12-18",
-"Prenotazione ingresso Museo Villa Bernasconi - ore 12"
+"2026-12-24",
+"Prenotazione ingresso Museo Villa Bernasconi - VIGILIA DI NATALE or"
 ]
-]
+],
+"titolo_sito": "Museo Villa Bernasconi a Cernobbio - Vieni a trovarmi, ho delle storie da raccontarti"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo Barca Lariana",
@@ -2815,6 +2896,7 @@
 "cat": "museo",
 "sito": "http://www.museobarcalariana.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -2827,10 +2909,11 @@
 "2026-06-11",
 "Mostra Vassena"
 ]
-]
+],
+"titolo_sito": "Museo Barca Lariana International Museum of Vintage Boat"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "sa": [
@@ -2840,16 +2923,17 @@
 "cat": "museo",
 "sito": "https://www.abocamuseum.it/it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.abocamuseum.it/?ical=1",
-"futuri": 8,
-"esempi": [
-[
-"2026-12-19",
-"Aboca Day"
+"futuri": 7,
+"sedi": [
+"Aboca Museum, Via Niccolò Aggiunti 75, Sansepolcro, AR, 52037, Italy",
+"Località Aboca, 20, Località Aboca, 20, Sansepolcro, Arezzo, 52037, Italy"
 ],
+"esempi": [
 [
 "2026-12-29",
 "Campi natalizi ad Aboca Museum"
@@ -2862,17 +2946,18 @@
 "2027-01-16",
 "Aboca Day"
 ]
-]
+],
+"titolo_sito": "Museo Aboca Sansepolcro – Erbe, Salute e Cultura Botanica"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.abocamuseum.it/events/",
-"futuri": 4,
-"esempi": [
-[
-"2026-12-19",
-"Aboca Day"
+"futuri": 3,
+"sedi": [
+"Aboca Museum",
+"Località Aboca, 20"
 ],
+"esempi": [
 [
 "2026-12-29",
 "Campi natalizi ad Aboca Museum"
@@ -2885,10 +2970,11 @@
 "2027-01-16",
 "Aboca Day"
 ]
-]
+],
+"titolo_sito": "Museo Aboca Sansepolcro – Erbe, Salute e Cultura Botanica"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "ap": [
@@ -2898,6 +2984,7 @@
 "cat": "museo",
 "sito": "https://www.visitgrottammare.it/cosa-vedere/mic-museo-dellillustrazione-contemporanea-3/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -2926,10 +3013,11 @@
 "2024-07-09",
 "Festa di San Paterniano"
 ]
-]
+],
+"titolo_sito": "MIC - Museo dell&#039;Illustrazione Contemporanea - Visit Grottammare"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo Civico Archeologico “Cesare Cellini”",
@@ -2937,6 +3025,7 @@
 "cat": "museo",
 "sito": "https://www.visitripatransone.it/museo-archeologico-cesare-cellini/",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -2965,10 +3054,11 @@
 "2026-03-05",
 "La XCUP Dance Competition &#038; Masterclass arriva a Ripatransone"
 ]
-]
+],
+"titolo_sito": "Museo Archeologico &#8220;Cesare Cellini&#8221; &#8211; Visit Ripatransone"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "fm": [
@@ -2978,6 +3068,7 @@
 "cat": "museo",
 "sito": "https://www.centrostudiosvaldolicini.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3006,10 +3097,11 @@
 "2026-03-29",
 "Silvia Fiorentino &#8211; Il giardino di Iside"
 ]
-]
+],
+"titolo_sito": "Homepage - Centro Studi e Casa Museo Osvaldo Licini"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "bl": [
@@ -3019,6 +3111,7 @@
 "cat": "museo",
 "sito": "https://visitfeltre.info/luoghi/galleria-darte-moderna-carlo-rizzarda/",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -3047,10 +3140,11 @@
 "2026-11-26",
 "Un viaggio fotografico nelle Dolomiti. Mostra di Alessandra Masi"
 ]
-]
+],
+"titolo_sito": "Galleria d&#039;arte moderna &quot;Carlo Rizzarda&quot; - Visit Feltre"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo della Pietra e degli Scalpellini",
@@ -3058,6 +3152,7 @@
 "cat": "museo",
 "sito": "http://www.pietraescalpellini.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3086,10 +3181,11 @@
 "2025-12-09",
 "Franco Fiabane. Taccuini di viaggio tra Gerusalemme e Lanzarote"
 ]
-]
+],
+"titolo_sito": "Associazione Pietra e Scalpellini di Castellavazzo - Museo della Pietra e degli Scalpellini"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "an": [
@@ -3099,16 +3195,18 @@
 "cat": "teatro",
 "sito": "http://www.teatrodellemuse.org",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "http://www.teatrodellemuse.org/",
 "futuri": 20,
-"esempi": [
-[
-"2026-12-21",
-"CONCERTO DI NATALE"
+"sedi": [
+"Auditorium della Mole “Orfeo Tamburi”, Ancona",
+"Teatro Sperimentale, Ancona",
+"Teatro delle Muse"
 ],
+"esempi": [
 [
 "2026-12-23",
 "Gospel Night 2026 – Keynote Gospel Choir"
@@ -3124,18 +3222,24 @@
 [
 "2027-01-09",
 "UNA NOTTE PER FABER Il grande omaggio a Fabrizio De Andrè"
+],
+[
+"2027-01-24",
+"SUONI DELLA MEMORIA Trio NefEsh"
 ]
-]
+],
+"titolo_sito": "marche teatro"
 },
 {
 "metodo": "ics",
 "url": "http://www.teatrodellemuse.org/?ical=1",
-"futuri": 31,
-"esempi": [
-[
-"2026-12-21",
-"CONCERTO DI NATALE"
+"futuri": 34,
+"sedi": [
+"Auditorium della Mole “Orfeo Tamburi”, Banchina Nazario Sauro, 28, Ancona, Ancon",
+"Teatro Sperimentale, Ancona, Italia",
+"Teatro delle Muse"
 ],
+"esempi": [
 [
 "2026-12-23",
 "Gospel Night 2026 – Keynote Gospel Choir"
@@ -3151,18 +3255,24 @@
 [
 "2027-01-09",
 "UNA NOTTE PER FABER Il grande omaggio a Fabrizio De Andrè"
+],
+[
+"2027-01-24",
+"SUONI DELLA MEMORIA Trio NefEsh"
 ]
-]
+],
+"titolo_sito": "marche teatro"
 },
 {
 "metodo": "jsonld",
 "url": "http://www.teatrodellemuse.org/events/",
 "futuri": 10,
-"esempi": [
-[
-"2026-12-21",
-"CONCERTO DI NATALE"
+"sedi": [
+"Auditorium della Mole &#8220;Orfeo Tamburi&#8221;",
+"Teatro Sperimentale",
+"Teatro delle Muse"
 ],
+"esempi": [
 [
 "2026-12-23",
 "Gospel Night 2026 – Keynote Gospel Choir"
@@ -3178,11 +3288,16 @@
 [
 "2027-01-09",
 "UNA NOTTE PER FABER Il grande omaggio a Fabrizio De Andrè"
+],
+[
+"2027-01-24",
+"SUONI DELLA MEMORIA Trio NefEsh"
 ]
-]
+],
+"titolo_sito": "marche teatro"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Teatro studio Valeria Moriconi",
@@ -3190,16 +3305,19 @@
 "cat": "teatro",
 "sito": "http://www.fondazionepergolesispontini.com",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.fondazionepergolesispontini.com/?ical=1",
-"futuri": 38,
-"esempi": [
-[
-"2026-12-19",
-"QUERENCIA"
+"futuri": 41,
+"sedi": [
+"Sale Pergolesiane del Teatro G.B. Pergolesi, Piazza della Repubblica, Jesi, Anco",
+"Teatro G. Spontini, Largo Pastori, 1, Maiolati Spontini, Ancona, 60030, Marcje, ",
+"Teatro G.B. Pergolesi, Piazza della Repubblica, 9, Jesi, AN, 60035, Marche, Ital",
+"Teatro V. Moriconi, Piazza Federico II, 4, Jesi, AN, 60035, Marche, Italia"
 ],
+"esempi": [
 [
 "2026-12-22",
 "LUNA CHRISTMAS SHOW"
@@ -3214,12 +3332,17 @@
 ],
 [
 "2027-01-04",
+"BUON COMPLEANNO PERGOLESI!_\"PER QUANTO ANCORA\""
+],
+[
+"2027-01-04",
 "CONCERTO PER IL NUOVO ANNO"
 ]
-]
+],
+"titolo_sito": "Fondazione Pergolesi Spontini - Teatro, lirica e prosa"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "museo internazionale della fisarmonica di Castelfidardo",
@@ -3227,6 +3350,7 @@
 "cat": "museo",
 "sito": "https://www.museodellafisarmonica.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -3239,10 +3363,11 @@
 "2020-09-02",
 "Evento iniziale"
 ]
-]
+],
+"titolo_sito": "Museo della Fisarmonica &#8211; Il museo è dedicato allo strumento musicale che ha avuto nella città di Castelfidardo, p"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "Cinema Suasa",
@@ -3250,32 +3375,41 @@
 "cat": "cinema",
 "sito": "https://cinemasuasa.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://cinemasuasa.it/",
-"futuri": 4,
+"futuri": 8,
+"sedi": [
+"Cinema Suasa"
+],
 "esempi": [
 [
-"2026-12-18",
+"2026-12-23",
+"IL RE DEI RE"
+],
+[
+"2026-12-25",
+"BENTORNATI AL SUD"
+],
+[
+"2026-12-26",
 "AVENGERS: DOOMSDAY"
 ],
 [
-"2026-12-19",
-"AVENGERS: DOOMSDAY"
+"2026-12-26",
+"BENTORNATI AL SUD"
 ],
 [
-"2026-12-20",
-"AVENGERS: DOOMSDAY"
-],
-[
-"2026-12-20",
-"AVENGERS: DOOMSDAY"
+"2026-12-27",
+"BENTORNATI AL SUD"
 ]
-]
+],
+"titolo_sito": "Cinema Suasa – Castelleone di Suasa (AN) | Programmazione e orari"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "rn": [
@@ -3285,113 +3419,81 @@
 "cat": "cinema",
 "sito": "https://www.centrosupercinema.com/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
 "url": "https://www.centrosupercinema.com/wp-json/wp/v2/mec-events",
 "futuri": 0,
 "tipo": "mec-events",
-"ultima": "2026-12-10",
+"ultima": "2026-12-21",
 "esempi": [
 [
-"2026-12-10",
+"2026-12-21",
+"A NOI CI PIACE RIDERE"
+],
+[
+"2026-12-16",
+"SCROOGE E GLI SPIRITI DEL NATALE"
+],
+[
+"2026-12-16",
+"UN TALENTO PER IL CRIMINE"
+],
+[
+"2026-12-16",
 "DUNE &#8211; PARTE TRE"
 ],
 [
 "2026-12-07",
 "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA"
-],
-[
-"2026-12-08",
-"YOU CAN SEE EVERYTHING"
-],
-[
-"2026-12-03",
-"VA&#8217; SENTIERO"
-],
-[
-"2026-12-09",
-"SUCCEDERÀ QUESTA NOTTE"
 ]
-]
+],
+"titolo_sito": "Homepage - C&#039;entro - Supercinema Santarcangelo"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.centrosupercinema.com/calendario/",
-"futuri": 9,
+"futuri": 19,
+"sedi": [
+"C'entro - Supercinema Santarcangelo"
+],
 "esempi": [
-[
-"2026-12-14",
-"YOU CAN SEE EVERYTHING"
-],
-[
-"2026-12-15",
-"GLORIA!"
-],
-[
-"2026-12-15",
-"YOU CAN SEE EVERYTHING"
-],
 [
 "2026-12-15",
 "DUNE &#8211; PARTE TRE"
 ],
 [
 "2026-12-16",
-"YOU CAN SEE EVERYTHING"
+"DUNE &#8211; PARTE TRE"
+],
+[
+"2026-12-17",
+"UN TALENTO PER IL CRIMINE"
+],
+[
+"2026-12-17",
+"DUNE &#8211; PARTE TRE"
+],
+[
+"2026-12-18",
+"UN TALENTO PER IL CRIMINE"
 ]
-]
+],
+"titolo_sito": "Homepage - C&#039;entro - Supercinema Santarcangelo"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "bz": [
-{
-"nome": "BASIS Vinschgau Venosta",
-"comune": "Silandro",
-"cat": "evento",
-"sito": "https://basis.space/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "wp",
-"url": "https://basis.space/wp-json/wp/v2/events",
-"futuri": 0,
-"tipo": "events-basis",
-"ultima": "2022-10-04",
-"esempi": [
-[
-"2022-10-04",
-"FFF &#8211; Freeride Film Festival"
-],
-[
-"2022-10-04",
-"FFF &#8211; Freeride Film Festival"
-],
-[
-"2022-10-04",
-"FFF &#8211; Freeride Film Festival"
-],
-[
-"2022-10-04",
-"KASINOlive: SYNESTHETIC4 &#038; Untypisches Orchester"
-],
-[
-"2022-10-04",
-"KASINOlive: SYNESTHETIC4 &#038; Untypisches Orchester"
-]
-]
-}
-],
-"visto": "2026-12-15"
-},
 {
 "nome": "Museo storico-culturale della Provincia di Bolzano",
 "comune": "Caines",
 "cat": "museo",
 "sito": "https://www.schlosstirol.it/",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "wp",
@@ -3420,10 +3522,11 @@
 "2026-07-03",
 "4. Serata a Castel Tirolo 2026"
 ]
-]
+],
+"titolo_sito": "Schloss Tirol - Landesmuseum für Kultur- und Landesgeschichte - Südtirol"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 },
 {
 "nome": "archeoParc val Senales",
@@ -3431,16 +3534,14 @@
 "cat": "museo",
 "sito": "https://www.archeoparc.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.archeoparc.it/",
 "futuri": 20,
+"sedi": [],
 "esempi": [
-[
-"2026-12-15",
-"Ötzi Glacier Tour im Vorwinter"
-],
 [
 "2026-12-22",
 "Ötzi Glacier Tour im Vorwinter"
@@ -3456,18 +3557,20 @@
 [
 "2026-12-30",
 "Hüttenzauber an Ötzis Lagerfeuer"
+],
+[
+"2027-01-05",
+"Ötzi Glacier Tour Ski"
 ]
-]
+],
+"titolo_sito": "archeoParc Schnalstal"
 },
 {
 "metodo": "ics",
 "url": "https://www.archeoparc.it/?ical=1",
 "futuri": 34,
+"sedi": [],
 "esempi": [
-[
-"2026-12-15",
-"Ötzi Glacier Tour im Vorwinter"
-],
 [
 "2026-12-22",
 "Ötzi Glacier Tour im Vorwinter"
@@ -3483,18 +3586,20 @@
 [
 "2026-12-30",
 "Hüttenzauber an Ötzis Lagerfeuer"
+],
+[
+"2027-01-05",
+"Ötzi Glacier Tour Ski"
 ]
-]
+],
+"titolo_sito": "archeoParc Schnalstal"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.archeoparc.it/eventi/",
 "futuri": 12,
+"sedi": [],
 "esempi": [
-[
-"2026-12-15",
-"Ötzi Glacier Tour im Vorwinter"
-],
 [
 "2026-12-22",
 "Ötzi Glacier Tour im Vorwinter"
@@ -3510,11 +3615,16 @@
 [
 "2026-12-30",
 "Hüttenzauber an Ötzis Lagerfeuer"
+],
+[
+"2027-01-05",
+"Ötzi Glacier Tour Ski"
 ]
-]
+],
+"titolo_sito": "archeoParc Schnalstal"
 }
 ],
-"visto": "2026-12-15"
+"visto": "2026-12-22"
 }
 ],
 "go": [
@@ -3524,11 +3634,13 @@
 "cat": "biblioteca",
 "sito": "https://bibliotecamonfalcone.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://bibliotecamonfalcone.it/",
 "futuri": 20,
+"sedi": [],
 "esempi": [
 [
 "2027-01-09",
@@ -3550,12 +3662,14 @@
 "2027-05-01",
 "Mercatino dei libri usati"
 ]
-]
+],
+"titolo_sito": "Biblioteca Comunale di Monfalcone - Biblioteca Comunale di Monfalcone"
 },
 {
 "metodo": "ics",
 "url": "https://bibliotecamonfalcone.it/?ical=1",
 "futuri": 38,
+"sedi": [],
 "esempi": [
 [
 "2027-01-09",
@@ -3577,12 +3691,14 @@
 "2027-05-01",
 "Mercatino dei libri usati"
 ]
-]
+],
+"titolo_sito": "Biblioteca Comunale di Monfalcone - Biblioteca Comunale di Monfalcone"
 },
 {
 "metodo": "jsonld",
 "url": "https://bibliotecamonfalcone.it/",
 "futuri": 4,
+"sedi": [],
 "esempi": [
 [
 "2027-01-09",
@@ -3600,10 +3716,11 @@
 "2027-04-03",
 "Mercatino dei libri usati"
 ]
-]
+],
+"titolo_sito": "Biblioteca Comunale di Monfalcone - Biblioteca Comunale di Monfalcone"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "al": [
@@ -3613,6 +3730,7 @@
 "cat": "teatro",
 "sito": "https://www.villaottolenghiwedekind.com",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3633,10 +3751,11 @@
 "2021-11-11",
 "FLORACQUI"
 ]
-]
+],
+"titolo_sito": "Home - Villa Ottolenghi Wedekind"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Teatro Sociale di Valenza",
@@ -3644,6 +3763,7 @@
 "cat": "teatro",
 "sito": "https://www.valenzateatro.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3672,10 +3792,11 @@
 "2024-03-27",
 "Ferrari"
 ]
-]
+],
+"titolo_sito": "Home | Teatro Sociale di Valenza"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "complesso museale ebraico di Casale Monferrato",
@@ -3683,6 +3804,7 @@
 "cat": "museo",
 "sito": "https://www.casalebraica.org/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3711,10 +3833,11 @@
 "2026-06-15",
 "terre di jazz:  continenti sincopati  e isole fuori rotta"
 ]
-]
+],
+"titolo_sito": "Casale Ebraica | Musei e Comunità Ebraica di Casale Monferrato"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "re": [
@@ -3724,6 +3847,7 @@
 "cat": "cinema",
 "sito": "https://www.cinepiucorreggio.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3752,10 +3876,11 @@
 "2026-11-02",
 "BALCANICA"
 ]
-]
+],
+"titolo_sito": "Cinepiù Correggio - Cinema Multisala"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Cinema Olimpia",
@@ -3763,39 +3888,49 @@
 "cat": "cinema",
 "sito": "https://www.cinemaolimpia.com/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.cinemaolimpia.com/",
-"futuri": 10,
+"futuri": 13,
+"sedi": [],
 "esempi": [
-[
-"2026-12-21",
-"THE INVITE &#8211; rass"
-],
 [
 "2026-12-22",
 "SUCCEDERA&#8217; QUESTA NOTTE &#8211; 22-23/12"
 ],
 [
-"2027-01-11",
-"JE SO PAZZO &#8211; rass"
+"2026-12-24",
+"La Venere elettrica"
 ],
 [
-"2027-01-18",
-"URCHIN  &#8211; rass"
+"2026-12-25",
+"Salute"
 ],
 [
-"2027-01-25",
-"ZUSTISSIA &#8211; rass"
+"2026-12-27",
+"La Venere elettrica &#8211; VOS"
+],
+[
+"2026-12-30",
+"Elsinore anteprima"
 ]
-]
+],
+"titolo_sito": ""
 },
 {
 "metodo": "ics",
 "url": "https://www.cinemaolimpia.com/?ical=1",
-"futuri": 2,
-"esempi": []
+"futuri": 3,
+"sedi": [],
+"esempi": [
+[
+"2026-12-22",
+"SUCCEDERA' QUESTA NOTTE - 22-23/12"
+]
+],
+"titolo_sito": ""
 },
 {
 "metodo": "wp",
@@ -3812,10 +3947,11 @@
 "2025-07-30",
 "Ligabue all&#8217;Olimpia"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "pr": [
@@ -3825,6 +3961,7 @@
 "cat": "teatro",
 "sito": "http://www.teatrodue.org",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -3853,10 +3990,11 @@
 "2026-12-12",
 "PEOPLE, PLACES &#038; THINGS &#8211; Duncan Macmillan"
 ]
-]
+],
+"titolo_sito": "Fondazione Teatro Due, Parma - viale Basetti 12/A"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo del pomodoro",
@@ -3864,20 +4002,23 @@
 "cat": "museo",
 "sito": "http://www.museidelcibo.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.museidelcibo.it/?ical=1",
 "futuri": 3,
+"sedi": [],
 "esempi": [
 [
 "2027-03-01",
 "1° marzo 2027 – Lunedì - Tutti i Musei del Cibo - RIAPERTURA DEI MUSEI DEL CIBO"
 ]
-]
+],
+"titolo_sito": "Musei del Cibo &#8211; Musei del cibo della provincia di Parma"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo di Cristallochimica",
@@ -3885,22 +4026,28 @@
 "cat": "museo",
 "sito": "https://www.sma.unipr.it/it/museo-diffuso-delle-scienze/collezione-melloni/",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.sma.unipr.it/?ical=1",
 "futuri": 5,
+"sedi": [
+"PR"
+],
 "esempi": [
 [
 "2027-01-17",
 "MUST e collezioni: le chiusure per le festività natalizie 2026/2027"
 ]
-]
+],
+"titolo_sito": "Collezione Melloni - Sistema Museale di Ateneo"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.sma.unipr.it/eventi/",
 "futuri": 2,
+"sedi": [],
 "esempi": [
 [
 "2026-02-03",
@@ -3910,10 +4057,11 @@
 "2027-01-17",
 "MUST e collezioni: le chiusure per le festività natalizie 2026/2027"
 ]
-]
+],
+"titolo_sito": "Collezione Melloni - Sistema Museale di Ateneo"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo di storia naturale di Parma",
@@ -3921,22 +4069,28 @@
 "cat": "museo",
 "sito": "https://www.musei.unipr.it/it/musei/museo-di-storia-naturale",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.musei.unipr.it/?ical=1",
 "futuri": 5,
+"sedi": [
+"PR"
+],
 "esempi": [
 [
 "2027-01-17",
 "MUST e collezioni: le chiusure per le festività natalizie 2026/2027"
 ]
-]
+],
+"titolo_sito": "Museo di Storia Naturale: chiusa la Galleria della sistematica - Sistema Museale di Ateneo"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.musei.unipr.it/eventi/",
 "futuri": 2,
+"sedi": [],
 "esempi": [
 [
 "2026-02-03",
@@ -3946,10 +4100,11 @@
 "2027-01-17",
 "MUST e collezioni: le chiusure per le festività natalizie 2026/2027"
 ]
-]
+],
+"titolo_sito": "Museo di Storia Naturale: chiusa la Galleria della sistematica - Sistema Museale di Ateneo"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "collezione Fondazione Cariparma",
@@ -3957,15 +4112,18 @@
 "cat": "museo",
 "sito": "http://www.fondazionecrp.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "http://www.fondazionecrp.it/?ical=1",
 "futuri": 2,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": "Fondazione Cariparma &#8211; Per le persone in prima persona"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Biblioteca comunale Michele Leoni",
@@ -3973,6 +4131,7 @@
 "cat": "biblioteca",
 "sito": "https://www.comune.fidenza.pr.it/il-comune/servizi-e-uffici/cultura/biblioteca-civica/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4001,10 +4160,11 @@
 "2026-11-09",
 "Resta Libera – Dalla violenza contro le donne alla violenza contro i popoli"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "ca": [
@@ -4014,20 +4174,25 @@
 "cat": "museo",
 "sito": "http://www.parcgenoni.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "http://www.parcgenoni.it/eventi/",
 "futuri": 1,
+"sedi": [
+"Museo del Cavallino della Giara"
+],
 "esempi": [
 [
 "2026-12-05",
 "Aspettando il Natale 2026 – Mostra mercato dell’artigianato a Genoni"
 ]
-]
+],
+"titolo_sito": "Museo PARC Genoni | Paleontologia e archeologia in Sardegna"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Biblioteca Comunale di Settimo San Pietro",
@@ -4035,78 +4200,55 @@
 "cat": "biblioteca",
 "sito": "https://www.muasinnai.com",
 "da": "censimento",
+"quanti": 2,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://www.muasinnai.com/",
-"futuri": 4,
+"futuri": 1,
+"sedi": [
+"MuA Museo Civico, Sinnai"
+],
 "esempi": [
-[
-"2026-12-20",
-"WORKSHOP | FUMETTI A STILE LIBERO"
-],
-[
-"2026-12-20",
-"Elementi di cucina con Giovanna Ligas"
-],
-[
-"2026-12-20",
-"Water for life &#8211; Documentario di Will Parrinello "
-],
 [
 "2027-01-13",
 "Laboratorio di ceramica con Cecilia Mosso"
 ]
-]
+],
+"titolo_sito": "MuA &#8211; Museo e Archivio Sinnai"
 },
 {
 "metodo": "ics",
 "url": "https://www.muasinnai.com/?ical=1",
-"futuri": 8,
+"futuri": 5,
+"sedi": [
+"MuA Museo Civico, via colletta 20, Sinnai, 09048, Italy"
+],
 "esempi": [
-[
-"2026-12-20",
-"Elementi di cucina con Giovanna Ligas"
-],
-[
-"2026-12-20",
-"WORKSHOP | FUMETTI A STILE LIBERO"
-],
-[
-"2026-12-20",
-"Water for life - Documentario di Will Parrinello"
-],
 [
 "2027-01-13",
 "Laboratorio di ceramica con Cecilia Mosso"
 ]
-]
+],
+"titolo_sito": "MuA &#8211; Museo e Archivio Sinnai"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.muasinnai.com/events/",
-"futuri": 4,
+"futuri": 1,
+"sedi": [
+"MuA Museo Civico"
+],
 "esempi": [
-[
-"2026-12-20",
-"WORKSHOP | FUMETTI A STILE LIBERO"
-],
-[
-"2026-12-20",
-"Elementi di cucina con Giovanna Ligas"
-],
-[
-"2026-12-20",
-"Water for life &#8211; Documentario di Will Parrinello "
-],
 [
 "2027-01-13",
 "Laboratorio di ceramica con Cecilia Mosso"
 ]
-]
+],
+"titolo_sito": "MuA &#8211; Museo e Archivio Sinnai"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "mc": [
@@ -4116,6 +4258,7 @@
 "cat": "museo",
 "sito": "http://www.museomagma.com",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4144,10 +4287,11 @@
 "2026-06-08",
 "MANIFESTI IMMAGINARI La pubblicità fuori dagli schemi(r)mi"
 ]
-]
+],
+"titolo_sito": "Museo MAGMA &#8211; Museo MAGMA"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Ecomuseo delle Case di Terra Villa Ficana",
@@ -4155,30 +4299,33 @@
 "cat": "museo",
 "sito": "https://www.ecomuseoficana.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.ecomuseoficana.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": "Ecomuseo delle Case di Terra di Villa Ficana"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.ecomuseoficana.it/eventi/",
-"futuri": 2,
+"futuri": 1,
+"sedi": [
+"Infopoint Macerata"
+],
 "esempi": [
 [
 "2026-12-05",
 "ATTERRATI! 10 – Dieci anni di arte, dal borgo alla città | L&#8217;Ecomuseo Villa Ficana c"
+]
 ],
-[
-"2026-12-19",
-"NATALE SENZA CONFINI | Tradizioni, racconti e incontri tra culture a Villa Ficana"
-]
-]
+"titolo_sito": "Ecomuseo delle Case di Terra di Villa Ficana"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "li": [
@@ -4188,63 +4335,33 @@
 "cat": "museo",
 "sito": "https://www.museodellacittalivorno.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.museodellacittalivorno.it/?ical=1",
 "futuri": 4,
-"esempi": []
+"sedi": [],
+"esempi": [],
+"titolo_sito": "Museo della Città di Livorno"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.museodellacittalivorno.it/eventi/",
 "futuri": 1,
+"sedi": [
+"Museo della Città di Livorno"
+],
 "esempi": [
 [
 "2026-11-01",
 "&#8220;Pinocchio &#8211; Le avventure visive di un burattino&#8221; dal 1° novembre 2026 a"
 ]
-]
+],
+"titolo_sito": "Museo della Città di Livorno"
 }
 ],
-"visto": "2026-12-20"
-},
-{
-"nome": "Cinema La Gran Guardia",
-"comune": "Livorno",
-"cat": "cinema",
-"sito": "https://www.lagranguardia.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "jsonld",
-"url": "https://www.lagranguardia.it/",
-"futuri": 6,
-"esempi": [
-[
-"2026-12-20",
-"Succederà Questa Notte"
-],
-[
-"2026-12-20",
-"Il Caso Marie-Claire"
-],
-[
-"2026-12-20",
-"Succederà Questa Notte"
-],
-[
-"2026-12-20",
-"Un Talento Per Il Crimine"
-],
-[
-"2026-12-20",
-"Succederà Questa Notte"
-]
-]
-}
-],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Cinema Teatro Quattro Mori",
@@ -4252,73 +4369,41 @@
 "cat": "cinema",
 "sito": "https://www.cinema4mori.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "jsonld",
 "url": "https://www.cinema4mori.it/",
-"futuri": 23,
+"futuri": 24,
+"sedi": [
+"Cinema Teatro 4 Mori - Sala POSTO UNICO"
+],
 "esempi": [
 [
-"2026-12-20",
+"2026-12-22",
 "Nella Gioia E Nel Dolore"
 ],
 [
-"2026-12-20",
+"2026-12-22",
 "Nella Gioia E Nel Dolore"
 ],
 [
-"2026-12-21",
+"2026-12-23",
 "Nella Gioia E Nel Dolore"
 ],
 [
-"2026-12-21",
+"2026-12-23",
 "Nella Gioia E Nel Dolore"
 ],
 [
-"2026-12-21",
+"2026-12-23",
 "Nella Gioia E Nel Dolore"
 ]
-]
+],
+"titolo_sito": "Cinema Teatro 4 Mori - Il cinema a due passi da casa tua"
 }
 ],
-"visto": "2026-12-20"
-},
-{
-"nome": "Cinema arena Ardenza",
-"comune": "Livorno",
-"cat": "cinema",
-"sito": "http://www.arenardenzalivorno.it/",
-"da": "censimento",
-"trovati": [
-{
-"metodo": "jsonld",
-"url": "http://www.arenardenzalivorno.it/",
-"futuri": 6,
-"esempi": [
-[
-"2026-12-20",
-"Succederà Questa Notte"
-],
-[
-"2026-12-20",
-"Il Caso Marie-Claire"
-],
-[
-"2026-12-20",
-"Succederà Questa Notte"
-],
-[
-"2026-12-20",
-"Un Talento Per Il Crimine"
-],
-[
-"2026-12-20",
-"Succederà Questa Notte"
-]
-]
-}
-],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Cinema Teatro Metropolitan",
@@ -4326,6 +4411,7 @@
 "cat": "cinema",
 "sito": "https://www.metropolitanpiombino.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4354,10 +4440,11 @@
 "2025-03-17",
 "In viaggio con il Piccolo Principe"
 ]
-]
+],
+"titolo_sito": "Home - Metropolitan Piombino"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "tn": [
@@ -4367,6 +4454,7 @@
 "cat": "evento",
 "sito": "https://www.muse.it/it/visita/Muse-sul-Territorio/Pagine/Centro-Visitatori-e-Area-didattica-Monisgnor-Mario-Ferrari-Tremalzo.aspx",
 "da": "censimento",
+"quanti": 3,
 "trovati": [
 {
 "metodo": "wp",
@@ -4395,10 +4483,11 @@
 "2026-11-26",
 "Speck&#038;Tech &#8211; Algoritmi al potere, 2026"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Galleria Civica Giovanni Segantini",
@@ -4406,6 +4495,7 @@
 "cat": "museo",
 "sito": "https://segantiniearco.it",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4434,10 +4524,11 @@
 "2025-01-22",
 "Celebrando Segantini"
 ]
-]
+],
+"titolo_sito": "Giovanni Segantini e Arco, la città natale del pittore. La Galleria Segantini"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Museo provinciale del Castello del Buonconsiglio",
@@ -4445,15 +4536,19 @@
 "cat": "museo",
 "sito": "https://www.buonconsiglio.it/index.php/it/Castello-del-Buonconsiglio",
 "da": "censimento",
+"quanti": 8,
 "trovati": [
 {
 "metodo": "ics",
 "url": "https://www.buonconsiglio.it/?ical=1",
 "futuri": 5,
+"sedi": [
+"Castello del Buonconsiglio, via Bernardo Clesio, 5 , Trento, Trento, 38122, Tren"
+],
 "esempi": [
 [
-"2026-12-20",
-"RICAMI DI MELODIE"
+"2026-12-23",
+"IL FESTIVAL DEI PIANISTI ITALIANI AL CASTELLO DEL BUONCONSIGLIO"
 ],
 [
 "2026-12-27",
@@ -4467,10 +4562,11 @@
 "2027-01-22",
 "IL MUSEO PER LA SCUOLA – FORMAZIONE ALLA MOSTRA “IL POTERE DELL"
 ]
-]
+],
+"titolo_sito": "Castello del Buonconsiglio - Castello del Buonconsiglio"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "castel pergine",
@@ -4478,6 +4574,7 @@
 "cat": "places",
 "sito": "https://www.fondazionecastelpergine.eu",
 "da": "places",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4506,10 +4603,11 @@
 "2026-09-30",
 "Nicola Segata &#8211; L’asse dieta-microbioma-salute"
 ]
-]
+],
+"titolo_sito": "Home page - Fondazione CastelPergine ETS"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "lt": [
@@ -4519,6 +4617,7 @@
 "cat": "museo",
 "sito": "https://museocambellotti.cittadifondazione.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4547,10 +4646,11 @@
 "2025-11-24",
 "Il Sistema integrato museale &#8220;Città di Fondazione dell&#8217;Agro Pontino e Romano&#"
 ]
-]
+],
+"titolo_sito": "Museo Cambellotti Latina &#8211; Museo civico Duilio Cambellotti"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "pi": [
@@ -4560,6 +4660,7 @@
 "cat": "museo",
 "sito": "https://www.muradipisa.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4588,25 +4689,30 @@
 "2026-11-17",
 "Memorial Masi sulle Mura"
 ]
-]
+],
+"titolo_sito": "Mura di Pisa &raquo; Camminamento in quota sulle Antiche Mura"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.muradipisa.it/events/",
 "futuri": 2,
+"sedi": [
+"Mura di PIsa"
+],
 "esempi": [
 [
-"2026-12-20",
+"2026-12-22",
 "Chiusura causa maltempo"
 ],
 [
 "2026-12-26",
 "Mura di Pisa Night Experience"
 ]
-]
+],
+"titolo_sito": "Mura di Pisa &raquo; Camminamento in quota sulle Antiche Mura"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "pn": [
@@ -4616,6 +4722,7 @@
 "cat": "places",
 "sito": "https://www.parcodolomitifriulane.it/",
 "da": "places",
+"quanti": 4,
 "trovati": [
 {
 "metodo": "wp",
@@ -4644,10 +4751,11 @@
 "2026-11-09",
 "Le grotte di Barcis: avventura speleologica"
 ]
-]
+],
+"titolo_sito": "Home | Parco Dolomiti Friulane"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "ts": [
@@ -4657,74 +4765,14 @@
 "cat": "evento",
 "sito": "https://salaluttazzi.online.trieste.it/sala-luttazzi/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "tribe",
 "url": "https://salaluttazzi.online.trieste.it/",
-"futuri": 15,
-"esempi": [
-[
-"2026-12-20",
-"Mattinate e Serate Musicali Internazionali XXVI edizione &#8211; Mozart 270 e Haydn"
-],
-[
-"2026-12-20",
-"32° Festival Internazionale Ave Ninchi &#8211; Incursioni nell&#8217;Istria di ieri"
-],
-[
-"2026-12-21",
-"IMS in concerto"
-],
-[
-"2026-12-22",
-"Un pianoforte sotto il vischio"
-],
-[
-"2026-12-23",
-"Sar&#8230; Doni de Nadal* *il prodotto potrebbe essere surgelato all&#8217;origine"
-]
-]
-},
-{
-"metodo": "ics",
-"url": "https://salaluttazzi.online.trieste.it/?ical=1",
-"futuri": 11,
-"esempi": [
-[
-"2026-12-20",
-"32° Festival Internazionale Ave Ninchi - Incursioni nell'Istria di ieri"
-],
-[
-"2026-12-21",
-"IMS in concerto"
-],
-[
-"2026-12-22",
-"Un pianoforte sotto il vischio"
-],
-[
-"2026-12-23",
-"Sar... Doni de Nadal* *il prodotto potrebbe essere surgelato all'origine"
-],
-[
-"2026-12-26",
-"Istria\\, Cuore Arcano - storie e leggende dell'Alto Adriatico"
-]
-]
-},
-{
-"metodo": "jsonld",
-"url": "https://salaluttazzi.online.trieste.it/eventi/",
 "futuri": 12,
+"sedi": [],
 "esempi": [
-[
-"2026-12-20",
-"32° Festival Internazionale Ave Ninchi &#8211; Incursioni nell&#8217;Istria di ieri"
-],
-[
-"2026-12-21",
-"IMS in concerto"
-],
 [
 "2026-12-22",
 "Un pianoforte sotto il vischio"
@@ -4736,11 +4784,78 @@
 [
 "2026-12-26",
 "Istria, Cuore Arcano &#8211; storie e leggende dell&#8217;Alto Adriatico"
+],
+[
+"2026-12-27",
+"Passeggeri del tempo"
+],
+[
+"2026-12-28",
+"La Materia dei Sogni &#8211; Visioni da La Tempesta"
 ]
+],
+"titolo_sito": "La Sala &#8211; Sala Luttazzi"
+},
+{
+"metodo": "ics",
+"url": "https://salaluttazzi.online.trieste.it/?ical=1",
+"futuri": 11,
+"sedi": [],
+"esempi": [
+[
+"2026-12-22",
+"Un pianoforte sotto il vischio"
+],
+[
+"2026-12-23",
+"Sar... Doni de Nadal* *il prodotto potrebbe essere surgelato all'origine"
+],
+[
+"2026-12-26",
+"Istria\\, Cuore Arcano - storie e leggende dell'Alto Adriatico"
+],
+[
+"2026-12-27",
+"Passeggeri del tempo"
+],
+[
+"2026-12-28",
+"La Materia dei Sogni - Visioni da La Tempesta"
 ]
+],
+"titolo_sito": "La Sala &#8211; Sala Luttazzi"
+},
+{
+"metodo": "jsonld",
+"url": "https://salaluttazzi.online.trieste.it/eventi/",
+"futuri": 12,
+"sedi": [],
+"esempi": [
+[
+"2026-12-22",
+"Un pianoforte sotto il vischio"
+],
+[
+"2026-12-23",
+"Sar&#8230; Doni de Nadal* *il prodotto potrebbe essere surgelato all&#8217;origine"
+],
+[
+"2026-12-26",
+"Istria, Cuore Arcano &#8211; storie e leggende dell&#8217;Alto Adriatico"
+],
+[
+"2026-12-27",
+"Passeggeri del tempo"
+],
+[
+"2026-12-28",
+"La Materia dei Sogni &#8211; Visioni da La Tempesta"
+]
+],
+"titolo_sito": "La Sala &#8211; Sala Luttazzi"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 },
 {
 "nome": "Biblioteca della Soprintendenza per i beni architettonici e per il paesaggio, per il patrimonio storico, artistico e demoetnoantropologico del Friuli-Venezia Giulia",
@@ -4748,6 +4863,7 @@
 "cat": "biblioteca",
 "sito": "https://www.knjiznica.it/",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4776,12 +4892,18 @@
 "2026-12-18",
 "GO &#8211; Knjižni čebelnjak, Njeno življenje (Zofka Kveder)"
 ]
-]
+],
+"titolo_sito": "NŠK &#8211; Knjižnica"
 },
 {
 "metodo": "jsonld",
 "url": "https://www.knjiznica.it/",
 "futuri": 11,
+"sedi": [
+"KNJIŽNICA D. FEIGEL",
+"ODDELEK ZA MLADE BRALCE, Narodni dom",
+"OSREDNJI SEDEŽ"
+],
 "esempi": [
 [
 "2026-10-20",
@@ -4803,10 +4925,11 @@
 "2026-12-22",
 "TS &#8211; Praznično druženje z loterijo"
 ]
-]
+],
+"titolo_sito": "NŠK &#8211; Knjižnica"
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ],
 "fc": [
@@ -4816,6 +4939,7 @@
 "cat": "museo",
 "sito": "https://www.bagnodiromagnaturismo.it/-/bagno-oratorio-della-madonna-del-carmine-a-bagno-di-romagna-cappelle",
 "da": "censimento",
+"quanti": 1,
 "trovati": [
 {
 "metodo": "wp",
@@ -4844,12 +4968,17 @@
 "2026-12-05",
 "Pista di Pattinaggio"
 ]
-]
+],
+"titolo_sito": ""
 },
 {
 "metodo": "jsonld",
 "url": "https://www.bagnodiromagnaturismo.it/eventi/",
 "futuri": 112,
+"sedi": [
+"Bagno di Romagna",
+"Palazzo del Capitano"
+],
 "esempi": [
 [
 "2026-11-30",
@@ -4871,10 +5000,11 @@
 "2026-12-02",
 "Natale a Bagno di Romagna"
 ]
-]
+],
+"titolo_sito": ""
 }
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-22"
 }
 ]
 },
@@ -4909,7 +5039,7 @@
 "squadro.it": "2026-12-15",
 "santuariosangiuseppesposo.it": "2026-12-15",
 "sma.unibo.it": "2026-12-15",
-"basilicadisanpetronio.org": "2026-12-15",
+"basilicadisanpetronio.org": "2026-12-22",
 "museomemoriaustica.it": "2026-12-15",
 "gsb-usb.it": "2026-12-15",
 "comune.borgotossignano.bo.it": "2026-12-15",
@@ -4932,13 +5062,13 @@
 "archiviogiuseppemengoni.it": "2026-12-15",
 "rocchettacesaremattei.it": "2026-12-15",
 "casamuseomorandi.it": "2026-12-15",
-"motorvalley.it": "2026-12-15",
+"motorvalley.it": "2026-12-22",
 "museiciviciimola.it": "2026-12-15",
 "ccimola.com": "2026-12-15",
-"visitareimola.it": "2026-12-15",
+"visitareimola.it": "2026-12-22",
 "santuariodelpiratello.it": "2026-12-15",
-"imolamusei.it": "2026-12-15",
-"cornoallescale.net": "2026-12-15",
+"imolamusei.it": "2026-12-22",
+"cornoallescale.net": "2026-12-22",
 "badiadellavino.comune.montesanpietro.bo.it": "2026-12-15",
 "ginopellegrini.it": "2026-12-15",
 "villaclaterna.it": "2026-12-15",
@@ -4961,7 +5091,7 @@
 "museodeitarocchi.com": "2026-12-15",
 "museontani.it": "2026-12-15",
 "ghironda.it": "2026-12-15",
-"collezionenigelli.com": "2026-12-15",
+"collezionenigelli.com": "2026-12-22",
 "arle.arlecchinodisco.it": "2026-12-15",
 "numaclub.com": "2026-12-15",
 "matis-club.business.site": "2026-12-15",
@@ -5050,11 +5180,11 @@
 "mabsantantioco.it": "2026-12-15",
 "fondazionemacc.it": "2026-12-15",
 "museodelcarbone.it": "2026-12-15",
-"museosacoronarrubia.it": "2026-12-15",
+"museosacoronarrubia.it": "2026-12-22",
 "villasimiusweb.com": "2026-12-15",
 "sardegnacultura.it": "2026-12-15",
 "startuno.it": "2026-12-15",
-"museocavallinodellagiara.it": "2026-12-15",
+"museocavallinodellagiara.it": "2026-12-22",
 "museoartemineraria.it": "2026-12-15",
 "marate.it": "2026-12-15",
 "mahmu.it": "2026-12-15",
@@ -5070,7 +5200,7 @@
 "castellodiacquafredda.com": "2026-12-15",
 "comune.tratalias.ca.it": "2026-12-15",
 "gennamaria.it": "2026-12-15",
-"sistemamuseo.it": "2026-12-15",
+"sistemamuseo.it": "2026-12-22",
 "villasimiusturismo.it": "2026-12-15",
 "minieradimontevecchio.it": "2026-12-15",
 "castellosanluri.it": "2026-12-15",
@@ -5100,7 +5230,7 @@
 "spazioilisso.it": "2026-12-15",
 "isresardegna.it": "2026-12-15",
 "tribunuoro.it": "2026-12-15",
-"museoman.it": "2026-12-15",
+"museoman.it": "2026-12-22",
 "comune.olzai.nu.it": "2026-12-15",
 "musei.confartigianato.it": "2026-12-15",
 "romanzesu.sardegna.it": "2026-12-15",
@@ -5130,7 +5260,7 @@
 "comune.genzano.pz.it": "2026-12-15",
 "comune.atella.pz.it": "2026-12-15",
 "museiitaliani.it": "2026-12-15",
-"cineteatrodonbosco.com": "2026-12-15",
+"cineteatrodonbosco.com": "2026-12-22",
 "multicinemaranieri.it": "2026-12-15",
 "columbiamultisala.it": "2026-12-15",
 "bibliotecalucana.it": "2026-12-15",
@@ -5165,7 +5295,7 @@
 "cavallodispica.it": "2026-12-15",
 "castellodonnafugata.org": "2026-12-15",
 "cattedralesangiovanni.it": "2026-12-15",
-"maccscicli.it": "2026-12-15",
+"maccscicli.it": "2026-12-22",
 "comune.vittoria.rg.it": "2026-12-15",
 "museodelcarrettovirgadavola.it": "2026-12-15",
 "madisoncinemas.it": "2026-12-15",
@@ -5226,7 +5356,7 @@
 "mudac.museodellearticarrara.it": "2026-12-15",
 "museoarchiviodellamemoria.it": "2026-12-15",
 "museodiocesanomassa.it": "2026-12-15",
-"museoguadagnucci.it": "2026-12-15",
+"museoguadagnucci.it": "2026-12-22",
 "museodellaresistenza.it": "2026-12-15",
 "pontremoliportaditoscana.it": "2026-12-15",
 "statuestele.org": "2026-12-15",
@@ -5312,7 +5442,7 @@
 "selinunte.net": "2026-12-15",
 "ericelemontagnedelsignore.it": "2026-12-15",
 "trapaniedintorni.altervista.org": "2026-12-15",
-"visitsicily.info": "2026-12-15",
+"visitsicily.info": "2026-12-22",
 "giardinodellimpossibile.it": "2026-12-15",
 "grottadelgenovese.it": "2026-12-15",
 "epicentrobelice.net": "2026-12-15",
@@ -5331,7 +5461,7 @@
 "xaipe.it": "2026-12-15",
 "santuariodisanvitolocapo.it": "2026-12-15",
 "lasalerniana.it": "2026-12-15",
-"comune.trapani.it": "2026-12-15",
+"comune.trapani.it": "2026-12-22",
 "comune.castelvetrano.tp.it": "2026-12-15",
 "cinemapantelleria.it": "2026-12-15",
 "bibliotp.regione.sicilia.it": "2026-12-15",
@@ -5367,7 +5497,7 @@
 "comune.gessopalena.ch.gov.it": "2026-12-15",
 "museodelcostumeguardiagrele.it": "2026-12-15",
 "fondazioneurbana.it": "2026-12-15",
-"artigianatoabruzzese.it": "2026-12-15",
+"artigianatoabruzzese.it": "2026-12-22",
 "coopmajella.it": "2026-12-15",
 "diocesilanciano.it": "2026-12-15",
 "comune.lanciano.ch.it": "2026-12-15",
@@ -5405,9 +5535,9 @@
 "zetema.org": "2026-12-15",
 "museolaboratorio.it": "2026-12-15",
 "museodelpanematera.com": "2026-12-15",
-"chiesadimaterairsina.it": "2026-12-15",
+"chiesadimaterairsina.it": "2026-12-22",
 "biblioteca.matera.it": "2026-12-15",
-"museotam.com": "2026-12-15",
+"museotam.com": "2026-12-22",
 "wikimatera.it": "2026-12-15",
 "essenzalucano.it": "2026-12-15",
 "inviaggioinbasilicata.it": "2026-12-15",
@@ -5439,7 +5569,7 @@
 "comune.morradesanctis.av.it": "2026-12-15",
 "diocesisantangelo.it": "2026-12-15",
 "roccasanfelice.av.it": "2026-12-15",
-"museodellavoro.it": "2026-12-15",
+"museodellavoro.it": "2026-12-22",
 "comune.santangelodeilombardi.av.it": "2026-12-15",
 "comune.summonte.av.it": "2026-12-15",
 "museotaurasi.it": "2026-12-15",
@@ -5449,13 +5579,13 @@
 "tonesteatronatura.com": "2026-12-15",
 "ferateatro.it": "2026-12-15",
 "comune.baceno.vb.it": "2026-12-15",
-"amossola.it": "2026-12-15",
+"amossola.it": "2026-12-22",
 "bavenoturismo.it": "2026-12-15",
 "casadellaresistenza.it": "2026-12-15",
 "comune.canneroriviera.vb.it": "2026-12-15",
 "museonazionaleacqueminerali.it": "2026-12-15",
 "aldoroggiani.it": "2026-12-15",
-"museicivicidomodossola.it": "2026-12-15",
+"museicivicidomodossola.it": "2026-12-22",
 "universica.it": "2026-12-15",
 "visitossola.it": "2026-12-15",
 "museodellartedelcappello.com": "2026-12-15",
@@ -5508,9 +5638,9 @@
 "musicateatromarsi.it": "2026-12-15",
 "fontecchiointernational.org": "2026-12-15",
 "auditoriumdelparco.it": "2026-12-15",
-"teatrotalia.com": "2026-12-15",
+"teatrotalia.com": "2026-12-22",
 "comune.villavallelonga.aq.it": "2026-12-15",
-"torredellestelleaielli.it": "2026-12-15",
+"torredellestelleaielli.it": "2026-12-22",
 "comune.alfedena.aq.it": "2026-12-15",
 "aiadeimusei.it": "2026-12-15",
 "elettroludica.it": "2026-12-15",
@@ -5557,7 +5687,7 @@
 "comune.cocullo.aq.it": "2026-12-15",
 "comune.collelongo.aq.it": "2026-12-15",
 "multicinema.it": "2026-12-15",
-"igioland.com": "2026-12-15",
+"igioland.com": "2026-12-22",
 "movieplex.it": "2026-12-15",
 "pacifico.corfinio.it": "2026-12-15",
 "cinemaroccaraso.it": "2026-12-15",
@@ -5608,7 +5738,7 @@
 "casadellaresistenzasalabiellese.it": "2026-12-15",
 "museolaboratoriosalussola.org": "2026-12-15",
 "passionedisordevolo.com": "2026-12-15",
-"fondazionezegna.org": "2026-12-15",
+"fondazionezegna.org": "2026-12-22",
 "falseum.it": "2026-12-15",
 "cinemabiella.it": "2026-12-15",
 "comune.biella.it": "2026-12-15",
@@ -5638,7 +5768,7 @@
 "museoenergiaripi.it": "2026-12-15",
 "museo900shoah.it": "2026-12-15",
 "comune.sandonatovaldicomino.fr.it": "2026-12-15",
-"ciociariaturismo.it": "2026-12-15",
+"ciociariaturismo.it": "2026-12-22",
 "comune.sora.fr.it": "2026-12-15",
 "casamari.it": "2026-12-15",
 "castellodifumone.it": "2026-12-15",
@@ -5648,7 +5778,7 @@
 "castellodidesana.it": "2026-12-15",
 "villaguala.it": "2026-12-15",
 "farm1861.com": "2026-12-15",
-"alagna.it": "2026-12-15",
+"alagna.it": "2026-12-22",
 "areeprotettevallesesia.it": "2026-12-15",
 "lamedelsesia.vc.it": "2026-12-15",
 "marmoartificiale.com": "2026-12-15",
@@ -5667,10 +5797,10 @@
 "pinacotecadivarallo.it": "2026-12-15",
 "sacromontedivarallo.it": "2026-12-15",
 "museoleone.it": "2026-12-15",
-"museoborgogna.it": "2026-12-15",
+"museoborgogna.it": "2026-12-22",
 "ordinefarmacistivcbi.it": "2026-12-15",
 "suorediloreto.it": "2026-12-15",
-"visitvalsesiavercelli.it": "2026-12-15",
+"visitvalsesiavercelli.it": "2026-12-22",
 "danzartevercelli.it": "2026-12-15",
 "danceteamvercelli.it": "2026-12-15",
 "leacacievercelli.com": "2026-12-15",
@@ -5688,12 +5818,12 @@
 "protocollocomune.grosio.so.it": "2026-12-15",
 "minieradellabagnada.it": "2026-12-15",
 "museolivigno.it": "2026-12-15",
-"museostorianaturale.it": "2026-12-15",
-"morbegno.it": "2026-12-15",
+"museostorianaturale.it": "2026-12-22",
+"morbegno.it": "2026-12-22",
 "comune.novatemezzola.so.it": "2026-12-15",
 "museodeisanatori.com": "2026-12-15",
 "monterolla.it": "2026-12-15",
-"visitasondrio.it": "2026-12-15",
+"visitasondrio.it": "2026-12-22",
 "palazzosalis.com": "2026-12-15",
 "museopejo.it": "2026-12-15",
 "villaviscontivenosta.it": "2026-12-15",
@@ -5722,7 +5852,7 @@
 "museodelbali.it": "2026-12-15",
 "fanodiocesi.it": "2026-12-15",
 "museocivico.comune.fano.pu.it": "2026-12-15",
-"fondazionecarifano.it": "2026-12-15",
+"fondazionecarifano.it": "2026-12-22",
 "comune.fossombrone.ps.it": "2026-12-15",
 "comune.frontino.pu.it": "2026-12-15",
 "roccadigradara.org": "2026-12-15",
@@ -5734,7 +5864,7 @@
 "comune.mondavio.pu.it": "2026-12-15",
 "bronzidorati.com": "2026-12-15",
 "museomorbidelli.it": "2026-12-15",
-"fondazionecrpesaro.it": "2026-12-15",
+"fondazionecrpesaro.it": "2026-12-22",
 "officinebenelli.it": "2026-12-15",
 "oliveriana.pu.it": "2026-12-15",
 "museomarineriapesaro.it": "2026-12-15",
@@ -5751,7 +5881,7 @@
 "comune.orciano.pu.it": "2026-12-15",
 "vallediculture.it": "2026-12-15",
 "comune.san-giorgio.pu.it": "2026-12-15",
-"teatrosanzio.it": "2026-12-15",
+"teatrosanzio.it": "2026-12-22",
 "gallerianazionalemarche.it": "2026-12-15",
 "provincia.pu.it": "2026-12-15",
 "settimocielodancing.it": "2026-12-15",
@@ -5786,7 +5916,7 @@
 "siramuse.it": "2026-12-15",
 "secretsiracusa.it": "2026-12-15",
 "comune.lentini.sr.it": "2026-12-15",
-"cinemalaferla.it": "2026-12-15",
+"cinemalaferla.it": "2026-12-22",
 "cnic.navy.mil": "2026-12-15",
 "opacsiracusa.it": "2026-12-15",
 "anticoborgodiannone.com": "2026-12-15",
@@ -5795,7 +5925,7 @@
 "sistemamuseale.provincia.lecco.it": "2026-12-15",
 "museoabbadia.it": "2026-12-15",
 "medardorosso.org": "2026-12-15",
-"valsassinacultura.it": "2026-12-15",
+"valsassinacultura.it": "2026-12-22",
 "leccoheritage.it": "2026-12-15",
 "muu-vendrogno.it": "2026-12-15",
 "bacbellano.eu": "2026-12-15",
@@ -5809,7 +5939,7 @@
 "museosetagarlate.it": "2026-12-15",
 "fondazionegiuseppemozzanica.it": "2026-12-15",
 "galleriabellinzona.com": "2026-12-15",
-"museilecco.org": "2026-12-15",
+"museilecco.org": "2026-12-22",
 "museobeatoserafino.wixsite.com": "2026-12-15",
 "comune.valmadrera.lc.it": "2026-12-15",
 "associazionecastiglionilierna.eu": "2026-12-15",
@@ -5883,7 +6013,7 @@
 "segnalazioni.comune.lissone.mb.it": "2026-12-15",
 "ctduse.it": "2026-12-15",
 "sangiuseppeonline.it": "2026-12-15",
-"cineteatrolentate.it": "2026-12-15",
+"cineteatrolentate.it": "2026-12-22",
 "excelsior-lissone.it": "2026-12-15",
 "bloomnet.org": "2026-12-15",
 "teatromanzonimonza.it": "2026-12-15",
@@ -5949,7 +6079,7 @@
 "donazionecarmi.it": "2026-12-15",
 "isbios.webjump.com": "2026-12-15",
 "museinrete.it": "2026-12-15",
-"comune.mesagne.br.it": "2026-12-15",
+"comune.mesagne.br.it": "2026-12-22",
 "comune.oria.br.it": "2026-12-15",
 "ostunimuseo.it": "2026-12-15",
 "comune.sanmichelesal.br.it": "2026-12-15",
@@ -5957,7 +6087,7 @@
 "sanvitobr.it": "2026-12-15",
 "comune.villacastelli.br.it": "2026-12-15",
 "ficoricco.it": "2026-12-15",
-"turismo.comune.mesagne.br.it": "2026-12-15",
+"turismo.comune.mesagne.br.it": "2026-12-22",
 "teatrocomunalemesagne.blogspot.com": "2026-12-15",
 "bibliotecadeleo.it": "2026-12-15",
 "hdlibrary.it": "2026-12-15",
@@ -6032,7 +6162,7 @@
 "bibliotecapetrarca.com": "2026-12-15",
 "politeamacatanzaro.net": "2026-12-15",
 "crac.eu": "2026-12-15",
-"parcosila.it": "2026-12-15",
+"parcosila.it": "2026-12-22",
 "museodiocesanoczsq.it": "2026-12-15",
 "museomarca.info": "2026-12-15",
 "mudiac.it": "2026-12-15",
@@ -6107,14 +6237,14 @@
 "braservizi.com": "2026-12-15",
 "castellodelroccolo.it": "2026-12-15",
 "ass-ingenium.com": "2026-12-15",
-"filatoiocaraglio.it": "2026-12-15",
+"filatoiocaraglio.it": "2026-12-22",
 "parcodelpocn.it": "2026-12-15",
 "castelmagno.is.it": "2026-12-15",
 "comune.castiglionefalletto.cn.it": "2026-12-15",
 "ecomuseoaltavallemaira.it": "2026-12-15",
 "comune.ceresoledalba.cn.it": "2026-12-15",
 "museomida.it": "2026-12-15",
-"museomagia.it": "2026-12-15",
+"museomagia.it": "2026-12-22",
 "cherasco2000.com": "2026-12-15",
 "cherascosalmatoris.it": "2026-12-15",
 "areeprotettealpimarittime.it": "2026-12-15",
@@ -6170,7 +6300,7 @@
 "diocesisaluzzo.it": "2026-12-15",
 "etnomuseosampeyre.it": "2026-12-15",
 "anforianus.org": "2026-12-15",
-"fondazionecesarepavese.it": "2026-12-15",
+"fondazionecesarepavese.it": "2026-12-22",
 "museoferroviariopiemontese.it": "2026-12-15",
 "comune.savigliano.cn.it": "2026-12-15",
 "musesaccademia.it": "2026-12-15",
@@ -6188,7 +6318,7 @@
 "visitcuneese.it": "2026-12-15",
 "parcomonviso.eu": "2026-12-15",
 "castellodibagnolo.it": "2026-12-15",
-"castellodimaglianoalfieri.com": "2026-12-15",
+"castellodimaglianoalfieri.com": "2026-12-22",
 "visitlmr.it": "2026-12-15",
 "coumboscuro.org": "2026-12-15",
 "balmaboves.it": "2026-12-15",
@@ -6198,7 +6328,7 @@
 "cinemaaurorasavigliano.it": "2026-12-15",
 "turismoincarru.it": "2026-12-15",
 "comune.cuneo.it": "2026-12-15",
-"caicuneo.it": "2026-12-15",
+"caicuneo.it": "2026-12-22",
 "comunelimonepiemonte.it": "2026-12-15",
 "comune.monta.cn.it": "2026-12-15",
 "comune.scansano.gr.it": "2026-12-15",
@@ -6227,7 +6357,7 @@
 "parcocollinemetallifere.it": "2026-12-15",
 "sovana.info": "2026-12-15",
 "turismomassamarittima.it": "2026-12-15",
-"museidimaremma.it": "2026-12-15",
+"museidimaremma.it": "2026-12-22",
 "teatroboni.it": "2026-12-15",
 "spaziocorsaro.mystrikingly.com": "2026-12-15",
 "ilgranarone.com": "2026-12-15",
@@ -6247,7 +6377,7 @@
 "comune.canino.vt.it": "2026-12-15",
 "mnai.it": "2026-12-15",
 "muvis.it": "2026-12-15",
-"museobrigantaggiocellere.org": "2026-12-15",
+"museobrigantaggiocellere.org": "2026-12-22",
 "motodeimiti.com": "2026-12-15",
 "murvfarnese.org": "2026-12-15",
 "comune.gradoli.vt.it": "2026-12-15",
@@ -6274,7 +6404,7 @@
 "museodellaceramicadellatuscia.com": "2026-12-15",
 "tesoridietruria.it": "2026-12-15",
 "subway.com": "2026-12-15",
-"visitlazio.com": "2026-12-15",
+"visitlazio.com": "2026-12-22",
 "comune.canepina.vt.it": "2026-12-15",
 "comune.capodimonte.vt.it": "2026-12-15",
 "comune.fabricadiroma.vt.it": "2026-12-15",
@@ -6287,7 +6417,7 @@
 "bibliotecaviterbo.it": "2026-12-15",
 "teatroricciardi.it": "2026-12-15",
 "comune.caserta.it": "2026-12-15",
-"teatrocivico14.it": "2026-12-15",
+"teatrocivico14.it": "2026-12-22",
 "teatrolendi.it": "2026-12-15",
 "dodici.eu": "2026-12-15",
 "prestige-sporting-club.com": "2026-12-15",
@@ -6317,7 +6447,7 @@
 "comune.santa-maria-capua-vetere.ce.it": "2026-12-15",
 "agricoltura.regione.campania.it": "2026-12-15",
 "ceraunavolta.fastera.net": "2026-12-15",
-"cinemavittoriaaversa.it": "2026-12-15",
+"cinemavittoriaaversa.it": "2026-12-22",
 "provinciacaserta.com": "2026-12-15",
 "caiazzo.gov.it": "2026-12-15",
 "caserta.arcigay.it": "2026-12-15",
@@ -6399,7 +6529,7 @@
 "domusromanalucca.it": "2026-12-15",
 "sistemamusealevalledelserchio.it": "2026-12-15",
 "fondazioneragghianti.it": "2026-12-15",
-"gamc.it": "2026-12-15",
+"gamc.it": "2026-12-22",
 "fondazionegiacomopuccini.it": "2026-12-15",
 "molinomenicone.it": "2026-12-15",
 "cribecu.sns.it": "2026-12-15",
@@ -6420,7 +6550,7 @@
 "santannadistazzema.org": "2026-12-15",
 "operadellemura.it": "2026-12-15",
 "filadelfoenerasimipittori.it": "2026-12-15",
-"villarealedimarlia.it": "2026-12-15",
+"villarealedimarlia.it": "2026-12-22",
 "comunecamporgiano.it": "2026-12-15",
 "cattedralelucca.it": "2026-12-15",
 "capannori-terraditoscana.org": "2026-12-15",
@@ -6429,7 +6559,7 @@
 "visittuscany.com": "2026-12-15",
 "museodelcastagno.it": "2026-12-15",
 "museougoguidi.it": "2026-12-15",
-"villabertelli.it": "2026-12-15",
+"villabertelli.it": "2026-12-22",
 "corchiapark.it": "2026-12-15",
 "fondazionelazzareschi.it": "2026-12-15",
 "bagnocristallo.it": "2026-12-15",
@@ -6472,7 +6602,7 @@
 "associazionemosaico.info": "2026-12-15",
 "comune.collevaldelsa.it": "2026-12-15",
 "teatrodelpopolo.it": "2026-12-15",
-"fondazionecantiere.it": "2026-12-15",
+"fondazionecantiere.it": "2026-12-22",
 "teatropovero.it": "2026-12-15",
 "politeama.info": "2026-12-15",
 "timbreteatroverdi.it": "2026-12-15",
@@ -6507,7 +6637,7 @@
 "orodimontalcino.it": "2026-12-15",
 "castellobanti.com": "2026-12-15",
 "torturemuseum.it": "2026-12-15",
-"museocivicomontepulciano.it": "2026-12-15",
+"museocivicomontepulciano.it": "2026-12-22",
 "monteriggioniturismo.it": "2026-12-15",
 "comunedipienza.it": "2026-12-15",
 "palazzoborgia.it": "2026-12-15",
@@ -6517,7 +6647,7 @@
 "fortezzadiradicofani.it": "2026-12-15",
 "comune.radicofani.siena.it": "2026-12-15",
 "comune.radicondoli.siena.it": "2026-12-15",
-"sangimignanomusei.it": "2026-12-15",
+"sangimignanomusei.it": "2026-12-22",
 "sangimignano1300.com": "2026-12-15",
 "duomosangimignano.it": "2026-12-15",
 "galleriacontinua.com": "2026-12-15",
@@ -6577,7 +6707,7 @@
 "fondazionevivarelli.it": "2026-12-15",
 "comune.pistoia.it": "2026-12-15",
 "agricolagelli.it": "2026-12-15",
-"pistoiamusei.it": "2026-12-15",
+"pistoiamusei.it": "2026-12-22",
 "irsapt.it": "2026-12-15",
 "fondazionemarinomarini.it": "2026-12-15",
 "comune.ponte-buggianese.pt.it": "2026-12-15",
@@ -6631,7 +6761,7 @@
 "comune.loro-ciuffenna.ar.it": "2026-12-15",
 "comune.arezzo.it": "2026-12-15",
 "museocomunicazione.it": "2026-12-15",
-"fondazioneivanbruschi.it": "2026-12-15",
+"fondazioneivanbruschi.it": "2026-12-22",
 "diocesi.arezzo.it": "2026-12-15",
 "badiaprataglia.com": "2026-12-15",
 "arcamuseocasentino.it": "2026-12-15",
@@ -6646,20 +6776,20 @@
 "santuariolaverna.org": "2026-12-15",
 "fortezzadelgirifalco.it": "2026-12-15",
 "ilmuseoaiborghi.it": "2026-12-15",
-"cortonamaec.org": "2026-12-15",
+"cortonamaec.org": "2026-12-22",
 "cortonamia.com": "2026-12-15",
 "archivioventurinoventuri.com": "2026-12-15",
 "comune.lucignano.ar.it": "2026-12-15",
 "monte-san-savino.ar.it": "2026-12-15",
 "madonnadelparto.it": "2026-12-15",
-"museopaleontologicomontevarchi.it": "2026-12-15",
+"museopaleontologicomontevarchi.it": "2026-12-22",
 "piccolomuseodeldiario.it": "2026-12-15",
 "castellodipoppi.it": "2026-12-15",
 "anticafarmaciacamaldoli.it": "2026-12-15",
 "casentino.toscana.it": "2026-12-15",
 "museodellalana.it": "2026-12-15",
 "casamasaccio.it": "2026-12-15",
-"abocamuseum.it": "2026-12-15",
+"abocamuseum.it": "2026-12-22",
 "museocivicosansepolcro.it": "2026-12-15",
 "minecavriglia.it": "2026-12-15",
 "cineview.it": "2026-12-15",
@@ -6688,7 +6818,7 @@
 "comunerevere.it": "2026-12-15",
 "ecomuseopostumia.wixsite.com": "2026-12-15",
 "piccolacaprera.it": "2026-12-15",
-"museogorni.it": "2026-12-15",
+"museogorni.it": "2026-12-22",
 "comune.quistello.mn.it": "2026-12-15",
 "ecomuseorisofiumipaesaggio.it": "2026-12-15",
 "visitsabbioneta.it": "2026-12-15",
@@ -6704,7 +6834,7 @@
 "comune.canzo.co.it": "2026-12-15",
 "fondazionegennari.com": "2026-12-15",
 "ernestosolari.com": "2026-12-15",
-"teatrosocialecomo.it": "2026-12-15",
+"teatrosocialecomo.it": "2026-12-22",
 "hotelcastellodicasiglio.it": "2026-12-15",
 "lariofiere.it": "2026-12-15",
 "campioneitalia.com": "2026-12-15",
@@ -6726,11 +6856,11 @@
 "ecomuseo.valsanagra.it": "2026-12-15",
 "giardinidivillamelzi.it": "2026-12-15",
 "museodelghisallo.it": "2026-12-15",
-"villabernasconi.eu": "2026-12-15",
+"villabernasconi.eu": "2026-12-22",
 "museovalsanagra.it": "2026-12-15",
 "villavigoni.eu": "2026-12-15",
 "corazziere.it": "2026-12-15",
-"museobarcalariana.it": "2026-12-15",
+"museobarcalariana.it": "2026-12-22",
 "villaguaita.it": "2026-12-15",
 "brera.mi.astro.it": "2026-12-15",
 "isola-comacina.it": "2026-12-15",
@@ -6826,12 +6956,12 @@
 "arteon.it": "2026-12-15",
 "museisistini.it": "2026-12-15",
 "malacologia.org": "2026-12-15",
-"visitgrottammare.it": "2026-12-15",
+"visitgrottammare.it": "2026-12-22",
 "comune.monsampolodeltronto.ap.it": "2026-12-15",
 "visitmontaltomarche.it": "2026-12-15",
 "comune.montefioredellaso.ap.it": "2026-12-15",
 "museosergiacomi.it": "2026-12-15",
-"visitripatransone.it": "2026-12-15",
+"visitripatransone.it": "2026-12-22",
 "ascolipiceno.chiesacattolica.it": "2026-12-15",
 "museodelleanfore.it": "2026-12-15",
 "pietraiadeipoeti.it": "2026-12-15",
@@ -6855,7 +6985,7 @@
 "museodelcappello.it": "2026-12-15",
 "museodelcappellomontappone.it": "2026-12-15",
 "museicomuni.it": "2026-12-15",
-"centrostudiosvaldolicini.it": "2026-12-15",
+"centrostudiosvaldolicini.it": "2026-12-22",
 "pinacotecafortunatoduranti.it": "2026-12-15",
 "comune.ortezzano.fm.it": "2026-12-15",
 "anticastamperiafabiani.it": "2026-12-15",
@@ -6885,11 +7015,11 @@
 "musei.regole.it": "2026-12-15",
 "museomurer.it": "2026-12-15",
 "cactus-house.it": "2026-12-15",
-"visitfeltre.info": "2026-12-15",
+"visitfeltre.info": "2026-12-22",
 "museodiocesanobellunofeltre.it": "2026-12-15",
 "parrocchielongarone.it": "2026-12-15",
 "prolocolongarone.it": "2026-12-15",
-"pietraescalpellini.it": "2026-12-15",
+"pietraescalpellini.it": "2026-12-22",
 "comune.lozzodicadore.bl.it": "2026-12-15",
 "comunitavsfrancesco.it": "2026-12-15",
 "museodellocchiale.it": "2026-12-15",
@@ -6908,11 +7038,11 @@
 "cinemaitaliabelluno.it": "2026-12-15",
 "officinema.it": "2026-12-15",
 "lalunadancecenter.com": "2026-12-15",
-"teatrodellemuse.org": "2026-12-15",
+"teatrodellemuse.org": "2026-12-22",
 "arceviaweb.it": "2026-12-15",
 "comune.chiaravalle.an.it": "2026-12-15",
 "corinaldo.it": "2026-12-15",
-"fondazionepergolesispontini.com": "2026-12-15",
+"fondazionepergolesispontini.com": "2026-12-22",
 "comuneloreto.it": "2026-12-15",
 "fondazionepergolesispontini.it": "2026-12-15",
 "lafeniceosimo.weebly.com": "2026-12-15",
@@ -6926,7 +7056,7 @@
 "comune.belvedere.an.it": "2026-12-15",
 "comune.camerano.an.it": "2026-12-15",
 "museodelrisorgimentocastelfidardo.it": "2026-12-15",
-"museodellafisarmonica.it": "2026-12-15",
+"museodellafisarmonica.it": "2026-12-22",
 "progettosuasa.it": "2026-12-15",
 "museocarlourbani.it": "2026-12-15",
 "cerretodesi.pannet.it": "2026-12-15",
@@ -6970,7 +7100,7 @@
 "azzurrocinema.altervista.org": "2026-12-15",
 "teoremacinema.it": "2026-12-15",
 "ancona.movieland.18tickets.it": "2026-12-15",
-"cinemasuasa.it": "2026-12-15",
+"cinemasuasa.it": "2026-12-22",
 "fabriano.movieland.18tickets.it": "2026-12-15",
 "cinemagabbiano.it": "2026-12-15",
 "cad.univpm.it": "2026-12-15",
@@ -7028,7 +7158,7 @@
 "carnaby.it": "2026-12-15",
 "coconuts.it": "2026-12-15",
 "fellinimuseum.it": "2026-12-15",
-"centrosupercinema.com": "2026-12-15",
+"centrosupercinema.com": "2026-12-22",
 "cinemasettebello.it": "2026-12-15",
 "cinemafulgor.com": "2026-12-15",
 "casapanzini.it": "2026-12-15",
@@ -7074,7 +7204,7 @@
 "tida.it": "2026-12-15",
 "kimm-meran.it": "2026-12-15",
 "kurhaus.it": "2026-12-15",
-"basis.space": "2026-12-15",
+"basis.space": "2026-12-22",
 "burgeninstitut.com": "2026-12-15",
 "niederdorf.it": "2026-12-15",
 "musei-altoadige.it": "2026-12-15",
@@ -7102,7 +7232,7 @@
 "lebenshilfe.it": "2026-12-15",
 "lumenmuseum.it": "2026-12-15",
 "eck.museum": "2026-12-15",
-"schlosstirol.it": "2026-12-15",
+"schlosstirol.it": "2026-12-22",
 "ungerichthof.it": "2026-12-15",
 "gefaengnislecarcerigalerie.it": "2026-12-15",
 "museo-del-vino.it": "2026-12-15",
@@ -7157,7 +7287,7 @@
 "rohrerhaus.it": "2026-12-15",
 "schloss-schenna.com": "2026-12-15",
 "gampen-bunker.merano-suedtirol.it": "2026-12-15",
-"archeoparc.it": "2026-12-15",
+"archeoparc.it": "2026-12-22",
 "reinholdmessner.com": "2026-12-15",
 "churburg.com": "2026-12-15",
 "vintschgermuseum.com": "2026-12-15",
@@ -7284,14 +7414,14 @@
 "kinemax.it": "2026-12-20",
 "bibliogo.it": "2026-12-20",
 "uniud.it": "2026-12-20",
-"bibliotecamonfalcone.it": "2026-12-20",
+"bibliotecamonfalcone.it": "2026-12-22",
 "bibliogo.ccm.it": "2026-12-20",
-"villaottolenghiwedekind.com": "2026-12-20",
+"villaottolenghiwedekind.com": "2026-12-22",
 "dlfal.it": "2026-12-20",
 "lacrescentina.com": "2026-12-20",
 "teatroromualdomarenco.it": "2026-12-20",
 "teatrocivicotortona.it": "2026-12-20",
-"valenzateatro.it": "2026-12-20",
+"valenzateatro.it": "2026-12-22",
 "fondazioneenricocolombottorosso.it": "2026-12-20",
 "acquimusei.it": "2026-12-20",
 "shangrila.it": "2026-12-20",
@@ -7310,7 +7440,7 @@
 "areeprotetteappenninopiemontese.it": "2026-12-20",
 "alexala.it": "2026-12-20",
 "comune.casale-monferrato.al.it": "2026-12-20",
-"casalebraica.org": "2026-12-20",
+"casalebraica.org": "2026-12-22",
 "comune.gavazzana.al.it": "2026-12-20",
 "castelnuovoscrivia.info": "2026-12-20",
 "ecomuseopietracantoni.it": "2026-12-20",
@@ -7444,8 +7574,8 @@
 "museodellatarsia.com": "2026-12-20",
 "cinemaeden.org": "2026-12-20",
 "cinemabelvedere.it": "2026-12-20",
-"cinepiucorreggio.it": "2026-12-20",
-"cinemaolimpia.com": "2026-12-20",
+"cinepiucorreggio.it": "2026-12-22",
+"cinemaolimpia.com": "2026-12-22",
 "biblioteche.provincia.re.it": "2026-12-20",
 "comune.canossa.re.it": "2026-12-20",
 "comune.correggio.re.it": "2026-12-20",
@@ -7514,7 +7644,7 @@
 "gallerianazionaleparma.it": "2026-12-20",
 "paganinicongressi.it": "2026-12-20",
 "museotoscanini.it": "2026-12-20",
-"teatrodue.org": "2026-12-20",
+"teatrodue.org": "2026-12-22",
 "gallerianazionale.it": "2026-12-20",
 "solaresonline.it": "2026-12-20",
 "comune.zibello.pr.it": "2026-12-20",
@@ -7530,7 +7660,7 @@
 "tartufodifragno.museidelcibo.it": "2026-12-20",
 "museoguatelli.it": "2026-12-20",
 "parchidelducato.it": "2026-12-20",
-"museidelcibo.it": "2026-12-20",
+"museidelcibo.it": "2026-12-22",
 "comune.colorno.pr.it": "2026-12-20",
 "reggiadicolorno.it": "2026-12-20",
 "castellodicompiano.it": "2026-12-20",
@@ -7559,10 +7689,10 @@
 "cattedrale.parma.it": "2026-12-20",
 "museolombardi.it": "2026-12-20",
 "museocineseparma.org": "2026-12-20",
-"sma.unipr.it": "2026-12-20",
+"sma.unipr.it": "2026-12-22",
 "old.unipr.it": "2026-12-20",
-"musei.unipr.it": "2026-12-20",
-"fondazionecrp.it": "2026-12-20",
+"musei.unipr.it": "2026-12-22",
+"fondazionecrp.it": "2026-12-22",
 "culatellodizibello.museidelcibo.it": "2026-12-20",
 "mondopiccolofontanelle.it": "2026-12-20",
 "vino.museidelcibo.it": "2026-12-20",
@@ -7582,7 +7712,7 @@
 "pasta.museidelcibo.it": "2026-12-20",
 "cinema-astra.it": "2026-12-20",
 "cinedazeglio.it": "2026-12-20",
-"comune.fidenza.pr.it": "2026-12-20",
+"comune.fidenza.pr.it": "2026-12-22",
 "comune.fontevivo.pr.it": "2026-12-20",
 "comune.langhirano.pr.it": "2026-12-20",
 "imem.cnr.it": "2026-12-20",
@@ -7601,7 +7731,7 @@
 "bonaria.eu": "2026-12-20",
 "treninoverde.com": "2026-12-20",
 "unica2.unica.it": "2026-12-20",
-"parcgenoni.it": "2026-12-20",
+"parcgenoni.it": "2026-12-22",
 "museodifisica.it": "2026-12-20",
 "coptur.net": "2026-12-20",
 "bflat.it": "2026-12-20",
@@ -7609,7 +7739,7 @@
 "cinemaodissea.it": "2026-12-20",
 "m.me": "2026-12-20",
 "comune.cagliari.it": "2026-12-20",
-"muasinnai.com": "2026-12-20",
+"muasinnai.com": "2026-12-22",
 "teatrodionisio.org": "2026-12-20",
 "tdic.it": "2026-12-20",
 "tuttiteatri-mc.net": "2026-12-20",
@@ -7629,7 +7759,7 @@
 "gruppofolk.it": "2026-12-20",
 "sidecar.it": "2026-12-20",
 "pinacotecamoretti.it": "2026-12-20",
-"museomagma.com": "2026-12-20",
+"museomagma.com": "2026-12-22",
 "macks.it": "2026-12-20",
 "museoventura.sinp.net": "2026-12-20",
 "museocorridoni.it": "2026-12-20",
@@ -7637,7 +7767,7 @@
 "fiastra.sinp.net": "2026-12-20",
 "gagliole.sinp.net": "2026-12-20",
 "comune.loropiceno.mc.it": "2026-12-20",
-"ecomuseoficana.it": "2026-12-20",
+"ecomuseoficana.it": "2026-12-22",
 "comune.macerata.it": "2026-12-20",
 "palazzoricci.it": "2026-12-20",
 "museodellascuola.unimc.it": "2026-12-20",
@@ -7692,7 +7822,7 @@
 "casanatalemodigliani.it": "2026-12-20",
 "santuariomontenero.org": "2026-12-20",
 "museofattori.livorno.it": "2026-12-20",
-"museodellacittalivorno.it": "2026-12-20",
+"museodellacittalivorno.it": "2026-12-22",
 "diocesilivorno.it": "2026-12-20",
 "acquariodilivorno.it": "2026-12-20",
 "santagiulia.org": "2026-12-20",
@@ -7714,10 +7844,10 @@
 "aed.dance": "2026-12-20",
 "museodelmare-elba.it": "2026-12-20",
 "cinematirrenocecina.biz": "2026-12-20",
-"lagranguardia.it": "2026-12-20",
-"cinema4mori.it": "2026-12-20",
-"arenardenzalivorno.it": "2026-12-20",
-"metropolitanpiombino.it": "2026-12-20",
+"lagranguardia.it": "2026-12-22",
+"cinema4mori.it": "2026-12-22",
+"arenardenzalivorno.it": "2026-12-22",
+"metropolitanpiombino.it": "2026-12-22",
 "decima-musa.eu": "2026-12-20",
 "cinemateatroverdi.altervista.org": "2026-12-20",
 "comune.livorno.it": "2026-12-20",
@@ -7731,7 +7861,7 @@
 "teatroportland.it": "2026-12-20",
 "centrosantachiara.it": "2026-12-20",
 "sagis.tn.it": "2026-12-20",
-"muse.it": "2026-12-20",
+"muse.it": "2026-12-22",
 "gruppomezzacorona.it": "2026-12-20",
 "itasforumeventi.it": "2026-12-20",
 "villataxis.it": "2026-12-20",
@@ -7739,7 +7869,7 @@
 "visitrovereto.it": "2026-12-20",
 "casaporfido.it": "2026-12-20",
 "comune.arco.tn.it": "2026-12-20",
-"segantiniearco.it": "2026-12-20",
+"segantiniearco.it": "2026-12-22",
 "castellodiavio.it": "2026-12-20",
 "annuariotrentino.it": "2026-12-20",
 "museodellascuola-rango.it": "2026-12-20",
@@ -7789,7 +7919,7 @@
 "regione.taa.it": "2026-12-20",
 "mosertrento.com": "2026-12-20",
 "museocaproni.it": "2026-12-20",
-"buonconsiglio.it": "2026-12-20",
+"buonconsiglio.it": "2026-12-22",
 "ttram.it": "2026-12-20",
 "spazioinwind.libero.it": "2026-12-20",
 "casacaveauvinosanto.com": "2026-12-20",
@@ -7798,7 +7928,7 @@
 "trentinograndeguerra.it": "2026-12-20",
 "lidodilevico.it": "2026-12-20",
 "dance-emotion.eu": "2026-12-20",
-"fondazionecastelpergine.eu": "2026-12-20",
+"fondazionecastelpergine.eu": "2026-12-22",
 "visitvalsugana.it": "2026-12-20",
 "parcopan.org": "2026-12-20",
 "cirillogrott.com": "2026-12-20",
@@ -7826,7 +7956,7 @@
 "museostorico.gdf.it": "2026-12-20",
 "museobrigantaggio.it": "2026-12-20",
 "museogiannini.it": "2026-12-20",
-"museocambellotti.cittadifondazione.it": "2026-12-20",
+"museocambellotti.cittadifondazione.it": "2026-12-22",
 "museodellaterrapontina.altervista.org": "2026-12-20",
 "pianadelleorme.com": "2026-12-20",
 "web.uniroma1.it": "2026-12-20",
@@ -7888,7 +8018,7 @@
 "aortagallery.com": "2026-12-20",
 "teatrodipisa.pi.it": "2026-12-20",
 "egitto.sma.unipi.it": "2026-12-20",
-"muradipisa.it": "2026-12-20",
+"muradipisa.it": "2026-12-22",
 "gipsoteca.sma.unipi.it": "2026-12-20",
 "palazzoblu.it": "2026-12-20",
 "mav.sma.unipi.it": "2026-12-20",
@@ -7945,7 +8075,7 @@
 "ecomuseolisaganis.it": "2026-12-20",
 "comune.pordenone.it": "2026-12-20",
 "paff.it": "2026-12-20",
-"parcodolomitifriulane.it": "2026-12-20",
+"parcodolomitifriulane.it": "2026-12-22",
 "museoemigrazione-cavasso.regione.fvg.it": "2026-12-20",
 "grottedipradis.it": "2026-12-20",
 "comune.aviano.pn.it": "2026-12-20",
@@ -7959,7 +8089,7 @@
 "miela.it": "2026-12-20",
 "contrada.it": "2026-12-20",
 "teatrosangiovannits.it": "2026-12-20",
-"salaluttazzi.online.trieste.it": "2026-12-20",
+"salaluttazzi.online.trieste.it": "2026-12-22",
 "twimt.it": "2026-12-20",
 "villabonomo.it": "2026-12-20",
 "flondar.it": "2026-12-20",
@@ -7986,7 +8116,7 @@
 "lets.trieste.it": "2026-12-20",
 "aristontrieste.it": "2026-12-20",
 "comune.muggia.ts.it": "2026-12-20",
-"knjiznica.it": "2026-12-20",
+"knjiznica.it": "2026-12-22",
 "bibliotecacivicahortis.it": "2026-12-20",
 "library.ictp.it": "2026-12-20",
 "lacappellaunderground.org": "2026-12-20",
@@ -7996,7 +8126,7 @@
 "comune.gambettola.fc.it": "2026-12-20",
 "teatrodelleforchette.it": "2026-12-20",
 "cinemateatromoderno.it": "2026-12-20",
-"bagnodiromagnaturismo.it": "2026-12-20",
+"bagnodiromagnaturismo.it": "2026-12-22",
 "museointerreligioso.it": "2026-12-20",
 "terradelsole.org": "2026-12-20",
 "proloco-castrocaro.it": "2026-12-20",
@@ -8137,5 +8267,5 @@
 "dersut.it": "2026-12-20"
 },
 "_nota": "Percorso inverso (scripts/percorso_inverso.py): per provincia, i luoghi con un calendario leggibile dal programma (tribe, ics, wp, jsonld) e quanti eventi futuri; «guardati»: domini già visti (non si rivedono per 60 giorni).",
-"_aggiornato": "2026-12-20"
+"_aggiornato": "2026-12-22"
 }
