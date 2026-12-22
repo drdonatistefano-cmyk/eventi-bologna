@@ -438,6 +438,11 @@ if __name__ == "__main__":
     def _scrivi(p, d):
         json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1); open(p, "a").write("\n")
 
+    def _permesso():
+        """Il sì di Stefano perché le fonti si accendano e si riparino da sole su main: dati/orchestra.json, «accendi_da_sole»."""
+        try: return bool(json.load(open(os.path.join(R, "dati", "orchestra.json"), encoding="utf-8")).get("accendi_da_sole"))
+        except (OSError, ValueError): return False
+
     def _registro(righe):
         try: reg = json.load(open(ACCESE, encoding="utf-8"))
         except (OSError, ValueError): reg = []
@@ -450,11 +455,15 @@ if __name__ == "__main__":
         except (OSError, ValueError): salute = {}
         lavoro = [(s, v) for s, v in da_riparare(letti, pausa) if not sigle or s in sigle][:massimo]
         print(f"fonti in pausa da guardare: {len(lavoro)}", flush=True)
+        ripara_davvero = "--se-permesso" not in a or _permesso()   # su main le riparazioni si scrivono solo col sì di Stefano
+        if not ripara_davvero: print("riparazioni: solo elenco (manca il sì di Stefano in dati/orchestra.json); lo stato resta in dati/salute_fonti.json")
         conti, righe = {}, []
         with CF.ThreadPoolExecutor(max_workers=12) as ex:
             for (s, v), (stato, nuova) in zip(lavoro, ex.map(lambda sv: ripara(sv[1], get, oggi), lavoro)):
                 conti[stato] = conti.get(stato, 0) + 1
-                segna_salute(salute, s, v["nome"], stato, oggi)
+                sal = segna_salute(salute, s, v["nome"], stato, oggi)
+                if nuova and not ripara_davvero:
+                    sal["riparabile"] = {"metodo": nuova["metodo"], "url": nuova["url"]}; continue
                 if nuova:
                     letti[s][letti[s].index(v)] = nuova
                     resa.get(s, {}).pop(v["nome"], None)   # storia azzerata: al prossimo giro si rilegge col metodo nuovo
@@ -473,11 +482,8 @@ if __name__ == "__main__":
         acc_c, salt_c = accendi_comuni(agende, letti, oggi)   # 22/12/2026: anche i siti dei comuni con eventi in arrivo
         accese += acc_c
         print(f"comuni: {len(acc_c)} agende da accendere, {len(salt_c)} senza eventi in arrivo letti bene")
-        if "--se-permesso" in a:   # su main le fonti nuove si accendono da sole solo se Stefano ha detto sì (dati/orchestra.json)
-            try: permesso = bool(json.load(open(os.path.join(R, "dati", "orchestra.json"), encoding="utf-8")).get("accendi_da_sole"))
-            except (OSError, ValueError): permesso = False
-            if not permesso:
-                a.append("--secco"); print("accensione: solo elenco (manca il sì di Stefano in dati/orchestra.json)")
+        if "--se-permesso" in a and not _permesso():   # su main le fonti nuove si accendono da sole solo se Stefano ha detto sì
+            a.append("--secco"); print("accensione: solo elenco (manca il sì di Stefano in dati/orchestra.json)")
         for s, v in accese: print(f"  accesa {s} {v['nome']} [{v['metodo']}] {v['url']}" + (" (agenda di più luoghi)" if v.get("luogo_da_evento") else ""))
         for s, n, perche in saltate: print(f"  non accesa {s} {n}: {perche}")
         if accese and "--secco" not in a:

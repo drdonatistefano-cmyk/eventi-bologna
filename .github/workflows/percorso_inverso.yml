@@ -51,7 +51,7 @@ jobs:
       - name: Fonti in pausa (perché non danno eventi, riparazione)
         if: ${{ contains(steps.fare.outputs.passi, 'pausa') }}
         continue-on-error: true
-        run: python3 -u scripts/percorso_inverso.py --pausa
+        run: python3 -u scripts/percorso_inverso.py --pausa ${{ github.ref_name == 'main' && '--se-permesso' || '' }}
       - name: Accensione dei calendari trovati e dei comuni del censimento di prima
         if: ${{ contains(steps.fare.outputs.passi, 'accendi') }}
         continue-on-error: true
