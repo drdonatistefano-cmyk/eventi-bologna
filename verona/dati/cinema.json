@@ -287,11 +287,11 @@
      "genere": "Azione",
      "regia": "Louis Clichy",
      "biglietti": "https://ticket.cinebot.it/auroraverona/titolo/12331_il-corsetto",
-     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto",
-     "paese": "Francia, Belgio",
+     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
      "durata": 91,
      "anno": 2026,
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas"
+     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto",
+     "paese": "Francia, Belgio"
     },
     {
      "titolo": "La notte delle fragole",
@@ -309,11 +309,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://ticket.cinebot.it/auroraverona/titolo/12334_la-notte-delle-frago",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -464,20 +464,20 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:30"
-      ],
       "2026-12-23": [
        "15:30"
       ],
       "2026-12-24": [
+       "15:30"
+      ],
+      "2026-12-22": [
        "15:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
-     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178957",
+     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178955",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "paese": "Gran Bretagna",
      "durata": 120,
@@ -490,20 +490,20 @@
       "17:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:50"
-      ],
       "2026-12-23": [
        "17:50"
       ],
       "2026-12-24": [
        "18:00"
+      ],
+      "2026-12-22": [
+       "17:50"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178988",
+     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178958",
      "paese": "Francia",
      "anno": 2026
     }
@@ -1401,7 +1401,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Paola Randi",
-     "biglietti": "https://ticket.cinebot.it/s.teresa/titolo/826_se-domani-non-torno",
+     "biglietti": "https://ticket.cinebot.it/s.teresa/evento/2566_se-domani-non-torno",
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
@@ -1737,6 +1737,7 @@
        "14:30",
        "15:30",
        "16:10",
+       "16:40",
        "17:20",
        "18:20",
        "19:20",
@@ -1744,7 +1745,8 @@
        "20:40",
        "21:20",
        "21:40",
-       "22:20"
+       "22:20",
+       "23:15"
       ],
       "2026-12-25": [
        "13:30",
@@ -1778,20 +1780,30 @@
      "titolo": "Bentornati al Sud",
      "orari": [],
      "giorni": {
+      "2026-12-24": [
+       "23:59"
+      ],
       "2026-12-25": [
+       "14:20",
        "17:10",
        "20:00",
        "22:40"
       ],
       "2026-12-26": [
+       "00:15",
+       "11:10",
+       "14:20",
        "17:10",
        "20:00",
        "22:40"
       ],
       "2026-12-27": [
+       "11:10",
+       "14:20",
        "17:10",
        "20:00",
-       "22:40"
+       "22:40",
+       "23:59"
       ]
      },
      "versione": "",
@@ -1857,18 +1869,28 @@
        "17:40",
        "19:00",
        "20:20",
-       "21:00"
+       "21:00",
+       "23:40"
       ],
       "2026-12-25": [
+       "13:00",
        "16:50",
+       "17:40",
        "20:40"
       ],
       "2026-12-26": [
+       "09:20",
+       "13:00",
        "16:50",
+       "17:40",
        "20:40"
       ],
       "2026-12-27": [
+       "00:15",
+       "09:20",
+       "13:00",
        "16:50",
+       "17:40",
        "20:40"
       ]
      },
@@ -1912,11 +1934,22 @@
       "14:40"
      ],
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "11:00",
        "14:40"
       ],
-      "2026-12-23": [
+      "2026-12-25": [
+       "14:50"
+      ],
+      "2026-12-26": [
+       "11:50",
+       "14:50"
+      ],
+      "2026-12-27": [
+       "11:50",
+       "14:50"
+      ],
+      "2026-12-22": [
        "11:00",
        "14:40"
       ]
@@ -1959,18 +1992,25 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "13:20",
        "16:30",
        "19:30",
+       "21:10",
        "22:30"
       ],
       "2026-12-26": [
+       "13:20",
        "16:30",
        "19:30",
+       "21:10",
        "22:30"
       ],
       "2026-12-27": [
+       "00:30",
+       "13:20",
        "16:30",
        "19:30",
+       "21:10",
        "22:30"
       ]
      },
@@ -2020,14 +2060,22 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "14:00",
+       "16:40",
        "19:20",
        "22:20"
       ],
       "2026-12-26": [
+       "11:20",
+       "14:00",
+       "16:40",
        "19:20",
        "22:20"
       ],
       "2026-12-27": [
+       "11:20",
+       "14:00",
+       "16:40",
        "19:20",
        "22:20"
       ]
@@ -2274,7 +2322,7 @@
      "versione": "Versione originale (solo ore 11:15, 14:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53249",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52845",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -2353,7 +2401,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/52861",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/52862",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -2457,7 +2505,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53184",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53185",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -2512,20 +2560,20 @@
       "14:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:30"
-      ],
       "2026-12-23": [
        "12:30"
       ],
       "2026-12-24": [
        "12:15"
+      ],
+      "2026-12-22": [
+       "14:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico, Romantico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003495/53356",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003495/53357",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "paese": "Italia, Francia",
