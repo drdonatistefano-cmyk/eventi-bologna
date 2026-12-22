@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -11,7 +11,29 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/diana_1100/",
    "mymovies": "https://www.mymovies.it/cinema/ragusa/ispica/6506/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "19:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "giorni": {
+      "2026-12-22": [
+       "19:00",
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/ragusa/ispica/6506/"
@@ -45,7 +67,29 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/giardino_1102/",
    "mymovies": "https://www.mymovies.it/cinema/ragusa/pozzallo/6182/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers - Doomsday",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "giorni": {
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "paese": "USA"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/ragusa/pozzallo/6182/"
@@ -106,9 +150,6 @@
       ],
       "2026-12-23": [
        "16:45"
-      ],
-      "2026-12-21": [
-       "16:45"
       ]
      },
      "versione": "",
@@ -127,10 +168,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:15"
-      ],
       "2026-12-22": [
        "18:30",
        "21:15"
@@ -141,7 +178,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5353",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -183,17 +220,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "17:30",
-       "18:10",
-       "18:20",
-       "19:10",
-       "20:40",
-       "21:00",
-       "21:30",
-       "22:15"
-      ],
       "2026-12-22": [
        "16:00",
        "17:30",
@@ -218,14 +244,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Backrooms: Everything Must Go Edition",
@@ -233,9 +259,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "22:10"
-      ],
       "2026-12-22": [
        "22:10"
       ],
@@ -255,10 +278,6 @@
       "20:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:25",
-       "20:10"
-      ],
       "2026-12-22": [
        "17:25",
        "20:10"
@@ -269,14 +288,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -289,20 +308,17 @@
       ],
       "2026-12-23": [
        "16:00"
-      ],
-      "2026-12-21": [
-       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Nella Gioia nel Dolore",
@@ -312,11 +328,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "18:50",
-       "21:20"
-      ],
       "2026-12-22": [
        "16:20",
        "18:50",
@@ -340,10 +351,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:05",
-       "21:15"
-      ],
       "2026-12-22": [
        "18:05",
        "21:15"
@@ -354,14 +361,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Drammatico, Fantasy",
+     "genere": "Drammatico, Avventura, Azione, Fantastico, Storico",
      "regia": "Christopher Nolan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
      "interpreti": "Anne Hathaway, Zendaya e Robert Pattinson",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Odissea_%28film%29",
      "paese": "USA",
-     "durata": 172,
-     "scheda": "https://it.wikipedia.org/wiki/Odissea_%28film%29"
+     "durata": 172
     },
     {
      "titolo": "Resident Evil",
@@ -369,9 +376,6 @@
       "23:05"
      ],
      "giorni": {
-      "2026-12-21": [
-       "23:05"
-      ],
       "2026-12-22": [
        "23:05"
       ],
@@ -380,55 +384,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza, Horror",
+     "genere": "Horror",
      "regia": "Zach Cregger",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
      "interpreti": "Austin Abrams, Paul Walter Hauser e Zach Cherry",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Resident_Evil_%28film_2026%29",
      "paese": "USA",
-     "durata": 90,
-     "scheda": "https://it.wikipedia.org/wiki/Resident_Evil_%28film_2026%29"
-    },
-    {
-     "titolo": "Backrooms",
-     "orari": [
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Kane Parsons",
-     "interpreti": "Chiwetel Ejiofor, Renate Reinsve e Mark Duplass",
-     "durata": 110,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "22:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Backrooms_%28film%29"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:20",
-      "18:50",
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "18:50",
-       "21:20"
-      ]
-     },
-     "paese": "Italia"
+     "durata": 90
     }
    ],
    "auto": true,
@@ -458,20 +421,20 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30",
        "18:00",
        "21:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Dune: Parte Tre",
@@ -480,19 +443,19 @@
       "21:15"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:30",
        "21:15"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -501,13 +464,13 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "19:00",
        "21:30"
       ]
@@ -569,112 +532,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/arena-marina-di-modica_2767/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c016",
-   "nome": "Multisala Golden",
-   "citta": "Vittoria",
-   "indirizzo": "Via Adua 204, Vittoria",
-   "tipo": "Multisala",
-   "sito": "https://www.webtic.it/local/5353",
-   "fonte": "https://www.cinemap.it/vittoria/cinema/golden-vittoria",
-   "cinemap": "https://www.cinemap.it/vittoria/cinema/golden-vittoria",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:30",
-      "18:00",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:00",
-       "21:30"
-      ],
-      "2026-12-22": [
-       "16:30",
-       "18:00",
-       "21:30"
-      ],
-      "2026-12-23": [
-       "16:30",
-       "18:00",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5353",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:30",
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:15"
-      ],
-      "2026-12-22": [
-       "18:30",
-       "21:15"
-      ],
-      "2026-12-23": [
-       "18:30",
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5353",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:00",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "19:00",
-       "21:30"
-      ],
-      "2026-12-22": [
-       "19:00",
-       "21:30"
-      ],
-      "2026-12-23": [
-       "19:00",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5353",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
-    }
-   ],
    "auto": true
   }
  ],

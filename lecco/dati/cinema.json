@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -83,7 +83,9 @@
     },
     {
      "titolo": "Mustang",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "15:00"
@@ -141,28 +143,10 @@
      "anno": 2026
     },
     {
-     "titolo": "Se domani non torno",
+     "titolo": "Succederà questa notte",
      "orari": [
       "21:00"
      ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://ticket.cinebot.it/ferrari/evento/4050_se-domani-non-torno",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "anno": 2027,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia",
-     "durata": 107
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -261,20 +245,19 @@
      "orari": [
       "21:00"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://ticket.cinemapalladium.com/evento/2135_avengers-doomsday",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -316,28 +299,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "anno": 2026
-    },
-    {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "15:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Ragazzi",
-     "regia": "Travis Knight",
-     "biglietti": "https://cineteatro.chiesadimerate.it/",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
-     "paese": "Stati Uniti",
-     "durata": 132
     }
    ],
    "auto": true,
@@ -379,28 +340,6 @@
      "biglietti": "https://www.cinemateatrojolly.it/",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Serpenti",
-     "orari": [
-      "15:00",
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Roberto De Paolis",
-     "biglietti": "https://www.cinemateatrojolly.it/",
-     "interpreti": "Leonardo Lidi, Alessandro Borghi e Pietro Castellitto",
-     "durata": 88,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Serpenti_%28film%29",
      "paese": "Italia"
     }
    ],
@@ -457,13 +396,8 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-23": [
        "21:00"
       ]
@@ -580,8 +514,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -598,7 +532,9 @@
    "film": [
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
