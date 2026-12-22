@@ -165,6 +165,7 @@ def main():
                     voci[u].append({"citta": CARTELLE[c], "id": e.get("id"), "data": e["data"], "fino": e.get("fino") or e["data"],
                                     "titolo": e.get("artista", ""), "luogo": e.get("luogo", "")})
     esiti, casi = collections.Counter(), []
+    giusti = []
     per_sito = collections.defaultdict(collections.Counter)
     blocco = threading.Lock()
     gruppi = collections.defaultdict(list)
@@ -192,6 +193,7 @@ def main():
                 esito, nostre, trovate, finale = un_link(u, ev)
                 errori = errori + 1 if esito == "non letto" else 0
             with blocco:
+                if esito == "ok": giusti.append(u)   # 22/12/2026: per le fonti in quarantena (scripts/verifica_link.py)
                 esiti[esito] += 1; per_sito[host.replace("www.", "")][esito] += 1
                 if esito in ("data diversa", "piu date", "senza data", "non letto", "rotto"):
                     casi.append({"esito": esito, "link": u, "finale": finale if finale != u else "", "date_guida": nostre, "date_pagina": trovate[:12],
@@ -272,7 +274,7 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
         list(pool.map(un_sito_c, gruppi_c.values()))
 
-    out = {"giorno": oggi, "link": len(voci), "esiti": esiti, "per_sito": per_sito, "casi": casi,
+    out = {"giorno": oggi, "link": len(voci), "esiti": esiti, "per_sito": per_sito, "casi": casi, "giusti": sorted(giusti),
            "sport": {"link": len(sport), "esiti": esiti_s, "casi": casi_s}, "cinema": {"link": len(film), "esiti": esiti_c, "casi": casi_c}}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_biglietti.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:   # 22/12/2026: gli esiti diventano decisioni (link tolti, date corrette, fonti in quarantena): scripts/verifica_link.py

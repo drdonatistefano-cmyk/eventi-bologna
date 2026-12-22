@@ -705,6 +705,51 @@ def m_ertfvg(c, pagine=None):
     return out
 
 
+def _it(v):
+    """Il nome in italiano di un oggetto OpenCity ({"name": {"ita-IT": …}}), o il testo così com'è."""
+    if isinstance(v, list): v = v[0] if v else ""
+    if isinstance(v, dict): v = (v.get("name") or {}).get("ita-IT") or ""
+    return re.sub(r"\s+", " ", str(v or "")).strip()
+
+
+def m_opencity(c):
+    """22/12/2026 (sonda del 22/12): agende sulla piattaforma OpenCity/OpenContent, con l'API pubblica
+    «…/api/opendata/v2/content/search/<domanda>». La prima è Trentino Cultura (cultura.trentino.it, l'agenda culturale di
+    tutta la provincia di Trento: 454 eventi nei tre mesi dopo il 22/12). Ogni evento ha titolo, tipo («Mostra», «Incontri
+    e convegni»…), inizio e fine, luogo della cultura, comune. «calendar[] = [da,a]» prende anche ciò che è già in corso
+    (le mostre). Opzioni: «giorni» (120), «pagine_max» (8, cento eventi a pagina)."""
+    base = (c["url"] if isinstance(c["url"], str) else c["url"][0]).rstrip("/")
+    import regole_auto as RA
+    fine = (datetime.date.today() + datetime.timedelta(days=int(c.get("giorni", 120)))).isoformat()
+    u = base + "/api/opendata/v2/content/search/" + urllib.parse.quote(f"classes [event] and calendar[] = [{OGGI},{fine}] sort [from_time=>asc] limit 100")
+    out = []
+    for _ in range(int(c.get("pagine_max", 8))):
+        if not u or not permesso(u): break
+        _, j = get(u, 8_000_000)
+        try: d = json.loads(j)
+        except ValueError: break
+        for hit in d.get("searchHits", []) if isinstance(d, dict) else []:
+            x = (hit.get("data") or {}).get("ita-IT") or {}
+            ini, fin = str(x.get("from_time") or ""), str(x.get("to_time") or "")
+            if not x.get("titolo") or not re.match(r"\d{4}-\d{2}-\d{2}", ini): continue
+            ora = ini[11:16] if ini[11:16] not in ("", "00:00") else ""
+            if not ora:   # l'ora sta nel testo «ore 17.00»
+                mo = re.search(r"\bore\s+([01]?\d|2[0-3])[.:]([0-5]\d)", testo(x.get("orario_svolgimento") or ""))
+                if mo: ora = f"{int(mo.group(1)):02d}:{mo.group(2)}"
+            tipi = ", ".join(t for t in (_it(t) for t in (x.get("tipo_evento") or [])) if t)
+            luogo = _it(x.get("luogo_della_cultura")) or re.sub(r"\s+", " ", testo(x.get("luogo_svolgimento") or "")).strip()
+            com = _it(x.get("comune"))
+            nodo = (hit.get("metadata") or {}).get("mainNodeId")
+            costi = testo(x.get("costi") or "").lower()
+            out.append({"titolo": re.sub(r"\s+", " ", str(x["titolo"])).strip(), "data": ini[:10], "fino": max(fin[:10], ini[:10]) if re.match(r"\d{4}-\d{2}-\d{2}", fin) else ini[:10],
+                        "ora": ora, "fonte": f"{base}/content/view/full/{nodo}" if nodo else base, "biglietti": "",
+                        "descrizione": testo(x.get("abstract") or x.get("informazioni") or "")[:300], "categorie": tipi, "tipo_fonte": RA.tipo_fonte(tipi),
+                        "sede": ", ".join(p for p in (luogo, com) if p),
+                        "ingresso": "gratuito" if re.search(r"ingresso (?:libero|gratuito)|\bgratuit", costi) else ""})
+        u = str((d.get("nextPageQuery") if isinstance(d, dict) else "") or "").replace("http://", "https://")
+    return out
+
+
 def righe_di(h):
     """Il testo di una pagina riga per riga (una riga per blocco HTML), senza righe vuote."""
     h = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<noscript.*?</noscript>", " ", h or "")
@@ -738,7 +783,7 @@ def m_righe(c, pagine=None):
     return out
 
 
-METODI = {"tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
+METODI = {"opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
 
 
 def leggi(c):
@@ -818,7 +863,9 @@ def leggi(c):
         out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
-                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", "")})
+                    "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),
+                    # 22/12/2026: il tipo scritto dalla fonte (regole_auto.tipo_fonte) e l'ingresso, per le agende pubbliche
+                    **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
     out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
     unite = []
     for e in out:
@@ -829,8 +876,23 @@ def leggi(c):
             continue
         unite.append(dict(e))
     unite = [e for e in unite if not GENERICI.match(e["titolo"])]
+    link_del_modello(unite)
     unite.sort(key=lambda e: (e["data"], e["ora"]))
     return unite, "ok"
+
+
+def link_del_modello(eventi, minimo=3):
+    """22/12/2026 (verifica dei link: Ravenna Teatro, 11 spettacoli con lo stesso link Eventbrite di uno spettacolo di aprile):
+    lo stesso link dei biglietti su tre o più spettacoli DIVERSI dello stesso sito non è il link dello spettacolo, è un
+    link fisso della pagina (un abbonamento, una promozione). Si toglie subito, senza aspettare il controllo della domenica.
+    Le biglietterie generali del teatro («/biglietti», «shop.») restano: le riconosce già regole_auto.tipo_link_biglietti."""
+    titoli = {}
+    for e in eventi:
+        if e.get("biglietti"): titoli.setdefault(e["biglietti"], set()).add(e["titolo"].lower())
+    fissi = {b for b, t in titoli.items() if len(t) >= minimo and not re.search(r"/venue/|/biglietti/?$|/biglietteria/?$|shop\.|/tickets?/?$", b)}
+    for e in eventi:
+        if e.get("biglietti") in fissi: e["biglietti"] = ""
+    return len(fissi)
 
 
 _PERIM = {}

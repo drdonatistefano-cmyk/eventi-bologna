@@ -238,6 +238,18 @@ def aggiungi(x, fonte_nome):
     return True
 
 
+def mostra_da_scheda(e, ingresso=""):
+    """Una scheda che è una mostra entra nelle Mostre se non c'è già (19/12/2026; dal 22/12 anche per le agende che scrivono
+    il tipo). Vero se è stata aggiunta."""
+    m = RA.come_mostra(e, CAT)
+    if ingresso in ("gratuito", "a pagamento"): m["ingresso"] = ingresso
+    if RA.mostra_gia(m, mo) or any(RA.stessa_mostra(tok(m["titolo"]), tok(x["titolo"]), (m["sede"], m["inizio"], m["fine"]), (x.get("sede"), x.get("inizio"), x.get("fine"))) for x in mo):
+        return False
+    mo.append(m)
+    R["aggiunti"].append(f'mostra {m["inizio"]} {m["titolo"]} – {m["sede"]}')
+    return True
+
+
 # ---------- DICE ----------
 def dice():
     if not CFG["dice"]: return   # 6/12/2026: DICE ha la pagina solo per le città grandi (le altre davano 404 a ogni giro)
@@ -836,7 +848,11 @@ def siti_locali():
         # Turismo) metteva l'accensione delle luci di Montecassino fra la «Pop e altra musica». Le regole della musica valgono
         # anche per i teatri, e in un'agenda mista ciò che non si riconosce come spettacolo non entra.
         for e in evs:
-            gt = RA.genere_evento(c, e, TIPO_G, genere_mb)   # 16/12/2026: regole in regole_auto.genere_evento (con la prova)
+            # 22/12/2026: agende pubbliche col tipo scritto dalla fonte (regole_auto.tipo_fonte). Mercatini, corsi e film
+            # fuori; gli incontri li prende scripts/incontri_auto.py dalla stessa agenda; mostre e visite vanno nella loro
+            # sezione anche se il titolo non lo dice; per gli spettacoli il genere viene dal titolo e, se non basta, dal tipo.
+            tf = e.get("tipo_fonte") or ""
+            gt = RA.genere_con_tipo(c, e, TIPO_G, genere_mb)   # 16/12/2026: regole in regole_auto (con la prova)
             if isinstance(gt, str): R.setdefault("non_spettacoli", []).append(f"{c['nome']}: {e['titolo'][:80]} ({gt})"); continue
             g, t = gt
             bl = e["biglietti"]
@@ -849,6 +865,11 @@ def siti_locali():
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
+            if tf in ("mostra", "visita"):
+                if not (de and len(de) > 30): x["descrizione"] = ""   # mai «Concerto dal vivo al museo»: senza testo vero resta vuota
+                if tf == "mostra":
+                    n += mostra_da_scheda(x, e.get("ingresso", "")); continue
+                x["sezione"] = "v"
             n += aggiungi(x, c["nome"])
         nostri = sum(1 for e in ev if e["luogo"] == luogo and (e.get("fino") or e["data"]) >= OGGI)
         rep[c["nome"] + ("" if c["nome"] not in rep else " (2)")] = {"sul_sito": len(evs), "in_guida": nostri, "aggiunti": n, "esito": esito, "secondi": round(time.time() - t0)}
@@ -1029,9 +1050,7 @@ try:
         if k == "visita": e["sezione"] = "v"
         if k: _spostate[k].append(f"{e.get('data', '')} {e.get('artista', '')} – {e.get('luogo', '')}")
         if k == "mostra":
-            m = RA.come_mostra(e, CAT)
-            if not RA.mostra_gia(m, mo) and not any(RA.stessa_mostra(tok(m["titolo"]), tok(x["titolo"]), (m["sede"], m["inizio"], m["fine"]), (x.get("sede"), x.get("inizio"), x.get("fine"))) for x in mo):
-                mo.append(m)
+            mostra_da_scheda(e)   # 22/12/2026: la stessa funzione delle agende col tipo scritto
             continue
         if k == "altro": continue
         _tieni.append(e)

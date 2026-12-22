@@ -82,3 +82,11 @@ copie = [{"id": 1, "key": "ricordo-bo-100", "ref": "refs/heads/main", "createdAt
          {"id": 5, "key": "pip-cache-xyz", "ref": "refs/heads/main", "createdAt": "2026-12-01T05:00:00Z"}]
 assert PM.da_togliere(copie) == [1], PM.da_togliere(copie)
 print("prova_memoria_pagine: pulizia della cache riuscita")
+
+# 9. link fisso del modello della pagina: lo stesso link su tre spettacoli diversi si toglie; la biglietteria generale resta
+ev = [{"titolo": t, "biglietti": "https://www.eventbrite.it/e/tre-sorelle-1"} for t in ("Arpagone", "Extrema Ratio", "Caivano")]
+ev += [{"titolo": "Amleto", "biglietti": "https://www.vivaticket.com/it/ticket/amleto/1"}, {"titolo": "Amleto", "biglietti": "https://www.vivaticket.com/it/ticket/amleto/1"}]
+ev += [{"titolo": t, "biglietti": "https://teatro.example/biglietti/"} for t in ("A", "B", "C")]
+assert LS.link_del_modello(ev) == 1
+assert [e["biglietti"] for e in ev[:3]] == ["", "", ""] and ev[3]["biglietti"] and ev[5]["biglietti"] == "https://teatro.example/biglietti/"
+print("prova_memoria_pagine: link del modello riuscita")

@@ -12,8 +12,9 @@ quelle della biglietteria, ancora in guida. Qui i suoi esiti diventano decisioni
 - DATE: link di UNO spettacolo (il nome nel link è quello della scheda), la biglietteria scrive una sola data futura (o
   due-tre giorni di fila) diversa dalla nostra → vale la data di chi vende: la scheda si corregge.
 - QUARANTENA: una fonte con 5 o più schede smentite dalla biglietteria (date diverse, spettacoli non più in vendita), almeno
-  la metà delle sue → le sue schede escono dalla guida e il lettore si ferma finché non viene sistemato. Meglio niente
-  che una data sbagliata (Teatro Comunale di Carpi, 20/12: 33 schede su 34 smentite).
+  la metà delle sue → il lettore si ferma finché non viene sistemato e delle sue schede resta solo ciò che la biglietteria
+  conferma (data corretta con quella di chi vende, o link trovato giusto); il resto esce. Meglio niente che una data
+  sbagliata (Teatro Comunale di Carpi, 20/12: 33 schede su 34 smentite; il suo sito scrive «22 Giugno» su ogni spettacolo).
 
 Le decisioni stanno in dati/verifica_link.json; le applica aggiorna.py a ogni giro (una regola, un posto solo) e
 pulisci_biglietti.py subito su tutti i dati già scritti.
@@ -28,7 +29,7 @@ CONTROLLO = os.path.join(RADICE, "dati", "controllo_biglietti.json")
 RICORDA_GIORNI = 45      # quanto si ricorda un link rotto o generico che non è più in guida
 VALE_GIORNI = 21         # un controllo più vecchio di così non decide più niente
 QUAR_MINIMO, QUAR_QUOTA = 5, 0.5
-VUOTO = {"giorno": "", "rotti": {}, "generici": {}, "date": {}, "quarantena": {}}
+VUOTO = {"giorno": "", "rotti": {}, "generici": {}, "date": {}, "quarantena": {}, "giusti": []}
 
 
 def dominio(u):
@@ -71,14 +72,15 @@ def schede_con_link(radice=RADICE):
     return out
 
 
-def decidi(casi, schede, memoria, oggi, controllati=None):
+def decidi(casi, schede, memoria, oggi, controllati=None, giusti=None):
     """Le decisioni dal controllo dei link. casi: dal controllo (esito, link, date_pagina, finale); schede: quelle con un
     link; memoria: le decisioni di prima; controllati: i link aperti in questo controllo (None = tutti quelli delle schede)."""
     limite = (datetime.date.fromisoformat(oggi) - datetime.timedelta(days=RICORDA_GIORNI)).isoformat()
     per_link = {}
     for s in schede: per_link.setdefault(s["link"], []).append(s)
     controllati = set(per_link) if controllati is None else set(controllati)
-    out = {"giorno": oggi, "rotti": {}, "generici": {}, "date": {}, "quarantena": dict(memoria.get("quarantena", {}))}
+    out = {"giorno": oggi, "rotti": {}, "generici": {}, "date": {}, "quarantena": dict(memoria.get("quarantena", {})),
+           "giusti": []}   # «giusti»: link che il controllo ha trovato giusti, solo quelli delle fonti in quarantena (in fondo)
     # ciò che si ricordava: resta se il link non è stato riaperto (non è più in guida perché lo abbiamo tolto) e non è scaduto
     for k in ("rotti", "generici"):
         for link, v in memoria.get(k, {}).items():
@@ -121,14 +123,25 @@ def decidi(casi, schede, memoria, oggi, controllati=None):
         k = f"{sigla} {dom}"
         out["quarantena"][k] = {"dal": out["quarantena"].get(k, {}).get("dal", oggi), "visto": oggi,
                                 "perche": f"{len(el)} schede su {tutte.get((sigla, dom), 0)} smentite dalla biglietteria", "esempi": sorted(el)[:5]}
+    if giusti:
+        gs = set(giusti)
+        out["giusti"] = sorted({s["link"] for s in schede if s["link"] in gs and f'{s["sigla"]} {dominio(s["fonte"])}' in out["quarantena"]})
+    else:
+        out["giusti"] = [x for x in memoria.get("giusti", []) if x not in controllati]
     return out
 
 
 def applica(e, sigla, decisioni):
     """Applica le decisioni a UNA scheda (e la cambia). Restituisce "" (niente), "quarantena" (la scheda esce dalla guida)
     oppure la frase di che cosa è stato fatto."""
-    if f"{sigla} {dominio(e.get('fonte'))}" in decisioni.get("quarantena", {}): return "quarantena"
     b = e.get("biglietti") or ""
+    if f"{sigla} {dominio(e.get('fonte'))}" in decisioni.get("quarantena", {}):
+        # di una fonte smentita resta solo ciò che la biglietteria conferma: la scheda con la data di chi vende (qui sotto)
+        # o con il link già trovato giusto dal controllo; tutto il resto esce (22/12/2026: il sito del Teatro di Carpi
+        # scrive «22 Giugno» su ogni spettacolo; le date vere sono solo sulla pagina dei biglietti)
+        d = decisioni.get("date", {}).get(b)
+        confermata = bool(d) and not e.get("date") and stesso_spettacolo(e.get("artista", ""), b, d.get("finale", ""))
+        if not confermata and b not in decisioni.get("giusti", ()): return "quarantena"
     if not b: return ""
     for k, frase in (("rotti", "link dei biglietti rotto, tolto"), ("generici", "link dei biglietti che non porta a questa data, tolto")):
         if b in decisioni.get(k, {}):
@@ -160,7 +173,7 @@ def aggiorna_file(controllo=None, oggi=None, radice=RADICE):
     except (OSError, ValueError): return carica()
     if not c.get("giorno") or (datetime.date.fromisoformat(oggi) - datetime.date.fromisoformat(c["giorno"])).days > VALE_GIORNI:
         return carica()   # controllo troppo vecchio: valgono le decisioni di prima
-    d = decidi(c.get("casi", []), schede_con_link(radice), carica(), c["giorno"])
+    d = decidi(c.get("casi", []), schede_con_link(radice), carica(), c["giorno"], giusti=c.get("giusti"))
     json.dump(d, open(FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1); open(FILE, "a").write("\n")
     return d
 

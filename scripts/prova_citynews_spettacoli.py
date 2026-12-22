@@ -40,6 +40,7 @@ src = open(LS.__file__).read()
 atteso("leggi() passa il genere", '"genere": e.get("genere", "")' in src, True)
 # 19/12/2026: dal 16/12 la regola sta in regole_auto.genere_evento (eventi_auto la chiama), non più in eventi_auto.py
 atteso("eventi_auto usa il genere della fonte", 'if e.get("genere"): return e["genere"]' in open(os.path.join(os.path.dirname(LS.__file__), "regole_auto.py")).read()
-       and "RA.genere_evento(" in open(os.path.join(os.path.dirname(LS.__file__), "eventi_auto.py")).read(), True)
+       and "RA.genere_con_tipo(" in open(os.path.join(os.path.dirname(LS.__file__), "eventi_auto.py")).read()   # 22/12/2026: eventi_auto chiama
+       and "return genere_evento(c, e, TIPO_G, genere_mb)" in open(os.path.join(os.path.dirname(LS.__file__), "regole_auto.py")).read(), True)   # genere_con_tipo, che senza tipo passa a genere_evento
 print("\n".join(DIFETTI) if DIFETTI else "prova_citynews_spettacoli: tutto giusto")
 sys.exit(1 if DIFETTI else 0)

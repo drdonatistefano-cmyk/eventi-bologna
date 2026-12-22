@@ -485,6 +485,24 @@ def agende():
             out.append(voce("mentelocale", a, b, e.get("ora") or "", e["titolo"], e.get("luogo") or "", e.get("comune") or CAPO, gen,
                             e.get("descrizione") or "", e.get("fonte") or "", ingresso(e.get("descrizione") or "")))
     R["fonti"]["Mentelocale – incontri"] = {"schede": len(pagine), "aggiunti": len(out) - n0}
+    # 22/12/2026 (Stefano 11:22: «quanti più eventi possibili»; 39 province senza incontri): le agende pubbliche col tipo
+    # scritto dalla fonte (voce «tipi» in dati/locali_sito.json: Trentino Cultura, comuni…). Qui entrano solo gli eventi che
+    # la fonte chiama incontro, conferenza, presentazione; spettacoli, mostre e visite li prende scripts/eventi_auto.py.
+    n1 = len(out)
+    for c in tutti:
+        if not c.get("tipi"): continue
+        try: righe, _ = LS.leggi(dict(c))
+        except Exception as ex:
+            R["errori"].append(f"agenda {c.get('nome')}: {ex}"); continue
+        for e in righe:
+            if e.get("tipo_fonte") != "incontro": continue
+            try: a = datetime.date.fromisoformat(e["data"]); b = datetime.date.fromisoformat(e.get("fino") or e["data"])
+            except Exception: continue
+            luogo = e.get("luogo") or ("" if c.get("luogo_da_evento") else c.get("nome", ""))
+            if not luogo: continue
+            out.append(voce("agenda", a, b, e.get("ora") or "", e["titolo"], luogo, e.get("comune") or c.get("comune") or CAPO, genere("", e["titolo"], "", luogo),
+                            e.get("descrizione") or "", e.get("fonte") or "", e.get("ingresso") or ingresso(e.get("descrizione") or "")))
+    R["fonti"]["agende col tipo scritto"] = len(out) - n1
     R["fonti"]["agende"] = len(out)
     return out
 

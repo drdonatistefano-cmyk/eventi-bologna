@@ -69,6 +69,15 @@ casi = [caso("data diversa", c["link"], ["2027-03-1%d" % i]) for i, c in enumera
 d = V.decidi(casi, carpi, VUOTA, OGGI)
 assert list(d["quarantena"]) == ["mo teatrocarpi.it"] and "5 schede su 6" in d["quarantena"]["mo teatrocarpi.it"]["perche"], d["quarantena"]
 assert V.applica({"fonte": "https://teatrocarpi.it/s/sette", "data": "2027-01-01"}, "mo", d) == "quarantena"
+# della fonte in quarantena resta ciò che la biglietteria conferma: la scheda con la data di chi vende, o col link trovato giusto
+tenuta = {"artista": carpi[0]["titolo"], "fonte": carpi[0]["fonte"], "biglietti": carpi[0]["link"], "data": carpi[0]["data"], "fino": carpi[0]["data"]}
+assert V.applica(tenuta, "mo", d).startswith("data corretta") and tenuta["data"] == "2027-03-10", tenuta
+rotta = {"artista": carpi[4]["titolo"], "fonte": carpi[4]["fonte"], "biglietti": carpi[4]["link"], "data": "2027-06-24"}
+assert V.applica(rotta, "mo", d) == "quarantena", "spettacolo non più in vendita di una fonte smentita: esce"
+senza_prova = {"artista": carpi[5]["titolo"], "fonte": carpi[5]["fonte"], "biglietti": carpi[5]["link"], "data": "2027-06-25"}
+assert V.applica(dict(senza_prova), "mo", d) == "quarantena"
+d_ok = V.decidi(casi, carpi, VUOTA, OGGI, giusti=[carpi[5]["link"], "https://altro.it/x"])
+assert d_ok["giusti"] == [carpi[5]["link"]] and V.applica(dict(senza_prova), "mo", d_ok) == "", "link trovato giusto dal controllo: la scheda resta"
 assert V.applica({"fonte": "https://teatrocarpi.it/s/sette", "data": "2027-01-01"}, "re", d) == "", "la quarantena vale per quella provincia"
 assert V.in_quarantena("https://teatrocarpi.it/", "mo", d) and V.in_quarantena(["https://www.teatrocarpi.it/stagione/"], "mo", d) and not V.in_quarantena("https://altro.it/", "mo", d)
 # quattro smentite non bastano; e nemmeno cinque su venti (meno della metà)
